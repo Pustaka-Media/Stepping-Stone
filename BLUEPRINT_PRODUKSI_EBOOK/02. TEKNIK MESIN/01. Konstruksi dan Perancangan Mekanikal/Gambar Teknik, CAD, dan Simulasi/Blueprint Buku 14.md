@@ -2,4927 +2,1220 @@
 
 <h2>Daftar Bab Buku 14</h2>
 
-<p><strong>Batas Cakupan:</strong> Proyeksi sudut pertama (Eropa) dan sudut ketiga (Amerika); tampak depan, atas, dan samping; pemilihan tampak utama; proyeksi bantu; penampang penuh, separuh, sebagian, dan berturut; arsiran material; representasi konvensional ulir luar/dalam dan bagian-bagian yang tidak diiris. TIDAK membahas proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)).</p>
+<p><strong>Batas Cakupan:</strong> Proyeksi sudut pertama (Eropa, ISO 5456-2) dan sudut ketiga (Amerika, ASME Y14.3 / ISO 5456-2); simbol proyeksi pada kop gambar; pemilihan tampak utama; tampak depan, atas, samping, bantu, dan sebagian; penampang penuh, separuh, sebagian, berturut, dan diputar; kaidah bagian yang tidak diiris pada penampang memanjang; representasi konvensional ulir luar dan ulir dalam (ISO 6410-1); arsiran material berbeda (ISO 128-50); serta studi kasus rumah bantalan dan latihan melengkapi tampak ketiga. TIDAK membahas dasar format kertas, garis, dan huruf (milik Buku 13), proyeksi aksonometri (milik Buku 15), simbol khusus las, kekasaran, dan toleransi (milik Buku 16), serta aturan pemberian ukuran (milik Buku 17).</p>
 
 <details>
 <summary><h2>Bab 1: Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa; Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa; Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa; Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan beban tak pasti, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa yang memuat prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, jadwal pemeriksaan berkala, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa yang memuat prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Pada akhir subbab, pembaca sanggup membedakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, syarat pelumasan awal, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, data ukur lapangan, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa yang memuat prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: satuan tertukar, satuan tertukar, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa diambil kasus yang memuat prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Pada akhir subbab, pembaca sanggup membedakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, kemudahan pasang dan ganti, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa diambil kasus yang memuat prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir, lalu prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: lebar muka (mm), modul atau diametral pitch, modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa yang memuat prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kernel ACIS dan Parasolid menopang model CAD padat diterapkan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prinsip Proyeksi Ortogonal Sudut Pertama Cara Eropa untuk dipakai pada bab berikutnya, "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas proyeksi sudut pertama (Method E) sesuai ISO 5456-2 dan ISO 128-3:2022 tanpa mencampuradukkan tata letak sudut ketiga (Bab 2).</p>
+
+<details><summary><h3>A. Konsep Kuadran Pertama dan Posisi Pengamat-Benda-Bidang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan susunan kuadran pertama di mana benda berada di antara pengamat dan bidang proyeksi.</p>
+<h4>Poin bahasan</h4><ul><li>Bidang proyeksi vertikal (VP) dan horizontal (HP) berpotongan membentuk empat kuadran.</li><li>Pada kuadran pertama, benda terletak di depan VP dan di atas HP dengan urutan Pengamat - Benda - Bidang.</li><li>Sinar proyektor sejajar dan tegak lurus terhadap bidang proyeksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Proyeksi sudut pertama (First-Angle Projection, dahulu Method E) didefinisikan dalam ISO 5456-2 sebagai proyeksi ortogonal dengan benda ditempatkan di antara mata pengamat dan bidang gambar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan perpindahan kuadran: rotasi HP sebesar 90 derajat searah jarum jam menjauhi pengamat sehingga tampak atas (b) jatuh tepat di bawah tampak depan (a). Koordinat (x, y, z) benda dipetakan ke tampak depan (x, z) dan tampak atas (x, -y).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok bertingkat panjang 80 mm (sumbu X), lebar 50 mm (sumbu Y), dan tinggi 40 mm (sumbu Z) diletakkan di kuadran I. Jarak benda ke VP adalah 15 mm dan ke HP adalah 10 mm. Setelah HP diputar 90 derajat ke bawah, jarak vertikal antara tepi bawah tampak depan dan tepi belakang tampak atas adalah 10 + 15 = 25 mm. <strong>Latihan:</strong> Hitung jarak vertikal antara tampak depan dan tampak atas jika benda berjarak 20 mm di depan VP dan 12 mm di atas HP. <strong>Kunci:</strong> Jarak total antara garis bawah tampak depan dan garis belakang tampak atas adalah 12 + 20 = 32 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996, Technical drawings — Projection methods — Part 2: Orthographic representations; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah meletakkan bidang proyeksi di antara pengamat dan benda sehingga posisi tampak atas terbalik ke atas.</p>
+</details>
+<details><summary><h3>B. Penataan Enam Tampak Dasar Menurut ISO 128-3</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menempatkan keenam tampak utama sudut pertama relatif terhadap tampak depan.</p>
+<h4>Poin bahasan</h4><ul><li>Tampak depan (a) menjadi acuan utama di tengah susunan.</li><li>Tampak atas (b) diletakkan di bawah tampak depan; tampak bawah (e) di atasnya.</li><li>Tampak kiri (c) di sebelah kanan tampak depan; tampak kanan (d) di sebelah kiri.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022 Klausul 4.6, enam arah pandang standar diberi label huruf a (depan), b (atas), c (kiri), d (kanan), e (bawah), dan f (belakang).</p>
+<h4>Rumus &amp; prosedur</h4><p>Prinsip penempatan sudut pertama: tampak dari sisi S selalu digambar di sisi yang berlawanan dengan arah pandang terhadap tampak depan (a). Tampak belakang (f) boleh diletakkan di ujung paling kiri atau paling kanan sejajar baris horizontal.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah rumah katup panjang 120 mm, tinggi 70 mm, dan lebar 60 mm dengan kelonggaran antar-tampak 30 mm serta margin kiri-kanan masing-masing 20 mm, lebar total susunan 3 tampak horizontal (kanan-depan-kiri) adalah 60 + 30 + 120 + 30 + 60 = 300 mm. Susunan ini muat pada ruang gambar A3 lanskap (area efektif 390 mm). <strong>Latihan:</strong> Hitung lebar total susunan 3 tampak horizontal untuk komponen lebar 45 mm, panjang 110 mm, dan celah antar-tampak 25 mm. <strong>Kunci:</strong> Lebar total = 45 + 25 + 110 + 25 + 45 = 250 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Technical product documentation — Views, sections and cuts, Klausul 4.6; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menukar posisi tampak kiri (c) dan tampak kanan (d) karena membayangkan benda digeser bukan digulingkan.</p>
+</details>
+<details><summary><h3>C. Analogi Kotak Kaca Terbuka dan Penggulingan Benda</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memvisualisasikan pembukaan kotak proyeksi sudut pertama tanpa kesalahan orientasi fitur asimetris.</p>
+<h4>Poin bahasan</h4><ul><li>Konsep bayangan (shadow projection) yang jatuh pada dinding belakang kotak.</li><li>Aturan menggulingkan benda 90 derajat ke arah pengamat atau bidang.</li><li>Pelacakan lubang eksentrik pada tampak samping kiri.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penggulingan benda sudut pertama berarti pengamat berdiri di sisi kiri benda, melihat ke kanan, lalu menggulingkan benda ke kanan sehingga tampak kiri berada di sebelah kanan tampak depan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika sebuah lubang berpusat pada jarak dx = 25 mm dari tepi kiri dan dy = 15 mm dari muka depan pada blok tebal W = 50 mm, maka pada tampak kiri (di sebelah kanan tampak depan), jarak lubang dari garis muka depan yang menghadap tampak depan adalah dy = 15 mm.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens persegi 100 x 100 mm memiliki alur pasak di sisi atas dan pin penyenter berjarak 20 mm dari muka depan pada tebal 60 mm. Pada tampak samping kiri (diletakkan di kanan tampak depan), muka depan flens menjadi tepi kiri tampak samping sehingga pusat pin berjarak 20 mm dari tepi kiri tampak samping. <strong>Latihan:</strong> Sebuah balok tebal 70 mm memiliki ceruk berjarak 18 mm dari muka depan. Berapa jarak ceruk dari tepi kiri tampak samping kiri pada proyeksi sudut pertama? <strong>Kunci:</strong> Tepi kiri tampak samping kiri mewakili muka depan balok, sehingga ceruk berjarak 18 mm dari tepi kiri tampak samping kiri.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4; ISO 5456-2:1996.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengukur jarak pin dari tepi luar tampak samping sehingga posisi fitur asimetris terbalik cermin.</p>
+</details>
+<details><summary><h3>D. Metode Panah Acuan menurut ISO 128-3 untuk Tampak Bebas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membaca dan memberi label tampak menggunakan metode panah acuan saat tata letak standar tidak muat.</p>
+<h4>Poin bahasan</h4><ul><li>Huruf kapital identifikasi (A, B, C) di dekat panah arah pandang.</li><li>Penempatan huruf kapital tepat di atas tampak yang dirujuk.</li><li>Fleksibilitas penempatan tampak pada lembar terpisah atau ruang kosong kertas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.1 menetapkan metode panah acuan (reference arrow) sebagai metode utama bila tampak tidak ditempatkan menurut pola sudut pertama baku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tinggi huruf identifikasi tampak diambil satu tingkat lebih besar daripada tinggi huruf ukuran normal pada gambar (misalnya 5 mm atau 7 mm jika huruf ukuran 3,5 mm), dan huruf selalu ditulis tegak lurus arah baca normal.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar kerja A2 dengan huruf ukuran h = 3,5 mm, seorang juru gambar memindahkan tampak atas B ke sisi kanan karena keterbatasan tinggi kertas. Panah acuan ditempatkan mengarah ke bawah di atas tampak depan dengan huruf B (tinggi 5 mm) di sisi kanan panah, dan di atas tampak yang dipindah ditulis huruf B. <strong>Latihan:</strong> Jika tinggi huruf ukuran gambar adalah 2,5 mm menurut ISO 3098, berapa tinggi huruf kapital identifikasi tampak yang sesuai pada panah acuan? <strong>Kunci:</strong> Satu tingkat lebih besar menurut deret ISO 3098 adalah 3,5 mm (atau 5 mm untuk penekanan).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1 dan Annex A; ISO 3098-1:2015.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar huruf label B mengikuti arah panah sehingga huruf terbaca terbalik atau miring.</p>
+</details>
+<details><summary><h3>E. Penghitungan Skala dan Tata Letak Tiga Tampak Sudut Pertama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung skala gambar dan jarak antar-tampak pada kertas standar ISO 5457.</p>
+<h4>Poin bahasan</h4><ul><li>Penentuan area gambar bersih di dalam garis tepi dan kop.</li><li>Pemilihan skala standar (1:1, 1:2, 1:5) agar tampak tidak berdesakan.</li><li>Pembagian ruang horizontal dan vertikal secara proporsional.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tata letak tiga tampak (depan, atas, kiri) pada kertas ISO A3 (420 x 297 mm) harus menyisakan ruang untuk kop gambar ISO 7200 (lebar 180 mm) serta celah ukuran minimal 20-30 mm antar-tampak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rumus lebar kebutuhan horizontal: L_total = L_depan * skala + c + L_kiri * skala + margin_kiri + margin_kanan. Syarat muat: L_total <= lebar_kertas - 30 mm.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Komponen poros bertingkat panjang 320 mm, diameter terbesar 90 mm. Dengan skala 1:2, ukuran tampak depan adalah 160 x 45 mm dan tampak kiri 45 x 45 mm. Dengan celah c = 35 mm, lebar susunan = 160 + 35 + 45 = 240 mm, sangat leluasa pada kertas A3 (area bersih lebar 390 mm). <strong>Latihan:</strong> Hitung tinggi total susunan tampak depan dan tampak atas pada skala 1:2 untuk benda tinggi 120 mm, tebal 80 mm, dan celah vertikal 30 mm. <strong>Kunci:</strong> Tinggi pada gambar = (120/2) + 30 + (80/2) = 60 + 30 + 40 = 130 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5455:1979, Technical drawings — Scales; ISO 5457:1999; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 3.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai skala 1:1 tanpa menyisakan ruang untuk garis ukuran dan toleransi di sekeliling tampak.</p>
+</details>
+<details><summary><h3>F. Pembacaan Garis Tersembunyi dan Garis Sumbu pada Tampak Sudut Pertama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menafsirkan garis putus-putus (02.1) dan garis sumbu (04.1) pada susunan sudut pertama.</p>
+<h4>Poin bahasan</h4><ul><li>Garis tepi tersembunyi (02.1) untuk lubang atau ceruk di sisi belakang.</li><li>Prioritas garis nyata (01.2) di atas garis tersembunyi (02.1).</li><li>Perpanjangan garis sumbu (04.1) 2-3 mm melewati kontur benda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-2 dan ISO 128-3, apabila garis tepi nyata (tipe 01.2) berimpit dengan garis tersembunyi (tipe 02.1), maka hanya garis tepi nyata yang digambar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan pencocokan proyeksi: setiap garis vertikal pada tampak depan harus memiliki garis batas atau titik perubahan bentuk yang segaris secara vertikal pada tampak atas di bawahnya.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat 100 x 60 x 20 mm memiliki lubang tembus diameter 24 mm di pusatnya. Pada tampak depan, lubang terlihat sebagai dua garis vertikal tipe 02.1 berjarak 24 mm simetris terhadap garis sumbu 04.1. Di bawahnya pada tampak atas, lubang terlihat sebagai lingkaran utuh tipe 01.2 berdiameter 24 mm. <strong>Latihan:</strong> Jika sebuah alur sedalam 8 mm berada di sisi belakang balok setebal 40 mm, bagaimana penampakannya pada tampak depan dan tampak kiri? <strong>Kunci:</strong> Pada tampak depan digambar dengan garis putus-putus (02.1), sedangkan pada tampak kiri (di kanan tampak depan) profil kedalaman 8 mm terlihat langsung sebagai garis nyata (01.2) di sisi kanan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis putus-putus menimpa garis tepi nyata atau lupa memutus garis sumbu pada celah yang tidak perlu.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika; Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika; Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika; Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas proyeksi sudut ketiga (Method A) menurut ISO 5456-2 dan ASME Y14.3 serta perbedaannya terhadap sudut pertama.</p>
 
-  <details>
-  <summary><h3>A. Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pemeriksaan orde besaran, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika yang memuat prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, satuan tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika yang memuat prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, rekaman alasan teknis, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: modul atau diametral pitch, kekasaran permukaan Ra (µm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika yang memuat prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, asumsi beban statis ekivalen, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika diambil kasus yang memuat prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja, lalu prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika untuk dipakai pada bab berikutnya, "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prinsip Proyeksi Ortogonal Sudut Ketiga Cara Amerika dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>A. Konsep Kuadran Ketiga dan Bidang Proyeksi Transparan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan susunan kuadran ketiga di mana bidang proyeksi transparan berada di antara pengamat dan benda.</p>
+<h4>Poin bahasan</h4><ul><li>Posisi benda di bawah HP dan di belakang VP.</li><li>Urutan Pengamat - Bidang Proyeksi Transparan - Benda.</li><li>Sifat intuitif karena setiap tampak berada di sisi yang sama dengan arah pandang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Proyeksi sudut ketiga (Third-Angle Projection, ASME Y14.3 / ISO 5456-2) menempatkan benda di kuadran ketiga sehingga sinar pandang menembus bidang proyeksi kaca transparan sebelum mengenai benda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan rotasi kuadran ketiga: HP diputar 90 derajat ke atas (berlawanan arah gerak sudut pertama relatif ke pengamat) sehingga tampak atas selalu berada di atas tampak depan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah rumah pompa berada 15 mm di belakang VP dan 12 mm di bawah HP. Ketika HP dibuka ke atas 90 derajat, jarak vertikal antara tepi atas tampak depan dan tepi depan tampak atas menjadi 12 + 15 = 27 mm. <strong>Latihan:</strong> Tentukan jarak antara tepi kanan tampak depan dan tepi depan tampak samping kanan jika benda berada 20 mm di belakang VP dan 10 mm dari bidang profil kanan. <strong>Kunci:</strong> Jarak antara kedua tampak adalah 10 + 20 = 30 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012, Orthographic and Pictorial Views; ISO 5456-2:1996.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyangka tampak atas sudut ketiga berada di bawah tampak depan seperti kebiasaan gambar Eropa.</p>
+</details>
+<details><summary><h3>B. Penataan Enam Tampak Dasar Sudut Ketiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun tampak atas, bawah, kanan, kiri, dan belakang di sekitar tampak depan pada proyeksi sudut ketiga.</p>
+<h4>Poin bahasan</h4><ul><li>Tampak atas (b) di atas tampak depan (a); tampak bawah (e) di bawahnya.</li><li>Tampak kanan (d) di sebelah kanan tampak depan; tampak kiri (c) di sebelah kiri.</li><li>Penempatan tampak belakang (f) di ujung kiri atau kanan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam ASME Y14.3 dan ISO 128-3:2022 Klausul 4.8, posisi relatif tampak sudut ketiga mengikuti sisi pengamatan langsung: melihat dari kanan digambar di kanan, melihat dari atas digambar di atas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perbandingan posisi: untuk suatu tampak depan (a), koordinat posisi pada sudut ketiga berkebalikan 180 derajat terhadap pusat tampak depan dibandingkan sudut pertama.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar bracket sudut ketiga berukuran panjang 90 mm, tinggi 50 mm, dan lebar 40 mm, tampak depan (90 x 50 mm) diletakkan di kiri bawah, tampak atas (90 x 40 mm) tepat di atasnya, dan tampak samping kanan (40 x 50 mm) tepat di kanan tampak depan. <strong>Latihan:</strong> Pada gambar sudut ketiga, di mana posisi tampak bawah relatif terhadap tampak depan? <strong>Kunci:</strong> Tampak bawah ditempatkan tepat di bawah tampak depan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menempatkan tampak samping kiri di sebelah kanan tampak depan saat kop gambar bertanda sudut ketiga.</p>
+</details>
+<details><summary><h3>C. Garis Miter 45 Derajat untuk Proyeksi Antar-Tampak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan garis miter 45 derajat untuk memindahkan ukuran kedalaman antara tampak atas dan tampak samping.</p>
+<h4>Poin bahasan</h4><ul><li>Penarikan garis bantu 45 derajat dari sudut pertemuan kotak pembatas.</li><li>Pemindahan dimensi lebar dari tampak atas ke tampak samping kanan.</li><li>Verifikasi keselarasan fitur miring dan lubang antar-tampak.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Garis miter (miter line) adalah garis konstruksi tipis bersudut 45 derajat yang menghubungkan batas tampak atas dan batas tampak samping kanan untuk mentransfer kedalaman (sumbu Y) secara grafis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika jarak celah horizontal antara tampak depan dan tampak samping kanan adalah dx = 25 mm, dan celah vertikal antara tampak depan dan tampak atas adalah dy = 25 mm, maka garis miter 45 derajat ditarik dari titik sudut perpanjangan tepi kanan tampak depan dan tepi bawah tampak atas.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok dengan lubang berjarak 18 mm dari muka depan dan 32 mm dari muka belakang digambar dengan celah tampak 30 mm. Garis proyeksi horizontal dari pusat lubang di tampak atas memotong garis miter 45 derajat lalu turun vertikal ke tampak samping kanan tepat pada jarak 18 mm dari muka depan (tepi kiri tampak samping kanan). <strong>Latihan:</strong> Jika tampak atas berjarak 20 mm di atas tampak depan dan tampak samping kanan berjarak 35 mm di kanan tampak depan, dari titik mana garis miter 45 derajat harus ditarik? <strong>Kunci:</strong> Garis miter ditarik dari titik perpotongan garis perpanjangan tepi kanan tampak depan (atau titik berjarak 35 mm dari kanan tampak depan dan 20 mm di atasnya? Tepatnya dari perpotongan garis bantu tepi kanan tampak depan ditambah celah 35 mm dan tepi bawah tampak atas — yakni titik sudut kuadran kanan-atas ruang kosong di kanan tampak atas? Koreksi: dari titik perpotongan tepi atas tampak depan digeser ke atas 20 mm dan tepi kanan tampak depan digeser ke kanan 35 mm, yaitu sudut kiri-bawah kotak yang dibentuk oleh celah tersebut).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menarik garis miter dengan sudut bukan 45 derajat atau celah horizontal dan vertikal berbeda tanpa menyesuaikan titik pangkal garis miter.</p>
+</details>
+<details><summary><h3>D. Pelacakan Fitur Muka Depan dan Muka Belakang pada Sudut Ketiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan tepi yang mewakili muka depan benda pada tampak atas dan tampak samping sudut ketiga.</p>
+<h4>Poin bahasan</h4><ul><li>Muka depan benda pada tampak atas terletak di tepi paling bawah.</li><li>Muka depan benda pada tampak samping kanan terletak di tepi paling kiri.</li><li>Muka depan benda pada tampak samping kiri terletak di tepi paling kanan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keterkaitan muka depan (front face) adalah kunci membaca sudut ketiga: tepi tampak atas dan tepi tampak samping yang menghadap ke tampak depan selalu merupakan muka depan benda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada tampak samping kanan (di kanan tampak depan), sisi kiri tampak adalah muka depan benda dan sisi kanan tampak adalah muka belakang benda.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens berbentuk L memiliki kaki tegak di sisi belakang setebal 15 mm pada total lebar alas 60 mm. Pada tampak atas (di atas tampak depan), kaki tegak berada di tepi paling atas. Pada tampak samping kanan (di kanan tampak depan), kaki tegak berada di tepi paling kanan dengan tebal 15 mm. <strong>Latihan:</strong> Sebuah tonjolan berada di muka depan benda selebar 12 mm pada total tebal 50 mm. Di tepi mana tonjolan itu digambar pada tampak atas sudut ketiga? <strong>Kunci:</strong> Pada tepi bawah tampak atas (yang menghadap langsung ke tampak depan).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar kaki tegak di tepi kiri tampak samping kanan karena tertukar dengan aturan sudut pertama.</p>
+</details>
+<details><summary><h3>E. Konteks Industri Pengguna Sudut Ketiga vs Sudut Pertama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali standar negara dan industri yang mewajibkan proyeksi sudut ketiga atau sudut pertama.</p>
+<h4>Poin bahasan</h4><ul><li>Penggunaan sudut ketiga di Amerika Serikat (ASME), Kanada, Jepang (JIS B 0001), dan Australia.</li><li>Penggunaan sudut pertama di Eropa (DIN, BS, NF) dan standar pendidikan teknik Indonesia (SNI).</li><li>Risiko membaca gambar pemasok lintas negara tanpa mengecek simbol proyeksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Meskipun ISO 128-3 dan ISO 5456-2 mengakomodasi kedua metode, praktik industri global terbagi antara blok Amerika/Jepang (sudut ketiga) dan blok Eropa/Indonesia (sudut pertama).</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedur wajib sebelum membaca gambar manufaktur lintas negara: periksa kolom metode proyeksi pada kop gambar ISO 7200; jika kosong, verifikasi konsistensi dua tampak fitur asimetris sebelum pemesinan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah bengkel CNC di Bandung menerima gambar poros bertingkat dari klien Jepang (JIS, sudut ketiga) tetapi operator membacanya sebagai sudut pertama. Akibatnya, alur O-ring yang seharusnya di sisi kanan poros dibubut di sisi kiri, menyebabkan 40 unit poros ditolak saat inspeksi. <strong>Latihan:</strong> Jika sebuah perusahaan otomotif di Indonesia mendapat gambar kerja dari pemasok di Detroit (ASME Y14.3), metode proyeksi apa yang digunakan dan di mana posisi tampak atasnya? <strong>Kunci:</strong> Menggunakan proyeksi sudut ketiga (Third-Angle Projection), sehingga tampak atas berada di atas tampak depan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ASME Y14.3-2012; JIS B 0001.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah berasumsi seluruh gambar berstandar ISO pasti menggunakan proyeksi sudut pertama.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca; Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca; Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca; Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merinci proporsi geometris simbol kerucut terpancung ISO 5456-2 pada kop gambar serta mitigasi kesalahan baca di lantai produksi.</p>
 
-  <details>
-  <summary><h3>A. Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simbol Proyeksi pada Kop Gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk simbol Proyeksi pada Kop Gambar</li>
-    <li>Pokok bahaya Tertukarnya Cara Baca pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: jari-jari fillet (mm), diameter nominal (mm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — simbol Proyeksi pada Kop Gambar; bahaya Tertukarnya Cara Baca: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca diambil kasus yang memuat simbol Proyeksi pada Kop Gambar, lalu simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simbol Proyeksi pada Kop Gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Ke depan, hasilnya diteruskan ke "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok simbol Proyeksi pada Kop Gambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk simbol Proyeksi pada Kop Gambar</li>
-    <li>Pokok bahaya Tertukarnya Cara Baca pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: beban kerja terukur, beban kerja terukur, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (simbol Proyeksi pada Kop Gambar; bahaya Tertukarnya Cara Baca: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus simbol Proyeksi pada Kop Gambar dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data simbol Proyeksi pada Kop Gambar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simbol Proyeksi pada Kop Gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk simbol Proyeksi pada Kop Gambar</li>
-    <li>Pokok bahaya Tertukarnya Cara Baca pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan tegangan yang terjadi, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — simbol Proyeksi pada Kop Gambar; bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca diambil kasus yang memuat simbol Proyeksi pada Kop Gambar, lalu simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simbol Proyeksi pada Kop Gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara simbol Proyeksi pada Kop Gambar dan bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Pada akhir subbab, pembaca sanggup membedakan simbol Proyeksi pada Kop Gambar dari bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk simbol Proyeksi pada Kop Gambar</li>
-    <li>Pokok bahaya Tertukarnya Cara Baca pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, kurva faktor koreksi, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (simbol Proyeksi pada Kop Gambar; bahaya Tertukarnya Cara Baca: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca yang memuat simbol Proyeksi pada Kop Gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simbol Proyeksi pada Kop Gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simbol Proyeksi pada Kop Gambar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk simbol Proyeksi pada Kop Gambar</li>
-    <li>Pokok bahaya Tertukarnya Cara Baca pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: kriteria kekakuan, batas suhu operasi, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — simbol Proyeksi pada Kop Gambar; bahaya Tertukarnya Cara Baca: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca yang memuat simbol Proyeksi pada Kop Gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simbol Proyeksi pada Kop Gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok simbol Proyeksi pada Kop Gambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk simbol Proyeksi pada Kop Gambar</li>
-    <li>Pokok bahaya Tertukarnya Cara Baca pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, perubahan warna permukaan, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (simbol Proyeksi pada Kop Gambar; bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca yang memuat simbol Proyeksi pada Kop Gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simbol Proyeksi pada Kop Gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal simbol Proyeksi pada Kop Gambar dan Bahaya Tertukarnya Cara Baca untuk dipakai pada bab berikutnya, "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>A. Geometri dan Proporsi Simbol Kerucut Terpancung ISO 5456-2</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar simbol proyeksi sudut pertama dan sudut ketiga sesuai rasio d dan H pada ISO 5456-2.</p>
+<h4>Poin bahasan</h4><ul><li>Diameter lingkaran kecil d dan lingkaran besar D = 2d.</li><li>Panjang trapesium kerucut terpancung L = 1,25 D atau sesuai modul H.</li><li>Garis sumbu 04.1 yang menembus kedua gambar simbol.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol grafis proyeksi berupa gambar dua tampak sebuah kerucut terpancung (frustum of a cone) dengan ukuran proporsional terhadap tinggi huruf h pada kop gambar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Menurut ISO 5456-2, jika diameter besar lingkaran adalah D dan diameter kecil adalah d = 0,5 D, maka tinggi trapesium sisi besar adalah D, sisi kecil adalah d = 0,5 D, panjang batang kerucut adalah 1,25 D (atau H = 2d, L = 2,5d dalam beberapa versi modul garis h), dengan ketebalan garis 0,1 D (atau d_line = 0,1 h).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk gambar kop dengan tinggi huruf h = 5 mm, ditetapkan tinggi simbol H = D = 10 mm, diameter lingkaran kecil d = 5 mm, panjang trapesium L = 12,5 mm, dan tebal garis kontur 0,5 mm. Kedua bagian simbol dipisahkan jarak 0,5 D = 5 mm di atas garis sumbu tipe 04.1. <strong>Latihan:</strong> Hitung diameter lingkaran kecil d dan panjang trapesium L jika diameter lingkaran besar simbol proyeksi ditetapkan D = 16 mm. <strong>Kunci:</strong> d = 0,5 x 16 = 8 mm, dan panjang trapesium L = 1,25 x 16 = 20 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996, Klausul 5; ISO 128-3:2022, Klausul 4.7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar lingkaran dalam dan luar dengan rasio 1:3 atau memakai garis tebal pada garis sumbu simbol.</p>
+</details>
+<details><summary><h3>B. Cara Cepat Membedakan Simbol Sudut Pertama dan Sudut Ketiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi metode proyeksi dalam hitungan detik dari posisi lingkaran konsentris terhadap trapesium.</p>
+<h4>Poin bahasan</h4><ul><li>Sudut pertama: trapesium di kiri, dua lingkaran konsentris di kanan.</li><li>Sudut ketiga: dua lingkaran konsentris di kiri, trapesium di kanan.</li><li>Makna visual arah pandang dari kiri ke kanan pada simbol kerucut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Arah pandang simbol dibaca dari kiri ke kanan: pada sudut pertama, pengamat melihat ujung kecil kerucut dari kiri dan memproyeksikannya ke kanan trapesium sehingga muncul dua lingkaran konsentris di sebelah kanan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan pengingat visual: pada sudut ketiga, bidang proyeksi berada di antara mata (kiri) dan kerucut (kanan), sehingga dua lingkaran konsentris berada di sisi kiri (ujung kecil menghadap langsung ke lingkaran).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Saat memeriksa gambar kop ISO 7200, operator melihat dua lingkaran konsentris di sebelah kiri trapesium dengan sisi miring mengembang ke kanan. Karena lingkaran berada di kiri, operator langsung memastikan gambar memakai sudut ketiga (Method A). <strong>Latihan:</strong> Sebuah simbol proyeksi menunjukkan trapesium di kiri (sisi kecil di kanan) dan dua lingkaran konsentris di kanan. Proyeksi apa yang ditunjukkan? <strong>Kunci:</strong> Proyeksi sudut pertama (Cara Eropa / Method E).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghafal simbol secara terbalik karena mengira posisi trapesium saja tanpa melihat arah ujung kecilnya.</p>
+</details>
+<details><summary><h3>C. Penempatan Simbol Proyeksi pada Blok Judul ISO 7200</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menempatkan simbol proyeksi secara tepat pada kolom metode proyeksi di kop gambar ISO 7200.</p>
+<h4>Poin bahasan</h4><ul><li>Kolom khusus metode proyeksi berdekatan dengan skala dan satuan gambar.</li><li>Ukuran kotak minimal yang harus disediakan di kop gambar.</li><li>Larangan mencampur dua metode proyeksi dalam satu lembar gambar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 7200:2004 dan ISO 9431 mewajibkan pencantuman simbol proyeksi di dalam blok judul (title block) di sudut kanan bawah lembar gambar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam satu lembar gambar kerja, hanya satu metode proyeksi yang boleh berlaku secara global; seluruh tampak pada lembar tersebut wajib tunduk pada simbol di kop, kecuali diberi catatan panah acuan khusus.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada kop gambar A3 dengan tinggi kolom skala/proyeksi 12 mm dan lebar 36 mm, simbol dengan D = 8 mm, d = 4 mm, L = 10 mm, dan jarak 4 mm memiliki lebar total sekitar 26 mm, sehingga masih menyisakan margin 5 mm di kiri-kanan kotak kop. <strong>Latihan:</strong> Mengapa simbol grafis kerucut terpancung lebih disyaratkan ISO 5456-2 daripada sekadar teks 'First Angle'? <strong>Kunci:</strong> Karena simbol grafis bersifat universal lintas bahasa dan langsung memperlihatkan orientasi tampak lingkaran terhadap tampak sisi.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 7200:2004; ISO 5456-2:1996; ISO 9431:1990.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis teks 'PROYEKSI EROPA' tanpa simbol grafis, padahal gambar dikirim ke bengkel internasional.</p>
+</details>
+<details><summary><h3>D. Dampak Kritis Tertukarnya Cara Baca pada Komponen Asimetris</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menganalisis risiko cacat manufaktur akibat salah membaca simbol proyeksi pada komponen asimetris.</p>
+<h4>Poin bahasan</h4><ul><li>Pembalikan lokasi lubang baut, alur pasak, dan chamfer asimetris.</li><li>Kesalahan arah tekukan pada komponen pelat lembaran (sheet metal).</li><li>Kerugian waktu setup mesin CNC dan pemborosan bahan baku.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Komponen simetris sempurna sering kali tampak identik di sudut pertama dan ketiga, tetapi komponen asimetris akan terbalik cermin (mirror) jika metode proyeksi tertukar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Audit kesalahan: jika sebuah pelat memiliki lekukan 90 derajat ke atas di sisi kanan pada sudut ketiga, membaca gambar tersebut sebagai sudut pertama akan menghasilkan lekukan ke bawah atau di sisi kiri.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah braket dudukan sensor dari baja tahan karat tebal 4 mm memiliki 3 lubang pemasangan membentuk segitiga tidak sama kaki. Akibat salah baca simbol proyeksi pada tahap laser-cutting dan bending, seluruh 50 unit braket menekuk ke arah berlawanan sehingga baut sensor tidak dapat masuk ke bodi mesin. <strong>Latihan:</strong> Komponen apa yang paling rentan rusak total jika simbol proyeksi tertukar: poros silindris bertingkat simetris atau rumah pompa bertulang asimetris? <strong>Kunci:</strong> Rumah pompa bertulang asimetris dan pelat tekuk asimetris, karena fitur kiri-kanan atau atas-bawahnya tidak simetris sehingga langsung terbalik cermin.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap perbedaan sudut pertama dan ketiga tidak berpengaruh pada komponen sederhana.</p>
+</details>
+<details><summary><h3>E. Prosedur Verifikasi Silang Sebelum Pemesinan di Bengkel</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan daftar periksa verifikasi silang antara simbol kop, tampak utama, dan model 3D.</p>
+<h4>Poin bahasan</h4><ul><li>Pengecekan kotak metode proyeksi sebelum membaca dimensi.</li><li>Pelacakan satu fitur asimetris (seperti chamfer atau lubang tap) di dua tampak.</li><li>Konfirmasi penggunaan metode panah acuan bila ada tampak yang dipindah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Verifikasi silang adalah pemeriksaan logis dua langkah untuk memastikan pembacaan gambar 2D konsisten sebelum pemrograman CAM atau pemesinan manual.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah 1: Baca simbol kerucut di kop. Langkah 2: Pilih satu fitur tak simetris (misalnya alur tepi), proyeksikan garis bantu ke tampak sebelah, dan pastikan sisi nyata/tersembunyinya cocok dengan arah pandang simbol.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Operator bubut memeriksa gambar flens dengan ceruk di sisi depan. Kop menampilkan simbol sudut ketiga. Operator melihat ke tampak atas (di atas tampak depan) dan memastikan ceruk berada di tepi bawah tampak atas sebelum memulai pembubutan. <strong>Latihan:</strong> Apa langkah pertama yang harus dilakukan operator ketika menerima gambar teknik tanpa simbol proyeksi di kop? <strong>Kunci:</strong> Menghubungi perancang/insinyur atau memeriksa konsistensi fitur asimetris antar-tampak (dan/atau model 3D referensi) sebelum memotong material.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah langsung memasukkan angka dimensi dari tampak samping ke mesin tanpa mengecek sisi mana yang menghadap muka depan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif; Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif; Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif; Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Pada akhir subbab, pembaca sanggup membedakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif yang memuat pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Ke depan, hasilnya diteruskan ke "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem analisis toleransi memakai DoE dan studi sensitivitas FEA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, margin terhadap beban puncak, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, panas berlebih, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif yang memuat pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: syarat pelumasan awal, alternatif merek setara, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif diambil kasus yang memuat pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan, lalu pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, catatan pada lembar hitung, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif yang memuat pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem kernel ACIS dan Parasolid menopang model CAD padat diterapkan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: pembacaan alat ukur, daftar periksa satu halaman, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif yang memuat pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem frame kontrol fitur: simbol, nilai toleransi, datum diterapkan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: syarat pembatal keputusan, penentu akhir suku cadang, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif yang memuat pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Tampak Utama berdasarkan Bentuk Paling Informatif untuk dipakai pada bab berikutnya, "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas kaidah ISO 128-3 Klausul 4.1 dan 4.2 dalam menentukan tampak depan (tampak utama) dan meminimalkan jumlah tampak.</p>
+
+<details><summary><h3>A. Kriteria Tampak Utama: Kontur Terjelas dan Posisi Kerja</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih tampak depan yang menampilkan bentuk karakteristik benda secara paling informatif.</p>
+<h4>Poin bahasan</h4><ul><li>Menampilkan siluet atau profil fungsi paling khas dari komponen.</li><li>Mempertimbangkan posisi kerja, perakitan, atau pemesinan komponen.</li><li>Menghindari penumpukan garis tersembunyi pada tampak utama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022 Klausul 4.1, tampak utama (principal view / front view) adalah pandangan yang paling informatif mengenai bentuk dan fungsi benda, dengan mempertimbangkan posisi kerja, posisi pembuatan, atau posisi pemasangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kriteria pemilihan tampak depan: (1) memperlihatkan panjang terbesar dan fitur terbanyak sebagai garis nyata, (2) paling sedikit menghasilkan garis putus-putus (02.1), dan (3) mencerminkan posisi orientasi kerja nyata (misalnya poros diletakkan horizontal).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk sebuah tuas engkol panjang 180 mm dengan dua bos silindris di ujungnya, orientasi memanjang sejajar sumbu X dipilih sebagai tampak depan karena langsung memperlihatkan panjang lengan 180 mm, ketebalan bos, dan sudut kemiringan rusuk tanpa garis tersembunyi. <strong>Latihan:</strong> Bagaimana posisi terbaik tampak depan untuk sebuah poros transmisi panjang 350 mm dan diameter maksimum 65 mm? <strong>Kunci:</strong> Posisi horizontal memanjang (sumbu poros sejajar sumbu X), sesuai posisi pemesinan di mesin bubut dan posisi kerja di rumah transmisi.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih sisi terpendek sebagai tampak depan hanya karena terlihat 'depan' secara acak pada model CAD.</p>
+</details>
+<details><summary><h3>B. Prinsip Jumlah Tampak Minimum Menurut ISO 128-3</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membatasi jumlah tampak hanya pada jumlah minimum yang cukup mendefinisikan geometri tanpa ambiguitas.</p>
+<h4>Poin bahasan</h4><ul><li>Satu tampak cukup untuk komponen silindris atau pelat tipis seragam.</li><li>Dua tampak cukup untuk mayoritas komponen poros bertingkat atau flens.</li><li>Tiga tampak digunakan hanya jika tampak ketiga menambah informasi geometri baru.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.2 mewajibkan pembatasan jumlah tampak pada jumlah minimum yang diperlukan tetapi cukup untuk menggambarkan benda secara lengkap tanpa keraguan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan reduksi tampak: suatu tampak harus dihapus apabila seluruh dimensinya sudah terwakili secara eksak pada dua tampak lain atau dapat diwakili oleh simbol diameter/ketebalan (misalnya simbol diameter atau catatan t = 5 mm).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pin silindris berdiameter 20 mm dan panjang 60 mm dengan chamfer 1 x 45 derajat di kedua ujungnya cukup digambar dalam 1 tampak memanjang disertai simbol diameter (O/ dengan garis miring) di depan angka 20, sehingga menghemat ruang dan waktu gambar dibandingkan menggambar 2 atau 3 tampak. <strong>Latihan:</strong> Berapa jumlah tampak minimum yang diperlukan untuk sebuah pelat persegi panjang 120 x 80 mm tebal seragam 6 mm dengan empat lubang di sudutnya? <strong>Kunci:</strong> Satu tampak (tampak atas/muka) sudah cukup apabila disertai catatan ketebalan t = 6 mm pada gambar atau kop.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah selalu menggambar 3 tampak (depan, atas, samping) secara otomatis bahkan untuk poros sederhana.</p>
+</details>
+<details><summary><h3>C. Menghindari Garis Tersembunyi Berlebihan melalui Pemilihan Tampak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih orientasi tampak depan dan samping yang meminimalkan garis putus-putus (02.1).</p>
+<h4>Poin bahasan</h4><ul><li>Membandingkan dua kandidat tampak depan berdasarkan jumlah garis 02.1.</li><li>Mengganti tampak samping biasa dengan tampak potong bila rongga internal rumit.</li><li>Menjaga kejelasan pembacaan ukuran tanpa menunjuk ke garis tersembunyi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Garis tersembunyi (tipe 02.1) yang bertumpuk menyulitkan pembacaan dan tidak disarankan untuk diberi ukuran; oleh karena itu orientasi tampak yang menampilkan fitur sebagai garis nyata (01.2) selalu diutamakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Metrik evaluasi kandidat tampak: pilih orientasi yang memiliki rasio garis nyata terhadap garis tersembunyi paling tinggi pada tampak utama.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok manifold hidrolik memiliki 4 lubang bersilangan di sisi depan dan alur terbuka di sisi belakang. Jika sisi belakang dijadikan tampak depan, seluruh 4 lubang dan alur terlihat sebagai 10 garis putus-putus. Membalik tampak depan ke sisi dengan alur terbuka mengurangi garis tersembunyi menjadi hanya 2 pasang garis. <strong>Latihan:</strong> Mengapa ISO 128-3 menyarankan menghindari garis tersembunyi sebanyak mungkin? <strong>Kunci:</strong> Karena garis tersembunyi yang menumpuk menimbulkan ambiguitas bentuk 3D dan menyulitkan penunjukan ukuran yang jelas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi dimensi langsung pada garis putus-putus (02.1) padahal tersedia tampak lain atau penampang yang menampilkannya sebagai garis nyata.</p>
+</details>
+<details><summary><h3>D. Menghindari Pengulangan Detail yang Tidak Perlu</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyederhanakan gambar dengan tidak mengulang fitur simetris atau berulang di setiap tampak.</p>
+<h4>Poin bahasan</h4><ul><li>Penghapusan tampak samping identik pada benda simetri putar.</li><li>Penggunaan tampilan sebagian (partial view) atau tampak setengah untuk benda simetris.</li><li>Penerapan simbol simetri ISO 128-3 Klausul 4.4.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.4 mengizinkan benda simetris digambar setengah atau seperempatnya saja dengan menandai kedua ujung garis sumbu simetri menggunakan dua garis pendek sejajar tipis tegak lurus sumbu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simbol simetri: dua garis tipis sejajar (01.1) berjarak sekitar 2 mm digambar tegak lurus di kedua ujung garis sumbu (04.1), dengan garis kontur benda berhenti tepat pada sumbu atau sedikit melewatinya jika simetri penuh.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat penutup bundar berdiameter 400 mm dengan 12 lubang baut simetris digambar hanya setengah lingkaran pada tampak atas dengan tanda simetri di kedua ujung garis sumbu horizontal, sehingga skala gambar dapat dinaikkan dari 1:5 menjadi 1:2 pada kertas A3. <strong>Latihan:</strong> Bagaimana cara menandai garis sumbu pada gambar benda simetris yang hanya digambar setengahnya menurut ISO 128-3? <strong>Kunci:</strong> Dengan menambahkan dua garis pendek sejajar tipis tegak lurus pada masing-masing ujung garis sumbu simetri.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2 dan 4.4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong separuh gambar simetris tanpa mencantumkan dua garis pendek tanda simetri di ujung sumbu.</p>
+</details>
+<details><summary><h3>E. Pemilihan Tampak Utama untuk Komponen Sheet Metal dan Coran</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan prioritas tampak utama pada komponen pelat tekuk (sheet metal) dan benda cor (casting).</p>
+<h4>Poin bahasan</h4><ul><li>Posisi bentangan vs posisi terpasang pada komponen sheet metal.</li><li>Posisi penuangan/pemesinan dasar pada komponen coran.</li><li>Penentuan arah sumbu datum utama sebelum memilih tampak depan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk komponen lembaran logam (sheet metal), tampak utama umumnya dipilih dari sisi yang menampilkan profil tekukan terbanyak (tampak samping L/U/Z) atau tampak muka dengan pola lubang terbanyak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan: komponen coran berdasar datar (seperti rumah bantalan atau blok mesin) selalu diletakkan pada posisi berdiri normal di atas bidang dasar pemesinan pada tampak depan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah braket pelat tekuk berbentuk U lebar 120 mm, tinggi kaki 50 mm, tebal 3 mm memiliki 6 lubang di bidang dasarnya. Jika profil U dijadikan tampak depan, tinggi kaki dan radius tekuk R3 langsung terbaca jelas, sementara tampak atas di bawahnya (sudut pertama) memperlihatkan seluruh 6 lubang. <strong>Latihan:</strong> Untuk rumah roda gigi (gearbox housing) yang memiliki flens kaki datar di bagian bawah, bagaimana posisi tampak depannya? <strong>Kunci:</strong> Flens kaki datar diletakkan di bagian bawah (posisi berdiri/terpasang normal) pada tampak depan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar komponen coran dalam posisi terbalik atau miring tanpa alasan teknis.</p>
+</details>
+<details><summary><h3>F. Studi Banding: 1 Tampak, 2 Tampak, dan 3 Tampak pada Komponen Mesin</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memutuskan secara tepat kapan sebuah komponen mesin memerlukan 1, 2, atau 3 tampak.</p>
+<h4>Poin bahasan</h4><ul><li>Komponen 1 tampak: ring penahan, paking datar, pin lurus.</li><li>Komponen 2 tampak: poros bertingkat dengan alur pasak, flens pipa.</li><li>Komponen 3 tampak: blok rumah katup dengan fitur pada tiga bidang sumbu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keputusan jumlah tampak bergantung pada apakah profil ketiga (lebar atau kedalaman) masih mengandung fitur independen yang tidak dapat dijelaskan oleh dua tampak lainnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kecukupan tampak: tutup salah satu tampak; jika seorang juru mesin masih dapat membangun model 3D yang unik dan tunggal dari dua tampak tersisa, maka tampak ketiga berlebih dan harus dihilangkan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens pipa berdiameter luar 150 mm dengan 8 lubang baut M12 pada PCD 120 mm dan leher las di tengah digambar cukup dengan 2 tampak: tampak depan (memperlihatkan lingkaran luar, PCD, dan 8 lubang) dan tampak samping kanan terpotong penuh (memperlihatkan ketebalan flens dan profil leher las). <strong>Latihan:</strong> Apakah sebuah poros silindris dengan satu alur pasak di ujungnya memerlukan 3 tampak penuh? <strong>Kunci:</strong> Tidak; cukup 1 tampak memanjang disertai 1 tampak penampang setempat (atau tampak ujung sebagian) pada bagian alur pasak.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menambahkan tampak atas pada flens bundar padahal bentuknya identik dengan tampak samping.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya; Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya; Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya; Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas keselarasan proyektor antar-tampak depan, atas, dan samping serta pemindahan ukuran antar-bidang proyeksi.</p>
 
-  <details>
-  <summary><h3>A. Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tampak Depan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk tampak Depan</li>
-    <li>Pokok atas pada subbab ini</li>
-    <li>Pokok dan Samping serta Keselarasan Sumbu Proyeksinya pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: kapasitas beban dinamis, ketersediaan suku cadang, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — tampak Depan; atas; dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tampak Depan dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tampak Depan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Ke depan, hasilnya diteruskan ke "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tampak Depan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk tampak Depan</li>
-    <li>Pokok atas pada subbab ini</li>
-    <li>Pokok dan Samping serta Keselarasan Sumbu Proyeksinya pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: toleransi selisih persen, keputusan terima atau hitung ulang, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (tampak Depan; atas; dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tampak Depan dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tampak Depan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Pada akhir subbab, pembaca sanggup membedakan tampak Depan dari atas dan memilih pendekatan yang tepat untuk masing-masing di dalam tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk tampak Depan</li>
-    <li>Pokok atas pada subbab ini</li>
-    <li>Pokok dan Samping serta Keselarasan Sumbu Proyeksinya pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, diameter dalam dan luar tertukar, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — tampak Depan; atas; dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya yang memuat tampak Depan: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tampak Depan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tampak Depan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tampak Depan</li>
-    <li>Pokok atas pada subbab ini</li>
-    <li>Pokok dan Samping serta Keselarasan Sumbu Proyeksinya pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, kemudahan pasang dan ganti, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (tampak Depan; atas; dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir) diurai lebih dulu, sebab kekeliruan pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya diambil kasus yang memuat tampak Depan, lalu tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tampak Depan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tampak Depan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tampak Depan</li>
-    <li>Pokok atas pada subbab ini</li>
-    <li>Pokok dan Samping serta Keselarasan Sumbu Proyeksinya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: gaya tangensial (N), gaya tangensial (N), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — tampak Depan; atas; dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya diambil kasus yang memuat tampak Depan, lalu tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tampak Depan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya untuk dipakai pada bab berikutnya, "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tampak Depan, Atas, dan Samping serta Keselarasan Sumbu Proyeksinya dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>A. Aturan Tiga Keselarasan Utama Antar-Tampak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan aturan keselarasan panjang, tinggi, dan kedalaman antar-tampak ortogonal.</p>
+<h4>Poin bahasan</h4><ul><li>Keselarasan vertikal: lebar/panjang (sumbu X) antara tampak depan dan tampak atas.</li><li>Keselarasan horizontal: tinggi (sumbu Z) antara tampak depan dan tampak samping.</li><li>Kesetaraan kedalaman (sumbu Y) antara tampak atas dan tampak samping.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keselarasan ortogonal menuntut setiap titik pada benda memiliki proyeksi yang terletak tepat pada satu garis proyektor lurus (vertikal atau horizontal) antara tampak-tampak yang berdekatan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaan kendala keselarasan: untuk titik P(x, y, z), koordinat x pada tampak depan dan atas wajib identik; koordinat z pada tampak depan dan samping wajib identik; dan rentang y pada tampak atas wajib sama dengan lebar horizontal tampak samping.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok panjang 100 mm, tinggi 60 mm, lebar 45 mm memiliki bahu setinggi 25 mm di sisi kiri sepanjang 40 mm. Pada tampak depan dan tampak atas (sudut pertama), garis batas langkah 40 mm segaris vertikal. Pada tampak depan dan tampak kiri, garis tinggi bahu 25 mm segaris horizontal. <strong>Latihan:</strong> Jika sebuah lubang berada pada ketinggian z = 35 mm dari alas pada tampak depan, berapa ketinggiannya dari alas pada tampak samping? <strong>Kunci:</strong> Wajib tepat z = 35 mm dan berada segaris horizontal dengan pusat lubang pada tampak depan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; ISO 5456-2.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggeser posisi tampak samping sedikit lebih tinggi dari tampak depan sehingga proyeksi tidak lagi segaris.</p>
+</details>
+<details><summary><h3>B. Proyeksi Garis Miring dan Kurva pada Tiga Tampak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memproyeksikan garis miring (inclined) dan garis serong (oblique) ke tiga tampak ortogonal.</p>
+<h4>Poin bahasan</h4><ul><li>Garis miring: tampak panjang sebenarnya di satu tampak dan memendek di dua tampak lain.</li><li>Garis serong: tampak memendek di ketiga tampak utama.</li><li>Proyeksi titik demi titik untuk kurva dan elips hasil irisan silinder.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sebuah garis lurus yang sejajar dengan satu bidang proyeksi namun miring terhadap dua bidang lainnya disebut garis miring (inclined line), dan panjang proyeksinya pada dua tampak lain lebih pendek sebesar faktor cosinus sudut kemiringannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rumus pemendekan proyeksi: L_proyeksi = L_sebenarnya * cos(theta), dengan theta adalah sudut garis terhadap bidang proyeksi terkait.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah rusuk miring panjang sebenarnya L = 100 mm membentuk sudut theta = 30 derajat terhadap bidang horizontal pada tampak depan. Pada tampak atas (di bawah tampak depan), panjang proyeksi rusuk tersebut memendek menjadi L_proyeksi = 100 * cos(30) = 86,60 mm. <strong>Latihan:</strong> Hitung panjang proyeksi horizontal pada tampak atas jika sebuah bidang miring sepanjang 80 mm membentuk sudut 45 derajat terhadap bidang horizontal. <strong>Kunci:</strong> L_proyeksi = 80 * cos(45) = 80 * 0,7071 = 56,57 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar panjang tampak atas sama dengan panjang sisi miring 100 mm sehingga tampak atas lebih panjang daripada tampak depan.</p>
+</details>
+<details><summary><h3>C. Proyeksi Silinder Berpotongan dan Garis Singgung (Runout)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis perpotongan dua silinder dan titik singgung permukaan lengkung (fillet/runout).</p>
+<h4>Poin bahasan</h4><ul><li>Garis perpotongan dua silinder berdiameter sama (berbentuk garis lurus menyilang).</li><li>Kurva perpotongan dua silinder berdiameter berbeda.</li><li>Aturan penarikan garis nyata vs penghilangan garis pada bidang singgung mulus (tangent).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Permukaan yang bertemu secara tangensial (mulus, misalnya fillet R5 antara flens dan badan silinder) tidak menghasilkan garis tepi nyata pada tampak ortogonal, kecuali ditunjukkan secara konvensional dengan ujung garis tipis terhenti (runout).</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan tangensi: garis tepi nyata (01.2) hanya digambar jika dua permukaan membentuk sudut tajam (perubahan gradien diskontinu); pertemuan mulus R tidak digambar sebagai garis penuh.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah tee pipa berdiameter utama D = 60 mm berpotongan tegak lurus dengan cabang d = 30 mm. Titik tertinggi kurva potong pada tampak depan berada pada kedalaman z = R - sqrt(R^2 - r^2) = 30 - sqrt(30^2 - 15^2) = 30 - 25,98 = 4,02 mm dari garis kontur atas pipa utama. <strong>Latihan:</strong> Hitung kedalaman titik lengkung terendah perpotongan dua silinder tegak lurus dengan D = 80 mm (R = 40 mm) dan d = 48 mm (r = 24 mm). <strong>Kunci:</strong> z = 40 - sqrt(40^2 - 24^2) = 40 - sqrt(1600 - 576) = 40 - 32 = 8 mm dari puncak pipa utama.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis lurus mendatar penuh pada perpotongan dua silinder berbeda diameter.</p>
+</details>
+<details><summary><h3>D. Prioritas Garis saat Garis Nyata, Tersembunyi, dan Sumbu Berimpit</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan hierarki prioritas garis ISO 128-2 saat beberapa garis jatuh pada posisi proyeksi yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Urutan prioritas: 1) Garis nyata (01.2), 2) Garis tersembunyi (02.1), 3) Garis sumbu (04.1).</li><li>Penanganan garis sumbu lubang yang berimpit dengan tepi nyata.</li><li>Keutuhan garis batas potongan (04.2) di ujung bidang potong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam proyeksi ortogonal, sering kali beberapa fitur berada pada koordinat yang sama sehingga garis proyeksinya bertumpuk. ISO 128-2 menetapkan aturan prioritas agar garis terpenting tidak tertimpa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hierarki: tipe 01.2 (nyata) mengalahkan tipe 02.1 (tersembunyi), dan tipe 02.1 mengalahkan tipe 04.1 (sumbu). Jika garis sumbu berimpit dengan garis nyata, hanya garis nyata yang digambar.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah balok tebal 40 mm, terdapat alur V di muka depan dan lubang bor berdiameter 16 mm tepat di belakang puncak alur V pada ketinggian sumbu yang sama. Pada tampak depan, garis tepi nyata puncak alur V (01.2) menimpa garis sumbu (04.1) lubang bor, sehingga yang tampil adalah garis nyata 01.2. <strong>Latihan:</strong> Jika sebuah lubang tersembunyi memiliki tepi sejajar yang berimpit tepat dengan garis sumbu benda simetris, garis tipe apa yang harus digambar? <strong>Kunci:</strong> Garis tepi tersembunyi (tipe 02.1), karena garis tersembunyi memiliki prioritas lebih tinggi daripada garis sumbu (tipe 04.1).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis putus-putus atau garis sumbu di atas garis kontur luar benda.</p>
+</details>
+<details><summary><h3>E. Tampak Sebagian (Partial View) dan Tampak Lokal (Local View)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan tampak sebagian dan tampak lokal sesuai ISO 128-3 untuk menghemat ruang gambar.</p>
+<h4>Poin bahasan</h4><ul><li>Pembatasan tampak sebagian dengan garis kontinu tipis berzig-zag (01.1).</li><li>Tampak lokal untuk fitur tunggal seperti alur pasak pada poros.</li><li>Penggunaan garis proyeksi tebal untuk menghubungkan tampak lokal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.3 mengizinkan fitur yang tidak memerlukan satu tampak penuh digambar sebagai tampak sebagian (partial view) yang dibatasi garis tipis berzig-zag atau garis putus bebas (01.1).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk tampak lokal pada benda simetris (misalnya bentuk ujung persegi pada poros bundar), tampak lokal digambar dalam proyeksi sudut ketiga atau pertama dan dihubungkan ke tampak utama dengan garis sumbu (04.1) tanpa perlu menggambar seluruh poros.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros panjang 400 mm hanya memiliki satu lubang pin melintang berdiameter 6 mm pada jarak 20 mm dari ujung kanan. Juru gambar cukup menambahkan tampak lokal dari atas selebar 40 mm yang dibatasi garis zig-zag 01.1 di sebelah kiri lubang, alih-alih menggambar tampak atas sepanjang 400 mm. <strong>Latihan:</strong> Tipe garis apa yang digunakan menurut ISO 128-2 dan ISO 128-3 untuk membatasi tampak sebagian? <strong>Kunci:</strong> Garis kontinu tipis dengan zig-zag (tipe 01.1) atau garis kontinu tipis bebas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.3 dan 4.9; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong tampak sebagian dengan garis tebal 01.2 sehingga tampak seperti tepi fisik benda.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi; Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi; Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi; Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pembuatan tampak bantu primer dan sekunder (auxiliary views) agar bidang miring terlihat dalam bentuk dan ukuran sebenarnya.</p>
 
-  <details>
-  <summary><h3>A. Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, penentu akhir suku cadang, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Ke depan, hasilnya diteruskan ke "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), modul atau diametral pitch, sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: pengaruh beban kejut, distribusi beban tidak merata, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi diambil kasus yang memuat tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja, lalu tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi dengan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan tegangan yang terjadi, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi diambil kasus yang memuat tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel, lalu tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi. Pada akhir subbab, pembaca sanggup membedakan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: tegangan kerja terbesar, syarat diterima atau ditolak, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi diambil kasus yang memuat tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman, lalu tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi untuk dipakai pada bab berikutnya, "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tampak Bantu untuk Bidang Miring yang Tidak Sejajar Bidang Proyeksi dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>A. Konsep Bidang Proyeksi Bantu Tegak Lurus Bidang Miring</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan perlunya tampak bantu ketika bidang miring mengalami pemendekan (foreshortening).</p>
+<h4>Poin bahasan</h4><ul><li>Keterbatasan tampak utama terhadap bidang miring (inclined surface).</li><li>Penempatan bidang proyeksi bantu sejajar bidang miring.</li><li>Arah pandang pengamat tegak lurus terhadap bidang miring.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tampak bantu (auxiliary view) adalah proyeksi ortogonal pada bidang proyeksi tambahan yang ditempatkan sejajar dengan bidang miring benda sehingga menghasilkan ukuran dan bentuk sebenarnya (true shape and size).</p>
+<h4>Rumus &amp; prosedur</h4><p>Syarat konstruksi: bidang proyeksi bantu harus tegak lurus terhadap salah satu bidang proyeksi utama yang memperlihatkan bidang miring sebagai satu garis lurus (edge view).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens miring bersudut 35 derajat terhadap bidang horizontal memiliki lubang oval pada tampak atas karena terdistorsi. Dengan menarik proyektor tegak lurus (sudut 55 derajat terhadap horizontal) dari edge view flens pada tampak depan, lubang tampil sebagai lingkaran sempurna berdiameter 22 mm pada tampak bantu. <strong>Latihan:</strong> Mengapa ukuran lubang pada bidang miring tidak boleh diukur langsung dari tampak atas biasa? <strong>Kunci:</strong> Karena lingkaran pada bidang miring terproyeksi sebagai elips yang mengalami pemendekan sepanjang arah kemiringan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; ISO 128-3:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi ukuran diameter lubang langsung pada proyeksi elips di tampak atas.</p>
+</details>
+<details><summary><h3>B. Penentuan Garis Referensi (Reference Plane) untuk Transfer Kedalaman</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menetapkan bidang referensi (RP) dan mentransfer jarak kedalaman secara akurat ke tampak bantu.</p>
+<h4>Poin bahasan</h4><ul><li>Penempatan garis referensi tegak lurus sinar proyektor.</li><li>Pengambilan jarak kedalaman (D1, D2) dari tampak terkait.</li><li>Pemilihan garis referensi di tepi muka atau di garis sumbu simetri.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk benda simetris, garis referensi (RP) paling efisien diletakkan tepat pada garis sumbu simetri sehingga pengukuran jarak ke kiri (+D) dan ke kanan (-D) berlangsung simetris.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedur transfer: ukur jarak tegak lurus d_i dari titik pada tampak atas ke garis RP, lalu pindahkan jarak d_i yang sama diukur dari garis RP pada tampak bantu sepanjang garis proyektor titik tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat miring lebar 60 mm simetris terhadap garis sumbu memiliki dua lubang berjarak pusat-ke-pusat 36 mm. Dengan meletakkan RP di garis sumbu simetri, jarak masing-masing pusat lubang dari RP adalah +18 mm dan -18 mm pada tampak atas, dan ditransfer persis +-18 mm pada tampak bantu. <strong>Latihan:</strong> Sebuah tepi berada 12 mm di depan garis sumbu simetri pada tampak atas sudut pertama. Di sisi mana tepi itu berada pada tampak bantu jika arah pandang dari atas-kanan menuju bidang miring? <strong>Kunci:</strong> Berada 12 mm di sisi garis RP yang menghadap arah muka depan (sisi yang sama relatif terhadap benda saat bidang dibuka).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; Madsen & Madsen, ed.6, Bab 6.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membalik arah +D dan -D ketika berpindah dari tampak atas ke tampak bantu sehingga bentuk asimetris terbalik.</p>
+</details>
+<details><summary><h3>C. Tampak Bantu Sebagian (Partial Auxiliary View) dan Garis Batas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar tampak bantu sebagian agar hanya menampilkan bidang miring yang diperlukan.</p>
+<h4>Poin bahasan</h4><ul><li>Penghilangan bagian benda yang sudah jelas dan terdistorsi di tampak bantu.</li><li>Pembatasan tampak bantu sebagian dengan garis tipis bebas atau zig-zag (01.1).</li><li>Penghubungan tampak bantu sebagian dengan panah acuan ISO 128-3.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam praktik gambar teknik modern, seluruh benda tidak perlu diproyeksikan ulang pada tampak bantu karena bagian yang tegak lurus bidang utama justru terdistorsi menjadi bentuk yang membingungkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan ISO 128-3: batasi tampak bantu hanya pada fitur miring yang bersangkutan, gunakan garis pemutus tipis 01.1, dan beri huruf identifikasi A beserta panah acuan tegak lurus bidang miring.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah braket cor dengan telinga miring 40 derajat, tampak bantu A hanya menggambar telinga miring beradius R18 dan lubang bor 14 mm, lalu diputus dengan garis gelombang tipis 01.1 tepat sebelum menyentuh badan utama braket. <strong>Latihan:</strong> Apa fungsi garis gelombang tipis atau garis zig-zag pada tampak bantu sebagian? <strong>Kunci:</strong> Menandai bahwa bagian benda selebihnya sengaja dipotong/tidak digambar pada tampak bantu karena sudah jelas pada tampak utama.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1 dan 4.3; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar seluruh badan benda pada tampak bantu sehingga gambar penuh garis elips yang tidak terpakai.</p>
+</details>
+<details><summary><h3>D. Tampak Bantu Primer: Bidang Miring Depan, Tinggi, dan Kedalaman</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan tiga jenis tampak bantu primer berdasarkan tampak utama tempat edge view muncul.</p>
+<h4>Poin bahasan</h4><ul><li>Tampak bantu kedalaman (diproyeksikan dari tampak depan).</li><li>Tampak bantu tinggi (diproyeksikan dari tampak atas).</li><li>Tampak bantu lebar (diproyeksikan dari tampak samping).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tampak bantu primer dikelompokkan berdasarkan dimensi yang ditransfer: jika diproyeksikan dari tampak depan maka yang ditransfer adalah kedalaman dari tampak atas/samping.</p>
+<h4>Rumus &amp; prosedur</h4><p>Syarat mutlak proyeksi tampak bantu primer: bidang miring harus tampak sebagai satu garis lurus (edge view) pada tampak tempat proyektor ditarik.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah dudukan mesin memiliki permukaan miring yang tampak sebagai garis miring 30 derajat pada tampak atas. Karena edge view muncul di tampak atas, tampak bantu ditarik tegak lurus garis tersebut dari tampak atas, dan ukuran ketinggian (sumbu Z) diambil dari tampak depan. <strong>Latihan:</strong> Jika sebuah bidang miring tampak sebagai garis lurus (edge view) pada tampak samping kiri, dari tampak mana tampak bantu harus diproyeksikan dan dimensi apa yang ditransfer? <strong>Kunci:</strong> Diproyeksikan dari tampak samping kiri, dan dimensi yang ditransfer adalah panjang (sumbu X) dari tampak depan atau tampak atas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 6; Giesecke et al., ed.15, Bab 6.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menarik tampak bantu dari tampak depan padahal edge view bidang miring tersebut berada di tampak atas.</p>
+</details>
+<details><summary><h3>E. Tampak Bantu Sekunder untuk Bidang Serong (Oblique Surface)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memahami prinsip dua langkah tampak bantu sekunder untuk bidang serong yang miring terhadap ketiga bidang utama.</p>
+<h4>Poin bahasan</h4><ul><li>Langkah 1: Membuat tampak bantu primer untuk mendapatkan edge view bidang serong.</li><li>Langkah 2: Memproyeksikan tampak bantu sekunder tegak lurus edge view tersebut.</li><li>Penerapan sudut dihedral antara dua bidang pelat tekuk.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bidang serong (oblique surface) tidak tegak lurus terhadap bidang proyeksi utama mana pun, sehingga tidak ada satu pun tampak utama yang menampilkannya sebagai garis lurus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedur dua tahap: tarik tampak bantu primer sejajar garis panjang sebenarnya (true length line) pada bidang serong untuk memperoleh edge view-nya, lalu tarik tampak bantu sekunder tegak lurus edge view tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat sambung rangka baja miring 30 derajat ke depan dan 25 derajat ke samping memiliki sudut antara dua sayap yang harus diukur. Pada tampak bantu primer sepanjang garis lipatannya diperoleh edge view kedua sayap yang membentuk sudut dihedral sebenarnya 118,5 derajat. <strong>Latihan:</strong> Berapa jumlah minimal tampak bantu berurutan yang diperlukan untuk melihat bentuk sebenarnya dari sebuah bidang serong (oblique)? <strong>Kunci:</strong> Dua tampak bantu berurutan: tampak bantu primer untuk menghasilkan edge view, diikuti tampak bantu sekunder untuk menghasilkan bentuk sebenarnya.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; Bertoline et al., ed.4, Bab 6.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengukur sudut antar-sayap serong langsung pada tampak depan atau tampak bantu primer yang belum tegak lurus garis lipatan.</p>
+</details>
+<details><summary><h3>F. Penunjukan Arah Pandang dan Sudut Rotasi Tampak Bantu di CAD</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memberi notasi panah acuan dan sudut rotasi bila tampak bantu diputar ke posisi horizontal/vertikal.</p>
+<h4>Poin bahasan</h4><ul><li>Penempatan panah acuan tegak lurus bidang miring.</li><li>Notasi sudut rotasi dan panah busur menurut ISO 128-3 bila tampak diputar.</li><li>Penerapan fitur Auxiliary View di perangkat lunak CAD 3D ke 2D.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 mengizinkan tampak bantu yang miring diputar agar sejajar dengan tepi kertas guna memudahkan penulisan ukuran, asalkan disertai simbol panah busur dan besar sudut rotasi setelah huruf identifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format penulisan: Huruf identifikasi diikuti simbol panah busur arah rotasi dan sudut dalam derajat (contoh: 'A ↻ 35°'), diletakkan tepat di atas tampak bantu.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah tampak bantu A yang aslinya miring 35 derajat diputar 35 derajat searah jarum jam agar lubang-lubangnya sejajar garis horizontal kertas. Di atas tampak ditulis label 'A' disertai panah busur searah jarum jam dan angka '35°'. <strong>Latihan:</strong> Mengapa tampak bantu yang diputar harus mencantumkan panah busur arah putar dan sudutnya? <strong>Kunci:</strong> Agar pembaca gambar tidak keliru menafsirkan orientasi fitur terhadap sumbu utama benda.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1 dan Annex B; Madsen & Madsen, ed.6, Bab 6.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar tampak bantu di CAD agar rapi tetapi lupa mencantumkan simbol panah busur dan sudut rotasinya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Penampang Penuh dan Kaidah Arsiran Bidang Terpotong</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penampang Penuh dan Kaidah Arsiran Bidang Terpotong; Penampang Penuh dan Kaidah Arsiran Bidang Terpotong; Penampang Penuh dan Kaidah Arsiran Bidang Terpotong; Penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penampang Penuh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — penampang Penuh; kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penampang Penuh dan Kaidah Arsiran Bidang Terpotong yang memuat penampang Penuh: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penampang Penuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Ke depan, hasilnya diteruskan ke "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem MMC, LMC, RFS memodifikasi zona toleransi fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Pada akhir subbab, pembaca sanggup membedakan penampang Penuh dari kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, nomor tabel dan edisi standar, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — penampang Penuh; kaidah Arsiran Bidang Terpotong: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Penuh dan Kaidah Arsiran Bidang Terpotong, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penampang Penuh dan Kaidah Arsiran Bidang Terpotong yang memuat penampang Penuh: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penampang Penuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Pada akhir subbab, pembaca sanggup membedakan penampang Penuh dari kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — penampang Penuh; kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Penuh dan Kaidah Arsiran Bidang Terpotong diambil kasus yang memuat penampang Penuh, lalu penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Penuh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Penuh dan Kaidah Arsiran Bidang Terpotong dengan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Pada akhir subbab, pembaca sanggup membedakan penampang Penuh dari kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: pola kegagalan tipikal, pitting atau skor, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (penampang Penuh; kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penampang Penuh dan Kaidah Arsiran Bidang Terpotong yang memuat penampang Penuh: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penampang Penuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penampang Penuh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, ketersediaan suku cadang, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — penampang Penuh; kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Penuh dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Penuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penampang Penuh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, toleransi selisih persen, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — penampang Penuh; kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Penuh dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Penuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penampang Penuh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penampang Penuh</li>
-    <li>Pokok kaidah Arsiran Bidang Terpotong pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, diameter dalam dan luar tertukar, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — penampang Penuh; kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Penuh dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Penuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Penuh dan Kaidah Arsiran Bidang Terpotong hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penampang Penuh dan Kaidah Arsiran Bidang Terpotong untuk dipakai pada bab berikutnya, "Penampang Separuh untuk Benda Simetris Berongga". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penampang Penuh dan Kaidah Arsiran Bidang Terpotong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penampang Penuh dan Kaidah Arsiran Bidang Terpotong. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas konsep pemotongan penuh (full section), garis bidang potong (04.2), dan kaidah arsiran bidang terpotong sesuai ISO 128-3 dan ISO 128-50.</p>
+
+<details><summary><h3>A. Konsep Bidang Potong Penuh dan Penandaan Garis Potong (04.2)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis bidang potong tipe 04.2 beserta panah arah pandang dan huruf identifikasi.</p>
+<h4>Poin bahasan</h4><ul><li>Bidang potong imajiner membelah seluruh benda sepanjang sumbu simetri.</li><li>Penandaan ujung dan belokan bidang potong dengan garis gores-titik tebal (04.2).</li><li>Penempatan panah arah pandang dan huruf kapital A-A.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang penuh (full section) adalah tampilan yang dihasilkan ketika sebuah bidang potong imajiner membelah benda secara menyeluruh, dan separuh benda di depan bidang potong disingkirkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Menurut ISO 128-2 dan ISO 128-3:2022, jejak bidang potong digambar dengan garis tipe 04.2 (garis gores-titik panjang dengan ujung dan sudut belok ditebalkan 2x tebal garis tipis), dilengkapi panah tegak lurus ujung garis potong serta huruf kapital A di dekat masing-masing ujung.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah rumah katup panjang 140 mm, bidang potong A-A membelah tepat melalui garis sumbu horizontal. Di kedua ujung luar garis sumbu digambar segmen tebal 04.2 sepanjang 10 mm, diberi panah menunjuk ke atas (sudut pertama: tampak di atas? Tampak di bawah bila di atas: jika tampak potong berada di posisi tampak atas pada sudut pertama, panah menunjuk ke bawah), dan di atas tampak potong ditulis 'A-A'. <strong>Latihan:</strong> Kapan penunjukan garis bidang potong (A-A) boleh ditiadakan pada gambar penampang penuh? <strong>Kunci:</strong> Apabila posisi bidang potong jelas sekali berimpit tepat dengan sumbu simetri utama benda sehingga tidak menimbulkan keraguan sedikit pun.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; ISO 128-2:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis bidang potong tebal di seluruh panjang benda sehingga menumpuki garis kontur dan arsiran.</p>
+</details>
+<details><summary><h3>B. Kaidah Arsiran Dasar: Sudut 45 Derajat dan Jarak Garis Arsiran</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar arsiran (hatching) standar dengan garis kontinu tipis (01.1) bersudut 45 derajat.</p>
+<h4>Poin bahasan</h4><ul><li>Garis arsiran memakai tipe 01.1 dengan tebal setengah garis kontur.</li><li>Sudut kemiringan standar 45 derajat terhadap sumbu utama atau garis tepi gambar.</li><li>Jarak antar-garis arsiran antara 1,5 mm hingga 4 mm bergantung luas bidang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-50:2002 dan ISO 128-3, arsiran pada bidang material padat yang terpotong digambar menggunakan garis kontinu tipis (tipe 01.1) berjarak seragam dan umumnya bersudut 45 derajat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan sudut alternatif: jika garis kontur utama bidang terpotong sendiri sudah bersudut 45 derajat, maka sudut arsiran diubah menjadi 30 derajat atau 60 derajat terhadap horizontal agar tidak sejajar kontur.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah dinding rumah bantalan memiliki luas bidang potong 60 x 12 mm pada kertas A3 (tebal garis nyata 0,5 mm). Juru gambar menggunakan garis tipis 0,25 mm bersudut 45 derajat dengan jarak antar-garis arsiran seragam 2,5 mm. <strong>Latihan:</strong> Jika sebuah komponen segitiga memiliki sisi luar bersudut 45 derajat terhadap horizontal, sudut arsiran berapa yang disarankan ISO 128-50? <strong>Kunci:</strong> Sudut 30 derajat atau 60 derajat terhadap horizontal agar garis arsiran tidak sejajar dengan garis kontur benda.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002, Basic conventions for representing areas on cuts and sections; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi jarak arsiran terlalu rapat (0,5 mm) pada area luas atau tidak seragam sehingga tampak seperti blok gelap saat dicetak.</p>
+</details>
+<details><summary><h3>C. Garis Tersembunyi pada Tampak Potong dan Pemutusan Arsiran untuk Angka</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan kapan garis tersembunyi dihilangkan pada tampak potong dan bagaimana memutus arsiran untuk teks ukuran.</p>
+<h4>Poin bahasan</h4><ul><li>Penghapusan garis tersembunyi di belakang bidang potong sesuai ISO 128-3.</li><li>Pemutusan arsiran di sekitar angka ukuran yang terpaksa diletakkan di area arsir.</li><li>Larangan menarik garis tepi nyata memotong area arsiran dari satu komponen yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada tampak penampang, garis tersembunyi (02.1) di belakang bidang potong umumnya dihilangkan kecuali sangat diperlukan untuk memperjelas bentuk benda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan integritas bidang terpotong: seluruh area terpotong dari satu komponen tunggal harus diarsir dengan arah dan jarak yang sama, serta tidak boleh dipisahkan oleh garis nyata kecuali terdapat perubahan kontur di bidang potong itu sendiri.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang penuh sebuah pipa berflens dengan lubang baut, hanya dinding atas dan bawah pipa yang diarsir. Rongga tengah pipa dibiarkan putih tanpa arsiran, dan garis tepi belakang lubang di sisi luar tidak digambar sebagai garis putus-putus. <strong>Latihan:</strong> Apa yang harus dilakukan jika sebuah angka ukuran terpaksa ditempatkan di atas area yang diarsir? <strong>Kunci:</strong> Garis-garis arsiran harus diputus sementara di sekeliling angka ukuran agar angka dapat dibaca jelas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah tetap menampilkan garis putus-putus fitur di belakang bidang potong sehingga tampilan penampang menjadi kusut.</p>
+</details>
+<details><summary><h3>D. Penampang Bertingkat (Offset Section) untuk Menangkap Fitur Tidak Segaris</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuat penampang bertingkat dengan membelokkan bidang potong secara tegak lurus.</p>
+<h4>Poin bahasan</h4><ul><li>Penggunaan bidang potong berjenjang untuk memotong lubang yang tidak segaris.</li><li>Penebalan garis 04.2 pada setiap sudut belokan 90 derajat.</li><li>Larangan menggambar garis batas belokan pada tampak hasil potongan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang bertingkat (offset section) menggunakan bidang potong yang berbelok 90 derajat untuk melewati beberapa fitur internal yang tidak terletak pada satu garis lurus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kaidah krusial ISO 128-3: perubahan arah bidang potong (garis belok 90 derajat) TIDAK boleh digambar sebagai garis vertikal pemisah di dalam area arsiran pada tampak penampang.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat manifold memiliki tiga lubang bor pada jarak y1 = 15 mm, y2 = 40 mm, dan y3 = 20 mm dari tepi depan. Bidang potong A-A membelok tegak lurus melewati ketiga sumbu lubang. Pada tampak potong A-A, ketiga lubang tampil berdampingan dengan arsiran menyambung tanpa garis pemisah di titik belokan. <strong>Latihan:</strong> Apakah garis peralihan akibat belokan 90 derajat bidang potong digambar di dalam arsiran tampak penampang? <strong>Kunci:</strong> Tidak boleh digambar, karena belokan tersebut hanya imajiner dan tidak ada perubahan fisik bidang pada benda nyata.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis vertikal penuh di area arsiran pada setiap posisi belokan bidang potong.</p>
+</details>
+<details><summary><h3>E. Penampang Bidang Potong Berpotongan (Aligned Section)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar penampang dengan dua bidang potong yang membentuk sudut tumpul dan diputar sejajar.</p>
+<h4>Poin bahasan</h4><ul><li>Pemotongan flens berlubang ganjil (3 atau 5 lubang) atau lengan miring.</li><li>Pemutaran bidang potong miring hingga segaris dengan bidang proyeksi utama.</li><li>Penandaan sudut belok bidang potong dengan huruf A-A.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang sejajar (aligned section) digunakan pada komponen bersudut (seperti flens dengan 3 atau 5 lubang baut atau rusuk miring) dengan memutar lengan bidang potong miring ke bidang proyeksi utama agar panjang sebenarnya tampak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Syarat: bidang potong kedua membentuk sudut terhadap bidang pertama di titik sumbu pusat benda, lalu diputar pada titik sumbu tersebut hingga berimpit dengan bidang tampak potong.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens bundar diameter 160 mm memiliki 5 lubang baut berjarak sudut 72 derajat pada PCD 120 mm. Bidang potong A-A ditarik lurus dari pusat ke atas (memotong lubang ke-1), lalu berbelok 36 derajat ke kanan-bawah memotong lubang ke-3. Pada tampak potong, kedua lubang terlihat pada jarak simetris +-60 mm dari sumbu pusat. <strong>Latihan:</strong> Mengapa flens dengan 3 lubang baut pada sudut 120 derajat memerlukan aligned section daripada potongan lurus biasa? <strong>Kunci:</strong> Karena potongan lurus hanya mengenai 1 lubang, sedangkan aligned section membelok 60 derajat agar dua lubang tampil simetris pada jarak radius sebenarnya.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; ISO 128-3:2022; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memproyeksikan lubang miring secara ortogonal langsung sehingga jarak lubang tampak memendek dan seolah tidak terletak di PCD.</p>
+</details>
+<details><summary><h3>F. Penghitaman Area Penampang Sangat Tipis (Thin Sections)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan penampang pelat tipis, paking, dan profil baja struktural menurut ISO 128-50.</p>
+<h4>Poin bahasan</h4><ul><li>Pengisian hitam penuh (solid fill) untuk ketebalan gambar di bawah 2 mm.</li><li>Pemberian celah putih tipis antara dua bagian tipis yang bersebelahan.</li><li>Penerapan pada gasket, pelat bodi, dan baja profil kanal/siku.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Apabila ketebalan komponen pada gambar terlalu sempit untuk diberi garis arsiran (umumnya <= 2 mm pada kertas), ISO 128-50:2002 mengizinkan area potong diisi penuh warna hitam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika dua atau lebih bagian tipis yang dihitamkan penuh saling bersentuhan, harus disisakan celah putih tipis minimal 0,7 mm di antara keduanya agar batas komponen tetap terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah paking karet tebal asli 1,5 mm dijepit di antara dua pelat baja lembaran tebal 2 mm dengan skala gambar 1:1. Ketiganya diisi hitam penuh pada penampang potong dengan celah pemisah putih 0,8 mm di antara masing-masing lapisan. <strong>Latihan:</strong> Apa yang wajib disisakan di antara dua komponen tipis yang sama-sama dihitamkan penuh pada tampak penampang? <strong>Kunci:</strong> Celah putih tipis (minimal sekitar 0,7 mm) agar batas kedua komponen terlihat jelas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghitamkan seluruh lapisan pelat dan paking menjadi satu blok hitam pekat tanpa celah pemisah.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Penampang Separuh untuk Benda Simetris Berongga</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penampang Separuh untuk Benda Simetris Berongga; Penampang Separuh untuk Benda Simetris Berongga; Penampang Separuh untuk Benda Simetris Berongga; Penampang Separuh untuk Benda Simetris Berongga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan aturan pembuatan penampang separuh (half section) untuk komponen simetris berongga serta batasan garis pemisahnya.</p>
 
-  <details>
-  <summary><h3>A. Penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penampang Separuh untuk Benda Simetris Berongga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penampang Separuh untuk Benda Simetris Berongga</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, pitting atau skor, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada penampang Separuh untuk Benda Simetris Berongga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penampang Separuh untuk Benda Simetris Berongga yang memuat penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk penampang Separuh untuk Benda Simetris Berongga. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian penampang Separuh untuk Benda Simetris Berongga. Ke depan, hasilnya diteruskan ke "Penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penampang Separuh untuk Benda Simetris Berongga. Pada akhir subbab, pembaca sanggup membedakan penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Separuh untuk Benda Simetris Berongga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penampang Separuh untuk Benda Simetris Berongga</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, perkakas pemasangan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada penampang Separuh untuk Benda Simetris Berongga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Separuh untuk Benda Simetris Berongga diambil kasus yang memuat penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan, lalu penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Separuh untuk Benda Simetris Berongga hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Separuh untuk Benda Simetris Berongga: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Separuh untuk Benda Simetris Berongga dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penampang Separuh untuk Benda Simetris Berongga. Pada akhir subbab, pembaca sanggup membedakan penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Separuh untuk Benda Simetris Berongga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penampang Separuh untuk Benda Simetris Berongga</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pemeriksaan orde besaran, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Separuh untuk Benda Simetris Berongga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Separuh untuk Benda Simetris Berongga hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Separuh untuk Benda Simetris Berongga: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penampang Separuh untuk Benda Simetris Berongga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penampang Separuh untuk Benda Simetris Berongga. Pada akhir subbab, pembaca sanggup membedakan penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Separuh untuk Benda Simetris Berongga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penampang Separuh untuk Benda Simetris Berongga</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Separuh untuk Benda Simetris Berongga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk penampang Separuh untuk Benda Simetris Berongga. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Separuh untuk Benda Simetris Berongga: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penampang Separuh untuk Benda Simetris Berongga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penampang Separuh untuk Benda Simetris Berongga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penampang Separuh untuk Benda Simetris Berongga</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, perbandingan antar-kandidat, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Separuh untuk Benda Simetris Berongga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Separuh untuk Benda Simetris Berongga diambil kasus yang memuat penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir, lalu penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Separuh untuk Benda Simetris Berongga hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Separuh untuk Benda Simetris Berongga: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penampang Separuh untuk Benda Simetris Berongga: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penampang Separuh untuk Benda Simetris Berongga untuk dipakai pada bab berikutnya, "Penampang Sebagian dan Garis Batas Potongan Bebas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Separuh untuk Benda Simetris Berongga dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>A. Prinsip Pemotongan Seperempat Benda dan Garis Sumbu Pemisah</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep penampang separuh yang menampilkan tampak luar dan potongan dalam sekaligus.</p>
+<h4>Poin bahasan</h4><ul><li>Penghilangan seperempat bagian depan benda simetris.</li><li>Pemisahan sisi terpotong dan sisi luar oleh garis sumbu (04.1).</li><li>Keunggulan menampilkan profil eksternal dan rongga internal dalam satu tampak.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang separuh (half section) diterapkan pada benda simetris dengan membuang seperempat bagian depan benda sehingga separuh tampak menampilkan bagian luar dan separuh lainnya menampilkan irisan dalam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garis pemisah antara separuh luar dan separuh terpotong wajib berupa garis sumbu (04.1), BUKAN garis nyata (01.2), karena pemotongan tersebut hanya imajiner.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah puli V-belt simetris berdiameter 180 mm dan lebar 45 mm memiliki alur sabuk di luar serta lubang poros dan alur pasak di dalam. Pada tampak depan vertikal, separuh kiri memperlihatkan alur sabuk luar, sedangkan separuh kanan memperlihatkan penampang penuh alur, lubang poros, dan bosnya, dipisahkan garis sumbu vertikal 04.1. <strong>Latihan:</strong> Tipe garis apa yang memisahkan sisi luar dan sisi terpotong pada gambar penampang separuh? <strong>Kunci:</strong> Garis sumbu (garis gores-titik tipis tipe 04.1).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis kontur tebal 01.2 di sepanjang garis tengah pemisah antara sisi luar dan sisi terpotong.</p>
+</details>
+<details><summary><h3>B. Penghapusan Garis Tersembunyi pada Separuh Sisi Luar</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjaga kebersihan gambar penampang separuh dengan menghilangkan garis tersembunyi di sisi luar.</p>
+<h4>Poin bahasan</h4><ul><li>Rongga internal sudah diperlihatkan jelas pada separuh sisi terpotong.</li><li>Garis putus-putus (02.1) di separuh sisi luar ditiadakan agar tidak duplikat.</li><li>Pengecualian jika ada fitur kecil yang hanya berada di sisi luar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Karena separuh sisi terpotong sudah memaparkan seluruh geometri rongga simetris secara terbuka, garis tersembunyi (02.1) pada separuh sisi luar dihilangkan seluruhnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan kejelasan: hindari pencampuran garis putus-putus pada sisi tampak luar benda penampang separuh kecuali terdapat fitur asimetris yang tidak terpotong di sisi tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang separuh sebuah rumah bantalan silindris, lubang dudukan bearing bertingkat terlihat jelas di separuh kanan (terpotong). Di separuh kiri (tampak luar), hanya garis luar silinder dan chamfer yang digambar tanpa garis putus-putus lubang bearing. <strong>Latihan:</strong> Mengapa garis tersembunyi umumnya dihilangkan pada separuh sisi luar penampang separuh? <strong>Kunci:</strong> Karena detail bagian dalam yang simetris sudah ditampilkan secara gamblang sebagai garis nyata pada separuh sisi yang diarsir.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan CAD menampilkan garis hidden lines di sisi kiri penampang separuh sehingga tampak berantakan.</p>
+</details>
+<details><summary><h3>C. Penunjukan Ukuran Diameter pada Penampang Separuh</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memberi ukuran diameter internal pada gambar penampang separuh yang hanya menampilkan satu sisi garis tepi lubang.</p>
+<h4>Poin bahasan</h4><ul><li>Garis ukur diameter ditarik melewati garis sumbu simetri sejauh 5-10 mm.</li><li>Penghilangan panah di ujung garis ukur yang terputus di sisi tidak terpotong.</li><li>Pencantuman simbol diameter di depan nilai angka.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Karena garis tepi lubang hanya terlihat pada separuh sisi terpotong, garis dimensi diameter tidak dapat ditarik ke kedua sisi; oleh karena itu garis dimensi ditarik sedikit melewati garis sumbu dan hanya memiliki satu anak panah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan ISO 129-1: garis ukur melewati garis sumbu sejauh 5-10 mm tanpa anak panah di ujung bebas, dengan angka ukuran disertai simbol diameter (misal O/ 42) ditempatkan di dekat garis sumbu.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lubang poros berdiameter 42 mm dan lubang dudukan seal berdiameter 58 mm pada penampang separuh kanan diukur dengan garis dimensi berpanah satu di sisi kanan yang melewati garis sumbu vertikal sejauh 8 mm ke kiri. <strong>Latihan:</strong> Bagaimana cara menggambar garis dimensi untuk diameter dalam pada penampang separuh? <strong>Kunci:</strong> Tarik garis dimensi dari garis tepi lubang di sisi terpotong melewati garis sumbu tengah tanpa panah di ujung bebas, dan cantumkan simbol diameter.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 129-1:2018; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah hanya menulis angka radius R21 atau menaruh panah ganda pada satu sisi sehingga salah dibaca.</p>
+</details>
+<details><summary><h3>D. Penempatan Sisi Terpotong: Kanan vs Bawah Menurut Konvensi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menempatkan sisi yang terpotong pada posisi baku (kanan untuk sumbu vertikal, bawah untuk sumbu horizontal).</p>
+<h4>Poin bahasan</h4><ul><li>Sumbu simetri vertikal: sisi terpotong di sebelah kanan.</li><li>Sumbu simetri horizontal: sisi terpotong di sebelah bawah.</li><li>Konsistensi posisi panah bidang potong pada tampak pasangannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Secara konvensional menurut standar gambar teknik, pada penampang separuh bersumbu vertikal, sisi kanan yang dipotong; sedangkan pada sumbu horizontal (seperti poros memanjang), sisi bawah yang dipotong.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kesesuaian tampak pasangan: tanda panah potongan pada tampak lain harus menunjuk sesuai seperempat bagian yang benar-benar dihilangkan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah katup periksa (check valve) digambar memanjang horizontal. Separuh atas garis sumbu menampilkan bodi heksagonal dan ulir luar, sedangkan separuh bawah garis sumbu menampilkan penampang dudukan pegas dan bola katup. <strong>Latihan:</strong> Pada gambar penampang separuh sebuah poros vertikal yang simetris, sisi mana yang lazimnya diarsir (terpotong)? <strong>Kunci:</strong> Sisi kanan dari garis sumbu vertikal.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong sisi atas untuk sumbu horizontal atau memotong sisi kiri tanpa kesesuaian arah panah.</p>
+</details>
+<details><summary><h3>E. Batas Penerapan Penampang Separuh vs Penampang Penuh</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memutuskan kapan penampang separuh tidak cocok digunakan dan harus diganti penampang penuh.</p>
+<h4>Poin bahasan</h4><ul><li>Komponen dengan fitur luar dan dalam yang tidak simetris.</li><li>Kebutuhan menampilkan lubang baut yang jatuh tepat di garis sumbu pemisah.</li><li>Kasus garis tepi fisik berimpit dengan garis sumbu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang separuh TIDAK boleh digunakan apabila sebuah garis tepi nyata benda berimpit dengan garis sumbu pemisah, atau bila fitur internalnya tidak simetris kiri-kanan atau atas-bawah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kaidah pembatas: jika sebuah alur atau tepi benda jatuh tepat di garis sumbu simetri, gunakan penampang penuh atau penampang sebagian (broken-out section) agar garis sumbu tidak bentrok dengan garis nyata.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens persegi memiliki sudut atau rusuk tepat di sumbu vertikal. Karena tepi rusuk akan berimpit dengan garis sumbu pemisah jika dibuat penampang separuh, perancang memilih penampang penuh atau penampang sebagian. <strong>Latihan:</strong> Mengapa penampang separuh tidak disarankan untuk rumah pompa dengan saluran masuk hanya di sisi kiri? <strong>Kunci:</strong> Karena komponen tersebut tidak simetris; memotong hanya sisi kanan akan menyembunyikan saluran masuk di sisi kiri.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; ISO 128-3:2022, Klausul 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memaksakan penampang separuh pada komponen yang rongganya tidak simetris sehingga pembaca mengira sisi yang tidak terpotong juga identik.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Penampang Sebagian dan Garis Batas Potongan Bebas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penampang Sebagian dan Garis Batas Potongan Bebas; Penampang Sebagian dan Garis Batas Potongan Bebas; Penampang Sebagian dan Garis Batas Potongan Bebas; Penampang Sebagian dan Garis Batas Potongan Bebas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penampang sebagian (local/broken-out section) untuk memperlihatkan detail rongga lokal tanpa membelah seluruh benda.</p>
 
-  <details>
-  <summary><h3>A. Penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penampang Sebagian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penampang Sebagian</li>
-    <li>Pokok garis Batas Potongan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, pemeriksaan sebelum rakit, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — penampang Sebagian; garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Sebagian dan Garis Batas Potongan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Sebagian dan Garis Batas Potongan Bebas diambil kasus yang memuat penampang Sebagian, lalu penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Sebagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk penampang Sebagian dan Garis Batas Potongan Bebas. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Ke depan, hasilnya diteruskan ke "Penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Sebagian dan Garis Batas Potongan Bebas dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara penampang Sebagian dan garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penampang Sebagian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penampang Sebagian</li>
-    <li>Pokok garis Batas Potongan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, alasan kandidat gugur, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (penampang Sebagian; garis Batas Potongan Bebas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada penampang Sebagian dan Garis Batas Potongan Bebas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Sebagian dan Garis Batas Potongan Bebas diambil kasus yang memuat penampang Sebagian, lalu penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Sebagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada penampang Sebagian dan Garis Batas Potongan Bebas. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Sebagian dan Garis Batas Potongan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Sebagian dan Garis Batas Potongan Bebas dengan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penampang Sebagian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penampang Sebagian</li>
-    <li>Pokok garis Batas Potongan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: torsi terpasang (N·m), lebar muka (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — penampang Sebagian; garis Batas Potongan Bebas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Sebagian dan Garis Batas Potongan Bebas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Sebagian dan Garis Batas Potongan Bebas diambil kasus yang memuat penampang Sebagian, lalu penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Sebagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk penampang Sebagian dan Garis Batas Potongan Bebas. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Sebagian dan Garis Batas Potongan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Sebagian dan Garis Batas Potongan Bebas dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penampang Sebagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penampang Sebagian</li>
-    <li>Pokok garis Batas Potongan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: beban kerja terukur, pengaruh beban kejut, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — penampang Sebagian; garis Batas Potongan Bebas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Sebagian dan Garis Batas Potongan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Sebagian dan Garis Batas Potongan Bebas diambil kasus yang memuat penampang Sebagian, lalu penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Sebagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk penampang Sebagian dan Garis Batas Potongan Bebas. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Sebagian dan Garis Batas Potongan Bebas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Sebagian dan Garis Batas Potongan Bebas dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Pada akhir subbab, pembaca sanggup membedakan penampang Sebagian dari garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Sebagian dan Garis Batas Potongan Bebas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penampang Sebagian</li>
-    <li>Pokok garis Batas Potongan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: data beban dan putaran, pengulangan hitung bila margin tipis, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — penampang Sebagian; garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Sebagian dan Garis Batas Potongan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Sebagian dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Sebagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Sebagian dan Garis Batas Potongan Bebas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Sebagian dan Garis Batas Potongan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penampang Sebagian dan Garis Batas Potongan Bebas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penampang Sebagian dan Garis Batas Potongan Bebas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penampang Sebagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penampang Sebagian</li>
-    <li>Pokok garis Batas Potongan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, kurva faktor koreksi, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — penampang Sebagian; garis Batas Potongan Bebas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Sebagian dan Garis Batas Potongan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Sebagian dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Sebagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Sebagian dan Garis Batas Potongan Bebas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Sebagian dan Garis Batas Potongan Bebas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penampang Sebagian dan Garis Batas Potongan Bebas untuk dipakai pada bab berikutnya, "Penampang Berturut dan Penampang Diputar pada Tempatnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Sebagian dan Garis Batas Potongan Bebas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h3>A. Konsep Penampang Sebagian (Broken-Out Section)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan penampang sebagian untuk menyingkap fitur internal kecil seperti lubang ulir atau alur pasak.</p>
+<h4>Poin bahasan</h4><ul><li>Pemotongan lokal seolah-olah material luar dipecah sebagian.</li><li>Tidak memerlukan garis bidang potong (04.2) pada tampak lain.</li><li>Efisiensi ruang karena tidak menambah tampak baru.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang sebagian (broken-out / local section) adalah irisan terbatas pada sebagian kecil tampak luar untuk memperlihatkan detail internal lokal seperti kedalaman lubang bor, alur pasak, atau pen di dalam poros pejal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Karena posisi pemotongan jelas berada langsung pada fitur yang dibelah di tampak tersebut, penampang sebagian TIDAK memakai garis bidang potong A-A di tampak lain.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros pejal panjang 280 mm hanya memiliki satu lubang pin melintang berdiameter 8 mm di dekat ujung kanan. Juru gambar memecah area seluas 35 x 25 mm di sekitar lubang pin pada tampak depan untuk menunjukkan lubang dan chamfer-nya secara terarsir, tanpa membuat tampak potong penuh. <strong>Latihan:</strong> Apakah penampang sebagian memerlukan penunjukan garis bidang potong A-A dan label huruf pada tampak lain? <strong>Kunci:</strong> Tidak; batas patahan langsung menunjukkan lokasi pembelahan pada tampak yang sama.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar potongan penuh sepanjang 280 mm hanya untuk memperlihatkan satu lubang pin kecil.</p>
+</details>
+<details><summary><h3>B. Aturan Garis Batas Potongan Bebas (Break Line Tipe 01.1)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis batas potongan bebas dengan ketebalan dan bentuk yang benar sesuai ISO 128-2.</p>
+<h4>Poin bahasan</h4><ul><li>Garis kontinu tipis bergelombang bebas (freehand) atau garis zig-zag (01.1).</li><li>Tebal garis batas sama dengan tebal garis arsiran (tipis 01.1).</li><li>Larangan berimpitnya garis batas patahan dengan garis tepi nyata benda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas antara area yang diarsir dan tampak luar pada penampang sebagian wajib digambar memakai garis kontinu tipis bebas (freehand) atau garis kontinu tipis dengan zig-zag tipe 01.1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kaidah geometris: garis batas potongan bebas harus berakhir tepat pada garis tepi luar benda (atau tepi fitur), dan tidak boleh berhenti menggantung di tengah bidang kosong atau mengikuti garis sumbu.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada poros berdiameter 40 mm dengan alur pasak tertutup di tengah panjangnya, garis batas patahan tipis 0,25 mm digambar bergelombang alami dari tepi atas poros menuju tepi bawah poros melewati kedua ujung alur pasak, lalu area di dalamnya diarsir 45 derajat dengan garis tipis 0,25 mm. <strong>Latihan:</strong> Tipe garis dan ketebalan apa yang digunakan untuk garis batas patahan pada penampang sebagian? <strong>Kunci:</strong> Garis kontinu tipis bebas atau bergelombang/zig-zag (tipe 01.1) dengan ketebalan garis tipis (setengah ketebalan garis kontur nyata).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis batas potongan bebas dengan ketebalan garis nyata (01.2) atau menggambarnya lurus kaku dengan penggaris.</p>
+</details>
+<details><summary><h3>C. Penerapan Penampang Sebagian pada Alur Pasak dan Lubang Buntu</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan alur pasak (keyway) tertutup dan lubang ulir buntu pada poros pejal menggunakan penampang sebagian.</p>
+<h4>Poin bahasan</h4><ul><li>Pengungkapan profil alur pasak dan jari-jari ujung pisau frais.</li><li>Penunjukan kedalaman lubang bor dan kedalaman ulir buntu secara jelas.</li><li>Kombinasi penampang sebagian dengan penampang diputar pada poros panjang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Poros pejal dilarang dipotong secara penuh memanjang menurut konvensi ISO 128-3, sehingga penampang sebagian adalah solusi utama untuk menunjukkan lubang aksial atau alur pasak di ujung poros.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prinsip penyajian: daerah yang diarsir hanya mencakup material poros di sekitar rongga lokal; ujung bor runcing standar 118 derajat digambar tajam pada ujung lubang buntu.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah ujung poros diameter 30 mm memiliki lubang ulir buntu M10 kedalaman ulir 20 mm dan kedalaman bor 25 mm. Dengan penampang sebagian sepanjang 35 mm dari ujung poros, kedalaman bor 25 mm dan ujung kerucut mata bor 118 derajat tampil nyata dan mudah diberi ukuran. <strong>Latihan:</strong> Mengapa penampang sebagian lebih dipilih daripada penampang penuh untuk menunjukkan lubang ulir di ujung poros pejal? <strong>Kunci:</strong> Karena poros pejal secara konvensional tidak diiris memanjang; penampang sebagian cukup menyingkap ujung poros tanpa melanggar aturan bagian yang tidak diiris.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; ISO 6410-1.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir seluruh panjang poros pejal padahal yang ingin diperlihatkan hanya lubang buntu sedalam 25 mm di ujungnya.</p>
+</details>
+<details><summary><h3>D. Batas Potongan pada Benda Berongga dan Sambungan Komponen</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menangani batas penampang sebagian saat melewati rongga atau garis tepi internal.</p>
+<h4>Poin bahasan</h4><ul><li>Garis batas bebas berhenti pada tepi rongga dan tidak menyeberangi ruang kosong.</li><li>Penghindaran garis batas bebas yang berimpit dengan garis sumbu atau garis nyata.</li><li>Penggunaan pada gambar perakitan untuk menyingkap pin atau pasak di dalam bos.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika garis batas penampang sebagian melewati lubang atau rongga terbuka, garis gelombang tersebut hanya digambar pada bagian material padat dan terputus saat melintasi ruang kosong.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada gambar perakitan (assembly), penampang sebagian sering dipakai di sekeliling baut, pasak, atau bantalan agar posisi pengikatan terlihat tanpa harus memotong seluruh rumah mesin.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak luar sebuah kopling flens, juru gambar membuat penampang sebagian lokal di area baut pengikat M12. Garis gelombang tipis hanya menyentuh dinding luar flens, terhenti pada lubang baut, sehingga baut dan mur tampak utuh (tidak diarsir) di dalam lubang yang dindingnya terarsir. <strong>Latihan:</strong> Bolehkah garis batas potongan bebas melintasi ruang kosong di dalam lubang pada penampang sebagian? <strong>Kunci:</strong> Tidak boleh; garis batas potongan hanya digambar pada area material padat yang dipotong dan terputus di ruang kosong.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menarik garis gelombang terus-menerus menembus lubang kosong atau badan baut yang tidak diiris.</p>
+</details>
+<details><summary><h3>E. Evaluasi Kecukupan Detail: Kapan Beralih dari Sebagian ke Penuh</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan ambang batas luas area yang masih layak memakai penampang sebagian.</p>
+<h4>Poin bahasan</h4><ul><li>Batas rasio luas: penampang sebagian efektif jika mencakup kurang dari 25-30% tampak.</li><li>Risiko garis gelombang panjang terlihat membingungkan pada area terlalu lebar.</li><li>Alternatif penampang separuh atau penampang penuh untuk rongga kompleks.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang sebagian ditujukan untuk pengungkapan fitur lokal; bila area yang dipecah melampaui sepertiga panjang benda atau mencakup beberapa rongga saling terhubung, penampang penuh atau separuh wajib dipilih.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: jika jumlah detail internal melebihi detail eksternal pada satu tampak, gunakan penampang penuh; jika simetris gunakan penampang separuh; jika hanya 1-2 fitur lokal, gunakan penampang sebagian.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah silinder hidrolik panjang 300 mm awalnya dicoba memakai penampang sebagian untuk menampilkan piston, seal, dan dua katup. Karena area patahan melebar hingga 70% panjang silinder, juru gambar menggantinya menjadi penampang penuh agar gambar lebih bersih dan standar. <strong>Latihan:</strong> Jika sebuah komponen membutuhkan pembelahan hingga 60% dari luas tampaknya untuk menampilkan rongga internal, jenis penampang apa yang sebaiknya dipilih? <strong>Kunci:</strong> Penampang penuh (full section) atau penampang separuh (half section) apabila bendanya simetris.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Bertoline et al., Technical Graphics Communication, ed.4, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memperluas penampang sebagian hingga hampir menutupi seluruh tampak sehingga garis gelombangnya terlihat seperti cacat gambar.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Penampang Berturut dan Penampang Diputar pada Tempatnya</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penampang Berturut dan Penampang Diputar pada Tempatnya; Penampang Berturut dan Penampang Diputar pada Tempatnya; Penampang Berturut dan Penampang Diputar pada Tempatnya; Penampang Berturut dan Penampang Diputar pada Tempatnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penampang Berturut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: faktor beban aplikasi, faktor beban aplikasi, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — penampang Berturut; penampang Diputar pada Tempatnya: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Berturut dan Penampang Diputar pada Tempatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Berturut dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Berturut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Berturut dan Penampang Diputar pada Tempatnya hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Ke depan, hasilnya diteruskan ke "Penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penampang Berturut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: margin terhadap batas izin, ukuran akhir siap gambar, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — penampang Berturut; penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Berturut dan Penampang Diputar pada Tempatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penampang Berturut dan Penampang Diputar pada Tempatnya yang memuat penampang Berturut: diketahui dan ditanyakan ditulis lebih dulu, pakem frame kontrol fitur: simbol, nilai toleransi, datum diterapkan pada penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penampang Berturut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada penampang Berturut dan Penampang Diputar pada Tempatnya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Berturut dan Penampang Diputar pada Tempatnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penampang Berturut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kolom putaran atau ukuran, daerah larangan ekstrapolasi, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — penampang Berturut; penampang Diputar pada Tempatnya: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Berturut dan Penampang Diputar pada Tempatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penampang Berturut dan Penampang Diputar pada Tempatnya yang memuat penampang Berturut: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penampang Berturut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Berturut dan Penampang Diputar pada Tempatnya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Berturut dan Penampang Diputar pada Tempatnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Pada akhir subbab, pembaca sanggup membedakan penampang Berturut dari penampang Diputar pada Tempatnya: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Berturut dan Penampang Diputar pada Tempatnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: syarat diterima atau ditolak, pencatatan angka penentu, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — penampang Berturut; penampang Diputar pada Tempatnya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Berturut dan Penampang Diputar pada Tempatnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Berturut dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Berturut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Berturut dan Penampang Diputar pada Tempatnya hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Berturut dan Penampang Diputar pada Tempatnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Pada akhir subbab, pembaca sanggup membedakan penampang Berturut dari penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Berturut dan Penampang Diputar pada Tempatnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: panas berlebih, perubahan warna permukaan, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — penampang Berturut; penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penampang Berturut dan Penampang Diputar pada Tempatnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Berturut dan Penampang Diputar pada Tempatnya diambil kasus yang memuat penampang Berturut, lalu penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Berturut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Berturut dan Penampang Diputar pada Tempatnya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Berturut dan Penampang Diputar pada Tempatnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Berturut dan Penampang Diputar pada Tempatnya dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Pada akhir subbab, pembaca sanggup membedakan penampang Berturut dari penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam penampang Berturut dan Penampang Diputar pada Tempatnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, alasan kandidat gugur, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (penampang Berturut; penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada penampang Berturut dan Penampang Diputar pada Tempatnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penampang Berturut dan Penampang Diputar pada Tempatnya diambil kasus yang memuat penampang Berturut, lalu penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penampang Berturut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada penampang Berturut dan Penampang Diputar pada Tempatnya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Berturut dan Penampang Diputar pada Tempatnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penampang Berturut dan Penampang Diputar pada Tempatnya dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penampang Berturut dan Penampang Diputar pada Tempatnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penampang Berturut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penampang Berturut</li>
-    <li>Pokok penampang Diputar pada Tempatnya pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, rumus perkiraan kasar, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — penampang Berturut; penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penampang Berturut dan Penampang Diputar pada Tempatnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penampang Berturut dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penampang Berturut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penampang Berturut dan Penampang Diputar pada Tempatnya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penampang Berturut dan Penampang Diputar pada Tempatnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penampang Berturut dan Penampang Diputar pada Tempatnya untuk dipakai pada bab berikutnya, "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penampang Berturut dan Penampang Diputar pada Tempatnya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penampang Berturut dan Penampang Diputar pada Tempatnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penampang diputar (revolved section) dan penampang digeser/berturut (removed section) sesuai ISO 128-3 untuk profil batang, lengan, dan balok.</p>
+
+<details><summary><h3>A. Prinsip Penampang Diputar pada Tempatnya (Revolved Section)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar penampang diputar 90 derajat langsung di atas tampak benda memanjang.</p>
+<h4>Poin bahasan</h4><ul><li>Pemutaran bidang potong imajiner 90 derajat ke bidang gambar.</li><li>Penggambaran kontur penampang diputar dengan garis kontinu tipis (01.1).</li><li>Pemutusan kontur benda utama (atau dibiarkan utuh) di sekitar penampang diputar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang diputar pada tempatnya (revolved section) digunakan pada benda ramping berpenampang seragam atau berubah bertahap (seperti jari-jari roda, lengan tuas, kait derek, dan profil baja) dengan memutar irisan melintang 90 derajat di tempatnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Menurut ISO 128-3:2022, kontur penampang diputar pada tempatnya digambar menggunakan garis kontinu tipis (tipe 01.1) dan tidak boleh memutus garis kontur benda utama (atau pada praktik ASME boleh diputus dengan garis break tipis).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lengan tuas rem panjang 240 mm memiliki penampang melintang berbentuk oval 24 x 12 mm di bagian tengahnya. Tepat di garis sumbu vertikal tengah lengan, penampang oval berukuran 24 x 12 mm digambar menggunakan garis tipis 01.1 dan diarsir 45 derajat di dalam tampak depan lengan tanpa mengganggu garis kontur atas dan bawah lengan. <strong>Latihan:</strong> Tipe garis apa yang wajib digunakan untuk menggambar kontur penampang diputar pada tempatnya menurut ISO 128-3? <strong>Kunci:</strong> Garis kontinu tipis (tipe 01.1), sama dengan ketebalan garis arsiran.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar kontur penampang diputar menggunakan garis tebal (01.2) sehingga tampak seperti flens atau tonjolan fisik pada lengan.</p>
+</details>
+<details><summary><h3>B. Penampang Digeser (Removed Section) dengan Garis Sumbu Penghubung</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar penampang digeser di luar kontur benda untuk profil yang berubah sepanjang sumbu.</p>
+<h4>Poin bahasan</h4><ul><li>Pemindahan gambar penampang ke ruang kosong di dekat garis bidang potong.</li><li>Penggunaan garis kontinu tebal (01.2) untuk kontur luar penampang digeser.</li><li>Penghubungan langsung lewat garis sumbu (04.1) atau pelabelan A-A, B-B.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Berbeda dari penampang diputar pada tempatnya, penampang digeser (removed section) ditempatkan di luar kontur benda dan konturnya digambar dengan garis kontinu tebal (tipe 01.2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Penampang digeser dapat diletakkan tepat pada perpanjangan garis bidang potong (dihubungkan garis sumbu 04.1 tanpa huruf), atau dipindahkan ke tempat lain pada lembar gambar dengan label A-A, B-B.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros engkol panjang 300 mm memiliki alur pasak di sisi kiri dan lubang pin di sisi kanan. Dua penampang digeser diletakkan tepat di atas tampak depan sejajar bidang potong masing-masing menggunakan garis kontur tebal 01.2 dan diarsir 45 derajat. <strong>Latihan:</strong> Apa perbedaan ketebalan garis kontur antara penampang diputar pada tempatnya dan penampang digeser? <strong>Kunci:</strong> Penampang diputar pada tempatnya memakai garis kontinu tipis (01.1), sedangkan penampang digeser memakai garis kontinu tebal (01.2).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai garis tipis 01.1 untuk kontur luar penampang digeser yang sudah berada di luar badan benda.</p>
+</details>
+<details><summary><h3>C. Penampang Berturut (Successive Sections) pada Benda Berpenampang Berubah</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun rangkaian penampang berturut A-A, B-B, C-C secara teratur untuk komponen profil variabel.</p>
+<h4>Poin bahasan</h4><ul><li>Penataan berurutan sepanjang perpanjangan garis bidang potong atau dalam baris rapi.</li><li>Pelabelan alfabetis berurutan (A-A, B-B, C-C, D-D) dari kiri ke kanan.</li><li>Penerapan pada bilah turbin, kait crane, dan batang penghubung (connecting rod).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang berturut (successive sections) adalah deretan beberapa penampang digeser dari satu benda yang bentuk penampang melintangnya berubah-ubah di sepanjang sumbu panjangnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan penataan ISO 128-3: deretan penampang berturut dapat disusun di bawah/atas bidang potong masing-masing, atau dikelompokkan berurutan sesuai arah pandang dan huruf A-A, B-B, C-C.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah kait derek tempa (forged crane hook) memiliki penampang trapesium yang lebarnya mengecil dari pangkal ke ujung kait. Empat bidang potong A-A, B-B, C-C, D-D dipasang di sepanjang lengkung kait dan keempat penampang digeser disusun berderet di sebelah kanan kait lengkap dengan radius sisi masing-masing. <strong>Latihan:</strong> Bagaimana urutan pelabelan huruf yang benar untuk empat penampang berturut pada sebuah bilah baling-baling? <strong>Kunci:</strong> Diberi label alfabetis berurutan A-A, B-B, C-C, dan D-D sesuai arah urutan bidang potong dari pangkal ke ujung.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar orientasi salah satu penampang berturut relatif terhadap panah arah pandangnya tanpa catatan sudut rotasi.</p>
+</details>
+<details><summary><h3>D. Aturan Penampang Diputar dengan Garis Sumbu Miring</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjaga orientasi penampang digeser agar konsisten dengan arah panah bidang potong.</p>
+<h4>Poin bahasan</h4><ul><li>Pembacaan arah panah bidang potong yang miring pada benda lengkung.</li><li>Penjajaran orientasi penampang digeser sejajar bidang potong atau diputar tegak lurus.</li><li>Pencantuman panah busur rotasi bila penampang digeser diputar horizontal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang digeser secara baku digambar sesuai orientasi arah panah bidang potong; apabila diputar agar tegak atau mendatar di kertas, sudut rotasinya wajib dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format notasi jika diputar: tulis 'A-A ↻ alpha' tepat di atas penampang digeser agar orientasi atas-bawah penampang tetap akurat saat dibaca.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada kait derek, bidang potong B-B miring 40 derajat terhadap sumbu vertikal. Juru gambar memutar penampang B-B sebesar 40 derajat agar duduk horizontal di samping gambar utama dan menuliskan label 'B-B' beserta simbol panah busur 40 derajat. <strong>Latihan:</strong> Apa yang wajib ditambahkan pada label penampang digeser jika penampang tersebut diputar agar sejajar sumbu horizontal kertas? <strong>Kunci:</strong> Simbol panah busur arah rotasi dan besar sudut rotasi dalam derajat.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5 dan Annex B.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar penampang digeser tanpa tanda panah busur sehingga sisi tebal dan tipis trapesium tertukar.</p>
+</details>
+<details><summary><h3>E. Kombinasi Penampang Diputar pada Profil Baja Struktural</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan penampang profil I, kanal U, dan siku L secara ringkas pada gambar rangka mesin.</p>
+<h4>Poin bahasan</h4><ul><li>Pemakaian penampang diputar di tengah bentang batang rangka.</li><li>Penunjukkan ketebalan flens dan badan profil tanpa tampak samping.</li><li>Pengecekan kesesuaian ukuran profil terhadap tabel standar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada gambar rangka mesin las (welded frame), penampang diputar pada tempatnya sering dipakai untuk langsung memperlihatkan profil baja (I-beam, UNP, atau pipa kotak) tanpa memerlukan tampak terpisah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ketebalan dinding dan lebar flens profil ditulis langsung di samping penampang diputar atau melalui penunjukan standar profil (misal UNP 100).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah batang rangka mesin panjang 1.200 mm menggunakan baja kanal UNP 100 (tinggi 100 mm, lebar flens 50 mm, tebal badan 6 mm). Dengan satu penampang diputar 90 derajat di tengah bentang pada tampak depan, bentuk U dengan flens 50 mm langsung terbaca tanpa menggambar tampak samping. <strong>Latihan:</strong> Apakah skala penampang diputar pada tempatnya boleh berbeda dari skala tampak utama yang ditempatinya? <strong>Kunci:</strong> Tidak boleh; penampang diputar pada tempatnya wajib memiliki skala yang persis sama dengan tampak tempatnya berada.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar penampang diputar terlalu besar atau tidak sesuai skala tampak utama.</p>
+</details>
+<details><summary><h3>F. Pemilihan Antara Penampang Diputar dan Penampang Digeser</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memutuskan kapan memakai penampang diputar pada tempatnya vs penampang digeser di luar benda.</p>
+<h4>Poin bahasan</h4><ul><li>Kondisi tampak padat oleh garis ukuran: pilih penampang digeser.</li><li>Kondisi profil tunggal di tengah batang panjang polos: pilih penampang diputar.</li><li>Penerapan pembesaran skala (misal 2:1) hanya mungkin pada penampang digeser.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampang digeser memiliki keunggulan besar ketika profil melintang berukuran kecil dan membutuhkan banyak dimensi toleransi atau perlu digambar dengan skala diperbesar (misal 2:1 atau 5:1).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kriteria pemilihan: jika lebar penampang melintang < 15 mm pada kertas atau penuh dimensi, pindahkan keluar sebagai penampang digeser dan beri label skala pembesarannya.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros berdiameter 18 mm memiliki alur pasak mikro lebar 5 mm dan kedalaman 2,3 mm. Jika digambar sebagai penampang diputar pada tempatnya di skala 1:1, garis ukuran akan berhimpitan; maka dipilih penampang digeser A-A berskala 2:1 di ruang kosong atas poros. <strong>Latihan:</strong> Kapan penampang digeser berskala 2:1 lebih unggul daripada penampang diputar pada tempatnya? <strong>Kunci:</strong> Ketika fitur melintang terlalu kecil atau padat dimensi sehingga membutuhkan pembesaran skala di ruang terpisah agar toleransi terbaca jelas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memaksakan penampang diputar di atas batang sempit yang sudah penuh dengan garis dimensi dan garis sumbu.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang; Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang; Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang; Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aturan konvensional ISO 128-3 tentang bagian benda padat tipis dan elemen standar yang TIDAK boleh diarsir walaupun terpotong memanjang.</p>
 
-  <details>
-  <summary><h3>A. Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bagian yang Tidak Diiris: Rusuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk bagian yang Tidak Diiris: Rusuk</li>
-    <li>Pokok jari-Jari Roda pada subbab ini</li>
-    <li>Pokok dan Batang pada Penampang Memanjang pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan kerja terbesar, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — bagian yang Tidak Diiris: Rusuk; jari-Jari Roda; dan Batang pada Penampang Memanjang: Kriteria Batas Aman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang yang memuat bagian yang Tidak Diiris: Rusuk: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bagian yang Tidak Diiris: Rusuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Ke depan, hasilnya diteruskan ke "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bagian yang Tidak Diiris: Rusuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk bagian yang Tidak Diiris: Rusuk</li>
-    <li>Pokok jari-Jari Roda pada subbab ini</li>
-    <li>Pokok dan Batang pada Penampang Memanjang pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pitting atau skor, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — bagian yang Tidak Diiris: Rusuk; jari-Jari Roda; dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang diambil kasus yang memuat bagian yang Tidak Diiris: Rusuk, lalu bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bagian yang Tidak Diiris: Rusuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bagian yang Tidak Diiris: Rusuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk bagian yang Tidak Diiris: Rusuk</li>
-    <li>Pokok jari-Jari Roda pada subbab ini</li>
-    <li>Pokok dan Batang pada Penampang Memanjang pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ukuran pasang dan suaian, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (bagian yang Tidak Diiris: Rusuk; jari-Jari Roda; dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bagian yang Tidak Diiris: Rusuk dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bagian yang Tidak Diiris: Rusuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bagian yang Tidak Diiris: Rusuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk bagian yang Tidak Diiris: Rusuk</li>
-    <li>Pokok jari-Jari Roda pada subbab ini</li>
-    <li>Pokok dan Batang pada Penampang Memanjang pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, sumber selisih utama, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (bagian yang Tidak Diiris: Rusuk; jari-Jari Roda; dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang diambil kasus yang memuat bagian yang Tidak Diiris: Rusuk, lalu bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bagian yang Tidak Diiris: Rusuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara bagian yang Tidak Diiris: Rusuk dan jari-Jari Roda, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bagian yang Tidak Diiris: Rusuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk bagian yang Tidak Diiris: Rusuk</li>
-    <li>Pokok jari-Jari Roda pada subbab ini</li>
-    <li>Pokok dan Batang pada Penampang Memanjang pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, arah beban terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (bagian yang Tidak Diiris: Rusuk; jari-Jari Roda; dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang diambil kasus yang memuat bagian yang Tidak Diiris: Rusuk, lalu bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bagian yang Tidak Diiris: Rusuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang untuk dipakai pada bab berikutnya, "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bagian yang Tidak Diiris: Rusuk, Jari-Jari Roda, dan Batang pada Penampang Memanjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara bagian yang Tidak Diiris: Rusuk dan jari-Jari Roda, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details><summary><h3>A. Aturan Tidak Mengiris Rusuk Penguat (Ribs and Webs) Memanjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan aturan konvensional untuk tidak mengarsir rusuk penguat yang terpotong sejajar bidangnya.</p>
+<h4>Poin bahasan</h4><ul><li>Pemotongan memanjang (sejajar bidang tipis rusuk): rusuk TIDAK diarsir.</li><li>Pemotongan melintang (tegak lurus tebal rusuk): rusuk TETAP diarsir.</li><li>Alasan visual: mencegah salah tafsir rusuk tipis sebagai dinding pejal tebal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022, rusuk penguat (ribs/webs) yang terpotong oleh bidang potong yang sejajar dengan permukaan lebarnya TIDAK diarsir, melainkan digambar utuh seolah bidang potong bergeser tepat di depan rusuk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kaidah uji: jika luas permukaan rusuk yang terpotong sangat lebar memanjang tetapi ketebalannya tipis, jangan diarsir; namun jika bidang potong memotong melintang ketebalan rusuk, arsir seperti biasa.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah braket siku L memiliki dua flens tebal 15 mm yang dihubungkan oleh rusuk segitiga penguat tebal 10 mm di tengah. Saat dipotong penuh memanjang tepat di sumbu tengah, kedua flens diarsir 45 derajat sedangkan area segitiga rusuk dibiarkan putih tanpa arsiran dan dibatasi garis nyata 01.2. <strong>Latihan:</strong> Mengapa rusuk penguat tidak diarsir saat dipotong memanjang sejajar bidangnya? <strong>Kunci:</strong> Agar pembaca tidak salah mengira rusuk tipis tersebut sebagai badan benda padat yang tebal dan pejal.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir rusuk segitiga bersama flens sehingga benda tampak seperti balok segitiga pejal bukan pelat siku dengan rusuk tipis.</p>
+</details>
+<details><summary><h3>B. Penanganan Jari-Jari Roda, Puli, dan Roda Gigi (Spokes and Arms)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar penampang roda berjari-jari dengan membiarkan jari-jari tidak terarsir dan memutar jari-jari miring bila berjumlah ganjil.</p>
+<h4>Poin bahasan</h4><ul><li>Pemotongan memanjang sumbu roda: hub dan pelek diarsir, jari-jari TIDAK diarsir.</li><li>Pemutaran konvensional (aligned convention) untuk roda berjari-jari ganjil (3 atau 5).</li><li>Penggunaan penampang diputar di atas jari-jari untuk menunjukkan profil penampangnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada penampang penuh roda tangan (handwheel) atau puli berjari-jari (spoked pulley), hanya bagian hub (naf) dan pelek luar (rim) yang diarsir, sedangkan jari-jarinya tidak diarsir.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika roda memiliki jumlah jari-jari ganjil (misal 3 atau 5), jari-jari bawah diputar secara konvensional agar tampil simetris sejajar dengan jari-jari atas pada tampak potong penuh.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah roda tangan diameter 250 mm memiliki 5 jari-jari berpenampang elips 20 x 12 mm. Pada penampang potong penuh, hub tengah dan pelek luar diarsir 45 derajat, kedua jari-jari digambar simetris atas-bawah tanpa arsiran, dan sebuah penampang diputar tipis 01.1 berarsir ditempatkan di tengah lengan jari-jari. <strong>Latihan:</strong> Pada penampang penuh sebuah puli berjari-jari 5 buah, bagian mana saja yang boleh diarsir? <strong>Kunci:</strong> Hanya bagian hub (poros tengah) dan pelek luar (rim); lengan jari-jarinya tidak diarsir.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir jari-jari roda di atas dan membiarkan bagian bawah kosong atau memendek sehingga roda tampak tidak simetris.</p>
+</details>
+<details><summary><h3>C. Poros, Baut, Mur, Pin, dan Bola Bantalan pada Gambar Perakitan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi elemen pengikat standar dan poros pejal yang tidak boleh diiris memanjang pada gambar perakitan.</p>
+<h4>Poin bahasan</h4><ul><li>Daftar elemen tidak diiris memanjang: poros pejal, baut, mur, sekrup, paku keling, pin, pasak, bola/rol bantalan.</li><li>Alasan teknis: fitur elemen standar sudah seragam dan langsung dikenali dari tampak luarnya.</li><li>Pengecualian: poros berongga (pipa) tetap diarsir dindingnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 menetapkan bahwa komponen standar dan elemen pejal berbentuk silindris/bulat (baut, mur, ring, pin, pasak, paku keling, bola dan rol bantalan, serta poros pejal) tidak diarsir apabila bidang potong membelah tepat di sepanjang sumbunya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kaidah perakitan: pada gambar potongan perakitan, benda penutup atau rumah mesin diarsir di sekeliling baut/poros, sedangkan baut dan poros digambar tampak luar utuh (01.2).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar penampang penuh kopling flens dengan 6 baut M12 dan poros pejal diameter 40 mm, kedua flens dan pasak? (Koreksi: flens diarsir, sedangkan poros pejal, baut M12, ring, mur, dan pasak paralel digambar utuh tampak luar tanpa arsiran; hanya dinding lubang pasak di dalam bos flens yang terlihat berarsir di luar pasak). <strong>Latihan:</strong> Sebutkan 5 komponen mesin yang tidak boleh diarsir saat bidang potong melewati sumbu memanjangnya. <strong>Kunci:</strong> Poros pejal, baut, mur, pin/pasak, paku keling, dan bola/rol bantalan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan software CAD mengarsir otomatis baut, mur, dan poros pejal di gambar perakitan karena lupa mencentang opsi 'Exclude from section'.</p>
+</details>
+<details><summary><h3>D. Pengecualian: Kapan Poros atau Pengikat Boleh Diiris Lokal</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan poros pejal yang tidak diiris vs poros berongga atau ujung poros berlubang yang diiris sebagian.</p>
+<h4>Poin bahasan</h4><ul><li>Poros berongga (hollow shaft) wajib diarsir dindingnya saat dipotong memanjang.</li><li>Lubang aksial atau melintang pada poros pejal disingkap dengan penampang sebagian.</li><li>Baut berlubang oli (drilled bolt) boleh diberi penampang sebagian di ujungnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aturan larangan mengiris poros berlaku untuk bagian pejalnya saja; apabila poros merupakan poros berongga (hollow shaft) atau memiliki lubang oli internal, maka bagian berongga tersebut diarsir (baik penuh untuk poros berongga maupun broken-out section untuk lubang lokal).</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan keputusan: jika rongga berada di dalam poros atau baut (misal lubang pin belah di ujung baut), pecah lokal dengan garis batas bebas 01.1 di sekitar lubang tersebut saja.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros transmisi pejal panjang 400 mm memiliki lubang pelumasan aksial berdiameter 6 mm sedalam 60 mm dari ujung kanan. Seluruh badan poros digambar utuh tidak diarsir, kecuali area 75 mm di ujung kanan yang dipecah sebagian (broken-out section) untuk memperlihatkan saluran oli. <strong>Latihan:</strong> Bagaimana penyajian penampang untuk sebuah poros berongga (pipa tebal) pada potongan memanjang? <strong>Kunci:</strong> Dinding poros berongga diarsir penuh di sisi atas dan bawah, sedangkan rongga tengahnya dibiarkan putih tanpa arsiran.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong penuh seluruh poros sepanjang 400 mm hanya karena ada satu lubang oli sedalam 60 mm di ujungnya.</p>
+</details>
+<details><summary><h3>E. Penampang Gigi Roda Gigi pada Tampak Potong Memanjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar gigi roda gigi lurus dan heliks pada tampak potong memanjang sesuai ISO 2203.</p>
+<h4>Poin bahasan</h4><ul><li>Gigi roda gigi diperlakukan mirip rusuk: tidak diarsir pada bidang potong sumbu.</li><li>Penggambaran garis diameter puncak (01.2), garis jarak bagi/pitch (04.1), dan garis kaki (01.2 pada tampak potong).</li><li>Perbedaan representasi tampak luar roda gigi vs tampak potong roda gigi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 2203 dan ISO 128-3, pada gambar penampang memanjang roda gigi, gigi roda gigi yang berada di bidang potong digambar tidak terarsir (seolah diputar atau tidak diiris), sementara bagian badan pelek dan naf tetap diarsir.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garis akar gigi (root circle) yang pada tampak luar tidak digambar (atau tipis 01.1) wajib digambar dengan garis kontinu tebal (01.2) pada tampak potong memanjang roda gigi.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah roda gigi lurus berdiameter pitch 120 mm, diameter puncak 126 mm, dan diameter kaki 112,5 mm dipotong penuh memanjang. Pada sisi atas dan bawah tampak potong, daerah antara D_puncak (126 mm) dan D_kaki (112,5 mm) dibiarkan putih tanpa arsiran dengan garis batas kaki tebal 01.2 dan garis pitch gores-titik tipis 04.1 di tengahnya. <strong>Latihan:</strong> Pada tampak potong memanjang sebuah roda gigi, bagaimana perlakuan arsiran antara lingkaran kaki dan lingkaran puncak gigi? <strong>Kunci:</strong> Area gigi antara diameter kaki dan diameter puncak dibiarkan putih (tidak diarsir), sedangkan garis diameter kaki digambar sebagai garis tebal (01.2).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 2203:1973, Technical drawings — Conventional representation of gears; ISO 128-3:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir area gigi dari diameter kaki hingga diameter puncak sehingga roda gigi terlihat seperti puli polos bergerigi.</p>
+</details>
+<details><summary><h3>F. Lubang Baut pada Flens di Bidang Potong: Pemutaran Konvensional</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memutar posisi lubang baut pada flens agar tampak simetris pada penampang penuh walaupun tidak tepat di bidang potong.</p>
+<h4>Poin bahasan</h4><ul><li>Flens dengan 4, 6, atau 8 lubang yang dipasang miring 45 derajat terhadap sumbu vertikal.</li><li>Pemutaran lubang baut terdekat ke bidang potong vertikal agar tampak pada jarak PCD.</li><li>Menghindari tampilan flens tanpa lubang baut di tampak potong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Apabila lubang-lubang baut pada flens bundar tidak terletak tepat pada garis bidang potong vertikal (misal flens 4 lubang dengan posisi 45 derajat), konvensi industri memutar lubang baut ke bidang potong agar ketebalan flens dan diameter lubang baut terlihat jelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dengan pemutaran ini, kedua lubang baut digambar simetris di atas dan bawah garis sumbu pada jarak jari-jari PCD (Pitch Circle Diameter), bukan jarak proyeksi cos(45) yang memendek.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens berdiameter luar 180 mm memiliki 4 lubang baut diameter 14 mm pada PCD 140 mm bersudut 45, 135, 225, dan 315 derajat. Pada tampak samping penampang penuh, kedua lubang baut digambar simetris pada jarak +-70 mm dari garis sumbu (bukan +-70*cos(45) = +-49,5 mm) walaupun bidang potong vertikal aslinya tidak memotong lubang. <strong>Latihan:</strong> Mengapa lubang baut flens pada PCD 140 mm yang bersudut 45 derajat tetap digambar pada jarak radius 70 mm di tampak potong? <strong>Kunci:</strong> Berdasarkan konvensi pemutaran fitur simetris (aligned section convention) agar jarak PCD sebenarnya langsung terbaca tanpa distorsi.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memproyeksikan lubang pada jarak 49,5 mm sehingga tampak sangat dekat dengan lubang tengah flens dan tampak tidak standar.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong; Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong; Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong; Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Pada akhir subbab, pembaca sanggup membedakan representasi Konvensional Ulir Luar dari ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk representasi Konvensional Ulir Luar</li>
-    <li>Pokok ulir Dalam pada Tampak Potong pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, data ukur lapangan, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — representasi Konvensional Ulir Luar; ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong yang memuat representasi Konvensional Ulir Luar: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada representasi Konvensional Ulir Luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Ke depan, hasilnya diteruskan ke "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai representasi Konvensional Ulir Luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk representasi Konvensional Ulir Luar</li>
-    <li>Pokok ulir Dalam pada Tampak Potong pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, pemeriksaan sebelum rakit, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — representasi Konvensional Ulir Luar; ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong diambil kasus yang memuat representasi Konvensional Ulir Luar, lalu representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data representasi Konvensional Ulir Luar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara representasi Konvensional Ulir Luar dan ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok representasi Konvensional Ulir Luar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk representasi Konvensional Ulir Luar</li>
-    <li>Pokok ulir Dalam pada Tampak Potong pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, syarat pembatal keputusan, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — representasi Konvensional Ulir Luar; ulir Dalam pada Tampak Potong: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong yang memuat representasi Konvensional Ulir Luar: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada representasi Konvensional Ulir Luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil representasi Konvensional Ulir Luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk representasi Konvensional Ulir Luar</li>
-    <li>Pokok ulir Dalam pada Tampak Potong pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), kekasaran permukaan Ra (µm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — representasi Konvensional Ulir Luar; ulir Dalam pada Tampak Potong: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong diambil kasus yang memuat representasi Konvensional Ulir Luar, lalu representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data representasi Konvensional Ulir Luar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil representasi Konvensional Ulir Luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk representasi Konvensional Ulir Luar</li>
-    <li>Pokok ulir Dalam pada Tampak Potong pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: beban kerja terukur, faktor beban aplikasi, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (representasi Konvensional Ulir Luar; ulir Dalam pada Tampak Potong: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong yang memuat representasi Konvensional Ulir Luar: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada representasi Konvensional Ulir Luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem analisis toleransi memakai DoE dan studi sensitivitas FEA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai representasi Konvensional Ulir Luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk representasi Konvensional Ulir Luar</li>
-    <li>Pokok ulir Dalam pada Tampak Potong pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan satuan tiap langkah, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (representasi Konvensional Ulir Luar; ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus representasi Konvensional Ulir Luar dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data representasi Konvensional Ulir Luar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong untuk dipakai pada bab berikutnya, "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam representasi Konvensional Ulir Luar dan Ulir Dalam pada Tampak Potong. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas aturan penggambaran ulir luar, ulir dalam, lubang ulir buntu, dan sambungan ulir terpotong sesuai ISO 6410-1:1993.</p>
+
+<details><summary><h3>A. Garis Puncak (Crest) dan Garis Akar (Root) Menurut ISO 6410-1</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis diameter mayor dan diameter minor ulir dengan ketebalan garis yang tepat menurut ISO 6410-1.</p>
+<h4>Poin bahasan</h4><ul><li>Ulir luar: diameter mayor (puncak) = garis tebal 01.2; diameter minor (akar) = garis tipis 01.1.</li><li>Ulir dalam: diameter minor (puncak) = garis tebal 01.2; diameter mayor (akar) = garis tipis 01.1.</li><li>Jarak minimal antara garis puncak dan garis akar tidak boleh kurang dari 0,7 mm.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 6410-1:1993 Klausul 3.2.1 menetapkan metode konvensional (disederhanakan) untuk menggambar ulir tanpa menggambar profil heliks gigi ulir, yakni hanya dengan dua pasang garis sejajar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan ketebalan garis: puncak ulir (crest) selalu digambar dengan garis kontinu tebal (01.2) dan dasar/akar ulir (root) selalu digambar dengan garis kontinu tipis (01.1). Jarak antara garis 01.2 dan 01.1 harus mendekati tinggi ulir, namun minimal >= 2 * tebal garis tebal atau >= 0,7 mm (mana yang lebih besar).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk ulir luar M16 x 2 (diameter mayor d = 16 mm, tinggi ulir dasar H1 sekitar 1,08 mm, diameter minor sekitar 13,83 mm), pada skala 1:1 garis luar M16 digambar tebal 0,5 mm dan garis dalam 13,83 mm digambar tipis 0,25 mm; jarak antar-garis sebesar (16 - 13,83)/2 = 1,085 mm memenuhi syarat minimal >= 1,0 mm (2 x 0,5 mm). <strong>Latihan:</strong> Pada gambar ulir dalam M20 pada tampak potong, garis mana yang digambar tebal (01.2) dan garis mana yang digambar tipis (01.1)? <strong>Kunci:</strong> Diameter minor (lubang bor dalam / puncak ulir dalam) digambar tebal (01.2), sedangkan diameter mayor (dasar alur ulir dalam) digambar tipis (01.1).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Technical drawings — Screw threads and threaded parts — Part 1: General conventions, Klausul 3.2.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menukar ketebalan garis pada ulir dalam sehingga garis diameter mayor digambar tebal dan diameter minor tipis.</p>
+</details>
+<details><summary><h3>B. Representasi Tampak Ujung (End View) Ulir Luar dan Ulir Dalam</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar lingkaran tidak penuh (tiga perempat lingkaran) untuk akar ulir pada tampak aksial.</p>
+<h4>Poin bahasan</h4><ul><li>Lingkaran penuh tebal (01.2) untuk puncak ulir.</li><li>Lingkaran tidak penuh tipis (01.1) sebesar kira-kira 3/4 keliling untuk akar ulir.</li><li>Penghilangan garis chamfer pada tampak ujung sesuai ISO 6410-1.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 6410-1 Klausul 3.2.2, pada tampak ujung (memandang searah sumbu ulir), akar ulir (root) digambar sebagai busur lingkaran tipis (01.1) yang mencakup sekitar tiga perempat (270 derajat) keliling lingkaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Posisi bukaan busur 90 derajat dapat diletakkan di kuadran mana saja secara konsisten (lazimnya kuadran kanan atas atau kiri atas), dan lingkaran chamfer ujung poros ulir tidak digambar pada tampak ujung.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak ujung sebuah baut M24, lingkaran luar berdiameter 24 mm digambar utuh tebal (01.2), sedangkan lingkaran dalam berdiameter ~20,75 mm digambar sebagai busur tipis (01.1) sepanjang 270 derajat dengan celah terbuka di kuadran kanan atas. <strong>Latihan:</strong> Berapa besar sudut busur lingkaran tipis akar ulir pada tampak ujung menurut ISO 6410-1? <strong>Kunci:</strong> Sekitar tiga perempat lingkaran (270 derajat), dengan garis tipis tipe 01.1.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.2; Simmons, Maguire & Phelps, ed.5, Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar lingkaran akar ulir secara penuh 360 derajat atau memutus garis sumbu di tengah busur.</p>
+</details>
+<details><summary><h3>C. Batas Panjang Ulir Efektif (Thread Limit) dan Ulir Keluar (Run-out)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis batas panjang ulir efektif dan ujung run-out pada poros serta lubang ulir.</p>
+<h4>Poin bahasan</h4><ul><li>Garis batas panjang ulir penuh digambar tebal (01.2) memotong hingga diameter mayor.</li><li>Pada tampak tersembunyi, garis batas ulir digambar putus-putus (02.1).</li><li>Garis run-out miring 30 derajat umumnya tidak digambar kecuali diperlukan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 6410-1 Klausul 3.2.5 mewajibkan batas panjang ulir penuh yang terlihat (visible) digambar dengan garis kontinu tebal (01.2) yang berhenti tepat pada garis diameter mayor ulir.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada ulir luar, garis batas ulir penuh ditarik tegak lurus sumbu di antara dua garis diameter mayor. Pada ulir dalam (potongan), garis batas juga berhenti pada garis diameter mayor (garis tipis 01.1).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah baut M12 panjang batang 50 mm memiliki panjang ulir efektif 30 mm. Pada jarak 30 mm dari ujung baut, digambar garis melintang tebal (01.2) selebar 12 mm tempat kedua garis akar tipis (01.1) berhenti. <strong>Latihan:</strong> Sampai garis diameter mana garis batas panjang ulir penuh harus ditarik pada gambar ulir dalam di tampak potong? <strong>Kunci:</strong> Harus ditarik hingga menyentuh kedua garis diameter mayor (garis tipis 01.1 terluar pada ulir dalam).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.5 dan 3.2.6.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghentikan garis batas ulir hanya sampai garis diameter minor pada ulir luar atau ulir dalam.</p>
+</details>
+<details><summary><h3>D. Aturan Arsiran pada Lubang Ulir Buntu di Tampak Potong</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengarsir lubang ulir buntu (blind tapped hole) dan menentukan kedalaman bor konvensional 1,25x.</p>
+<h4>Poin bahasan</h4><ul><li>Garis arsiran menembus garis akar tipis (01.1) dan berhenti pada garis puncak tebal (01.2).</li><li>Rasio standar kedalaman bor = 1,25 kali panjang ulir bila tidak ditentukan.</li><li>Sudut ujung mata bor konvensional 118 derajat (sering digambar 120 derajat).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada penampang potong lubang ulir buntu, garis-garis arsiran wajib diteruskan melewati garis tipis akar ulir (diameter mayor) dan baru berhenti tepat pada garis tebal puncak ulir (diameter minor).</p>
+<h4>Rumus &amp; prosedur</h4><p>Menurut ISO 6410-1 Klausul 4.1, apabila kedalaman lubang bor tidak ditentukan secara khusus oleh perancang, maka kedalaman bor digambar sebesar 1,25 kali panjang ulir efektif.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lubang ulir buntu M10 x 1,5 memiliki panjang ulir efektif L_ulir = 20 mm dan diameter bor awal 8,5 mm. Jika kedalaman bor tidak ditentukan, kedalaman lubang bor digambar L_bor = 1,25 x 20 = 25 mm dengan ujung kerucut 118 derajat, dan arsiran menembus garis 10 mm (tipis) hingga menyentuh garis 8,5 mm (tebal). <strong>Latihan:</strong> Jika panjang ulir efektif lubang buntu adalah 24 mm dan kedalaman bor tidak dispesifikasikan, berapa kedalaman lubang bor yang harus digambar? <strong>Kunci:</strong> 1,25 x 24 = 30 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.1 dan 4.1; Giesecke et al., ed.15, Bab 13.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghentikan arsiran di garis luar diameter mayor ulir dalam sehingga dinding ulir tampak seperti rongga kosong.</p>
+</details>
+<details><summary><h3>E. Penampang Sambungan Ulir Terpasang (Ulir Luar Memasuki Ulir Dalam)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan kaidah prioritas ulir luar di atas ulir dalam pada gambar penampang perakitan.</p>
+<h4>Poin bahasan</h4><ul><li>Ulir luar (baut) selalu menutupi ulir dalam (lubang) di sepanjang daerah pengikatan.</li><li>Baut digambar utuh (tidak diarsir) sesuai aturan komponen pengikat.</li><li>Garis ulir dalam hanya tampak di sisa lubang yang tidak terisi baut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 6410-1, apabila ulir luar dan ulir dalam digambar berpasangan (terpasang) pada suatu penampang potong, maka ulir luar mendominasi dan menutupi ulir dalam pada bagian yang saling berikatan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Di sepanjang panjang masuknya baut, garis tebal diameter mayor baut menjadi batas luar yang menutup ulir dalam, dan arsiran komponen berlubang berhenti pada kontur luar baut.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah baut tanam (stud) M12 masuk sedalam 18 mm ke dalam lubang ulir buntu yang panjang ulirnya 24 mm dan kedalaman bornya 30 mm. Pada tampak potong, bagian 0-18 mm menampilkan baut M12 utuh tidak diarsir, bagian 18-24 mm menampilkan ulir dalam sisa yang tidak terisi baut (dengan arsiran sampai diameter minor), dan bagian 24-30 mm menampilkan dinding bor polos. <strong>Latihan:</strong> Pada gambar potongan sambungan baut dan rumah mesin, ulir mana yang tampak menggantikan yang lain pada zona yang saling berikatan? <strong>Kunci:</strong> Ulir luar (baut) menutupi dan menggantikan tampilan ulir dalam pada zona yang berikatan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.4; Madsen & Madsen, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar arsiran komponen menembus masuk ke ulir baut atau menggambar garis ulir dalam di dalam badan baut.</p>
+</details>
+<details><summary><h3>F. Notasi Penunjukan Ulir pada Gambar Teknik (ISO 6410-1 Klausul 4)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membaca dan menulis notasi penunjukan ulir metrik, kisar halus, toleransi, dan arah ulir kiri (LH).</p>
+<h4>Poin bahasan</h4><ul><li>Format standar: simbol jenis ulir + ukuran nominal (misal M16 atau M16x1,5).</li><li>Pencantuman kelas toleransi (misal 6g atau 6H) dan panjang pengikatan (S, N, L).</li><li>Penambahan sufiks LH untuk ulir kiri (left-hand) dan RH bila berpasangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 6410-1 Klausul 4 mengatur penulisan notasi ulir di atas garis penunjuk (leader line) atau garis ukuran yang menunjuk ke diameter nominal (mayor) ulir.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ulir kanan tidak perlu diberi tanda RH kecuali ada ulir kanan dan kiri pada komponen yang sama; ulir kiri wajib diberi tanda LH (contoh: M20 x 1,5 - 6g - LH).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah batang pengatur ketegangan (turnbuckle) memiliki ulir M16 di kedua ujungnya dengan arah berlawanan. Ujung kiri diberi notasi 'M16-LH' dan ujung kanan diberi notasi 'M16-RH' agar mekanik tidak tertukar saat memutarnya. <strong>Latihan:</strong> Kapan singkatan RH wajib dicantumkan pada penunjukan ulir menurut ISO 6410-1? <strong>Kunci:</strong> Ketika komponen yang sama memiliki ulir kanan dan ulir kiri sekaligus, sehingga keduanya perlu dibedakan secara eksplisit.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 4.1 dan 4.4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menunjuk ukuran ulir dengan garis panah mengarah ke garis tipis diameter minor pada ulir luar.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui arsiran Material Berbeda pada Dua Komponen yang Bersebelahan; Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan; Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan; Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: putaran poros (rpm), lebar muka (mm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arsiran Material Berbeda pada Dua Komponen yang Bersebelahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Ke depan, hasilnya diteruskan ke "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, sifat material pada suhu kerja, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arsiran Material Berbeda pada Dua Komponen yang Bersebelahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arsiran Material Berbeda pada Dua Komponen yang Bersebelahan diambil kasus yang memuat arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja, lalu arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsiran Material Berbeda pada Dua Komponen yang Bersebelahan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Pada akhir subbab, pembaca sanggup membedakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arsiran Material Berbeda pada Dua Komponen yang Bersebelahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arsiran Material Berbeda pada Dua Komponen yang Bersebelahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arsiran Material Berbeda pada Dua Komponen yang Bersebelahan yang memuat arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kernel ACIS dan Parasolid menopang model CAD padat diterapkan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsiran Material Berbeda pada Dua Komponen yang Bersebelahan hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ASME Y14.5 menjadi rujukan dimensi dan toleransi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Pada akhir subbab, pembaca sanggup membedakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam arsiran Material Berbeda pada Dua Komponen yang Bersebelahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: nomor tabel dan edisi standar, satuan kepala kolom, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arsiran Material Berbeda pada Dua Komponen yang Bersebelahan yang memuat arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem frame kontrol fitur: simbol, nilai toleransi, datum diterapkan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsiran Material Berbeda pada Dua Komponen yang Bersebelahan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Pada akhir subbab, pembaca sanggup membedakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam arsiran Material Berbeda pada Dua Komponen yang Bersebelahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, syarat diterima atau ditolak, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arsiran Material Berbeda pada Dua Komponen yang Bersebelahan yang memuat arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: bunyi tidak normal, perubahan warna permukaan, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arsiran Material Berbeda pada Dua Komponen yang Bersebelahan yang memuat arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsiran Material Berbeda pada Dua Komponen yang Bersebelahan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem MMC, LMC, RFS memodifikasi zona toleransi fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk arsiran Material Berbeda pada Dua Komponen yang Bersebelahan</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ukuran pasang dan suaian, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arsiran Material Berbeda pada Dua Komponen yang Bersebelahan yang memuat arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada arsiran Material Berbeda pada Dua Komponen yang Bersebelahan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, arsiran Material Berbeda pada Dua Komponen yang Bersebelahan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arsiran Material Berbeda pada Dua Komponen yang Bersebelahan untuk dipakai pada bab berikutnya, "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas aturan ISO 128-50 dalam membedakan dua atau lebih komponen yang saling bersentuhan pada tampak penampang perakitan.</p>
+
+<details><summary><h3>A. Aturan Pembalikan Arah dan Perubahan Jarak Arsiran Antar-Komponen</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan komponen bersebelahan pada penampang perakitan dengan membalik arah dan/atau mengubah jarak arsiran.</p>
+<h4>Poin bahasan</h4><ul><li>Komponen 1 diarsir +45 derajat; komponen 2 yang menyentuhnya diarsir -45 derajat (135 derajat).</li><li>Jika tiga komponen bertemu pada satu titik, komponen ketiga memakai sudut 30/60 derajat atau jarak berbeda.</li><li>Konsistensi pola arsiran untuk satu komponen yang sama di seluruh gambar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-50:2002 menetapkan bahwa bagian-bagian terpisah yang bersebelahan pada suatu penampang perakitan harus dibedakan dengan membalik arah garis arsiran (misal +45 derajat dan -45 derajat) atau mengubah jarak antar-garis arsirannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan konsistensi: satu komponen tunggal (misal rumah bantalan yang terbelah dua oleh rongga poros) wajib memiliki sudut dan jarak arsiran yang persis sama di sisi atas maupun sisi bawahnya.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang perakitan rumah bantalan (komponen 1), bantalan luncur perunggu (komponen 2), dan tutup rumah (komponen 3): rumah bantalan diarsir +45 derajat jarak 3 mm; bantalan luncur diarsir -45 derajat jarak 1,5 mm; dan tutup rumah diarsir -45 derajat jarak 3 mm (atau +30 derajat) agar batas setiap bagian langsung terbaca. <strong>Latihan:</strong> Jika dua komponen bersebelahan masing-masing memakai sudut +45 derajat dan -45 derajat, bagaimana cara mengarsir komponen ketiga yang menyentuh keduanya sekaligus? <strong>Kunci:</strong> Dengan mengubah jarak antar-garis arsirannya secara mencolok (lebih rapat atau lebih renggang) atau memakai sudut 30 derajat / 60 derajat.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002, Klausul 4; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir rumah bantalan di sisi atas +45 derajat tetapi di sisi bawah -45 derajat padahal keduanya berasal dari satu bagian utuh yang sama.</p>
+</details>
+<details><summary><h3>B. Konvensi Arsiran Material Khusus (Logam, Plastik, Kayu, Cairan)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali simbol arsiran material menurut ISO 128-50 dan tradisi ASME bila perbedaan jenis material ingin ditonjolkan.</p>
+<h4>Poin bahasan</h4><ul><li>Arsiran umum seluruh logam/bahan padat pada gambar modern: garis kontinu tipis 45 derajat.</li><li>Pola tradisional ASME/ANSI Y14.2 untuk besi cor, baja, kuningan/perunggu, aluminium, dan karet/plastik.</li><li>Konvensi ISO 128-50: daftar material (BOM) adalah acuan resmi, bukan pola arsiran semata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Meskipun praktik tradisional membedakan jenis logam lewat pola arsiran (seperti garis ganda untuk baja dan garis putus-selang untuk kuningan), ISO 128-50 menekankan penggunaan garis kontinu tipis 45 derajat sebagai standar umum sementara spesifikasi material persisnya ditulis pada Daftar Bagian (BOM).</p>
+<h4>Rumus &amp; prosedur</h4><p>Apabila pola arsiran material khusus dipakai untuk kejelasan visual pada gambar perakitan kompleks, makna setiap pola arsiran wajib didefinisikan di dalam legenda atau catatan gambar.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang katup uap industri, bodi besi cor diarsir garis tunggal 45 derajat, cincin dudukan perunggu diarsir selang-seling garis penuh dan garis putus-putus, dan paking asbes/grafit diisi pola titik/hitam penuh dengan penjelasan pada BOM. <strong>Latihan:</strong> Mengapa ISO 128-50 menyarankan memakai garis kontinu tipis umum untuk sebagian besar material logam? <strong>Kunci:</strong> Karena puluhan paduan logam modern tidak mungkin diwakili pola arsiran unik, sehingga spesifikasi material resmi cukup dituliskan pada Daftar Komponen (BOM).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002; ASME Y14.2; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengandalkan pola arsiran saja tanpa menuliskan spesifikasi material resmi pada tabel BOM.</p>
+</details>
+<details><summary><h3>C. Penyesuaian Jarak Arsiran pada Komponen Besar vs Komponen Kecil</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih jarak antar-garis arsiran (hatching pitch) sesuai luas area potongan dan mencegah efek visual bertumpuk.</p>
+<h4>Poin bahasan</h4><ul><li>Rentang jarak arsiran 0,7 mm hingga 4 mm bergantung luas bidang.</li><li>Penggunaan arsiran tepi (outline hatching) untuk bidang potongan sangat luas.</li><li>Pengisian solid hitam untuk komponen sangat tipis (<= 2 mm).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk bidang potongan yang sangat luas (misal blok mesin cor skala 1:1 pada kertas A0), ISO 128-50 Klausul 4 mengizinkan arsiran hanya digambar sebagai pita selebar sekitar 10-15 mm di sepanjang tepi dalam kontur bidang terpotong.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan jarak minimal: jarak antar-garis arsiran tidak boleh kurang dari dua kali ketebalan garis tertebal pada gambar, dan tidak pernah kurang dari 0,7 mm.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang rangka cor mesin perkakas berukuran 800 x 500 mm pada kertas A1, juru gambar menerapkan outline hatching selebar 12 mm di sekeliling batas dalam dinding coran dengan jarak arsiran 3 mm agar gambar tetap bersih dan hemat tinta. <strong>Latihan:</strong> Apa teknik arsiran yang diizinkan ISO 128-50 untuk area terpotong yang sangat luas? <strong>Kunci:</strong> Arsiran tepi (outline hatching), yaitu mengarsir hanya pita selebar beberapa milimeter di sepanjang tepi dalam kontur area terpotong.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002, Klausul 4; ISO 128-2:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir penuh blok luas 400 x 300 mm dengan jarak 1 mm sehingga menghabiskan waktu dan mengaburkan garis sumbu atau catatan.</p>
+</details>
+<details><summary><h3>D. Penanganan Arsiran pada Celah Antar-Komponen dan Paking Tipis</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar batas antara komponen tebal yang diarsir dan lapisan paking tipis di antara keduanya.</p>
+<h4>Poin bahasan</h4><ul><li>Pengisian solid hitam dengan celah putih >= 0,7 mm pada paking tipis.</li><li>Penjajaran garis kontur batas dua komponen yang berimpit.</li><li>Pencegahan garis arsiran menyeberangi garis batas komponen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dua komponen yang dirakit rapat memiliki satu garis batas bersama (garis kontinu tebal 01.2); garis arsiran masing-masing komponen wajib berhenti tepat pada garis batas bersama tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika terdapat paking tipis (tebal <= 2 mm pada gambar) di antara dua flens, paking dihitamkan penuh dengan celah putih minimal 0,7 mm terhadap masing-masing flens agar tidak menyatu.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sambungan dua flens pipa besi cor tebal 18 mm yang menjepit gasket tebal 1,5 mm, flens kiri diarsir +45 derajat, flens kanan diarsir -45 derajat, dan gasket di tengah diisi hitam penuh dengan jarak celah putih 0,7 mm dari tepi kedua flens. <strong>Latihan:</strong> Bagaimana aturan penghentian garis arsiran pada batas antara dua komponen yang dirakit rapat? <strong>Kunci:</strong> Garis arsiran masing-masing komponen wajib berhenti tepat pada garis batas kontur tebal (01.2) tanpa menyeberang ke komponen sebelah.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002; Madsen & Madsen, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis arsiran sedikit menembus ke komponen tetangga akibat snap CAD yang tidak rapi.</p>
+</details>
+<details><summary><h3>E. Penampang Bertindih (Superimposed Sections) vs Penampang Berdampingan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjaga keterbacaan gambar perakitan saat beberapa lapisan material berdekatan memiliki orientasi berbeda.</p>
+<h4>Poin bahasan</h4><ul><li>Kejelasan batas antar-bushing, rumah bantalan, dan seal karet.</li><li>Penggunaan panah penunjuk (leader line) dan balon nomor (item balloon) di luar arsiran.</li><li>Penghindaran penumpukan garis arsiran dengan garis dimensi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada gambar perakitan berarsir, nomor komponen (balloons) harus selalu diletakkan di luar area berarsir dan dihubungkan ke komponen memakai garis penunjuk tipis (leader line) yang diakhiri titik (dot) di dalam bidang komponen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kaidah ISO 6433 (Item references): titik ujung leader line berada di dalam permukaan komponen yang ditunjuk, sedangkan ujung panah digunakan jika menunjuk langsung ke garis tepi komponen tipis.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar penampang pompa sentrifugal, seal mekanis dan bushing perunggu di dalam rumah pompa ditunjuk oleh garis penunjuk bertitik hitam di dalam area arsiran masing-masing, dengan lingkaran nomor komponen 4 dan 5 berbaris rapi di luar kontur rumah pompa. <strong>Latihan:</strong> Di mana ujung garis penunjuk (leader line) harus berakhir ketika menunjuk komponen yang diarsir pada gambar perakitan? <strong>Kunci:</strong> Berakhir dengan titik tebal (dot) di dalam area komponen yang ditunjuk, dengan balon nomor berada di luar gambar.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6433:2012; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah meletakkan balon nomor komponen langsung di tengah area arsiran sehingga menutupi garis arsiran.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi; Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi; Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi; Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas diagnosis dan perbaikan kesalahan proyeksi ortogonal yang paling sering ditemui pada gambar teknik mahasiswa dan juru gambar pemula.</p>
 
-  <details>
-  <summary><h3>A. Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Penyelarasan Tampak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Penyelarasan Tampak</li>
-    <li>Pokok garis Tersembunyi yang Lazim Terjadi pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, kolom putaran atau ukuran, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Penyelarasan Tampak; garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi diambil kasus yang memuat kesalahan Penyelarasan Tampak, lalu kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Penyelarasan Tampak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Ke depan, hasilnya diteruskan ke "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Penyelarasan Tampak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Penyelarasan Tampak</li>
-    <li>Pokok garis Tersembunyi yang Lazim Terjadi pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: faktor keamanan akibat gagal, batas defleksi fungsional, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — kesalahan Penyelarasan Tampak; garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Penyelarasan Tampak dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Penyelarasan Tampak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Pada akhir subbab, pembaca sanggup membedakan kesalahan Penyelarasan Tampak dari garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Penyelarasan Tampak</li>
-    <li>Pokok garis Tersembunyi yang Lazim Terjadi pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, bunyi tidak normal, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — kesalahan Penyelarasan Tampak; garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Penyelarasan Tampak dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Penyelarasan Tampak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Penyelarasan Tampak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Penyelarasan Tampak</li>
-    <li>Pokok garis Tersembunyi yang Lazim Terjadi pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kelas toleransi komponen, batas putaran katalog, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Penyelarasan Tampak; garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi diambil kasus yang memuat kesalahan Penyelarasan Tampak, lalu kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Penyelarasan Tampak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Penyelarasan Tampak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Penyelarasan Tampak</li>
-    <li>Pokok garis Tersembunyi yang Lazim Terjadi pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, nama pemeriksa dan tanggal, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — kesalahan Penyelarasan Tampak; garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Penyelarasan Tampak dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Penyelarasan Tampak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi untuk dipakai pada bab berikutnya, "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Penyelarasan Tampak dan Garis Tersembunyi yang Lazim Terjadi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details><summary><h3>A. Kesalahan Ketidaksejajaran Proyektor Antar-Tampak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendeteksi dan memperbaiki pergeseran posisi fitur antara tampak depan, tampak atas, dan tampak samping.</p>
+<h4>Poin bahasan</h4><ul><li>Pergeseran pusat lubang antara tampak depan dan tampak atas.</li><li>Ketidaksamaan tinggi bahu atau alur antara tampak depan dan tampak samping.</li><li>Penggunaan garis proyektor konstruksi tipis untuk verifikasi sebelum ekspor.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ketidaksejajaran proyektor terjadi ketika fitur yang sama digambar pada koordinat x atau z yang sedikit bergeser antar-tampak, sering kali akibat menggambar tiap tampak secara terpisah di CAD 2D tanpa garis bantu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kesejajaran: tarik garis vertikal dari setiap garis tepi/sumbu pada tampak depan ke tampak atas, dan garis horizontal ke tampak samping; setiap garis harus bertemu tepat dengan fitur pasangannya tanpa selisih 0,1 mm pun.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar poros bertingkat 2 tampak, bahu diameter 40 mm sepanjang 50 mm digambar 50 mm pada tampak depan, tetapi pada tampak atas di bawahnya bahu tersebut tergambar 52 mm. Pergeseran 2 mm ini segera terdeteksi ketika garis proyektor vertikal ditarik ke bawah. <strong>Latihan:</strong> Bagaimana cara cepat memeriksa keselarasan tampak depan dan tampak atas pada gambar kerja 2D? <strong>Kunci:</strong> Dengan menarik garis bantu vertikal dari seluruh titik perubahan tepi dan garis sumbu pada tampak depan ke tampak atas; seluruhnya harus berimpit tepat.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar tampak samping di koordinat bebas lalu memindahkannya secara visual tanpa snap alignment.</p>
+</details>
+<details><summary><h3>B. Kesalahan Garis Tersembunyi: Garis Putus-Putus Berlebih atau Hilang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengaudit kelengkapan dan keabsahan garis putus-putus (02.1) pada setiap tampak.</p>
+<h4>Poin bahasan</h4><ul><li>Garis putus-putus hilang untuk lubang atau alur di sisi belakang.</li><li>Garis putus-putus tertinggal di atas garis tepi nyata (pelanggaran prioritas garis).</li><li>Penghapusan garis putus-putus pada tampak potong yang tidak diperlukan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kehilangan garis tersembunyi menyebabkan lubang atau rongga tampak tidak tembus, sedangkan garis tersembunyi yang berlebih menimbulkan ilusi fitur ganda yang tidak ada di benda nyata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedur audit garis 02.1: hitung jumlah fitur internal pada tampak atas dan tampak samping, lalu pastikan setiap fitur memiliki pasangan tepi (nyata atau tersembunyi) pada tampak depan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok memiliki 2 lubang bor berdiameter 14 mm di tampak atas pada jarak pusat berbeda. Pada tampak depan, juru gambar hanya menggambar 1 pasang garis putus-putus karena mengira kedua lubang sejajar. Audit proyektor vertikal langsung mengungkap 1 lubang belum terproyeksi. <strong>Latihan:</strong> Jika dua lubang berdiameter sama berada persis segaris di depan dan di belakang satu sama lain pada arah pandang depan, berapa pasang garis putus-putus yang tampak di tampak depan? <strong>Kunci:</strong> Hanya satu pasang garis putus-putus (berimpit), karena kedua lubang memiliki koordinat X dan diameter yang identik.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022; Bertoline et al., ed.4, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah melupakan garis putus-putus dasar lubang buntu atau ujung alur tersembunyi.</p>
+</details>
+<details><summary><h3>C. Kesalahan Pertemuan Garis Putus-Putus (Dash Junctions) Menurut ISO 128-2</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyambungkan garis putus-putus pada sudut, pertemuan T, dan pertemuan dengan garis nyata secara benar.</p>
+<h4>Poin bahasan</h4><ul><li>Sudut garis putus-putus wajib bertemu pada goresan penuh, bukan celah kosong.</li><li>Garis putus-putus yang menyambung dari garis nyata dimulai dengan celah (gap).</li><li>Garis putus-putus yang menembus garis nyata harus menyentuh garis nyata di titik potong.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penampilan garis tersembunyi yang rapi menuntut aturan sambungan goresan (dash junctions): dua garis putus-putus yang membentuk sudut harus bertemu membentuk huruf L atau T tertutup pada goresannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebaliknya, ketika garis putus-putus merupakan kelanjutan lurus dari garis tepi nyata (misal lubang yang sebagian terbuka dan sebagian tertutup), berikan celah kecil (gap) sebelum goresan pertama dimulai.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah balok dengan ceruk dalam berbentuk huruf L tersembunyi, sudut siku ceruk digambar dengan pertemuan dua goresan garis 02.1 sehingga sudut 90 derajat terbaca tajam, bukan terputus oleh celah kosong. <strong>Latihan:</strong> Bagaimana aturan sambungan ketika sebuah garis putus-putus merupakan perpanjangan lurus dari garis tepi nyata? <strong>Kunci:</strong> Garis putus-putus dimulai dengan celah (gap) tepat setelah garis tepi nyata berakhir agar batas antara bagian terlihat dan tersembunyi jelas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 2 & 5; ISO 128-2:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan pengaturan linetype CAD secara acak sehingga sudut tersembunyi terputus di ruang kosong dan tampak mengambang.</p>
+</details>
+<details><summary><h3>D. Kesalahan Garis Sumbu pada Lingkaran Kecil dan Lubang Tidak Penuh</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis sumbu (04.1) pada lubang, busur fillet, dan lingkaran kecil sesuai kaidah grafis.</p>
+<h4>Poin bahasan</h4><ul><li>Tanda plus (+) garis sumbu berpotongan pada goresan panjang, bukan pada titik atau celah.</li><li>Penggantian garis sumbu dengan garis kontinu tipis sederhana pada lubang sangat kecil (< 4 mm).</li><li>Perpanjangan garis sumbu 2-3 mm di luar lingkaran.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Garis sumbu silang pada pusat lingkaran harus berpotongan tepat pada dua segmen goresan (dash), bukan pada titik (dot) atau celah kosong, dan memanjang 2-3 mm melewati batas lingkaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk lubang berdiameter sangat kecil di kertas (< 4 mm), garis sumbu boleh digambar sebagai garis silang kontinu tipis (01.1) agar pusatnya tetap terlihat jelas.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada flens dengan lingkaran pusat lubang D = 10 mm, garis sumbu 04.1 berpotongan membentuk tanda '+' di pusat lingkaran dan memanjang 3 mm di luar keliling lingkaran D = 10 mm di keempat sisi. <strong>Latihan:</strong> Di bagian mana dua garis sumbu yang tegak lurus harus berpotongan pada pusat lingkaran? <strong>Kunci:</strong> Pada segmen goresan panjangnya (membentuk tanda '+' yang jelas), bukan pada titik atau celah.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 3; ISO 128-2:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menaruh titik pendek garis sumbu tepat di tengah pusat lingkaran sehingga persimpangan sumbu hilang atau sulit dibidik.</p>
+</details>
+<details><summary><h3>E. Kesalahan Proyeksi Bidang Lengkung dan Chamfer pada Tampak Samping</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghindari kesalahan menggambar garis batas imajiner pada permukaan silindris yang mulus.</p>
+<h4>Poin bahasan</h4><ul><li>Permukaan silindris penuh tidak memiliki garis batas kuadran pada tampak depan.</li><li>Elips proyeksi dari lubang miring atau perpotongan silinder.</li><li>Batas chamfer 45 derajat terlihat sebagai garis nyata di setiap perubahan bidang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Permukaan lengkung mulus (seperti silinder utuh atau fillet R) tidak menghasilkan garis tepi di titik singgung tangensialnya, sedangkan bidang miring datar (seperti chamfer) menghasilkan garis tepi nyata di awal dan akhir kemiringannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji garis nyata: garis nyata hanya muncul bila ada tepi tajam (perubahan normal permukaan yang mendadak) atau batas siluet terluar benda (contour generator).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok dengan sudut atas dibulatkan R15 (tangent mulus ke sisi tegak dan datar) tidak memiliki garis batas di tampak depan, berbeda dengan balok yang diberi chamfer 15 x 45 derajat yang memunculkan satu garis horizontal nyata di batas bawah chamfer pada tampak depan. <strong>Latihan:</strong> Mengapa chamfer 10 x 45 derajat memunculkan garis tepi nyata pada tampak samping sedangkan fillet R10 yang mulus tidak? <strong>Kunci:</strong> Karena chamfer membentuk tepi patahan sudut tajam (135 derajat) pada awal dan akhir bidang miring, sedangkan fillet bertransisi secara tangensial mulus tanpa sudut tajam.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah tetap menggambar garis batas tangen pada sudut yang sudah di-fillet halus.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal; Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal; Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal; Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan membaca (visualisasi mental) model tiga dimensi dari dua atau tiga tampak ortogonal 2D.</p>
 
-  <details>
-  <summary><h3>A. Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kode seri katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Ke depan, hasilnya diteruskan ke "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Pada akhir subbab, pembaca sanggup membedakan membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, catatan pada lembar hitung, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal diambil kasus yang memuat membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan, lalu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, pembacaan alat ukur, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, rekaman alasan teknis, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal yang memuat membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Pada akhir subbab, pembaca sanggup membedakan membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: lebar muka (mm), tegangan izin (MPa), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal yang memuat membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, sifat material pada suhu kerja, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal yang memuat membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca Bentuk Tiga Dimensi dari Tiga Tampak Ortogonal untuk dipakai pada bab berikutnya, "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>A. Metode Pemindaian Wilayah (Area-by-Area Reading) Antar-Tampak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan setiap area tertutup pada satu tampak ke area pasangannya pada tampak lain.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap area tertutup pada tampak mewakili satu permukaan datar atau lengkung.</li><li>Dua area bersebelahan dipisahkan oleh garis nyata karena berbeda kedalaman atau kemiringan.</li><li>Proyeksi area tertutup dari tampak depan ke tampak atas dan tampak samping.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Membaca gambar teknik dilakukan dengan prinsip korespondensi wilayah: setiap loop tertutup yang dibatasi garis nyata pada satu tampak mewakili permukaan utuh yang harus dicari proyeksinya (sebagai area atau garis edge view) pada dua tampak lainnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan dasar pembacaan: sebuah garis nyata memisahkan dua permukaan yang tidak sebidang (berbeda kedalaman atau berbeda sudut).</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak depan sebuah balok bertingkat terdapat 3 area tertutup sejajar. Dengan memproyeksikan batasnya ke tampak atas, terlihat bahwa area kiri berada di kedalaman y = 0 mm, area tengah menjorok masuk ke y = 15 mm, dan area kanan menonjol keluar ke y = -10 mm. <strong>Latihan:</strong> Apa arti sebuah garis nyata (01.2) yang memisahkan dua wilayah tertutup pada tampak depan? <strong>Kunci:</strong> Menandakan kedua wilayah tersebut merupakan dua permukaan berbeda (berbeda kedalaman, berbeda kemiringan, atau dipisahkan anak tangga).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Bertoline et al., ed.4, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membaca tiap tampak secara terpisah tanpa mencocokkan batas kedalaman antar-tampak.</p>
+</details>
+<details><summary><h3>B. Identifikasi Bentuk Lubang, Alur, dan Tonjolan dari Pola Garis</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan lubang tembus, lubang buntu, alur T, dan rusuk miring dari pola garis antar-tampak.</p>
+<h4>Poin bahasan</h4><ul><li>Pola lingkaran di satu tampak + dua garis sejajar di dua tampak lain = silinder atau lubang.</li><li>Pola persegi panjang di tampak atas + dua garis sejajar menembus = lubang persegi.</li><li>Pola trapesium atau segitiga di satu tampak + persegi panjang di dua tampak lain = rusuk atau bidang miring.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kombinasi bentuk sederhana (primitif geometri) pada tiga tampak memiliki sidik jari visual yang konsisten, seperti silinder yang selalu muncul sebagai lingkaran pada satu tampak dan persegi panjang pada dua tampak lainnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Matriks pengenalan cepat: Lingkaran + Persegi Panjang + Persegi Panjang = Lubang/Poros Silindris; Segitiga + Persegi Panjang + Persegi Panjang = Prisma Miring/Rusuk.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah tampak atas memperlihatkan lingkaran diameter 20 mm di tengah persegi, sedangkan tampak depan dan tampak samping memperlihatkan dua garis putus-putus sejajar berjarak 20 mm yang berhenti pada garis horizontal sedalam 15 mm dari atas. Bentuk 3D-nya pasti lubang bor buntu berdiameter 20 mm sedalam 15 mm. <strong>Latihan:</strong> Jika suatu fitur terlihat sebagai segitiga pada tampak depan dan sebagai persegi panjang pada tampak atas maupun tampak samping, bentuk 3D apa fitur tersebut? <strong>Kunci:</strong> Sebuah baji atau prisma segitiga (atau rusuk penguat segitiga) dengan permukaan miring datar.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengira dua garis sejajar pada tampak depan sebagai balok luar padahal di tampak atas berupa lingkaran dalam persegi.</p>
+</details>
+<details><summary><h3>C. Teknik Pemodelan Mental dengan Pembentukan Kotak Pembatas (Bounding Box)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merekonstruksi bentuk 3D dengan metode pengurangan volume (subtractive carving) dari balok dasar.</p>
+<h4>Poin bahasan</h4><ul><li>Menentukan dimensi keseluruhan P x L x T sebagai balok awal.</li><li>Memotong bagian-bagian bersudut dan bertingkat sesuai siluet luar tiap tampak.</li><li>Menambahkan lubang dan ceruk internal dari garis putus-putus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Metode kotak pembatas (bounding box / subtractive sculpting) memulai visualisasi dari sebuah balok utuh berukuran panjang x lebar x tinggi maksimum benda, lalu memahat setiap potongan siluet dari ketiga arah tampak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah: (1) Buat balok P x L x T, (2) Pahatkan profil tampak depan menembus lebar L, (3) Pahatkan profil tampak atas menembus tinggi T, (4) Koreksi atau tambahkan fitur miring berdasarkan tampak samping.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah komponen berukuran 80 x 50 x 60 mm memiliki potongan sudut miring di tampak depan dan takik U di tampak atas. Dimulai dari balok 80 x 50 x 60 mm, sudut kanan atas dipotong miring, lalu takik U dipahat dari atas, menghasilkan bentuk 3D lengkap dalam 3 langkah. <strong>Latihan:</strong> Apa langkah pertama dalam metode subtractive carving untuk membaca gambar tiga tampak? <strong>Kunci:</strong> Membentuk kotak pembatas (bounding box) utuh berukuran panjang, lebar, dan tinggi maksimum benda dari tiga tampak tersebut.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencoba menebak bentuk 3D dari garis-garis bagian dalam sebelum membentuk siluet kotak luarnya.</p>
+</details>
+<details><summary><h3>D. Menghindari Ambiguitas Tampak: Dua Benda Berbeda dengan Dua Tampak Sama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memahami mengapa dua tampak saja terkadang masih memungkinkan lebih dari satu solusi 3D.</p>
+<h4>Poin bahasan</h4><ul><li>Contoh klasik komponen yang memiliki tampak depan dan tampak atas identik.</li><li>Peran tampak ketiga (atau tampak potong) untuk mengunci bentuk 3D yang unik.</li><li>Latihan berpikir kritis dalam memverifikasi seluruh kemungkinan bentuk.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk benda non-simetris atau tidak berlubang silindris standar, dua tampak saja (misalnya depan dan atas) bisa dipenuhi oleh beberapa bentuk geometri 3D yang berbeda apabila profil sampingnya tidak ditunjukkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prinsip keunikan: tampak ketiga (atau catatan/penampang) ditambahkan tepat ketika masih ada lebih dari satu penafsiran benda 3D dari dua tampak awal.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok dengan tampak depan persegi dan tampak atas persegi berlubang lingkaran di tengah masih bisa berarti kubus berlubang silinder tembus dari atas ke bawah, atau memiliki alur lengkung pada tampak samping. Tampak samping mengunci secara pasti bahwa itu adalah lubang silindris lurus. <strong>Latihan:</strong> Kapan dua tampak tidak cukup untuk mendefinisikan sebuah komponen mekanik? <strong>Kunci:</strong> Ketika masih terdapat lebih dari satu kemungkinan bentuk 3D pada arah kedalaman/samping yang belum terkunci oleh dimensi atau tampak ketiga.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; ISO 128-3:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah berhenti menganalisis setelah melihat dua tampak pada komponen kompleks yang bentuk sampingnya masih ambigu.</p>
+</details>
+<details><summary><h3>E. Latihan Verifikasi Sketsa Isometrik dari Tiga Tampak Ortogonal</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerjemahkan tiga tampak ortogonal menjadi sketsa isometrik kasar untuk memastikan pemahaman bentuk 3D.</p>
+<h4>Poin bahasan</h4><ul><li>Menetapkan sumbu isometrik 30 derajat kiri, 30 derajat kanan, dan vertikal.</li><li>Memindahkan dimensi kotak pembatas dan potongan utama.</li><li>Memeriksa ulang sketsa isometrik terhadap ketiga tampak ortogonal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Membuat sketsa isometrik cepat di kertas kotak atau kertas polos adalah cara paling andal untuk menguji apakah pembacaan tiga tampak ortogonal sudah benar sebelum membuat program CNC atau merakit komponen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan verifikasi terbalik: setelah sketsa isometrik selesai, lihatlah sketsa tersebut dari arah depan, atas, dan samping; tiap garis yang terlihat harus cocok satu per satu dengan gambar kerja ortogonal.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Dari gambar sudut pertama sebuah blok berlubang T dan bidang miring di sisi kanan, sketsa isometrik dibangun mulai dari alas L, ditambahkan rusuk miring, lalu diperiksa ulang dari arah depan dan kiri: seluruh 14 garis tampak sesuai tanpa ada garis yang hilang. <strong>Latihan:</strong> Bagaimana cara menguji kebenaran sketsa isometrik yang dibuat dari sebuah gambar tiga tampak ortogonal? <strong>Kunci:</strong> Dengan memproyeksikan balik secara visual sketsa isometrik tersebut dari arah depan, atas, dan samping serta mencocokkan setiap garisnya dengan gambar ortogonal asli.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4 & 6; Madsen & Madsen, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar sketsa isometrik dengan sudut terbalik karena tertukar antara proyeksi sudut pertama dan sudut ketiga.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh; Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh; Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh; Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, biaya dan ketersediaan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: gaya tangensial (N), kekasaran permukaan Ra (µm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh yang memuat studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kernel ACIS dan Parasolid menopang model CAD padat diterapkan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem MMC, LMC, RFS memodifikasi zona toleransi fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: asumsi beban statis ekivalen, beban kerja terukur, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: margin terhadap batas izin, margin terhadap batas izin, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh diambil kasus yang memuat studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah, lalu studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: baris beban terdekat, daerah larangan ekstrapolasi, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh yang memuat studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan kerja terbesar, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pitting atau skor, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh untuk dipakai pada bab berikutnya, "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Gambar Tiga Tampak Rumah Bantalan Berpenampang Separuh: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menyajikan studi kasus terintegrasi pembuatan gambar kerja lengkap rumah bantalan (bearing housing) dengan proyeksi ortogonal dan penampang separuh.</p>
+
+<details><summary><h3>A. Analisis Fungsi dan Geometri Komponen Rumah Bantalan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi fitur fungsional utama rumah bantalan (pillow block) sebelum memilih tampak.</p>
+<h4>Poin bahasan</h4><ul><li>Dudukan dasar datar dengan dua lubang baut pengikat berbentuk slot.</li><li>Rumah silindris tempat dudukan bantalan gelinding dan seal.</li><li>Rusuk penguat vertikal antara rumah silindris dan pelat dasar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rumah bantalan (pillow block bearing housing) merupakan komponen klasik teknik mesin yang memadukan bidang datar, lubang silindris bertingkat, rusuk penguat, serta simetri dua arah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi fitur: panjang dasar 180 mm, lebar dasar 52 mm, tinggi sumbu poros 70 mm dari alas, diameter luar rumah 96 mm, lubang bantalan D = 62 mm (H7), dan dua rusuk penguat tebal 12 mm.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Karena simetris terhadap sumbu vertikal tengah, rumah bantalan memungkinkan penerapan penampang separuh pada tampak depan dan pemotongan penuh atau tampak luar pada tampak samping untuk memperlihatkan rusuk penguat tanpa diarsir. <strong>Latihan:</strong> Fitur apa pada rumah bantalan yang tunduk pada aturan bagian yang tidak diiris bila bidang potong membelah tepat di sumbu tengah? <strong>Kunci:</strong> Rusuk penguat vertikal (rib/web) yang menghubungkan rumah silindris dengan pelat alas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah langsung menggambar tanpa memetakan posisi rusuk penguat terhadap sumbu simetri.</p>
+</details>
+<details><summary><h3>B. Penentuan Metode Proyeksi dan Pemilihan Tampak Utama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih metode proyeksi (sudut pertama ISO) serta orientasi tampak depan, atas, dan samping kiri.</p>
+<h4>Poin bahasan</h4><ul><li>Penetapan proyeksi sudut pertama dengan simbol kerucut di kop ISO 7200.</li><li>Tampak depan: posisi berdiri normal dengan sumbu poros mengarah ke pengamat.</li><li>Tampak atas di bawah tampak depan; tampak samping kiri di kanan tampak depan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Orientasi terbaik tampak depan rumah bantalan adalah menghadap lubang poros (memperlihatkan profil lingkaran rumah, rusuk, dan pelat alas sekaligus).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susunan 3 tampak pada kertas A3 lanskap (skala 1:1): tampak depan (180 x 118 mm), tampak atas di bawahnya (180 x 52 mm) dengan celah 30 mm, dan tampak samping kiri di kanannya (52 x 118 mm) dengan celah 35 mm.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Total lebar susunan = 180 + 35 + 52 = 267 mm dan total tinggi = 118 + 30 + 52 = 200 mm, masuk dengan rapi di ruang gambar A3 (area bersih 390 x 267 mm) lengkap dengan ruang dimensi dan kop. <strong>Latihan:</strong> Berapa total lebar dan tinggi susunan 3 tampak rumah bantalan skala 1:1 di atas jika celah horizontal 40 mm dan celah vertikal 35 mm? <strong>Kunci:</strong> Lebar total = 180 + 40 + 52 = 272 mm; tinggi total = 118 + 35 + 52 = 205 mm.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996; ISO 128-3:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih tampak samping sebagai tampak depan sehingga lubang utama bearing tidak terlihat sebagai lingkaran di tampak utama.</p>
+</details>
+<details><summary><h3>C. Penerapan Penampang Separuh pada Tampak Depan Rumah Bantalan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar separuh kanan tampak depan sebagai penampang terarsir dan separuh kiri sebagai tampak luar.</p>
+<h4>Poin bahasan</h4><ul><li>Garis sumbu vertikal 04.1 sebagai pemisah sisi luar dan sisi potong.</li><li>Separuh kanan memperlihatkan bahu penahan bearing dan alur snap ring.</li><li>Penghilangan garis tersembunyi pada separuh kiri tampak depan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Karena rumah bantalan simetris kiri-kanan, penerapan penampang separuh di sisi kanan tampak depan sekaligus menampilkan tampilan luar rusuk di kiri dan profil lubang dudukan bearing di kanan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada separuh kanan tampak depan, bidang potong A-A memotong dinding rumah silindris dan pelat dasar, namun rusuk penguat di tengah tidak boleh diarsir seandainya teriris sejajar bidangnya.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Di separuh kanan tampak depan, lubang dudukan bearing diameter 62 mm lebar 20 mm dan alur snap ring diameter 65,2 mm lebar 2,15 mm tampil jelas terarsir 45 derajat dengan garis tipis 0,25 mm, sementara garis sumbu vertikal 04.1 memisahkan sisi kiri yang polos. <strong>Latihan:</strong> Pada separuh kanan tampak depan rumah bantalan, fitur internal apa saja yang menjadi terlihat sebagai garis nyata? <strong>Kunci:</strong> Profil lubang dudukan bearing bertingkat, alur snap ring/seal, dan penampang lubang baut dudukan jika terpotong.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan garis putus-putus lubang bearing dan lubang baut tetap tampil pada separuh kiri tampak depan.</p>
+</details>
+<details><summary><h3>D. Penerapan Penampang Penuh pada Tampak Samping Kiri</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuat tampak samping kiri sebagai penampang penuh memanjang untuk menampilkan profil lubang aksial dan rusuk.</p>
+<h4>Poin bahasan</h4><ul><li>Bidang potong vertikal A-A membelah sumbu tengah tampak depan.</li><li>Dinding rumah silindris atas dan bawah diarsir penuh.</li><li>Rusuk penguat di sisi depan/belakang dibiarkan putih (tidak diarsir).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk memperlihatkan kedalaman dudukan bearing, jarak antar-bahu penahan, dan alur pelumasan di bagian atas rumah bantalan, tampak samping kiri (di kanan tampak depan pada sudut pertama) digambar sebagai penampang penuh A-A.</p>
+<h4>Rumus &amp; prosedur</h4><p>Karena bidang potong A-A membelah sejajar rusuk penguat tebal 12 mm, maka daerah rusuk penguat pada tampak samping kiri tidak diarsir dan dibatasi garis nyata 01.2.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak samping kiri berpenampang penuh A-A, ketebalan rumah 52 mm, lubang dudukan bearing di kedua sisi, bahu tengah diameter 54 mm, serta lubang ulir nipple gemuk M6 di puncak rumah tergambar lengkap dengan arsiran 45 derajat pada dinding rumah dan pelat alas saja. <strong>Latihan:</strong> Bagaimana tampilan rusuk penguat pada tampak samping kiri saat bidang potong vertikal A-A membelah tepat melalui garis sumbu tengah? <strong>Kunci:</strong> Rusuk penguat digambar dengan garis kontur luar tebal (01.2) tanpa garis arsiran di dalamnya.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir bidang rusuk penguat segitiga pada tampak samping kiri sehingga ketebalan rumah tampak padat penuh.</p>
+</details>
+<details><summary><h3>E. Penyelarasan Tampak Atas dengan Lubang Slot dan Alur Gemuk</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi tampak atas di bawah tampak depan dengan seluruh fitur lubang baut dan rusuk penguat.</p>
+<h4>Poin bahasan</h4><ul><li>Proyeksi vertikal seluruh tepi rumah silindris, pelat alas, dan rusuk.</li><li>Penggambaran dua lubang slot baut 14 x 22 mm dengan garis sumbu silang.</li><li>Representasi konvensional lubang ulir M6 (nipple gemuk) di puncak rumah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tampak atas (di bawah tampak depan pada sudut pertama) melengkapi definisi panjang-lebar pelat alas, posisi lubang slot baut pengikat, dan lebar rusuk penguat 12 mm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada tampak atas, lubang ulir M6 di puncak rumah digambar sesuai ISO 6410-1 sebagai lingkaran penuh tebal diameter ~5 mm dan busur 3/4 lingkaran tipis diameter 6 mm.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Kedua lubang slot pengikat pada pelat alas berjarak pusat-ke-pusat 140 mm (masing-masing +-70 mm dari sumbu tengah) diproyeksikan lurus ke bawah dari tampak depan sehingga ukuran panjang slot 22 mm sejajar sumbu X dan lebar 14 mm terbaca sempurna. <strong>Latihan:</strong> Apa ukuran garis lingkaran tebal dan busur 3/4 tipis untuk lubang ulir M6 pada tampak atas? <strong>Kunci:</strong> Lingkaran penuh tebal (01.2) berukuran diameter inti bor (~5 mm) dan busur 3/4 lingkaran tipis (01.1) berukuran diameter nominal ulir (6 mm).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993; ISO 128-3:2022.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar busur 3/4 lingkaran ulir M6 di tampak atas terbalik ketebalan garisnya.</p>
+</details>
+<details><summary><h3>F. Daftar Periksa Audit Mandiri Studi Kasus Rumah Bantalan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengaudit kelengkapan gambar tiga tampak rumah bantalan sebelum diserahkan ke bagian manufaktur.</p>
+<h4>Poin bahasan</h4><ul><li>Verifikasi simbol proyeksi sudut pertama pada kop ISO 7200.</li><li>Pemeriksaan konsistensi arah arsiran (+45 derajat) pada semua area potong komponen tunggal.</li><li>Pengecekan keselarasan proyektor antar ketiga tampak dan prioritas garis 01.2 > 02.1 > 04.1.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Audit mandiri memastikan tidak ada pelanggaran standar ISO 128-3, ISO 128-50, dan ISO 6410-1 sebelum gambar kerja dirilis untuk pengecoran dan pemesinan CNC.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar periksa 5 poin: (1) Kop lengkap + simbol proyeksi, (2) Keselarasan X-Y-Z antar 3 tampak, (3) Rusuk tidak diarsir memanjang, (4) Ulir M6 sesuai ISO 6410-1, (5) Arsiran konsisten dan garis sumbu pemisah penampang separuh memakai 04.1.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pemeriksaan akhir menemukan bahwa pada tampak samping kiri arah arsiran rumah bagian atas +45 derajat dan alas bawah juga +45 derajat dengan jarak seragam 2,5 mm, garis pemisah penampang separuh memakai tipe 04.1, dan seluruh 5 poin audit terpenuhi. <strong>Latihan:</strong> Jika pada audit ditemukan arah arsiran dinding atas (+45 derajat) berbeda dengan alas bawah (-45 derajat) pada rumah bantalan cor tunggal, apa perbaikannya? <strong>Kunci:</strong> Menyamakan seluruh arsiran komponen tunggal tersebut ke satu sudut (+45 derajat) dan jarak yang seragam karena berasal dari satu bagian utuh yang sama.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 128-50:2002; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah melewatkan pengecekan keselarasan tampak atas terhadap lubang slot dan garis sumbu pada tahap finalisasi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19; Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19; Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19; Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjembatani prinsip proyeksi ortogonal dan penampang tunggal (Buku 14) dengan gambar perakitan (assembly drawing) yang dibahas mendalam di Buku 19.</p>
 
-  <details>
-  <summary><h3>A. Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: data beban dan putaran, pemeriksaan tegangan yang terjadi, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 diambil kasus yang memuat hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah, lalu hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Ke depan, hasilnya diteruskan ke "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 dengan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan akibat gagal, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 yang memuat hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, pola kegagalan tipikal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 yang memuat hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem MMC, LMC, RFS memodifikasi zona toleransi fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kelas toleransi komponen, ketersediaan suku cadang, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 diambil kasus yang memuat hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan, lalu hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 untuk dipakai pada bab berikutnya, "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Proyeksi Ortogonal dengan Gambar Perakitan Buku 19 dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>A. Transisi dari Gambar Komponen Tunggal ke Gambar Perakitan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memahami perbedaan tujuan dan penyajian antara gambar detail komponen dan gambar perakitan.</p>
+<h4>Poin bahasan</h4><ul><li>Gambar detail: mendefinisikan satu komponen penuh untuk manufaktur.</li><li>Gambar perakitan: menunjukkan hubungan susunan antar-komponen dan urutan rakit.</li><li>Penggunaan penampang penuh dan separuh pada gambar perakitan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Semua kaidah proyeksi ortogonal (sudut pertama/ketiga) dan kaidah penampang (arsiran berbeda, bagian tidak diiris) di Buku 14 menjadi fondasi utama membaca dan membuat gambar perakitan di Buku 19.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada gambar perakitan, jumlah tampak tetap diminimalkan (umumnya 1 atau 2 tampak berpenampang penuh/separuh) yang cukup untuk menunjukkan posisi relatif setiap komponen bernomor.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar perakitan katup gerbang (gate valve) yang terdiri dari 11 komponen, 1 tampak depan dalam penampang penuh dan 1 tampak samping kanan sudah cukup memperlihatkan bodi, paking, batang ulir, katup, dan roda tangan beserta nomor balonnya. <strong>Latihan:</strong> Dimensi apa saja yang lazim dicantumkan pada gambar perakitan dibanding gambar detail komponen? <strong>Kunci:</strong> Hanya dimensi keseluruhan (panjang, lebar, tinggi total), dimensi pemasangan antar-muka, dan dimensi penyetelan/celah kerja.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencantumkan seluruh dimensi pemesinan detail tiap komponen pada gambar perakitan sehingga gambar penuh sesak.</p>
+</details>
+<details><summary><h3>B. Penerapan Konsisten Aturan Bagian Tidak Diiris pada Perakitan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan aturan komponen standar tidak diiris secara konsisten saat merakit banyak komponen.</p>
+<h4>Poin bahasan</h4><ul><li>Poros, pasak, baut, mur, ring, dan bantalan bola tetap tampak luar di tengah arsiran rumah mesin.</li><li>Pembedaan komponen bersebelahan melalui arah arsiran (+45 dan -45 derajat).</li><li>Penampilan paking tipis dengan blok hitam dan celah putih.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam gambar perakitan berpenampang, bagian yang tidak diiris justru membuat komponen pengikat dan poros tampak menonjol secara visual sehingga alur transmisi daya mudah ditelusuri.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar periksa perakitan: pastikan tidak ada garis arsiran di dalam baut, mur, ring, pin, pasak, dan bola bantalan; pastikan dinding rumah dan tutup rumah berlawanan arah arsiran.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar potongan kotak roda gigi (gearbox), dua roda gigi lurus tidak diarsir bagian giginya, poros baja digambar utuh tidak diarsir, bola bantalan tidak diarsir, sedangkan dinding rumah besi cor diarsir +45 derajat dan tutupnya -45 derajat. <strong>Latihan:</strong> Mengapa roda gigi dan poros yang tidak diarsir membuat gambar perakitan lebih mudah dibaca? <strong>Kunci:</strong> Karena profil gigi dan alur bahu poros tetap terlihat jelas konturnya tanpa terganggu garis arsiran sehingga mempermudah pengenalan komponen.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 128-50:2002; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir ring pegas dan baut pengikat bersama flens penutupnya.</p>
+</details>
+<details><summary><h3>C. Penggunaan Penampang Sebagian dan Tampak Lokal pada Perakitan Besar</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memakai penampang sebagian untuk menyingkap sambungan lokal di dalam perakitan berukuran besar.</p>
+<h4>Poin bahasan</h4><ul><li>Pemotongan lokal di sekitar pin pengunci, pasak, atau seal.</li><li>Penggunaan tampak sebagian untuk menghemat ruang pada rangka mesin panjang.</li><li>Integrasi balon nomor komponen (ISO 6433) tanpa mengganggu garis proyeksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada perakitan mesin berukuran besar (seperti konveyor atau rangka bubut), memotong penuh seluruh tampak akan tidak efisien; penampang sebagian di sekitar sambungan kritis memberikan kejelasan maksimal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan balon (ISO 6433): susun nomor komponen secara sejajar horizontal atau vertikal di tepi luar tampak dengan garis penunjuk tidak saling bersilangan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak luar unit penggerak sepanjang 1.500 mm, hanya area kopling dan rumah bantalan ujung yang diberi penampang sebagian lokal untuk memperlihatkan posisi pasak dan seal oli beserta balon nomor 3, 4, dan 5. <strong>Latihan:</strong> Apa syarat sudut kemiringan garis penunjuk (leader line) balon komponen agar tidak membingungkan dengan garis arsiran? <strong>Kunci:</strong> Garis penunjuk tidak boleh sejajar dengan garis arsiran (45 derajat) maupun sejajar dengan garis kontur vertikal/horizontal; gunakan sudut lain seperti 30 derajat atau 60 derajat.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6433:2012; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan garis penunjuk (leader line) nomor komponen saling menyilang atau sejajar dengan garis arsiran 45 derajat.</p>
+</details>
+<details><summary><h3>D. Hubungan Proyeksi dengan Gambar Susunan Terurai (Exploded View)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan fungsi penampang ortogonal dan gambar terurai (exploded view) dalam dokumentasi produk.</p>
+<h4>Poin bahasan</h4><ul><li>Penampang ortogonal untuk gambar teknik manufaktur dan inspeksi.</li><li>Gambar terurai aksonometrik (Buku 15 & Buku 19) untuk panduan perakitan dan suku cadang.</li><li>Keselarasan sumbu perakitan di kedua jenis gambar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Walaupun gambar terurai (exploded view, berbasis proyeksi aksonometrik pada Buku 15) populer untuk katalog suku cadang, gambar perakitan ortogonal berpenampang tetap menjadi dokumen rekayasa resmi untuk memeriksa celah, suaian, dan tumpukan toleransi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Keterkaitan: setiap komponen yang muncul pada gambar perakitan ortogonal di Buku 14/19 harus memiliki nomor item yang persis sama dengan BOM pada gambar terurai.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada manual pompa sentrifugal, gambar ortogonal penampang penuh dipakai teknisi bengkel untuk memeriksa jarak celah impeller 0,5 mm terhadap casing, sedangkan gambar terurai dipakai untuk memesan suku cadang gasket dan O-ring. <strong>Latihan:</strong> Informasi teknis apa yang dapat diperiksa pada gambar perakitan ortogonal berpenampang tetapi tidak terlihat pada gambar terurai? <strong>Kunci:</strong> Celah kontak antar-komponen, kedalaman masuk ulir, posisi dudukan bantalan di dalam rumah tertutup, dan suaian rakitan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 14; Buku 19 (Arsitektur Seri).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap gambar terurai 3D dapat menggantikan gambar perakitan ortogonal berpenampang sepenuhnya dalam rekayasa mekanik.</p>
+</details>
+<details><summary><h3>E. Persiapan Data Gambar Detail Menuju Buku 16, 17, dan 19</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyiapkan struktur lembar gambar ortogonal agar siap menerima simbol khusus (Buku 16) dan dimensi (Buku 17).</p>
+<h4>Poin bahasan</h4><ul><li>Penyediaan ruang margin yang cukup di sekeliling tampak untuk rantai dimensi.</li><li>Penetapan tampak berpenampang untuk memberi ukuran fitur internal secara nyata.</li><li>Kesiapan orientasi tampak sebelum pemberian datum GD&T.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gambar proyeksi ortogonal yang rapi pada Buku 14 menjadi kanvas dasar bagi penambahan simbol kekasaran permukaan dan toleransi geometrik (Buku 16) serta penunjukan ukuran lengkap (Buku 17).</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan jarak bersih: sisakan ruang minimal 25-35 mm di sekeliling setiap tampak ortogonal agar dua hingga tiga lapis garis ukuran sejajar dan kotak kontrol fitur GD&T dapat dipasang tanpa menyentuh kontur tampak lain.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Saat menyusun tiga tampak rumah bantalan di kertas A3, jarak antara tampak depan dan tampak atas ditetapkan 35 mm, dan jarak ke tampak samping kiri 40 mm sehingga seluruh dimensi jarak sumbu, toleransi posisi lubang, dan simbol kekasaran Ra 1,6 muat rapi. <strong>Latihan:</strong> Berapa jarak celah antar-tampak yang disarankan pada saat merencanakan tata letak proyeksi ortogonal agar cukup untuk pemberian ukuran? <strong>Kunci:</strong> Minimal 25 hingga 35 mm di antara batas luar tampak yang bersebelahan.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 129-1:2018; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah meletakkan tampak-tampak terlalu rapat (jarak 10 mm) sehingga pada tahap pemberian ukuran (Buku 17) seluruh gambar harus digeser ulang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proyeksi Ortogonal: Tampak, Penampang, dan Irisan" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan; Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan; Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan; Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi ortogonal dan penampang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan panduan sistematis dan latihan terstruktur untuk melengkapi tampak ketiga (missing view) dari dua tampak ortogonal yang sudah tersedia.</p>
 
-  <details>
-  <summary><h3>A. Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, perubahan warna permukaan, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan yang memuat latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Ke depan, hasilnya diteruskan ke "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, kelas toleransi komponen, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan diambil kasus yang memuat latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan, lalu latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Pada akhir subbab, pembaca sanggup membedakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, toleransi selisih persen, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan yang memuat latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kernel ACIS dan Parasolid menopang model CAD padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, baris tabel bergeser, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan diambil kasus yang memuat latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, margin keamanan terpilih, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan yang memuat latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem frame kontrol fitur: simbol, nilai toleransi, datum diterapkan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), tegangan izin (MPa), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan. Hal-hal di luar itu, termasuk perluasan ke proyeksi aksonometri (milik Buku 15 (Konstruksi dan Perancangan Mekanikal)), simbol khusus (milik Buku 16 (Konstruksi dan Perancangan Mekanikal)), dan pemberian ukuran (milik Buku 17 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Gambar Teknik, CAD, dan Simulasi. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Melengkapi Tampak Ketiga dari Dua Tampak yang Diberikan: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h3>A. Metode Langkah Demi Langkah Melengkapi Tampak Ketiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan prosedur sistematis 5 langkah untuk menggambar tampak ketiga dari dua tampak yang diketahui.</p>
+<h4>Poin bahasan</h4><ul><li>Langkah 1: Cek simbol proyeksi (sudut pertama atau sudut ketiga).</li><li>Langkah 2: Buat kotak pembatas tampak ketiga dengan proyeksi horizontal dan vertikal.</li><li>Langkah 3: Transfer setiap garis batas fitur utama lalu periksa garis nyata vs tersembunyi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Melengkapi tampak ketiga adalah ujian klasik pemahaman proyeksi ortogonal yang menguji penguasaan keselarasan panjang, tinggi, kedalaman, serta interpretasi bentuk 3D.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedur 5 langkah: (1) Verifikasi metode proyeksi, (2) Tarik batas tinggi/lebar dan garis miter 45 derajat (atau transfer jangka), (3) Proyeksikan bidang terluar, (4) Proyeksikan lubang/alur dalam, (5) Audit prioritas garis dan ketuntasan tiap wilayah tertutup.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Diketahui tampak depan dan tampak atas (sudut pertama) sebuah blok bertingkat ukuran 80 x 50 x 40 mm dengan ceruk U di tengah. Kotak pembatas tampak samping kiri dibuat berukuran 50 x 40 mm di kanan tampak depan. Proyeksi horizontal dan transfer lebar 50 mm menghasilkan bentuk L terbalik dengan garis putus-putus dasar ceruk U setinggi 15 mm. <strong>Latihan:</strong> Apa dua langkah pertama yang wajib dilakukan sebelum menggambar satu pun garis benda pada tampak ketiga? <strong>Kunci:</strong> Memeriksa simbol metode proyeksi (sudut pertama vs ketiga) dan membentuk kotak pembatas (bounding box) tampak ketiga menggunakan garis proyektor dari dua tampak yang ada.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, ed.6, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah langsung menggambar tampak ketiga berdasarkan tebakan tanpa menarik garis proyektor dari kedua tampak awal.</p>
 </details>
+<details><summary><h3>B. Latihan 1: Komponen Prismatik dengan Alur Tembus dan Langkah</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi tampak samping kanan sudut ketiga pada komponen blok bertingkat dengan alur tembus.</p>
+<h4>Poin bahasan</h4><ul><li>Analisis tampak depan (bentuk L bertingkat) dan tampak atas (alur persegi di tengah).</li><li>Transfer lebar alur menggunakan garis miter 45 derajat.</li><li>Penentuan mana tepi yang menjadi garis nyata dan mana yang menjadi garis tersembunyi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Komponen prismatik dengan bidang datar tegak lurus sumbu utama melatih ketelitian mentransfer batas alur dan membedakan bagian yang terlihat langsung dari sisi samping vs bagian yang terhalang dinding samping.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika sebuah alur berada di sisi belakang dinding tinggi pada tampak depan, maka dari arah samping kanan alur tersebut terlihat langsung bila menembus hingga sisi kanan, atau terhalang sebagai garis 02.1 bila berada di tengah lebar.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok panjang 90 mm, tinggi 50 mm, lebar 60 mm memiliki dinding belakang setinggi 50 mm (tebal 20 mm) dan pelat depan setinggi 20 mm dengan alur tembus lebar 24 mm di tengah (pada y = 18 hingga 42 mm). Pada tampak samping kanan sudut ketiga, tampak profil L di kiri dan alur 24 mm? (Dari kanan, profil L terlihat nyata, dan alur 24 mm di tengah lebar pelat depan terlihat sebagai dua garis horizontal putus-putus 02.1 pada pelat setinggi 20 mm? Koreksi: pada tampak samping kanan, kedalaman Y = 60 mm membentang horizontal sehingga alur lebar 24 mm di tengah Y terlihat di tampak depan, sedangkan di tampak samping kanan garis dasar alur terlihat atau profil L terlihat sesuai arah alur). <strong>Latihan:</strong> Pada proyeksi sudut ketiga, jika dinding tegak berada di sisi belakang balok (tepi atas tampak atas), di sisi mana dinding tegak tersebut digambar pada tampak samping kanan? <strong>Kunci:</strong> Di sisi kanan tampak samping kanan, karena sisi kiri tampak samping kanan mewakili muka depan benda.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membalik orientasi profil L pada tampak samping kanan sudut ketiga sehingga kaki tegaknya berada di tepi kiri.</p>
+</details>
+<details><summary><h3>C. Latihan 2: Komponen dengan Bidang Miring dan Lubang Silindris</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi tampak atas sudut pertama dari tampak depan dan tampak kiri yang memuat bidang miring.</p>
+<h4>Poin bahasan</h4><ul><li>Proyeksi titik sudut bidang miring dari tampak depan dan tampak kiri.</li><li>Proyeksi lubang silindris yang menembus bidang datar atau bidang miring.</li><li>Penggambaran garis sumbu (04.1) dan garis tersembunyi lubang pada tampak atas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kehadiran bidang miring menuntut penelusuran titik sudut satu per satu (vertex-by-vertex projection) agar batas kemiringan tidak tertukar dengan bidang datar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Setiap titik sudut P pada tampak depan dan tampak kiri dipertemukan melalui proyektor vertikal ke bawah dan proyektor horizontal (lewat busur/miter dari tampak kiri) untuk menemukan posisi eksaknya di tampak atas.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah baji berlubang memiliki kemiringan dari tinggi 50 mm di kiri ke 20 mm di kanan sepanjang 80 mm, dengan lubang bor diameter 18 mm vertikal di tengah alas. Pada tampak atas di bawah tampak depan, bidang miring tampak sebagai persegi panjang 80 x 40 mm dengan lingkaran penuh 18 mm di tengah dan garis batas langkah di tepinya. <strong>Latihan:</strong> Bagaimana bentuk proyeksi sebuah lubang vertikal silindris pada tampak atas ketika lubang tersebut menembus sebuah bidang miring datar? <strong>Kunci:</strong> Tetap berupa lingkaran sempurna pada tampak atas, karena sumbu lubang tegak lurus terhadap bidang proyeksi horizontal (tampak atas).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah lupa menggambar garis batas antara bidang miring dan bidang datar pada tampak atas.</p>
+</details>
+<details><summary><h3>D. Latihan 3: Mengubah Tampak Ketiga Menjadi Tampak Penampang Penuh</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi tampak ketiga langsung dalam bentuk penampang penuh untuk memperjelas rongga internal kompleks.</p>
+<h4>Poin bahasan</h4><ul><li>Penandaan bidang potong A-A pada tampak depan.</li><li>Penghilangan garis tersembunyi pada tampak ketiga yang dipotong.</li><li>Penerapan arsiran 45 derajat pada material padat yang terbelah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam soal tingkat lanjut dan praktik industri, tampak ketiga yang memiliki banyak garis tersembunyi sering diminta digambar langsung sebagai tampak penampang penuh A-A.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prosedur: proyeksikan seluruh batas rongga dari tampak depan seperti biasa, tetapi gambar seluruh batas rongga yang terbelah bidang potong A-A menggunakan garis nyata (01.2), hapus garis tersembunyi, dan arsir area padatnya.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok manifold memiliki 3 lubang bertingkat berbeda diameter pada sumbu tengah. Saat tampak samping kiri digambar sebagai penampang penuh A-A, ke-6 garis tersembunyi berubah menjadi garis kontur nyata 01.2 yang mudah dibaca dengan arsiran 45 derajat di dinding blok. <strong>Latihan:</strong> Apa keuntungan langsung mengubah tampak ketiga dari tampak biasa menjadi tampak penampang penuh pada benda berongga bertingkat? <strong>Kunci:</strong> Mengubah garis tersembunyi (02.1) menjadi garis nyata (01.2) sehingga geometri dalam menjadi jelas dan siap diberi ukuran.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah tetap menggambar garis putus-putus pada dinding lubang yang sudah terpotong terbuka oleh bidang potong A-A.</p>
+</details>
+<details><summary><h3>E. Latihan 4: Komponen Berfillet dan Berpotongan Silinder</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi tampak ketiga pada komponen gabungan blok dan bos silindris bertangen.</p>
+<h4>Poin bahasan</h4><ul><li>Proyeksi puncak kurva perpotongan silinder atau bos tangensial.</li><li>Penghilangan garis tepi pada sambungan mulus (runout).</li><li>Penambahan garis sumbu 04.1 pada setiap elemen silindris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Komponen mesin nyata hampir selalu menggabungkan bentuk prismatik dengan bos silindris dan rusuk beradius; melengkapi tampak ketiganya melatih pemahaman garis singgung dan batas kurva.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu siluet lingkaran bos pada tampak yang menghadap sumbu silinder, lalu proyeksikan diameter luar dan lubang dalamnya ke tampak ketiga.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lengan tuas datar tebal 16 mm menyambung secara tangensial ke bos silindris diameter luar 44 mm tinggi 30 mm berlubang 22 mm. Pada tampak samping, bos terlihat sebagai persegi panjang 44 x 30 mm dengan dua garis tersembunyi 22 mm, sedangkan sisi samping lengan tebal 16 mm berhenti tanpa garis batas vertikal tajam pada titik singgung silinder. <strong>Latihan:</strong> Mengapa garis batas pertemuan antara lengan datar dan bos silindris tidak digambar sebagai garis vertikal penuh jika keduanya bertemu secara tangensial? <strong>Kunci:</strong> Karena permukaan keduanya menyatu mulus (bergradien sama di titik singgung) tanpa membentuk tepi sudut tajam.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis vertikal penuh memotong dinding bos pada titik pertemuan tangensial lengan.</p>
+</details>
+<details><summary><h3>F. Verifikasi Akhir: Uji Konsistensi Garis Nyata, Tersembunyi, dan Sumbu</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan audit mandiri pada tampak ketiga yang baru selesai digambar menggunakan daftar periksa 4 tahap.</p>
+<h4>Poin bahasan</h4><ul><li>Tahap 1: Uji setiap titik batas proyektor antar ketiga tampak.</li><li>Tahap 2: Uji tertutupnya seluruh loop kontur garis nyata (01.2).</li><li>Tahap 3: Uji kelengkapan garis putus-putus (02.1) dan garis sumbu (04.1).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji konsistensi akhir memastikan tidak ada garis yang menggantung, tidak ada loop terbuka, dan seluruh dimensi pada tampak ketiga konsisten dengan dua tampak pemberi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan loop tertutup: setiap permukaan nyata pada tampak ortogonal wajib membentuk poligon/kurva tertutup oleh garis 01.2; garis nyata tidak pernah berhenti di tengah ruang kosong kecuali garis runout tangen.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Setelah melengkapi tampak samping kanan suatu braket, pemeriksaan menemukan satu garis putus-putus lubang melintang belum digambar hingga menembus dinding belakang. Garis 02.1 segera diperpanjang hingga menyentuh tepi belakang sehingga loop lubang tertutup sempurna. <strong>Latihan:</strong> Apa arti jika terdapat sebuah garis nyata (01.2) yang ujungnya berhenti menggantung di tengah permukaan tanpa menyentuh tepi lain dan bukan merupakan runout fillet? <strong>Kunci:</strong> Menandakan gambar belum selesai atau terdapat kesalahan proyeksi karena setiap batas bidang nyata wajib membentuk kontur tertutup.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
+<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan garis nyata berhenti di tengah bidang tanpa membentuk loop tertutup atau tanpa alasan runout.</p>
+</details>
+</details>
+
