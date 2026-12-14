@@ -2536,7 +2536,7 @@
   <p>1) Untuk setiap literal v yang muncul &gt;= 2 kali di F, hitung hasil bagi aljabar F / v. 2) Buang literal yang masih muncul di semua suku hasil bagi untuk membuatnya cube-free (sekaligus menggabungkan literal tersebut ke co-kernel c). 3) Ulangi secara rekursif hingga mencapai kernel level-0. 4) Pilih faktor bersama yang memberikan penghematan literal maksimum: (|suku(Q)| - 1)(|lit(G)| - 1) - 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Faktorkan F = ace + ade + bce + bde + c'e' (15 literal). Cari pembagi literal yang muncul &gt;= 2 kali: bagi dengan e -&gt; ac + ad + bc + bd (masih berfaktor!). Bagi hasil dengan a -&gt; c + d (cube-free! Jadi kernel K_1 = c + d dengan co-kernel e·a). Pembagian F oleh (c + d) memberi hasil bagi ae + be (yang berfaktor e(a + b)) dan sisa c'e'. Sehingga F terfaktor menjadi F = e(a + b)(c + d) + c'e' — hanya 7 literal (turun lebih dari 50% dari 15 literal)! Latihan: Tentukan seluruh kernel dan co-kernel dari G = abcd + abce + abf + g.</p>
+  <p>Contoh terhitung: Faktorkan F = ace + ade + bce + bde + c'e' (14 literal). Cari pembagi literal yang muncul &gt;= 2 kali: bagi dengan e -&gt; ac + ad + bc + bd (masih berfaktor!). Bagi hasil dengan a -&gt; c + d (cube-free! Jadi kernel K_1 = c + d dengan co-kernel e·a). Pembagian F oleh (c + d) memberi hasil bagi ae + be (yang berfaktor e(a + b)) dan sisa c'e'. Sehingga F terfaktor menjadi F = e(a + b)(c + d) + c'e' — hanya 7 literal (turun tepat 50% dari 14 literal)! Latihan: Tentukan seluruh kernel dan co-kernel dari G = abcd + abce + abf + g.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembagian aljabar di sini memperlakukan variabel dan komplemennya (misal a dan a') sebagai simbol terpisah, tidak menggunakan pembagian Boolean penuh (Boolean division).</p>
@@ -2612,7 +2612,7 @@
   <p>1) Hitung jumlah literal dan kedalaman logika untuk bentuk SOP dua-tingkat (depth = 2, jika fan-in tak terbatas) serta setelah dipecah ke gerbang maks 2-input (depth = ⌈log_2(fan_in_AND)⌉ + ⌈log_2(fan_in_OR)⌉). 2) Hitung hal yang sama untuk ekspresi berfaktor. 3) Bandingkan penghematan literal vs kenaikan depth.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Bandingkan F_SOP = ace + ade + bce + bde + c'e' (dari Subbab 13.C) vs F_faktor = e(a + b)(c + d) + c'e'. Pada implementasi gerbang 2-masukan: F_SOP punya 15 literal, 5 gerbang AND 3-input (masing-masing butuh 2 tingkat 2-input AND -&gt; depth 2), dan 1 gerbang OR 5-input (pohon 3 tingkat -&gt; total depth = 5 tingkat gerbang). Sebaliknya F_faktor hanya memakai 7 literal dengan pohon: (a+b) [depth 1], (c+d) [depth 1], e·(a+b) [depth 2], ·(c+d) [depth 3], + c'e' [depth 4]! F_faktor justru lebih hemat literal (7 vs 15) DAN lebih dangkal (depth 4 vs 5) jika dibatasi gerbang 2-input! Latihan: Hitung kedalaman gerbang 2-input untuk fungsi 8-variabel P = x_1x_2x_3x_4 + x_5x_6x_7x_8 dalam bentuk SOP vs faktorisasi berjenjang.</p>
+  <p>Contoh terhitung: Bandingkan F_SOP = ace + ade + bce + bde + c'e' (dari Subbab 13.C) vs F_faktor = e(a + b)(c + d) + c'e'. Pada implementasi gerbang 2-masukan: F_SOP punya 14 literal, 4 gerbang AND 3-input (masing-masing butuh 2 tingkat 2-input AND -&gt; depth 2) serta 1 gerbang AND 2-input (depth 1), dan 1 gerbang OR 5-input (pohon 3 tingkat -&gt; total depth = 5 tingkat gerbang). Sebaliknya F_faktor hanya memakai 7 literal dengan pohon: (a+b) [depth 1], (c+d) [depth 1], e·(a+b) [depth 2], ·(c+d) [depth 3], + c'e' [depth 4]! F_faktor justru lebih hemat literal (7 vs 14) DAN lebih dangkal (depth 4 vs 5) jika dibatasi gerbang 2-input! Latihan: Hitung kedalaman gerbang 2-input untuk fungsi 8-variabel P = x_1x_2x_3x_4 + x_5x_6x_7x_8 dalam bentuk SOP vs faktorisasi berjenjang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Evaluasi di sini menggunakan model unit-delay (jumlah tingkat gerbang), bukan perhitungan waktu tunda RC transistor nyata (dibahas pada Buku 06).</p>
@@ -3652,14 +3652,6 @@
 
 <h2>Daftar Pustaka</h2>
 <ul>
-  <li>Green, D. H. (1991). "Families of Reed-Muller Canonical Forms." International Journal of Electronics, Vol. 70, No. 2, pp. 259–280.</li>
-  <li>IEEE Std 91/91a-1991. IEEE Standard Graphic Symbols for Logic Functions. Institute of Electrical and Electronics Engineers.</li>
-  <li>Katz, R. H., &amp; Borriello, G. (2005). Contemporary Logic Design (2nd ed.). Pearson Prentice Hall. ISBN 978-0-201-30857-0.</li>
-  <li>Kuehlmann, A., &amp; Krohm, F. (1997). "Equivalence Checking Using Cuts and Heaps." Proceedings of the 34th Design Automation Conference (DAC), pp. 263–268.</li>
-  <li>McCluskey, E. J., &amp; Schorr, H. (1962). "Essential Multiple-Output Prime Implicants." Proceedings of the Symposium on Mathematical Theory of Automata, Polytechnic Press, pp. 437–457.</li>
-  <li>Rudell, R. (1986). Espresso-IIC: Logic Minimization Program Manual (Berkeley OCTTOOLS). University of California, Berkeley.</li>
-  <li>Rudell, R., &amp; Sangiovanni-Vincentelli, A. (1987). "Multiple-Valued Minimization for PLA Optimization." IEEE Transactions on Computer-Aided Design, Vol. 6, No. 5, pp. 727–750.</li>
-  <li>Unger, S. H. (1969). Asynchronous Sequential Switching Circuits. Wiley-Interscience. ISBN 978-0-471-89632-6.</li>
   <li>Ashenhurst, R. L. (1957). "The Decomposition of Switching Functions." Proceedings of an International Symposium on the Theory of Switching, Harvard University Press, pp. 74–116.</li>
   <li>Bartee, T. C. (1961). "Computer Design of Multiple-Output Logical Networks." IRE Transactions on Electronic Computers, Vol. EC-10, No. 1, pp. 21–30.</li>
   <li>Brayton, R. K., &amp; McMullen, C. T. (1982). "The Decomposition and Factorization of Boolean Expressions." Proceedings of the IEEE International Symposium on Circuits and Systems (ISCAS), pp. 49–54.</li>
@@ -3672,24 +3664,33 @@
   <li>Curtis, H. A. (1962). A New Approach to the Design of Switching Circuits. D. Van Nostrand Company.</li>
   <li>Eichelberger, E. B. (1965). "Hazard Detection in Combinational and Sequential Switching Circuits." IBM Journal of Research and Development, Vol. 9, No. 2, pp. 90–99.</li>
   <li>Fletcher, W. I. (1980). An Engineering Approach to Digital Design. Prentice-Hall. ISBN 978-0-13-277699-8.</li>
+  <li>Green, D. H. (1991). "Families of Reed-Muller Canonical Forms." International Journal of Electronics, Vol. 70, No. 2, pp. 259–280.</li>
   <li>Hachtel, G. D., &amp; Somenzi, F. (2006). Logic Synthesis and Verification Algorithms. Springer. ISBN 978-0-387-31004-6.</li>
   <li>Harris, D. M., &amp; Harris, S. L. (2013). Digital Design and Computer Architecture (2nd ed.). Morgan Kaufmann. ISBN 978-0-12-394424-5.</li>
   <li>Huffman, D. A. (1957). "The Design and Use of Hazard-Free Switching Networks." Journal of the ACM, Vol. 4, No. 1, pp. 47–62.</li>
   <li>Huntington, E. V. (1904). "Sets of Independent Postulates for the Algebra of Logic." Transactions of the American Mathematical Society, Vol. 5, No. 3, pp. 288–309.</li>
+  <li>IEEE Std 91/91a-1991. IEEE Standard Graphic Symbols for Logic Functions. Institute of Electrical and Electronics Engineers.</li>
   <li>Karnaugh, M. (1953). "The Map Method for Synthesis of Combinational Logic Circuits." Transactions of the AIEE, Part I, Vol. 72, No. 5, pp. 593–598.</li>
+  <li>Katz, R. H., &amp; Borriello, G. (2005). Contemporary Logic Design (2nd ed.). Pearson Prentice Hall. ISBN 978-0-201-30857-0.</li>
   <li>Kohavi, Z., &amp; Jha, N. K. (2010). Switching and Finite Automata Theory (3rd ed.). Cambridge University Press. ISBN 978-0-521-85748-2.</li>
+  <li>Kuehlmann, A., &amp; Krohm, F. (1997). "Equivalence Checking Using Cuts and Heaps." Proceedings of the 34th Design Automation Conference (DAC), pp. 263–268.</li>
   <li>Mano, M. M., &amp; Ciletti, M. D. (2018). Digital Design: With an Introduction to the Verilog HDL, VHDL, and SystemVerilog (6th ed.). Pearson Education. ISBN 978-0-13-454989-7.</li>
   <li>McCluskey, E. J. Jr. (1956). "Minimization of Boolean Functions." Bell System Technical Journal, Vol. 35, No. 6, pp. 1417–1444.</li>
+  <li>McCluskey, E. J., &amp; Schorr, H. (1962). "Essential Multiple-Output Prime Implicants." Proceedings of the Symposium on Mathematical Theory of Automata, Polytechnic Press, pp. 437–457.</li>
   <li>Muller, D. E. (1954). "Application of Boolean Algebra to Switching Circuit Design and to Error Detection." IRE Transactions on Electronic Computers, Vol. EC-3, No. 3, pp. 6–12.</li>
   <li>Muroga, S. (1971). Threshold Logic and Its Applications. Wiley-Interscience. ISBN 978-0-471-62530-8.</li>
   <li>Petrick, S. R. (1956). "A Direct Determination of the Irredundant Forms of a Boolean Function from the Set of Prime Implicants." Technical Report AFCRC-TR-56-110, Air Force Cambridge Research Center.</li>
+  <li>Post, E. L. (1941). "The Two-Valued Iterative Systems of Mathematical Logic." Annals of Mathematics Studies, No. 5, Princeton University Press.</li>
   <li>Quine, W. V. (1952). "The Problem of Simplifying Truth Functions." The American Mathematical Monthly, Vol. 59, No. 8, pp. 521–531. DOI: 10.1080/00029890.1952.11988183.</li>
   <li>Reed, I. S. (1954). "A Class of Multiple-Error-Correcting Codes and the Decoding Scheme." Transactions of the IRE Professional Group on Information Theory, Vol. 4, pp. 38–49.</li>
   <li>Roth, C. H. Jr., &amp; Kinney, L. L. (2014). Fundamentals of Logic Design (7th ed.). Cengage Learning. ISBN 978-1-133-62847-7.</li>
+  <li>Rudell, R. (1986). Espresso-IIC: Logic Minimization Program Manual (Berkeley OCTTOOLS). University of California, Berkeley.</li>
   <li>Rudell, R. (1989). Logic Synthesis for VLSI Design. Ph.D. Dissertation, University of California, Berkeley.</li>
+  <li>Rudell, R., &amp; Sangiovanni-Vincentelli, A. (1987). "Multiple-Valued Minimization for PLA Optimization." IEEE Transactions on Computer-Aided Design, Vol. 6, No. 5, pp. 727–750.</li>
   <li>Sasao, T. (1999). Switching Theory for Logic Synthesis. Kluwer Academic Publishers. ISBN 978-0-7923-8456-4.</li>
   <li>Shannon, C. E. (1938). "A Symbolic Analysis of Relay and Switching Circuits." Transactions of the AIEE, Vol. 57, No. 12, pp. 713–723.</li>
   <li>Shannon, C. E. (1949). "The Synthesis of Two-Terminal Switching Circuits." Bell System Technical Journal, Vol. 28, No. 1, pp. 59–98.</li>
   <li>Tseitin, G. S. (1968). "On the Complexity of Derivation in Propositional Calculus." Studies in Constructive Mathematics and Mathematical Logic, Part II, pp. 115–125.</li>
+  <li>Unger, S. H. (1969). Asynchronous Sequential Switching Circuits. Wiley-Interscience. ISBN 978-0-471-89632-6.</li>
   <li>Wakerly, J. F. (2006). Digital Design: Principles and Practices (4th ed.). Prentice-Hall. ISBN 978-0-13-186389-7.</li>
 </ul>
