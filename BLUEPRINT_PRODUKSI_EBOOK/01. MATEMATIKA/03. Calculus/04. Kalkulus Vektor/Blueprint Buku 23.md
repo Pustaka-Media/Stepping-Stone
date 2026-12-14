@@ -800,9 +800,9 @@
     <li>Contoh F = ⟨y², x z, x y⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Curl medan F adalah hasil kali vektor operator nabla dengan medan itu. Baris kedua determinan berisi operator turunan, bukan bilangan biasa.</p>
+  <p>Curl medan F = ⟨P, Q, R⟩ adalah hasil kali vektor operator nabla dengan medan itu, yakni curl F = ∇ × F = ⟨∂R/∂y − ∂Q/∂z, ∂P/∂z − ∂R/∂x, ∂Q/∂x − ∂P/∂y⟩. Baris kedua determinan berisi operator turunan, bukan bilangan biasa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun determinan dengan baris i, j, k, lalu baris turunan, kemudian baris komponen medan, misalnya F = ⟨y², x z, x y⟩.</p>
+  <p>Pertama susun determinan 3×3 dengan baris pertama i, j, k, baris kedua operator turunan (∂/∂x, ∂/∂y, ∂/∂z), dan baris ketiga komponen ⟨P, Q, R⟩; lalu ekspansikan kofaktor baris pertama menjadi i(∂R/∂y − ∂Q/∂z) − j(∂R/∂x − ∂P/∂z) + k(∂Q/∂x − ∂P/∂y), misalnya untuk F = ⟨y², x z, x y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: curl ⟨y², x z, x y⟩ = ⟨x − x, 0 − y, z − 2y⟩ = ⟨0, −y, z − 2y⟩. Latihan: hitung curl ⟨0, 0, x y⟩. Kunci: curl ⟨0, 0, x y⟩ = ⟨x − 0, 0 − y, 0 − 0⟩ = ⟨x, −y, 0⟩.</p>
   <h4>Batas Cakupan</h4>
@@ -1512,7 +1512,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik singularnya, lalu tentukan daerah berlakunya identitas, kemudian periksa di luar titik itu, misalnya medan kebalikan kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y, z⟩/r³ memiliki singularitas di titik asal sehingga identitas hanya berlaku untuk r bukan nol. Latihan: periksa medan ⟨x, y⟩/r² pada bidang. Kunci: pada bidang dengan r² = x² + y², medan ⟨x, y, 0⟩/r² bercurl ⟨0, 0, 0⟩ sehingga div(curl) = 0 untuk r ≠ 0.</p>
+  <p>Contoh: medan ⟨x, y, z⟩/r³ memiliki singularitas di titik asal sehingga identitas hanya berlaku untuk r bukan nol. Latihan: periksa medan ⟨x, y, 0⟩/r² pada bidang. Kunci: pada bidang dengan r² = x² + y², medan ⟨x, y, 0⟩/r² bercurl ⟨0, 0, 0⟩ sehingga div(curl) = 0 untuk r ≠ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas distribusi delta pada singularitas; kasus itu hanya dicatat sebagai batas.</p>
   <h4>Keterkaitan</h4>
@@ -1992,11 +1992,11 @@
     <li>Contoh F = ⟨−y, x, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Vortisitas adalah besar curl medan kecepatan. Nilainya menyatakan seberapa cepat partikel fluida berputar di sekitar titiknya.</p>
+  <p>Vortisitas adalah vektor curl medan kecepatan ω⃗ = ∇ × F, sedangkan besar (magnitudo) vortisitas adalah |∇ × F| yang menyatakan laju putaran lokal partikel fluida di sekitar titiknya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl medan kecepatannya, lalu hitung panjangnya, kemudian bandingkan pada dua titik, misalnya F = ⟨−y, x, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x, 0⟩ memiliki vortisitas tetap 2 di setiap titik. Latihan: hitung vortisitas F = ⟨−2y, 2x, 0⟩. Kunci: curl F = ⟨0, 0, 4⟩ sehingga vortisitasnya tetap 4 di setiap titik.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ memiliki vektor vortisitas ⟨0, 0, 2⟩ dengan besar (magnitudo) vortisitas tetap 2 di setiap titik. Latihan: hitung besar vortisitas F = ⟨−2y, 2x, 0⟩. Kunci: curl F = ⟨0, 0, 4⟩ sehingga besar vortisitasnya tetap 4 di setiap titik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan kecepatan tiga dimensi yang rumit; contoh memakai medan bidang.</p>
   <h4>Keterkaitan</h4>
@@ -2080,7 +2080,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung vortisitas modelnya, lalu bandingkan dengan data, kemudian putuskan kesesuaiannya, misalnya dua model pusaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model berputar tegar cocok bila vortisitas terukur tetap, sedangkan model kebalikan jarak cocok bila vortisitas menurun. Latihan: pilih model untuk data vortisitas 2 pada r = 1 dan 0,5 pada r = 2. Kunci: model kebalikan kuadrat jarak (vortisitas 2/r², karena pada r = 1 bernilai 2/1² = 2 dan pada r = 2 bernilai 2/2² = 0,5), bukan model putaran tegar yang vortisitasnya tetap.</p>
+  <p>Contoh: model berputar tegar cocok bila besar vortisitas terukur tetap, sedangkan model kebalikan jarak cocok bila besar vortisitasnya menurun. Latihan: pilih model untuk data besar vortisitas 2 pada r = 1 dan 0,5 pada r = 2. Kunci: model kebalikan kuadrat jarak (besar vortisitas 2/r², karena pada r = 1 bernilai 2/1² = 2 dan pada r = 2 bernilai 2/2² = 0,5), bukan model putaran tegar yang besar vortisitasnya tetap.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan dengan lebih dari dua titik data; contoh dibatasi dua titik.</p>
   <h4>Keterkaitan</h4>
@@ -2769,7 +2769,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung divergensinya, lalu curl-nya, kemudian bandingkan dengan acuan pola baku, misalnya model gabungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x − y, x + 2y⟩ berdivergensi 4 dan bercurl ⟨0, 0, 2⟩, sesuai acuan pola 2r dan putaran tegar. Latihan: hitung keduanya untuk F = ⟨3x − 2y, 2x + 3y⟩. Kunci: div F = 3 + 3 = 6 dan curl F = ⟨0, 0, 2 − (−2)⟩ = ⟨0, 0, 4⟩.</p>
+  <p>Contoh: F = ⟨2x − y, x + 2y⟩ berdivergensi 4 dan bercurl ⟨0, 0, 2⟩, sesuai acuan pola radial 2r⃗ = 2⟨x, y⟩ dan putaran tegar. Latihan: hitung keduanya untuk F = ⟨3x − 2y, 2x + 3y⟩. Kunci: div F = 3 + 3 = 6 dan curl F = ⟨0, 0, 2 − (−2)⟩ = ⟨0, 0, 4⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model dengan bagian yang saling memengaruhi; kasus memakai bagian yang terpisah.</p>
   <h4>Keterkaitan</h4>
@@ -2797,7 +2797,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama catat nilai acuannya, lalu bandingkan hasil hitung, kemudian tandai selisihnya, misalnya acuan div 4 dan curl ⟨0, 0, 2⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil divergensi 4 dan curl ⟨0, 0, 2⟩ pada model kasus sesuai acuan pola 2r dan putaran tegar. Latihan: verifikasi hasil untuk model F = ⟨−y, x⟩. Kunci: untuk F = ⟨−y, x⟩, div F = 0 dan curl F = ⟨0, 0, 2⟩, cocok dengan acuan putaran tegar tanpa pancaran.</p>
+  <p>Contoh: hasil divergensi 4 dan curl ⟨0, 0, 2⟩ pada model kasus sesuai acuan pola radial 2r⃗ = 2⟨x, y⟩ dan putaran tegar. Latihan: verifikasi hasil untuk model F = ⟨−y, x⟩. Kunci: untuk F = ⟨−y, x⟩, div F = 0 dan curl F = ⟨0, 0, 2⟩, cocok dengan acuan putaran tegar tanpa pancaran.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas acuan untuk model tak linear; kasus memakai acuan pola baku.</p>
   <h4>Keterkaitan</h4>
