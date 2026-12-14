@@ -643,7 +643,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung kolom satuan dengan menyimpan 1 ke puluhan, lalu jumlahkan kolom puluhan beserta simpanannya. Jika jumlah puluhan ≥ 10, tulis digit satuannya di kolom puluhan dan digit puluhannya ke kolom ratusan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 68 + 47 bersusun. Satuan: 8 + 7 = 15, tulis 5 simpan 1; puluhan: 1 + 6 + 4 = 11, tulis 1 di puluhan dan 1 di ratusan; hasilnya 115. Latihan: Hitung 74 + 59 bersusun. Kunci: 133.</p>
+  <p>Contoh: Hitung 64 + 36 bersusun. Satuan: 4 + 6 = 10, tulis 0 simpan 1; puluhan: 1 + 6 + 3 = 10, tulis 0 di puluhan dan 1 di ratusan; hasilnya tepat 100. Untuk hasil lebih dari seratus, hitung 68 + 47: satuan 8 + 7 = 15 (tulis 5 simpan 1), puluhan 1 + 6 + 4 = 11, hasilnya 115. Latihan: Hitung 73 + 27 bersusun. Kunci: 100.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menjembatani penjumlahan dua angka menuju ratusan; penjumlahan penuh bilangan tiga angka dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4>
@@ -715,7 +715,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat kedua bilangan dari cerita, susun bersusun rata kanan, lakukan penyimpanan saat satuan ≥ 10, cek hasil dengan taksiran atau tukar urutan, lalu tulis kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Andi memiliki 48 butir kelereng dan membeli lagi 36 butir. Totalnya 48 + 36 = 84 kelereng (8 + 6 = 14 tulis 4 simpan 1; 1 + 4 + 3 = 8). Latihan: Di kelas ada 29 siswa laki-laki dan 27 siswa perempuan. Berapa jumlah seluruh siswa? Kunci: 29 + 27 = 56 siswa.</p>
+  <p>Contoh: Andi memiliki 49 butir kelereng dan membeli lagi 37 butir. Totalnya 49 + 37 = 86 kelereng (9 + 7 = 16 tulis 6 simpan 1; 1 + 4 + 3 = 8). Latihan: Di kelas ada 29 siswa laki-laki dan 27 siswa perempuan. Berapa jumlah seluruh siswa? Kunci: 29 + 27 = 56 siswa.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membatasi soal pada satu langkah dengan bilangan dua angka; soal dua langkah dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -964,7 +964,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ekstrak kedua bilangan dari soal, letakkan nilai terbesar di baris atas, jalankan pengurangan bersusun meminjam, dan tuliskan jawaban akhir berserta satuannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buku A memiliki 84 halaman dan Buku B memiliki 57 halaman. Selisihnya adalah 84 − 57 = 27 halaman (14 − 7 = 7; 7 − 5 = 2). Latihan: Tinggi badan Ani 132 cm dan adiknya 96 cm (gunakan pengurangan dua langkah atau puluhan-ratusan: fokus dua angka 92 dan 58). Berapa selisih 92 dan 58? Kunci: 92 − 58 = 34.</p>
+  <p>Contoh: Buku A memiliki 84 halaman dan Buku B memiliki 57 halaman. Selisihnya adalah 84 − 57 = 27 halaman (14 − 7 = 7; 7 − 5 = 2). Latihan: Tinggi meja belajar 92 cm dan tinggi kursi 58 cm. Berapa cm selisih tinggi meja dan kursi tersebut? Kunci: 92 − 58 = 34 cm.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini dibatasi pada bilangan dua angka; perbandingan tiga angka dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -1137,7 +1137,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun kalimat matematika sesuai alur kronologis kejadian, tentukan bilangan hilang memakai operasi balik, lalu masukkan kembali jawabannya ke kalimat awal untuk mengecek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tabungan Budi bertambah Rp25.000 menjadi Rp72.000. Tabungan awal adalah 72.000 − 25.000 = Rp47.000 (cek: 47.000 + 25.000 = 72.000). Latihan: Setelah 18 kursi dipinjam kelas lain, tersisa 26 kursi di aula. Berapa kursi mula-mula? Kunci: 26 + 18 = 44 kursi.</p>
+  <p>Contoh: Koleksi stiker Budi bertambah 25 lembar menjadi 72 lembar. Jumlah stiker awal adalah 72 − 25 = 47 lembar (cek: 47 + 25 = 72). Latihan: Setelah 18 kursi dipinjam kelas lain, tersisa 26 kursi di aula. Berapa kursi mula-mula? Kunci: 26 + 18 = 44 kursi.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas satu operasi utama; transaksi berangkai uang dan kembalian dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -1833,7 +1833,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tanyakan apakah soal meminta angka pasti atau sekadar keputusan cukup/tidak. Jika hanya cek batas, bulatkan ke arah aman (misal ke atas untuk biaya); jika selisih dengan batas sempit, hitung tepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ani membawa Rp100.000 untuk membeli buku Rp38.000 dan tas Rp54.000. Taksiran ke atas: 40.000 + 60.000 = 100.000, berarti pasti cukup tanpa menghitung tepat (tepat Rp92.000). Sebaliknya, untuk menerima uang kembalian di kasir, hitung tepat wajib dilakukan. Latihan: Tentukan apakah Rp80.000 pasti cukup untuk membeli barang Rp43.000 dan Rp42.000? Kunci: Taksiran bawah 40.000 + 40.000 = 80.000 sudah mencapai batas dan kedua harga di atas 40.000, jadi tidak cukup (tepat Rp85.000).</p>
+  <p>Contoh: Sebuah kotak memuat maksimal 100 kg, diisi paket 38 kg dan paket 54 kg. Taksiran ke atas: 40 + 60 = 100 kg, berarti pasti muat tanpa menghitung tepat (tepat 92 kg). Sebaliknya, untuk mengisi formulir timbangan pengiriman, hitung tepat wajib dilakukan. Latihan: Tentukan apakah keranjang berkapasitas 80 buah cukup untuk memuat 43 apel dan 42 jeruk? Kunci: Taksiran bawah 40 + 40 = 80 sudah mencapai batas dan kedua bilangan di atas 40, jadi tidak cukup (tepat 85 buah).</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menutup topik penaksiran; penerapannya pada soal cerita terstruktur dibahas pada Bab 14–16.</p>
   <h4>Keterkaitan</h4>
@@ -1934,7 +1934,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Setelah memperoleh angka hasil hitung, cocokkan kembali dengan kalimat tanya di soal, lengkapi dengan satuan (buah, cm, kg, rupiah, orang), dan tulis dalam satu kalimat utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Soal menanyakan 'Berapa sisa buku di rak?' dan hitungan menghasilkan 74. Kesimpulan yang baik: 'Jadi, sisa buku di rak adalah 74 buku.' (bukan sekadar menulis '74'). Latihan: Soal menanyakan selisih panjang dua tali dengan hasil hitung 28 (dalam cm). Tulis kesimpulannya. Kunci: 'Jadi, selisih panjang kedua tali tersebut adalah 28 cm.'</p>
+  <p>Contoh: Dari 112 buku di rak, dipinjam 38 buku; berapa sisa buku di rak? Hitungan: 112 − 38 = 74. Kesimpulan yang baik: 'Jadi, sisa buku di rak adalah 74 buku.' (bukan sekadar menulis '74'). Latihan: Tali A panjangnya 95 cm dan tali B panjangnya 67 cm; hitung selisihnya dan tulis kesimpulannya. Kunci: 95 − 67 = 28; 'Jadi, selisih panjang kedua tali tersebut adalah 28 cm.'</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berfokus pada pelaporan jawaban satu langkah; soal dua langkah dengan hasil antara dibahas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -2035,7 +2035,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buat garis alur kejadian dari awal hingga akhir, tentukan operasi untuk setiap panah perubahan (masuk = +, keluar = −), dan selesaikan berurutan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ibu membawa Rp100.000, membeli beras Rp42.000 dan minyak Rp26.000. Cara 1 (urut): 100.000 − 42.000 = 58.000, lalu 58.000 − 26.000 = 32.000. Cara 2 (jumlah belanja dulu): 42.000 + 26.000 = 68.000, lalu 100.000 − 68.000 = Rp32.000. Latihan: Bus berisi 42 penumpang; turun 17 orang di halte A, lalu naik 12 orang di halte B. Berapa penumpang sekarang? Kunci: 42 − 17 = 25; 25 + 12 = 37 penumpang.</p>
+  <p>Contoh: Perpustakaan memiliki 100 buku baru, lalu dipinjam 42 buku pada pagi hari dan 26 buku pada siang hari. Cara 1 (urut): 100 − 42 = 58, lalu 58 − 26 = 32. Cara 2 (jumlah dipinjam dulu): 42 + 26 = 68, lalu 100 − 68 = 32 buku. Latihan: Bus berisi 42 penumpang; turun 17 orang di halte A, lalu naik 12 orang di halte B. Berapa penumpang sekarang? Kunci: 42 − 17 = 25; 25 + 12 = 37 penumpang.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas urutan tambah dan kurang; aturan prioritas kali/bagi dibahas di Buku 05.</p>
   <h4>Keterkaitan</h4>
@@ -2131,7 +2131,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat kondisi awal, kelompokkan atau urutkan kejadian tambah dan kurang, hitung bersusun di setiap langkah, verifikasi dengan uji balik, lalu tulis kesimpulan bersatuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Panitia mencetak 350 tiket. Terjual 165 tiket di hari pertama dan 128 tiket di hari kedua. Sisa tiket = 350 − (165 + 128) = 350 − 293 = 57 tiket. Latihan: Tabungan Rini Rp125.000. Ia menabung Rp45.000, lalu membeli tas Rp85.000. Berapa sisa tabungan Rini? Kunci: 125.000 + 45.000 = 170.000; 170.000 − 85.000 = Rp85.000.</p>
+  <p>Contoh: Panitia mencetak 350 tiket. Terjual 165 tiket di hari pertama dan 128 tiket di hari kedua. Sisa tiket = 350 − (165 + 128) = 350 − 293 = 57 tiket. Latihan: Rini memiliki 125 perangko, mendapat tambahan 45 perangko, lalu memberikan 85 perangko kepada adiknya. Berapa sisa perangko Rini? Kunci: 125 + 45 = 170; 170 − 85 = 85 perangko.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menutup soal cerita dua langkah umum; fokus khusus pada uang dan struk belanja dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -2285,7 +2285,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa baris kedua dari penulisan bersusun: pastikan digit paling kanan selalu lurus di bawah digit paling kanan baris pertama. Susun ulang rata kanan bila melenceng, lalu hitung ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Siswa menulis 134 + 25 = 384 karena menaruh 25 di bawah 13 (rata kiri). Perbaikan: luruskan 5 di bawah 4 dan 2 di bawah 3, sehingga 134 + 25 = 159. Latihan: Perbaiki kesalahan penjajaran pada 248 − 32 = 216 atau 248 − 32 yang ditulis rata kiri menghasilkan 128? Tepatnya: siswa menulis 248 − 32 dengan 32 di bawah 24; perbaiki dan hitung hasil benarnya. Kunci: Luruskan 2 di bawah 8 dan 3 di bawah 4, sehingga 248 − 32 = 216.</p>
+  <p>Contoh: Siswa menulis 134 + 25 = 384 karena menaruh 25 di bawah 13 (rata kiri). Perbaikan: luruskan 5 di bawah 4 dan 2 di bawah 3, sehingga 134 + 25 = 159. Latihan: Siswa menulis 568 − 24 dengan angka 24 rata kiri di bawah 56 sehingga memperoleh 328. Jelaskan letak kesalahannya dan hitung hasil benarnya. Kunci: 24 seharusnya lurus di bawah 68 (rata kanan), bukan terbaca sebagai 240; hasil benarnya 568 − 24 = 544.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini fokus pada penjajaran bilangan cacah tanpa koma desimal; penjajaran desimal dibahas pada buku pecahan/desimal.</p>
   <h4>Keterkaitan</h4>
