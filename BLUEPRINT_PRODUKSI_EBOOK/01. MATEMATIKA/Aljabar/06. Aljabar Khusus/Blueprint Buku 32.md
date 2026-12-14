@@ -1,7 +1,7 @@
 <h1>Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital</h1>
 <h2>Daftar Bab Buku 32</h2>
 <details><summary><h2>Bab 1: Aljabar Boolean sebagai struktur</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas aljabar Boolean sebagai struktur aljabar dengan operasi irisan logis, gabungan logis, komplemen, serta unsur terkecil 0 dan terbesar 1. Kisi umum dibahas pada Buku 33, sedangkan pembuktian logika, ekuivalensi proposisi, bentuk normal, dan fungsi Boolean dibahas dalam cabang Logika Matematika Buku 06–07.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aljabar Boolean sebagai struktur aljabar dengan operasi irisan logis, gabungan logis, komplemen, serta unsur terkecil 0 dan terbesar 1. Kisi umum dibahas pada Buku 33, sedangkan pembuktian logika, ekuivalensi proposisi, bentuk normal, dan fungsi Boolean dibahas dalam cabang Logika Matematika Buku 06–07. Daftar pustaka inti: B. A. Davey &amp; H. A. Priestley, <em>Introduction to Lattices and Order</em>, ed. ke-2 (Cambridge Univ. Press, 2002); S. Givant &amp; P. Halmos, <em>Introduction to Boolean Algebras</em> (Springer, 2009); M. M. Mano &amp; M. D. Ciletti, <em>Digital Design</em>, ed. ke-5 (Pearson, 2013).</p>
 <details><summary><h3>A. Data struktur Boolean</h3></summary>
 <p><strong>Catatan:</strong> Himpunan kuasa P({1, 2}) memberi contoh terbatas tentang himpunan pembawa, operasi, dan konstanta aljabar Boolean. Contoh ini membantu mengenali struktur, tetapi bukan bukti bagi semua aljabar Boolean.</p>
 <p><strong>Brief:</strong></p>
@@ -359,22 +359,22 @@
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 4; Davey &amp; Priestley (2002) Bab 1, Bab 4.</p>
 </details>
 <details><summary><h3>D. Ketaksamaan dual</h3></summary>
-<p><strong>Catatan:</strong> Komplemen membalik arah keterurutan: jika a≤b, maka b′≤a′. Pada kisi himpunan, hal ini tampak sebagai pembalikan inklusi ketika diambil komplemen relatif terhadap semesta yang sama.</p>
+<p><strong>Catatan:</strong> Prinsip dualitas membalik arah ketaksamaan dengan menukar operasi ∧ dan ∨ serta menukar konstanta 0 dan 1. Pada aljabar dual Bᵒᵖ, setiap pertidaksamaan x ≤ y berubah menjadi x ≥ y, sehingga ketaksamaan dasar seperti a ∧ b ≤ a langsung melahirkan dualnya a ∨ b ≥ a.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa a≤b mengakibatkan b′≤a′. Pembaca juga dapat memeriksa kesimpulan tersebut dengan menghitung komplemen himpunan.</p>
+<p>Pembaca dapat menurunkan ketaksamaan dual dari suatu ketaksamaan Boolean melalui pertukaran operasi ∧ dan ∨ serta pembalikan relasi urutan. Pembaca juga dapat memverifikasi pasangan ketaksamaan dual tersebut pada model himpunan kuasa.</p>
 <h4>Poin bahasan</h4>
-<p>• Membalik arah ketaksamaan; • komplemen relatif; • pemeriksaan dengan inklusi; • penggunaan involusi.</p>
+<p>• Pertukaran ∧ dan ∨ pada ketaksamaan; • pembalikan arah ≤ menjadi ≥ dalam Bᵒᵖ; • pasangan dual batas bawah a ∧ b ≤ a dan batas atas a ≤ a ∨ b; • dualitas sifat monoton.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Urutan kisi Boolean ditulis a≤b, dan untuk himpunan urutan ini berarti A⊆B. Komplemen Aᶜ selalu diambil terhadap semesta U yang ditetapkan.</p>
+<p>Dalam aljabar Boolean B, relasi x ≤ y setara dengan x ∧ y = x dan x ∨ y = y. Pernyataan dual diperoleh dengan mengganti ∧ ↔ ∨, 0 ↔ 1, dan ≤ ↔ ≥.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Nyatakan a≤b sebagai a∧b=a. Langkah 2: Gunakan hukum De Morgan atau sifat komplemen untuk memperoleh b′≤a′. Langkah 3: Terapkan komplemen sekali lagi untuk mendapatkan arah balik dan memastikan pembalikan urutan.</p>
+<p>Langkah 1: Ambil ketaksamaan yang sah di semua aljabar Boolean, misalnya a ∧ b ≤ a. Langkah 2: Tukar setiap ∧ dengan ∨ dan balik arah ≤ menjadi ≥ untuk memperoleh a ∨ b ≥ a. Langkah 3: Uji kedua ketaksamaan pada pasangan himpunan atau elemen konkret.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: pada U={1,2,3}, A={1}⊆B={1,2}; maka Bᶜ={3}⊆Aᶜ={2,3}. Latihan: untuk U={1,2}, A={2} dan B=U, tentukan komplemen serta inklusinya (Kunci: Bᶜ=∅⊆Aᶜ={1}).</p>
+<p>Contoh terhitung: pada U={1,2,3}, ambil A={1,2} dan B={2,3}; ketaksamaan asal memberi A∩B={2}⊆{1,2}=A, sedangkan dualnya memberi A∪B={1,2,3}⊇{1,2}=A. Latihan: tuliskan dual dari ketaksamaan jika a ≤ b maka a ∧ c ≤ b ∧ c (Kunci: jika a ≥ b maka a ∨ c ≥ b ∨ c, atau dengan menjaga ≤: jika a ≤ b maka a ∨ c ≤ b ∨ c).</p>
 <h4>Batas Cakupan</h4>
-<p>Komplemen yang dibandingkan harus berasal dari aljabar Boolean yang sama atau dari semesta himpunan yang sama. Tanpa syarat tersebut, pernyataan pembalikan urutan tidak dapat langsung digunakan.</p>
+<p>Subbab ini hanya membahas dualitas ketaksamaan melalui pertukaran operasi dan relasi urutan, bukan pembalikan urutan oleh komplemen (a ≤ b ⇔ b′ ≤ a′) yang telah dibahas pada Bab 3C.</p>
 <h4>Keterkaitan</h4>
-<p>Anti-isomorfisme oleh komplemen pada subbab sebelumnya menjelaskan pembalikan urutan secara struktural. Subbab berikutnya memakai prinsip dualitas untuk mengaudit pembuktian identitas.</p>
+<p>Anti-isomorfisme menuju Bᵒᵖ pada subbab sebelumnya menjadi dasar pembalikan tanda urutan di sini. Subbab berikutnya memakai prinsip dualitas ini untuk mengaudit pembuktian identitas.</p>
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 4; Davey &amp; Priestley (2002) Bab 1, Bab 4.</p>
 </details>
 <details><summary><h3>E. Audit argumen dual</h3></summary>
@@ -696,16 +696,16 @@
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 9; Davey &amp; Priestley (2002) Bab 2, Bab 4.</p>
 </details></details>
 <details><summary><h2>Bab 8: Ideal Boolean</h2></summary>
-<p><strong>Catatan:</strong> Ideal Boolean adalah himpunan tak kosong yang tertutup ke bawah dan terhadap hasil kali gabungan berhingga. Bab ini membahas ideal utama, gabungan ideal yang dibangkitkan, irisan ideal, ketidaktertutupan terhadap komplemen, serta prapeta ideal oleh homomorfisme.</p>
+<p><strong>Catatan:</strong> Ideal Boolean adalah himpunan tak kosong yang tertutup ke bawah dan terhadap gabungan berhingga. Bab ini membahas ideal utama, gabungan ideal yang dibangkitkan, irisan ideal, ketidaktertutupan terhadap komplemen, serta prapeta ideal oleh homomorfisme.</p>
 <details><summary><h3>A. Membuktikan ideal utama</h3></summary>
 <p><strong>Catatan:</strong> Untuk a dalam aljabar Boolean B, ideal utama ↓a berisi semua x dengan x ≤ a. Contoh pada himpunan kuasa P({1, 2}) membantu memeriksa definisi, tetapi pembuktian berlaku bagi setiap a.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan bahwa ↓a merupakan ideal dan a adalah pembangkitnya. Bukti memeriksa ketertutupan ke bawah serta hasil kali gabungan.</p>
+<p>Menunjukkan bahwa ↓a merupakan ideal dan a adalah pembangkitnya. Bukti memeriksa ketertutupan ke bawah serta gabungan.</p>
 <h4>Poin bahasan</h4>
-<p>Ketertutupan ke bawah; ketertutupan terhadap hasil kali gabungan; pembangkit ideal utama.</p>
+<p>Ketertutupan ke bawah; ketertutupan terhadap gabungan; pembangkit ideal utama.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ideal adalah himpunan tak kosong yang tertutup ke bawah dan terhadap hasil kali gabungan berhingga. Notasi ↓a = {x ∈ B : x ≤ a}; unsur a disebut pembangkit ideal tersebut.</p>
+<p>Ideal adalah himpunan tak kosong yang tertutup ke bawah dan terhadap gabungan berhingga. Notasi ↓a = {x ∈ B : x ≤ a}; unsur a disebut pembangkit ideal tersebut.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Karena 0 ≤ a, maka 0 ∈ ↓a. Langkah 2: Jika y ≤ x dan x ≤ a, maka y ≤ a. Langkah 3: Jika x, y ≤ a, sifat batas atas terkecil memberi x ∨ y ≤ a, sehingga x ∨ y ∈ ↓a.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -713,16 +713,16 @@
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan berlaku pada aljabar Boolean, dengan urutan parsial yang ditentukan oleh kisi. Contoh hingga hanya menggambarkan definisi dan bukan pengganti bukti umum.</p>
 <h4>Keterkaitan</h4>
-<p>Bekal ini digunakan pada subbab B untuk membangun ideal yang memuat dua ideal tertentu. Pada subbab berikutnya, hasil kali gabungan unsur-unsur ideal menggantikan gabungan himpunan biasa.</p>
+<p>Bekal ini digunakan pada subbab B untuk membangun ideal yang memuat dua ideal tertentu. Pada subbab berikutnya, gabungan unsur-unsur ideal menggantikan gabungan himpunan biasa.</p>
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 17–18; Davey &amp; Priestley (2002) Bab 6.</p>
 </details>
 <details><summary><h3>B. Jumlah ideal yang dibangkitkan</h3></summary>
-<p><strong>Catatan:</strong> Gabungan dua ideal belum tentu merupakan ideal, sebab gabungan itu mungkin tidak memuat hasil kali gabungan anggotanya. Jumlah ideal yang dibangkitkan adalah ideal terkecil yang memuat keduanya.</p>
+<p><strong>Catatan:</strong> Gabungan dua ideal belum tentu merupakan ideal, sebab gabungan itu mungkin tidak memuat gabungan anggotanya. Jumlah ideal yang dibangkitkan adalah ideal terkecil yang memuat keduanya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merumuskan jumlah dua ideal dan membuktikan bahwa rumus itu menghasilkan ideal terkecil yang memuat kedua ideal. Bedakan hasil ini dari gabungan himpunan biasa.</p>
 <h4>Poin bahasan</h4>
-<p>Hasil kali gabungan berhingga; ketertutupan ke bawah; sifat terkecil; kegagalan gabungan biasa.</p>
+<p>Gabungan berhingga; ketertutupan ke bawah; sifat terkecil; kegagalan gabungan biasa.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk ideal I dan J, jumlahnya ialah I ∨ J = {x ∈ B : x ≤ i ∨ j untuk suatu i ∈ I dan j ∈ J}. Karena ideal memuat 0, rumus ini mencakup setiap unsur I maupun J.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -730,7 +730,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1, 2}), ambil I = ↓{1} dan J = ↓{2}; gabungannya tidak memuat {1, 2}, tetapi I ∨ J = P({1, 2}) karena {1} ∨ {2} = {1, 2}. Latihan: Tentukan I ∨ J jika I = ↓∅ dan J = ↓{1}. (Kunci: ↓{1}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus ini membahas jumlah dua ideal; jumlah keluarga ideal yang lebih besar memerlukan hasil kali gabungan berhingga dari unsur-unsur keluarga. Gabungan biasa tidak dapat menggantikan ideal yang dibangkitkan.</p>
+<p>Rumus ini membahas jumlah dua ideal; jumlah keluarga ideal yang lebih besar memerlukan gabungan berhingga dari unsur-unsur keluarga. Gabungan biasa tidak dapat menggantikan ideal yang dibangkitkan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menyediakan ketertutupan ideal utama yang dipakai dalam konstruksi ini. Subbab C membahas operasi kebalikannya, yaitu irisan, yang langsung mempertahankan syarat-syarat ideal.</p>
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 17–18; Davey &amp; Priestley (2002) Bab 6.</p>
@@ -739,7 +739,7 @@
 <p><strong>Catatan:</strong> Irisan sebarang keluarga ideal tetap merupakan ideal, sebab setiap syarat ketertutupan berlaku di setiap anggota keluarga. Irisan kosong ditetapkan sama dengan B, ideal terbesar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Memeriksa bahwa irisan ideal memuat 0 dan tertutup ke bawah serta terhadap hasil kali gabungan. Memahami pula peran irisan kosong.</p>
+<p>Memeriksa bahwa irisan ideal memuat 0 dan tertutup ke bawah serta terhadap gabungan. Memahami pula peran irisan kosong.</p>
 <h4>Poin bahasan</h4>
 <p>Irisan keluarga ideal; pemeriksaan dua syarat ketertutupan; ideal terbesar; kasus aljabar hingga.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -755,16 +755,16 @@
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 17–18; Davey &amp; Priestley (2002) Bab 6.</p>
 </details>
 <details><summary><h3>D. Ideal tidak tertutup terhadap komplemen</h3></summary>
-<p><strong>Catatan:</strong> Ideal sejati tidak dapat tertutup terhadap komplemen. Jika suatu unsur dan komplemennya sama-sama berada dalam ideal, hasil kali gabungannya adalah 1, sehingga ideal itu menjadi seluruh aljabar.</p>
+<p><strong>Catatan:</strong> Ideal sejati tidak dapat tertutup terhadap komplemen. Jika suatu unsur dan komplemennya sama-sama berada dalam ideal, gabungannya adalah 1, sehingga ideal itu menjadi seluruh aljabar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membuktikan bahwa ideal sejati tidak memuat pasangan unsur yang saling berkomplemen. Mengenali alasan syarat ketertutupan terhadap komplemen bertentangan dengan kesajatian ideal.</p>
 <h4>Poin bahasan</h4>
-<p>Komplemen a′; identitas a ∨ a′ = 1; ketertutupan hasil kali gabungan; ideal sejati.</p>
+<p>Komplemen a′; identitas a ∨ a′ = 1; ketertutupan gabungan; ideal sejati.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Ideal I disebut sejati jika I ≠ B, atau secara setara jika 1 ∉ I. Komplemen unsur a ditulis a′, dengan a ∨ a′ = 1 dan a ∧ a′ = 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Andaikan a dan a′ berada dalam I. Langkah 2: Ketertutupan terhadap hasil kali gabungan memberi a ∨ a′ = 1 ∈ I. Langkah 3: Karena setiap x ∈ B memenuhi x ≤ 1, ketertutupan ke bawah memberi I = B, bertentangan dengan kesajatian.</p>
+<p>Langkah 1: Andaikan a dan a′ berada dalam I. Langkah 2: Ketertutupan terhadap gabungan memberi a ∨ a′ = 1 ∈ I. Langkah 3: Karena setiap x ∈ B memenuhi x ≤ 1, ketertutupan ke bawah memberi I = B, bertentangan dengan kesajatian.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1, 2}), I = ↓{1} tidak memuat komplemen {2} dari {1}, sebab {2} ∉ I. Latihan: Jika 0 ∈ I dan 1 ∈ I, apa kesimpulannya? (Kunci: I = B karena setiap unsur ≤ 1.)</p>
 <h4>Batas Cakupan</h4>
@@ -774,16 +774,16 @@
 <p><strong>Sumber:</strong> Givant &amp; Halmos (2009) Bab 17–18; Davey &amp; Priestley (2002) Bab 6.</p>
 </details>
 <details><summary><h3>E. Prapeta ideal</h3></summary>
-<p><strong>Catatan:</strong> Homomorfisme aljabar Boolean mempertahankan urutan dan hasil kali gabungan. Karena itu, prapeta suatu ideal merupakan ideal; jika homomorfisme mempertahankan 1, prapeta ideal sejati juga sejati.</p>
+<p><strong>Catatan:</strong> Homomorfisme aljabar Boolean mempertahankan urutan dan gabungan. Karena itu, prapeta suatu ideal merupakan ideal; jika homomorfisme mempertahankan 1, prapeta ideal sejati juga sejati.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membuktikan bahwa prapeta ideal di bawah homomorfisme merupakan ideal. Menjelaskan syarat yang menjamin prapeta ideal sejati tetap sejati.</p>
 <h4>Poin bahasan</h4>
-<p>Prapeta; pelestarian urutan; pelestarian hasil kali gabungan; homomorfisme yang mempertahankan 1; inti.</p>
+<p>Prapeta; pelestarian urutan; pelestarian gabungan; homomorfisme yang mempertahankan 1; inti.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk homomorfisme f: B → C dan ideal J ⊆ C, prapeta f⁻¹(J) = {x ∈ B : f(x) ∈ J}. Inti f adalah prapeta ideal {0}, yaitu ker f = f⁻¹({0}).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Karena f(0) = 0 ∈ J, prapeta memuat 0. Langkah 2: Jika x ≤ y dan y ∈ f⁻¹(J), maka f(x) ≤ f(y) ∈ J, sehingga f(x) ∈ J. Langkah 3: Jika x, y ∈ f⁻¹(J), maka f(x ∨ y) = f(x) ∨ f(y) ∈ J; jadi prapeta tertutup terhadap hasil kali gabungan.</p>
+<p>Langkah 1: Karena f(0) = 0 ∈ J, prapeta memuat 0. Langkah 2: Jika x ≤ y dan y ∈ f⁻¹(J), maka f(x) ≤ f(y) ∈ J, sehingga f(x) ∈ J. Langkah 3: Jika x, y ∈ f⁻¹(J), maka f(x ∨ y) = f(x) ∨ f(y) ∈ J; jadi prapeta tertutup terhadap gabungan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk homomorfisme identitas pada P({1, 2}) dan J = ↓{1}, prapeta J adalah ↓{1}. Latihan: Jika f mempertahankan 1 dan J sejati, buktikan f⁻¹(J) sejati. (Kunci: f(1) = 1 ∉ J, maka 1 ∉ f⁻¹(J).)</p>
 <h4>Batas Cakupan</h4>
@@ -805,7 +805,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Selisih simetris didefinisikan sebagai a△b=(a∧b′)∨(a′∧b). Untuk ideal I, tulis a~ᵢb jika dan hanya jika a△b∈I.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan a△a=0 dan simetri selisih simetris. Langkah 2: Buktikan a△c≤(a△b)∨(b△c) dengan memisahkan kasus menurut b dan b′. Langkah 3: Jika a△b,b△c∈I, gunakan ketertutupan ideal terhadap hasil kali dan elemen yang lebih kecil untuk memperoleh a△c∈I.</p>
+<p>Langkah 1: Gunakan a△a=0 dan simetri selisih simetris. Langkah 2: Buktikan a△c≤(a△b)∨(b△c) dengan memisahkan kasus menurut b dan b′. Langkah 3: Jika a△b,b△c∈I, gunakan ketertutupan ideal terhadap gabungan (∨) dan elemen yang lebih kecil untuk memperoleh a△c∈I.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk himpunan A={1,2} dan B={2,3}, A△B={1,3}, sehingga A△B=B△A dan A△A=∅. Latihan: Jika a△b,b△c∈I, simpulkan a~ᵢc. (Kunci: a△c≤(a△b)∨(b△c)∈I, maka a△c∈I.)</p>
 <h4>Batas Cakupan</h4>
@@ -1212,7 +1212,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat menghitung ukuran interval di bawah a dan menjelaskan kaitannya dengan ideal utama. Pembaca juga dapat menggunakan top relatif a, bukan menganggap top interval selalu 1.</p>
 <h4>Poin bahasan</h4>
-<p>• Menghitung atom a′ dengan a′ ≤ a; • mengenali interval sebagai himpunan bagian atom tersebut; • menentukan ukuran ideal utama.</p>
+<p>• Menghitung atom u dengan u ≤ a; • mengenali interval sebagai himpunan bagian atom tersebut; • menentukan ukuran ideal utama.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Tulis At(a) = {u ∈ At(B) : u ≤ a} dan r = ∣At(a)∣. Interval ↓a = {b ∈ B : b ≤ a} memiliki top a, sedangkan ideal utama yang dibangkitkan oleh a terdiri atas unsur-unsur b dengan b ≤ a.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1414,7 +1414,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Nyatakan a sebagai gabungan atom-atom di bawahnya. Langkah 2: Ganti setiap atom p dengan σ(p) untuk memperoleh f(a). Langkah 3: Gunakan kebijektifan σ untuk memastikan gabungan, irisan, dan komplemen dipertahankan, sehingga f automorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam P({a,b}), pertukaran a dan b mengirim {a} ke {b}, {b} ke {a}, dan {a,b} ke dirinya sendiri. Latihan: Ke mana {a,c} dipetakan jika σ menukar a dan b serta menetapkan c? (Kunci: {b,c}.)</p>
+<p>Dalam P({a,b}), pertukaran a dan b mengirim {a} ke {b}, {b} ke {a}, dan {a,b} ke dirinya sendiri. Latihan: Pada P({a, b, c}), ke mana {a, c} dipetakan jika σ menukar a dan b serta menetapkan c? (Kunci: {b, c}.)</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi ini menggunakan representasi unsur sebagai gabungan atom, yang berlaku bagi aljabar Boolean terhingga. Untuk aljabar tanpa atom, langkah tersebut tidak dapat diterapkan begitu saja.</p>
 <h4>Keterkaitan</h4>
@@ -1787,22 +1787,22 @@
 <p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 2–3; Givant &amp; Halmos (2009) Bab 1–2.</p>
 </details>
 <details><summary><h3>E. Kesalahan pengawatan tertukar</h3></summary>
-<p><strong>Catatan:</strong> Menukar pengawatan seri dan paralel dapat mengubah fungsi, meskipun kedua susunan memakai masukan yang sama. Masukan (1, 0) menjadi saksi sederhana untuk membedakan hasil kali dan gabungan.</p>
+<p><strong>Catatan:</strong> Menukar pengawatan konstruksi gerbang NAND untuk AND dan OR menghasilkan fungsi keluaran yang berbeda meskipun memakai masukan yang sama. Masukan (1, 0) menjadi saksi sederhana untuk membedakan rangkaian N(N(a, b), N(a, b)) dan N(N(a, a), N(b, b)).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan dengan satu masukan bahwa pengawatan seri dan paralel yang tertukar tidak menghasilkan fungsi yang sama.</p>
+<p>Pembaca dapat menunjukkan dengan satu masukan bahwa pengawatan gerbang NAND untuk AND dan OR yang tertukar tidak menghasilkan fungsi yang sama.</p>
 <h4>Poin bahasan</h4>
-<p>Hitung hasil kali dan gabungan pada masukan yang sama; bandingkan keluaran; gunakan perbedaan itu untuk menguji kesetaraan fungsi.</p>
+<p>Evaluasi N(N(a, b), N(a, b)) dan N(N(a, a), N(b, b)) pada masukan yang sama; bandingkan keluaran; gunakan perbedaan itu untuk menguji kesetaraan fungsi NAND.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam contoh, susunan seri mewakili a ∧ b dan susunan paralel mewakili a ∨ b. Keluaran berbeda pada satu pasangan masukan sudah cukup untuk membuktikan bahwa kedua fungsi tidak setara.</p>
+<p>Gerbang NAND ditulis N(x, y) = (x ∧ y)′. Susunan N(N(a, b), N(a, b)) mewujudkan a ∧ b, sedangkan susunan N(N(a, a), N(b, b)) mewujudkan a ∨ b; keluaran berbeda pada satu pasangan masukan cukup membuktikan keduanya tidak setara.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pilih masukan a = 1 dan b = 0. Langkah 2: Hitung keluaran seri, yaitu 1 ∧ 0 = 0. Langkah 3: Hitung keluaran paralel, yaitu 1 ∨ 0 = 1, lalu nyatakan bahwa hasilnya berbeda.</p>
+<p>Langkah 1: Pilih masukan a = 1 dan b = 0. Langkah 2: Hitung keluaran AND-NAND, yaitu N(N(1, 0), N(1, 0)) = N(1, 1) = 0. Langkah 3: Hitung keluaran OR-NAND, yaitu N(N(1, 1), N(0, 0)) = N(0, 1) = 1, lalu nyatakan bahwa kedua pengawatan tidak setara.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada masukan (1, 0), susunan seri menghasilkan 0, sedangkan susunan paralel menghasilkan 1; karena 0 ≠ 1, pengawatan tertukar mengubah fungsi. Latihan: Bandingkan a ∧ b dan a ∨ b pada (0, 1). (Kunci: 0 dan 1, sehingga keduanya tidak setara.)</p>
+<p>Contoh: Pada masukan (1, 0), pengawatan N(N(1, 0), N(1, 0)) menghasilkan 0, sedangkan pengawatan N(N(1, 1), N(0, 0)) menghasilkan 1; karena 0 ≠ 1, pengawatan NAND yang tertukar mengubah fungsi. Latihan: Bandingkan kedua pengawatan NAND tersebut pada masukan (0, 1). (Kunci: N(N(0, 1), N(0, 1)) = 0 dan N(N(0, 0), N(1, 1)) = 1, sehingga keduanya tidak setara.)</p>
 <h4>Batas Cakupan</h4>
-<p>Satu masukan pembeda cukup untuk menyangkal kesetaraan dua fungsi, tetapi tidak cukup untuk membuktikan kesetaraan. Pembahasan ini tidak mencakup tata letak fisik rangkaian.</p>
+<p>Satu masukan pembeda cukup untuk menyangkal kesetaraan dua rangkaian NAND, tetapi tidak cukup untuk membuktikan kesetaraan pada seluruh kombinasi masukan. Pembahasan ini tidak mencakup tata letak fisik rangkaian.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan ini menegaskan bahwa penggantian suatu bagian rangkaian harus mempertahankan fungsi keluarannya. Konstruksi NAND pada subbab sebelumnya dinilai berdasarkan fungsi, bukan hanya bentuk atau jumlah gerbang.</p>
+<p>Pemeriksaan ini menegaskan bahwa penggantian suatu blok gerbang NAND harus mempertahankan fungsi keluarannya. Konstruksi NAND pada subbab sebelumnya dinilai berdasarkan kesetaraan fungsi, bukan sekadar kemiripan bentuk atau jumlah gerbang.</p>
 <p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 2–3; Givant &amp; Halmos (2009) Bab 1–2.</p>
 </details>
 </details>
@@ -1825,7 +1825,7 @@
 <p>Hasil hanya menyatakan perilaku logis multiplekser ideal untuk nilai Boolean. Tidak dibahas waktu tunda, perubahan masukan, atau kemungkinan bahaya pada perangkat fisik.</p>
 <h4>Keterkaitan</h4>
 <p>Bekal ini digunakan pada subbab B untuk membuktikan bahwa kedua cabang tidak aktif bersamaan, dan pada subbab berikutnya untuk menguji masukan data yang sama atau saling berkomplemen. Fokusnya adalah evaluasi fungsi, bukan rancangan rangkaian tertentu.</p>
-<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 9.</p></details>
+<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 1–2 (hukum distributif dan komplemen).</p></details>
 <details><summary><h3>B. Cabang saling lepas</h3></summary>
 <p><strong>Catatan:</strong> Dua suku pada rumus multiplekser mewakili cabang yang dikendalikan oleh s dan s′. Karena suatu nilai Boolean tidak dapat sekaligus bernilai 1 bersama komplemennya, kedua cabang tidak mungkin aktif serentak dalam model aljabar.</p>
 <p><strong>Brief:</strong></p>
@@ -1843,7 +1843,7 @@
 <p>Pembuktian menggunakan hukum komplemen dalam aljabar Boolean dan tidak memodelkan perubahan nilai selama perpindahan selektor. Bahaya pensaklaran memerlukan analisis rangkaian dan waktu yang berbeda.</p>
 <h4>Keterkaitan</h4>
 <p>Identitas ini memperjelas cara kerja dua cabang yang diperkenalkan pada subbab A. Pada subbab C, pembaca menggunakan hukum Boolean yang sama untuk menyederhanakan multiplekser ketika kedua masukan datanya sama.</p>
-<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 9.</p></details>
+<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 1–2 (hukum distributif dan komplemen).</p></details>
 <details><summary><h3>C. Multiplekser dengan data sama</h3></summary>
 <p><strong>Catatan:</strong> Jika kedua masukan data sama, nilai selektor tidak memengaruhi keluaran. Secara aljabar, identitas ini diperoleh dengan memfaktorkan data dan menggunakan hukum s ∨ s′ = 1.</p>
 <p><strong>Brief:</strong></p>
@@ -1861,7 +1861,7 @@
 <p>Kesetaraan berlaku ketika kedua masukan data benar-benar sama dan rangkaian dipandang sebagai fungsi ideal. Kesetaraan fungsi tidak mengharuskan susunan gerbang atau sambungan internal rangkaian sama.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menjelaskan pemilihan data untuk setiap nilai selektor, sedangkan subbab B menunjukkan kedua cabang saling lepas. Identitas ini menggunakan hukum komplemen untuk menyederhanakan keseluruhan keluaran dan menjadi contoh penggantian blok setara pada subbab E.</p>
-<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 9.</p></details>
+<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 1–2 (hukum distributif dan komplemen).</p></details>
 <details><summary><h3>D. Multiplekser dengan data saling berkomplemen</h3></summary>
 <p><strong>Catatan:</strong> Jika masukan kedua merupakan komplemen masukan pertama, keluaran ditentukan oleh gabungan nilai selektor dan data pertama. Hubungan khusus ini merupakan penyederhanaan fungsi, bukan pembahasan lengkap semua fungsi Boolean.</p>
 <p><strong>Brief:</strong></p>
@@ -1879,7 +1879,7 @@
 <p>Kesimpulan berlaku untuk hubungan khusus b = a′ dan masukan Boolean. Tidak dibahas klasifikasi lengkap fungsi Boolean atau realisasi rangkaian alternatif.</p>
 <h4>Keterkaitan</h4>
 <p>Evaluasi selektor dari subbab A tetap menjadi dasar, sementara subbab B menjelaskan mengapa hanya satu cabang berkontribusi pada setiap evaluasi. Contoh ini juga menunjukkan bahwa perubahan hubungan antarmasukan data mengubah fungsi yang dihasilkan.</p>
-<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 9.</p></details>
+<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 1–2 (hukum distributif dan komplemen).</p></details>
 <details><summary><h3>E. Komposisi blok rangkaian</h3></summary>
 <p><strong>Catatan:</strong> Blok rangkaian dapat diganti dengan blok lain yang menghasilkan keluaran antarmuka sama untuk setiap masukan. Kesetaraan fungsi ini menjaga keluaran rangkaian yang lebih besar, meskipun susunan internal kedua blok berbeda.</p>
 <p><strong>Brief:</strong></p>
@@ -1897,7 +1897,7 @@
 <p>Argumen ini berlaku untuk rangkaian kombinatorial ideal dan penggantian yang mempertahankan fungsi antarmuka. Kesamaan fungsi tidak menyatakan kesamaan rancangan internal, biaya, waktu tunda, atau sifat fisik lainnya.</p>
 <h4>Keterkaitan</h4>
 <p>Identitas pada subbab C memberi contoh blok yang dapat disederhanakan, sedangkan subbab D menunjukkan evaluasi fungsi dengan data saling berkomplemen. Prinsip penggantian blok menjadi dasar untuk membandingkan realisasi rangkaian yang berbeda berdasarkan keluarannya.</p>
-<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 9.</p></details>
+<p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 4; Givant &amp; Halmos (2009) Bab 1–2 (hukum distributif dan komplemen).</p></details>
 </details>
 <details><summary><h2>Bab 21: Struktur Boolean dan pensaklaran</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memisahkan klasifikasi aljabar Boolean terhingga, perilaku kuosien dan homomorfisme, serta model rangkaian dua nilai. Klasifikasi atom dibahas untuk aljabar Boolean terhingga tak trivial; rangkaian diperlakukan sebagai model ideal, tanpa optimasi fisik, bentuk normal, teori model, atau dualitas Stone untuk kasus tak terhingga. Daftar pustaka inti: B. A. Davey &amp; H. A. Priestley, <em>Introduction to Lattices and Order</em>, ed. ke-2 (Cambridge Univ. Press, 2002); S. Givant &amp; P. Halmos, <em>Introduction to Boolean Algebras</em> (Springer, 2009); M. M. Mano &amp; M. D. Ciletti, <em>Digital Design</em>, ed. ke-5 (Pearson, 2013).</p>
@@ -1946,7 +1946,7 @@
 <p><strong>Catatan:</strong> Prapeta mempertahankan operasi himpunan kuasa dan membalik arah pemetaan. Pemetaan surjektif dari himpunan 4 unsur ke 3 unsur menghasilkan homomorfisme injektif dengan citra beranggota 8 di dalam aljabar beranggota 16.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membentuk homomorfisme prapeta dari fungsi 4-ke-3 unsur dan menguji keobjektifannya.</p>
+<p>Pembaca dapat membentuk homomorfisme prapeta dari fungsi 4-ke-3 unsur dan menguji sifat injektif dan surjektifnya.</p>
 <h4>Poin bahasan</h4>
 <p>Gunakan u:{s, t, u₀, v}→{1, 2, 3} dengan u(s)=u(t)=1, u(u₀)=2, dan u(v)=3. Homomorfisme terkait memetakan X ⊆ {1, 2, 3} ke u⁻¹(X) ⊆ {s, t, u₀, v}.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1966,19 +1966,19 @@
 <p><strong>Catatan:</strong> Tabel kebenaran memverifikasi fungsi logika majemuk yang memadukan gerbang NAND dan multiplekser 2-ke-1 tanpa mengklaim minimalitas jumlah gerbang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengevaluasi rangkaian majemuk F(s, a, b) = M(s, NAND(a, b), a′) dan memverifikasi tabel kebenarannya pada model dua nilai.</p>
+<p>Pembaca dapat mengevaluasi rangkaian majemuk F(s, a, b) = M(s, a′, NAND(a, b)) dan memverifikasi tabel kebenarannya pada model dua nilai.</p>
 <h4>Poin bahasan</h4>
-<p>Kombinasi gerbang NAND(a, b) = (a ∧ b)′ dan komplemen a′ sebagai dua masukan data pada multiplekser M(s, d₀, d₁).</p>
+<p>Kombinasi komplemen a′ dan gerbang NAND(a, b) = (a ∧ b)′ sebagai dua masukan data pada multiplekser M(s, d₁, d₀).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Nilai masukan dan keluaran berada dalam {0, 1}. M(s, d₀, d₁) = (s′ ∧ d₀) ∨ (s ∧ d₁), sehingga untuk s=0 keluarannya d₀ = NAND(a, b) dan untuk s=1 keluarannya d₁ = a′.</p>
+<p>Nilai masukan dan keluaran berada dalam {0, 1}. Mengikuti konvensi Bab 20, M(s, d₁, d₀) = (s ∧ d₁) ∨ (s′ ∧ d₀), sehingga untuk s = 1 keluarannya d₁ = a′ dan untuk s = 0 keluarannya d₀ = NAND(a, b).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung d₀ = NAND(a, b) dan d₁ = a′ untuk pasangan (a, b). Langkah 2: Pilih d₀ jika s = 0 atau d₁ jika s = 1. Langkah 3: Verifikasi bahwa pada (a, b) = (1, 1), F(0, 1, 1) = NAND(1, 1) = 0 dan F(1, 1, 1) = 1′ = 0, serta AND(1, 1) = NAND(NAND(1, 1), NAND(1, 1)) = NAND(0, 0) = 1.</p>
+<p>Langkah 1: Hitung d₁ = a′ dan d₀ = NAND(a, b) untuk pasangan (a, b). Langkah 2: Pilih d₁ jika s = 1 atau d₀ jika s = 0. Langkah 3: Verifikasi bahwa pada (a, b) = (1, 1), F(1, 1, 1) = M(1, 1′, NAND(1, 1)) = 1′ = 0 dan F(0, 1, 1) = M(0, 1′, NAND(1, 1)) = NAND(1, 1) = 0, serta AND(1, 1) = NAND(NAND(1, 1), NAND(1, 1)) = NAND(0, 0) = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk (s, a, b) = (0, 1, 0), diperoleh NAND(1, 0) = 1 sehingga F(0, 1, 0) = 1; untuk (s, a, b) = (1, 0, 1), dipilih a′ = 1 sehingga F(1, 0, 1) = 1. Adapun uji gerbang AND(1, 1) memberi NAND(0, 0) = 1. Latihan: hitung F(0, 1, 1) dan F(1, 0, 0). (Kunci: F(0, 1, 1) = 0; F(1, 0, 0) = 1.)</p>
+<p>Contoh: Untuk (s, a, b) = (0, 1, 0), s = 0 memilih d₀ = NAND(1, 0) = 1 sehingga F(0, 1, 0) = 1; untuk (s, a, b) = (1, 0, 1), s = 1 memilih d₁ = 0′ = 1 sehingga F(1, 0, 1) = 1. Adapun uji gerbang AND(1, 1) memberi NAND(0, 0) = 1. Latihan: hitung F(0, 1, 1) dan F(1, 0, 0). (Kunci: F(0, 1, 1) = 0; F(1, 0, 0) = 1.)</p>
 <h4>Batas Cakupan</h4>
 <p>Kesetaraan yang diperiksa hanya menyangkut perilaku logis ideal dua nilai tanpa optimasi rangkaian fisik, waktu tunda, atau bukti jumlah gerbang minimum.</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan gerbang NAND dari Bab 19 dan multiplekser dari Bab 20 dalam satu rangkaian majemuk terpadu.</p>
+<p>Memadukan gerbang NAND dari Bab 19 dan multiplekser dari Bab 20 dengan konvensi selektor M yang seragam dalam satu rangkaian majemuk terpadu.</p>
 <p><strong>Sumber:</strong> Mano &amp; Ciletti (2013) Bab 2–4 (gerbang NAND, multiplekser, dan rangkaian kombinatorial).</p>
 </details>
 
