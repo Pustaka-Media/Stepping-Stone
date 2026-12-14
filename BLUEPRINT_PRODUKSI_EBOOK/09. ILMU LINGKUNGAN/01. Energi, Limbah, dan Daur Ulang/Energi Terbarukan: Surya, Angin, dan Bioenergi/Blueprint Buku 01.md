@@ -35,7 +35,7 @@
   <h4>Poin bahasan</h4>
   <p>Hamburan Rayleigh dan serapan uap air/aerosol di atmosfer tropis; definisi Global Horizontal Irradiance (GHI), Direct Normal Irradiance (DNI), dan Diffuse Horizontal Irradiance (DHI); fraksi baur tinggi (~40–55%) di Indonesia akibat tutupan awan konvektif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>GHI = DNI × cos(θ_z) + DHI (W/m²); θ_z = sudut zenit matahari (°); AM = massa udara optis (tanpa satuan) dengan AM1.5G sebagai standar uji modul.</p>
+  <p>GHI = DNI × cos(θ_z) + DHI (W/m²); θ_z = sudut zenit matahari (°); AM = massa udara optis (tanpa satuan) dengan AM1.5G sebagai standar uji modul; G_0 = iradiasi surya ekstraterestrial pada bidang horizontal (W/m²); K_t = indeks kejernihan (tanpa satuan).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung massa udara dengan pendekatan Kasten-Young: AM = 1 / [cos(θ_z) + 0,50572 × (96,07995° − θ_z)^−1,6364]. Prosedur verifikasi data stasiun meteorologi: (1) cek konsistensi GHI terukur terhadap DNI×cos(θ_z)+DHI; (2) identifikasi hari berawan dengan indeks kejernihan K_t = GHI / G_0.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -249,7 +249,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur diagnostik cacat sel dari bentuk kurva I-V: (1) ukur kemiringan kurva dekat I_sc untuk mengestimasi R_sh ≈ −dV/dI; (2) ukur kemiringan dekat V_oc untuk mengestimasi R_s ≈ −dV/dI; (3) bandingkan terhadap nilai acuan sel sehat (R_s &lt; 0,5 Ω·cm², R_sh &gt; 1.000 Ω·cm²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Suatu sel surya 182×182 mm (area 331 cm²) menghasilkan I_L = 13,8 A pada STC. Jika sambungan solder busbar retak sehingga R_s naik dari 0,002 Ω menjadi 0,012 Ω, maka pada arus operasi I_mp = 13,0 A terjadi rugi tegangan tambahan ΔV = 13,0 × (0,012 − 0,002) = 0,13 V, atau kehilangan daya 13,0 × 0,13 = 1,69 W per sel (~18%). Latihan: Hitung arus bocor melalui R_sh = 5 Ω pada tegangan kerja V = 0,55 V. Kunci: 0,11 A.</p>
+  <p>Contoh: Suatu sel surya 182×182 mm (area 331 cm²) menghasilkan I_L = 13,8 A pada STC. Jika sambungan solder busbar retak sehingga R_s naik dari 0,002 Ω menjadi 0,012 Ω, maka pada arus operasi I_mp = 13,0 A terjadi rugi tegangan tambahan ΔV = 13,0 × (0,012 − 0,002) = 0,13 V, atau kehilangan daya 13,0 × 0,13 = 1,69 W per sel (~20–21% dari daya sel normal ~8,1 W). Latihan: Hitung arus bocor melalui R_sh = 5 Ω pada tegangan kerja V = 0,55 V. Kunci: 0,11 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada model satu dioda kondisi tunak; diagnostik kurva I-V lapangan untuk seluruh string dibahas di Bab 16C.</p>
   <h4>Keterkaitan</h4>
@@ -329,7 +329,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur mitigasi bayangan pada desain modul: (1) pastikan modul memiliki minimal 3 dioda bypass atau arsitektur half-cut; (2) orientasikan modul terhadap arah bayangan pagar/parapet agar hanya satu sub-string yang terpotong; (3) aktifkan fitur global MPPT scan pada inverter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah modul 72 sel seri terbagi menjadi 3 kelompok @ 24 sel dengan 3 dioda bypass. Pada iradiasi normal, string mengalirkan I = 13 A dan V_mp = 42 V (546 W). Jika 1 sel pada kelompok pertama tertutup kotoran burung total tanpa dioda bypass, sel itu terbias balik hingga ~35 V dan mendisipasi panas &gt;300 W hingga kaca retak. Dengan dioda bypass aktif (V_f ≈ 0,6 V), kelompok pertama dilewati sehingga modul masih menghasilkan ~2/3 tegangan (27,4 V × 13 A ≈ 356 W). Latihan: Hitung sisa daya modul 3-kelompok jika dua kelompok terbayangi. Kunci: ~1/3 daya normal (~175–182 W).</p>
+  <p>Contoh: Sebuah modul 72 sel seri terbagi menjadi 3 kelompok @ 24 sel dengan 3 dioda bypass. Pada iradiasi normal, string mengalirkan I = 13 A dan V_mp = 42 V (546 W). Jika 1 sel pada kelompok pertama tertutup kotoran burung total tanpa dioda bypass, sel itu terbias balik hingga ~35 V dan mendisipasi panas &gt;300 W hingga kaca retak. Dengan dioda bypass aktif (V_f ≈ 0,6 V), kelompok pertama dilewati sehingga modul masih menghasilkan ~2/3 tegangan (27,4 V × 13 A ≈ 356 W). Latihan: Hitung sisa daya modul 3-kelompok jika dua kelompok terbayangi. Kunci: ~166 W (sepertiga tegangan modul dikurangi rugi dua dioda bypass aktif: (14 − 1,2) V × 13 A).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada fisika bayangan dan proteksi tingkat modul; desain jarak bebas bayangan antar-baris array dibahas di Bab 9D.</p>
   <h4>Keterkaitan</h4>
@@ -499,7 +499,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemantauan kesiapan teknologi (TRL) tandem: (1) periksa hasil uji stabilitas dipercepat IEC 61215 (damp heat 85 °C/85% RH 1.000 jam &amp; UV preconditioning); (2) verifikasi sertifikasi enkapsulasi tepi penghalang kelembapan dan kandungan timbal (&lt;0,1% atau sistem penangkap Pb); (3) batasi pemakaian komersial awal pada proyek percontohan hingga bukti degradasi lapangan &gt;15 tahun tervalidasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada tandem 2-terminal, arus sel atas dan sel bawah terhubung seri sehingga I_tandem = min(I_atas, I_bawah). Jika sel atas menghasilkan J_atas = 20,2 mA/cm² pada V_oc,atas = 1,22 V dan sel bawah Si menghasilkan J_bawah = 20,0 mA/cm² pada V_oc,bawah = 0,71 V, maka arus total dibatasi 20,0 mA/cm² dan V_oc total = 1,22 + 0,71 = 1,93 V. Dengan FF = 0,83, η = 20,0 × 1,93 × 0,83 / 100 = 32,04%. Latihan: Hitung η tandem jika arus sel atas turun ke 18,5 mA/cm² akibat spektrum sore. Kunci: 29,63%.</p>
+  <p>Contoh: Pada tandem 2-terminal, arus sel atas dan sel bawah terhubung seri sehingga I_tandem = min(I_atas, I_bawah). Jika sel atas menghasilkan J_atas = 20,2 mA/cm² pada V_oc,atas = 1,22 V dan sel bawah Si menghasilkan J_bawah = 20,0 mA/cm² pada V_oc,bawah = 0,71 V, maka arus total dibatasi 20,0 mA/cm² dan V_oc total = 1,22 + 0,71 = 1,93 V. Dengan FF = 0,83, η = 20,0 × 1,93 × 0,83 / 100 = 32,04%. Latihan: Hitung η tandem jika arus sel atas turun ke 18,5 mA/cm² akibat spektrum sore. Kunci: 29,64%.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada fisika tandem dan kesiapan komersial; proses kimia sintesis laboratorium tidak dibahas mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -814,7 +814,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur evaluasi efisiensi inverter: (1) minta kurva efisiensi pada tiga tingkat tegangan DC (V_min, V_nom, V_max); (2) hitung η_CEC untuk wilayah tropis cerah Indonesia (atau η_Euro untuk wilayah sangat berawan); (3) rancang jumlah modul per string agar V_mp array jatuh dekat V_nom inverter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Suatu inverter 100 kW memiliki efisiensi pada beban 10%, 20%, 30%, 50%, 75%, dan 100% berturut-turut: 97,2%, 98,1%, 98,5%, 98,8%, 98,7%, dan 98,3%. Efisiensi CEC = 0,04(97,2) + 0,05(98,1) + 0,12(98,5) + 0,21(98,8) + 0,53(98,7) + 0,05(98,3) = 3,888 + 4,905 + 11,820 + 20,748 + 52,311 + 4,915 = 98,59%. Latihan: Hitung efisiensi Eropa (η_Euro) jika η_5% = 95,0% dan data lainnya sama (gunakan η_50% untuk beban tengah). Kunci: 98,37% (0,03×95,0 + 0,06×97,2 + 0,13×98,1 + 0,10×98,5 + 0,48×98,8 + 0,20×98,3).</p>
+  <p>Contoh: Suatu inverter 100 kW memiliki efisiensi pada beban 10%, 20%, 30%, 50%, 75%, dan 100% berturut-turut: 97,2%, 98,1%, 98,5%, 98,8%, 98,7%, dan 98,3%. Efisiensi CEC = 0,04(97,2) + 0,05(98,1) + 0,12(98,5) + 0,21(98,8) + 0,53(98,7) + 0,05(98,3) = 3,888 + 4,905 + 11,820 + 20,748 + 52,311 + 4,915 = 98,59%. Latihan: Hitung efisiensi Eropa (η_Euro) jika η_5% = 95,0% dan data lainnya sama (dan abaikan η_75% yang tidak dipakai pada formula Eropa). Kunci: 98,37% (0,03×95,0 + 0,06×97,2 + 0,13×98,1 + 0,10×98,5 + 0,48×98,8 + 0,20×98,3).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada efisiensi konversi inverter; efisiensi keseluruhan sistem PLTS (Performance Ratio) dibahas di Bab 12B.</p>
   <h4>Keterkaitan</h4>
@@ -935,7 +935,7 @@
   <h4>Poin bahasan</h4>
   <p>Definisi proyeksi tinggi modul H = L_modul × sin(β); sudut ketinggian matahari kritis (biasanya pukul 09.00–15.00 pada hari solstis 21 Juni dan 21 Desember di ekuator); perhitungan jarak bayangan D_bayangan dan pitch P_baris; rasio cakupan lahan GCR = L_modul / P_baris (umumnya 0,45–0,65 di Indonesia).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>D_bayangan = H × [cos(γ_s − γ_p) / tan(α_s)]; P_baris = L_modul × cos(β) + D_bayangan; GCR = L_modul / P_baris.</p>
+  <p>D_bayangan = H × [cos(γ_s − γ_p) / tan(α_s)]; P_baris = L_modul × cos(β) + D_bayangan; GCR = L_modul / P_baris; dengan γ_s = azimut matahari (°), γ_p = azimut permukaan panel (°), α_s = ketinggian matahari (°), dan β = sudut kemiringan modul (°).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penentuan pitch baris array: (1) tetapkan sudut ketinggian matahari rancangan pada pukul 09.00 dan 15.00 saat solstis terburuk (umumnya α_s ≈ 30°–35° di Indonesia); (2) hitung tinggi proyeksi vertikal meja modul H; (3) hitung D_bayangan dan P_baris; (4) cek kesesuaian GCR terhadap target kapasitas lahan.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1989,7 +1989,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan alur proses: (1) Lepas bingkai Al &amp; junction box -&gt; (2) Pisahkan lembaran kaca utuh melalui delaminasi termal/hot-knife -&gt; (3) Ekstraksi tembaga dan perak melalui pelindian asam terkendali (hydrometallurgy) -&gt; (4) Pemurnian silikon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fasilitas high-value recycling yang mengolah 1.000 ton modul bekas (740 ton kaca, 100 ton aluminium, 0,5 ton perak) dengan η_rec 95% kaca/Al dan 90% Ag memulihkan 703 ton kaca murni, 95 ton aluminium, dan 450 kg perak (total pemulihan massa &gt;85% standar WEEE). Latihan: Berapa kg perak terpulihkan dari 200 ton modul bekas (0,5 g/kg) pada efisiensi 90%? Kunci: 90 kg.</p>
+  <p>Contoh: Fasilitas high-value recycling yang mengolah 1.000 ton modul bekas (740 ton kaca, 100 ton aluminium, 0,5 ton perak) dengan η_rec 95% kaca/Al dan 90% Ag memulihkan 703 ton kaca murni, 95 ton aluminium, dan 450 kg perak, serta ditambah ~30 ton silikon, ~9 ton tembaga, dan ~25 ton pemulihan termal/fraksi lain sehingga total pemulihan mencapai ~862 ton (&gt;85% standar WEEE). Latihan: Berapa kg perak terpulihkan dari 200 ton modul bekas (0,5 g/kg) pada efisiensi 90%? Kunci: 90 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas proses teknik daur ulang modul surya; kerangka regulasi tanggung jawab produsen dan ekonomi sirkular dibahas pada Bab 19E.</p>
   <h4>Keterkaitan</h4>
