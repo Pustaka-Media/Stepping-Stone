@@ -22,7 +22,7 @@
 <h4>Batas Cakupan</h4>
   <p>Membatasi representasi pada koordinat afin atas medan prima 𝔽_p (p &gt; 3). Medan ekstensi 𝔽_{p^m} untuk m &gt; 1 dan koordinat projektif dibahas terpisah.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: — (subbab pembuka buku); Lanjutan: B36-01B (pengujian keanggotaan titik pada persamaan kurva). Sumber: Hankerson et al. (2004), Bagian 2.2.</p>
+  <p>Prasyarat: Tidak ada (subbab pembuka buku); Lanjutan: B36-01B (pengujian keanggotaan titik pada persamaan kurva). Sumber: Hankerson et al. (2004), Bagian 2.2.</p>
 <h4>Kesalahan umum</h4>
   <p>Membiarkan koordinat negatif seperti (−12, 18) tanpa reduksi modulo p sebelum membandingkan kesamaan dua titik afin.</p>
 </details>
@@ -164,7 +164,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji char(𝔽) = 2: sistem F = 0, ∂F/∂x = 3x² + a = x² + a = 0, ∂F/∂y = 0 selalu punya solusi x₀ = √a ∈ 𝔽̄₂, sehingga y² = x³ + ax + b selalu singular. 2) Uji char(𝔽) = 3: 27b² ≡ 0 membuat Δ_f bergantung hanya pada a³.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Atas 𝔽₂, kurva y² = x³ + x + 1 mempunyai Δ_f = 4(1) + 27(1) ≡ 1 (mod 2) ≠ 0 secara naif, namun pada (x₀, y₀) = (1, 1) berlaku F(1,1) = 1 − (1+1+1) = 0, ∂F/∂x = 3(1)+1 = 0 (mod 2), dan ∂F/∂y = 2(1) = 0 (mod 2), terbukti singular! Latihan: temukan titik singular pada y² = x³ + x + 1 atas 𝔽₃ jika Δ_f ≡ 1 ≠ 0, lalu bandingkan dengan y² = x³ + 1 atas 𝔽₃. Kunci: y² = x³ + 1 atas 𝔽₃ memiliki a = 0 ⇒ 3x² = 0 ⇒ x = 0, y = 1 adalah titik singular (0, 1).</p>
+  <p>Atas 𝔽₂, kurva y² = x³ + x + 1 mempunyai Δ_f = 4(1) + 27(1) ≡ 1 (mod 2) ≠ 0 secara naif, namun pada (x₀, y₀) = (1, 1) berlaku F(1,1) = 1 − (1+1+1) = 0, ∂F/∂x = 3(1)+1 = 0 (mod 2), dan ∂F/∂y = 2(1) = 0 (mod 2), terbukti singular! Latihan: temukan titik singular pada y² = x³ + x + 1 atas 𝔽₃ jika Δ_f ≡ 1 ≠ 0, lalu bandingkan dengan y² = x³ + 1 atas 𝔽₃. Kunci: y² = x³ + 1 atas 𝔽₃ memiliki a = 0 ⇒ ∂F/∂x = −3x² ≡ 0 (mod 3) selalu nol, sedangkan ∂F/∂y = 2y ≡ 0 (mod 3) menuntut y = 0, sehingga x³ + 1 ≡ 0 (mod 3) memberi titik singular (2, 0).</p>
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas rumus diskriminan lengkap Δ untuk kurva biner y² + xy = x³ + ax² + b (yaitu Δ = b).</p>
 <h4>Keterkaitan</h4>
@@ -204,7 +204,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Verifikasi Δ_f ≢ 0 (mod p) sebagai gerbang 1. 2) Cek orde grup #E(𝔽_p) ≠ p (hindari kurva anomalus). 3) Cek derajat benaman (embedding degree) cukup besar untuk mencegah reduksi pairing MOV/Frey-Rück.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Kurva E/𝔽₁₇: y² ≡ x³ + 2x + 2 (mod 17) lolos uji Δ_f = 4 ≠ 0 dan memiliki #E(𝔽₁₇) = 19 ≠ 17, sehingga valid sebagai contoh grup elips pedagogis, tetapi tetap tidak layak produksi karena orde 19 terlalu kecil. Latihan: sebutkan mengapa kurva nonsingular y² ≡ x³ + 2x + 1 (mod 5) yang memiliki #E(𝔽₅) = 5 tidak aman meski Δ_f ≠ 0. Kunci: kurva tersebut anomalus (#E(𝔽_p) = p), sehingga ECDLP dapat diselesaikan dalam waktu linier melalui pengangkatan p-adik.</p>
+  <p>Kurva E/𝔽₁₇: y² ≡ x³ + 2x + 2 (mod 17) lolos uji Δ_f = 4 ≠ 0 dan memiliki #E(𝔽₁₇) = 19 ≠ 17, sehingga valid sebagai contoh grup elips pedagogis, tetapi tetap tidak layak produksi karena orde 19 terlalu kecil. Latihan: sebutkan mengapa kurva nonsingular y² ≡ x³ + 3x + 2 (mod 5) (Δ_f ≡ 1 mod 5 ≠ 0) yang memiliki #E(𝔽₅) = 5 tidak aman meski Δ_f ≠ 0. Kunci: kurva tersebut anomalus (#E(𝔽_p) = p), sehingga ECDLP dapat diselesaikan dalam waktu linier melalui pengangkatan p-adik.</p>
 <h4>Batas Cakupan</h4>
   <p>Membatasi cakupan pada identifikasi batas uji diskriminan; algoritma penghitungan titik Schoof/SEA dan serangan p-adik tidak diturunkan di sini.</p>
 <h4>Keterkaitan</h4>
@@ -514,7 +514,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Cek y₃² ≡ x₃³ + ax₃ + b (mod p). 2) Bentuk −P = (x₁, (−y₁) mod p). 3) Jika x₃ ≠ x₁, hitung R + (−P) dengan rumus chord dan pastikan hasilnya tepat P.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada E/𝔽₁₇, hasil 8G = (13, 7) memenuhi 7² = 49 ≡ 15 (mod 17) dan 13³ + 2(13) + 2 = 2225 ≡ 15 (mod 17). Selanjutnya, 8G + (−4G) = (13, 7) + (3, 16) memberi λ = (16−7)(3−13)⁻¹ ≡ 9·12 = 108 ≡ 6, x = 36 − 13 − 3 = 20 ≡ 3, y = 6(13−3) − 7 = 53 ≡ 1, tepat 4G = (3, 1). Latihan: lakukan uji silang yang sama untuk memverifikasi 16G = (10, 11) dari 8G = (13, 7). Kunci: (10, 11) + (13, 10) memberi λ = 11, x = 121 − 23 = 13, y = 11(10−13)−11 = −44 ≡ 7, cocok 8G.</p>
+  <p>Pada E/𝔽₁₇, hasil 8G = (13, 7) memenuhi 7² = 49 ≡ 15 (mod 17) dan 13³ + 2(13) + 2 = 2225 ≡ 15 (mod 17). Selanjutnya, 8G + (−4G) = (13, 7) + (3, 16) memberi λ = (16−7)(3−13)⁻¹ ≡ 9·7⁻¹ ≡ 9·5 = 45 ≡ 11 (mod 17), x = 11² − 13 − 3 = 105 ≡ 3 (mod 17), dan y = 11(13−3) − 7 = 103 ≡ 1 (mod 17), tepat 4G = (3, 1). Latihan: lakukan uji silang yang sama untuk memverifikasi 16G = (10, 11) dari 8G = (13, 7). Kunci: (10, 11) + (13, 10) memberi λ = 11, x = 121 − 23 = 13, y = 11(10−13)−11 = −44 ≡ 7, cocok 8G.</p>
 <h4>Batas Cakupan</h4>
   <p>Uji verifikasi ini ditujukan untuk pemeriksaan unit testing dan latihan tangan, bukan untuk dijalankan di dalam loop produksi.</p>
 <h4>Keterkaitan</h4>
@@ -614,7 +614,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan kurva toy untuk memvalidasi kebenaran rumus dan implementasi kode terhadap kasus tepi (O, y=0, invers). 2) Rujuk teorema umum (Hasse, Cayley-Bacharach, Lagrange) untuk klaim yang berlaku pada kurva produksi.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Meskipun seluruh 19³ = 6.859 kombinasi tripel pada E/𝔽₁₇ memenuhi asosiatif dan setiap elemen tak nol menghasilkan seluruh grup berorde prima 19, hasil itu tidak membenarkan klaim bahwa semua kurva atas 𝔽_p selalu siklik (contoh tandingan: E₃/𝔽₁₇: y² ≡ x³ − x (mod 17) punya tiga titik berorde 2 sehingga grupnya tidak siklik, ≅ ℤ₂ × ℤ₈ atau ℤ₂ × ℤ₂_k). Latihan: jelaskan mengapa E₂/𝔽₁₇ berorde 18 bukan merupakan grup siklik atau ya? Kunci: faktorisasi 18 = 2 × 9 hanya memiliki 1 titik berorde 2 yaitu (11, 0), sehingga E₂(𝔽₁₇) ≅ ℤ₁₈ tetap siklik (berbeda dengan kurva yang punya 3 titik berorde 2).</p>
+  <p>Meskipun seluruh 19³ = 6.859 kombinasi tripel pada E/𝔽₁₇ memenuhi asosiatif dan setiap elemen tak nol menghasilkan seluruh grup berorde prima 19, hasil itu tidak membenarkan klaim bahwa semua kurva atas 𝔽_p selalu siklik (contoh tandingan: E₃/𝔽₁₇: y² ≡ x³ − x (mod 17) punya tiga titik berorde 2 — (0, 0), (1, 0), dan (16, 0) — yang semuanya memiliki titik setengahnya sehingga E₃(𝔽₁₇) ≅ ℤ₄ × ℤ₄ (bukan grup siklik ℤ₁₆). Latihan: jelaskan mengapa E₂/𝔽₁₇ berorde 18 bukan merupakan grup siklik atau ya? Kunci: faktorisasi 18 = 2 × 9 hanya memiliki 1 titik berorde 2 yaitu (11, 0), sehingga E₂(𝔽₁₇) ≅ ℤ₁₈ tetap siklik (berbeda dengan kurva yang punya 3 titik berorde 2).</p>
 <h4>Batas Cakupan</h4>
   <p>Menutup pembahasan hukum grup dasar sebelum memasuki algoritma perkalian skalar di Bab 7.</p>
 <h4>Keterkaitan</h4>
@@ -1574,7 +1574,7 @@
 
 <details>
 <summary><h2>Bab 16: Nonce deterministic dan pemisahan tujuan key</h2></summary>
-<p><strong>Catatan:</strong> Standar modern mencegah bencana nonce reuse dengan membangkitkan k secara deterministik dari kunci privat d dan hash pesan H(m) sesuai RFC 6979 (disahkan di NIST FIPS 186-5), serta mewajibkan pemisahan kunci antara penandatanganan (ECDSA) dan pertukaran kunci (ECDH). Batas bab: memaparkan prinsip kerja dan batas skema sesuai spesifikasi RFC 6979 / FIPS 186-5 tanpa mengimplementasikan primitif HMAC-DRBG penuh di atas contoh toy F₁₇. Rujukan: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748.</p>
+<p><strong>Catatan:</strong> Standar modern mencegah bencana nonce reuse dengan membangkitkan k secara deterministik dari kunci privat d dan hash pesan H(m) sesuai RFC 6979 (disahkan di NIST FIPS 186-5), serta mewajibkan pemisahan kunci antara penandatanganan (ECDSA) dan pertukaran kunci (ECDH). Batas bab: memaparkan prinsip kerja dan batas skema sesuai spesifikasi RFC 6979 / FIPS 186-5 tanpa mengimplementasikan primitif HMAC-DRBG penuh di atas contoh toy F₁₇. Rujukan: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748 &amp; Josefsson &amp; Liusvaara (2017), RFC 8032 (khusus pemisahan kunci).</p>
 <details>
 <summary><h3>A. Deterministic input-dependent nonce</h3></summary>
 <p><strong>Catatan:</strong> B36-16A — Deterministic input-dependent nonce: Mekanisme konseptual RFC 6979: menurunkan k secara deterministik dan pseudo-acak dari (d, H(m)) melalui HMAC_DRBG sehingga pesan berbeda selalu mendapat k berbeda.</p>
@@ -1592,7 +1592,7 @@
 <h4>Batas Cakupan</h4>
   <p>Blueprint ini menjelaskan alur konseptual RFC 6979 tanpa menuliskan vektor uji byte-per-byte SHA-256 HMAC_DRBG.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-15F; Lanjutan: B36-16B (contoh tandingan bahaya nonce tetap). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748.</p>
+  <p>Prasyarat: B36-15F; Lanjutan: B36-16B (contoh tandingan bahaya nonce tetap). Sumber: Pornin (2013), RFC 6979 Bagian 3.2–3.3; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
 <summary><h3>B. Fixed nonce counterexample</h3></summary>
@@ -1611,7 +1611,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas serangan fault-injection terhadap RFC 6979 (di mana penyerang menyuntikkan galat fisik saat signing agar dua tanda tangan pada pesan sama menghasilkan k berbeda atau rusak).</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16A; Lanjutan: B36-16C (pemisahan tujuan kunci signing dan ECDH). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748.</p>
+  <p>Prasyarat: B36-16A; Lanjutan: B36-16C (pemisahan tujuan kunci signing dan ECDH). Sumber: Pornin (2013), RFC 6979 Bagian 1 &amp; 3.1; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
 <summary><h3>C. Pemisahan signing dan ECDH key</h3></summary>
@@ -1630,7 +1630,7 @@
 <h4>Batas Cakupan</h4>
   <p>Pengecualian teoretis tertentu dalam literatur (seperti pembuktian keamanan gabungan pada protokol khusus) berada di luar praktik standar umum.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16B; Lanjutan: B36-16D (cakupan dokumentasi standar nonce dan key usage). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748.</p>
+  <p>Prasyarat: B36-16B; Lanjutan: B36-16D (cakupan dokumentasi standar nonce dan key usage). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
 <summary><h3>D. Scope dokumentasi</h3></summary>
@@ -1649,7 +1649,7 @@
 <h4>Batas Cakupan</h4>
   <p>Standar industri spesifik seperti SEC 1/SEC 2 atau IETF COSE/JOSE hanya disebut sejauh keterkaitannya dengan primitif inti.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16C; Lanjutan: B36-16E (batas rekomendasi produksi). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748.</p>
+  <p>Prasyarat: B36-16C; Lanjutan: B36-16E (batas rekomendasi produksi). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
 </details>
 <details>
 <summary><h3>E. Batas rekomendasi produksi</h3></summary>
@@ -1668,7 +1668,7 @@
 <h4>Batas Cakupan</h4>
   <p>Analisis teknik mitigasi side-channel tingkat perangkat keras (masking, blinding skalar) dirujuk ke literatur rekayasa kriptografi.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-16D; Lanjutan: B36-17A (validasi titik dan subgrup). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023); Langley et al. (2016), RFC 7748.</p>
+  <p>Prasyarat: B36-16D; Lanjutan: B36-17A (validasi titik dan subgrup). Sumber: Pornin (2013), RFC 6979; NIST FIPS 186-5 (2023).</p>
 </details>
 </details>
 
@@ -1726,11 +1726,11 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Cek Q ≠ O dan Q on-curve. 2) Jika h == 1, maka Q ∈ ⟨G⟩ otomatis terpenuhi. 3) Jika h &gt; 1, hitung R ← nQ; terima Q hanya jika R == O (atau gunakan cofactor ECDH S = (h·a mod n)Q dalam protokol).</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada E/𝔽₁₇ (n = 19, h = 1), G = (5, 1) memenuhi r_eq = 0 dan 19G = O. Namun pada E₂/𝔽₁₇ (#E₂ = 18, n = 3, h = 6), titik Q = (11, 0) memenuhi persamaan kurva tetapi 3Q = (11, 0) ≠ O, sehingga gagal uji subgrup dan ditolak! Latihan: pada E₂/𝔽₁₇ yang sama, apakah titik Q' = (10, 5) lolos uji subgrup 3Q' = O? Kunci: ya, 3(10, 5) = O sehingga (10, 5) berada di subgrup prima berorde 3.</p>
+  <p>Pada E/𝔽₁₇ (n = 19, h = 1), G = (5, 1) memenuhi r_eq = 0 dan 19G = O. Namun pada E₂/𝔽₁₇ (#E₂ = 18, n = 3, h = 6), titik torsi campuran berorde 6 yaitu Q = (11, 0) + (10, 5) = (4, 16) memenuhi persamaan kurva tetapi 3Q = (11, 0) ≠ O, sehingga gagal uji subgrup (sedangkan cofactor ECDH h(aQ) = 6(aQ) memetakan komponen orde 6 ke O) dan ditolak! Latihan: pada E₂/𝔽₁₇ yang sama, apakah titik Q' = (10, 5) lolos uji subgrup 3Q' = O? Kunci: ya, 3(10, 5) = O sehingga (10, 5) berada di subgrup prima berorde 3.</p>
 <h4>Batas Cakupan</h4>
   <p>Pada X25519 (h = 8), RFC 7748 tidak melakukan uji subgrup nQ = O melainkan melakukan clamping skalar (memastikan a kelipatan 8) yang membunuh komponen torsi kecil.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-17B dan B36-08E; Lanjutan: B36-17D (batas pengodean masukan bita). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2; Hankerson et al. (2004), Bagian 4.3.</p>
+  <p>Prasyarat: B36-17B dan B36-08E; Lanjutan: B36-17D (batas pengodean masukan bita). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.6.2.3.3; Hankerson et al. (2004), Bagian 4.3.</p>
 </details>
 <details>
 <summary><h3>D. Input encoding boundary</h3></summary>
@@ -1868,7 +1868,7 @@
 <h4>Batas Cakupan</h4>
   <p>Menutup keseluruhan Blueprint Buku 36 dengan menjaga batas tegas antara pendidikan matematika kriptografi dan rekayasa keamanan produksi.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-18D; Lanjutan: — (penutup Blueprint Buku 36; pengenalan kriptografi pasca-kuantum dan aplikasi lanjut merupakan cakupan buku terpisah). Sumber: Hankerson et al. (2004); Washington (2008); NIST FIPS 186-5 (2023).</p>
+  <p>Prasyarat: B36-18D; Lanjutan: Tidak ada (penutup Blueprint Buku 36; pengenalan kriptografi pasca-kuantum dan aplikasi lanjut merupakan cakupan buku terpisah). Sumber: Hankerson et al. (2004), Bagian 4.1; Washington (2008), Bab 4–5; NIST FIPS 186-5 (2023).</p>
 </details>
 </details>
 
@@ -1881,4 +1881,6 @@
   <li>Pornin, T. (2013). <em>RFC 6979: Deterministic Usage of the Digital Signature Algorithm (DSA) and Elliptic Curve Digital Signature Algorithm (ECDSA)</em>. IETF.</li>
   <li>Langley, A., Hamburg, M., &amp; Turner, S. (2016). <em>RFC 7748: Elliptic Curves for Security</em>. IRTF CFRG. DOI: 10.17487/RFC7748.</li>
   <li>Josefsson, S., &amp; Liusvaara, I. (2017). <em>RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA)</em>. IRTF CFRG. DOI: 10.17487/RFC8032.</li>
+  <li>Krawczyk, H., &amp; Eronen, P. (2010). <em>RFC 5869: HMAC-based Extract-and-Expand Key Derivation Function (HKDF)</em>. IETF. DOI: 10.17487/RFC5869.</li>
+  <li>National Institute of Standards and Technology (NIST). (2020). <em>SP 800-56C Rev. 2: Recommendation for Key-Derivation Methods in Key-Establishment Schemes</em>. DOI: 10.6028/NIST.SP.800-56Cr2.</li>
 </ul>
