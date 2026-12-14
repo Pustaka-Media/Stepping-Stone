@@ -509,7 +509,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ubah ke CNF bebas-ε dan nomori variabel A₁, ..., A_m. 2) Pastikan A_i → A_j γ memenuhi i &lt; j; gunakan substitusi jika j &lt; i dan eliminasi rekursi kiri dengan B_k jika j = i. 3) Substitusi mundur dari A_m ke A₁ agar semua produksi berawal terminal. 4) Substitusi juga produksi B_k agar berawal terminal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>G: S → AB, A → a, B → b belum berbentuk A → aα karena S → AB berawal variabel A. Substitusi A → a menghasilkan S → aB, A → a, B → b; kini semua produksi memenuhi GNF. Latihan: Konversi S → AA | a, A → SS | b ke GNF (kunci: ubah S → AA ke S → SS... atau A₁=S, A₂=A: S → AA|a, pada A → SS substitusi S memberi A → AAS|aS|b, dst.).</p>
+<p>Ubah S → AA | a, A → SS | b ke GNF dengan urutan A₁=S, A₂=A: 1) Substitusi S pada A → SS | b menghasilkan A → AAS | aS | b. 2) Eliminasi rekursi kiri pada A dengan B: A → aS | b | aSB | bB dan B → AS | ASB. 3) Substitusi A pada S → AA | a: S → aSA | bA | aSBA | bBA | a. 4) Substitusi A pada B → AS | ASB: B → aSS | bS | aSBS | bBS | aSSB | bSB | aSBSB | bBSB. Latihan: Ubah S → AB, A → a, B → b ke GNF (kunci: S → aB, A → a, B → b).</p>
 <h4>Batas Cakupan</h4>
 <p>Menyajikan konsep dan contoh kecil; pembuktian konstruksi umum Blum–Koch (O(|G|⁴)) di luar cakupan Buku 13.</p>
 <h4>Keterkaitan</h4>
@@ -836,7 +836,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Basis (l = 1): untuk i = 1..n, X_{i,i} = {A ∈ V | A → a_i ∈ P}. 2) Induksi (l = 2..n): untuk i = 1..n−l+1 dan j = i+l−1, kosongkan X_{i,j}; untuk k = i..j−1, jika ada produksi A → BC dengan B ∈ X_{i,k} dan C ∈ X_{k+1,j}, tambahkan A ke X_{i,j}. 3) Terima w jika S ∈ X_{1,n}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada CNF S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan w = 'baaba' (n = 5): l=1 memberi X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. Pada l=2: X₁₂ dari B×{A,C} → {S,A} (karena S→BA? bukan, A→BA dan S→BC!). Latihan: Apa isi X_{1,n} bila w ∈ L(G)? (kunci: S ∈ X_{1,n}).</p>
+<p>Pada CNF S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan w = 'baaba' (n = 5): l=1 memberi X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. Pada l=2: X₁₂ dari B×{A,C} → {S,A} (karena karena A → BA dan S → BC). Latihan: Apa isi X_{1,n} bila w ∈ L(G)? (kunci: S ∈ X_{1,n}).</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus untuk CFG CNF; CFG umum perlu dikonversi dulu lewat Bab 4.B–C.</p>
 <h4>Keterkaitan</h4>
@@ -862,7 +862,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung sel untuk panjang l = 1 hingga l = n. 2) Catat backpointer A → (B@X_{i,k}, C@X_{k+1,j}). 3) Jika S ∈ X_{1,n}, telusuri rekursif dari (1, n, S) untuk mencetak pohon parse biner. 4) Total waktu dihitung dengan n(n−1)/2 × rata-rata n/3 × |P|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan CNF S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan w = 'baaba': l=1: {B}, {A,C}, {A,C}, {B}, {A,C}; l=2: X₁₂={S,A} (S→BC, A→BA), X₂₃={B} (B→CC), X₃₄={S,B}? (A→a,C→a; A,C×B → S→AB, C→AB → {S,C}), X₄₅={S,A}. Teruskan hingga l=5: X₁₅ memuat S, A, C sehingga 'baaba' DITERIMA! Latihan: Berapa jumlah sel yang diisi dalam tabel CYK untuk string sepanjang n = 6? (kunci: 6×7/2 = 21 sel).</p>
+<p>Dengan CNF: S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan masukan w = 'baaba' (n = 5): l = 1: X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. l = 2: X₁₂={S,A}, X₂₃=∅, X₃₄={S,C} (dari S → AB, C → AB), X₄₅={S,A}. l = 3: X₁₃=∅, X₂₄={B}, X₃₅={B}. l = 4: X₁₄=∅, X₂₅={S,A,C}. l = 5: X₁₅={S,A,C} karena X₁₁×X₂₅ menghasilkan S → BC dan A → BA; karena S ∈ X₁₅, w ∈ L(G). Latihan: Uji w = 'ab' pada S → AB, A → a, B → b (kunci: X₁₁={A}, X₂₂={B}, X₁₂={S}, diterima).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengenalan dan rekonstruksi pohon CNF; pemetaan balik aturan BIN/DEL diperlukan untuk mengembalikan pohon ke tata bahasa asli.</p>
 <h4>Keterkaitan</h4>
@@ -1042,7 +1042,7 @@
 <li>LL(1) berarti Left-to-right scan, Leftmost derivation, 1 token lookahead.</li>
 <li>Untuk A → α | β (α ≠ β), syarat pertama ialah FIRST(α) ∩ FIRST(β) = ∅.</li>
 <li>Jika salah satu alternatif nullable, keduanya tidak boleh sama-sama menurunkan ε; jika β ⇒* ε, harus berlaku FIRST(α) ∩ FOLLOW(A) = ∅, dan sebaliknya.</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.4.3 (hlm. 223); Sipser (2012, Ed. 3, ISBN 978-1133187790) Bab 2 (teori terkait DCFL).</li>
+<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Compilers: Principles, Techniques, and Tools, Ed. 2, ISBN 978-0321486813) Bab 4 §4.4.3; Cooper &amp; Torczon (2011, Engineering a Compiler, Ed. 2, ISBN 978-0120884780) Bab 3 §3.3.3.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>CFG G termasuk LL(1) jika dan hanya jika untuk setiap produksi berbeda A → α dan A → β: FIRST keduanya saling lepas; paling banyak satu alternatif menurunkan ε; dan jika β ⇒* ε, FIRST(α) ∩ FOLLOW(A) = ∅ agar parser dapat memilih α atau ε.</p>
@@ -1184,7 +1184,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung FIRST_k(α), himpunan string terminal sepanjang ≤ k yang mengawali turunan α. 2) Untuk Strong LL(k), uji ketakteririsan FIRST_k(α FOLLOW_k(A)) bagi setiap alternatif A → α. 3) Jika k &gt; 1 dan tabel terlalu besar (O(|T|^k)), pertimbangkan left factoring atau LL(*).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh LL(2) bukan LL(1): S → aA | aB, A → bc, B → bd (atau sintaks `id := expr` vs `id(args)` tanpa left factoring). Untuk k = 1, 'a' muncul pada kedua cabang S; untuk k = 2, 'ab' memilih S → aA... (catatan: pada S → abc | abd, k=2 masih menghasilkan 'ab' sehingga perlu k=3; S → ab | ac dapat dibedakan dengan k=2). Latihan: Mengapa parser generator praktis jarang membuat tabel LL(3) penuh? (kunci: jumlah kolom tumbuh eksponensial, |T|³).</p>
+<p>Untuk grammar Stmt → id := Expr | id ( Args ), kedua alternatif diawali terminal 'id', sehingga bukan LL(1) karena konflik pada FIRST₁. Dengan k = 2, lookahead 2-token ('id', ':=') membedakan cabang pertama dari ('id', '(') pada cabang kedua secara deterministik, sehingga grammar ini termasuk LL(2). Latihan: Tentukan apakah S → a b | a c termasuk LL(1) atau LL(2) (kunci: bukan LL(1) karena sama-sama berawal 'a', tetapi LL(2) karena token kedua 'b' vs 'c' berbeda).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas LL(k) dan Strong LL(k); LL(*) adaptif pada ANTLR4 dibahas di Bab 16.C.</p>
 <h4>Keterkaitan</h4>
@@ -1217,31 +1217,6 @@
 <p>Menutup parsing top-down (Bab 8–9) sebelum parsing bottom-up (Bab 10–14).</p>
 <h4>Kesalahan umum</h4>
 <p>Tidak memajukan masukan atau mem-pop stack dalam loop pemulihan sehingga galat dapat memicu loop tak berhingga.</p>
-</details>
-<details>
-<summary><h3>F. Pemulihan Kesalahan Sintaks pada Parser LL(1): Panic Mode dan Sinkronisasi</h3></summary>
-<p><strong>Catatan:</strong> Strategi pemulihan kesalahan terstruktur pada parser prediktif top-down berbasis himpunan FOLLOW.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menerapkan pemulihan panic-mode dan phrase-level pada sel kosong tabel LL(1).</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Penandaan entri synch dari FOLLOW(A) pada tabel parsing M[A, a].</li>
-<li>Aturan pop variabel saat token masukan berada di himpunan sinkronisasi vs lewati token.</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Compilers: Principles, Techniques, and Tools, Ed. 2, ISBN 978-0321486813) Bab 4 §4.4.5; Cooper &amp; Torczon (2011, Ed. 2, ISBN 978-0120884780) Bab 3 §3.3.4.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Pemulihan panic-mode pada LL(1) menambahkan penanda synch pada entri kosong M[A, a] dengan a ∈ FOLLOW(A) (serta token pembatas seperti ; atau )). Saat sel error (kosong) ditemui, parser membuang token masukan hingga menemukan token sinkronisasi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Isi semua sel kosong M[A, a] dengan synch untuk setiap a ∈ FOLLOW(A). 2) Jika M[A, a] kosong: lewati token a (scan). 3) Jika M[A, a] = synch: pop A dari stack dan lanjutkan dengan token a.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk E → T E′, jika FOLLOW(E) = {), $}, maka M[E, )] = synch. Pada masukan '+ id )', saat stack puncak E dan lookahead '+', parser melewati '+', lalu sinkron di ')'. Latihan: Tentukan aksi bila stack puncak T, lookahead ')', dan M[T, )] = synch (kunci: pop T).</p>
-<h4>Batas Cakupan</h4>
-<p>Hanya membahas pemulihan kesalahan deterministik pada tabel LL(1); pemulihan LR dibahas pada Bab 14.</p>
-<h4>Keterkaitan</h4>
-<p>Melengkapi konstruksi tabel LL(1) pada Subbab 9B–9C dan berpasangan dengan pemulihan kesalahan LR pada Bab 14.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan $ sebagai token sinkronisasi wajib sehingga parser terjebak loop tak berujung di akhir masukan.</p>
 </details>
 </details>
 
@@ -1446,7 +1421,7 @@
 <li>ACTION[i, a], a ∈ T ∪ {$}: shift/reduce/accept/error; GOTO[i, A], A ∈ V.</li>
 <li>Untuk I_i: (1) [A → α · aβ] dan GOTO(I_i,a)=I_j → ACTION[i,a]=shift j. (2) [A → α ·], A ≠ S' → reduce A → α pada SEMUA x ∈ T ∪ {$}. (3) [S' → S ·] → ACTION[i,$]=accept.</li>
 <li>Keterbatasan LR(0): item lengkap tidak dapat berbagi state dengan aksi shift atau reduce lain tanpa konflik.</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.6.3; Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 5 / Grune &amp; Jacobs (2008) Bab 9 §9.5.</li>
+<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Compilers: Principles, Techniques, and Tools, Ed. 2, ISBN 978-0321486813) Bab 4 §4.6.3; Grune &amp; Jacobs (2008, Parsing Techniques: A Practical Guide, Ed. 2, ISBN 978-0387202488) Bab 9 §9.5.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Reduce LR(0) tidak melihat lookahead: item lengkap [A → α ·] mengisi semua kolom terminal termasuk $. Karena itu, tata bahasa LR(0) harus bebas konflik saat reduce mengisi seluruh kolom.</p>
@@ -1640,7 +1615,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Temukan dua prefiks, misalnya 'a' dan 'b', yang mencapai inti sama (A → c ·, B → c ·). 2) Periksa bahwa lookahead reduksi A dan B saling lepas di tiap state LR(1). 3) Gabungkan lookahead; irisan yang sama memicu konflik LALR(1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk S → aAd | bBd | aBe | bAe, A → c, B → c, bahasa yang diterima {acd, bcd, abe, bae}. Setelah 'ac', reduksi c → A pada 'd' dan c → B pada 'e'; setelah 'bc', c → A pada 'e' dan c → B pada 'd'. Kedua state berinti {[A→c·], [B→c·]}; penggabungan LALR memicu konflik R/R pada 'd' dan 'e'. Latihan: Apakah grammar lolos SLR(1)? (kunci: tidak; FOLLOW(A) = FOLLOW(B) = {d, e}, sehingga terjadi konflik R/R).</p>
+<p>Untuk S → aAd | bBd | aBe | bAe, A → c, B → c, bahasa yang diterima {acd, bcd, ace, bce}. Setelah 'ac', reduksi c → A pada 'd' dan c → B pada 'e'; setelah 'bc', c → A pada 'e' dan c → B pada 'd'. Kedua state berinti {[A→c·], [B→c·]}; penggabungan LALR memicu konflik R/R pada 'd' dan 'e'. Latihan: Apakah grammar lolos SLR(1)? (kunci: tidak; FOLLOW(A) = FOLLOW(B) = {d, e}, sehingga terjadi konflik R/R).</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh ini menunjukkan batas LALR(1); GNU Bison modern mendukung `IELR(1)` untuk menangani kasus serupa tanpa ledakan penuh.</p>
 <h4>Keterkaitan</h4>
@@ -1745,11 +1720,11 @@
 <li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.7.5 (hlm. 275–277); Dencker, Dürre &amp; Heuft (1984, Optimization of Parser Tables for Portable Compilers, ACM TOPLAS 6(4):546–572).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Tabel ACTION/GOTO berukuran |States| × (|T| + |V| + 1) umumnya sparse: mayoritas sel Error dan banyak baris berbagi aksi Reduce. Default reduce menyimpan reduksi bawaan per state; row displacement menempatkan entri tak-nol pada array 1D. Kompresi dapat memangkas ukuran 10×–20×.</p>
+<p>Tabel ACTION/GOTO berukuran |States| × (|T| + |V| + 1) umumnya sparse: mayoritas sel Error dan banyak baris berbagi aksi Reduce. Default reduce menyimpan reduksi bawaan per state; row displacement menempatkan entri tak-nol pada array 1D. Kompresi dapat memangkas ukuran 10×–20×. Pada implementasi seperti Bison, aksi reduksi terbanyak tiap state disimpan di vektor default (yydefact), sedangkan matriks jarang dipadatkan dengan teknik comb vector (yytable dan yycheck).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pilih Reduce terbanyak pada baris i sebagai `default_action[i]`. 2) Geser baris dengan `base[i]` ke `value[]` dan `check[]` tanpa benturan. 3) Lookup ACTION[s, a]: jika `check[base[s] + a] == s`, kembalikan `value[base[s] + a]`; jika tidak, kembalikan `default_action[s]`.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Tabel 500 state × 120 token memiliki 60.000 sel (240 KB pada 4 byte/sel). Dengan 8 entri tak-error per baris setelah default reduce, comb vector memerlukan sekitar 4.000 entri (16 KB) dengan lookup O(1). Latihan: Apa dampak `default_action[i]` pada deteksi galat? (Kunci: parser dapat melakukan satu atau beberapa reduksi tambahan sebelum menemukan error saat shift; lihat Bab 14.E.)</p>
+<p>Jika state 7 memiliki 12 entri r3 dan 1 entri s4, simpan yydefact[7]=r3 dan 1 entri eksplisit (token → s4), menghemat 92% ruang baris. Latihan: Mengapa aksi shift tidak boleh dijadikan aksi default pada baris ACTION? (kunci: berisiko menunda deteksi galat sintaks hingga beberapa state kemudian).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas kompresi tabel parser LR; lexer memakai prinsip row-displacement serupa (Buku 12 Bab 16.E).</p>
 <h4>Keterkaitan</h4>
@@ -1783,31 +1758,6 @@
 <p>Menjadi acuan pemilihan `%define lr.type` di GNU Bison pada Bab 16.A.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap LR(1) lebih cepat saat runtime; keduanya O(n), dengan lookup tabel O(1) per token.</p>
-</details>
-<details>
-<summary><h3>F. Kompresi Tabel LALR(1): Pemadatan Aksi Default dan Comb Vector</h3></summary>
-<p><strong>Catatan:</strong> Teknik kompresi tabel ACTION dan GOTO agar muat di memori dengan akses waktu konstan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Memahami teknik pemadatan tabel parser LALR(1) untuk implementasi produksi seperti Bison.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Penggantian entri reduce terbanyak per state menjadi aksi default (yydefact).</li>
-<li>Teknik comb vector / row displacement (yycheck dan yytable) untuk matriks jarang.</li>
-<li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.7.6; Grune &amp; Jacobs (2008, Parsing Techniques, Ed. 2, ISBN 978-0387202488) Bab 9 §9.10.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Tabel ACTION dan GOTO LALR(1) bersifat jarang (sparse). Pemadatan aksi default mengganti reduksi mayoritas tiap state ke vektor 1D yydefact[s], sedangkan row displacement menempatkan baris tak-nol saling tumpang tindih pada array 1D dengan verifikasi yycheck[idx] == s.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1) Untuk tiap state s, pilih aturan reduksi r paling sering sebagai default(s). 2) Simpan hanya entri shift dan reduksi non-default sebagai pasangan (simbol, aksi). 3) Petakan baris s ke offset base[s] pada array 1D tanpa tabrakan.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Jika state 7 memiliki 12 entri r3 dan 1 entri s4, simpan default[7]=r3 dan hanya 1 entri eksplisit (token_x → s4), menghemat 92% ruang baris. Latihan: Mengapa aksi shift tidak boleh dijadikan aksi default? (kunci: berisiko menunda deteksi error sintaks hingga beberapa state kemudian).</p>
-<h4>Batas Cakupan</h4>
-<p>Terbatas pada representasi memori tabel LALR(1); algoritma pembangkitan item LR(1) dibahas pada Subbab 13A–13C.</p>
-<h4>Keterkaitan</h4>
-<p>Digunakan langsung oleh generator Bison pada Bab 16 untuk menghasilkan tabel parser C yang ringkas.</p>
-<h4>Kesalahan umum</h4>
-<p>Menjadikan reduksi default tanpa memperhatikan bahwa deteksi error bisa tertunda satu atau lebih langkah reduksi.</p>
 </details>
 </details>
 
@@ -1986,7 +1936,7 @@
 <li>`nud` (null denotation): token pembuka ekspresi tanpa operan kiri, seperti literal, `(`, unary `-`; `led` (left denotation): operator infix/postfix dengan operan kiri.</li>
 <li>Setiap operator memiliki `lbp` dan `rbp`; asosiatif kiri → `rbp = lbp + 1` (atau `&gt;`), kanan → `rbp = lbp` (atau `&lt;`).</li>
 <li>Loop `parse_expr(min_bp)`: `left = nud(tok); while lbp(peek) &gt; min_bp: op = next(); left = led(op, left)`. Inti parser hanya sekitar 15 baris.</li>
-<li>Rujukan: Pratt (1973, Top Down Operator Precedence, POPL '73, hlm. 41–51); Crockford / Matklad / Cooper &amp; Torczon (2011) catatan top-down precedence (lihat juga Nystrom, Crafting Interpreters, 2021).</li>
+<li>Rujukan: Pratt (1973, Top Down Operator Precedence, POPL '73, hlm. 41–51); Nystrom (2021, Crafting Interpreters, ISBN 978-0990582939) Bab 17.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pratt menangani ekspresi bertingkat pada recursive descent tanpa rangkaian fungsi `parse_E`, `parse_T`, dan seterusnya. Token mendefinisikan `nud` dan/atau `led`; `min_bp` membatasi operator yang dikonsumsi loop `while`.</p>
@@ -2214,6 +2164,31 @@
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan konflik Bison tanpa membaca `.output`, atau hanya menguji input valid.</p>
 </details>
+<details>
+<summary><h3>F. Pengujian Unit Parser, Pelaporan Diagnostik Sintaks, dan Tolok Ukur Performa</h3></summary>
+<p><strong>Catatan:</strong> Praktik rekayasa kualitas untuk memverifikasi akurasi, pesan galat, dan throughput parser produksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Merancang rangkaian uji grammar, diagnostik lokasi token, dan tolok ukur kecepatan parsing.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Uji kasus positif, negatif (salah sintaks), dan batas rekursi bersarang dalam.</li>
+<li>Pelacakan baris/kolom (source span) dan saran perbaikan token pada pesan galat.</li>
+<li>Rujukan: Levine (2009, flex &amp; bison, ISBN 978-0596155971) Bab 3; Parr (2013, The Definitive ANTLR 4 Reference, ISBN 978-1934356999) Bab 9.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengujian parser mencakup golden-file AST testing untuk masukan valid, negative testing untuk memastikan pemulihan galat deterministik, serta profiling alokasi node AST dan throughput (MB/s) pada berkas sumber berukuran besar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>1) Bangun korpus uji minimal: setiap produksi tercapai minimal satu kali (grammar rule coverage). 2) Catat span (baris, kolom) pada setiap token lexer. 3) Ukur waktu parsing dan puncak memori heap pada masukan 10–100 MB.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada parser ekspresi, uji kasus batas seperti 1000 kurung bersarang (((...))) memverifikasi apakah stack LL rekursif mengalami stack overflow dibanding parser LR iteratif. Latihan: Mengapa golden test AST lebih andal daripada sekadar memeriksa exit code 0? (kunci: memastikan presedensi dan asosiatifitas pohon tidak berubah diam-diam).</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada pengujian dan diagnostik parser; optimasi kode antara (IR) dan backend kompilator di luar cakupan Buku 13.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi tahap verifikasi akhir sebelum parser kompilator (Bab 16) dan parser DSL (Bab 17) dirilis.</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya menguji masukan valid tanpa menguji masukan salah sintaks sehingga pesan galat di produksi tidak informatif.</p>
+</details>
 </details>
 
 <details>
@@ -2363,7 +2338,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Rantai inklusi sejati: Reguler ⊂neq DCFL ⊂neq Unambiguous CFL ⊂neq CFL.</li>
-<li>Saksi pemisah: {aⁿbⁿ} ∈ DCFL \ Reguler; {ww^R} ∈ Unambiguous CFL? (atau {aⁿbⁿ} ∪ {aⁿb^{2n}}) ∈ CFL \ DCFL; {aⁿbⁿcᵐdᵐ} ∪ {aⁿbᵐcᵐdⁿ} ∈ CFL \ Unambiguous CFL; {aⁿbⁿcⁿ} ∉ CFL.</li>
+<li>{ww^R} ∈ Unambiguous CFL \ DCFL (dan {aⁿbⁿ} ∪ {aⁿb^{2n}} ∈ CFL \ DCFL).</li>
 <li>Ketertutupan komplemen/irisan: Reguler (ya/ya), DCFL (ya/tidak), CFL (tidak/tidak).</li>
 <li>Rujukan: Hopcroft, Motwani &amp; Ullman (2006, Ed. 3, ISBN 978-0321455369) Bab 6–7; Sipser (2012, Ed. 3, ISBN 978-1133187790) Bab 2 &amp; Bab 9.</li>
 </ul>
