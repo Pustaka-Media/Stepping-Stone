@@ -908,15 +908,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Medan gravitasi berpangkat dua</li>
-    <li>Kerja pada lintasan melingkar</li>
-    <li>Contoh orbit lingkaran</li>
+    <li>Kerja pada lintasan radial dan orbit lingkaran</li>
+    <li>Contoh segmen radial dan orbit lingkaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan gravitasi dua titik berkekuatan sebanding kebalikan kuadrat jarak. Pada lintasan melingkar mengelilingi pusatnya, kerja medan itu nol karena gayanya selalu menuju pusat.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk hukum gravitasi Newton F(r) = −(GMm / ‖r‖³) r pada r ≠ 0 sepanjang lintasan radial atau sembarang kurva dari jarak r_1 ke r_2, W = GMm(1/r_2 − 1/r_1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: evaluasi langsung ∫_C F · dr sepanjang segmen radial r(t) = ⟨t, 0, 0⟩ untuk r_1 ≤ t ≤ r_2 dengan F(x, 0, 0) = ⟨−GMm/x², 0, 0⟩: W = ∫_{r_1}^{r_2} (−GMm/x²) dx = [GMm/x]_{r_1}^{r_2} = GMm(1/r_2 − 1/r_1). Untuk GMm = 100 N·m², r_1 = 2 m ke r_2 = 5 m, W = 100(1/5 − 1/2) = −30 J. Latihan: hitung kerja bila benda bergerak dari r_1 = 4 m ke r_2 = 1 m dengan GMm = 80 N·m².</p>
+  <p>Contoh: (1) sepanjang segmen radial r(t) = ⟨t, 0, 0⟩ untuk r_1 ≤ t ≤ r_2 dengan F(x, 0, 0) = ⟨−GMm/x², 0, 0⟩, diperoleh W = ∫_{r_1}^{r_2} (−GMm/x²) dx = GMm(1/r_2 − 1/r_1); untuk GMm = 100 N·m², r_1 = 2 m ke r_2 = 5 m, W = 100(1/5 − 1/2) = −30 J. (2) Untuk orbit lingkaran r(t) = ⟨R cos t, R sin t, 0⟩ (0 ≤ t ≤ 2π) dengan R = 3 m, r′(t) = ⟨−R sin t, R cos t, 0⟩ selalu tegak lurus gaya sehingga F(r(t)) · r′(t) = (−GMm/R³)⟨R cos t, R sin t, 0⟩ · ⟨−R sin t, R cos t, 0⟩ = 0 dan W = 0 J. Latihan: hitung kerja bila benda bergerak dari r_1 = 4 m ke r_2 = 1 m dengan GMm = 80 N·m².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas energi orbit; perhitungannya dibatasi pada kerja medan.</p>
   <h4>Keterkaitan</h4>
@@ -1826,17 +1826,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji kesimpulan, lalu menambah lintasan uji sebelum menyimpulkan.</p>
+  <p>Pembaca mampu mengenali jebakan reparameterisasi berjejak sama, lalu menguji kurva dengan jejak geometris berbeda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dua contoh yang kebetulan sama</li>
-    <li>Perlunya lintasan uji ketiga</li>
-    <li>Contoh medan hampir bebas lintasan</li>
+    <li>Dua parameterisasi dengan jejak geometris identik</li>
+    <li>Perbedaan jejak vs perbedaan laju tempuh</li>
+    <li>Contoh F = ⟨y², x²⟩ pada garis vs parabola</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesimpulan dari dua lintasan dapat menyesatkan bila keduanya kebetulan memberi hasil sama. Lintasan uji ketiga diperlukan sebelum sifat medannya disimpulkan.</p>
+  <p>Dua parameterisasi berbeda dapat menelusuri jejak geometris yang sama persis sehingga nilainya pasti identik, meski medannya bergantung lintasan. Pengujian yang sah menuntut kurva dengan jejak geometris berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kesamaan nilai integral pada 2 atau N lintasan khusus bersifat perlu tetapi tidak cukup untuk membuktikan kebebasan lintasan; satu lintasan tandingan dengan hasil berbeda sudah membatalkan klaim konservatif.</p>
+  <p>Jika r_2(u) = r_1(φ(u)) dengan φ monoton naik pada selang yang sama, maka ∫_{C_2} F · dr = ∫_{C_1} F · dr untuk setiap medan F; untuk menguji ketergantungan lintasan, pilih r_3 yang himpunan titiknya berbeda dari C_1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada F(x, y) = ⟨y², x²⟩, r_1(t) = ⟨t, t⟩ memberi ∫_0^1 2t² dt = 2/3, dan r_2(t) = ⟨t², t²⟩ memberi hasil sama 2/3 karena jejak geometrisnya identik! Lintasan berbeda r_3(t) = ⟨t, t²⟩ memberi ∫_0^1 (t⁴ + t²·2t) dt = 1/5 + 1/2 = 7/10 ≠ 2/3. Latihan: buktikan F = ⟨y, x²⟩ tidak bebas lintasan dengan mencari dua kurva berjejak berbeda dari (0, 0) ke (1, 1).</p>
   <h4>Batas Cakupan</h4>
@@ -1844,7 +1844,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian perbandingan lintasan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.3 syarat cukup vs perlu kebebasan lintasan; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.3 jebakan sampel lintasan terbatas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan sifat medan hanya dari dua lintasan yang dipilih kebetulan.</p>
+  <p>Mengira dua rumus parameterisasi berbeda otomatis mewakili dua lintasan geometris yang berlainan.</p>
 
   </details>
 
@@ -1894,22 +1894,22 @@
   <p>Pembaca mampu memeriksa arah tempuh, lalu memperbaiki batas parameternya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas yang menurunkan arah</li>
-    <li>Tanda hasil yang terbalik</li>
-    <li>Contoh ruas dari (1, 0) ke (0, 0)</li>
+    <li>Batas sudut yang membalik arah gerak</li>
+    <li>Tanda hasil yang terbalik pada busur</li>
+    <li>Contoh busur kuadran I dari (0, 2) ke (2, 0)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas parameter yang tidak sesuai arah tempuh membalik tanda hasil. Pemeriksaan arah titik ujungnya menangkap kesalahan itu sebelum integral dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan batas [a, b] memetakan r(a) ke titik awal dan r(b) ke titik akhir; jika t bertambah justru mengarah dari akhir ke awal, balik batas menjadi ∫_b^a atau ubah parameterisasi menjadi r_baru(u) = r(a + b − u).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung ∫_C ⟨4x, y⟩ · dr dari A(3, 2) ke B(1, 2). Parameterisasi benar: r(t) = ⟨3 − 2t, 2⟩ (0 ≤ t ≤ 1) memberi r′(t) = ⟨−2, 0⟩ dan ∫_0^1 4(3 − 2t)(−2) dt = [−24t + 8t²]_0^1 = −16. Jika keliru memakai r(t) = ⟨t, 2⟩ dengan batas 1 ≤ t ≤ 3, hasilnya +16 (tanda terbalik). Latihan: perbaiki perhitungan integral F = ⟨y², 3x⟩ dari (0, 4) ke (0, 1) sepanjang sumbu-y.</p>
+  <p>Contoh: hitung ∫_C ⟨−y, x⟩ · dr sepanjang busur lingkaran x² + y² = 4 di kuadran I searah jarum jam dari A(0, 2) ke B(2, 0). Parameterisasi searah gerak: r(t) = ⟨2 sin t, 2 cos t⟩ (0 ≤ t ≤ π/2) memberi r′(t) = ⟨2 cos t, −2 sin t⟩, F(r(t)) = ⟨−2 cos t, 2 sin t⟩, sehingga F(r(t)) · r′(t) = −4(cos² t + sin² t) = −4 dan ∫_0^{π/2} (−4) dt = −2π. Jika keliru memakai parameterisasi berlawanan arah jarum jam r(t) = ⟨2 cos t, 2 sin t⟩ dengan batas naik 0 ≤ t ≤ π/2, arahnya berbalik dari (2, 0) ke (0, 2) dan hasilnya +2π (tanda terbalik). Latihan: hitung ∫_C ⟨x, y⟩ · dr sepanjang parabola y = x² dari (2, 4) ke (−1, 1) dengan parameterisasi r(t) = ⟨2 − 3t, (2 − 3t)²⟩ untuk 0 ≤ t ≤ 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas orientasi pada permukaan; aturan itu ada pada Buku 27 Bab 3.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai orientasi Bab 9 dan penilaian Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.2 pemeriksaan arah batas parameter; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.2 orientasi titik awal dan akhir.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai batas 0 sampai 1 untuk semua soal meski arah tempuhnya berlawanan.</p>
+  <p>Memakai parameterisasi sudut baku 0 sampai π/2 berlawanan jarum jam untuk semua busur meski arah tempuhnya searah jarum jam.</p>
 
   </details>
 
@@ -3086,7 +3086,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aliran dapat berputar (vortisitas tak nol di dalam daerah) tetapi memiliki sirkulasi Γ = ∮_C v · dr = 0 pada kurva C tertentu jika komponen searah keliling saling meniadakan sepanjang C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada aliran geser murni v(x, y) = ⟨y, 0⟩ (yang memiliki putaran lokal karena ∂Q/∂x − ∂P/∂y = −1 ≠ 0), tinjau kurva tertutup C berupa persegi simetris [−1, 1] × [−1, 1] pada aliran v(x, y) = ⟨3y², 0⟩: sisi bawah (y = −1, x: −1→1) memberi ∫_{−1}^1 3 dx = 6, sisi atas (y = 1, x: 1→−1) memberi ∫_1^{−1} 3 dx = −6, sisi vertikal memberi 0, sehingga total Γ = 6 − 6 = 0 walaupun v(x, y) berputar di y &gt; 0 dan y &lt; 0! Latihan: hitung sirkulasi aliran v = ⟨y², x²⟩ pada lingkaran satuan r(t) = ⟨cos t, sin t⟩ dan jelaskan mengapa hasilnya nol.</p>
+  <p>Contoh: tinjau aliran geser kuadratik v(x, y) = ⟨3y², 0⟩ yang memiliki putaran lokal ∂Q/∂x − ∂P/∂y = −6y ≠ 0 (searah jarum jam di y &gt; 0 dan berlawanan jarum jam di y &lt; 0) pada kurva tertutup C berupa persegi simetris [−1, 1] × [−1, 1]. Sisi bawah (y = −1, x: −1 → 1) memberi ∫_{−1}^1 3 dx = 6, sisi atas (y = 1, x: 1 → −1) memberi ∫_1^{−1} 3 dx = −6, dan kedua sisi vertikal memberi 0, sehingga total Γ = 6 − 6 = 0 karena putaran berlawanan di kedua belahan saling meniadakan! Latihan: hitung sirkulasi aliran v = ⟨y², x²⟩ pada lingkaran satuan r(t) = ⟨cos t, sin t⟩ dan jelaskan mengapa hasilnya nol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bilangan lilit; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
