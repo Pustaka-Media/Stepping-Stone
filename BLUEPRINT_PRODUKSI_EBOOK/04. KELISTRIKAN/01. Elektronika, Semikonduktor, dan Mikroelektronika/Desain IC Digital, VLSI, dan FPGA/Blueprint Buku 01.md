@@ -1535,7 +1535,7 @@
   <p>1) Evaluasi F_SOP(x) dan F_POS(x) untuk setiap indeks x ∈ DC-set. 2) Bandingkan hasilnya; perbedaan pada x ∈ DC bukan bug desain selama input x benar-benar mustahil terjadi. 3) Jika sistem perlu perilaku deterministik saat keadaan ilegal terjadi (fail-safe), pindahkan x tersebut dari DC-set ke OFF-set atau ON-set.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau F = Σm(1, 3, 7) + Σd(0, 2, 5) untuk 3 variabel (A, B, C). SOP: gabung m_1, m_3 dengan d_0, d_2 membentuk kuartet A' -&gt; F_SOP = A' + BC (karena m_7 digabung m_3 jadi BC). POS: sel bernilai 0 adalah m_4(100) dan m_6(110). Pengelompokan nol menggabungkan {m_4, m_6} dengan don't care {d_0(000), d_2(010)} menjadi kuartet C', sehingga F' = C' dan melalui hukum De Morgan diperoleh F_POS = C (memenuhi seluruh ON-set {1,3,7} dan OFF-set {4,6}). Uji pada d_0(000): F_SOP(000) = 1, sedangkan F_POS(000) = 0! Uji pada d_5(101): F_SOP(101) = 0, sedangkan F_POS(101) = 1! Keduanya sama-sama memenuhi spesifikasi di ON dan OFF. Latihan: Bandingkan keluaran F_SOP dan F_POS pada seluruh d_10..d_15 untuk pendeteksi BCD &gt;= 5.</p>
+  <p>Contoh terhitung: Tinjau F(A, B, C) = Σm(1, 3, 6) + Σd(0, 4), sehingga ON = {1, 3, 6}, OFF = {2, 5, 7}, dan DC = {0, 4}. SOP minimal: kelompok {m_1, m_3} = A'C dan {d_4, m_6} = AC' menghasilkan F_SOP = A'C + AC' (4 literal, optimal). POS minimal: pengelompokan nol pada {d_0, m_2} = A'C' dan {m_5, m_7} = AC menghasilkan F' = A'C' + AC, lalu melalui hukum De Morgan diperoleh F_POS = (A + C)(A' + C') (4 literal, optimal). Uji pada d_4(100): F_SOP(100) = 1, sedangkan F_POS(100) = 0! Uji pada d_0(000): F_SOP(000) = 0, sedangkan F_POS(000) = 0. Keduanya sama-sama memenuhi seluruh ON dan OFF secara optimal. Latihan: Bandingkan keluaran F_SOP dan F_POS pada seluruh d_10..d_15 untuk pendeteksi BCD &gt;= 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyisipan logika proteksi kesalahan (error-trapping) pada mesin keadaan berhingga (dibahas di Buku 03).</p>
@@ -1802,7 +1802,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas atas teoritis jumlah PI untuk n variabel, g(n), memenuhi g(n) = O(3^n / sqrt(n)) (tepatnya C(n, floor(2n/3)) * 2^floor(2n/3), Chandra &amp; Markowsky, 1978), sedangkan batas bawah konstruksi simetris tertentu adalah Ω(3^n / n); operasi bitwise uji pangkat-dua adalah (d != 0) and ((d &amp; (d - 1)) == 0).</p>
+  <p>Batas atas teoritis jumlah PI untuk n variabel, g(n), memenuhi g(n) = O(3^n / sqrt(n)) (dengan batas atas analitis jumlah kubus tingkat tunggal &lt;= C(n, floor(2n/3)) * 2^floor(2n/3), Chandra &amp; Markowsky, 1978), sedangkan batas bawah konstruksi simetris tertentu adalah Ω(3^n / n); operasi bitwise uji pangkat-dua adalah (d != 0) and ((d &amp; (d - 1)) == 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji dua kubus berkode pasangan bit integer (val_1, mask_1) dan (val_2, mask_2). 2) Syarat penggabungan: mask_1 == mask_2 dan d = (val_1 ^ val_2) memenuhi d != 0 serta (d &amp; (d - 1)) == 0. 3) Kubus baru memiliki mask_baru = mask_1 | d dan val_baru = val_1 &amp; ~d.</p>
