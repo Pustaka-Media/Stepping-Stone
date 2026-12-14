@@ -497,12 +497,12 @@
   <p>Pembaca mampu menghitung divergensi medan radial, lalu menghubungkannya dengan dimensi ruang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>div r = 3 pada ruang</li>
-    <li>div r = 2 pada bidang</li>
+    <li>div r⃗ = 3 pada ruang</li>
+    <li>div r⃗ = 2 pada bidang</li>
     <li>Contoh F = ⟨x, y, z⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Medan radial r = ⟨x, y, z⟩ berdivergensi 3 pada ruang tiga dimensi dan 2 pada bidang. Angka itu sama dengan banyaknya komponen yang menyumbang.</p>
+  <p>Medan radial r⃗ = ⟨x, y, z⟩ berdivergensi 3 pada ruang tiga dimensi dan 2 pada bidang. Angka itu sama dengan banyaknya komponen yang menyumbang.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan setiap komponen terhadap peubah posisinya, lalu jumlahkan, kemudian bandingkan dengan dimensinya, misalnya F = ⟨x, y, z⟩.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -525,12 +525,12 @@
   <p>Pembaca mampu menghitung divergensi medan kebalikan kuadrat, lalu menjelaskan hasil nol di luar pusat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bentuk r/r³</li>
+    <li>Bentuk r⃗/r³</li>
     <li>div = 0 untuk r bukan nol</li>
     <li>Contoh medan gaya kebalikan kuadrat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Medan r/r³ berdivergensi nol di setiap titik kecuali pusatnya. Hasil itu menjadi contoh penting medan yang bersumber hanya di satu titik.</p>
+  <p>Medan r⃗/r³ berdivergensi nol di setiap titik kecuali pusatnya. Hasil itu menjadi contoh penting medan yang bersumber hanya di satu titik.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu turunkan dengan aturan hasil bagi, kemudian jumlahkan dan sederhanakan, misalnya medan kebalikan kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1158,9 +1158,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan komponennya, lalu hitung curl-nya, kemudian periksa hasilnya nol, misalnya F = (x² + y²)⟨x, y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x(x² + y²), y(x² + y²), 0⟩ memiliki Q_x − P_y = 2xy − 2xy = 0 sehingga curl-nya ⟨0, 0, 0⟩. Latihan: hitung curl F = ⟨x³, y³, z³⟩. Kunci: seluruh turunan silangnya nol sehingga curl ⟨x³, y³, z³⟩ = ⟨0, 0, 0⟩.</p>
+  <p>Contoh: F = ⟨x(x² + y²), y(x² + y²), 0⟩ memiliki Q_x − P_y = 2xy − 2xy = 0 sehingga curl-nya ⟨0, 0, 0⟩. Latihan: hitung curl F = (x² + y² + z²)⟨x, y, z⟩. Kunci: turunan silang Q_x − P_y = 2xy − 2xy = 0, P_z − R_x = 2xz − 2xz = 0, dan R_y − Q_z = 2yz − 2yz = 0, sehingga curl F = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan radial yang bercurl bukan nol pada pusatnya; titik pusat dikecualikan.</p>
+  <p>Pembahasan dibatasi pada medan berpusat halus dengan faktor jarak polinomial; medan berpusat yang memiliki singularitas di titik asal dibahas pada Bab 10 Subbab E.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan medan radial Buku 22 Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.5 (*Curl and Divergence*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.5 (*Divergence and Curl*).</p>
   <h4>Kesalahan umum</h4>
@@ -1380,7 +1380,7 @@
 
 <p><strong>Batas bab:</strong> Tanpa bukti formal identitas pada koordinat lengkung; bukti dibatasi pada koordinat Kartesius.</p>
 
-<p><strong>Catatan:</strong> Bab ini menunjukkan bahwa divergensi dari curl selalu nol di bawah syarat komponen berkelas C², lalu menafsirannya sebagai konsistensi medan putar.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan bahwa divergensi dari curl selalu nol di bawah syarat komponen berkelas C², lalu menafsirkannya sebagai konsistensi medan putar.</p>
 
   <details>
   <summary><h3>A. Pernyataan identitas div curl F = 0</h3></summary>
@@ -1428,7 +1428,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan curl-nya, lalu turunkan setiap komponennya, kemudian kelompokkan pasangan yang berlawanan, misalnya komponen umum P, Q, R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suku R_yx dan R_xy pada komponen ketiga saling menghapus karena turunan campurannya sama. Latihan: sebutkan pasangan yang menghapus suku P_yz. Kunci: suku −P_yz (dari ∂(−P_y)/∂z pada turunan komponen z curl) saling menghapus dengan +P_zy (dari ∂(P_z)/∂y pada turunan komponen y curl).</p>
+  <p>Contoh: suku +R_yx (dari ∂(R_y)/∂x pada turunan komponen x curl) dan −R_xy (dari ∂(−R_x)/∂y pada turunan komponen y curl) saling menghapus karena turunan campurannya sama. Latihan: sebutkan pasangan yang menghapus suku P_yz. Kunci: suku −P_yz (dari ∂(−P_y)/∂z pada turunan komponen z curl) saling menghapus dengan +P_zy (dari ∂(P_z)/∂y pada turunan komponen y curl).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian dengan notasi indeks; penurunan memakai komponen eksplisit.</p>
   <h4>Keterkaitan</h4>
@@ -2613,14 +2613,14 @@
   <ul>
     <li>Medan seragam sebagai contoh paling sederhana</li>
     <li>Medan tak nol dengan kedua operator nol</li>
-    <li>Contoh F = ⟨x, −y, 0⟩</li>
+    <li>Contoh F = ⟨x² − y², −2x y, 0⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Medan dengan divergensi dan curl nol sekaligus bersifat tak termampatkan dan irrotasional. Medan seragam memenuhi kedua syarat itu, tetapi ada pula medan tak seragam yang memenuhinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung divergensinya, lalu curl-nya, kemudian periksa keduanya nol, misalnya F = ⟨x, −y, 0⟩.</p>
+  <p>Pertama hitung divergensinya, lalu curl-nya, kemudian periksa keduanya nol, misalnya F = ⟨x² − y², −2x y, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, −y, 0⟩ berdivergensi 0 dan bercurl nol. Latihan: periksa F = ⟨3, −1, 2⟩. Kunci: F = ⟨3, −1, 2⟩ seragam sehingga div F = 0 dan curl F = ⟨0, 0, 0⟩.</p>
+  <p>Contoh: F = ⟨x² − y², −2x y, 0⟩ berdivergensi 2x − 2x = 0 dan bercurl ⟨0, 0, −2y − (−2y)⟩ = ⟨0, 0, 0⟩. Latihan: periksa F = ⟨3, −1, 2⟩. Kunci: F = ⟨3, −1, 2⟩ seragam sehingga div F = 0 dan curl F = ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan harmonik vektor secara umum; contoh dibatasi medan sederhana.</p>
   <h4>Keterkaitan</h4>
