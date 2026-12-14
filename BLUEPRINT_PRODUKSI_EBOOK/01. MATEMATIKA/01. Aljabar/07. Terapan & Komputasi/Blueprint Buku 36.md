@@ -355,7 +355,7 @@
 <h4>Batas Cakupan</h4>
   <p>Rumus x₃ = λ² − x₁ − x₂ khusus untuk bentuk Weierstrass pendek (tidak ada suku a₁xy atau a₂x²).</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04A; Lanjutan: B36-04C (menghitung koordinat y₃). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (persamaan gradien tali busur); Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04A; Lanjutan: B36-04C (menghitung koordinat y₃). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (penurunan koordinat x₃); Washington (2008), Bagian 2.2.</p>
 <h4>Kesalahan umum</h4>
   <p>Lupa mereduksi hasil negatif λ² − x₁ − x₂ ke rentang [0, p−1], misalnya menulis x₃ = −7 pada 𝔽₁₇ alih-alih 10.</p>
 </details>
@@ -376,7 +376,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rumus koordinat projektif (X₃, Y₃, Z₃) yang menunda inversi modular hingga akhir perkalian skalar.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04B; Lanjutan: B36-04D (verifikasi hasil pada kurva). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (rumus koordinat x₃); Washington (2008), Teorema 2.3.</p>
+  <p>Prasyarat: B36-04B; Lanjutan: B36-04D (verifikasi hasil pada kurva). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (rumus koordinat y₃); Washington (2008), Bagian 2.2.</p>
 <h4>Kesalahan umum</h4>
   <p>Memakai urutan λ(x₃ − x₁) + y₁ tanpa pencerminan, yang menghasilkan −(P + Q) alih-alih P + Q.</p>
 </details>
@@ -397,7 +397,7 @@
 <h4>Batas Cakupan</h4>
   <p>Pemeriksaan di kurva hanya mendeteksi kesalahan aljabar yang melempar titik keluar kurva, bukan kesalahan aritmetika yang kebetulan jatuh pada titik lain di kurva.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-04C; Lanjutan: B36-04E (penanganan kasus penyebut nol). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (rumus koordinat y₃); Washington (2008), Bagian 2.2.</p>
+  <p>Prasyarat: B36-04C; Lanjutan: B36-04E (penanganan kasus penyebut nol). Sumber: Hankerson et al. (2004), Bagian 3.1.2 (verifikasi titik hasil pada kurva); Washington (2008), Teorema 2.3.</p>
 </details>
 <details>
 <summary><h3>E. Kasus penyebut nol</h3></summary>
@@ -1067,7 +1067,7 @@
 <h4>Batas Cakupan</h4>
   <p>Blueprint ini menjelaskan peran arsitektural KDF tanpa mengimplementasikan primitif SHA-256 atau HMAC secara penuh.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11A; Lanjutan: B36-11C (pengikatan konteks protokol pada parameter info). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8 (pembentukan shared secret Z); Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-11A; Lanjutan: B36-11C (pengikatan konteks protokol pada parameter info). Sumber: Krawczyk &amp; Eronen (2010), RFC 5869 Bagian 2 (Extract-and-Expand HKDF); NIST SP 800-56C Rev. 2 (2020), Bagian 4.</p>
 </details>
 <details>
 <summary><h3>C. Pemisahan konteks</h3></summary>
@@ -1086,7 +1086,7 @@
 <h4>Batas Cakupan</h4>
   <p>Format serialisasi `FixedInfo` mengikuti standar protokol masing-masing (mis. TLS 1.3 RFC 8446 atau SP 800-56C).</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11B; Lanjutan: B36-11D (pemisahan tahap kesepakatan kunci dan enkripsi). Sumber: Krawczyk &amp; Eronen (2010), RFC 5869 Bagian 2 (Extract-and-Expand HKDF); NIST SP 800-56C Rev. 2 (2020), Bagian 4.</p>
+  <p>Prasyarat: B36-11B; Lanjutan: B36-11D (pemisahan tahap kesepakatan kunci dan enkripsi). Sumber: Krawczyk &amp; Eronen (2010), RFC 5869 Bagian 3.2 (parameter info); NIST SP 800-56C Rev. 2 (2020), Bagian 4.1 (FixedInfo).</p>
 </details>
 <details>
 <summary><h3>D. Pemisahan kesepakatan kunci dan enkripsi</h3></summary>
@@ -1105,7 +1105,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail internal mode AEAD (GCM/Poly1305) maupun standar penuh HPKE RFC 9180.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11C; Lanjutan: B36-11E (batas panduan rekayasa KDF). Sumber: Krawczyk &amp; Eronen (2010), RFC 5869 Bagian 3.2 (parameter info); NIST SP 800-56C Rev. 2 (2020), Bagian 4.1 (FixedInfo).</p>
+  <p>Prasyarat: B36-11C; Lanjutan: B36-11E (batas panduan rekayasa KDF). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8–5.9 (key-confirmation &amp; AEAD); Hankerson et al. (2004), Bagian 4.5.</p>
 </details>
 <details>
 <summary><h3>E. Batas panduan rekayasa</h3></summary>
@@ -1124,7 +1124,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak mengulas konfigurasi API spesifik bahasa pemrograman tertentu secara mendalam.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-11D; Lanjutan: B36-12A (model ancaman autentikasi ECDH). Sumber: NIST SP 800-56A Rev. 3 (2018), Bagian 5.8.1 (key-confirmation &amp; AEAD); Hankerson et al. (2004), Bagian 4.5.</p>
+  <p>Prasyarat: B36-11D; Lanjutan: B36-12A (model ancaman autentikasi ECDH). Sumber: NIST SP 800-56C Rev. 2 (2020), Bagian 4 (pemilihan fungsi hash &amp; panduan rekayasa KDF); NIST SP 800-56A Rev. 3 (2018), Bagian 5.8.1.</p>
 </details>
 </details>
 
@@ -1390,7 +1390,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma Shamir's simultaneous multiple point multiplication untuk mempercepat u₁G + u₂Q.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-14A; Lanjutan: B36-14C (perhitungan titik verifikasi X = u₁G + u₂Q). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (langkah w = s⁻¹ mod n); Hankerson et al. (2004), Algoritma 4.30.</p>
+  <p>Prasyarat: B36-14A; Lanjutan: B36-14C (perhitungan titik verifikasi X = u₁G + u₂Q). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (perhitungan u₁ dan u₂); Hankerson et al. (2004), Algoritma 4.30.</p>
 </details>
 <details>
 <summary><h3>C. Titik X hasil verifikasi</h3></summary>
@@ -1409,7 +1409,7 @@
 <h4>Batas Cakupan</h4>
   <p>Mengasumsikan Q sudah divalidasi sebelumnya sebagai titik valid di ⟨G⟩ \ {O}.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-14B; Lanjutan: B36-14D (perbandingan koordinat x(X) mod n == r). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (perhitungan u₁ dan u₂); Hankerson et al. (2004), Algoritma 4.30.</p>
+  <p>Prasyarat: B36-14B; Lanjutan: B36-14D (perbandingan koordinat x(X) mod n == r). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (titik verifikasi X dan penolakan X = O); Hankerson et al. (2004), Algoritma 4.30.</p>
 </details>
 <details>
 <summary><h3>D. Perbandingan modulo n</h3></summary>
@@ -1428,7 +1428,7 @@
 <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemulihan kunci publik (public key recovery) dari (r, s, z, rec_id) yang dipakai pada beberapa sistem kripto.</p>
 <h4>Keterkaitan</h4>
-  <p>Prasyarat: B36-14C; Lanjutan: B36-14E (batas uji persamaan semata). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (titik verifikasi X dan penolakan X = O); Hankerson et al. (2004), Algoritma 4.30.</p>
+  <p>Prasyarat: B36-14C; Lanjutan: B36-14E (batas uji persamaan semata). Sumber: NIST FIPS 186-5 (2023), Bagian 6.4.2 (reduksi x_X mod n dan perbandingan dengan r); Hankerson et al. (2004), Algoritma 4.30.</p>
 <h4>Kesalahan umum</h4>
   <p>Lupa mereduksi x_X modulo n (langsung membandingkan x_X == r), yang gagal ketika p &gt; n dan x_X ≥ n.</p>
 </details>
