@@ -16,19 +16,19 @@
 <h4>Definisi &amp; notasi</h4><p>Proyeksi sudut pertama (First-Angle Projection, dahulu Method E) didefinisikan dalam ISO 5456-2 sebagai proyeksi ortogonal dengan benda ditempatkan di antara mata pengamat dan bidang gambar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan perpindahan kuadran: rotasi HP sebesar 90 derajat searah jarum jam menjauhi pengamat sehingga tampak atas (b) jatuh tepat di bawah tampak depan (a). Koordinat (x, y, z) benda dipetakan ke tampak depan (x, z) dan tampak atas (x, -y).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok bertingkat panjang 80 mm (sumbu X), lebar 50 mm (sumbu Y), dan tinggi 40 mm (sumbu Z) diletakkan di kuadran I. Jarak benda ke VP adalah 15 mm dan ke HP adalah 10 mm. Setelah HP diputar 90 derajat ke bawah, jarak vertikal antara tepi bawah tampak depan dan tepi belakang tampak atas adalah 10 + 15 = 25 mm. <strong>Latihan:</strong> Hitung jarak vertikal antara tampak depan dan tampak atas jika benda berjarak 20 mm di depan VP dan 12 mm di atas HP. <strong>Kunci:</strong> Jarak total antara garis bawah tampak depan dan garis belakang tampak atas adalah 12 + 20 = 32 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996, Technical drawings — Projection methods — Part 2: Orthographic representations; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus konsep kuadran pertama dan posisi pengamat-be (1.A); lanjutan di 1.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan pengantar seri ke Subbab 1.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 5456-2:1996, Technical drawings — Projection methods — Part 2: Orthographic representations; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah meletakkan bidang proyeksi di antara pengamat dan benda sehingga posisi tampak atas terbalik ke atas.</p>
 </details>
 <details><summary><h3>B. Penataan Enam Tampak Dasar Menurut ISO 128-3</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menempatkan keenam tampak utama sudut pertama relatif terhadap tampak depan.</p>
 <h4>Poin bahasan</h4><ul><li>Tampak depan (a) menjadi acuan utama di tengah susunan.</li><li>Tampak atas (b) diletakkan di bawah tampak depan; tampak bawah (e) di atasnya.</li><li>Tampak kiri (c) di sebelah kanan tampak depan; tampak kanan (d) di sebelah kiri.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022 Klausul 4.6, enam arah pandang standar diberi label huruf a (depan), b (atas), c (kiri), d (kanan), e (bawah), dan f (belakang).</p>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022 Klausul 4, enam arah pandang standar diberi label huruf a (depan), b (atas), c (kiri), d (kanan), e (bawah), dan f (belakang).</p>
 <h4>Rumus &amp; prosedur</h4><p>Prinsip penempatan sudut pertama: tampak dari sisi S selalu digambar di sisi yang berlawanan dengan arah pandang terhadap tampak depan (a). Tampak belakang (f) boleh diletakkan di ujung paling kiri atau paling kanan sejajar baris horizontal.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah rumah katup panjang 120 mm, tinggi 70 mm, dan lebar 60 mm dengan kelonggaran antar-tampak 30 mm serta margin kiri-kanan masing-masing 20 mm, lebar total susunan 3 tampak horizontal (kanan-depan-kiri) adalah 60 + 30 + 120 + 30 + 60 = 300 mm. Susunan ini muat pada ruang gambar A3 lanskap (area efektif 390 mm). <strong>Latihan:</strong> Hitung lebar total susunan 3 tampak horizontal untuk komponen lebar 45 mm, panjang 110 mm, dan celah antar-tampak 25 mm. <strong>Kunci:</strong> Lebar total = 45 + 25 + 110 + 25 + 45 = 250 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Technical product documentation — Views, sections and cuts, Klausul 4.6; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penataan enam tampak dasar menurut iso 128-3 (1.B); lanjutan di 1.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.A ke Subbab 1.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Technical product documentation — Views, sections and cuts, Klausul 4.6; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menukar posisi tampak kiri (c) dan tampak kanan (d) karena membayangkan benda digeser bukan digulingkan.</p>
 </details>
 <details><summary><h3>C. Analogi Kotak Kaca Terbuka dan Penggulingan Benda</h3></summary>
@@ -38,19 +38,19 @@
 <h4>Definisi &amp; notasi</h4><p>Penggulingan benda sudut pertama berarti pengamat berdiri di sisi kiri benda, melihat ke kanan, lalu menggulingkan benda ke kanan sehingga tampak kiri berada di sebelah kanan tampak depan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jika sebuah lubang berpusat pada jarak dx = 25 mm dari tepi kiri dan dy = 15 mm dari muka depan pada blok tebal W = 50 mm, maka pada tampak kiri (di sebelah kanan tampak depan), jarak lubang dari garis muka depan yang menghadap tampak depan adalah dy = 15 mm.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens persegi 100 x 100 mm memiliki alur pasak di sisi atas dan pin penyenter berjarak 20 mm dari muka depan pada tebal 60 mm. Pada tampak samping kiri (diletakkan di kanan tampak depan), muka depan flens menjadi tepi kiri tampak samping sehingga pusat pin berjarak 20 mm dari tepi kiri tampak samping. <strong>Latihan:</strong> Sebuah balok tebal 70 mm memiliki ceruk berjarak 18 mm dari muka depan. Berapa jarak ceruk dari tepi kiri tampak samping kiri pada proyeksi sudut pertama? <strong>Kunci:</strong> Tepi kiri tampak samping kiri mewakili muka depan balok, sehingga ceruk berjarak 18 mm dari tepi kiri tampak samping kiri.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4; ISO 5456-2:1996.</p>
+<h4>Batas Cakupan</h4><p>Fokus analogi kotak kaca terbuka dan penggulingan b (1.C); lanjutan di 1.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.B ke Subbab 1.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4; ISO 5456-2:1996.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengukur jarak pin dari tepi luar tampak samping sehingga posisi fitur asimetris terbalik cermin.</p>
 </details>
 <details><summary><h3>D. Metode Panah Acuan menurut ISO 128-3 untuk Tampak Bebas</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu membaca dan memberi label tampak menggunakan metode panah acuan saat tata letak standar tidak muat.</p>
 <h4>Poin bahasan</h4><ul><li>Huruf kapital identifikasi (A, B, C) di dekat panah arah pandang.</li><li>Penempatan huruf kapital tepat di atas tampak yang dirujuk.</li><li>Fleksibilitas penempatan tampak pada lembar terpisah atau ruang kosong kertas.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.1 menetapkan metode panah acuan (reference arrow) sebagai metode utama bila tampak tidak ditempatkan menurut pola sudut pertama baku.</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4 menetapkan metode panah acuan (reference arrow) sebagai metode utama bila tampak tidak ditempatkan menurut pola sudut pertama baku.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tinggi huruf identifikasi tampak diambil satu tingkat lebih besar daripada tinggi huruf ukuran normal pada gambar (misalnya 5 mm atau 7 mm jika huruf ukuran 3,5 mm), dan huruf selalu ditulis tegak lurus arah baca normal.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar kerja A2 dengan huruf ukuran h = 3,5 mm, seorang juru gambar memindahkan tampak atas B ke sisi kanan karena keterbatasan tinggi kertas. Panah acuan ditempatkan mengarah ke bawah di atas tampak depan dengan huruf B (tinggi 5 mm) di sisi kanan panah, dan di atas tampak yang dipindah ditulis huruf B. <strong>Latihan:</strong> Jika tinggi huruf ukuran gambar adalah 2,5 mm menurut ISO 3098, berapa tinggi huruf kapital identifikasi tampak yang sesuai pada panah acuan? <strong>Kunci:</strong> Satu tingkat lebih besar menurut deret ISO 3098 adalah 3,5 mm (atau 5 mm untuk penekanan).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1 dan Annex A; ISO 3098-1:2015.</p>
+<h4>Batas Cakupan</h4><p>Fokus metode panah acuan menurut iso 128-3 untuk ta (1.D); lanjutan di 1.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.C ke Subbab 1.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4 dan Annex A; ISO 3098-1:2015.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar huruf label B mengikuti arah panah sehingga huruf terbaca terbalik atau miring.</p>
 </details>
 <details><summary><h3>E. Penghitungan Skala dan Tata Letak Tiga Tampak Sudut Pertama</h3></summary>
@@ -60,8 +60,8 @@
 <h4>Definisi &amp; notasi</h4><p>Tata letak tiga tampak (depan, atas, kiri) pada kertas ISO A3 (420 x 297 mm) harus menyisakan ruang untuk kop gambar ISO 7200 (lebar 180 mm) serta celah ukuran minimal 20-30 mm antar-tampak.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rumus lebar kebutuhan horizontal: L_total = L_depan * skala + c + L_kiri * skala + margin_kiri + margin_kanan. Syarat muat: L_total <= lebar_kertas - 30 mm.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Komponen poros bertingkat panjang 320 mm, diameter terbesar 90 mm. Dengan skala 1:2, ukuran tampak depan adalah 160 x 45 mm dan tampak kiri 45 x 45 mm. Dengan celah c = 35 mm, lebar susunan = 160 + 35 + 45 = 240 mm, sangat leluasa pada kertas A3 (area bersih lebar 390 mm). <strong>Latihan:</strong> Hitung tinggi total susunan tampak depan dan tampak atas pada skala 1:2 untuk benda tinggi 120 mm, tebal 80 mm, dan celah vertikal 30 mm. <strong>Kunci:</strong> Tinggi pada gambar = (120/2) + 30 + (80/2) = 60 + 30 + 40 = 130 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5455:1979, Technical drawings — Scales; ISO 5457:1999; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 3.</p>
+<h4>Batas Cakupan</h4><p>Fokus penghitungan skala dan tata letak tiga tampak (1.E); lanjutan di 1.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.D ke Subbab 1.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 5455:1979, Technical drawings — Scales; ISO 5457:1999; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai skala 1:1 tanpa menyisakan ruang untuk garis ukuran dan toleransi di sekeliling tampak.</p>
 </details>
 <details><summary><h3>F. Pembacaan Garis Tersembunyi dan Garis Sumbu pada Tampak Sudut Pertama</h3></summary>
@@ -71,8 +71,8 @@
 <h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-2 dan ISO 128-3, apabila garis tepi nyata (tipe 01.2) berimpit dengan garis tersembunyi (tipe 02.1), maka hanya garis tepi nyata yang digambar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan pencocokan proyeksi: setiap garis vertikal pada tampak depan harus memiliki garis batas atau titik perubahan bentuk yang segaris secara vertikal pada tampak atas di bawahnya.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat 100 x 60 x 20 mm memiliki lubang tembus diameter 24 mm di pusatnya. Pada tampak depan, lubang terlihat sebagai dua garis vertikal tipe 02.1 berjarak 24 mm simetris terhadap garis sumbu 04.1. Di bawahnya pada tampak atas, lubang terlihat sebagai lingkaran utuh tipe 01.2 berdiameter 24 mm. <strong>Latihan:</strong> Jika sebuah alur sedalam 8 mm berada di sisi belakang balok setebal 40 mm, bagaimana penampakannya pada tampak depan dan tampak kiri? <strong>Kunci:</strong> Pada tampak depan digambar dengan garis putus-putus (02.1), sedangkan pada tampak kiri (di kanan tampak depan) profil kedalaman 8 mm terlihat langsung sebagai garis nyata (01.2) di sisi kanan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembacaan garis tersembunyi dan garis sumbu p (1.F); lanjutan di Bab 2.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.E ke Bab 2; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis putus-putus menimpa garis tepi nyata atau lupa memutus garis sumbu pada celah yang tidak perlu.</p>
 </details>
 </details>
@@ -89,19 +89,19 @@
 <h4>Definisi &amp; notasi</h4><p>Proyeksi sudut ketiga (Third-Angle Projection, ASME Y14.3 / ISO 5456-2) menempatkan benda di kuadran ketiga sehingga sinar pandang menembus bidang proyeksi kaca transparan sebelum mengenai benda.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan rotasi kuadran ketiga: HP diputar 90 derajat ke atas (berlawanan arah gerak sudut pertama relatif ke pengamat) sehingga tampak atas selalu berada di atas tampak depan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah rumah pompa berada 15 mm di belakang VP dan 12 mm di bawah HP. Ketika HP dibuka ke atas 90 derajat, jarak vertikal antara tepi atas tampak depan dan tepi depan tampak atas menjadi 12 + 15 = 27 mm. <strong>Latihan:</strong> Tentukan jarak antara tepi kanan tampak depan dan tepi depan tampak samping kanan jika benda berada 20 mm di belakang VP dan 10 mm dari bidang profil kanan. <strong>Kunci:</strong> Jarak antara kedua tampak adalah 10 + 20 = 30 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012, Orthographic and Pictorial Views; ISO 5456-2:1996.</p>
+<h4>Batas Cakupan</h4><p>Fokus konsep kuadran ketiga dan bidang proyeksi tra (2.A); lanjutan di 2.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 1 ke Subbab 2.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012, Orthographic and Pictorial Views; ISO 5456-2:1996.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyangka tampak atas sudut ketiga berada di bawah tampak depan seperti kebiasaan gambar Eropa.</p>
 </details>
 <details><summary><h3>B. Penataan Enam Tampak Dasar Sudut Ketiga</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menyusun tampak atas, bawah, kanan, kiri, dan belakang di sekitar tampak depan pada proyeksi sudut ketiga.</p>
 <h4>Poin bahasan</h4><ul><li>Tampak atas (b) di atas tampak depan (a); tampak bawah (e) di bawahnya.</li><li>Tampak kanan (d) di sebelah kanan tampak depan; tampak kiri (c) di sebelah kiri.</li><li>Penempatan tampak belakang (f) di ujung kiri atau kanan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dalam ASME Y14.3 dan ISO 128-3:2022 Klausul 4.8, posisi relatif tampak sudut ketiga mengikuti sisi pengamatan langsung: melihat dari kanan digambar di kanan, melihat dari atas digambar di atas.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam ASME Y14.3 dan ISO 128-3:2022 Klausul 4, posisi relatif tampak sudut ketiga mengikuti sisi pengamatan langsung: melihat dari kanan digambar di kanan, melihat dari atas digambar di atas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Perbandingan posisi: untuk suatu tampak depan (a), koordinat posisi pada sudut ketiga berkebalikan 180 derajat terhadap pusat tampak depan dibandingkan sudut pertama.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar bracket sudut ketiga berukuran panjang 90 mm, tinggi 50 mm, dan lebar 40 mm, tampak depan (90 x 50 mm) diletakkan di kiri bawah, tampak atas (90 x 40 mm) tepat di atasnya, dan tampak samping kanan (40 x 50 mm) tepat di kanan tampak depan. <strong>Latihan:</strong> Pada gambar sudut ketiga, di mana posisi tampak bawah relatif terhadap tampak depan? <strong>Kunci:</strong> Tampak bawah ditempatkan tepat di bawah tampak depan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penataan enam tampak dasar sudut ketiga (2.B); lanjutan di 2.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 2.A ke Subbab 2.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menempatkan tampak samping kiri di sebelah kanan tampak depan saat kop gambar bertanda sudut ketiga.</p>
 </details>
 <details><summary><h3>C. Garis Miter 45 Derajat untuk Proyeksi Antar-Tampak</h3></summary>
@@ -110,9 +110,9 @@
 <h4>Poin bahasan</h4><ul><li>Penarikan garis bantu 45 derajat dari sudut pertemuan kotak pembatas.</li><li>Pemindahan dimensi lebar dari tampak atas ke tampak samping kanan.</li><li>Verifikasi keselarasan fitur miring dan lubang antar-tampak.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Garis miter (miter line) adalah garis konstruksi tipis bersudut 45 derajat yang menghubungkan batas tampak atas dan batas tampak samping kanan untuk mentransfer kedalaman (sumbu Y) secara grafis.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jika jarak celah horizontal antara tampak depan dan tampak samping kanan adalah dx = 25 mm, dan celah vertikal antara tampak depan dan tampak atas adalah dy = 25 mm, maka garis miter 45 derajat ditarik dari titik sudut perpanjangan tepi kanan tampak depan dan tepi bawah tampak atas.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok dengan lubang berjarak 18 mm dari muka depan dan 32 mm dari muka belakang digambar dengan celah tampak 30 mm. Garis proyeksi horizontal dari pusat lubang di tampak atas memotong garis miter 45 derajat lalu turun vertikal ke tampak samping kanan tepat pada jarak 18 mm dari muka depan (tepi kiri tampak samping kanan). <strong>Latihan:</strong> Jika tampak atas berjarak 20 mm di atas tampak depan dan tampak samping kanan berjarak 35 mm di kanan tampak depan, dari titik mana garis miter 45 derajat harus ditarik? <strong>Kunci:</strong> Garis miter ditarik dari titik perpotongan garis perpanjangan tepi kanan tampak depan (atau titik berjarak 35 mm dari kanan tampak depan dan 20 mm di atasnya? Tepatnya dari perpotongan garis bantu tepi kanan tampak depan ditambah celah 35 mm dan tepi bawah tampak atas — yakni titik sudut kuadran kanan-atas ruang kosong di kanan tampak atas? Koreksi: dari titik perpotongan tepi atas tampak depan digeser ke atas 20 mm dan tepi kanan tampak depan digeser ke kanan 35 mm, yaitu sudut kiri-bawah kotak yang dibentuk oleh celah tersebut).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok dengan lubang berjarak 18 mm dari muka depan dan 32 mm dari muka belakang digambar dengan celah tampak 30 mm. Garis proyeksi horizontal dari pusat lubang di tampak atas memotong garis miter 45 derajat lalu turun vertikal ke tampak samping kanan tepat pada jarak 18 mm dari muka depan (tepi kiri tampak samping kanan). <strong>Latihan:</strong> Jika tampak atas berjarak 20 mm di atas tampak depan dan tampak samping kanan berjarak 35 mm di kanan tampak depan, dari titik mana garis miter 45 derajat harus ditarik? <strong>Kunci:</strong> Garis miter 45 derajat ditarik dari titik perpotongan antara perpanjangan tepi kanan tampak depan yang digeser ke kanan sejauh celah horizontal 35 mm dan perpanjangan tepi atas tampak depan yang digeser ke atas sejauh celah vertikal 20 mm, yakni titik pertemuan perpanjangan tepi bawah tampak atas dan tepi kiri tampak samping kanan.</p>
+<h4>Batas Cakupan</h4><p>Fokus garis miter 45 derajat untuk proyeksi antar-t (2.C); lanjutan di 2.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 2.B ke Subbab 2.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menarik garis miter dengan sudut bukan 45 derajat atau celah horizontal dan vertikal berbeda tanpa menyesuaikan titik pangkal garis miter.</p>
 </details>
 <details><summary><h3>D. Pelacakan Fitur Muka Depan dan Muka Belakang pada Sudut Ketiga</h3></summary>
@@ -122,8 +122,8 @@
 <h4>Definisi &amp; notasi</h4><p>Keterkaitan muka depan (front face) adalah kunci membaca sudut ketiga: tepi tampak atas dan tepi tampak samping yang menghadap ke tampak depan selalu merupakan muka depan benda.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada tampak samping kanan (di kanan tampak depan), sisi kiri tampak adalah muka depan benda dan sisi kanan tampak adalah muka belakang benda.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens berbentuk L memiliki kaki tegak di sisi belakang setebal 15 mm pada total lebar alas 60 mm. Pada tampak atas (di atas tampak depan), kaki tegak berada di tepi paling atas. Pada tampak samping kanan (di kanan tampak depan), kaki tegak berada di tepi paling kanan dengan tebal 15 mm. <strong>Latihan:</strong> Sebuah tonjolan berada di muka depan benda selebar 12 mm pada total tebal 50 mm. Di tepi mana tonjolan itu digambar pada tampak atas sudut ketiga? <strong>Kunci:</strong> Pada tepi bawah tampak atas (yang menghadap langsung ke tampak depan).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus pelacakan fitur muka depan dan muka belakang (2.D); lanjutan di 2.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 2.C ke Subbab 2.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar kaki tegak di tepi kiri tampak samping kanan karena tertukar dengan aturan sudut pertama.</p>
 </details>
 <details><summary><h3>E. Konteks Industri Pengguna Sudut Ketiga vs Sudut Pertama</h3></summary>
@@ -133,8 +133,8 @@
 <h4>Definisi &amp; notasi</h4><p>Meskipun ISO 128-3 dan ISO 5456-2 mengakomodasi kedua metode, praktik industri global terbagi antara blok Amerika/Jepang (sudut ketiga) dan blok Eropa/Indonesia (sudut pertama).</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur wajib sebelum membaca gambar manufaktur lintas negara: periksa kolom metode proyeksi pada kop gambar ISO 7200; jika kosong, verifikasi konsistensi dua tampak fitur asimetris sebelum pemesinan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah bengkel CNC di Bandung menerima gambar poros bertingkat dari klien Jepang (JIS, sudut ketiga) tetapi operator membacanya sebagai sudut pertama. Akibatnya, alur O-ring yang seharusnya di sisi kanan poros dibubut di sisi kiri, menyebabkan 40 unit poros ditolak saat inspeksi. <strong>Latihan:</strong> Jika sebuah perusahaan otomotif di Indonesia mendapat gambar kerja dari pemasok di Detroit (ASME Y14.3), metode proyeksi apa yang digunakan dan di mana posisi tampak atasnya? <strong>Kunci:</strong> Menggunakan proyeksi sudut ketiga (Third-Angle Projection), sehingga tampak atas berada di atas tampak depan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ASME Y14.3-2012; JIS B 0001.</p>
+<h4>Batas Cakupan</h4><p>Fokus konteks industri pengguna sudut ketiga vs sud (2.E); lanjutan di Bab 3.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 2.D ke Bab 3; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; ASME Y14.3-2012; JIS B 0001.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah berasumsi seluruh gambar berstandar ISO pasti menggunakan proyeksi sudut pertama.</p>
 </details>
 </details>
@@ -149,10 +149,10 @@
 <h4>Tujuan</h4><p>Pembaca mampu menggambar simbol proyeksi sudut pertama dan sudut ketiga sesuai rasio d dan H pada ISO 5456-2.</p>
 <h4>Poin bahasan</h4><ul><li>Diameter lingkaran kecil d dan lingkaran besar D = 2d.</li><li>Panjang trapesium kerucut terpancung L = 1,25 D atau sesuai modul H.</li><li>Garis sumbu 04.1 yang menembus kedua gambar simbol.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Simbol grafis proyeksi berupa gambar dua tampak sebuah kerucut terpancung (frustum of a cone) dengan ukuran proporsional terhadap tinggi huruf h pada kop gambar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Menurut ISO 5456-2, jika diameter besar lingkaran adalah D dan diameter kecil adalah d = 0,5 D, maka tinggi trapesium sisi besar adalah D, sisi kecil adalah d = 0,5 D, panjang batang kerucut adalah 1,25 D (atau H = 2d, L = 2,5d dalam beberapa versi modul garis h), dengan ketebalan garis 0,1 D (atau d_line = 0,1 h).</p>
+<h4>Rumus &amp; prosedur</h4><p>Menurut ISO 5456-2, jika diameter besar lingkaran adalah D dan diameter kecil adalah d = 0,5 D, maka tinggi trapesium sisi besar adalah D, sisi kecil adalah d = 0,5 D, panjang batang kerucut adalah 1,25 D (atau H = 2d, L = 2,5d dalam beberapa versi modul garis h), dengan ketebalan garis kontur simbol d_line = 0,1 d = 0,05 D (setara 0,1 h pada kop gambar).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk gambar kop dengan tinggi huruf h = 5 mm, ditetapkan tinggi simbol H = D = 10 mm, diameter lingkaran kecil d = 5 mm, panjang trapesium L = 12,5 mm, dan tebal garis kontur 0,5 mm. Kedua bagian simbol dipisahkan jarak 0,5 D = 5 mm di atas garis sumbu tipe 04.1. <strong>Latihan:</strong> Hitung diameter lingkaran kecil d dan panjang trapesium L jika diameter lingkaran besar simbol proyeksi ditetapkan D = 16 mm. <strong>Kunci:</strong> d = 0,5 x 16 = 8 mm, dan panjang trapesium L = 1,25 x 16 = 20 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996, Klausul 5; ISO 128-3:2022, Klausul 4.7.</p>
+<h4>Batas Cakupan</h4><p>Fokus geometri dan proporsi simbol kerucut terpancu (3.A); lanjutan di 3.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 2 ke Subbab 3.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 5456-2:1996, Klausul 5; ISO 128-3:2022, Klausul 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar lingkaran dalam dan luar dengan rasio 1:3 atau memakai garis tebal pada garis sumbu simbol.</p>
 </details>
 <details><summary><h3>B. Cara Cepat Membedakan Simbol Sudut Pertama dan Sudut Ketiga</h3></summary>
@@ -162,8 +162,8 @@
 <h4>Definisi &amp; notasi</h4><p>Arah pandang simbol dibaca dari kiri ke kanan: pada sudut pertama, pengamat melihat ujung kecil kerucut dari kiri dan memproyeksikannya ke kanan trapesium sehingga muncul dua lingkaran konsentris di sebelah kanan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan pengingat visual: pada sudut ketiga, bidang proyeksi berada di antara mata (kiri) dan kerucut (kanan), sehingga dua lingkaran konsentris berada di sisi kiri (ujung kecil menghadap langsung ke lingkaran).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Saat memeriksa gambar kop ISO 7200, operator melihat dua lingkaran konsentris di sebelah kiri trapesium dengan sisi miring mengembang ke kanan. Karena lingkaran berada di kiri, operator langsung memastikan gambar memakai sudut ketiga (Method A). <strong>Latihan:</strong> Sebuah simbol proyeksi menunjukkan trapesium di kiri (sisi kecil di kanan) dan dua lingkaran konsentris di kanan. Proyeksi apa yang ditunjukkan? <strong>Kunci:</strong> Proyeksi sudut pertama (Cara Eropa / Method E).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus cara cepat membedakan simbol sudut pertama da (3.B); lanjutan di 3.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 3.A ke Subbab 3.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 5456-2:1996; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghafal simbol secara terbalik karena mengira posisi trapesium saja tanpa melihat arah ujung kecilnya.</p>
 </details>
 <details><summary><h3>C. Penempatan Simbol Proyeksi pada Blok Judul ISO 7200</h3></summary>
@@ -173,8 +173,8 @@
 <h4>Definisi &amp; notasi</h4><p>ISO 7200:2004 dan ISO 9431 mewajibkan pencantuman simbol proyeksi di dalam blok judul (title block) di sudut kanan bawah lembar gambar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Dalam satu lembar gambar kerja, hanya satu metode proyeksi yang boleh berlaku secara global; seluruh tampak pada lembar tersebut wajib tunduk pada simbol di kop, kecuali diberi catatan panah acuan khusus.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada kop gambar A3 dengan tinggi kolom skala/proyeksi 12 mm dan lebar 36 mm, simbol dengan D = 8 mm, d = 4 mm, L = 10 mm, dan jarak 4 mm memiliki lebar total sekitar 26 mm, sehingga masih menyisakan margin 5 mm di kiri-kanan kotak kop. <strong>Latihan:</strong> Mengapa simbol grafis kerucut terpancung lebih disyaratkan ISO 5456-2 daripada sekadar teks 'First Angle'? <strong>Kunci:</strong> Karena simbol grafis bersifat universal lintas bahasa dan langsung memperlihatkan orientasi tampak lingkaran terhadap tampak sisi.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 7200:2004; ISO 5456-2:1996; ISO 9431:1990.</p>
+<h4>Batas Cakupan</h4><p>Fokus penempatan simbol proyeksi pada blok judul is (3.C); lanjutan di 3.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 3.B ke Subbab 3.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 7200:2004; ISO 5456-2:1996; ISO 9431:1990.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis teks 'PROYEKSI EROPA' tanpa simbol grafis, padahal gambar dikirim ke bengkel internasional.</p>
 </details>
 <details><summary><h3>D. Dampak Kritis Tertukarnya Cara Baca pada Komponen Asimetris</h3></summary>
@@ -184,9 +184,9 @@
 <h4>Definisi &amp; notasi</h4><p>Komponen simetris sempurna sering kali tampak identik di sudut pertama dan ketiga, tetapi komponen asimetris akan terbalik cermin (mirror) jika metode proyeksi tertukar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Audit kesalahan: jika sebuah pelat memiliki lekukan 90 derajat ke atas di sisi kanan pada sudut ketiga, membaca gambar tersebut sebagai sudut pertama akan menghasilkan lekukan ke bawah atau di sisi kiri.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah braket dudukan sensor dari baja tahan karat tebal 4 mm memiliki 3 lubang pemasangan membentuk segitiga tidak sama kaki. Akibat salah baca simbol proyeksi pada tahap laser-cutting dan bending, seluruh 50 unit braket menekuk ke arah berlawanan sehingga baut sensor tidak dapat masuk ke bodi mesin. <strong>Latihan:</strong> Komponen apa yang paling rentan rusak total jika simbol proyeksi tertukar: poros silindris bertingkat simetris atau rumah pompa bertulang asimetris? <strong>Kunci:</strong> Rumah pompa bertulang asimetris dan pelat tekuk asimetris, karena fitur kiri-kanan atau atas-bawahnya tidak simetris sehingga langsung terbalik cermin.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap perbedaan sudut pertama dan ketiga tidak berpengaruh pada komponen sederhana.</p>
+<h4>Batas Cakupan</h4><p>Fokus dampak kritis tertukarnya cara baca pada komp (3.D); lanjutan di 3.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 3.C ke Subbab 3.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Keliru menganggap perbedaan sudut pertama dan ketiga tidak berpengaruh pada komponen sederhana.</p>
 </details>
 <details><summary><h3>E. Prosedur Verifikasi Silang Sebelum Pemesinan di Bengkel</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -195,8 +195,8 @@
 <h4>Definisi &amp; notasi</h4><p>Verifikasi silang adalah pemeriksaan logis dua langkah untuk memastikan pembacaan gambar 2D konsisten sebelum pemrograman CAM atau pemesinan manual.</p>
 <h4>Rumus &amp; prosedur</h4><p>Langkah 1: Baca simbol kerucut di kop. Langkah 2: Pilih satu fitur tak simetris (misalnya alur tepi), proyeksikan garis bantu ke tampak sebelah, dan pastikan sisi nyata/tersembunyinya cocok dengan arah pandang simbol.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Operator bubut memeriksa gambar flens dengan ceruk di sisi depan. Kop menampilkan simbol sudut ketiga. Operator melihat ke tampak atas (di atas tampak depan) dan memastikan ceruk berada di tepi bawah tampak atas sebelum memulai pembubutan. <strong>Latihan:</strong> Apa langkah pertama yang harus dilakukan operator ketika menerima gambar teknik tanpa simbol proyeksi di kop? <strong>Kunci:</strong> Menghubungi perancang/insinyur atau memeriksa konsistensi fitur asimetris antar-tampak (dan/atau model 3D referensi) sebelum memotong material.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus prosedur verifikasi silang sebelum pemesinan (3.E); lanjutan di Bab 4.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 3.D ke Bab 4; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah langsung memasukkan angka dimensi dari tampak samping ke mesin tanpa mengecek sisi mana yang menghadap muka depan.</p>
 </details>
 </details>
@@ -210,22 +210,22 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu memilih tampak depan yang menampilkan bentuk karakteristik benda secara paling informatif.</p>
 <h4>Poin bahasan</h4><ul><li>Menampilkan siluet atau profil fungsi paling khas dari komponen.</li><li>Mempertimbangkan posisi kerja, perakitan, atau pemesinan komponen.</li><li>Menghindari penumpukan garis tersembunyi pada tampak utama.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022 Klausul 4.1, tampak utama (principal view / front view) adalah pandangan yang paling informatif mengenai bentuk dan fungsi benda, dengan mempertimbangkan posisi kerja, posisi pembuatan, atau posisi pemasangan.</p>
+<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022 Klausul 4, tampak utama (principal view / front view) adalah pandangan yang paling informatif mengenai bentuk dan fungsi benda, dengan mempertimbangkan posisi kerja, posisi pembuatan, atau posisi pemasangan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kriteria pemilihan tampak depan: (1) memperlihatkan panjang terbesar dan fitur terbanyak sebagai garis nyata, (2) paling sedikit menghasilkan garis putus-putus (02.1), dan (3) mencerminkan posisi orientasi kerja nyata (misalnya poros diletakkan horizontal).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk sebuah tuas engkol panjang 180 mm dengan dua bos silindris di ujungnya, orientasi memanjang sejajar sumbu X dipilih sebagai tampak depan karena langsung memperlihatkan panjang lengan 180 mm, ketebalan bos, dan sudut kemiringan rusuk tanpa garis tersembunyi. <strong>Latihan:</strong> Bagaimana posisi terbaik tampak depan untuk sebuah poros transmisi panjang 350 mm dan diameter maksimum 65 mm? <strong>Kunci:</strong> Posisi horizontal memanjang (sumbu poros sejajar sumbu X), sesuai posisi pemesinan di mesin bubut dan posisi kerja di rumah transmisi.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus kriteria tampak utama: kontur terjelas dan po (4.A); lanjutan di 4.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 3 ke Subbab 4.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih sisi terpendek sebagai tampak depan hanya karena terlihat 'depan' secara acak pada model CAD.</p>
 </details>
 <details><summary><h3>B. Prinsip Jumlah Tampak Minimum Menurut ISO 128-3</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu membatasi jumlah tampak hanya pada jumlah minimum yang cukup mendefinisikan geometri tanpa ambiguitas.</p>
 <h4>Poin bahasan</h4><ul><li>Satu tampak cukup untuk komponen silindris atau pelat tipis seragam.</li><li>Dua tampak cukup untuk mayoritas komponen poros bertingkat atau flens.</li><li>Tiga tampak digunakan hanya jika tampak ketiga menambah informasi geometri baru.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.2 mewajibkan pembatasan jumlah tampak pada jumlah minimum yang diperlukan tetapi cukup untuk menggambarkan benda secara lengkap tanpa keraguan.</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4 mewajibkan pembatasan jumlah tampak pada jumlah minimum yang diperlukan tetapi cukup untuk menggambarkan benda secara lengkap tanpa keraguan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan reduksi tampak: suatu tampak harus dihapus apabila seluruh dimensinya sudah terwakili secara eksak pada dua tampak lain atau dapat diwakili oleh simbol diameter/ketebalan (misalnya simbol diameter atau catatan t = 5 mm).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pin silindris berdiameter 20 mm dan panjang 60 mm dengan chamfer 1 x 45 derajat di kedua ujungnya cukup digambar dalam 1 tampak memanjang disertai simbol diameter (O/ dengan garis miring) di depan angka 20, sehingga menghemat ruang dan waktu gambar dibandingkan menggambar 2 atau 3 tampak. <strong>Latihan:</strong> Berapa jumlah tampak minimum yang diperlukan untuk sebuah pelat persegi panjang 120 x 80 mm tebal seragam 6 mm dengan empat lubang di sudutnya? <strong>Kunci:</strong> Satu tampak (tampak atas/muka) sudah cukup apabila disertai catatan ketebalan t = 6 mm pada gambar atau kop.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pin silindris berdiameter 20 mm dan panjang 60 mm dengan chamfer 1 x 45 derajat di kedua ujungnya cukup digambar dalam 1 tampak memanjang disertai simbol diameter (Ø) di depan angka 20, sehingga menghemat ruang dan waktu gambar dibandingkan menggambar 2 atau 3 tampak. <strong>Latihan:</strong> Berapa jumlah tampak minimum yang diperlukan untuk sebuah pelat persegi panjang 120 x 80 mm tebal seragam 6 mm dengan empat lubang di sudutnya? <strong>Kunci:</strong> Satu tampak (tampak atas/muka) sudah cukup apabila disertai catatan ketebalan t = 6 mm pada gambar atau kop.</p>
+<h4>Batas Cakupan</h4><p>Fokus prinsip jumlah tampak minimum menurut iso 128 (4.B); lanjutan di 4.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 4.A ke Subbab 4.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah selalu menggambar 3 tampak (depan, atas, samping) secara otomatis bahkan untuk poros sederhana.</p>
 </details>
 <details><summary><h3>C. Menghindari Garis Tersembunyi Berlebihan melalui Pemilihan Tampak</h3></summary>
@@ -235,19 +235,19 @@
 <h4>Definisi &amp; notasi</h4><p>Garis tersembunyi (tipe 02.1) yang bertumpuk menyulitkan pembacaan dan tidak disarankan untuk diberi ukuran; oleh karena itu orientasi tampak yang menampilkan fitur sebagai garis nyata (01.2) selalu diutamakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Metrik evaluasi kandidat tampak: pilih orientasi yang memiliki rasio garis nyata terhadap garis tersembunyi paling tinggi pada tampak utama.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok manifold hidrolik memiliki 4 lubang bersilangan di sisi depan dan alur terbuka di sisi belakang. Jika sisi belakang dijadikan tampak depan, seluruh 4 lubang dan alur terlihat sebagai 10 garis putus-putus. Membalik tampak depan ke sisi dengan alur terbuka mengurangi garis tersembunyi menjadi hanya 2 pasang garis. <strong>Latihan:</strong> Mengapa ISO 128-3 menyarankan menghindari garis tersembunyi sebanyak mungkin? <strong>Kunci:</strong> Karena garis tersembunyi yang menumpuk menimbulkan ambiguitas bentuk 3D dan menyulitkan penunjukan ukuran yang jelas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus menghindari garis tersembunyi berlebihan mela (4.C); lanjutan di 4.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 4.B ke Subbab 4.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi dimensi langsung pada garis putus-putus (02.1) padahal tersedia tampak lain atau penampang yang menampilkannya sebagai garis nyata.</p>
 </details>
 <details><summary><h3>D. Menghindari Pengulangan Detail yang Tidak Perlu</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan gambar dengan tidak mengulang fitur simetris atau berulang di setiap tampak.</p>
 <h4>Poin bahasan</h4><ul><li>Penghapusan tampak samping identik pada benda simetri putar.</li><li>Penggunaan tampilan sebagian (partial view) atau tampak setengah untuk benda simetris.</li><li>Penerapan simbol simetri ISO 128-3 Klausul 4.4.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.4 mengizinkan benda simetris digambar setengah atau seperempatnya saja dengan menandai kedua ujung garis sumbu simetri menggunakan dua garis pendek sejajar tipis tegak lurus sumbu.</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4 mengizinkan benda simetris digambar setengah atau seperempatnya saja dengan menandai kedua ujung garis sumbu simetri menggunakan dua garis pendek sejajar tipis tegak lurus sumbu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Simbol simetri: dua garis tipis sejajar (01.1) berjarak sekitar 2 mm digambar tegak lurus di kedua ujung garis sumbu (04.1), dengan garis kontur benda berhenti tepat pada sumbu atau sedikit melewatinya jika simetri penuh.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat penutup bundar berdiameter 400 mm dengan 12 lubang baut simetris digambar hanya setengah lingkaran pada tampak atas dengan tanda simetri di kedua ujung garis sumbu horizontal, sehingga skala gambar dapat dinaikkan dari 1:5 menjadi 1:2 pada kertas A3. <strong>Latihan:</strong> Bagaimana cara menandai garis sumbu pada gambar benda simetris yang hanya digambar setengahnya menurut ISO 128-3? <strong>Kunci:</strong> Dengan menambahkan dua garis pendek sejajar tipis tegak lurus pada masing-masing ujung garis sumbu simetri.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2 dan 4.4.</p>
+<h4>Batas Cakupan</h4><p>Fokus menghindari pengulangan detail yang tidak per (4.D); lanjutan di 4.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 4.C ke Subbab 4.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong separuh gambar simetris tanpa mencantumkan dua garis pendek tanda simetri di ujung sumbu.</p>
 </details>
 <details><summary><h3>E. Pemilihan Tampak Utama untuk Komponen Sheet Metal dan Coran</h3></summary>
@@ -257,8 +257,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk komponen lembaran logam (sheet metal), tampak utama umumnya dipilih dari sisi yang menampilkan profil tekukan terbanyak (tampak samping L/U/Z) atau tampak muka dengan pola lubang terbanyak.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan: komponen coran berdasar datar (seperti rumah bantalan atau blok mesin) selalu diletakkan pada posisi berdiri normal di atas bidang dasar pemesinan pada tampak depan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah braket pelat tekuk berbentuk U lebar 120 mm, tinggi kaki 50 mm, tebal 3 mm memiliki 6 lubang di bidang dasarnya. Jika profil U dijadikan tampak depan, tinggi kaki dan radius tekuk R3 langsung terbaca jelas, sementara tampak atas di bawahnya (sudut pertama) memperlihatkan seluruh 6 lubang. <strong>Latihan:</strong> Untuk rumah roda gigi (gearbox housing) yang memiliki flens kaki datar di bagian bawah, bagaimana posisi tampak depannya? <strong>Kunci:</strong> Flens kaki datar diletakkan di bagian bawah (posisi berdiri/terpasang normal) pada tampak depan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus pemilihan tampak utama untuk komponen sheet m (4.E); lanjutan di 4.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 4.D ke Subbab 4.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4; Giesecke et al., ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar komponen coran dalam posisi terbalik atau miring tanpa alasan teknis.</p>
 </details>
 <details><summary><h3>F. Studi Banding: 1 Tampak, 2 Tampak, dan 3 Tampak pada Komponen Mesin</h3></summary>
@@ -268,8 +268,8 @@
 <h4>Definisi &amp; notasi</h4><p>Keputusan jumlah tampak bergantung pada apakah profil ketiga (lebar atau kedalaman) masih mengandung fitur independen yang tidak dapat dijelaskan oleh dua tampak lainnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji kecukupan tampak: tutup salah satu tampak; jika seorang juru mesin masih dapat membangun model 3D yang unik dan tunggal dari dua tampak tersisa, maka tampak ketiga berlebih dan harus dihilangkan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens pipa berdiameter luar 150 mm dengan 8 lubang baut M12 pada PCD 120 mm dan leher las di tengah digambar cukup dengan 2 tampak: tampak depan (memperlihatkan lingkaran luar, PCD, dan 8 lubang) dan tampak samping kanan terpotong penuh (memperlihatkan ketebalan flens dan profil leher las). <strong>Latihan:</strong> Apakah sebuah poros silindris dengan satu alur pasak di ujungnya memerlukan 3 tampak penuh? <strong>Kunci:</strong> Tidak; cukup 1 tampak memanjang disertai 1 tampak penampang setempat (atau tampak ujung sebagian) pada bagian alur pasak.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.2; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus studi banding: 1 tampak, 2 tampak, dan 3 tamp (4.F); lanjutan di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 4.E ke Bab 5; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menambahkan tampak atas pada flens bundar padahal bentuknya identik dengan tampak samping.</p>
 </details>
 </details>
@@ -286,8 +286,8 @@
 <h4>Definisi &amp; notasi</h4><p>Keselarasan ortogonal menuntut setiap titik pada benda memiliki proyeksi yang terletak tepat pada satu garis proyektor lurus (vertikal atau horizontal) antara tampak-tampak yang berdekatan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Persamaan kendala keselarasan: untuk titik P(x, y, z), koordinat x pada tampak depan dan atas wajib identik; koordinat z pada tampak depan dan samping wajib identik; dan rentang y pada tampak atas wajib sama dengan lebar horizontal tampak samping.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok panjang 100 mm, tinggi 60 mm, lebar 45 mm memiliki bahu setinggi 25 mm di sisi kiri sepanjang 40 mm. Pada tampak depan dan tampak atas (sudut pertama), garis batas langkah 40 mm segaris vertikal. Pada tampak depan dan tampak kiri, garis tinggi bahu 25 mm segaris horizontal. <strong>Latihan:</strong> Jika sebuah lubang berada pada ketinggian z = 35 mm dari alas pada tampak depan, berapa ketinggiannya dari alas pada tampak samping? <strong>Kunci:</strong> Wajib tepat z = 35 mm dan berada segaris horizontal dengan pusat lubang pada tampak depan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; ISO 5456-2.</p>
+<h4>Batas Cakupan</h4><p>Fokus aturan tiga keselarasan utama antar-tampak (5.A); lanjutan di 5.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 4 ke Subbab 5.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; ISO 5456-2.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggeser posisi tampak samping sedikit lebih tinggi dari tampak depan sehingga proyeksi tidak lagi segaris.</p>
 </details>
 <details><summary><h3>B. Proyeksi Garis Miring dan Kurva pada Tiga Tampak</h3></summary>
@@ -297,8 +297,8 @@
 <h4>Definisi &amp; notasi</h4><p>Sebuah garis lurus yang sejajar dengan satu bidang proyeksi namun miring terhadap dua bidang lainnya disebut garis miring (inclined line), dan panjang proyeksinya pada dua tampak lain lebih pendek sebesar faktor cosinus sudut kemiringannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rumus pemendekan proyeksi: L_proyeksi = L_sebenarnya * cos(theta), dengan theta adalah sudut garis terhadap bidang proyeksi terkait.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah rusuk miring panjang sebenarnya L = 100 mm membentuk sudut theta = 30 derajat terhadap bidang horizontal pada tampak depan. Pada tampak atas (di bawah tampak depan), panjang proyeksi rusuk tersebut memendek menjadi L_proyeksi = 100 * cos(30) = 86,60 mm. <strong>Latihan:</strong> Hitung panjang proyeksi horizontal pada tampak atas jika sebuah bidang miring sepanjang 80 mm membentuk sudut 45 derajat terhadap bidang horizontal. <strong>Kunci:</strong> L_proyeksi = 80 * cos(45) = 80 * 0,7071 = 56,57 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus proyeksi garis miring dan kurva pada tiga tam (5.B); lanjutan di 5.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 5.A ke Subbab 5.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar panjang tampak atas sama dengan panjang sisi miring 100 mm sehingga tampak atas lebih panjang daripada tampak depan.</p>
 </details>
 <details><summary><h3>C. Proyeksi Silinder Berpotongan dan Garis Singgung (Runout)</h3></summary>
@@ -308,8 +308,8 @@
 <h4>Definisi &amp; notasi</h4><p>Permukaan yang bertemu secara tangensial (mulus, misalnya fillet R5 antara flens dan badan silinder) tidak menghasilkan garis tepi nyata pada tampak ortogonal, kecuali ditunjukkan secara konvensional dengan ujung garis tipis terhenti (runout).</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan tangensi: garis tepi nyata (01.2) hanya digambar jika dua permukaan membentuk sudut tajam (perubahan gradien diskontinu); pertemuan mulus R tidak digambar sebagai garis penuh.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah tee pipa berdiameter utama D = 60 mm berpotongan tegak lurus dengan cabang d = 30 mm. Titik tertinggi kurva potong pada tampak depan berada pada kedalaman z = R - sqrt(R^2 - r^2) = 30 - sqrt(30^2 - 15^2) = 30 - 25,98 = 4,02 mm dari garis kontur atas pipa utama. <strong>Latihan:</strong> Hitung kedalaman titik lengkung terendah perpotongan dua silinder tegak lurus dengan D = 80 mm (R = 40 mm) dan d = 48 mm (r = 24 mm). <strong>Kunci:</strong> z = 40 - sqrt(40^2 - 24^2) = 40 - sqrt(1600 - 576) = 40 - 32 = 8 mm dari puncak pipa utama.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus proyeksi silinder berpotongan dan garis singg (5.C); lanjutan di 5.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 5.B ke Subbab 5.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis lurus mendatar penuh pada perpotongan dua silinder berbeda diameter.</p>
 </details>
 <details><summary><h3>D. Prioritas Garis saat Garis Nyata, Tersembunyi, dan Sumbu Berimpit</h3></summary>
@@ -319,19 +319,19 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam proyeksi ortogonal, sering kali beberapa fitur berada pada koordinat yang sama sehingga garis proyeksinya bertumpuk. ISO 128-2 menetapkan aturan prioritas agar garis terpenting tidak tertimpa.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hierarki: tipe 01.2 (nyata) mengalahkan tipe 02.1 (tersembunyi), dan tipe 02.1 mengalahkan tipe 04.1 (sumbu). Jika garis sumbu berimpit dengan garis nyata, hanya garis nyata yang digambar.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah balok tebal 40 mm, terdapat alur V di muka depan dan lubang bor berdiameter 16 mm tepat di belakang puncak alur V pada ketinggian sumbu yang sama. Pada tampak depan, garis tepi nyata puncak alur V (01.2) menimpa garis sumbu (04.1) lubang bor, sehingga yang tampil adalah garis nyata 01.2. <strong>Latihan:</strong> Jika sebuah lubang tersembunyi memiliki tepi sejajar yang berimpit tepat dengan garis sumbu benda simetris, garis tipe apa yang harus digambar? <strong>Kunci:</strong> Garis tepi tersembunyi (tipe 02.1), karena garis tersembunyi memiliki prioritas lebih tinggi daripada garis sumbu (tipe 04.1).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus prioritas garis saat garis nyata, tersembunyi (5.D); lanjutan di 5.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 5.C ke Subbab 5.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-2:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis putus-putus atau garis sumbu di atas garis kontur luar benda.</p>
 </details>
 <details><summary><h3>E. Tampak Sebagian (Partial View) dan Tampak Lokal (Local View)</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menggunakan tampak sebagian dan tampak lokal sesuai ISO 128-3 untuk menghemat ruang gambar.</p>
 <h4>Poin bahasan</h4><ul><li>Pembatasan tampak sebagian dengan garis kontinu tipis berzig-zag (01.1).</li><li>Tampak lokal untuk fitur tunggal seperti alur pasak pada poros.</li><li>Penggunaan garis proyeksi tebal untuk menghubungkan tampak lokal.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4.3 mengizinkan fitur yang tidak memerlukan satu tampak penuh digambar sebagai tampak sebagian (partial view) yang dibatasi garis tipis berzig-zag atau garis putus bebas (01.1).</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 Klausul 4 mengizinkan fitur yang tidak memerlukan satu tampak penuh digambar sebagai tampak sebagian (partial view) yang dibatasi garis tipis berzig-zag atau garis putus bebas (01.1).</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk tampak lokal pada benda simetris (misalnya bentuk ujung persegi pada poros bundar), tampak lokal digambar dalam proyeksi sudut ketiga atau pertama dan dihubungkan ke tampak utama dengan garis sumbu (04.1) tanpa perlu menggambar seluruh poros.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros panjang 400 mm hanya memiliki satu lubang pin melintang berdiameter 6 mm pada jarak 20 mm dari ujung kanan. Juru gambar cukup menambahkan tampak lokal dari atas selebar 40 mm yang dibatasi garis zig-zag 01.1 di sebelah kiri lubang, alih-alih menggambar tampak atas sepanjang 400 mm. <strong>Latihan:</strong> Tipe garis apa yang digunakan menurut ISO 128-2 dan ISO 128-3 untuk membatasi tampak sebagian? <strong>Kunci:</strong> Garis kontinu tipis dengan zig-zag (tipe 01.1) atau garis kontinu tipis bebas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.3 dan 4.9; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Garis pemutus 01.1 tampak luar sebagian; tampak bantu di 6.C, penampang di 9.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 5.D ke Bab 6; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong tampak sebagian dengan garis tebal 01.2 sehingga tampak seperti tepi fisik benda.</p>
 </details>
 </details>
@@ -348,8 +348,8 @@
 <h4>Definisi &amp; notasi</h4><p>Tampak bantu (auxiliary view) adalah proyeksi ortogonal pada bidang proyeksi tambahan yang ditempatkan sejajar dengan bidang miring benda sehingga menghasilkan ukuran dan bentuk sebenarnya (true shape and size).</p>
 <h4>Rumus &amp; prosedur</h4><p>Syarat konstruksi: bidang proyeksi bantu harus tegak lurus terhadap salah satu bidang proyeksi utama yang memperlihatkan bidang miring sebagai satu garis lurus (edge view).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens miring bersudut 35 derajat terhadap bidang horizontal memiliki lubang oval pada tampak atas karena terdistorsi. Dengan menarik proyektor tegak lurus (sudut 55 derajat terhadap horizontal) dari edge view flens pada tampak depan, lubang tampil sebagai lingkaran sempurna berdiameter 22 mm pada tampak bantu. <strong>Latihan:</strong> Mengapa ukuran lubang pada bidang miring tidak boleh diukur langsung dari tampak atas biasa? <strong>Kunci:</strong> Karena lingkaran pada bidang miring terproyeksi sebagai elips yang mengalami pemendekan sepanjang arah kemiringan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; ISO 128-3:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus konsep bidang proyeksi bantu tegak lurus bida (6.A); lanjutan di 6.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 5 ke Subbab 6.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; ISO 128-3:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi ukuran diameter lubang langsung pada proyeksi elips di tampak atas.</p>
 </details>
 <details><summary><h3>B. Penentuan Garis Referensi (Reference Plane) untuk Transfer Kedalaman</h3></summary>
@@ -359,8 +359,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk benda simetris, garis referensi (RP) paling efisien diletakkan tepat pada garis sumbu simetri sehingga pengukuran jarak ke kiri (+D) dan ke kanan (-D) berlangsung simetris.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur transfer: ukur jarak tegak lurus d_i dari titik pada tampak atas ke garis RP, lalu pindahkan jarak d_i yang sama diukur dari garis RP pada tampak bantu sepanjang garis proyektor titik tersebut.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat miring lebar 60 mm simetris terhadap garis sumbu memiliki dua lubang berjarak pusat-ke-pusat 36 mm. Dengan meletakkan RP di garis sumbu simetri, jarak masing-masing pusat lubang dari RP adalah +18 mm dan -18 mm pada tampak atas, dan ditransfer persis +-18 mm pada tampak bantu. <strong>Latihan:</strong> Sebuah tepi berada 12 mm di depan garis sumbu simetri pada tampak atas sudut pertama. Di sisi mana tepi itu berada pada tampak bantu jika arah pandang dari atas-kanan menuju bidang miring? <strong>Kunci:</strong> Berada 12 mm di sisi garis RP yang menghadap arah muka depan (sisi yang sama relatif terhadap benda saat bidang dibuka).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; Madsen & Madsen, ed.6, Bab 6.</p>
+<h4>Batas Cakupan</h4><p>Fokus penentuan garis referensi (reference plane) u (6.B); lanjutan di 6.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 6.A ke Subbab 6.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; Madsen & Madsen, ed.6, Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membalik arah +D dan -D ketika berpindah dari tampak atas ke tampak bantu sehingga bentuk asimetris terbalik.</p>
 </details>
 <details><summary><h3>C. Tampak Bantu Sebagian (Partial Auxiliary View) dan Garis Batas</h3></summary>
@@ -370,8 +370,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam praktik gambar teknik modern, seluruh benda tidak perlu diproyeksikan ulang pada tampak bantu karena bagian yang tegak lurus bidang utama justru terdistorsi menjadi bentuk yang membingungkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan ISO 128-3: batasi tampak bantu hanya pada fitur miring yang bersangkutan, gunakan garis pemutus tipis 01.1, dan beri huruf identifikasi A beserta panah acuan tegak lurus bidang miring.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah braket cor dengan telinga miring 40 derajat, tampak bantu A hanya menggambar telinga miring beradius R18 dan lubang bor 14 mm, lalu diputus dengan garis gelombang tipis 01.1 tepat sebelum menyentuh badan utama braket. <strong>Latihan:</strong> Apa fungsi garis gelombang tipis atau garis zig-zag pada tampak bantu sebagian? <strong>Kunci:</strong> Menandai bahwa bagian benda selebihnya sengaja dipotong/tidak digambar pada tampak bantu karena sudah jelas pada tampak utama.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1 dan 4.3; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Garis pemutus 01.1 tampak bantu sebagian; tampak luar di 5.E, penampang di 9.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 6.B ke Subbab 6.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar seluruh badan benda pada tampak bantu sehingga gambar penuh garis elips yang tidak terpakai.</p>
 </details>
 <details><summary><h3>D. Tampak Bantu Primer: Bidang Miring Depan, Tinggi, dan Kedalaman</h3></summary>
@@ -381,8 +381,8 @@
 <h4>Definisi &amp; notasi</h4><p>Tampak bantu primer dikelompokkan berdasarkan dimensi yang ditransfer: jika diproyeksikan dari tampak depan maka yang ditransfer adalah kedalaman dari tampak atas/samping.</p>
 <h4>Rumus &amp; prosedur</h4><p>Syarat mutlak proyeksi tampak bantu primer: bidang miring harus tampak sebagai satu garis lurus (edge view) pada tampak tempat proyektor ditarik.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah dudukan mesin memiliki permukaan miring yang tampak sebagai garis miring 30 derajat pada tampak atas. Karena edge view muncul di tampak atas, tampak bantu ditarik tegak lurus garis tersebut dari tampak atas, dan ukuran ketinggian (sumbu Z) diambil dari tampak depan. <strong>Latihan:</strong> Jika sebuah bidang miring tampak sebagai garis lurus (edge view) pada tampak samping kiri, dari tampak mana tampak bantu harus diproyeksikan dan dimensi apa yang ditransfer? <strong>Kunci:</strong> Diproyeksikan dari tampak samping kiri, dan dimensi yang ditransfer adalah panjang (sumbu X) dari tampak depan atau tampak atas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 6; Giesecke et al., ed.15, Bab 6.</p>
+<h4>Batas Cakupan</h4><p>Fokus tampak bantu primer: bidang miring depan, tin (6.D); lanjutan di 6.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 6.C ke Subbab 6.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 6; Giesecke et al., ed.15, Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menarik tampak bantu dari tampak depan padahal edge view bidang miring tersebut berada di tampak atas.</p>
 </details>
 <details><summary><h3>E. Tampak Bantu Sekunder untuk Bidang Serong (Oblique Surface)</h3></summary>
@@ -392,8 +392,8 @@
 <h4>Definisi &amp; notasi</h4><p>Bidang serong (oblique surface) tidak tegak lurus terhadap bidang proyeksi utama mana pun, sehingga tidak ada satu pun tampak utama yang menampilkannya sebagai garis lurus.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur dua tahap: tarik tampak bantu primer sejajar garis panjang sebenarnya (true length line) pada bidang serong untuk memperoleh edge view-nya, lalu tarik tampak bantu sekunder tegak lurus edge view tersebut.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat sambung rangka baja miring 30 derajat ke depan dan 25 derajat ke samping memiliki sudut antara dua sayap yang harus diukur. Pada tampak bantu primer sepanjang garis lipatannya diperoleh edge view kedua sayap yang membentuk sudut dihedral sebenarnya 118,5 derajat. <strong>Latihan:</strong> Berapa jumlah minimal tampak bantu berurutan yang diperlukan untuk melihat bentuk sebenarnya dari sebuah bidang serong (oblique)? <strong>Kunci:</strong> Dua tampak bantu berurutan: tampak bantu primer untuk menghasilkan edge view, diikuti tampak bantu sekunder untuk menghasilkan bentuk sebenarnya.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; Bertoline et al., ed.4, Bab 6.</p>
+<h4>Batas Cakupan</h4><p>Fokus tampak bantu sekunder untuk bidang serong (ob (6.E); lanjutan di 6.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 6.D ke Subbab 6.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 6; Bertoline et al., ed.4, Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengukur sudut antar-sayap serong langsung pada tampak depan atau tampak bantu primer yang belum tegak lurus garis lipatan.</p>
 </details>
 <details><summary><h3>F. Penunjukan Arah Pandang dan Sudut Rotasi Tampak Bantu di CAD</h3></summary>
@@ -403,8 +403,8 @@
 <h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 mengizinkan tampak bantu yang miring diputar agar sejajar dengan tepi kertas guna memudahkan penulisan ukuran, asalkan disertai simbol panah busur dan besar sudut rotasi setelah huruf identifikasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Format penulisan: Huruf identifikasi diikuti simbol panah busur arah rotasi dan sudut dalam derajat (contoh: 'A ↻ 35°'), diletakkan tepat di atas tampak bantu.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah tampak bantu A yang aslinya miring 35 derajat diputar 35 derajat searah jarum jam agar lubang-lubangnya sejajar garis horizontal kertas. Di atas tampak ditulis label 'A' disertai panah busur searah jarum jam dan angka '35°'. <strong>Latihan:</strong> Mengapa tampak bantu yang diputar harus mencantumkan panah busur arah putar dan sudutnya? <strong>Kunci:</strong> Agar pembaca gambar tidak keliru menafsirkan orientasi fitur terhadap sumbu utama benda.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4.1 dan Annex B; Madsen & Madsen, ed.6, Bab 6.</p>
+<h4>Batas Cakupan</h4><p>Fokus penunjukan arah pandang dan sudut rotasi tamp (6.F); lanjutan di Bab 7.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 6.E ke Bab 7; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 4 dan Annex B; Madsen & Madsen, ed.6, Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar tampak bantu di CAD agar rapi tetapi lupa mencantumkan simbol panah busur dan sudut rotasinya.</p>
 </details>
 </details>
@@ -420,9 +420,9 @@
 <h4>Poin bahasan</h4><ul><li>Bidang potong imajiner membelah seluruh benda sepanjang sumbu simetri.</li><li>Penandaan ujung dan belokan bidang potong dengan garis gores-titik tebal (04.2).</li><li>Penempatan panah arah pandang dan huruf kapital A-A.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Penampang penuh (full section) adalah tampilan yang dihasilkan ketika sebuah bidang potong imajiner membelah benda secara menyeluruh, dan separuh benda di depan bidang potong disingkirkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Menurut ISO 128-2 dan ISO 128-3:2022, jejak bidang potong digambar dengan garis tipe 04.2 (garis gores-titik panjang dengan ujung dan sudut belok ditebalkan 2x tebal garis tipis), dilengkapi panah tegak lurus ujung garis potong serta huruf kapital A di dekat masing-masing ujung.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah rumah katup panjang 140 mm, bidang potong A-A membelah tepat melalui garis sumbu horizontal. Di kedua ujung luar garis sumbu digambar segmen tebal 04.2 sepanjang 10 mm, diberi panah menunjuk ke atas (sudut pertama: tampak di atas? Tampak di bawah bila di atas: jika tampak potong berada di posisi tampak atas pada sudut pertama, panah menunjuk ke bawah), dan di atas tampak potong ditulis 'A-A'. <strong>Latihan:</strong> Kapan penunjukan garis bidang potong (A-A) boleh ditiadakan pada gambar penampang penuh? <strong>Kunci:</strong> Apabila posisi bidang potong jelas sekali berimpit tepat dengan sumbu simetri utama benda sehingga tidak menimbulkan keraguan sedikit pun.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; ISO 128-2:2022.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah rumah katup panjang 140 mm, bidang potong A-A membelah tepat melalui garis sumbu horizontal. Di kedua ujung luar garis sumbu digambar segmen tebal 04.2 sepanjang 10 mm, diberi panah menunjuk ke atas (jika tampak potong A-A ditempatkan di bawah tampak depan pada posisi tampak atas proyeksi sudut pertama, kedua panah menunjuk ke arah bawah), dan di atas tampak potong ditulis 'A-A'. <strong>Latihan:</strong> Kapan penunjukan garis bidang potong (A-A) boleh ditiadakan pada gambar penampang penuh? <strong>Kunci:</strong> Apabila posisi bidang potong jelas sekali berimpit tepat dengan sumbu simetri utama benda sehingga tidak menimbulkan keraguan sedikit pun.</p>
+<h4>Batas Cakupan</h4><p>Fokus konsep bidang potong penuh dan penandaan gari (7.A); lanjutan di 7.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 6 ke Subbab 7.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; ISO 128-2:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis bidang potong tebal di seluruh panjang benda sehingga menumpuki garis kontur dan arsiran.</p>
 </details>
 <details><summary><h3>B. Kaidah Arsiran Dasar: Sudut 45 Derajat dan Jarak Garis Arsiran</h3></summary>
@@ -432,8 +432,8 @@
 <h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-50:2002 dan ISO 128-3, arsiran pada bidang material padat yang terpotong digambar menggunakan garis kontinu tipis (tipe 01.1) berjarak seragam dan umumnya bersudut 45 derajat.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan sudut alternatif: jika garis kontur utama bidang terpotong sendiri sudah bersudut 45 derajat, maka sudut arsiran diubah menjadi 30 derajat atau 60 derajat terhadap horizontal agar tidak sejajar kontur.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah dinding rumah bantalan memiliki luas bidang potong 60 x 12 mm pada kertas A3 (tebal garis nyata 0,5 mm). Juru gambar menggunakan garis tipis 0,25 mm bersudut 45 derajat dengan jarak antar-garis arsiran seragam 2,5 mm. <strong>Latihan:</strong> Jika sebuah komponen segitiga memiliki sisi luar bersudut 45 derajat terhadap horizontal, sudut arsiran berapa yang disarankan ISO 128-50? <strong>Kunci:</strong> Sudut 30 derajat atau 60 derajat terhadap horizontal agar garis arsiran tidak sejajar dengan garis kontur benda.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002, Basic conventions for representing areas on cuts and sections; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus kaidah arsiran dasar: sudut 45 derajat dan ja (7.B); lanjutan di 7.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 7.A ke Subbab 7.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-50:2002, Basic conventions for representing areas on cuts and sections; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi jarak arsiran terlalu rapat (0,5 mm) pada area luas atau tidak seragam sehingga tampak seperti blok gelap saat dicetak.</p>
 </details>
 <details><summary><h3>C. Garis Tersembunyi pada Tampak Potong dan Pemutusan Arsiran untuk Angka</h3></summary>
@@ -443,8 +443,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pada tampak penampang, garis tersembunyi (02.1) di belakang bidang potong umumnya dihilangkan kecuali sangat diperlukan untuk memperjelas bentuk benda.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan integritas bidang terpotong: seluruh area terpotong dari satu komponen tunggal harus diarsir dengan arah dan jarak yang sama, serta tidak boleh dipisahkan oleh garis nyata kecuali terdapat perubahan kontur di bidang potong itu sendiri.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang penuh sebuah pipa berflens dengan lubang baut, hanya dinding atas dan bawah pipa yang diarsir. Rongga tengah pipa dibiarkan putih tanpa arsiran, dan garis tepi belakang lubang di sisi luar tidak digambar sebagai garis putus-putus. <strong>Latihan:</strong> Apa yang harus dilakukan jika sebuah angka ukuran terpaksa ditempatkan di atas area yang diarsir? <strong>Kunci:</strong> Garis-garis arsiran harus diputus sementara di sekeliling angka ukuran agar angka dapat dibaca jelas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Penghilangan garis tersembunyi 02.1 di potong penuh; separuh 8.B, latihan 18.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 7.B ke Subbab 7.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah tetap menampilkan garis putus-putus fitur di belakang bidang potong sehingga tampilan penampang menjadi kusut.</p>
 </details>
 <details><summary><h3>D. Penampang Bertingkat (Offset Section) untuk Menangkap Fitur Tidak Segaris</h3></summary>
@@ -454,8 +454,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang bertingkat (offset section) menggunakan bidang potong yang berbelok 90 derajat untuk melewati beberapa fitur internal yang tidak terletak pada satu garis lurus.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kaidah krusial ISO 128-3: perubahan arah bidang potong (garis belok 90 derajat) TIDAK boleh digambar sebagai garis vertikal pemisah di dalam area arsiran pada tampak penampang.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah pelat manifold memiliki tiga lubang bor pada jarak y1 = 15 mm, y2 = 40 mm, dan y3 = 20 mm dari tepi depan. Bidang potong A-A membelok tegak lurus melewati ketiga sumbu lubang. Pada tampak potong A-A, ketiga lubang tampil berdampingan dengan arsiran menyambung tanpa garis pemisah di titik belokan. <strong>Latihan:</strong> Apakah garis peralihan akibat belokan 90 derajat bidang potong digambar di dalam arsiran tampak penampang? <strong>Kunci:</strong> Tidak boleh digambar, karena belokan tersebut hanya imajiner dan tidak ada perubahan fisik bidang pada benda nyata.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang bertingkat (offset section) untuk m (7.D); lanjutan di 7.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 7.C ke Subbab 7.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis vertikal penuh di area arsiran pada setiap posisi belokan bidang potong.</p>
 </details>
 <details><summary><h3>E. Penampang Bidang Potong Berpotongan (Aligned Section)</h3></summary>
@@ -465,8 +465,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang sejajar (aligned section) digunakan pada komponen bersudut (seperti flens dengan 3 atau 5 lubang baut atau rusuk miring) dengan memutar lengan bidang potong miring ke bidang proyeksi utama agar panjang sebenarnya tampak.</p>
 <h4>Rumus &amp; prosedur</h4><p>Syarat: bidang potong kedua membentuk sudut terhadap bidang pertama di titik sumbu pusat benda, lalu diputar pada titik sumbu tersebut hingga berimpit dengan bidang tampak potong.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens bundar diameter 160 mm memiliki 5 lubang baut berjarak sudut 72 derajat pada PCD 120 mm. Bidang potong A-A ditarik lurus dari pusat ke atas (memotong lubang ke-1), lalu berbelok 36 derajat ke kanan-bawah memotong lubang ke-3. Pada tampak potong, kedua lubang terlihat pada jarak simetris +-60 mm dari sumbu pusat. <strong>Latihan:</strong> Mengapa flens dengan 3 lubang baut pada sudut 120 derajat memerlukan aligned section daripada potongan lurus biasa? <strong>Kunci:</strong> Karena potongan lurus hanya mengenai 1 lubang, sedangkan aligned section membelok 60 derajat agar dua lubang tampil simetris pada jarak radius sebenarnya.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; ISO 128-3:2022; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang bidang potong berpotongan (aligned (7.E); lanjutan di 7.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 7.D ke Subbab 7.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012; ISO 128-3:2022; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memproyeksikan lubang miring secara ortogonal langsung sehingga jarak lubang tampak memendek dan seolah tidak terletak di PCD.</p>
 </details>
 <details><summary><h3>F. Penghitaman Area Penampang Sangat Tipis (Thin Sections)</h3></summary>
@@ -476,8 +476,8 @@
 <h4>Definisi &amp; notasi</h4><p>Apabila ketebalan komponen pada gambar terlalu sempit untuk diberi garis arsiran (umumnya <= 2 mm pada kertas), ISO 128-50:2002 mengizinkan area potong diisi penuh warna hitam.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jika dua atau lebih bagian tipis yang dihitamkan penuh saling bersentuhan, harus disisakan celah putih tipis minimal 0,7 mm di antara keduanya agar batas komponen tetap terbaca.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah paking karet tebal asli 1,5 mm dijepit di antara dua pelat baja lembaran tebal 2 mm dengan skala gambar 1:1. Ketiganya diisi hitam penuh pada penampang potong dengan celah pemisah putih 0,8 mm di antara masing-masing lapisan. <strong>Latihan:</strong> Apa yang wajib disisakan di antara dua komponen tipis yang sama-sama dihitamkan penuh pada tampak penampang? <strong>Kunci:</strong> Celah putih tipis (minimal sekitar 0,7 mm) agar batas kedua komponen terlihat jelas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penghitaman area penampang sangat tipis (thin (7.F); lanjutan di Bab 8.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 7.E ke Bab 8; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-50:2002; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghitamkan seluruh lapisan pelat dan paking menjadi satu blok hitam pekat tanpa celah pemisah.</p>
 </details>
 </details>
@@ -494,8 +494,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang separuh (half section) diterapkan pada benda simetris dengan membuang seperempat bagian depan benda sehingga separuh tampak menampilkan bagian luar dan separuh lainnya menampilkan irisan dalam.</p>
 <h4>Rumus &amp; prosedur</h4><p>Garis pemisah antara separuh luar dan separuh terpotong wajib berupa garis sumbu (04.1), BUKAN garis nyata (01.2), karena pemotongan tersebut hanya imajiner.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah puli V-belt simetris berdiameter 180 mm dan lebar 45 mm memiliki alur sabuk di luar serta lubang poros dan alur pasak di dalam. Pada tampak depan vertikal, separuh kiri memperlihatkan alur sabuk luar, sedangkan separuh kanan memperlihatkan penampang penuh alur, lubang poros, dan bosnya, dipisahkan garis sumbu vertikal 04.1. <strong>Latihan:</strong> Tipe garis apa yang memisahkan sisi luar dan sisi terpotong pada gambar penampang separuh? <strong>Kunci:</strong> Garis sumbu (garis gores-titik tipis tipe 04.1).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus prinsip pemotongan seperempat benda dan garis (8.A); lanjutan di 8.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 7 ke Subbab 8.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis kontur tebal 01.2 di sepanjang garis tengah pemisah antara sisi luar dan sisi terpotong.</p>
 </details>
 <details><summary><h3>B. Penghapusan Garis Tersembunyi pada Separuh Sisi Luar</h3></summary>
@@ -505,8 +505,8 @@
 <h4>Definisi &amp; notasi</h4><p>Karena separuh sisi terpotong sudah memaparkan seluruh geometri rongga simetris secara terbuka, garis tersembunyi (02.1) pada separuh sisi luar dihilangkan seluruhnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan kejelasan: hindari pencampuran garis putus-putus pada sisi tampak luar benda penampang separuh kecuali terdapat fitur asimetris yang tidak terpotong di sisi tersebut.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang separuh sebuah rumah bantalan silindris, lubang dudukan bearing bertingkat terlihat jelas di separuh kanan (terpotong). Di separuh kiri (tampak luar), hanya garis luar silinder dan chamfer yang digambar tanpa garis putus-putus lubang bearing. <strong>Latihan:</strong> Mengapa garis tersembunyi umumnya dihilangkan pada separuh sisi luar penampang separuh? <strong>Kunci:</strong> Karena detail bagian dalam yang simetris sudah ditampilkan secara gamblang sebagai garis nyata pada separuh sisi yang diarsir.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Garis sumbu 04.1 penampang separuh & hapus garis tersembunyi; potong penuh 7.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 8.A ke Subbab 8.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan CAD menampilkan garis hidden lines di sisi kiri penampang separuh sehingga tampak berantakan.</p>
 </details>
 <details><summary><h3>C. Penunjukan Ukuran Diameter pada Penampang Separuh</h3></summary>
@@ -514,10 +514,10 @@
 <h4>Tujuan</h4><p>Pembaca mampu memberi ukuran diameter internal pada gambar penampang separuh yang hanya menampilkan satu sisi garis tepi lubang.</p>
 <h4>Poin bahasan</h4><ul><li>Garis ukur diameter ditarik melewati garis sumbu simetri sejauh 5-10 mm.</li><li>Penghilangan panah di ujung garis ukur yang terputus di sisi tidak terpotong.</li><li>Pencantuman simbol diameter di depan nilai angka.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Karena garis tepi lubang hanya terlihat pada separuh sisi terpotong, garis dimensi diameter tidak dapat ditarik ke kedua sisi; oleh karena itu garis dimensi ditarik sedikit melewati garis sumbu dan hanya memiliki satu anak panah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan ISO 129-1: garis ukur melewati garis sumbu sejauh 5-10 mm tanpa anak panah di ujung bebas, dengan angka ukuran disertai simbol diameter (misal O/ 42) ditempatkan di dekat garis sumbu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan ISO 129-1: garis ukur melewati garis sumbu sejauh 5-10 mm tanpa anak panah di ujung bebas, dengan angka ukuran disertai simbol diameter (misal Ø42) ditempatkan di dekat garis sumbu.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lubang poros berdiameter 42 mm dan lubang dudukan seal berdiameter 58 mm pada penampang separuh kanan diukur dengan garis dimensi berpanah satu di sisi kanan yang melewati garis sumbu vertikal sejauh 8 mm ke kiri. <strong>Latihan:</strong> Bagaimana cara menggambar garis dimensi untuk diameter dalam pada penampang separuh? <strong>Kunci:</strong> Tarik garis dimensi dari garis tepi lubang di sisi terpotong melewati garis sumbu tengah tanpa panah di ujung bebas, dan cantumkan simbol diameter.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 129-1:2018; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penunjukan ukuran diameter pada penampang sep (8.C); lanjutan di 8.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 8.B ke Subbab 8.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 129-1:2018; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah hanya menulis angka radius R21 atau menaruh panah ganda pada satu sisi sehingga salah dibaca.</p>
 </details>
 <details><summary><h3>D. Penempatan Sisi Terpotong: Kanan vs Bawah Menurut Konvensi</h3></summary>
@@ -527,8 +527,8 @@
 <h4>Definisi &amp; notasi</h4><p>Secara konvensional menurut standar gambar teknik, pada penampang separuh bersumbu vertikal, sisi kanan yang dipotong; sedangkan pada sumbu horizontal (seperti poros memanjang), sisi bawah yang dipotong.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kesesuaian tampak pasangan: tanda panah potongan pada tampak lain harus menunjuk sesuai seperempat bagian yang benar-benar dihilangkan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah katup periksa (check valve) digambar memanjang horizontal. Separuh atas garis sumbu menampilkan bodi heksagonal dan ulir luar, sedangkan separuh bawah garis sumbu menampilkan penampang dudukan pegas dan bola katup. <strong>Latihan:</strong> Pada gambar penampang separuh sebuah poros vertikal yang simetris, sisi mana yang lazimnya diarsir (terpotong)? <strong>Kunci:</strong> Sisi kanan dari garis sumbu vertikal.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penempatan sisi terpotong: kanan vs bawah men (8.D); lanjutan di 8.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 8.C ke Subbab 8.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong sisi atas untuk sumbu horizontal atau memotong sisi kiri tanpa kesesuaian arah panah.</p>
 </details>
 <details><summary><h3>E. Batas Penerapan Penampang Separuh vs Penampang Penuh</h3></summary>
@@ -538,8 +538,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang separuh TIDAK boleh digunakan apabila sebuah garis tepi nyata benda berimpit dengan garis sumbu pemisah, atau bila fitur internalnya tidak simetris kiri-kanan atau atas-bawah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kaidah pembatas: jika sebuah alur atau tepi benda jatuh tepat di garis sumbu simetri, gunakan penampang penuh atau penampang sebagian (broken-out section) agar garis sumbu tidak bentrok dengan garis nyata.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens persegi memiliki sudut atau rusuk tepat di sumbu vertikal. Karena tepi rusuk akan berimpit dengan garis sumbu pemisah jika dibuat penampang separuh, perancang memilih penampang penuh atau penampang sebagian. <strong>Latihan:</strong> Mengapa penampang separuh tidak disarankan untuk rumah pompa dengan saluran masuk hanya di sisi kiri? <strong>Kunci:</strong> Karena komponen tersebut tidak simetris; memotong hanya sisi kanan akan menyembunyikan saluran masuk di sisi kiri.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; ISO 128-3:2022, Klausul 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus batas penerapan penampang separuh vs penampan (8.E); lanjutan di Bab 9.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 8.D ke Bab 9; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012; ISO 128-3:2022, Klausul 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memaksakan penampang separuh pada komponen yang rongganya tidak simetris sehingga pembaca mengira sisi yang tidak terpotong juga identik.</p>
 </details>
 </details>
@@ -556,8 +556,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang sebagian (broken-out / local section) adalah irisan terbatas pada sebagian kecil tampak luar untuk memperlihatkan detail internal lokal seperti kedalaman lubang bor, alur pasak, atau pen di dalam poros pejal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Karena posisi pemotongan jelas berada langsung pada fitur yang dibelah di tampak tersebut, penampang sebagian TIDAK memakai garis bidang potong A-A di tampak lain.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros pejal panjang 280 mm hanya memiliki satu lubang pin melintang berdiameter 8 mm di dekat ujung kanan. Juru gambar memecah area seluas 35 x 25 mm di sekitar lubang pin pada tampak depan untuk menunjukkan lubang dan chamfer-nya secara terarsir, tanpa membuat tampak potong penuh. <strong>Latihan:</strong> Apakah penampang sebagian memerlukan penunjukan garis bidang potong A-A dan label huruf pada tampak lain? <strong>Kunci:</strong> Tidak; batas patahan langsung menunjukkan lokasi pembelahan pada tampak yang sama.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus konsep penampang sebagian (broken-out section (9.A); lanjutan di 9.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 8 ke Subbab 9.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar potongan penuh sepanjang 280 mm hanya untuk memperlihatkan satu lubang pin kecil.</p>
 </details>
 <details><summary><h3>B. Aturan Garis Batas Potongan Bebas (Break Line Tipe 01.1)</h3></summary>
@@ -567,8 +567,8 @@
 <h4>Definisi &amp; notasi</h4><p>Batas antara area yang diarsir dan tampak luar pada penampang sebagian wajib digambar memakai garis kontinu tipis bebas (freehand) atau garis kontinu tipis dengan zig-zag tipe 01.1.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kaidah geometris: garis batas potongan bebas harus berakhir tepat pada garis tepi luar benda (atau tepi fitur), dan tidak boleh berhenti menggantung di tengah bidang kosong atau mengikuti garis sumbu.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada poros berdiameter 40 mm dengan alur pasak tertutup di tengah panjangnya, garis batas patahan tipis 0,25 mm digambar bergelombang alami dari tepi atas poros menuju tepi bawah poros melewati kedua ujung alur pasak, lalu area di dalamnya diarsir 45 derajat dengan garis tipis 0,25 mm. <strong>Latihan:</strong> Tipe garis dan ketebalan apa yang digunakan untuk garis batas patahan pada penampang sebagian? <strong>Kunci:</strong> Garis kontinu tipis bebas atau bergelombang/zig-zag (tipe 01.1) dengan ketebalan garis tipis (setengah ketebalan garis kontur nyata).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022.</p>
+<h4>Batas Cakupan</h4><p>Sambungan garis pemutus 01.1 batas arsiran penampang sebagian; luar 5.E, bantu 6.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 9.A ke Subbab 9.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis batas potongan bebas dengan ketebalan garis nyata (01.2) atau menggambarnya lurus kaku dengan penggaris.</p>
 </details>
 <details><summary><h3>C. Penerapan Penampang Sebagian pada Alur Pasak dan Lubang Buntu</h3></summary>
@@ -578,8 +578,8 @@
 <h4>Definisi &amp; notasi</h4><p>Poros pejal dilarang dipotong secara penuh memanjang menurut konvensi ISO 128-3, sehingga penampang sebagian adalah solusi utama untuk menunjukkan lubang aksial atau alur pasak di ujung poros.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prinsip penyajian: daerah yang diarsir hanya mencakup material poros di sekitar rongga lokal; ujung bor runcing standar 118 derajat digambar tajam pada ujung lubang buntu.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah ujung poros diameter 30 mm memiliki lubang ulir buntu M10 kedalaman ulir 20 mm dan kedalaman bor 25 mm. Dengan penampang sebagian sepanjang 35 mm dari ujung poros, kedalaman bor 25 mm dan ujung kerucut mata bor 118 derajat tampil nyata dan mudah diberi ukuran. <strong>Latihan:</strong> Mengapa penampang sebagian lebih dipilih daripada penampang penuh untuk menunjukkan lubang ulir di ujung poros pejal? <strong>Kunci:</strong> Karena poros pejal secara konvensional tidak diiris memanjang; penampang sebagian cukup menyingkap ujung poros tanpa melanggar aturan bagian yang tidak diiris.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; ISO 6410-1.</p>
+<h4>Batas Cakupan</h4><p>Fokus penerapan penampang sebagian pada alur pasak (9.C); lanjutan di 9.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 9.B ke Subbab 9.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; ISO 6410-1.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir seluruh panjang poros pejal padahal yang ingin diperlihatkan hanya lubang buntu sedalam 25 mm di ujungnya.</p>
 </details>
 <details><summary><h3>D. Batas Potongan pada Benda Berongga dan Sambungan Komponen</h3></summary>
@@ -589,8 +589,8 @@
 <h4>Definisi &amp; notasi</h4><p>Jika garis batas penampang sebagian melewati lubang atau rongga terbuka, garis gelombang tersebut hanya digambar pada bagian material padat dan terputus saat melintasi ruang kosong.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada gambar perakitan (assembly), penampang sebagian sering dipakai di sekeliling baut, pasak, atau bantalan agar posisi pengikatan terlihat tanpa harus memotong seluruh rumah mesin.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak luar sebuah kopling flens, juru gambar membuat penampang sebagian lokal di area baut pengikat M12. Garis gelombang tipis hanya menyentuh dinding luar flens, terhenti pada lubang baut, sehingga baut dan mur tampak utuh (tidak diarsir) di dalam lubang yang dindingnya terarsir. <strong>Latihan:</strong> Bolehkah garis batas potongan bebas melintasi ruang kosong di dalam lubang pada penampang sebagian? <strong>Kunci:</strong> Tidak boleh; garis batas potongan hanya digambar pada area material padat yang dipotong dan terputus di ruang kosong.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus batas potongan pada benda berongga dan sambun (9.D); lanjutan di 9.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 9.C ke Subbab 9.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menarik garis gelombang terus-menerus menembus lubang kosong atau badan baut yang tidak diiris.</p>
 </details>
 <details><summary><h3>E. Evaluasi Kecukupan Detail: Kapan Beralih dari Sebagian ke Penuh</h3></summary>
@@ -600,8 +600,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang sebagian ditujukan untuk pengungkapan fitur lokal; bila area yang dipecah melampaui sepertiga panjang benda atau mencakup beberapa rongga saling terhubung, penampang penuh atau separuh wajib dipilih.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: jika jumlah detail internal melebihi detail eksternal pada satu tampak, gunakan penampang penuh; jika simetris gunakan penampang separuh; jika hanya 1-2 fitur lokal, gunakan penampang sebagian.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah silinder hidrolik panjang 300 mm awalnya dicoba memakai penampang sebagian untuk menampilkan piston, seal, dan dua katup. Karena area patahan melebar hingga 70% panjang silinder, juru gambar menggantinya menjadi penampang penuh agar gambar lebih bersih dan standar. <strong>Latihan:</strong> Jika sebuah komponen membutuhkan pembelahan hingga 60% dari luas tampaknya untuk menampilkan rongga internal, jenis penampang apa yang sebaiknya dipilih? <strong>Kunci:</strong> Penampang penuh (full section) atau penampang separuh (half section) apabila bendanya simetris.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Bertoline et al., Technical Graphics Communication, ed.4, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus evaluasi kecukupan detail: kapan beralih dari (9.E); lanjutan di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 9.D ke Bab 10; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Bertoline et al., Technical Graphics Communication, ed.4, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memperluas penampang sebagian hingga hampir menutupi seluruh tampak sehingga garis gelombangnya terlihat seperti cacat gambar.</p>
 </details>
 </details>
@@ -618,8 +618,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang diputar pada tempatnya (revolved section) digunakan pada benda ramping berpenampang seragam atau berubah bertahap (seperti jari-jari roda, lengan tuas, kait derek, dan profil baja) dengan memutar irisan melintang 90 derajat di tempatnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Menurut ISO 128-3:2022, kontur penampang diputar pada tempatnya digambar menggunakan garis kontinu tipis (tipe 01.1) dan tidak boleh memutus garis kontur benda utama (atau pada praktik ASME boleh diputus dengan garis break tipis).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lengan tuas rem panjang 240 mm memiliki penampang melintang berbentuk oval 24 x 12 mm di bagian tengahnya. Tepat di garis sumbu vertikal tengah lengan, penampang oval berukuran 24 x 12 mm digambar menggunakan garis tipis 01.1 dan diarsir 45 derajat di dalam tampak depan lengan tanpa mengganggu garis kontur atas dan bawah lengan. <strong>Latihan:</strong> Tipe garis apa yang wajib digunakan untuk menggambar kontur penampang diputar pada tempatnya menurut ISO 128-3? <strong>Kunci:</strong> Garis kontinu tipis (tipe 01.1), sama dengan ketebalan garis arsiran.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus prinsip penampang diputar pada tempatnya (rev (10.A); lanjutan di 10.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 9 ke Subbab 10.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar kontur penampang diputar menggunakan garis tebal (01.2) sehingga tampak seperti flens atau tonjolan fisik pada lengan.</p>
 </details>
 <details><summary><h3>B. Penampang Digeser (Removed Section) dengan Garis Sumbu Penghubung</h3></summary>
@@ -629,8 +629,8 @@
 <h4>Definisi &amp; notasi</h4><p>Berbeda dari penampang diputar pada tempatnya, penampang digeser (removed section) ditempatkan di luar kontur benda dan konturnya digambar dengan garis kontinu tebal (tipe 01.2).</p>
 <h4>Rumus &amp; prosedur</h4><p>Penampang digeser dapat diletakkan tepat pada perpanjangan garis bidang potong (dihubungkan garis sumbu 04.1 tanpa huruf), atau dipindahkan ke tempat lain pada lembar gambar dengan label A-A, B-B.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros engkol panjang 300 mm memiliki alur pasak di sisi kiri dan lubang pin di sisi kanan. Dua penampang digeser diletakkan tepat di atas tampak depan sejajar bidang potong masing-masing menggunakan garis kontur tebal 01.2 dan diarsir 45 derajat. <strong>Latihan:</strong> Apa perbedaan ketebalan garis kontur antara penampang diputar pada tempatnya dan penampang digeser? <strong>Kunci:</strong> Penampang diputar pada tempatnya memakai garis kontinu tipis (01.1), sedangkan penampang digeser memakai garis kontinu tebal (01.2).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang digeser (removed section) dengan ga (10.B); lanjutan di 10.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 10.A ke Subbab 10.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai garis tipis 01.1 untuk kontur luar penampang digeser yang sudah berada di luar badan benda.</p>
 </details>
 <details><summary><h3>C. Penampang Berturut (Successive Sections) pada Benda Berpenampang Berubah</h3></summary>
@@ -640,8 +640,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang berturut (successive sections) adalah deretan beberapa penampang digeser dari satu benda yang bentuk penampang melintangnya berubah-ubah di sepanjang sumbu panjangnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan penataan ISO 128-3: deretan penampang berturut dapat disusun di bawah/atas bidang potong masing-masing, atau dikelompokkan berurutan sesuai arah pandang dan huruf A-A, B-B, C-C.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah kait derek tempa (forged crane hook) memiliki penampang trapesium yang lebarnya mengecil dari pangkal ke ujung kait. Empat bidang potong A-A, B-B, C-C, D-D dipasang di sepanjang lengkung kait dan keempat penampang digeser disusun berderet di sebelah kanan kait lengkap dengan radius sisi masing-masing. <strong>Latihan:</strong> Bagaimana urutan pelabelan huruf yang benar untuk empat penampang berturut pada sebuah bilah baling-baling? <strong>Kunci:</strong> Diberi label alfabetis berurutan A-A, B-B, C-C, dan D-D sesuai arah urutan bidang potong dari pangkal ke ujung.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang berturut (successive sections) pada (10.C); lanjutan di 10.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 10.B ke Subbab 10.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar orientasi salah satu penampang berturut relatif terhadap panah arah pandangnya tanpa catatan sudut rotasi.</p>
 </details>
 <details><summary><h3>D. Aturan Penampang Diputar dengan Garis Sumbu Miring</h3></summary>
@@ -651,8 +651,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang digeser secara baku digambar sesuai orientasi arah panah bidang potong; apabila diputar agar tegak atau mendatar di kertas, sudut rotasinya wajib dinyatakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Format notasi jika diputar: tulis 'A-A ↻ alpha' tepat di atas penampang digeser agar orientasi atas-bawah penampang tetap akurat saat dibaca.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada kait derek, bidang potong B-B miring 40 derajat terhadap sumbu vertikal. Juru gambar memutar penampang B-B sebesar 40 derajat agar duduk horizontal di samping gambar utama dan menuliskan label 'B-B' beserta simbol panah busur 40 derajat. <strong>Latihan:</strong> Apa yang wajib ditambahkan pada label penampang digeser jika penampang tersebut diputar agar sejajar sumbu horizontal kertas? <strong>Kunci:</strong> Simbol panah busur arah rotasi dan besar sudut rotasi dalam derajat.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5 dan Annex B.</p>
+<h4>Batas Cakupan</h4><p>Fokus aturan penampang diputar dengan garis sumbu m (10.D); lanjutan di 10.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 10.C ke Subbab 10.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5 dan Annex B.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memutar penampang digeser tanpa tanda panah busur sehingga sisi tebal dan tipis trapesium tertukar.</p>
 </details>
 <details><summary><h3>E. Kombinasi Penampang Diputar pada Profil Baja Struktural</h3></summary>
@@ -662,8 +662,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pada gambar rangka mesin las (welded frame), penampang diputar pada tempatnya sering dipakai untuk langsung memperlihatkan profil baja (I-beam, UNP, atau pipa kotak) tanpa memerlukan tampak terpisah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ketebalan dinding dan lebar flens profil ditulis langsung di samping penampang diputar atau melalui penunjukan standar profil (misal UNP 100).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah batang rangka mesin panjang 1.200 mm menggunakan baja kanal UNP 100 (tinggi 100 mm, lebar flens 50 mm, tebal badan 6 mm). Dengan satu penampang diputar 90 derajat di tengah bentang pada tampak depan, bentuk U dengan flens 50 mm langsung terbaca tanpa menggambar tampak samping. <strong>Latihan:</strong> Apakah skala penampang diputar pada tempatnya boleh berbeda dari skala tampak utama yang ditempatinya? <strong>Kunci:</strong> Tidak boleh; penampang diputar pada tempatnya wajib memiliki skala yang persis sama dengan tampak tempatnya berada.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus kombinasi penampang diputar pada profil baja (10.E); lanjutan di 10.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 10.D ke Subbab 10.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar penampang diputar terlalu besar atau tidak sesuai skala tampak utama.</p>
 </details>
 <details><summary><h3>F. Pemilihan Antara Penampang Diputar dan Penampang Digeser</h3></summary>
@@ -673,8 +673,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampang digeser memiliki keunggulan besar ketika profil melintang berukuran kecil dan membutuhkan banyak dimensi toleransi atau perlu digambar dengan skala diperbesar (misal 2:1 atau 5:1).</p>
 <h4>Rumus &amp; prosedur</h4><p>Kriteria pemilihan: jika lebar penampang melintang < 15 mm pada kertas atau penuh dimensi, pindahkan keluar sebagai penampang digeser dan beri label skala pembesarannya.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros berdiameter 18 mm memiliki alur pasak mikro lebar 5 mm dan kedalaman 2,3 mm. Jika digambar sebagai penampang diputar pada tempatnya di skala 1:1, garis ukuran akan berhimpitan; maka dipilih penampang digeser A-A berskala 2:1 di ruang kosong atas poros. <strong>Latihan:</strong> Kapan penampang digeser berskala 2:1 lebih unggul daripada penampang diputar pada tempatnya? <strong>Kunci:</strong> Ketika fitur melintang terlalu kecil atau padat dimensi sehingga membutuhkan pembesaran skala di ruang terpisah agar toleransi terbaca jelas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus pemilihan antara penampang diputar dan penamp (10.F); lanjutan di Bab 11.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 10.E ke Bab 11; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memaksakan penampang diputar di atas batang sempit yang sudah penuh dengan garis dimensi dan garis sumbu.</p>
 </details>
 </details>
@@ -691,8 +691,8 @@
 <h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-3:2022, rusuk penguat (ribs/webs) yang terpotong oleh bidang potong yang sejajar dengan permukaan lebarnya TIDAK diarsir, melainkan digambar utuh seolah bidang potong bergeser tepat di depan rusuk.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kaidah uji: jika luas permukaan rusuk yang terpotong sangat lebar memanjang tetapi ketebalannya tipis, jangan diarsir; namun jika bidang potong memotong melintang ketebalan rusuk, arsir seperti biasa.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah braket siku L memiliki dua flens tebal 15 mm yang dihubungkan oleh rusuk segitiga penguat tebal 10 mm di tengah. Saat dipotong penuh memanjang tepat di sumbu tengah, kedua flens diarsir 45 derajat sedangkan area segitiga rusuk dibiarkan putih tanpa arsiran dan dibatasi garis nyata 01.2. <strong>Latihan:</strong> Mengapa rusuk penguat tidak diarsir saat dipotong memanjang sejajar bidangnya? <strong>Kunci:</strong> Agar pembaca tidak salah mengira rusuk tipis tersebut sebagai badan benda padat yang tebal dan pejal.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus aturan tidak mengiris rusuk penguat (ribs and (11.A); lanjutan di 11.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 10 ke Subbab 11.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir rusuk segitiga bersama flens sehingga benda tampak seperti balok segitiga pejal bukan pelat siku dengan rusuk tipis.</p>
 </details>
 <details><summary><h3>B. Penanganan Jari-Jari Roda, Puli, dan Roda Gigi (Spokes and Arms)</h3></summary>
@@ -702,8 +702,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pada penampang penuh roda tangan (handwheel) atau puli berjari-jari (spoked pulley), hanya bagian hub (naf) dan pelek luar (rim) yang diarsir, sedangkan jari-jarinya tidak diarsir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jika roda memiliki jumlah jari-jari ganjil (misal 3 atau 5), jari-jari bawah diputar secara konvensional agar tampil simetris sejajar dengan jari-jari atas pada tampak potong penuh.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah roda tangan diameter 250 mm memiliki 5 jari-jari berpenampang elips 20 x 12 mm. Pada penampang potong penuh, hub tengah dan pelek luar diarsir 45 derajat, kedua jari-jari digambar simetris atas-bawah tanpa arsiran, dan sebuah penampang diputar tipis 01.1 berarsir ditempatkan di tengah lengan jari-jari. <strong>Latihan:</strong> Pada penampang penuh sebuah puli berjari-jari 5 buah, bagian mana saja yang boleh diarsir? <strong>Kunci:</strong> Hanya bagian hub (poros tengah) dan pelek luar (rim); lengan jari-jarinya tidak diarsir.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penanganan jari-jari roda, puli, dan roda gig (11.B); lanjutan di 11.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 11.A ke Subbab 11.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir jari-jari roda di atas dan membiarkan bagian bawah kosong atau memendek sehingga roda tampak tidak simetris.</p>
 </details>
 <details><summary><h3>C. Poros, Baut, Mur, Pin, dan Bola Bantalan pada Gambar Perakitan</h3></summary>
@@ -712,9 +712,9 @@
 <h4>Poin bahasan</h4><ul><li>Daftar elemen tidak diiris memanjang: poros pejal, baut, mur, sekrup, paku keling, pin, pasak, bola/rol bantalan.</li><li>Alasan teknis: fitur elemen standar sudah seragam dan langsung dikenali dari tampak luarnya.</li><li>Pengecualian: poros berongga (pipa) tetap diarsir dindingnya.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>ISO 128-3:2022 menetapkan bahwa komponen standar dan elemen pejal berbentuk silindris/bulat (baut, mur, ring, pin, pasak, paku keling, bola dan rol bantalan, serta poros pejal) tidak diarsir apabila bidang potong membelah tepat di sepanjang sumbunya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kaidah perakitan: pada gambar potongan perakitan, benda penutup atau rumah mesin diarsir di sekeliling baut/poros, sedangkan baut dan poros digambar tampak luar utuh (01.2).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar penampang penuh kopling flens dengan 6 baut M12 dan poros pejal diameter 40 mm, kedua flens dan pasak? (Koreksi: flens diarsir, sedangkan poros pejal, baut M12, ring, mur, dan pasak paralel digambar utuh tampak luar tanpa arsiran; hanya dinding lubang pasak di dalam bos flens yang terlihat berarsir di luar pasak). <strong>Latihan:</strong> Sebutkan 5 komponen mesin yang tidak boleh diarsir saat bidang potong melewati sumbu memanjangnya. <strong>Kunci:</strong> Poros pejal, baut, mur, pin/pasak, paku keling, dan bola/rol bantalan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar penampang penuh kopling flens dengan 6 baut M12 dan poros pejal diameter 40 mm, kedua flens diarsir berlawanan arah, sedangkan poros pejal, baut M12, ring, mur, dan pasak paralel digambar utuh tampak luar tanpa arsiran; hanya dinding lubang pasak di dalam bos flens yang terlihat berarsir di luar pasak. <strong>Latihan:</strong> Sebutkan 5 komponen mesin yang tidak boleh diarsir saat bidang potong melewati sumbu memanjangnya. <strong>Kunci:</strong> Poros pejal, baut, mur, pin/pasak, paku keling, dan bola/rol bantalan.</p>
+<h4>Batas Cakupan</h4><p>Fokus poros, baut, mur, pin, dan bola bantalan pada (11.C); lanjutan di 11.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 11.B ke Subbab 11.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan software CAD mengarsir otomatis baut, mur, dan poros pejal di gambar perakitan karena lupa mencentang opsi 'Exclude from section'.</p>
 </details>
 <details><summary><h3>D. Pengecualian: Kapan Poros atau Pengikat Boleh Diiris Lokal</h3></summary>
@@ -724,8 +724,8 @@
 <h4>Definisi &amp; notasi</h4><p>Aturan larangan mengiris poros berlaku untuk bagian pejalnya saja; apabila poros merupakan poros berongga (hollow shaft) atau memiliki lubang oli internal, maka bagian berongga tersebut diarsir (baik penuh untuk poros berongga maupun broken-out section untuk lubang lokal).</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan keputusan: jika rongga berada di dalam poros atau baut (misal lubang pin belah di ujung baut), pecah lokal dengan garis batas bebas 01.1 di sekitar lubang tersebut saja.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah poros transmisi pejal panjang 400 mm memiliki lubang pelumasan aksial berdiameter 6 mm sedalam 60 mm dari ujung kanan. Seluruh badan poros digambar utuh tidak diarsir, kecuali area 75 mm di ujung kanan yang dipecah sebagian (broken-out section) untuk memperlihatkan saluran oli. <strong>Latihan:</strong> Bagaimana penyajian penampang untuk sebuah poros berongga (pipa tebal) pada potongan memanjang? <strong>Kunci:</strong> Dinding poros berongga diarsir penuh di sisi atas dan bawah, sedangkan rongga tengahnya dibiarkan putih tanpa arsiran.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus pengecualian: kapan poros atau pengikat boleh (11.D); lanjutan di 11.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 11.C ke Subbab 11.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memotong penuh seluruh poros sepanjang 400 mm hanya karena ada satu lubang oli sedalam 60 mm di ujungnya.</p>
 </details>
 <details><summary><h3>E. Penampang Gigi Roda Gigi pada Tampak Potong Memanjang</h3></summary>
@@ -735,8 +735,8 @@
 <h4>Definisi &amp; notasi</h4><p>Menurut ISO 2203 dan ISO 128-3, pada gambar penampang memanjang roda gigi, gigi roda gigi yang berada di bidang potong digambar tidak terarsir (seolah diputar atau tidak diiris), sementara bagian badan pelek dan naf tetap diarsir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Garis akar gigi (root circle) yang pada tampak luar tidak digambar (atau tipis 01.1) wajib digambar dengan garis kontinu tebal (01.2) pada tampak potong memanjang roda gigi.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah roda gigi lurus berdiameter pitch 120 mm, diameter puncak 126 mm, dan diameter kaki 112,5 mm dipotong penuh memanjang. Pada sisi atas dan bawah tampak potong, daerah antara D_puncak (126 mm) dan D_kaki (112,5 mm) dibiarkan putih tanpa arsiran dengan garis batas kaki tebal 01.2 dan garis pitch gores-titik tipis 04.1 di tengahnya. <strong>Latihan:</strong> Pada tampak potong memanjang sebuah roda gigi, bagaimana perlakuan arsiran antara lingkaran kaki dan lingkaran puncak gigi? <strong>Kunci:</strong> Area gigi antara diameter kaki dan diameter puncak dibiarkan putih (tidak diarsir), sedangkan garis diameter kaki digambar sebagai garis tebal (01.2).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 2203:1973, Technical drawings — Conventional representation of gears; ISO 128-3:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang gigi roda gigi pada tampak potong m (11.E); lanjutan di 11.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 11.D ke Subbab 11.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 2203:1973, Technical drawings — Conventional representation of gears; ISO 128-3:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir area gigi dari diameter kaki hingga diameter puncak sehingga roda gigi terlihat seperti puli polos bergerigi.</p>
 </details>
 <details><summary><h3>F. Lubang Baut pada Flens di Bidang Potong: Pemutaran Konvensional</h3></summary>
@@ -746,8 +746,8 @@
 <h4>Definisi &amp; notasi</h4><p>Apabila lubang-lubang baut pada flens bundar tidak terletak tepat pada garis bidang potong vertikal (misal flens 4 lubang dengan posisi 45 derajat), konvensi industri memutar lubang baut ke bidang potong agar ketebalan flens dan diameter lubang baut terlihat jelas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Dengan pemutaran ini, kedua lubang baut digambar simetris di atas dan bawah garis sumbu pada jarak jari-jari PCD (Pitch Circle Diameter), bukan jarak proyeksi cos(45) yang memendek.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah flens berdiameter luar 180 mm memiliki 4 lubang baut diameter 14 mm pada PCD 140 mm bersudut 45, 135, 225, dan 315 derajat. Pada tampak samping penampang penuh, kedua lubang baut digambar simetris pada jarak +-70 mm dari garis sumbu (bukan +-70*cos(45) = +-49,5 mm) walaupun bidang potong vertikal aslinya tidak memotong lubang. <strong>Latihan:</strong> Mengapa lubang baut flens pada PCD 140 mm yang bersudut 45 derajat tetap digambar pada jarak radius 70 mm di tampak potong? <strong>Kunci:</strong> Berdasarkan konvensi pemutaran fitur simetris (aligned section convention) agar jarak PCD sebenarnya langsung terbaca tanpa distorsi.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus lubang baut pada flens di bidang potong: pemu (11.F); lanjutan di Bab 12.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 11.E ke Bab 12; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memproyeksikan lubang pada jarak 49,5 mm sehingga tampak sangat dekat dengan lubang tengah flens dan tampak tidak standar.</p>
 </details>
 </details>
@@ -764,8 +764,8 @@
 <h4>Definisi &amp; notasi</h4><p>ISO 6410-1:1993 Klausul 3.2.1 menetapkan metode konvensional (disederhanakan) untuk menggambar ulir tanpa menggambar profil heliks gigi ulir, yakni hanya dengan dua pasang garis sejajar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan ketebalan garis: puncak ulir (crest) selalu digambar dengan garis kontinu tebal (01.2) dan dasar/akar ulir (root) selalu digambar dengan garis kontinu tipis (01.1). Jarak antara garis 01.2 dan 01.1 harus mendekati tinggi ulir, namun minimal >= 2 * tebal garis tebal atau >= 0,7 mm (mana yang lebih besar).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk ulir luar M16 x 2 (diameter mayor d = 16 mm, tinggi ulir dasar H1 sekitar 1,08 mm, diameter minor sekitar 13,83 mm), pada skala 1:1 garis luar M16 digambar tebal 0,5 mm dan garis dalam 13,83 mm digambar tipis 0,25 mm; jarak antar-garis sebesar (16 - 13,83)/2 = 1,085 mm memenuhi syarat minimal >= 1,0 mm (2 x 0,5 mm). <strong>Latihan:</strong> Pada gambar ulir dalam M20 pada tampak potong, garis mana yang digambar tebal (01.2) dan garis mana yang digambar tipis (01.1)? <strong>Kunci:</strong> Diameter minor (lubang bor dalam / puncak ulir dalam) digambar tebal (01.2), sedangkan diameter mayor (dasar alur ulir dalam) digambar tipis (01.1).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Technical drawings — Screw threads and threaded parts — Part 1: General conventions, Klausul 3.2.</p>
+<h4>Batas Cakupan</h4><p>Fokus garis puncak (crest) dan garis akar (root) me (12.A); lanjutan di 12.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 11 ke Subbab 12.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993, Technical drawings — Screw threads and threaded parts — Part 1: General conventions, Klausul 3.2.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menukar ketebalan garis pada ulir dalam sehingga garis diameter mayor digambar tebal dan diameter minor tipis.</p>
 </details>
 <details><summary><h3>B. Representasi Tampak Ujung (End View) Ulir Luar dan Ulir Dalam</h3></summary>
@@ -775,8 +775,8 @@
 <h4>Definisi &amp; notasi</h4><p>Menurut ISO 6410-1 Klausul 3.2.2, pada tampak ujung (memandang searah sumbu ulir), akar ulir (root) digambar sebagai busur lingkaran tipis (01.1) yang mencakup sekitar tiga perempat (270 derajat) keliling lingkaran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Posisi bukaan busur 90 derajat dapat diletakkan di kuadran mana saja secara konsisten (lazimnya kuadran kanan atas atau kiri atas), dan lingkaran chamfer ujung poros ulir tidak digambar pada tampak ujung.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak ujung sebuah baut M24, lingkaran luar berdiameter 24 mm digambar utuh tebal (01.2), sedangkan lingkaran dalam berdiameter ~20,75 mm digambar sebagai busur tipis (01.1) sepanjang 270 derajat dengan celah terbuka di kuadran kanan atas. <strong>Latihan:</strong> Berapa besar sudut busur lingkaran tipis akar ulir pada tampak ujung menurut ISO 6410-1? <strong>Kunci:</strong> Sekitar tiga perempat lingkaran (270 derajat), dengan garis tipis tipe 01.1.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.2; Simmons, Maguire & Phelps, ed.5, Bab 8.</p>
+<h4>Batas Cakupan</h4><p>Fokus representasi tampak ujung (end view) ulir lua (12.B); lanjutan di 12.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 12.A ke Subbab 12.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.2; Simmons, Maguire & Phelps, ed.5, Bab 8.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar lingkaran akar ulir secara penuh 360 derajat atau memutus garis sumbu di tengah busur.</p>
 </details>
 <details><summary><h3>C. Batas Panjang Ulir Efektif (Thread Limit) dan Ulir Keluar (Run-out)</h3></summary>
@@ -786,8 +786,8 @@
 <h4>Definisi &amp; notasi</h4><p>ISO 6410-1 Klausul 3.2.5 mewajibkan batas panjang ulir penuh yang terlihat (visible) digambar dengan garis kontinu tebal (01.2) yang berhenti tepat pada garis diameter mayor ulir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada ulir luar, garis batas ulir penuh ditarik tegak lurus sumbu di antara dua garis diameter mayor. Pada ulir dalam (potongan), garis batas juga berhenti pada garis diameter mayor (garis tipis 01.1).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah baut M12 panjang batang 50 mm memiliki panjang ulir efektif 30 mm. Pada jarak 30 mm dari ujung baut, digambar garis melintang tebal (01.2) selebar 12 mm tempat kedua garis akar tipis (01.1) berhenti. <strong>Latihan:</strong> Sampai garis diameter mana garis batas panjang ulir penuh harus ditarik pada gambar ulir dalam di tampak potong? <strong>Kunci:</strong> Harus ditarik hingga menyentuh kedua garis diameter mayor (garis tipis 01.1 terluar pada ulir dalam).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.5 dan 3.2.6.</p>
+<h4>Batas Cakupan</h4><p>Fokus batas panjang ulir efektif (thread limit) dan (12.C); lanjutan di 12.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 12.B ke Subbab 12.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.5 dan 3.2.6.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghentikan garis batas ulir hanya sampai garis diameter minor pada ulir luar atau ulir dalam.</p>
 </details>
 <details><summary><h3>D. Aturan Arsiran pada Lubang Ulir Buntu di Tampak Potong</h3></summary>
@@ -797,8 +797,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pada penampang potong lubang ulir buntu, garis-garis arsiran wajib diteruskan melewati garis tipis akar ulir (diameter mayor) dan baru berhenti tepat pada garis tebal puncak ulir (diameter minor).</p>
 <h4>Rumus &amp; prosedur</h4><p>Menurut ISO 6410-1 Klausul 4.1, apabila kedalaman lubang bor tidak ditentukan secara khusus oleh perancang, maka kedalaman bor digambar sebesar 1,25 kali panjang ulir efektif.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lubang ulir buntu M10 x 1,5 memiliki panjang ulir efektif L_ulir = 20 mm dan diameter bor awal 8,5 mm. Jika kedalaman bor tidak ditentukan, kedalaman lubang bor digambar L_bor = 1,25 x 20 = 25 mm dengan ujung kerucut 118 derajat, dan arsiran menembus garis 10 mm (tipis) hingga menyentuh garis 8,5 mm (tebal). <strong>Latihan:</strong> Jika panjang ulir efektif lubang buntu adalah 24 mm dan kedalaman bor tidak dispesifikasikan, berapa kedalaman lubang bor yang harus digambar? <strong>Kunci:</strong> 1,25 x 24 = 30 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.1 dan 4.1; Giesecke et al., ed.15, Bab 13.</p>
+<h4>Batas Cakupan</h4><p>Fokus aturan arsiran pada lubang ulir buntu di tamp (12.D); lanjutan di 12.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 12.C ke Subbab 12.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.1 dan 4.1; Giesecke et al., ed.15, Bab 13.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghentikan arsiran di garis luar diameter mayor ulir dalam sehingga dinding ulir tampak seperti rongga kosong.</p>
 </details>
 <details><summary><h3>E. Penampang Sambungan Ulir Terpasang (Ulir Luar Memasuki Ulir Dalam)</h3></summary>
@@ -808,8 +808,8 @@
 <h4>Definisi &amp; notasi</h4><p>Menurut ISO 6410-1, apabila ulir luar dan ulir dalam digambar berpasangan (terpasang) pada suatu penampang potong, maka ulir luar mendominasi dan menutupi ulir dalam pada bagian yang saling berikatan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Di sepanjang panjang masuknya baut, garis tebal diameter mayor baut menjadi batas luar yang menutup ulir dalam, dan arsiran komponen berlubang berhenti pada kontur luar baut.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah baut tanam (stud) M12 masuk sedalam 18 mm ke dalam lubang ulir buntu yang panjang ulirnya 24 mm dan kedalaman bornya 30 mm. Pada tampak potong, bagian 0-18 mm menampilkan baut M12 utuh tidak diarsir, bagian 18-24 mm menampilkan ulir dalam sisa yang tidak terisi baut (dengan arsiran sampai diameter minor), dan bagian 24-30 mm menampilkan dinding bor polos. <strong>Latihan:</strong> Pada gambar potongan sambungan baut dan rumah mesin, ulir mana yang tampak menggantikan yang lain pada zona yang saling berikatan? <strong>Kunci:</strong> Ulir luar (baut) menutupi dan menggantikan tampilan ulir dalam pada zona yang berikatan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.4; Madsen & Madsen, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang sambungan ulir terpasang (ulir luar (12.E); lanjutan di 12.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 12.D ke Subbab 12.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 3.2.4; Madsen & Madsen, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar arsiran komponen menembus masuk ke ulir baut atau menggambar garis ulir dalam di dalam badan baut.</p>
 </details>
 <details><summary><h3>F. Notasi Penunjukan Ulir pada Gambar Teknik (ISO 6410-1 Klausul 4)</h3></summary>
@@ -819,8 +819,8 @@
 <h4>Definisi &amp; notasi</h4><p>ISO 6410-1 Klausul 4 mengatur penulisan notasi ulir di atas garis penunjuk (leader line) atau garis ukuran yang menunjuk ke diameter nominal (mayor) ulir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ulir kanan tidak perlu diberi tanda RH kecuali ada ulir kanan dan kiri pada komponen yang sama; ulir kiri wajib diberi tanda LH (contoh: M20 x 1,5 - 6g - LH).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah batang pengatur ketegangan (turnbuckle) memiliki ulir M16 di kedua ujungnya dengan arah berlawanan. Ujung kiri diberi notasi 'M16-LH' dan ujung kanan diberi notasi 'M16-RH' agar mekanik tidak tertukar saat memutarnya. <strong>Latihan:</strong> Kapan singkatan RH wajib dicantumkan pada penunjukan ulir menurut ISO 6410-1? <strong>Kunci:</strong> Ketika komponen yang sama memiliki ulir kanan dan ulir kiri sekaligus, sehingga keduanya perlu dibedakan secara eksplisit.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 4.1 dan 4.4.</p>
+<h4>Batas Cakupan</h4><p>Fokus notasi penunjukan ulir pada gambar teknik (is (12.F); lanjutan di Bab 13.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 12.E ke Bab 13; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993, Klausul 4.1 dan 4.4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menunjuk ukuran ulir dengan garis panah mengarah ke garis tipis diameter minor pada ulir luar.</p>
 </details>
 </details>
@@ -837,8 +837,8 @@
 <h4>Definisi &amp; notasi</h4><p>ISO 128-50:2002 menetapkan bahwa bagian-bagian terpisah yang bersebelahan pada suatu penampang perakitan harus dibedakan dengan membalik arah garis arsiran (misal +45 derajat dan -45 derajat) atau mengubah jarak antar-garis arsirannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan konsistensi: satu komponen tunggal (misal rumah bantalan yang terbelah dua oleh rongga poros) wajib memiliki sudut dan jarak arsiran yang persis sama di sisi atas maupun sisi bawahnya.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang perakitan rumah bantalan (komponen 1), bantalan luncur perunggu (komponen 2), dan tutup rumah (komponen 3): rumah bantalan diarsir +45 derajat jarak 3 mm; bantalan luncur diarsir -45 derajat jarak 1,5 mm; dan tutup rumah diarsir -45 derajat jarak 3 mm (atau +30 derajat) agar batas setiap bagian langsung terbaca. <strong>Latihan:</strong> Jika dua komponen bersebelahan masing-masing memakai sudut +45 derajat dan -45 derajat, bagaimana cara mengarsir komponen ketiga yang menyentuh keduanya sekaligus? <strong>Kunci:</strong> Dengan mengubah jarak antar-garis arsirannya secara mencolok (lebih rapat atau lebih renggang) atau memakai sudut 30 derajat / 60 derajat.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002, Klausul 4; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus aturan pembalikan arah dan perubahan jarak ar (13.A); lanjutan di 13.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 12 ke Subbab 13.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-50:2002, Klausul 4; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir rumah bantalan di sisi atas +45 derajat tetapi di sisi bawah -45 derajat padahal keduanya berasal dari satu bagian utuh yang sama.</p>
 </details>
 <details><summary><h3>B. Konvensi Arsiran Material Khusus (Logam, Plastik, Kayu, Cairan)</h3></summary>
@@ -848,8 +848,8 @@
 <h4>Definisi &amp; notasi</h4><p>Meskipun praktik tradisional membedakan jenis logam lewat pola arsiran (seperti garis ganda untuk baja dan garis putus-selang untuk kuningan), ISO 128-50 menekankan penggunaan garis kontinu tipis 45 derajat sebagai standar umum sementara spesifikasi material persisnya ditulis pada Daftar Bagian (BOM).</p>
 <h4>Rumus &amp; prosedur</h4><p>Apabila pola arsiran material khusus dipakai untuk kejelasan visual pada gambar perakitan kompleks, makna setiap pola arsiran wajib didefinisikan di dalam legenda atau catatan gambar.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang katup uap industri, bodi besi cor diarsir garis tunggal 45 derajat, cincin dudukan perunggu diarsir selang-seling garis penuh dan garis putus-putus, dan paking asbes/grafit diisi pola titik/hitam penuh dengan penjelasan pada BOM. <strong>Latihan:</strong> Mengapa ISO 128-50 menyarankan memakai garis kontinu tipis umum untuk sebagian besar material logam? <strong>Kunci:</strong> Karena puluhan paduan logam modern tidak mungkin diwakili pola arsiran unik, sehingga spesifikasi material resmi cukup dituliskan pada Daftar Komponen (BOM).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002; ASME Y14.2; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus konvensi arsiran material khusus (logam, plas (13.B); lanjutan di 13.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 13.A ke Subbab 13.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-50:2002; ASME Y14.2; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengandalkan pola arsiran saja tanpa menuliskan spesifikasi material resmi pada tabel BOM.</p>
 </details>
 <details><summary><h3>C. Penyesuaian Jarak Arsiran pada Komponen Besar vs Komponen Kecil</h3></summary>
@@ -859,8 +859,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk bidang potongan yang sangat luas (misal blok mesin cor skala 1:1 pada kertas A0), ISO 128-50 Klausul 4 mengizinkan arsiran hanya digambar sebagai pita selebar sekitar 10-15 mm di sepanjang tepi dalam kontur bidang terpotong.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan jarak minimal: jarak antar-garis arsiran tidak boleh kurang dari dua kali ketebalan garis tertebal pada gambar, dan tidak pernah kurang dari 0,7 mm.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada penampang rangka cor mesin perkakas berukuran 800 x 500 mm pada kertas A1, juru gambar menerapkan outline hatching selebar 12 mm di sekeliling batas dalam dinding coran dengan jarak arsiran 3 mm agar gambar tetap bersih dan hemat tinta. <strong>Latihan:</strong> Apa teknik arsiran yang diizinkan ISO 128-50 untuk area terpotong yang sangat luas? <strong>Kunci:</strong> Arsiran tepi (outline hatching), yaitu mengarsir hanya pita selebar beberapa milimeter di sepanjang tepi dalam kontur area terpotong.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002, Klausul 4; ISO 128-2:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus penyesuaian jarak arsiran pada komponen besar (13.C); lanjutan di 13.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 13.B ke Subbab 13.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-50:2002, Klausul 4; ISO 128-2:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir penuh blok luas 400 x 300 mm dengan jarak 1 mm sehingga menghabiskan waktu dan mengaburkan garis sumbu atau catatan.</p>
 </details>
 <details><summary><h3>D. Penanganan Arsiran pada Celah Antar-Komponen dan Paking Tipis</h3></summary>
@@ -870,8 +870,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dua komponen yang dirakit rapat memiliki satu garis batas bersama (garis kontinu tebal 01.2); garis arsiran masing-masing komponen wajib berhenti tepat pada garis batas bersama tersebut.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jika terdapat paking tipis (tebal <= 2 mm pada gambar) di antara dua flens, paking dihitamkan penuh dengan celah putih minimal 0,7 mm terhadap masing-masing flens agar tidak menyatu.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sambungan dua flens pipa besi cor tebal 18 mm yang menjepit gasket tebal 1,5 mm, flens kiri diarsir +45 derajat, flens kanan diarsir -45 derajat, dan gasket di tengah diisi hitam penuh dengan jarak celah putih 0,7 mm dari tepi kedua flens. <strong>Latihan:</strong> Bagaimana aturan penghentian garis arsiran pada batas antara dua komponen yang dirakit rapat? <strong>Kunci:</strong> Garis arsiran masing-masing komponen wajib berhenti tepat pada garis batas kontur tebal (01.2) tanpa menyeberang ke komponen sebelah.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-50:2002; Madsen & Madsen, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penanganan arsiran pada celah antar-komponen (13.D); lanjutan di 13.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 13.C ke Subbab 13.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-50:2002; Madsen & Madsen, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis arsiran sedikit menembus ke komponen tetangga akibat snap CAD yang tidak rapi.</p>
 </details>
 <details><summary><h3>E. Penampang Bertindih (Superimposed Sections) vs Penampang Berdampingan</h3></summary>
@@ -881,8 +881,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pada gambar perakitan berarsir, nomor komponen (balloons) harus selalu diletakkan di luar area berarsir dan dihubungkan ke komponen memakai garis penunjuk tipis (leader line) yang diakhiri titik (dot) di dalam bidang komponen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kaidah ISO 6433 (Item references): titik ujung leader line berada di dalam permukaan komponen yang ditunjuk, sedangkan ujung panah digunakan jika menunjuk langsung ke garis tepi komponen tipis.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar penampang pompa sentrifugal, seal mekanis dan bushing perunggu di dalam rumah pompa ditunjuk oleh garis penunjuk bertitik hitam di dalam area arsiran masing-masing, dengan lingkaran nomor komponen 4 dan 5 berbaris rapi di luar kontur rumah pompa. <strong>Latihan:</strong> Di mana ujung garis penunjuk (leader line) harus berakhir ketika menunjuk komponen yang diarsir pada gambar perakitan? <strong>Kunci:</strong> Berakhir dengan titik tebal (dot) di dalam area komponen yang ditunjuk, dengan balon nomor berada di luar gambar.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6433:2012; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penampang bertindih (superimposed sections) v (13.E); lanjutan di Bab 14.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 13.D ke Bab 14; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6433:2012; Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah meletakkan balon nomor komponen langsung di tengah area arsiran sehingga menutupi garis arsiran.</p>
 </details>
 </details>
@@ -899,8 +899,8 @@
 <h4>Definisi &amp; notasi</h4><p>Ketidaksejajaran proyektor terjadi ketika fitur yang sama digambar pada koordinat x atau z yang sedikit bergeser antar-tampak, sering kali akibat menggambar tiap tampak secara terpisah di CAD 2D tanpa garis bantu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji kesejajaran: tarik garis vertikal dari setiap garis tepi/sumbu pada tampak depan ke tampak atas, dan garis horizontal ke tampak samping; setiap garis harus bertemu tepat dengan fitur pasangannya tanpa selisih 0,1 mm pun.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar poros bertingkat 2 tampak, bahu diameter 40 mm sepanjang 50 mm digambar 50 mm pada tampak depan, tetapi pada tampak atas di bawahnya bahu tersebut tergambar 52 mm. Pergeseran 2 mm ini segera terdeteksi ketika garis proyektor vertikal ditarik ke bawah. <strong>Latihan:</strong> Bagaimana cara cepat memeriksa keselarasan tampak depan dan tampak atas pada gambar kerja 2D? <strong>Kunci:</strong> Dengan menarik garis bantu vertikal dari seluruh titik perubahan tepi dan garis sumbu pada tampak depan ke tampak atas; seluruhnya harus berimpit tepat.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus kesalahan ketidaksejajaran proyektor antar-ta (14.A); lanjutan di 14.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 13 ke Subbab 14.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar tampak samping di koordinat bebas lalu memindahkannya secara visual tanpa snap alignment.</p>
 </details>
 <details><summary><h3>B. Kesalahan Garis Tersembunyi: Garis Putus-Putus Berlebih atau Hilang</h3></summary>
@@ -910,8 +910,8 @@
 <h4>Definisi &amp; notasi</h4><p>Kehilangan garis tersembunyi menyebabkan lubang atau rongga tampak tidak tembus, sedangkan garis tersembunyi yang berlebih menimbulkan ilusi fitur ganda yang tidak ada di benda nyata.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur audit garis 02.1: hitung jumlah fitur internal pada tampak atas dan tampak samping, lalu pastikan setiap fitur memiliki pasangan tepi (nyata atau tersembunyi) pada tampak depan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok memiliki 2 lubang bor berdiameter 14 mm di tampak atas pada jarak pusat berbeda. Pada tampak depan, juru gambar hanya menggambar 1 pasang garis putus-putus karena mengira kedua lubang sejajar. Audit proyektor vertikal langsung mengungkap 1 lubang belum terproyeksi. <strong>Latihan:</strong> Jika dua lubang berdiameter sama berada persis segaris di depan dan di belakang satu sama lain pada arah pandang depan, berapa pasang garis putus-putus yang tampak di tampak depan? <strong>Kunci:</strong> Hanya satu pasang garis putus-putus (berimpit), karena kedua lubang memiliki koordinat X dan diameter yang identik.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022; Bertoline et al., ed.4, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus kesalahan garis tersembunyi: garis putus-putu (14.B); lanjutan di 14.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 14.A ke Subbab 14.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-2:2022; ISO 128-3:2022; Bertoline et al., ed.4, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah melupakan garis putus-putus dasar lubang buntu atau ujung alur tersembunyi.</p>
 </details>
 <details><summary><h3>C. Kesalahan Pertemuan Garis Putus-Putus (Dash Junctions) Menurut ISO 128-2</h3></summary>
@@ -921,8 +921,8 @@
 <h4>Definisi &amp; notasi</h4><p>Penampilan garis tersembunyi yang rapi menuntut aturan sambungan goresan (dash junctions): dua garis putus-putus yang membentuk sudut harus bertemu membentuk huruf L atau T tertutup pada goresannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Sebaliknya, ketika garis putus-putus merupakan kelanjutan lurus dari garis tepi nyata (misal lubang yang sebagian terbuka dan sebagian tertutup), berikan celah kecil (gap) sebelum goresan pertama dimulai.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada sebuah balok dengan ceruk dalam berbentuk huruf L tersembunyi, sudut siku ceruk digambar dengan pertemuan dua goresan garis 02.1 sehingga sudut 90 derajat terbaca tajam, bukan terputus oleh celah kosong. <strong>Latihan:</strong> Bagaimana aturan sambungan ketika sebuah garis putus-putus merupakan perpanjangan lurus dari garis tepi nyata? <strong>Kunci:</strong> Garis putus-putus dimulai dengan celah (gap) tepat setelah garis tepi nyata berakhir agar batas antara bagian terlihat dan tersembunyi jelas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 2 & 5; ISO 128-2:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus kesalahan pertemuan garis putus-putus (dash j (14.C); lanjutan di 14.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 14.B ke Subbab 14.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 2 & 5; ISO 128-2:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan pengaturan linetype CAD secara acak sehingga sudut tersembunyi terputus di ruang kosong dan tampak mengambang.</p>
 </details>
 <details><summary><h3>D. Kesalahan Garis Sumbu pada Lingkaran Kecil dan Lubang Tidak Penuh</h3></summary>
@@ -932,8 +932,8 @@
 <h4>Definisi &amp; notasi</h4><p>Garis sumbu silang pada pusat lingkaran harus berpotongan tepat pada dua segmen goresan (dash), bukan pada titik (dot) atau celah kosong, dan memanjang 2-3 mm melewati batas lingkaran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk lubang berdiameter sangat kecil di kertas (< 4 mm), garis sumbu boleh digambar sebagai garis silang kontinu tipis (01.1) agar pusatnya tetap terlihat jelas.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada flens dengan lingkaran pusat lubang D = 10 mm, garis sumbu 04.1 berpotongan membentuk tanda '+' di pusat lingkaran dan memanjang 3 mm di luar keliling lingkaran D = 10 mm di keempat sisi. <strong>Latihan:</strong> Di bagian mana dua garis sumbu yang tegak lurus harus berpotongan pada pusat lingkaran? <strong>Kunci:</strong> Pada segmen goresan panjangnya (membentuk tanda '+' yang jelas), bukan pada titik atau celah.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 3; ISO 128-2:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus kesalahan garis sumbu pada lingkaran kecil da (14.D); lanjutan di 14.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 14.C ke Subbab 14.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 3; ISO 128-2:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menaruh titik pendek garis sumbu tepat di tengah pusat lingkaran sehingga persimpangan sumbu hilang atau sulit dibidik.</p>
 </details>
 <details><summary><h3>E. Kesalahan Proyeksi Bidang Lengkung dan Chamfer pada Tampak Samping</h3></summary>
@@ -943,8 +943,8 @@
 <h4>Definisi &amp; notasi</h4><p>Permukaan lengkung mulus (seperti silinder utuh atau fillet R) tidak menghasilkan garis tepi di titik singgung tangensialnya, sedangkan bidang miring datar (seperti chamfer) menghasilkan garis tepi nyata di awal dan akhir kemiringannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji garis nyata: garis nyata hanya muncul bila ada tepi tajam (perubahan normal permukaan yang mendadak) atau batas siluet terluar benda (contour generator).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok dengan sudut atas dibulatkan R15 (tangent mulus ke sisi tegak dan datar) tidak memiliki garis batas di tampak depan, berbeda dengan balok yang diberi chamfer 15 x 45 derajat yang memunculkan satu garis horizontal nyata di batas bawah chamfer pada tampak depan. <strong>Latihan:</strong> Mengapa chamfer 10 x 45 derajat memunculkan garis tepi nyata pada tampak samping sedangkan fillet R10 yang mulus tidak? <strong>Kunci:</strong> Karena chamfer membentuk tepi patahan sudut tajam (135 derajat) pada awal dan akhir bidang miring, sedangkan fillet bertransisi secara tangensial mulus tanpa sudut tajam.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus kesalahan proyeksi bidang lengkung dan chamfe (14.E); lanjutan di Bab 15.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 14.D ke Bab 15; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah tetap menggambar garis batas tangen pada sudut yang sudah di-fillet halus.</p>
 </details>
 </details>
@@ -961,8 +961,8 @@
 <h4>Definisi &amp; notasi</h4><p>Membaca gambar teknik dilakukan dengan prinsip korespondensi wilayah: setiap loop tertutup yang dibatasi garis nyata pada satu tampak mewakili permukaan utuh yang harus dicari proyeksinya (sebagai area atau garis edge view) pada dua tampak lainnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan dasar pembacaan: sebuah garis nyata memisahkan dua permukaan yang tidak sebidang (berbeda kedalaman atau berbeda sudut).</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak depan sebuah balok bertingkat terdapat 3 area tertutup sejajar. Dengan memproyeksikan batasnya ke tampak atas, terlihat bahwa area kiri berada di kedalaman y = 0 mm, area tengah menjorok masuk ke y = 15 mm, dan area kanan menonjol keluar ke y = -10 mm. <strong>Latihan:</strong> Apa arti sebuah garis nyata (01.2) yang memisahkan dua wilayah tertutup pada tampak depan? <strong>Kunci:</strong> Menandakan kedua wilayah tersebut merupakan dua permukaan berbeda (berbeda kedalaman, berbeda kemiringan, atau dipisahkan anak tangga).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Bertoline et al., ed.4, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus metode pemindaian wilayah (area-by-area readi (15.A); lanjutan di 15.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 14 ke Subbab 15.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Bertoline et al., ed.4, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membaca tiap tampak secara terpisah tanpa mencocokkan batas kedalaman antar-tampak.</p>
 </details>
 <details><summary><h3>B. Identifikasi Bentuk Lubang, Alur, dan Tonjolan dari Pola Garis</h3></summary>
@@ -972,8 +972,8 @@
 <h4>Definisi &amp; notasi</h4><p>Kombinasi bentuk sederhana (primitif geometri) pada tiga tampak memiliki sidik jari visual yang konsisten, seperti silinder yang selalu muncul sebagai lingkaran pada satu tampak dan persegi panjang pada dua tampak lainnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Matriks pengenalan cepat: Lingkaran + Persegi Panjang + Persegi Panjang = Lubang/Poros Silindris; Segitiga + Persegi Panjang + Persegi Panjang = Prisma Miring/Rusuk.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah tampak atas memperlihatkan lingkaran diameter 20 mm di tengah persegi, sedangkan tampak depan dan tampak samping memperlihatkan dua garis putus-putus sejajar berjarak 20 mm yang berhenti pada garis horizontal sedalam 15 mm dari atas. Bentuk 3D-nya pasti lubang bor buntu berdiameter 20 mm sedalam 15 mm. <strong>Latihan:</strong> Jika suatu fitur terlihat sebagai segitiga pada tampak depan dan sebagai persegi panjang pada tampak atas maupun tampak samping, bentuk 3D apa fitur tersebut? <strong>Kunci:</strong> Sebuah baji atau prisma segitiga (atau rusuk penguat segitiga) dengan permukaan miring datar.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus identifikasi bentuk lubang, alur, dan tonjola (15.B); lanjutan di 15.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 15.A ke Subbab 15.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengira dua garis sejajar pada tampak depan sebagai balok luar padahal di tampak atas berupa lingkaran dalam persegi.</p>
 </details>
 <details><summary><h3>C. Teknik Pemodelan Mental dengan Pembentukan Kotak Pembatas (Bounding Box)</h3></summary>
@@ -983,8 +983,8 @@
 <h4>Definisi &amp; notasi</h4><p>Metode kotak pembatas (bounding box / subtractive sculpting) memulai visualisasi dari sebuah balok utuh berukuran panjang x lebar x tinggi maksimum benda, lalu memahat setiap potongan siluet dari ketiga arah tampak.</p>
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) Buat balok P x L x T, (2) Pahatkan profil tampak depan menembus lebar L, (3) Pahatkan profil tampak atas menembus tinggi T, (4) Koreksi atau tambahkan fitur miring berdasarkan tampak samping.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah komponen berukuran 80 x 50 x 60 mm memiliki potongan sudut miring di tampak depan dan takik U di tampak atas. Dimulai dari balok 80 x 50 x 60 mm, sudut kanan atas dipotong miring, lalu takik U dipahat dari atas, menghasilkan bentuk 3D lengkap dalam 3 langkah. <strong>Latihan:</strong> Apa langkah pertama dalam metode subtractive carving untuk membaca gambar tiga tampak? <strong>Kunci:</strong> Membentuk kotak pembatas (bounding box) utuh berukuran panjang, lebar, dan tinggi maksimum benda dari tiga tampak tersebut.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus teknik pemodelan mental dengan pembentukan ko (15.C); lanjutan di 15.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 15.B ke Subbab 15.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Bertoline et al., Technical Graphics Communication, ed.4, Bab 5; Giesecke et al., ed.15, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencoba menebak bentuk 3D dari garis-garis bagian dalam sebelum membentuk siluet kotak luarnya.</p>
 </details>
 <details><summary><h3>D. Menghindari Ambiguitas Tampak: Dua Benda Berbeda dengan Dua Tampak Sama</h3></summary>
@@ -994,8 +994,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk benda non-simetris atau tidak berlubang silindris standar, dua tampak saja (misalnya depan dan atas) bisa dipenuhi oleh beberapa bentuk geometri 3D yang berbeda apabila profil sampingnya tidak ditunjukkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prinsip keunikan: tampak ketiga (atau catatan/penampang) ditambahkan tepat ketika masih ada lebih dari satu penafsiran benda 3D dari dua tampak awal.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok dengan tampak depan persegi dan tampak atas persegi berlubang lingkaran di tengah masih bisa berarti kubus berlubang silinder tembus dari atas ke bawah, atau memiliki alur lengkung pada tampak samping. Tampak samping mengunci secara pasti bahwa itu adalah lubang silindris lurus. <strong>Latihan:</strong> Kapan dua tampak tidak cukup untuk mendefinisikan sebuah komponen mekanik? <strong>Kunci:</strong> Ketika masih terdapat lebih dari satu kemungkinan bentuk 3D pada arah kedalaman/samping yang belum terkunci oleh dimensi atau tampak ketiga.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; ISO 128-3:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus menghindari ambiguitas tampak: dua benda berb (15.D); lanjutan di 15.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 15.C ke Subbab 15.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; ISO 128-3:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah berhenti menganalisis setelah melihat dua tampak pada komponen kompleks yang bentuk sampingnya masih ambigu.</p>
 </details>
 <details><summary><h3>E. Latihan Verifikasi Sketsa Isometrik dari Tiga Tampak Ortogonal</h3></summary>
@@ -1005,8 +1005,8 @@
 <h4>Definisi &amp; notasi</h4><p>Membuat sketsa isometrik cepat di kertas kotak atau kertas polos adalah cara paling andal untuk menguji apakah pembacaan tiga tampak ortogonal sudah benar sebelum membuat program CNC atau merakit komponen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan verifikasi terbalik: setelah sketsa isometrik selesai, lihatlah sketsa tersebut dari arah depan, atas, dan samping; tiap garis yang terlihat harus cocok satu per satu dengan gambar kerja ortogonal.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Dari gambar sudut pertama sebuah blok berlubang T dan bidang miring di sisi kanan, sketsa isometrik dibangun mulai dari alas L, ditambahkan rusuk miring, lalu diperiksa ulang dari arah depan dan kiri: seluruh 14 garis tampak sesuai tanpa ada garis yang hilang. <strong>Latihan:</strong> Bagaimana cara menguji kebenaran sketsa isometrik yang dibuat dari sebuah gambar tiga tampak ortogonal? <strong>Kunci:</strong> Dengan memproyeksikan balik secara visual sketsa isometrik tersebut dari arah depan, atas, dan samping serta mencocokkan setiap garisnya dengan gambar ortogonal asli.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4 & 6; Madsen & Madsen, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus latihan verifikasi sketsa isometrik dari tiga (15.E); lanjutan di Bab 16.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 15.D ke Bab 16; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 4 & 6; Madsen & Madsen, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar sketsa isometrik dengan sudut terbalik karena tertukar antara proyeksi sudut pertama dan sudut ketiga.</p>
 </details>
 </details>
@@ -1023,8 +1023,8 @@
 <h4>Definisi &amp; notasi</h4><p>Rumah bantalan (pillow block bearing housing) merupakan komponen klasik teknik mesin yang memadukan bidang datar, lubang silindris bertingkat, rusuk penguat, serta simetri dua arah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Identifikasi fitur: panjang dasar 180 mm, lebar dasar 52 mm, tinggi sumbu poros 70 mm dari alas, diameter luar rumah 96 mm, lubang bantalan D = 62 mm (H7), dan dua rusuk penguat tebal 12 mm.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Karena simetris terhadap sumbu vertikal tengah, rumah bantalan memungkinkan penerapan penampang separuh pada tampak depan dan pemotongan penuh atau tampak luar pada tampak samping untuk memperlihatkan rusuk penguat tanpa diarsir. <strong>Latihan:</strong> Fitur apa pada rumah bantalan yang tunduk pada aturan bagian yang tidak diiris bila bidang potong membelah tepat di sumbu tengah? <strong>Kunci:</strong> Rusuk penguat vertikal (rib/web) yang menghubungkan rumah silindris dengan pelat alas.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus analisis fungsi dan geometri komponen rumah b (16.A); lanjutan di 16.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 15 ke Subbab 16.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Simmons, Maguire & Phelps, Manual of Engineering Drawing, ed.5, Bab 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah langsung menggambar tanpa memetakan posisi rusuk penguat terhadap sumbu simetri.</p>
 </details>
 <details><summary><h3>B. Penentuan Metode Proyeksi dan Pemilihan Tampak Utama</h3></summary>
@@ -1034,8 +1034,8 @@
 <h4>Definisi &amp; notasi</h4><p>Orientasi terbaik tampak depan rumah bantalan adalah menghadap lubang poros (memperlihatkan profil lingkaran rumah, rusuk, dan pelat alas sekaligus).</p>
 <h4>Rumus &amp; prosedur</h4><p>Susunan 3 tampak pada kertas A3 lanskap (skala 1:1): tampak depan (180 x 118 mm), tampak atas di bawahnya (180 x 52 mm) dengan celah 30 mm, dan tampak samping kiri di kanannya (52 x 118 mm) dengan celah 35 mm.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Total lebar susunan = 180 + 35 + 52 = 267 mm dan total tinggi = 118 + 30 + 52 = 200 mm, masuk dengan rapi di ruang gambar A3 (area bersih 390 x 267 mm) lengkap dengan ruang dimensi dan kop. <strong>Latihan:</strong> Berapa total lebar dan tinggi susunan 3 tampak rumah bantalan skala 1:1 di atas jika celah horizontal 40 mm dan celah vertikal 35 mm? <strong>Kunci:</strong> Lebar total = 180 + 40 + 52 = 272 mm; tinggi total = 118 + 35 + 52 = 205 mm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 5456-2:1996; ISO 128-3:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus penentuan metode proyeksi dan pemilihan tampa (16.B); lanjutan di 16.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 16.A ke Subbab 16.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 5456-2:1996; ISO 128-3:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih tampak samping sebagai tampak depan sehingga lubang utama bearing tidak terlihat sebagai lingkaran di tampak utama.</p>
 </details>
 <details><summary><h3>C. Penerapan Penampang Separuh pada Tampak Depan Rumah Bantalan</h3></summary>
@@ -1045,8 +1045,8 @@
 <h4>Definisi &amp; notasi</h4><p>Karena rumah bantalan simetris kiri-kanan, penerapan penampang separuh di sisi kanan tampak depan sekaligus menampilkan tampilan luar rusuk di kiri dan profil lubang dudukan bearing di kanan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada separuh kanan tampak depan, bidang potong A-A memotong dinding rumah silindris dan pelat dasar, namun rusuk penguat di tengah tidak boleh diarsir seandainya teriris sejajar bidangnya.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Di separuh kanan tampak depan, lubang dudukan bearing diameter 62 mm lebar 20 mm dan alur snap ring diameter 65,2 mm lebar 2,15 mm tampil jelas terarsir 45 derajat dengan garis tipis 0,25 mm, sementara garis sumbu vertikal 04.1 memisahkan sisi kiri yang polos. <strong>Latihan:</strong> Pada separuh kanan tampak depan rumah bantalan, fitur internal apa saja yang menjadi terlihat sebagai garis nyata? <strong>Kunci:</strong> Profil lubang dudukan bearing bertingkat, alur snap ring/seal, dan penampang lubang baut dudukan jika terpotong.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penerapan penampang separuh pada tampak depan (16.C); lanjutan di 16.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 16.B ke Subbab 16.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan garis putus-putus lubang bearing dan lubang baut tetap tampil pada separuh kiri tampak depan.</p>
 </details>
 <details><summary><h3>D. Penerapan Penampang Penuh pada Tampak Samping Kiri</h3></summary>
@@ -1056,8 +1056,8 @@
 <h4>Definisi &amp; notasi</h4><p>Untuk memperlihatkan kedalaman dudukan bearing, jarak antar-bahu penahan, dan alur pelumasan di bagian atas rumah bantalan, tampak samping kiri (di kanan tampak depan pada sudut pertama) digambar sebagai penampang penuh A-A.</p>
 <h4>Rumus &amp; prosedur</h4><p>Karena bidang potong A-A membelah sejajar rusuk penguat tebal 12 mm, maka daerah rusuk penguat pada tampak samping kiri tidak diarsir dan dibatasi garis nyata 01.2.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak samping kiri berpenampang penuh A-A, ketebalan rumah 52 mm, lubang dudukan bearing di kedua sisi, bahu tengah diameter 54 mm, serta lubang ulir nipple gemuk M6 di puncak rumah tergambar lengkap dengan arsiran 45 derajat pada dinding rumah dan pelat alas saja. <strong>Latihan:</strong> Bagaimana tampilan rusuk penguat pada tampak samping kiri saat bidang potong vertikal A-A membelah tepat melalui garis sumbu tengah? <strong>Kunci:</strong> Rusuk penguat digambar dengan garis kontur luar tebal (01.2) tanpa garis arsiran di dalamnya.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Fokus penerapan penampang penuh pada tampak samping (16.D); lanjutan di 16.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 16.C ke Subbab 16.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Giesecke et al., ed.15, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir bidang rusuk penguat segitiga pada tampak samping kiri sehingga ketebalan rumah tampak padat penuh.</p>
 </details>
 <details><summary><h3>E. Penyelarasan Tampak Atas dengan Lubang Slot dan Alur Gemuk</h3></summary>
@@ -1067,8 +1067,8 @@
 <h4>Definisi &amp; notasi</h4><p>Tampak atas (di bawah tampak depan pada sudut pertama) melengkapi definisi panjang-lebar pelat alas, posisi lubang slot baut pengikat, dan lebar rusuk penguat 12 mm.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada tampak atas, lubang ulir M6 di puncak rumah digambar sesuai ISO 6410-1 sebagai lingkaran penuh tebal diameter ~5 mm dan busur 3/4 lingkaran tipis diameter 6 mm.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Kedua lubang slot pengikat pada pelat alas berjarak pusat-ke-pusat 140 mm (masing-masing +-70 mm dari sumbu tengah) diproyeksikan lurus ke bawah dari tampak depan sehingga ukuran panjang slot 22 mm sejajar sumbu X dan lebar 14 mm terbaca sempurna. <strong>Latihan:</strong> Apa ukuran garis lingkaran tebal dan busur 3/4 tipis untuk lubang ulir M6 pada tampak atas? <strong>Kunci:</strong> Lingkaran penuh tebal (01.2) berukuran diameter inti bor (~5 mm) dan busur 3/4 lingkaran tipis (01.1) berukuran diameter nominal ulir (6 mm).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6410-1:1993; ISO 128-3:2022.</p>
+<h4>Batas Cakupan</h4><p>Fokus penyelarasan tampak atas dengan lubang slot d (16.E); lanjutan di 16.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 16.D ke Subbab 16.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6410-1:1993; ISO 128-3:2022.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar busur 3/4 lingkaran ulir M6 di tampak atas terbalik ketebalan garisnya.</p>
 </details>
 <details><summary><h3>F. Daftar Periksa Audit Mandiri Studi Kasus Rumah Bantalan</h3></summary>
@@ -1078,8 +1078,8 @@
 <h4>Definisi &amp; notasi</h4><p>Audit mandiri memastikan tidak ada pelanggaran standar ISO 128-3, ISO 128-50, dan ISO 6410-1 sebelum gambar kerja dirilis untuk pengecoran dan pemesinan CNC.</p>
 <h4>Rumus &amp; prosedur</h4><p>Daftar periksa 5 poin: (1) Kop lengkap + simbol proyeksi, (2) Keselarasan X-Y-Z antar 3 tampak, (3) Rusuk tidak diarsir memanjang, (4) Ulir M6 sesuai ISO 6410-1, (5) Arsiran konsisten dan garis sumbu pemisah penampang separuh memakai 04.1.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pemeriksaan akhir menemukan bahwa pada tampak samping kiri arah arsiran rumah bagian atas +45 derajat dan alas bawah juga +45 derajat dengan jarak seragam 2,5 mm, garis pemisah penampang separuh memakai tipe 04.1, dan seluruh 5 poin audit terpenuhi. <strong>Latihan:</strong> Jika pada audit ditemukan arah arsiran dinding atas (+45 derajat) berbeda dengan alas bawah (-45 derajat) pada rumah bantalan cor tunggal, apa perbaikannya? <strong>Kunci:</strong> Menyamakan seluruh arsiran komponen tunggal tersebut ke satu sudut (+45 derajat) dan jarak yang seragam karena berasal dari satu bagian utuh yang sama.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 128-50:2002; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus daftar periksa audit mandiri studi kasus ruma (16.F); lanjutan di Bab 17.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 16.E ke Bab 17; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 128-50:2002; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah melewatkan pengecekan keselarasan tampak atas terhadap lubang slot dan garis sumbu pada tahap finalisasi.</p>
 </details>
 </details>
@@ -1096,8 +1096,8 @@
 <h4>Definisi &amp; notasi</h4><p>Semua kaidah proyeksi ortogonal (sudut pertama/ketiga) dan kaidah penampang (arsiran berbeda, bagian tidak diiris) di Buku 14 menjadi fondasi utama membaca dan membuat gambar perakitan di Buku 19.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada gambar perakitan, jumlah tampak tetap diminimalkan (umumnya 1 atau 2 tampak berpenampang penuh/separuh) yang cukup untuk menunjukkan posisi relatif setiap komponen bernomor.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar perakitan katup gerbang (gate valve) yang terdiri dari 11 komponen, 1 tampak depan dalam penampang penuh dan 1 tampak samping kanan sudah cukup memperlihatkan bodi, paking, batang ulir, katup, dan roda tangan beserta nomor balonnya. <strong>Latihan:</strong> Dimensi apa saja yang lazim dicantumkan pada gambar perakitan dibanding gambar detail komponen? <strong>Kunci:</strong> Hanya dimensi keseluruhan (panjang, lebar, tinggi total), dimensi pemasangan antar-muka, dan dimensi penyetelan/celah kerja.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 14.</p>
+<h4>Batas Cakupan</h4><p>Fokus transisi dari gambar komponen tunggal ke gamb (17.A); lanjutan di 17.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 16 ke Subbab 17.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencantumkan seluruh dimensi pemesinan detail tiap komponen pada gambar perakitan sehingga gambar penuh sesak.</p>
 </details>
 <details><summary><h3>B. Penerapan Konsisten Aturan Bagian Tidak Diiris pada Perakitan</h3></summary>
@@ -1107,8 +1107,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam gambar perakitan berpenampang, bagian yang tidak diiris justru membuat komponen pengikat dan poros tampak menonjol secara visual sehingga alur transmisi daya mudah ditelusuri.</p>
 <h4>Rumus &amp; prosedur</h4><p>Daftar periksa perakitan: pastikan tidak ada garis arsiran di dalam baut, mur, ring, pin, pasak, dan bola bantalan; pastikan dinding rumah dan tutup rumah berlawanan arah arsiran.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada gambar potongan kotak roda gigi (gearbox), dua roda gigi lurus tidak diarsir bagian giginya, poros baja digambar utuh tidak diarsir, bola bantalan tidak diarsir, sedangkan dinding rumah besi cor diarsir +45 derajat dan tutupnya -45 derajat. <strong>Latihan:</strong> Mengapa roda gigi dan poros yang tidak diarsir membuat gambar perakitan lebih mudah dibaca? <strong>Kunci:</strong> Karena profil gigi dan alur bahu poros tetap terlihat jelas konturnya tanpa terganggu garis arsiran sehingga mempermudah pengenalan komponen.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 128-50:2002; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus penerapan konsisten aturan bagian tidak diiri (17.B); lanjutan di 17.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 17.A ke Subbab 17.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 128-50:2002; Simmons, Maguire & Phelps, ed.5, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengarsir ring pegas dan baut pengikat bersama flens penutupnya.</p>
 </details>
 <details><summary><h3>C. Penggunaan Penampang Sebagian dan Tampak Lokal pada Perakitan Besar</h3></summary>
@@ -1118,8 +1118,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pada perakitan mesin berukuran besar (seperti konveyor atau rangka bubut), memotong penuh seluruh tampak akan tidak efisien; penampang sebagian di sekitar sambungan kritis memberikan kejelasan maksimal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan balon (ISO 6433): susun nomor komponen secara sejajar horizontal atau vertikal di tepi luar tampak dengan garis penunjuk tidak saling bersilangan.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada tampak luar unit penggerak sepanjang 1.500 mm, hanya area kopling dan rumah bantalan ujung yang diberi penampang sebagian lokal untuk memperlihatkan posisi pasak dan seal oli beserta balon nomor 3, 4, dan 5. <strong>Latihan:</strong> Apa syarat sudut kemiringan garis penunjuk (leader line) balon komponen agar tidak membingungkan dengan garis arsiran? <strong>Kunci:</strong> Garis penunjuk tidak boleh sejajar dengan garis arsiran (45 derajat) maupun sejajar dengan garis kontur vertikal/horizontal; gunakan sudut lain seperti 30 derajat atau 60 derajat.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 6433:2012; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 14.</p>
+<h4>Batas Cakupan</h4><p>Fokus penggunaan penampang sebagian dan tampak loka (17.C); lanjutan di 17.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 17.B ke Subbab 17.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 6433:2012; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan garis penunjuk (leader line) nomor komponen saling menyilang atau sejajar dengan garis arsiran 45 derajat.</p>
 </details>
 <details><summary><h3>D. Hubungan Proyeksi dengan Gambar Susunan Terurai (Exploded View)</h3></summary>
@@ -1129,9 +1129,9 @@
 <h4>Definisi &amp; notasi</h4><p>Walaupun gambar terurai (exploded view, berbasis proyeksi aksonometrik pada Buku 15) populer untuk katalog suku cadang, gambar perakitan ortogonal berpenampang tetap menjadi dokumen rekayasa resmi untuk memeriksa celah, suaian, dan tumpukan toleransi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Keterkaitan: setiap komponen yang muncul pada gambar perakitan ortogonal di Buku 14/19 harus memiliki nomor item yang persis sama dengan BOM pada gambar terurai.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Pada manual pompa sentrifugal, gambar ortogonal penampang penuh dipakai teknisi bengkel untuk memeriksa jarak celah impeller 0,5 mm terhadap casing, sedangkan gambar terurai dipakai untuk memesan suku cadang gasket dan O-ring. <strong>Latihan:</strong> Informasi teknis apa yang dapat diperiksa pada gambar perakitan ortogonal berpenampang tetapi tidak terlihat pada gambar terurai? <strong>Kunci:</strong> Celah kontak antar-komponen, kedalaman masuk ulir, posisi dudukan bantalan di dalam rumah tertutup, dan suaian rakitan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 14; Buku 19 (Arsitektur Seri).</p>
-<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap gambar terurai 3D dapat menggantikan gambar perakitan ortogonal berpenampang sepenuhnya dalam rekayasa mekanik.</p>
+<h4>Batas Cakupan</h4><p>Fokus hubungan proyeksi dengan gambar susunan terur (17.D); lanjutan di 17.E.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 17.C ke Subbab 17.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 6433:2012; Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 14; Madsen &amp; Madsen, Engineering Drawing and Design, ed.6, Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Keliru menganggap gambar terurai 3D dapat menggantikan gambar perakitan ortogonal berpenampang sepenuhnya dalam rekayasa mekanik.</p>
 </details>
 <details><summary><h3>E. Persiapan Data Gambar Detail Menuju Buku 16, 17, dan 19</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1140,8 +1140,8 @@
 <h4>Definisi &amp; notasi</h4><p>Gambar proyeksi ortogonal yang rapi pada Buku 14 menjadi kanvas dasar bagi penambahan simbol kekasaran permukaan dan toleransi geometrik (Buku 16) serta penunjukan ukuran lengkap (Buku 17).</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan jarak bersih: sisakan ruang minimal 25-35 mm di sekeliling setiap tampak ortogonal agar dua hingga tiga lapis garis ukuran sejajar dan kotak kontrol fitur GD&T dapat dipasang tanpa menyentuh kontur tampak lain.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Saat menyusun tiga tampak rumah bantalan di kertas A3, jarak antara tampak depan dan tampak atas ditetapkan 35 mm, dan jarak ke tampak samping kiri 40 mm sehingga seluruh dimensi jarak sumbu, toleransi posisi lubang, dan simbol kekasaran Ra 1,6 muat rapi. <strong>Latihan:</strong> Berapa jarak celah antar-tampak yang disarankan pada saat merencanakan tata letak proyeksi ortogonal agar cukup untuk pemberian ukuran? <strong>Kunci:</strong> Minimal 25 hingga 35 mm di antara batas luar tampak yang bersebelahan.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 129-1:2018; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus persiapan data gambar detail menuju buku 16 (17.E); lanjutan di Bab 18.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 17.D ke Bab 18; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; ISO 129-1:2018; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah meletakkan tampak-tampak terlalu rapat (jarak 10 mm) sehingga pada tahap pemberian ukuran (Buku 17) seluruh gambar harus digeser ulang.</p>
 </details>
 </details>
@@ -1158,8 +1158,8 @@
 <h4>Definisi &amp; notasi</h4><p>Melengkapi tampak ketiga adalah ujian klasik pemahaman proyeksi ortogonal yang menguji penguasaan keselarasan panjang, tinggi, kedalaman, serta interpretasi bentuk 3D.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur 5 langkah: (1) Verifikasi metode proyeksi, (2) Tarik batas tinggi/lebar dan garis miter 45 derajat (atau transfer jangka), (3) Proyeksikan bidang terluar, (4) Proyeksikan lubang/alur dalam, (5) Audit prioritas garis dan ketuntasan tiap wilayah tertutup.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Diketahui tampak depan dan tampak atas (sudut pertama) sebuah blok bertingkat ukuran 80 x 50 x 40 mm dengan ceruk U di tengah. Kotak pembatas tampak samping kiri dibuat berukuran 50 x 40 mm di kanan tampak depan. Proyeksi horizontal dan transfer lebar 50 mm menghasilkan bentuk L terbalik dengan garis putus-putus dasar ceruk U setinggi 15 mm. <strong>Latihan:</strong> Apa dua langkah pertama yang wajib dilakukan sebelum menggambar satu pun garis benda pada tampak ketiga? <strong>Kunci:</strong> Memeriksa simbol metode proyeksi (sudut pertama vs ketiga) dan membentuk kotak pembatas (bounding box) tampak ketiga menggunakan garis proyektor dari dua tampak yang ada.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, ed.6, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus metode langkah demi langkah melengkapi tampak (18.A); lanjutan di 18.B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Bab 17 ke Subbab 18.B; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Madsen & Madsen, ed.6, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah langsung menggambar tampak ketiga berdasarkan tebakan tanpa menarik garis proyektor dari kedua tampak awal.</p>
 </details>
 <details><summary><h3>B. Latihan 1: Komponen Prismatik dengan Alur Tembus dan Langkah</h3></summary>
@@ -1168,9 +1168,9 @@
 <h4>Poin bahasan</h4><ul><li>Analisis tampak depan (bentuk L bertingkat) dan tampak atas (alur persegi di tengah).</li><li>Transfer lebar alur menggunakan garis miter 45 derajat.</li><li>Penentuan mana tepi yang menjadi garis nyata dan mana yang menjadi garis tersembunyi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Komponen prismatik dengan bidang datar tegak lurus sumbu utama melatih ketelitian mentransfer batas alur dan membedakan bagian yang terlihat langsung dari sisi samping vs bagian yang terhalang dinding samping.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jika sebuah alur berada di sisi belakang dinding tinggi pada tampak depan, maka dari arah samping kanan alur tersebut terlihat langsung bila menembus hingga sisi kanan, atau terhalang sebagai garis 02.1 bila berada di tengah lebar.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok panjang 90 mm, tinggi 50 mm, lebar 60 mm memiliki dinding belakang setinggi 50 mm (tebal 20 mm) dan pelat depan setinggi 20 mm dengan alur tembus lebar 24 mm di tengah (pada y = 18 hingga 42 mm). Pada tampak samping kanan sudut ketiga, tampak profil L di kiri dan alur 24 mm? (Dari kanan, profil L terlihat nyata, dan alur 24 mm di tengah lebar pelat depan terlihat sebagai dua garis horizontal putus-putus 02.1 pada pelat setinggi 20 mm? Koreksi: pada tampak samping kanan, kedalaman Y = 60 mm membentang horizontal sehingga alur lebar 24 mm di tengah Y terlihat di tampak depan, sedangkan di tampak samping kanan garis dasar alur terlihat atau profil L terlihat sesuai arah alur). <strong>Latihan:</strong> Pada proyeksi sudut ketiga, jika dinding tegak berada di sisi belakang balok (tepi atas tampak atas), di sisi mana dinding tegak tersebut digambar pada tampak samping kanan? <strong>Kunci:</strong> Di sisi kanan tampak samping kanan, karena sisi kiri tampak samping kanan mewakili muka depan benda.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ASME Y14.3-2012; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah balok panjang 90 mm, tinggi 50 mm, lebar 60 mm memiliki dinding belakang setinggi 50 mm (tebal 20 mm) dan pelat depan setinggi 20 mm dengan alur tembus lebar 24 mm di tengah (pada y = 18 hingga 42 mm). Pada tampak samping kanan sudut ketiga (arah pandang dari kanan sumbu X), profil L pelat dasar dan dinding belakang terlihat nyata dengan garis 01.2, sedangkan alur tembus selebar 24 mm (pada y = 18 hingga 42 mm sejajar sumbu X) tampak sebagai dua garis vertikal putus-putus 02.1 setinggi 20 mm di tengah kedalaman Y = 60 mm karena tertutup dinding samping kanan.</p>
+<h4>Batas Cakupan</h4><p>Fokus latihan 1: komponen prismatik dengan alur tem (18.B); lanjutan di 18.C.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 18.A ke Subbab 18.C; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ASME Y14.3-2012; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membalik orientasi profil L pada tampak samping kanan sudut ketiga sehingga kaki tegaknya berada di tepi kiri.</p>
 </details>
 <details><summary><h3>C. Latihan 2: Komponen dengan Bidang Miring dan Lubang Silindris</h3></summary>
@@ -1180,8 +1180,8 @@
 <h4>Definisi &amp; notasi</h4><p>Kehadiran bidang miring menuntut penelusuran titik sudut satu per satu (vertex-by-vertex projection) agar batas kemiringan tidak tertukar dengan bidang datar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Setiap titik sudut P pada tampak depan dan tampak kiri dipertemukan melalui proyektor vertikal ke bawah dan proyektor horizontal (lewat busur/miter dari tampak kiri) untuk menemukan posisi eksaknya di tampak atas.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah baji berlubang memiliki kemiringan dari tinggi 50 mm di kiri ke 20 mm di kanan sepanjang 80 mm, dengan lubang bor diameter 18 mm vertikal di tengah alas. Pada tampak atas di bawah tampak depan, bidang miring tampak sebagai persegi panjang 80 x 40 mm dengan lingkaran penuh 18 mm di tengah dan garis batas langkah di tepinya. <strong>Latihan:</strong> Bagaimana bentuk proyeksi sebuah lubang vertikal silindris pada tampak atas ketika lubang tersebut menembus sebuah bidang miring datar? <strong>Kunci:</strong> Tetap berupa lingkaran sempurna pada tampak atas, karena sumbu lubang tegak lurus terhadap bidang proyeksi horizontal (tampak atas).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus latihan 2: komponen dengan bidang miring dan (18.C); lanjutan di 18.D.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 18.B ke Subbab 18.D; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah lupa menggambar garis batas antara bidang miring dan bidang datar pada tampak atas.</p>
 </details>
 <details><summary><h3>D. Latihan 3: Mengubah Tampak Ketiga Menjadi Tampak Penampang Penuh</h3></summary>
@@ -1191,8 +1191,8 @@
 <h4>Definisi &amp; notasi</h4><p>Dalam soal tingkat lanjut dan praktik industri, tampak ketiga yang memiliki banyak garis tersembunyi sering diminta digambar langsung sebagai tampak penampang penuh A-A.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: proyeksikan seluruh batas rongga dari tampak depan seperti biasa, tetapi gambar seluruh batas rongga yang terbelah bidang potong A-A menggunakan garis nyata (01.2), hapus garis tersembunyi, dan arsir area padatnya.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah blok manifold memiliki 3 lubang bertingkat berbeda diameter pada sumbu tengah. Saat tampak samping kiri digambar sebagai penampang penuh A-A, ke-6 garis tersembunyi berubah menjadi garis kontur nyata 01.2 yang mudah dibaca dengan arsiran 45 derajat di dinding blok. <strong>Latihan:</strong> Apa keuntungan langsung mengubah tampak ketiga dari tampak biasa menjadi tampak penampang penuh pada benda berongga bertingkat? <strong>Kunci:</strong> Mengubah garis tersembunyi (02.1) menjadi garis nyata (01.2) sehingga geometri dalam menjadi jelas dan siap diberi ukuran.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
+<h4>Batas Cakupan</h4><p>Latihan terpadu penampang bertingkat, putar, & rusuk tanpa garis tersembunyi; teori Bab 7–11.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 18.C ke Subbab 18.E; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022, Klausul 5; Madsen & Madsen, Engineering Drawing and Design, ed.6, Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah tetap menggambar garis putus-putus pada dinding lubang yang sudah terpotong terbuka oleh bidang potong A-A.</p>
 </details>
 <details><summary><h3>E. Latihan 4: Komponen Berfillet dan Berpotongan Silinder</h3></summary>
@@ -1202,8 +1202,8 @@
 <h4>Definisi &amp; notasi</h4><p>Komponen mesin nyata hampir selalu menggabungkan bentuk prismatik dengan bos silindris dan rusuk beradius; melengkapi tampak ketiganya melatih pemahaman garis singgung dan batas kurva.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu siluet lingkaran bos pada tampak yang menghadap sumbu silinder, lalu proyeksikan diameter luar dan lubang dalamnya ke tampak ketiga.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah lengan tuas datar tebal 16 mm menyambung secara tangensial ke bos silindris diameter luar 44 mm tinggi 30 mm berlubang 22 mm. Pada tampak samping, bos terlihat sebagai persegi panjang 44 x 30 mm dengan dua garis tersembunyi 22 mm, sedangkan sisi samping lengan tebal 16 mm berhenti tanpa garis batas vertikal tajam pada titik singgung silinder. <strong>Latihan:</strong> Mengapa garis batas pertemuan antara lengan datar dan bos silindris tidak digambar sebagai garis vertikal penuh jika keduanya bertemu secara tangensial? <strong>Kunci:</strong> Karena permukaan keduanya menyatu mulus (bergradien sama di titik singgung) tanpa membentuk tepi sudut tajam.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus latihan 4: komponen berfillet dan berpotongan (18.E); lanjutan di 18.F.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 18.D ke Subbab 18.F; mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> Giesecke et al., Technical Drawing with Engineering Graphics, ed.15, Bab 5; Simmons, Maguire & Phelps, ed.5, Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggambar garis vertikal penuh memotong dinding bos pada titik pertemuan tangensial lengan.</p>
 </details>
 <details><summary><h3>F. Verifikasi Akhir: Uji Konsistensi Garis Nyata, Tersembunyi, dan Sumbu</h3></summary>
@@ -1213,8 +1213,8 @@
 <h4>Definisi &amp; notasi</h4><p>Uji konsistensi akhir memastikan tidak ada garis yang menggantung, tidak ada loop terbuka, dan seluruh dimensi pada tampak ketiga konsisten dengan dua tampak pemberi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Aturan loop tertutup: setiap permukaan nyata pada tampak ortogonal wajib membentuk poligon/kurva tertutup oleh garis 01.2; garis nyata tidak pernah berhenti di tengah ruang kosong kecuali garis runout tangen.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Setelah melengkapi tampak samping kanan suatu braket, pemeriksaan menemukan satu garis putus-putus lubang melintang belum digambar hingga menembus dinding belakang. Garis 02.1 segera diperpanjang hingga menyentuh tepi belakang sehingga loop lubang tertutup sempurna. <strong>Latihan:</strong> Apa arti jika terdapat sebuah garis nyata (01.2) yang ujungnya berhenti menggantung di tengah permukaan tanpa menyentuh tepi lain dan bukan merupakan runout fillet? <strong>Kunci:</strong> Menandakan gambar belum selesai atau terdapat kesalahan proyeksi karena setiap batas bidang nyata wajib membentuk kontur tertutup.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada topik subbab ini dalam lingkup Buku 14 sesuai standar ISO/ASME terkait.</p>
-<h4>Keterkaitan</h4><p>Mendukung pemahaman bab berjalan serta rujukan gambar kerja di Buku 15–19. <strong>Sumber:</strong> ISO 128-3:2022; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
+<h4>Batas Cakupan</h4><p>Fokus verifikasi akhir: uji konsistensi garis nyata (18.F); lanjutan di Buku 15.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 18.E ke Buku 15 (Toleransi & Suaian); mendukung gambar kerja Buku 16–19. <strong>Sumber:</strong> ISO 128-3:2022; Bertoline et al., Technical Graphics Communication, ed.4, Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan garis nyata berhenti di tengah bidang tanpa membentuk loop tertutup atau tanpa alasan runout.</p>
 </details>
 </details>
