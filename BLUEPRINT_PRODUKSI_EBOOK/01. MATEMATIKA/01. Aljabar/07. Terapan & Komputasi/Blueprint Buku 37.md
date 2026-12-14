@@ -1283,7 +1283,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Untuk indeks koordinat i dan tebakan g ∈ ℤ_q, transformasikan setiap sampel (a_k, b_k) menjadi (a_k + r_k·eᵢ, b_k + r_k·g) mod q dengan r_k ← U(ℤ_q). 2. Jalankan pembeda Decision-LWE pada sampel tertransformasi. 3. Jika keluaran mendekati distribusi LWE, terima g = sᵢ; ulangi untuk setiap i = 1, ..., n.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk q = 17 dan n = 4, reduksi menguji paling banyak 4 × 17 = 68 tebakan nilai g alih-alih 17⁴ = 83.521 kombinasi sekaligus. Latihan: Untuk q = 3329 dan n = 256, berapa total panggilan uji maksimal per koordinat dalam skema naif? Kunci: 256 × 3329 = 852.224 uji.</p>
+<p>Contoh: Untuk q = 17 dan n = 4, reduksi menguji paling banyak 4 × 17 = 68 tebakan nilai g alih-alih 17⁴ = 83.521 kombinasi sekaligus. Latihan: Untuk q = 3329 dan n = 256, berapa total panggilan uji maksimal untuk memulihkan seluruh n koordinat dalam skema naif? Kunci: 256 × 3329 = 852.224 uji.</p>
 <h4>Batas Cakupan</h4>
 <p>Menjelaskan batas syarat q prima kecil pada reduksi dasar Regev (2005); bukti lengkap reduksi modulus komposit berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -1995,7 +1995,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat memverifikasi rumus Compress_d(x) dan Decompress_d(y) serta batas galat pembulatan maksimum dari d_u dan d_v.</p>
 <h4>Poin bahasan</h4>
-<p>Definisi Compress_d(x) = ⌈(2^d / q)·x⌋ mod 2^d. • Definisi Decompress_d(y) = ⌈(q / 2^d)·y⌋. • Batas galat kompresi sekitar q / 2^{d+1}.</p>
+<p>Definisi Compress_d(x) = ⌊(2^d / q)·x⌉ mod 2^d. • Definisi Decompress_d(y) = ⌊(q / 2^d)·y⌉. • Batas galat kompresi sekitar q / 2^{d+1}.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk parameter kompresi d &lt; ⌈log₂ q⌉, fungsi Compress_d memetakan ℤ_q ke {0, ..., 2^d - 1} dan Decompress_d mengembalikannya ke ℤ_q dengan galat |Decompress_d(Compress_d(x)) - x| ≤ ⌊q / 2^{d+1}⌉.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2095,7 +2095,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengidentifikasi dan menghindari lima klaim keliru dalam penerapan kriptografi berbasis kisi di produksi.</p>
 <h4>Poin bahasan</h4>
-<p>Klaim keliru 1: 'Kunci publik kecil berarti aman'. • Klaim keliru 2: 'Tidak perlu keacakan baik (CSPRNG) karena KEM deterministik'. • Klaim keliru 3: 'ML-KEM menggantikan sertifikat tanda tangan'. • Klaim keliru 4: 'Implementasi acuan non-constant-time siap produksi'.</p>
+<p>Klaim keliru 1: 'Kunci publik kecil berarti aman'. • Klaim keliru 2: 'Tidak perlu keacakan baik (CSPRNG) karena KEM deterministik'. • Klaim keliru 3: 'ML-KEM menggantikan sertifikat tanda tangan'. • Klaim keliru 4: 'Implementasi acuan non-constant-time siap produksi'. • Klaim keliru 5: 'K-PKE mentah aman dipakai langsung tanpa transformasi FO'.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Keamanan sistem pasca-kuantum merupakan sifat gabungan dari himpunan parameter FIPS 203 yang sah, pembangkit bilangan acak kriptografis (RBG) berentropi cukup, implementasi waktu-konstan, dan autentikasi kunci publik.</p>
 <h4>Rumus &amp; prosedur</h4>
