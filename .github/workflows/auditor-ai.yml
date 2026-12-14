@@ -5,8 +5,7 @@ on:
     branches:
       - main
     paths:
-      - "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/**/*.md"
-      - "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/**/*.md"
+      - "BLUEPRINT_PRODUKSI_EBOOK/**/*.md"
   workflow_dispatch:
     inputs:
       file_path:
