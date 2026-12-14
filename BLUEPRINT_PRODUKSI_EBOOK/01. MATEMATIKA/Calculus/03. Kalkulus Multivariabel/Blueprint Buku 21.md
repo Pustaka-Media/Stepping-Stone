@@ -1226,12 +1226,12 @@
   <ul>
     <li>Soal dengan istilah kerja dan fluks</li>
     <li>Pemeriksaan unsur yang diminta</li>
-    <li>Contoh soal usaha pada pegas</li>
+    <li>Contoh istilah kepadatan linier dan keliling lilitan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian soal memakai istilah yang biasa muncul pada medan vektor, tetapi unsurnya masih skalar. Pemeriksaan dilakukan pada unsur yang diminta, bukan pada istilahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa unsur yang diminta, lalu periksa jenis medannya, kemudian tentukan buku yang menanganinya, misalnya usaha pada pegas.</p>
+  <p>Pertama periksa unsur yang diminta, lalu periksa jenis medannya, kemudian tentukan buku yang menanganinya, misalnya soal dengan istilah kepadatan linier.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: soal massa kawat berkepadatan berubah tetap di buku ini meskipun memakai istilah kepadatan linier. Latihan: periksa soal panjang busur heliks dengan istilah keliling lilitan. Kunci: tetap dikerjakan dengan integral panjang busur ∫_C ds di buku ini.</p>
   <h4>Batas Cakupan</h4>
@@ -1680,7 +1680,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun faktor akarnya, lalu ubah batasnya ke kutub, kemudian integralkan, misalnya g = z pada paraboloid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada paraboloid z = x² + y² di atas cakram satuan bernilai π(25√5 + 1)/60 ≈ 2,98. Latihan: hitung integral 1 pada paraboloid yang sama. Kunci: luas paraboloid = ∫₀²π∫₀¹ √(1 + 4r²) r dr dθ = (π/6)(5√5 − 1) ≈ 5,33.</p>
+  <p>Contoh: integral z pada paraboloid z = x² + y² di atas cakram satuan bernilai π(25√5 + 1)/60 ≈ 2,98. Latihan: hitung integral g(x, y, z) = 1 + z pada paraboloid yang sama. Kunci: jumlah luas (π/6)(5√5 − 1) dan hasil contoh π(25√5 + 1)/60 memberi π(25√5 − 3)/20 ≈ 8,31.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas paraboloid yang terpotong bidang miring; bentuk itu memerlukan batas tambahan.</p>
   <h4>Keterkaitan</h4>
@@ -1801,7 +1801,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti posisinya dengan parameternya, lalu hitung panjang hasil kali silangnya, kemudian integralkan pada daerah parameternya, misalnya g = z pada bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada bola satuan bernilai nol karena bagian atas dan bawahnya saling menghapus. Latihan: hitung integral z² pada bola satuan. Kunci: ∫₀²π∫₀^π cos² φ sin φ dφ dθ = 2π(2/3) = 4π/3 ≈ 4,189.</p>
+  <p>Contoh: integral z pada bola satuan bernilai nol karena bagian atas dan bawahnya saling menghapus. Latihan: hitung integral g(x, y, z) = 1 + z pada bola satuan. Kunci: ∫₀²π∫₀^π (1 + cos φ) sin φ dφ dθ = 4π + 0 = 4π ≈ 12,57.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan implisit yang sulit diparameterisasi; bentuk itu memakai Bab 13.</p>
   <h4>Keterkaitan</h4>
@@ -2465,12 +2465,12 @@
   <ul>
     <li>Permukaan yang melipat kembali ke proyeksinya</li>
     <li>Parameterisasi yang hanya menutupi satu sisi</li>
-    <li>Contoh selimut z = x² pada −1 ≤ x ≤ 1</li>
+    <li>Contoh r(u, v) = (u², v, 0) pada −1 ≤ u ≤ 1 dan 0 ≤ v ≤ 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Selimut yang melipat menutupi sebagian proyeksinya dua kali sehingga luasnya mudah terhitung ganda. Keadaan itu dikenali dari arah normal yang berbalik pada lipatannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama cari lipatan permukaannya, lalu pecah parameternya, kemudian jumlahkan hasil tiap bagian, misalnya selimut z = x².</p>
+  <p>Pertama cari lipatan permukaannya, lalu pecah parameternya, kemudian jumlahkan hasil tiap bagian, misalnya r(u, v) = (u², v, 0) pada −1 ≤ u ≤ 1 dan 0 ≤ v ≤ 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: parameterisasi r(u, v) = (u², v, 0) pada −1 ≤ u ≤ 1 dan 0 ≤ v ≤ 1 melipat dua kali menutupi persegi satuan sehingga ∬ dS = 2. Latihan: hitung integralnya bila 0 ≤ u ≤ 1. Kunci: ∫₀¹∫₀¹ 2u du dv = 1 (luas sebenarnya tanpa lipatan).</p>
   <h4>Batas Cakupan</h4>
@@ -3068,7 +3068,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi parabolanya, lalu susun unsurnya, kemudian integralkan dengan substitusi, misalnya f = y pada 0 ≤ x ≤ 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panjang parabola y = x² dari x = 0 sampai x = 1 adalah ∫₀¹ √(1 + 4x²) dx ≈ 1,479. Latihan: susun dan hitung integral f = x pada parabola yang sama. Kunci: ∫₀¹ x√(1 + 4x²) dx = (5√5 − 1)/12 ≈ 0,848.</p>
+  <p>Contoh: integral f(x, y) = y pada parabola y = x² (0 ≤ x ≤ 1) bernilai ∫₀¹ x²√(1 + 4x²) dx = (9√5)/32 − ln(2 + √5)/64 ≈ 0,606. Latihan: susun dan hitung integral f = x pada parabola yang sama. Kunci: ∫₀¹ x√(1 + 4x²) dx = (5√5 − 1)/12 ≈ 0,848.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parabola yang tidak dapat ditulis sebagai fungsi x; bentuk itu memakai parameter lain.</p>
   <h4>Keterkaitan</h4>
@@ -3210,12 +3210,12 @@
   <ul>
     <li>Faktor kemiringan yang konstan</li>
     <li>Batas persegi pada proyeksi</li>
-    <li>Contoh f(x, y, z) = x pada bidang z = x + y</li>
+    <li>Contoh f(x, y, z) = x pada bidang z = 3x + 4y</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada bidang datar, faktor kemiringannya konstan sehingga dapat dikeluarkan. Latihan ini melatih pemakaian unsur luas sebelum masuk ke permukaan melengkung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung faktor kemiringannya, lalu keluarkan, kemudian integralkan pada proyeksinya, misalnya f = x pada bidang z = x + y.</p>
+  <p>Pertama hitung faktor kemiringannya, lalu keluarkan, kemudian integralkan pada proyeksinya, misalnya f = x pada bidang z = 3x + 4y.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integral x pada bidang z = 3x + 4y di atas persegi satuan bernilai ∫₀¹∫₀¹ x√26 dx dy = √26/2 ≈ 2,55. Latihan: hitung integral y pada bidang yang sama. Kunci: ∫₀¹∫₀¹ y√26 dx dy = √26/2 ≈ 2,55.</p>
   <h4>Batas Cakupan</h4>
@@ -3357,7 +3357,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan parameterisasinya, lalu unsurnya, kemudian integrannya, lalu batasnya, dan terakhir hasilnya, misalnya laporan pada silinder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan pada silinder memuat parameterisasi sudut, unsur a du dv, integrannya, batasnya, dan hasil 12π. Latihan: susun laporan untuk latihan integral z² pada bola berjari-jari 2. Kunci: parameterisasi bola R = 2, dS = 4 sin φ dφ dθ, integran 4 cos² φ, batas φ ∈ [0, π], θ ∈ [0, 2π], hasil 64π/3.</p>
+  <p>Contoh: laporan pada silinder berjari-jari 2 dan tinggi 3 memuat parameterisasi (2 cos θ, 2 sin θ, z), unsur dS = 2 dθ dz, integran 1, batas θ ∈ [0, 2π] serta z ∈ [0, 3], dan hasil 12π. Latihan: susun laporan untuk latihan integral z² pada bola berjari-jari 2. Kunci: parameterisasi bola R = 2, dS = 4 sin φ dφ dθ, integran 4 cos² φ, batas φ ∈ [0, π], θ ∈ [0, 2π], hasil 64π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada lima bagian itu.</p>
   <h4>Keterkaitan</h4>
