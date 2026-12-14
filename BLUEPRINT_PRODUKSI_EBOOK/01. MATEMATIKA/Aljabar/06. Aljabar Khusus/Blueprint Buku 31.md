@@ -107,7 +107,7 @@
 <details>
 <summary><h2>Bab 2: Pemetaan Ekuivarian dan Ekuivalensi</h2></summary>
 
-<p><strong>Catatan:</strong> Peta antara representasi harus equivariant untuk seluruh grup. Definisi Bab: T:V→W linear, Tρg=σgT; HomG(V, W) ruang intertwiners. Batas Bab: Nonzero intertwiner tidak otomatis isomorphism untuk reducible representations.</p>
+<p><strong>Catatan:</strong> Peta antarrepresentasi harus ekuivarian terhadap seluruh aksi grup. Definisi Bab: T:V→W linear dengan Tρ(g)=σ(g)T; Hom<sub>G</sub>(V, W) ialah ruang pemetaan ekuivarian. Batas Bab: Pemetaan ekuivarian tak nol tidak otomatis menjadi isomorfisme untuk representasi tereduksi.</p>
 <details>
 <summary><h3>A. Persamaan Pemetaan Ekuivarian</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -330,13 +330,13 @@
 <p>• Menemukan subruang invarian sejati. • Menguji calon komplemen. • Menghindari asumsi ketereduksian penuh tanpa syarat.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Representasi disebut tereduksi jika mempunyai subrepresentasi sejati selain {0}. Representasi dapat diuraikan sebagai jumlah langsung dua subrepresentasi jika terdapat komplemen invarian bagi subrepresentasi tersebut. Ketereduksian saja tidak menjamin pemecahan seperti itu. Contoh berikut menggunakan medan ℤ₂, yang berkarakteristik 2.</p>
+<p>Representasi disebut tereduksi jika mempunyai subrepresentasi sejati selain {0}. Representasi dapat diuraikan sebagai jumlah langsung dua subrepresentasi jika terdapat komplemen invarian bagi subrepresentasi tersebut. Ketereduksian saja tidak menjamin pemecahan seperti itu. Contoh berikut menggunakan medan 𝔽₃ berkarakteristik 3.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan grup C₂ = {e, s} pada V = ℤ₂² dengan ρ(s) = J = [[1, 1], [0, 1]]. Langkah 2: Periksa J² = I dan bahwa garis W = span((1, 0)) tetap. Langkah 3: Setiap garis lain di ℤ₂² direntang oleh salah satu dari (0, 1), (1, 1), dan masing-masing berubah oleh J menjadi dirinya ditambah (1, 0); tidak satu pun tetap sebagai garis berbeda dari W. Maka W tidak mempunyai komplemen invarian.</p>
+<p>Langkah 1: Gunakan grup C₃ = ⟨s⟩ pada V = 𝔽₃² dengan ρ(s) = J = [[1, 1], [0, 1]]. Langkah 2: Periksa J³ = I atas 𝔽₃ dan bahwa garis W = rentang((1, 0)) invarian. Langkah 3: Uji garis selain W yang direntang oleh (a, 1) untuk a ∈ 𝔽₃: J(a, 1) = (a + 1, 1) tidak sejajar dengan (a, 1). Maka W tidak mempunyai komplemen invarian.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk matriks J di atas, J(1, 0) = (1, 0), sehingga W = span((1, 0)) invarian. Calon garis komplemen span((0, 1)) tidak invarian karena J(0, 1) = (1, 1), yang tidak berada dalam span((0, 1)). Calon lainnya, span((1, 1)), juga tidak invarian karena J(1, 1) = (0, 1). Verifikasi: ruang berdimensi dua hanya memiliki tiga garis, sehingga kedua garis selain W telah diperiksa. Latihan: Hitung J² langsung dan simpulkan bahwa ρ merupakan aksi C₂. (Kunci: J² = [[1, 0], [0, 1]] = I, sehingga relasi s² = e terpenuhi.)</p>
+<p>Untuk matriks J di atas atas 𝔽₃, J(1, 0) = (1, 0), sehingga W = rentang((1, 0)) invarian. Calon garis komplemen lainnya berbentuk rentang((a, 1)) dengan a ∈ {0, 1, 2}; namun J(0, 1) = (1, 1), J(1, 1) = (2, 1), dan J(2, 1) = (0, 1), tidak satu pun berada di garis asalnya. Verifikasi: ruang 𝔽₃² hanya memiliki empat garis (satu W dan tiga garis berbentuk rentang((a, 1))), sehingga seluruh calon komplemen telah gugur. Latihan: Hitung J³ atas 𝔽₃ dan simpulkan bahwa ρ mendefinisikan aksi C₃. (Kunci: J³ = [[1, 3], [0, 1]] ≡ [[1, 0], [0, 1]] = I (mod 3), sehingga s³ = e terpenuhi.)</p>
 
 <h4>Batas Cakupan</h4>
 <p>Contoh ini hanya menunjukkan kegagalan pemecahan pada satu representasi dalam karakteristik yang membagi orde grup. Contoh ini bukan uraian menyeluruh tentang representasi modular.</p>
@@ -508,7 +508,7 @@
 </details>
 <details>
 <summary><h2>Bab 5: Tensor, Hom, dan invarian</h2></summary>
-<p><strong>Catatan:</strong> Tensor product action grup adalah product dua operators. Definisi Bab: g(v⊗w)=ρg v⊗σg w; g·T=σg Tρ(g⁻¹) pada Hom(V, W). Batas Bab: Tensor linear algebra Buku29 dirujuk, tidak diulang.</p>
+<p><strong>Catatan:</strong> Aksi hasil kali tensor grup merupakan hasil kali dua operator. Definisi Bab: g(v⊗w)=ρ(g)v⊗σ(g)w dan g·T=σ(g)Tρ(g⁻¹) pada Hom(V, W). Batas Bab: Aljabar linear tensor pada Buku 29 dirujuk dan tidak diulang.</p>
 
 <details>
 <summary><h3>A. Aksi tensor terdefinisi dengan baik</h3></summary>
@@ -521,7 +521,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk representasi ρ pada V dan σ pada W, tetapkan T<sub>g</sub>=ρ(g)⊗σ(g), sehingga g(v⊗w)=ρ(g)v⊗σ(g)w. Dimensi V⊗W adalah dim V dikali dim W.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung T<sub>g</sub>T<sub>h</sub>=(ρ(g)ρ(h))⊗(σ(g)σ(h)). Langkah 2: Gunakan hukum representasi pada setiap faktor untuk memperoleh T<sub>g</sub>T<sub>h</sub>=T<sub>gh</sub>. Langkah 3: Karena T<sub>1</sub}=I, peta g↦T<sub>g</sub> adalah representasi pada V⊗W.</p>
+<p>Langkah 1: Hitung T<sub>g</sub>T<sub>h</sub>=(ρ(g)ρ(h))⊗(σ(g)σ(h)). Langkah 2: Gunakan hukum representasi pada setiap faktor untuk memperoleh T<sub>g</sub>T<sub>h</sub>=T<sub>gh</sub>. Langkah 3: Karena T<sub>1</sub> = I, peta g↦T<sub>g</sub> adalah representasi pada V⊗W.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk grup S₃, hasil kali tensor dua representasi tanda berdimensi satu adalah trivial: transposisi bertindak dengan (−1)(−1)=1, sehingga T<sub>g</sub>=1 untuk semua g. Latihan: Jika dim V=2 dan dim W=3, tentukan dim V⊗W. (Kunci: 6.)</p>
 <h4>Batas Cakupan</h4>
@@ -617,7 +617,7 @@
 </details>
 <details>
 <summary><h2>Bab 6: Perataan Proyeksi Maschke</h2></summary>
-<p><strong>Catatan:</strong> Projection biasa dibuat equivariant dengan reindexing seluruh grup. Definisi Bab: k field dengan∣G∣ invertible; W invariant, P:V→W linear retraction; Pbar=Σρg Pρ(g⁻¹)/∣G∣. Batas Bab: Syarat char k tidak membagi∣G∣ wajib.</p>
+<p><strong>Catatan:</strong> Proyeksi biasa dibuat ekuivarian dengan perataan atas seluruh grup. Definisi Bab: k medan dengan |G| dapat dibalik; W invarian, P:V→W retraksi linear; P̄ = (1/|G|)Σρ(g)Pρ(g⁻¹). Batas Bab: Syarat karakteristik k tidak membagi |G| bersifat wajib.</p>
 <p>Misalkan ρ: G → GL(V) representasi, W subrepresentasi, dan P: V → W retraction linear. Definisikan P̄ = (1/|G|)Σ<sub>g∈G</sub>ρ(g)Pρ(g<sup>−1</sup>); teorema Maschke menyatakan bahwa setiap subrepresentasi memiliki komplemen invariant jika karakteristik k tidak membagi |G|.</p>
 <details>
 <summary><h3>A. Memilih Retraksi Linear</h3></summary>
@@ -632,7 +632,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Pilih basis W dan perluas menjadi basis V. Langkah 2: Kirim setiap vektor basis W ke dirinya sendiri dan setiap vektor tambahan ke nol. Langkah 3: Perluas secara linear; periksa bahwa P|<sub>W</sub> = id<sub>W</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk V = k² dan W = span{(1,1)}, pilih basis V berupa (1,1), (1,0); definisikan P(1,1) = (1,1) dan P(1,0) = 0. Dalam basis standar, P = [[1,0],[1,0]], sehingga P² = P dan citranya W, tetapi P belum tentu komutatif dengan aksi grup. Latihan: Tentukan P jika vektor tambahan dipilih (0,1). (Kunci: P = [[0,1],[0,1]] dan P(1,1) = (1,1).)</p>
+<p>Contoh: Untuk V = k² dan W = span{(1,1)}, pilih basis V berupa (1,1), (0,1); definisikan P(1,1) = (1,1) dan P(0,1) = 0. Dalam basis standar, P(1,0) = P((1,1)−(0,1)) = (1,1) dan P(0,1) = (0,0), sehingga P = [[1,0],[1,0]], P² = P, dan citranya W, tetapi P belum tentu komutatif dengan aksi grup. Latihan: Tentukan P jika vektor basis tambahan dipilih (1,0) dengan P(1,0) = 0 dan P(1,1) = (1,1). (Kunci: P(0,1) = (1,1), sehingga P = [[0,1],[0,1]].)</p>
 <h4>Batas Cakupan</h4>
 <p>Pemilihan basis dan perluasannya berlaku langsung untuk ruang berdimensi hingga; keberadaan komplemen linear juga berlaku bagi ruang vektor umum dengan menggunakan basis Hamel. Hasil ini belum menjamin komplemen invariant.</p>
 <h4>Keterkaitan</h4>
@@ -722,7 +722,7 @@
 </details>
 <details>
 <summary><h2>Bab 7: Teorema Maschke dan keteruraian lengkap</h2></summary>
-<p><strong>Catatan:</strong> Induksi dimensi menghasilkan finite direct sum irreducibles. Definisi Bab: G finite, char k tidak membagi∣G∣; irreducible berarti nonzero tanpa proper nonzero invariant subspace. Batas Bab: Complete reducibility bukan hasil untuk setiap algebra Lie.</p>
+<p><strong>Catatan:</strong> Induksi terhadap dimensi menghasilkan jumlah langsung terhingga dari representasi tak tereduksi. Definisi Bab: G grup terhingga, karakteristik k tidak membagi |G|; tak tereduksi berarti tak nol tanpa subruang invarian sejati tak nol. Batas Bab: Keteruraian penuh tidak berlaku untuk setiap aljabar Lie.</p>
 
 <details>
 <summary><h3>A. Memilih submodul minimal</h3></summary>
@@ -741,7 +741,8 @@
 <h4>Batas Cakupan</h4>
 <p>Argumen memilih S berlaku bagi representasi berdimensi hingga, tetapi belum membuktikan bahwa S memiliki komplemen invariant. Keberadaan komplemen dalam bab ini memerlukan teorema Maschke dan asumsi karakteristik yang dinyatakan.</p>
 <h4>Keterkaitan</h4>
-<p>Bekal untuk subbab B: subrepresentasi tak tereduksi S yang dipilih dapat dipisahkan dari V dengan komplemen invariant. Jangan menyimpulkan bahwa pilihan S atau komplemennya kanonik; yang dibuktikan ialah keberadaan. Sumber: Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
+<p>Bekal untuk subbab B: subrepresentasi tak tereduksi S yang dipilih dapat dipisahkan dari V dengan komplemen invariant. Jangan menyimpulkan bahwa pilihan S atau komplemennya kanonik; yang dibuktikan ialah keberadaan.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
@@ -761,7 +762,8 @@
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan memerlukan representasi berdimensi hingga serta karakteristik medan yang tidak membagi |G|. Dekomposisi menjadi jumlah langsung tidak berarti setiap pilihan summand tertanam secara kanonik di dalam V.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil subbab ini dipakai pada subbab C untuk mengenali kuosien V/W dengan komplemen invariant. Pada subbab D, keberadaan dekomposisi memungkinkan semua summand bertipe sama dikelompokkan bersama. Sumber: Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
+<p>Hasil subbab ini dipakai pada subbab C untuk mengenali kuosien V/W dengan komplemen invariant. Pada subbab D, keberadaan dekomposisi memungkinkan semua summand bertipe sama dikelompokkan bersama.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
@@ -781,7 +783,8 @@
 <h4>Batas Cakupan</h4>
 <p>Identifikasi ini memerlukan komplemen invariant, bukan sekadar komplemen sebagai ruang vektor. Teorema Maschke menjaminnya di bawah asumsi karakteristik yang sesuai, tetapi tidak otomatis berlaku dalam karakteristik modular.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab B menyediakan dekomposisi yang diperlukan untuk mengenali kuosien sebagai komplemen. Subbab D melanjutkan pengelompokan summand tak tereduksi berdasarkan kelas ekuivalensinya. Sumber: Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
+<p>Subbab B menyediakan dekomposisi yang diperlukan untuk mengenali kuosien sebagai komplemen. Subbab D melanjutkan pengelompokan summand tak tereduksi berdasarkan kelas ekuivalensinya.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
@@ -801,7 +804,8 @@
 <h4>Batas Cakupan</h4>
 <p>Jumlah langsung ke representasi tak tereduksi memerlukan hipotesis Maschke. Pernyataan bahwa setiap pemetaan ekuivarian menghormati jenis summand perlu dibaca dengan teorema Schur dan asumsi medan yang relevan; pilihan salinan individual tidak otomatis unik.</p>
 <h4>Keterkaitan</h4>
-<p>Komponen isotipik menjadi sasaran proyeksi idempoten pusat dalam pembahasan lanjutan, dan multiplisitasnya dapat dihitung dengan karakter. Jangan menyamakan proyeksi ke komponen isotipik dengan proyeksi ke satu salinan tak tereduksi yang dipilih. Sumber: Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
+<p>Komponen isotipik menjadi sasaran proyeksi idempoten pusat dalam pembahasan lanjutan, dan multiplisitasnya dapat dihitung dengan karakter. Jangan menyamakan proyeksi ke komponen isotipik dengan proyeksi ke satu salinan tak tereduksi yang dipilih.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 
 <details>
@@ -815,18 +819,19 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Representasi tak terurai bukan representasi tak tereduksi: representasi tak terurai tidak dapat ditulis sebagai jumlah langsung dua subrepresentasi taknol, tetapi mungkin memiliki subrepresentasi sejati. Blok Jordan taktrivial memberi contoh tindakan dengan garis invariant tanpa komplemen invariant yang sesuai.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk C₂ di atas 𝔽₂, pertimbangkan matriks J = [[1,1],[0,1]]; karena J² = I dalam karakteristik 2, matriks ini mendefinisikan aksi C₂. Langkah 2: Garis yang direntang e₁ invariant, tetapi tidak ada garis invariant lain yang menjadi komplemen, sehingga representasi tak terurai. Langkah 3: Periksa bahwa karakteristik 2 membagi |C₂|; hipotesis Maschke gagal, jadi contoh ini tidak bertentangan dengan teorema.</p>
+<p>Langkah 1: Pertimbangkan representasi berdimensi 3 dari C₃ = ⟨s⟩ atas 𝔽₃ melalui blok Jordan J = [[1,1,0],[0,1,1],[0,0,1]] (sehingga J³ = I mod 3). Langkah 2: Tunjukkan bahwa subruang invarian sejati hanya 𝔽₃e₁ (berdimensi 1) dan 𝔽₃e₁ ⊕ 𝔽₃e₂ (berdimensi 2), sehingga tidak ada pasangan komplemen invarian yang berjumlah langsung menjadi 𝔽₃³. Langkah 3: Periksa bahwa karakteristik 3 membagi |C₃| = 3; hipotesis Maschke gagal, jadi contoh tak terurai ini tidak bertentangan dengan teorema.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk J di atas, J(e₁)=e₁ dan J(e₂)=e₁+e₂; satu-satunya garis eigen adalah 𝔽₂e₁, sehingga garis invariant pelengkap tidak tersedia. Latihan: Apakah teorema Maschke menjamin keteruraian representasi C₂ atas 𝔽₂? (Kunci: tidak, sebab karakteristik medan 2 membagi orde C₂.)</p>
+<p>Contoh: Untuk J pada 𝔽₃³, berlaku (J − I)e₁ = 0, (J − I)e₂ = e₁, dan (J − I)e₃ = e₂, sehingga satu-satunya ruang eigennya ialah 𝔽₃e₁ berdimensi 1 dan komplemen berdimensi 2 yang invarian tidak pernah ada. Bandingkan pula dengan aljabar Lie matriks segitiga atas 2×2 atas ℂ yang dapat memiliki subruang invarian tanpa komplemen karena tidak ada teorema Maschke untuk aljabar Lie tak semisederhana. Latihan: Apakah teorema Maschke menjamin keteruraian representasi C₃ atas 𝔽₃? (Kunci: tidak, sebab karakteristik medan 3 membagi orde C₃ = 3.)</p>
 <h4>Batas Cakupan</h4>
-<p>Contoh C₂ atas 𝔽₂ adalah kasus grup terhingga dalam karakteristik yang membagi orde grup. Representasi aljabar Lie memiliki hipotesis dan teori tersendiri; kegagalannya tidak dapat disimpulkan hanya dari contoh grup modular atau dari ketiadaan perataan atas grup terhingga.</p>
+<p>Contoh C₃ atas 𝔽₃ berdimensi 3 adalah kasus grup terhingga dalam karakteristik yang membagi orde grup. Representasi aljabar Lie memiliki hipotesis dan teori tersendiri; kegagalannya tidak dapat disimpulkan hanya dari contoh grup modular atau dari ketiadaan perataan atas grup terhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Bandingkan kegagalan contoh ini dengan subbab B: di sana komplemen invariant dijamin karena syarat Maschke dipenuhi. Untuk contoh aljabar Lie, gunakan teorema yang memang membahas aljabar Lie dan periksa hipotesisnya secara terpisah. Sumber: Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
+<p>Bandingkan kegagalan contoh ini dengan subbab B: di sana komplemen invariant dijamin karena syarat Maschke dipenuhi. Untuk contoh aljabar Lie, gunakan teorema yang memang membahas aljabar Lie dan periksa hipotesisnya secara terpisah.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 8: Lemma Schur</h2></summary>
-<p><strong>Catatan:</strong> Irreducibility memberi division endomorphisms, algebraically closed memberi scalars. Definisi Bab: V, W irreducible finite-dimensional complex representations; T∈HomG(V, W). Batas Bab: Scalar conclusion membutuhkan C atau field algebraically closed.</p>
+<p><strong>Catatan:</strong> Ketaktereduksian menghasilkan gelanggang endomorfisme pembagian, sedangkan medan tertutup secara aljabar menyimpulkan skalar. Definisi Bab: V, W representasi kompleks berdimensi hingga tak tereduksi; T∈Hom<sub>G</sub>(V, W). Batas Bab: Kesimpulan skalar memerlukan medan ℂ atau medan tertutup secara aljabar.</p>
 
 <details>
 <summary><h3>A. Pemetaan tak nol antara representasi tak tereduksi</h3></summary>
@@ -930,7 +935,7 @@
 </details>
 <details>
 <summary><h2>Bab 9: Karakter sebagai fungsi kelas</h2></summary>
-<p><strong>Catatan:</strong> Trace menghapus basis, namun class order dan sizes tetap data wajib. Definisi Bab: χV(g)=trρg; S3 kelas(e), (12), (123) dengan sizes1, 3, 2. Batas Bab: Ordinary complex characters; bukan Brauer characters.</p>
+<p><strong>Catatan:</strong> Jejak menghilangkan ketergantungan basis, tetapi urutan dan ukuran kelas konjugasi tetap menjadi data wajib. Definisi Bab: χ<sub>V</sub>(g) = tr ρ(g); kelas S₃ ialah (e), (12), (123) dengan ukuran berturut-turut 1, 3, 2. Batas Bab: Pembahasan terbatas pada karakter kompleks biasa, bukan karakter Brauer.</p>
 <p>Bab ini memperkenalkan karakter representasi sebagai jejak yang tidak bergantung pada basis dan konstan pada kelas konjugasi. Contoh utama memakai grup S₃ dengan kelas (e), (12), dan (123), yang masing-masing berukuran 1, 3, dan 2.</p>
 
 <details>
@@ -945,7 +950,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus utama: tr(P⁻¹AP) = tr(APP⁻¹) = tr(A). Langkah 1: tulis matriks aksi A pada basis awal. Langkah 2: ubah basis dengan P dan hitung jejak P⁻¹AP. Langkah 3: gunakan tr(XY) = tr(YX) untuk memperoleh tr(A).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil A = diag(2, 1) dan P = [[1, 1], [0, 1]]. Matriks P⁻¹AP ialah [[2, −1], [0, 1]], sehingga jejaknya 3, sama dengan jejak A. Latihan: Jika A = diag(4, −2), berapa jejaknya setelah perubahan basis? (Kunci: tetap 2.)</p>
+<p>Ambil A = diag(2, 1) dan P = [[1, 1], [0, 1]]. Matriks P⁻¹AP ialah [[2, 1], [0, 1]], sehingga jejaknya 3, sama dengan jejak A. Latihan: Jika A = diag(4, −2), berapa jejaknya setelah perubahan basis? (Kunci: tetap 2.)</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berlaku bagi matriks persegi berdimensi hingga dan perubahan basis yang dapat dibalik. Karakter kompleks untuk grup terhingga dibahas di sini, bukan karakter Brauer.</p>
 <h4>Keterkaitan</h4>
@@ -1035,7 +1040,7 @@
 </details>
 <details>
 <summary><h2>Bab 10: Hasil Kali Dalam dan Perataan Hom</h2></summary>
-<p><strong>Catatan:</strong> Inner product karakter muncul sebagai trace projector pada Hom. Definisi Bab: 〈χ, ψ〉=Σg conjχ(g)ψ(g)/∣G∣=Σkelas size(C)conjχ(c)ψ(c)/∣G∣. Batas Bab: C, finite dimension; bobot kelas tidak boleh dihapus.</p>
+<p><strong>Catatan:</strong> Hasil kali dalam karakter muncul sebagai jejak proyektor perataan pada ruang pemetaan Hom. Definisi Bab: ⟨χ, ψ⟩ = |G|⁻¹Σ<sub>g∈G</sub> χ(g)ψ̄(g) = |G|⁻¹Σ<sub>C</sub>|C|χ(c)ψ̄(c). Batas Bab: Berlaku atas ℂ dan berdimensi hingga; bobot ukuran kelas tidak boleh dihilangkan.</p>
 <p>Bab ini menjelaskan hasil kali dalam karakter melalui penjumlahan berbobot kelas konjugasi dan jejak proyektor pada ruang pemetaan ekuivarian. Semua ruang representasi berdimensi hingga atas ℂ, dan grup G berhingga.</p>
 
 <details>
@@ -1046,7 +1051,7 @@
 <h4>Poin bahasan</h4>
 <p>Bahasan mencakup pengelompokan jumlah atas kelas konjugasi, penggunaan sifat fungsi kelas, dan pemakaian ukuran kelas sebagai bobot. Faktor pembagi tetap merupakan orde grup, bukan banyaknya kelas.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk karakter χ dan ψ, hasil kali dalamnya ialah ⟨χ, ψ⟩ = |G|⁻¹Σ<sub>g∈G</sub>conj(χ(g))ψ(g). Karena karakter merupakan fungsi kelas, rumus itu sama dengan |G|⁻¹Σ<sub>C</sub>|C|conj(χ(c))ψ(c), dengan c wakil kelas C.</p>
+<p>Untuk karakter χ dan ψ, hasil kali dalamnya ialah ⟨χ, ψ⟩ = |G|⁻¹Σ<sub>g∈G</sub> χ(g)ψ̄(g). Karena karakter merupakan fungsi kelas, rumus itu sama dengan |G|⁻¹Σ<sub>C</sub>|C|χ(c)ψ̄(c), dengan c wakil kelas C.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Daftarkan kelas konjugasi, wakil, dan ukuran masing-masing, dengan jumlah ukuran sama dengan |G|. Langkah 2: Kalikan nilai karakter pada setiap kelas dan bobotkan dengan ukuran kelas. Langkah 3: Jumlahkan kontribusi lalu bagi dengan |G|, sambil mempertahankan urutan kelas yang sama untuk kedua karakter.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1067,14 +1072,14 @@
 <h4>Poin bahasan</h4>
 <p>Bahasan mencakup identifikasi Hom(V, W) dengan V* ⊗ W, aksi grup pada pemetaan, dan rumus karakter ruang Hom. Pemetaan ekuivarian ialah pemetaan yang komutatif terhadap aksi G.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Grup bertindak pada Hom(V, W) melalui g·T = ρ<sub>W</sub>(g)Tρ<sub>V</sub>(g⁻¹). Identifikasi Hom(V, W) ≅ V* ⊗ W memberi χ<sub>Hom</sub>(g) = χ<sub>V</sub>(g⁻¹)χ<sub>W</sub>(g) = conj(χ<sub>V</sub>(g))χ<sub>W</sub>(g).</p>
+<p>Grup bertindak pada Hom(V, W) melalui g·T = ρ<sub>W</sub>(g)Tρ<sub>V</sub>(g⁻¹). Identifikasi Hom(V, W) ≅ V* ⊗ W memberi χ<sub>Hom</sub>(g) = χ<sub>V</sub>(g⁻¹)χ<sub>W</sub>(g) = χ̄<sub>V</sub>(g)χ<sub>W</sub>(g).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Tentukan karakter aksi g pada V dan W untuk setiap kelas yang diperlukan. Langkah 2: Bentuk karakter Hom dengan mengalikan χ<sub>V</sub>(g⁻¹) dan χ<sub>W</sub>(g). Langkah 3: Ambil rata-rata karakter Hom untuk memperoleh dimensi subruang pemetaan ekuivarian.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Ambil V trivial dan W representasi standar S₃. Karena χ<sub>V</sub>(g⁻¹) = 1, karakter Hom(V, W) pada kelas identitas, transposisi, dan siklus tiga ialah (2, 0, −1).</p>
 <p>Latihan: Untuk V = W sebagai representasi standar S₃, hitung karakter Hom pada transposisi dan siklus tiga. (Kunci: 0·0 = 0 pada transposisi dan (−1)·(−1) = 1 pada siklus tiga.)</p>
 <h4>Batas Cakupan</h4>
-<p>Rumus berlaku untuk representasi kompleks berdimensi hingga dari grup berhingga. Kesamaan χ<sub>V</sub>(g⁻¹) = conj(χ<sub>V</sub>(g)) menggunakan fakta bahwa representasi grup berhingga dapat dibuat uniter.</p>
+<p>Rumus berlaku untuk representasi kompleks berdimensi hingga dari grup berhingga. Kesamaan χ<sub>V</sub>(g⁻¹) = χ̄<sub>V</sub>(g) menggunakan fakta bahwa representasi grup berhingga dapat dibuat uniter.</p>
 <h4>Keterkaitan</h4>
 <p>Rumus karakter Hom mengubah masalah dimensi pemetaan ekuivarian menjadi hasil kali dalam karakter. Subbab C membuktikan hubungan ini menggunakan proyektor perataan dan jejaknya.</p>
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.2–§2.3; James &amp; Liebeck (2001) Bab 14.</p>
@@ -1145,7 +1150,7 @@
 </details>
 <details>
 <summary><h2>Bab 11: Keortogonalan dan multiplisitas</h2></summary>
-<p><strong>Catatan:</strong> Schur plus Hom formula membuktikan theorem, bukan sekadar cek tabel. Definisi Bab: χi irreducible complex characters; V≅⊕miVi. Batas Bab: Multiplicity nonnegative integer untuk actual characters, bukan semua class functions.</p>
+<p><strong>Catatan:</strong> Lemma Schur bersama rumus ruang pemetaan Hom membuktikan keortogonalan karakter, bukan sekadar memeriksa tabel. Definisi Bab: χᵢ karakter kompleks tak tereduksi; V ≅ ⊕ mᵢVᵢ. Batas Bab: Multiplisitas berupa bilangan bulat tak negatif untuk karakter sejati, bukan semua fungsi kelas.</p>
 <p>Bab ini menghubungkan lemma Schur, hasil kali dalam karakter, dan dekomposisi representasi. Semua hasil berlaku bagi representasi berdimensi hingga atas bilangan kompleks dari grup berhingga; multiplisitas taknegatif diperoleh untuk karakter representasi aktual.</p>
 <details>
 <summary><h3>A. Keortogonalan baris karakter</h3></summary>
@@ -1245,7 +1250,7 @@
 </details>
 <details>
 <summary><h2>Bab 12: Representasi reguler</h2></summary>
-<p><strong>Catatan:</strong> Setiap irrep muncul dan multiplicity sama dimension. Definisi Bab: A=C[G], basis eg; left regular action Lh eg=e_hg. Batas Bab: Left/right action conventions dibedakan.</p>
+<p><strong>Catatan:</strong> Setiap representasi tak tereduksi muncul dalam representasi reguler dengan multiplisitas sama dengan dimensinya. Definisi Bab: A = ℂ[G] dengan basis e<sub>g</sub>; aksi reguler kiri L<sub>h</sub>e<sub>g</sub> = e<sub>hg</sub>. Batas Bab: Konvensi aksi kiri dan aksi kanan dibedakan secara tegas.</p>
 <p>Bab ini menguraikan karakter dan dekomposisi representasi reguler aljabar grup kompleks C[G] untuk grup berhingga G. Konvensi yang dipakai adalah aksi kiri L<sub>h</sub>(e<sub>g</sub>) = e<sub>hg</sub>; aksi kanan dibedakan secara cermat pada subbab terakhir.</p>
 <details>
 <summary><h3>A. Karakter representasi reguler</h3></summary>
@@ -1444,7 +1449,7 @@
 </details>
 <details>
 <summary><h2>Bab 14: Tabel dan Matriks S₃</h2></summary>
-<p><strong>Catatan:</strong> Matrix konkret dan character decomposition saling memverifikasi. Definisi Bab: r=(123), s=(12); r³=s²=1, srs=r⁻¹; basis plane u=e1−e2, v=e2−e3. Batas Bab: Gunakan convention action permutation ex↦e_gx.</p>
+<p><strong>Catatan:</strong> Matriks konkret dan dekomposisi karakter pada S₃ saling memverifikasi satu sama lain. Definisi Bab: r = (123), s = (12) dengan r³ = s² = 1 dan srs = r⁻¹; basis bidang standar u = e₁ − e₂, v = e₂ − e₃. Batas Bab: Gunakan konvensi aksi permutasi e<sub>x</sub> ↦ e<sub>gx</sub>.</p>
 
 <details>
 <summary><h3>A. Bidang Jumlah Nol</h3></summary>
@@ -1761,7 +1766,7 @@
 <p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §3.3, §7.1; James &amp; Liebeck (2001) Bab 21.</p>
 </details>
 <details>
-<summary><h3>E. Transitivitias induksi</h3></summary>
+<summary><h3>E. Transitivitas induksi</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan bahwa menginduksi berturut-turut dari H ke K lalu ke G setara dengan menginduksi langsung dari H ke G.</p>
@@ -1856,7 +1861,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Tulis ⟨χInd W, χV⟩G = dim Homᴳ(Indᴳₕ W,V). Langkah 2: Terapkan kesetaraan Hom untuk memperoleh dim Homᴴ(W,Resᴳₕ V). Langkah 3: Ubah kembali ke hasil kali dalam: ⟨χW, χRes V⟩H.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk W dan V trivial, kedua hasil kali dalam bernilai 1 karena pemetaan antarreprensentasi trivial berdimensi satu memiliki ruang Hom berdimensi satu. Latihan: Tuliskan kesamaan umum timbal balik karakter (Kunci: ⟨χInd W,χV⟩G = ⟨χW,χRes V⟩H).</p>
+<p>Contoh: Untuk W dan V trivial, kedua hasil kali dalam bernilai 1 karena pemetaan antarrepresentasi trivial berdimensi satu memiliki ruang Hom berdimensi satu. Latihan: Tuliskan kesamaan umum timbal balik karakter (Kunci: ⟨χInd W,χV⟩G = ⟨χW,χRes V⟩H).</p>
 <h4>Batas Cakupan</h4>
 <p>Gunakan representasi kompleks berdimensi hingga dari grup terhingga, agar rumus hasil kali dalam karakter dan identifikasinya dengan dimensi Hom berlaku.</p>
 <h4>Keterkaitan</h4>
@@ -1886,7 +1891,7 @@
 </details>
 <details>
 <summary><h2>Bab 18: Restriksi dan percabangan S₃</h2></summary>
-<p><strong>Catatan:</strong> Pembatasan dapat memecah irrep meskipun tidak mengubah vector space. Definisi Bab: H=C2 atau C3 di S3; Res mempertahankan matrices hanya pada H. Batas Bab: Branching hanya contoh elementer, bukan symmetric-group theory umum.</p>
+<p><strong>Catatan:</strong> Pembatasan ke subgrup dapat memecah representasi tak tereduksi meskipun ruang vektornya tidak berubah. Definisi Bab: H = C₂ atau C₃ di S₃; restriksi mempertahankan matriks aksi pada unsur H saja. Batas Bab: Aturan percabangan dibahas pada contoh elementer, bukan teori umum grup simetris.</p>
 <details>
 <summary><h3>A. Restriksi representasi standar ke C₂</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -2017,9 +2022,9 @@
 <h4>Poin bahasan</h4>
 <p>Jejak aksi dihitung melalui hasil kali dalam karakter; lemma Schur menyatakan aksi pusat berupa skalar; pembagian jejak dengan dimensi menentukan skalar tersebut.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Tulis χⱼ untuk karakter Vⱼ dan dⱼ = dim Vⱼ. Hasil kali dalam karakter adalah ⟨χᵢ, χⱼ⟩ = (1/|G|)Σ₍g∈G₎χᵢ(g⁻¹)χⱼ(g), bernilai δᵢⱼ bagi karakter tak tereduksi.</p>
+<p>Tulis χⱼ untuk karakter Vⱼ dan dⱼ = dim Vⱼ. Hasil kali dalam karakter adalah ⟨χᵢ, χⱼ⟩ = (1/|G|)Σ₍g∈G₎ χᵢ(g)χ̄ⱼ(g), bernilai δᵢⱼ bagi karakter tak tereduksi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Hitung tr(eᵢ|Vⱼ) = (dᵢ/|G|)Σ₍g∈G₎χᵢ(g⁻¹)χⱼ(g) = dᵢδᵢⱼ. Langkah 2: Karena eᵢ pusat, lemma Schur menyatakan aksinya pada Vⱼ adalah skalar λ kali identitas, sehingga jejaknya λdⱼ. Langkah 3: Samakan kedua jejak; diperoleh λ = 1 jika i = j dan λ = 0 jika i ≠ j.</p>
+<p>Langkah 1: Hitung tr(eᵢ|Vⱼ) = (dᵢ/|G|)Σ₍g∈G₎ χᵢ(g)χ̄ⱼ(g) = dᵢδᵢⱼ. Langkah 2: Karena eᵢ pusat, lemma Schur menyatakan aksinya pada Vⱼ adalah skalar λ kali identitas, sehingga jejaknya λdⱼ. Langkah 3: Samakan kedua jejak; diperoleh λ = 1 jika i = j dan λ = 0 jika i ≠ j.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada S₃, representasi trivial berdimensi satu dan representasi standar berdimensi dua memiliki karakter ortogonal; idempoten trivial e₀ = (1/6)Σg g memiliki jejak 1 pada trivial dan 0 pada standar, jadi aksinya masing-masing 1 dan 0. Latihan: Jika dᵢ = 2 dan ⟨χᵢ, χⱼ⟩ = 0, tentukan jejak serta skalar aksi eᵢ pada Vⱼ. (Kunci: Jejaknya 2 × 0 = 0 dan skalarnya 0.)</p>
 <h4>Batas Cakupan</h4>
@@ -2094,7 +2099,7 @@
 </details>
 <details>
 <summary><h2>Bab 20: Berkas ringkasan teori representasi grup terhingga</h2></summary>
-<p><strong>Catatan:</strong> Sertifikat matrix, karakter dan theorem dipisahkan dari source software. Definisi Bab: Seluruh dossier ordinary complex, kelas dan sizes tertulis; exceptions modular diberi field. Batas Bab: Tidak membangun Lie characters, modular character theory atau algoritme GAP.</p>
+<p><strong>Catatan:</strong> Ringkasan matriks, tabel karakter, dan teorema inti disusun dalam format analitis bebas perangkat lunak. Definisi Bab: Seluruh berkas ringkasan memakai karakter kompleks biasa dengan kelas dan ukurannya tertulis eksplisit; pengecualian modular menyertakan medannya. Batas Bab: Tidak membahas karakter Lie, teori karakter modular umum, maupun algoritme komputasi.</p>
 <details>
 <summary><h3>A. Berkas ringkasan presentasi dan karakter</h3></summary>
 <p><strong>Catatan:</strong> Bangun representasi dua dimensi standar grup S₃, periksa relasi presentasi, lalu hitung karakter dan hasil kali dalam berbobot sebagai pemeriksaan contoh.</p>
@@ -2112,7 +2117,8 @@
 <h4>Batas Cakupan</h4>
 <p>Hasil kali dalam dan karakter di sini berlaku untuk representasi kompleks grup terhingga. Perhitungan ini merupakan ilustrasi, bukan bukti umum teorema keortogonalan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyediakan model eksplisit bagi pemisahan garis tetap dan bidang jumlah nol pada subbab B. Sumber: Jean-Pierre Serre (1977) §1–§3, §7; James &amp; Liebeck (2001) Bab 8–21.</p>
+<p>Subbab ini menyediakan model eksplisit bagi pemisahan garis tetap dan bidang jumlah nol pada subbab B.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.1–§1.2, §2.1; James &amp; Liebeck (2001) Bab 13, Bab 16 (karakter dan tabel S₃).</p>
 </details>
 <details>
 <summary><h3>B. Berkas ringkasan dekomposisi permutasi</h3></summary>
@@ -2131,7 +2137,8 @@
 <h4>Batas Cakupan</h4>
 <p>Dekomposisi eksplisit ini menyangkut representasi permutasi S₃ atas ℂ. Penerapannya pada grup atau medan lain memerlukan pemeriksaan asumsi tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil subbab A membangun representasi standar yang muncul sebagai bidang W; subbab ini menyiapkan penggunaan karakter pada subbab C. Sumber: Jean-Pierre Serre (1977) §1–§3, §7; James &amp; Liebeck (2001) Bab 8–21.</p>
+<p>Hasil subbab A membangun representasi standar yang muncul sebagai bidang W; subbab ini menyiapkan penggunaan karakter pada subbab C.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §2.3–§2.5; James &amp; Liebeck (2001) Bab 14–16 (keortogonalan, representasi reguler, dan jumlah kuadrat dimensi).</p>
 </details>
 <details>
 <summary><h3>C. Berkas ringkasan representasi reguler dan kelengkapan</h3></summary>
@@ -2150,7 +2157,8 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan ini berlaku bagi representasi kompleks grup S₃, bukan teori representasi modular. Urutan baris dalam tabel atau keluaran perangkat lunak tidak menentukan label tanpa pemeriksaan karakter.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab B menghasilkan representasi standar dari aksi permutasi; hasil di sini mendukung peta hubungan dengan konjugasi grup dan hasil kali tensor. Sumber: Jean-Pierre Serre (1977) §1–§3, §7; James &amp; Liebeck (2001) Bab 8–21.</p>
+<p>Subbab B menghasilkan representasi standar dari aksi permutasi; hasil di sini mendukung peta hubungan dengan konjugasi grup dan hasil kali tensor.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.5, §2.2, §2.6; James &amp; Liebeck (2001) Bab 9, Bab 19 (tensor, Lemma Schur, dan proyektor isotipik).</p>
 </details>
 <details>
 <summary><h3>D. Berkas ringkasan hipotesis teorema Maschke</h3></summary>
@@ -2169,7 +2177,8 @@
 <h4>Batas Cakupan</h4>
 <p>Contoh ini hanya membahas G = C₂ atas 𝔽₂ dan tidak menyatakan bahwa tabel karakter biasa memberi dekomposisi modular. Teorema Maschke menjamin keteruraian apabila karakteristik medan tidak membagi orde grup.</p>
 <h4>Keterkaitan</h4>
-<p>Contoh ini membatasi penggunaan dekomposisi yang dibahas sebelumnya pada kondisi medan yang sesuai; jangan mencampuradukkan kasus modular dengan teori kompleks. Sumber: Jean-Pierre Serre (1977) §1–§3, §7; James &amp; Liebeck (2001) Bab 8–21.</p>
+<p>Contoh ini membatasi penggunaan dekomposisi yang dibahas sebelumnya pada kondisi medan yang sesuai; jangan mencampuradukkan kasus modular dengan teori kompleks.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §1.4; James &amp; Liebeck (2001) Bab 8 (batas Teorema Maschke dan contoh tandingan karakteristik modular).</p>
 </details>
 <details>
 <summary><h3>E. Peta hubungan representasi</h3></summary>
@@ -2188,6 +2197,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bab ini membahas representasi kompleks grup terhingga, bukan teori karakter aljabar Lie atau teori representasi modular. Konstruksi grup kuosien, rincian modul, dan hasil kali tensor dibahas pada materi terkait.</p>
 <h4>Keterkaitan</h4>
-<p>Gunakan bab ini bersama materi konjugasi grup Buku 13–15 serta modul, aljabar Lie, dan hasil kali tensor Buku 23, 29, dan 30; tidak ada prasyarat baru yang ditetapkan sesudah bab ini. Sumber: Jean-Pierre Serre (1977) §1–§3, §7; James &amp; Liebeck (2001) Bab 8–21.</p>
+<p>Gunakan bab ini bersama materi konjugasi grup Buku 13–15 serta modul, aljabar Lie, dan hasil kali tensor Buku 23, 29, dan 30; tidak ada prasyarat baru yang ditetapkan sesudah bab ini.</p>
+<p><strong>Sumber:</strong> Jean-Pierre Serre (1977) §3.3, §7.2; James &amp; Liebeck (2001) Bab 20–21 (restriksi, induksi, dan timbal balik Frobenius).</p>
 </details>
 </details>
