@@ -327,22 +327,22 @@
 <h4>Poin bahasan</h4>
 <p>Pemisahan P dx dan Q dy, teorema dasar kalkulus pada batas, pemilihan tipe wilayah, dan contoh persegi panjang.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Bentuk sirkulasi pada batas tertutup ialah ∮∂D P dx + Q dy; tinjau tiap suku terpisah, gunakan tipe I untuk Q dy dan tipe II untuk P dx, lalu terapkan teorema dasar kalkulus ketika turunan parsial P dan Q kontinu.</p>
+<p>Bentuk sirkulasi pada batas tertutup ialah ∮∂D P dx + Q dy. Tinjau tiap suku secara terpisah: wilayah tipe I, dengan g₁(x) ≤ y ≤ g₂(x), membuktikan suku ∮ P dx = ∬ (−∂P/∂y) dA; wilayah tipe II, dengan h₁(y) ≤ x ≤ h₂(y), membuktikan suku ∮ Q dy = ∬ (∂Q/∂x) dA. Gunakan teorema dasar kalkulus ketika turunan parsial yang terkait kontinu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk tipe I, ∫ₐᵇ ∫g₁(x)^g₂(x) ∂Q/∂y dy dx = ∫ₐᵇ [Q(x,g₂(x)) − Q(x,g₁(x))] dx, sesuai dengan kontribusi Q dy pada batas.</p>
+<p>Untuk wilayah tipe I, ∫ₐᵇ ∫_{g₁(x)}^{g₂(x)} (∂P/∂y) dy dx = ∫ₐᵇ [P(x,g₂(x)) − P(x,g₁(x))] dx. Karena batas atas ditempuh dari kanan ke kiri dan batas bawah dari kiri ke kanan, kontribusi ∮ P dx adalah negatif dari selisih tersebut, sehingga ∬ (−∂P/∂y) dA = ∮ P dx. Untuk wilayah tipe II, ∫𝑐ᵈ ∫_{h₁(y)}^{h₂(y)} (∂Q/∂x) dx dy menghasilkan ∫𝑐ᵈ [Q(h₂(y),y) − Q(h₁(y),y)] dy, yang sama dengan kontribusi ∮ Q dy pada batas berorientasi positif.</p>
 <ol>
-<li>Pisahkan ∮∂D P dx + Q dy dan pilih batas sesuai tiap suku.</li>
-<li>Untuk Q dy, tulis tipe I dengan g₁(x) ≤ y ≤ g₂(x), lalu integralkan ∂Q/∂y terhadap y.</li>
-<li>Gunakan teorema dasar kalkulus untuk memperoleh selisih Q di batas; untuk P dx, gunakan tipe II dan cocokkan selisih P dengan arah batas.</li>
+<li>Pisahkan ∮∂D P dx + Q dy dan pilih tipe wilayah yang sesuai untuk tiap suku.</li>
+<li>Untuk ∮ P dx, gunakan tipe I, integralkan ∂P/∂y terhadap y, lalu gunakan arah batas atas dan bawah untuk memperoleh tanda negatif pada ∬ (−∂P/∂y) dA.</li>
+<li>Untuk ∮ Q dy, gunakan tipe II, integralkan ∂Q/∂x terhadap x, lalu cocokkan selisih nilai Q pada batas kanan dan kiri dengan orientasi positif.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Q(x,y) = xy pada 0 ≤ x ≤ 2, 0 ≤ y ≤ 1; integral ganda ∂Q/∂y ialah ∫₀² ∫₀¹ x dy dx = ∫₀² x dx = 2, sama dengan ∫₀² [Q(x,1) − Q(x,0)] dx = ∫₀² x dx = 2. Latihan: untuk P(x,y) = x² pada persegi panjang yang sama, hitung integral ganda ∂P/∂x. Jawaban: ∂P/∂x = 2x, sehingga ∫₀¹ ∫₀² 2x dx dy = ∫₀¹ 4 dy = 4.</p>
+<p>Contoh: untuk P(x,y) = xy pada [0,2] × [0,1], ∬ (−∂P/∂y) dA = −∫₀² ∫₀¹ x dy dx = −2. Hasil ini cocok dengan ∮ P dx: batas bawah y = 0 memberi 0, sedangkan batas atas y = 1 ditempuh dari x = 2 ke x = 0 dan memberi −2. Latihan: untuk Q(x,y) = x²y pada [0,1] × [0,2], gunakan wilayah tipe II dan hitung ∬ (∂Q/∂x) dA. Jawaban: ∬ (∂Q/∂x) dA = ∫₀² ∫₀¹ 2xy dx dy = 2, cocok dengan ∮ Q dy: batas kiri x = 0 memberi 0, sedangkan batas kanan x = 1 ditempuh dari y = 0 ke y = 2 dan memberi 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Kerangka ini bukan bukti formal semua batas; kehalusan batas dan syarat fungsi dianggap memadai.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan klasifikasi Subbab A dan teorema dasar kalkulus Buku 10 Bab 5; pemisahan suku menunjukkan kemunculan turunan ∂Q/∂x dan ∂P/∂y dalam Teorema Green; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<p>Menggunakan klasifikasi Subbab A dan teorema dasar kalkulus Buku 10 Bab 5; pemisahan suku menunjukkan kemunculan turunan ∂Q/∂x dan −∂P/∂y dalam Teorema Green; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan memakai tipe I untuk semua suku tanpa memeriksa irisan atau membalik urutan pengurangan batas, dan ikuti urutan teorema dasar kalkulus.</p>
+<p>Jangan memakai tipe wilayah yang tidak sesuai dengan suku yang dihitung, membalik urutan pengurangan batas, atau mengabaikan arah lintasan saat menentukan tanda integral.</p>
 </details>
 <details>
 <summary><h3>C. Penggabungan wilayah menjadi satu</h3></summary>
@@ -1554,7 +1554,8 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Orientasi batas terbalik membalik tanda hasil integral garis dibandingkan orientasi positif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk orientasi positif, ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Jika orientasi dibalik, ∮<sub>−∂D</sub> P dx + Q dy = −∮<sub>∂D</sub> P dx + Q dy.<ol><li>Tentukan arah penelusuran batas dan pastikan apakah orientasinya positif atau terbalik.</li><li>Hitung integral dengan orientasi positif menggunakan Teorema Green atau integral garis langsung.</li><li>Jika orientasinya searah jarum jam, balik tanda hasil integral berorientasi positif.</li></ol>
+<p>Untuk orientasi positif, ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Jika orientasi dibalik, ∮<sub>−∂D</sub> P dx + Q dy = −∮<sub>∂D</sub> P dx + Q dy.</p>
+<ol><li>Tentukan arah penelusuran batas dan pastikan apakah orientasinya positif atau terbalik.</li><li>Hitung integral dengan orientasi positif menggunakan Teorema Green atau integral garis langsung.</li><li>Jika orientasinya searah jarum jam, balik tanda hasil integral berorientasi positif.</li></ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: untuk F = ⟨−y, x⟩ pada persegi satuan [0,1] × [0,1], orientasi positif memberi 2, sedangkan orientasi searah jarum jam memberi −2. Jawaban: −2. Latihan: hitung integral F = ⟨−y, x⟩ pada persegi [0,2] × [0,2] dengan orientasi searah jarum jam. Jawaban: −8.</p>
 <h4>Batas Cakupan</h4>
@@ -1574,7 +1575,8 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Sirkulasi memakai ∂Q/∂x − ∂P/∂y, sedangkan fluks memakai ∂P/∂x + ∂Q/∂y; pertukaran keduanya mengubah hasil, dan fluks medan putar tegar bernilai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bentuk sirkulasi: ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Bentuk fluks keluar: ∮<sub>∂D</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA.<ol><li>Kenali apakah soal meminta sirkulasi sepanjang batas atau aliran keluar melalui batas.</li><li>Untuk integral P dx + Q dy, gunakan bentuk sirkulasi dengan integran ∂Q/∂x − ∂P/∂y.</li><li>Untuk aliran keluar, gunakan bentuk fluks dengan integran ∂P/∂x + ∂Q/∂y.</li></ol>
+<p>Bentuk sirkulasi: ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Bentuk fluks keluar: ∮<sub>∂D</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA.</p>
+<ol><li>Kenali apakah soal meminta sirkulasi sepanjang batas atau aliran keluar melalui batas.</li><li>Untuk integral P dx + Q dy, gunakan bentuk sirkulasi dengan integran ∂Q/∂x − ∂P/∂y.</li><li>Untuk aliran keluar, gunakan bentuk fluks dengan integran ∂P/∂x + ∂Q/∂y.</li></ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: pada lingkaran satuan berorientasi positif, F = ⟨−y, x⟩ memiliki sirkulasi 2π dan fluks 0. Jawaban: untuk sirkulasi, hasilnya 2π. Latihan: pilih bentuk Teorema Green untuk aliran keluar F = ⟨x, y⟩ melalui lingkaran satuan dan tentukan nilainya. Jawaban: bentuk fluks, 2π.</p>
 <h4>Batas Cakupan</h4>
@@ -1636,7 +1638,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kesalahan orientasi dan penentuan batas dapat saling menutupi; bandingkan integral garis langsung dengan hasil Teorema Green untuk mendeteksinya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p></p>
+
 <ol><li>Hitung integral garis langsung dengan membagi batas berorientasi positif menjadi segmen: Γ<sub>garis</sub> = Σᵢ ∫<sub>Cᵢ</sub> P dx + Q dy.</li><li>Hitung terpisah dengan Teorema Green: Γ<sub>lipat</sub> = ∬D (Qₓ − Pᵧ) dA; untuk F = ⟨2x, 2y⟩, Qₓ − Pᵧ = 0.</li><li>Bandingkan hasil dan periksa orientasi, batas wilayah, serta kontinuitas turunan; hasil sama belum menjamin benar jika syarat teorema gagal atau integran nol.</li></ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: untuk F = ⟨2x, 2y⟩ pada persegi [0,1] × [0,1] berorientasi positif, hitung integral garis dan integral ganda Teorema Green. Jawaban: keduanya 0 karena Qₓ − Pᵧ = 0. Latihan: hitung keduanya untuk medan sama pada persegi [0,2] × [0,1] berorientasi positif. Jawaban: keduanya 0.</p>
@@ -1657,7 +1659,8 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Batas integral lipat yang tertukar membalik tanda dan dapat menghasilkan luas negatif, sehingga batas harus disusun dari bawah ke atas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk wilayah tipe I, ∬D 1 dA = ∫ₐᵇ ∫<sub>g₁(x)</sub><sup>g₂(x)</sup> 1 dy dx dengan g₁(x) ≤ g₂(x); membalik batas dalam tanpa mengubah tanda menghasilkan nilai negatif.<ol><li>Tentukan rentang x dan kurva bawah g₁ serta kurva atas g₂.</li><li>Pastikan g₁(x) ≤ g₂(x); jika tertukar, tukar batas atau sertakan tanda minus.</li><li>Untuk 0 ≤ x ≤ 1, 0 ≤ y ≤ 2x, gunakan ∫₀¹∫₀²ˣ 1 dy dx; untuk 0 ≤ x ≤ 1, 1 ≤ y ≤ 3, gunakan ∫₀¹∫₁³ 1 dy dx.</li></ol>
+<p>Untuk wilayah tipe I, ∬D 1 dA = ∫ₐᵇ ∫<sub>g₁(x)</sub><sup>g₂(x)</sup> 1 dy dx dengan g₁(x) ≤ g₂(x); membalik batas dalam tanpa mengubah tanda menghasilkan nilai negatif.</p>
+<ol><li>Tentukan rentang x dan kurva bawah g₁ serta kurva atas g₂.</li><li>Pastikan g₁(x) ≤ g₂(x); jika tertukar, tukar batas atau sertakan tanda minus.</li><li>Untuk 0 ≤ x ≤ 1, 0 ≤ y ≤ 2x, gunakan ∫₀¹∫₀²ˣ 1 dy dx; untuk 0 ≤ x ≤ 1, 1 ≤ y ≤ 3, gunakan ∫₀¹∫₁³ 1 dy dx.</li></ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: wilayah 0 ≤ x ≤ 1 dan 0 ≤ y ≤ 2x memiliki luas ∫₀¹∫₀²ˣ 1 dy dx = 1; menukar batas y tanpa mengubah tanda memberi −1. Jawaban: luasnya 1. Latihan: hitung luas wilayah 0 ≤ x ≤ 1 dan 1 ≤ y ≤ 3. Jawaban: ∫₀¹∫₁³ 1 dy dx = 2.</p>
 <h4>Batas Cakupan</h4>
@@ -2101,7 +2104,7 @@
     <li>Periksa bahwa setiap batas dalam dilalui dalam dua arah berlawanan dan saling meniadakan. Jika wilayah dibagi menjadi dua bagian, batas bersama kedua bagian tidak menyumbang sirkulasi bersih.</li>
   </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: sebuah wilayah dibagi menjadi dua potongan. Jika sirkulasi pada batas luar potongan pertama adalah 6 dan pada batas luar potongan kedua adalah 8, sedangkan kontribusi pada batas bersama saling meniadakan, sirkulasi pada batas luar seluruh wilayah adalah 6 + 8 = 14. Latihan: sebuah wilayah dibagi menjadi empat potongan dengan kontribusi bersih pada batas luar masing-masing sebesar 2, 3, 4, dan 6. Berapakah sirkulasi pada batas luar seluruh wilayah jika semua batas dalam saling meniadakan? Jawaban: 2 + 3 + 4 + 6 = 14.</p>
+<p>Contoh: sebuah wilayah dibagi menjadi dua potongan. Jika sirkulasi pada batas luar potongan pertama adalah 6 dan pada batas luar potongan kedua adalah 8, sedangkan kontribusi pada batas bersama saling meniadakan, sirkulasi pada batas luar seluruh wilayah adalah 6 + 8 = 14. Latihan: sebuah wilayah dibagi menjadi empat potongan dengan kontribusi bersih pada batas luar masing-masing sebesar 2, 3, 4, dan 6. Berapakah sirkulasi pada batas luar seluruh wilayah jika semua batas dalam saling meniadakan? Jawaban: 2 + 3 + 4 + 6 = 15.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini tidak menguraikan penjumlahan limit secara formal; alur dijelaskan melalui sejumlah potongan yang berhingga.</p>
 <h4>Keterkaitan</h4>
@@ -2369,24 +2372,24 @@
 <h4>Kesalahan umum</h4><p>Membandingkan hasil yang sama-sama dihitung dengan integral lipat, bukan melalui jalur berbeda.</p>
 </details>
 <details>
-<summary><h3>B. Membandingkan dua bentuk teorema</h3></summary>
+<summary><h3>B. Memverifikasi bentuk fluks dengan dua jalur</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung kedua bentuk teorema dan menjelaskan perbedaan hasilnya.</p>
-<h4>Poin bahasan</h4><p>Bentuk sirkulasi dan fluks, perbedaan integran, serta satu medan dengan dua hasil.</p>
-<h4>Definisi &amp; notasi</h4><p>Kedua bentuk teorema menghitung besaran berbeda pada wilayah sama, sehingga hasilnya tidak harus sama.</p>
+<h4>Tujuan</h4><p>Memverifikasi fluks melalui integral garis sisi demi sisi dan integral lipat divergensi.</p>
+<h4>Poin bahasan</h4><p>Bentuk fluks teorema Green, batas segitiga, dan perbandingan dua perhitungan.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk F = ⟨P,Q⟩, fluks ke luar pada batas berorientasi positif dapat dihitung sebagai ∮ P dy − Q dx atau sebagai integral lipat divergensi di wilayahnya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk F = ⟨P,Q⟩, sirkulasi ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA, sedangkan fluks ke luar ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA; keduanya mengukur besaran berbeda.</p>
+<p>Gunakan ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA, dengan C berorientasi berlawanan arah jarum jam.</p>
 <ol>
-<li>Identifikasi P, Q, wilayah D, dan orientasi positif C.</li>
-<li>Hitung sirkulasi dengan ∂Q/∂x − ∂P/∂y dan fluks dengan ∂P/∂x + ∂Q/∂y.</li>
-<li>Jelaskan makna hasil; untuk F = ⟨3x, −y⟩ pada lingkaran satuan, sirkulasi 0 dan fluks ke luar 2π.</li>
+<li>Untuk segitiga bertitik (0,0), (2,0), (0,2), ambil F = ⟨x², xy⟩ dan telusuri ketiga sisi dalam urutan berlawanan arah jarum jam.</li>
+<li>Pada sisi sumbu-x dan sumbu-y, kontribusi P dy − Q dx masing-masing nol. Pada sisi miring dari (2,0) ke (0,2), gunakan x = 2 − t dan y = t untuk 0 ≤ t ≤ 2; integrannya menjadi x² + xy = 4 − 2t, sehingga kontribusinya ∫₀² (4 − 2t) dt = 4.</li>
+<li>Hitung divergensi, yaitu 2x + x = 3x. Integral lipatnya ∬<sub>D</sub> 3x dA = ∫₀² ∫₀²⁻ˣ 3x dy dx = ∫₀² 3x(2 − x) dx = 4, sama dengan hasil jalur batas.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Untuk F = ⟨3x, −y⟩ pada lingkaran satuan, Q<sub>x</sub> − P<sub>y</sub> = 0 dan P<sub>x</sub> + Q<sub>y</sub> = 3 − 1 = 2; luas cakram π, sehingga sirkulasi 0 dan fluks ke luar 2π. <strong>Jawaban:</strong> Sirkulasi = 0; fluks ke luar = 2π.</p>
-<p><strong>Latihan:</strong> Hitung kedua bentuk untuk F = ⟨−2y, 2x⟩ pada lingkaran satuan. <strong>Jawaban:</strong> Q<sub>x</sub> − P<sub>y</sub> = 2 − (−2) = 4, sehingga sirkulasi = 4π; P<sub>x</sub> + Q<sub>y</sub> = 0, sehingga fluks ke luar = 0.</p>
-<h4>Batas Cakupan</h4><p>Kasus kedua bentuk bernilai sama tidak dibahas khusus, tetapi dapat diuji dengan menghitung masing-masing.</p>
-<h4>Keterkaitan</h4><p>Menggunakan Subbab A dan Subbab D Bab 2; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 tentang pemeriksaan hasil.</p>
-<h4>Kesalahan umum</h4><p>Menganggap bentuk sirkulasi dan fluks harus menghasilkan nilai sama.</p>
+<p><strong>Contoh:</strong> Untuk F = ⟨x², xy⟩ pada segitiga tersebut, sisi miring memberi fluks 4, kedua sisi pada sumbu memberi 0, dan integral divergensinya juga 4. <strong>Jawaban:</strong> Kedua jalur menghasilkan 4.</p>
+<p><strong>Latihan:</strong> Periksa kembali kontribusi sisi miring dengan parameter x = 2 − t dan y = t. <strong>Jawaban:</strong> P dy − Q dx = ((2 − t)² + (2 − t)t) dt = (4 − 2t) dt, yang integralnya dari 0 sampai 2 adalah 4.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini memverifikasi bentuk fluks pada satu segitiga, bukan membandingkan bentuk sirkulasi.</p>
+<h4>Keterkaitan</h4><p>Menggunakan teorema Green untuk fluks; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 tentang pemeriksaan hasil.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan tanda pada sisi miring atau memakai divergensi untuk bentuk sirkulasi.</p>
 </details>
 <details>
 <summary><h3>C. Memeriksa tanda dan orientasi</h3></summary>
@@ -2399,11 +2402,11 @@
 <ol>
 <li>Pastikan C berlawanan arah jarum jam; jika searah jarum jam, integral garis negatif dari hasil orientasi positif.</li>
 <li>Pastikan urutan turunan adalah ∂Q/∂x − ∂P/∂y.</li>
-<li>Untuk ⟨−y, x⟩ pada lingkaran satuan, curl skalar = 1 − (−1) = 2 dan hasil orientasi positif 2π; hasil −2π menunjukkan arah batas terbalik.</li>
+<li>Untuk F = ⟨y², x²⟩ pada persegi panjang [0,1] × [0,2], curl skalar = 2x − 2y. Orientasi positif memberi ∫₀² ∫₀¹ (2x − 2y) dx dy = ∫₀² (1 − 2y) dy = −2; arah searah jarum jam memberi +2.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Untuk F = ⟨−y, x⟩ pada lingkaran satuan, arah berlawanan jarum jam memberi 2π dan arah searah jarum jam memberi −2π. <strong>Jawaban:</strong> Hasil −2π untuk arah berlawanan jarum jam menandakan kesalahan tanda atau orientasi; hasil benar 2π.</p>
-<p><strong>Latihan:</strong> Periksa hasil −4π untuk F = ⟨−2y, 2x⟩ pada lingkaran satuan dengan orientasi positif. <strong>Jawaban:</strong> Curl skalar = 2 − (−2) = 4, sehingga hasil benar 4π; −4π menunjukkan arah batas terbalik.</p>
+<p><strong>Contoh:</strong> Untuk F = ⟨y², x²⟩ pada persegi panjang [0,1] × [0,2], orientasi berlawanan arah jarum jam memberi −2 dan orientasi searah jarum jam memberi +2. <strong>Jawaban:</strong> Pembalikan orientasi membalik tanda hasil.</p>
+<p><strong>Latihan:</strong> Periksa tanda hasil +2 untuk F = ⟨y², x²⟩ pada persegi panjang tersebut dengan orientasi searah jarum jam. <strong>Jawaban:</strong> Curl skalar terintegrasi memberi −2 untuk orientasi positif; arah searah jarum jam membaliknya menjadi +2.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas tanda dan orientasi, bukan kesalahan aljabar lain.</p>
 <h4>Keterkaitan</h4><p>Menggunakan Subbab A dan Subbab A Bab 12; sumber: MIT OpenCourseWare 18.02SC, Unit 3: <em>Double Integrals and Line Integrals in the Plane</em>, sesi 64–67, catatan <em>Verifying with Two Routes</em>; Marsden dan Tromba, <em>Vector Calculus</em>, edisi ke-6, W.H. Freeman (2012), §8.1.</p>
 <h4>Kesalahan umum</h4><p>Menghilangkan tanda negatif tanpa menelusuri apakah penyebabnya orientasi atau urutan turunan.</p>
