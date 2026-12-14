@@ -389,7 +389,7 @@
 <p>Menerapkan algoritma berurutan (Algoritma 4.19 Aho et al.) dan left factoring pada tata bahasa dengan prefiks sama.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rekursi kiri tak langsung: siklus A₁ ⇒ A₂... ⇒ A₁, misalnya S → Aa | b, A → Ac | Sd | ε.</li>
+<li>Rekursi kiri tak langsung: siklus A₁ ⇒ A₂... ⇒ A₁, misalnya S → Aa | b, A → Ac | Sd | e.</li>
 <li>Substitusikan variabel berurutan A₁, A₂, ..., A_n dan eliminasi rekursi kiri langsung pada setiap langkah.</li>
 <li>Left factoring: A → αβ₁ | αβ₂ menjadi A → αA' dan A' → β₁ | β₂.</li>
 <li>Rujukan: Aho, Lam, Sethi &amp; Ullman (2006, Ed. 2, ISBN 978-0321486813) Bab 4 §4.3.3–4.3.4 (Algoritma 4.19); Cooper &amp; Torczon (2011, Ed. 2, ISBN 978-0120884780) Bab 3 §3.3.1.</li>
@@ -399,7 +399,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Eliminasi rekursi kiri umum (tanpa siklus A ⇒+ A dan tanpa ε): untuk i = 1..n: (1) Untuk j = 1..i-1, ganti A_i → A_j γ dengan A_i → δ₁γ | ... | δ_kγ (dari produksi A_j); (2) hapus rekursi kiri langsung pada A_i. Left Factoring: cari prefiks bersama terpanjang α ≠ ε pada A → αβ₁ | ... | αβ_k | γ; ubah menjadi A → αA' | γ dan A' → β₁ | ... | β_k.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Rekursi kiri tak langsung: S → Aa | b, A → Ac | Sd | ε (urutan S, A). Pada i = 2 (A), substitusi S di A → Sd: A → Ac | Aad | bd | ε. Hapus rekursi kiri langsung: A → bdA' | A', A' → cA' | adA' | ε. Left Factoring: S → iEtS | iEtSeS | a menjadi S → iEtSS' | a dan S' → eS | ε. Latihan: Faktorkan A → abC | abD | aE (kunci: A → aA', A' → bA'' | E, A'' → C | D).</p>
+<p>Rekursi kiri tak langsung: S → Aa | b, A → Ac | Sd | e (urutan S, A). Pada i = 2 (A), substitusi S di A → Sd: A → Ac | Aad | bd | e. Hapus rekursi kiri langsung: A → bdA' | eA', A' → cA' | adA' | ε. Left Factoring: S → iEtS | iEtSeS | a menjadi S → iEtSS' | a dan S' → eS | ε. Latihan: Faktorkan A → abC | abD | aE (kunci: A → aA', A' → bA'' | E, A'' → C | D).</p>
 <h4>Batas Cakupan</h4>
 <p>Transformasi sintaksis ini ditujukan bagi parser LL; tidak menjamin tata bahasa ambigu menjadi LL(1).</p>
 <h4>Keterkaitan</h4>
@@ -836,7 +836,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Basis (l = 1): untuk i = 1..n, X_{i,i} = {A ∈ V | A → a_i ∈ P}. 2) Induksi (l = 2..n): untuk i = 1..n−l+1 dan j = i+l−1, kosongkan X_{i,j}; untuk k = i..j−1, jika ada produksi A → BC dengan B ∈ X_{i,k} dan C ∈ X_{k+1,j}, tambahkan A ke X_{i,j}. 3) Terima w jika S ∈ X_{1,n}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada CNF S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan w = 'baaba' (n = 5): l=1 memberi X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. Pada l=2: X₁₂ dari B×{A,C} → {S,A} (karena karena A → BA dan S → BC). Latihan: Apa isi X_{1,n} bila w ∈ L(G)? (kunci: S ∈ X_{1,n}).</p>
+<p>Pada CNF S → AB, A → AA | a, B → b dan w = 'aab' (n = 3): l=1 memberi X₁₁={A}, X₂₂={A}, X₃₃={B}. Pada l=2: X₁₂ dari A×A → {A} (karena A → AA), X₂₃ dari A×B → {S} (karena S → AB). Pada l=3: X₁₃ memeriksa (X₁₁×X₂₃) dan (X₁₂×X₃₃), menghasilkan S ∈ X₁₃. Latihan: Apa isi X_{1,n} bila w ∈ L(G)? (kunci: S ∈ X_{1,n}).</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus untuk CFG CNF; CFG umum perlu dikonversi dulu lewat Bab 4.B–C.</p>
 <h4>Keterkaitan</h4>
@@ -862,7 +862,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung sel untuk panjang l = 1 hingga l = n. 2) Catat backpointer A → (B@X_{i,k}, C@X_{k+1,j}). 3) Jika S ∈ X_{1,n}, telusuri rekursif dari (1, n, S) untuk mencetak pohon parse biner. 4) Total waktu dihitung dengan n(n−1)/2 × rata-rata n/3 × |P|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan CNF: S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan masukan w = 'baaba' (n = 5): l = 1: X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. l = 2: X₁₂={S,A}, X₂₃=∅, X₃₄={S,C} (dari S → AB, C → AB), X₄₅={S,A}. l = 3: X₁₃=∅, X₂₄={B}, X₃₅={B}. l = 4: X₁₄=∅, X₂₅={S,A,C}. l = 5: X₁₅={S,A,C} karena X₁₁×X₂₅ menghasilkan S → BC dan A → BA; karena S ∈ X₁₅, w ∈ L(G). Latihan: Uji w = 'ab' pada S → AB, A → a, B → b (kunci: X₁₁={A}, X₂₂={B}, X₁₂={S}, diterima).</p>
+<p>Dengan CNF: S → AB | BC, A → BA | a, B → CC | b, C → AB | a dan masukan w = 'baaba' (n = 5): l = 1: X₁₁={B}, X₂₂={A,C}, X₃₃={A,C}, X₄₄={B}, X₅₅={A,C}. l = 2: X₁₂={S,A}, X₂₃={B} (dari B → CC atas X₂₂×X₃₃), X₃₄={S,C} (dari S → AB, C → AB), X₄₅={S,A}. l = 3: X₁₃=∅, X₂₄={B}, X₃₅={B}. l = 4: X₁₄=∅, X₂₅={S,A,C}. l = 5: X₁₅={S,A,C} karena X₁₁×X₂₅ menghasilkan S → BC dan A → BA; karena S ∈ X₁₅, w ∈ L(G). Latihan: Uji w = 'ab' pada S → AB, A → a, B → b (kunci: X₁₁={A}, X₂₂={B}, X₁₂={S}, diterima).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengenalan dan rekonstruksi pohon CNF; pemetaan balik aturan BIN/DEL diperlukan untuk mengembalikan pohon ke tata bahasa asli.</p>
 <h4>Keterkaitan</h4>
@@ -914,7 +914,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Proses item baru di S(k) berdasarkan simbol setelah '·': variabel B → Predictor; terminal a → Scanner; akhir aturan → Completer. 2) Perbaikan ε (Aycock–Horspool): jika Predictor menemui [A → α · Bβ, i] dan B nullable, tambahkan juga [A → αB · β, i] ke S(k) agar tidak terjebak urutan pemrosesan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Lacak S → SS | a dengan w = 'aa': S(0) = {[γ→·S,0], [S→·SS,0], [S→·a,0]}. Scanner pada 'a₁=a' mengisi S(1) = {[S→a·,0]}. Completer di S(1) memajukan [γ→·S,0] dan [S→·SS,0] di S(0) menjadi [γ→S·,0] dan [S→S·S,0] di S(1). Predictor di S(1) menambah [S→·SS,1], [S→·a,1]. Scanner 'a₂=a' ke S(2) menghasilkan [S→S·,0] dan [γ→S·,0] ∈ S(2) → DITERIMA! Latihan: Operasi mana yang memindahkan item dari S(k) ke S(k+1)? (kunci: hanya Scanner).</p>
+<p>Lacak S → SS | a dengan w = 'aa': S(0) = {[γ→·S,0], [S→·SS,0], [S→·a,0]}. Scanner pada 'a₁=a' mengisi S(1) = {[S→a·,0]}. Completer di S(1) memajukan [γ→·S,0] dan [S→·SS,0] di S(0) menjadi [γ→S·,0] dan [S→S·S,0] di S(1). Predictor di S(1) menambah [S→·SS,1], [S→·a,1]. Scanner 'a₂=a' menghasilkan [S→a·,1] di S(2); Completer kemudian memajukan item di S(1) dan S(0) hingga menghasilkan [S→SS·,0] dan [γ→S·,0] ∈ S(2) → DITERIMA! Latihan: Operasi mana yang memindahkan item dari S(k) ke S(k+1)? (kunci: hanya Scanner).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengenalan string dan struktur chart Earley; rekonstruksi SPPF (Shared Packed Parse Forest) mengikuti pointer Completer.</p>
 <h4>Keterkaitan</h4>
@@ -1293,7 +1293,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Catat Stack, Input, Action tiap langkah. 2) Shift memindahkan token terdepan Input ke Stack. 3) Reduce A → β menghapus |β| simbol teratas dan menggantinya dengan A; Input tetap. 4) Konflik terjadi bila satu sel tabel memuat ≥ 2 aksi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Konflik S/R: untuk E → E + E | E * E | id, pada stack `$ E + E` dengan lookahead `*`, parser dapat Reduce atau Shift. Konflik R/R: untuk S → A | B, A → id, B → id, stack `$ id` memungkinkan dua reduksi. Latihan: Pada stack `$ E + T` dengan lookahead `$`, apa aksi tepat dalam tata bahasa ekspresi standar? (kunci: reduce T menjadi E, lalu reduce E + E menjadi E).</p>
+<p>Konflik S/R: untuk E → E + E | E * E | id, pada stack `$ E + E` dengan lookahead `*`, parser dapat Reduce atau Shift. Konflik R/R: untuk S → A | B, A → id, B → id, stack `$ id` memungkinkan dua reduksi. Latihan: Pada stack `$ E + T` dengan lookahead `$`, apa aksi tepat dalam tata bahasa ekspresi standar? (kunci: reduce E + T menjadi E menggunakan produksi E → E + T, lalu Accept pada $).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada aksi dan konflik; penyelesaian dengan presedensi dibahas di Bab 14.A–B.</p>
 <h4>Keterkaitan</h4>
@@ -1934,16 +1934,16 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>`nud` (null denotation): token pembuka ekspresi tanpa operan kiri, seperti literal, `(`, unary `-`; `led` (left denotation): operator infix/postfix dengan operan kiri.</li>
-<li>Setiap operator memiliki `lbp` dan `rbp`; asosiatif kiri → `rbp = lbp + 1` (atau `&gt;`), kanan → `rbp = lbp` (atau `&lt;`).</li>
+<li>Setiap operator memiliki `lbp` dan `rbp`; dengan syarat loop `peek().lbp &gt; min_bp`, asosiatif kiri memakai `rbp = lbp` (atau `lbp + 1`), sedangkan asosiatif kanan memakai `rbp = lbp - 1`.</li>
 <li>Loop `parse_expr(min_bp)`: `left = nud(tok); while lbp(peek) &gt; min_bp: op = next(); left = led(op, left)`. Inti parser hanya sekitar 15 baris.</li>
 <li>Rujukan: Pratt (1973, Top Down Operator Precedence, POPL '73, hlm. 41–51); Nystrom (2021, Crafting Interpreters, ISBN 978-0990582939) Bab 17.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pratt menangani ekspresi bertingkat pada recursive descent tanpa rangkaian fungsi `parse_E`, `parse_T`, dan seterusnya. Token mendefinisikan `nud` dan/atau `led`; `min_bp` membatasi operator yang dikonsumsi loop `while`.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan `(lbp, rbp)`: `+` (10, 11) kiri; `*` (20, 21) kiri; `^` (30, 30) kanan; unary `-` (`rbp=25`). 2) Pada `parse_expr(min_bp)`, panggil `left = tok.nud()`. 3) Selama `peek().lbp &gt; min_bp`, konsumsi `op`, lalu `left = op.led(left)`; `led` memanggil `parse_expr(op.rbp)` untuk sisi kanan.</p>
+<p>1) Tetapkan `(lbp, rbp)` untuk syarat `&gt;`: `+` (10, 11) kiri; `*` (20, 21) kiri; `^` (30, 29) kanan; unary `-` (`rbp=25`). 2) Pada `parse_expr(min_bp)`, panggil `left = tok.nud()`. 3) Selama `peek().lbp &gt; min_bp`, konsumsi `op`, lalu `left = op.led(left)`; `led` memanggil `parse_expr(op.rbp)` untuk sisi kanan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk `1 + 2 * 3`, `parse_expr(0)` menghasilkan `nud(1)` → `1`; `+` (10 &gt; 0) memanggil `parse_expr(11)`. Di dalamnya, `nud(2)` → `2`; `*` (20 &gt; 11) memanggil `parse_expr(21)` → `3`. Hasilnya `(1 + (2 * 3))`. Latihan: Mengapa `^` asosiatif kanan memakai `rbp = lbp` (atau `lbp - 1` bila syaratnya `&gt;`)? (kunci: agar `^` berikutnya di kanan masuk rekursi, membentuk `a ^ (b ^ c)`).</p>
+<p>Untuk `1 + 2 * 3`, `parse_expr(0)` menghasilkan `nud(1)` → `1`; `+` (10 &gt; 0) memanggil `parse_expr(11)`. Di dalamnya, `nud(2)` → `2`; `*` (20 &gt; 11) memanggil `parse_expr(21)` → `3`. Hasilnya `(1 + (2 * 3))`. Latihan: Mengapa `^` asosiatif kanan memakai `rbp = lbp - 1` pada loop `peek().lbp &gt; min_bp`? (kunci: agar `^` berikutnya di kanan masuk rekursi, membentuk `a ^ (b ^ c)`).</p>
 <h4>Batas Cakupan</h4>
 <p>Cocok untuk ekspresi infix, prefix, postfix, dan ternary; pernyataan blok/if/while tetap memakai recursive descent biasa.</p>
 <h4>Keterkaitan</h4>
@@ -2143,18 +2143,18 @@
 <p><strong>Catatan:</strong> Teknik verifikasi melalui laporan state Bison `.output` dan grammar-based fuzzing.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membaca laporan `.output` dari `bison -v` untuk melacak konflik serta merancang uji positif, negatif, dan fuzzing.</p>
+<p>Membaca laporan `.output` dari `bison -v` untuk melacak konflik state serta menjalankan grammar-based fuzzing.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Laporan `.output` (`bison -v`) menampilkan state, item, konflik S/R atau R/R, serta token lookahead pemicunya.</li>
 <li>Debug konflik: cari baris `conflict`, periksa state sumber dan aturan yang bertabrakan, lalu telusuri jalur dari State 0.</li>
-<li>Uji parser dengan unit test positif (AST yang diharapkan), negatif (error recovery tanpa crash), dan fuzzing berbasis tata bahasa.</li>
+<li>Fuzzing berbasis tata bahasa (generator string acak dari produksi CFG dan mutasi token) untuk menemukan hang, panic, atau kebocoran memori.</li>
 <li>Rujukan: Levine (2009, flex &amp; bison, ISBN 978-0596155971) Bab 7 (Ambiguity and Conflicts); Zeller et al. (2019–2024, The Fuzzing Book, bab Grammar-Based Fuzzing).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Parser yang berhasil dikompilasi tetap perlu diaudit statis lewat `bison -v` dan diuji dinamis. Laporan `.output` menunjukkan state yang bermasalah, aturan bertabrakan, dan lookahead pemicu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Jalankan `bison -v parser.y` untuk menghasilkan `parser.output`. 2) Cari `State X conflicts: Y shift/reduce`. 3) Periksa item State X dan lookahead dalam kurung siku `[token]`. 4) Uji input valid, input rusak untuk memeriksa recovery tanpa kebocoran memori atau infinite loop, dan input termutasi lewat fuzzing.</p>
+<p>1) Jalankan `bison -v parser.y` untuk menghasilkan `parser.output`. 2) Cari `State X conflicts: Y shift/reduce`. 3) Periksa item State X dan lookahead dalam kurung siku `[token]`. 4) Bangkitkan korpus fuzzer berbasis aturan produksi untuk menguji batas kedalaman stack dan ketahanan parser terhadap input acak.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Laporan: `State 12 conflicts: 1 shift/reduce` / `2 stmt: IF expr THEN stmt .` / `3 stmt: IF expr THEN stmt . ELSE stmt` / `ELSE shift, and go to state 15` / `ELSE [reduce using rule 2 (stmt)]`. Pada token `ELSE`, parser dapat Shift ke State 15 atau Reduce aturan 2 (dangling-else); Bison memilih Shift. Latihan: Mengapa fuzzing perlu mencakup string valid dan termutasi? (kunci: menguji error recovery serta batas kedalaman stack agar crash atau stack overflow terdeteksi).</p>
 <h4>Batas Cakupan</h4>
@@ -2172,8 +2172,8 @@
 <p>Merancang rangkaian uji grammar, diagnostik lokasi token, dan tolok ukur kecepatan parsing.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Uji kasus positif, negatif (salah sintaks), dan batas rekursi bersarang dalam.</li>
-<li>Pelacakan baris/kolom (source span) dan saran perbaikan token pada pesan galat.</li>
+<li>Golden-file AST testing, cakupan aturan tata bahasa (grammar rule coverage), dan uji batas rekursi bersarang dalam.</li>
+<li>Diagnostik sintaks presisi: pelacakan baris/kolom (source span) dan saran perbaikan token pada pesan galat.</li>
 <li>Rujukan: Levine (2009, flex &amp; bison, ISBN 978-0596155971) Bab 3; Parr (2013, The Definitive ANTLR 4 Reference, ISBN 978-1934356999) Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
