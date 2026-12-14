@@ -965,12 +965,12 @@
   <ul>
     <li>Parameterisasi lingkaran</li>
     <li>Integran sudut yang memerlukan identitas</li>
-    <li>Contoh kepadatan x² pada lingkaran satuan</li>
+    <li>Contoh kepadatan 1 + y² pada lingkaran berjari-jari 2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kawat melingkar dihitung dengan parameterisasi sudut. Integran yang memuat kuadrat sinus atau kosinus diselesaikan dengan identitas sudut ganda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama parameterisasi lingkarannya, lalu ubah kepadatannya, kemudian integralkan, misalnya kepadatan x² pada lingkaran satuan.</p>
+  <p>Pertama parameterisasi lingkarannya, lalu ubah kepadatannya, kemudian integralkan, misalnya kepadatan 1 + y² pada lingkaran berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: kawat lingkaran berjari-jari 2 berkepadatan 1 + y² memiliki massa 2∫₀²π (1 + 4 sin² t) dt = 12π. Latihan: hitung massa kawat itu bila kepadatan 2 + x². Kunci: m = 2∫₀²π (2 + 4 cos² t) dt = 2(4π + 4π) = 16π ≈ 50,27.</p>
   <h4>Batas Cakupan</h4>
@@ -1209,7 +1209,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang memuat kurva dan permukaan sekaligus; bentuk itu dipecah menjadi dua bagian.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan mengantar ke peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih rumus permukaan untuk soal kurva karena bentuk soalnya mirip.</p>
 
@@ -1700,11 +1700,11 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Silinder sebagai grafik z = f(x, y)</li>
-    <li>Batas proyeksi yang berupa cincin</li>
+    <li>Batas proyeksi berupa persegi panjang atau pita</li>
     <li>Contoh selimut z = √(1 − x²)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian silinder dapat ditulis sebagai grafik dengan proyeksi berupa cincin. Batas cincin itu membuat integrasinya memerlukan dua bagian atau koordinat kutub.</p>
+  <p>Sebagian silinder dapat ditulis sebagai grafik dengan proyeksi berupa persegi panjang atau pita, misalnya z = √(1 − x²) pada −1 ≤ x ≤ 1 dan 0 ≤ y ≤ 2.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan silindernya sebagai grafik, lalu tentukan proyeksinya, kemudian integralkan pada batas itu, misalnya selimut z = √(1 − x²).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2597,7 +2597,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian hubungan itu; hubungannya dinyatakan sebagai gambaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan gagasan sumber Buku 24 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
+  <p>Subbab ini memakai Subbab C serta menyiapkan gagasan sumber/divergensi untuk Buku 24 dan Buku 28. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap zat yang bergerak di dalam selalu menghasilkan aliran bersih bukan nol.</p>
 
@@ -2951,7 +2951,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang memerlukan dua jenis integral sekaligus; bentuk itu dipecah pada Bab 22.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
+  <p>Subbab ini memakai Subbab A sampai C serta memperluas peta keputusan Bab 7 (Subbab 7E). Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca tabel tanpa memeriksa satuan fungsinya, sehingga rumus yang dipilih tidak sesuai.</p>
 
@@ -3117,12 +3117,12 @@
   <ul>
     <li>Lintasan bersegmen dan bersudut</li>
     <li>Parameterisasi terpisah tiap ruas</li>
-    <li>Contoh segitiga satuan</li>
+    <li>Contoh segitiga (0, 0), (3, 0), (0, 4)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Lintasan bersudut dipotong di titik sudutnya lalu dijumlahkan. Pemeriksaan panjang totalnya memastikan tidak ada ruas yang terlewat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama potong lintasannya, lalu parameterisasi tiap ruas, kemudian jumlahkan hasilnya, misalnya segitiga satuan.</p>
+  <p>Pertama potong lintasannya, lalu parameterisasi tiap ruas, kemudian jumlahkan hasilnya, misalnya segitiga (0, 0), (3, 0), (0, 4).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integral f = 1 pada segitiga (0, 0), (3, 0), (0, 4) bernilai 3 + 4 + 5 = 12, sebesar kelilingnya. Latihan: hitung integral x pada segitiga yang sama. Kunci: alas 9/2 + sisi tegak 0 + sisi miring 5·(3/2) = 12.</p>
   <h4>Batas Cakupan</h4>
@@ -3294,14 +3294,14 @@
   <ul>
     <li>Penyelesaian satu peubah dari persamaan implisit</li>
     <li>Dua cabang dengan tanda berlawanan</li>
-    <li>Contoh z² + x² = 1</li>
+    <li>Contoh x − y² − z² = 0 (cabang tunggal) dan y² + z² = 4 (dua cabang)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Permukaan implisit sederhana diselesaikan menjadi cabang eksplisit sebelum diintegralkan. Cabang yang dipakai ditentukan oleh batas soal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama selesaikan persamaannya, lalu pilih cabangnya, kemudian integralkan pada proyeksinya, misalnya z² + x² = 1.</p>
+  <p>Pertama selesaikan persamaannya, lalu pilih cabangnya, kemudian integralkan pada proyeksinya, misalnya x − y² − z² = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paraboloid x = y² + z² (x ≤ 4) dihitung pada proyeksi cakram y² + z² ≤ 4 di bidang yz dengan dS = √(1 + 4r²) dA. Latihan: tuliskan unsur luas untuk y = 4 − x² − z² (y ≥ 0). Kunci: y_x = −2x, y_z = −2z memberi dS = √(1 + 4x² + 4z²) dx dz di atas x² + z² ≤ 4.</p>
+  <p>Contoh: persamaan implisit x − y² − z² = 0 diselesaikan menjadi cabang tunggal x = y² + z² (x ≤ 4) pada cakram y² + z² ≤ 4 dengan dS = √(1 + 4r²) dA. Latihan: selesaikan y² + z² = 4 untuk cabang atas y ≥ 0 (0 ≤ x ≤ 1) dan tuliskan unsur luasnya. Kunci: y = √(4 − z²) pada −2 ≤ z ≤ 2 memberi dS = (2/√(4 − z²)) dx dz.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan implisit yang tidak dapat diselesaikan; bentuk itu memakai Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -3510,7 +3510,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas alur kerja untuk soal medan vektor; alurnya sedikit berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
+  <p>Subbab ini memakai Subbab A sampai D serta menutup peta keputusan sebelum latihan Bab 18–22. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung ke perhitungan, sehingga unsur dan batasnya tidak pernah diperiksa.</p>
 
