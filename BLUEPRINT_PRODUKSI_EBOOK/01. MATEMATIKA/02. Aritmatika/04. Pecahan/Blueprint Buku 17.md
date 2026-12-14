@@ -374,7 +374,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Mencari Panjang Sisi yang Hilang Diketahui Luas? Tidak—Menghitung Bagian Pecahan dari Luas</h3></summary>
+  <summary><h3>D. Menghitung Bagian Pecahan dari Luas Persegi Panjang</h3></summary>
 
   <p><strong>Catatan:</strong> Menghitung luas sub-bagian (misalnya 2/3 dari luas taman berbentuk persegi panjang berdimensi pecahan) dalam dua langkah perkalian.</p>
 
@@ -393,7 +393,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung luas total L = p × l. 2. Kalikan L dengan pecahan bagian f. 3. Sederhanakan hasil akhir dan beri satuan kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kebun berukuran 4/5 ha × 3/4 ha ditanami cabai seluas 1/2 bagiannya; luas lahan cabai = 1/2 × (4/5 × 3/4) = 1/2 × 3/5 = 3/10 ha². Latihan: Karpet 5/6 m × 4/5 m memiliki corak biru seluas 3/4 bagiannya. Berapa m² corak biru? Kunci: 3/4 × 2/3 = 1/2 m².</p>
+  <p>Contoh: Kebun berukuran 4/5 hm × 3/4 hm ditanami cabai seluas 1/2 bagiannya; luas lahan cabai = 1/2 × (4/5 × 3/4) = 1/2 × 3/5 = 3/10 hm² (atau 3/10 ha). Latihan: Karpet 5/6 m × 4/5 m memiliki corak biru seluas 3/4 bagiannya. Berapa m² corak biru? Kunci: 3/4 × 2/3 = 1/2 m².</p>
   <h4>Batas Cakupan</h4>
   <p>Menentukan panjang sisi jika diketahui luas dan satu sisi lainnya adalah masalah pembagian pecahan (dibahas di Bab 8 dan Bab 15).</p>
   <h4>Keterkaitan</h4>
@@ -411,7 +411,7 @@
   <p>Siswa mampu memodelkan denah dua petak berdampingan dan menghitung total luasnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membaca dimensi pecahan pada denah denah rumah atau petak kebun</li>
+    <li>Membaca dimensi pecahan pada denah rumah atau petak kebun</li>
     <li>Menghitung luas masing-masing petak dengan perkalian pecahan</li>
     <li>Menjumlahkan luas petak (menghubungkan kembali ke Buku 16)</li>
   </ul>
@@ -535,7 +535,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Faktorkan tiap pembilang dan penyebut menjadi perkalian bilangan prima. 2. Tulis semua faktor pembilang di atas garis dan semua faktor penyebut di bawah garis. 3. Coret faktor prima yang berpasangan atas-bawah, lalu kalikan sisanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (15/28) × (49/25) = [(3 × 5) × (7 × 7)] / [(4 × 7) × (5 × 5)] → coret satu 5 dan satu 7 → (3 × 7)/(4 × 5) = 21/20 = 1 1/20. Latihan: Hitung (24/35) × (25/36) dengan faktor prima. Kunci: 10/21.</p>
+  <p>Contoh: (15/28) × (49/25) = [(3 × 5) × (7 × 7)] / [(2 × 2 × 7) × (5 × 5)] → coret satu 5 dan satu 7 → (3 × 7)/(2 × 2 × 5) = 21/20 = 1 1/20. Latihan: Hitung (24/35) × (25/36) dengan faktor prima. Kunci: 10/21.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya sebagai alat bantu saat FPB tidak kasat mata; tidak mengulang algoritma pohon faktor dari Buku 11.</p>
   <h4>Keterkaitan</h4>
@@ -823,7 +823,7 @@
   <h4>Batas Cakupan</h4>
   <p>Belum menyelesaikan persamaan umum ax = b memakai kebalikan (dibahas pada Bab 7–8).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi landasan pembuktian aturan kebalikan pada Bab 7 dan Bab 8. Ref.: Wu (2011) Bab 30.1; Beckmann (2018) Bab 6.1.</p>
+  <p>Menjadi landasan pembuktian aturan kebalikan pada Bab 7 dan Bab 8. Ref.: Wu (2011) Bab 18; Beckmann (2018) Bab 6.1.</p>
   </details>
 
   <details>
@@ -884,7 +884,7 @@
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada pecahan positif biasa; bilangan bulat dan campuran dibahas pada Subbab 7B–7C.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan sifat identitas Bab 2C dan menjadi landasan prosedural pembagian pecahan Bab 8. Ref.: Marecek dkk. (2020) §4.2; Wu (2011) Bab 30.1.</p>
+  <p>Menerapkan sifat identitas Bab 2C dan menjadi landasan prosedural pembagian pecahan Bab 8. Ref.: Marecek dkk. (2020) §4.2; Wu (2011) Bab 18.</p>
   </details>
 
   <details>
@@ -965,7 +965,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada bilangan nol sebagai batas definisi kebalikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan syarat penyebut tak nol Buku 14 dan mendasari syarat pembagi c/d ≠ 0 pada Bab 8. Ref.: Marecek dkk. (2020) §4.2; Wu (2011) Bab 30.1.</p>
+  <p>Melanjutkan syarat penyebut tak nol Buku 14 dan mendasari syarat pembagi c/d ≠ 0 pada Bab 8. Ref.: Marecek dkk. (2020) §4.2; Wu (2011) Bab 18.</p>
   </details>
 
   <details>
@@ -1026,7 +1026,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membuktikan untuk bilangan rasional positif; pecahan kompleks bertingkat lanjut dibahas pada Aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 6D dan Bab 7A–7E menjadi teorema utama Bab 8. Ref.: Wu (2011) Bab 30.1; Beckmann (2018) Bab 6.4; Marecek dkk. (2020) §4.3.</p>
+  <p>Menggabungkan Bab 6D dan Bab 7A–7E menjadi teorema utama Bab 8. Ref.: Wu (2011) Bab 18; Beckmann (2018) Bab 6.4; Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
@@ -1161,7 +1161,7 @@
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada bukti aljabar satu variabel sederhana untuk bilangan positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Subbab 7E dan Subbab 8A sebagai dua bukti yang saling menguatkan. Ref.: Wu (2011) Bab 30.1; Beckmann (2018) Bab 6.4.</p>
+  <p>Menghubungkan Subbab 7E dan Subbab 8A sebagai dua bukti yang saling menguatkan. Ref.: Wu (2011) Bab 18; Beckmann (2018) Bab 6.4.</p>
   </details>
 
 </details>
@@ -1222,7 +1222,7 @@
   <h4>Batas Cakupan</h4>
   <p>Belum melibatkan pembagi berbentuk pecahan campuran (dibahas pada Bab 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 9A dan menghubungkannya dengan rumus Subbab 8B. Ref.: Wu (2011) Bab 30.1; Marecek dkk. (2020) §4.2.</p>
+  <p>Melanjutkan Subbab 9A dan menghubungkannya dengan rumus Subbab 8B. Ref.: Wu (2011) Bab 18; Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
@@ -1303,7 +1303,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang pembagian bersusun bilangan cacah dari Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan konsep hasil bagi Buku 14 dengan teori invers perkalian Bab 7–8. Ref.: Wu (2011) Bab 30.1.</p>
+  <p>Menyatukan konsep hasil bagi Buku 14 dengan teori invers perkalian Bab 7–8. Ref.: Wu (2011) Bab 18.</p>
   </details>
 
 </details>
@@ -1502,7 +1502,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan pembagi s yang berlaku bagi seluruh resep. 2. Bagi setiap takaran bahan B_i dengan s. 3. Nyatakan setiap hasil dalam pecahan campuran sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Resep memakai 3/4 cangkir gula dan 2 1/2 cangkir tepung akan dibuat 1/3-nya (dibagi 3): gula = (3/4) ÷ 3 = 1/4 cangkir; tepung = (2 1/2) ÷ 3 = (5/2) × (1/3) = 5/6 cangkir. Latihan: Jika 1 1/2 sendok teh ragi dan 3/4 liter air dibagi 1/2? Hati-hati: dibagi 2 untuk separuh resep! Hitung takarannya. Kunci: ragi = (3/2) ÷ 2 = 3/4 sdt; air = (3/4) ÷ 2 = 3/8 liter.</p>
+  <p>Contoh: Resep memakai 3/4 cangkir gula dan 2 1/2 cangkir tepung akan dibuat 1/3-nya (dibagi 3): gula = (3/4) ÷ 3 = 1/4 cangkir; tepung = (2 1/2) ÷ 3 = (5/2) × (1/3) = 5/6 cangkir. Latihan: Untuk membuat separuh resep (dibagi 2), sesuaikan takaran 1 1/2 sendok teh ragi dan 3/4 liter air. Kunci: ragi = (3/2) ÷ 2 = 3/4 sdt; air = (3/4) ÷ 2 = 3/8 liter.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada proporsi linier murni tanpa koreksi waktu panggang/suhu.</p>
   <h4>Keterkaitan</h4>
@@ -1763,7 +1763,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus bilangan positif (p &gt; 0, q &gt; 0).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kebalikan simetris dari Bab 12A dan alat cek cepat bagi Bab 8–10. Ref.: Van de Walle dkk. (2024) Bab 15; Wu (2011) Bab 30.1.</p>
+  <p>Menjadi kebalikan simetris dari Bab 12A dan alat cek cepat bagi Bab 8–10. Ref.: Van de Walle dkk. (2024) Bab 15; Wu (2011) Bab 18.</p>
   </details>
 
   <details>
@@ -1844,7 +1844,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk penaksiran mental cepat sebelum hitungan eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 13C untuk kasus pembagi kurang dari 1. Sumber: Van de Walle dkk. (2024) Bab 15.</p>
+  <p>Melengkapi Subbab 13C untuk kasus pembagi kurang dari 1. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
@@ -2500,7 +2500,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan cek satuan dan kewajaran pada soal cerita.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kembali Bab 6D sebagai kebiasaan kerja akhir di seluruh Buku 17. Ref.: Wu (2011) Bab 30.1; Van de Walle dkk. (2024) Bab 5 &amp; Bab 15.</p>
+  <p>Menghubungkan kembali Bab 6D sebagai kebiasaan kerja akhir di seluruh Buku 17. Ref.: Wu (2011) Bab 18; Van de Walle dkk. (2024) Bab 5 &amp; Bab 15.</p>
   </details>
 
   <details>
@@ -2578,7 +2578,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Kerjakan butir taksiran sebelum menghitung eksak. 2. Selesaikan butir prosedur memakai konversi tak sejati dan penyederhanaan silang. 3. Verifikasi setiap jawaban dengan protokol Bab 18A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh paket 4 soal: (1) Gambarkan luas (2/3) × (3/4) pada kisi (kunci: 6/12 = 1/2); (2) Hitung (2 2/5) ÷ (1 1/5) × (5/6) (kunci: 2 × 5/6 = 5/3 = 1 2/3); (3) Tentukan tanpa menghitung apakah (5/7) ÷ (4/9) lebih besar atau lebih kecil dari 5/7 dan lebih dari 1 (kunci: lebih besar dari 5/7 karena 4/9 &lt; 1, dan &gt; 1 karena 5/7 &gt; 4/9); (4) Pita 4 1/2 m dipotong masing-masing 1 1/4 m; berapa potong penuh dan berapa m sisa fisiknya? (kunci: 3 potong penuh, sisa 3/4 m). Latihan: Rancang 4 butir soal setara dengan bilangan baru dan sertakan kunci lengkapnya.</p>
+  <p>Contoh paket 4 soal: (1) Gambarkan luas (2/3) × (3/4) pada kisi (kunci: 6/12 = 1/2); (2) Hitung (2 2/5) ÷ (1 1/5) × (5/6) (kunci: 2 × 5/6 = 5/3 = 1 2/3); (3) Tentukan tanpa menghitung apakah (5/7) ÷ (4/9) lebih besar atau lebih kecil dari 5/7 dan lebih dari 1 (kunci: lebih besar dari 5/7 karena 4/9 &lt; 1, dan &gt; 1 karena 5/7 &gt; 4/9); (4) Pita 4 1/2 m dipotong masing-masing 1 1/4 m; berapa potong penuh dan berapa m sisa fisiknya? (kunci: 3 potong penuh, sisa 3/4 m). Latihan: Kerjakan 4 butir berikut: (1) Konsep: gambarkan hasil 2/3 × 3/5 pada kisi luas; (2) Prosedur: hitung (2 1/4) ÷ (3/8); (3) Taksiran: tentukan apakah hasil 5/6 ÷ 3/4 lebih dari 1 atau kurang dari 1; (4) Cerita: pita 3 1/2 m dipotong menjadi potongan 2/3 m—berapa potongan penuh dan berapa m sisanya? Kunci: (1) kisi 3 × 5 dengan 6 kotak = 6/15 = 2/5; (2) (9/4) × (8/3) = 6; (3) lebih dari 1 karena pembagi 3/4 kurang dari 1; (4) 5 potongan penuh (10/3 m) dan sisa 1/6 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada ruang lingkup Buku 17 sebelum masuk Desimal dan Persen.</p>
   <h4>Keterkaitan</h4>
