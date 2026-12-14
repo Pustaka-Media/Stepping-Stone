@@ -285,7 +285,7 @@
   <ul>
     <li>Syarat tegak lurus u·v = 0</li>
     <li>Kerja sebagai hasil kali titik gaya dan perpindahan</li>
-    <li>Contoh kerja 6 joule</li>
+    <li>Contoh kerja 8 joule</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dua vektor tegak lurus tepat ketika hasil kali titiknya nol. Kerja gaya tetap sepanjang perpindahan lurus dihitung sebagai hasil kali titik keduanya.</p>
@@ -618,7 +618,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali titik arah garis dengan normal bidang, lalu tentukan posisinya, kemudian substitusikan parameternya untuk titik tembus, misalnya garis pada Subbab A terhadap bidang Subbab C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis (1 + 2t, 2 − t, 3) menembus bidang 2x + 3y + z = 6 pada t = −1/2 sehingga titiknya (0; 2,5; 3). Latihan: tentukan titik tembus garis (t, t, t) pada bidang x + y + z = 3. Kunci: 3t = 3 memberi t = 1, sehingga titik tembusnya (1, 1, 1).</p>
+  <p>Contoh: garis (1 + 2t, 2 − t, 3) menembus bidang 2x + 3y + z = 6 pada t = −5 sehingga titiknya (−9, 7, 3). Latihan: tentukan titik tembus garis (t, t, t) pada bidang x + y + z = 3. Kunci: 3t = 3 memberi t = 1, sehingga titik tembusnya (1, 1, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut antara garis dan bidang secara rinci; sudutnya dihitung lewat sinus di latihan.</p>
   <h4>Keterkaitan</h4>
@@ -659,14 +659,14 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan pada lipatan lengkung; daerah asal selalu himpunan bagian bidang atau ruang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai fungsi dua peubah Buku 15 Bab 1 dan vektor Bab 22 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
+  <p>Subbab ini memakai fungsi dua peubah Buku 15 Bab 1 dan vektor Bab 1 buku ini. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 (*Vector Fields*). Pembanding: Strang & Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 (*Vector Fields*).</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar peran titik dan vektor, sehingga medan dibaca sebagai satu vektor tunggal.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Komponen medan dan penulisan matriks Jacobi</h3></summary>
+  <summary><h3>B. Pemisahan komponen medan dan tabel nilai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -888,7 +888,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca konteks soalnya, lalu periksa satuannya, kemudian pilih tafsirnya, misalnya satu titik pada tiga medan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada titik (1, 1), medan ⟨1, 1⟩ dapat berarti gaya 1 newton, kecepatan 1 m/s, atau gradien bernilai 1. Latihan: tentukan tafsir medan ⟨−2, 0⟩ pada konteks aliran. Kunci: kecepatan aliran sebesar 2 satuan/detik mengarah ke sumbu x negatif.</p>
+  <p>Contoh: pada titik (1, 1), medan ⟨1, 1⟩ dapat berarti gaya sebesar √2 ≈ 1,41 newton, kecepatan √2 ≈ 1,41 m/s, atau gradien dengan laju kenaikan √2 ≈ 1,41. Latihan: tentukan tafsir medan ⟨−2, 0⟩ pada konteks aliran. Kunci: kecepatan aliran sebesar 2 satuan/detik mengarah ke sumbu x negatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan antarsistem; satuan mengikuti konteks soal.</p>
   <h4>Keterkaitan</h4>
@@ -1207,14 +1207,14 @@
   <ul>
     <li>Perbedaan yang hanya tampak pada kuadran tertentu</li>
     <li>Pemilihan titik pembeda</li>
-    <li>Contoh F = ⟨x, y⟩ dan F = ⟨x, −y⟩</li>
+    <li>Contoh F = ⟨x, y⟩ dan G = ⟨x, |y|⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian medan menghasilkan gambar yang mirip pada satu kuadran tetapi berbeda pada kuadran lain. Titik pembeda dipilih di kuadran tempat tandanya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama bandingkan kedua persamaannya, lalu cari kuadran tempat tandanya berbeda, kemudian uji medan di titik itu, misalnya F = ⟨x, y⟩ dan F = ⟨x, −y⟩.</p>
+  <p>Pertama bandingkan kedua persamaannya, lalu cari kuadran tempat tandanya berbeda, kemudian uji medan di titik itu, misalnya F = ⟨x, y⟩ dan G = ⟨x, |y|⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kedua medan itu hanya berbeda pada kuadran dengan y negatif. Latihan: tentukan titik pembeda untuk ⟨x, y⟩ dan ⟨−x, y⟩. Kunci: titik (1, 1) atau kuadran mana pun dengan x ≠ 0: ⟨x, y⟩ mengarah ke (1, 1) sedangkan ⟨−x, y⟩ mengarah ke (−1, 1).</p>
+  <p>Contoh: kedua medan itu sama untuk y ≥ 0, tetapi berbeda pada kuadran dengan y negatif (misalnya di (1, −1): F memberi ⟨1, −1⟩ sedangkan G memberi ⟨1, 1⟩). Latihan: tentukan titik pembeda untuk ⟨x, y⟩ dan ⟨−x, y⟩. Kunci: titik (1, 1) atau kuadran mana pun dengan x ≠ 0: ⟨x, y⟩ mengarah ke (1, 1) sedangkan ⟨−x, y⟩ mengarah ke (−1, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan yang berbeda hanya pada himpunan ukuran nol; kasus itu tidak muncul pada contoh.</p>
   <h4>Keterkaitan</h4>
@@ -1747,14 +1747,14 @@
   <ul>
     <li>Arah gradien sebagai kenaikan terbesar</li>
     <li>Laju perubahan sebesar ‖∇f‖</li>
-    <li>Contoh f = x² + y²</li>
+    <li>Contoh f = x² + 2y²</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi skalar naik paling cepat pada arah gradiennya dengan laju sebesar panjang gradien. Arah sebaliknya memberi penurunan terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung gradiennya, lalu tentukan arahnya, kemudian hitung panjangnya sebagai laju, misalnya f = x² + y² pada (1, 2).</p>
+  <p>Pertama hitung gradiennya, lalu tentukan arahnya, kemudian hitung panjangnya sebagai laju, misalnya f = x² + 2y² pada (1, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = x² + y² pada (1, 2) memberi gradien ⟨2, 4⟩ dengan laju kenaikan 4,47 per satuan panjang. Latihan: tentukan arah penurunan terbesar di titik yang sama. Kunci: −∇f(1, 2) = ⟨−2, −4⟩, dengan vektor satuan arah penurunan terbesar ⟨−1/√5, −2/√5⟩.</p>
+  <p>Contoh: f = x² + 2y² pada (1, 1) memberi gradien ⟨2, 4⟩ dengan laju kenaikan 2√5 ≈ 4,47 per satuan panjang. Latihan: tentukan arah penurunan terbesar di titik yang sama. Kunci: −∇f(1, 1) = ⟨−2, −4⟩, dengan vektor satuan arah penurunan terbesar ⟨−1/√5, −2/√5⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas arah turunan berarah pada sudut sembarang; bentuk itu ada pada Buku 17 Bab 3.</p>
   <h4>Keterkaitan</h4>
@@ -2052,7 +2052,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan komponen kecepatannya, lalu periksa ketergantungannya pada posisi, kemudian gambar garis alirnya, misalnya aliran di antara dua plat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran ⟨y, 0⟩ di antara plat y = 0 dan y = 1 bergerak paling cepat di dekat plat atas. Latihan: gambarkan garis alir aliran ⟨0, x⟩. Kunci: garis-garis alirnya berupa garis lurus vertikal x = c yang mengarah ke atas untuk x > 0 dan ke bawah untuk x < 0.</p>
+  <p>Contoh: aliran Poiseuille sederhana ⟨1 − y², 0⟩ di antara pelat y = −1 dan y = 1 bergerak paling cepat di tengah saluran (y = 0) dan diam di kedua dinding. Latihan: gambarkan garis alir aliran ⟨0, 1 − x²⟩ untuk −1 ≤ x ≤ 1. Kunci: garis-garis alirnya berupa garis lurus vertikal x = c yang mengarah ke atas dengan laju terbesar 1 di sumbu y (x = 0) dan melambat hingga nol di x = ±1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kekentalan dan tekanan fluida; model dibatasi pada medan kecepatan yang diberikan.</p>
   <h4>Keterkaitan</h4>
@@ -2257,7 +2257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa komponennya, lalu periksa tandanya, kemudian uji pada kuadran berbeda, misalnya medan simetris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menukar komponen lalu membalik satu tanda dapat memberi gambar benar di kuadran satu tetapi salah di kuadran tiga. Latihan: uji medan ⟨−y, x⟩ hasil perbaikan pada kuadran dua. Kunci: pada kuadran dua (x < 0, y > 0), −y < 0 dan x < 0 sehingga F(−y, x) mengarah ke kiri-bawah (kuadran tiga), konsisten dengan putaran berlawanan arah jarum jam.</p>
+  <p>Contoh: menukar komponen lalu membalik satu tanda dapat memberi gambar benar di kuadran satu tetapi salah di kuadran tiga. Latihan: uji medan ⟨−y, x⟩ hasil perbaikan pada kuadran dua. Kunci: pada kuadran dua (x < 0, y > 0), −y < 0 dan x < 0 sehingga F(x, y) = ⟨−y, x⟩ mengarah ke kiri-bawah (kuadran tiga), konsisten dengan putaran berlawanan arah jarum jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan formal; pemeriksaan dilakukan dengan titik uji pada beberapa kuadran.</p>
   <h4>Keterkaitan</h4>
@@ -2350,7 +2350,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bentuk dua vektor sisinya, lalu hitung hasil kali vektornya, kemudian ambil setengah panjangnya, misalnya segitiga pada bidang xy.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga (0, 0, 0), (2, 0, 0), (0, 3, 0) berluas 3, sesuai rumus setengah alas kali tinggi. Latihan: hitung luas segitiga (1, 0, 0), (0, 1, 0), (0, 0, 1). Kunci: ⟨−1, 1, 0⟩ × ⟨−1, 0, 1⟩ = ⟨1, 1, 1⟩ berpanjang √3, sehingga luas segitiganya √3/2 ≈ 0,866.</p>
+  <p>Contoh: segitiga (0, 0, 0), (2, 0, 0), (0, 3, 0) berluas 3, sesuai rumus setengah alas kali tinggi. Latihan: hitung luas segitiga (2, 1, 0), (0, 3, 0), (0, 1, 2). Kunci: ⟨−2, 2, 0⟩ × ⟨−2, 0, 2⟩ = ⟨4, 4, 4⟩ berpanjang 4√3, sehingga luas segitiganya 2√3 ≈ 3,464.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas permukaan lengkung; latihan dibatasi bangun bersisi lurus.</p>
   <h4>Keterkaitan</h4>
@@ -2555,7 +2555,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tebak fungsi pembangkitnya, lalu periksa gradiennya, kemudian bandingkan dengan medan yang diberikan, misalnya F = ⟨2x, 2y⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨2x, 2y⟩ dibangkitkan oleh f = x² + y² karena gradiennya sama. Latihan: cari pembangkit F = ⟨2x y, x²⟩. Kunci: f(x, y) = x² y + C (dengan C konstanta sebarang).</p>
+  <p>Contoh: F = ⟨2x, 2y⟩ dibangkitkan oleh f = x² + y² karena gradiennya sama. Latihan: periksa lalu cari pembangkit F = ⟨3x² + y, x − 2y⟩. Kunci: ∂P/∂y = 1 = ∂Q/∂x, sehingga F medan gradien dengan pembangkit f(x, y) = x³ + xy − y² + C.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat daerah terhubung sederhana; uji dibatasi pada daerah tanpa lubang.</p>
   <h4>Keterkaitan</h4>
@@ -2704,7 +2704,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa komponennya, lalu periksa tandanya, kemudian periksa daerah asalnya, misalnya tiga kesalahan utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menukar komponen medan ⟨y, x⟩ membuat arahnya terputar 90° pada sumbu koordinat. Latihan: sebutkan cara menghindari kesalahan daerah asal. Kunci: selalu periksa penyebut nol, argumen akar genap (≥ 0), dan argumen logaritma (> 0) pada setiap komponen P, Q, R sebelum menggambar.</p>
+  <p>Contoh: menukar komponen medan ⟨y, x⟩ membuat arahnya terputar 90° pada sumbu koordinat. Latihan: tentukan daerah asal medan F = ⟨ln(x), 1/(y − 2)⟩ agar tidak salah menggambar. Kunci: syarat logaritma memberi x > 0 dan syarat penyebut taknol memberi y ≠ 2, sehingga daerah asalnya {(x, y) | x > 0, y ≠ 2}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan pada operator turunan medan; daftarnya ada pada Buku 23.</p>
   <h4>Keterkaitan</h4>
@@ -2853,7 +2853,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan kerja pada dua lintasan berbeda, lalu tanyakan kesamaannya, kemudian hubungkan dengan potensial, misalnya medan gradien.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan gradien ⟨2x, 2y⟩ memberi kerja yang sama pada dua lintasan dengan ujung sama. Latihan: bandingkan kerja medan ⟨−y, x⟩ pada dua lintasan. Kunci: pada segmen lurus dari (0, 0) ke (1, 1) kerja ⟨−y, x⟩ bernilai 0, sedangkan sepanjang busur (1, 0) lalu (1, 1) bernilai 1; hasilnya bergantung lintasan sehingga bukan konservatif.</p>
+  <p>Contoh: medan gradien ⟨2x, 2y⟩ memberi kerja yang sama pada dua lintasan dengan ujung sama. Latihan: bandingkan kerja medan ⟨−y, x⟩ pada dua lintasan. Kunci: pada segmen lurus dari (0, 0) ke (1, 1) kerja ⟨−y, x⟩ bernilai 0, sedangkan sepanjang lintasan patah dari (0, 0) ke (1, 0) lalu ke (1, 1) bernilai 1; hasilnya bergantung lintasan sehingga bukan konservatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potensial pada medan dengan titik singular; bentuknya ada pada Buku 25 Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -2881,7 +2881,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali pertanyaannya, lalu cocokkan dengan bukunya, kemudian buka bab yang sesuai, misalnya empat pertanyaan berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pertanyaan penyebaran dijawab Buku 23, putaran di Buku 23, akumulasi di Buku 24, dan potensi di Buku 25. Latihan: tempatkan pertanyaan tentang fluks. Kunci: pertanyaan fluks medan vektor menembus permukaan dijawab pada Buku 25 (integral permukaan medan) dan Buku 28 (Teorema Gauss/Divergensi).</p>
+  <p>Contoh: pertanyaan penyebaran dijawab Buku 23, putaran di Buku 23, akumulasi di Buku 24, dan potensi di Buku 25. Latihan: tempatkan pertanyaan tentang fluks. Kunci: pertanyaan fluks medan vektor menembus permukaan dijawab pada lanjutan seri setelah Buku 25, khususnya Buku 27–28 (integral permukaan, Teorema Stokes, dan Teorema Gauss/Divergensi).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas isi rinci setiap buku lanjutan; peta hanya menyebut letaknya.</p>
   <h4>Keterkaitan</h4>
