@@ -1186,7 +1186,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung curl kedua pola, lalu bandingkan nilainya di titik yang sama, kemudian pilih yang lebih besar, misalnya titik (1, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada (1, 1), medan ⟨−y, x, 0⟩ bercurl 2 sedangkan medan ⟨x, y, 0⟩ bercurl 0. Latihan: bandingkan keduanya pada titik (2, 0). Kunci: pada (2, 0), medan ⟨−y, x, 0⟩ tetap bercurl ⟨0, 0, 2⟩ sedangkan ⟨x, y, 0⟩ bercurl ⟨0, 0, 0⟩.</p>
+  <p>Contoh: pada (1, 1), medan ⟨−y, x, 0⟩ bercurl ⟨0, 0, 2⟩ (dengan besar 2) sedangkan medan ⟨x, y, 0⟩ bercurl ⟨0, 0, 0⟩ (besar 0). Latihan: bandingkan keduanya pada titik (2, 0). Kunci: pada (2, 0), medan ⟨−y, x, 0⟩ tetap bercurl ⟨0, 0, 2⟩ sedangkan ⟨x, y, 0⟩ bercurl ⟨0, 0, 0⟩.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kombinasi kedua pola; bentuk gabungan diperiksa pada latihan Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -2229,7 +2229,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa operatornya, lalu tentukan jenis hasilnya, kemudian lengkapi komponen yang hilang, misalnya F = ⟨2z, 0, 0⟩.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl F = ⟨2z, 0, 0⟩ adalah ⟨0, 2, 0⟩, bukan 2. Latihan: lengkapi penulisan curl medan ⟨0, 3z, 0⟩. Kunci: curl ⟨0, 3z, 0⟩ = ⟨−3, 0, 0⟩ (ditulis lengkap sebagai vektor tiga komponen).</p>
+  <p>Contoh: untuk F = ⟨2z, 0, 0⟩, hasil curl F adalah ⟨0, 2, 0⟩, bukan 2. Latihan: lengkapi penulisan curl medan ⟨0, 3z, 0⟩. Kunci: curl ⟨0, 3z, 0⟩ = ⟨−3, 0, 0⟩ (ditulis lengkap sebagai vektor tiga komponen).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi curl pada ruang dua dimensi; bentuk bidang selalu ditulis dengan komponen z.</p>
   <h4>Keterkaitan</h4>
