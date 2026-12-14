@@ -56,6 +56,9 @@ EXCLUDED_MODEL_SUBSTRINGS = (
     "aqa",
     "tts",
     "audio",
+    "transcribe",
+    "omni",
+    "nano-banana",
     "robotics",
     "computer-use",
     "deep-research",
@@ -118,7 +121,6 @@ def collect_api_keys() -> list[tuple[str, str]]:
     if not keys:
         return []
 
-    # Rotasi deterministik setiap sesi/run GitHub Actions (+ attempt jika re-run)
     run_num = int(os.environ.get("GITHUB_RUN_NUMBER", "1") or 1)
     run_attempt = int(os.environ.get("GITHUB_RUN_ATTEMPT", "1") or 1)
     offset = ((run_num - 1) + (run_attempt - 1)) % len(keys)
@@ -254,60 +256,92 @@ def build_generation_config(model_id: str, use_thinking: bool) -> dict:
 def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> tuple[str, str, str]:
     """
     Coba model terbaik terlebih dahulu; jika key aktif terkena limit/403/404/503,
-    otomatis rotasi ke key berikutnya (01..54) sebelum turun ke model cadangan.
+    otomatis rotasi ke key berikutnya (01..54) dengan jeda cooldown TPM/RPM
+    sebelum turun ke model cadangan.
     """
     last_err = ""
-    for model_id in models:
-        api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
-        thinking_modes = (False,) if model_id in NO_THINKING_LEVEL_MODELS else (True, False)
-        model_not_found_count = 0
+    key_cooldown_until: dict[str, float] = {}
+    skip_models: set[str] = set()
 
-        for key_name, api_key in keys:
-            for use_thinking in thinking_modes:
-                gen_cfg = build_generation_config(model_id, use_thinking)
-                payload: dict = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
-                if gen_cfg:
-                    payload["generationConfig"] = gen_cfg
-                req = urllib.request.Request(
-                    f"{api_url}?key={api_key}",
-                    data=json.dumps(payload).encode("utf-8"),
-                    headers={"Content-Type": "application/json"},
-                    method="POST",
-                )
-                try:
-                    with urllib.request.urlopen(req, timeout=180) as resp:
-                        body = json.loads(resp.read().decode("utf-8"))
-                    candidates = body.get("candidates") or []
-                    if not candidates:
-                        last_err = f"{model_id}/{key_name}: respons kosong ({body})"
+    for pass_idx, pass_models in enumerate((models, MODEL_PRIORITY)):
+        if pass_idx == 1:
+            print("[INFO] Menunggu 25 detik agar kuota TPM/RPM per-menit pulih sebelum percobaan ulang...", file=sys.stderr)
+            time.sleep(25.0)
+            key_cooldown_until.clear()
+
+        for model_id in pass_models:
+            if model_id in skip_models:
+                continue
+            api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
+            thinking_modes = (False,) if model_id in NO_THINKING_LEVEL_MODELS else (True, False)
+            model_not_found_count = 0
+            model_zero_quota_count = 0
+
+            for key_name, api_key in keys:
+                now = time.time()
+                if now < key_cooldown_until.get(key_name, 0.0):
+                    continue
+
+                for use_thinking in thinking_modes:
+                    gen_cfg = build_generation_config(model_id, use_thinking)
+                    payload: dict = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+                    if gen_cfg:
+                        payload["generationConfig"] = gen_cfg
+                    req = urllib.request.Request(
+                        f"{api_url}?key={api_key}",
+                        data=json.dumps(payload).encode("utf-8"),
+                        headers={"Content-Type": "application/json"},
+                        method="POST",
+                    )
+                    try:
+                        with urllib.request.urlopen(req, timeout=180) as resp:
+                            body = json.loads(resp.read().decode("utf-8"))
+                        candidates = body.get("candidates") or []
+                        if not candidates:
+                            last_err = f"{model_id}/{key_name}: respons kosong ({body})"
+                            break
+                        parts = candidates[0].get("content", {}).get("parts", [])
+                        text = "\n".join(p.get("text", "") for p in parts if p.get("text"))
+                        return text.strip(), key_name, model_id
+                    except urllib.error.HTTPError as exc:
+                        err_body = exc.read().decode("utf-8", errors="replace")
+                        last_err = f"{model_id}/{key_name} HTTP {exc.code}: {err_body[:300]}"
+                        if exc.code == 400 and use_thinking and "thinking" in err_body.lower():
+                            continue
+                        if exc.code == 404:
+                            model_not_found_count += 1
+                        elif exc.code == 429:
+                            if "limit: 0" in err_body or '"quotaValue": "0"' in err_body:
+                                model_zero_quota_count += 1
+                            else:
+                                m_delay = re.search(r'"retryDelay"\s*:\s*"(\d+)s"', err_body)
+                                delay_sec = min(float(m_delay.group(1)) if m_delay else 15.0, 25.0)
+                                key_cooldown_until[key_name] = time.time() + delay_sec
+                            time.sleep(0.5)
+                        elif exc.code == 503:
+                            time.sleep(1.0)
                         break
-                    parts = candidates[0].get("content", {}).get("parts", [])
-                    text = "\n".join(p.get("text", "") for p in parts if p.get("text"))
-                    return text.strip(), key_name, model_id
-                except urllib.error.HTTPError as exc:
-                    err_body = exc.read().decode("utf-8", errors="replace")
-                    last_err = f"{model_id}/{key_name} HTTP {exc.code}: {err_body[:300]}"
-                    if exc.code == 400 and use_thinking and "thinking" in err_body.lower():
-                        continue
-                    if exc.code == 404:
-                        model_not_found_count += 1
-                    if exc.code in (429, 503):
-                        time.sleep(0.3)
-                    break
-                except Exception as exc:
-                    last_err = f"{model_id}/{key_name}: {exc}"
+                    except Exception as exc:
+                        last_err = f"{model_id}/{key_name}: {exc}"
+                        break
+
+                if model_not_found_count >= 3:
+                    print(
+                        f"[INFO] Model {model_id} tidak tersedia (404 pada 3 key), beralih ke model berikutnya.",
+                        file=sys.stderr,
+                    )
+                    skip_models.add(model_id)
                     break
 
-            # Jika 3 key berturut-turut mengembalikan 404 (model belum rilis / tidak tersedia di endpoint),
-            # langsung lanjut ke model terbaik berikutnya tanpa menghabiskan 54 key.
-            if model_not_found_count >= 3:
-                print(
-                    f"[INFO] Model {model_id} tidak tersedia (404 pada 3 key), beralih ke model berikutnya.",
-                    file=sys.stderr,
-                )
-                break
+                if model_zero_quota_count >= 3:
+                    print(
+                        f"[INFO] Model {model_id} memiliki kuota 0 (limit: 0 pada 3 key), beralih ke model berikutnya.",
+                        file=sys.stderr,
+                    )
+                    skip_models.add(model_id)
+                    break
 
-        print(f"[PERINGATAN] Semua API key gagal untuk model {model_id}. Terakhir: {last_err}", file=sys.stderr)
+            print(f"[PERINGATAN] Semua API key gagal untuk model {model_id}. Terakhir: {last_err}", file=sys.stderr)
     raise RuntimeError(f"Semua model ({', '.join(models)}) dan semua API key gagal. Terakhir: {last_err}")
 
 
@@ -375,7 +409,8 @@ def main() -> int:
             audit_failed = True
             audit_py_out = "ERROR: audit_blueprint.py tidak menghasilkan laporan."
         full_text = Path(target).read_text(encoding="utf-8", errors="replace")
-        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 400.000 karakter dan terpotong.]" if len(full_text) > 400000 else ""
+        diff_note = f"\n[Catatan: diff dipangkas ke 8.000 karakter dari {len(diff_out)} karakter untuk menghemat kuota TPM; isi lengkap tersedia di Bagian 4.]" if len(diff_out) > 8000 else ""
+        trunc_note = f"\n[PERINGATAN: Berkas berukuran {len(full_text)} karakter, melebihi batas 280.000 karakter dan terpotong.]" if len(full_text) > 280000 else ""
         prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** untuk repositori `Pustaka-Media/Stepping-Stone`.
 Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objektif dan ketat.
 
@@ -392,12 +427,12 @@ Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objekt
 
 ### 3. Perubahan Terbaru (`git diff`)
 ```diff
-{diff_out[:100000]}
-```
+{diff_out[:8000]}
+```{diff_note}
 
 ### 4. Isi Lengkap Berkas Target
 ```markdown
-{full_text[:400000]}
+{full_text[:280000]}
 ```{trunc_note}
 
 ### Tugas Audit Wajib (Tiga Lensa + Kepatuhan Panduan)
