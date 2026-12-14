@@ -246,7 +246,7 @@
   <h4>Poin bahasan</h4><p>Dengan aturan maksimal 3 pengulangan M, angka Romawi standar terbesar adalah MMMCMXCIX = 3.999; untuk bilangan &ge; 4.000, bangsa Romawi menambahkan garis horizontal di atas simbol (vinculum) yang mengalikan nilainya dengan 1.000.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas standar = 3.999 (MMMCMXCIX); dengan vinculum: V&#773; = 5.000, X&#773; = 10.000, M&#773; = 1.000.000.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penulisan &ge; 4.000 dengan vinculum: (1) Bagi bilangan atas bagian ribuan (N // 1.000) dan sisa (&lt; 1.000); (2) Tulis bagian ribuan dalam Romawi lalu beri garis atas; (3) Sambung dengan sisa di kanan tanpa garis atas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 5.420 = V&#773;CDXX (5 &times; 1.000 + 420); 12.000 = X&#773;II&#773;. Latihan: Tentukan nilai dari IV&#773;CCL dan X&#773;V&#773;CM, serta jelaskan mengapa 4.000 tidak ditulis MMMM dalam standar modern.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 5.420 = V&#773;CDXX (5 &times; 1.000 + 420); 12.000 = X&#773;I&#773;I&#773;. Latihan: Tentukan nilai dari I&#773;V&#773;CCL dan X&#773;V&#773;CM, serta jelaskan mengapa 4.000 tidak ditulis MMMM dalam standar modern.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada batas 3.999 dan pengenalan vinculum; sistem penulisan bilangan raksasa modern dibahas di Buku 07.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan batas atas penulisan Romawi setelah 4.A–4.B dan menyiapkan teknik algoritma greedy di 4.D. Rujukan: Chrisomalis, Numerical Notation (Cambridge University Press, 2010), Bab 4.</p>
   </details>
