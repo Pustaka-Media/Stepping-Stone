@@ -1,2691 +1,2616 @@
 <h1>Perkalian dan Pembagian Pecahan</h1>
-
 <h2>Daftar Bab Buku 17</h2>
-
-<p><strong>Batas Cakupan:</strong> Buku <em>Perkalian dan Pembagian Pecahan</em> membahas secara sistematis operasi perkalian dan pembagian pada himpunan bilangan pecahan positif, bilangan cacah positif, serta pecahan campuran, mulai dari landasan makna penjumlahan berulang dan model luas hingga prosedur penyederhanaan silang, kebalikan (resiprokal), perkalian sebagai penskalaan (<em>scaling</em>), pembagian pengukuran dan partitif, taksiran, soal cerita bertingkat, diagnosis kesalahan lazim, serta proyek terapan dapur dan pertukangan. Buku-buku lain dalam rumpun 04. Pecahan—yaitu Buku 14 (<em>Pecahan sebagai Bagian dari Keseluruhan</em>), Buku 15 (<em>Pecahan Senilai dan Penyederhanaan</em>), dan Buku 16 (<em>Penjumlahan dan Pengurangan Pecahan</em>)—menangani konsep dasar, penyetaraan, serta penjumlahan-pengurangan pecahan dan hanya dirujuk sebagai prasyarat. Topik pecahan desimal, persen, dan bilangan rasional bertanda negatif diserahkan kepada rumpun berikutnya.</p>
-
+<p><strong>Batas Cakupan:</strong> Blueprint ini merinci 18 bab (92 subbab) untuk buku <em>Perkalian dan Pembagian Pecahan</em> pada Bidang 01. Matematika, Cabang 02. Aritmatika, Rumpun 04. Pecahan. Cakupan meliputi perkalian pecahan dengan bilangan bulat (penjumlahan berulang, operator bagian, dan garis bilangan), perkalian dua pecahan, model luas persegi panjang, penyederhanaan silang, perkalian pecahan campuran beserta model luas 4 bagian, arti pembagian pecahan (makna pengukuran dan partitif, serta penyebut sama), konsep kebalikan (invers perkalian), pembuktian dan prosedur pembagian pecahan ('balik lalu kali') serta pecahan kompleks sederhana, pembagian bilangan bulat dan pecahan secara asimetris, pembagian pecahan campuran beserta tafsir sisa fisik, penskalaan resep dan takaran dapur, taksiran ukuran hasil perkalian dan pembagian, soal cerita perkalian dan pembagian satu hingga dua langkah, diagnosis enam kesalahan lazim, proyek dapur terpadu, serta evaluasi akhir dan jembatan menuju desimal/persen dan rasio. TIDAK mengulang definisi dasar pecahan (Buku 14), penyederhanaan FPB/KPK berdiri sendiri (Buku 15), penjumlahan-pengurangan pecahan (Buku 16), maupun algoritma desimal, persen, dan rasio formal (Rumpun 05–06).</p>
+<h2>Daftar Pustaka Utama</h2>
+<ul><li>Beckmann, S. (2018). <em>Mathematics for Elementary Teachers with Activities</em> (Ed. 5). Pearson.</li><li>Hobri, Susanto, Kristiana, A. I., Fatahillah, A., Waluyo, E., Alfarisi, R., Budi, H. S., &amp; Helmi, M. I. (2022). <em>Matematika untuk SD/MI Kelas IV</em>. Pusat Perbukuan, Kemendikbudristek RI.</li><li>Ma, L. (2010). <em>Knowing and Teaching Elementary Mathematics: Teachers' Understanding of Fundamental Mathematics in China and the United States</em> (Anniversary Ed.). Routledge.</li><li>Marecek, L., Anthony-Smith, M., &amp; Honeycutt Mathis, A. (2020). <em>Prealgebra 2e</em>. OpenStax.</li><li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2024). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (Ed. 11, Global Ed.). Pearson.</li><li>Wu, H.-H. (2011). <em>Understanding Numbers in Elementary School Mathematics</em>. American Mathematical Society (AMS).</li></ul>
 <details>
-<summary><h2>Bab 1: Makna Perkalian Pecahan dengan Bilangan Bulat Positif</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membangun fondasi perkalian pecahan yang paling dekat dengan pengalaman bilangan cacah, yakni menggandakan satu pecahan sebanyak bilangan bulat positif, memvisualisasikannya pada garis bilangan, memahami makna bagian dari kumpulan benda utuh, serta mengonversi hasil pecahan tak wajar ke pecahan campuran.</p>
+<summary><h2>Bab 1: Perkalian pecahan dengan bilangan bulat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membangun makna perkalian bilangan bulat dengan pecahan n × (a/b) sebagai penjumlahan berulang sekaligus pengambilan bagian (a/b) × n, lengkap dengan penyederhanaan hasil ke pecahan sejati atau bilangan campuran. Pembahasan dibatasi pada faktor bilangan cacah positif (n ≥ 1) dan kasus batas n = 0; perkalian dua pecahan umum ditunda ke Bab 2.</p>
 
   <details>
-  <summary><h3>A. Perkalian Bilangan Bulat dengan Pecahan Satuan sebagai Penjumlahan Berulang</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan perkalian bilangan cacah dengan penjumlahan berulang pecahan satuan 1/b.</p>
+  <summary><h3>A. Penjumlahan Berulang n Salinan Pecahan Unit dan Pecahan Biasa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan n × (a/b) sebagai penjumlahan n buah salinan a/b tanpa mengubah ukuran penyebut.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan hasil kali n × (1/b) sebagai penjumlahan berulang pecahan satuan 1/b sebanyak n suku dan menuliskannya sebagai n/b.</p>
+  <p>Siswa mampu menafsirkan dan menghitung n × (a/b) menggunakan penjumlahan berulang serta menggambarkannya pada pita pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penafsiran n sebagai banyaknya salinan (grup) dan 1/b sebagai ukuran tiap salinan.</li>
-    <li>Representasi model batang pecahan untuk n salinan 1/b.</li>
-    <li>Penulisan bentuk ringkas n × (1/b) = n/b tanpa mengubah penyebut b.</li>
+    <li>Makna n kelompok masing-masing berukuran a/b</li>
+    <li>Mengapa penyebut b tetap saat menjumlahkan berulang</li>
+    <li>Representasi pita pecahan untuk n × (1/b) dan n × (a/b)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pecahan satuan adalah pecahan berbentuk 1/b dengan b bilangan asli lebih dari nol. Perkalian n × (1/b) berarti menjumlahkan 1/b sebanyak n kali. Sumber: Beckmann, S. (2018), Mathematics for Elementary Teachers with Activities (5th ed.), Pearson, Ch. 5 (§5.1); CCSSI (2010), Standar 4.NF.B.4a.</p>
+  <p>Untuk bilangan asli n dan pecahan a/b (b ≠ 0), n × (a/b) = a/b + a/b + ... + a/b (sebanyak n suku), dengan penyebut b menyatakan ukuran satu bagian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Tulis 1/b sebanyak n suku yang dijumlahkan; (2) Jumlahkan seluruh pembilang 1 + 1 + ... + 1 = n sementara penyebut b tetap; (3) Tulis hasil akhir n/b. Secara aljabar, n × (1/b) = n/b.</p>
+  <p>1. Tulis pecahan a/b sebanyak n kali sebagai penjumlahan berulang. 2. Jumlahkan seluruh pembilang: n × a. 3. Pertahankan penyebut b sehingga hasilnya (n × a)/b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5 × (1/8) = 1/8 + 1/8 + 1/8 + 1/8 + 1/8 = 5/8. Latihan: Nyatakan 7 × (1/10) dalam penjumlahan berulang dan bentuk pecahan tunggal. Kunci: 1/10 + 1/10 + 1/10 + 1/10 + 1/10 + 1/10 + 1/10 = 7/10.</p>
+  <p>Contoh: 4 × (2/9) = 2/9 + 2/9 + 2/9 + 2/9 = 8/9. Latihan: Hitung 5 × (1/6) dengan penjumlahan berulang. Kunci: 5/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas perkalian bilangan bulat positif n ≥ 1 dengan pecahan satuan 1/b. Pecahan bukan satuan a/b (a &gt; 1) dibahas pada Subbab 1.B.</p>
+  <p>Khusus n bilangan cacah dan penyebut tetap tanpa penyederhanaan FPB maupun konversi ke bilangan campuran (dibahas pada Subbab 1C–1D).</p>
   <h4>Keterkaitan</h4>
-  <p>Bertumpu pada konsep pecahan satuan di Buku 14 dan penjumlahan berpenyebut sama di Buku 16; menjadi dasar langsung bagi Subbab 1.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan pembilang sekaligus penyebut dengan n, misalnya menulis 5 × (1/8) = 5/40, padahal n hanya menyatakan banyaknya salinan seperdelapan.</p>
+  <p>Melanjutkan makna iterasi pecahan unit Buku 14 dan mendasari aturan perkalian pembilang Subbab 1B. Ref.: Wu (2011) Bab 17.1; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>B. Melompat pada Garis Bilangan untuk Kelipatan Pecahan Bukan Satuan</h3></summary>
-  <p><strong>Catatan:</strong> Memperluas perkalian berulang ke pecahan bukan satuan a/b menggunakan lompatan seragam pada garis bilangan.</p>
+  <summary><h3>B. Aturan Mengalikan Pembilang dengan Bilangan Bulat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan rumus ringkas n × (a/b) = (n × a)/b dan membandingkannya dengan penjumlahan berulang.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan n × (a/b) sebagai n lompatan berjarak a/b pada garis bilangan dan menghitung hasil kalinya secara tepat.</p>
+  <p>Siswa mampu menghitung hasil kali n × (a/b) secara langsung dengan mengalikan bilangan bulat n ke pembilang a.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemetaan setiap lompatan sepanjang a/b pada skala interval 1/b.</li>
-    <li>Pembacaan posisi titik akhir setelah n lompatan dari titik nol.</li>
-    <li>Hubungan antara n × (a/b) dan (n × a) salinan pecahan satuan 1/b.</li>
+    <li>Derivasi n × (a/b) = n × (a × 1/b) = (n × a)/b</li>
+    <li>Kasus batas n = 0 yang menghasilkan 0/b = 0</li>
+    <li>Larangan mengalikan penyebut b dengan n</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pecahan a/b (a ≥ 1, b &gt; 0) dan bilangan asli n, n × (a/b) menyatakan posisi pada garis bilangan setelah bergerak n langkah ke kanan masing-masing sejauh a/b dari 0. Sumber: Wu, H. (2011), Understanding Numbers in Elementary School Mathematics, AMS, §12.1 (hlm. 263); Van de Walle dkk. (2020), Elementary and Middle School Mathematics (10th ed.), Pearson, Ch. 15.</p>
+  <p>Dengan b ≠ 0 dan n bilangan cacah, n × (a/b) = (n × a)/b; khusus n = 0 berlaku 0 × (a/b) = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur garis bilangan: (1) Bagi setiap interval satuan [0, 1], [1, 2], dst. menjadi b bagian sama panjang; (2) Mulai dari 0, buat n busur lompatan yang masing-masing menempuh a sub-interval (jarak a/b); (3) Baca koordinat titik henti sebagai (n × a)/b.</p>
+  <p>1. Kalikan bilangan bulat n dengan pembilang a. 2. Tulis hasil kali n × a sebagai pembilang baru di atas penyebut b. 3. Pastikan penyebut b tidak ikut dikalikan n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 4 × (2/5) pada garis bilangan berinterval 1/5 melompat ke 2/5, 4/5, 6/5, lalu berhenti di 8/5 = 1 3/5. Latihan: Tentukan titik henti 3 × (3/4) pada garis bilangan berinterval 1/4. Kunci: melompat ke 3/4, 6/4, berhenti di 9/4 = 2 1/4.</p>
+  <p>Contoh: 7 × (3/10) = (7 × 3)/10 = 21/10. Latihan: Hitung 6 × (4/11) tanpa menyederhanakan. Kunci: 24/11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada lompatan ke kanan untuk bilangan positif; arah berlawanan untuk bilangan negatif tidak dibahas.</p>
+  <p>Belum menyertakan penyederhanaan faktor persekutuan atau penulisan bilangan campuran (dibahas pada Subbab 1C–1D).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 1.A dengan mengganti ukuran lompatan 1/b menjadi a/b; menyiapkan penurunan rumus aljabar pada Subbab 1.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung panjang lompatan hanya pada titik bilangan bulat atau melompat sebanyak b kali alih-alih n kali.</p>
+  <p>Merangkum pola penjumlahan berulang Subbab 1A dan menjadi dasar penyederhanaan Subbab 1C. Ref.: Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Rumus Umum n × (a/b) = (n × a)/b dan Penyederhanaan Hasil</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan aturan aljabar perkalian bilangan bulat dengan pecahan biasa dan menyederhanakan hasilnya.</p>
+  <summary><h3>C. Menyederhanakan Hasil dan Mengubah ke Bilangan Campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyederhanakan hasil (n × a)/b melalui FPB serta mengubah pecahan tak sejati menjadi bilangan campuran.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung n × (a/b) = (n × a)/b dan menyederhanakan hasilnya menggunakan FPB pembilang dan penyebut.</p>
+  <p>Siswa mampu menyajikan hasil perkalian n × (a/b) dalam bentuk paling sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penurunan n × (a/b) = n × (a × 1/b) = (n × a) × (1/b) = (n × a)/b.</li>
-    <li>Penyederhanaan hasil akhir dengan membagi FPB(n × a, b).</li>
-    <li>Pengecekan kasus khusus saat n merupakan kelipatan dari penyebut b.</li>
+    <li>Menyederhanakan (n × a)/b dengan membagi pembilang dan penyebut oleh FPB</li>
+    <li>Mengubah hasil tak sejati (n × a &gt; b) menjadi bilangan campuran</li>
+    <li>Membandingkan penyederhanaan sebelum dan sesudah mengalikan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap bilangan asli n dan pecahan a/b (b ≠ 0), hasil kali didefinisikan sebagai n × (a/b) = (n × a)/b. Sumber: Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, OpenStax, §4.2; CCSSI (2010), 4.NF.B.4b.</p>
+  <p>Jika FPB(n × a, b) = d &gt; 1, maka (n × a)/b = ((n × a) ÷ d)/(b ÷ d); bila pembilang ≥ penyebut, bagi dengan sisa untuk memperoleh bilangan campuran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Tulis bilangan bulat n sebagai n/1 bila perlu kejelasan; (2) Kalikan pembilang dengan n menjadi n × a; (3) Pertahankan penyebut b; (4) Sederhanakan (n × a)/b dengan FPB kedua bilangan.</p>
+  <p>1. Hitung (n × a)/b. 2. Tentukan FPB(n × a, b) dan bagi pembilang serta penyebut oleh FPB tersebut. 3. Jika hasilnya tak sejati, ubah ke bentuk bilangan campuran q r/b'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 6 × (5/12) = (6 × 5)/12 = 30/12. FPB(30, 12) = 6, sehingga 30/12 = 5/2 = 2 1/2. Latihan: Hitung dan sederhanakan 8 × (3/10). Kunci: 24/10 = 12/5 = 2 2/5.</p>
+  <p>Contoh: 6 × (3/8) = 18/8 = (18 ÷ 2)/(8 ÷ 2) = 9/4 = 2 1/4. Latihan: Hitung dan sederhanakan 8 × (5/12). Kunci: 40/12 = 10/3 = 3 1/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Belum membahas teknik pencoretan silang sebelum mengalikan; teknik itu dijadwalkan khusus pada Bab 4.</p>
+  <p>Penyederhanaan silang sistematis sebelum mengalikan dibahas mendalam pada Bab 4; konversi dasar bilangan campuran mengikuti Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengabstraksi pola lompatan dari Subbab 1.B ke dalam bentuk simbolik; terhubung ke penerapan bagian dari kumpulan utuh pada Subbab 1.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menyederhanakan hasil atau salah menentukan FPB sehingga hasil tidak dalam bentuk paling sederhana.</p>
+  <p>Menggabungkan aturan Subbab 1B dengan teknik penyederhanaan FPB Buku 15. Ref.: Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pecahan sebagai Operator: Menghitung (a/b) dari Sejumlah Benda Utuh</h3></summary>
-  <p><strong>Catatan:</strong> Memahami makna frasa 'bagian dari sejumlah benda utuh' sebagai operasi perkalian (a/b) × n.</p>
+  <summary><h3>D. Pecahan sebagai Operator Pengambil Bagian dari Bilangan Bulat</h3></summary>
+
+  <p><strong>Catatan:</strong> Memaknai (a/b) × n sebagai mengambil a/b bagian dari himpunan atau besaran n, bukan sekadar n salinan a/b.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mempartisi n benda utuh menjadi b kelompok sama banyak dan mengambil a kelompok untuk menghitung (a/b) × n.</p>
+  <p>Siswa mampu menghitung (a/b) × n melalui partisi n ke dalam b kelompok sama besar lalu mengambil a kelompok.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Makna pecahan a/b sebagai operator pemartisi (bagi b, lalu kali a).</li>
-    <li>Visualisasi himpunan koin atau blok yang dibagi merata ke dalam b wadah.</li>
-    <li>Perhitungan kasus saat n habis dibagi b maupun saat n tidak habis dibagi b.</li>
+    <li>Perbedaan makna 3 × (1/4) vs (1/4) × 3 secara konseptual</li>
+    <li>Model himpunan diskrit saat b membagi habis n</li>
+    <li>Sifat komutatif n × (a/b) = (a/b) × n</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menghitung a/b dari kuantitas utuh n berarti membagi n menjadi b bagian sama besar (n ÷ b) lalu mengambil a bagian tersebut, yakni a × (n ÷ b) = (a × n)/b. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §5.1.</p>
+  <p>Untuk b ≠ 0, (a/b) × n bermakna mempartisi n menjadi b bagian sama besar (masing-masing n/b) dan mengambil a bagian darinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur operator himpunan: (1) Jika b membagi habis n, hitung lebih dulu q = n ÷ b (ukuran 1 bagian), lalu kalikan q × a; (2) Jika b tidak membagi habis n, kalikan lebih dulu a × n lalu bagi hasilnya dengan b.</p>
+  <p>1. Bagi bilangan n oleh penyebut b untuk memperoleh nilai 1/b bagian (jika habis dibagi, n ÷ b). 2. Kalikan nilai satu bagian itu dengan pembilang a. 3. Jika b tidak membagi habis n, hitung (a × n)/b lalu ubah ke bilangan campuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 3/4 dari 20 butir kelereng. Bagi 20 ÷ 4 = 5 per kelompok, ambil 3 kelompok → 3 × 5 = 15 butir. Untuk 2/3 dari 10 meter pita: (2 × 10)/3 = 20/3 = 6 2/3 meter. Latihan: Hitung 5/6 dari 42 buku. Kunci: (42 ÷ 6) × 5 = 7 × 5 = 35 buku.</p>
+  <p>Contoh: (3/5) × 20 = 3 × (20 ÷ 5) = 3 × 4 = 12; sedangkan (3/5) × 7 = 21/5 = 4 1/5. Latihan: Hitung (5/8) × 32 dan (2/3) × 5. Kunci: 20 dan 10/3 (3 1/3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada kumpulan diskrit atau panjang tunggal; belum mencakup pengambilan bagian dari pecahan lain (Bab 2).</p>
+  <p>Hanya membahas perkalian pecahan dengan bilangan bulat positif; belum masuk perkalian pecahan dengan pecahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan makna bagian dari himpunan (Buku 14) dengan perkalian pecahan; bersiap membuktikan sifat komutatif di Subbab 1.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi n dengan pembilang a dan mengalikan dengan penyebut b (terbalik), misalnya 3/4 dari 20 dihitung (20 ÷ 3) × 4.</p>
+  <p>Memperluas konsep pecahan himpunan Buku 14 dan menghubungkannya dengan sifat komutatif perkalian. Ref.: Beckmann (2018) Bab 5.1; Wu (2011) Bab 17.1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Kesetaraan n × (a/b) dan (a/b) × n melalui Sifat Komutatif</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa 3 salinan dari 1/4 sama nilainya dengan 1/4 dari 3 satuan utuh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan secara visual dan numerik mengapa n × (a/b) = (a/b) × n menghasilkan nilai yang identik meski tafsir konteksnya berbeda.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbandingan gambar 3 potong 1/4 kue vs 1/4 bagian dari 3 kue utuh.</li>
-    <li>Verifikasi aljabar kesamaan hasil kali (n × a)/b = (a × n)/b.</li>
-    <li>Pemilihan tafsir yang paling sesuai menurut konteks soal.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sifat komutatif perkalian menjamin bahwa untuk setiap bilangan asli n dan pecahan a/b berlaku n × (a/b) = (a/b) × n = (n × a)/b. Sumber: Beckmann, S. (2018), §5.1; Wu, H. (2011), §12.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi: (1) Hitung sisi kiri n × (a/b) sebagai penjumlahan berulang a/b sebanyak n kali; (2) Hitung sisi kanan (a/b) × n sebagai membagi total n menjadi b kelompok lalu mengambil a kelompok; (3) Tunjukkan kedua hasil bernilai sama pada garis bilangan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 4 × (2/3) = 2/3 + 2/3 + 2/3 + 2/3 = 8/3. Sementara 2/3 dari 4 liter air = 2 × (4 ÷ 3) = 2 × 4/3 = 8/3 liter. Latihan: Buktikan dengan perhitungan bahwa 5 × (3/8) = (3/8) × 5. Kunci: kedua sisi menghasilkan 15/8 = 1 7/8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sifat komutatif hanya ditunjukkan untuk satu bilangan bulat positif dan satu pecahan; kasus dua pecahan dibahas pada Bab 2.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan sudut pandang Subbab 1.B (salinan pecahan) dan Subbab 1.D (bagian dari utuh); melandasi konversi hasil di Subbab 1.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap 3 × (1/4) dan (1/4) × 3 memiliki arti situasi yang sama, padahal nilainya saja yang sama sedangkan konteks pembagiannya berbeda.</p>
-  </details>
+  <summary><h3>E. Representasi Garis Bilangan untuk Perkalian Pecahan dan Bilangan Bulat</h3></summary>
 
-  <details>
-  <summary><h3>F. Menafsirkan Hasil Pecahan Tak Wajar ke Bentuk Pecahan Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah hasil perkalian n × (a/b) yang lebih besar dari 1 menjadi pecahan campuran yang bermakna kontekstual.</p>
+  <p><strong>Catatan:</strong> Memvisualisasikan n × (a/b) sebagai n lompatan dan (a/b) × n sebagai penskalaan ruas [0, n].</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah hasil kali tak wajar (n × a)/b menjadi pecahan campuran q r/b serta menafsirkan bagian bulat dan sisanya dalam satuan soal.</p>
+  <p>Siswa mampu menempatkan hasil n × (a/b) dan (a/b) × n secara akurat pada garis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Identifikasi hasil kali tak wajar saat (n × a) ≥ b.</li>
-    <li>Pembagian bersisa (n × a) ÷ b = q sisa r untuk membentuk q r/b.</li>
-    <li>Penyederhanaan pecahan sisa r/b dan penafsiran satuan utuh.</li>
+    <li>Lompatan berulang n kali sejauh a/b dari titik 0</li>
+    <li>Penskalaan segmen [0, n] menjadi b bagian sama panjang lalu memilih titik ke-a</li>
+    <li>Mengapa hasil (a/b) × n berada di kiri n saat a &lt; b</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pecahan tak wajar p/b (p ≥ b) dapat ditulis unik sebagai pecahan campuran q r/b dengan p = q × b + r dan 0 ≤ r serta r kurang dari b. Sumber: Marecek dkk. (2020), Prealgebra 2e, §4.1 &amp; §4.2; CCSSI (2010), 4.NF.B.4c.</p>
+  <p>Pada garis bilangan, n × (a/b) adalah titik akhir setelah n langkah berukuran a/b ke kanan dari 0, yang berimpit dengan posisi a/b dari ruas [0, n].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Hitung pembilang baru p = n × a; (2) Jika p ≥ b, bagi p dengan b untuk mendapat hasil bagi bulat q dan sisa r; (3) Tulis hasil q r/b; jika r = 0 hasil berupa bilangan bulat q; (4) Sederhanakan r/b jika FPB(r, b) &gt; 1.</p>
+  <p>1. Bagi setiap interval satuan pada garis bilangan menjadi b ruas sama panjang. 2. Lakukan n lompatan masing-masing sepanjang a ruas kecil mulai dari 0. 3. Baca koordinat titik henti sebagai (n × a)/b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 7 × (3/4) = 21/4. Karena 21 = 5 × 4 + 1, hasilnya 5 1/4 kg. Untuk 9 × (4/6) = 36/6 = 6 (habis terbagi). Latihan: Seorang penjahit butuh 5 potong pita masing-masing 5/8 m. Berapa meter total pita dalam pecahan campuran? Kunci: 25/8 = 3 1/8 m.</p>
+  <p>Contoh: Untuk 4 × (2/3), buat skala pertigaan lalu lompat 4 kali masing-masing 2 ruas hingga berhenti di 8/3 = 2 2/3. Latihan: Tentukan titik henti 5 × (3/4) pada garis bilangan. Kunci: 15/4 = 3 3/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk konversi hasil akhir perkalian bilangan bulat dengan pecahan; operasi antarpecahan campuran dibahas di Bab 5.</p>
+  <p>Terbatas pada bilangan non-negatif; perkalian dengan pecahan negatif bukan cakupan Buku 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian Bab 1 sekaligus menyiapkan pecahan campuran untuk model luas dan perkalian pecahan pada Bab 2–5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis sisa pembagian sebagai pembilang baru tanpa mempertahankan penyebut asli atau lupa menyederhanakan r/b.</p>
+  <p>Memperdalam garis bilangan pecahan Buku 14 dan mengantar interpretasi penskalaan Bab 2D serta Bab 12. Ref.: Wu (2011) Bab 17.1; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Makna dan Prosedur Perkalian Pecahan dengan Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa mengalikan dua pecahan berarti mengambil sebagian dari sebagian, membuktikan rumus (a/b) × (c/d) = (ac)/(bd) melalui partisi lipat pada pita, membandingkan logika perkalian vs penjumlahan, dan memperluasnya ke tiga pecahan.</p>
+<summary><h2>Bab 2: Perkalian pecahan dengan pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan makna dan algoritma perkalian dua pecahan (a/b) × (c/d) sebagai 'a/b bagian dari c/d', membuktikan rumus (a × c)/(b × d) melalui partisi bertingkat dan sifat penskalaan, serta melatih penyederhanaan hasil.</p>
 
   <details>
-  <summary><h3>A. Memahami Arti 'Sebagian dari Sebagian' dengan Model Pita</h3></summary>
-  <p><strong>Catatan:</strong> Memaknai operasi (a/b) × (c/d) sebagai mengambil a/b bagian dari sebuah potongan awal berukuran c/d.</p>
+  <summary><h3>A. Makna 'Bagian dari Bagian' pada Perkalian Dua Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami (a/b) × (c/d) sebagai mengambil pecahan a/b dari kuantitas c/d menggunakan lipatan kertas atau pita.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menggambarkan dan menentukan hasil kali dua pecahan satuan atau pecahan biasa menggunakan lipatan atau partisi batang pita.</p>
+  <p>Siswa mampu menjelaskan secara lisan dan visual mengapa (1/2) × (1/3) = 1/6 melalui partisi ganda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembedaan peran faktor kedua c/d (kuantitas awal) dan faktor pertama a/b (proporsi yang diambil).</li>
-    <li>Sub-partisi setiap bagian 1/d menjadi b sub-bagian sama besar sehingga satu satuan utuh terbagi menjadi b × d bagian.</li>
-    <li>Penghitungan sub-bagian yang terarsir ganda.</li>
+    <li>Arti kata 'dari' dalam operasi perkalian pecahan</li>
+    <li>Membagi satu bagian 1/d menjadi b sub-bagian sama besar</li>
+    <li>Mengapa ukuran satu bagian mengecil menjadi 1/(b × d)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian pecahan (a/b) × (c/d) menyatakan ukuran bagian yang diperoleh ketika kuantitas c/d dipartisi menjadi b bagian sama besar lalu diambil a bagian di antaranya. Sumber: Beckmann, S. (2018), §5.1; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Untuk b ≠ 0 dan d ≠ 0, (1/b) × (1/d) berarti 1 bagian dari 1/d dipartisi lagi menjadi b bagian sama besar sehingga 1 satuan utuh terbagi menjadi b × d bagian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur model pita: (1) Gambar 1 pita utuh, bagi menjadi d bagian sama panjang, arsir c bagian (mewakili c/d); (2) Bagi masing-masing dari d bagian itu menjadi b sub-bagian sehingga seluruh pita memiliki b × d sub-bagian; (3) Pada wilayah c/d (terdiri dari c × b sub-bagian), ambil a dari setiap b sub-bagian atau arsir a/b dari c kolom → total terarsir ganda a × c sub-bagian dari b × d total.</p>
+  <p>1. Gambarkan atau lipat pita untuk menunjukkan pecahan kedua c/d. 2. Partisi bagian c/d tersebut menjadi b kelompok sama besar. 3. Ambil a kelompok sebagai hasil akhir terhadap keseluruhan awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 1/2 dari 3/4 dengan model pita. Pita dibagi 4 bagian, arsir 3 bagian. Bagi tiap perempat menjadi 2 sub-bagian (total 8 bagian per pita). Setengah dari 3/4 = 3/8. Latihan: Gunakan model pita untuk menentukan 1/3 × 3/5. Kunci: 1/3 dari 3 potongan seperlima tepat 1/5 (atau 3/15 = 1/5).</p>
+  <p>Contoh: Untuk (1/2) × (3/4), bagi daerah 3/4 menjadi 2 bagian sama besar (setara membagi tiap 1/4 menjadi 2 bagian perdelapanan), lalu ambil 1 bagian = 3/8. Latihan: Tentukan (1/3) × (3/5) secara visual. Kunci: 3/15 = 1/5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada model 1 dimensi (pita/batang) untuk pecahan kurang dari 1; model luas 2 dimensi dibahas di Bab 3.</p>
+  <p>Fokus pada pecahan sejati positif; model persegi panjang umum dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Meneruskan konsep operator dari Subbab 1.D ketika sasaran operasinya bukan lagi bilangan bulat melainkan pecahan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil a/b dari 1 pita utuh alih-alih a/b dari wilayah c/d yang sudah diarsir.</p>
+  <p>Melanjutkan operator pecahan Subbab 1D menuju perkalian dua pecahan umum. Ref.: Beckmann (2018) Bab 5.2; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>B. Penurunan Rumus (a/b) × (c/d) = (a × c)/(b × d)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan aturan baku perkalian pembilang kali pembilang dan penyebut kali penyebut secara deduktif.</p>
+  <summary><h3>B. Rumus Perkalian Pembilang Kali Pembilang dan Penyebut Kali Penyebut</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan dan menerapkan rumus (a/b) × (c/d) = (a × c)/(b × d) secara aljabar maupun partisi.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan mengapa penyebut harus dikalikan (b × d) dan bukan dipertahankan tetap sama.</p>
+  <p>Siswa mampu mengalikan dua pecahan biasa dan menyederhanakan hasilnya dengan benar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembuktian awal untuk dua pecahan satuan: (1/b) × (1/d) = 1/(b × d).</li>
-    <li>Perluasan ke pecahan umum lewat sifat asosiatif: (a × 1/b) × (c × 1/d) = (a × c) × 1/(b × d).</li>
-    <li>Syarat mutlak penyebut tidak nol (b ≠ 0, d ≠ 0).</li>
+    <li>Derivasi (a/b) × (c/d) = (a × c)/(b × d) untuk b ≠ 0, d ≠ 0</li>
+    <li>Perbedaan mendasar dari penjumlahan pecahan (tidak perlu menyamakan penyebut)</li>
+    <li>Menyederhanakan hasil akhir melalui FPB</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap pecahan a/b dan c/d dengan b ≠ 0 dan d ≠ 0, didefinisikan (a/b) × (c/d) = (a × c)/(b × d). Sumber: Wu, H. (2011), Understanding Numbers in Elementary School Mathematics, §12.1–12.2 (hlm. 263–267); Marecek dkk. (2020), Prealgebra 2e, §4.2.</p>
+  <p>Untuk setiap bilangan bulat a, b, c, d dengan b ≠ 0 dan d ≠ 0, berlaku (a/b) × (c/d) = (a × c)/(b × d).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pembuktian &amp; hitungan: (1) Pecah 1 bagian ukuran 1/d menjadi b sub-bagian yang sama, maka 1 sub-bagian berukuran 1/(b × d); (2) Karena terdapat a × c sub-bagian yang diambil, hasil kali adalah (a × c)/(b × d); (3) Sederhanakan hasil dengan FPB(ac, bd).</p>
+  <p>1. Kalikan pembilang pertama a dengan pembilang kedua c. 2. Kalikan penyebut pertama b dengan penyebut kedua d. 3. Sederhanakan pecahan (a × c)/(b × d) jika FPB(a × c, b × d) &gt; 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (2/3) × (4/5) = (2 × 4)/(3 × 5) = 8/15. Tidak ada faktor persekutuan selain 1. Latihan: Hitung (5/6) × (7/9) dan periksa apakah perlu disederhanakan. Kunci: 35/54 (sudah paling sederhana karena FPB(35, 54) = 1).</p>
+  <p>Contoh: (3/5) × (4/7) = (3 × 4)/(5 × 7) = 12/35. Latihan: Hitung dan sederhanakan (2/9) × (3/4). Kunci: 6/36 = 1/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Belum menggunakan teknik pencoretan silang sebelum mengalikan (dibahas di Bab 4).</p>
+  <p>Penyederhanaan silang sebelum mengalikan akan diformalkan secara khusus pada Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Merupakan generalisasi simbolik dari Subbab 2.A dan menjadi inti komputasi Bab 3–5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan penyebut terlebih dahulu sebelum mengalikan, yang tidak perlu dan memperbesar angka secara sia-sia.</p>
+  <p>Menggeneralisasi partisi bertingkat Subbab 2A dan menjadi rumus inti Bab 2–5. Ref.: Wu (2011) Bab 17.1; Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Perbedaan Mendasar antara Perkalian Pecahan dan Penjumlahan Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Mengontraskan aturan penjumlahan pecahan (penyebut harus sama dan tetap) dengan perkalian pecahan (penyebut dikalikan).</p>
+  <summary><h3>C. Sifat Komutatif, Asosiatif, Identitas 1, dan Nol dalam Perkalian Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi berlakunya sifat komutatif, asosiatif, elemen identitas 1, dan elemen penyerap 0 pada perkalian pecahan.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan perlakuan penyebut pada operasi + dan × serta menjelaskan alasan konseptualnya.</p>
+  <p>Siswa mampu mengelompokkan atau menukar urutan perkalian tiga pecahan untuk mempermudah perhitungan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penjumlahan menggabungkan satuan berukuran sama (penyebut adalah nama satuan).</li>
-    <li>Perkalian mengubah ukuran satuan dasar melalui partisi ulang (b × d).</li>
-    <li>Perbandingan pasangan operasi pada dua pecahan yang sama, misalnya 1/2 + 1/3 vs 1/2 × 1/3.</li>
+    <li>Komutatif: (a/b) × (c/d) = (c/d) × (a/b)</li>
+    <li>Asosiatif untuk perkalian tiga pecahan berurutan</li>
+    <li>Identitas (a/b) × (k/k) = a/b dan perkalian dengan 0</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam penjumlahan a/b + c/b = (a+c)/b, penyebut b berperan sebagai denominasi satuan yang tidak berubah; dalam perkalian (a/b) × (c/d), unit 1/d dipartisi lagi menjadi b bagian sehingga muncul unit baru 1/(bd). Sumber: Van de Walle dkk. (2020), Ch. 15; Ma, L. (2010), Knowing and Teaching Elementary Mathematics, Routledge, Ch. 3.</p>
+  <p>Perkalian pecahan memenuhi p × q = q × p, (p × q) × r = p × (q × r), p × 1 = p, dan p × 0 = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan: (1) Untuk + atau -, samakan penyebut via KPK lalu jumlahkan/kurangkan pembilang; (2) Untuk ×, langsung kalikan pembilang dengan pembilang dan penyebut dengan penyebut tanpa mencari KPK; (3) Uji apakah hasil berada pada rentang yang masuk akal.</p>
+  <p>1. Identifikasi faktor yang dapat saling meniadakan atau mudah dikalikan (misalnya 3/4 × 4/5 × 5/6). 2. Gunakan sifat asosiatif/komutatif untuk memasangkan faktor tersebut. 3. Hitung hasil akhir secara berurutan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan 2/3 + 1/4 = 8/12 + 3/12 = 11/12, sedangkan 2/3 × 1/4 = 2/12 = 1/6. Latihan: Hitung sekaligus 3/5 + 1/2 dan 3/5 × 1/2, lalu jelaskan mengapa keduanya berbeda jauh. Kunci: 3/5 + 1/2 = 11/10 = 1 1/10, sedangkan 3/5 × 1/2 = 3/10 (mengambil setengah dari 3/5).</p>
+  <p>Contoh: (2/7) × (5/9) × (7/2) = [(2/7) × (7/2)] × (5/9) = 1 × (5/9) = 5/9. Latihan: Hitung (3/8) × (4/11) × (8/3). Kunci: 4/11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengurangan atau penjumlahan berulang secara mendetail (sudah tuntas di Buku 16).</p>
+  <p>Belum melibatkan sifat distributif atas penjumlahan campuran (dibahas pada Subbab 5D).</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat pembedaan antara Buku 16 (penjumlahan/pengurangan) dan Buku 17 (perkalian).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan aturan: menghitung 2/3 × 1/3 = 2/3 karena mengira penyebut sama tidak perlu dikalikan.</p>
+  <p>Memperkuat fleksibilitas aljabar sebelum teknik penyederhanaan silang Bab 4 dan konsep kebalikan Bab 7. Ref.: Wu (2011) Bab 17.1.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sifat Komutatif dan Asosiatif pada Perkalian Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menguji apakah menukar urutan atau pengelompokan dua/tiga pecahan memengaruhi hasil perkalian.</p>
+  <summary><h3>D. Perkalian sebagai Penskalaan pada Garis Bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menafsirkan (a/b) × (c/d) sebagai penskalaan besaran c/d oleh faktor pengali a/b.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan sifat komutatif dan asosiatif untuk menyusun ulang faktor perkalian pecahan agar lebih mudah dihitung.</p>
+  <p>Siswa mampu menjelaskan kapan hasil perkalian lebih kecil, sama dengan, atau lebih besar daripada faktor awalnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Verifikasi (a/b) × (c/d) = (c/d) × (a/b) karena perkalian bilangan bulat di pembilang dan penyebut bersifat komutatif.</li>
-    <li>Pengelompokan tiga pecahan: ((a/b) × (c/d)) × (e/f) = (a/b) × ((c/d) × (e/f)).</li>
-    <li>Pemilihan pasangan faktor yang saling meniadakan atau menghasilkan bilangan sederhana lebih dulu.</li>
+    <li>Memandang a/b sebagai faktor skala terhadap titik c/d</li>
+    <li>Perbandingan hasil saat a/b &lt; 1, a/b = 1, dan a/b &gt; 1</li>
+    <li>Koneksi dengan pembesaran dan pengecilan panjang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian pada himpunan pecahan positif memenuhi sifat komutatif p × q = q × p dan sifat asosiatif (p × q) × r = p × (q × r). Sumber: Wu, H. (2011), §12.2; CCSSI (2010), 5.NF.B.4.</p>
+  <p>Mengalikan c/d oleh a/b menskalakan panjang c/d dengan rasio a : b; jika a &lt; b maka hasil &lt; c/d, jika a &gt; b maka hasil &gt; c/d.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penyusunan ulang: (1) Periksa seluruh faktor pembilang dan penyebut pada deretan perkalian; (2) Kelompokkan pasangan pecahan yang memiliki pembilang dan penyebut mudah disederhanakan; (3) Kalikan pasangan tersebut terlebih dahulu sebelum dikalikan faktor sisa.</p>
+  <p>1. Tandai panjang awal c/d dari 0 pada garis bilangan. 2. Bagi segmen [0, c/d] menjadi b bagian sama panjang. 3. Ambil posisi sejauh a bagian dari 0 sebagai titik hasil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung (3/7) × (5/8) × (7/3). Kelompokkan (3/7 × 7/3) × (5/8) = 1 × (5/8) = 5/8. Latihan: Gunakan sifat komutatif dan asosiatif untuk menghitung (4/9) × (2/5) × (9/8). Kunci: (4/9 × 9/8) × 2/5 = (1/2) × (2/5) = 1/5.</p>
+  <p>Contoh: (4/3) × (3/5) = 12/15 = 4/5, yang lebih besar dari 3/5 karena faktor skala 4/3 &gt; 1. Latihan: Tanpa menghitung tuntas, tentukan apakah (5/6) × (7/8) lebih kecil atau lebih besar dari 7/8, lalu hitung hasilnya. Kunci: Lebih kecil; 35/48.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk rantai perkalian murni; belum digabung dengan pembagian atau penjumlahan (dibahas pada Bab 12).</p>
+  <p>Aturan penaksiran cepat dan rentang taksiran dibahas terperinci pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas sifat komutatif bilangan bulat-pecahan (Subbab 1.E) ke antarpecahan; menyiapkan perkalian berantai di Subbab 2.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan sifat asosiatif atau komutatif pada operasi pembagian atau pengurangan yang sebenarnya tidak berlaku.</p>
+  <p>Melanjutkan Subbab 1E dan menjadi jembatan konseptual menuju Bab 12 (Taksiran Hasil Perkalian). Ref.: Wu (2011) Bab 17.2 &amp; 17.4; Beckmann (2018) Bab 5.2.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perkalian Berantai Tiga Pecahan Biasa dan Identitas Perkalian 1</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan tiga pecahan sekaligus dan mengenali peran pecahan bernilai 1 (seperti k/k) dalam perkalian.</p>
+  <summary><h3>E. Perkalian Pecahan Biasa dengan Pecahan Tak Sejati</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih perkalian ketika salah satu atau kedua pecahan bernilai lebih dari 1 dalam bentuk tak sejati.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengalikan tiga pecahan atau lebih secara berurutan dan memanfaatkan elemen identitas perkalian untuk verifikasi.</p>
+  <p>Siswa mampu menghitung hasil kali pecahan sejati dengan pecahan tak sejati serta menyatakan hasilnya dalam bilangan campuran sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perluasan rumus: (a/b) × (c/d) × (e/f) = (a × c × e)/(b × d × f).</li>
-    <li>Peran faktor k/k = 1 yang tidak mengubah nilai hasil kali.</li>
-    <li>Aplikasi bertingkat: mengambil a/b dari c/d dari e/f suatu besaran.</li>
+    <li>Mengenali pecahan tak sejati (pembilang &gt; penyebut) sebelum mengalikan</li>
+    <li>Menerapkan rumus (a × c)/(b × d) tanpa mengubah ke campuran lebih dulu</li>
+    <li>Mengubah hasil akhir ke bentuk paling sederhana</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian berantai tiga pecahan mengalikan seluruh pembilang sebagai pembilang baru dan seluruh penyebut sebagai penyebut baru, selama semua penyebut tak nol. Mengalikan pecahan dengan 1 (atau k/k) menghasilkan pecahan itu sendiri. Sumber: Marecek dkk. (2020), §4.2; Beckmann, S. (2018), §5.1.</p>
+  <p>Rumus (a/b) × (c/d) = (a × c)/(b × d) tetap berlaku sama persis ketika a &gt; b atau c &gt; d (b, d ≠ 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Tulis produk seluruh pembilang di atas dan seluruh penyebut di bawah dalam satu garis pecahan panjang; (2) Hitung hasil kali atas dan bawah (atau gunakan pengelompokan Subbab 2.D); (3) Sederhanakan hasil akhir ke bentuk pecahan paling sederhana.</p>
+  <p>1. Kalikan pembilang dengan pembilang dan penyebut dengan penyebut. 2. Sederhanakan pecahan hasil dengan FPB. 3. Jika pembilang &gt; penyebut, ubah menjadi bilangan campuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (2/3) × (3/4) × (5/7) = (2 × 3 × 5)/(3 × 4 × 7) = 30/84 = 5/14. Latihan: Seorang pelari menyelesaikan 3/4 dari 2/5 lintasan yang panjangnya 5/6 km. Berapa km yang ditempuh? Kunci: (3/4) × (2/5) × (5/6) = 30/120 = 1/4 km.</p>
+  <p>Contoh: (5/4) × (7/3) = 35/12 = 2 11/12. Latihan: Hitung (9/5) × (2/3) dan nyatakan sebagai bilangan campuran. Kunci: 18/15 = 6/5 = 1 1/5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada pecahan murni tanpa bilangan campuran; teknik pencoretan langsung antar tiga suku dipelajari pada Bab 4.</p>
+  <p>Perkalian bilangan yang sejak awal ditulis sebagai bilangan campuran dibahas pada Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 dengan memperluas perkalian dua pecahan ke rantai multi-faktor; membuka Bab 3 tentang model luas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan hanya dua pecahan pertama lalu menjumlahkan pecahan ketiga atau lupa menyertakan salah satu penyebut.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Model Luas Persegi Panjang untuk Perkalian Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memvisualisasikan perkalian pecahan sebagai luas persegi panjang berdimensi pecahan pada kisi satuan, dari faktor kurang dari 1 hingga dekomposisi empat bagian untuk bilangan lebih dari 1.</p>
-
-  <details>
-  <summary><h3>A. Membangun Persegi Satuan Berpetak b × d</h3></summary>
-  <p><strong>Catatan:</strong> Memahami mengapa dimensi persegi satuan 1 × 1 harus dipartisi menjadi b baris dan d kolom untuk memodelkan (a/b) × (c/d).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menggambar persegi satuan 1 × 1 yang terbagi atas b × d petak kongruen sebagai ruang sampel luas pecahan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penetapan sisi vertikal sebagai penyebut b dan sisi horizontal sebagai penyebut d.</li>
-    <li>Luas tepat satu petak kecil sama dengan 1/(b × d) satuan luas.</li>
-    <li>Keselarasan jumlah total petak kecil dengan penyebut hasil kali b × d.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Persegi satuan adalah persegi berukuran panjang 1 satuan dan lebar 1 satuan dengan luas 1 satuan persegi. Jika panjang dibagi menjadi d bagian sama dan lebar menjadi b bagian sama, maka setiap petak kecil memiliki luas 1/(bd). Sumber: Beckmann, S. (2018), §5.1; CCSSI (2010), 5.NF.B.4b.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur konstruksi kisi: (1) Gambar persegi berukuran 1 × 1; (2) Bagi sisi horizontal menjadi d segmen sama panjang (masing-masing 1/d); (3) Bagi sisi vertikal menjadi b segmen sama panjang (masing-masing 1/b); (4) Hitung total petak = b × d.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk memodelkan penyebut 3 dan 5, bagi persegi satuan menjadi 3 baris × 5 kolom = 15 petak, masing-masing berluas 1/15. Latihan: Berapa banyak petak kecil dan berapa luas tiap petaknya jika kita membuat kisi untuk 3/4 × 2/7? Kunci: 4 × 7 = 28 petak; luas tiap petak 1/28 satuan persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada konstruksi kisi persegi satuan 1 × 1 terlebih dahulu sebelum mengarsir persegi panjang bagian dalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan makna partisi 1 dimensi pada Bab 2 ke bidang geometri 2 dimensi; menjadi pijakan Subbab 3.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi kedua sisi dengan bilangan yang sama (misal b × b) sehingga kisi tidak cocok dengan penyebut faktor kedua.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Mengarsir dan Menghitung Luas (a/b) × (c/d) untuk Faktor Kurang dari 1</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan arsiran baris dan kolom pada persegi satuan untuk menemukan luas persegi panjang berukuran (a/b) × (c/d).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan luas persegi panjang dengan panjang c/d dan lebar a/b melalui penghitungan petak arsiran ganda.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengarsiran lebar a/b pada sumbu vertikal dan panjang c/d pada sumbu horizontal.</li>
-    <li>Wilayah irisan membentuk persegi panjang berdimensi a petak × c petak.</li>
-    <li>Verifikasi bahwa luas = (a × c) petak × 1/(b × d) = (ac)/(bd).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas persegi panjang dengan sisi a/b dan c/d (0 kurang dari a kurang dari b dan 0 kurang dari c kurang dari d) sama dengan banyak petak berarsir ganda (a × c) dibagi total petak dalam satu persegi satuan (b × d). Sumber: Van de Walle dkk. (2020), Ch. 15; Wu, H. (2011), §12.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Buat kisi b × d dalam persegi 1 × 1; (2) Tandai daerah tinggi a/b (a baris); (3) Tandai daerah lebar c/d (c kolom); (4) Hitung petak yang berada di kedua daerah = a × c; (5) Nyatakan luas = (a × c)/(b × d) lalu sederhanakan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Persegi panjang berukuran 2/3 m × 4/5 m pada kisi 3 × 5 memiliki 2 × 4 = 8 petak dari 15 petak satuan → luas 8/15 m². Latihan: Hitung luas kain 3/4 m × 2/5 m dengan model kisi dan sederhanakan. Kunci: 6/20 = 3/10 m².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada pecahan sejati (kurang dari 1) agar muat dalam satu persegi satuan tunggal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan kisi Subbab 3.A; menyiapkan perluasan ke panjang lebih dari 1 pada Subbab 3.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan petak yang terarsir salah satu arah saja (a×d + c×b) alih-alih petak irisan ganda (a × c).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Model Luas dengan Satu Sisi Lebih dari 1 Satuan</h3></summary>
-  <p><strong>Catatan:</strong> Memperluas kisi persegi satuan menjadi deretan beberapa persegi satuan saat salah satu panjang sisi berbentuk pecahan campuran atau tak wajar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menggambar model luas dan menghitung luas persegi panjang ketika satu sisi lebih dari 1 (misal 2 1/3 × 3/4).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penyediaan persegi satuan utuh sebanyak bagian bulat ditambah satu persegi lagi untuk bagian pecahan.</li>
-    <li>Pemisahan daerah luas menjadi bagian utuh (2 × 3/4) dan bagian pecahan (1/3 × 3/4).</li>
-    <li>Penjumlahan luas kedua daerah untuk verifikasi kesesuaian dengan konversi pecahan tak wajar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk faktor (p + a/b) × (c/d) dengan p bilangan bulat positif, model luas membentang melewati p persegi satuan utuh dan sebagian persegi satuan ke-(p+1). Sumber: Beckmann, S. (2018), §5.1–§5.2; CCSSI (2010), 5.NF.B.4b.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Gambar (p + 1) buah persegi satuan berderet horizontal; (2) Partisi sumbu vertikal sesuai penyebut d dan tandai tinggi c/d pada seluruh deretan; (3) Pada persegi ke-(p+1), tandai lebar a/b; (4) Jumlahkan luas p × (c/d) dan (a/b) × (c/d).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Luas papan 2 1/3 m × 3/4 m: dua persegi penuh menyumbang 2 × 3/4 = 6/4 m²; persegi ketiga menyumbang 1/3 × 3/4 = 3/12 = 1/4 m². Total = 6/4 + 1/4 = 7/4 = 1 3/4 m². Latihan: Hitung luas pita 3 1/2 m × 2/5 m lewat pemisahan dua daerah luas. Kunci: (3 × 2/5) + (1/2 × 2/5) = 6/5 + 1/5 = 7/5 = 1 2/5 m².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya satu sisi yang bernilai lebih dari 1; kasus kedua sisi lebih dari 1 dibahas melalui model empat bagian pada Subbab 3.D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani Subbab 3.B dan model empat wilayah di Subbab 3.D; sekaligus memberi dasar visual bagi sifat distributif di Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap 2 1/3 × 3/4 cukup mengalikan 2 × 3/4 lalu membiarkan 1/3 tetap 1/3 tanpa dikalikan 3/4.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Dekomposisi Luas Empat Bagian untuk Dua Faktor Lebih dari 1</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan persegi panjang berukuran (p + a/b) × (q + c/d) menjadi empat sub-persegi panjang yang saling terpisah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas daerah dengan dua dimensi pecahan campuran melalui penjumlahan tepat empat sub-luas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemecahan panjang menjadi (p + a/b) dan lebar menjadi (q + c/d).</li>
-    <li>Identifikasi empat persegi panjang bagian: (p × q), (p × c/d), (q × a/b), dan (a/b × c/d).</li>
-    <li>Penjumlahan keempat sub-luas secara sistematis tanpa ada bagian yang terlewat.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berdasarkan sifat distributif perkalian terhadap penjumlahan, (p + a/b)(q + c/d) = pq + p(c/d) + q(a/b) + (a/b)(c/d), yang secara geometris membentuk empat wilayah persegi panjang tak tumpang tindih. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §5.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Gambar persegi panjang besar dan bagi horizontal menjadi p dan a/b, serta vertikal menjadi q dan c/d; (2) Hitung Luas I = p × q; (3) Hitung Luas II = p × (c/d) dan Luas III = q × (a/b); (4) Hitung Luas IV = (a/b) × (c/d); (5) Jumlahkan keempatnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 2 1/2 × 1 1/3. I = 2 × 1 = 2; II = 2 × 1/3 = 2/3; III = 1 × 1/2 = 1/2; IV = 1/2 × 1/3 = 1/6. Total = 2 + 4/6 + 3/6 + 1/6 = 2 + 8/6 = 3 1/3. Latihan: Gunakan model empat bagian untuk menghitung luas lantai 3 1/4 m × 2 1/2 m. Kunci: 6 + 3/2 + 1/2 + 1/8 = 8 1/8 m².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada interpretasi geometris empat bagian; perbandingan efisiensi terhadap konversi pecahan tak wajar dilakukan di Bab 5.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengembangkan Subbab 3.C ke kedua dimensi; menjadi landasan konseptual utama untuk membongkar kesalahan lazim perkalian pecahan campuran di Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan paling sering: hanya menghitung Luas I (p × q) dan Luas IV (a/b × c/d) lalu melupakan dua persegi panjang silang Luas II dan Luas III.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca Model Luas Terarsir Menjadi Kalimat Perkalian Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Membalik alur berpikir: menerjemahkan diagram kisi berarsir yang sudah jadi menjadi ekspresi perkalian beserta hasilnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan kedua faktor pecahan dan hasil kalinya hanya dari mengamati partisi baris, kolom, dan wilayah irisan pada gambar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menghitung banyaknya kolom pembagi (d) dan banyak kolom terarsir (c).</li>
-    <li>Menghitung banyaknya baris pembagi (b) dan banyak baris terarsir (a).</li>
-    <li>Menulis kalimat matematika (a/b) × (c/d) = (ac)/(bd) dan memverifikasi jumlah petak irisan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Representasi balik (diagram ke simbol) menuntut pembaca mengidentifikasi pembilang dan penyebut masing-masing dimensi dari kisi satuan yang tersedia sebelum menuliskan persamaan perkaliannya. Sumber: CCSSI (2010), 5.NF.B.4b; Marecek dkk. (2020), §4.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembacaan diagram: (1) Hitung jumlah kolom dalam 1 satuan panjang → penyebut d, dan jumlah kolom terarsir → pembilang c; (2) Hitung jumlah baris dalam 1 satuan lebar → penyebut b, dan jumlah baris terarsir → pembilang a; (3) Susun (a/b) × (c/d) dan cocokan hasil dengan banyaknya petak irisan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah persegi satuan dibagi menjadi 6 kolom dan 4 baris. Terarsir 5 kolom penuh dan 3 baris penuh. Kalimat perkaliannya adalah (3/4) × (5/6) = 15/24 = 5/8. Latihan: Jika suatu persegi satuan dibagi 5 kolom × 5 baris, lalu 4 kolom dan 2 baris terarsir tumpang tindih, tulis kalimat perkalian dan luasnya. Kunci: (2/5) × (4/5) = 8/25 satuan persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada diagram persegi panjang ortogonal (tegak lurus), tidak mencakup segitiga atau lingkaran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji pemahaman dua arah dari Subbab 3.A–3.D sebelum beralih ke batasan model luas pada Subbab 3.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tertukar antara jumlah total petak dalam satu persegi satuan dengan jumlah kolom atau jumlah baris saja.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Keunggulan dan Batasan Model Luas pada Konteks Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan kapan model luas persegi panjang tepat digunakan dan kapan model pita atau bilangan murni lebih cocok.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan besaran kontinu berdimensi luas dari besaran non-geometris seperti waktu, massa, atau laju.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesesuaian model luas untuk luas tanah, ubin, kain, dan papan.</li>
-    <li>Penggunaan model luas abstrak untuk menjustifikasi sifat komutatif dan distributif.</li>
-    <li>Batasan saat faktor melebihi dua (volume balok membutuhkan 3D) atau konteks non-luas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Model luas merepresentasikan hasil kali dua besaran linier sebagai luas daerah 2 dimensi; untuk tiga faktor digunakan model volume 3D atau perkalian bertahap. Sumber: Beckmann, S. (2018), §5.1–§5.2; Van de Walle dkk. (2020), Ch. 15.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemilihan model: (1) Cek apakah soal melibatkan panjang × lebar (2 dimensi) → pakai model luas langsung; (2) Jika melibatkan satu besaran yang dipecah bertahap (misal 2/3 dari 3/4 liter air) → pakai model pita tunggal agar lebih intuitif; (3) Jika ada 3 dimensi → perluas ke luas alas × tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Luas kebun 3/5 km × 1/2 km = 3/10 km² paling tepat dimodelkan dengan kisi luas. Sebaliknya, 1/2 dari 3/4 kg tepung lebih tepat dengan model pita massa. Latihan: Tentukan hasil dan model paling sesuai untuk: (a) luas kertas 4/5 dm × 3/4 dm, (b) 2/3 dari 3/5 jam. Kunci: (a) 12/20 = 3/5 dm², model luas; (b) 6/15 = 2/5 jam, model pita/garis bilangan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Model volume 3 dimensi hanya disinggung batasannya di sini dan penerapannya dibahas pada soal cerita Bab 14.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 3 dengan refleksi konseptual sebelum masuk ke efisiensi hitung Bab 4 (penyederhanaan silang).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan satuan luas (cm²) pada soal yang sebenarnya menghitung volume atau durasi waktu.</p>
+  <p>Menjembatani Bab 2 dengan Bab 5 (Perkalian Pecahan Campuran). Ref.: Marecek dkk. (2020) §4.2–4.3.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Penyederhanaan Silang Sebelum Mengalikan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas teknik penyederhanaan silang (cross-simplification) pada perkalian pecahan: landasan hukum pembatalan faktor, pencarian FPB pasangan pembilang-penyebut, aplikasi berantai pada tiga pecahan, perbandingan efisiensi, serta larangan pencoretan ilegal.</p>
+<summary><h2>Bab 3: Perkalian pada luas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengaitkan perkalian pecahan dengan geometri luas persegi panjang berdimensi pecahan (a/b satuan × c/d satuan), membuktikan bahwa luas daerah tumpang-tindih sama dengan hasil perkalian, serta menerapkannya pada denah ruang.</p>
 
   <details>
-  <summary><h3>A. Landasan Hukum Pembatalan Faktor Persekutuan pada Perkalian Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa mencoret faktor yang sama antara pembilang satu pecahan dan penyebut pecahan lain sah secara aljabar.</p>
+  <summary><h3>A. Persegi Satuan dan Kisi Kisi Partisi Persegi Panjang</h3></summary>
+
+  <p><strong>Catatan:</strong> Membagi persegi satuan 1 × 1 menjadi kisi berukuran b × d untuk memodelkan luas (a/b) × (c/d).</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan penyederhanaan silang menggunakan sifat komutatif perkalian dan sifat pecahan senilai (k/k = 1).</p>
+  <p>Siswa mampu menggambar kisi b × d pada persegi 1 × 1 dan membaca luas daerah irisan sebagai (a × c)/(b × d).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penulisan ulang (a/b) × (c/d) sebagai (a/d) × (c/b) berkat sifat komutatif.</li>
-    <li>Pemisahan faktor persekutuan k pada pembilang dan penyebut sehingga terbentuk k/k = 1.</li>
-    <li>Penegasan bahwa mencoret berarti membagi pembilang dan penyebut dengan FPB yang sama, bukan menghapus menjadi 0.</li>
+    <li>Menggambar b kolom sama lebar dan d baris sama tinggi pada persegi 1 × 1</li>
+    <li>Luas satu petak kecil sama dengan 1/(b × d) satuan luas</li>
+    <li>Daerah terarsir ganda seluas a × c petak kecil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika pembilang a dan penyebut d memiliki faktor persekutuan k &gt; 1 (a = k·a', d = k·d'), maka (k·a'/b) × (c/(k·d')) = (k/k) × (a'·c)/(b·d') = (a'·c)/(b·d'). Sumber: Wu, H. (2011), §12.2; Marecek dkk. (2020), Prealgebra 2e, §4.2.</p>
+  <p>Jika persegi satuan 1 × 1 dipartisi secara vertikal menjadi b bagian dan horizontal menjadi d bagian, tiap petak berdimensi (1/b) × (1/d) memiliki luas 1/(b × d).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembuktian: (1) Gabungkan dalam satu garis pecahan (a × c)/(b × d); (2) Tukar posisi faktor di pembilang atau penyebut jika perlu; (3) Bagi salah satu faktor pembilang dan salah satu faktor penyebut dengan k &gt; 1; (4) Tulis hasil bagi masing-masing sebelum mengalikan sisa.</p>
+  <p>1. Gambar persegi berukuran 1 × 1 satuan. 2. Bagi lebar menjadi b kolom dan arsir a kolom. 3. Bagi tinggi menjadi d baris dan arsir c baris. 4. Hitung jumlah petak terarsir ganda (a × c) dibagi total petak (b × d).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (3/8) × (4/9) = (3 × 4)/(8 × 9) = (3/9) × (4/8) = (1/3) × (1/2) = 1/6. Latihan: Uraikan alasan aljabar mengapa (5/12) × (6/25) dapat disederhanakan sebelum dikali dan hitung hasilnya. Kunci: (5/25) × (6/12) = (1/5) × (1/2) = 1/10.</p>
+  <p>Contoh: Untuk (2/3) × (4/5), buat kisi 3 × 5 = 15 petak; arsir 2 kolom dan 4 baris sehingga irisan memuat 2 × 4 = 8 petak, luas = 8/15 satuan persegi. Latihan: Tentukan luas irisan untuk (3/4) × (2/5) menggunakan kisi petak. Kunci: 6/20 = 3/10 satuan persegi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku ketika operasi penghubung antarpecahan adalah perkalian (×), tidak berlaku untuk +, -, atau langsung pada ÷.</p>
+  <p>Terbatas pada panjang sisi sejati (&lt; 1 satuan); sisi &gt; 1 satuan dibahas pada Subbab 3C.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggunakan sifat komutatif/asosiatif (Subbab 2.D) dan penyederhanaan pecahan (Buku 15) untuk mempercepat komputasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap angka yang dicoret habis (misal 4/4) bernilai 0 sehingga mengganti hasil pembagian dengan 0 alih-alih 1.</p>
+  <p>Memberikan bukti geometris bagi rumus Subbab 2B. Ref.: Beckmann (2018) Bab 5.2; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mengidentifikasi Pasangan Pembilang–Penyebut dengan FPB &gt; 1</h3></summary>
-  <p><strong>Catatan:</strong> Melatih kepekaan memilih pasangan pembilang dan penyebut—baik vertikal maupun diagonal—yang dapat dibagi faktor persekutuan terbesarnya.</p>
+  <summary><h3>B. Menghitung Luas Persegi Panjang dengan Panjang dan Lebar Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan rumus L = p × l pada persegi panjang yang panjang dan lebarnya berupa pecahan beserta satuan luas kuadrat.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menemukan seluruh pasangan pembilang-penyebut yang memiliki FPB &gt; 1 dan melakukan penyederhanaan silang secara tuntas.</p>
+  <p>Siswa mampu menghitung luas bidang datar berdimensi pecahan dan menuliskan satuan kuadrat yang tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengecekan penyederhanaan vertikal (dalam satu pecahan) dan diagonal (lintas pecahan).</li>
-    <li>Penggunaan faktorisasi prima atau FPB untuk angka dua digit hingga tiga digit.</li>
-    <li>Pengecekan ulang hasil akhir apakah masih memiliki faktor persekutuan.</li>
+    <li>Rumus L = p × l untuk p = a/b satuan dan l = c/d satuan</li>
+    <li>Kesetaraan satuan (cm², m², petak satuan)</li>
+    <li>Membedakan keliling (penjumlahan sisi) dari luas (perkalian sisi)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penyederhanaan silang sah dilakukan antara sembarang faktor pembilang dengan sembarang faktor penyebut pada perkalian pecahan apabila FPB keduanya lebih dari 1. Sumber: Marecek dkk. (2020), §4.2; CCSSI (2010), 5.NF.B.4.</p>
+  <p>Luas persegi panjang dengan panjang p = a/b satuan dan lebar l = c/d satuan adalah L = (a/b) × (c/d) = (a × c)/(b × d) satuan².</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Periksa pasangan vertikal a/b dan c/d terlebih dahulu; (2) Periksa pasangan diagonal a dengan d, serta c dengan b; (3) Bagi setiap pasangan dengan FPB-nya dan catat sisa hasil baginya; (4) Kalikan sisa pembilang dan sisa penyebut.</p>
+  <p>1. Pastikan panjang p dan lebar l memiliki satuan panjang yang sama. 2. Kalikan p × l dengan rumus perkalian pecahan. 3. Sederhanakan hasil dan sertakan satuan luas kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (14/15) × (25/21). Diagonal 14 &amp; 21 punya FPB 7 → menjadi 2 &amp; 3. Diagonal 25 &amp; 15 punya FPB 5 → menjadi 5 &amp; 3. Hasil = (2 × 5)/(3 × 3) = 10/9 = 1 1/9. Latihan: Sederhanakan silang lalu hitung (18/35) × (14/27). Kunci: (18 &amp; 27 ÷9 → 2 &amp; 3); (14 &amp; 35 ÷7 → 2 &amp; 5); hasil = (2 × 2)/(5 × 3) = 4/15.</p>
+  <p>Contoh: Papan berukuran panjang 3/4 m dan lebar 2/5 m memiliki luas (3/4) × (2/5) = 6/20 = 3/10 m². Latihan: Hitung luas kain berukuran 5/6 m × 3/8 m. Kunci: 15/48 = 5/16 m².</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada perkalian dua pecahan biasa atau bilangan bulat (ditulis n/1); kasus tiga pecahan dibahas di Subbab 4.C.</p>
+  <p>Konversi antar-satuan luas (misal m² ke cm²) tidak menjadi fokus utama bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan hukum dari Subbab 4.A ke bilangan yang lebih besar secara sistematis.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti setelah membagi dengan faktor kecil (misal hanya membagi 2 pada 12 dan 18) sehingga hasilnya belum paling sederhana.</p>
+  <p>Menerapkan kisi Subbab 3A pada ukuran nyata dan mempersiapkan Subbab 3C–3D. Ref.: Hobri dkk. (2022) Bab 2; Beckmann (2018) Bab 5.2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penyederhanaan Silang Bertingkat pada Perkalian Tiga Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan pencoretan beruntun antar tiga atau lebih pecahan tanpa bingung posisi.</p>
+  <summary><h3>C. Model Luas untuk Pecahan Lebih dari Satu (Persegi Satuan Ganda)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperluas model kisi ke beberapa persegi satuan berdampingan ketika panjang atau lebar melebihi 1 satuan.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mencoret faktor persekutuan antara pembilang mana pun dan penyebut mana pun pada rantai perkalian tiga pecahan.</p>
+  <p>Siswa mampu memodelkan dan menghitung luas persegi panjang seperti (1 1/2) × (2/3) dengan memecah persegi satuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Aturan bebas posisi: pembilang ke-1 boleh dicoret dengan penyebut ke-3.</li>
-    <li>Pencatatan berjenjang saat satu angka mengalami dua kali pembagian berturut-turut.</li>
-    <li>Pemanfaatan pembatalan langsung untuk pasangan angka kembar.</li>
+    <li>Menyusun petak 1 × 1 secara berjajar sesuai batas bilangan bulat</li>
+    <li>Memecah luas menjadi bagian utuh dan bagian pecahan (model luas parsial)</li>
+    <li>Menjumlahkan luas seluruh bagian untuk mencocokkan hasil tak sejati</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rantai perkalian (a/b) × (c/d) × (e/f) = (a × c × e)/(b × d × f), faktorisasi pembilang bersifat menyeluruh sehingga setiap pembilang dapat disederhanakan terhadap penyebut mana saja. Sumber: Marecek dkk. (2020), §4.2; Wu, H. (2011), §12.2.</p>
+  <p>Persegi panjang berukuran (m + a/b) × (c/d) dapat dipartisi menjadi dua daerah berdampingan dengan luas total m × (c/d) + (a/b) × (c/d).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Coret pasangan angka kembar terlebih dulu (menjadi 1); (2) Sederhanakan pasangan lain satu per satu dan coret angka lama dengan jelas lalu tulis angka baru di atas/bawahnya; (3) Kalikan sisa pembilang dan sisa penyebut; (4) Pastikan tidak ada lagi pembilang dan penyebut yang sefaktor.</p>
+  <p>1. Gambar kisi yang cukup menampung bagian bulat (misal 2 persegi memanjang untuk 1 1/2). 2. Tandai batas p dan l pada kisi. 3. Hitung luas tiap blok parsial lalu jumlahkan, atau ubah ke pecahan tak sejati terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (4/9) × (3/10) × (15/8). Coret 4 &amp; 8 (÷4 → 1 &amp; 2); 3 &amp; 9 (÷3 → 1 &amp; 3); 15 &amp; 10 (÷5 → 3 &amp; 2); lalu sisa 3 di atas dan 3 di bawah dicoret (÷3 → 1 &amp; 1). Hasil = (1 × 1 × 1)/(1 × 2 × 2) = 1/4. Latihan: Hitung (5/12) × (8/15) × (9/14) dengan penyederhanaan silang. Kunci: 1/7.</p>
+  <p>Contoh: Luas (1 1/2) × (3/4) = (1 × 3/4) + (1/2 × 3/4) = 3/4 + 3/8 = 9/8 = 1 1/8 satuan². Latihan: Hitung luas (1 2/3) × (3/5) dengan memecah daerah utuh dan pecahan. Kunci: 3/5 + 6/15 = 1 satuan².</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya untuk rantai perkalian murni; jika ada tanda kurung dengan penjumlahan atau pembagian, ikuti aturan Bab 12.</p>
+  <p>Perkalian dua bilangan campuran penuh menggunakan metode tak sejati dan distributif akan dibahas tuntas pada Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan perkalian berantai (Subbab 2.E) dengan keahlian pencoretan silang (Subbab 4.B).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoret angka yang sama dua kali secara keliru atau lupa mengalikan faktor sisa yang bernilai &gt; 1.</p>
+  <p>Mengantar sifat distributif model luas menuju Bab 5 (Perkalian Pecahan Campuran). Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan Efisiensi: Menyederhanakan Sebelum vs Sesudah Mengalikan</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan beban komputasi dan risiko salah hitung antara dua strategi perkalian pecahan.</p>
+  <summary><h3>D. Mencari Panjang Sisi yang Hilang Diketahui Luas? Tidak—Menghitung Bagian Pecahan dari Luas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung luas sub-bagian (misalnya 2/3 dari luas taman berbentuk persegi panjang berdimensi pecahan) dalam dua langkah perkalian.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan jumlah langkah, ukuran bilangan antara, dan akurasi antara menyederhanakan di awal vs di akhir.</p>
+  <p>Siswa mampu menghitung luas bagian dari suatu bidang persegi panjang berdimensi pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Uji kasus bilangan besar dengan strategi kali dulu lalu bagi FPB.</li>
-    <li>Uji kasus yang sama dengan strategi sederhanakan silang di awal.</li>
-    <li>Identifikasi situasi ketika tidak ada faktor persekutuan sehingga kedua cara sama cepat.</li>
+    <li>Menghitung luas total L = p × l terlebih dahulu</li>
+    <li>Mengalikan luas total L dengan pecahan bagian f = m/n</li>
+    <li>Menyederhanakan hasil akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Secara matematis kedua strategi menghasilkan nilai ekuivalen, tetapi penyederhanaan silang menjaga bilangan antara tetap kecil sehingga mengurangi galat perkalian dan pencarian FPB bilangan besar. Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.2.</p>
+  <p>Jika suatu bidang berukuran p × l diambil f bagiannya, luas bagian tersebut adalah L_bagian = f × (p × l).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah uji banding: (1) Hitung (a × c)/(b × d) terlebih dahulu dan catat besarnya angka hasil kali; (2) Hitung ulang soal yang sama dengan menyederhanakan silang sebelum mengalikan; (3) Verifikasi kedua hasil akhir identik.</p>
+  <p>1. Hitung luas total L = p × l. 2. Kalikan L dengan pecahan bagian f. 3. Sederhanakan hasil akhir dan beri satuan kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung (24/35) × (21/32). Cara akhir: 504/1120, perlu mencari FPB(504, 1120) = 56 → 9/20. Cara awal: 24 &amp; 32 ÷8 → 3 &amp; 4; 21 &amp; 35 ÷7 → 3 &amp; 5; langsung (3 × 3)/(5 × 4) = 9/20. Latihan: Bandingkan kedua cara untuk (27/40) × (16/45). Kunci: cara awal menghasilkan (3/5) × (2/5) = 6/25 jauh lebih cepat daripada 432/1800 = 6/25.</p>
+  <p>Contoh: Kebun berukuran 4/5 ha × 3/4 ha ditanami cabai seluas 1/2 bagiannya; luas lahan cabai = 1/2 × (4/5 × 3/4) = 1/2 × 3/5 = 3/10 ha². Latihan: Karpet 5/6 m × 4/5 m memiliki corak biru seluas 3/4 bagiannya. Berapa m² corak biru? Kunci: 3/4 × 2/3 = 1/2 m².</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada perkalian pecahan biasa dan campuran yang telah dikonversi; tidak membandingkan pembagian (dibahas di Bab 9).</p>
+  <p>Menentukan panjang sisi jika diketahui luas dan satu sisi lainnya adalah masalah pembagian pecahan (dibahas di Bab 8 dan Bab 15).</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan nilai praktis Bab 4 sebelum siswa mengerjakan angka lebih besar pada perkalian pecahan campuran di Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap penyederhanaan silang wajib dilakukan meskipun pembilang dan penyebutnya relatif prima (FPB = 1).</p>
+  <p>Menggunakan perkalian tiga pecahan (Subbab 2C) dalam konteks geometri luas. Ref.: Beckmann (2018) Bab 5.2.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas Ketat: Larangan Mencoret Antarpembilang, Antarpenyebut, atau pada Penjumlahan</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah salah kaprah penyederhanaan silang di situasi yang tidak sah secara aljabar.</p>
+  <summary><h3>E. Denah Lahan dan Skala Persegi Panjang Berpecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung selisih atau gabungan luas dua petak persegi panjang berdimensi pecahan pada denah sederhana.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi dan menolak tiga pola pencoretan ilegal serta membuktikannya lewat contoh tandingan numerik.</p>
+  <p>Siswa mampu memodelkan denah dua petak berdampingan dan menghitung total luasnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Larangan mencoret antarpembilang (a dengan c) atau antarpenyebut (b dengan d).</li>
-    <li>Larangan mencoret silang pada penjumlahan a/b + c/d dan pengurangan a/b - c/d.</li>
-    <li>Larangan mencoret suku penjumlahan di dalam pembilang seperti (2 + 3)/4.</li>
+    <li>Membaca dimensi pecahan pada denah denah rumah atau petak kebun</li>
+    <li>Menghitung luas masing-masing petak dengan perkalian pecahan</li>
+    <li>Menjumlahkan luas petak (menghubungkan kembali ke Buku 16)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penyederhanaan hanya sah membagi pasangan faktor pengali yang satu di pembilang dan satu di penyebut pada operasi perkalian murni. Sumber: Wu, H. (2011), §12.2; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Total luas denah komposit tanpa tumpang-tindih adalah L_total = (p₁ × l₁) + (p₂ × l₂).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur audit keabsahan pencoretan: (1) Pastikan tanda penghubung antarpecahan adalah ×, bukan + atau - atau ÷; (2) Pastikan satu angka berada di atas garis (pembilang) dan pasangannya di bawah garis (penyebut); (3) Pastikan angka tersebut adalah faktor pengali, bukan suku penjumlahan.</p>
+  <p>1. Pisahkan denah menjadi persegi panjang tanpa tumpang-tindih. 2. Hitung luas tiap persegi panjang menggunakan perkalian pecahan. 3. Jumlahkan seluruh luas parsial (samakan penyebut jika perlu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh tandingan: Pada 2/3 × 4/5, dilarang mencoret 2 dan 4 karena keduanya pembilang; nilai benar 8/15, bukan 1/3 × 2/5 = 2/15. Pada 2/3 + 3/4, dilarang mencoret 3 dan 3 karena dihubungkan oleh +; nilai benar 17/12, bukan 2/1 + 1/4 = 9/4. Latihan: Tentukan mana pencoretan yang sah: (a) 3/4 × 4/7, (b) 3/4 + 4/7, (c) 3/4 × 6/5 (mencoret 3 dan 6). Kunci: hanya (a) yang sah (= 3/7); (b) salah operasi (+); (c) salah posisi (keduanya pembilang).</p>
+  <p>Contoh: Petak A berukuran 1/2 m × 3/4 m (luas 3/8 m²) dan Petak B berukuran 1/3 m × 3/4 m (luas 3/12 = 1/4 m²); total luas = 3/8 + 2/8 = 5/8 m². Latihan: Hitung total luas dua ubin berukuran 2/3 m × 1/2 m dan 1/3 m × 1/4 m. Kunci: 1/3 + 1/12 = 5/12 m².</p>
   <h4>Batas Cakupan</h4>
-  <p>Pencoretan pada pembagian pecahan akan dibahas khusus setelah tanda ÷ diubah menjadi × di Bab 9 dan Bab 16.</p>
+  <p>Hanya melibatkan petak persegi panjang ortogonal; bangun miring atau segitiga bukan cakupan Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 dengan pagar pengaman konseptual agar penyederhanaan silang dipakai dengan aman pada Bab 5 dan seterusnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggeneralisasi aturan coret ke semua simbol operasi pecahan tanpa memeriksa apakah angka tersebut faktor di posisi berlawanan.</p>
+  <p>Memadukan perkalian luas Bab 3 dengan penjumlahan pecahan Buku 16. Ref.: Hobri dkk. (2022) Bab 2; Beckmann (2018) Bab 5.2.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Perkalian Pecahan Campuran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas perkalian yang melibatkan pecahan campuran baik melalui konversi ke pecahan tak wajar maupun metode sifat distributif, hingga penyederhanaan akhir hasil kali.</p>
+<summary><h2>Bab 4: Menyederhanakan silang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas teknik penyederhanaan faktor persekutuan antara pembilang dan penyebut sebelum mengalikan (cross-cancellation), membenarkannya secara matematis melalui sifat komutatif dan hukum pembatalan, serta mencegah kekeliruan mencoret antar-pembilang atau antar-penyebut.</p>
 
   <details>
-  <summary><h3>A. Metode Baku: Mengubah Pecahan Campuran ke Pecahan Tak Wajar</h3></summary>
-  <p><strong>Catatan:</strong> Menjalankan prosedur standar perkalian pecahan campuran dengan mengubah setiap suku campuran menjadi pecahan tak wajar terlebih dahulu.</p>
+  <summary><h3>A. Bukti Aljabar Mengapa Penyederhanaan Silang Sah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa mencoret faktor persekutuan silang hanyalah penataan ulang urutan faktor berdasarkan sifat komutatif.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi pecahan campuran ke pecahan tak wajar, menyederhanakan silang, mengalikan, dan mengembalikan hasilnya ke pecahan campuran.</p>
+  <p>Siswa mampu membuktikan keabsahan penyederhanaan silang menggunakan sifat komutatif perkalian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konversi w a/b = (w × b + a)/b.</li>
-    <li>Penerapan penyederhanaan silang pada pecahan tak wajar sebelum perkalian.</li>
-    <li>Konversi hasil akhir kembali ke bentuk pecahan campuran paling sederhana.</li>
+    <li>Menukar posisi pembilang atau penyebut pada produk (a × c)/(b × d) = (a × c)/(d × b)</li>
+    <li>Memecah menjadi (a/d) × (c/b)</li>
+    <li>Membagi pembilang dan penyebut oleh faktor persekutuan yang sama k &gt; 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap pecahan campuran w a/b (w ≥ 1, a di antara 0 dan b) ekuivalen dengan pecahan tak wajar (wb + a)/b, sehingga perkaliannya tunduk pada aturan baku perkalian pecahan biasa. Sumber: Marecek dkk. (2020), Prealgebra 2e, §4.3; CCSSI (2010), 5.NF.B.6.</p>
+  <p>Untuk b ≠ 0, d ≠ 0, jika FPB(a, d) = k &gt; 1 dengan a = k·p dan d = k·q, maka (a/b) × (c/d) = (k·p × c)/(b × k·q) = (p/b) × (c/q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 langkah: (1) Ubah kedua pecahan campuran menjadi pecahan tak wajar; (2) Lakukan penyederhanaan silang bila ada pasangan pembilang-penyebut sefaktor; (3) Kalikan pembilang dan penyebut sisa; (4) Ubah hasil pecahan tak wajar menjadi pecahan campuran sederhana.</p>
+  <p>1. Tulis produk sebagai satu pecahan tunggal (a × c)/(b × d). 2. Tukar posisi faktor di pembilang atau penyebut jika perlu agar pasangan berfaktor sama berhadapan. 3. Bagi kedua bilangan pasangan tersebut oleh faktor persekutuannya k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2 1/4 × 1 2/3 = (9/4) × (5/3). Coret silang 9 &amp; 3 (÷3 → 3 &amp; 1). Hasil = (3 × 5)/(4 × 1) = 15/4 = 3 3/4. Latihan: Hitung 3 1/5 × 2 3/8 dengan metode konversi. Kunci: (16/5) × (19/8) → coret 16 &amp; 8 → (2 × 19)/5 = 38/5 = 7 3/5.</p>
+  <p>Contoh: (4/7) × (5/12) = (4 × 5)/(7 × 12) = (4/12) × (5/7) = (1/3) × (5/7) = 5/21. Latihan: Buktikan langkah penyederhanaan silang pada (6/11) × (5/9). Kunci: FPB(6, 9) = 3 → (2/11) × (5/3) = 10/33.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada metode konversi ke pecahan tak wajar; metode distributif dibahas pada Subbab 5.B.</p>
+  <p>Hanya berlaku pada operasi perkalian (dan setelah pembagian diubah menjadi perkalian di Bab 8); tidak boleh diterapkan pada penjumlahan/pengurangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan konversi pecahan campuran (Buku 14/16) dan penyederhanaan silang (Bab 4).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengonversi bilangan bulatnya atau salah hitung w × b + a menjadi w + b × a.</p>
+  <p>Menerapkan sifat komutatif Subbab 2C dan Teorema Pecahan Senilai Buku 15. Ref.: Wu (2011) Bab 13.1 &amp; 17.1; Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Metode Sifat Distributif (Model Luas Empat Bagian)</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan dua pecahan campuran tanpa mengubah ke pecahan tak wajar menggunakan perluasan sifat distributif.</p>
+  <summary><h3>B. Langkah Praktis Mencoret Faktor Persekutuan Sebelum Mengalikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih alur kerja cepat membagi pembilang satu pecahan dengan penyebut pecahan lainnya oleh FPB-nya.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung (p + a/b) × (q + c/d) secara tepat melalui empat hasil kali parsial.</p>
+  <p>Siswa mampu menyederhanakan pasangan silang maupun vertikal sebelum melakukan perkalian akhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penulisan pecahan campuran sebagai jumlah bilangan bulat dan pecahan sejati: p + a/b.</li>
-    <li>Ekspansi empat suku: pq + p(c/d) + q(a/b) + (a/b)(c/d).</li>
-    <li>Penjumlahan keempat suku hasil kali parsial dengan penyebut sama.</li>
+    <li>Memeriksa pasangan vertikal (a dengan b, c dengan d)</li>
+    <li>Memeriksa pasangan silang (a dengan d, c dengan b)</li>
+    <li>Menuliskan hasil bagi baru di samping angka yang dicoret dengan rapi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sifat distributif perkalian atas penjumlahan menjamin (p + a/b)(q + c/d) = pq + p(c/d) + (a/b)q + (a/b)(c/d). Sumber: Beckmann, S. (2018), §5.2; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Setiap pembilang mana pun dapat disederhanakan terhadap setiap penyebut mana pun dalam perkalian berantai selama pembaginya adalah faktor persekutuan &gt; 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Uraikan kedua bilangan menjadi (p + a/b) dan (q + c/d); (2) Hitung empat produk terpisah: bulat×bulat, bulat₁×pecahan₂, pecahan₁×bulat₂, pecahan₁×pecahan₂; (3) Jumlahkan seluruh hasil parsial dengan menyamakan penyebut pecahan.</p>
+  <p>1. Periksa apakah ada faktor persekutuan &gt; 1 antara pembilang pertama dengan penyebut kedua, atau pembilang kedua dengan penyebut pertama. 2. Bagi keduanya oleh FPB-nya dan catat hasil bagi kecil di atas/bawah angka lama. 3. Kalikan sisa pembilang dan sisa penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 4 1/2 × 2 1/4 = (4 + 1/2)(2 + 1/4) = 8 + 1 + 1 + 1/8 = 10 1/8. Latihan: Hitung 3 1/3 × 2 1/2 dengan sifat distributif empat suku. Kunci: 6 + 3/2 + 2/3 + 1/6 = 6 + 9/6 + 4/6 + 1/6 = 6 + 14/6 = 8 1/3.</p>
+  <p>Contoh: (9/14) × (7/15): bagi 9 dan 15 dengan 3 menjadi 3 dan 5; bagi 7 dan 14 dengan 7 menjadi 1 dan 2; hasil = (3 × 1)/(2 × 5) = 3/10. Latihan: Hitung dengan penyederhanaan silang (8/21) × (14/12). Kunci: 8/12 → 2/3, 14/21 → 2/3, hasil = 4/9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lebih sesuai untuk hitung mental atau bilangan bulat besar dengan pecahan kecil; pada pecahan kompleks konversi lebih praktis.</p>
+  <p>Tidak membahas pemfaktoran aljabar bersimbol variabel; semua bilangan berupa bilangan bulat positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerjemahkan dekomposisi luas empat bagian dari Subbab 3.D ke prosedur aljabar penuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengalikan dua suku (p × q + (a/b) × (c/d)) dan meninggalkan dua suku silang, yang selalu menghasilkan jawaban terlalu kecil.</p>
+  <p>Mempercepat perhitungan Bab 2 dan mencegah angka pembilang/penyebut membesar sebelum dikalikan. Ref.: Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Perkalian Bilangan Bulat dengan Pecahan Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan n × (w a/b) dengan dua cara: sifat distributif dua suku dan konversi ke pecahan tak wajar.</p>
+  <summary><h3>C. Penyederhanaan Silang pada Perkalian Berantai Tiga Pecahan atau Lebih</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengelola pencoretan faktor pada rantai tiga hingga empat pecahan tanpa kehilangan jejak angka sisa.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengalikan bilangan bulat positif dengan pecahan campuran secara cepat dan bebas galat.</p>
+  <p>Siswa mampu menyelesaikan perkalian berantai tiga pecahan atau lebih secara akurat dengan penyederhanaan silang bertahap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penerapan sifat distributif dua suku: n × (w + a/b) = nw + n(a/b).</li>
-    <li>Penyesuaian bila hasil n(a/b) melebihi 1 (penggabungan ke bagian bulat).</li>
-    <li>Verifikasi dengan mengubah w a/b menjadi (wb + a)/b lalu mengalikan n.</li>
+    <li>Strategi berpasangan pada perkalian berantai (a/b) × (c/d) × (e/f)</li>
+    <li>Pola teleskopik seperti (2/3) × (3/4) × (4/5)</li>
+    <li>Memastikan angka 1 tetap dihitung jika seluruh pembilang habis dicoret</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk bilangan bulat positif n dan pecahan campuran w a/b, berlaku n × (w a/b) = (n × w) + (n × a/b) = n × (wb + a)/b. Sumber: Beckmann, S. (2018), §5.2; Marecek dkk. (2020), §4.3.</p>
+  <p>Dalam perkalian berantai, setiap faktor k pada pembilang ke-i dapat dicoret dengan faktor k pada penyebut ke-j untuk i dan j sembarang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur distributif dua suku: (1) Kalikan n × w; (2) Kalikan n × (a/b) sesuai aturan Bab 1; (3) Jika hasil n × (a/b) tak wajar, ubah ke pecahan campuran lalu tambahkan bagian bulatnya ke n × w.</p>
+  <p>1. Cari pasangan pembilang-penyebut yang identik atau kelipatan langsung terlebih dahulu. 2. Lakukan pencoretan satu pasangan demi satu pasangan hingga tak ada lagi faktor persekutuan antara himpunan pembilang dan penyebut. 3. Kalikan semua sisa pembilang dan semua sisa penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5 × 3 2/3 = (5 × 3) + (5 × 2/3) = 15 + 10/3 = 15 + 3 1/3 = 18 1/3. Cek konversi: 5 × 11/3 = 55/3 = 18 1/3. Latihan: Hitung 6 × 4 3/4 dengan kedua cara. Kunci: (24) + (18/4) = 24 + 4 1/2 = 28 1/2.</p>
+  <p>Contoh: (5/6) × (9/10) × (4/3): coret 5 &amp; 10 → 1 &amp; 2; coret 9 &amp; 3 → 3 &amp; 1; coret 3 &amp; 6 → 1 &amp; 2; lalu 4 &amp; (2 × 2) → 1 &amp; 1; hasil = 1. Latihan: Hitung (3/4) × (8/9) × (5/6). Kunci: 5/9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus untuk satu faktor bilangan bulat dan satu faktor pecahan campuran.</p>
+  <p>Terbatas pada perkalian berantai murni tanpa operasi penjumlahan di dalam rantai.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan perkalian bilangan bulat dengan pecahan (Bab 1) ke konteks pecahan campuran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 5 × 3 2/3 = 15 2/3 karena lupa mengalikan bilangan bulat 5 dengan bagian pecahan 2/3.</p>
+  <p>Memperluas Subbab 4B untuk efisiensi hitung pada Bab 5, Bab 8, dan Bab 11. Ref.: Marecek dkk. (2020) §4.2.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi Faktor Prima untuk Bilangan Besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan penguraian faktor prima saat FPB antara pembilang dan penyebut tidak langsung terlihat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menyederhanakan perkalian pecahan berangka puluhan atau ratusan dengan mengurai ke faktor prima.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengurai pembilang dan penyebut ke faktor prima</li>
+    <li>Menghapus faktor prima kembar antara bagian atas dan bawah</li>
+    <li>Mengalikan faktor prima yang tersisa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap bilangan asli &gt; 1 memiliki faktorisasi prima tunggal; membatalkan faktor prima kembar menghasilkan bentuk paling sederhana secara otomatis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Faktorkan tiap pembilang dan penyebut menjadi perkalian bilangan prima. 2. Tulis semua faktor pembilang di atas garis dan semua faktor penyebut di bawah garis. 3. Coret faktor prima yang berpasangan atas-bawah, lalu kalikan sisanya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (15/28) × (49/25) = [(3 × 5) × (7 × 7)] / [(4 × 7) × (5 × 5)] → coret satu 5 dan satu 7 → (3 × 7)/(4 × 5) = 21/20 = 1 1/20. Latihan: Hitung (24/35) × (25/36) dengan faktor prima. Kunci: 10/21.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya sebagai alat bantu saat FPB tidak kasat mata; tidak mengulang algoritma pohon faktor dari Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan faktorisasi prima Cabang 03 dengan penyederhanaan pecahan perkalian. Ref.: Marecek dkk. (2020) §4.2.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Larangan Mutlak: Mengapa Tidak Boleh Mencoret pada Penjumlahan/Pengurangan atau Antar-Pembilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengidentifikasi dua jebakan klasik siswa: mencoret angka yang sama di pembilang dengan pembilang, atau mencoret silang pada tanda '+' dan '−'.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mendeteksi dan menyanggah kesalahan pencoretan ilegal menggunakan contoh tandingan numerik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesalahan mencoret pembilang dengan pembilang (mis. 3/4 × 3/5 ≠ 1/4 × 1/5)</li>
+    <li>Kesalahan mencoret silang pada penjumlahan (mis. 1/2 + 2/3 ≠ 1/1 + 1/3)</li>
+    <li>Uji nilai desimal atau luas sebagai penyanggah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pencoretan hanya sah jika pembilang dan penyebut berupa faktor perkalian murni: (k·a)/(k·b) = a/b; pencoretan pada suku penjumlahan (a + k)/(b + k) secara umum salah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda operasi utama: jika '+' atau '−', hentikan pencoretan silang dan gunakan penyebut sama (Buku 16). 2. Jika '×', pastikan satu angka berada di atas garis (pembilang) dan pasangannya di bawah garis (penyebut). 3. Uji hasil dengan taksiran kasar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh sanggahan: Klaim salah '(3/5) × (3/4) = 1/20 karena mencoret sesama 3'. Sebenarnya (3 × 3)/(5 × 4) = 9/20. Latihan: Tunjukkan mengapa pencoretan pada '2/3 + 3/4' tidak sah dan hitung hasil benarnya. Kunci: 2/3 + 3/4 = 8/12 + 9/12 = 17/12 = 1 5/12.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pecahan aljabar berpenjumlahan; fokus pada bilangan rasional positif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah miskonsepsi prosedural yang paling sering muncul di Bab 16. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Perkalian pecahan campuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membandingkan dua metode perkalian pecahan campuran: mengubah ke pecahan tak sejati (metode standar) dan memecah bagian bulat serta pecahan dengan sifat distributif (metode FOIL/luas parsial), serta melatih penerapannya pada bilangan campuran besar.</p>
+
+  <details>
+  <summary><h3>A. Perkalian Bilangan Bulat dengan Pecahan Campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung n × (W a/b) baik lewat konversi tak sejati maupun pemecahan n × W + n × (a/b).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu memilih metode paling efisien ketika mengalikan bilangan bulat dengan pecahan campuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Metode 1: ubah W a/b = (W·b + a)/b lalu kalikan n</li>
+    <li>Metode 2: sifat distributif n × (W + a/b) = n·W + n·(a/b)</li>
+    <li>Memilih Metode 2 saat n besar atau b membagi habis n</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk bilangan bulat n dan pecahan campuran W a/b (b ≠ 0), berlaku n × (W + a/b) = n·W + (n × a)/b = n × [(W·b + a)/b].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jika n dan b saling membagi, terapkan sifat distributif: hitung n × W dan n × (a/b), lalu jumlahkan. 2. Jika tidak, ubah W a/b menjadi pecahan tak sejati (W·b + a)/b, lakukan penyederhanaan silang terhadap n, lalu kalikan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 12 × (3 1/4) = (12 × 3) + (12 × 1/4) = 36 + 3 = 39. Latihan: Hitung 6 × (2 3/4) dengan dua cara dan pastikan hasilnya sama. Kunci: 16 1/2 (33/2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya satu faktor yang berupa pecahan campuran; kedua faktor campuran dibahas pada Subbab 5C–5D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 1 dengan sifat distributif sebelum perkalian dua bilangan campuran. Ref.: Beckmann (2018) Bab 5.2; Marecek dkk. (2020) §4.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Metode Standar: Mengubah Pecahan Campuran ke Pecahan Tak Sejati</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan algoritma universal mengubah semua pecahan campuran menjadi pecahan tak sejati sebelum menyederhanakan silang dan mengalikan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mengalikan dua pecahan campuran secara andal menggunakan bentuk pecahan tak sejati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi W a/b = (W·b + a)/b</li>
+    <li>Penyederhanaan silang antar-pecahan tak sejati</li>
+    <li>Mengubah hasil akhir kembali ke pecahan campuran sederhana</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika W₁ a/b = p/b dan W₂ c/d = q/d (b, d ≠ 0), maka (W₁ a/b) × (W₂ c/d) = (p × q)/(b × d).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah masing-masing pecahan campuran menjadi pecahan tak sejati. 2. Lakukan penyederhanaan silang bila ada faktor persekutuan. 3. Kalikan pembilang dan penyebut, lalu ubah kembali ke bilangan campuran sederhana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (2 1/4) × (1 1/3) = (9/4) × (4/3) = (3/1) × (1/1) = 3. Latihan: Hitung (3 1/2) × (2 2/7). Kunci: (7/2) × (16/7) = 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membenarkan mengalikan bilangan bulat dengan bulat dan pecahan dengan pecahan secara terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi metode utama yang paling tahan kesalahan untuk Bab 5 dan soal cerita Bab 14. Ref.: Marecek dkk. (2020) §4.3; Wu (2011) Bab 17.1.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Membuktikan Mengapa 'Bulat × Bulat + Pecahan × Pecahan' Salah Lewat Model Luas 4 Bagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan sifat distributif ganda (A + B)(C + D) = AC + AD + BC + BD untuk menunjukkan dua suku silang yang sering terlupakan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menjelaskan lewat gambar 4 blok mengapa (2 1/2) × (3 1/4) tidak sama dengan 6 1/8.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat petak persegi panjang pada model luas (W₁ + f₁) × (W₂ + f₂)</li>
+    <li>Menghitung keempat luas parsial: W₁·W₂, W₁·f₂, f₁·W₂, dan f₁·f₂</li>
+    <li>Menjumlahkan keempat bagian dan mencocokkan dengan metode tak sejati</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>(W₁ + f₁)(W₂ + f₂) = W₁·W₂ + W₁·f₂ + f₁·W₂ + f₁·f₂; menghilangkan dua suku tengah (W₁·f₂ + f₁·W₂) selalu membuat hasil terlalu kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar persegi panjang dengan sisi atas dibagi menjadi W₁ dan f₁, serta sisi samping dibagi W₂ dan f₂. 2. Hitung luas keempat kotak bagian. 3. Jumlahkan keempat luas tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (2 + 1/2) × (3 + 1/4) = (2 × 3) + (2 × 1/4) + (1/2 × 3) + (1/2 × 1/4) = 6 + 1/2 + 3/2 + 1/8 = 8 1/8 (bukan 6 1/8). Latihan: Hitung (1 1/3) × (2 1/2) dengan 4 suku luas parsial. Kunci: 2 + 1/2 + 2/3 + 1/6 = 3 1/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model 4 blok ini dipakai untuk membangun pemahaman konseptual dan verifikasi, bukan menggantikan metode cepat Subbab 5B untuk penyebut rumit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab miskonsepsi terbesar pada perkalian campuran dan memperluas Subbab 3C. Ref.: Van de Walle dkk. (2024) Bab 15; Beckmann (2018) Bab 5.2.</p>
   </details>
 
   <details>
   <summary><h3>D. Perkalian Pecahan Biasa dengan Pecahan Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung (a/b) × (w c/d) untuk situasi seperti mengambil sebagian dari ukuran campuran.</p>
+
+  <p><strong>Catatan:</strong> Mengalikan pecahan sejati dengan bilangan campuran untuk menskalakan ukuran di bawah 100%.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengalikan pecahan biasa dengan pecahan campuran melalui konversi atau distribusi dua suku.</p>
+  <p>Siswa mampu menghitung (a/b) × (W c/d) dan menaksir apakah hasilnya lebih kecil dari W c/d.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konversi w c/d ke pecahan tak wajar lalu penyederhanaan silang dengan a/b.</li>
-    <li>Alternatif distributif: (a/b) × w + (a/b) × (c/d) jika w kelipatan b.</li>
-    <li>Penafsiran bahwa hasil kali harus lebih kecil dari w c/d apabila a/b kurang dari 1.</li>
+    <li>Mengubah W c/d menjadi tak sejati lalu mengalikan dengan a/b</li>
+    <li>Menyederhanakan silang a atau b terhadap pembilang/penyebut tak sejati</li>
+    <li>Memastikan hasil &lt; W c/d ketika a &lt; b</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian pecahan biasa a/b (a kurang dari b) dengan pecahan campuran w c/d selalu menghasilkan nilai lebih kecil daripada w c/d karena hanya mengambil sebagian dari nilai campuran tersebut. Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.3.</p>
+  <p>Untuk 0 &lt; a/b &lt; 1, hasil (a/b) × (W c/d) selalu lebih kecil dari W c/d dan lebih besar dari 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Ubah w c/d menjadi (wd + c)/d; (2) Kalikan dengan a/b disertai penyederhanaan silang; (3) Ubah kembali ke pecahan campuran jika hasil pembilang ≥ penyebut; (4) Cek apakah hasil kurang dari w c/d.</p>
+  <p>1. Ubah W c/d menjadi pecahan tak sejati (W·d + c)/d. 2. Lakukan penyederhanaan silang dengan a/b jika memungkinkan. 3. Kalikan lalu ubah ke campuran jika hasil masih &gt; 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 2/3 × 4 1/2 = 2/3 × 9/2. Coret silang 2 &amp; 2 dan 9 &amp; 3 → hasil = 3. Latihan: Seorang tukang memotong 3/4 dari papan sepanjang 2 2/5 m. Berapa meter panjang potongan itu? Kunci: 3/4 × 12/5 = 9/5 = 1 4/5 m.</p>
+  <p>Contoh: (3/5) × (4 1/6) = (3/5) × (25/6) = (1/1) × (5/2) = 5/2 = 2 1/2. Latihan: Hitung (2/3) × (5 1/4). Kunci: (2/3) × (21/4) = 7/2 = 3 1/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk satu pecahan biasa dan satu pecahan campuran.</p>
+  <p>Hanya melibatkan satu pecahan sejati dan satu pecahan campuran.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan menuju konsep perkalian sebagai penskalaan pengecilan pada Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung 3/4 × 2 2/5 sebagai 2 + (3/4 × 2/5) = 2 3/10 (lupa mengalikan 3/4 dengan angka bulat 2).</p>
+  <p>Menyiapkan perhitungan diskon atau pengurangan takaran resep pada Bab 11 dan Bab 14. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memilih Strategi Optimal: Konversi vs Sifat Distributif</h3></summary>
-  <p><strong>Catatan:</strong> Membekali pembaca kriteria keputusan untuk memilih metode tercepat sesuai struktur angka soal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih antara metode konversi ke pecahan tak wajar atau metode sifat distributif berdasarkan besar bilangan bulat dan kecocokan penyebut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keunggulan konversi: seragam, mudah disederhanakan silang, aman untuk bilangan kecil/sedang.</li>
-    <li>Keunggulan distributif: menghindari perkalian ribuan pada bilangan bulat besar (misal 24 × 3 1/8).</li>
-    <li>Uji kesetaraan hasil pada soal berangka besar.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kedua metode menghasilkan nilai identik; pemilihan strategi bergantung pada kemudahan pembagian bagian bulat dengan penyebut serta ukuran pembilang hasil konversi. Sumber: Beckmann, S. (2018), §5.2; Van de Walle dkk. (2020), Ch. 15.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria pemilihan: (1) Jika bilangan bulat kecil (≤ 5) atau dua pecahan campuran dikalikan, gunakan metode konversi; (2) Jika bilangan bulat besar dan habis dibagi penyebut (misal 16 × 2 3/4 atau 2 1/4 × 12), gunakan sifat distributif; (3) Selalu cek silang setelah konversi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk 24 × 3 5/8, distributif: (24 × 3) + (24 × 5/8) = 72 + 15 = 87 (lebih cepat daripada 24 × 29/8). Untuk 1 3/4 × 2 2/7, konversi: 7/4 × 16/7 = 4 (langsung coret silang!). Latihan: Pilih metode terbaik dan hitung 18 × 2 5/6 serta 2 1/3 × 1 5/7. Kunci: 18 × 2 5/6 = 36 + 15 = 51 (distributif); 2 1/3 × 1 5/7 = 7/3 × 12/7 = 4 (konversi).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada keputusan strategis komputasi perkalian pecahan campuran; belum menyentuh taksiran pembulatan (Bab 13).</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum Subbab 5.A–5.D menjadi keterampilan pemilihan strategi yang matang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan metode konversi pada bilangan bulat besar seperti 100 × 4 3/25 yang menimbulkan angka besar tidak perlu.</p>
-  </details>
+  <summary><h3>E. Perkalian Berantai Melibatkan Pecahan Campuran dan Bilangan Bulat</h3></summary>
 
-  <details>
-  <summary><h3>F. Penyederhanaan Akhir dan Pemeriksaan Bentuk Baku Hasil Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan hasil akhir perkalian pecahan campuran tidak menyisakan pecahan tak wajar di bagian pecahannya atau faktor persekutuan tersisa.</p>
+  <p><strong>Catatan:</strong> Menyelesaikan ekspresi tiga faktor yang memadukan bilangan bulat, pecahan biasa, dan pecahan campuran.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merapikan hasil seperti 4 6/4 atau 3 4/6 menjadi bentuk baku paling sederhana.</p>
+  <p>Siswa mampu mengonversi seluruh faktor ke bentuk pecahan a/b (bilangan bulat n ditulis n/1) dan menyederhanakan silang sebelum mengalikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengecekan dua syarat bentuk baku pecahan campuran: 0 ≤ pembilang serta pembilang kurang dari penyebut dan FPB(pembilang, penyebut) = 1.</li>
-    <li>Penyerapan kelebihan bulat dari hasil metode distributif (misal 6 + 7/4 = 7 3/4).</li>
-    <li>Penyederhanaan bagian pecahan setelah penggabungan.</li>
+    <li>Menulis bilangan bulat n sebagai n/1</li>
+    <li>Mengubah semua bilangan campuran menjadi pecahan tak sejati</li>
+    <li>Penyederhanaan silang serentak pada rantai perkalian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk baku pecahan campuran w r/b mensyaratkan r di antara 0 dan b dan FPB(r, b) = 1; jika r = 0 ditulis sebagai bilangan bulat w saja. Sumber: Marecek dkk. (2020), §4.1 &amp; §4.3.</p>
+  <p>Setiap bilangan rasional dalam ekspresi perkalian dapat ditulis sebagai pecahan tunggal sehingga rantai (n/1) × (p/q) × (r/s) dapat disederhanakan silang sebelum dikalikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perapian: (1) Jika hasil berbentuk w + p/b dengan p ≥ b, bagi p ÷ b = q sisa r, lalu tambahkan q ke w menjadi (w + q) r/b; (2) Jika r = 0, tulis (w + q); (3) Bagi r dan b dengan FPB(r, b).</p>
+  <p>1. Tulis ulang bilangan bulat n sebagai n/1 dan setiap bilangan campuran sebagai pecahan tak sejati. 2. Lakukan penyederhanaan silang di antara seluruh faktor. 3. Kalikan sisa pembilang dan penyebut, lalu sederhanakan hasil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika hasil distributif memberi 7 + 10/6, maka 10/6 = 1 4/6 = 1 2/3, sehingga hasil baku = 8 2/3. Latihan: Rapikan hasil akhir dari 3 1/2 × 2 3/4 yang diperoleh sebagai 6 + 9/4 + 1 + 3/8. Kunci: 7 + 18/8 + 3/8 = 7 + 21/8 = 7 + 2 5/8 = 9 5/8.</p>
+  <p>Contoh: 4 × (1 1/2) × (5/9) = (4/1) × (3/2) × (5/9) → 4/2 = 2, 3/9 = 1/3 → (2 × 1 × 5)/(1 × 1 × 3) = 10/3 = 3 1/3. Latihan: Hitung 3 × (2 2/5) × (5/18). Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk penyelesaian dan perapian hasil perkalian; pembagian pecahan campuran dibahas di Bab 11.</p>
+  <p>Belum menggabungkan operasi pembagian dalam satu ekspresi (dibahas di Bab 18).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 dan menyiapkan kepekaan ukuran hasil kali di Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Meninggalkan jawaban dalam bentuk hibrida seperti 7 10/6 atau 8 4/6 yang dianggap belum tuntas.</p>
+  <p>Merangkum Bab 1, Bab 4, dan Bab 5 sebagai penutup blok perkalian sebelum memasuki pembagian di Bab 6. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Makna Perkalian sebagai Penskalaan (Scaling)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengubah cara pandang perkalian dari sekadar 'penjumlahan berulang' menjadi operasi penskalaan (memperbesar, mempertahankan, atau memperkecil), sekaligus membongkar miskonsepsi umum bahwa perkalian selalu memperbesar nilai.</p>
+<summary><h2>Bab 6: Arti pembagian pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membangun fondasi konseptual pembagian pecahan sebelum memperkenalkan algoritma balik-kali: membedakan dua makna utama pembagian (pengukuran/'berapa kelompok' dan partitif/'berapa ukuran per 1 kelompok'), membaca garis bilangan pembagian, dan menulis arti pecahan sebagai hasil bagi.</p>
 
   <details>
-  <summary><h3>A. Faktor Pengali Lebih dari 1 Memperbesar Besaran Awal</h3></summary>
-  <p><strong>Catatan:</strong> Memahami efek mengalikan suatu bilangan positif B dengan faktor skala k &gt; 1 (pecahan tak wajar atau pecahan campuran).</p>
+  <summary><h3>A. Makna Pengukuran (Measurement): 'Ada Berapa Potong Ukuran c/d di Dalam a/b?'</h3></summary>
+
+  <p><strong>Catatan:</strong> Memaknai p ÷ q sebagai pertanyaan menghitung banyaknya kelompok berukuran q yang muat di dalam kuantitas p.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memprediksi dan membuktikan bahwa jika k &gt; 1 dan B &gt; 0, maka hasil kali k × B lebih besar daripada B.</p>
+  <p>Siswa mampu memodelkan pembagian pengukuran menggunakan pita pecahan atau garis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tafsiran k &gt; 1 sebagai mengambil seluruh B ditambah kelebihannya (1 + Δ) × B.</li>
-    <li>Contoh penskalaan naik pada foto, peta, dan panjang tali.</li>
-    <li>Perbandingan langsung k × B &gt; B pada garis bilangan.</li>
+    <li>Pertanyaan kunci: 'Berapa banyak ukuran q yang terdapat dalam p?'</li>
+    <li>Kasus hasil bulat (mis. 3/4 ÷ 1/4 = 3) dan kasus hasil pecahan/sisa (mis. 1 ÷ 2/3 = 1 1/2)</li>
+    <li>Satuan sisa dinyatakan dalam satuan pembagi q, bukan satuan awal p</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam penskalaan perkalian k × B (dengan B &gt; 0), jika faktor skala k &gt; 1, maka k × B &gt; B karena B digandakan melebihi satu kali ukuran aslinya. Sumber: CCSSI (2010), Standar 5.NF.B.5a–b; Beckmann, S. (2018), §5.1.</p>
+  <p>Dalam interpretasi pengukuran, p ÷ q (q ≠ 0) adalah banyaknya salinan q yang dibutuhkan untuk menyusun p, yakni bilangan x sehingga x × q = p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah analisis skala naik: (1) Pisahkan faktor skala k menjadi 1 + (k - 1); (2) Amati bahwa k × B = B + (k - 1)B; (3) Karena (k - 1)B &gt; 0, pasti berlaku k × B &gt; B.</p>
+  <p>1. Gambar pita sepanjang p. 2. Ukur berulang kali potongan sepanjang q dari 0 hingga mencapai p. 3. Jika potongan terakhir tidak penuh, nyatakan bagian sisanya sebagai pecahan dari panjang pembagi q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Panjang asli 4/5 m diskalakan dengan 5/3 (k = 1 2/3 &gt; 1). Hasil = 5/3 × 4/5 = 4/3 = 1 1/3 m, yang lebih besar dari 4/5 m. Latihan: Tanpa menghitung hasil akhir penuh, tentukan apakah 7/4 × 3/8 lebih besar atau lebih kecil dari 3/8, lalu buktikan dengan hitungan. Kunci: Lebih besar karena 7/4 &gt; 1; hasil = 21/32 &gt; 12/32 (= 3/8).</p>
+  <p>Contoh: 3/4 ÷ 1/8 menanyakan ada berapa potongan 1/8 di dalam 3/4; karena 3/4 = 6/8, jawabannya tepat 6 potong. Latihan: Dengan pita pecahan, tentukan ada berapa potongan 2/5 di dalam 1 utuh (5/5). Kunci: 2 potongan penuh dan sisa 1/5 yang merupakan 1/2 dari 2/5, jadi 2 1/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada faktor skala &gt; 1; faktor = 1 dan kurang dari 1 dibahas di Subbab 6.B dan 6.C.</p>
+  <p>Belum menggunakan rumus balik-kali (a/b) × (d/c); fokus pada makna visual dan penyebut senama.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggunakan pengetahuan perkalian pecahan (Bab 1–5) untuk membangun nalar ukuran (magnitude reasoning).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira faktor skala seperti 4/3 hanya menambah 1/3 satuan tetap, padahal menambah 1/3 dari ukuran B itu sendiri.</p>
+  <p>Membuka paruh kedua Buku 17 dan menjadi dasar logis Bab 7–8. Ref.: Beckmann (2018) Bab 6.1–6.2; Ma (2010) Bab 3.</p>
   </details>
 
   <details>
-  <summary><h3>B. Faktor Pengali Sama dengan 1 Mempertahankan Besaran (Identitas)</h3></summary>
-  <p><strong>Catatan:</strong> Memahami peran faktor skala k = 1 dalam berbagai bentuk pecahan ekuivalen (n/n) pada penskalaan.</p>
+  <summary><h3>B. Makna Partitif (Sharing/Unit Rate): 'Jika a/b Merupakan c/d Bagian, Berapa Ukuran 1 Kelompok Utuh?'</h3></summary>
+
+  <p><strong>Catatan:</strong> Memaknai p ÷ q sebagai mencari ukuran 1 kelompok penuh ketika kuantitas p mengisi sebagian (q) kelompok.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali berbagai bentuk pecahan bernilai 1 dan menyimpulkan bahwa k × B = B ketika k = 1.</p>
+  <p>Siswa mampu membedakan soal pembagian partitif dari soal pengukuran dan menyelesaikannya lewat diagram pita.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pecahan berbentuk m/m = 1 (seperti 3/3, 8/8, 12/12) sebagai pengali identitas.</li>
-    <li>Makna geometris penskalaan skala 1:1 (ukuran tetap sama).</li>
-    <li>Penggunaan m/m dalam mengubah bentuk pecahan tanpa mengubah nilai.</li>
+    <li>Pertanyaan kunci: 'Jika p adalah q kelompok, berapa isi 1 kelompok utuh?'</li>
+    <li>Hubungan dengan persamaan q × (?) = p</li>
+    <li>Contoh nyata: kecepatan (jarak ÷ waktu) dan harga satuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan 1 merupakan elemen identitas perkalian: untuk setiap pecahan B dan bilangan asli m &gt; 0, berlaku (m/m) × B = 1 × B = B. Sumber: CCSSI (2010), 5.NF.B.5b; Wu, H. (2011), §12.1.</p>
+  <p>Dalam interpretasi partitif, p ÷ q (q ≠ 0) adalah ukuran 1 unit penuh apabila q unit bernilai p, yakni penyelesaian persamaan q × x = p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur uji identitas: (1) Periksa apakah pembilang faktor pengali sama dengan penyebutnya; (2) Jika ya, simpulkan hasil kali tepat sama dengan bilangan yang dikalikan; (3) Gunakan pola ini untuk membandingkan faktor lain di dekat 1.</p>
+  <p>1. Gambar diagram pita yang mewakili 1 kelompok utuh dan bagi sesuai penyebut pembagi q. 2. Letakkan nilai p pada c bagian dari pita tersebut. 3. Hitung nilai 1 bagian (p ÷ c), lalu kalikan dengan d untuk mendapatkan ukuran 1 kelompok utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (7/7) × (5/9) = 35/63 = 5/9. Besar awal tidak berubah sama sekali. Latihan: Manakah yang menghasilkan nilai sama dengan 4/11: (a) 9/8 × 4/11, (b) 11/11 × 4/11, atau (c) 7/8 × 4/11? Kunci: (b) karena 11/11 = 1.</p>
+  <p>Contoh: Jika 3/4 liter cat dapat mengecat 2/3 dinding, berapa liter untuk 1 dinding penuh? Karena 2 bagian = 3/4 liter, maka 1/3 dinding = 3/8 liter, sehingga 3/3 dinding = 3 × 3/8 = 9/8 = 1 1/8 liter. Latihan: Jika 2/5 kg gula seharga Rp6.000, berapa harga 1 kg? Kunci: (6.000 ÷ 2) × 5 = Rp15.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penjumlahan 0 sebagai identitas penjumlahan; fokus murni pada identitas perkalian 1.</p>
+  <p>Penyelesaian masih berbasis penalaran proporsional/diagram pita sebelum algoritma balik-kali Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi titik batas netral antara penskalaan naik (Subbab 6.A) dan penskalaan turun (Subbab 6.C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira mengalikan pecahan dengan 4/4 mengubah nilainya menjadi empat kali lebih besar karena melihat angka 4.</p>
+  <p>Melengkapi makna pengukuran Subbab 6A sebagaimana ditekankan pada studi konseptual pembagian pecahan. Ref.: Beckmann (2018) Bab 6.3–6.4; Ma (2010) Bab 3.</p>
   </details>
 
   <details>
-  <summary><h3>C. Faktor Pengali Antara 0 dan 1 Memperkecil Besaran Awal</h3></summary>
-  <p><strong>Catatan:</strong> Memahami mengapa mengalikan besaran positif B dengan pecahan sejati (k di antara 0 dan 1) menghasilkan nilai lebih kecil daripada B.</p>
+  <summary><h3>C. Pembagian Pecahan dengan Penyebut Sama (Common-Denominator Division)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan penyamaan penyebut (a/b) ÷ (c/b) = a ÷ c = a/c sebagai jembatan paling intuitif menuju algoritma pembagian.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan memverifikasi bahwa jika k di antara 0 dan 1 dan B &gt; 0, maka 0 &lt; k × B kurang dari B.</p>
+  <p>Siswa mampu membagi dua pecahan dengan cara menyamakan penyebutnya lalu membagi kedua pembilangnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tafsiran k di antara 0 dan 1 sebagai mengambil hanya sebagian dari B (kurang dari keseluruhan B).</li>
-    <li>Perbandingan posisi k × B yang bergeser ke kiri mendekati nol pada garis bilangan.</li>
-    <li>Kasus dua pecahan sejati dikalikan: hasilnya lebih kecil daripada kedua faktornya.</li>
+    <li>Mengapa (a/b) ÷ (c/b) = a ÷ c (satuan pecahan 1/b sama-sama saling meniadakan)</li>
+    <li>Menyamakan penyebut dua pecahan berbeda sebelum membagi pembilang</li>
+    <li>Menunjukkan konsistensi hasil dengan model pita Subbab 6A</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika faktor skala k memenuhi k di antara 0 dan 1 dan B &gt; 0, maka k × B kurang dari B karena operasi tersebut hanya mengambil sebagian dari B, bukan seluruh B. Sumber: Van de Walle dkk. (2020), Ch. 15; CCSSI (2010), 5.NF.B.5a–b.</p>
+  <p>Untuk b ≠ 0 dan c ≠ 0, (a/b) ÷ (c/b) = a ÷ c = a/c karena menanyakan berapa banyak 'c buah satuan 1/b' di dalam 'a buah satuan 1/b'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah analisis skala turun: (1) Bandingkan pembilang dan penyebut pengali k; (2) Jika pembilang &lt; penyebut (k kurang dari 1), simpulkan hasil kali pasti lebih kecil dari B; (3) Jika kedua faktor kurang dari 1, hasil kali lebih kecil dari faktor mana pun di antara keduanya.</p>
+  <p>1. Ubah kedua pecahan agar berpenyebut sama (KPK kedua penyebut). 2. Bagi pembilang pecahan pertama oleh pembilang pecahan kedua. 3. Sederhanakan pecahan hasil a/c atau ubah ke bilangan campuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2/3 × 6/7 = 12/21 = 4/7. Perhatikan bahwa 4/7 kurang dari 6/7 (dan 4/7 = 12/21 kurang dari 14/21 = 2/3). Latihan: Tanpa menghitung dulu, urutkan dari terkecil ke terbesar: 5/8, 3/4 × 5/8, dan 5/4 × 5/8. Lalu buktikan dengan perhitungan. Kunci: 3/4 × 5/8 (= 15/32) kurang dari 5/8 (= 20/32) &lt; 5/4 × 5/8 (= 25/32).</p>
+  <p>Contoh: (2/3) ÷ (1/4) = (8/12) ÷ (3/12) = 8 ÷ 3 = 8/3 = 2 2/3. Latihan: Hitung (5/6) ÷ (2/9) menggunakan metode penyebut sama. Kunci: (15/18) ÷ (4/18) = 15/4 = 3 3/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada bilangan positif; faktor 0 menghasilkan 0 dan faktor negatif di luar cakupan.</p>
+  <p>Metode penyebut sama tepat untuk pemahaman konsep, sementara efisiensi hitung cepat dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan fenomena hasil perkalian mengecil yang sering mengejutkan pembelajar; langsung mematahkan miskonsepsi di Subbab 6.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mempertahankan keyakinan keliru bahwa 'perkalian selalu membuat hasil lebih besar', sehingga menolak jawaban 3/8 untuk 1/2 × 3/4.</p>
+  <p>Menghubungkan kemampuan menyamakan penyebut (Buku 15–16) langsung ke pembagian pecahan. Ref.: Van de Walle dkk. (2024) Bab 15; Beckmann (2018) Bab 6.4.</p>
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan Ukuran Hasil Kali Tanpa Menghitung Penuh</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan analisis faktor skala terhadap bilangan patokan 1 untuk menentukan hubungan kurang dari (&lt;), sama dengan (=), atau lebih dari (&gt;) secara instan.</p>
+  <summary><h3>D. Hubungan Pembagian sebagai Operasi Balikan (Invers) dari Perkalian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan fakta perkalian p × q = r untuk memeriksa kebenaran pembagian r ÷ q = p.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan apakah p × q lebih kecil, sama dengan, atau lebih besar dari salah satu faktornya tanpa mengalikan pembilang dan penyebut.</p>
+  <p>Siswa mampu menuliskan kalimat perkalian padanan dari suatu pembagian pecahan dan menggunakannya untuk verifikasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengisolasi faktor pengali terhadap bilangan pembanding yang sama.</li>
-    <li>Membandingkan dua perkalian yang berbagi satu faktor sama, misal (3/5 × 7/9) vs (4/5 × 7/9).</li>
-    <li>Menggabungkan dua faktor menjadi produk baru lalu menimbang apakah produknya &gt; 1 atau kurang dari 1.</li>
+    <li>Definisi pembagian: p ÷ q = x jika dan hanya jika x × q = p (q ≠ 0)</li>
+    <li>Mengapa pembagian dengan 0 tidak terdefinisi (x × 0 = p tidak punya solusi bila p ≠ 0)</li>
+    <li>Uji balik hasil bagi dengan mengalikan kembali pembagi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk B &gt; 0, hubungan urutan antara k₁ × B dan k₂ × B ditentukan sepenuhnya oleh urutan k₁ dan k₂ (sifat monotonisitas perkalian positif). Sumber: CCSSI (2010), 5.NF.B.5a; Beckmann, S. (2018), §5.1.</p>
+  <p>Untuk setiap bilangan rasional p dan q ≠ 0, pernyataan p ÷ q = x ekuivalen dengan x × q = p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perbandingan cepat: (1) Identifikasi faktor acuan B yang muncul di kedua sisi (atau B sendiri di satu sisi ditulis 1 × B); (2) Bandingkan faktor pengali k terhadap 1 atau terhadap k lain; (3) Simpulkan tanda kurang dari (&lt;), sama dengan (=), atau lebih dari (&gt;) tanpa menghitung hasil kali.</p>
+  <p>1. Tentukan hasil bagi x = p ÷ q. 2. Kalikan hasil x dengan pembagi q. 3. Pastikan produk x × q sama persis dengan bilangan yang dibagi p.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bandingkan 8/9 × 15/17 dengan 15/17. Karena 8/9 kurang dari 1, maka 8/9 × 15/17 kurang dari 15/17. Bandingkan (3/4 × 2/3) × 11/13 dengan 11/13: karena 3/4 × 2/3 = 1/2 kurang dari 1, hasilnya kurang dari 11/13. Latihan: Isi tanda kurang dari (&lt;), sama dengan (=), atau lebih dari (&gt;) tanpa menghitung penuh: (a) 13/12 × 5/7 ... 5/7; (b) 4/5 × 9/8 ... 4/5. Kunci: (a) &gt; (karena 13/12 &gt; 1); (b) &gt; (karena 9/8 &gt; 1).</p>
+  <p>Contoh: Karena (3/4) ÷ (1/2) = 3/2, cek balik: (3/2) × (1/2) = 3/4 (benar). Latihan: Tentukan nilai x yang memenuhi x × (2/5) = 6/5 dan nyatakan sebagai pembagian. Kunci: x = (6/5) ÷ (2/5) = 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada penalaran perbandingan (comparative reasoning) tanpa kalkulasi penuh; estimasi nilai numerik spesifik dibahas di Bab 13.</p>
+  <p>Belum menyelesaikan persamaan umum ax = b memakai kebalikan (dibahas pada Bab 7–8).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Subbab 6.A–6.C menjadi teknik uji kewajaran cepat yang juga berguna di Bab 13 dan Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan pembilang atau penyebutnya secara terpisah tanpa menimbang apakah pecahan pengali tersebut kurang dari atau lebih dari 1.</p>
+  <p>Menjadi landasan pembuktian aturan kebalikan pada Bab 7 dan Bab 8. Ref.: Wu (2011) Bab 30.1; Beckmann (2018) Bab 6.1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Membongkar Miskonsepsi 'Perkalian Selalu Memperbesar'</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa aturan 'kali = makin besar' yang benar pada bilangan asli &gt; 1 tidak berlaku universal pada pecahan.</p>
+  <summary><h3>E. Membagi Pecahan Lebih Kecil oleh Pecahan Lebih Besar (Hasil &lt; 1)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengatasi miskonsepsi bahwa pembagian selalu menghasilkan bilangan lebih dari 1, dengan memaknai hasil &lt; 1 sebagai 'sebagian dari satu kelompok pembagi'.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan secara logis mengapa intuisi bilangan cacah gugur pada pecahan sejati serta memberi contoh tandingan yang jelas.</p>
+  <p>Siswa mampu menafsirkan dan menghitung p ÷ q saat p &lt; q sehingga hasilnya kurang dari 1.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Asal-usul miskonsepsi dari pengalaman perkalian bilangan asli ≥ 2.</li>
-    <li>Perbedaan mendasar: menggandakan beberapa kali vs mengambil sebagian.</li>
-    <li>Analogi kontraksi dan dilatasi pada panjang pita atau zoom kamera.</li>
+    <li>Perbandingan ukuran p &lt; q pada garis bilangan</li>
+    <li>Arti hasil (2/5) ÷ (4/5) = 1/2: 2/5 hanyalah separuh dari pembagi 4/5</li>
+    <li>Pencegahan tertukarnya urutan pembagian p ÷ q vs q ÷ p</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan bilangan cacah ≥ 2, k × B ≥ 2B &gt; B; namun ketika domain diperluas ke pecahan positif, faktor skala k di antara 0 dan 1 merepresentasikan kontraksi (pengecilan). Sumber: Van de Walle dkk. (2020), Ch. 15; Ma, L. (2010), Ch. 3.</p>
+  <p>Jika 0 &lt; p &lt; q, maka hasil pembagian p ÷ q berada di antara 0 dan 1, menyatakan rasio panjang p terhadap panjang q.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur klarifikasi: (1) Uji intuisi siswa pada kasus 2 × 10 = 20 (memperbesar), 1 × 10 = 10 (tetap), dan 1/2 × 10 = 5 (memperkecil); (2) Amati pola menurun yang konsisten saat pengali mengecil melewati 1; (3) Terapkan pola yang sama untuk 1/2 × 3/4 = 3/8 kurang dari 3/4.</p>
+  <p>1. Bandingkan p dan q; jika p &lt; q, perkirakan hasil &lt; 1. 2. Samakan penyebut atau gunakan rasio panjang pada pita. 3. Pastikan posisi p tetap sebagai bilangan terbagi (tidak dibalik menjadi q ÷ p).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika sebatang besi 10 m dikali 2 panjangnya 20 m, dikali 1 tetap 10 m, dikali 1/2 menjadi 5 m, maka dikali 1/5 menjadi 2 m (makin kecil). Latihan: Jelaskan mengapa hasil 2/5 × 1/2 = 1/5 lebih kecil daripada kedua faktornya, dan berikan satu contoh lain yang serupa. Kunci: Mengambil 2/5 bagian dari setengah pasti kurang dari setengah (1/5 kurang dari 1/2 dan 1/5 &lt; 2/5); contoh lain: 1/3 × 1/4 = 1/12.</p>
+  <p>Contoh: Pita sepanjang 1/4 m dipotong dengan ukuran standar 3/4 m per ikat hanya memenuhi 1/3 ikat, karena (1/4) ÷ (3/4) = 1 ÷ 3 = 1/3. Latihan: Hitung (3/8) ÷ (5/8) dan jelaskan mengapa hasilnya &lt; 1. Kunci: 3/5, karena 3/8 hanya 3 bagian dari 5 bagian yang dibutuhkan untuk 1 kelompok 5/8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Miskonsepsi tentang pembagian yang 'selalu memperkecil' akan dibahas paralel setelah konsep pembagian pecahan pada Bab 7 dan Bab 10.</p>
+  <p>Belum memakai algoritma balik-kali (dibahas di Bab 8); tetap memakai penyebut sama dan makna rasio.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup bagian Perkalian (Bab 1–6) dan membuka transisi menuju bagian Pembagian Pecahan (Bab 7–11).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tetap memakai aturan 'hasil perkalian harus lebih besar' saat memeriksa kewajaran jawaban soal cerita pecahan.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Makna Konseptual Pembagian Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membangun pemahaman mendalam tentang arti pembagian pecahan sebelum memperkenalkan aturan kebalikan: model pengukuran ('berapa kali muat?'), model partitif ('berapa isi 1 wadah penuh?'), pecahan sebagai pembagian bilangan bulat, dan pembagian pecahan oleh bilangan bulat.</p>
-
-  <details>
-  <summary><h3>A. Model Pengukuran (How Many Groups?): Berapa Kali Pembagi Muat</h3></summary>
-  <p><strong>Catatan:</strong> Memaknai A ÷ B sebagai pertanyaan 'ada berapa banyak potongan berukuran B yang termuat di dalam kuantitas A?'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung hasil pembagian pecahan sederhana menggunakan pengurangan berulang atau pengukuran segmen pada model pita.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembedaan peran A (total bahan tersedia) dan B (ukuran tiap potongan/kelompok).</li>
-    <li>Pengukuran berulang potongan B hingga menghabiskan A.</li>
-    <li>Kasus hasil bagi bulat maupun pecahan saat sisa potongan lebih kecil dari B.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam interpretasi pengukuran (kuotitif), A ÷ B menyatakan banyaknya salinan B yang diperlukan untuk membentuk A, yakni mencari bilangan q sehingga q × B = A. Sumber: Beckmann, S. (2018), Ch. 6 (§6.1–§6.2); Wu, H. (2011), Understanding Numbers in Elementary School Mathematics, hlm. 284–289.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pengukuran pita: (1) Gambar pita sepanjang A satuan; (2) Tandai sub-interval berukuran B mulai dari 0; (3) Hitung berapa kali B muat penuh di dalam A; (4) Jika ada sisa kurang dari B, nyatakan sisa itu sebagai pecahan dari B (bukan pecahan dari 1 satuan!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 3/4 ÷ 1/8 menanyakan berapa banyak potongan 1/8 yang ada dalam 3/4. Karena 3/4 = 6/8, terdapat tepat 6 potongan 1/8 → hasil = 6. Untuk 3/4 ÷ 1/2 = 1 potongan penuh 1/2 (sisa 1/4, yang merupakan 1/2 dari potongan 1/2) → hasil = 1 1/2. Latihan: Gunakan model pengukuran untuk menghitung 5/6 ÷ 1/3. Kunci: 5/6 = 2/6 + 2/6 + 1/6, sehingga 1/3 (= 2/6) muat 2 1/2 kali.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada pembagian dengan pembagi kecil atau berpenyebut senada secara visual; rumus resiprokal umum dibahas di Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membuka bagian Pembagian dengan landasan makna konkret, setara dengan peran penjumlahan berulang pada Bab 1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan sisa 1/4 pada 3/4 ÷ 1/2 sebagai jawaban 1 1/4 alih-alih 1 1/2 (lupa membandingkan sisa terhadap pembagi 1/2).</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Model Partitif (How Many in 1 Group?): Mencari Ukuran Satu Wadah Penuh</h3></summary>
-  <p><strong>Catatan:</strong> Memaknai A ÷ B sebagai pertanyaan 'jika kuantitas A mengisi tepat B bagian dari sebuah wadah, berapa isi 1 wadah penuh?'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan dan menyelesaikan pembagian pecahan tipe partitif menggunakan diagram pita bertanda.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penafsiran pembagi B sebagai jumlah bagian/wadah (bukan ukuran potongan).</li>
-    <li>Penemuan nilai 1 satuan bagian (unit rate) dengan membagi pembilang oleh pembilang pembagi.</li>
-    <li>Penskalaan dari satu sub-bagian ke 1 wadah penuh (d/d).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam interpretasi partitif, A ÷ B mencari nilai W (ukuran 1 kelompok penuh) apabila diketahui bahwa B kelompok berukuran A, memenuhi B × W = A. Sumber: Beckmann, S. (2018), §6.2; Ma, L. (2010), Knowing and Teaching Elementary Mathematics, Ch. 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur diagram partitif: (1) Gambar wadah/pita 1 satuan penuh dan tandai fraksi B yang terisi oleh nilai A; (2) Bagi nilai A dengan pembilang B untuk mendapat nilai 1 unit dasar (1/d wadah); (3) Kalikan nilai 1 unit dasar itu dengan penyebut d untuk memperoleh isi 1 wadah penuh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 3/4 liter cat mengisi 2/3 kaleng penuh. Berapa liter kapasitas 1 kaleng penuh? Karena 2/3 kaleng = 3/4 liter, maka 1/3 kaleng = (3/4) ÷ 2 = 3/8 liter. Jadi 1 kaleng penuh (3/3) = 3 × 3/8 = 9/8 = 1 1/8 liter. Latihan: Jika 4/5 kg tepung mengisi 2/5 stoples, berapa kg isi 1 stoples penuh? Kunci: 1/5 stoples = 2/5 kg → 1 stoples penuh = 5 × 2/5 = 2 kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terfokus pada pemaknaan situasi partitif; variasi soal cerita perbandingan partitif vs pengukuran didalami di Bab 15.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 7.A dengan sudut pandang kedua pembagian pecahan sesuai taksonomi Beckmann dan Liping Ma.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pembagian hanya berarti 'membagi rata ke sekian orang' sehingga bingung ketika pembagi B berupa pecahan kurang dari 1.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Pecahan sebagai Hasil Bagi Dua Bilangan Bulat (a ÷ b = a/b)</h3></summary>
-  <p><strong>Catatan:</strong> Memahami bahwa garis pecahan pada a/b sendiri merupakan simbol pembagian a dibagi b.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan pembagian pembagian adil (equal sharing) a benda kepada b penerima sebagai pecahan a/b.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembuktian 3 loyang roti dibagi rata kepada 4 orang menghasilkan 3/4 loyang per orang.</li>
-    <li>Kesetaraan a ÷ b = a × (1/b) = a/b untuk b ≠ 0.</li>
-    <li>Penulisan hasil bagi dua bilangan bulat &gt; 1 sebagai pecahan campuran.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap bilangan bulat positif a dan b, hasil bagi pembagian adil a ÷ b didefinisikan secara eksak sebagai pecahan a/b. Sumber: CCSSI (2010), Standar 5.NF.B.3; Wu, H. (2011), hlm. 284.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Nyatakan situasi pembagian a objek ke b penerima sebagai a ÷ b; (2) Ubah menjadi pecahan a/b; (3) Sederhanakan dengan FPB(a, b) dan ubah ke pecahan campuran jika a &gt; b.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5 liter jus dituang merata ke dalam 4 botol. Tiap botol berisi 5 ÷ 4 = 5/4 = 1 1/4 liter. Latihan: 6 batang cokelat dibagi rata untuk 8 anak. Berapa bagian untuk setiap anak? Kunci: 6 ÷ 8 = 6/8 = 3/4 batang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk pembagian bilangan bulat oleh bilangan bulat bukan nol yang hasilnya berupa pecahan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan konsep pembagian bilangan bulat dengan definisi pecahan; menjadi landasan pembuktian aturan resiprokal di Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 3 ÷ 4 sebagai 4/3 (terbalik menempatkan pembagi di atas) karena terbiasa 'angka besar dibagi angka kecil'.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Membagi Pecahan dengan Bilangan Bulat Positif ((a/b) ÷ n)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan prosedur membagi sebuah pecahan dengan bilangan bulat n &gt; 0 secara visual dan simbolik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung (a/b) ÷ n dengan membagi pembilang atau mengalikan penyebut dengan n.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kasus mudah saat n membagi habis pembilang a: (k·n/b) ÷ n = k/b.</li>
-    <li>Kasus umum saat n tidak membagi habis a: mempartisi ulang setiap 1/b menjadi n sub-bagian sehingga (a/b) ÷ n = a/(b × n).</li>
-    <li>Kesetaraan (a/b) ÷ n dengan (a/b) × (1/n).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membagi pecahan a/b menjadi n bagian sama besar sama dengan mengambil 1/n dari a/b, yaitu (a/b) ÷ n = a/(b × n). Sumber: CCSSI (2010), 5.NF.B.7a; Marecek dkk. (2020), Prealgebra 2e, §4.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur dua jalur: (1) Jika a habis dibagi n, bagi langsung pembilang: (a ÷ n)/b; (2) Jika tidak habis dibagi n, kalikan penyebut dengan n: a/(b × n), lalu sederhanakan jika ada faktor persekutuan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (6/7) ÷ 3 = (6 ÷ 3)/7 = 2/7. Untuk (3/4) ÷ 5 = 3/(4 × 5) = 3/20. Latihan: Hitung (4/9) ÷ 2 dan (5/6) ÷ 4. Kunci: (4/9) ÷ 2 = 2/9; (5/6) ÷ 4 = 5/24.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada pecahan biasa dibagi bilangan bulat positif; kasus pecahan campuran dibagi bilangan bulat dibahas di Bab 11.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan kaitan erat pembagian dengan perkalian pecahan satuan 1/n sebelum masuk ke kebalikan penuh di Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi penyebut dengan bilangan bulat (misal menulis (3/4) ÷ 2 = 3/2) alih-alih mengalikan penyebut.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Visualisasi Pembagian Pecahan pada Garis Bilangan Ganda</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan garis bilangan ganda (double number line) untuk menyelaraskan kuantitas bahan dan proporsi kelompok secara serentak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun garis bilangan ganda untuk menyelesaikan pembagian pengukuran maupun partitif.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penjajaran skala kuantitas (misal liter atau meter) di atas dan skala kelompok/porsi di bawah.</li>
-    <li>Penentuan posisi 1 kelompok penuh secara proporsional.</li>
-    <li>Pengecekan konsistensi rasio antar tanda skala.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Garis bilangan ganda memetakan dua besaran berbanding lurus secara paralel sehingga nilai pada tanda 1 di garis kelompok menunjukkan hasil bagi A ÷ B. Sumber: Beckmann, S. (2018), §6.2; Van de Walle dkk. (2020), Ch. 15.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Gambar dua garis sejajar: garis atas untuk nilai yang dibagi (A) dan garis bawah untuk ukuran/banyak grup (B); (2) Sejajarkan 0 di kedua garis, lalu sejajarkan nilai A di atas dengan nilai B di bawah; (3) Skala turun atau naik hingga menemukan nilai di garis atas yang sejajar dengan angka 1 di garis bawah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sejajarkan 3/5 m pita (atas) dengan 3/4 bagian proyek (bawah). Bagi tiga kedua nilai → 1/5 m sejajar dengan 1/4 proyek. Kalikan 4 → 4/5 m sejajar dengan 1 proyek penuh. Jadi 3/5 ÷ 3/4 = 4/5. Latihan: Gunakan garis bilangan ganda untuk 2/3 ÷ 2/5. Kunci: 1/3 sejajar dengan 1/5, sehingga 5/3 = 1 2/3 sejajar dengan 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Digunakan sebagai alat bantu pemahaman konseptual, bukan pengganti algoritma cepat untuk bilangan besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan model pengukuran (Subbab 7.A) dan partitif (Subbab 7.B) dalam satu diagram serbaguna.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah menyejajarkan nilai 1 di garis atas alih-alih di garis bawah (penyebut/pembagi).</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Menafsirkan Sisa pada Pembagian Pecahan vs Pembagian Bilangan Cacah</h3></summary>
-  <p><strong>Catatan:</strong> Meluruskan perbedaan antara sisa mutlak (satuan awal) dan sisa pecahan terhadap pembagi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan berapa satuan sisa bahan yang tersisa dari berapa bagian pembagi yang dapat dibentuk oleh sisa tersebut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembedaan sisa dalam satuan asal (remainder) vs pecahan hasil bagi (fractional part of quotient).</li>
-    <li>Rumus verifikasi: A = q_bulat × B + sisa_mutlak, dan hasil_bagi = q_bulat + (sisa_mutlak ÷ B).</li>
-    <li>Contoh konkret pemotongan tali dan pengisian gelas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika A dibagi B menghasilkan q_bulat satuan penuh dengan sisa mutlak r (0 ≤ r serta r kurang dari B), maka sisa mutlak tersebut bernilai r satuan awal, sedangkan bagian pecahan hasil bagi adalah r/B dari satu kelompok B. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah analisis sisa: (1) Hitung hasil bagi campuran A ÷ B = q_bulat + f; (2) Banyak kelompok penuh = q_bulat; (3) Sisa mutlak bahan = f × B = A - (q_bulat × B); (4) Nyatakan kedua makna sesuai pertanyaan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pita sepanjang 2 m dipotong menjadi potongan 3/4 m. Hitung 2 ÷ 3/4 = 8/3 = 2 2/3. Artinya terbentuk 2 potongan penuh (2 × 3/4 = 1 1/2 m), dan sisa mutlak pita adalah 2 - 1 1/2 = 1/2 m (yang setara dengan 2/3 dari potongan 3/4 m). Latihan: Air 1 1/2 liter dituang ke gelas berkapasitas 2/5 liter. Berapa gelas penuh terisi dan berapa liter sisa airnya? Kunci: 3/2 ÷ 2/5 = 15/4 = 3 3/4 gelas → 3 gelas penuh; sisa air = 3/4 × 2/5 = 3/10 liter.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada penafsiran sisa secara matematis; latihan variasi konteks soal cerita dibahas lebih luas di Bab 15.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 dan menyiapkan kebutuhan alat komputasi umum berupa kebalikan pecahan di Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sisa 3/4 gelas berarti masih tersisa 3/4 liter air (mencampur satuan gelas dengan satuan liter).</p>
+  <p>Melengkapi Subbab 6A–6C dan mencegah pembalikan urutan pembagian pada Bab 15–16. Ref.: Van de Walle dkk. (2024) Bab 15; Ma (2010) Bab 3.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Kebalikan Pecahan (Resiprokal)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas konsep invers perkalian (kebalikan/resiprokal) sebagai kunci mekanisme pembagian pecahan: definisi perkalian menghasilkan 1, kebalikan bilangan bulat, kebalikan pecahan campuran, sifat 1 dan 0, serta penggunaannya dalam persamaan sederhana.</p>
+<summary><h2>Bab 7: Kebalikan pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mendefinisikan kebalikan (invers perkalian/reciprocal) sebagai pasangan bilangan yang hasil kalinya tepat 1, melatih pencarian kebalikan dari pecahan biasa, pecahan unit, bilangan bulat, dan pecahan campuran, serta menegaskan bahwa 0 tidak memiliki kebalikan.</p>
 
   <details>
-  <summary><h3>A. Definisi Kebalikan Pecahan: Pasangan Bilangan yang Hasil Kalinya 1</h3></summary>
-  <p><strong>Catatan:</strong> Memahami kebalikan (invers perkalian) secara matematis sebagai bilangan yang jika dikalikan dengan bilangan asal menghasilkan 1.</p>
+  <summary><h3>A. Definisi Invers Perkalian: Pasangan dengan Hasil Kali Sama dengan 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendefinisikan kebalikan secara formal melalui syarat produk = 1, bukan sekadar aturan visual 'dibalik'.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendefinisikan, menemukan, dan memverifikasi kebalikan dari sembarang pecahan tak nol a/b.</p>
+  <p>Siswa mampu menentukan apakah dua bilangan saling berkebalikan dengan menguji apakah hasil kalinya tepat 1.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Uji kebenaran resiprokal melalui syarat (a/b) × (b/a) = (ab)/(ba) = 1.</li>
-    <li>Penukaran posisi pembilang dan penyebut untuk a ≠ 0, b ≠ 0.</li>
-    <li>Perbedaan kebalikan (invers perkalian) dengan lawan bilangan (invers penjumlahan).</li>
+    <li>Definisi formal: y adalah kebalikan x jika x × y = 1</li>
+    <li>Verifikasi (a/b) × (b/a) = (a × b)/(b × a) = 1 untuk a ≠ 0, b ≠ 0</li>
+    <li>Mengapa kebalikan dari 1 adalah 1 itu sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua bilangan tak nol disebut saling berkebalikan (resiprokal) apabila hasil kalinya tepat sama dengan 1. Kebalikan dari pecahan a/b (a ≠ 0, b ≠ 0) adalah b/a karena (a/b) × (b/a) = 1. Sumber: Marecek dkk. (2020), Prealgebra 2e, §4.2; Wu, H. (2011), hlm. 285.</p>
+  <p>Untuk pecahan a/b dengan a ≠ 0 dan b ≠ 0, kebalikan (invers perkalian) dari a/b adalah b/a karena (a/b) × (b/a) = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah mencari &amp; menguji: (1) Pastikan pembilang a ≠ 0 dan penyebut b ≠ 0; (2) Tukar pembilang dan penyebut menjadi b/a; (3) Verifikasi dengan mengalikan (a/b) × (b/a) = (a × b)/(b × a) = 1.</p>
+  <p>1. Tukar posisi pembilang a dan penyebut b menjadi b/a. 2. Pastikan a ≠ 0 dan b ≠ 0. 3. Uji kebenaran dengan mengalikan (a/b) × (b/a) dan pastikan hasilnya tepat 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kebalikan dari 5/8 adalah 8/5 = 1 3/5, karena (5/8) × (8/5) = 40/40 = 1. Latihan: Tentukan kebalikan dari 7/12 dan buktikan dengan perkalian. Kunci: 12/7 (= 1 5/7), bukti: (7/12) × (12/7) = 84/84 = 1.</p>
+  <p>Contoh: Kebalikan dari 5/8 adalah 8/5 karena (5/8) × (8/5) = 40/40 = 1. Latihan: Tentukan kebalikan dari 7/12 dan buktikan dengan perkalian. Kunci: 12/7, sebab (7/12) × (12/7) = 84/84 = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada pecahan positif; kebalikan bilangan bulat dan pecahan campuran dibahas di Subbab 8.B dan 8.C.</p>
+  <p>Terbatas pada pecahan positif biasa; bilangan bulat dan campuran dibahas pada Subbab 7B–7C.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung dari makna pembagian (Bab 7) menuju prosedur 'kali kebalikan' (Bab 9).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis tanda sama dengan di antara bilangan dan kebalikannya (misal 3/4 = 4/3), padahal nilainya jelas berbeda.</p>
+  <p>Menerapkan sifat identitas Bab 2C dan menjadi landasan prosedural pembagian pecahan Bab 8. Ref.: Marecek dkk. (2020) §4.2; Wu (2011) Bab 30.1.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kebalikan Bilangan Bulat Positif dan Pecahan Satuan</h3></summary>
-  <p><strong>Catatan:</strong> Menemukan kebalikan bilangan bulat n serta kebalikan pecahan satuan 1/n secara timbal balik.</p>
+  <summary><h3>B. Kebalikan Pecahan Unit 1/n dan Bilangan Bulat n</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan kesimetrian antara pecahan unit 1/n dengan bilangan bulat n.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis bilangan bulat n sebagai n/1 untuk menemukan kebalikannya 1/n, dan sebaliknya.</p>
+  <p>Siswa mampu menemukan kebalikan dari bilangan bulat n (n ≠ 0) sebagai 1/n dan kebalikan 1/n sebagai n.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Representasi bilangan bulat n = n/1 sehingga kebalikannya adalah 1/n.</li>
-    <li>Hubungan timbal balik: kebalikan dari 1/n adalah n/1 = n.</li>
-    <li>Verifikasi bahwa setiap bilangan asli ≥ 2 memiliki kebalikan kurang dari 1.</li>
+    <li>Menulis bilangan bulat n sebagai n/1</li>
+    <li>Kebalikan n/1 adalah 1/n karena n × (1/n) = 1</li>
+    <li>Kebalikan pecahan unit 1/n adalah bilangan bulat n</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap bilangan bulat positif n dapat ditulis sebagai pecahan n/1; oleh karena itu kebalikannya adalah pecahan satuan 1/n karena n × (1/n) = n/n = 1. Sumber: Marecek dkk. (2020), §4.2; Beckmann, S. (2018), §6.2.</p>
+  <p>Untuk setiap bilangan bulat n ≠ 0, kebalikan dari n adalah 1/n, dan kebalikan dari 1/n adalah n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Untuk bilangan bulat n &gt; 0, tulis n sebagai n/1 lalu balik menjadi 1/n; (2) Untuk pecahan satuan 1/n, balik menjadi n/1 = n; (3) Cek n × (1/n) = 1.</p>
+  <p>1. Jika diketahui bilangan bulat n (n ≠ 0), tulis sebagai n/1 lalu balik menjadi 1/n. 2. Jika diketahui pecahan unit 1/n, balik menjadi n/1 = n. 3. Uji: n × (1/n) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kebalikan dari 9 adalah 1/9 (9 × 1/9 = 1). Kebalikan dari 1/15 adalah 15 (1/15 × 15 = 1). Latihan: Tentukan kebalikan dari 12 dan dari 1/7. Kunci: 1/12 dan 7.</p>
+  <p>Contoh: Kebalikan dari 9 adalah 1/9 karena 9 × (1/9) = 1; kebalikan dari 1/6 adalah 6. Latihan: Tentukan kebalikan dari 14 dan 1/15. Kunci: 1/14 dan 15.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup bilangan asli n ≥ 1 dan pecahan satuan 1/n; kasus 0 dibahas di Subbab 8.D.</p>
+  <p>Bilangan 0 dikecualikan secara eksplisit dan dibahas tersendiri pada Subbab 7D.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 8.A agar pembaca tidak bingung saat mencari kebalikan bilangan bulat dalam pembagian (Bab 9–10).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bilangan bulat tidak memiliki kebalikan karena tidak terlihat memiliki penyebut.</p>
+  <p>Menyiapkan pembagian bilangan bulat dengan pecahan pada Bab 9. Ref.: Marecek dkk. (2020) §4.2; Beckmann (2018) Bab 6.4.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kebalikan Pecahan Campuran Melalui Konversi Tak Wajar</h3></summary>
-  <p><strong>Catatan:</strong> Menghindari kesalahan membalik pecahan campuran secara langsung dengan terlebih dahulu mengubahnya menjadi pecahan tak wajar.</p>
+  <summary><h3>C. Kebalikan Pecahan Campuran (Wajib Ubah ke Tak Sejati Terlebih Dahulu)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencegah kesalahan membalik bagian pecahan saja tanpa menyertakan bagian bilangan bulatnya.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menemukan kebalikan dari w a/b secara benar dengan mengubahnya menjadi (wb + a)/b lebih dahulu.</p>
+  <p>Siswa mampu menentukan kebalikan pecahan campuran dengan mengubahnya ke pecahan tak sejati terlebih dahulu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan fatal membalik bagian pecahannya saja (w a/b menjadi w b/a).</li>
-    <li>Prosedur wajib: ubah w a/b menjadi pecahan tak wajar p/b, baru balik menjadi b/p.</li>
-    <li>Verifikasi hasil kali antara pecahan campuran awal dan kebalikannya.</li>
+    <li>Mengapa kebalikan 2 1/3 BUKAN 2 3/1</li>
+    <li>Langkah wajib: W a/b = (W·b + a)/b → balik menjadi b/(W·b + a)</li>
+    <li>Uji hasil kali = 1 sebagai pengaman</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kebalikan dari pecahan campuran w a/b adalah b/(wb + a), diperoleh setelah mengonversi w a/b ke bentuk pecahan tunggal (wb + a)/b. Sumber: Marecek dkk. (2020), §4.3; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Kebalikan dari pecahan campuran W a/b (dengan W ≥ 1, b ≠ 0) adalah b/(W·b + a), bukan W b/a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Konversi w a/b = (w × b + a)/b; (2) Tukar pembilang dan penyebut menjadi b/(w × b + a); (3) Kalikan kedua bilangan untuk memastikan produknya 1.</p>
+  <p>1. Ubah W a/b menjadi pecahan tak sejati (W·b + a)/b. 2. Balik pembilang dan penyebutnya menjadi b/(W·b + a). 3. Verifikasi bahwa hasil kali keduanya sama dengan 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Cari kebalikan dari 2 3/4. Ubah dulu: 2 3/4 = 11/4. Jadi kebalikannya adalah 4/11. Cek: (11/4) × (4/11) = 1. (Bukan 2 4/3!). Latihan: Tentukan kebalikan dari 3 2/5 dan verifikasi. Kunci: 3 2/5 = 17/5, kebalikannya 5/17; cek: (17/5) × (5/17) = 1.</p>
+  <p>Contoh: 2 3/4 = 11/4, sehingga kebalikannya 4/11; cek: (11/4) × (4/11) = 1 (sedangkan 2 4/3 akan menghasilkan &gt; 1, salah!). Latihan: Tentukan kebalikan dari 3 2/5. Kunci: 3 2/5 = 17/5 → kebalikannya 5/17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus penentuan kebalikan pecahan campuran; operasi pembagian pecahan campuran dibahas di Bab 11.</p>
+  <p>Belum membagi bilangan campuran (dibahas pada Bab 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan keterampilan konversi dari Bab 5 dan definisi resiprokal dari Subbab 8.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan bagian bulat w tetap di depan dan hanya membalik bagian pecahan, misalnya menyebut kebalikan 2 3/4 sebagai 2 4/3.</p>
+  <p>Menyiapkan Bab 10 (Pembagian Pecahan Campuran) dan mencegah galat klasik di Bab 16. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>D. Keistimewaan Bilangan 1 dan Ketiadaan Kebalikan bagi Nol</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis dua kasus batas dalam kebalikan: bilangan 1 (yang berkebalikan dengan dirinya sendiri) dan bilangan 0 (yang tak berkebalikan).</p>
+  <summary><h3>D. Kasus Batas: Mengapa 0 Tidak Memiliki Kebalikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan secara aljabar bahwa tidak ada bilangan y yang memenuhi 0 × y = 1.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan mengapa 1 adalah satu-satunya bilangan positif yang sama dengan kebalikannya dan mengapa 0 tidak memiliki kebalikan.</p>
+  <p>Siswa mampu menjelaskan secara logis mengapa bilangan 0 tidak punya kebalikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bukti 1 = 1/1 dibalik tetap 1/1 = 1, dan 1 × 1 = 1.</li>
-    <li>Bukti ketiadaan kebalikan 0: tidak ada bilangan x sehingga 0 × x = 1 (karena 0 × x = 0).</li>
-    <li>Larangan membagi dengan 0 dalam matematika.</li>
+    <li>Menulis 0 = 0/1 lalu mencoba membalik menjadi 1/0</li>
+    <li>Bentuk 1/0 tak terdefinisi karena pembagian oleh 0 dilarang</li>
+    <li>Sifat penyerap nol: 0 × y = 0 ≠ 1 untuk setiap y</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan 1 merupakan kebalikan dari dirinya sendiri karena 1 × 1 = 1. Sebaliknya, 0 tidak memiliki kebalikan karena untuk setiap bilangan x berlaku 0 × x = 0 ≠ 1, dan bentuk 1/0 tidak terdefinisi. Sumber: Marecek dkk. (2020), §4.2; Wu, H. (2011), §1.7 &amp; hlm. 285.</p>
+  <p>Tidak terdapat bilangan real y sehingga 0 × y = 1, sebab 0 × y = 0 untuk semua y; karenanya 0 tidak memiliki invers perkalian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembuktian batas: (1) Uji n = 1 → 1/1 = 1 dan 1 × 1 = 1; (2) Uji n = 0 → andaikan 0 punya kebalikan k, maka 0 × k harus = 1, kontradiksi dengan 0 × k = 0; (3) Simpulkan pembagian oleh 0 selalu terlarang.</p>
+  <p>1. Cek apakah bilangan yang dicari kebalikannya bernilai 0. 2. Jika 0, nyatakan langsung 'tidak memiliki kebalikan'. 3. Jelaskan bahwa 1/0 tidak terdefinisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kebalikan dari 5/5 (= 1) adalah 5/5 (= 1). Sebaliknya, 0/7 (= 0) jika dibalik menjadi 7/0 yang tak terdefinisi. Latihan: Tentukan bilangan positif mana yang sama dengan kebalikannya, dan jelaskan mengapa 0/4 tidak mempunyai kebalikan. Kunci: Bilangan 1; 0/4 = 0 tidak punya kebalikan karena 0 dikali bilangan apa pun hasilnya 0, tidak pernah 1.</p>
+  <p>Contoh: Kebalikan dari 0/5 adalah tidak ada, sebab 0/5 = 0 dan 0 × y selalu 0, tak pernah 1. Latihan: Manakah yang tidak punya kebalikan di antara 1, 0/7, 7/7, dan 1/7? Kunci: 0/7 (= 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bilangan negatif (-1 yang juga berkebalikan dengan dirinya sendiri).</p>
+  <p>Fokus pada bilangan nol sebagai batas definisi kebalikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga ketelitian domain penyebut tak nol dari Bab 1–7 dan mengunci syarat b ≠ 0, c ≠ 0 untuk Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis kebalikan dari 0 adalah 0 atau 1/0 = 0.</p>
+  <p>Melanjutkan syarat penyebut tak nol Buku 14 dan mendasari syarat pembagi c/d ≠ 0 pada Bab 8. Ref.: Marecek dkk. (2020) §4.2; Wu (2011) Bab 30.1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menggunakan Kebalikan untuk Menyelesaikan Persamaan Perkalian Sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan kebalikan untuk mencari nilai faktor yang belum diketahui dalam kalimat terbuka (a/b) × □ = 1 dan (a/b) × □ = c/d.</p>
+  <summary><h3>E. Menggunakan Kebalikan untuk Menyelesaikan Persamaan Perkalian (a/b) × x = c/d</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan kebalikan sebagai 'penghapus faktor' untuk menemukan nilai pengali yang hilang.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menggunakan sifat kebalikan untuk menyelesaikan persamaan satu langkah berbentuk p × □ = q.</p>
+  <p>Siswa mampu menyelesaikan persamaan satu langkah berbentuk (a/b) × x = c/d dengan mengalikan kedua ruas oleh b/a.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penyelesaian (a/b) × □ = 1 secara langsung dengan □ = b/a.</li>
-    <li>Penyelesaian (a/b) × □ = c/d dengan mengalikan kedua ruas oleh kebalikan b/a.</li>
-    <li>Substitusi kembali nilai □ ke kalimat awal untuk menguji kebenaran.</li>
+    <li>Sifat perkalian kesamaan: kalikan kedua ruas oleh b/a</li>
+    <li>Menyederhanakan (b/a) × (a/b) × x menjadi 1 × x = x</li>
+    <li>Mengaitkan hasil x = (c/d) × (b/a) dengan makna pembagian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika p × x = q dengan p ≠ 0, mengalikan kedua ruas dengan kebalikan p⁻¹ menghasilkan x = q × p⁻¹. Sumber: Beckmann, S. (2018), §6.2; CCSSI (2010), 6.NS.A.1.</p>
+  <p>Untuk a, b, d ≠ 0, solusi persamaan (a/b) × x = c/d adalah x = (c/d) × (b/a).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Identifikasi koefisien pecahan p di depan kotak/variabel □; (2) Cari kebalikan p⁻¹; (3) Kalikan sisi kanan q dengan p⁻¹ untuk memperoleh □ = q × p⁻¹; (4) Uji hasil dengan substitusi.</p>
+  <p>1. Identifikasi koefisien pecahan a/b di depan x. 2. Kalikan kedua ruas persamaan dengan kebalikannya b/a. 3. Sederhanakan ruas kiri menjadi x dan hitung perkalian pecahan pada ruas kanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tentukan nilai n pada (3/5) × n = 9/10. Kalikan kedua ruas dengan kebalikan 3/5 yaitu 5/3 → n = (9/10) × (5/3) = 3/2 = 1 1/2. Cek: (3/5) × (3/2) = 9/10. Latihan: Cari nilai □ agar (4/7) × □ = 8/21. Kunci: □ = (8/21) × (7/4) = 2/3.</p>
+  <p>Contoh: Jika (3/4) × x = 9/10, kalikan kedua ruas dengan 4/3 → x = (9/10) × (4/3) = 6/5 = 1 1/5. Latihan: Selesaikan (5/6) × x = 15/8. Kunci: x = (15/8) × (6/5) = 9/4 = 2 1/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada persamaan aritmetika satu langkah bernilai positif sebagai pra-aljabar; persamaan linier umum diserahkan ke cabang Aljabar.</p>
+  <p>Terbatas pada persamaan linear satu langkah tanpa penjumlahan/pengurangan suku.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dengan pembuktian praktis bagaimana resiprokal membalik operasi perkalian menjadi pembagian di Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan kedua ruas dengan p sendiri (3/5) alih-alih kebalikannya (5/3).</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Prosedur Membagi Pecahan dengan Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan dan melatih algoritma baku pembagian pecahan (mengalikan dengan kebalikan pembagi), membandingkannya dengan metode penyebut sama, menyederhanakan pecahan kompleks, serta memverifikasi hasil.</p>
-
-  <details>
-  <summary><h3>A. Mengapa Membagi sama dengan Mengalikan Kebalikan: Pembuktian Dua Jalur</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan aturan (a/b) ÷ (c/d) = (a/b) × (d/c) baik lewat definisi invers perkalian maupun perluasan pecahan senilai.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dua alasan matematis mengapa aturan 'balik pembagi lalu kalikan' selalu benar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bukti 1 (Definisi Pembagian): x = (a/b) ÷ (c/d) berarti (c/d) × x = a/b, lalu kalikan kedua ruas dengan d/c.</li>
-    <li>Bukti 2 (Pecahan Kompleks &amp; Identitas): kalikan pembilang dan penyebut besar [(a/b)/(c/d)] dengan [(d/c)/(d/c)] = 1.</li>
-    <li>Syarat mutlak b ≠ 0, c ≠ 0, d ≠ 0.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap pecahan a/b dan c/d (b, c, d ≠ 0), berlaku (a/b) ÷ (c/d) = (a/b) × (d/c) karena (c/d) × [(a/b) × (d/c)] = (a/b) × [(c/d) × (d/c)] = (a/b) × 1 = a/b. Sumber: Wu, H. (2011), Lemma hlm. 286; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembuktian pecahan kompleks: (1) Tulis (a/b) ÷ (c/d) sebagai pecahan bertingkat (a/b) / (c/d); (2) Kalikan pembilang dan penyebut bertingkat tersebut dengan d/c; (3) Penyebut menjadi (c/d) × (d/c) = 1; (4) Tersisa pembilang (a/b) × (d/c).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk (2/3) ÷ (5/7), tulis sebagai (2/3)/(5/7). Kalikan atas dan bawah dengan 7/5: bawah menjadi (5/7)×(7/5) = 1, atas menjadi (2/3)×(7/5) = 14/15. Latihan: Tunjukkan lewat persamaan q × (3/4) = 2/5 mengapa (2/5) ÷ (3/4) = (2/5) × (4/3). Kunci: Kalikan kedua ruas dengan 4/3 → q = (2/5) × (4/3) = 8/15.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada pembuktian konseptual aturan resiprokal; latihan berhitung cepat dibahas di Subbab 9.C.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan hasil Subbab 8.E untuk menjawab pertanyaan utama Bab 7–8 secara deduktif.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap 'kali kebalikan' sekadar trik hafalan tanpa menyadari bahwa pembagilah yang menghasilkan faktor pengali 1 pada penyebut kompleks.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Metode Alternatif: Pembagian dengan Menyamakan Penyebut</h3></summary>
-  <p><strong>Catatan:</strong> Memahami metode kedua yang sangat intuitif: menyamakan penyebut kedua pecahan lalu membagi pembilang dengan pembilang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan (a/b) ÷ (c/d) dengan mengubah kedua pecahan ke penyebut sama bd atau KPK(b, d) lalu menghitung pembilang₁ ÷ pembilang₂.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penulisan a/b = (ad)/(bd) dan c/d = (bc)/(bd).</li>
-    <li>Karena satuannya sudah sama (seper-bd), (ad)/(bd) ÷ (bc)/(bd) = ad ÷ bc = (ad)/(bc).</li>
-    <li>Kesesuaian hasil persis dengan aturan kali kebalikan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika dua pecahan memiliki penyebut sama m, maka (p/m) ÷ (q/m) = p ÷ q = p/q (q ≠ 0) karena kedua kuantitas diukur dalam satuan dasar 1/m yang identik. Sumber: Van de Walle dkk. (2020), Ch. 15; CCSSI (2010), 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Tentukan penyebut persekutuan m = KPK(b, d); (2) Ubah a/b = p/m dan c/d = q/m; (3) Abaikan penyebut yang sudah sama dan hitung p ÷ q = p/q; (4) Sederhanakan hasil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (3/4) ÷ (2/5). KPK(4, 5) = 20 → 15/20 ÷ 8/20 = 15 ÷ 8 = 15/8 = 1 7/8. Bandingkan dengan (3/4) × (5/2) = 15/8. Latihan: Hitung (5/6) ÷ (1/4) menggunakan metode penyebut sama. Kunci: 10/12 ÷ 3/12 = 10/3 = 3 1/3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ditujukan untuk melengkapi dan memverifikasi aturan resiprokal, khususnya saat kedua pecahan sudah berpenyebut sama.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan kemampuan menyamakan penyebut dari Buku 15 dengan pembagian pengukuran dari Subbab 7.A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tetap membagi penyebutnya juga (misal 10/12 ÷ 3/12 ditulis (10÷3)/(12÷12) = 3 1/3 / 1 yang masih benar, tapi sering keliru ditulis 10/144).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Prosedur Baku: Balik Pembagi, Sederhanakan Silang, lalu Kalikan</h3></summary>
-  <p><strong>Catatan:</strong> Melatih urutan eksekusi paling aman dan efisien untuk menghitung pembagian dua pecahan biasa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan prosedur pembagian pecahan dengan tepat tanpa mencoret sebelum tanda ÷ berubah menjadi ×.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: Biarkan pecahan pertama (yang dibagi) tetap utuh.</li>
-    <li>Langkah 2: Ubah tanda ÷ menjadi × dan ganti pembagi dengan kebalikannya.</li>
-    <li>Langkah 3–4: Lakukan penyederhanaan silang baru kemudian kalikan pembilang dan penyebut.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Urutan baku eksekusi (a/b) ÷ (c/d) adalah transformasi wajib ke bentuk perkalian (a/b) × (d/c) terlebih dahulu sebelum menerapkan penyederhanaan faktor persekutuan. Sumber: Marecek dkk. (2020), §4.2; CCSSI (2010), 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 langkah: (1) Salin ulang pecahan pertama tanpa diubah; (2) Ganti ÷ menjadi × dan balik pecahan kedua; (3) Sederhanakan silang antara pembilang dan penyebut yang baru terbentuk; (4) Kalikan dan nyatakan dalam bentuk paling sederhana.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (8/15) ÷ (4/9) = (8/15) × (9/4). Coret silang 8 &amp; 4 (÷4 → 2 &amp; 1); 9 &amp; 15 (÷3 → 3 &amp; 5). Hasil = (2 × 3)/(5 × 1) = 6/5 = 1 1/5. Latihan: Hitung (9/14) ÷ (15/28). Kunci: (9/14) × (28/15) → (3/1) × (2/5) = 6/5 = 1 1/5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada pembagian dua pecahan biasa; rantai tiga operasi atau lebih dibahas pada Bab 12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan keterampilan penyederhanaan silang (Bab 4) dengan aturan kebalikan (Subbab 9.A).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan penyederhanaan silang sebelum membalik pembagi, misalnya mencoret 9 &amp; 15 atau 14 &amp; 28 pada posisi awal (9/14) ÷ (15/28) secara keliru.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyederhanakan Pecahan Kompleks (Pecahan Bertingkat)</h3></summary>
-  <p><strong>Catatan:</strong> Menafsirkan dan menyelesaikan pecahan yang pembilang dan/atau penyebutnya berupa pecahan, ditulis dalam notasi garis bagi bertingkat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah pecahan kompleks (a/b)/(c/d) menjadi kalimat pembagian mendatar (a/b) ÷ (c/d) dan menghitung nilainya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengenali garis pecahan utama (lebih panjang/tebal) sebagai simbol pembagian ÷.</li>
-    <li>Penanganan kasus khusus saat pembilang atau penyebut berupa bilangan bulat (misal 4/(2/3) atau (2/3)/4).</li>
-    <li>Penyelesaian dengan aturan kali kebalikan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pecahan kompleks adalah ekspresi pecahan dengan pembilang, penyebut, atau keduanya memuat pecahan; garis pecahan utama ekuivalen dengan tanda pembagian ÷. Sumber: Marecek dkk. (2020), Prealgebra 2e, §4.3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Identifikasi garis pecahan utama yang memisahkan pembilang besar A dan penyebut besar B; (2) Tulis ulang sebagai A ÷ B (tulis bilangan bulat n sebagai n/1); (3) Selesaikan dengan A × B⁻¹.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (3/4) / (9/10) = (3/4) ÷ (9/10) = (3/4) × (10/9) = (1/2) × (5/3) = 5/6. Contoh bilangan bulat: 6 / (3/5) = 6 × (5/3) = 10. Latihan: Sederhanakan pecahan kompleks (5/8) / (15/16) dan (4/5) / 8. Kunci: (5/8) × (16/15) = 2/3; (4/5) × (1/8) = 1/10.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk pecahan kompleks tingkat dua (satu pecahan di atas, satu di bawah); pecahan bersusun tak hingga atau aljabar di luar cakupan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan definisi garis pecahan sebagai pembagian (Subbab 7.C) dan prosedur pembagian pecahan (Subbab 9.C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah membaca garis utama sehingga menganggap 6 / (3/5) sama dengan (6/3) / 5 = 2/5.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Verifikasi Hasil Pembagian dengan Operasi Balik Perkalian</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan hubungan invers antara perkalian dan pembagian (hasil bagi × pembagi = yang dibagi) untuk mengecek jawaban secara mandiri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji kebenaran setiap hasil pembagian pecahan q = A ÷ B dengan menghitung q × B dan memastikannya sama dengan A.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penulisan persamaan uji: hasil_bagi × pembagi = bilangan_yang_dibagi.</li>
-    <li>Deteksi dini kesalahan membalik pecahan yang salah lewat uji balik.</li>
-    <li>Penilaian apakah selisih uji berasal dari salah hitung atau salah urutan balik.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berdasarkan definisi pembagian, q = A ÷ B (B ≠ 0) benar jika dan hanya jika q × B = A. Sumber: Wu, H. (2011), hlm. 285; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi: (1) Ambil hasil akhir q yang diperoleh dari A ÷ B; (2) Kalikan q dengan pembagi asli B (sebelum dibalik!); (3) Sederhanakan q × B dan bandingkan dengan A; (4) Jika tidak sama dengan A, periksa apakah yang terbalik justru A atau ada salah coret.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika hasil (5/6) ÷ (2/3) = 5/4, uji balik: (5/4) × (2/3) = 10/12 = 5/6 (cocok dengan A → benar!). Jika keliru menjawab 4/5, uji balik: (4/5) × (2/3) = 8/15 ≠ 5/6 (terbukti salah). Latihan: Hitung (7/10) ÷ (14/15) lalu buktikan jawabanmu dengan perkalian balik. Kunci: 3/4; uji: (3/4) × (14/15) = 42/60 = 7/10.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku untuk seluruh jenis pembagian pecahan di Bab 9–12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membangun kebiasaan kendali mutu mandiri sebelum masuk ke soal cerita dan tes evaluasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan hasil bagi dengan kebalikan pembagi (q × B⁻¹) saat mengecek, sehingga kesalahan tidak terdeteksi.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memilih Metode: Aturan Kebalikan vs Metode Penyebut Sama</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan situasi di mana aturan kebalikan lebih cepat daripada metode penyebut sama, dan sebaliknya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih strategi paling efisien antara kali kebalikan dan penyebut sama sesuai karakter penyebut soal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keunggulan penyebut sama saat kedua penyebut sudah sama atau berfaktor kelipatan sederhana.</li>
-    <li>Keunggulan kali kebalikan saat penyebut relatif prima dan pembilang-penyebut baru bisa dicoret silang.</li>
-    <li>Konfirmasi kesamaan nilai kedua metode.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Aturan kebalikan unggul secara komputasi untuk pecahan umum berpenyebut berbeda, sedangkan metode penyebut sama memberi penyelesaian instan tanpa membalik ketika kedua pecahan berbagi penyebut identik. Sumber: Van de Walle dkk. (2020), Ch. 15; CCSSI (2010), 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria keputusan: (1) Jika penyebut kedua pecahan sudah sama (a/m ÷ c/m), langsung tulis a/c; (2) Jika penyebut berbeda, gunakan kali kebalikan (a/b) × (d/c) lalu coret silang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (7/11) ÷ (3/11) langsung = 7/3 = 2 1/3 (penyebut sama). Sedangkan (12/25) ÷ (18/35) lebih cepat dengan (12/25) × (35/18) = (2/5) × (7/3) = 14/15 (kali kebalikan). Latihan: Pilih metode terbaik dan hitung (9/13) ÷ (4/13) serta (10/21) ÷ (15/14). Kunci: 9/4 = 2 1/4; dan (10/21) × (14/15) = 4/9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada pecahan biasa; pembagian bilangan bulat dan pecahan campuran dibahas di Bab 10 dan Bab 11.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dengan penguasaan strategis penuh atas pembagian pecahan biasa.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tetap mencari KPK besar ketika metode kali kebalikan jauh lebih ringkas, atau membalik dan mengalikan angka besar saat penyebut sudah sama.</p>
+  <p>Menjadi jembatan langsung pembuktian aturan 'balik lalu kali' di Bab 8. Ref.: Beckmann (2018) Bab 6.4; Marecek dkk. (2020) §4.2.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Membagi Bilangan Bulat dengan Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pembagian n ÷ (a/b), baik secara visual pada pita maupun rumus (n × b)/a, dan menafsirkan mengapa hasil pembagian oleh pecahan kurang dari 1 menjadi lebih besar daripada bilangan bulat awal n.</p>
+<summary><h2>Bab 8: Membagi dengan pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membuktikan algoritma pembagian pecahan (a/b) ÷ (c/d) = (a/b) × (d/c) melalui pecahan kompleks maupun persamaan kebalikan, melatih penerapannya dengan penyederhanaan silang setelah dibalik, dan membahas pembagian berturut-turut.</p>
 
   <details>
-  <summary><h3>A. Model Visual: Membagi n Satuan Utuh Menjadi Potongan Seukuran 1/b</h3></summary>
-  <p><strong>Catatan:</strong> Menjawab 'ada berapa banyak potongan 1/b dalam n benda utuh?' untuk membangun intuisi n ÷ (1/b) = n × b.</p>
+  <summary><h3>A. Pembuktian Aturan 'Balik Pecahan Kedua lalu Kalikan' Lewat Pecahan Kompleks</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan alasan matematis di balik rumus (a/b) ÷ (c/d) = (a/b) × (d/c) dengan mengalikan penyebut-pembilang pecahan kompleks oleh d/c.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan n ÷ (1/b) dengan memotong setiap satuan utuh menjadi b bagian dan menghitung total potongannya.</p>
+  <p>Siswa mampu membuktikan mengapa membagi oleh c/d sama dengan mengalikan oleh kebalikannya d/c.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Setiap 1 satuan utuh terbagi tepat menjadi b potongan 1/b.</li>
-    <li>Untuk n satuan utuh, total potongan adalah n × b.</li>
-    <li>Penjelasan mengapa 4 ÷ (1/3) = 12 lebih besar dari 4.</li>
+    <li>Menulis (a/b) ÷ (c/d) sebagai pecahan kompleks (a/b)/(c/d)</li>
+    <li>Mengalikan pembilang dan penyebut utama oleh (d/c)/(d/c) = 1</li>
+    <li>Penyebut menjadi (c/d) × (d/c) = 1 sehingga tersisa (a/b) × (d/c)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membagi bilangan asli n dengan pecahan satuan 1/b berarti menghitung banyaknya sub-bagian berukuran 1/b dalam n satuan utuh, yang nilainya tepat n × b. Sumber: CCSSI (2010), Standar 5.NF.B.7b; Beckmann, S. (2018), §6.1–§6.2.</p>
+  <p>Untuk b ≠ 0, c ≠ 0, d ≠ 0: (a/b) ÷ (c/d) = [(a/b) × (d/c)] / [(c/d) × (d/c)] = (a/b) × (d/c).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah visual: (1) Gambar n batang/lingkaran utuh; (2) Partisi masing-masing menjadi b bagian sama besar (tiap bagian = 1/b); (3) Hitung total bagian kecil = n × b.</p>
+  <p>1. Tulis pembagian sebagai pecahan bertingkat (a/b)/(c/d). 2. Kalikan atas dan bawah dengan kebalikan penyebut, yaitu d/c. 3. Sederhanakan bagian bawah menjadi 1 sehingga tersisa (a/b) × (d/c).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5 loyang kue dipotong menjadi ukuran 1/4 loyang per potong. Banyak potongan = 5 ÷ (1/4) = 5 × 4 = 20 potong. Latihan: Berapa banyak potongan pita berukuran 1/6 m yang dapat dibuat dari 7 m pita? Kunci: 7 ÷ (1/6) = 7 × 6 = 42 potongan.</p>
+  <p>Contoh: (3/5) ÷ (2/7) = [(3/5) × (7/2)] / [(2/7) × (7/2)] = (3/5) × (7/2) = 21/10 = 2 1/10. Latihan: Buktikan dengan pecahan kompleks bahwa (4/9) ÷ (5/6) = 8/15. Kunci: Kalikan atas-bawah dengan 6/5 → (4/9) × (6/5) = 24/45 = 8/15.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus untuk pembagi berupa pecahan satuan 1/b; pembagi pecahan bukan satuan a/b (a &gt; 1) dibahas di Subbab 10.B.</p>
+  <p>Hanya membuktikan untuk bilangan rasional positif; pecahan kompleks bertingkat lanjut dibahas pada Aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas model pengukuran Subbab 7.A ke kasus khusus bilangan bulat dibagi pecahan satuan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjawab 5 ÷ (1/4) = 5/4 karena masih bingung membedakan pembagian dengan perkalian 5 × (1/4).</p>
+  <p>Menggabungkan Bab 6D dan Bab 7A–7E menjadi teorema utama Bab 8. Ref.: Wu (2011) Bab 30.1; Beckmann (2018) Bab 6.4; Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>B. Rumus Umum n ÷ (a/b) = (n × b)/a dengan Penyederhanaan</h3></summary>
-  <p><strong>Catatan:</strong> Menggeneralisasi pembagian bilangan bulat oleh pecahan bukan satuan a/b melalui aturan kebalikan.</p>
+  <summary><h3>B. Prosedur Standar Pembagian Dua Pecahan Biasa</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih tiga langkah tetap: pertahankan pecahan pertama, ubah '÷' menjadi '×', balik pecahan kedua (pembagi), lalu sederhanakan silang.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung n ÷ (a/b) dengan menulis n sebagai n/1, membalik a/b menjadi b/a, menyederhanakan silang n dengan a, dan mengalikan.</p>
+  <p>Siswa mampu menghitung (a/b) ÷ (c/d) dengan cepat dan tepat tanpa terbalik membalik pecahan pertama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penulisan n ÷ (a/b) = (n/1) × (b/a) = (n × b)/a.</li>
-    <li>Pencoretan faktor persekutuan antara n dan pembilang asli a (yang kini menjadi penyebut).</li>
-    <li>Konversi hasil tak wajar ke pecahan campuran bila a tidak membagi habis n × b.</li>
+    <li>Pecahan pertama (yang dibagi) TETAP</li>
+    <li>Tanda '÷' berubah menjadi '×'</li>
+    <li>Pecahan kedua (pembagi c/d, c ≠ 0) DIBALIK menjadi d/c</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk bilangan bulat positif n dan pecahan tak nol a/b, berlaku n ÷ (a/b) = n × (b/a) = (n × b)/a. Sumber: Marecek dkk. (2020), §4.2; Wu, H. (2011), hlm. 286.</p>
+  <p>Rumus baku: (a/b) ÷ (c/d) = (a/b) × (d/c) = (a × d)/(b × c) untuk b, c, d ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Tulis n sebagai n/1; (2) Kalikan dengan kebalikan pembagi yaitu b/a; (3) Sederhanakan silang antara n dan a bila FPB(n, a) &gt; 1; (4) Kalikan sisa pembilang dengan b lalu bagi sisa a.</p>
+  <p>1. Tulis ulang pecahan pertama persis seperti semula. 2. Ganti tanda '÷' dengan '×' dan ganti pembagi c/d dengan kebalikannya d/c. 3. Lakukan penyederhanaan silang (Bab 4), lalu kalikan dan sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 12 ÷ (3/5) = (12/1) × (5/3). Coret 12 &amp; 3 (÷3 → 4 &amp; 1) → 4 × 5 = 20. Untuk 5 ÷ (2/3) = 5 × 3/2 = 15/2 = 7 1/2. Latihan: Hitung 15 ÷ (5/8) dan 7 ÷ (3/4). Kunci: 15 × (8/5) = 24; 7 × (4/3) = 28/3 = 9 1/3.</p>
+  <p>Contoh: (5/8) ÷ (3/4) = (5/8) × (4/3) → coret 4 dan 8 menjadi 1 dan 2 → (5 × 1)/(2 × 3) = 5/6. Latihan: Hitung (7/12) ÷ (14/15). Kunci: (7/12) × (15/14) = 5/8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembagi adalah pecahan biasa a/b; jika pembagi berbentuk pecahan campuran dibahas di Bab 11.</p>
+  <p>Kapan pun menyederhanakan silang, wajib membalik pembagi terlebih dahulu sebelum mencoret.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan algoritma Bab 9 pada kasus khusus bilangan yang dibagi berupa bilangan bulat.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoret n dengan penyebut b sebelum membalik pecahan (misal mencoret 12 dan 4 pada 12 ÷ 3/4 lalu mendapat 3/3 = 1).</p>
+  <p>Menerapkan penyederhanaan silang Bab 4 hanya sesudah operasi diubah menjadi perkalian. Ref.: Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mengapa Hasil Bagi Lebih Besar dari n Saat Pembagi kurang dari 1</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara konseptual fenomena n ÷ (a/b) &gt; n ketika 0 &lt; a/b kurang dari 1, mematahkan miskonsepsi 'pembagian selalu mengecilkan'.</p>
+  <summary><h3>C. Peringatan Penting: Penyederhanaan Silang Baru Boleh Dilakukan Setelah Dibalik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencegah kekeliruan mencoret pembilang dan penyebut saat tanda operasi masih berupa '÷'.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan hubungan ukuran pembagi terhadap 1 pada pembagian dan membuktikannya lewat contoh terhitung.</p>
+  <p>Siswa mampu menjelaskan dan menghindari kesalahan mencoret silang sebelum mengubah pembagian menjadi perkalian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Analisis tren pembagi: 12 ÷ 3 = 4, 12 ÷ 1 = 12, 12 ÷ 1/2 = 24, 12 ÷ 1/4 = 48.</li>
-    <li>Jika ukuran tiap potongan kurang dari 1, maka dalam n satuan utuh pasti muat lebih dari n potongan.</li>
-    <li>Pembedaan dengan kasus pembagi &gt; 1 (misal 12 ÷ 3/2 = 8 kurang dari 12).</li>
+    <li>Mengapa (3/4) ÷ (4/9) TIDAK boleh mencoret 4 dengan 4</li>
+    <li>Contoh benar: (3/4) ÷ (4/9) = (3/4) × (9/4) = 27/16</li>
+    <li>Perbandingan dengan (3/4) ÷ (9/4) = (3/4) × (4/9) = 1/3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk n &gt; 0 dan pembagi positif p, berlaku: jika p di antara 0 dan 1 maka n ÷ p &gt; n; jika p = 1 maka n ÷ p = n; jika p &gt; 1 maka n ÷ p kurang dari n. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §6.2.</p>
+  <p>Dalam (a/b) ÷ (c/d), faktor persekutuan yang bisa saling meniadakan terletak antara a dan c (atau b dan d), bukan antara a dan d sebelum dibalik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah uji arah besaran: (1) Periksa apakah pembagi p kurang dari 1, sama dengan 1, atau lebih dari 1; (2) Prediksi apakah hasil bagi akan &gt; n, = n, atau kurang dari n; (3) Hitung nilai eksak n ÷ p untuk konfirmasi.</p>
+  <p>1. Tahan diri dari mencoret apa pun selama simbol operasi masih '÷'. 2. Ubah dahulu menjadi (a/b) × (d/c). 3. Baru periksa pasangan pembilang-penyebut yang dapat dicoret silang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 6 ÷ (2/3) = 9 &gt; 6 (karena pembagi 2/3 kurang dari 1). Sebaliknya, 6 ÷ (3/2) = 4 &lt; 6 (karena pembagi 3/2 &gt; 1). Latihan: Tanpa menghitung tuntas lebih dulu, prediksi apakah 10 ÷ (5/6) lebih besar atau lebih kecil dari 10, lalu buktikan. Kunci: Lebih besar dari 10 karena 5/6 kurang dari 1; hitungan: 10 × (6/5) = 12 &gt; 10.</p>
+  <p>Contoh: Pada (5/6) ÷ (6/7), mencoret 6 dengan 6 secara langsung akan menghasilkan 5/7 (SALAH!). Yang benar: (5/6) × (7/6) = 35/36. Latihan: Hitung (4/7) ÷ (7/8) dengan benar dan jelaskan mengapa 7 tidak boleh dicoret. Kunci: (4/7) × (8/7) = 32/49; setelah dibalik kedua angka 7 sama-sama berada di penyebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada pembagi pecahan sejati dan pecahan tak wajar tunggal; melengkapi analisis penskalaan Bab 6.</p>
+  <p>Fokus pada pencegahan kesalahan urutan algoritma.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi padanan langsung dari Bab 6 (Penskalaan Perkalian) untuk operasi pembagian.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap jawaban 9 untuk 6 ÷ (2/3) pasti salah hanya karena 9 lebih besar dari 6.</p>
+  <p>Memperkuat disiplin Bab 4E pada konteks pembagian pecahan. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembagian Bilangan Bulat dengan Pecahan Tak Wajar (a/b &gt; 1)</h3></summary>
-  <p><strong>Catatan:</strong> Memperkuat kontras saat bilangan bulat dibagi oleh pecahan yang nilainya lebih besar dari 1.</p>
+  <summary><h3>D. Pembagian Pecahan Berturut-turut (Tiga Pecahan Tanpa dan Dengan Tanda Kurung)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan urutan operasi dari kiri ke kanan pada p ÷ q ÷ r serta memahami perbedaan p ÷ (q ÷ r).</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung n ÷ (a/b) untuk a &gt; b dan menafsirkan mengapa hasilnya lebih kecil dari n.</p>
+  <p>Siswa mampu menghitung rantai pembagian tiga pecahan dengan menghormati tanda kurung dan sifat tidak asosiatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penerapan aturan kebalikan pada pecahan tak wajar a/b &gt; 1 menghasilkan pengali b/a kurang dari 1.</li>
-    <li>Penafsiran potongan/wadah berukuran lebih dari 1 satuan utuh.</li>
-    <li>Perbandingan n ÷ (a/b) dengan pembagian bilangan bulat biasa.</li>
+    <li>Pembagian tidak asosiatif: (p ÷ q) ÷ r ≠ p ÷ (q ÷ r)</li>
+    <li>Tanpa kurung, kerjakan dari kiri ke kanan atau kalikan dengan kebalikan setiap pembagi</li>
+    <li>Dengan kurung, selesaikan operasi dalam kurung terlebih dahulu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketika n dibagi oleh pecahan tak wajar a/b (a &gt; b &gt; 0), kebalikannya b/a bernilai kurang dari 1 sehingga n ÷ (a/b) = n × (b/a) kurang dari n. Sumber: Marecek dkk. (2020), §4.2; CCSSI (2010), 6.NS.A.1.</p>
+  <p>Untuk q, r ≠ 0: p ÷ q ÷ r = (p ÷ q) ÷ r = p × (1/q) × (1/r), sedangkan p ÷ (q ÷ r) = p × (r/q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Pastikan a &gt; b sehingga pembagi &gt; 1; (2) Ubah n ÷ (a/b) menjadi n × (b/a); (3) Sederhanakan silang antara n dan a; (4) Verifikasi hasil kurang dari n.</p>
+  <p>1. Jika tidak ada kurung, ubah setiap operasi '÷ x' menjadi '× (1/x)' secara berurutan dari kiri ke kanan. 2. Jika ada tanda kurung, selesaikan pembagian di dalam kurung dulu. 3. Sederhanakan silang dan kalikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 15 liter minyak dituang ke jeriken berkapasitas 5/2 (= 2 1/2) liter. Banyak jeriken = 15 ÷ (5/2) = 15 × (2/5) = 6 jeriken (kurang dari 15). Latihan: Hitung 21 ÷ (7/4) dan bandingkan hasilnya dengan 21. Kunci: 21 × (4/7) = 12 (kurang dari 21 karena pembagi 7/4 &gt; 1).</p>
+  <p>Contoh: (3/4) ÷ (1/2) ÷ (3/5) = (3/4) × (2/1) × (5/3) = 5/2 = 2 1/2; bandingkan dengan (3/4) ÷ [(1/2) ÷ (3/5)] = (3/4) ÷ (5/6) = 9/10. Latihan: Hitung (4/5) ÷ (2/3) ÷ (6/5). Kunci: (4/5) × (3/2) × (5/6) = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pecahan tak wajar a/b sebagai pembagi; penulisan sebagai pecahan campuran dibahas pada Bab 11.</p>
+  <p>Belum mencampur dengan penjumlahan/pengurangan (aturan PEMDAS lengkap dibahas di Buku 18/Aljabar).</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan konsistensi penuh antara aturan kebalikan dan logika penskalaan Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa membalik 7/4 atau bingung saat hasilnya mengecil dibanding bilangan awal.</p>
+  <p>Menguji ketelitian struktural setelah menguasai pembagian dasar Subbab 8B. Ref.: Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>E. Aplikasi Pengemasan dan Pemotongan Utuh dengan Sisa Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan n ÷ (a/b) pada soal pengemasan barang dari stok bilangan bulat di mana hasil bagi bukan bilangan bulat.</p>
+  <summary><h3>E. Menyederhanakan Pecahan Kompleks Sederhana (a/b) / (c/d)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membaca garis per utama sebagai tanda bagi untuk menyederhanakan pecahan bertingkat.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan jumlah kemasan penuh dan sisa bahan mutlak dari pembagian bilangan bulat dengan pecahan.</p>
+  <p>Siswa mampu mengubah pecahan kompleks (a/b)/(c/d) menjadi pecahan biasa paling sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penentuan bagian bulat hasil bagi sebagai banyaknya kemasan penuh yang terisi penuh.</li>
-    <li>Penghitungan sisa stok = n - (jumlah kemasan penuh × ukuran kemasan).</li>
-    <li>Pengecekan apakah sisa cukup untuk membuat satu kemasan lagi.</li>
+    <li>Mengenali garis bagi utama yang lebih panjang/tebal</li>
+    <li>Menulis ulang (a/b)/(c/d) menjadi (a/b) ÷ (c/d)</li>
+    <li>Kasus ketika salah satu suku berupa bilangan bulat (mis. (2/3)/4 atau 5/(3/4))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam konteks pengemasan dari stok utuh n ke wadah berkapasitas a/b, banyaknya wadah penuh adalah ⌊n ÷ (a/b)⌋ dan sisa bahan adalah n - ⌊n ÷ (a/b)⌋ × (a/b). Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §6.2.</p>
+  <p>Ekspresi pecahan kompleks P/Q dengan Q ≠ 0 bermakna P ÷ Q dan diselesaikan melalui P × (kebalikan Q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Hitung hasil bagi tepat n ÷ (a/b) dalam pecahan campuran q r/a; (2) Banyak wadah penuh = q; (3) Sisa stok mutlak = (r/a) × (a/b) = r/b satuan asal.</p>
+  <p>1. Tentukan pembilang utama P dan penyebut utama Q. 2. Tulis ulang sebagai P ÷ Q. 3. Kalikan P dengan kebalikan Q, lalu sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tali 10 m dipotong menjadi potongan 3/4 m. 10 ÷ 3/4 = 40/3 = 13 1/3. Banyak potongan utuh = 13 potong (terpakai 13 × 3/4 = 39/4 = 9 3/4 m), sisa tali = 10 - 9 3/4 = 1/4 m (= 1/3 dari 3/4 m). Latihan: 8 kg gula dikemas ke kantong 3/5 kg. Berapa kantong penuh dan berapa kg gula tersisa? Kunci: 8 ÷ 3/5 = 40/3 = 13 1/3 → 13 kantong penuh, sisa 1/5 kg.</p>
+  <p>Contoh: (3/8) / (9/4) = (3/8) ÷ (9/4) = (3/8) × (4/9) = 1/6. Latihan: Sederhanakan pecahan kompleks (5/6) / (10/9). Kunci: (5/6) × (9/10) = 3/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada penghitungan wadah penuh &amp; sisa dari stok bilangan bulat; masalah multi-langkah yang lebih kompleks dibahas di Bab 15.</p>
+  <p>Pecahan kompleks yang memuat penjumlahan di pembilang/penyebut (seperti (1/2 + 1/3)/(1/4)) berada di luar fokus bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dengan menyambungkan kembali tafsir sisa Subbab 7.F pada domain n ÷ (a/b).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan hasil 13 1/3 kantong ke atas menjadi 14 kantong penuh padahal kantong ke-14 hanya terisi 1/3 bagian.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Pembagian Pecahan Campuran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas prosedur baku pembagian yang melibatkan pecahan campuran pada salah satu atau kedua suku, termasuk penyederhanaan silang, verifikasi balik, serta mengapa metode pemisahan bulat-pecahan dilarang pada pembagian.</p>
-
-  <details>
-  <summary><h3>A. Aturan Wajib: Konversi ke Pecahan Tak Wajar Sebelum Membalik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa seluruh pecahan campuran harus diubah menjadi pecahan tak wajar sebelum mengubah ÷ menjadi ×.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi kedua suku pecahan campuran ke pecahan tak wajar dengan benar sebagai langkah awal pembagian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Peringatan terhadap pembalikan parsial bagian pecahan saja.</li>
-    <li>Konversi seragam w a/b = (wb + a)/b untuk bilangan yang dibagi dan pembagi.</li>
-    <li>Pengecekan kesesuaian tanda bagi sebelum membalik pembagi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Operasi pembagian tidak bersifat distributif kanan terhadap penjumlahan penyebut di dalam pembagi (A ÷ (B + C) ≠ A ÷ B + A ÷ C); oleh sebab itu pecahan campuran wajib diubah ke pecahan tunggal (wb + a)/b terlebih dahulu. Sumber: Marecek dkk. (2020), Prealgebra 2e, §4.3; Wu, H. (2011), hlm. 287.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah persiapan: (1) Ubah pecahan campuran pertama menjadi pecahan tak wajar p/q; (2) Ubah pecahan campuran kedua menjadi pecahan tak wajar r/s; (3) Baru tulis ulang p/q ÷ r/s = p/q × s/r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2 1/3 ÷ 1 3/4 diubah dulu menjadi 7/3 ÷ 7/4, lalu menjadi 7/3 × 4/7 = 4/3 = 1 1/3. Latihan: Ubahlah menjadi perkalian pecahan tak wajar lalu hitung: 3 1/2 ÷ 1 1/6. Kunci: 7/2 ÷ 7/6 = 7/2 × 6/7 = 3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada prinsip konversi wajib sebelum pembagian; variasi kasus spesifik dibahas pada Subbab 11.B–11.D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan konversi pecahan campuran (Bab 5) dengan kebalikan pecahan campuran (Subbab 8.C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi bagian bulat dengan bagian bulat dan pecahan dengan pecahan, misalnya menulis 2 1/3 ÷ 1 1/6 = 2 2.</p>
+  <p>Menghubungkan notasi pembuktian Subbab 8A dengan bentuk pecahan kompleks standar. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>B. Membagi Pecahan Campuran dengan Bilangan Bulat Positif</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung (w a/b) ÷ n untuk skenario seperti membagi rata bahan berjumlah campuran ke n orang atau bagian.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan (w a/b) ÷ n baik lewat konversi pecahan tak wajar maupun metode pembagian distributif kiri saat w habis dibagi n.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur standar: ubah w a/b menjadi (wb+a)/b lalu kali 1/n.</li>
-    <li>Alternatif distributif kiri yang sah: (w + a/b) ÷ n = (w ÷ n) + (a/b ÷ n) bila n membagi habis w.</li>
-    <li>Penyederhanaan hasil akhir.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bersifat distributif sebelah kanan terhadap penjumlahan di pembilang ((A + B) ÷ n = A ÷ n + B ÷ n), sehingga jika n membagi w, (w + a/b) ÷ n = (w ÷ n) + a/(bn); namun konversi tak wajar tetap berlaku universal. Sumber: Marecek dkk. (2020), §4.3; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Jalur umum: ubah w a/b → p/b, tulis n → n/1, hitung (p/b) × (1/n); (2) Jalur cepat (jika w kelipatan n): bagi w ÷ n untuk bagian bulat dan hitung (a/b) ÷ n untuk bagian pecahan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 6 2/3 ÷ 2. Jalur cepat: (6 ÷ 2) + (2/3 ÷ 2) = 3 + 1/3 = 3 1/3. Cek konversi: 20/3 × 1/2 = 10/3 = 3 1/3. Untuk 2 3/4 ÷ 3 → 11/4 × 1/3 = 11/12. Latihan: Hitung 8 4/5 ÷ 4 dan 3 1/3 ÷ 5. Kunci: 2 1/5 dan 2/3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku saat bilangan bulat berada di posisi pembagi (sebelah kanan tanda ÷).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 7.D (pecahan biasa ÷ bilangan bulat) untuk bilangan campuran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan w a/b dengan n alih-alih 1/n atau lupa membagi bagian pecahannya ketika membagi bagian bulat.</p>
-  </details>
+  <summary><h3>F. Pembuktian Alternatif Aturan Balik-Kali Melalui Invers Persamaan</h3></summary>
 
-  <details>
-  <summary><h3>C. Membagi Bilangan Bulat dengan Pecahan Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung n ÷ (w a/b) di mana pembagi bernilai &gt; 1 sehingga hasilnya selalu lebih kecil daripada n.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung n ÷ (w a/b) melalui konversi pembagi ke pecahan tak wajar dan memprediksi ukurannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengubah n menjadi n/1 dan pembagi w a/b menjadi (wb + a)/b.</li>
-    <li>Membalik pembagi menjadi b/(wb + a) kurang dari 1.</li>
-    <li>Penafsiran hasil sebagai jumlah potongan atau kelompok berukuran &gt; 1.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena w a/b &gt; 1, kebalikannya b/(wb + a) bernilai antara 0 dan 1, sehingga n ÷ (w a/b) = (n × b)/(wb + a) selalu lebih kecil dari n. Sumber: Marecek dkk. (2020), §4.3; CCSSI (2010), 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Ubah w a/b menjadi pecahan tak wajar p/b; (2) Ubah n ÷ (p/b) menjadi (n/1) × (b/p); (3) Sederhanakan silang antara n dan p bila ada FPB &gt; 1; (4) Ubah hasil ke pecahan campuran jika masih tak wajar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 14 ÷ 2 1/3 = 14 ÷ 7/3 = (14/1) × (3/7). Coret 14 &amp; 7 → 2 × 3 = 6 (kurang dari 14). Latihan: Sebuah mobil membutuhkan 1 1/2 jam untuk satu perjalanan pulang-pergi. Berapa kali perjalanan penuh yang dapat dilakukan dalam 10 jam? Kunci: 10 ÷ 3/2 = 10 × 2/3 = 20/3 = 6 2/3 → 6 kali perjalanan penuh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bilangan bulat berada di posisi yang dibagi (sebelah kiri tanda ÷).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas Subbab 10.D ke pembagi yang ditulis langsung dalam format pecahan campuran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba memecah pembagi secara ilegal menjadi (n ÷ w) + (n ÷ a/b), yang keliru secara aljabar.</p>
-  </details>
+  <p><strong>Catatan:</strong> Menunjukkan bukti kedua bahwa p ÷ q adalah satu-satunya solusi y dari y × q = p menggunakan sifat invers perkalian.</p>
 
-  <details>
-  <summary><h3>D. Membagi Dua Pecahan Campuran dengan Penyederhanaan Silang</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan (w₁ a/b) ÷ (w₂ c/d) secara penuh termasuk pencoretan silang setelah konversi dan pembalikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan pembagian antara dua pecahan campuran dengan efisiensi tinggi dan ketelitian penuh.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konversi kedua suku ke pecahan tak wajar p/b dan q/d.</li>
-    <li>Pembalikan pembagi menjadi (p/b) × (d/q).</li>
-    <li>Penyederhanaan silang p dengan q serta d dengan b sebelum perkalian akhir.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian dua pecahan campuran selalu direduksi ke perkalian dua pecahan tak wajar: (w₁ a/b) ÷ (w₂ c/d) = (p/b) × (d/q) dengan p = w₁b + a dan q = w₂d + c. Sumber: Marecek dkk. (2020), §4.3; Ma, L. (2010), Ch. 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 5 langkah: (1) Konversi kedua bilangan ke pecahan tak wajar; (2) Ubah ÷ menjadi × dan balik pecahan kedua; (3) Lakukan penyederhanaan silang; (4) Kalikan pembilang dan penyebut sisa; (5) Ubah ke pecahan campuran baku jika pembilang ≥ penyebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 4 1/6 ÷ 1 2/3 = 25/6 ÷ 5/3 = 25/6 × 3/5. Coret 25 &amp; 5 (÷5 → 5 &amp; 1); 3 &amp; 6 (÷3 → 1 &amp; 2). Hasil = 5/2 = 2 1/2. Latihan: Hitung 3 3/4 ÷ 2 1/2. Kunci: 15/4 ÷ 5/2 = 15/4 × 2/5 = 3/2 = 1 1/2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk dua suku pecahan campuran saja; rantai operasi lebih dari dua suku dibahas di Bab 12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan semua keterampilan pembagian pecahan campuran sebelum masuk ke verifikasi dan operasi campuran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoret bagian bulatnya secara langsung atau mencoret penyebut sebelum membalik pecahan kedua.</p>
-  </details>
 
-  <details>
-  <summary><h3>E. Verifikasi Hasil Pembagian Pecahan Campuran dengan Perkalian Kembali</h3></summary>
-  <p><strong>Catatan:</strong> Menguji kebenaran hasil bagi pecahan campuran menggunakan perkalian kembali dan estimasi cepat.</p>
-  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan akurasi jawaban pembagian pecahan campuran melalui persamaan q × pembagi = yang dibagi.</p>
+  <p>Siswa mampu menurunkan rumus (a/b) ÷ (c/d) = (a/b) × (d/c) dari definisi pembagian sebagai persamaan perkalian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penerapan uji balik pada contoh terkenal 1 3/4 ÷ 1/2 = 3 1/2.</li>
-    <li>Konversi hasil bagi q dan pembagi asli ke pecahan tak wajar saat mengalikan kembali.</li>
-    <li>Penggunaan taksiran kasar bilangan bulat sebagai saringan pertama.</li>
+    <li>Menulis (a/b) ÷ (c/d) = y yang berarti y × (c/d) = a/b</li>
+    <li>Mengalikan kedua ruas oleh d/c untuk mengisolasi y</li>
+    <li>Memastikan kesamaan hasil dengan metode pecahan kompleks Subbab 8A</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hasil bagi q dari pembagian dua pecahan campuran dinyatakan terverifikasi apabila perkalian q dengan pembagi campuran asli menghasilkan kembali bilangan campuran yang dibagi. Sumber: Ma, L. (2010), Ch. 3; Wu, H. (2011), hlm. 285.</p>
+  <p>Jika y = (a/b) ÷ (c/d) dengan b, c, d ≠ 0, maka y × (c/d) = a/b; mengalikan kedua ruas oleh d/c menghasilkan y = (a/b) × (d/c).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Taksir hasil kasar (misal 4 1/6 ÷ 1 2/3 ≈ 4 ÷ 1,5 ≈ 2–3); (2) Setelah menghitung hasil eksak q, ubah q dan pembagi asli ke pecahan tak wajar; (3) Kalikan dan cocokkan dengan bilangan yang dibagi.</p>
+  <p>1. Misalkan hasil bagi adalah y sehingga y × (c/d) = a/b. 2. Kalikan kedua ruas persamaan oleh kebalikan (c/d), yakni d/c. 3. Sederhanakan ruas kiri menjadi y dan peroleh y = (a/b) × (d/c).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji jawaban 2 1/2 untuk 4 1/6 ÷ 1 2/3. Hitung 2 1/2 × 1 2/3 = (5/2) × (5/3) = 25/6 = 4 1/6 (cocok sempurna!). Latihan: Hitung 5 1/4 ÷ 1 3/4 dan buktikan kebenarannya dengan perkalian kembali. Kunci: 21/4 × 4/7 = 3; bukti: 3 × 1 3/4 = 3 × 7/4 = 21/4 = 5 1/4.</p>
+  <p>Contoh: Misalkan y = (2/5) ÷ (3/7), berarti y × (3/7) = 2/5. Kalikan kedua ruas dengan 7/3 → y = (2/5) × (7/3) = 14/15. Latihan: Turunkan hasil (5/8) ÷ (2/3) melalui persamaan y × (2/3) = 5/8. Kunci: Kalikan dengan 3/2 → y = 15/16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus tahap verifikasi komputasi pecahan campuran.</p>
+  <p>Terbatas pada bukti aljabar satu variabel sederhana untuk bilangan positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas Subbab 9.E ke level pecahan campuran dan menyiapkan kepekaan uji kewajaran di Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek ulang baris terakhir tanpa menguji perkalian kembali terhadap soal awal.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Mengapa Memisah Bulat dan Pecahan Sah di Penjumlahan, Tapi Terlarang di Pembagian</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan struktur aljabar pengurangan/penjumlahan pecahan campuran (Buku 16) dengan pembagian pecahan campuran (Buku 17).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan dengan contoh tandingan mengapa (a + b) ÷ (c + d) ≠ (a ÷ c) + (b ÷ d).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penjumlahan: (2 + 1/2) + (1 + 1/4) = (2 + 1) + (1/2 + 1/4) sah karena sifat asosiatif/komutatif +.</li>
-    <li>Pembagian tidak memiliki sifat distributif terhadap penjumlahan di sebelah kanan (pembagi).</li>
-    <li>Demonstrasi selisih kesalahan angka jika pemisahan tetap dipaksakan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penjumlahan dan pengurangan dapat memisahkan bagian bulat dan pecahan karena keduanya merupakan penjumlahan suku sejenis; pembagian menggabungkan seluruh nilai sebagai satu kesatuan pembagi sehingga (A + B) ÷ (C + D) ≠ (A ÷ C) + (B ÷ D). Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembuktian tandingan: (1) Hitung contoh soal dengan cara konversi benar; (2) Hitung dengan cara ilegal memisah bulat ÷ bulat dan pecahan ÷ pecahan; (3) Tunjukkan perbedaan hasil yang jauh dan uji balik kedua jawaban.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh tandingan: Pada 4 1/2 ÷ 2 1/4, cara benar = 9/2 ÷ 9/4 = 2. Cara ilegal: (4 ÷ 2) + (1/2 ÷ 1/4) = 2 + 2 = 4. Uji balik: 4 × 2 1/4 = 9 ≠ 4 1/2! Latihan: Tunjukkan bahwa 6 1/3 ÷ 2 1/2 ≠ (6 ÷ 2) + (1/3 ÷ 1/2) dengan menghitung kedua hasilnya. Kunci: Benar = 19/3 × 2/5 = 38/15 = 2 8/15; cara ilegal = 3 + 2/3 = 3 2/3 (salah).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada perbandingan prosedural penjumlahan/pengurangan (Buku 16) vs pembagian (Buku 17).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 dengan membedakan secara tegas batas aturan Buku 16 dan Buku 17 sebelum masuk ke operasi campuran di Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membawa kebiasaan memisahkan bilangan bulat dan pecahan dari penjumlahan ke dalam perkalian dan pembagian.</p>
+  <p>Menghubungkan Subbab 7E dan Subbab 8A sebagai dua bukti yang saling menguatkan. Ref.: Wu (2011) Bab 30.1; Beckmann (2018) Bab 6.4.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Operasi Campuran Perkalian dan Pembagian Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas urutan pengerjaan ekspresi yang menggabungkan perkalian dan pembagian pecahan (rantai kiri ke kanan, tanda kurung, pengubahan rantai ke perkalian resiprokal), hingga penggabungan terbatas dengan penjumlahan dan pengurangan pecahan.</p>
+<summary><h2>Bab 9: Membagi bilangan bulat dengan pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memisahkan secara tegas dua kasus asimetris: membagi bilangan bulat oleh pecahan (n ÷ a/b) yang memperbesar hasil saat a &lt; b, dan membagi pecahan oleh bilangan bulat (a/b ÷ n) yang memperkecil hasil karena membagi bagian menjadi lebih kecil lagi.</p>
 
   <details>
-  <summary><h3>A. Aturan Kiri ke Kanan pada Rantai Perkalian dan Pembagian Setara</h3></summary>
-  <p><strong>Catatan:</strong> Menegakkan aturan bahwa perkalian dan pembagian berada pada tingkat prioritas yang sama sehingga dikerjakan berurutan dari kiri ke kanan.</p>
+  <summary><h3>A. Membagi Bilangan Bulat dengan Pecahan Unit: n ÷ (1/b) = n × b</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara visual mengapa membagi n satuan utuh menjadi potongan berukuran 1/b menghasilkan n × b potongan.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung rantai ekspresi yang memuat × dan ÷ tanpa tanda kurung secara berurutan dari kiri ke kanan.</p>
+  <p>Siswa mampu menghitung n ÷ (1/b) dan menjelaskannya melalui model pemotongan pita atau kue.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesetaraan tingkat antara × dan ÷ (tidak ada yang lebih tinggi satu sama lain).</li>
-    <li>Sifat non-asosiatif pembagian: (A ÷ B) ÷ C ≠ A ÷ (B ÷ C) dan (A ÷ B) × C ≠ A ÷ (B × C).</li>
-    <li>Eksekusi langkah demi langkah dari kiri ke kanan.</li>
+    <li>Setiap 1 satuan utuh memuat tepat b bagian berukuran 1/b</li>
+    <li>Total potongan dalam n satuan adalah n × b</li>
+    <li>Konsistensi dengan aturan kebalikan: n ÷ (1/b) = (n/1) × (b/1) = n × b</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian dan pembagian pecahan memiliki tingkat prioritas yang setara dan dieksekusi dari kiri ke kanan; pengelompokan yang berbeda pada suku pembagian mengubah nilai hasil. Sumber: Marecek dkk. (2020), Prealgebra 2e, §2.1 &amp; §4.3; Wu, H. (2011), §2.5.</p>
+  <p>Untuk bilangan bulat n dan b ≠ 0, berlaku n ÷ (1/b) = n × b.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Ubah seluruh pecahan campuran ke pecahan tak wajar; (2) Kerjakan operasi paling kiri (× atau ÷) terlebih dahulu; (3) Gunakan hasil tersebut untuk operasi berikutnya ke kanan hingga selesai.</p>
+  <p>1. Bayangkan atau gambar n buah batang utuh. 2. Potong masing-masing batang menjadi b bagian sama besar (berukuran 1/b). 3. Hitung total potongan: n × b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 3/4 ÷ 1/2 × 2/3. Langkah kiri: 3/4 ÷ 1/2 = 3/4 × 2/1 = 3/2. Lanjutkan ke kanan: 3/2 × 2/3 = 1. (Jika salah mengerjakan kanan dulu: 3/4 ÷ (1/2 × 2/3) = 3/4 ÷ 1/3 = 9/4!). Latihan: Hitung 4/5 ÷ 2/3 ÷ 3/5 dari kiri ke kanan. Kunci: (4/5 × 3/2) ÷ 3/5 = 6/5 × 5/3 = 2.</p>
+  <p>Contoh: 5 ÷ (1/4) = 5 × 4 = 20 potong (dari 5 batang cokelat yang masing-masing dipotong seperempatan). Latihan: Hitung 7 ÷ (1/3) dan jelaskan artinya. Kunci: 21; ada 21 potong sepertigaan dalam 7 satuan utuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rantai hanya berisi × dan ÷ tanpa tanda kurung; peran tanda kurung dibahas di Subbab 12.B.</p>
+  <p>Khusus pembagi berupa pecahan unit 1/b; pecahan umum a/b dengan a &gt; 1 dibahas pada Subbab 9B.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan aturan urutan operasi (Buku 05) ke dalam domain pecahan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira 'kali' selalu didahulukan daripada 'bagi' hanya karena urutan huruf dalam singkatan KABATAKU/PEMDAS.</p>
+  <p>Menjadi kasus paling intuitif sebelum pembagian bilangan bulat oleh pecahan umum. Ref.: Ma (2010) Bab 3; Beckmann (2018) Bab 6.2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Peran Tanda Kurung dalam Mengubah Urutan Pengerjaan</h3></summary>
-  <p><strong>Catatan:</strong> Menguji bagaimana tanda kurung memaksa bagian tertentu dikerjakan lebih dulu dan mengubah hasil akhir secara drastis.</p>
+  <summary><h3>B. Membagi Bilangan Bulat dengan Pecahan Biasa: n ÷ (a/b) = (n × b)/a</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggeneralisasi n ÷ (a/b) dari Subbab 9A: potong dulu menjadi satuan 1/b (mendapat n × b potongan), lalu kelompokkan setiap a potongan.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan ekspresi pecahan bertanda kurung tunggal maupun bertingkat dari lapis terdalam.</p>
+  <p>Siswa mampu menghitung n ÷ (a/b) dengan tepat serta menafsirkan sisa pecahannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prioritas tertinggi tanda kurung () sebelum operasi di luarnya.</li>
-    <li>Perbandingan langsung hasil ekspresi identik dengan penempatan tanda kurung berbeda.</li>
-    <li>Konversi pecahan campuran di dalam maupun di luar tanda kurung sejak awal.</li>
+    <li>Dua langkah konseptual: n × b bagian 1/b, lalu bagi per a bagian</li>
+    <li>Penulisan n sebagai n/1 sebelum mengalikan kebalikan b/a</li>
+    <li>Penyederhanaan silang antara n dan a bila ada FPB &gt; 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanda kurung mengelompokkan sub-ekspresi agar dievaluasi terlebih dahulu, mengesampingkan aturan kiri ke kanan standar. Sumber: Marecek dkk. (2020), §4.3; CCSSI (2010), 5.OA.A.1.</p>
+  <p>Untuk a ≠ 0 dan b ≠ 0, n ÷ (a/b) = (n/1) × (b/a) = (n × b)/a.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Ubah semua pecahan campuran ke tak wajar; (2) Evaluasi ekspresi di dalam tanda kurung terdalam lebih dulu; (3) Ganti tanda kurung dengan hasil tunggalnya lalu lanjutkan operasi tersisa.</p>
+  <p>1. Tulis bilangan bulat n sebagai n/1. 2. Ubah operasi menjadi perkalian dengan kebalikan a/b, yaitu b/a. 3. Sederhanakan silang antara n dan a jika bisa, lalu kalikan dan ubah ke campuran bila tak sejati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung 2/3 ÷ (4/5 × 5/6). Dalam kurung: 4/5 × 5/6 = 2/3. Luar kurung: 2/3 ÷ 2/3 = 1. Bandingkan tanpa kurung: 2/3 ÷ 4/5 × 5/6 = 5/6 × 5/6 = 25/36. Latihan: Hitung (1 1/2 × 2/3) ÷ (3/4 ÷ 1/2). Kunci: 1 ÷ 3/2 = 2/3.</p>
+  <p>Contoh: 6 ÷ (3/5) = (6/1) × (5/3) = (2/1) × (5/1) = 10. Latihan: Hitung 8 ÷ (4/7) dan 5 ÷ (2/3). Kunci: 14 dan 15/2 (7 1/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada tanda kurung dalam operasi × dan ÷ pecahan.</p>
+  <p>Belum melibatkan pembagi berbentuk pecahan campuran (dibahas pada Bab 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat Subbab 12.A dan menyiapkan pengubahan rantai menyeluruh di Subbab 12.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghilangkan tanda kurung di depan tanda ÷ tanpa membalik seluruh operasi di dalamnya.</p>
+  <p>Melanjutkan Subbab 9A dan menghubungkannya dengan rumus Subbab 8B. Ref.: Wu (2011) Bab 30.1; Marecek dkk. (2020) §4.2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mengubah Seluruh Rantai Pembagian dan Perkalian Menjadi Perkalian Resiprokal</h3></summary>
-  <p><strong>Catatan:</strong> Menyederhanakan rantai panjang A ÷ B × C ÷ D menjadi satu perkalian berantai A × B⁻¹ × C × D⁻¹ secara aman.</p>
+  <summary><h3>C. Membagi Pecahan dengan Bilangan Bulat: (a/b) ÷ n = a/(b × n)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami bahwa membagi pecahan a/b secara adil kepada n orang membuat setiap bagian berukuran 1/n dari a/b, sehingga penyebut dikalikan n.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah setiap tanda ÷ menjadi × kebalikan suku tepat di sebelah kanannya tanpa mengubah suku yang didahului ×.</p>
+  <p>Siswa mampu menghitung (a/b) ÷ n secara akurat tanpa keliru membalik bilangan yang dibagi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Aturan aman: setiap suku yang didahului ÷ dibalik; suku paling depan dan suku yang didahului × tetap.</li>
-    <li>Setelah semua tanda menjadi ×, penyederhanaan silang dapat dilakukan sekaligus.</li>
-    <li>Verifikasi bahwa cara ini identik dengan pengerjaan kiri ke kanan.</li>
+    <li>Menulis pembagi n (n ≠ 0) sebagai n/1 dengan kebalikan 1/n</li>
+    <li>Rumus (a/b) ÷ n = (a/b) × (1/n) = a/(b × n)</li>
+    <li>Kasus khusus saat n membagi habis pembilang a: (a/b) ÷ n = (a ÷ n)/b</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rantai operasi × dan ÷ tanpa kurung, mengganti setiap '÷ p' tepat dengan '× p⁻¹' mengubah seluruh ekspresi menjadi perkalian berantai yang bersifat komutatif dan asosiatif. Sumber: Wu, H. (2011), hlm. 287; Marecek dkk. (2020), §4.3.</p>
+  <p>Untuk b ≠ 0 dan n ≠ 0, (a/b) ÷ n = (a/b) × (1/n) = a/(b × n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 langkah: (1) Ubah semua pecahan campuran ke tak wajar; (2) Biarkan suku pertama dan setiap suku setelah × tetap; (3) Ubah setiap '÷ suku' menjadi '× kebalikan_suku'; (4) Coret silang menyeluruh lalu kalikan.</p>
+  <p>1. Pertahankan pecahan a/b di posisi depan. 2. Ubah '÷ n' menjadi '× (1/n)'. 3. Jika FPB(a, n) &gt; 1, sederhanakan a dan n terlebih dahulu; lalu kalikan pembilang dan penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5/6 ÷ 2/3 × 4/5 ÷ 1/2 = 5/6 × 3/2 × 4/5 × 2/1. Coret 5 &amp; 5; 3 &amp; 6 (→ 1 &amp; 2); 2 &amp; 2; 4 &amp; 2 (→ 2 &amp; 1). Hasil = 2. Latihan: Ubah ke rantai perkalian resiprokal dan hitung: 7/8 ÷ 3/4 ÷ 7/6 × 9/10. Kunci: 7/8 × 4/3 × 6/7 × 9/10 = 9/10.</p>
+  <p>Contoh: (3/4) ÷ 6 = (3/4) × (1/6) = (1/4) × (1/2) = 1/8; sedangkan (6/7) ÷ 2 = (6 ÷ 2)/7 = 3/7. Latihan: Hitung (4/5) ÷ 8 dan (9/10) ÷ 3. Kunci: 1/10 dan 3/10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya sah apabila TIDAK ada tanda kurung yang mengelompokkan pembagian di belakang dan TIDAK ada tanda + atau -.</p>
+  <p>Syarat mutlak n ≠ 0; pembagian oleh 0 tidak terdefinisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Memadukan rantai perkalian (Subbab 4.C) dan aturan resiprokal (Bab 9) menjadi teknik hitung cepat yang terjamin kebenarannya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Ikut membalik suku setelah tanda ×, atau membalik suku pertama.</p>
+  <p>Menegaskan perbedaan arah antara Subbab 9B (hasil membesar) dan Subbab 9C (hasil mengecil). Ref.: Beckmann (2018) Bab 6.3; Ma (2010) Bab 3.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menggabungkan Operasi Tambah/Kurang dengan Kali/Bagi Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan hierarki tiga tingkat (kurung, ×/÷, lalu +/-) ketika operasi perkalian/pembagian pecahan bertemu penjumlahan/pengurangan (Buku 16).</p>
+  <summary><h3>D. Membedakan n ÷ (a/b) dan (a/b) ÷ n Melalui Konteks Soal</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih ketepatan menentukan mana yang menjadi bilangan terbagi dan mana yang menjadi pembagi pada situasi nyata.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi ekspresi campuran seperti a/b + c/d × e/f atau (a/b - c/d) ÷ e/f tanpa tertukar aturan penyebut.</p>
+  <p>Siswa mampu membedakan situasi 'memotong pita utuh sepanjang n menjadi potongan a/b' dari situasi 'membagi sisa pita a/b kepada n anak'.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prioritas: selesaikan × dan ÷ pecahan lebih dulu sebelum + dan - (kecuali ada tanda kurung).</li>
-    <li>Perbedaan perlakuan penyebut: tidak perlu menyamakan penyebut saat ×/÷, wajib menyamakan penyebut saat +/-.</li>
-    <li>Pengecekan bertahap baris demi baris.</li>
+    <li>Pola kalimat 'n dibagi dalam takaran a/b' → n ÷ (a/b)</li>
+    <li>Pola kalimat 'a/b dibagi rata kepada n penerima' → (a/b) ÷ n</li>
+    <li>Mengapa hasil kedua operasi ini saling berkebalikan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ekspresi pecahan campuran operasi, perkalian dan pembagian didahulukan daripada penjumlahan dan pengurangan; tanda kurung tetap dievaluasi paling awal. Sumber: Marecek dkk. (2020), §4.3 &amp; §4.6; CCSSI (2010), 6.NS.A.1.</p>
+  <p>Hasil (a/b) ÷ n adalah kebalikan dari n ÷ (a/b), sehingga menukar posisi keduanya mengubah hasil x menjadi 1/x (kecuali saat x = 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Evaluasi tanda kurung dulu (samakan penyebut jika di dalamnya + atau -); (2) Evaluasi seluruh × dan ÷ dari kiri ke kanan tanpa menyamakan penyebut; (3) Terakhir, samakan penyebut suku-suku tersisa untuk + atau -.</p>
+  <p>1. Identifikasi kuantitas total yang akan dibagi atau didistribusikan (letakkan di depan tanda '÷'). 2. Identifikasi ukuran potongan atau banyaknya penerima (letakkan di belakang tanda '÷'). 3. Hitung lalu periksa apakah masuk akal lebih besar atau lebih kecil dari 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/2 + 2/3 ÷ 4/9. Bagi dulu: 2/3 × 9/4 = 3/2. Baru jumlahkan: 1/2 + 3/2 = 4/2 = 2. Contoh dengan kurung: (3/4 - 1/2) × 2/5 = 1/4 × 2/5 = 1/10. Latihan: Hitung 5/6 - 1/3 × 3/4 dan (5/6 - 1/3) ÷ 1/2. Kunci: 5/6 - 1/4 = 10/12 - 3/12 = 7/12; dan (3/6) ÷ 1/2 = 1/2 ÷ 1/2 = 1.</p>
+  <p>Contoh: 3 liter susu dituang ke gelas berkapasitas 1/4 liter → 3 ÷ (1/4) = 12 gelas; sebaliknya 1/4 liter susu dibagi rata ke 3 anak → (1/4) ÷ 3 = 1/12 liter per anak. Latihan: Tentukan ekspresi dan hasil untuk '2/3 loyang kue dibagi rata untuk 4 orang'. Kunci: (2/3) ÷ 4 = 1/6 loyang per orang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada ekspresi numerik hingga dua atau tiga operasi; tidak membahas manipulasi ekspresi bervariabel aljabar.</p>
+  <p>Fokus pada struktur semantik satu langkah; soal cerita multi-langkah dibahas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 16 (penjumlahan/pengurangan) dan Buku 17 (perkalian/pembagian) secara utuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung 1/2 + 2/3 lebih dulu (= 7/6) sebelum membaginya dengan 4/9 karena mengerjakan dari kiri ke kanan tanpa memperhatikan hierarki.</p>
+  <p>Menyiapkan siswa menghadapi soal cerita pembagian Bab 15 tanpa tertukar urutan operan. Ref.: Ma (2010) Bab 3; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pengecekan Konsistensi dan Penelusuran Langkah Baris demi Baris</h3></summary>
-  <p><strong>Catatan:</strong> Membudayakan penulisan persamaan yang rapi (tidak menggunakan run-on equation) dan audit setiap baris pada operasi campuran.</p>
+  <summary><h3>E. Pembagian Bilangan Bulat dengan Bilangan Bulat yang Menghasilkan Pecahan dan Kebalikannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghubungkan m ÷ n = m/n (Buku 14) dengan aturan kebalikan m × (1/n) sehingga seluruh pembagian aritmetika terpadu dalam satu aturan.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan transformasi ekspresi pecahan campuran secara vertikal atau berantai yang sah dan mendeteksi letak galat dalam hitungan.</p>
+  <p>Siswa mampu memandang m ÷ n sebagai m × (1/n) = m/n dan memverifikasi konsistensinya dengan definisi pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Larangan menulis persamaan bersambung yang tidak setara (misal 2/3 × 1/2 = 1/3 + 1/4 = 7/12).</li>
-    <li>Penulisan ulang suku yang belum dikerjakan di setiap baris baru.</li>
-    <li>Uji kebenaran setiap baris transisi.</li>
+    <li>Kesatuan konsep: m ÷ n = m × (1/n) = m/n untuk n ≠ 0</li>
+    <li>Mengapa 3 ÷ 4 menghasilkan 3/4, dan jika dibagi lagi oleh 1/2 menjadi 3/2</li>
+    <li>Aplikasi pembagian beruntun bilangan bulat dan pecahan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap tanda sama dengan (=) menuntut kesetaraan nilai mutlak antara ruas kiri dan ruas kanan; setiap baris penyelesaian ekspresi campuran harus memuat seluruh suku yang belum dievaluasi. Sumber: Beckmann, S. (2018), §1.4 &amp; §5.2; Wu, H. (2011), §2.5.</p>
+  <p>Setiap pembagian bilangan bulat m ÷ n (n ≠ 0) merupakan kasus khusus dari perkalian dengan kebalikan: m ÷ n = m × (1/n) = m/n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penulisan rapi: (1) Tulis soal awal utuh; (2) Pada baris berikutnya, ganti hanya sub-ekspresi yang dikerjakan dengan hasilnya dan salin utuh suku lainnya; (3) Lanjutkan hingga tersisa satu bilangan paling sederhana.</p>
+  <p>1. Nyatakan m ÷ n sebagai m × (1/n) = m/n. 2. Sederhanakan pecahan m/n jika FPB(m, n) &gt; 1. 3. Jika m &gt; n, ubah ke bilangan campuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh format benar untuk 3/4 + 1/2 ÷ 2/3:
-= 3/4 + (1/2 × 3/2)
-= 3/4 + 3/4
-= 6/4 = 1 1/2.
-Latihan: Perbaiki penulisan salah berikut dan hitung hasil benarnya: 2/5 × 5/4 = 1/2 ÷ 1/3 = 3/2. Kunci: 2/5 × 5/4 ÷ 1/3 = (2/5 × 5/4) ÷ 1/3 = 1/2 ÷ 1/3 = 3/2 (kesalahan pada tanda = pertama yang menghilangkan ÷ 1/3).</p>
+  <p>Contoh: 10 ÷ 4 = 10 × (1/4) = 10/4 = 5/2 = 2 1/2. Latihan: Hitung (12 ÷ 5) ÷ (3/5) memakai sifat perkalian kebalikan. Kunci: (12/5) × (5/3) = 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada tata tulis matematis dan audit langkah untuk operasi campuran.</p>
+  <p>Tidak mengulang pembagian bersusun bilangan cacah dari Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian komputasi inti (Bab 7–12) sebelum masuk ke taksiran (Bab 13) dan pemecahan masalah cerita (Bab 14–15).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghilangkan suku yang belum dihitung pada baris tengah lalu memunculkannya kembali secara tiba-tiba di baris akhir.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Taksiran dan Uji Kewajaran Hasil</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membekali pembaca strategi menaksir hasil perkalian dan pembagian pecahan menggunakan bilangan patokan (0, 1/2, 1), bilangan serasi (compatible numbers), analisis batas bawah dan batas atas, serta deteksi cepat jawaban tidak wajar.</p>
-
-  <details>
-  <summary><h3>A. Pembulatan Pecahan ke Patokan 0, 1/2, atau 1 untuk Taksiran Perkalian</h3></summary>
-  <p><strong>Catatan:</strong> Menaksir hasil kali dua pecahan biasa atau campuran dengan membulatkan masing-masing faktor ke patokan terdekat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membulatkan pecahan ke 0, 1/2, atau 1 (atau bilangan bulat terdekat) dan menghitung taksiran perkaliannya secara mental.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kriteria kedekatan pecahan ke 0, 1/2, atau 1 berdasarkan pembilang terhadap penyebut.</li>
-    <li>Pembulatan pecahan campuran ke bilangan bulat atau kelipatan setengah terdekat.</li>
-    <li>Penilaian apakah taksiran menghasilkan nilai sedikit di atas atau di bawah nilai eksak.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penaksiran patokan mengganti pecahan dengan nilai rujukan 0, 1/2, atau 1 (dan bilangan bulat untuk campuran) yang paling dekat pada garis bilangan untuk memperkirakan orde besar hasil kali. Sumber: Van de Walle dkk. (2020), Elementary and Middle School Mathematics (10th ed.), Ch. 15; Beckmann, S. (2018), §5.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur taksiran: (1) Bulatkan setiap faktor pecahan ke 0, 1/2, atau 1 (untuk campuran, ke bilangan bulat atau x 1/2 terdekat); (2) Kalikan nilai patokan tersebut; (3) Catat arah pembulatan (ke atas/ke bawah) untuk menimbang apakah hasil eksak lebih kecil atau lebih besar dari taksiran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Taksir 7/8 × 5/11. Karena 7/8 ≈ 1 dan 5/11 ≈ 1/2, taksiran = 1 × 1/2 = 1/2. Nilai eksak = 35/88 (≈ 0,40), dekat dengan 1/2. Untuk 4 1/6 × 2 7/8 ≈ 4 × 3 = 12 (eksak: 25/6 × 23/8 = 575/48 = 11 47/48). Latihan: Taksir 5/9 × 11/12 dan 3 7/8 × 5 1/9. Kunci: 1/2 × 1 = 1/2; dan 4 × 5 = 20.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ditujukan untuk estimasi cepat sebelum/sesudah berhitung; bukan untuk menghasilkan jawaban eksak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas keterampilan estimasi Buku 16 ke operasi perkalian pecahan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan pecahan kecil seperti 1/8 menjadi 0 dalam perkalian sehingga menaksir seluruh hasil kali sama dengan 0, padahal lebih aman membulatkan ke 1/2 atau menjaga batas bawah.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Strategi Bilangan Serasi (Compatible Numbers) pada Perkalian Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Memilih pasangan bilangan yang mudah dibagi atau dicoret secara mental saat menaksir perkalian pecahan dengan bilangan bulat atau campuran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyesuaikan bilangan bulat agar habis dibagi penyebut pecahan dalam penaksiran cepat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengubah bilangan bulat pengali ke kelipatan penyebut terdekat.</li>
-    <li>Contoh praktis pada penghitungan harga diskon atau bagian dari jumlah besar.</li>
-    <li>Kompensasi arah pembulatan untuk menjaga akurasi taksiran.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan serasi (compatible numbers) adalah pasangan bilangan pengganti yang dekat dengan bilangan asli namun dipilih agar pembagian atau pencoretan dapat dilakukan secara mental tanpa sisa. Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Lihat penyebut b dari pecahan pengali a/b; (2) Ganti bilangan bulat N dengan kelipatan b terdekat N'; (3) Hitung (N' ÷ b) × a secara mental.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Taksir 3/7 × 40. Ganti 40 dengan 42 (kelipatan 7 terdekat) → 3/7 × 42 = 3 × 6 = 18. (Nilai eksak: 120/7 = 17 1/7). Untuk 5/8 × 63 → ganti 63 ke 64 → 5/8 × 64 = 40 (eksak: 39 3/8). Latihan: Taksir 4/9 × 52 dan 5/6 × 47 dengan bilangan serasi. Kunci: 4/9 × 54 = 24; 5/6 × 48 = 40.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus perkalian pecahan dengan bilangan bulat atau campuran yang mendekati bilangan bulat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 13.A saat faktor berupa bilangan bulat tak habis dibagi penyebut.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah pembilang dan penyebut sekaligus terlalu jauh dari nilai asli hingga taksiran meleset lebih dari 25%.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menaksir Hasil Pembagian Pecahan dengan Pembulatan dan Bilangan Serasi</h3></summary>
-  <p><strong>Catatan:</strong> Memperkirakan hasil bagi A ÷ B melalui penyesuaian bilangan serasi atau penafsiran 'berapa kali pembagi muat'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menaksir hasil pembagian pecahan biasa maupun campuran sebelum menghitung algoritma resiprokal.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menaksir A ÷ B dengan membulatkan A dan B ke nilai sederhana yang mudah dibagi.</li>
-    <li>Penggunaan tanya-jawab mental: 'kira-kira berapa potong ukuran B yang muat dalam A?'.</li>
-    <li>Menghindari pembulatan pembagi ke 0.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran pembagian A ÷ B dilakukan dengan mengganti A dan B oleh bilangan serasi A' dan B' (B' &gt; 0) sehingga A' ÷ B' mudah dievaluasi secara mental. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Bulatkan pembagi B terlebih dahulu ke pecahan sederhana (misal 1/4, 1/3, 1/2, 1, atau bilangan bulat); (2) Sesuaikan A ke kelipatan atau bilangan yang mudah dibagi B'; (3) Hitung A' ÷ B' secara mental.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Taksir 7 3/4 ÷ 1 7/8. Bulatkan ke 8 ÷ 2 = 4. (Eksak: 31/4 ÷ 15/8 = 62/15 = 4 2/15). Taksir 5/6 ÷ 2/9 ≈ 5/6 ÷ 1/4 (atau 1 ÷ 1/4 = 4, eksak: 5/6 × 9/2 = 15/4 = 3 3/4). Latihan: Taksir hasil 11 2/3 ÷ 2 7/8 dan 7/8 ÷ 1/5. Kunci: 12 ÷ 3 = 4; 1 ÷ 1/5 = 5 (eksak: 35/8 = 4 3/8).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada estimasi nilai tunggal; rentang batas bawah-atas dibahas pada Subbab 13.D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas strategi bilangan serasi (Subbab 13.B) ke operasi pembagian (Bab 9–11).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan pembagi kecil seperti 1/6 menjadi 0 lalu bingung karena pembagian oleh 0 tak terdefinisi.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menentukan Rentang Batas Bawah dan Batas Atas pada Pembagian</h3></summary>
-  <p><strong>Catatan:</strong> Mengapit nilai eksak A ÷ B di antara dua batas yang pasti benar (batas bawah dan batas atas) agar evaluasi jawaban lebih tajam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung batas bawah dengan (A_turun ÷ B_naik) dan batas atas dengan (A_naik ÷ B_turun).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Arah monotonisitas pembagian: hasil bagi mengecil jika pembilang turun atau penyebut/pembagi naik.</li>
-    <li>Rumus batas bawah = (A dibulatkan ke bawah) ÷ (B dibulatkan ke atas).</li>
-    <li>Rumus batas atas = (A dibulatkan ke atas) ÷ (B dibulatkan ke bawah).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk bilangan positif A_min ≤ A ≤ A_maks dan B_min positif dan B_min ≤ B ≤ B_maks, berlaku pertidaksamaan ketat: A_min ÷ B_maks ≤ A ÷ B ≤ A_maks ÷ B_min. Sumber: Wu, H. (2011), §12.2; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Tentukan bilangan bulat/sederhana yang mengapit A (A_bawah ≤ A ≤ A_atas) dan B (B_bawah ≤ B ≤ B_atas); (2) Hitung Batas Bawah = A_bawah ÷ B_atas; (3) Hitung Batas Atas = A_atas ÷ B_bawah; (4) Pastikan hasil hitung eksak berada di dalam selang [Batas Bawah, Batas Atas].</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tentukan rentang 9 1/3 ÷ 2 1/2. A diapit 9 dan 10; B diapit 2 dan 3. Batas Bawah = 9 ÷ 3 = 3. Batas Atas = 10 ÷ 2 = 5. Jadi jawaban eksak pasti antara 3 dan 5 (eksak: 28/3 × 2/5 = 56/15 = 3 11/15, valid!). Latihan: Tentukan rentang batas bawah dan atas untuk 11 3/4 ÷ 3 1/5. Kunci: A ∈ [11, 12], B ∈ [3, 4] → Batas Bawah = 11/4 = 2 3/4, Batas Atas = 12/3 = 4 (eksak: 47/4 × 5/16 = 235/64 = 3 43/64).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada pembagian pecahan campuran atau bilangan positif &gt; 1.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyelaraskan analisis batas pengurangan/pembagian dengan nalar ukuran Bab 6 dan Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung batas bawah dengan membagi A_bawah ÷ B_bawah, yang belum tentu lebih kecil dari nilai sebenarnya.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Uji Arah Besaran dan Deteksi Cepat Jawaban Tidak Wajar</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa kelogisan jawaban perkalian dan pembagian secara cepat berdasarkan posisi faktor/pembagi terhadap angka 1.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu langsung menandai jawaban yang mustahil benar tanpa mengulang seluruh perhitungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Aturan ×: jika pengali kurang dari 1 hasil kurang dari bilangan awal; jika pengali &gt; 1 hasil &gt; bilangan awal.</li>
-    <li>Aturan ÷: jika pembagi kurang dari 1 hasil &gt; bilangan awal; jika pembagi &gt; 1 hasil kurang dari bilangan awal.</li>
-    <li>Audit kasus kesalahan fatal (seperti lupa membalik pembagi atau salah kali pecahan campuran).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Uji arah besaran memverifikasi konsistensi hasil terhadap kuadran magnitudo yang ditentukan oleh posisi pengali atau pembagi relatif terhadap 1. Sumber: Van de Walle dkk. (2020), Ch. 15; CCSSI (2010), 5.NF.B.5 &amp; 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist 2 detik: (1) Identifikasi operasi (× atau ÷) dan bandingkan operator kedua terhadap 1; (2) Tentukan arah wajib (membesar atau mengecil); (3) Jika jawaban menyalahi arah atau melenceng dari taksiran kasar, segera audit ulang langkah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Seseorang menjawab 4 1/2 ÷ 3/4 = 3 3/8. Uji arah: pembagi 3/4 kurang dari 1, sehingga hasil HARUS &gt; 4 1/2! Jawaban 3 3/8 kurang dari 4 1/2 langsung ketahuan salah (karena lupa membalik 3/4; hasil benar = 6). Latihan: Manakah hasil yang pasti tidak wajar: (a) 2/3 × 5/8 = 15/16, atau (b) 5 ÷ 2/3 = 7 1/2? Kunci: (a) pasti salah karena 2/3 kurang dari 1 dan 5/8 kurang dari 1 sehingga hasil kali harus kurang dari 5/8, padahal 15/16 &gt; 5/8 (benar: 5/12).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Alat saringan logika, bukan pengganti verifikasi eksak jika arahnya sudah wajar namun salah hitung kecil.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan penskalaan Bab 6 dan Bab 10 menjadi rutinitas pemeriksaan mandiri.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya memeriksa kerapian penyederhanaan pecahan tanpa memeriksa apakah besar nilainya masuk akal.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan Terpadu Estimasi Mental Sebelum Menghitung Eksak</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan penaksiran dan perhitungan eksak dalam alur kerja 'Taksir–Hitung–Bandingkan'.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan siklus Taksir–Hitung–Bandingkan pada soal campuran perkalian dan pembagian pecahan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tahap 1 (Taksir): perkirakan nilai dan arah sebelum menulis rumus.</li>
-    <li>Tahap 2 (Hitung): jalankan prosedur eksak (konversi, balik jika ÷, coret silang).</li>
-    <li>Tahap 3 (Bandingkan): pastikan hasil eksak selaras dengan taksiran dan rentang batas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Siklus metakognitif Taksir–Hitung–Bandingkan menekan galat prosedural hingga tingkat minimum dengan memaksa keselarasan antara intuisi numerik dan manipulasi simbolik. Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 3 tahap: (1) Tulis taksiran mental dalam 5 detik; (2) Selesaikan hitungan eksak lengkap; (3) Bandingkan selisih antara hasil eksak dan taksiran untuk mengonfirmasi kewajaran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Soal 3 1/4 × 2 2/5 ÷ 1 3/10. Taksir: 3 × 2,5 ÷ 1,3 ≈ 7,5 ÷ 1,3 ≈ 6. Hitung eksak: (13/4) × (12/5) × (10/13) → coret 13 &amp; 13, 12 &amp; 4 (= 3), 10 &amp; 5 (= 2) → hasil eksak = 3 × 2 = 6. Cocok sempurna dengan taksiran! Latihan: Jalankan Taksir–Hitung–Bandingkan untuk 5 1/3 ÷ 1 7/9 × 2 1/4. Kunci: Taksir ≈ 5 ÷ 2 × 2 = 5; eksak = (16/3) × (9/16) × (9/4) = 3 × 9/4 = 27/4 = 6 3/4.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada sinkronisasi taksiran dan komputasi numerik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan membekali pembaca sebelum memasuki pemecahan soal cerita pada Bab 14 dan Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung eksak dulu baru menuliskan taksiran yang dibuat-buat agar mirip hasil.</p>
+  <p>Menyatukan konsep hasil bagi Buku 14 dengan teori invers perkalian Bab 7–8. Ref.: Wu (2011) Bab 30.1.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal Cerita Perkalian Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih pembaca memodelkan situasi nyata yang berujung pada perkalian pecahan: masalah bagian dari bagian bertingkat, luas dan volume berdimensi pecahan, penskalaan tarif/jarak, masalah multi-langkah dengan sisa, serta teknik diagram pita.</p>
+<summary><h2>Bab 10: Pembagian pecahan campuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguraikan prosedur standar pembagian yang melibatkan bilangan campuran: mengubah bilangan campuran menjadi pecahan tak sejati terlebih dahulu, membalik pembagi (bukan bilangan yang dibagi), menyederhanakan silang, serta menafsirkan sisa pada konteks nyata.</p>
 
   <details>
-  <summary><h3>A. Soal Cerita 'Bagian dari Bagian' Bertingkat</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan situasi di mana suatu kuantitas awal diambil sebagian, lalu dari bagian itu diambil lagi sebagian lainnya.</p>
+  <summary><h3>A. Membagi Pecahan Campuran dengan Bilangan Bulat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung (W a/b) ÷ n dengan mengonversi ke pecahan tak sejati maupun dengan membagi bagian bulat dan bagian pecahan bila habis dibagi.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan kapan dua pecahan mengacu pada keseluruhan yang sama (penjumlahan/pengurangan) vs mengacu pada sisa/bagian sebelumnya (perkalian).</p>
+  <p>Siswa mampu menghitung (W a/b) ÷ n secara akurat untuk n bilangan bulat tak nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Identifikasi frasa acuan: 'dari sisanya', 'dari bagian tersebut', 'dari luas kebun'.</li>
-    <li>Penyusunan perkalian bertahap (a/b) × (c/d) × M.</li>
-    <li>Verifikasi bahwa total seluruh bagian tidak melebihi keseluruhan M.</li>
+    <li>Metode standar: ubah W a/b ke tak sejati p/b lalu kalikan 1/n</li>
+    <li>Metode cepat saat n membagi habis W dan a (mis. 6 4/5 ÷ 2 = 3 2/5)</li>
+    <li>Pencegahan kesalahan membagi bagian bulat saja</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam masalah bagian dari bagian, jika proporsi p₁ diambil dari keseluruhan M dan proporsi p₂ diambil dari hasil p₁, maka nilai akhir bagian kedua adalah p₂ × (p₁ × M). Sumber: Beckmann, S. (2018), §5.1–§5.2; CCSSI (2010), 5.NF.B.6.</p>
+  <p>Untuk n ≠ 0 dan b ≠ 0: (W a/b) ÷ n = [(W·b + a)/b] × (1/n) = (W·b + a)/(b × n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Tentukan kuantitas dasar awal M (bisa berupa 1 keseluruhan atau nilai terukur seperti 60 kg); (2) Hitung bagian tahap pertama = p₁ × M; (3) Pastikan fraksi tahap kedua merujuk pada tahap pertama (atau sisanya), lalu kalikan p₂ × hasil tahap pertama.</p>
+  <p>1. Ubah W a/b menjadi pecahan tak sejati (W·b + a)/b. 2. Kalikan dengan 1/n (sederhanakan silang jika ada faktor persekutuan dengan n). 3. Ubah kembali ke bilangan campuran jika masih tak sejati.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pak Budi punya 40 liter bensin. Sebanyak 3/5 bagian dipakai untuk perjalanan pergi. Dari bensin yang dipakai itu, 1/4 bagian terpakai saat macet. Berapa liter bensin terpakai saat macet? Bensin perjalanan = 3/5 × 40 = 24 liter. Saat macet = 1/4 × 24 = 6 liter (atau 1/4 × 3/5 × 40 = 6 liter). Latihan: 3/4 bagian dari sebuah kebun ditanami sayur, dan 2/3 dari area sayur itu ditanami bayam. Berapa bagian dari seluruh kebun yang ditanami bayam? Kunci: 2/3 × 3/4 = 1/2 bagian kebun.</p>
+  <p>Contoh: (4 1/2) ÷ 3 = (9/2) × (1/3) = 3/2 = 1 1/2. Latihan: Hitung (5 1/4) ÷ 7. Kunci: (21/4) × (1/7) = 3/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membahas masalah berstruktur perkalian dan komposisi pengurangan sisa; masalah pembalik mencari keseluruhan awal dibahas di Bab 15.</p>
+  <p>Khusus pembagi berupa bilangan bulat; pembagi pecahan campuran dibahas di Subbab 10C.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep Bab 2 dan Bab 5 ke dalam narasi kontekstual.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan atau mengurangkan 3/4 - 2/3 secara langsung meskipun 2/3 mengacu pada bagian sayur, bukan keseluruhan kebun.</p>
+  <p>Memperluas Subbab 9C ke bilangan campuran. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>B. Masalah Luas Persegi Panjang dan Volume Balok Berdimensi Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan soal geometri terapan mengenai luas bidang dan volume wadah dengan panjang sisi pecahan campuran.</p>
+  <summary><h3>B. Membagi Bilangan Bulat atau Pecahan Biasa dengan Pecahan Campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih kasus n ÷ (W a/b) dan (c/d) ÷ (W a/b), di mana pembaginya harus diubah menjadi tak sejati sebelum dibalik.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas (p × l) dan volume balok (p × l × t) berdimensi pecahan beserta satuan persegi/kubiknya.</p>
+  <p>Siswa mampu menghitung pembagian ketika pembaginya berupa bilangan campuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konversi dimensi pecahan campuran ke pecahan tak wajar sebelum dikalikan.</li>
-    <li>Penghitungan volume balok 3 dimensi: V = p × l × t menggunakan perkalian berantai.</li>
-    <li>Penyesuaian satuan hasil (m², cm², m³) dan pengisian sebagian volume (misal terisi 3/4 penuh).</li>
+    <li>Mengubah pembagi W a/b menjadi (W·b + a)/b terlebih dahulu</li>
+    <li>Membalik pembagi tak sejati menjadi b/(W·b + a)</li>
+    <li>Menguji kewajaran hasil (&lt; n karena pembagi &gt; 1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Luas persegi panjang L = p × l dan volume prisma tegak segiempat (balok) V = p × l × t tetap berlaku untuk panjang rusuk pecahan positif. Sumber: CCSSI (2010), 5.NF.B.4b &amp; 6.G.A.2; Marecek dkk. (2020), §4.3.</p>
+  <p>Untuk W ≥ 1, b ≠ 0, d ≠ 0: (c/d) ÷ (W a/b) = (c/d) × [b/(W·b + a)].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Pastikan seluruh panjang rusuk bersatuan sama; (2) Ubah seluruh pecahan campuran ke pecahan tak wajar; (3) Kalikan dimensi (2 faktor untuk luas, 3 faktor untuk volume, ditambah faktor pengisian jika sebagian); (4) Sederhanakan silang dan tulis satuan kuadrat/kubik.</p>
+  <p>1. Biarkan bilangan yang dibagi di depan. 2. Ubah pembagi W a/b menjadi pecahan tak sejati. 3. Balik pecahan tak sejati itu, lakukan penyederhanaan silang, lalu kalikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah akuarium berukuran panjang 3/2 m, lebar 4/5 m, dan tinggi 5/6 m diisi air hingga 3/4 tingginya. Volume air = (3/2 × 4/5 × 5/6) × 3/4. Hitung volume penuh dulu: (3×4×5)/(2×5×6) = 1 m³. Volume air = 3/4 × 1 = 3/4 m³. Latihan: Hitung luas kebun berukuran panjang 4 1/2 m dan lebar 2 2/3 m. Kunci: 9/2 × 8/3 = 12 m².</p>
+  <p>Contoh: 6 ÷ (1 1/2) = 6 ÷ (3/2) = 6 × (2/3) = 4; dan (3/4) ÷ (2 1/4) = (3/4) ÷ (9/4) = (3/4) × (4/9) = 1/3. Latihan: Hitung 10 ÷ (2 1/2) dan (5/6) ÷ (1 2/3). Kunci: 4 dan 1/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada bangun datar persegi panjang dan bangun ruang balok dengan rusuk pecahan positif.</p>
+  <p>Hanya satu operan berupa bilangan campuran.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan model luas Bab 3 dan perkalian tiga pecahan Bab 4 ke masalah geometri terapan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan rusuk dalam satuan berbeda (misal m dan cm) tanpa menyamakan satuan, atau lupa pangkat satuan (m² vs m³).</p>
+  <p>Menerapkan aturan Subbab 7C langsung pada operasi pembagian. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>C. Masalah Penskalaan Ukuran, Tarif, dan Jarak Tempuh</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan soal cerita perubahan ukuran (zoom/peta), konsumsi bahan bakar, dan jarak tempuh (Jarak = Kecepatan × Waktu) dengan bilangan pecahan.</p>
+  <summary><h3>C. Pembagian Dua Pecahan Campuran: (W₁ a/b) ÷ (W₂ c/d)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan alur 4 langkah standar untuk membagi dua bilangan campuran dengan ketelitian penuh.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan masalah laju konstan dan penskalaan sebagai perkalian faktor × besaran awal.</p>
+  <p>Siswa mampu menyelesaikan pembagian dua bilangan campuran secara mandiri dan memeriksa hasilnya lewat perkalian balik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus Jarak = Kecepatan × Waktu saat waktu atau kecepatan berbentuk pecahan jam/km.</li>
-    <li>Penskalaan ukuran objek dengan faktor pengali k kurang dari 1 maupun k &gt; 1.</li>
-    <li>Verifikasi kewajaran satuan dan arah ukuran hasil.</li>
+    <li>Langkah 1: ubah kedua bilangan campuran ke pecahan tak sejati</li>
+    <li>Langkah 2: ubah '÷' menjadi '×' dan balik pecahan kedua</li>
+    <li>Langkah 3–4: sederhanakan silang, kalikan, dan ubah ke campuran jika perlu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada gerak beraturan atau laju konstan, total hasil sama dengan laju per satuan dikalikan banyaknya satuan waktu/ukuran, meski pengalinya berupa pecahan. Sumber: Beckmann, S. (2018), §5.1; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>(W₁ a/b) ÷ (W₂ c/d) = [(W₁·b + a)/b] × [d/(W₂·d + c)] dengan b, d, dan (W₂·d + c) ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Identifikasi laju per 1 satuan (misal km/jam atau kg/hari); (2) Identifikasi banyaknya satuan (misal 2 1/4 jam); (3) Kalikan laju × durasi untuk mendapat total; (4) Cek arah ukuran terhadap 1 satuan.</p>
+  <p>1. Konversi kedua pecahan campuran menjadi pecahan tak sejati. 2. Pertahankan pecahan pertama, ganti '÷' menjadi '×', dan balik pecahan kedua. 3. Coret silang faktor persekutuan, kalikan, lalu sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Seorang pesepeda melaju dengan kecepatan tetap 18 km/jam selama 1 2/3 jam. Jarak tempuh = 18 × 1 2/3 = 18 × 5/3 = 30 km. Latihan: Sebuah foto selebar 6 1/4 cm diperbesar dengan faktor skala 1 3/5. Berapa lebar foto setelah diperbesar? Kunci: 25/4 × 8/5 = 10 cm.</p>
+  <p>Contoh: (3 3/4) ÷ (1 1/2) = (15/4) ÷ (3/2) = (15/4) × (2/3) = (5/2) × (1/1) = 5/2 = 2 1/2. Latihan: Hitung (4 2/3) ÷ (2 1/3). Kunci: (14/3) × (3/7) = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada pencarian total jarak/hasil (perkalian); soal mencari kecepatan atau waktu dari jarak yang diketahui masuk ke Bab 15.</p>
+  <p>Tidak memperbolehkan membagi bilangan bulat dengan bulat lalu pecahan dengan pecahan secara terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan penskalaan Bab 6 ke situasi laju dan gerak sehari-hari.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi kecepatan dengan waktu (18 ÷ 5/3) padahal yang ditanyakan adalah jarak total.</p>
+  <p>Menjadi algoritma utama untuk seluruh pembagian pecahan campuran di Bab 11 dan Bab 15. Ref.: Marecek dkk. (2020) §4.3.</p>
   </details>
 
   <details>
-  <summary><h3>D. Soal Cerita Multi-Langkah: Menghitung Sisa Setelah Pengambilan Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan masalah dua tahap: menghitung bagian yang terpakai lalu mencari sisa (atau mencari komplemen 1 - a/b terlebih dahulu).</p>
+  <summary><h3>D. Menafsirkan Sisa pada Pembagian Pengukuran Pecahan Campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan antara 'sisa pecahan hasil bagi' (pecahan dari ukuran pembagi) dan 'sisa fisik aktual' (dalam satuan awal).</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan soal sisa melalui dua metode: (M - p×M) dan ((1 - p) × M).</p>
+  <p>Siswa mampu menyatakan jawaban baik dalam bentuk 'banyak wadah penuh + sisa bahan dalam satuan asli' maupun 'pecahan campuran penuh'.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Metode 1: hitung jumlah yang diambil p × M, lalu kurangkan dari M.</li>
-    <li>Metode 2 (Komplemen): hitung pecahan sisa (1 - p), lalu kalikan (1 - p) × M.</li>
-    <li>Kasus bertingkat dua kali pengambilan berurutan dari sisa terakhir.</li>
+    <li>Hasil bagi 2 1/3 berarti 2 kelompok penuh dan 1/3 dari ukuran pembagi</li>
+    <li>Menghitung sisa fisik aktual: pecahan sisa × ukuran pembagi</li>
+    <li>Memeriksa: (kelompok penuh × ukuran pembagi) + sisa fisik = total awal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika p bagian (p di antara 0 dan 1) diambil dari total M, sisa kuantitasnya memenuhi M - pM = (1 - p)M berdasarkan sifat distributif. Sumber: Marecek dkk. (2020), §4.3; Beckmann, S. (2018), §5.2.</p>
+  <p>Jika P ÷ Q = k + r (dengan k bilangan bulat dan 0 &lt; r &lt; 1), maka terdapat k bagian penuh berukuran Q dan sisa fisik sebesar r × Q satuan awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur dua langkah: (1) Baca teliti apakah pengurangan kedua berasal dari total awal M atau dari sisa tahap pertama; (2) Jika dari sisa tahap pertama, hitung Sisa₁ = (1 - p₁) × M lalu Sisa₂ = (1 - p₂) × Sisa₁; (3) Cocokkan dengan metode hitung terpisah.</p>
+  <p>1. Hitung P ÷ Q sebagai bilangan campuran k r. 2. Ambil bagian bulat k sebagai banyaknya wadah/potongan penuh. 3. Untuk mencari sisa fisik bahan, kalikan bagian pecahan r dengan ukuran pembagi Q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari 36 kg beras, 1/3 bagian dimasak hari Senin, lalu 1/4 dari SISANYA dimasak hari Selasa. Berapa kg beras tersisa? Sisa Senin = (1 - 1/3) × 36 = 2/3 × 36 = 24 kg. Sisa Selasa = (1 - 1/4) × 24 = 3/4 × 24 = 18 kg. Latihan: Seorang pekerja memiliki gaji Rp4.800.000, memakai 3/8 untuk sewa rumah dan 2/5 dari sisanya untuk makan. Berapa sisa uangnya? Kunci: Sisa₁ = 5/8 × 4.800.000 = Rp3.000.000; Sisa₂ = 3/5 × 3.000.000 = Rp1.800.000.</p>
+  <p>Contoh: Tali 5 1/2 m dipotong masing-masing 1 1/4 m → (11/2) ÷ (5/4) = 22/5 = 4 2/5 potong. Artinya ada 4 potong penuh (4 × 1 1/4 = 5 m) dan sisa tali = (2/5) × 1 1/4 = 1/2 m (bukan 2/5 m!). Latihan: Dari 4 1/2 liter minyak dituang ke botol 1 1/2 liter, berapa botol penuh? Bagaimana jika botolnya 1 1/4 liter, berapa botol penuh dan berapa liter sisa fisiknya? Kunci: 3 botol penuh; jika botol 1 1/4 L → (9/2) ÷ (5/4) = 18/5 = 3 3/5, yaitu 3 botol penuh dan sisa (3/5) × 1 1/4 = 3/4 liter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada soal sisa bertingkat ke depan (diketahui nilai awal, dicari nilai akhir).</p>
+  <p>Fokus pada interpretasi satuan sisa; tidak membahas pembagian bersusun desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan pengurangan pecahan (Buku 16) dan perkalian pecahan (Buku 17) dalam satu alur pemecahan masalah.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan 2/5 langsung dengan Rp4.800.000 alih-alih dengan sisanya (Rp3.000.000), atau langsung menjumlahkan 3/8 + 2/5.</p>
+  <p>Mencegah kekeliruan umum membaca pecahan hasil bagi langsung sebagai satuan fisik di Bab 15. Ref.: Beckmann (2018) Bab 6.2; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menyusun Diagram Pita Sebelum Menulis Kalimat Matematika</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan sketsa diagram pita (bar model) untuk memvisualisasikan struktur soal cerita yang rumit sebelum melakukan perhitungan.</p>
+  <summary><h3>E. Pembuktian Konsistensi Pembagian Campuran Lewat Penyebut Sama</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi hasil (W₁ a/b) ÷ (W₂ c/d) menggunakan metode penyebut senama sebagai cek kedua.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menggambar diagram pita berlabel untuk memetakan hubungan antara keseluruhan, bagian, dan sub-bagian.</p>
+  <p>Siswa mampu memeriksa ulang jawaban pembagian bilangan campuran tanpa hanya bergantung pada algoritma balik-kali.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menggambar batang utama mewakili keseluruhan M.</li>
-    <li>Membagi batang menjadi sub-blok dan melabeli nilai tiap unit.</li>
-    <li>Menerjemahkan diagram menjadi kalimat matematika perkalian dan mengecek kesesuaiannya.</li>
+    <li>Mengubah kedua pecahan tak sejati agar berpenyebut sama (KPK)</li>
+    <li>Membagi pembilang pertama dengan pembilang kedua</li>
+    <li>Mencocokkan hasil dengan metode balik-kali Subbab 10C</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Diagram pita mengubah deskripsi verbal menjadi representasi spasial eksplisit sehingga hubungan proporsional antarbagian terlihat sebelum simbolisasi aljabar dilakukan. Sumber: Beckmann, S. (2018), §5.1; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Untuk p/b dan q/d dengan KPK(b, d) = M, hasil (p/b) ÷ (q/d) sama dengan (p·(M/b)) ÷ (q·(M/d)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 langkah: (1) Gambar batang utuh dan beri label nilai M (jika diketahui); (2) Bagi batang sesuai penyebut tahap pertama dan tandai yang diambil/sisa; (3) Bagi kembali bagian yang relevan untuk tahap kedua; (4) Tulis persamaan dari diagram dan hitung hasilnya.</p>
+  <p>1. Ubah kedua bilangan campuran ke pecahan tak sejati. 2. Samakan penyebutnya ke KPK(b, d). 3. Bagi kedua pembilang dan pastikan hasilnya identik dengan Subbab 10C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pita sepanjang 2 1/2 m dipotong 2/5 bagian untuk hiasan, sisanya dibagi 3 sama panjang. Diagram: batang 2 1/2 m dibagi 5 unit → tiap unit = 2 1/2 ÷ 5 = 1/2 m. Sisa ada 3 unit (= 3/5 × 2 1/2 = 1 1/2 m). Dibagi 3 → tiap potongan 1/2 m. Latihan: Gambar alur logika diagram pita untuk soal: Ani membaca 2/3 dari 45 halaman buku pada pagi hari, lalu 3/5 dari sisanya pada sore hari. Berapa halaman dibaca sore hari? Kunci: Pagi = 30 hal; sisa = 15 hal (3 kotak @ 5 hal); sore = 3/5 × 15 = 9 halaman.</p>
+  <p>Contoh: (2 1/2) ÷ (1 1/4) = (5/2) ÷ (5/4) = (10/4) ÷ (5/4) = 10 ÷ 5 = 2 (cocok dengan (5/2) × (4/5) = 2). Latihan: Verifikasi (3 1/3) ÷ (1 1/6) menggunakan penyebut sama. Kunci: (20/6) ÷ (7/6) = 20/7 = 2 6/7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada strategi representasi diagram pita untuk soal cerita perkalian.</p>
+  <p>Hanya dipakai sebagai metode verifikasi kedua atau untuk penyebut kecil yang KPK-nya mudah.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14 dan menyediakan alat visual yang sama untuk membedakan soal pembagian di Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggambar diagram tanpa skala proporsional yang jelas atau lupa menuliskan nilai keseluruhan di atas batang.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Soal Cerita Pembagian Pecahan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas strategi mengenali dan menyelesaikan soal cerita pembagian pecahan: membedakan tipe pengukuran vs partitif, menafsirkan sisa kemasan, mencari dimensi yang hilang dari luas, laju satuan, serta verifikasi satuan jawaban.</p>
-
-  <details>
-  <summary><h3>A. Mengenali Soal Pengukuran vs Partitif dari Konteks Kalimat</h3></summary>
-  <p><strong>Catatan:</strong> Membaca struktur informasi soal untuk menentukan mana yang menjadi bilangan dibagi (A) dan mana yang menjadi pembagi (B).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengklasifikasikan soal cerita ke dalam tipe pengukuran atau tipe partitif serta menyusun kalimat pembagian A ÷ B yang tepat (tidak terbalik).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ciri Pengukuran: diketahui total bahan A dan ukuran tiap potong/wadah B → ditanya banyaknya wadah (A ÷ B).</li>
-    <li>Ciri Partitif: diketahui isi A mengisi B bagian wadah/waktu → ditanya isi 1 wadah/waktu penuh (A ÷ B).</li>
-    <li>Uji terbalik: membandingkan apakah hasilnya masuk akal dalam satuan yang ditanyakan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam pemodelan soal cerita, urutan A ÷ B tidak komutatif: A adalah kuantitas yang diukur atau didistribusikan, sedangkan B adalah ukuran satu unit (pengukuran) atau fraksi kelompok yang terisi (partitif). Sumber: Beckmann, S. (2018), §6.2; Ma, L. (2010), Ch. 3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah identifikasi: (1) Tentukan satuan jawaban yang diminta pertanyaan (misal 'banyak botol' atau 'liter per botol'); (2) Jika diminta banyak unit berukuran B dari stok A → tulis A ÷ B; (3) Jika diketahui nilai A untuk fraksi B dan diminta nilai untuk 1 penuh → tulis A ÷ B.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Pengukuran: 3 1/2 liter madu dikemas ke botol 1/4 liter → 3 1/2 ÷ 1/4 = 14 botol. Contoh Partitif: 3/4 kg cat cukup untuk mengecat 2/5 dinding. Berapa kg cat untuk 1 dinding penuh? → 3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8 = 1 7/8 kg. Latihan: Susun kalimat pembagian dan hitung: (a) Berapa potong tali 2/3 m dari tali 6 m? (b) Jika 2/5 tangki berisi 12 liter, berapa liter kapasitas penuh tangki? Kunci: (a) 6 ÷ 2/3 = 9 potong; (b) 12 ÷ 2/5 = 30 liter.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada ketepatan memetakan teks menjadi A ÷ B tanpa tertukar posisi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 7 dan Bab 9–11 langsung ke masalah kontekstual.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tertukar menulis B ÷ A karena terbiasa 'bilangan besar dibagi bilangan kecil', misalnya menulis 1/4 ÷ 3 1/2.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Soal Cerita Pembagian dengan Penafsiran Sisa Kemasan atau Kebutuhan Wadah</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan kapan hasil bagi pecahan campuran harus dibulatkan ke bawah (wadah terisi penuh) dan kapan dibulatkan ke atas (wadah yang dibutuhkan untuk menampung semua).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan bagian pecahan pada hasil bagi untuk menjawab tiga jenis pertanyaan berbeda: banyak wadah penuh, banyak wadah total, dan sisa bahan mutlak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembulatan ke bawah (floor): 'berapa botol PENUH yang dapat diisi?'</li>
-    <li>Pembulatan ke atas (ceiling): 'berapa kotak MINIMAL agar semua barang termuat?'</li>
-    <li>Sisa mutlak = (bagian pecahan hasil bagi) × (kapasitas 1 wadah).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Interpretasi kontekstual hasil bagi q + f (f di antara 0 dan 1) dari A ÷ B bergantung pada tuntutan masalah: ⌊A ÷ B⌋ untuk satuan lengkap, ⌈A ÷ B⌉ untuk kapasitas tampung total, dan f × B untuk sisa bahan asal. Sumber: Van de Walle dkk. (2020), Ch. 15; CCSSI (2010), 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 3 pertanyaan: (1) Hitung hasil eksak A ÷ B = q + f; (2) Untuk jumlah kemasan penuh → ambil q; (3) Untuk jumlah wadah minimal menampung semua → ambil q + 1 (jika f &gt; 0); (4) Untuk sisa bahan dalam satuan asal → hitung f × B.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5 1/2 kg tepung dimasukkan ke kantong berkapasitas 3/4 kg. Hitung 11/2 ÷ 3/4 = 22/3 = 7 1/3. (a) Kantong penuh = 7 kantong; (b) Kantong minimal untuk mengemas semua tepung = 8 kantong; (c) Sisa tepung di kantong ke-8 = 1/3 × 3/4 = 1/4 kg. Latihan: Air 4 1/3 liter dituang ke gelas 1/2 liter. Berapa gelas penuh, gelas minimal untuk semua air, dan sisa liter air? Kunci: 13/3 × 2 = 26/3 = 8 2/3 → 8 gelas penuh, 9 gelas minimal, sisa = 2/3 × 1/2 = 1/3 liter.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada soal pengemasan dan pemotongan stok fisik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperdalam Subbab 7.F dan Subbab 10.E dalam variasi soal cerita lengkap.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjawab sisa tepung 1/3 kg pada contoh di atas, padahal 1/3 adalah fraksi dari kantong, bukan kg tepung.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Masalah Mencari Panjang atau Lebar yang Hilang dari Luas (L ÷ p)</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan pembagian pecahan untuk menemukan dimensi sisi persegi panjang apabila diketahui luas dan salah satu sisinya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mencari sisi yang belum diketahui dari persegi panjang menggunakan L ÷ sisi_diketahui.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hubungan invers: Luas = p × l =&gt; l = Luas ÷ p dan p = Luas ÷ l.</li>
-    <li>Penerapan saat luas dan sisi berupa pecahan biasa atau pecahan campuran.</li>
-    <li>Verifikasi dengan mengalikan kembali p × l = Luas.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berdasarkan sifat invers perkalian pada rumus luas L = p × l, panjang salah satu sisi yang hilang ditentukan oleh pembagian l = L ÷ p (p &gt; 0). Sumber: CCSSI (2010), 6.NS.A.1; Marecek dkk. (2020), §4.3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Tulis rumus L = p × l; (2) Substitusi nilai L dan sisi yang diketahui; (3) Hitung sisi yang hilang = L ÷ sisi_diketahui; (4) Verifikasi dengan mengalikan kedua sisi dan memeriksa satuan panjang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah poster persegi panjang berluas 3/4 m² dan lebar 5/8 m. Panjangnya = 3/4 ÷ 5/8 = 3/4 × 8/5 = 6/5 = 1 1/5 m. Cek: 1 1/5 × 5/8 = 6/5 × 5/8 = 3/4 m². Latihan: Kebun berluas 10 1/2 m² memiliki panjang 3 1/2 m. Berapa meter lebarnya? Kunci: 21/2 ÷ 7/2 = 3 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Terbatas pada bangun persegi panjang dan balok (mencari tinggi = Volume ÷ Luas alas).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi kebalikan langsung dari Subbab 14.B (mencari luas dari dua sisi).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan luas dengan sisi yang diketahui (L × p) alih-alih membaginya, sehingga menghasilkan satuan m³ yang keliru.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Masalah Kecepatan, Laju Aliran, dan Laju Satuan Berbasis Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung laju per 1 satuan waktu/jarak (unit rate) ketika jarak maupun waktu sama-sama berbentuk pecahan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kecepatan (Jarak ÷ Waktu), debit (Volume ÷ Waktu), atau harga/konsumsi per 1 unit dari data pecahan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembentukan kalimat pembagian laju: besaran_total ÷ waktu_pecahan.</li>
-    <li>Penyederhanaan pecahan kompleks dalam konteks laju satuan.</li>
-    <li>Penafsiran arti hasil bagi (misal km per 1 jam atau liter per 1 menit).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laju satuan menyatakan banyaknya kuantitas pada pembilang per tepat 1 satuan pada penyebut, dihitung melalui pembagian (kuantitas ÷ banyak satuan). Sumber: CCSSI (2010), 6.NS.A.1 &amp; persiapan 6.RP; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Identifikasi target 'per 1 satuan apa' (misal per 1 jam); (2) Tempatkan besaran yang dicari di kiri (dibagi) dan satuan waktunya di kanan (pembagi); (3) Hitung dengan aturan kali kebalikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Keran mengalirkan 2 1/4 liter air dalam 3/4 menit. Berapa debitnya per menit? Debit = 2 1/4 ÷ 3/4 = 9/4 × 4/3 = 3 liter/menit. Latihan: Seorang pelari menempuh 1 1/2 km dalam 1/6 jam. Berapa kecepatan rata-ratanya dalam km/jam? Kunci: 3/2 ÷ 1/6 = 3/2 × 6 = 9 km/jam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya sampai penemuan laju satuan tunggal (1 langkah); tabel perbandingan rasio bertingkat dibahas di rumpun 06 (Buku 22).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani pembagian pecahan (Buku 17) dengan topik Rasio dan Laju Satuan di Buku 22.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membalik pembilang dan penyebut laju, misalnya menghitung waktu ÷ jarak sehingga diperoleh jam/km bukan km/jam.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Membedakan Soal Cerita Perkalian vs Pembagian Secara Tepat</h3></summary>
-  <p><strong>Catatan:</strong> Melatih kepekaan membedakan situasi yang membutuhkan × dari situasi yang membutuhkan ÷ ketika kedua soal memakai angka pecahan mirip.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan operasi yang tepat (× atau ÷) pada pasangan soal cerita kontras.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Diketahui jumlah kelompok &amp; isi per kelompok → cari total (×).</li>
-    <li>Diketahui total &amp; isi per kelompok (atau total &amp; fraksi kelompok) → cari banyak kelompok atau isi 1 kelompok (÷).</li>
-    <li>Analisis struktur pertanyaan dan satuan.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian mencari keseluruhan dari bagian-bagian yang diketahui faktornya, sedangkan pembagian mencari ukuran satu bagian atau banyaknya kelompok dari keseluruhan yang diketahui. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembedaan: (1) Tanya: apakah soal memberi ukuran 1 grup dan meminta ukuran k grup? → Kalikan (×); (2) Apakah soal memberi total atau bagian tertentu dan meminta berapa banyak grup atau ukuran 1 grup penuh? → Bagikan (÷); (3) Uji jawaban dengan skala kewajaran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Kontras: (A) Satu potong pita panjangnya 3/4 m. Berapa panjang 2/3 potong pita? → 2/3 × 3/4 = 1/2 m (perkalian). (B) Sebatang pita sepanjang 3/4 m dipotong menjadi ukuran 2/3 m. Berapa potong yang didapat? → 3/4 ÷ 2/3 = 9/8 = 1 1/8 potong (pembagian). Latihan: Tentukan operasi dan hitung: (1) 2/5 dari 3/4 liter susu diminum, berapa liter yang diminum? (2) 3/4 liter susu dituang ke cangkir 2/5 liter, berapa cangkir? Kunci: (1) × → 2/5 × 3/4 = 3/10 liter; (2) ÷ → 3/4 ÷ 2/5 = 15/8 = 1 7/8 cangkir.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada soal satu langkah berpasangan untuk menguji ketajaman pemilihan operasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 14 (soal ×) dan Bab 15 (soal ÷) agar pembaca tidak menebak operasi secara acak.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengandalkan kata kunci semu seperti 'lebih banyak' atau 'dibagi' tanpa memahami struktur hubungan kuantitas.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Verifikasi Satuan dan Kewajaran Realistis Jawaban Soal Cerita</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan pemeriksaan akhir khusus soal cerita: ketepatan satuan, kelayakan angka di dunia nyata, dan cek substitusi balik ke teks.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengaudit jawaban soal cerita pembagian pecahan terhadap konteks teks aslinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengecekan kecocokan satuan jawaban dengan satuan yang ditanyakan soal.</li>
-    <li>Uji substitusi balik: masukkan jawaban ke dalam cerita apakah konsisten dengan semua angka awal.</li>
-    <li>Penolakan jawaban mustahil (misal banyak anak berbentuk pecahan atau kapasitas lebih kecil dari bagiannya).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Solusi soal cerita baru sah apabila memenuhi persamaan matematis sekaligus logika satuan dan batasan fisik situasi dalam narasi. Sumber: Pólya, G. (2004), How to Solve It, Princeton University Press; Van de Walle dkk. (2020), Ch. 15.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur audit cerita: (1) Baca ulang kalimat tanya dan cek satuan jawaban; (2) Substitusi jawaban ke narasi (misal '14 botol × 1/4 liter = 3 1/2 liter'); (3) Pastikan angka bulat/pecahan masuk akal untuk objek yang dihitung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika soal menanyakan 'berapa banyak kantong penuh 3/5 kg dari 4 kg gula', hasil bagi 4 ÷ 3/5 = 6 2/3. Menjawab 6 2/3 kantong penuh tidak logis karena kantong ke-7 belum penuh; jawaban tepat adalah 6 kantong penuh. Cek: 6 × 3/5 = 3 3/5 kg (sisa 2/5 kg). Latihan: Audit jawaban berikut: 'Sebanyak 2/3 bagian jalan sepanjang 1 1/2 km telah diaspal. Berapa km panjang seluruh jalan?' → Siswa menjawab 1 1/2 × 2/3 = 1 km. Benarkah? Kunci: Salah! Seluruh jalan harus lebih panjang dari 1 1/2 km. Operasi benar: 1 1/2 ÷ 2/3 = 3/2 × 3/2 = 2 1/4 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada audit semantik soal cerita pembagian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan menjadi jembatan menuju diagnosis kesalahan lazim di Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti memeriksa begitu angka keluar dari perhitungan tanpa membaca ulang apakah angka itu menjawab pertanyaan cerita.</p>
+  <p>Menutup Bab 10 sekaligus menyatukan kembali konsep Subbab 6C dengan Subbab 10C. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Diagnosis dan Perbaikan Kesalahan Lazim</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah lima pola kesalahan paling sering terjadi dalam perkalian dan pembagian pecahan, lengkap dengan akar penyebabnya, contoh tandingan, dan prosedur koreksi langsung.</p>
+<summary><h2>Bab 11: Pembagian pada resep</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan pembagian dan perkalian pecahan pada konteks dapur dan formulasi takaran: menentukan faktor skala resep, mengecilkan resep dengan membagi bilangan bulat atau pecahan, menaikkan resep, menghitung biaya per porsi, dan mengonversi takaran sendok/gelas ukur.</p>
 
   <details>
-  <summary><h3>A. Kesalahan 1: Mengalikan Penyebut saat Mengalikan Bilangan Bulat (n × a/b ≠ na/nb)</h3></summary>
-  <p><strong>Catatan:</strong> Mendiagnosis kekeliruan siswa yang mengalikan bilangan bulat ke pembilang maupun penyebut sekaligus.</p>
+  <summary><h3>A. Menentukan Faktor Skala Resep Menggunakan Pembagian Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung rasio faktor skala = (porsi diinginkan) ÷ (porsi standar resep) ketika salah satu atau keduanya berupa pecahan/campuran.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi kekeliruan n × (a/b) = (na)/(nb) dan memperbaikinya menggunakan identitas n/n = 1.</p>
+  <p>Siswa mampu menentukan faktor pengali yang tepat untuk menyesuaikan ukuran resep.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Akar masalah: menyamakan perkalian pecahan dengan pembuatan pecahan senilai (na)/(nb) = a/b.</li>
-    <li>Penulisan eksplisit bilangan bulat n sebagai n/1.</li>
-    <li>Latihan koreksi langsung.</li>
+    <li>Rumus faktor skala: k = P_target ÷ P_awal</li>
+    <li>Kasus memperkecil resep (k &lt; 1) dan memperbesar resep (k &gt; 1)</li>
+    <li>Menyatakan faktor skala dalam pecahan paling sederhana</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengalikan pembilang dan penyebut suatu pecahan dengan bilangan n yang sama menghasilkan pecahan senilai (n × a)/(n × b) = a/b (identitas 1 × a/b), bukan n × (a/b). Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.2.</p>
+  <p>Jika resep standar menghasilkan P_awal porsi dan ingin dibuat P_target porsi (P_awal &gt; 0), maka faktor skala resep adalah k = P_target ÷ P_awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi: (1) Tunjukkan bahwa (n × a)/(n × b) nilainya tetap sama dengan a/b; (2) Tulis n sebagai n/1 agar terlihat penyebutnya adalah 1; (3) Kalikan (n × a)/(1 × b) = (n × a)/b.</p>
+  <p>1. Catat porsi standar resep (P_awal) dan porsi yang diinginkan (P_target). 2. Hitung k = P_target ÷ P_awal menggunakan pembagian pecahan. 3. Sederhanakan k untuk dipakai mengalikan seluruh bahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Salah: 4 × 2/5 = 8/20. Koreksi: 8/20 nilainya masih sama dengan 2/5! Penulisan benar: (4/1) × (2/5) = 8/5 = 1 3/5. Latihan: Temukan kesalahan dan perbaiki: 6 × 3/7 = 18/42. Kunci: Penyebut ikut dikali 6 sehingga tetap senilai 3/7; benar: (6/1) × (3/7) = 18/7 = 2 4/7.</p>
+  <p>Contoh: Resep untuk 2 1/2 loyang ingin diubah menjadi 1 1/4 loyang; faktor skala k = (1 1/4) ÷ (2 1/2) = (5/4) × (2/5) = 1/2. Latihan: Tentukan faktor skala jika resep untuk 1 1/2 kg adonan akan dijadikan 2 1/4 kg adonan. Kunci: (9/4) ÷ (3/2) = 3/2 = 1 1/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus pada perkalian bilangan bulat dengan pecahan.</p>
+  <p>Pembulatan takaran komersial atau persentase baker's percentage bukan cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Merefleksikan kembali Bab 1 dan buku pecahan senilai (Buku 15) untuk memisahkan kedua konsep tersebut.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap n/n sama dengan n sehingga merasa sah mengalikan atas dan bawah dengan n.</p>
+  <p>Menjadi langkah pembuka seluruh penyesuaian resep di Bab 11 dan Proyek Dapur Bab 17. Ref.: Beckmann (2018) Bab 5.1 &amp; 6.2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kesalahan 2: Membalik Bilangan yang Dibagi Alih-alih Pembagi</h3></summary>
-  <p><strong>Catatan:</strong> Mendiagnosis kekeliruan fatal membalik suku pertama (A) pada pembagian A ÷ B menjadi A⁻¹ × B.</p>
+  <summary><h3>B. Mengecilkan Takaran Resep dengan Membagi Bilangan Bulat atau Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung takaran baru bahan ketika resep dibagi menjadi 2, 3, atau faktor pecahan (misal dibagi 1 1/2).</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan peran suku kiri (yang dibagi) dan suku kanan (pembagi) serta membalik hanya pembagi.</p>
+  <p>Siswa mampu menyesuaikan seluruh daftar bahan secara proporsional menggunakan pembagian pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bukti ketidaksetaraan: (a/b) ÷ (c/d) menghasilkan nilai yang tepat berkebalikan jika A yang dibalik.</li>
-    <li>Pembuktian dengan uji balik hasil_bagi × pembagi.</li>
-    <li>Strategi penandaan visual panah pada suku kanan sebelum membalik.</li>
+    <li>Membagi tiap takaran bahan oleh pembagi n atau a/b</li>
+    <li>Menjaga konsistensi pembagi untuk seluruh bahan dalam satu resep</li>
+    <li>Menyederhanakan hasil takaran ke pecahan campuran yang mudah diukur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada operasi pembagian A ÷ B, hanya pembagi B yang diubah menjadi kebalikannya B⁻¹; membalik A menghasilkan (A⁻¹ × B) = (A ÷ B)⁻¹ yang bernilai kebalikan dari jawaban benar. Sumber: Ma, L. (2010), Ch. 3; Marecek dkk. (2020), §4.2.</p>
+  <p>Untuk pembagi skala s &gt; 1, takaran baru setiap bahan B_i adalah B_i ÷ s = B_i × (1/s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi: (1) Lingkari suku di sebelah kanan tanda ÷ sebagai satu-satunya suku yang boleh dibalik; (2) Biarkan suku kiri tetap pada posisi aslinya; (3) Verifikasi jawaban dengan perkalian balik.</p>
+  <p>1. Tentukan pembagi s yang berlaku bagi seluruh resep. 2. Bagi setiap takaran bahan B_i dengan s. 3. Nyatakan setiap hasil dalam pecahan campuran sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Salah: 2/3 ÷ 4/5 = 3/2 × 4/5 = 6/5. Uji balik: 6/5 × 4/5 = 24/25 ≠ 2/3. Koreksi: 2/3 × 5/4 = 10/12 = 5/6. Uji balik: 5/6 × 4/5 = 2/3 (benar!). Latihan: Perbaiki perhitungan salah berikut: 5/8 ÷ 1/4 = 8/5 × 1/4 = 2/5. Kunci: Suku kiri 5/8 dibalik secara keliru; benar = 5/8 × 4/1 = 5/2 = 2 1/2.</p>
+  <p>Contoh: Resep memakai 3/4 cangkir gula dan 2 1/2 cangkir tepung akan dibuat 1/3-nya (dibagi 3): gula = (3/4) ÷ 3 = 1/4 cangkir; tepung = (2 1/2) ÷ 3 = (5/2) × (1/3) = 5/6 cangkir. Latihan: Jika 1 1/2 sendok teh ragi dan 3/4 liter air dibagi 1/2? Hati-hati: dibagi 2 untuk separuh resep! Hitung takarannya. Kunci: ragi = (3/2) ÷ 2 = 3/4 sdt; air = (3/4) ÷ 2 = 3/8 liter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada semua pembagian dua suku (pecahan biasa, bulat, maupun campuran).</p>
+  <p>Fokus pada proporsi linier murni tanpa koreksi waktu panggang/suhu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menegaskan ulang prosedur Subbab 9.C dan verifikasi Subbab 9.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengingat aturan 'balik salah satu pecahan' secara kabur sehingga membalik pecahan pertama.</p>
+  <p>Menerapkan Subbab 9C dan 10A dalam konteks daftar bahan yang koheren. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kesalahan 3: Mencoret Silang Sebelum Mengubah Tanda Bagi Menjadi Kali</h3></summary>
-  <p><strong>Catatan:</strong> Membongkar bahaya melakukan penyederhanaan silang pada posisi awal A ÷ B sebelum B dibalik.</p>
+  <summary><h3>C. Membagi Stok Bahan untuk Mengetahui Banyaknya Porsi atau Kemasan yang Bisa Dibuat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung berapa kali satu resep dapat dibuat dari persediaan bahan yang ada, termasuk menemukan bahan pembatas (limiting ingredient).</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa penyederhanaan silang dilarang sebelum tanda ÷ berubah menjadi × dan memperbaiki hasil yang keliru.</p>
+  <p>Siswa mampu membagi stok tiap bahan dengan kebutuhan per resep lalu memilih nilai minimumnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa faktor yang tampak berseberangan saat tanda ÷ sebenarnya berada di posisi sama (pembilang-pembilang atau penyebut-penyebut) setelah dibalik.</li>
-    <li>Aturan besi: ubah ÷ → × dan balik pembagi DULU, baru boleh mencoret silang.</li>
-    <li>Verifikasi dengan contoh numerik.</li>
+    <li>Menghitung kapasitas masing-masing bahan: Stok_i ÷ Kebutuhan_i</li>
+    <li>Mengenali bahan yang paling cepat habis sebagai batas maksimum resep</li>
+    <li>Menghitung sisa bahan lain setelah membuat k resep penuh</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam (a/b) ÷ (c/d) = (a × d)/(b × c), a dan d sama-sama berada di pembilang sedangkan b dan c sama-sama di penyebut; mencoret a dengan d atau b dengan c sebelum membalik berarti mencoret faktor yang berada di sisi garis pecahan yang sama. Sumber: Marecek dkk. (2020), §4.2; Wu, H. (2011), §12.2.</p>
+  <p>Banyaknya porsi/batch penuh yang dapat dibuat adalah min_i ⌊Stok_i ÷ Kebutuhan_i⌋.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi: (1) Tahan diri dari mencoret angka apa pun selama tanda ÷ masih ada; (2) Tulis baris transformasi A × B⁻¹ lebih dulu; (3) Baru periksa dan coret faktor persekutuan antara pembilang dan penyebut.</p>
+  <p>1. Bagi stok setiap bahan dengan kebutuhan per 1 resep. 2. Bandingkan hasil bagi seluruh bahan dan ambil nilai bulat terkecil (bahan pembatas). 3. Hitung sisa bahan lain bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Salah: Pada 2/3 ÷ 3/4, seorang pembelajar mencoret 2 dengan 4 secara diagonal (menjadi 1/3 ÷ 3/2 = 1/3 × 2/3 = 2/9, atau langsung mengali 1/3 × 3/2 = 1/2), padahal kedua cara itu salah total! Koreksi: ubah dulu ke perkalian 2/3 × 4/3, terlihat 2 dan 4 sama-sama pembilang sedangkan 3 dan 3 sama-sama penyebut (tidak ada yang bisa dicoret), sehingga hasil benar = 8/9. Latihan: Temukan dan perbaiki kesalahan pada: 5/6 ÷ 6/7 = 5/1 ÷ 1/7 = 35. Kunci: Mencoret 6 &amp; 6 sebelum membalik padahal setelah dibalik keduanya penyebut (5/6 × 7/6 = 35/36).</p>
+  <p>Contoh: Tersedia 3 1/2 kg tepung (per resep 3/4 kg) dan 2 1/4 kg gula (per resep 1/2 kg). Kapasitas tepung = (7/2) ÷ (3/4) = 14/3 = 4 2/3 resep; kapasitas gula = (9/4) ÷ (1/2) = 9/2 = 4 1/2 resep. Maka maksimal dibuat 4 resep penuh. Latihan: Dengan 5 liter susu (kebutuhan 1 1/4 L/resep) dan 2 1/2 kg cokelat (kebutuhan 1/2 kg/resep), berapa resep penuh maksimal yang bisa dibuat? Kunci: Susu = 4 resep, cokelat = 5 resep → maksimal 4 resep penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada urutan prosedur penyederhanaan silang pada pembagian.</p>
+  <p>Tidak membahas optimasi linear multi-produk; hanya satu resep tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan batas pencoretan Subbab 4.E dengan prosedur baku Subbab 9.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Terburu-buru mencoret pasangan diagonal saat melihat angka kelipatan di depan dan belakang tanda ÷.</p>
+  <p>Menggabungkan pembagian pengukuran Bab 10D dengan pengambilan keputusan nyata. Ref.: Beckmann (2018) Bab 6.2.</p>
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan 4: Mengalikan Bulat×Bulat dan Pecahan×Pecahan pada Pecahan Campuran</h3></summary>
-  <p><strong>Catatan:</strong> Mendiagnosis kekeliruan melupakan dua suku silang dalam perkalian dua pecahan campuran.</p>
+  <summary><h3>D. Menghitung Takaran Satuan (Unit Rate) Bahan per Porsi atau per Jam</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan pembagian partitif untuk menentukan kebutuhan bahan per 1 porsi atau harga bahan per 1 kg.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menunjukkan kekurangan hasil dari metode terpotong menggunakan model luas empat bagian dan memperbaikinya.</p>
+  <p>Siswa mampu menghitung laju satuan ketika kedua besaran berbentuk pecahan atau bilangan campuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Demonstrasi bahwa (p + a/b)(q + c/d) ≠ pq + (a/b)(c/d).</li>
-    <li>Menghitung selisih luas dua persegi panjang yang hilang: p(c/d) + q(a/b).</li>
-    <li>Pencegahan permanen dengan selalu mengonversi ke pecahan tak wajar atau memakai kisi empat bagian.</li>
+    <li>Memastikan satuan pembilang dan penyebut sesuai pertanyaan ('per 1 porsi' berarti dibagi banyak porsi)</li>
+    <li>Menghitung takaran per 1 unit memakai pembagian pecahan</li>
+    <li>Mengalikan laju satuan untuk jumlah porsi baru</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena (p + a/b)(q + c/d) = pq + p(c/d) + q(a/b) + (a/b)(c/d), mengabaikan dua suku silang menghasilkan galat kurang sebesar p(c/d) + q(a/b) &gt; 0. Sumber: Beckmann, S. (2018), §5.2; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Laju satuan = (Total kuantitas A) ÷ (Total kuantitas B), menghasilkan jumlah A per 1 unit B.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi: (1) Gambar kotak 2×2 dengan sisi p, a/b dan q, c/d; (2) Tunjukkan dua kotak kosong yang terlewat oleh cara salah; (3) Hitung ulang via konversi pecahan tak wajar.</p>
+  <p>1. Tentukan besaran target yang ingin dijadikan '1 unit' (letakkan sebagai pembagi). 2. Lakukan pembagian pecahan (Total A) ÷ (Total B). 3. Tulis hasil lengkap dengan satuan gabungan (mis. cangkir/porsi atau Rp/kg).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Salah: 2 1/2 × 3 1/4 = (2 × 3) + (1/2 × 1/4) = 6 1/8. Koreksi: Dua suku silang hilang bernilai (2 × 1/4) + (3 × 1/2) = 1/2 + 1 1/2 = 2. Hasil benar (via konversi): 5/2 × 13/4 = 65/8 = 8 1/8 (selisih tepat 2!). Latihan: Perbaiki perhitungan 3 1/3 × 2 1/2 = 6 1/6 dan hitung berapa besar nilai yang terlewat. Kunci: Benar = 10/3 × 5/2 = 25/3 = 8 1/3; nilai yang terlewat = (3 × 1/2) + (2 × 1/3) = 1 1/2 + 2/3 = 2 1/6.</p>
+  <p>Contoh: Untuk membuat 3/4 loyang kue diperlukan 1 1/2 cangkir santan; kebutuhan per 1 loyang penuh = (1 1/2) ÷ (3/4) = (3/2) × (4/3) = 2 cangkir/loyang. Latihan: Jika 2/3 liter jus cukup untuk 5/6 botol standar, berapa liter kapasitas 1 botol penuh? Kunci: (2/3) ÷ (5/6) = (2/3) × (6/5) = 4/5 liter/botol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada perkalian dua pecahan campuran (serta paralelnya pada pembagian di Subbab 11.F).</p>
+  <p>Pembahasan rasio &amp; proporsi formal lebih luas berada di Rumpun 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kembali Subbab 3.D, Subbab 5.B, dan Bab 16 sebagai penguat konseptual.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sifat distributif bekerja komponen-demi-komponen seperti penjumlahan pecahan campuran.</p>
+  <p>Menerapkan makna partitif Subbab 6B ke masalah laju satuan dapur. Ref.: Beckmann (2018) Bab 6.3.</p>
   </details>
 
   <details>
-  <summary><h3>E. Kesalahan 5: Menyamakan Penyebut Secara Sia-sia atau Mencampur Aturan Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Mendiagnosis kebiasaan menyamakan penyebut pada perkalian lalu membiarkan penyebutnya tidak dikalikan.</p>
+  <summary><h3>E. Konversi Alat Takar Sederhana dengan Pembagian Pecahan (Cangkir ke Sendok Ukur)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan sendok ukur pecahan (1/2, 1/3, 1/4, 1/8) untuk menyusun jumlah takaran tertentu lewat pembagian pengukuran.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memilah aturan penyebut untuk keempat operasi (+, -, ×, ÷) tanpa tertukar.</p>
+  <p>Siswa mampu menentukan berapa kali sendok ukur kecil harus diisikan untuk memenuhi takaran resep.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan klasik: 2/3 × 1/4 = 8/12 × 3/12 = 24/12 = 2 (menyamakan penyebut lalu tidak mengalikan 12 × 12).</li>
-    <li>Tabel kontras aturan penyebut untuk keempat operasi pecahan.</li>
-    <li>Latihan campuran cepat keempat operasi pada pasangan pecahan yang sama.</li>
+    <li>Menghitung banyak sendokan = Takaran_resep ÷ Ukuran_sendok</li>
+    <li>Kombinasi dua ukuran sendok ukur ketika pembagian menyisakan pecahan</li>
+    <li>Verifikasi total melalui perkalian pecahan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penyamanaan penyebut hanya wajib untuk penjumlahan dan pengurangan; pada perkalian, menyamakan penyebut tidak diperlukan dan jika dilakukan wajib tetap mengalikan kedua penyebut (12 × 12 = 144). Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.2.</p>
+  <p>Banyaknya takaran sendok berukuran S untuk memenuhi jumlah T adalah T ÷ S (S &gt; 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemilahan: (1) Jika + atau -: samakan penyebut, jumlah/kurangkan pembilang, penyebut tetap; (2) Jika ×: kalikan langsung pembilang×pembilang dan penyebut×penyebut; (3) Jika ÷: balik pembagi lalu perlakukan sebagai ×.</p>
+  <p>1. Tulis takaran resep T dan ukuran sendok ukur S yang tersedia. 2. Hitung T ÷ S dengan pembagian pecahan. 3. Jika hasilnya bilangan bulat, isi penuh sebanyak itu; jika campuran, padukan dengan sendok lebih kecil bila ada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Salah: 2/3 × 1/4 = 8/12 × 3/12 = 24/12 = 2 (mustahil karena 2/3 kurang dari 1 dan 1/4 kurang dari 1!). Koreksi: langsung (2×1)/(3×4) = 2/12 = 1/6. Latihan: Untuk pasangan 3/4 dan 1/2, hitung keempat operasi (+, -, ×, ÷) sekaligus tanpa tertukar aturan. Kunci: 3/4 + 1/2 = 5/4 = 1 1/4; 3/4 - 1/2 = 1/4; 3/4 × 1/2 = 3/8; 3/4 ÷ 1/2 = 3/2 = 1 1/2.</p>
+  <p>Contoh: Resep butuh 3/4 cangkir minyak, tetapi hanya tersedia gelas ukur 1/8 cangkir; banyak tuangan = (3/4) ÷ (1/8) = (3/4) × 8 = 6 kali. Latihan: Berapa kali sendok 1/6 cangkir harus diisi penuh untuk memperoleh 1 1/3 cangkir tepung? Kunci: (4/3) ÷ (1/6) = (4/3) × 6 = 8 kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Merupakan rangkuman akhir pemisahan aturan operasional antara Buku 16 dan Buku 17.</p>
+  <p>Tidak mengonversi satuan metrik-imperial (gram ke ounce) di luar rasio alat ukur pecahan sejenis.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dengan konsolidasi aturan empat operasi sebelum masuk ke proyek terapan Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghafal aturan pecahan secara terpisah-pisah sehingga mencampuradukkan prosedur penyebut saat soal disajikan acak.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Proyek Terapan Dapur, Pertukangan, dan Penjadwalan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh keterampilan perkalian dan pembagian pecahan ke dalam proyek nyata multi-langkah: penskalaan resep dapur, pembagian bahan curah, pemotongan kayu dengan lebar mata gergaji (kerf), ubin lantai, serta alokasi waktu kerja.</p>
-
-  <details>
-  <summary><h3>A. Proyek Dapur I: Penskalaan Resep Naik dan Turun</h3></summary>
-  <p><strong>Catatan:</strong> Mengalikan seluruh daftar takaran bahan resep dengan faktor skala pecahan (misal 3/2 untuk porsi 1,5× atau 2/3 untuk porsi diperkecil).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung ulang takaran bahan pecahan campuran pada sebuah resep lengkap dan merapikan satuannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penentuan faktor skala = porsi_target ÷ porsi_resep_asli.</li>
-    <li>Perkalian setiap takaran bahan (tepung, gula, mentega, susu) dengan faktor skala.</li>
-    <li>Konversi hasil akhir ke pecahan campuran baku agar mudah ditakar sendok/gelas ukur.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penskalaan resep proporsional mengalikan setiap komponen bahan B_i dengan faktor skala k = P_baru ÷ P_lama agar rasio cita rasa tetap konstan. Sumber: Van de Walle dkk. (2020), Ch. 15; Beckmann, S. (2018), §5.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Hitung faktor skala k = porsi_diinginkan ÷ porsi_asli; (2) Kalikan setiap takaran bahan dengan k; (3) Ubah hasil ke pecahan campuran sederhana; (4) Cek kewajaran (jika k &gt; 1 semua takaran naik; jika k kurang dari 1 semua turun).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Resep untuk 12 kue butuh 2 1/4 cangkir tepung, 3/4 cangkir gula, dan 1/3 cangkir mentega. Untuk membuat 8 kue, faktor skala k = 8/12 = 2/3. Tepung = 2/3 × 9/4 = 3/2 = 1 1/2 cangkir; gula = 2/3 × 3/4 = 1/2 cangkir; mentega = 2/3 × 1/3 = 2/9 cangkir. Latihan: Gunakan resep asli 12 kue di atas untuk membuat 18 kue (k = 18/12 = 3/2). Hitung takaran tepung, gula, dan menteganya. Kunci: Tepung = 3 3/8 cangkir; gula = 1 1/8 cangkir; mentega = 1/2 cangkir.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada penskalaan bahan; pembagian adonan menjadi porsi kecil dibahas di Subbab 17.B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan perkalian pecahan campuran (Bab 5) dan pembagian penentu skala (Bab 7) dalam satu konteks utuh.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan atau mengurangkan selisih porsi ke takaran bahan (misal menambah +1/2 cangkir ke semua bahan), yang merusak perbandingan resep.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Proyek Dapur II: Pembagian Adonan Curah dan Pengisian Loyang Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung banyaknya porsi, loyang, atau kemasan dari total adonan yang tersedia menggunakan pembagian pecahan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jumlah porsi penuh, sisa adonan mutlak, dan penyesuaian bahan pelengkap.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembagian total adonan dengan takaran per kue/loyang.</li>
-    <li>Penanganan bahan tambahan per loyang setelah jumlah loyang diketahui.</li>
-    <li>Audit sisa adonan yang terlalu kecil untuk satu porsi penuh.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penentuan kapasitas produksi dari stok adonan total T untuk ukuran satuan u mengikuti model pembagian pengukuran T ÷ u dengan jumlah unit penuh ⌊T ÷ u⌋. Sumber: Beckmann, S. (2018), §6.2; CCSSI (2010), 6.NS.A.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Jumlahkan atau tentukan total adonan tersedia; (2) Bagi dengan takaran 1 porsi/cetakan; (3) Ambil bilangan bulatnya sebagai porsi penuh dan hitung sisa adonan; (4) Hitung kebutuhan topping berdasarkan jumlah porsi penuh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tersedia 6 3/4 cangkir adonan panekuk. Setiap panekuk butuh 3/8 cangkir. Banyak panekuk = 27/4 ÷ 3/8 = 27/4 × 8/3 = 18 panekuk tepat tanpa sisa. Jika butuh 1/2 cangkir selai untuk tiap 6 panekuk, total selai = (18 ÷ 6) × 1/2 = 1 1/2 cangkir. Latihan: Dari 5 1/3 kg adonan roti yang dibagi ke cetakan berukuran 5/6 kg, berapa roti penuh yang dibuat dan berapa kg adonan tersisa? Kunci: 16/3 ÷ 5/6 = 32/5 = 6 2/5 → 6 roti penuh; sisa = 2/5 × 5/6 = 1/3 kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada manajemen porsi dapur; konteks kayu dan luas dibahas di Subbab 17.C dan 17.D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi proyek dapur dengan menggabungkan Bab 11 dan Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sisa 2/5 roti berarti masih ada 2/5 kg adonan (lupa mengalikan 2/5 dengan berat 1 roti 5/6 kg).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Proyek Pertukangan I: Pemotongan Papan dengan Memperhitungkan Lebar Gergaji (Kerf)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung panjang kayu terpakai dan jumlah potongan maksimal ketika setiap pemotongan membuang serbuk kayu selebar kerf.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan pemotongan papan dengan memperhitungkan n potongan membutuhkan (n - 1) atau n kali lebar mata gergaji.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengenalan istilah kerf (lebar jalur hilang akibat mata gergaji, misal 1/8 inci atau 1/4 cm).</li>
-    <li>Total panjang yang dibutuhkan untuk k potongan = k × p + (k - 1) × kerf (jika potongan terakhir tidak dipangkas) atau k × (p + kerf).</li>
-    <li>Uji kecukupan panjang papan stok.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada pemotongan kayu presisi sepanjang p per potong dengan lebar mata gergaji k_g, panjang stok minimal untuk n potongan utuh adalah n × p + (n - 1) × k_g (bila panjang sisa akhir tidak dirapikan) atau memperhitungkan 1 potongan + 1 kerf per potong berulang. Sumber: Van de Walle dkk. (2020), Ch. 15; Marecek dkk. (2020), §4.3.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Hitung panjang total kebutuhan tanpa kerf terlebih dahulu sebagai batas atas potongan; (2) Kurangi panjang papan atau tambahkan lebar kerf untuk setiap irisan; (3) Verifikasi total panjang potongan + total kerf ≤ panjang papan stok.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Papan sepanjang 24 1/2 inci dipotong menjadi bagian-bagian 5 3/4 inci dengan lebar gergaji 1/8 inci tiap kali potong. Uji 4 potongan: butuh 4 × 5 3/4 + 3 × 1/8 = 23 + 3/8 = 23 3/8 inci (muat! Sisa = 24 1/2 - 23 3/8 = 1 1/8 inci, dan jika dipotong lagi tak cukup untuk 5 3/4 inci). Latihan: Berapa panjang papan minimal yang dibutuhkan untuk menghasilkan 6 potongan kayu masing-masing 3 1/2 cm jika terdapat 5 kali irisan gergaji masing-masing selebar 1/4 cm? Kunci: (6 × 3 1/2) + (5 × 1/4) = 21 + 1 1/4 = 22 1/4 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada geometri 1 dimensi (panjang papan) dengan operasi ×, ÷, dan +/- pecahan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan proyek praktis pertukangan dengan soal cerita multi-langkah Bab 14–15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan lebar gergaji pada proyek yang presisi atau menghitung jumlah irisan sama dengan jumlah potongan meski ujung papan sudah rata.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Proyek Pertukangan II: Menghitung Kebutuhan Ubin dan Cat pada Bidang Pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan perhitungan luas bidang berdimensi pecahan campuran dengan pembagian luas per ubin atau daya sebar cat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung jumlah ubin atau kaleng cat yang harus dibeli termasuk cadangan potongan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Menghitung luas dinding/lantai = panjang × lebar.</li>
-    <li>Menghitung luas 1 ubin atau daya sebar 1 kaleng cat (m² per kaleng).</li>
-    <li>Membagi luas total dengan luas per ubin/kaleng lalu membulatkan ke atas (ceiling).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah satuan material penutup minimal adalah ⌈(P × L) ÷ A_unit⌉ dengan A_unit menyatakan luas satu ubin atau daya sebar satu kemasan cat. Sumber: CCSSI (2010), 5.NF.B.4b &amp; 6.NS.A.1; Beckmann, S. (2018), §5.1.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Hitung luas area L_total = p × l; (2) Hitung luas 1 ubin A_ubin = s₁ × s₂ (atau ambil data daya sebar cat); (3) Bagi L_total ÷ A_ubin; (4) Bulatkan ke atas ke bilangan bulat terdekat jika ada pecahan sisa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lantai kamar mandi berukuran 2 1/2 m × 1 4/5 m akan dipasang ubin persegi berukuran 1/2 m × 1/2 m. Luas lantai = 5/2 × 9/5 = 9/2 = 4 1/2 m². Luas 1 ubin = 1/2 × 1/2 = 1/4 m². Banyak ubin = 4 1/2 ÷ 1/4 = 9/2 × 4 = 18 ubin (cek kisi: 5 ubin × 3,6 ubin → bila tidak dipotong pas, perlu diperhatikan tata letak). Latihan: Dinding seluas 15 3/4 m² dicat dua lapis. Satu kaleng cat cukup untuk 4 1/2 m². Berapa kaleng cat minimal yang harus dibeli? Kunci: Total luas dicat = 2 × 15 3/4 = 31 1/2 m². Kaleng = 63/2 ÷ 9/2 = 7 kaleng.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi pemasangan berdasarkan total luas; pola pemotongan khusus sudut ubin disederhanakan pada tingkat aritmetika pecahan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan luas persegi panjang (Subbab 14.B) dan pembagian luas (Subbab 15.C).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan luas dengan jumlah lapisan cat (misal 2 lapis) atau membulatkan jumlah kaleng ke bawah.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Proyek Penjadwalan: Alokasi Sesi Kerja dan Durasi Pecahan Jam</h3></summary>
-  <p><strong>Catatan:</strong> Mengelola jadwal harian atau mingguan yang durasi tiap kegiatannya dinyatakan dalam pecahan jam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung banyak sesi penuh dalam suatu rentang waktu serta total durasi kerja multi-hari.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembagian total jam tersedia dengan durasi satu sesi (misal 3/4 jam per sesi).</li>
-    <li>Penghitungan total waktu untuk n sesi ditambah waktu istirahat pecahan.</li>
-    <li>Konversi hasil pecahan jam (misal 2/3 jam = 40 menit) sebagai verifikasi praktis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penjadwalan berbasis pecahan memodelkan waktu tersedia T sebagai himpunan blok berdurasi d (T ÷ d sesi) atau mengakumulasi k sesi berdurasi d (k × d jam). Sumber: Marecek dkk. (2020), §4.3; Van de Walle dkk. (2020), Ch. 15.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Tentukan total jam kerja bersih (setelah dikurangi istirahat); (2) Bagi dengan durasi 1 sesi untuk mengetahui kapasitas sesi penuh; (3) Gunakan perkalian untuk memproyeksikan total jam dalam seminggu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Seorang tutor memiliki waktu 5 1/4 jam. Setiap sesi les berdurasi 3/4 jam. Banyak sesi = 21/4 ÷ 3/4 = 7 sesi. Jika dalam sebulan ada 3 1/2 minggu aktif dengan 7 sesi per minggu, total jam = 3 1/2 × 5 1/4 = 7/2 × 21/4 = 147/8 = 18 3/8 jam. Latihan: Waktu luang 4 1/2 jam dipakai untuk 3 kali latihan musik masing-masing 5/6 jam. Berapa jam sisa waktu luang? Kunci: 4 1/2 - (3 × 5/6) = 4 1/2 - 2 1/2 = 2 jam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada pecahan jam; sistem waktu jam:menit:detik basis-60 secara penuh tidak menggantikan notasi pecahan di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi ragam konteks terapan (dapur, pertukangan, jadwal) sebelum audit proyek terpadu di Subbab 17.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah 3/4 jam menjadi 0,34 jam secara keliru (mencampur penyebut 60 menit dengan basis desimal 100).</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Audit Terpadu Rencana Proyek Multi-Langkah</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun dan mengaudit satu rencana proyek gabungan (kebutuhan bahan, biaya/kemasan pecahan, dan jadwal pengerjaan) dari awal hingga akhir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi kesalahan perencanaan dalam sebuah studi kasus proyek dan menyusun ulang rencana yang konsisten.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengecekan tiga aspek: kecukupan stok bahan (× dan ÷), pembulatan pengadaan ke atas, dan kecukupan alokasi waktu.</li>
-    <li>Verifikasi ulang seluruh operasi pecahan campuran pada lembar rencana.</li>
-    <li>Penyusunan ringkasan kebutuhan akhir yang siap dieksekusi.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Audit proyek terapan menguji konsistensi silang antara estimasi sumber daya (perkalian kebutuhan), kapasitas kemasan/waktu (pembagian), dan batas sisa material. Sumber: Pólya, G. (2004), How to Solve It; Beckmann, S. (2018), §5.2 &amp; §6.2.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist audit proyek: (1) Cek kesamaan satuan di setiap tahap; (2) Uji taksiran kasar tiap sub-perhitungan; (3) Pastikan jumlah kemasan dibulatkan ke atas jika diperlukan untuk menutupi seluruh kebutuhan; (4) Verifikasi total waktu kerja ≤ waktu tersedia.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Studi Kasus: Untuk membuat 15 bingkai kayu, 1 bingkai butuh 1 1/3 m kayu dan waktu 2/5 jam. Total kayu = 15 × 4/3 = 20 m. Jika kayu dijual per batang 2 1/2 m, banyak batang = 20 ÷ 5/2 = 8 batang. Total waktu = 15 × 2/5 = 6 jam. Jika kerja 1 1/2 jam/hari, selesai dalam 6 ÷ 3/2 = 4 hari. Latihan: Ulangi perhitungan proyek di atas jika dibuat 18 bingkai dengan panjang kayu per batang 2 1/4 m dan kerja 1 4/5 jam/hari. Kunci: Kayu = 24 m; batang = 24 ÷ 9/4 = 10 2/3 → beli 11 batang; waktu = 7 1/5 jam → 7 1/5 ÷ 1 4/5 = 4 hari.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menyatukan proyek-proyek Bab 17 sebagai puncak penerapan praktis sebelum evaluasi akhir di Bab 18.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 dan menyiapkan pembaca untuk uji komprehensif pada Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan hasil antara di tengah jalan sehingga akumulasi kesalahan membesar pada tahap akhir proyek.</p>
+  <p>Menghubungkan Bab 11 dengan proyek praktik Bab 17. Ref.: Hobri dkk. (2022) Bab 2; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Evaluasi Komprehensif dan Jembatan ke Topik Lanjut</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menguji penguasaan menyeluruh atas perkalian dan pembagian pecahan melalui uji komputasi, uji penalaran konseptual, uji soal cerita terpadu, rubrik diagnostik mandiri, serta jembatan transisi ke desimal/persen dan rasio.</p>
+<summary><h2>Bab 12: Taksiran hasil perkalian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih kepekaan bilangan (number sense) sebelum menghitung eksak: memprediksi apakah hasil kali lebih kecil, sama dengan, atau lebih besar daripada faktor awal, membulatkan pecahan campuran ke bilangan bulat terdekat atau patokan 1/2, dan menguji masuk akalnya jawaban.</p>
 
   <details>
-  <summary><h3>A. Uji Keterampilan Komputasi Terpadu (Biasa, Bulat, Campuran, dan Rantai Operasi)</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur ketepatan dan kecepatan eksekusi prosedural pada seluruh ragam operasi perkalian dan pembagian pecahan.</p>
+  <summary><h3>A. Hukum Penskalaan: Kapan Hasil Perkalian Mengecil, Tetap, atau Membesar?</h3></summary>
+
+  <p><strong>Catatan:</strong> Menumbangkan mitos 'perkalian selalu membuat bilangan bertambah besar' dengan menganalisis faktor pengali terhadap 1.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan paket soal komputasi terpadu dengan akurasi tinggi dan hasil dalam bentuk paling sederhana.</p>
+  <p>Siswa mampu memprediksi tanpa menghitung apakah a × b lebih kecil, sama dengan, atau lebih besar daripada b.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Variasi soal: n × a/b, a/b × c/d, campuran × campuran, n ÷ a/b, a/b ÷ c/d, dan campuran ÷ campuran.</li>
-    <li>Rantai operasi × dan ÷ dengan dan tanpa tanda kurung serta pecahan kompleks.</li>
-    <li>Kewajiban menyederhanakan hasil akhir ke bentuk baku.</li>
+    <li>Jika 0 &lt; p &lt; 1, maka p × q &lt; q (mengecil)</li>
+    <li>Jika p = 1, maka p × q = q (tetap)</li>
+    <li>Jika p &gt; 1, maka p × q &gt; q (membesar)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penguasaan komputasi terpadu menuntut integrasi konversi pecahan campuran, transformasi resiprokal, penyederhanaan silang, serta kepatuhan pada urutan operasi kiri ke kanan. Sumber: Marecek dkk. (2020), Prealgebra 2e, §4.2–§4.3; CCSSI (2010), 5.NF.B.4–7 &amp; 6.NS.A.1.</p>
+  <p>Untuk bilangan positif q: jika 0 &lt; p &lt; 1 berlaku p × q &lt; q; jika p = 1 berlaku p × q = q; dan jika p &gt; 1 berlaku p × q &gt; q.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur evaluasi: (1) Kerjakan paket soal secara berurutan tanpa kalkulator; (2) Gunakan penyederhanaan silang di setiap perkalian; (3) Verifikasi hasil pembagian dengan perkalian balik.</p>
+  <p>1. Pilih salah satu faktor sebagai acuan q dan faktor lainnya sebagai pengali p. 2. Bandingkan p terhadap patokan 1. 3. Simpulkan apakah produk akhir berada di bawah, tepat pada, atau di atas q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Uji 4 Tipe: (1) 14 × 3/7 = 6; (2) 2 2/5 × 1 1/4 = 12/5 × 5/4 = 3; (3) 5/8 ÷ 15/16 = 5/8 × 16/15 = 2/3; (4) (3 1/2 ÷ 1 3/4) × 2/3 = (7/2 × 4/7) × 2/3 = 2 × 2/3 = 4/3 = 1 1/3. Latihan Uji Mandiri: Hitung (a) 4 1/5 × 2 6/7, (b) 18 ÷ 2 1/4, (c) 3/4 ÷ 1/2 × 4/9. Kunci: (a) 21/5 × 20/7 = 12; (b) 18 × 4/9 = 8; (c) 3/2 × 4/9 = 2/3.</p>
+  <p>Contoh: Tanpa menghitung, (7/9) × (5 3/4) pasti lebih kecil dari 5 3/4 karena pengalinya 7/9 &lt; 1; sedangkan (5/4) × (5 3/4) pasti lebih besar dari 5 3/4 karena 5/4 &gt; 1. Latihan: Urutkan dari terkecil ke terbesar tanpa menghitung eksak: (3/5) × 12, (7/7) × 12, dan (5/3) × 12. Kunci: (3/5) × 12 &lt; (7/7) × 12 &lt; (5/3) × 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada ketangkasan simbolik murni; penalaran konseptual diuji di Subbab 18.B.</p>
+  <p>Berlaku khusus untuk faktor positif; bilangan negatif tidak termasuk cakupan Buku 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum seluruh kompetensi prosedural Bab 1–5 dan Bab 8–12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengerjakan cepat tanpa mengonversi pecahan campuran lebih dulu atau lupa membalik pembagi pada rantai operasi.</p>
+  <p>Menggeneralisasi penskalaan Subbab 2D dan menjadi pasangannya di Bab 13 (Taksiran Pembagian). Ref.: Wu (2011) Bab 17.4; Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>B. Uji Penalaran Konseptual: Model Luas, Penskalaan, dan Resiprokal</h3></summary>
-  <p><strong>Catatan:</strong> Menguji apakah pembaca memahami 'mengapa' di balik algoritma melalui diagram, perbandingan tanpa menghitung, dan pembuktian.</p>
+  <summary><h3>B. Menaksir Perkalian Dua Pecahan Menggunakan Patokan 0, 1/2, dan 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Membulatkan masing-masing pecahan sejati ke 0, 1/2, atau 1 sebelum mengalikan untuk mendapat taksiran cepat.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dan membandingkan ekspresi perkalian serta pembagian pecahan tanpa bergantung pada hitungan mekanis semata.</p>
+  <p>Siswa mampu menaksir hasil kali dua pecahan sejati dalam rentang yang masuk akal secara mental.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membaca dan menyusun diagram luas/pita untuk perkalian maupun pembagian.</li>
-    <li>Membandingkan ukuran hasil operasi terhadap bilangan awal (scaling).</li>
-    <li>Menjelaskan makna sisa dan mengidentifikasi kesalahan logis dalam penyelesaian orang lain.</li>
+    <li>Aturan patokan: dekat 0 (kurang dari 1/4), dekat 1/2 (1/4 s.d. 3/4), dekat 1 (lebih dari 3/4)</li>
+    <li>Mengalikan nilai patokan untuk memperoleh taksiran</li>
+    <li>Contoh produk dekat 0 × 1/2 vs 1/2 × 1 vs 1 × 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemahaman konseptual pecahan ditunjukkan oleh kemampuan menghubungkan representasi visual (luas, pita, garis bilangan ganda), sifat aljabar (invers, distributif), dan estimasi magnitudo. Sumber: Beckmann, S. (2018), Ch. 5–6; Van de Walle dkk. (2020), Ch. 15.</p>
+  <p>Jika p ≈ p₀ dan q ≈ q₀ dengan p₀, q₀ ∈ {0, 1/2, 1}, maka p × q ≈ p₀ × q₀.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Jawab pertanyaan perbandingan kurang dari, sama dengan, atau lebih dari dengan alasan faktor skala terhadap 1; (2) Terjemahkan diagram ke kalimat matematika dan sebaliknya; (3) Berikan alasan singkat mengapa sebuah langkah salah.</p>
+  <p>1. Bulatkan pecahan pertama dan kedua masing-masing ke patokan terdekat: 0, 1/2, atau 1. 2. Kalikan kedua nilai patokan tersebut secara mental. 3. Gunakan hasilnya untuk menyaring jawaban eksak yang janggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Uji Konseptual: Tanpa menghitung penuh, tentukan mana terbesar di antara: A = 7/8 × 5/6, B = 7/8 ÷ 5/6, dan C = 7/8. Karena 5/6 kurang dari 1, perkalian A mengecil (&lt; 7/8) sedangkan pembagian B membesar (&gt; 7/8). Maka B &gt; C &gt; A. (Cek: 35/48 &lt; 42/48 &lt; 42/40). Latihan: Jelaskan mengapa hasil dari (3/4 ÷ 1/8) lebih besar dari hasil (3/4 × 1/8) dan hitung selisihnya. Kunci: 3/4 ÷ 1/8 = 6 sedangkan 3/4 × 1/8 = 3/32; selisih = 5 29/32.</p>
+  <p>Contoh: Taksir (5/9) × (7/8): 5/9 ≈ 1/2 dan 7/8 ≈ 1, sehingga taksirannya ≈ (1/2) × 1 = 1/2 (eksak: 35/72 ≈ 0,486). Latihan: Taksir (4/9) × (5/11) dengan patokan 0, 1/2, 1 lalu bandingkan dengan hasil eksak. Kunci: Taksiran (1/2) × (1/2) = 1/4; eksak = 20/99.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada penalaran tanpa bergantung pada hafalan rumus.</p>
+  <p>Taksiran ini bersifat panduan cepat, bukan pengganti perhitungan eksak bila ketelitian dituntut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji intisari konseptual dari Bab 2, 3, 6, 7, 8, 13, dan 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tetap menghitung angka desimal atau menyamakan semua penyebut meski pertanyaan hanya meminta penalaran skala.</p>
+  <p>Memakai kembali patokan 0, 1/2, 1 dari Buku 14 pada operasi perkalian. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>C. Uji Pemecahan Masalah Cerita Multi-Langkah Terpadu</h3></summary>
-  <p><strong>Catatan:</strong> Menghadapi soal cerita tingkat lanjut yang menggabungkan perkalian, pembagian, penjumlahan/pengurangan sisa, dan penafsiran konteks.</p>
+  <summary><h3>C. Menaksir Perkalian Pecahan Campuran dengan Pembulatan Bilangan Bulat</h3></summary>
+
+  <p><strong>Catatan:</strong> Membulatkan pecahan campuran ke bilangan bulat terdekat untuk mendapat taksiran cepat sekaligus menentukan batas bawah dan batas atas.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memodelkan masalah multi-tahap dengan diagram pita, memilih operasi tepat di tiap langkah, dan mengaudit satuan akhirnya.</p>
+  <p>Siswa mampu menentukan batas bawah (pembulatan ke bawah) dan batas atas (pembulatan ke atas) dari perkalian dua pecahan campuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kombinasi 'bagian dari sisa' diikuti pembagian ke dalam wadah berkapasitas pecahan.</li>
-    <li>Masalah luas/volume berpadu dengan laju pengerjaan atau pengadaan bahan.</li>
-    <li>Penjelasan lengkap langkah demi langkah disertai pengecekan kewajaran.</li>
+    <li>Pembulatan W a/b: ke W jika a/b &lt; 1/2, ke W + 1 jika a/b ≥ 1/2</li>
+    <li>Menentukan interval ketat: W₁ × W₂ &lt; (W₁ a/b) × (W₂ c/d) &lt; (W₁ + 1)(W₂ + 1)</li>
+    <li>Mendeteksi kesalahan lupa suku silang (Subbab 5C) melalui batas taksiran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemecahan masalah terpadu mensyaratkan dekomposisi masalah menjadi sub-tujuan terurut, pemodelan akurat tiap tahap, dan verifikasi balik terhadap teks soal. Sumber: Pólya, G. (2004), How to Solve It; CCSSI (2010), 5.NF.B.6 &amp; 6.NS.A.1.</p>
+  <p>Untuk 0 &lt; f₁ &lt; 1 dan 0 &lt; f₂ &lt; 1, produk (W₁ + f₁)(W₂ + f₂) selalu berada di antara batas bawah W₁·W₂ dan batas atas (W₁ + 1)(W₂ + 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 tahap Pólya: (1) Pahami data awal, bagian yang diambil/tersisa, dan satuan target; (2) Rencanakan urutan operasi (diagram pita bila perlu); (3) Laksanakan hitungan dengan penyederhanaan silang; (4) Tinjau ulang kewajaran jawaban.</p>
+  <p>1. Bulatkan tiap bilangan campuran ke bilangan bulat terdekat lalu kalikan untuk taksiran pusat. 2. Hitung batas bawah W₁ × W₂ dan batas atas (W₁ + 1) × (W₂ + 1). 3. Pastikan hasil eksak berada di dalam interval tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Masalah Terpadu: Tangki berisi 24 liter minyak. Sebanyak 1/3 bagian digunakan pagi hari. Sisa minyak dikemas ke dalam botol berkapasitas 2/5 liter. Berapa banyak botol penuh yang diperoleh? Sisa pagi = (1 - 1/3) × 24 = 2/3 × 24 = 16 liter. Banyak botol = 16 ÷ 2/5 = 16 × 5/2 = 40 botol tepat. Latihan: Pak Roni punya lahan seluas 120 m². Sebanyak 3/5 bagian ditanami jagung, dan 3/4 dari SISANYA dibagi rata menjadi 3 petak kolam ikan. Berapa m² luas 1 petak kolam ikan? Kunci: Sisa = 2/5 × 120 = 48 m²; area kolam = 3/4 × 48 = 36 m²; 1 petak = 36 ÷ 3 = 12 m².</p>
+  <p>Contoh: Untuk (3 4/5) × (2 7/8), taksiran bulat terdekat ≈ 4 × 3 = 12; batas bawah 3 × 2 = 6 dan batas atas 4 × 3 = 12 (eksak: (19/5) × (23/8) = 437/40 = 10 37/40, cocok di [6, 12]). Latihan: Tentukan taksiran bulat terdekat serta interval batas untuk (4 1/5) × (5 3/4). Kunci: Taksiran 4 × 6 = 24; interval (20, 30); eksak = 24 3/20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Masalah tetap berada pada ranah bilangan pecahan positif tanpa variabel aljabar atau rasio bertingkat kompleks.</p>
+  <p>Interval bulat menjadi longgar jika bilangan kecil; untuk akurasi lebih ketat gunakan pembulatan ke setengah terdekat (Subbab 12D).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 14, Bab 15, dan Bab 17 sebagai ujian pemecahan masalah puncak.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung mengalikan atau membagi semua angka yang muncul di soal tanpa menyusun alur tahap demi tahap.</p>
+  <p>Menjadi alat cek cepat terhadap hasil Bab 5C. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>D. Rubrik Diagnostik Mandiri dan Peta Perbaikan Kelemahan</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan alat ukur diri agar pembaca mengetahui subbab mana yang perlu diulang sebelum melangkah ke buku berikutnya.</p>
+  <summary><h3>D. Pembulatan Kompensasi dan Patokan Setengah pada Bilangan Campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghasilkan taksiran lebih tajam dengan membulatkan satu faktor ke atas dan faktor lainnya ke bawah, atau membulatkan ke kelipatan 1/2.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi skor latihan uji mandiri (Subbab 18.A–18.C) dan memetakan topik remedial secara spesifik.</p>
+  <p>Siswa mampu mempersempit galat taksiran ketika kedua pecahan campuran berada dekat nilai tengah x 1/2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tiga kategori diagnostik: Kesalahan Prosedural (algoritma/coret), Kesalahan Konseptual (arah skala/posisi balik), dan Kesalahan Pemodelan (baca cerita).</li>
-    <li>Pemetaan langsung setiap jenis kesalahan ke bab rujukan perbaikan (Bab 1–17).</li>
-    <li>Ambang kesiapan naik ke Rumpun 05 (Desimal dan Persen).</li>
+    <li>Membulatkan ke kelipatan 1/2 terdekat (mis. 2 4/9 ≈ 2 1/2)</li>
+    <li>Strategi kompensasi: naikkan satu faktor dan turunkan faktor lain bila keduanya dekat setengah</li>
+    <li>Membandingkan galat terhadap pembulatan bulat murni</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Asesmen diagnostik formatif mengelompokkan kesalahan ke dalam kategori akar penyebab sehingga perbaikan terarah langsung pada konsep prasyarat yang lemah. Sumber: Van de Walle dkk. (2020), Ch. 15; Ma, L. (2010), Ch. 3.</p>
+  <p>Jika W₁ f₁ dibulatkan naik sedikit dan W₂ f₂ dibulatkan turun sedikit, perubahan saling mengimbangi sehingga taksiran lebih mendekati nilai eksak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur diagnostik: (1) Hitung persentase ketepatan dari 10 soal uji (4 komputasi, 3 konseptual, 3 cerita); (2) Jika salah pada tanda/balik → ulangi Bab 8–9 dan 16.B–C; jika salah pada pecahan campuran → ulangi Bab 5, 11, dan 16.D; jika salah memilih ×/÷ pada cerita → ulangi Bab 14–15; (3) Target kesiapan minimal 8 dari 10 soal benar tanpa salah konsep.</p>
+  <p>1. Bulatkan tiap bilangan campuran ke kelipatan 1/2 atau bulat terdekat yang berlawanan arah jika keduanya di tengah. 2. Kalikan kedua nilai hasil pembulatan tersebut. 3. Bandingkan kedekatannya dengan perhitungan eksak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Pemetaan: Skor uji mandiri 7/10 dengan 2 kesalahan pada pembagian pecahan campuran (misal menulis 2 1/2 ÷ 1 1/4 = 2 2/1) dan 1 kesalahan arah skala → diagnosa: belum menguasai konversi wajib Bab 11.A dan uji arah Bab 13.E. Tindakan: kerjakan ulang latihan 11.A, 11.D, dan 16.D. Latihan: Tentukan bab rujukan perbaikan jika seorang pembelajar keliru menjawab 3/4 × 2/5 = 15/20 × 8/20 = 120/20 = 6. Kunci: Rujuk ke Bab 2.C (perbedaan × dan +) serta Bab 16.E (menyamakan penyebut secara sia-sia).</p>
+  <p>Contoh: Untuk (2 3/5) × (4 2/5), bulatkan 2 3/5 → 3 dan 4 2/5 → 4 → taksiran 3 × 4 = 12; atau ke setengah: 2 1/2 × 4 1/2 = 11 1/4 (eksak: (13/5) × (22/5) = 286/25 = 11 11/25 ≈ 11,44). Latihan: Taksir (3 5/9) × (5 3/8) dengan membulatkan ke 3 1/2 dan 5 1/2. Kunci: (7/2) × (11/2) = 77/4 = 19 1/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada evaluasi diri pembaca di akhir Buku 17.</p>
+  <p>Tidak memerlukan perhitungan galat persentase; cukup membandingkan selisih pecahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggunakan hasil Subbab 18.A–18.C sebagai masukan diagnostik yang terhubung ke seluruh Bab 1–17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengulang seluruh buku dari awal tanpa mengidentifikasi bagian spesifik yang menyebabkan kesalahan.</p>
+  <p>Menyempurnakan Subbab 12C untuk persiapan taksiran soal cerita Bab 14. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
   </details>
 
   <details>
-  <summary><h3>E. Jembatan Transisi: Menuju Desimal, Persen (Buku 18–21) dan Rasio (Buku 22–25)</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan bagaimana perkalian dan pembagian pecahan menjadi fondasi langsung bagi operasi desimal, persen, dan perbandingan.</p>
+  <summary><h3>E. Menyaring Jawaban Salah Tanpa Menghitung Penuh (Reasonableness Check)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan taksiran penskalaan dan batas atas-bawah untuk menolak pilihan jawaban yang tidak masuk akal.</p>
+
   <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali kesetaraan struktural antara perkalian/pembagian pecahan berpenyebut 10 atau 100 dengan operasi desimal serta persen.</p>
+  <p>Siswa mampu mendeteksi jawaban keliru pada soal perkalian pecahan hanya lewat penalaran ukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perkalian pecahan persepuluhan (a/10 × c/10 = ac/100) sebagai dasar aturan tempat desimal.</li>
-    <li>Menghitung persentase (p% dari N = p/100 × N) sebagai aplikasi langsung operator pecahan (Bab 1.D).</li>
-    <li>Pembagian pecahan sebagai dasar penentuan laju satuan dan perbandingan senilai (Rasio).</li>
+    <li>Cek 1: arah terhadap faktor acuan (&lt;, =, &gt; 1)</li>
+    <li>Cek 2: kecocokan dengan interval batas bawah dan batas atas</li>
+    <li>Cek 3: estimasi cepat untuk menemukan salah posisi koma atau salah balik pecahan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operasi perkalian dan pembagian desimal serta persen secara struktural identik dengan perkalian dan pembagian pecahan berpenyebut perpangkatan 10 (10ⁿ), sedangkan pembagian pecahan menjadi dasar laju satuan dalam rasio. Sumber: Wu, H. (2011), §12.2 &amp; Ch. 13; CCSSI (2010), 5.NF.B.4–7 &amp; 6.RP.</p>
+  <p>Suatu kandidat jawaban x untuk p × q dinyatakan tidak masuk akal jika melanggar batas interval (p_bawah × q_bawah, p_atas × q_atas) atau arah penskalaan terhadap 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pengenalan transisi: (1) Tulis desimal 0,3 × 0,4 sebagai (3/10) × (4/10) = 12/100 = 0,12; (2) Tulis 25% dari 80 sebagai (25/100) × 80 = (1/4) × 80 = 20; (3) Gunakan pola ini sebagai bekal memasuki Buku 18.</p>
+  <p>1. Periksa apakah hasil melanggar hukum penskalaan Subbab 12A. 2. Periksa apakah hasil keluar dari interval batas Subbab 12C. 3. Tolak kandidat yang menyimpang jauh sebelum menghitung ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh Jembatan: Mengapa 0,2 × 0,3 menghasilkan dua angka di belakang koma (0,06), bukan 0,6? Karena 2/10 × 3/10 = 6/100 = 0,06! Dan mengapa 0,6 ÷ 0,2 = 3? Karena 6/10 ÷ 2/10 = 6 ÷ 2 = 3 (metode penyebut sama Bab 9.B!). Latihan Jembatan: Hitung 0,5 × 0,4 dan 30% dari 50 dengan mengubahnya ke perkalian pecahan biasa terlebih dahulu. Kunci: (5/10) × (4/10) = 20/100 = 1/5 (= 0,2); dan (30/100) × 50 = 15.</p>
+  <p>Contoh: Siswa menjawab '(4/5) × (6 1/2) = 8 1/8'. Tanpa menghitung penuh, jawaban itu pasti salah karena 4/5 &lt; 1, sehingga hasilnya wajib &lt; 6 1/2 (eksak: 5 1/5). Latihan: Manakah hasil yang mungkin benar untuk (2 1/3) × (3 3/4): 6 1/4, 8 3/4, atau 12 1/2? Jelaskan alasannya. Kunci: 8 3/4 (sebab batas bawah 2 × 3 = 6 dan taksiran 2 × 4 = 8; 6 1/4 terlalu dekat batas bawah dan 12 1/2 melampaui batas atas 3 × 4 = 12).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berupa jembatan pengantar konseptual; pembahasan mendalam desimal, persen, dan rasio diserahkan penuh ke Buku 18–25.</p>
+  <p>Berperan sebagai saringan awal sebelum verifikasi eksak pada Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Buku 17 (dan seluruh Rumpun 04. Pecahan) serta membuka jalan menuju Rumpun 05 (Desimal, Persen &amp; Ekuivalen Bentuk).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap aturan koma pada desimal dan persen sebagai rumus hafalan baru yang terpisah sama sekali dari aturan pecahan.</p>
+  <p>Menutup Bab 12 dan menjadi jembatan langsung ke Bab 13 (Taksiran Hasil Pembagian). Ref.: Van de Walle dkk. (2024) Bab 15; Wu (2011) Bab 17.4.</p>
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Taksiran hasil pembagian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih prediksi hasil pembagian pecahan p ÷ q berdasarkan ukuran pembagi q terhadap 1 dan ukuran p terhadap q, serta memperkenalkan pembulatan bilangan kompatibel agar siswa dapat menaksir pembagian secara mental.</p>
+
+  <details>
+  <summary><h3>A. Efek Pembagi terhadap Ukuran Hasil: Kapan p ÷ q &gt; p, = p, atau &lt; p?</h3></summary>
+
+  <p><strong>Catatan:</strong> Menumbangkan anggapan 'membagi selalu memperkecil hasil' melalui analisis pembagi q terhadap patokan 1.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu memprediksi apakah hasil pembagian p ÷ q lebih besar, sama dengan, atau lebih kecil daripada p.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika 0 &lt; q &lt; 1, maka p ÷ q &gt; p (membesar karena pembagi &lt; 1)</li>
+    <li>Jika q = 1, maka p ÷ q = p (tetap)</li>
+    <li>Jika q &gt; 1, maka p ÷ q &lt; p (mengecil karena pembagi &gt; 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk bilangan positif p: jika 0 &lt; q &lt; 1 berlaku p ÷ q &gt; p; jika q = 1 berlaku p ÷ q = p; dan jika q &gt; 1 berlaku p ÷ q &lt; p.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Fokus pada bilangan pembagi q (di belakang tanda '÷'). 2. Bandingkan q terhadap angka 1. 3. Simpulkan apakah hasil bagi berada di atas atau di bawah bilangan terbagi p.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 6 ÷ (3/4) harus lebih besar dari 6 karena 3/4 &lt; 1 (eksak: 8); sebaliknya 6 ÷ (1 1/2) harus lebih kecil dari 6 karena 1 1/2 &gt; 1 (eksak: 4). Latihan: Tanpa menghitung eksak, tentukan mana yang paling besar: (4/5) ÷ (2/3), (4/5) ÷ 1, atau (4/5) ÷ (3/2). Kunci: (4/5) ÷ (2/3) paling besar karena pembaginya &lt; 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus bilangan positif (p &gt; 0, q &gt; 0).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kebalikan simetris dari Bab 12A dan alat cek cepat bagi Bab 8–10. Ref.: Van de Walle dkk. (2024) Bab 15; Wu (2011) Bab 30.1.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Prediksi Apakah Hasil Pembagian Lebih dari 1, Tepat 1, atau Kurang dari 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan bilangan terbagi p dengan pembagi q untuk mengetahui apakah terdapat lebih dari 1 kelompok penuh atau kurang dari 1 kelompok.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menentukan apakah p ÷ q &gt; 1, = 1, atau &lt; 1 sebelum melakukan perhitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika p &gt; q &gt; 0, maka p ÷ q &gt; 1</li>
+    <li>Jika p = q &gt; 0, maka p ÷ q = 1</li>
+    <li>Jika 0 &lt; p &lt; q, maka 0 &lt; p ÷ q &lt; 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk p, q &gt; 0: p ÷ q &gt; 1 jika dan hanya jika p &gt; q; p ÷ q = 1 jika p = q; dan p ÷ q &lt; 1 jika p &lt; q.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan nilai p dan q (samakan penyebut atau pakai patokan 1/2 jika perlu). 2. Jika p &gt; q, hasil &gt; 1; jika p &lt; q, hasil &lt; 1. 3. Gunakan prediksi ini untuk mendeteksi kesalahan terbaliknya p ÷ q menjadi q ÷ p.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk (3/5) ÷ (7/8), karena 3/5 = 24/40 &lt; 35/40 = 7/8, hasilnya pasti &lt; 1 (eksak: 24/35). Latihan: Prediksi apakah (5/6) ÷ (3/4) lebih dari 1 atau kurang dari 1, lalu hitung eksaknya. Kunci: Lebih dari 1 (karena 5/6 &gt; 3/4); eksak = 10/9 = 1 1/9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menentukan letak hasil relatif terhadap angka 1, bukan nilai taksiran detailnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 6E dan menjadi cek kedua setelah Subbab 13A. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Menaksir Pembagian dengan Bilangan Kompatibel pada Pecahan Campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Memilih bilangan bulat terdekat yang saling membagi habis (kompatibel) untuk menaksir (W₁ a/b) ÷ (W₂ c/d).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menghasilkan taksiran cepat pembagian pecahan campuran menggunakan pasangan bilangan bulat kompatibel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengganti bilangan terbagi dan pembagi dengan bilangan bulat terdekat yang habis dibagi</li>
+    <li>Memilih arah pembulatan searah (keduanya naik atau keduanya turun) untuk menjaga akurasi rasio</li>
+    <li>Mengecek apakah hasil eksak dekat dengan taksiran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio p ÷ q tidak berubah drastis apabila p dan q sama-sama dibulatkan searah menjadi kelipatan bulat kompatibel p' dan q' dengan q' | p'.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bulatkan pembagi ke bilangan bulat (atau setengah) terdekat q'. 2. Cari kelipatan q' terdekat dari bilangan yang dibagi sebagai p'. 3. Hitung p' ÷ q' secara mental.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk (11 3/4) ÷ (2 7/8), bulatkan 2 7/8 → 3 dan 11 3/4 → 12, sehingga taksiran ≈ 12 ÷ 3 = 4 (eksak: (47/4) ÷ (23/8) = 94/23 = 4 2/23). Latihan: Taksir (17 2/5) ÷ (3 1/4) memakai bilangan kompatibel lalu bandingkan dengan eksaknya. Kunci: 18 ÷ 3 = 6 (atau 16 ÷ 4 = 4; eksak: (87/5) ÷ (13/4) = 348/65 = 5 23/65).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada bilangan campuran &gt; 1; untuk pembagi pecahan sejati &lt; 1 gunakan Subbab 13D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi padanan taksiran kompatibel dari Subbab 12C–12D. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menaksir Pembagian oleh Pecahan Sejati Menggunakan Patokan 1/2, 1/3, dan 1/4</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah pembagian oleh pecahan dekat patokan (1/2, 1/3, 1/4, 2/3, 3/4) menjadi perkalian mental oleh kebalikannya (2, 3, 4, 3/2, 4/3).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menaksir p ÷ q ketika q adalah pecahan sejati yang dekat dengan pecahan unit atau patokan sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mendekati 1/2 → kalikan ~2; mendekati 1/3 → kalikan ~3; mendekati 1/4 → kalikan ~4</li>
+    <li>Mendekati 3/4 → kalikan ~4/3 (sedikit lebih besar dari p)</li>
+    <li>Membandingkan arah galat akibat pembulatan pembagi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena p ÷ q berbanding terbalik dengan q, membulatkan q sedikit ke atas menghasilkan taksiran bawah, dan membulatkan q sedikit ke bawah menghasilkan taksiran atas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bulatkan pembagi q ke patokan sederhana terdekat (1/4, 1/3, 1/2, 2/3, 3/4). 2. Kalikan taksiran p dengan kebalikan patokan tersebut. 3. Nyatakan taksiran akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Taksir (8 1/5) ÷ (9/19): karena 9/19 ≈ 1/2 dan 8 1/5 ≈ 8, taksiran ≈ 8 ÷ (1/2) = 8 × 2 = 16 (eksak: (41/5) × (19/9) = 779/45 = 17 14/45). Latihan: Taksir (6 1/8) ÷ (5/16) dengan patokan 1/3. Kunci: 6 ÷ (1/3) = 18 (eksak: 19 3/5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk penaksiran mental cepat sebelum hitungan eksak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 13C untuk kasus pembagi kurang dari 1. Sumber: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Deteksi Kesalahan Terbalik pada Hasil Pembagian Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan aturan Subbab 13A dan 13B untuk langsung mengenali kesalahan khas siswa (lupa membalik atau salah membalik pecahan pertama).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mendiagnosis jawaban pembagian yang tidak masuk akal hanya melalui dua pertanyaan cek ukuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek apakah pembagi &lt; 1 malah menghasilkan nilai &lt; p (tanda lupa membalik pembagi)</li>
+    <li>Cek apakah p &lt; q malah menghasilkan nilai &gt; 1 (tanda salah membalik pecahan pertama)</li>
+    <li>Memperbaiki perhitungan yang terjaring tidak masuk akal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila p &gt; 0 dan 0 &lt; q &lt; 1 tetapi kandidat jawaban x &lt; p, atau bila p &lt; q tetapi x &gt; 1, maka algoritma pembagian pasti keliru dijalankan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek arah hasil terhadap p (Subbab 13A). 2. Cek besar hasil terhadap 1 (Subbab 13B). 3. Jika salah satu cek gagal, periksa ulang mana pecahan yang dibalik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim '(3/4) ÷ (1/2) = 3/8'. Cek ukuran: karena 1/2 &lt; 1, hasil wajib &gt; 3/4, dan karena 3/4 &gt; 1/2, hasil wajib &gt; 1. Nilai 3/8 gagal di kedua cek (siswa mengalikan langsung tanpa membalik!). Jawaban benar: (3/4) × 2 = 3/2 = 1 1/2. Latihan: Mengapa klaim '(2/5) ÷ (4/5) = 2' pasti keliru? Kunci: Karena 2/5 &lt; 4/5, hasil wajib &lt; 1; jawaban benar adalah (2/5) × (5/4) = 1/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bertindak sebagai jembatan langsung menuju analisis kesalahan lengkap pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok taksiran Bab 12–13 sebelum masuk soal cerita Bab 14–15. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Soal cerita perkalian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih pemodelan soal cerita yang menuntut operasi perkalian pecahan: mengidentifikasi kata kunci struktur perkalian ('bagian dari', skala, luas, laju × waktu), membedakannya dari penjumlahan/pengurangan, serta menyelesaikan soal cerita satu hingga dua langkah beserta verifikasi satuan.</p>
+
+  <details>
+  <summary><h3>A. Mengenali Struktur 'a/b Bagian dari Suatu Kuantitas' dalam Soal Cerita</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerjemahkan frasa bahasa Indonesia ('2/3 dari persediaan...', '3/5 bagian lahan...') menjadi ekspresi perkalian pecahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menyusun model matematika perkalian dari soal cerita bagian-dari-kuantitas dan menyelesaikannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kata kunci 'bagian dari' yang merujuk ke kuantitas awal yang sudah diketahui</li>
+    <li>Membedakan '2/3 dari 3/4 kg' (perkalian) dari '3/4 kg dikurangi 2/3 kg' (pengurangan)</li>
+    <li>Menjaga kesesuaian satuan jawaban</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika kuantitas awal Q diketahui dan diambil fraksi f = a/b darinya, kuantitas terambil adalah f × Q.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi kuantitas rujukan Q dan pecahannya f. 2. Pastikan f dinyatakan sebagai proporsi dari Q (bukan besaran bersatuan sama yang dikurangkan). 3. Hitung f × Q dan tuliskan satuan yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ibu memiliki 3/4 liter minyak goreng dan memakai 2/3 bagiannya untuk menggoreng ikan; minyak yang dipakai = (2/3) × (3/4) = 1/2 liter. Latihan: Tangki berisi 4 1/2 liter bensin dan terpakai 2/5 bagiannya. Berapa liter yang terpakai? Kunci: (2/5) × (9/2) = 9/5 = 1 4/5 liter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas soal satu langkah; soal dua langkah ('sisa setelah dipakai f bagian') dibahas pada Subbab 14D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 2 dan Bab 5D ke situasi tekstual nyata. Ref.: Beckmann (2018) Bab 5.2; Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Soal Cerita Jarak, Waktu, dan Laju Konstan (Jarak = Kecepatan × Waktu)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung jarak tempuh, total produksi, atau volume aliran ketika laju dan waktu berbentuk pecahan atau bilangan campuran.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menghitung besaran hasil kali laju × waktu dengan mencocokkan satuan waktunya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus Jarak = Kecepatan × Waktu (s = v × t)</li>
+    <li>Kesesuaian satuan waktu (mis. km/jam × jam → km; liter/menit × menit → liter)</li>
+    <li>Taksiran hasil sebelum menghitung eksak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika laju konstan v (dalam satuan X per satuan waktu T) bekerja selama durasi t (dalam satuan T), total kuantitas adalah v × t satuan X.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa agar satuan waktu pada laju v dan durasi t sudah sama. 2. Kalikan v × t dengan mengubah bilangan campuran ke tak sejati. 3. Sederhanakan hasil dan tulis satuan X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pesepeda melaju dengan kecepatan rata-rata 12 1/2 km/jam selama 1 2/5 jam; jarak tempuh = (25/2) × (7/5) = 35/2 = 17 1/2 km. Latihan: Keran mengalirkan 3 3/4 liter air per menit selama 2 2/3 menit. Berapa liter air yang tertampung? Kunci: (15/4) × (8/3) = 10 liter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konversi satuan waktu (misal menit ke jam) hanya disinggung seperlunya jika muncul sebagai prasyarat sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan perkalian bilangan campuran Bab 5B dalam konteks fisika/laju sederhana. Ref.: Marecek dkk. (2020) §4.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Soal Cerita Luas, Penskalaan Gambar, dan Peta Sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan masalah panjang foto setelah diperbesar/diperkecil dengan faktor skala pecahan serta luas bidang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menggunakan perkalian pecahan untuk menghitung ukuran baru akibat faktor skala dan luas permukaan persegi panjang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ukuran baru = Faktor skala × Ukuran awal</li>
+    <li>Luas = Panjang × Lebar dengan kedua sisi berdimensi pecahan</li>
+    <li>Efek faktor skala &lt; 1 (pengecilan) vs &gt; 1 (pembesaran)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika foto berukuran p × l diperbesar/diperkecil dengan faktor skala s, dimensi barunya adalah (s × p) × (s × l).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan ukuran awal dan faktor skala s (atau panjang dan lebar bidang). 2. Kalikan menggunakan aturan perkalian pecahan. 3. Tulis jawaban lengkap dengan satuan panjang atau luas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lukisan berukuran 3 1/2 m × 2 1/4 m; luasnya = (7/2) × (9/4) = 63/8 = 7 7/8 m². Jika denah panjang 12 cm diperkecil dengan faktor skala 3/4, panjang baru = (3/4) × 12 = 9 cm. Latihan: Papan persegi panjang memiliki panjang 2 2/5 m dan lebar 1 1/4 m. Hitung luasnya. Kunci: (12/5) × (5/4) = 3 m².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas bahwa luas berubah sebesar s² secara teoretis kecuali dihitung langsung lewat (s·p) × (s·l).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 3 dan Bab 12A pada aplikasi ukuran ruang. Ref.: Beckmann (2018) Bab 5.2.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Soal Cerita Perkalian Bertingkat Dua Langkah (Bagian dari Bagian Sisa)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan masalah yang membutuhkan menghitung sisa terlebih dahulu sebelum mengambil fraksi dari sisa tersebut.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu membedakan 'a/b dari jumlah awal' dan 'a/b dari sisanya' melalui diagram pita bertingkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: hitung sisa setelah pengambilan pertama (atau fraksi sisa 1 − f₁)</li>
+    <li>Langkah 2: kalikan fraksi kedua f₂ dengan sisa tersebut</li>
+    <li>Diagram pita dua baris untuk mencegah penjumlahan langsung f₁ + f₂ yang beda keseluruhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika tahap 1 memakai fraksi f₁ dari total T dan tahap 2 memakai fraksi f₂ dari sisanya, maka jumlah pada tahap 2 adalah f₂ × (1 − f₁) × T.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar diagram pita mewakili total T. 2. Tandai bagian terpakai tahap 1 (f₁) dan hitung sisanya S = T − f₁·T. 3. Hitung bagian tahap 2 sebagai f₂ × S, bukan f₂ × T.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari 24 liter cat, 1/3-nya dipakai untuk ruang tamu (8 liter, sisa 16 liter), lalu 3/4 dari sisanya dipakai untuk kamar tidur = (3/4) × 16 = 12 liter; sisa akhir = 4 liter. Latihan: Dita membaca 2/5 dari 150 halaman buku pada hari Senin, lalu 1/3 dari sisa halaman pada hari Selasa. Berapa halaman yang dibaca pada hari Selasa? Kunci: Sisa Senin = 90 halaman; Selasa = (1/3) × 90 = 30 halaman.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tetap berfokus pada pecahan rasional positif tanpa melibatkan aljabar sistem persamaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengasah ketelitian rujukan 'keseluruhan yang berubah' sebelum soal cerita pembagian Bab 15. Ref.: Beckmann (2018) Bab 5.2; Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Membedakan Soal Perkalian dari Soal Penjumlahan/Pengurangan Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih pengambilan keputusan memilih operasi ('×' vs '+' atau '−') ketika soal memuat kata-kata yang sekilas mirip.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menentukan operasi yang benar dengan memeriksa apakah kedua pecahan merujuk satuan yang sama atau merupakan bagian dari suatu kuantitas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua besaran bersatuan sama (mis. 3/4 kg + 1/2 kg) → penjumlahan/pengurangan</li>
+    <li>Satu fraksi tak bersatuan dari besaran lain (mis. 1/2 bagian dari 3/4 kg) → perkalian</li>
+    <li>Uji dimensi satuan untuk memastikan pilihan operasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penjumlahan/pengurangan hanya sah antara dua kuantitas bersatuan sama; perkalian muncul saat fraksi tak bersatuan bertindak sebagai operator atas suatu kuantitas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa satuan setiap bilangan dalam soal. 2. Jika keduanya punya satuan sama dan digabung/dikurangi langsung, gunakan '+' atau '−'. 3. Jika satu bilangan menyatakan bagian/kelipatan dari bilangan lainnya, gunakan '×'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bandingkan (a) 'Rani punya 3/4 kg tepung dan membeli 1/2 kg lagi' → 3/4 + 1/2 = 1 1/4 kg; dengan (b) 'Rani punya 3/4 kg tepung dan memakai 1/2 bagiannya' → (1/2) × (3/4) = 3/8 kg. Latihan: Tentukan operasi dan hasil untuk: 'Sebatang besi panjangnya 2 1/2 m dipotong 3/5 m; berapa sisanya?' dan 'Sebatang besi 2 1/2 m dipotong 3/5 bagiannya; berapa panjang potongan itu?'. Kunci: (1) Pengurangan: 2 1/2 − 3/5 = 1 9/10 m; (2) Perkalian: (3/5) × (5/2) = 1 1/2 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membandingkan perkalian dengan penjumlahan/pengurangan (Buku 16); perbandingan dengan pembagian dibahas di Bab 15E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 16 dan Buku 17 agar siswa tidak memakai satu operasi secara membabi buta. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Soal cerita pembagian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan dan melatih berbagai konteks soal cerita pembagian pecahan: pembagian pengukuran (banyak potong/kemasan), pembagian partitif (isi tiap wadah atau laju satuan), mencari sisi yang hilang dari luas persegi panjang, soal dua langkah, serta membedakan soal perkalian vs pembagian.</p>
+
+  <details>
+  <summary><h3>A. Soal Cerita Pembagian Pengukuran (Mencari Banyak Potong, Kantong, atau Perjalanan)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengidentifikasi total bahan yang tersedia dan ukuran tiap kemasan/potongan untuk menyusun ekspresi Total ÷ Ukuran_per_wadah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menyelesaikan soal cerita pembagian pengukuran dan menafsirkan apakah hasilnya boleh berupa pecahan atau harus dibulatkan ke bawah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur: Total ÷ Ukuran_satu_kelompok = Banyak_kelompok</li>
+    <li>Menjaga agar Total dan Ukuran_satu_kelompok bersatuan sama</li>
+    <li>Menafsirkan hasil bulat penuh vs sisa fisik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika total kuantitas T dibagi ke dalam kelompok berukuran tetap U (bersatuan sama, U &gt; 0), banyaknya kelompok adalah T ÷ U.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan T dan U memiliki satuan yang sama. 2. Susun T ÷ U (bukan U ÷ T). 3. Hitung hasilnya lalu tafsirkan sesuai pertanyaan soal (jumlah kemasan penuh atau termasuk bagian tak penuh).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebanyak 7 1/2 kg kopi dikemas ke dalam kantong berukuran 3/8 kg; banyak kantong = (15/2) ÷ (3/8) = (15/2) × (8/3) = 20 kantong. Latihan: Pita sepanjang 6 3/4 m dipotong-potong sepanjang 3/4 m. Berapa banyak potongan pita yang dihasilkan? Kunci: (27/4) ÷ (3/4) = 9 potongan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengukuran dengan satuan berbeda (mis. km dan meter) memerlukan penyamaan satuan terlebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 6A, Bab 9B, dan Bab 10C–D pada soal cerita autentik. Ref.: Ma (2010) Bab 3; Beckmann (2018) Bab 6.2.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Soal Cerita Pembagian Partitif dan Laju Satuan (Mencari Nilai 1 Unit Penuh)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenali struktur soal di mana diketahui nilai untuk a/b bagian, lalu ditanyakan nilai untuk 1 keseluruhan penuh.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menyusun ekspresi Nilai_diketahui ÷ Fraksi_bagian untuk menemukan ukuran 1 keseluruhan penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur: Jika q bagian bernilai p, maka 1 bagian penuh = p ÷ q</li>
+    <li>Contoh kecepatan (jarak ÷ waktu pecahan), harga per 1 kg, dan kapasitas penuh wadah</li>
+    <li>Uji balik dengan mengalikan hasil × q = p</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Apabila fraksi q (q &gt; 0) dari suatu keseluruhan bernilai p, maka nilai keseluruhan (1 unit penuh) adalah p ÷ q.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kenali nilai p yang sudah diketahui dan proporsi q yang diwakilinya. 2. Susun persamaan q × X = p sehingga X = p ÷ q. 3. Hitung dan periksa apakah q × X = p.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seorang pelari menempuh 4 1/2 km dalam waktu 3/4 jam; kecepatan rata-ratanya = (9/2) ÷ (3/4) = (9/2) × (4/3) = 6 km/jam. Latihan: Jika 3/5 drum air berisi 18 liter, berapa liter kapasitas penuh 1 drum? Kunci: 18 ÷ (3/5) = 18 × (5/3) = 30 liter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada hubungan proporsional langsung satu langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 6B dan Bab 11D pada konteks umum di luar dapur. Ref.: Ma (2010) Bab 3; Beckmann (2018) Bab 6.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Soal Cerita Geometri: Mencari Panjang atau Lebar yang Hilang Jika Luas Diketahui</h3></summary>
+
+  <p><strong>Catatan:</strong> Membalik rumus luas persegi panjang L = p × l menjadi p = L ÷ l (atau l = L ÷ p) ketika dimensi berupa pecahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menentukan panjang sisi yang belum diketahui dari persegi panjang berluas pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan L = p × l → p = L ÷ l dan l = L ÷ p</li>
+    <li>Kesesuaian satuan luas (m²) dengan satuan sisi (m)</li>
+    <li>Verifikasi: kalikan kembali sisi yang ditemukan dengan sisi yang diketahui</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk persegi panjang dengan luas L dan lebar l &gt; 0, panjangnya adalah p = L ÷ l.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis luas L sebagai bilangan yang dibagi dan sisi yang diketahui sebagai pembagi. 2. Hitung L ÷ l memakai aturan pembagian pecahan. 3. Cek ulang dengan menghitung p × l apakah tepat menghasilkan L.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kebun berbentuk persegi panjang memiliki luas 5 1/4 m² dan lebar 1 1/2 m; panjangnya = (21/4) ÷ (3/2) = (21/4) × (2/3) = 7/2 = 3 1/2 m. Latihan: Luas selembar karton adalah 3/5 m² dan panjangnya 4/5 m. Berapa meter lebarnya? Kunci: (3/5) ÷ (4/5) = 3/4 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk persegi panjang; luas segitiga/trapesium dibahas pada cabang Geometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kebalikan langsung dari Bab 3B–3C (perkalian pada luas). Ref.: Ma (2010) Bab 3; Marecek dkk. (2020) §4.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Soal Cerita Dua Langkah: Pengurangan/Penjumlahan Diikuti Pembagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan masalah nyata yang memuat pengurangan bagian awal sebelum sisa dibagi rata atau dikemas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menguraikan soal cerita dua tahap tanpa melompati langkah awal mencari sisa atau total gabungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tahap 1: temukan sisa atau total gabungan (menggunakan Buku 16)</li>
+    <li>Tahap 2: bagi hasil Tahap 1 dengan ukuran kemasan atau jumlah penerima</li>
+    <li>Menuliskan tanda kurung saat menyusun satu ekspresi gabungan: (T − S) ÷ U</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam ekspresi gabungan dua langkah, selisih atau jumlah awal wajib diselesaikan lebih dulu di dalam kurung sebelum dibagi: (A ± B) ÷ C.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung total bersih atau sisa kuantitas pada langkah pertama. 2. Bagi hasil langkah pertama itu dengan pembagi pada langkah kedua. 3. Periksa kewajaran jawaban terhadap konteks.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Petani memanen 12 1/2 kg tomat; 2 kg disisihkan untuk keluarga dan sisanya dikemas ke kantong 1 3/4 kg. Sisa = 12 1/2 − 2 = 10 1/2 kg; banyak kantong = (21/2) ÷ (7/4) = (21/2) × (4/7) = 6 kantong. Latihan: Dua wadah masing-masing berisi 2 1/4 L dan 1 3/4 L sirup digabung lalu dituang ke botol 1/2 L. Berapa botol yang terisi penuh? Kunci: Total = 4 L; banyak botol = 4 ÷ (1/2) = 8 botol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menghindari pembagian sebelum pengurangan selesai (tidak mendistribusikan pembagi secara keliru).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan penjumlahan/pengurangan Buku 16 dengan pembagian Buku 17. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Membedakan Soal Cerita Perkalian vs Pembagian Pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguji kemampuan memilih antara P × Q, P ÷ Q, atau Q ÷ P pada soal berpasangan yang konteksnya sangat mirip.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menjelaskan secara konseptual mengapa suatu situasi memerlukan perkalian sementara situasi pasangannya memerlukan pembagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika 'ukuran 1 kelompok' dan 'banyak kelompok' diketahui → Perkalian</li>
+    <li>Jika 'total' dan 'ukuran 1 kelompok' (atau 'banyak kelompok') diketahui → Pembagian</li>
+    <li>Uji taksiran ukuran hasil untuk memvalidasi pilihan operasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada struktur kelompok sama besar (Banyak_kelompok × Ukuran_kelompok = Total): mencari Total memakai perkalian, sedangkan mencari salah satu faktor memakai pembagian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi ketiga unsur: Total, Banyak kelompok, dan Ukuran per kelompok. 2. Jika Total yang ditanya, kalikan kedua faktor. 3. Jika salah satu faktor yang ditanya, bagi Total oleh faktor yang diketahui.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bandingkan (a) 'Setiap botol memuat 3/4 L; berapa liter isi 6 botol?' → 6 × (3/4) = 4 1/2 L; dengan (b) 'Tersedia 6 L air; berapa botol 3/4 L yang terisi?' → 6 ÷ (3/4) = 8 botol. Latihan: Tentukan operasi dan hasil untuk: 'Jika 2/3 batang cokelat beratnya 40 gram, berapa gram berat 1 batang penuh?'. Kunci: Pembagian partitif: 40 ÷ (2/3) = 60 gram.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pemilihan operasi di akhir blok soal cerita.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 14 dan Bab 15 serta menyiapkan diagnosis kesalahan Bab 16. Ref.: Beckmann (2018) Bab 6.1–6.3; Ma (2010) Bab 3.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Kesalahan lazim perkalian dan pembagian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah secara sistematis enam kesalahan prosedural dan konseptual yang paling sering terjadi saat mengalikan dan membagi pecahan, beserta teknik diagnosis, contoh tandingan, dan langkah koreksinya.</p>
+
+  <details>
+  <summary><h3>A. Galat Mencari Penyebut Sama saat Mengalikan atau Hanya Mengalikan Pembilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Meluruskan kebiasaan menyamakan penyebut dari penjumlahan yang terbawa ke perkalian (mis. mengira 2/3 × 1/3 = 2/3).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menjelaskan mengapa penyebut harus ikut dikalikan pada perkalian dua pecahan dan menyamakan penyebut justru tidak perlu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesalahan khas: (2/3) × (1/3) dijawab 2/3 (meniru penjumlahan)</li>
+    <li>Bukti lewat model luas: 2/3 dari 1/3 adalah 2 dari 9 petak = 2/9</li>
+    <li>Perbandingan aturan '+' (penyebut tetap) vs '×' (penyebut dikali)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada (a/b) × (c/b), hasil benarnya adalah (a × c)/(b × b), bukan (a × c)/b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda operasi: jika '×', jangan biarkan penyebut b tetap tunggal. 2. Gambarkan kisi b × b untuk memperlihatkan bahwa ukuran unit mengecil menjadi 1/b². 3. Hitung ulang dengan (a × c)/(b × d).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh diagnosis: Siswa menulis '(3/5) × (2/5) = 6/5'. Kesalahan: mempertahankan penyebut 5 seperti pada penjumlahan. Perbaikan: (3 × 2)/(5 × 5) = 6/25 (perhatikan 6/25 &lt; 2/5 karena 3/5 &lt; 1). Latihan: Koreksi klaim '(3/4) × (1/4) = 3/4' dan jelaskan memakai model luas. Kunci: 3/16; pada kisi 4 × 4 = 16 petak, irisan 3 kolom dan 1 baris memuat 3 petak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus galat mempertahankan penyebut saat mengalikan dua pecahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengatasi miskonsepsi interferensi aturan Bab 2 dengan Buku 16. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Galat Membalik Pecahan Pertama atau Lupa Membalik pada Pembagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendiagnosis dua kesalahan kebalikan: (1) tidak membalik apa pun (mengali lurus), dan (2) membalik pecahan depan bukan pembagi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mendeteksi dan memperbaiki kesalahan pembalikan operan pada pembagian pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat A: (a/b) ÷ (c/d) → (a × c)/(b × d) (lupa membalik)</li>
+    <li>Galat B: (a/b) ÷ (c/d) → (b/a) × (c/d) (membalik bilangan yang dibagi)</li>
+    <li>Verifikasi dengan perkalian balik hasil × pembagi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hanya pembagi (bilangan di belakang tanda '÷') yang dibalik menjadi kebalikannya; bilangan yang dibagi (di depan '÷') wajib tetap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa hasil dengan taksiran Bab 13A–B. 2. Jika gagal, cek apakah pecahan depan tetap dan pecahan belakang sudah dibalik. 3. Uji jawaban akhir dengan mengalikan hasil × pembagi awal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh diagnosis: Siswa menghitung '(2/3) ÷ (1/4) = (3/2) × (1/4) = 3/8'. Diagnosis: ia membalik 2/3, bukan 1/4 (padahal cek ukuran: 1/4 &lt; 1 maka hasil wajib &gt; 2/3). Perbaikan: (2/3) × (4/1) = 8/3 = 2 2/3. Latihan: Temukan kesalahan pada '(5/6) ÷ (1/2) = 5/12' dan perbaiki. Kunci: Siswa lupa membalik 1/2 sehingga mengalikan langsung; hasil benar = (5/6) × 2 = 5/3 = 1 2/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada kesalahan prosedural aturan balik-kali Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat pengawasan diri pada Bab 8 dan Bab 13E. Ref.: Van de Walle dkk. (2024) Bab 15; Ma (2010) Bab 3.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Galat Mengalikan atau Membagi Pecahan Campuran Secara Terpisah (Bulat dengan Bulat, Pecahan dengan Pecahan)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyangkal kesalahan paling umum pada bilangan campuran: (W₁ a/b) × (W₂ c/d) = (W₁ × W₂) (a/b × c/d) atau versi pembagiannya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu membuktikan ketidakbenaran perkalian/pembagian terpisah dan mengarahkan ke konversi pecahan tak sejati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh tandingan pada perkalian campuran (hilangnya suku silang)</li>
+    <li>Contoh tandingan pada pembagian campuran (mis. (2 1/2) ÷ (1 1/4) ≠ 2 ÷ 1 dan 1/2 ÷ 1/4)</li>
+    <li>Kewajiban mengubah ke pecahan tak sejati lebih dulu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Secara umum (W₁ + f₁) × (W₂ + f₂) ≠ W₁·W₂ + f₁·f₂ dan (W₁ + f₁) ÷ (W₂ + f₂) ≠ W₁/W₂ + f₁/f₂ karena perkalian bersifat distributif penuh, bukan per komponen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tolak metode 'bulat dengan bulat, pecahan dengan pecahan'. 2. Ubah setiap bilangan campuran menjadi pecahan tak sejati. 3. Jalankan perkalian atau pembagian secara utuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh diagnosis: Siswa menulis '(3 1/2) × (2 1/2) = 6 1/4'. Perbaikan via tak sejati: (7/2) × (5/2) = 35/4 = 8 3/4 (selisih 2 1/2 berasal dari suku silang 3×1/2 + 2×1/2). Latihan: Koreksi klaim '(4 1/2) ÷ (2 1/4) = 2 2' dengan konversi tak sejati. Kunci: (9/2) ÷ (9/4) = (9/2) × (4/9) = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengecualian distributif hanya berlaku saat satu faktor berupa bilangan bulat (Bab 5A).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali bukti model luas Bab 5C dengan diagnosis kesalahan nyata. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Galat Mencoret Silang Sebelum Mengubah Pembagian dan Mencoret Antar-Pembilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengumpulkan dua kesalahan pencoretan terlarang: mencoret pada tanda '÷' dan mencoret angka kembar yang sama-sama di posisi pembilang/penyebut.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mengaudit langkah pencoretan dan menunjukkan kapan pencoretan sah dilakukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencoretan ilegal pada '÷': (3/5) ÷ (5/7) ≠ 3/7</li>
+    <li>Pencoretan ilegal atas-atas atau bawah-bawah: (4/5) × (4/7) ≠ 1/35</li>
+    <li>Aturan emas: hanya setelah operasi '×' dan hanya antara satu atas dengan satu bawah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor k dapat dicoret jika dan hanya jika operasi seluruhnya perkalian dan satu faktor k berada di pembilang sementara faktor k lainnya di penyebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan semua tanda '÷' sudah berubah menjadi '×' (pembagi sudah dibalik). 2. Cek setiap pasangan yang dicoret: wajib satu di atas garis dan satu di bawah garis. 3. Hitung ulang jika ada pencoretan sebaris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh diagnosis: Pada '(2/7) ÷ (7/8)', mencoret 7 dengan 7 menghasilkan 2/8 = 1/4 (SALAH). Setelah dibalik menjadi '(2/7) × (8/7)', kedua angka 7 ada di penyebut sehingga tidak bisa dicoret; hasil benar = 16/49. Latihan: Perbaiki kesalahan '(3/8) × (3/5) = 1/40'. Kunci: Kedua angka 3 berada di pembilang; hasil benar = 9/40.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kesalahan pencoretan pada operasi perkalian dan pembagian pecahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan peringatan Subbab 4E dan Subbab 8C dalam satu sesi diagnostik. Ref.: Marecek dkk. (2020) §4.2.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Galat Menukar Urutan Pembagian dalam Soal Cerita dan Salah Menafsirkan Sisa</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih koreksi dua kesalahan semantik soal cerita: menukar p ÷ q menjadi q ÷ p, serta membaca pecahan sisa hasil bagi langsung sebagai satuan fisik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu memperbaiki kesalahan urutan operan dan konversi sisa pecahan pada soal cerita pembagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menukar '1/2 L dibagi ke 4 gelas' menjadi '4 ÷ 1/2 = 8 L/gelas' (tidak masuk akal!)</li>
+    <li>Membaca hasil '3 2/3 kantong' sebagai '3 kantong dan sisa 2/3 kg' padahal ukuran kantong bukan 1 kg</li>
+    <li>Rumus perbaikan sisa fisik: r × ukuran_kantong</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika T ÷ U = k + r (0 &lt; r &lt; 1), maka r menyatakan bagian dari 1 wadah U, sehingga sisa fisik dalam satuan T adalah r × U.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji satuan dan kewajaran urutan pembagian: pastikan total yang dibagi berada di depan tanda '÷'. 2. Jika ditanya sisa fisik dalam satuan awal, kalikan pecahan sisa r dengan ukuran pembagi U.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh diagnosis: 'Dari 2 1/2 kg tepung dikemas ke kantong 3/4 kg: (5/2) ÷ (3/4) = 10/3 = 3 1/3.' Klaim salah: 'sisanya 1/3 kg.' Perbaikan: 3 kantong penuh memakai 3 × 3/4 = 9/4 = 2 1/4 kg, jadi sisa fisik = (1/3) × (3/4) = 1/4 kg. Latihan: Koreksi jawaban '3/4 kg gula dibagi rata ke 6 bungkus = 6 ÷ 3/4 = 8 kg per bungkus'. Kunci: Urutan terbalik; seharusnya (3/4) ÷ 6 = 1/8 kg per bungkus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada soal cerita pembagian; bukan kesalahan hitung numerik murni.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dan memperkuat ketelitian sebelum proyek terpadu Bab 17. Ref.: Beckmann (2018) Bab 6.2; Ma (2010) Bab 3.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Galat Penulisan Notasi Berdampingan pada Bilangan Campuran vs Perkalian</h3></summary>
+
+  <p><strong>Catatan:</strong> Meluruskan kebingungan antara penjumlahan implisit pada bilangan campuran (2 1/3 = 2 + 1/3) dan perkalian implisit pada aljabar.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu membedakan nilai 2 1/3 (= 7/3) dari 2 × (1/3) (= 2/3) dalam ekspresi perkalian maupun pembagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bilangan campuran W a/b bermakna W + a/b, bukan W × (a/b)</li>
+    <li>Mengapa menulis '2 × 1/3' tanpa spasi/tanda kali berbahaya</li>
+    <li>Penulisan tanda kurung atau tanda '×' eksplisit saat mengalikan bilangan bulat dan pecahan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi 2 1/3 menyatakan 2 + 1/3 = 7/3, sedangkan hasil kali 2 × (1/3) = 2/3; selisih keduanya adalah 2 − 1/3 = 5/3.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa apakah terdapat tanda '×' di antara bilangan bulat dan pecahan. 2. Jika tidak ada tanda operasi (berbentuk W a/b), perlakukan sebagai W + a/b dan ubah menjadi (W·b + a)/b. 3. Jika ada tanda '×', kalikan bilangan bulat ke pembilang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh diagnosis: Siswa mengganti '3 1/4 × 2' menjadi '(3/4) × 2 = 3/2' karena mengira 3 1/4 berarti 3 × 1/4. Perbaikan: 3 1/4 = 13/4, sehingga (13/4) × 2 = 13/2 = 6 1/2. Latihan: Hitung selisih antara 4 1/5 dan 4 × (1/5). Kunci: 21/5 − 4/5 = 17/5 = 3 2/5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus pencegahan galat notasi campuran vs perkalian pada Aritmatika sebelum Aljabar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan konsistensi notasi Buku 14 dan Bab 5A–5B. Ref.: Wu (2011) Bab 17.1; Marecek dkk. (2020) §4.3.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Proyek dapur</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan perkalian, pembagian, penaksiran, dan pengelolaan sisa bahan dalam skenario proyek dapur multi-tahap yang terpadu, mulai dari penskalaan menu, perencanaan belanja, pemorsian akhir, hingga analisis biaya per porsi.</p>
+
+  <details>
+  <summary><h3>A. Perencanaan Menu dan Penskalaan Multi-Resep untuk Acara Kelas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyesuaikan 2–3 resep berbeda (misalnya kue bolu dan minuman buah) secara serentak menggunakan faktor skala pecahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menghitung kebutuhan bahan gabungan untuk beberapa resep dengan faktor skala pecahan yang berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan faktor skala k₁ untuk resep A dan k₂ untuk resep B</li>
+    <li>Mengalikan setiap daftar bahan sesuai faktor skalanya</li>
+    <li>Menggabungkan bahan yang sama dari dua resep (mis. total gula dan total tepung)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika bahan X dibutuhkan sebanyak a pada resep A (skala k₁) dan b pada resep B (skala k₂), total kebutuhan X adalah (k₁ × a) + (k₂ × b).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung faktor skala masing-masing resep. 2. Kalikan tiap bahan pada kedua resep dengan faktor skalanya masing-masing. 3. Jumlahkan takaran bahan sejenis untuk membuat daftar belanja gabungan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Resep kue (skala 1 1/2) butuh 1 1/2 × (2/3 kg gula) = 1 kg gula; resep sirup (skala 2/3) butuh (2/3) × (3/4 kg gula) = 1/2 kg gula; total gula = 1 + 1/2 = 1 1/2 kg. Latihan: Jika kue skala 2 1/2 butuh 3/4 L susu/resep dan puding skala 1 1/3 butuh 3/8 L susu/resep, berapa total susu yang dibutuhkan? Kunci: (5/2 × 3/4) + (4/3 × 3/8) = 15/8 + 1/2 = 19/8 = 2 3/8 liter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada perhitungan kebutuhan bahan; konversi harga dibahas pada Subbab 17D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 5, Bab 11A, dan penjumlahan Buku 16 dalam satu proyek koheren. Ref.: Beckmann (2018) Bab 5.2.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Menghitung Jumlah Kemasan Belanja dan Sisa Stok di Dapur</h3></summary>
+
+  <p><strong>Catatan:</strong> Menentukan berapa bungkus/botol bahan baku yang harus dibeli dari toko jika setiap kemasan toko berukuran pecahan tertentu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu membagi total kebutuhan dengan ukuran kemasan toko, membulatkan ke atas untuk pembelian, dan menghitung sisa stoknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Banyak kemasan dibeli = ⌈Total_kebutuhan ÷ Ukuran_kemasan⌉</li>
+    <li>Perbedaan pembulatan ke atas (belanja agar cukup) vs pembulatan ke bawah (porsi jadi)</li>
+    <li>Menghitung sisa bahan: (Banyak_kemasan × Ukuran_kemasan) − Total_kebutuhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk memenuhi kebutuhan T dengan kemasan berukuran U &gt; 0, jumlah kemasan minimal yang dibeli adalah bilangan bulat terkecil m ≥ T ÷ U, dengan sisa m·U − T.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung rasio T ÷ U menggunakan pembagian pecahan. 2. Jika bukan bilangan bulat, bulatkan ke atas ke bilangan bulat terdekat m. 3. Hitung sisa bahan setelah dipakai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dibutuhkan 2 3/4 kg mentega, sedangkan toko menjual kemasan 1/2 kg. Rasio = (11/4) ÷ (1/2) = 5 1/2 kemasan → wajib beli 6 kemasan (3 kg), sehingga sisa mentega = 3 − 2 3/4 = 1/4 kg. Latihan: Untuk kebutuhan 3 1/3 liter santan dengan kemasan kotak 2/3 liter, berapa kotak harus dibeli dan berapa sisanya? Kunci: (10/3) ÷ (2/3) = 5 kotak tepat (sisa 0 liter).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perbandingan diskon harga antar-ukuran kemasan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan pembagian pengukuran Bab 10D pada keputusan belanja nyata. Ref.: Van de Walle dkk. (2024) Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pemorsian Akhir dan Penakaran Ulang ke Wadah Saji</h3></summary>
+
+  <p><strong>Catatan:</strong> Membagi hasil masakan total ke dalam wadah saji berukuran pecahan dan menghitung apakah semua tamu kebagian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu membagi total hasil jadi dengan ukuran per porsi maupun banyak tamu untuk memverifikasi kecukupan sajian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Total hasil jadi ÷ Ukuran saji = Banyak porsi</li>
+    <li>Total hasil jadi ÷ Banyak tamu = Ukuran saji per tamu</li>
+    <li>Menghitung selisih kekurangan atau kelebihan porsi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika volume masakan total V dibagi ke dalam N porsi sama rata, tiap porsi berukuran V ÷ N; jika ukuran tiap porsi ditetapkan u, banyaknya porsi adalah V ÷ u.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan total volume atau berat hasil jadi V. 2. Bagi V dengan ukuran wadah u (untuk banyak wadah) atau dengan jumlah tamu N (untuk takaran per tamu). 3. Bandingkan dengan target jumlah tamu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari 5 1/4 liter es buah yang dituang ke gelas 3/8 liter, diperoleh (21/4) ÷ (3/8) = (21/4) × (8/3) = 14 gelas. Latihan: Jika 4 1/2 kg kue lapis dipotong rata untuk 18 tamu, berapa kg kue yang diterima tiap tamu? Kunci: (9/2) ÷ 18 = 1/4 kg per tamu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan tidak ada susut pemanggangan di luar angka yang diberikan soal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji kedua makna pembagian (pengukuran vs partitif) secara berdampingan di akhir proyek. Ref.: Beckmann (2018) Bab 6.1–6.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Anggaran Proyek: Menghitung Biaya Bahan Terpakai dan Harga Pokok per Porsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengalikan jumlah bahan terpakai dengan harga per satuan (atau membagi harga kemasan oleh isi) untuk menghitung modal proyek dapur.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menghitung biaya pecahan bahan dan membagi total biaya oleh jumlah porsi yang dihasilkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Biaya bahan = Kuantitas_terpakai × Harga_per_kg</li>
+    <li>Harga per unit dari kemasan pecahan: Harga_kemasan ÷ Ukuran_kemasan</li>
+    <li>Biaya per porsi = Total_biaya ÷ Banyak_porsi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya pokok per porsi C_porsi = (∑ Q_i × H_i) ÷ N_porsi, dengan Q_i kuantitas terpakai dan H_i harga per satuan bahan ke-i.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung harga per satuan (jika harga diketahui untuk kemasan pecahan, bagi harga dengan ukuran kemasan). 2. Kalikan tiap kebutuhan Q_i dengan harganya lalu jumlahkan. 3. Bagi total biaya oleh jumlah porsi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Harga 3/4 kg keju Rp36.000, sehingga harga per kg = 36.000 ÷ (3/4) = Rp48.000/kg. Untuk 1 1/4 kg keju biayanya = (5/4) × 48.000 = Rp60.000. Jika menghasilkan 15 porsi, biaya keju per porsi = Rp60.000 ÷ 15 = Rp4.000. Latihan: Jika 2/5 liter madu harganya Rp20.000, berapa biaya 1 1/2 liter madu? Kunci: Harga/L = 20.000 ÷ (2/5) = Rp50.000; 1 1/2 L = (3/2) × 50.000 = Rp75.000.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan pajak pertambahan nilai atau margin keuntungan berjenjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan pembagian partitif dan perkalian pecahan dengan aritmetika uang sederhana. Ref.: Hobri dkk. (2022) Bab 2; Beckmann (2018) Bab 6.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi Jadwal Masak dan Efisiensi Waktu Dapur dengan Pecahan Jam</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung total waktu persiapan, pemanggangan beberapa batch, dan jeda antar-batch dalam satuan pecahan jam.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menghitung durasi total proses dapur yang melibatkan perkalian dan pembagian pecahan jam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Total waktu pemanggangan = Banyak_batch × Durasi_per_batch</li>
+    <li>Menghitung banyak batch dalam slot waktu tersedia: Waktu_tersedia ÷ Durasi_per_batch</li>
+    <li>Mengonversi hasil pecahan jam sederhana ke menit (× 60) untuk pengecekan akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan waktu tersedia W jam dan durasi 1 batch d jam, jumlah batch maksimal dalam waktu tersebut adalah ⌊W ÷ d⌋.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jumlah batch dari resep (Subbab 17B/17C). 2. Kalikan jumlah batch dengan durasi pecahan jam per batch. 3. Jika ditanya kapasitas waktu, bagi waktu tersedia oleh durasi per batch.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Oven hanya punya waktu 2 1/4 jam, dan 1 loyang butuh 3/4 jam; banyak loyang berurutan yang muat = (9/4) ÷ (3/4) = 3 loyang. Jika perlu 5 loyang, total waktu = 5 × (3/4) = 3 3/4 jam (= 3 jam 45 menit). Latihan: Persiapan 1 batch butuh 1/3 jam dan memanggang 1/2 jam (total 5/6 jam). Berapa jam untuk 4 batch berurutan? Kunci: 4 × (5/6) = 10/3 = 3 1/3 jam (3 jam 20 menit).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada proses berurutan satu oven tanpa penjadwalan paralel kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup proyek dapur Bab 17 dengan aspek waktu sebelum evaluasi komprehensif Bab 18. Ref.: Marecek dkk. (2020) §4.3.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji perkalian dan pembagian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh penguasaan Buku 17 melalui strategi operasi terbalik, uji silang dua metode, operasi campuran perkalian-pembagian beserta tanda kurung, penyusunan paket soal diagnostik mandiri, serta jembatan menuju desimal/persen dan rasio.</p>
+
+  <details>
+  <summary><h3>A. Protokol Verifikasi Balik: Menguji Pembagian dengan Perkalian dan Sebaliknya</h3></summary>
+
+  <p><strong>Catatan:</strong> Membiasakan pemeriksaan silang mandiri: setiap hasil pembagian p ÷ q = x diuji lewat x × q = p, dan hasil perkalian a × b = c diuji lewat c ÷ b = a.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mendeteksi dan memperbaiki sendiri galat hitung melalui uji operasi invers.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji pembagian: Hasil × Pembagi = Bilangan yang dibagi</li>
+    <li>Uji perkalian: Produk ÷ Salah satu faktor = Faktor lainnya</li>
+    <li>Kombinasi uji taksiran (Bab 12–13) + uji invers</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk q ≠ 0: p ÷ q = x benar jika dan hanya jika x × q = p; dan untuk b ≠ 0: a × b = c benar jika dan hanya jika c ÷ b = a.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selesaikan soal perkalian atau pembagian secara lengkap. 2. Ambil hasil akhir dan terapkan operasi kebalikannya terhadap operan kedua. 3. Jika tidak kembali ke operan pertama, lacak ulang langkah konversi campuran dan penyederhanaan silang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung (2 1/4) ÷ (3/5) = (9/4) × (5/3) = 15/4 = 3 3/4. Uji balik: (3 3/4) × (3/5) = (15/4) × (3/5) = 9/4 = 2 1/4 (terbukti cocok!). Latihan: Hitung (3 1/3) × (3/8) lalu buktikan kebenarannya menggunakan pembagian balik. Kunci: (10/3) × (3/8) = 5/4 = 1 1/4; cek balik: (5/4) ÷ (3/8) = (5/4) × (8/3) = 10/3 = 3 1/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan cek satuan dan kewajaran pada soal cerita.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali Bab 6D sebagai kebiasaan kerja akhir di seluruh Buku 17. Ref.: Wu (2011) Bab 30.1; Van de Walle dkk. (2024) Bab 5 &amp; Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Operasi Campuran Perkalian dan Pembagian Pecahan (Kiri ke Kanan &amp; Tanda Kurung)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan ekspresi berantai yang memadukan '×' dan '÷' secara bersamaan tanpa terjebak urutan yang salah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu mengevaluasi ekspresi yang memuat perkalian, pembagian, dan tanda kurung sesuai urutan operasi standar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian dan pembagian setara: kerjakan urut dari kiri ke kanan</li>
+    <li>Operasi di dalam tanda kurung dikerjakan lebih dahulu</li>
+    <li>Mengubah semua pembagian menjadi perkalian kebalikannya setelah mengevaluasi kurung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam ekspresi tanpa kurung yang hanya memuat '×' dan '÷', setiap '÷ q' berarti '× (1/q)' sehingga (A × B) ÷ C = A × B × (1/C), berbeda dengan A × (B ÷ C) hanya jika tanda kurung mengelompokkan pembagi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kerjakan ekspresi di dalam tanda kurung terlebih dahulu. 2. Ubah setiap bilangan campuran ke pecahan tak sejati dan setiap '÷' di luar kurung menjadi '× kebalikan'. 3. Lakukan penyederhanaan silang serentak, kalikan, dan sederhanakan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (2/3) × (1 1/2) ÷ (4/5) = (2/3) × (3/2) × (5/4) = 1 × (5/4) = 5/4 = 1 1/4; bandingkan dengan (2/3) ÷ [(1 1/2) × (4/5)] = (2/3) ÷ (6/5) = (2/3) × (5/6) = 5/9. Latihan: Hitung (3 1/2) ÷ (7/4) × (3/5). Kunci: (7/2) × (4/7) × (3/5) = 2 × (3/5) = 6/5 = 1 1/5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencampur dengan penjumlahan/pengurangan bertingkat (dibahas pada operasi aljabar campuran).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 8D dengan melibatkan perkalian sekaligus. Ref.: Marecek dkk. (2020) §4.2–4.3.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Uji Silang Dua Metode: Memastikan Konsistensi Algoritma dengan Model Visual atau Penyebut Sama</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi soal pilihan menggunakan dua jalur independen: jalur cepat (balik-kali / tak sejati) vs jalur konseptual (penyebut sama / model luas 4 blok).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu membuktikan bahwa metode konseptual dan metode algoritmik selalu menghasilkan nilai yang identik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian campuran: metode tak sejati vs model luas 4 bagian</li>
+    <li>Pembagian pecahan: metode balik-kali vs metode penyebut sama</li>
+    <li>Memahami alasan perbedaan efisiensi tanpa kehilangan kebenaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua metode yang sah secara matematis wajib menghasilkan nilai rasional yang ekuivalen untuk masukan yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selesaikan soal menggunakan algoritma standar (tak sejati + balik-kali). 2. Selesaikan soal yang sama memakai model penyebut sama (untuk pembagian) atau 4 luas parsial (untuk perkalian campuran). 3. Bandingkan kedua hasil dalam bentuk paling sederhana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji (1 2/3) ÷ (5/6). Jalur 1 (balik-kali): (5/3) × (6/5) = 2. Jalur 2 (penyebut sama): (10/6) ÷ (5/6) = 10 ÷ 5 = 2 (identik!). Latihan: Selesaikan (2 1/4) × (1 1/3) dengan metode tak sejati dan model 4 luas parsial. Kunci: Tak sejati: (9/4) × (4/3) = 3; 4 luas: 2 + 2/3 + 1/4 + 1/12 = 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Digunakan untuk pendalaman konsep pada asesmen akhir, bukan diwajibkan pada setiap latihan rutin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan kembali Bab 5B–C dan Bab 6C–8B. Ref.: Beckmann (2018) Bab 5.2 &amp; 6.4; Van de Walle dkk. (2024) Bab 5.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Paket Evaluasi Terpadu 4 Ranah (Konsep, Prosedur, Taksiran, dan Soal Cerita)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan struktur evaluasi akhir yang menguji keempat kompetensi inti perkalian dan pembagian pecahan secara seimbang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu menyelesaikan asesmen akhir lintas ranah beserta kunci jawaban dan kriteria ketuntasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Butir 1 (Konsep/Visual): pemodelan luas atau makna pembagian</li>
+    <li>Butir 2 (Prosedur): hitung eksak campuran dengan penyederhanaan silang</li>
+    <li>Butir 3 (Taksiran): prediksi ukuran hasil tanpa menghitung penuh</li>
+    <li>Butir 4 (Soal Cerita): aplikasi dua langkah + tafsir sisa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketuntasan Buku 17 mensyaratkan akurasi minimal 80% pada prosedur hitung sekaligus ketepatan alasan konseptual dan pemodelan soal cerita.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kerjakan butir taksiran sebelum menghitung eksak. 2. Selesaikan butir prosedur memakai konversi tak sejati dan penyederhanaan silang. 3. Verifikasi setiap jawaban dengan protokol Bab 18A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh paket 4 soal: (1) Gambarkan luas (2/3) × (3/4) pada kisi (kunci: 6/12 = 1/2); (2) Hitung (2 2/5) ÷ (1 1/5) × (5/6) (kunci: 2 × 5/6 = 5/3 = 1 2/3); (3) Tentukan tanpa menghitung apakah (5/7) ÷ (4/9) lebih besar atau lebih kecil dari 5/7 dan lebih dari 1 (kunci: lebih besar dari 5/7 karena 4/9 &lt; 1, dan &gt; 1 karena 5/7 &gt; 4/9); (4) Pita 4 1/2 m dipotong masing-masing 1 1/4 m; berapa potong penuh dan berapa m sisa fisiknya? (kunci: 3 potong penuh, sisa 3/4 m). Latihan: Rancang 4 butir soal setara dengan bilangan baru dan sertakan kunci lengkapnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada ruang lingkup Buku 17 sebelum masuk Desimal dan Persen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi gerbang evaluasi akhir seluruh Bab 1–17. Ref.: Van de Walle dkk. (2024) Bab 5 &amp; Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Jembatan Transisi: Menuju Desimal, Persen (Rumpun 05), serta Rasio &amp; Proporsi (Rumpun 06)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana perkalian dan pembagian pecahan menjadi fondasi langsung bagi perkalian/pembagian desimal, persentase, dan penalaran proporsional.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Siswa mampu melihat keterkaitan antara operasi pecahan Buku 17 dengan topik lanjutan di Rumpun 05 dan Rumpun 06.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian desimal sebagai perkalian pecahan berpenyebut 10^k (mis. 0,3 × 0,4 = 3/10 × 4/10 = 12/100 = 0,12)</li>
+    <li>Menghitung p% dari N sebagai (p/100) × N</li>
+    <li>Rasio dan skala proporsional sebagai perluasan laju satuan dan kebalikan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap perkalian desimal hingga k tempat desimal setara dengan perkalian pecahan berpenyebut perpangkatan 10, dan setiap masalah persentase atau proporsi langsung memanfaatkan operator pecahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi prasyarat pecahan yang sudah tuntas di Buku 17 (operator, faktor skala, kebalikan, laju satuan). 2. Kenali bentuk padanannya pada desimal, persen, dan rasio. 3. Pastikan tidak ada galat Bab 16 yang terbawa ke rumpun berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menghitung 0,2 × 0,35 setara dengan (2/10) × (35/100) = 70/1000 = 0,07; dan mencari 3/4 dari Rp80.000 setara dengan 75% × Rp80.000 = Rp60.000. Latihan: Nyatakan 0,4 × 0,6 dan 25% × 36 dalam perkalian pecahan biasa lalu hitung hasilnya. Kunci: (4/10) × (6/10) = 24/100 = 0,24; (1/4) × 36 = 9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan algoritma lengkap desimal, persen, dan rasio berada di Rumpun 05 dan Rumpun 06; di sini hanya ditunjukkan jembatan konsepnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Rumpun 04 (Buku 14–17) dan mengantar transisi menuju Rumpun 05 (Buku 18–21). Ref.: Wu (2011) Bab 17; Van de Walle dkk. (2024) Bab 16–17.</p>
+  </details>
+
+</details>
+
