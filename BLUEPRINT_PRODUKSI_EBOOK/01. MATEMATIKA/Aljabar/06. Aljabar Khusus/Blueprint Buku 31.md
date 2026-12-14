@@ -923,7 +923,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Tulis V≅⊕ᵢ Vᵢ<sup>⊕mᵢ</sup>, dengan Vᵢ tak tereduksi dan saling tak ekuivalen, serta mᵢ sebagai multiplisitasnya. End_G(V) adalah aljabar semua endomorfisme yang komutatif dengan aksi G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Susun endomorfisme sebagai blok pemetaan antar salinan Vᵢ. Langkah 2: Lemma Schur membuat blok antar tipe berbeda nol dan setiap blok antar salinan tipe sama berupa skalar. Langkah 3: Skalar itu membentuk matriks berukuran mᵢ, sehingga End_G(V)≅∏ᵢ M_mᵢ(C).</p>
+<p>Langkah 1: Susun endomorfisme sebagai blok pemetaan antar salinan Vᵢ. Langkah 2: Lemma Schur membuat blok antar tipe berbeda nol dan setiap blok antar salinan tipe sama berupa skalar. Langkah 3: Skalar itu membentuk matriks berukuran mᵢ, sehingga End_G(V)≅∏ᵢ M_mᵢ(ℂ).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk tiga salinan representasi trivial C₂, setiap matriks 3×3 berkomutasi dengan aksi, jadi dimensi End_G(V)=9. Latihan: Hitung dimensi aljabar komutan bagi satu salinan trivial dan dua salinan tanda C₂. (Kunci: 1²+2²=5.)</p>
 <h4>Batas Cakupan</h4>
@@ -1251,7 +1251,7 @@
 <details>
 <summary><h2>Bab 12: Representasi reguler</h2></summary>
 <p><strong>Catatan:</strong> Setiap representasi tak tereduksi muncul dalam representasi reguler dengan multiplisitas sama dengan dimensinya. Definisi Bab: A = ℂ[G] dengan basis e<sub>g</sub>; aksi reguler kiri L<sub>h</sub>e<sub>g</sub> = e<sub>hg</sub>. Batas Bab: Konvensi aksi kiri dan aksi kanan dibedakan secara tegas.</p>
-<p>Bab ini menguraikan karakter dan dekomposisi representasi reguler aljabar grup kompleks C[G] untuk grup berhingga G. Konvensi yang dipakai adalah aksi kiri L<sub>h</sub>(e<sub>g</sub>) = e<sub>hg</sub>; aksi kanan dibedakan secara cermat pada subbab terakhir.</p>
+<p>Bab ini menguraikan karakter dan dekomposisi representasi reguler aljabar grup kompleks ℂ[G] untuk grup berhingga G. Konvensi yang dipakai adalah aksi kiri L<sub>h</sub>(e<sub>g</sub>) = e<sub>hg</sub>; aksi kanan dibedakan secara cermat pada subbab terakhir.</p>
 <details>
 <summary><h3>A. Karakter representasi reguler</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1260,7 +1260,7 @@
 <h4>Poin bahasan</h4>
 <p>Untuk setiap h, aksi L<sub>h</sub> mempermutasikan basis {e<sub>g</sub> : g ∈ G}; vektor basis tetap memenuhi hg = g. Karakter representasi reguler bernilai |G| pada identitas dan 0 pada unsur lain.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Aljabar grup A = C[G] mempunyai basis e<sub>g</sub>, dengan perkalian e<sub>h</sub>e<sub>g</sub> = e<sub>hg</sub>. Karakter χ<sub>reg</sub>(h) adalah jejak operator L<sub>h</sub> pada A.</p>
+<p>Aljabar grup A = ℂ[G] mempunyai basis e<sub>g</sub>, dengan perkalian e<sub>h</sub>e<sub>g</sub> = e<sub>hg</sub>. Karakter χ<sub>reg</sub>(h) adalah jejak operator L<sub>h</sub> pada A.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Tentukan persamaan e<sub>hg</sub> = e<sub>g</sub>, yang setara dengan h = 1. Langkah 2: Jika h = 1, semua |G| vektor basis tetap; jika h ≠ 1, tidak ada yang tetap. Langkah 3: Ambil jejak matriks permutasi, sehingga χ<sub>reg</sub>(1) = |G| dan χ<sub>reg</sub>(h) = 0 untuk h ≠ 1.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1275,11 +1275,11 @@
 <summary><h3>B. Setiap representasi tak tereduksi merupakan kuosien representasi reguler</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membangun pemetaan surjektif dari C[G] ke representasi tak tereduksi V. Dengan teorema Maschke, kesimpulan ini menunjukkan bahwa V muncul sebagai suku langsung representasi reguler.</p>
+<p>Pembaca dapat membangun pemetaan surjektif dari ℂ[G] ke representasi tak tereduksi V. Dengan teorema Maschke, kesimpulan ini menunjukkan bahwa V muncul sebagai suku langsung representasi reguler.</p>
 <h4>Poin bahasan</h4>
 <p>Pilih vektor v ≠ 0 dalam V dan gunakan pemetaan yang mengirim a ke av. Citra pemetaan merupakan subruang invarian tak nol, sehingga sama dengan V apabila V tak tereduksi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk representasi V, aksi aljabar grup ditulis av, dengan a ∈ A = C[G]. Pemetaan F<sub>v</sub>: A → V didefinisikan oleh F<sub>v</sub>(a) = av dan menghormati aksi A.</p>
+<p>Untuk representasi V, aksi aljabar grup ditulis av, dengan a ∈ A = ℂ[G]. Pemetaan F<sub>v</sub>: A → V didefinisikan oleh F<sub>v</sub>(a) = av dan menghormati aksi A.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Pilih v ≠ 0 dan bentuk F<sub>v</sub>(a) = av. Langkah 2: Citra F<sub>v</sub> memuat v = F<sub>v</sub>(1), sehingga tak nol, serta invarian terhadap G. Langkah 3: Ketaktereduksian V memberi citra F<sub>v</sub> = V; teorema Maschke memisahkan inti, sehingga V isomorfik dengan suatu suku langsung A.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1300,7 +1300,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Tulis d<sub>i</sub> = dim V<sub>i</sub> dan χ<sub>i</sub> untuk karakternya. Dengan hasil kali dalam ⟨χ, ψ⟩ = (1/|G|)Σ<sub>g∈G</sub>χ(g)ψ̄(g), multiplisitas m<sub>i</sub> adalah ⟨χ<sub>reg</sub>, χ<sub>i</sub>⟩.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Masukkan χ<sub>reg</sub>(1) = |G| dan χ<sub>reg</sub>(g) = 0 untuk g ≠ 1 ke hasil kali dalam. Langkah 2: Suku identitas memberi m<sub>i</sub> = (1/|G|)|G|overline{χ<sub>i</sub>(1)}. Langkah 3: Karena χ<sub>i</sub>(1) = d<sub>i</sub> merupakan bilangan bulat positif, diperoleh m<sub>i</sub> = d<sub>i</sub>.</p>
+<p>Langkah 1: Masukkan χ<sub>reg</sub>(1) = |G| dan χ<sub>reg</sub>(g) = 0 untuk g ≠ 1 ke hasil kali dalam. Langkah 2: Suku identitas memberi m<sub>i</sub> = (1/|G|)|G|χ̄<sub>i</sub>(1). Langkah 3: Karena χ<sub>i</sub>(1) = d<sub>i</sub> merupakan bilangan bulat positif, diperoleh m<sub>i</sub> = d<sub>i</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: S<sub>3</sub> mempunyai dimensi representasi tak tereduksi 1, 1, dan 2; dekomposisi regulernya memuat masing-masing dengan multiplisitas yang sama, yaitu 1, 1, dan 2. Latihan: Jika dimensi suatu representasi tak tereduksi adalah 3, berapa multiplisitasnya dalam representasi reguler? (Kunci: 3.)</p>
 <h4>Batas Cakupan</h4>
@@ -1315,11 +1315,11 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat menurunkan identitas jumlah kuadrat dimensi representasi tak tereduksi dari dekomposisi lengkap representasi reguler. Identitas ini juga menjadi pemeriksaan konsistensi daftar representasi tak tereduksi.</p>
 <h4>Poin bahasan</h4>
-<p>Setiap representasi tak tereduksi V<sub>i</sub> berdimensi d<sub>i</sub> muncul dengan multiplisitas d<sub>i</sub>. Karena dimensi C[G] adalah |G|, penjumlahan dimensi semua suku menghasilkan Σ<sub>i</sub>d<sub>i</sub><sup>2</sup> = |G|.</p>
+<p>Setiap representasi tak tereduksi V<sub>i</sub> berdimensi d<sub>i</sub> muncul dengan multiplisitas d<sub>i</sub>. Karena dimensi ℂ[G] adalah |G|, penjumlahan dimensi semua suku menghasilkan Σ<sub>i</sub>d<sub>i</sub><sup>2</sup> = |G|.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil satu wakil dari setiap jenis ekuivalensi representasi tak tereduksi kompleks V<sub>i</sub>, dan tulis d<sub>i</sub> = dim V<sub>i</sub>. Dekomposisi sebagai representasi G adalah C[G] ≅ ⊕<sub>i</sub> V<sub>i</sub><sup>⊕d<sub>i</sub></sup>.</p>
+<p>Ambil satu wakil dari setiap jenis ekuivalensi representasi tak tereduksi kompleks V<sub>i</sub>, dan tulis d<sub>i</sub> = dim V<sub>i</sub>. Dekomposisi sebagai representasi G adalah ℂ[G] ≅ ⊕<sub>i</sub> V<sub>i</sub><sup>⊕d<sub>i</sub></sup>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan dekomposisi reguler dengan multiplisitas d<sub>i</sub>. Langkah 2: Hitung dimensi ruas kanan sebagai Σ<sub>i</sub>d<sub>i</sub>d<sub>i</sub>. Langkah 3: Samakan dengan dimensi C[G] = |G| untuk memperoleh Σ<sub>i</sub>d<sub>i</sub><sup>2</sup> = |G|.</p>
+<p>Langkah 1: Gunakan dekomposisi reguler dengan multiplisitas d<sub>i</sub>. Langkah 2: Hitung dimensi ruas kanan sebagai Σ<sub>i</sub>d<sub>i</sub>d<sub>i</sub>. Langkah 3: Samakan dengan dimensi ℂ[G] = |G| untuk memperoleh Σ<sub>i</sub>d<sub>i</sub><sup>2</sup> = |G|.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Untuk S<sub>3</sub>, dimensi 1, 1, dan 2 menghasilkan 1<sup>2</sup> + 1<sup>2</sup> + 2<sup>2</sup> = 6 = |S<sub>3</sub>|. Latihan: C<sub>4</sub> mempunyai empat representasi tak tereduksi satu dimensi; periksa identitas tersebut. (Kunci: 1 + 1 + 1 + 1 = 4.)</p>
 <h4>Batas Cakupan</h4>
@@ -1336,7 +1336,7 @@
 <h4>Poin bahasan</h4>
 <p>Setiap endomorfisme T ditentukan oleh b = T(1), sebab kelinearan terhadap A memberi T(a) = aT(1). Dengan demikian T adalah perkalian kanan oleh b, dan komposisi dua pemetaan tersebut membalik urutan faktor.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan A = C[G] dan End<sub>A</sub>(A) adalah aljabar endomorfisme modul reguler kiri. Untuk b ∈ A, definisikan R<sub>b</sub>(a) = ab; aljabar lawan A<sup>op</sup> memiliki perkalian dengan urutan faktor terbalik.</p>
+<p>Misalkan A = ℂ[G] dan End<sub>A</sub>(A) adalah aljabar endomorfisme modul reguler kiri. Untuk b ∈ A, definisikan R<sub>b</sub>(a) = ab; aljabar lawan A<sup>op</sup> memiliki perkalian dengan urutan faktor terbalik.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Ambil T ∈ End<sub>A</sub>(A) dan tetapkan b = T(1). Langkah 2: Dari kelinearan terhadap A, T(a) = T(a·1) = aT(1) = ab, sehingga T = R<sub>b</sub>. Langkah 3: Hitung (R<sub>b</sub> ∘ R<sub>c</sub>)(a) = (ac)b = a(cb), jadi R<sub>b</sub> ∘ R<sub>c</sub> = R<sub>cb</sub> dan End<sub>A</sub>(A) ≅ A<sup>op</sup>.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1592,7 +1592,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan G grup abelian berhingga dan V ruang kompleks tak nol dengan representasi ρ tak tereduksi. Untuk setiap g dalam G, ρ(g) adalah operator pada V, sedangkan End<sub>G</sub>(V) menyatakan operator yang ekuivarian terhadap aksi G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Untuk setiap g dan h dalam G, abelianitas memberi ρ(g)ρ(h)=ρ(h)ρ(g), sehingga ρ(g) merupakan pemetaan ekuivarian dari V ke V. Langkah 2: Lemma Schur memberi End<sub>G</sub>(V)=C·I, maka setiap ρ(g) adalah skalar. Langkah 3: Setiap garis dalam V invarian terhadap semua skalar; karena V tak nol dan tak tereduksi, V harus berdimensi satu.</p>
+<p>Langkah 1: Untuk setiap g dan h dalam G, abelianitas memberi ρ(g)ρ(h)=ρ(h)ρ(g), sehingga ρ(g) merupakan pemetaan ekuivarian dari V ke V. Langkah 2: Lemma Schur memberi End<sub>G</sub>(V)=ℂ·I, maka setiap ρ(g) adalah skalar. Langkah 3: Setiap garis dalam V invarian terhadap semua skalar; karena V tak nol dan tak tereduksi, V harus berdimensi satu.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C<sub>2</sub>=⟨s⟩, relasi s²=1 mengharuskan representasi satu dimensi memenuhi ρ(s)=1 atau ρ(s)=−1. Latihan: Jelaskan mengapa representasi trivial ⊕ tanda pada C<sub>2</sub> bukan tak tereduksi. (Kunci: Kedua garis komponen invarian, jadi representasi terurai.)</p>
 <h4>Batas Cakupan</h4>
@@ -1688,7 +1688,7 @@
 </details>
 <details>
 <summary><h2>Bab 16: Induksi melalui koset</h2></summary>
-<p><strong>Catatan:</strong> Induced representation dibangun sebagai balanced tensor, bukan formula karakter tanpa ruang. Definisi Bab: H≤G, W H-module; Ind_H^G W=C[G]⊗_(C[H])W; gh⊗w=g⊗hw. Batas Bab: H finite index otomatis; balanced module tensor dirujuk Buku26 dengan konstruksi lokal.</p>
+<p><strong>Catatan:</strong> Induced representation dibangun sebagai balanced tensor, bukan formula karakter tanpa ruang. Definisi Bab: H≤G, W H-module; Ind_H^G W=ℂ[G]⊗_(C[H])W; gh⊗w=g⊗hw. Batas Bab: H finite index otomatis; balanced module tensor dirujuk Buku26 dengan konstruksi lokal.</p>
 <details>
 <summary><h3>A. Hasil bagi seimbang untuk induksi</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1697,7 +1697,7 @@
 <h4>Poin bahasan</h4>
 <p>Simbol bebas dibuat linear terhadap w; relasi seimbang mengidentifikasi gh⊗w dengan g⊗hw; perkalian kiri oleh G mempertahankan relasi tersebut.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk H≤G dan modul W atas H, definisikan Ind<sub>H</sub><sup>G</sup> W=C[G]⊗<sub>C[H]</sub>W. Hasil kali tensor ini adalah hasil bagi ruang yang dibangun oleh simbol g⊗w terhadap relasi gh⊗w=g⊗hw.</p>
+<p>Untuk H≤G dan modul W atas H, definisikan Ind<sub>H</sub><sup>G</sup> W=ℂ[G]⊗<sub>C[H]</sub>W. Hasil kali tensor ini adalah hasil bagi ruang yang dibangun oleh simbol g⊗w terhadap relasi gh⊗w=g⊗hw.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Bentuk ruang simbol yang linear terhadap w. Langkah 2: Ambil hasil bagi oleh relasi gh⊗w=g⊗hw. Langkah 3: Definisikan a·(g⊗w)=ag⊗w; relasi tetap berlaku setelah dikalikan a, sehingga aksi G terdefinisi.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1714,11 +1714,11 @@
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih wakil koset kiri dan memperoleh deskripsi basis serta dimensi representasi terinduksi.</p>
 <h4>Poin bahasan</h4>
-<p>Wakil koset menguraikan C[G] sebagai jumlah langsung modul atas ℂ[H]; setelah dikalikan tensor dengan W, setiap wakil menyumbang satu salinan W.</p>
+<p>Wakil koset menguraikan ℂ[G] sebagai jumlah langsung modul atas ℂ[H]; setelah dikalikan tensor dengan W, setiap wakil menyumbang satu salinan W.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pilih T yang memuat tepat satu wakil untuk setiap koset kiri tH di G. Dengan demikian setiap g∈G ditulis secara tunggal sebagai th, dengan t∈T dan h∈H.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Uraikan C[G]=⊕<sub>t∈T</sub>tC[H] sebagai modul kanan C[H]. Langkah 2: Ambil hasil kali tensor dengan W atas ℂ[H]. Langkah 3: Dapatkan Ind<sub>H</sub><sup>G</sup>W≅⊕<sub>t∈T</sub>(t⊗W), sehingga dimensinya [G:H]dim W.</p>
+<p>Langkah 1: Uraikan ℂ[G]=⊕<sub>t∈T</sub>tC[H] sebagai modul kanan C[H]. Langkah 2: Ambil hasil kali tensor dengan W atas ℂ[H]. Langkah 3: Dapatkan Ind<sub>H</sub><sup>G</sup>W≅⊕<sub>t∈T</sub>(t⊗W), sehingga dimensinya [G:H]dim W.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk H=〈(12)〉≤S₃, indeksnya 3; jika W berdimensi 2, basis koset memberikan enam dimensi pada induksi. Latihan: Hitung dimensi induksi untuk indeks 4 dan dim W=3. (Kunci: 4×3=12.)</p>
 <h4>Batas Cakupan</h4>
@@ -1754,7 +1754,7 @@
 <h4>Poin bahasan</h4>
 <p>Untuk H={1} dan W=C, relasi seimbang tidak menambahkan identifikasi selain linearitas; vektor g⊗1 membentuk basis yang diindeks oleh G.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Representasi reguler kiri C[G] memiliki basis unsur g∈G dan aksi a·g=ag. Pada induksi dari subgrup identitas, pemetaan g⊗1↦g mengidentifikasi Ind<sub>{1}</sub><sup>G</sup>C dengan C[G].</p>
+<p>Representasi reguler kiri ℂ[G] memiliki basis unsur g∈G dan aksi a·g=ag. Pada induksi dari subgrup identitas, pemetaan g⊗1↦g mengidentifikasi Ind<sub>{1}</sub><sup>G</sup>C dengan ℂ[G].</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: Tetapkan H={1} dan W=C. Langkah 2: Petakan g⊗1 ke unsur basis g di ℂ[G]. Langkah 3: Periksa bahwa aksi kiri mengirim g⊗1 ke ag⊗1, tepat sesuai aksi reguler kiri.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2111,7 +2111,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Gunakan representasi kompleks berdimensi hingga dan presentasi r³ = 1, s² = 1, srs = r⁻¹. Wakil kelas S₃ ialah 1, s, r, dengan ukuran kelas berturut-turut 1, 3, 2.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Gunakan basis bidang jumlah koordinat nol dari B31-14B untuk menuliskan matriks aksi standar R = [[0, −1], [1, −1]] dan S = [[−1, 1], [0, 1]]. Langkah 2: Verifikasi langsung R³ = I, S² = I, dan SRS = [[0, 1], [−1, −1]] = R⁻¹. Langkah 3: Hitung jejak pada wakil kelas (I, S, R) serta hasil kali dalam berbobotnya.</p>
+<p>Langkah 1: Gunakan basis bidang jumlah koordinat nol dari B31-14B untuk menuliskan matriks aksi standar R = [[0, −1], [1, −1]] dan S = [[−1, 1], [0, 1]]. Langkah 2: Verifikasi langsung R³ = I, S² = I, dan SRS = [[−1, 1], [−1, 0]] = R⁻¹. Langkah 3: Hitung jejak pada wakil kelas (I, S, R) serta hasil kali dalam berbobotnya.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk representasi standar, karakter pada 1, s, r adalah (2, 0, −1); hasil kali dalamnya dengan dirinya sendiri ialah (2² + 3·0² + 2·(−1)²)/6 = 1. Latihan: hitung hasil kali dalam karakter tersebut dengan karakter trivial (1, 1, 1). (Kunci: (2 + 0 − 2)/6 = 0.)</p>
 <h4>Batas Cakupan</h4>
