@@ -8,64 +8,64 @@
 <p><strong>Catatan:</strong> Syarat bilangan positif penting dalam pembuktian antisimetri untuk relasi pembagian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan refleksivitas, antisimetri, dan transitivitas serta menemukan pasangan atau tiga unsur yang menunjukkan kegagalan aksioma pada suatu relasi.</p>
+<p>Dapat membedakan refleksivitas, antisimetri, dan transitivitas serta menemukan pasangan atau tiga unsur yang menunjukkan kegagalan aksioma pada suatu relasi.</p>
 <h4>Poin bahasan</h4>
 <p>Membedakan tiga aksioma relasi urutan. • Menemukan pasangan atau tiga unsur yang menggagalkan aksioma. • Menetapkan himpunan pembawa relasi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Himpunan terurut parsial (poset) adalah pasangan (P,≤) dengan relasi ≤ yang refleksif, antisimetris, dan transitif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Periksa refleksivitas dengan menguji apakah setiap unsur berelasi dengan dirinya sendiri. 2. Periksa antisimetri dengan mencari a dan b berbeda yang memenuhi a≤b serta b≤a. Untuk bilangan bulat positif dengan relasi pembagian, a∣b dan b∣a mengakibatkan a=b. 3.</p>
+<p>1. Periksa refleksivitas dengan menguji apakah setiap unsur berelasi dengan dirinya sendiri. 2. Periksa antisimetri dengan mencari a dan b berbeda yang memenuhi a≤b serta b≤a. Untuk bilangan bulat positif dengan relasi pembagian, a∣b dan b∣a mengakibatkan a=b. 3. Periksa transitivitas: untuk setiap pasangan a≤b dan b≤c, pastikan a≤c juga berlaku (pada relasi pembagian, a∣b dan b∣c menjamin a∣c).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada P={1,2,3,6} dengan relasi a≤b jika a membagi b, berlaku 2≤6 dan 3≤6. Setiap a membagi dirinya sendiri; jika bilangan positif a membagi b dan b membagi a, maka a=b; dan jika a membagi b serta b membagi c, maka a membagi c. Jadi relasi tersebut merupakan urutan parsial. Sebaliknya, pada bilangan bulat tak nol, 1∣−1 dan −1∣1, tetapi 1≠−1, sehingga antisimetri gagal. Latihan: Apakah relasi membagi pada {1,2,4,8} merupakan urutan parsial? Kunci: Ya, karena relasi itu refleksif, antisimetris, dan transitif pada himpunan tersebut.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup relasi pembagian pada bilangan bulat positif dan contoh kegagalan antisimetri pada bilangan bulat tak nol.</p>
+<p>Membahas relasi pembagian pada bilangan bulat positif dan contoh kegagalan antisimetri pada bilangan bulat tak nol.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-01B, B33-01C, B33-01D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-01B, B33-01C, B33-01D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>B. Unsur sebanding dan rantai</h3></summary>
 <p><strong>Catatan:</strong> Ketidaksebandingan satu pasangan cukup untuk menunjukkan bahwa seluruh poset bukan urutan total, tetapi tidak cukup untuk menyatakan bahwa semua himpunan bagiannya bukan rantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menguji apakah dua unsur saling sebanding, menentukan apakah suatu himpunan bagian merupakan rantai, dan membedakan urutan parsial dari urutan total.</p>
+<p>Dapat menguji apakah dua unsur saling sebanding, menentukan apakah suatu himpunan bagian merupakan rantai, dan membedakan urutan parsial dari urutan total.</p>
 <h4>Poin bahasan</h4>
 <p>Menguji apakah x≤y atau y≤x. • Menentukan apakah setiap pasangan dalam suatu himpunan bagian sebanding. • Membedakan urutan parsial dan urutan total.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Dalam poset (P,≤), dua unsur x dan y sebanding jika x≤y atau y≤x. Rantai adalah himpunan bagian yang setiap dua anggotanya sebanding.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Untuk dua unsur a dan b, uji apakah a membagi b atau b membagi a. Jika keduanya tidak berlaku, a dan b tidak sebanding. 2. Untuk menguji suatu himpunan bagian sebagai rantai, lakukan pemeriksaan tersebut terhadap setiap pasangan anggotanya. 3.</p>
+<p>1. Untuk dua unsur a dan b, uji apakah a membagi b atau b membagi a. Jika keduanya tidak berlaku, a dan b tidak sebanding. 2. Untuk menguji suatu himpunan bagian sebagai rantai, lakukan pemeriksaan tersebut terhadap setiap pasangan anggotanya. 3. Untuk membedakan urutan parsial dari urutan total, cari minimal satu pasangan tak sebanding (misalnya 2 dan 3 pada D₁₂); keberadaannya membuktikan poset bukan urutan total.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada himpunan pembagi 12 dengan urutan membagi, 2 dan 3 tidak sebanding karena 2 tidak membagi 3 dan 3 tidak membagi 2. Himpunan {1,2,4,12} merupakan rantai karena setiap dua anggotanya sebanding. Rantai maksimal pada poset tersebut antara lain {1,2,4,12} dan {1,3,6,12}. Latihan: Apakah {1,2,6} merupakan rantai? Kunci: Ya, karena 1∣2 dan 2∣6, sehingga setiap pasangan anggotanya sebanding.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menggunakan himpunan pembagi positif 12 dengan relasi pembagian.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-01A. Hasilnya dipakai pada B33-01C, B33-01D, B33-01E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-01A. Dipakai pada B33-01C, B33-01D, B33-01E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>C. Unsur minimal bukan terkecil</h3></summary>
 <p><strong>Catatan:</strong> Ketiadaan unsur yang lebih kecil secara ketat hanya membuktikan bahwa suatu unsur minimal; hal itu tidak membuktikan bahwa unsur tersebut berada di bawah semua anggota poset.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan unsur minimal dari unsur terkecil dan memberikan contoh poset yang memiliki dua unsur minimal.</p>
+<p>Dapat membedakan unsur minimal dari unsur terkecil dan memberikan contoh poset yang memiliki dua unsur minimal.</p>
 <h4>Poin bahasan</h4>
 <p>Membedakan unsur yang tidak memiliki unsur lebih kecil secara ketat dari unsur yang berada di bawah semua unsur. • Menentukan beberapa unsur minimal dalam satu poset. • Menjelaskan bahwa unsur terkecil, jika ada, bersifat tunggal.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Dalam poset (P,≤), unsur x disebut minimal jika tidak ada y∈P dengan y&lt;x. Unsur x disebut terkecil jika x≤y untuk setiap y∈P. Setiap unsur terkecil adalah minimal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Untuk menguji apakah x minimal, periksa apakah ada unsur y∈P yang memenuhi y&lt;x. Jika tidak ada, x minimal. 2. Untuk menguji apakah x terkecil, periksa apakah x≤y berlaku untuk setiap y∈P. 3.</p>
+<p>1. Untuk menguji apakah x minimal, periksa apakah ada unsur y∈P yang memenuhi y&lt;x. Jika tidak ada, x minimal. 2. Untuk menguji apakah x terkecil, periksa apakah x≤y berlaku untuk setiap y∈P. 3. Jika x dan y sama-sama unsur terkecil, maka x≤y dan y≤x; menurut antisimetri, x=y, sehingga unsur terkecil bersifat tunggal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Ambil P={a,b,c} dengan a&lt;c dan b&lt;c, sedangkan a dan b tidak sebanding. Tidak ada unsur di bawah a atau b, sehingga keduanya minimal. Tidak ada unsur yang berada di bawah semua anggota P, jadi P tidak memiliki unsur terkecil, walaupun c merupakan unsur terbesar. Latihan: Tambahkan unsur d dengan d&lt;a dan d&lt;b, serta pertahankan relasi transitif. Kunci: d menjadi unsur terkecil karena d berada di bawah a, b, dan c. d juga menjadi satu-satunya unsur minimal.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada definisi unsur minimal dan unsur terkecil dalam poset, dengan contoh berhingga yang hubungan urutannya dinyatakan secara eksplisit.</p>
+<p>Membahas definisi unsur minimal dan unsur terkecil dalam poset, dengan contoh berhingga yang hubungan urutannya dinyatakan secara eksplisit.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-01A, B33-01B. Hasilnya dipakai pada B33-01D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-01A, B33-01B. Dipakai pada B33-01D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>D. Relasi penutup dan diagram Hasse</h3></summary>
 <p><strong>Catatan:</strong> Penempatan unsur pada diagram harus mencerminkan arah urutan, bukan jarak numerik antarunsur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan relasi penutup dalam poset berhingga, menggambarkannya dengan diagram Hasse, dan memperoleh kembali relasi urutan melalui lintasan.</p>
+<p>Dapat menentukan relasi penutup dalam poset berhingga, menggambarkannya dengan diagram Hasse, dan memperoleh kembali relasi urutan melalui lintasan.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan pasangan unsur tanpa perantara. • Menggambarkan relasi penutup tanpa loop atau busur transitif. • Memulihkan relasi ketat melalui lintasan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -75,16 +75,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada himpunan pembagi 12 dengan urutan membagi, relasi penutupnya adalah 1≺2, 1≺3, 2≺4, 2≺6, 3≺6, 4≺12, dan 6≺12. Relasi 1&lt;4 bukan relasi penutup karena 2 berada di antaranya, dengan 1&lt;2&lt;4. Latihan: Apakah 2≺6? Kunci: Ya, karena tidak ada pembagi 12 yang berada ketat di antara 2 dan 6 menurut urutan membagi.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup relasi penutup pada poset berhingga dan pembacaan diagram Hasse, dengan contoh pada pembagi positif 12.</p>
+<p>Membahas relasi penutup pada poset berhingga dan pembacaan diagram Hasse, dengan contoh pada pembagi positif 12.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-01A, B33-01B, B33-01C. Hasilnya dipakai pada B33-16B. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-01A, B33-01B, B33-01C. Dipakai pada B33-16B. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>E. Isomorfisme urutan</h3></summary>
 <p><strong>Catatan:</strong> Kebijektifan hanya menjamin bahwa setiap unsur pada poset tujuan memiliki tepat satu prapeta.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa apakah suatu bijeksi mempertahankan dan mencerminkan urutan serta menentukan apakah bijeksi monoton merupakan isomorfisme urutan.</p>
+<p>Dapat memeriksa apakah suatu bijeksi mempertahankan dan mencerminkan urutan serta menentukan apakah bijeksi monoton merupakan isomorfisme urutan.</p>
 <h4>Poin bahasan</h4>
 <p>Memeriksa kebijektifan dan pelestarian urutan. • Memeriksa apakah pemetaan invers monoton. • Membedakan bijeksi monoton dari isomorfisme urutan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -96,7 +96,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menguji pemetaan antara poset melalui kebijektifan dan pelestarian urutan, dengan contoh poset beranggota dua.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-01A, B33-01B. Hasilnya dipakai pada B33-04D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-01A, B33-01B. Dipakai pada B33-04D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 </details>
 <details>
@@ -107,7 +107,7 @@
 <p><strong>Catatan:</strong> Suatu unsur hanya termasuk Ub(S) jika memenuhi syarat terhadap setiap anggota S, bukan hanya sebagian anggotanya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa setiap kandidat batas atas bagi beberapa unsur dan mencatat seluruh himpunan batas atasnya.</p>
+<p>Dapat memeriksa setiap kandidat batas atas bagi beberapa unsur dan mencatat seluruh himpunan batas atasnya.</p>
 <h4>Poin bahasan</h4>
 <p>Menguji semua kandidat terhadap setiap unsur yang diberikan. • Mencatat seluruh batas atas yang ditemukan. • Membedakan batas atas dari unsur dalam himpunan yang diuji.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -119,14 +119,14 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menggunakan definisi batas atas pada poset dan menghitungnya secara khusus pada himpunan pembagi positif 12 dengan urutan membagi.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-02B, B33-02C, B33-02D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-02B, B33-02C, B33-02D. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>B. Ketunggalan batas atas terkecil</h3></summary>
 <p><strong>Catatan:</strong> Argumen antisimetri baru dapat digunakan setelah kedua calon terbukti memenuhi definisi batas atas terkecil.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa batas atas terkecil suatu himpunan, jika ada, bersifat tunggal tanpa menganggap keberadaannya.</p>
+<p>Dapat membuktikan bahwa batas atas terkecil suatu himpunan, jika ada, bersifat tunggal tanpa menganggap keberadaannya.</p>
 <h4>Poin bahasan</h4>
 <p>Menurunkan u≤v jika u dan v sama-sama batas atas terkecil. • Menerapkan antisimetri untuk memperoleh u=v. • Memisahkan pembuktian ketunggalan dari pembuktian keberadaan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -138,14 +138,14 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membuktikan ketunggalan batas atas terkecil dalam poset dan menerapkannya pada himpunan pembagi positif 12 dengan urutan membagi.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-02A. Hasilnya dipakai pada B33-02C, B33-02D, B33-02E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-02A. Dipakai pada B33-02C, B33-02D, B33-02E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>C. Batas bawah terbesar</h3></summary>
 <p><strong>Catatan:</strong> Untuk menjadi batas bawah, suatu kandidat harus berada di bawah setiap unsur dalam himpunan yang diuji.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan batas bawah suatu himpunan dengan membalik ketaksamaan dan memilih batas bawah terbesar jika ada.</p>
+<p>Dapat menentukan batas bawah suatu himpunan dengan membalik ketaksamaan dan memilih batas bawah terbesar jika ada.</p>
 <h4>Poin bahasan</h4>
 <p>Menguji syarat batas bawah untuk setiap unsur yang diberikan. • Menentukan unsur terbesar di antara semua batas bawah. • Menerapkan ketunggalan batas bawah terbesar secara dual.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -157,14 +157,14 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menggunakan definisi batas bawah dan infimum pada poset, dengan perhitungan khusus pada pembagi positif 12 berurutan menurut pembagian.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-02A, B33-02B. Hasilnya dipakai pada B33-02D, B33-02E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-02A, B33-02B. Dipakai pada B33-02D, B33-02E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>D. Batas himpunan bagian kosong</h3></summary>
 <p><strong>Catatan:</strong> Saat menerapkan hasil ini, pastikan himpunan kosong dipandang sebagai bagian dari poset P yang sedang dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bahwa setiap unsur dalam poset merupakan batas atas dan batas bawah bagi himpunan kosong, serta bahwa supremum himpunan kosong adalah unsur terkecil dan infimumnya adalah unsur terbesar jika unsur-unsur tersebut ada.</p>
+<p>Dapat menjelaskan bahwa setiap unsur dalam poset merupakan batas atas dan batas bawah bagi himpunan kosong, serta bahwa supremum himpunan kosong adalah unsur terkecil dan infimumnya adalah unsur terbesar jika unsur-unsur tersebut ada.</p>
 <h4>Poin bahasan</h4>
 <p>Kondisi universal yang melibatkan semua unsur himpunan kosong berlaku secara vakum. • Supremum ∅ adalah unsur terkecil dalam P, jika unsur terkecil itu ada. • Infimum ∅ adalah unsur terbesar dalam P, jika unsur terbesar itu ada.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -174,16 +174,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai P={0&lt;1}, setiap unsur memenuhi pernyataan “untuk semua s∈∅, s≤u” dan “untuk semua s∈∅, u≤s” secara vakum. Jadi Ub(∅)=Lb(∅)=P, sup∅=0 (unsur terkecil), dan inf∅=1 (unsur terbesar). Latihan: Pada antirantai {a,b}, apakah sup∅ ada? Kunci: Tidak, karena tidak ada unsur terkecil.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup kondisi batas atas dan batas bawah bagi himpunan kosong, serta hubungan sup∅ dengan unsur terkecil dan inf∅ dengan unsur terbesar.</p>
+<p>Membahas kondisi batas atas dan batas bawah bagi himpunan kosong, serta hubungan sup∅ dengan unsur terkecil dan inf∅ dengan unsur terbesar.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-02A, B33-02B, B33-02C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-02A, B33-02B, B33-02C. Dipakai pada B33-02E. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 <details>
 <summary><h3>E. Poset tanpa gabung</h3></summary>
 <p><strong>Catatan:</strong> Ketika memakai pasangan sebagai sertifikat, periksa seluruh batas atasnya dan pastikan tidak ada satu pun yang lebih kecil daripada atau sama dengan semua batas atas lainnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan bahwa suatu poset tidak memiliki gabung dengan memilih dua unsur yang batas-batas atasnya tidak memiliki unsur terkecil, lalu menggunakan pasangan itu sebagai sertifikat.</p>
+<p>Dapat menunjukkan bahwa suatu poset tidak memiliki gabung dengan memilih dua unsur yang batas-batas atasnya tidak memiliki unsur terkecil, lalu menggunakan pasangan itu sebagai sertifikat.</p>
 <h4>Poin bahasan</h4>
 <p>Memilih unsur a dan b dengan batas-batas atas yang tidak sebanding. • Menunjukkan bahwa batas atas pasangan tersebut tidak memiliki batas atas terkecil. • Menggunakan pasangan itu sebagai sertifikat bahwa poset bukan kisi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -193,9 +193,9 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Ambil P={a,b,c,d} dengan a&lt;c, a&lt;d, b&lt;c, dan b&lt;d; tidak ada relasi lain di antara unsur berbeda. Batas atas {a,b} ialah {c,d}. Karena c dan d tidak sebanding, tidak ada batas atas terkecil; gabung a dan b tidak ada. Satu pasangan ini menjadi sertifikat bahwa P bukan kisi. Latihan: Tambahkan relasi c&lt;d. Kunci: gabung(a,b)=c.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada cara menunjukkan ketiadaan gabung melalui satu pasangan yang batas-batas atasnya tidak memiliki unsur terkecil.</p>
+<p>Membahas cara menunjukkan ketiadaan gabung melalui satu pasangan yang batas-batas atasnya tidak memiliki unsur terkecil.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-02A, B33-02B, B33-02C. Hasilnya dipakai pada B33-03A. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
+<p>Lanjutan B33-02A, B33-02B, B33-02C. Dipakai pada B33-03A. Sumber: Davey &amp; Priestley (2002) Bab 1.</p>
 </details>
 </details>
 <details>
@@ -206,7 +206,7 @@
 <p><strong>Catatan:</strong> Saat menguji poset berhingga, jangan hanya memeriksa beberapa pasangan: syarat menjadi kisi berlaku bagi setiap pasangan unsur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menguji apakah poset berhingga merupakan kisi dengan memeriksa temu dan gabung setiap pasangan, serta membedakan kisi Boolean B₂ yang memiliki empat unsur dari kisi berlian M₃ yang memiliki lima unsur.</p>
+<p>Dapat menguji apakah poset berhingga merupakan kisi dengan memeriksa temu dan gabung setiap pasangan, serta membedakan kisi Boolean B₂ yang memiliki empat unsur dari kisi berlian M₃ yang memiliki lima unsur.</p>
 <h4>Poin bahasan</h4>
 <p>Memeriksa keberadaan temu dan gabung untuk setiap pasangan unsur. • Mengenali B₂=P({p,q}) sebagai kisi Boolean dengan empat unsur. • Membedakan B₂ dari M₃, yaitu kisi berlian dengan lima unsur.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -216,16 +216,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Kisi Boolean B₂=P({p,q}) memiliki tepat empat unsur, yaitu ∅, {p}, {q}, dan {p,q}; operasi temunya adalah irisan dan operasi gabungnya adalah gabungan. Untuk {p} dan {q}, temunya ∅ dan gabungnya {p,q}. Jangan menyebut B₂ sebagai M₃: M₃ adalah kisi berlian dengan lima unsur. Latihan: Berapa banyak unsur pada B₂ dan M₃? Kunci: B₂ memiliki empat unsur, sedangkan M₃ memiliki lima unsur.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pengujian keberadaan temu dan gabung bagi setiap pasangan pada poset berhingga, pengenalan B₂=P({p,q}) sebagai kisi dengan empat unsur, serta pembedaan B₂ dari M₃ yang memiliki lima unsur.</p>
+<p>Membahas pengujian keberadaan temu dan gabung bagi setiap pasangan pada poset berhingga, pengenalan B₂=P({p,q}) sebagai kisi dengan empat unsur, serta pembedaan B₂ dari M₃ yang memiliki lima unsur.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-02E. Hasilnya dipakai pada B33-03B, B33-03C, B33-03D. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-02E. Dipakai pada B33-03B, B33-03C, B33-03D. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Kisi berbentuk rantai</h3></summary>
 <p><strong>Catatan:</strong> Periksa bahwa pasangan yang digunakan memang berada dalam rantai, sebab pembuktian bahwa nilai minimum dan maksimum menjadi temu dan gabung bergantung pada keterbandingan setiap dua unsur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan temu dan gabung setiap pasangan pada rantai menggunakan nilai minimum dan maksimum, lalu membuktikan bahwa rantai tersebut merupakan kisi.</p>
+<p>Dapat menentukan temu dan gabung setiap pasangan pada rantai menggunakan nilai minimum dan maksimum, lalu membuktikan bahwa rantai tersebut merupakan kisi.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan temu dan gabung dengan nilai minimum dan maksimum. • Membuktikan bahwa hasil tersebut memenuhi syarat batas bawah terbesar dan batas atas terkecil. • Menyimpulkan bahwa setiap rantai merupakan kisi untuk setiap pasangan yang diperiksa, termasuk C=ℤ.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -235,16 +235,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai C₃={0&lt;a&lt;1}, temu dua unsur adalah nilai yang lebih kecil dan gabungnya nilai yang lebih besar. Maka a∧1=a dan a∨1=1; untuk 0 dan a diperoleh 0∧a=0 serta 0∨a=a. Setiap pasangan memiliki kedua batas tersebut, sehingga C₃ adalah kisi. Contoh lain: ℤ dengan urutan biasa merupakan kisi karena setiap pasangan memiliki nilai minimum dan maksimum, meskipun ℤ tidak memiliki unsur terkecil maupun unsur terbesar. Latihan: Hitung 0∨1 dan a∧a. Kunci: 1 dan a.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada rantai dengan urutan yang membuat setiap pasangan unsur dapat dibandingkan.</p>
+<p>Membahas rantai dengan urutan yang membuat setiap pasangan unsur dapat dibandingkan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03A. Hasilnya dipakai pada B33-03C. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-03A. Dipakai pada B33-03C. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Kisi pembagi bilangan bulat positif</h3></summary>
 <p><strong>Catatan:</strong> Pada urutan membagi, arah perbandingan ditentukan oleh keterbagian, bukan oleh urutan biasa bilangan bulat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan FPB sebagai pembagi bersama terbesar dan KPK sebagai kelipatan bersama terkecil, serta memeriksa ketertutupan himpunan pembagi-pembagi N terhadap kedua operasi tersebut.</p>
+<p>Dapat menggunakan FPB sebagai pembagi bersama terbesar dan KPK sebagai kelipatan bersama terkecil, serta memeriksa ketertutupan himpunan pembagi-pembagi N terhadap kedua operasi tersebut.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan FPB sebagai pembagi bersama terbesar dan KPK sebagai kelipatan bersama terkecil. • Membatasi pembahasan pada himpunan pembagi-pembagi N dengan urutan membagi. • Memastikan hasil FPB dan KPK tetap berada dalam himpunan pembagi yang diperiksa.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -254,16 +254,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada D₁₂={1,2,3,4,6,12} dengan urutan membagi, temu adalah FPB dan gabung adalah KPK. Untuk 4 dan 6, FPB(4,6)=2 dan KPK(4,6)=12; keduanya berada di D₁₂. Latihan: Hitung 2∧3 dan 2∨3 pada D₁₂. Kunci: 1 dan 6.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada kisi pembagi D_N dengan urutan membagi, penggunaan FPB dan KPK sebagai temu dan gabung, serta pemeriksaan bahwa hasil operasinya tetap menjadi pembagi N.</p>
+<p>Membahas kisi pembagi D_N dengan urutan membagi, penggunaan FPB dan KPK sebagai temu dan gabung, serta pemeriksaan bahwa hasil operasinya tetap menjadi pembagi N.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03A, B33-03B. Hasilnya dipakai pada B33-22A. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-03A, B33-03B. Dipakai pada B33-22A. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Kisi subruang vektor</h3></summary>
 <p><strong>Catatan:</strong> Selalu nyatakan ruang vektor ambien V karena pengertian subruang dan batas yang dibahas bergantung pada ruang tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan temu subruang sebagai irisan dan gabung subruang sebagai jumlah subruang, serta menjelaskan mengapa gabungan biasa umumnya bukan subruang.</p>
+<p>Dapat menentukan temu subruang sebagai irisan dan gabung subruang sebagai jumlah subruang, serta menjelaskan mengapa gabungan biasa umumnya bukan subruang.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan irisan sebagai batas bawah terbesar bagi subruang. • Menentukan jumlah subruang sebagai batas atas terkecil dan menyebutkan ruang vektor ambiennya. • Membedakan rentang gabungan subruang dari gabungan himpunan biasa.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -275,14 +275,14 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berlaku untuk subruang U dan W dalam ruang vektor ambien V.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03A. Hasilnya dipakai pada B33-13C. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-03A. Dipakai pada B33-13C. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Himpunan kuasa sebagai contoh urutan</h3></summary>
 <p><strong>Catatan:</strong> Untuk memastikan bahwa irisan dan gabungan benar-benar merupakan temu dan gabung, gunakan urutan inklusi dan periksa sifat batasnya, bukan hanya operasi pada unsur-unsurnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan urutan inklusi pada himpunan kuasa untuk menentukan temu sebagai irisan dan gabung sebagai gabungan.</p>
+<p>Dapat menggunakan urutan inklusi pada himpunan kuasa untuk menentukan temu sebagai irisan dan gabung sebagai gabungan.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan inklusi sebagai urutan pada himpunan kuasa. • Menentukan temu melalui irisan dan gabung melalui gabungan. • Merujuk struktur Boolean pada Buku 32 tanpa membuktikan ulang sifat komplemen.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -292,9 +292,9 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2}), urutan inklusi memberi {1}∧{2}=∅ dan {1}∨{2}={1,2}. Untuk pasangan {1} dan {1,2}, temunya {1} dan gabungnya {1,2}. Operasi ini adalah irisan dan gabungan himpunan. Latihan: Tentukan temu {2} dan {1,2}. Kunci: {2}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup urutan inklusi pada P(X), penentuan temu melalui irisan, dan penentuan gabung melalui gabungan.</p>
+<p>Membahas urutan inklusi pada P(X), penentuan temu melalui irisan, dan penentuan gabung melalui gabungan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03A. Hasilnya dipakai pada B33-18B. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-03A. Dipakai pada B33-18B. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -305,26 +305,26 @@
 <p><strong>Catatan:</strong> Keunikan batas hanya dapat digunakan setelah keberadaan batas bawah terbesar atau batas atas terkecil dipastikan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan hukum komutatif dan idempoten untuk temu dan gabung dengan menggunakan keunikan batas bawah terbesar dan batas atas terkecil.</p>
+<p>Dapat membuktikan hukum komutatif dan idempoten untuk temu dan gabung dengan menggunakan keunikan batas bawah terbesar dan batas atas terkecil.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan keunikan batas untuk membuktikan komutativitas pada pasangan yang urutan masukannya ditukar. • Menggunakan pasangan berunsur sama untuk membuktikan hukum idempoten. • Membuktikan kedua hukum dari sifat batas, bukan dari analogi aritmetika.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Dalam kisi, operasi temu ∧ dan gabung ∨ bersifat komutatif, asosiatif, dan idempoten, serta memenuhi hukum absorpsi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Menukar a dan b tidak mengubah himpunan batas bawah ataupun batas atas pasangan tersebut. Karena batas bawah terbesar dan batas atas terkecil masing-masing unik, diperoleh a∧b=b∧a dan a∨b=b∨a.</p>
+<p>1) Menukar a dan b tidak mengubah himpunan batas bawah ataupun batas atas pasangan tersebut. Karena batas bawah terbesar dan batas atas terkecil masing-masing unik, diperoleh a∧b=b∧a dan a∨b=b∨a. 2) Untuk hukum idempoten, a adalah batas bawah dan batas atas dari {a}; setiap batas bawah x memenuhi x≤a dan setiap batas atas y memenuhi a≤y, sehingga a∧a=a dan a∨a=a.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada D₁₂, operasi gabung komutatif dan idempoten: 2∨3=KPK(2,3)=6=3∨2, serta 4∨4=4. Operasi temu juga idempoten: 6∧6=6. Latihan: Hitung 3∧2 dan 3∧3. Kunci: 1 dan 3.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membuktikan komutativitas dan hukum idempoten untuk temu dan gabung menggunakan keunikan batas bawah terbesar dan batas atas terkecil.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-04B, B33-04C, B33-04D. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-04B, B33-04C, B33-04D. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Sifat asosiatif temu dan gabung</h3></summary>
 <p><strong>Catatan:</strong> Untuk menggunakan argumen keunikan, pastikan kedua ekspresi benar-benar merupakan batas atas terkecil bagi tripel yang sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa kedua pengelompokan operasi gabung memiliki batas atas terkecil yang sama untuk suatu tripel dan, berdasarkan keunikan batas tersebut, kedua hasilnya sama.</p>
+<p>Dapat membuktikan bahwa kedua pengelompokan operasi gabung memiliki batas atas terkecil yang sama untuk suatu tripel dan, berdasarkan keunikan batas tersebut, kedua hasilnya sama.</p>
 <h4>Poin bahasan</h4>
 <p>Kedua pengelompokan operasi gabung memiliki batas atas terkecil yang sama untuk suatu tripel. • Keunikan batas atas terkecil menjamin kesamaan kedua hasil pengelompokan. • Pernyataan dual berlaku untuk operasi temu.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -334,16 +334,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃={0&lt;a&lt;1}, hitung (0∨a)∨1=a∨1=1 dan 0∨(a∨1)=0∨1=1. Kedua pengelompokan mempunyai batas atas terkecil yang sama, yaitu 1. Secara umum, kedua ekspresi merupakan batas atas terkecil dari {x,y,z}, sehingga sama berdasarkan keunikan. Latihan: hitung (1∧a)∧0 dan 1∧(a∧0). Kunci: keduanya 0.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada kesamaan batas atas terkecil bagi tiga unsur dalam kedua pengelompokan operasi gabung, penggunaan keunikan batas tersebut, dan pernyataan dual untuk operasi temu.</p>
+<p>Membahas kesamaan batas atas terkecil bagi tiga unsur dalam kedua pengelompokan operasi gabung, penggunaan keunikan batas tersebut, dan pernyataan dual untuk operasi temu.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-04A. Hasilnya dipakai pada B33-04C, B33-04D, B33-04E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-04A. Dipakai pada B33-04C, B33-04D, B33-04E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Hukum penyerapan dari pertidaksamaan</h3></summary>
 <p><strong>Catatan:</strong> Contoh pada kisi pembagi 12 menggunakan FPB sebagai temu dan KPK sebagai gabung; karena itu, perhitungan tersebut bergantung pada urutan pembagian dan himpunan pembagi yang dimaksud.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan hubungan a∧b≤a dan prinsip dualnya untuk membuktikan hukum penyerapan melalui operasi gabung dan temu.</p>
+<p>Dapat menggunakan hubungan a∧b≤a dan prinsip dualnya untuk membuktikan hukum penyerapan melalui operasi gabung dan temu.</p>
 <h4>Poin bahasan</h4>
 <p>Operasi temu memenuhi a∧b≤a. • Menggabungkan a dengan a∧b menghasilkan a. • Pernyataan dual berlaku untuk operasi temu dan gabung.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -353,16 +353,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada kisi pembagi 12, 2∧3=FPB(2,3)=1. Maka 2∨(2∧3)=KPK(2,1)=2, sesuai hukum penyerapan. Secara dual, 2∧(2∨3)=FPB(2,6)=2. Latihan: hitung 4∨(4∧6) dan 4∧(4∨6). Kunci: keduanya 4.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup hubungan a∧b≤a, hukum a∨(a∧b)=a, serta bentuk dual a∧(a∨b)=a.</p>
+<p>Membahas hubungan a∧b≤a, hukum a∨(a∧b)=a, serta bentuk dual a∧(a∨b)=a.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-04A, B33-04B. Hasilnya dipakai pada B33-04D, B33-04E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-04A, B33-04B. Dipakai pada B33-04D, B33-04E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Menurunkan urutan dari hukum aljabar</h3></summary>
 <p><strong>Catatan:</strong> Relasi a≤b jika dan hanya jika a∧b=a baru dapat diperlakukan sebagai urutan setelah sifat refleksif, antisimetris, dan transitif dibuktikan dari hukum operasi yang berlaku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan refleksivitas, antisimetris, dan transitivitas relasi a∧b=a, menggunakan hukum penyerapan untuk memperoleh kriteria melalui operasi gabung, serta memulihkan operasi batas dari relasi tersebut.</p>
+<p>Dapat membuktikan refleksivitas, antisimetris, dan transitivitas relasi a∧b=a, menggunakan hukum penyerapan untuk memperoleh kriteria melalui operasi gabung, serta memulihkan operasi batas dari relasi tersebut.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan refleksivitas, antisimetris, dan transitivitas relasi a∧b=a. • Menggunakan hukum penyerapan untuk memperoleh kriteria relasi melalui operasi gabung. • Memulihkan batas bawah dan batas atas dari operasi yang digunakan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -374,14 +374,14 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan meliputi pembuktian tiga sifat relasi yang didefinisikan oleh a∧b=a, kriteria dual melalui gabung yang diperoleh dengan hukum penyerapan, dan pemulihan batas bawah dari operasi temu.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-01E, B33-04A, B33-04B. Hasilnya dipakai pada B33-04E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-01E, B33-04A, B33-04B. Dipakai pada B33-04E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Kemonotonan operasi kisi</h3></summary>
 <p><strong>Catatan:</strong> Dalam contoh pada D₁₂, kesamaan 2∧4=6∧4 terjadi karena kedua hasilnya 2, sedangkan untuk operasi gabung diperoleh ketaksamaan ketat 4&lt;12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan monotonisitas operasi temu dan gabung pada kisi dari pelestarian operasi oleh suatu peta antar-kisi.</p>
+<p>Mampu membedakan monotonisitas operasi temu dan gabung pada kisi dari pelestarian operasi oleh suatu peta antar-kisi.</p>
 <h4>Poin bahasan</h4>
 <p>Jika a≤b, maka a∧c≤b∧c dan a∨c≤b∨c. • Pembuktian monotonisitas menggunakan sifat batas. • Ketaksamaan hasil tidak harus berupa kesamaan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -391,9 +391,9 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada D₁₂, 2≤6. Dengan c=4, diperoleh 2∧4=2 dan 6∧4=2, sehingga 2∧4≤6∧4; juga 2∨4=4≤12=6∨4. Ini mengilustrasikan monotonisitas peta x↦x∧c dan x↦x∨c. Latihan: gunakan 3≤12 dan c=4. Kunci: 3∧4=1≤4=12∧4, serta 3∨4=12=12∨4.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada monotonisitas operasi temu dan gabung dalam kisi, pembuktian berdasarkan sifat batas, serta pembedaan antara ketaksamaan dan kesamaan.</p>
+<p>Membahas monotonisitas operasi temu dan gabung dalam kisi, pembuktian berdasarkan sifat batas, serta pembedaan antara ketaksamaan dan kesamaan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-04A, B33-04B, B33-04C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-04A, B33-04B, B33-04C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -404,7 +404,7 @@
 <p><strong>Catatan:</strong> Pada poset dual, istilah minimal dan maksimal tidak selalu sama dengan terkecil dan terbesar: unsur minimal tidak harus berada di bawah semua unsur, dan unsur maksimal tidak harus berada di atas semua unsur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membentuk poset dual dan menentukan perubahan peran unsur minimal, maksimal, terkecil, dan terbesar.</p>
+<p>Mampu membentuk poset dual dan menentukan perubahan peran unsur minimal, maksimal, terkecil, dan terbesar.</p>
 <h4>Poin bahasan</h4>
 <p>Memeriksa bahwa pembalikan urutan tetap memenuhi aksioma poset. • Membalik arah relasi pada diagram poset. • Memahami bahwa unsur maksimal pada poset asal menjadi unsur minimal pada poset dual.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -414,35 +414,35 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada poset pembagi 18 dengan urutan pembagian, unsur terbesar pada poset asal ialah 18, sehingga menjadi unsur terkecil pada urutan dual. Unsur terkecil asal, yaitu 1, menjadi unsur terbesar pada dual. Latihan: tentukan unsur minimal poset dual pembagi 18. Kunci: hanya 18, karena 18 adalah unsur terbesar pada poset asal.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pembalikan relasi dan pemeriksaan aksioma poset, pembalikan arah pada diagram, serta perubahan peran unsur maksimal, minimal, terkecil, dan terbesar.</p>
+<p>Membahas pembalikan relasi dan pemeriksaan aksioma poset, pembalikan arah pada diagram, serta perubahan peran unsur maksimal, minimal, terkecil, dan terbesar.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-05B, B33-05C, B33-05D. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-05B, B33-05C, B33-05D. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Kisi dual</h3></summary>
 <p><strong>Catatan:</strong> Pada contoh D₁₈, lambang ∧ᵈ menyatakan temu dalam kisi dual, sehingga nilainya adalah KPK pada kisi asal; sebaliknya, ∨ᵈ bernilai FPB pada kisi asal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan operasi pada kisi dual dengan mempertukarkan batas atas dan batas bawah.</p>
+<p>Mampu menurunkan operasi pada kisi dual dengan mempertukarkan batas atas dan batas bawah.</p>
 <h4>Poin bahasan</h4>
 <p>Menunjukkan bahwa batas pada urutan dual menghasilkan operasi yang tertukar. • Menurunkan hukum dual dengan menukar operasi temu dan gabung. • Mempertahankan himpunan pembawa saat membentuk kisi dual.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kisi dual L^op memiliki himpunan pembawa yang sama dengan L dan urutan yang dibalik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Perhatikan bahwa batas bawah bersama dalam urutan dual adalah batas atas bersama dalam urutan asal. 2) Simpulkan bahwa meet_op=join_L dan join_op=meet_L. 3) Pada himpunan pembagi 12, pemetaan d↦12/d membalik relasi habis-bagi dan menjadi anti-isomorfisme.</p>
+<p>1) Perhatikan bahwa batas bawah bersama dalam urutan dual adalah batas atas bersama dalam urutan asal. 2) Simpulkan bahwa ∧_op=∨_L dan ∨_op=∧_L. 3) Pada himpunan pembagi 12, pemetaan d↦12/d membalik relasi habis-bagi dan menjadi anti-isomorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada D₁₈, temu asal 6 dan 9 adalah FPB=3, sedangkan gabung asal adalah KPK=18. Pada kisi dual, temu menjadi gabung asal dan gabung menjadi temu asal; jadi 6∧ᵈ9=18 dan 6∨ᵈ9=3. Latihan: hitung 2∧ᵈ6 dan 2∨ᵈ6. Kunci: 6 dan 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan meliputi pertukaran batas atas dan batas bawah, penurunan operasi dan hukum dual, serta kekekalan himpunan pembawa.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-05A. Hasilnya dipakai pada B33-05C, B33-05D, B33-05E. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
+<p>Lanjutan B33-05A. Dipakai pada B33-05C, B33-05D, B33-05E. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Bukti dual yang sah</h3></summary>
 <p><strong>Catatan:</strong> Saat menyusun pernyataan dual, kuantor seperti “untuk setiap” atau “terdapat” dan domain tempat variabel diambil harus tetap dipertahankan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menerapkan prinsip dualitas pada seluruh rangkaian argumen dengan mempertahankan kuantor, domain, dan hipotesisnya.</p>
+<p>Mampu menerapkan prinsip dualitas pada seluruh rangkaian argumen dengan mempertahankan kuantor, domain, dan hipotesisnya.</p>
 <h4>Poin bahasan</h4>
 <p>Menukar ketaksamaan, operasi temu dan gabung, serta batas atas dan batas bawah secara konsisten. • Mempertahankan kuantor dan domain dalam pernyataan dual. • Menghasilkan dan membuktikan teorema dual melalui kisi dual.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -452,16 +452,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada D₁₂, temu dual adalah KPK. Maka (2∧ᵈ3)∧ᵈ4=KPK(KPK(2,3),4)=KPK(6,4)=12, sedangkan 2∧ᵈ(3∧ᵈ4)=KPK(2,KPK(3,4))=KPK(2,12)=12. Latihan: verifikasi komutativitas temu dual untuk 2 dan 6. Kunci: kedua urutan memberi KPK(2,6)=6.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada pertukaran relasi, operasi temu dan gabung, serta batas atas dan batas bawah; pemeliharaan kuantor dan domain; dan pembuktian pernyataan dual melalui kisi dual.</p>
+<p>Membahas pertukaran relasi, operasi temu dan gabung, serta batas atas dan batas bawah; pemeliharaan kuantor dan domain; dan pembuktian pernyataan dual melalui kisi dual.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-05A, B33-05B. Hasilnya dipakai pada B33-05E. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
+<p>Lanjutan B33-05A, B33-05B. Dipakai pada B33-05E. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Contoh kisi swadual</h3></summary>
 <p><strong>Catatan:</strong> Komplemen selalu bergantung pada himpunan semesta yang dipilih.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membangun anti-isomorfisme eksplisit melalui operasi komplemen pada himpunan kuasa dan membuktikan bahwa pemetaan tersebut membalik urutan.</p>
+<p>Dapat membangun anti-isomorfisme eksplisit melalui operasi komplemen pada himpunan kuasa dan membuktikan bahwa pemetaan tersebut membalik urutan.</p>
 <h4>Poin bahasan</h4>
 <p>Mendefinisikan C(A)=U∖A. • Membuktikan bahwa A⊆B mengakibatkan C(B)⊆C(A). • Memverifikasi bahwa C²(A)=A.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -471,16 +471,16 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada P({u,v,w}), definisikan C(A)=U∖A dengan U={u,v,w}. Karena {u}⊆{u,v}, citranya memenuhi C({u,v})={w}⊆{v,w}=C({u}); arah inklusi berbalik. Peta C adalah involusi, sebab C(C(A))=A. Latihan: tentukan C({v}). Kunci: {u,w}; menerapkan C sekali lagi menghasilkan {v}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada definisi C(A)=U∖A pada himpunan kuasa, pembalikan inklusi A⊆B menjadi C(B)⊆C(A), dan verifikasi C²(A)=A.</p>
+<p>Membahas definisi C(A)=U∖A pada himpunan kuasa, pembalikan inklusi A⊆B menjadi C(B)⊆C(A), dan verifikasi C²(A)=A.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-05A, B33-05B. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
+<p>Lanjutan B33-05A, B33-05B. Dipakai pada B33-05E. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Contoh penyangkal lewat prinsip dualitas</h3></summary>
 <p><strong>Catatan:</strong> Saat menggunakan poset dual, pastikan batas atas pada poset asal memang bersesuaian dengan batas bawah pada poset dual, dan jangan menyamakan kegagalan gabung pada poset asal dengan kegagalan temu pada poset dual.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengubah contoh tandingan ketiadaan gabung pada suatu poset menjadi contoh tandingan ketiadaan temu pada poset dual dengan label unsur yang tetap.</p>
+<p>Mampu mengubah contoh tandingan ketiadaan gabung pada suatu poset menjadi contoh tandingan ketiadaan temu pada poset dual dengan label unsur yang tetap.</p>
 <h4>Poin bahasan</h4>
 <p>Membalik poset yang tidak memiliki gabung untuk memperoleh poset yang tidak memiliki temu. • Mempertahankan label unsur pada poset dual. • Membedakan kegagalan keberadaan gabung dari kegagalan keberadaan temu.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -494,7 +494,7 @@ Kunci: Batas atas c dan d tidak sebanding, sehingga tidak ada batas atas terkeci
 <h4>Batas Cakupan</h4>
 <p>Unit ini hanya membahas pemindahan contoh tandingan ketiadaan gabung menjadi contoh tandingan ketiadaan temu melalui pembalikan urutan, dengan label unsur tetap.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-05A, B33-05B, B33-05C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
+<p>Lanjutan B33-05A, B33-05B, B33-05C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 1 dan Bab 2.</p>
 </details>
 </details>
 <details>
@@ -505,13 +505,13 @@ Kunci: Batas atas c dan d tidak sebanding, sehingga tidak ada batas atas terkeci
 <p><strong>Catatan:</strong> Untuk menyimpulkan bahwa suatu himpunan bagian merupakan subkisi, periksa setiap pasangan unsur terhadap kedua operasi warisan, bukan hanya beberapa pasangan atau urutan unsurnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung FPB dan KPK untuk keenam pasangan berbeda tak berurutan dalam S={1, 2, 6, 12}, lalu memeriksa apakah S tertutup terhadap operasi tersebut.</p>
+<p>Mampu menghitung FPB dan KPK untuk keenam pasangan berbeda tak berurutan dalam S={1, 2, 6, 12}, lalu memeriksa apakah S tertutup terhadap operasi tersebut.</p>
 <h4>Poin bahasan</h4>
 <p>Menguji operasi temu dan gabung warisan pada setiap pasangan unsur. • Memastikan bahwa pembatasan operasi memenuhi hukum-hukum kisi. • Membedakan ketertutupan operasi dari kondisi yang hanya berkaitan dengan urutan.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Subkisi S adalah himpunan bagian kisi yang tertutup terhadap operasi temu dan gabung warisan. Pada kisi pembagi 12, operasi tersebut adalah FPB dan KPK.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Hitung FPB dan KPK untuk keenam pasangan berbeda tak berurutan dalam S: (1,2) menghasilkan 1 dan 2; (1,6) menghasilkan 1 dan 6; (1,12) menghasilkan 1 dan 12; (2,6) menghasilkan 2 dan 6; (2,12) menghasilkan 2 dan 12; serta (6,12) menghasilkan 6 dan 12. 2.</p>
+<p>1. Hitung FPB dan KPK untuk keenam pasangan berbeda tak berurutan dalam S: (1,2) menghasilkan 1 dan 2; (1,6) menghasilkan 1 dan 6; (1,12) menghasilkan 1 dan 12; (2,6) menghasilkan 2 dan 6; (2,12) menghasilkan 2 dan 12; serta (6,12) menghasilkan 6 dan 12. 2. Verifikasi bahwa semua hasil FPB dan KPK tersebut tetap berada di dalam S, lalu simpulkan bahwa pembatasan operasi mewarisi seluruh hukum kisi dari D₁₂.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam kisi pembagi 12, ambil S={1,2,6,12}. Untuk pasangan 2,6 diperoleh temu 2 dan gabung 6; untuk 2,12 diperoleh temu 2 dan gabung 12; untuk 6,12 diperoleh temu 6 dan gabung 12. Pasangan yang melibatkan 1 juga menghasilkan unsur S. Jadi S tertutup terhadap FPB dan KPK dan merupakan subkisi.
 Latihan: Apakah {1,2,4,12} tertutup?
@@ -519,35 +519,35 @@ Kunci: Ya. FPB dan KPK setiap pasangan unsur tetap berada di dalam himpunan ters
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini memeriksa ketertutupan terhadap operasi temu dan gabung warisan untuk semua pasangan, serta konsekuensi pembatasan operasi terhadap hukum-hukum kisi.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-06B, B33-06C, B33-06D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-06B, B33-06C, B33-06D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Kisi internal yang bukan subkisi</h3></summary>
 <p><strong>Catatan:</strong> Ketika memeriksa apakah sebuah kisi internal juga merupakan subkisi, bandingkan operasi internalnya dengan operasi yang dihitung dalam kisi induk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menunjukkan bahwa S={∅,{1},{2},{1,2,3}} merupakan kisi dengan operasi internal, tetapi bukan subkisi dari P({1,2,3}) karena operasi gabung warisannya dapat menghasilkan {1,2} yang tidak berada di S.</p>
+<p>Mampu menunjukkan bahwa S={∅,{1},{2},{1,2,3}} merupakan kisi dengan operasi internal, tetapi bukan subkisi dari P({1,2,3}) karena operasi gabung warisannya dapat menghasilkan {1,2} yang tidak berada di S.</p>
 <h4>Poin bahasan</h4>
-<p>Mengambil himpunan bagian {0,a,b,1} dalam P({1,2,3}), dengan a={1} dan b={2}. • Membedakan gabung internal 1 dari gabung warisan {1,2}. • Menjelaskan mengapa S bukan subkisi.</p>
+<p>Mengambil himpunan bagian {⊥,a,b,⊤} dalam P({1,2,3}), dengan ⊥=∅, a={1}, b={2}, dan ⊤={1,2,3}. • Membedakan gabung internal ⊤ dari gabung warisan {1,2}. • Menjelaskan mengapa S bukan subkisi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kisi internal pada suatu himpunan bagian menggunakan temu dan gabung yang dihitung di dalam himpunan bagian itu sendiri.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Gunakan urutan inklusi pada S. Temu internal {1} dan {2} adalah ∅, sedangkan gabung internal keduanya adalah unsur terbesar S, yaitu {1,2,3}. Karena S berbentuk kisi berlian dengan empat unsur, S merupakan kisi internal. 2. Hitung gabung warisan {1} dan {2} dalam P({1,2,3}).</p>
+<p>1. Gunakan urutan inklusi pada S. Temu internal {1} dan {2} adalah ∅, sedangkan gabung internal keduanya adalah unsur terbesar S, yaitu {1,2,3}. Karena S berbentuk kisi berlian dengan empat unsur, S merupakan kisi internal. 2. Hitung gabung warisan {1} dan {2} dalam P({1,2,3}), yaitu {1}∪{2}={1,2} ∉ S. Karena operasi gabung warisan tidak tertutup di S, S bukan subkisi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2,3}), ambil S={∅,{1},{2},{1,2,3}}. Dengan urutan inklusi, S adalah kisi berlian: temu internal {1} dan {2} ialah ∅, sedangkan gabung internalnya ialah {1,2,3}. Namun, gabung warisan di kisi induk adalah {1,2}, yang tidak berada di S. Karena operasi gabung tidak diwarisi, S bukan subkisi.
 Latihan: Sebutkan temu warisan {1} dan {2}.
 Kunci: ∅.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas himpunan bagian {0,a,b,1} dalam P({1,2,3}), dengan a={1} dan b={2}, serta perbedaan antara gabung internal 1 dan gabung warisan {1,2}.</p>
+<p>Membahas himpunan bagian {⊥,a,b,⊤} dalam P({1,2,3}), dengan ⊥=∅, a={1}, b={2}, ⊤={1,2,3}, serta perbedaan antara gabung internal ⊤ dan gabung warisan {1,2}.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-06A. Hasilnya dipakai pada B33-06E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-06A. Dipakai pada B33-06E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Interval tertutup sebagai subkisi</h3></summary>
 <p><strong>Catatan:</strong> Dalam pembuktian ketertutupan interval, kedua batas perlu diperiksa untuk masing-masing operasi: temu harus tetap tidak kurang dari a, sedangkan gabung harus tetap tidak lebih dari b.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa untuk x,y∈[a,b], berlaku a≤x∧y dan x∨y≤b, sehingga [a,b] merupakan subkisi dengan unsur terkecil a dan unsur terbesar b.</p>
+<p>Mampu membuktikan bahwa untuk x,y∈[a,b], berlaku a≤x∧y dan x∨y≤b, sehingga [a,b] merupakan subkisi dengan unsur terkecil a dan unsur terbesar b.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan bahwa untuk x,y∈[a,b], berlaku a≤x∧y dan x∨y≤b. • Menunjukkan bahwa interval tertutup terhadap temu dan gabung. • Menetapkan a sebagai unsur terkecil dan b sebagai unsur terbesar interval.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -561,14 +561,14 @@ Kunci: 4 dan 12.</p>
 <h4>Batas Cakupan</h4>
 <p>Unit ini membuktikan ketertutupan interval [a,b] melalui batas a≤x∧y dan x∨y≤b, serta mengidentifikasi unsur terkecil a dan unsur terbesar b.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-06A. Hasilnya dipakai pada B33-06D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-06A. Dipakai pada B33-06D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Irisan dua subkisi</h3></summary>
 <p><strong>Catatan:</strong> Sebelum menggunakan irisan untuk mendefinisikan subkisi yang dibangkitkan oleh A, pastikan keluarga subkisi yang memuat A memang tidak kosong; L menjadi calon karena memuat A.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa irisan tak kosong dari subkisi-subkisi tetap tertutup terhadap operasi temu dan gabung, serta menggunakan irisan semua subkisi yang memuat A untuk membentuk subkisi yang dibangkitkan oleh A.</p>
+<p>Mampu membuktikan bahwa irisan tak kosong dari subkisi-subkisi tetap tertutup terhadap operasi temu dan gabung, serta menggunakan irisan semua subkisi yang memuat A untuk membentuk subkisi yang dibangkitkan oleh A.</p>
 <h4>Poin bahasan</h4>
 <p>Menunjukkan bahwa ketertutupan terhadap operasi terjaga pada irisan subkisi yang tidak kosong. • Menggunakan irisan semua subkisi yang memuat A untuk memperoleh subkisi yang dibangkitkan oleh A. • Memastikan kisi L termasuk dalam keluarga calon agar keluarga tersebut tidak kosong.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -580,22 +580,22 @@ Kunci: 4 dan 12.</p>
 Latihan: Tentukan S₁∩S₂.
 Kunci: {0,1}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada ketertutupan irisan subkisi terhadap operasi temu dan gabung serta penggunaan irisan semua subkisi yang memuat A untuk memperoleh subkisi minimum yang memuat A.</p>
+<p>Membahas ketertutupan irisan subkisi terhadap operasi temu dan gabung serta penggunaan irisan semua subkisi yang memuat A untuk memperoleh subkisi minimum yang memuat A.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-06A, B33-06C. Hasilnya dipakai pada B33-06E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-06A, B33-06C. Dipakai pada B33-06E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Gabungan dua subkisi dapat gagal</h3></summary>
 <p><strong>Catatan:</strong> Untuk membuktikan bahwa gabungan dua subkisi bukan subkisi, cukup tunjukkan dua unsur di dalam gabungan yang operasi gabung warisannya berada di luar gabungan tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memilih dua subkisi yang gabungannya tidak tertutup terhadap operasi, menunjukkan pasangan saksi yang gabungannya keluar dari himpunan gabungan, dan membedakan keadaan tersebut dari gabungan yang tetap tertutup.</p>
+<p>Mampu memilih dua subkisi yang gabungannya tidak tertutup terhadap operasi, menunjukkan pasangan saksi yang gabungannya keluar dari himpunan gabungan, dan membedakan keadaan tersebut dari gabungan yang tetap tertutup.</p>
 <h4>Poin bahasan</h4>
 <p>Memilih dua subkisi dengan gabung silang yang tidak berada dalam gabungan kedua subkisi. • Menuliskan pasangan unsur yang menjadi saksi kegagalan ketertutupan. • Membedakan gabungan dua subkisi dari irisan atau dari kasus khusus gabungan berupa rantai.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Gabungan dua subkisi belum tentu tertutup terhadap temu dan gabung warisan, sehingga belum tentu merupakan subkisi. Notasi lokal: S={∅,{1}} dan T={∅,{2}} dalam P({1,2}).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Periksa bahwa S dan T masing-masing tertutup terhadap temu dan gabung warisan. Keduanya merupakan rantai, sehingga masing-masing adalah subkisi. 2. Bentuk S∪T={∅,{1},{2}}. Hitung gabung silang {1}∨{2}={1,2} dalam P({1,2}). 3.</p>
+<p>1. Periksa bahwa S dan T masing-masing tertutup terhadap temu dan gabung warisan. Keduanya merupakan rantai, sehingga masing-masing adalah subkisi. 2. Bentuk S∪T={∅,{1},{2}}. Hitung gabung silang {1}∨{2}={1,2} dalam P({1,2}). 3. Tunjukkan bahwa {1,2} ∉ S∪T sebagai saksi bahwa gabungan kedua subkisi gagal tertutup terhadap gabung.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2,3}), S₁={∅,{1},{1,2,3}} dan S₂={∅,{2},{1,2,3}} adalah subkisi berbentuk rantai. Gabung keduanya memuat {1} dan {2}, tetapi gabung warisannya {1,2} tidak berada di S₁∪S₂. Jadi gabungan dua subkisi tidak harus menjadi subkisi.
 Latihan: Apakah irisan S₁∩S₂ merupakan subkisi?
@@ -603,7 +603,7 @@ Kunci: Ya. S₁∩S₂={∅,{1,2,3}} dan tertutup terhadap operasi.</p>
 <h4>Batas Cakupan</h4>
 <p>Unit ini menggunakan pasangan saksi untuk menunjukkan bahwa gabungan dua subkisi dapat gagal tertutup terhadap gabung, sekaligus membedakannya dari irisan subkisi yang tertutup dalam contoh.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-06A, B33-06B, B33-06D. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-06A, B33-06B, B33-06D. Penutup bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -614,28 +614,28 @@ Kunci: Ya. S₁∩S₂={∅,{1,2,3}} dan tertutup terhadap operasi.</p>
 <p><strong>Catatan:</strong> Dalam produk kisi, batas universal harus diperiksa pada kedua koordinat: batas bawah terbesar dan batas atas terkecil di setiap koordinat kemudian membentuk batas yang sesuai dalam urutan produk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memeriksa bahwa temu dan gabung pada produk kisi dihitung per koordinat dan memenuhi sifat batas universal, sehingga produk tersebut merupakan kisi, serta menghitung ukuran produk berhingga.</p>
+<p>Mampu memeriksa bahwa temu dan gabung pada produk kisi dihitung per koordinat dan memenuhi sifat batas universal, sehingga produk tersebut merupakan kisi, serta menghitung ukuran produk berhingga.</p>
 <h4>Poin bahasan</h4>
 <p>Memeriksa bahwa temu dan gabung per koordinat memenuhi sifat batas universal. • Menyimpulkan bahwa produk dua kisi merupakan kisi. • Menghitung ukuran produk untuk kisi-kisi berhingga.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Produk L×M diurutkan per koordinat: (a,c)≤(b,d) jika dan hanya jika a≤b di L dan c≤d di M. Temu dan gabung pada produk dihitung pada setiap koordinat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Untuk pasangan (a,c) dan (b,d), hitung temu per koordinat: (a,c)∧(b,d)=(a∧b,c∧d). Karena a∧b adalah batas bawah terbesar di koordinat pertama dan c∧d adalah batas bawah terbesar di koordinat kedua, pasangan tersebut merupakan batas bawah terbesar dalam urutan produk. 2.</p>
+<p>1. Untuk pasangan (a,c) dan (b,d), hitung temu per koordinat: (a,c)∧(b,d)=(a∧b,c∧d). Karena a∧b adalah batas bawah terbesar di koordinat pertama dan c∧d adalah batas bawah terbesar di koordinat kedua, pasangan tersebut merupakan batas bawah terbesar dalam urutan produk. 2. Secara dual, gabung per koordinat (a,c)∨(b,d)=(a∨b,c∨d) adalah batas atas terkecil di urutan produk, dan ukuran produk berhingga memenuhi |L×M|=|L||M|.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₂×C₃, dengan C₂={0&lt;1} dan C₃={0&lt;a&lt;1}, ambil x=(1,a) dan y=(0,1). Operasi koordinat memberi x∧y=(0,a) dan x∨y=(1,1). Produk memiliki 2×3=6 unsur.
 Latihan: Hitung (0,1)∧(1,a).
 Kunci: (0,a).</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas urutan per koordinat, operasi temu dan gabung per koordinat, pemenuhan sifat batas universal, dan rumus ukuran |L×M|=|L||M| untuk kisi berhingga.</p>
+<p>Membahas urutan per koordinat, operasi temu dan gabung per koordinat, pemenuhan sifat batas universal, dan rumus ukuran |L×M|=|L||M| untuk kisi berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-07B, B33-07C, B33-07D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-07B, B33-07C, B33-07D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Homomorfisme proyeksi</h3></summary>
 <p><strong>Catatan:</strong> Untuk membuktikan bahwa proyeksi πL bersifat pada, diperlukan unsur m₀∈M sehingga (a,m₀) menjadi prapeta a; karena itu M harus tidak kosong.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menunjukkan bahwa proyeksi πL dan πM mempertahankan temu dan gabung, bersifat pada apabila faktor lainnya tidak kosong, serta menentukan serat proyeksi.</p>
+<p>Mampu menunjukkan bahwa proyeksi πL dan πM mempertahankan temu dan gabung, bersifat pada apabila faktor lainnya tidak kosong, serta menentukan serat proyeksi.</p>
 <h4>Poin bahasan</h4>
 <p>Menunjukkan bahwa πL dan πM mempertahankan operasi temu dan gabung. • Membuktikan bahwa proyeksi bersifat pada dengan memilih unsur pada faktor lainnya. • Menentukan serat proyeksi dan membedakannya dari satu unsur tunggal.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -647,14 +647,14 @@ Kunci: (0,a).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini mencakup pemeliharaan operasi temu dan gabung oleh πL dan πM, sifat pada dengan asumsi faktor yang diperlukan tidak kosong, serta bentuk serat πL.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-07A. Hasilnya dipakai pada B33-07C, B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-07A. Dipakai pada B33-07C, B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Penanaman diagonal</h3></summary>
 <p><strong>Catatan:</strong> Contoh pada C₃×C₃ menunjukkan sifat pemetaan diagonal untuk kisi tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan pemetaan diagonal Δ(x)=(x,x), membuktikan bahwa pemetaan tersebut mempertahankan temu dan gabung serta merefleksikan urutan, dan mengidentifikasi citranya sebagai subkisi.</p>
+<p>Dapat menggunakan pemetaan diagonal Δ(x)=(x,x), membuktikan bahwa pemetaan tersebut mempertahankan temu dan gabung serta merefleksikan urutan, dan mengidentifikasi citranya sebagai subkisi.</p>
 <h4>Poin bahasan</h4>
 <p>Menetapkan pemetaan Δ(x)=(x,x). • Membuktikan bahwa Δ mempertahankan temu dan gabung serta merefleksikan urutan. • Mengidentifikasi citra Δ sebagai subkisi diagonal.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -662,18 +662,18 @@ Kunci: (0,a).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Periksa pelestarian operasi: Δ(a∧b)=Δ(a)∧Δ(b), dan demikian pula Δ(a∨b)=Δ(a)∨Δ(b). 2. Periksa urutan koordinat demi koordinat. Berlaku Δ(a)≤Δ(b) jika dan hanya jika a≤b. 3. Simpulkan bahwa Δ injektif dan merefleksikan urutan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk C₃={0&lt;a&lt;1}, definisikan δ(x)=(x,x) pada C₃×C₃. Maka δ(a∨1)=δ(1)=(1,1)=δ(a)∨δ(1), dan δ(a∧1)=δ(a)=(a,a)=δ(a)∧δ(1). Jika δ(x)≤δ(y), maka x≤y pada setiap koordinat. Jadi, δ injektif, mempertahankan operasi, dan citranya, yaitu diagonal {(0,0),(a,a),(1,1)}, merupakan subkisi. Latihan: hitung δ(0). Kunci: (0,0).</p>
+<p>Untuk C₃={0&lt;a&lt;1}, definisikan Δ(x)=(x,x) pada C₃×C₃. Maka Δ(a∨1)=Δ(1)=(1,1)=Δ(a)∨Δ(1), dan Δ(a∧1)=Δ(a)=(a,a)=Δ(a)∧Δ(1). Jika Δ(x)≤Δ(y), maka x≤y pada setiap koordinat. Jadi, Δ injektif, mempertahankan operasi, dan citranya, yaitu diagonal {(0,0),(a,a),(1,1)}, merupakan subkisi. Latihan: hitung Δ(0). Kunci: (0,0).</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pemetaan x↦(x,x), pelestarian temu dan gabung, refleksi urutan, serta identifikasi subkisi diagonal.</p>
+<p>Membahas pemetaan x↦(x,x), pelestarian temu dan gabung, refleksi urutan, serta identifikasi subkisi diagonal.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-07A, B33-07B. Hasilnya dipakai pada B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-07A, B33-07B. Dipakai pada B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Pemetaan monoton yang bukan homomorfisme</h3></summary>
 <p><strong>Catatan:</strong> Ketaksamaan f(a∧b)≤f(a)∧f(b) mengikuti dari monotonisitas, tetapi tidak memastikan kesamaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan monotonisitas untuk memperoleh f(a∧b)≤f(a)∧f(b), menemukan kasus ketika ketaksamaan itu ketat, dan membedakan pemetaan monoton dari homomorfisme kisi.</p>
+<p>Dapat menggunakan monotonisitas untuk memperoleh f(a∧b)≤f(a)∧f(b), menemukan kasus ketika ketaksamaan itu ketat, dan membedakan pemetaan monoton dari homomorfisme kisi.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan monotonisitas untuk memperoleh f(a∧b)≤f(a)∧f(b). • Menemukan contoh ketika ketaksamaan tersebut ketat. • Membedakan sifat monoton dari pelestarian operasi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -683,16 +683,16 @@ Kunci: (0,a).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dari kisi Boolean B₂={0,a,b,1} ke rantai C₂={0&lt;1}, tetapkan f(0)=f(a)=f(b)=0 dan f(1)=1. Peta ini monoton, tetapi tidak mempertahankan gabung: a∨b=1 sehingga f(a∨b)=1, sedangkan f(a)∨f(b)=0. Latihan: bandingkan f(a∧b) dengan f(a)∧f(b). Kunci: keduanya 0; temu terpelihara pada pasangan ini, tetapi gabung gagal.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada hubungan antara monotonisitas dan ketaksamaan f(a∧b)≤f(a)∧f(b), contoh kegagalan pelestarian gabung, serta pembedaan antara pemetaan monoton dan homomorfisme kisi.</p>
+<p>Membahas hubungan antara monotonisitas dan ketaksamaan f(a∧b)≤f(a)∧f(b), contoh kegagalan pelestarian gabung, serta pembedaan antara pemetaan monoton dan homomorfisme kisi.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-07A. Hasilnya dipakai pada B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-07A. Dipakai pada B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Penanaman kisi</h3></summary>
 <p><strong>Catatan:</strong> Refleksi urutan pada prosedur bergantung pada dua syarat: f mempertahankan temu dan f injektif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa homomorfisme kisi yang injektif merefleksikan urutan dan memiliki citra yang merupakan subkisi.</p>
+<p>Dapat membuktikan bahwa homomorfisme kisi yang injektif merefleksikan urutan dan memiliki citra yang merupakan subkisi.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan refleksi urutan dari sifat homomorfisme dan keinjektifan. • Menunjukkan bahwa citra pemetaan tertutup terhadap temu dan gabung. • Menggunakan kriteria tersebut untuk mengenali penyematan kisi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -702,9 +702,9 @@ Kunci: (0,a).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pemetaan e:D₆→P({2,3}) mengirim 1↦∅, 2↦{2}, 3↦{3}, dan 6↦{2,3}. Karena FPB menjadi irisan dan KPK menjadi gabungan, e mempertahankan temu dan gabung serta injektif. Dengan demikian, e merupakan penyematan kisi yang berbeda dari penyematan diagonal pada B33-07C. Latihan: tentukan e(6) dan e(2∨3). Kunci: keduanya {2,3}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup refleksi urutan oleh homomorfisme kisi injektif, sifat citra sebagai subkisi, dan kriteria penyematan kisi.</p>
+<p>Membahas refleksi urutan oleh homomorfisme kisi injektif, sifat citra sebagai subkisi, dan kriteria penyematan kisi.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-07A, B33-07B, B33-07C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-07A, B33-07B, B33-07C. Penutup bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -715,7 +715,7 @@ Kunci: (0,a).</p>
 <p><strong>Catatan:</strong> Kompatibilitas dengan temu dan gabung bergantung pada f yang mempertahankan kedua operasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa kesamaan citra di bawah homomorfisme kisi membentuk relasi ekuivalensi yang kompatibel dengan operasi, sehingga merupakan kongruensi.</p>
+<p>Dapat membuktikan bahwa kesamaan citra di bawah homomorfisme kisi membentuk relasi ekuivalensi yang kompatibel dengan operasi, sehingga merupakan kongruensi.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan bahwa kesamaan citra bersifat refleksif, simetris, dan transitif. • Membuktikan kompatibilitas relasi dengan temu dan gabung menggunakan pelestarian operasi oleh f. • Mengidentifikasi relasi tersebut sebagai kongruensi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -725,16 +725,16 @@ Kunci: (0,a).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Definisikan π:C₂×C₂→C₂ dengan π(x,y)=x. Relasi inti-pasangan memenuhi (x,y)~(x′,y′) jika dan hanya jika π(x,y)=π(x′,y′), yaitu x=x′. Kelasnya adalah {(0,0),(0,1)} dan {(1,0),(1,1)}; kelas-kelas ini kompatibel dengan temu dan gabung koordinat. Latihan: apakah (0,1)~(0,0)? Kunci: ya, karena koordinat pertama sama.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada relasi kesamaan citra di bawah homomorfisme kisi, sifat ekuivalensinya, kompatibilitasnya dengan operasi, dan kesimpulannya sebagai kongruensi.</p>
+<p>Membahas relasi kesamaan citra di bawah homomorfisme kisi, sifat ekuivalensinya, kompatibilitasnya dengan operasi, dan kesimpulannya sebagai kongruensi.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-08B, B33-08C, B33-08D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-08B, B33-08C, B33-08D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Citra homomorfisme sebagai subkisi</h3></summary>
 <p><strong>Catatan:</strong> Penutupan citra berlaku karena setiap hasil temu atau gabung dapat ditulis sebagai f(a∧b) atau f(a∨b).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa citra homomorfisme kisi tertutup terhadap temu dan gabung dengan menghitung f(a∧b) dan f(a∨b).</p>
+<p>Dapat membuktikan bahwa citra homomorfisme kisi tertutup terhadap temu dan gabung dengan menghitung f(a∧b) dan f(a∨b).</p>
 <h4>Poin bahasan</h4>
 <p>Mengambil dua unsur citra dalam bentuk f(a) dan f(b). • Menghitung temu dan gabung keduanya menggunakan f(a∧b) dan f(a∨b). • Menyimpulkan bahwa citra tertutup terhadap operasi kisi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -744,16 +744,16 @@ Kunci: (0,a).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada D₁₂, tulis d=2ᵅ3ᵝ dan definisikan π(d)=α. Peta π:D₁₂→C₃ mempertahankan FPB dan KPK karena eksponen faktor 2 pada FPB dan KPK masing-masing adalah minimum dan maksimum. Peta ini surjektif ke {0,1,2}. Latihan: hitung π(12) dan π(6). Kunci: 2 dan 1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup cara mengambil dua unsur citra, menghitung temu dan gabungnya, serta membuktikan bahwa citra tertutup terhadap kedua operasi.</p>
+<p>Membahas cara mengambil dua unsur citra, menghitung temu dan gabungnya, serta membuktikan bahwa citra tertutup terhadap kedua operasi.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-08A. Hasilnya dipakai pada B33-08C, B33-08D, B33-08E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-08A. Dipakai pada B33-08C, B33-08D, B33-08E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Invers homomorfisme bijektif</h3></summary>
 <p><strong>Catatan:</strong> Langkah menggunakan f⁻¹(u∧v) dan f⁻¹(u∨v) memerlukan bijektivitas agar setiap unsur kodomain memiliki tepat satu prapeta.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa invers dari homomorfisme kisi bijektif juga mempertahankan temu dan gabung.</p>
+<p>Dapat membuktikan bahwa invers dari homomorfisme kisi bijektif juga mempertahankan temu dan gabung.</p>
 <h4>Poin bahasan</h4>
 <p>Memilih prapeta tunggal untuk setiap unsur kodomain. • Menggunakan pelestarian operasi oleh f. • Membuktikan bahwa f⁻¹ mempertahankan temu dan gabung.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -765,14 +765,14 @@ Kunci: (0,a).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menelaah pemilihan prapeta tunggal untuk unsur kodomain, penggunaan sifat pelestarian operasi oleh f, serta pembuktian bahwa f⁻¹ mempertahankan temu dan gabung.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-08A, B33-08B. Hasilnya dipakai pada B33-08E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-08A, B33-08B. Dipakai pada B33-08E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Homomorfisme pemetaan konstan</h3></summary>
 <p><strong>Catatan:</strong> Peta konstan mempertahankan operasi biner karena c∧c=c dan c∨c=c, bukan karena nilai c harus merupakan batas target.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa pemetaan konstan f(x)=c mempertahankan temu dan gabung karena operasi kisi bersifat idempoten, serta merupakan pemetaan monoton.</p>
+<p>Dapat membuktikan bahwa pemetaan konstan f(x)=c mempertahankan temu dan gabung karena operasi kisi bersifat idempoten, serta merupakan pemetaan monoton.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan bahwa pemetaan konstan f(x)=c mempertahankan temu dan gabung karena idempotensi. • Menunjukkan bahwa pemetaan konstan bersifat monoton. • Membedakan pelestarian operasi biner dari pelestarian batas pada kisi tak trivial.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -784,14 +784,14 @@ Kunci: (0,a).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan meliputi pelestarian temu dan gabung oleh pemetaan konstan, monotonisitasnya, dan perbedaannya dari pelestarian batas 0 dan 1.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-08A, B33-08B. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-08A, B33-08B. Dipakai pada B33-08E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Inti nol belum cukup pada kisi umum</h3></summary>
 <p><strong>Catatan:</strong> Contoh ini membedakan inti nol dari serat semua nilai: f⁻¹({0})={0}, tetapi f⁻¹({1})={a,1}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa bahwa pemetaan f:C₃→C₂ dengan f(0)=0 dan f(a)=f(1)=1 mempertahankan min dan maks serta memiliki inti nol {0}, tetapi tetap tidak injektif.</p>
+<p>Dapat memeriksa bahwa pemetaan f:C₃→C₂ dengan f(0)=0 dan f(a)=f(1)=1 mempertahankan min dan maks serta memiliki inti nol {0}, tetapi tetap tidak injektif.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan rantai C₃={0&lt;a&lt;1} dan C₂={0&lt;1}, dengan f(0)=0 serta f(a)=f(1)=1. • Membuktikan bahwa min dan maks dipertahankan dan inti nolnya adalah {0}. • Menunjukkan bahwa pemetaan tersebut tetap tidak injektif.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -801,9 +801,9 @@ Kunci: (0,a).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada C₃={0&lt;a&lt;1} dan C₂={0&lt;1}, tetapkan f(0)=0, f(a)=1, dan f(1)=1. Karena kedua rantai memakai operasi min dan maks, f mempertahankan temu serta gabung. Prapeta 0 adalah {0}, tetapi f(a)=f(1), sehingga f tidak injektif. Jadi, inti nol tidak cukup menjamin injektivitas pada semua kisi. Latihan: tentukan f(a∧1). Kunci: f(a)=1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada pemetaan dari C₃={0&lt;a&lt;1} ke C₂={0&lt;1} dengan f(0)=0 dan f(a)=f(1)=1, pelestarian min dan maks, inti nol {0}, serta kegagalan injektivitas.</p>
+<p>Membahas pemetaan dari C₃={0&lt;a&lt;1} ke C₂={0&lt;1} dengan f(0)=0 dan f(a)=f(1)=1, pelestarian min dan maks, inti nol {0}, serta kegagalan injektivitas.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-08A, B33-08B, B33-08C. Hasilnya dipakai pada B33-10C. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-08A, B33-08B, B33-08C. Dipakai pada B33-10C. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -814,7 +814,7 @@ Kunci: (0,a).</p>
 <p><strong>Catatan:</strong> Saat menggunakan contoh, bedakan banyaknya kelas dari banyaknya pasangan dalam relasi: Δ pada C₃ menghasilkan tiga kelas, sedangkan ∇ menghasilkan satu kelas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membedakan kongruensi identitas dan kongruensi universal serta menentukan bentuk kisi hasil bagi untuk masing-masing relasi.</p>
+<p>Dapat membedakan kongruensi identitas dan kongruensi universal serta menentukan bentuk kisi hasil bagi untuk masing-masing relasi.</p>
 <h4>Poin bahasan</h4>
 <p>• Menuliskan Δ_L dan ∇_L secara eksplisit. • Menentukan kelas-kelas ekuivalensi masing-masing. • Menjelaskan bahwa L/Δ_L≅L dan L/∇_L memiliki satu unsur.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -826,16 +826,16 @@ Kunci: (0,a).</p>
 Latihan: Berapa kelas C₃/Δ dan C₃/∇?
 Kunci: Masing-masing tiga kelas dan satu kelas.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada penulisan Δ_L dan ∇_L, penentuan kelas-kelas ekuivalensinya, serta penjelasan bahwa L/Δ_L≅L dan L/∇_L memiliki satu unsur.</p>
+<p>Membahas penulisan Δ_L dan ∇_L, penentuan kelas-kelas ekuivalensinya, serta penjelasan bahwa L/Δ_L≅L dan L/∇_L memiliki satu unsur.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-09B, B33-09C, B33-09D. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-09B, B33-09C, B33-09D. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>B. Kekonveksan kelas kongruensi</h3></summary>
 <p><strong>Catatan:</strong> Kesimpulan tentang kekonveksan bergantung pada kompatibilitas kongruensi dengan operasi gabung dan pada urutan a≤b≤c.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa jika a≤b≤c dan aθc, maka b=a∨b θ c∨b=c, lalu menggunakan transitivitas untuk menyimpulkan bahwa kelas-kelas kongruensi bersifat konveks.</p>
+<p>Dapat membuktikan bahwa jika a≤b≤c dan aθc, maka b=a∨b θ c∨b=c, lalu menggunakan transitivitas untuk menyimpulkan bahwa kelas-kelas kongruensi bersifat konveks.</p>
 <h4>Poin bahasan</h4>
 <p>• Menggunakan kompatibilitas gabung untuk memperoleh b=a∨b θ c∨b=c. • Menggunakan transitivitas untuk menyimpulkan aθb. • Menjelaskan bahwa kelas kongruensi tertutup terhadap unsur-unsur di antaranya.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -847,16 +847,16 @@ Kunci: Masing-masing tiga kelas dan satu kelas.</p>
 Latihan: Apakah kelas {0,b} konveks?
 Kunci: Tidak, karena a berada di antara 0 dan b.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada pembuktian bahwa a≤b≤c dan aθc mengakibatkan b=a∨b θ c∨b=c, penggunaan transitivitas, dan kesimpulan bahwa kelas kongruensi tertutup terhadap unsur-unsur di antaranya.</p>
+<p>Membahas pembuktian bahwa a≤b≤c dan aθc mengakibatkan b=a∨b θ c∨b=c, penggunaan transitivitas, dan kesimpulan bahwa kelas kongruensi tertutup terhadap unsur-unsur di antaranya.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-09A. Hasilnya dipakai pada B33-09C, B33-09D, B33-09E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-09A. Dipakai pada B33-09C, B33-09D, B33-09E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>C. Irisan dua relasi kongruensi</h3></summary>
 <p><strong>Catatan:</strong> Pada definisi kongruensi yang dibangkitkan, irisan diambil dari semua kongruensi yang memuat pasangan tertentu, bukan hanya dari beberapa kongruensi pilihan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa irisan kongruensi tetap merupakan kongruensi serta menggunakan irisan untuk mendefinisikan kongruensi yang dibangkitkan oleh suatu pasangan.</p>
+<p>Dapat membuktikan bahwa irisan kongruensi tetap merupakan kongruensi serta menggunakan irisan untuk mendefinisikan kongruensi yang dibangkitkan oleh suatu pasangan.</p>
 <h4>Poin bahasan</h4>
 <p>• Menjelaskan bahwa sifat ekuivalensi dan kompatibilitas operasi terjaga pada irisan kongruensi. • Mendefinisikan kongruensi yang dibangkitkan oleh pasangan melalui irisan kongruensi yang memuat pasangan tersebut. • Menunjukkan bahwa kongruensi universal menjamin adanya kongruensi yang memuat pasangan itu.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -868,16 +868,16 @@ Kunci: Tidak, karena a berada di antara 0 dan b.</p>
 Latihan: Tentukan Δ∩∇.
 Kunci: Δ.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup ketertutupan kongruensi terhadap irisan, definisi kongruensi yang dibangkitkan oleh pasangan sebagai irisan kongruensi yang memuat pasangan tersebut, dan peran kongruensi universal dalam memastikan keluarga itu tidak kosong.</p>
+<p>Membahas ketertutupan kongruensi terhadap irisan, definisi kongruensi yang dibangkitkan oleh pasangan sebagai irisan kongruensi yang memuat pasangan tersebut, dan peran kongruensi universal dalam memastikan keluarga itu tidak kosong.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-09A, B33-09B. Hasilnya dipakai pada B33-09E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-09A, B33-09B. Dipakai pada B33-09E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>D. Partisi interval pada rantai</h3></summary>
 <p><strong>Catatan:</strong> Saat memeriksa kompatibilitas partisi, pastikan operasi yang diuji adalah min dan max pada rantai yang sedang dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa partisi rantai berhingga menjadi blok-blok konveks menentukan kongruensi yang kompatibel dengan min dan max, serta menjelaskan hasil bagi rantai dan kegagalan partisi yang tidak konveks.</p>
+<p>Dapat membuktikan bahwa partisi rantai berhingga menjadi blok-blok konveks menentukan kongruensi yang kompatibel dengan min dan max, serta menjelaskan hasil bagi rantai dan kegagalan partisi yang tidak konveks.</p>
 <h4>Poin bahasan</h4>
 <p>• Membuktikan bahwa partisi rantai berhingga menjadi blok-blok konveks kompatibel dengan min dan max. • Menentukan struktur hasil bagi sebagai rantai. • Menunjukkan kegagalan partisi yang tidak konveks melalui contoh.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -889,16 +889,16 @@ Kunci: Δ.</p>
 Latihan: Apakah {{0},{a,1}} konveks?
 Kunci: Ya.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada partisi rantai berhingga menjadi blok-blok konveks, kompatibilitasnya dengan min dan max, pembentukan hasil bagi rantai, serta contoh kegagalan partisi yang tidak konveks.</p>
+<p>Membahas partisi rantai berhingga menjadi blok-blok konveks, kompatibilitasnya dengan min dan max, pembentukan hasil bagi rantai, serta contoh kegagalan partisi yang tidak konveks.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-09A, B33-09B. Hasilnya dipakai pada B33-22C. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-09A, B33-09B. Dipakai pada B33-22C. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>E. Contoh kongruensi pada hasil kali</h3></summary>
 <p><strong>Catatan:</strong> Kesimpulan bahwa relasi tersebut merupakan kongruensi menggunakan operasi hasil kali, yakni operasi yang dihitung pada tiap koordinat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan relasi kesamaan koordinat pertama pada L×M dan membuktikan kompatibilitasnya pada tiap koordinat dalam contoh kongruensi hasil kali.</p>
+<p>Dapat menggunakan relasi kesamaan koordinat pertama pada L×M dan membuktikan kompatibilitasnya pada tiap koordinat dalam contoh kongruensi hasil kali.</p>
 <h4>Poin bahasan</h4>
 <p>• Menggunakan relasi kesamaan koordinat pertama pada L×M. • Membuktikan kompatibilitas dengan operasi hasil kali melalui operasi pada tiap koordinat. • Menghubungkan relasi tersebut dengan inti proyeksi ke L.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -910,9 +910,9 @@ Kunci: Ya.</p>
 Latihan: Berapa anggota setiap kelas π?
 Kunci: Dua unsur.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada relasi kesamaan koordinat pertama pada L×M, kompatibilitasnya melalui operasi pada tiap koordinat, dan hubungannya dengan inti proyeksi ke L.</p>
+<p>Membahas relasi kesamaan koordinat pertama pada L×M, kompatibilitasnya melalui operasi pada tiap koordinat, dan hubungannya dengan inti proyeksi ke L.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-09A, B33-09B, B33-09C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-09A, B33-09B, B33-09C. Penutup bab ini. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 </details>
 <details>
@@ -923,89 +923,89 @@ Kunci: Dua unsur.</p>
 <p><strong>Catatan:</strong> Kesamaan hasil operasi pada kelas berarti hasil-hasil itu setara menurut θ, bukan harus sama sebagai wakil di L.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan kompatibilitas kongruensi untuk membuktikan bahwa operasi pada kelas hasil bagi terdefinisi dengan baik dan tidak bergantung pada pilihan wakil.</p>
+<p>Dapat menggunakan kompatibilitas kongruensi untuk membuktikan bahwa operasi pada kelas hasil bagi terdefinisi dengan baik dan tidak bergantung pada pilihan wakil.</p>
 <h4>Poin bahasan</h4>
 <p>• Menggunakan kompatibilitas kongruensi terhadap temu dan gabung. • Membuktikan bahwa hasil operasi tidak bergantung pada pilihan dua wakil. • Menurunkan hukum-hukum kisi pada hasil bagi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada kisi hasil bagi L/θ, operasi didefinisikan dengan [a]∧[b]=[a∧b] dan [a]∨[b]=[a∨b]. Urutan kelas ditentukan oleh [A]≤[B] jika dan hanya jika [A]∧[B]=[A].</p>
+<p>Pada kisi hasil bagi L/θ, operasi didefinisikan dengan [a]∧[b]=[a∧b] dan [a]∨[b]=[a∨b]. Urutan kelas ditentukan oleh [a]≤[b] jika dan hanya jika [a]∧[b]=[a].</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ambil wakil lain a′ dan b′ dengan aθa′ dan bθb′. 2) Gunakan kompatibilitas θ untuk memperoleh a∧b θ a′∧b′ dan a∨b θ a′∨b′. Dengan demikian, kelas hasil operasinya sama. 3) Turunkan hukum-hukum kisi pada kelas-kelas hasil bagi dari hukum-hukum kisi pada L, dengan operasi dilakukan pada kelas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada C₃, ambil kongruensi θ dengan kelas {0,a} dan {1}. Operasi pada kelas terdefinisi dengan baik: [0]∨[a]=[0∨a]=[a]=[0], sebab 0θa. Mengganti wakil 0 dengan a tidak mengubah kelas hasil. Kompatibilitas θ menjamin hal ini untuk semua pilihan wakil.
-Latihan: Hitung [0]∧[1].
-Kunci: [0].</p>
+<p>Contoh: Pada B₂=C₂×C₂, ambil kongruensi θ dari proyeksi koordinat pertama dengan kelas A={(0,0),(0,1)} dan B={(1,0),(1,1)}. Operasi terdefinisi baik: [(0,0)]∨[(1,0)]=[(1,0)]=[(0,1)]∨[(1,1)], sebab (0,0)θ(0,1) dan (1,0)θ(1,1).
+Latihan: Hitung [(0,1)]∧[(1,0)].
+Kunci: A=[(0,0)].</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penggunaan kompatibilitas kongruensi untuk membuktikan bahwa operasi pada kelas hasil bagi tidak bergantung pada pilihan wakil, serta penurunan hukum-hukum kisi pada hasil bagi.</p>
+<p>Membahas penggunaan kompatibilitas kongruensi untuk membuktikan bahwa operasi pada kelas hasil bagi tidak bergantung pada pilihan wakil, serta penurunan hukum-hukum kisi pada hasil bagi.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-10B, B33-10C, B33-10D. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-10B, B33-10C, B33-10D. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>B. Relasi urutan pada kisi hasil bagi</h3></summary>
 <p><strong>Catatan:</strong> Untuk membuktikan monotonisitas, mulai dari a≤b pada kisi asal dan gunakan a∧b=a.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan hubungan antara operasi kisi dan urutan untuk membuktikan bahwa proyeksi ke hasil bagi bersifat monoton.</p>
+<p>Dapat menggunakan hubungan antara operasi kisi dan urutan untuk membuktikan bahwa proyeksi ke hasil bagi bersifat monoton.</p>
 <h4>Poin bahasan</h4>
-<p>• Menggunakan hubungan [A]≤[B] jika dan hanya jika [A]∧[B]=[A]. • Membuktikan bahwa proyeksi ke hasil bagi mempertahankan urutan. • Menjelaskan bahwa pembuktian tidak mensyaratkan setiap pasangan wakil dapat dibandingkan.</p>
+<p>• Menggunakan hubungan [a]≤[b] jika dan hanya jika [a]∧[b]=[a]. • Membuktikan bahwa proyeksi ke hasil bagi mempertahankan urutan. • Menjelaskan bahwa pembuktian tidak mensyaratkan setiap pasangan wakil dapat dibandingkan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Urutan pada kisi hasil bagi ditentukan oleh [A]≤[B] jika dan hanya jika [A]∧[B]=[A]. Proyeksi kanonik q:L→L/θ didefinisikan oleh q(a)=[a].</p>
+<p>Urutan pada kisi hasil bagi ditentukan oleh [a]≤[b] jika dan hanya jika [a]∧[b]=[a]. Proyeksi kanonik q:L→L/θ didefinisikan oleh q(a)=[a].</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan hubungan antara urutan dan operasi temu untuk menentukan urutan pada kelas hasil bagi. 2) Ambil a≤b di L. Maka a∧b=a. 3) Gunakan bahwa proyeksi mempertahankan operasi temu: q(a)∧q(b)=q(a∧b)=q(a). 4) Simpulkan bahwa q(a)≤q(b).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada C₃={0&lt;a&lt;1}, ambil kongruensi θ dengan kelas A={0,a} dan B={1}. Urutan hasil bagi adalah A&lt;B. Operasinya ialah A∧B=A dan A∨B=B. Proyeksi q(0)=q(a)=A dan q(1)=B mempertahankan urutan dan operasi.
-Latihan: Hitung B∧A dan A∨A.
-Kunci: A dan A.</p>
+<p>Contoh: Pada D₆={1,2,3,6}, ambil kongruensi θ dengan kelas A={1,2} dan B={3,6}. Urutan hasil bagi adalah A&lt;B, dengan A∧B=A dan A∨B=B. Proyeksi q(1)=q(2)=A dan q(3)=q(6)=B mempertahankan urutan serta operasi.
+Latihan: Hitung q(2)∧q(3) dan q(1)∨q(6).
+Kunci: A dan B.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada penentuan urutan hasil bagi melalui operasi temu dan pembuktian bahwa proyeksi kanonik bersifat monoton.</p>
+<p>Membahas penentuan urutan hasil bagi melalui operasi temu dan pembuktian bahwa proyeksi kanonik bersifat monoton.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-10A. Hasilnya dipakai pada B33-10C, B33-10D, B33-10E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-10A. Dipakai pada B33-10C, B33-10D, B33-10E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>C. Teorema isomorfisme pertama pada kisi</h3></summary>
 <p><strong>Catatan:</strong> Peta terinduksi memiliki kodomain Im f, bukan selalu seluruh kisi K; peta itu surjektif karena setiap unsur citra merupakan nilai f(a).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mendefinisikan peta terinduksi f̄([a])=f(a) dan membuktikan bahwa peta tersebut terdefinisi dengan baik, injektif, surjektif ke citra, serta mempertahankan operasi kisi.</p>
+<p>Dapat mendefinisikan peta terinduksi f̄([a])=f(a) dan membuktikan bahwa peta tersebut terdefinisi dengan baik, injektif, surjektif ke citra, serta mempertahankan operasi kisi.</p>
 <h4>Poin bahasan</h4>
 <p>• Mendefinisikan peta terinduksi dengan [a]↦f(a). • Menggunakan definisi pasangan inti untuk membuktikan bahwa peta terdefinisi dengan baik dan injektif. • Membuktikan bahwa peta surjektif ke citra dan mempertahankan kedua operasi kisi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk peta kisi f:L→K, pasangan inti kerpair f didefinisikan dengan a kerpair f b jika dan hanya jika f(a)=f(b).</p>
+<p>Untuk peta kisi f:L→K, kongruensi inti Ker(f) didefinisikan dengan (a,b)∈Ker(f) jika dan hanya jika f(a)=f(b).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Definisikan f̄([a])=f(a). 2) Jika [a]=[b], maka a kerpair f b, sehingga f(a)=f(b). Jadi, f̄ terdefinisi dengan baik. Kesamaan f̄([a])=f̄([b]) juga mengakibatkan f(a)=f(b), lalu [a]=[b], sehingga f̄ injektif.</p>
+<p>1) Definisikan f̄([a])=f(a). 2) Jika [a]=[b], maka (a,b)∈Ker(f) sehingga f(a)=f(b) (terdefinisi baik); sebaliknya f̄([a])=f̄([b]) memberi f(a)=f(b) sehingga [a]=[b] (injektif). 3) Setiap y∈Im f berbentuk f(a)=f̄([a]), sehingga f̄ surjektif ke Im f. 4) f̄([a]∧[b])=f̄([a∧b])=f(a∧b)=f(a)∧f(b)=f̄([a])∧f̄([b]), dan serupa untuk gabung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada C₃, definisikan f(0)=0, f(a)=1, dan f(1)=1 ke C₂. Inti f memiliki kelas {0} dan {a,1}. Peta terinduksi f̄:C₃/ker(f)→C₂, f̄([x])=f(x), terdefinisi dengan baik, injektif pada kelas-kelas berbeda, dan surjektif ke citra. Kedua kelas dipetakan ke 0 dan 1, sehingga f̄ merupakan isomorfisme.
-Latihan: Berapa kelas hasil bagi?
+<p>Contoh: Definisikan homomorfisme surjektif π:D₆→C₂ dengan π(1)=π(2)=0 dan π(3)=π(6)=1. Kongruensi Ker(π) mempartisi D₆ menjadi {1,2} dan {3,6}. Peta terinduksi π̄:D₆/Ker(π)→C₂ memetakan [{1,2}]↦0 dan [{3,6}]↦1, terdefinisi baik, bijektif, dan melestarikan operasi.
+Latihan: Berapa kelas hasil bagi Ker(π)?
 Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup definisi peta terinduksi [a]↦f(a), penggunaan pasangan inti untuk membuktikan bahwa peta terdefinisi dengan baik dan injektif, pembuktian surjektivitas ke citra, serta pelestarian operasi temu dan gabung.</p>
+<p>Membahas definisi peta terinduksi [a]↦f(a), penggunaan pasangan inti untuk membuktikan bahwa peta terdefinisi dengan baik dan injektif, pembuktian surjektivitas ke citra, serta pelestarian operasi temu dan gabung.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-08E, B33-10A, B33-10B. Hasilnya dipakai pada B33-10E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-08E, B33-10A, B33-10B. Dipakai pada B33-10E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>D. Kisi hasil bagi berbatas</h3></summary>
 <p><strong>Catatan:</strong> Saat menerapkan hasil ini, pastikan bahwa L benar-benar berbatas dan bahwa proyeksi yang digunakan mempertahankan temu serta gabung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bahwa proyeksi unsur terkecil dan terbesar kisi berbatas menjadi batas-batas hasil bagi, serta bahwa keduanya dapat disamakan hanya jika kongruensinya universal.</p>
+<p>Dapat menjelaskan bahwa proyeksi unsur terkecil dan terbesar kisi berbatas menjadi batas-batas hasil bagi, serta bahwa keduanya dapat disamakan hanya jika kongruensinya universal.</p>
 <h4>Poin bahasan</h4>
 <p>Jika L berbatas, proyeksi unsur terkecil dan terbesar menjadi batas-batas hasil bagi. • Unsur terkecil dan terbesar hanya dapat disamakan oleh kongruensi universal. • Jika kedua batas hasil bagi sama, hasil bagi hanya memiliki satu kelas.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kisi L disebut berbatas jika memiliki unsur terkecil 0 dan unsur terbesar 1. Untuk kongruensi θ pada L, proyeksi hasil bagi ditulis q:L→L/θ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Gunakan q(0)∧q(a)=q(0) dan q(1)∨q(a)=q(1) untuk setiap a∈L. Dengan demikian, q(0) dan q(1) masing-masing merupakan batas bawah dan batas atas di hasil bagi. 2.</p>
+<p>1. Gunakan q(0)∧q(a)=q(0) dan q(1)∨q(a)=q(1) untuk setiap a∈L. Dengan demikian, q(0) dan q(1) masing-masing merupakan batas bawah dan batas atas di hasil bagi. 2. Jika q(0)=q(1), maka 0 θ 1; untuk setiap x∈L, kompatibilitas memberi x=x∧1 θ x∧0=0, sehingga θ=∇ dan hasil bagi berunsur tunggal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃={0&lt;a&lt;1}, hasil bagi oleh kongruensi identitas tetap memiliki dua batas berbeda, [0] dan [1]. Jika suatu kongruensi θ menyatukan 0 dan 1, maka 0≤x≤1 serta kompatibilitas terhadap temu dan gabung memaksa x θ 0 untuk setiap x; seluruh hasil bagi menjadi satu unsur. Latihan: Dapatkah hasil bagi berbatas memiliki [0]=[1] tetapi tetap mempunyai dua kelas? Kunci: Tidak.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada hasil bagi kisi berbatas dan peran proyeksi q:L→L/θ.</p>
+<p>Membahas hasil bagi kisi berbatas dan peran proyeksi q:L→L/θ.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-10A, B33-10B. Hasilnya dipakai pada B33-10E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-10A, B33-10B. Dipakai pada B33-10E. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 <details>
 <summary><h3>E. Pengangkatan kongruensi melalui homomorfisme</h3></summary>
 <p><strong>Catatan:</strong> Dalam membentuk hubungan pada kelas-kelas hasil bagi, syarat θ⊆φ memastikan hubungan tersebut tidak bergantung pada wakil yang dipilih.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menarik kongruensi pada hasil bagi kembali ke L melalui proyeksi dan memperoleh kongruensi pada L yang memuat θ.</p>
+<p>Dapat menarik kongruensi pada hasil bagi kembali ke L melalui proyeksi dan memperoleh kongruensi pada L yang memuat θ.</p>
 <h4>Poin bahasan</h4>
 <p>Menarik kongruensi pada hasil bagi kembali ke L melalui proyeksi. • Memperoleh kongruensi pada L yang memuat θ. • Membangun korespondensi balik melalui kelas-kelas kongruensi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1015,9 +1015,9 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃, ambil θ dengan kelas {0,a} dan {1}. Kongruensi universal pada hasil bagi C₃/θ dapat ditarik kembali melalui proyeksi q; semua pasangan unsur asal menjadi setara, sehingga diperoleh ∇ pada C₃, yang memuat θ. Secara umum, prapeta kongruensi pada hasil bagi adalah kongruensi asal yang mengandung θ. Latihan: Jika kongruensi pada hasil bagi adalah kongruensi identitas, apa prapetanya? Kunci: θ.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penarikan kongruensi pada L/θ melalui proyeksi q dan korespondensinya dengan kongruensi pada L yang memuat θ.</p>
+<p>Membahas penarikan kongruensi pada L/θ melalui proyeksi q dan korespondensinya dengan kongruensi pada L yang memuat θ.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-10A, B33-10B, B33-10C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
+<p>Lanjutan B33-10A, B33-10B, B33-10C. Penutup bab ini. Sumber: Grätzer (2011) Bab 1 dan Bab 3.</p>
 </details>
 </details>
 <details>
@@ -1028,26 +1028,26 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Jangan menggunakan gabung semua unsur untuk menyimpulkan adanya unsur terbesar sebelum memastikan kisi berhingga dan tak kosong.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan bahwa gabung semua unsur kisi berhingga tak kosong menjadi 1 dan temu semua unsurnya menjadi 0, serta menggunakan konvensi untuk gabung dan temu keluarga kosong.</p>
+<p>Dapat menunjukkan bahwa gabung semua unsur kisi berhingga tak kosong menjadi 1 dan temu semua unsurnya menjadi 0, serta menggunakan konvensi untuk gabung dan temu keluarga kosong.</p>
 <h4>Poin bahasan</h4>
 <p>Gabung semua unsur menjadi 1 dan temu semua unsur menjadi 0. • Menggunakan hipotesis bahwa L berhingga dan tak kosong. • Menjelaskan konvensi gabung dan temu keluarga kosong.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kisi berbatas memiliki unsur terkecil 0 dan unsur terbesar 1. Unsur b disebut komplemen dari a jika a∧b=0 dan a∨b=1. Atom adalah unsur minimal tak nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Gabungkan semua unsur L. Hasilnya merupakan batas atas setiap unsur L, sehingga menjadi unsur terbesar 1. 2. Temukan semua unsur L. Hasilnya merupakan batas bawah setiap unsur L, sehingga menjadi unsur terkecil 0. 3.</p>
+<p>1. Gabungkan semua unsur L. Hasilnya merupakan batas atas setiap unsur L, sehingga menjadi unsur terbesar 1. 2. Temukan semua unsur L. Hasilnya merupakan batas bawah setiap unsur L, sehingga menjadi unsur terkecil 0. 3. Terapkan konvensi keluarga kosong: sup ∅ = 0 (unsur terkecil) dan inf ∅ = 1 (unsur terbesar).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Setiap kisi berhingga tak kosong memiliki batas bawah dan batas atas. Pada C₃={0&lt;a&lt;1}, gabung semua unsur adalah 1 dan temu semua unsur adalah 0; karena itu 0 adalah unsur terkecil dan 1 adalah unsur terbesar. Untuk keluarga kosong, konvensinya sup∅=0 dan inf∅=1. Latihan: Tentukan sup{0,a,1} dan inf{0,a,1}. Kunci: 1 dan 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berlaku untuk kisi berhingga tak kosong.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-11B, B33-11C, B33-11D. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-11B, B33-11C, B33-11D. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>B. Atom dan koatom</h3></summary>
 <p><strong>Catatan:</strong> Ketika membaca diagram, pastikan bahwa tidak ada unsur di antara atom dan 0, atau di antara koatom dan 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mendefinisikan atom sebagai unsur minimal di atas 0 dan koatom sebagai unsur maksimal di bawah 1, serta membedakan keduanya dari unsur gabung-tak-teruraikan secara umum.</p>
+<p>Dapat mendefinisikan atom sebagai unsur minimal di atas 0 dan koatom sebagai unsur maksimal di bawah 1, serta membedakan keduanya dari unsur gabung-tak-teruraikan secara umum.</p>
 <h4>Poin bahasan</h4>
 <p>Mendefinisikan atom sebagai unsur minimal di atas 0 dan koatom sebagai unsur maksimal di bawah 1. • Membedakan atom dan koatom dari unsur gabung-tak-teruraikan secara umum. • Membaca atom dan koatom pada diagram kisi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1057,16 +1057,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai 0&lt;a&lt;b&lt;1, atom adalah unsur yang menutupi 0, yaitu a; koatom adalah unsur yang ditutupi 1, yaitu b. Unsur b gabung-tak-teruraikan, tetapi bukan atom karena a berada di bawahnya. Latihan: Tentukan atom dan koatom pada M₃. Kunci: Ketiga atom a,b,c sekaligus merupakan koatom karena masing-masing menutupi 0 dan ditutupi 1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada definisi atom dan koatom dalam kisi berbatas serta perbedaannya dari gabung-tak-teruraikan.</p>
+<p>Membahas definisi atom dan koatom dalam kisi berbatas serta perbedaannya dari gabung-tak-teruraikan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-11A. Hasilnya dipakai pada B33-11D, B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-11A. Dipakai pada B33-11D, B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>C. Komplemen pada titik ujung</h3></summary>
 <p><strong>Catatan:</strong> Persamaan 0∨b=1 dan 1∧b=0 langsung menentukan b untuk komplemen unsur-unsur batas, tetapi cara ini tidak membuktikan ketunggalan komplemen unsur lain.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0, serta menggunakan persamaan definisi tanpa menganggap bahwa komplemen unsur lain selalu tunggal.</p>
+<p>Dapat menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0, serta menggunakan persamaan definisi tanpa menganggap bahwa komplemen unsur lain selalu tunggal.</p>
 <h4>Poin bahasan</h4>
 <p>Menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0. • Menggunakan persamaan a∧b=0 dan a∨b=1 untuk memeriksa komplemen. • Tidak menggeneralisasi ketunggalan komplemen dari unsur-unsur batas ke semua unsur.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1078,45 +1078,45 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menetapkan ketunggalan komplemen untuk unsur batas 0 dan 1 serta memberikan contoh ketaktunggalan komplemen unsur lain.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-11A, B33-11B. Dipakai pada B33-11D, B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>D. Rantai tiga unsur tidak berkomplemen</h3></summary>
 <p><strong>Catatan:</strong> Dalam C₃, alasan hanya 0 yang dapat memenuhi a∧x=0 adalah karena temu pada rantai mengambil nilai minimum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa kisi distributif berbatas belum tentu berkomplemen dengan menguji semua kandidat komplemen untuk unsur a pada C₃.</p>
+<p>Dapat membuktikan bahwa kisi distributif berbatas belum tentu berkomplemen dengan menguji semua kandidat komplemen untuk unsur a pada C₃.</p>
 <h4>Poin bahasan</h4>
 <p>Menguji kandidat 0, a, dan 1 sebagai komplemen a. • Menggunakan syarat a∧b=0 untuk memaksa kandidat b=0. • Menunjukkan bahwa gabung a∨0=a, sehingga syarat komplemen gagal.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Rantai C₃={0&lt;a&lt;1} adalah kisi berbatas. Unsur b merupakan komplemen a jika a∧b=0 dan a∨b=1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Periksa semua kandidat b∈{0,a,1}. Karena operasi temu adalah nilai minimum, syarat a∧b=0 hanya dipenuhi oleh b=0. 2. Untuk kandidat b=0, diperoleh a∨0=a≠1. Jadi a tidak mempunyai komplemen. 3.</p>
+<p>1. Periksa semua kandidat b∈{0,a,1}. Karena operasi temu adalah nilai minimum, syarat a∧b=0 hanya dipenuhi oleh b=0. 2. Untuk kandidat b=0, diperoleh a∨0=a≠1. Jadi a tidak mempunyai komplemen. 3. Simpulkan bahwa tidak ada unsur di C₃ yang menjadi komplemen bagi a.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai 0&lt;a&lt;1, kandidat komplemen a adalah 0,a,1. Untuk x=0, (a∧x,a∨x)=(0,a); untuk x=a hasilnya (a,a); untuk x=1 hasilnya (a,1). Tidak ada pasangan hasil (0,1), sehingga a tidak memiliki komplemen. Latihan: Tentukan komplemen 0 dan 1. Kunci: Komplemen 0 adalah 1 dan komplemen 1 adalah 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis dibatasi pada kandidat komplemen 0, a, dan 1 dalam C₃ serta operasi temu dan gabung pada rantai tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-11A, B33-11B, B33-11C. Hasilnya dipakai pada B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-11A, B33-11B, B33-11C. Dipakai pada B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>E. Komplemen relatif pada interval</h3></summary>
 <p><strong>Catatan:</strong> Saat memeriksa komplemen relatif, gunakan batas bawah dan batas atas interval yang sedang dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan bahwa komplemen relatif dalam interval [a,b] harus memenuhi temu sama dengan a dan gabung sama dengan b, serta membedakannya dari komplemen global.</p>
+<p>Dapat menentukan bahwa komplemen relatif dalam interval [a,b] harus memenuhi temu sama dengan a dan gabung sama dengan b, serta membedakannya dari komplemen global.</p>
 <h4>Poin bahasan</h4>
 <p>Dalam interval [a,b], komplemen relatif mensyaratkan temu a dan gabung b. • Membedakan komplemen relatif dari komplemen global yang menggunakan 0 dan 1. • Memberikan contoh kegagalan komplemen relatif pada interval rantai.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk x∈[a,b], unsur y∈[a,b] disebut komplemen relatif x dalam interval [a,b] jika x∧y=a dan x∨y=b. Syarat ini menggunakan batas interval, bukan selalu batas global 0 dan 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Untuk mencari komplemen relatif y bagi x dalam [a,b], uji kedua persamaan x∧y=a dan x∨y=b. 2. Pada rantai [a,b] dengan a&lt;x&lt;b, syarat temu x∧y=a memaksa y=a. Namun, x∨a=x≠b, sehingga komplemen relatif tidak ada. 3.</p>
+<p>1. Untuk mencari komplemen relatif y bagi x dalam [a,b], uji kedua persamaan x∧y=a dan x∨y=b. 2. Pada rantai [a,b] dengan a&lt;x&lt;b, syarat temu x∧y=a memaksa y=a. Namun, x∨a=x≠b, sehingga komplemen relatif tidak ada. 3. Bandingkan hasilnya dengan komplemen global dan simpulkan bahwa komplemen relatif juga gagal pada rantai berunsur lebih dari dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam rantai 0&lt;a&lt;b&lt;1, pertimbangkan interval [0,1] dan unsur a. Komplemen relatif y harus memenuhi a∧y=0 dan a∨y=1. Karena temu adalah minimum, syarat pertama memaksa y=0; tetapi a∨0=a≠1. Jadi a tidak memiliki komplemen relatif dalam interval itu. Latihan: Apakah 0 memiliki komplemen relatif di [0,1]? Kunci: Ya, yaitu 1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada definisi komplemen relatif dalam interval [a,b] dan perbedaannya dari komplemen global.</p>
+<p>Membahas definisi komplemen relatif dalam interval [a,b] dan perbedaannya dari komplemen global.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-11A, B33-11B, B33-11C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-11A, B33-11B, B33-11C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 </details>
 <details>
@@ -1127,26 +1127,26 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Untuk memperoleh ketaksamaan, cukup tunjukkan bahwa r berada di bawah kedua unsur a dan b∨c; sebagai batas bawah terbesar keduanya, a∧(b∨c) berada di atas r.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan ketaksamaan (a∧b)∨(a∧c)≤a∧(b∨c) dari monotonisitas dan menjelaskan bahwa kesamaan memerlukan hukum distributif.</p>
+<p>Dapat membuktikan ketaksamaan (a∧b)∨(a∧c)≤a∧(b∨c) dari monotonisitas dan menjelaskan bahwa kesamaan memerlukan hukum distributif.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan (a∧b)∨(a∧c)≤a∧(b∨c) menggunakan monotonisitas. • Menjelaskan bahwa kesamaan tambahan merupakan hukum distributif. • Menggunakan contoh dengan ketaksamaan ketat sebagai saksi bahwa hukum distributif gagal.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Hukum distributif menyatakan a∧(b∨c)=(a∧b)∨(a∧c), beserta hukum dualnya untuk ∨ terhadap ∧. Dengan r=(a∧b)∨(a∧c), ketaksamaan umum yang dibahas adalah r≤a∧(b∨c).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Setiap suku a∧b dan a∧c berada di bawah a. Keduanya juga berada di bawah b∨c karena b≤b∨c dan c≤b∨c, serta operasi temu bersifat monoton. 2. Gabung kedua suku tersebut, yaitu r, juga berada di bawah a dan b∨c. Karena itu, r≤a∧(b∨c). 3.</p>
+<p>1. Setiap suku a∧b dan a∧c berada di bawah a. Keduanya juga berada di bawah b∨c karena b≤b∨c dan c≤b∨c, serta operasi temu bersifat monoton. 2. Gabung kedua suku tersebut, yaitu r, juga berada di bawah a dan b∨c. Karena itu, r≤a∧(b∨c). 3. Jelaskan bahwa arah sebaliknya memerlukan identitas distributif, dan contoh ketaksamaan ketat membuktikan ketakdistributifan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada M₃ dengan atom berbeda a,b,c, berlaku b∨c=1 dan a∧1=a. Namun a∧b=a∧c=0, sehingga (a∧b)∨(a∧c)=0&lt;a∧(b∨c)=a. Jadi ketaksamaan umum dapat ketat dan M₃ tidak distributif. Latihan: Hitung a∧(b∨c) dan (a∧b)∨(a∧c). Kunci: a dan 0.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup ketaksamaan umum dari monotonisitas, kesamaan yang diberikan oleh hukum distributif, dan contoh ketaksamaan ketat pada M₃.</p>
+<p>Membahas ketaksamaan umum dari monotonisitas, kesamaan yang diberikan oleh hukum distributif, dan contoh ketaksamaan ketat pada M₃.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-12B, B33-12C, B33-12D. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-12B, B33-12C, B33-12D. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>B. Bukti dual hukum distributif</h3></summary>
 <p><strong>Catatan:</strong> Sebelum menerapkan identitas ini, pastikan struktur yang dibahas memenuhi hipotesis distributivitas yang digunakan dalam pengembangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan identitas dual distributivitas dengan mengembangkan (a∨b)∧(a∨c) menggunakan distributivitas dan menyederhanakannya dengan hukum penyerapan.</p>
+<p>Dapat membuktikan identitas dual distributivitas dengan mengembangkan (a∨b)∧(a∨c) menggunakan distributivitas dan menyederhanakannya dengan hukum penyerapan.</p>
 <h4>Poin bahasan</h4>
 <p>Mengembangkan (a∨b)∧(a∨c) dengan menerapkan distributivitas dua kali. • Menggunakan hukum penyerapan untuk memperoleh a∨(b∧c). • Memperoleh implikasi sebaliknya dengan menukar operasi temu dan gabung.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1156,16 +1156,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2}), ambil A={1}, B=∅, dan C={2}. Ruas kiri adalah (A∪B)∩(A∪C)={1}∩{1,2}={1}, sedangkan ruas kanan adalah A∪(B∩C)={1}∪∅={1}. Latihan: Hitung (A∩B)∪(A∩C). Kunci: ∅.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pengembangan identitas (a∨b)∧(a∨c), penggunaan hukum penyerapan, dan perolehan implikasi sebaliknya dengan pertukaran operasi.</p>
+<p>Membahas pengembangan identitas (a∨b)∧(a∨c), penggunaan hukum penyerapan, dan perolehan implikasi sebaliknya dengan pertukaran operasi.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-12A. Hasilnya dipakai pada B33-12C, B33-12D, B33-12E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-12A. Dipakai pada B33-12C, B33-12D, B33-12E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>C. Semua rantai bersifat distributif</h3></summary>
 <p><strong>Catatan:</strong> Keterbandingan unsur merupakan alasan utama pembuktian ini berlaku; jangan menggunakannya pada kisi yang tidak berupa rantai tanpa pembuktian tambahan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan keterbandingan setiap dua unsur dalam rantai untuk membuktikan hukum distributif melalui evaluasi operasi minimum dan maksimum.</p>
+<p>Dapat menggunakan keterbandingan setiap dua unsur dalam rantai untuk membuktikan hukum distributif melalui evaluasi operasi minimum dan maksimum.</p>
 <h4>Poin bahasan</h4>
 <p>Memisahkan pembuktian ke dalam kasus b≤c atau c≤b. • Mengevaluasi temu dan gabung sebagai minimum dan maksimum. • Menyimpulkan berlakunya identitas distributif pada rantai.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1177,14 +1177,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembuktian berlaku untuk rantai, dengan menggunakan keterbandingan setiap pasangan unsur serta penafsiran temu dan gabung sebagai minimum dan maksimum.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-12A, B33-12B. Hasilnya dipakai pada B33-12D. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-12A, B33-12B. Dipakai pada B33-12D. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>D. Hasil kali dan subkisi distributif</h3></summary>
 <p><strong>Catatan:</strong> Dalam pembuktian untuk citra homomorfik, pastikan setiap unsur citra yang digunakan memiliki prapeta di domain; hal ini dijamin oleh kesurjektifan ke citra.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bahwa subkisi, hasil kali kisi distributif, dan citra homomorfik surjektif mempertahankan identitas distributif.</p>
+<p>Dapat menjelaskan bahwa subkisi, hasil kali kisi distributif, dan citra homomorfik surjektif mempertahankan identitas distributif.</p>
 <h4>Poin bahasan</h4>
 <p>Menjelaskan bahwa subkisi mewarisi identitas dan hasil kali memenuhinya pada setiap koordinat. • Membuktikan bahwa citra homomorfik mewarisi identitas dengan memilih prapeta. • Menyatakan bahwa homomorfisme harus surjektif ke citra yang sedang dibahas.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1196,14 +1196,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan meliputi pewarisan identitas distributif oleh subkisi, penerapannya pada setiap koordinat hasil kali, serta pewarisannya oleh citra homomorfik surjektif.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-12A, B33-12B, B33-12C. Hasilnya dipakai pada B33-22A. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-12A, B33-12B, B33-12C. Dipakai pada B33-22A. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 <details>
 <summary><h3>E. Ketunggalan komplemen pada kisi distributif</h3></summary>
 <p><strong>Catatan:</strong> Langkah b∧(a∨c) memerlukan distributivitas, sedangkan penggantian a∨c dengan 1 dan b∧a dengan 0 memerlukan bahwa b dan c benar-benar komplemen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa dua komplemen suatu unsur dalam kisi berbatas distributif harus sama tanpa menganggap bahwa setiap unsur mempunyai komplemen.</p>
+<p>Dapat membuktikan bahwa dua komplemen suatu unsur dalam kisi berbatas distributif harus sama tanpa menganggap bahwa setiap unsur mempunyai komplemen.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan bahwa b dan c adalah komplemen dari a. • Membuktikan b=b∧c dengan distributivitas dan hukum komplemen. • Menyimpulkan keunikan jika komplemen ada, tanpa menyimpulkan keberadaan komplemen untuk setiap unsur.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1215,7 +1215,7 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Hasil ini berlaku pada kisi berbatas distributif dan menyatakan keunikan dua komplemen dari unsur yang sama.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-12A, B33-12B. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+<p>Lanjutan B33-12A, B33-12B. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
 </details>
 <details>
@@ -1226,7 +1226,7 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Penggantian a∧c dengan a bergantung pada syarat a≤c.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa setiap kisi distributif memenuhi hukum modular dengan menggunakan syarat a≤c dan identitas distributivitas.</p>
+<p>Dapat membuktikan bahwa setiap kisi distributif memenuhi hukum modular dengan menggunakan syarat a≤c dan identitas distributivitas.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan a≤c untuk memperoleh a∧c=a. • Mengembangkan (a∨b)∧c dengan distributivitas. • Menyederhanakan hasil menjadi a∨(b∧c).</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1238,14 +1238,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membuktikan bahwa distributivitas mengakibatkan modularitas dengan menggunakan a≤c.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-13B, B33-13C, B33-13D. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-13B, B33-13C, B33-13D. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
 </details>
 <details>
 <summary><h3>B. Pertidaksamaan modular universal</h3></summary>
 <p><strong>Catatan:</strong> Contoh N₅ memperlihatkan bahwa ketaksamaan umum dapat ketat, bukan bahwa ketaksamaannya gagal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan ketaksamaan modular yang selalu berlaku dan menjelaskan bahwa ketatnya ketaksamaan tidak membantah hukum kisi.</p>
+<p>Dapat membuktikan ketaksamaan modular yang selalu berlaku dan menjelaskan bahwa ketatnya ketaksamaan tidak membantah hukum kisi.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan syarat a≤c. • Membuktikan a∨(b∧c) berada di bawah c dan a∨b. • Menyimpulkan ketaksamaan umum dan mengidentifikasi ketaksamaan arah sebaliknya sebagai isi modularitas.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1257,14 +1257,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membuktikan ketaksamaan umum dengan syarat a≤c serta menunjukkan melalui N₅ bahwa kesamaan tidak selalu berlaku.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-13A. Hasilnya dipakai pada B33-13C, B33-13E. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-13A. Dipakai pada B33-13C, B33-13E. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Kemodularan kisi subruang</h3></summary>
 <p><strong>Catatan:</strong> Dalam inklusi balik, syarat A⊆C memastikan bahwa a∈C, sehingga pengurangan u−a tetap berada di C.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan hukum modular untuk subruang dengan menulis u∈(A+B)∩C sebagai u=a+b dan menggunakan A⊆C untuk memperoleh b=u−a∈B∩C.</p>
+<p>Dapat membuktikan hukum modular untuk subruang dengan menulis u∈(A+B)∩C sebagai u=a+b dan menggunakan A⊆C untuk memperoleh b=u−a∈B∩C.</p>
 <h4>Poin bahasan</h4>
 <p>Mengambil u∈(A+B)∩C dan menulis u=a+b dengan A⊆C. • Menyimpulkan b=u−a∈B∩C. • Membuktikan kedua inklusi untuk memperoleh kesamaan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1276,14 +1276,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembuktian berlaku untuk subruang A,B,C dengan A⊆C, menggunakan operasi penjumlahan dan irisan subruang.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03D, B33-13A, B33-13B. Hasilnya dipakai pada B33-13D. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-03D, B33-13A, B33-13B. Dipakai pada B33-13D. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>D. Kisi subruang yang tidak distributif</h3></summary>
 <p><strong>Catatan:</strong> Untuk membuktikan kegagalan identitas, penting memastikan bahwa V+W=ℚ² dan bahwa irisan setiap pasangan garis berbeda adalah {0}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa hukum distributif gagal pada kisi subruang ℚ² dengan menggunakan tiga garis berbeda.</p>
+<p>Dapat membuktikan bahwa hukum distributif gagal pada kisi subruang ℚ² dengan menggunakan tiga garis berbeda.</p>
 <h4>Poin bahasan</h4>
 <p>Memilih tiga garis berbeda U,V,W⊂ℚ². • Menghitung U∩(V+W). • Membandingkan hasilnya dengan (U∩V)+(U∩W).</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1295,14 +1295,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menunjukkan kegagalan identitas distributif tertentu pada kisi subruang ℚ² melalui tiga garis berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-13A, B33-13C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-13A, B33-13C. Dipakai pada B33-13E. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>E. Swadualitas hukum modular</h3></summary>
 <p><strong>Catatan:</strong> Saat menurunkan hukum modular dual, pastikan urutan pembanding dan nama variabel tetap konsisten: syarat z≤x menghasilkan x∧(y∨z)=(x∧y)∨z.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menurunkan bentuk ekuivalen hukum modular dengan syarat b≤c melalui pembalikan urutan dan memeriksa penggantian variabel pada hukum modular dual.</p>
+<p>Dapat menurunkan bentuk ekuivalen hukum modular dengan syarat b≤c melalui pembalikan urutan dan memeriksa penggantian variabel pada hukum modular dual.</p>
 <h4>Poin bahasan</h4>
 <p>Menurunkan bentuk ekuivalen dengan syarat b≤c melalui pembalikan urutan. • Memeriksa penggantian variabel. • Menjelaskan sifat modular yang bersifat swa-dual.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1312,9 +1312,9 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam kisi subruang, identitas modular pada urutan terbalik dapat ditulis x∧(y∨z)=(x∧y)∨z dengan z≤x. Ambil x=ℚ², y=span(e₁), dan z=span(e₂). Sisi kiri adalah ℚ²∩ℚ²=ℚ², sedangkan sisi kanan adalah span(e₁)+span(e₂)=ℚ². Latihan: Sebutkan syarat penting pada z. Kunci: z≤x.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penurunan bentuk hukum modular dual dengan syarat b≤c melalui pembalikan urutan, pemeriksaan penggantian variabel, dan penjelasan sifat modular yang bersifat swa-dual.</p>
+<p>Membahas penurunan bentuk hukum modular dual dengan syarat b≤c melalui pembalikan urutan, pemeriksaan penggantian variabel, dan penjelasan sifat modular yang bersifat swa-dual.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-13A, B33-13B. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-13A, B33-13B. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 </details>
 <details>
@@ -1325,7 +1325,7 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Dalam menyusun tabel M₃, bedakan pasangan atom berbeda dari pasangan sebanding: pasangan atom berbeda memiliki temu 0 dan gabung 1, sedangkan pasangan sebanding mengikuti urutannya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan temu dan gabung atom-atom berbeda serta menjelaskan peran elemen ujung sebagai batas pada M₃.</p>
+<p>Dapat menentukan temu dan gabung atom-atom berbeda serta menjelaskan peran elemen ujung sebagai batas pada M₃.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan bahwa temu atom-atom berbeda adalah 0 dan gabungnya adalah 1. • Menjelaskan bahwa elemen ujung berperan sebagai batas. • Membangun operasi temu dan gabung untuk semua pasangan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1335,16 +1335,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada M₃={0,a,b,c,1}, dua atom berbeda memenuhi a∧b=0 dan a∨b=1. Untuk pasangan sebanding, berlaku a∧1=a dan a∨1=1. Setiap pasangan memiliki temu dan gabung, sehingga tabel operasi dapat dibangun dari dua pola tersebut. Latihan: Hitung b∧c dan b∨c. Kunci: b∧c=0 dan b∨c=1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada temu dan gabung atom-atom berbeda di M₃, peran elemen ujung sebagai batas, dan penentuan operasi untuk semua pasangan di kisi tersebut.</p>
+<p>Membahas temu dan gabung atom-atom berbeda di M₃, peran elemen ujung sebagai batas, dan penentuan operasi untuk semua pasangan di kisi tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-14B, B33-14C, B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-14B, B33-14C, B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>B. Kisi M₃ berkomplemen tetapi tidak distributif</h3></summary>
 <p><strong>Catatan:</strong> Untuk menyimpulkan bahwa M₃ tidak distributif, perbandingan kedua ruas harus diselesaikan sampai diperoleh a dan 0, lalu dipastikan bahwa a≠0.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan bahwa a memiliki komplemen b dan c serta menggunakan keduanya untuk membuktikan kegagalan hukum distributif di M₃.</p>
+<p>Dapat menunjukkan bahwa a memiliki komplemen b dan c serta menggunakan keduanya untuk membuktikan kegagalan hukum distributif di M₃.</p>
 <h4>Poin bahasan</h4>
 <p>Menunjukkan bahwa a memiliki komplemen b dan c. • Menghitung a∧(b∨c)=a, sedangkan ruas kanannya bernilai 0. • Memberikan saksi bahwa M₃ tidak distributif.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1354,16 +1354,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam M₃, unsur atom a memiliki dua komplemen berbeda, b dan c: a∧b=a∧c=0 serta a∨b=a∨c=1. Namun, hukum distributif gagal karena a∧(b∨c)=a∧1=a, sedangkan (a∧b)∨(a∧c)=0∨0=0. Karena a≠0, kedua sisi tidak sama. Latihan: Apakah M₃ distributif? Kunci: Tidak.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada komplemen a, perhitungan a∧(b∨c)=a sementara (a∧b)∨(a∧c)=0, dan penggunaan perhitungan itu sebagai saksi kegagalan distributivitas di M₃.</p>
+<p>Membahas komplemen a, perhitungan a∧(b∨c)=a sementara (a∧b)∨(a∧c)=0, dan penggunaan perhitungan itu sebagai saksi kegagalan distributivitas di M₃.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-14A. Hasilnya dipakai pada B33-14C, B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-14A. Dipakai pada B33-14C, B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Verifikasi kemodularan M₃</h3></summary>
 <p><strong>Catatan:</strong> Langkah penting dalam pembuktian ini adalah memastikan bahwa tiga kasus tersebut benar-benar mencakup setiap pasangan x≤z di M₃; setelah itu, hukum modular diperiksa pada tiap kasus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan kemodularan M₃ dengan menunjukkan bahwa untuk setiap x≤z, kasus x=0, z=1, atau x=z mencakup semua pasangan tersebut dan hukum modular berlaku pada setiap kasus.</p>
+<p>Dapat membuktikan kemodularan M₃ dengan menunjukkan bahwa untuk setiap x≤z, kasus x=0, z=1, atau x=z mencakup semua pasangan tersebut dan hukum modular berlaku pada setiap kasus.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan bahwa untuk x≤z, kasus x=0, z=1, atau x=z mencakup semua pasangan sebanding. • Memeriksa secara langsung hukum modular pada setiap kasus. • Menyimpulkan bahwa M₃ modular.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1375,14 +1375,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menelaah pembuktian kemodularan M₃ melalui tiga kasus untuk x≤z: x=0, z=1, atau x=z.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-14A, B33-14B. Hasilnya dipakai pada B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-14A, B33-14B. Dipakai pada B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>D. Tabel operasi kisi N₅</h3></summary>
 <p><strong>Catatan:</strong> Saat menyusun tabel N₅, pertahankan syarat 0&lt;a&lt;b&lt;1 dan posisi c yang tidak sebanding dengan a maupun b.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menuliskan hubungan temu dan gabung antara c dengan a dan b serta menentukan operasi pada pasangan yang berada di rantai dalam N₅.</p>
+<p>Dapat menuliskan hubungan temu dan gabung antara c dengan a dan b serta menentukan operasi pada pasangan yang berada di rantai dalam N₅.</p>
 <h4>Poin bahasan</h4>
 <p>Menuliskan c∧a=c∧b=0 dan c∨a=c∨b=1. • Menentukan temu dan gabung pasangan pada rantai dengan operasi minimum dan maksimum. • Memastikan bahwa setiap pasangan di N₅ memiliki temu dan gabung.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1392,16 +1392,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada kisi pentagon N₅ dengan 0&lt;a&lt;b&lt;1 dan 0&lt;c&lt;1, c tidak sebanding dengan a maupun b. Maka a∧c=b∧c=0 dan a∨c=b∨c=1. Untuk pasangan pada rantai 0&lt;a&lt;b&lt;1, temu dan gabung masing-masing adalah minimum dan maksimum; pasangan yang melibatkan c memiliki batas bersama berupa 0 atau 1. Jadi, setiap pasangan memiliki temu dan gabung. Latihan: Hitung a∨c. Kunci: 1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup hubungan temu dan gabung antara c dengan a dan b, operasi minimum dan maksimum untuk pasangan pada rantai, serta pemeriksaan bahwa setiap pasangan di N₅ memiliki temu dan gabung.</p>
+<p>Membahas hubungan temu dan gabung antara c dengan a dan b, operasi minimum dan maksimum untuk pasangan pada rantai, serta pemeriksaan bahwa setiap pasangan di N₅ memiliki temu dan gabung.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-14E, B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-14E, B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>E. Kisi N₅ tidak modular</h3></summary>
 <p><strong>Catatan:</strong> Perhitungan ini bergantung pada hubungan khusus di N₅, yaitu c∧b=0, a∨c=1, dan a&lt;b.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan a≤b untuk menunjukkan kegagalan hukum modular di N₅ dengan membandingkan a∨(c∧b)=a dan (a∨c)∧b=b≠a.</p>
+<p>Dapat menggunakan a≤b untuk menunjukkan kegagalan hukum modular di N₅ dengan membandingkan a∨(c∧b)=a dan (a∨c)∧b=b≠a.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan syarat a≤b. • Menghitung ruas kiri a∨(c∧b)=a. • Menghitung ruas kanan (a∨c)∧b=b≠a.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1413,14 +1413,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menggunakan a≤b dan menghitung kedua ruas hukum modular untuk menunjukkan bahwa ruas kiri bernilai a, sedangkan ruas kanan bernilai b≠a.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-14D. Hasilnya dipakai pada B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-14D. Dipakai pada B33-14F. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>F. Perbedaan dua contoh penyangkal M₃ dan N₅</h3></summary>
 <p><strong>Catatan:</strong> M₃ menunjukkan bahwa kisi dapat tidak distributif tetapi tetap modular, sedangkan N₅ memberikan saksi kegagalan modularitas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membandingkan pembuktian kemodularan M₃ dan kegagalan kemodularan N₅, menunjukkan bahwa keduanya tidak distributif, serta menjelaskan implikasi yang gagal.</p>
+<p>Dapat membandingkan pembuktian kemodularan M₃ dan kegagalan kemodularan N₅, menunjukkan bahwa keduanya tidak distributif, serta menjelaskan implikasi yang gagal.</p>
 <h4>Poin bahasan</h4>
 <p>Membandingkan M₃ yang modular dengan N₅ yang tidak modular. • Mencatat bahwa M₃ dan N₅ sama-sama tidak distributif. • Membedakan implikasi yang gagal melalui contoh tandingan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1428,11 +1428,11 @@ Kunci: Dua.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan pembagian kasus untuk pasangan sebanding di M₃ guna membuktikan kemodularannya, lalu gunakan tiga atomnya sebagai saksi kegagalan distributivitas. 2) Di N₅, gunakan x=a≤z=b dan y=c sebagai saksi kegagalan hukum modular.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: M₃ modular tetapi tidak distributif, sebagaimana ditunjukkan oleh a∧(b∨c)=a≠0=(a∧b)∨(a∧c). N₅ tidak modular: pilih x=a≤z=b dan y=c. Maka x∨(y∧z)=a∨0=a, sedangkan (x∨y)∧z=1∧b=b. Karena a≠b, hukum modular gagal. Latihan: Apakah kegagalan distributivitas mengakibatkan kegagalan modularitas? Kunci: Tidak; M₃ merupakan contoh tandingan.</p>
+<p>Contoh: M₃ modular tetapi tidak distributif, sebagaimana ditunjukkan oleh a∧(b∨c)=a≠0=(a∧b)∨(a∧c). Sebaliknya, N₅ tidak modular karena memuat rantai 0&lt;a&lt;b&lt;1 dan unsur tak sebanding c sehingga hukum modular gagal pada pasangan a≤b dengan c. Latihan: Apakah kegagalan distributivitas mengakibatkan kegagalan modularitas? Kunci: Tidak; M₃ merupakan contoh tandingan.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membandingkan M₃ yang modular dan tidak distributif dengan N₅ yang tidak modular dan tidak distributif, serta memisahkan implikasi yang gagal.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-14A, B33-14B, B33-14C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4; George Grätzer, Lattice Theory: Foundation (2011), Bab 5.</p>
+<p>Lanjutan B33-14A, B33-14B, B33-14C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 </details>
 <details>
@@ -1443,7 +1443,7 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Untuk membuktikan bahwa ↓a ideal, periksa ketiga syaratnya secara terpisah: himpunan harus tidak kosong, tertutup ke bawah, dan tertutup terhadap gabung biner.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa jika x,y≤a, maka x∨y≤a, dan menggunakan ketertutupan ke bawah untuk menunjukkan bahwa ↓a adalah ideal.</p>
+<p>Dapat membuktikan bahwa jika x,y≤a, maka x∨y≤a, dan menggunakan ketertutupan ke bawah untuk menunjukkan bahwa ↓a adalah ideal.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan bahwa x,y≤a mengakibatkan x∨y≤a. • Menjelaskan ketertutupan ke bawah. • Membuktikan bahwa ↓a merupakan ideal.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1453,16 +1453,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2}), I={∅,{1}} adalah ideal karena tertutup ke bawah dan terhadap gabung berhingga. Sebaliknya, F={{1},{2},{1,2}} bukan ideal karena tidak memuat ∅, yang berada di bawah {1}. Latihan: Apakah {∅,{2}} merupakan ideal? Kunci: Ya.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada sifat x,y≤a⇒x∨y≤a, ketertutupan ke bawah, dan pembuktian bahwa ↓a adalah ideal.</p>
+<p>Membahas sifat x,y≤a⇒x∨y≤a, ketertutupan ke bawah, dan pembuktian bahwa ↓a adalah ideal.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-15B, B33-15C, B33-15D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-15B, B33-15C, B33-15D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>B. Himpunan bawah yang bukan ideal</h3></summary>
 <p><strong>Catatan:</strong> Contoh ini membedakan syarat menjadi himpunan bawah dari syarat menjadi ideal: himpunan {0, a, b} memenuhi syarat pertama, tetapi gagal memenuhi ketertutupan terhadap gabung karena a∨b=1∉{0, a, b}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan bahwa himpunan bawah {0, a, b} di M₃ bukan ideal karena a∨b=1 tidak berada di dalamnya.</p>
+<p>Dapat menunjukkan bahwa himpunan bawah {0, a, b} di M₃ bukan ideal karena a∨b=1 tidak berada di dalamnya.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan himpunan bawah {0, a, b} di M₃. • Menunjukkan bahwa a∨b=1 tidak berada di dalam himpunan tersebut. • Menggunakan contoh itu sebagai contoh tandingan terhadap anggapan bahwa setiap himpunan bawah merupakan ideal.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1474,14 +1474,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini terbatas pada himpunan {0, a, b} di M₃, pemeriksaan bahwa a∨b=1 berada di luar himpunan tersebut, dan penggunaannya sebagai contoh tandingan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-15A. Hasilnya dipakai pada B33-15C, B33-15E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-15A. Dipakai pada B33-15C, B33-15E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Ideal yang dibangkitkan himpunan</h3></summary>
 <p><strong>Catatan:</strong> Gabung atas himpunan kosong penting dalam definisi ini: pada kisi berbatas, nilainya adalah 0 sehingga ideal yang dibangkitkan oleh himpunan kosong adalah {0}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menentukan ideal yang dibangkitkan oleh A sebagai himpunan semua unsur yang berada di bawah gabung berhingga unsur-unsur A.</p>
+<p>Dapat menentukan ideal yang dibangkitkan oleh A sebagai himpunan semua unsur yang berada di bawah gabung berhingga unsur-unsur A.</p>
 <h4>Poin bahasan</h4>
 <p>Menentukan unsur-unsur yang berada di bawah gabung berhingga unsur pembangkit. • Memeriksa ketertutupan terhadap pengambilan unsur yang lebih kecil dan terhadap gabung berhingga. • Membuktikan bahwa ideal yang diperoleh merupakan ideal terkecil yang memuat A.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1491,16 +1491,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2}), ambil generator G={{1},{2}}. Ideal yang dibangkitkan harus memuat ∅, {1}, {2}, dan gabung {1}∪{2}={1,2}; hasilnya seluruh P({1,2}). Himpunan ini merupakan himpunan bawah, tertutup terhadap gabung berhingga, dan merupakan ideal terkecil yang memuat G. Latihan: Tentukan ideal yang dibangkitkan oleh {{1}}. Kunci: {∅,{1}}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penentuan ideal yang dibangkitkan oleh suatu himpunan, pemeriksaan ketertutupan ke bawah dan terhadap gabung berhingga, serta pembuktian sifat terkecilnya.</p>
+<p>Membahas penentuan ideal yang dibangkitkan oleh suatu himpunan, pemeriksaan ketertutupan ke bawah dan terhadap gabung berhingga, serta pembuktian sifat terkecilnya.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-15A, B33-15B. Hasilnya dipakai pada B33-15D, B33-15E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-15A, B33-15B. Dipakai pada B33-15D, B33-15E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>D. Setiap ideal pada kisi berhingga bersifat utama</h3></summary>
 <p><strong>Catatan:</strong> Sifat berhingga digunakan untuk memastikan bahwa gabung seluruh unsur I merupakan gabung berhingga yang tetap berada di I.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa ideal tak kosong yang berhingga merupakan ideal utama dengan menggabungkan seluruh unsurnya untuk memperoleh s∈I dan I=↓s.</p>
+<p>Dapat membuktikan bahwa ideal tak kosong yang berhingga merupakan ideal utama dengan menggabungkan seluruh unsurnya untuk memperoleh s∈I dan I=↓s.</p>
 <h4>Poin bahasan</h4>
 <p>Menggabungkan seluruh unsur ideal I yang berhingga. • Membuktikan bahwa hasil gabung s berada di I. • Menunjukkan bahwa I=↓s.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1510,28 +1510,28 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai C₃={0&lt;a&lt;1}, ideal I={0,a} memuat semua unsur di bawah anggotanya dan tertutup terhadap gabung berhingga. Gabung semua unsur I adalah a, sehingga I=↓a={x:x≤a}. Secara umum, ideal tak kosong dalam kisi berhingga memiliki gabung semua anggotanya dan menjadi ideal utama. Latihan: Tuliskan ideal utama ↓1. Kunci: {0,a,1}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada ideal tak kosong berhingga, gabung seluruh anggotanya, dan kesimpulan bahwa ideal tersebut berbentuk I=↓s.</p>
+<p>Membahas ideal tak kosong berhingga, gabung seluruh anggotanya, dan kesimpulan bahwa ideal tersebut berbentuk I=↓s.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-15A, B33-15C. Hasilnya dipakai pada B33-15E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-15A, B33-15C. Dipakai pada B33-15E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>E. Operasi pada kisi ideal</h3></summary>
-<p><strong>Catatan:</strong> Dalam contoh rantai 0&lt;a&lt;b, kedua ideal saling terinklusi, sehingga gabungan biasanya sama dengan ideal yang lebih besar, yaitu ↓b.</p>
+<p><strong>Catatan:</strong> Pada P({1,2}), gabungan dua ideal utama dapat gagal tertutup terhadap gabung sehingga berbeda dari operasi gabung dalam kisi ideal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bahwa irisan sembarang ideal pada kisi berbatas L tetap memuat 0, sedangkan batas atas terkecil keluarga ideal diperoleh dari ideal yang dibangkitkan oleh gabungan keluarga tersebut.</p>
+<p>Dapat menjelaskan bahwa irisan sembarang ideal pada kisi berbatas L tetap memuat 0, sedangkan batas atas terkecil keluarga ideal diperoleh dari ideal yang dibangkitkan oleh gabungan keluarga tersebut.</p>
 <h4>Poin bahasan</h4>
 <p>Menjelaskan bahwa irisan sembarang ideal pada kisi berbatas L memuat 0 dan tetap merupakan ideal. • Menentukan batas atas terkecil keluarga ideal sebagai ideal yang dibangkitkan oleh gabungannya. • Membedakan gabungan himpunan dari operasi gabung dalam kisi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Ideal pada kisi berbatas L adalah himpunan tak kosong yang tertutup ke bawah dan terhadap gabung berhingga.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Untuk irisan ideal-ideal, periksa bahwa 0 berada dalam setiap ideal. Setiap unsur yang berada di bawah unsur irisan tetap berada di setiap ideal, dan gabung berhingga unsur irisan juga berada di setiap ideal. Maka, irisannya merupakan ideal. 2.</p>
+<p>1. Untuk irisan ideal-ideal, periksa bahwa 0 berada dalam setiap ideal. Setiap unsur yang berada di bawah unsur irisan tetap berada di setiap ideal, dan gabung berhingga unsur irisan juga berada di setiap ideal. Maka, irisannya merupakan ideal. 2. Rumuskan gabung dua ideal I dan J sebagai ideal yang dibangkitkan oleh gabungannya: I∨J = ⟨I∪J⟩ = {x∈L : x ≤ i∨j untuk suatu i∈I, j∈J}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada rantai 0&lt;a&lt;b, ideal utama ↓a={0,a} dan ↓b={0,a,b}. Gabung keduanya adalah ↓b, sehingga gabungan dua ideal utama ini sudah menjadi ideal. Secara umum, irisan ideal tetap merupakan ideal, sedangkan gabungan ideal belum tentu tertutup terhadap gabung silang. Latihan: Tentukan ↓a∪↓b. Kunci: {0,a,b}=↓b.</p>
+<p>Contoh: Pada P({1,2}), ambil I={∅,{1}} dan J={∅,{2}}. Keduanya ideal, namun gabungan himpunan I∪J={∅,{1},{2}} bukan ideal karena {1}∪{2}={1,2} ∉ I∪J. Sebaliknya, gabung dalam kisi ideal adalah I∨J=⟨I∪J⟩=P({1,2}). Latihan: Tentukan I∩J. Kunci: {∅}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup irisan ideal pada kisi berbatas L, ideal yang dibangkitkan oleh gabungan keluarga ideal sebagai batas atas terkecil, dan perbedaan antara gabungan himpunan dengan operasi gabung.</p>
+<p>Membahas irisan ideal pada kisi berbatas L, ideal yang dibangkitkan oleh gabungan keluarga ideal sebagai batas atas terkecil, dan perbedaan antara gabungan himpunan dengan operasi gabung.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-15A, B33-15B, B33-15C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-15A, B33-15B, B33-15C. Penutup bab ini. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 </details>
 <details>
@@ -1542,7 +1542,7 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Dalam pembuktian ini, sifat gabung-prima diterapkan pada ketaksamaan j≤a∨b, bukan pada kesamaan tersebut secara langsung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa unsur gabung-prima j≠0 merupakan unsur gabung-tak-teruraikan dengan menerapkan sifat keprimaan pada j=a∨b.</p>
+<p>Dapat membuktikan bahwa unsur gabung-prima j≠0 merupakan unsur gabung-tak-teruraikan dengan menerapkan sifat keprimaan pada j=a∨b.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan j=a∨b sebagai masukan pada sifat gabung-prima. • Menyimpulkan bahwa j≤a atau j≤b. • Menggabungkan hasil tersebut dengan a,b≤j untuk memperoleh kesamaan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1554,33 +1554,33 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membuktikan implikasi dari gabung-prima ke gabung-tak-teruraikan dengan menggunakan j=a∨b, sifat keprimaan, dan hubungan a,b≤j.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-16B, B33-16C, B33-16D. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-16B, B33-16C, B33-16D. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>B. Kriteria penutup pada kisi berhingga</h3></summary>
 <p><strong>Catatan:</strong> Kefinitan digunakan dalam arah sebaliknya agar gabung seluruh unsur yang lebih kecil dari j benar-benar merupakan gabung berhingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan kriteria relasi penutup pada kisi berhingga untuk menghubungkan satu relasi penutup bawah dengan sifat gabung-tak-teruraikan.</p>
+<p>Dapat menggunakan kriteria relasi penutup pada kisi berhingga untuk menghubungkan satu relasi penutup bawah dengan sifat gabung-tak-teruraikan.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan bahwa jika j memiliki satu relasi penutup bawah c, setiap x&lt;j memenuhi x≤c. • Menunjukkan bahwa j tidak dapat menjadi gabung dua unsur yang keduanya lebih kecil dari j. • Membuktikan arah sebaliknya dengan menggabungkan seluruh unsur yang lebih kecil dari j.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Unsur c merupakan relasi penutup bawah j jika c&lt;j dan tidak ada unsur di antara c dan j.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Misalkan j memiliki satu relasi penutup bawah c. Setiap x&lt;j berada di bawah suatu unsur maksimal yang lebih kecil dari j. Unsur maksimal tersebut merupakan relasi penutup bawah j, sehingga harus sama dengan c. Akibatnya, x≤c. 2. Jika a,b&lt;j, maka a≤c dan b≤c.</p>
+<p>1. Misalkan j memiliki satu relasi penutup bawah c. Setiap x&lt;j berada di bawah suatu unsur maksimal yang lebih kecil dari j. Unsur maksimal tersebut merupakan relasi penutup bawah j, sehingga harus sama dengan c. Akibatnya, x≤c. 2. Jika a,b&lt;j, maka a≤c dan b≤c, sehingga a∨b≤c&lt;j; jadi j gabung-tak-teruraikan. 3. Sebaliknya, jika j gabung-tak-teruraikan pada kisi berhingga, gabung seluruh x&lt;j memenuhi c=∨{x∈L:x&lt;j}&lt;j, sehingga c satu-satunya relasi penutup bawah j.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai C₃={0&lt;a&lt;1}, unsur a memiliki satu relasi penutup bawah, yaitu 0, dan unsur 1 memiliki satu relasi penutup bawah, yaitu a. Keduanya gabung-tak-teruraikan: setiap unsur yang lebih kecil dari a berada di bawah 0, sedangkan setiap unsur yang lebih kecil dari 1 berada di bawah a. Latihan: Apakah unsur terkecil 0 gabung-tak-teruraikan menurut konvensi yang mengecualikan unsur terkecil? Kunci: Tidak.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada kisi berhingga dan hubungan antara memiliki satu relasi penutup bawah, perilaku unsur-unsur yang lebih kecil, serta sifat gabung-tak-teruraikan.</p>
+<p>Membahas kisi berhingga dan hubungan antara memiliki satu relasi penutup bawah, perilaku unsur-unsur yang lebih kecil, serta sifat gabung-tak-teruraikan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-01D, B33-16A. Hasilnya dipakai pada B33-16C, B33-16E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-01D, B33-16A. Dipakai pada B33-16C, B33-16E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Penguraian unsur pada kisi berhingga</h3></summary>
 <p><strong>Catatan:</strong> Langkah induksi memerlukan a dan b benar-benar lebih kecil dari x agar ukuran interval bawah berkurang dan proses berakhir.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menguraikan setiap unsur kisi berhingga menjadi gabung berhingga unsur-unsur gabung-tak-teruraikan dengan menggunakan induksi pada interval bawah.</p>
+<p>Dapat menguraikan setiap unsur kisi berhingga menjadi gabung berhingga unsur-unsur gabung-tak-teruraikan dengan menggunakan induksi pada interval bawah.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan induksi pada interval bawah yang berhingga. • Jika x bukan 0 dan bukan gabung-tak-teruraikan, menguraikannya sebagai x=a∨b dengan a,b&lt;x. • Memastikan proses induksi berakhir.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1590,16 +1590,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam P({1,2,3}), unsur {1,2,3} dapat diuraikan sebagai {1}∨{2}∨{3}. Setiap himpunan satu unsur merupakan gabung-tak-teruraikan karena tidak dapat ditulis sebagai gabung dua himpunan bagian yang keduanya lebih kecil darinya. Untuk kisi berhingga, unsur yang bukan gabung-tak-teruraikan dapat diuraikan menjadi gabung dua unsur yang lebih kecil; proses berakhir karena interval bawah berhingga. Latihan: Uraikan {1,3}. Kunci: {1}∨{3}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penguraian unsur pada kisi berhingga melalui induksi pada interval bawah, kasus dasar x=0 dan x gabung-tak-teruraikan, serta pemecahan x=a∨b dengan a,b&lt;x.</p>
+<p>Membahas penguraian unsur pada kisi berhingga melalui induksi pada interval bawah, kasus dasar x=0 dan x gabung-tak-teruraikan, serta pemecahan x=a∨b dengan a,b&lt;x.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-16A, B33-16B. Hasilnya dipakai pada B33-16D, B33-16E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-16A, B33-16B. Dipakai pada B33-16D, B33-16E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>D. Kisi distributif menyamakan gabung-prima dan tak-teruraikan</h3></summary>
 <p><strong>Catatan:</strong> Distributivitas diperlukan untuk mengubah j∧(a∨b) menjadi (j∧a)∨(j∧b); tanpa langkah ini, sifat gabung-tak-teruraikan tidak dapat langsung diterapkan pada kedua suku tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa unsur gabung-tak-teruraikan dalam kisi distributif merupakan unsur gabung-prima dengan menunjukkan secara jelas peran distributivitas.</p>
+<p>Dapat membuktikan bahwa unsur gabung-tak-teruraikan dalam kisi distributif merupakan unsur gabung-prima dengan menunjukkan secara jelas peran distributivitas.</p>
 <h4>Poin bahasan</h4>
 <p>Menurunkan j≤a∨b⇒j=(j∧a)∨(j∧b) dengan distributivitas. • Menggunakan sifat gabung-tak-teruraikan untuk memaksa salah satu suku sama dengan j. • Menyimpulkan bahwa j≤a atau j≤b.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1611,14 +1611,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan membuktikan bahwa gabung-tak-teruraikan mengakibatkan gabung-prima dalam kisi distributif.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-16A, B33-16C. Hasilnya dipakai pada B33-16E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-16A, B33-16C. Dipakai pada B33-16E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>E. Contoh penyangkal pada M₃</h3></summary>
 <p><strong>Catatan:</strong> Contoh M₃ ini menjadi saksi bahwa gabung-tak-teruraikan tidak selalu gabung-prima; sifat atom saja tidak membenarkan kesimpulan bahwa a gabung-prima.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa atom a tidak dapat dinyatakan sebagai gabungan dua unsur yang lebih kecil di M₃, serta menunjukkan bahwa a ≤ b ∨ c = 1 meskipun a ≰ b dan a ≰ c.</p>
+<p>Dapat membuktikan bahwa atom a tidak dapat dinyatakan sebagai gabungan dua unsur yang lebih kecil di M₃, serta menunjukkan bahwa a ≤ b ∨ c = 1 meskipun a ≰ b dan a ≰ c.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan bahwa atom a gabung-tak-teruraikan di M₃. • Menunjukkan bahwa a ≤ b ∨ c = 1, tetapi a ≰ b dan a ≰ c. • Menyimpulkan bahwa unsur gabung-tak-teruraikan tidak selalu gabung-prima.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1628,9 +1628,9 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dalam M₃, atom a gabung-tak-teruraikan karena unsur-unsur yang berada di bawahnya hanya 0 dan a. Namun, a ≤ b ∨ c = 1, sedangkan a ≰ b dan a ≰ c karena ketiga atom itu saling tidak sebanding. Jadi, a bukan gabung-prima. Latihan: Apakah setiap unsur gabung-prima selalu gabung-tak-teruraikan? Kunci: Ya, pada setiap kisi; implikasinya dibuktikan dari definisi.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas pembuktian bahwa atom a gabung-tak-teruraikan di M₃, penggunaan a ≤ b ∨ c = 1 dengan a ≰ b dan a ≰ c, serta kesimpulan bahwa gabung-tak-teruraikan tidak selalu gabung-prima.</p>
+<p>Membahas pembuktian bahwa atom a gabung-tak-teruraikan di M₃, penggunaan a ≤ b ∨ c = 1 dengan a ≰ b dan a ≰ c, serta kesimpulan bahwa gabung-tak-teruraikan tidak selalu gabung-prima.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-16A, B33-16B, B33-16C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-16A, B33-16B, B33-16C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 </details>
 <details>
@@ -1641,9 +1641,9 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Rumus x = ∨Φ(x) di sini bergantung pada hipotesis bahwa L merupakan kisi distributif berhingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membangun penyisipan kisi distributif berhingga ke dalam kisi himpunan bawah dari unsur-unsur gabung-tak-teruraikan dan membuktikan bahwa pemetaan tersebut injektif.</p>
+<p>Mampu membangun penyisipan kisi distributif berhingga ke dalam kisi himpunan bawah dari unsur-unsur gabung-tak-teruraikan dan membuktikan bahwa pemetaan tersebut injektif.</p>
 <h4>Poin bahasan</h4>
-<p>Menetapkan Φ(x) = {j ∈ J : j ≤ x}. • Membuktikan bahwa Φ(x) merupakan himpunan bawah di J. • Menggunakan penguraian x untuk membuktikan ke-injektif-an.</p>
+<p>Menetapkan Φ(x) = {j ∈ J : j ≤ x}. • Membuktikan bahwa Φ(x) merupakan himpunan bawah di J. • Menggunakan penguraian x untuk membuktikan injektivitas.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk kisi distributif berhingga L, J(L) adalah poset yang terdiri atas unsur-unsur gabung-tak-teruraikan L.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1651,16 +1651,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃ = {0 &lt; a &lt; 1}, unsur-unsur gabung-tak-teruraikan adalah J = {a, 1}, dengan urutan a &lt; 1. Pemetaan Φ(x) = {j ∈ J : j ≤ x} menghasilkan Φ(0) = ∅, Φ(a) = {a}, dan Φ(1) = {a, 1}; ketiganya merupakan himpunan bawah di J. Latihan: Tentukan Φ(a). Kunci: {a}.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas penetapan Φ(x) = {j ∈ J : j ≤ x}, pembuktian bahwa Φ(x) merupakan himpunan bawah di J, dan penggunaan penguraian x = ∨Φ(x) untuk membuktikan ke-injektif-an.</p>
+<p>Membahas penetapan Φ(x) = {j ∈ J : j ≤ x}, pembuktian bahwa Φ(x) merupakan himpunan bawah di J, dan penggunaan penguraian x = ∨Φ(x) untuk membuktikan injektivitas.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-17B, B33-17C, B33-17D. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-17B, B33-17C, B33-17D. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>B. Pelestarian temu dan gabung oleh pemetaan</h3></summary>
 <p><strong>Catatan:</strong> Kriteria temu mengikuti langsung dari definisi Φ, sedangkan pelestarian gabung memerlukan sifat gabung-prima.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa pemetaan dari unsur-unsur gabung-tak-teruraikan melestarikan temu dan gabung dengan membedakan peran kriteria temu dan sifat gabung-prima.</p>
+<p>Mampu membuktikan bahwa pemetaan dari unsur-unsur gabung-tak-teruraikan melestarikan temu dan gabung dengan membedakan peran kriteria temu dan sifat gabung-prima.</p>
 <h4>Poin bahasan</h4>
 <p>Membuktikan kriteria pelestarian temu secara langsung. • Menggunakan sifat gabung-prima untuk membuktikan pelestarian gabung. • Menyimpulkan bahwa pemetaan tersebut merupakan homomorfisme kisi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1670,16 +1670,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₄ = {0 &lt; a &lt; b &lt; 1}, J = {a, b, 1}. Untuk x = a dan y = b, diperoleh Φ(x) = {a} dan Φ(y) = {a, b}. Maka Φ(x ∧ y) = {a} = Φ(x) ∩ Φ(y), sedangkan Φ(x ∨ y) = {a, b}, yaitu himpunan bawah yang dibangkitkan oleh Φ(x) ∪ Φ(y). Latihan: Hitung Φ(a ∨ 1). Kunci: {a, b, 1}.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas kriteria langsung untuk pelestarian temu, penggunaan sifat gabung-prima untuk pelestarian gabung, dan kesimpulan bahwa Φ melestarikan kedua operasi tersebut.</p>
+<p>Membahas kriteria langsung untuk pelestarian temu, penggunaan sifat gabung-prima untuk pelestarian gabung, dan kesimpulan bahwa Φ melestarikan kedua operasi tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-17A. Hasilnya dipakai pada B33-17C, B33-17D, B33-17E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-17A. Dipakai pada B33-17C, B33-17D, B33-17E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Kesurjektifan ke kisi himpunan bawah</h3></summary>
 <p><strong>Catatan:</strong> Pada kasus D = ∅, argumen untuk memilih d ∈ D tidak dapat digunakan karena tidak ada unsur dalam D.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan kesurjektifan pemetaan ke himpunan bawah dengan mengambil x = ∨D untuk suatu himpunan bawah D dan menggunakan sifat gabung-prima berhingga.</p>
+<p>Dapat membuktikan kesurjektifan pemetaan ke himpunan bawah dengan mengambil x = ∨D untuk suatu himpunan bawah D dan menggunakan sifat gabung-prima berhingga.</p>
 <h4>Poin bahasan</h4>
 <p>Untuk himpunan bawah D, tetapkan x = ∨D. • Gunakan sifat gabung-prima berhingga untuk menunjukkan bahwa setiap j ≤ x memenuhi j ≤ d untuk suatu d ∈ D. • Gunakan sifat tertutup ke bawah untuk menyimpulkan bahwa j ∈ D.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1689,16 +1689,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada J(C₄) = {a, b, 1} dengan a &lt; b &lt; 1, D = {a, b} merupakan himpunan bawah. Gabungan D di C₄ adalah b, dan Φ(b) = {a, b} = D. Ini menunjukkan cara memperoleh himpunan bawah tersebut sebagai citra suatu unsur. Latihan: Unsur mana yang citranya {a}? Kunci: a.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas pembuktian kesurjektifan melalui pilihan x = ∨D, penggunaan sifat gabung-prima berhingga, dan penerapan sifat tertutup ke bawah.</p>
+<p>Membahas pembuktian kesurjektifan melalui pilihan x = ∨D, penggunaan sifat gabung-prima berhingga, dan penerapan sifat tertutup ke bawah.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-17A, B33-17B. Hasilnya dipakai pada B33-17D, B33-17E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-17A, B33-17B. Dipakai pada B33-17D, B33-17E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>D. Isomorfisme dan contoh ukuran himpunan bawah</h3></summary>
 <p><strong>Catatan:</strong> Pada contoh ini terdapat tiga himpunan bawah karena J merupakan rantai dua unsur, bukan anti-rantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung representasi pada contoh berhingga serta membedakan banyaknya himpunan bawah dari banyaknya seluruh himpunan bagian.</p>
+<p>Mampu menghitung representasi pada contoh berhingga serta membedakan banyaknya himpunan bawah dari banyaknya seluruh himpunan bagian.</p>
 <h4>Poin bahasan</h4>
 <p>Menyatukan kedua pemetaan yang saling invers. • Menghitung tiga himpunan bawah pada rantai dua unsur J(C₃). • Merekonstruksi rantai C₃ dari himpunan-himpunan bawahnya.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1708,16 +1708,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk C₃, himpunan bawah pada J = {a &lt; 1} adalah ∅, {a}, dan {a, 1}. Pemetaan balik D ↦ ∨D, dengan ∨∅ = 0, mengirim ketiganya ke 0, a, dan 1. Jadi, kedua pemetaan saling invers dan jumlah himpunan bawah sama dengan jumlah unsur C₃, yaitu tiga. Latihan: Apa citra balik dari {a, 1}? Kunci: 1.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas penyatuan dua pemetaan yang saling invers, penghitungan tiga himpunan bawah pada rantai dua unsur J(C₃), dan rekonstruksi C₃.</p>
+<p>Membahas penyatuan dua pemetaan yang saling invers, penghitungan tiga himpunan bawah pada rantai dua unsur J(C₃), dan rekonstruksi C₃.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-17A, B33-17B, B33-17C. Hasilnya dipakai pada B33-17E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-17A, B33-17B, B33-17C. Dipakai pada B33-17E. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 <details>
 <summary><h3>E. Kisi Boolean sebagai kasus khusus</h3></summary>
 <p><strong>Catatan:</strong> Kesamaan O(J) = P(J) berlaku karena J merupakan anti-rantai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali kasus Boolean dalam representasi kisi distributif berhingga ketika poset unsur gabung-tak-teruraikan merupakan anti-rantai.</p>
+<p>Mampu mengenali kasus Boolean dalam representasi kisi distributif berhingga ketika poset unsur gabung-tak-teruraikan merupakan anti-rantai.</p>
 <h4>Poin bahasan</h4>
 <p>Jika J merupakan anti-rantai, setiap himpunan bagian J merupakan himpunan bawah. • Menyimpulkan bahwa O(J) = P(J). • Merujuk ekuivalensi Buku 32 untuk kesimpulan tentang keberadaan komplemen.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1727,9 +1727,9 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Jika J = {p, q} merupakan anti-rantai, setiap himpunan bagian J merupakan himpunan bawah. Jadi, O(J) memiliki empat unsur: ∅, {p}, {q}, dan {p, q}. Jika J merupakan rantai p &lt; q, {q} bukan himpunan bawah karena tidak memuat p, sehingga hanya ada tiga himpunan bawah. Latihan: Apakah {p, q} merupakan himpunan bawah pada kedua poset? Kunci: Ya.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas kasus ketika J merupakan anti-rantai, kesamaan O(J) = P(J), dan rujukan ke ekuivalensi Buku 32 untuk kesimpulan tentang komplemen.</p>
+<p>Membahas kasus ketika J merupakan anti-rantai, kesamaan O(J) = P(J), dan rujukan ke ekuivalensi Buku 32 untuk kesimpulan tentang komplemen.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-17A, B33-17B, B33-17C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
+<p>Lanjutan B33-17A, B33-17B, B33-17C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 5.</p>
 </details>
 </details>
 <details>
@@ -1740,26 +1740,26 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Dalam konvensi supremum dan infimum, sup∅ adalah unsur terkecil dan inf∅ adalah unsur terbesar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bahwa gabungan himpunan bagian berhingga ditentukan oleh asosiativitas, gabungan kosong adalah unsur terkecil, dan prinsip dual memberikan semua infimum pada kisi berhingga.</p>
+<p>Dapat menjelaskan bahwa gabungan himpunan bagian berhingga ditentukan oleh asosiativitas, gabungan kosong adalah unsur terkecil, dan prinsip dual memberikan semua infimum pada kisi berhingga.</p>
 <h4>Poin bahasan</h4>
 <p>Gabungan himpunan bagian berhingga yang tidak kosong ditentukan oleh asosiativitas. • Gabungan kosong adalah unsur terkecil kisi berhingga. • Prinsip dual memberikan semua infimum.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kisi lengkap menyediakan supremum dan infimum bagi setiap S ⊆ L, termasuk himpunan kosong.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Gunakan asosiativitas operasi biner untuk menentukan gabungan dan irisan setiap himpunan bagian berhingga yang tidak kosong. 2. Gabungan seluruh unsur L merupakan unsur terbesar, sedangkan irisan seluruh unsur L merupakan unsur terkecil. Karena L berhingga, keduanya ada. 3.</p>
+<p>1. Gunakan asosiativitas operasi biner untuk menentukan gabungan dan irisan setiap himpunan bagian berhingga yang tidak kosong. 2. Gabungan seluruh unsur L merupakan unsur terbesar, sedangkan irisan seluruh unsur L merupakan unsur terkecil. Karena L berhingga, keduanya ada. 3. Terapkan konvensi himpunan kosong (sup ∅=0, inf ∅=1) dan prinsip dualitas untuk keberadaan semua infimum.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada kisi berhingga C₄ = {0 &lt; a &lt; b &lt; 1}, setiap himpunan bagian mempunyai supremum dan infimum. Misalnya, sup{0, a, b} = b dan inf{a, b, 1} = a; untuk himpunan kosong, sup∅ = 0 dan inf∅ = 1. Karena himpunan pembawanya berhingga, setiap himpunan bagian dapat direduksi menjadi gabungan atau irisan berhingga. Latihan: Tentukan sup{a, 1} dan inf{0, b}. Kunci: 1 dan 0.</p>
 <h4>Batas Cakupan</h4>
-<p>Unit ini membahas penentuan gabungan dan irisan himpunan bagian berhingga dengan asosiativitas, gabungan kosong sebagai unsur terkecil, serta prinsip dual untuk infimum.</p>
+<p>Membahas penentuan gabungan dan irisan himpunan bagian berhingga dengan asosiativitas, gabungan kosong sebagai unsur terkecil, serta prinsip dual untuk infimum.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-18B, B33-18C, B33-18D. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-18B, B33-18C, B33-18D. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Kisi himpunan kuasa bersifat lengkap</h3></summary>
 <p><strong>Catatan:</strong> Nilai irisan keluarga kosong bergantung pada himpunan semesta yang sedang digunakan: di P(X), nilainya adalah X.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan inklusi untuk membuktikan bahwa gabungan sembarang keluarga himpunan merupakan batas atas terkecil dan irisannya merupakan batas bawah terbesar, termasuk untuk keluarga kosong.</p>
+<p>Mampu menggunakan inklusi untuk membuktikan bahwa gabungan sembarang keluarga himpunan merupakan batas atas terkecil dan irisannya merupakan batas bawah terbesar, termasuk untuk keluarga kosong.</p>
 <h4>Poin bahasan</h4>
 <p>Gabungan sembarang keluarga merupakan batas atas terkecil. • Irisan sembarang keluarga merupakan batas bawah terbesar. • Irisan keluarga kosong adalah himpunan semesta.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1771,14 +1771,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Unit ini membuktikan sifat batas atas terkecil untuk gabungan sembarang keluarga dan sifat batas bawah terbesar untuk irisan sembarang keluarga, serta menetapkan nilai gabungan dan irisan keluarga kosong.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03E, B33-18A. Hasilnya dipakai pada B33-18C, B33-18D, B33-18E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-03E, B33-18A. Dipakai pada B33-18C, B33-18D, B33-18E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Kisi berbatas tetapi tidak lengkap</h3></summary>
 <p><strong>Catatan:</strong> Saat menggunakan contoh ini, bedakan supremum di ℝ dari supremum di L: nilai 1/√2 merupakan supremum S di ℝ, tetapi bukan anggota L.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menggunakan L = ℚ ∩ [0, 1] dan S = {q ∈ L : q² &lt; 1/2} untuk menunjukkan bahwa kisi berbatas belum tentu lengkap.</p>
+<p>Dapat menggunakan L = ℚ ∩ [0, 1] dan S = {q ∈ L : q² &lt; 1/2} untuk menunjukkan bahwa kisi berbatas belum tentu lengkap.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan L = ℚ ∩ [0, 1] dan S = {q ∈ L : q² &lt; 1/2}. • Menentukan supremum S di ℝ, yaitu 1/√2, yang irasional. • Menunjukkan bahwa S tidak memiliki batas atas rasional terkecil.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1786,49 +1786,49 @@ Kunci: Dua.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Periksa bahwa S berbatas atas di L; misalnya, 1 merupakan batas atas rasional bagi S. 2. Di dalam ℝ, supremum S adalah 1/√2, yang irasional. 3. Karena 1/√2 tidak termasuk L, S tidak memiliki supremum di L.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: L = ℚ ∩ [0, 1] adalah kisi berbatas dengan temu berupa minimum dan gabung berupa maksimum. Ambil S = {q ∈ L : q² &lt; 1/2}. Batas-batas atas rasional bagi S mendekati √(1/2), tetapi nilai tersebut irasional. Jadi, S tidak memiliki supremum di L dan L tidak lengkap. Latihan: Apakah setiap himpunan bagian L memiliki infimum? Kunci: Tidak; misalnya, dapat dibangun himpunan bagian yang tidak memiliki infimum rasional.</p>
+<p>Contoh: L = ℚ ∩ [0, 1] adalah kisi berbatas dengan temu berupa minimum dan gabung berupa maksimum. Ambil S = {q ∈ L : q² &lt; 1/2}. Batas-batas atas rasional bagi S mendekati √(1/2), tetapi nilai tersebut irasional. Jadi, S tidak memiliki supremum di L dan L tidak lengkap. Latihan: Apakah setiap himpunan bagian L memiliki infimum? Kunci: Tidak; misalnya T = {q ∈ L : q² &gt; 1/2} memiliki infimum 1/√2 di ℝ yang bukan anggota L.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada kisi L = ℚ ∩ [0, 1], himpunan S = {q ∈ L : q² &lt; 1/2}, supremum realnya yang irasional, dan ketiadaan batas atas rasional terkecil.</p>
+<p>Membahas kisi L = ℚ ∩ [0, 1], himpunan S = {q ∈ L : q² &lt; 1/2}, supremum realnya yang irasional, dan ketiadaan batas atas rasional terkecil.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-18A, B33-18B. Hasilnya dipakai pada B33-18D, B33-18E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-18A, B33-18B. Dipakai pada B33-18D, B33-18E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Keberadaan semua supremum menjamin semua infimum</h3></summary>
 <p><strong>Catatan:</strong> Dalam pembuktian, pastikan bahwa supremum T memang ada; langkah ini bergantung pada asumsi bahwa setiap himpunan bagian L memiliki supremum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mendefinisikan inf S sebagai supremum himpunan semua batas bawah S serta membuktikan bahwa definisi tersebut memenuhi sifat batas bawah terbesar.</p>
+<p>Dapat mendefinisikan inf S sebagai supremum himpunan semua batas bawah S serta membuktikan bahwa definisi tersebut memenuhi sifat batas bawah terbesar.</p>
 <h4>Poin bahasan</h4>
-<p>Mendefinisikan inf S = sup lowerbounds(S). • Memeriksa bahwa nilai tersebut merupakan batas bawah dan merupakan yang terbesar. • Menangani himpunan kosong dengan memperhatikan keberadaan unsur terbesar.</p>
+<p>Mendefinisikan inf S = sup Lb(S). • Memeriksa bahwa nilai tersebut merupakan batas bawah dan merupakan yang terbesar. • Menangani himpunan kosong dengan memperhatikan keberadaan unsur terbesar.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk S ⊆ L, lowerbounds(S) adalah himpunan semua batas bawah S. Jika setiap himpunan bagian L memiliki supremum, infimum S dapat didefinisikan sebagai sup lowerbounds(S).</p>
+<p>Untuk S ⊆ L, Lb(S) adalah himpunan semua batas bawah S. Jika setiap himpunan bagian L memiliki supremum, infimum S dapat didefinisikan sebagai sup Lb(S).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Tetapkan T = lowerbounds(S) dan m = sup T. 2. Untuk setiap s ∈ S, s merupakan batas atas T, sehingga m ≤ s. Jadi, m adalah batas bawah S. 3. Setiap batas bawah S termasuk T, sehingga nilainya ≤ m. Dengan demikian, m adalah batas bawah terbesar dan inf S = m.</p>
+<p>1. Tetapkan T = Lb(S) dan m = sup T. 2. Untuk setiap s ∈ S, s merupakan batas atas T, sehingga m ≤ s. Jadi, m adalah batas bawah S. 3. Setiap batas bawah S termasuk T, sehingga nilainya ≤ m. Dengan demikian, m adalah batas bawah terbesar dan inf S = m.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada kisi pembagi D₁₂={1,2,3,4,6,12} dengan urutan membagi, ambil S={4,6}. Batas bawah S adalah Lb(S)={1,2}; supremum Lb(S) adalah 2 karena 1 membagi 2. Jadi inf S=sup Lb(S)=2. Latihan: Untuk T={2,3}, tentukan sup Lb(T). Kunci: Lb(T)={1}, sehingga sup Lb(T)=1 dan inf T=1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada definisi inf S = sup lowerbounds(S), pembuktian bahwa hasilnya merupakan batas bawah terbesar, serta penanganan himpunan kosong.</p>
+<p>Membahas definisi inf S = sup Lb(S), pembuktian bahwa hasilnya merupakan batas bawah terbesar, serta penanganan himpunan kosong.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-18A, B33-18B, B33-18C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-18A, B33-18B, B33-18C. Dipakai pada B33-18E. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Kisi tak berhingga tanpa batas sembarang</h3></summary>
 <p><strong>Catatan:</strong> Contoh {2, 5} menunjukkan bahwa kegagalan kelengkapan tidak berarti setiap himpunan bagian gagal memiliki supremum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menunjukkan bahwa ℤ dengan operasi minimum dan maksimum merupakan kisi, tetapi bukan kisi lengkap karena ℤ tidak memiliki supremum di dalam ℤ.</p>
+<p>Dapat menunjukkan bahwa ℤ dengan operasi minimum dan maksimum merupakan kisi, tetapi bukan kisi lengkap karena ℤ tidak memiliki supremum di dalam ℤ.</p>
 <h4>Poin bahasan</h4>
 <p>Pada ℤ dengan urutan biasa, setiap pasangan memiliki temu minimum dan gabung maksimum. • Himpunan ℤ tidak memiliki supremum di dalam ℤ. • Karena itu, kisi tersebut tidak lengkap.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kisi adalah himpunan berurutan yang setiap pasangan unsurnya memiliki temu dan gabung.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Ambil sembarang m, n ∈ ℤ. Nilai min(m, n) dan max(m, n) selalu merupakan bilangan bulat, sehingga setiap pasangan memiliki temu dan gabung. 2. ℤ tidak memiliki batas atas di dalam ℤ, sehingga supremum seluruh ℤ tidak ada di dalam ℤ. 3.</p>
+<p>1. Ambil sembarang m, n ∈ ℤ. Nilai min(m, n) dan max(m, n) selalu merupakan bilangan bulat, sehingga setiap pasangan memiliki temu dan gabung. 2. ℤ tidak memiliki batas atas di dalam ℤ, sehingga supremum seluruh ℤ tidak ada di dalam ℤ. 3. Simpulkan bahwa ketiadaan sup ℤ di dalam ℤ membuktikan ℤ bukan kisi lengkap.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada ℤ dengan urutan biasa, setiap pasangan memiliki temu min(m, n) dan gabung max(m, n), sehingga ℤ adalah kisi. Namun, ℤ tidak memiliki unsur terbesar dan seluruh ℤ tidak mempunyai supremum di dalam ℤ. Maka, kisi ini tidak lengkap. Latihan: Apakah himpunan bagian {2, 5} memiliki supremum? Kunci: Ya, yaitu 5; kegagalan kelengkapan tampak pada himpunan bagian tertentu, seperti ℤ sendiri.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada ℤ dengan urutan biasa, keberadaan operasi biner minimum dan maksimum, serta ketiadaan supremum ℤ di dalam ℤ.</p>
+<p>Membahas ℤ dengan urutan biasa, keberadaan operasi biner minimum dan maksimum, serta ketiadaan supremum ℤ di dalam ℤ.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-18A, B33-18B, B33-18C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-18A, B33-18B, B33-18C. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -1839,7 +1839,7 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Pada contoh ekuivalensi, kelas {a, b} dan {c} tidak saling beririsan, sehingga saturasi setiap himpunan diperoleh dengan memasukkan seluruh kelas yang disentuhnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa monotonisitas, sifat ekstensif, dan idempotensi secara terpisah serta memberikan saksi kegagalan pada himpunan kuasa berhingga.</p>
+<p>Dapat memeriksa monotonisitas, sifat ekstensif, dan idempotensi secara terpisah serta memberikan saksi kegagalan pada himpunan kuasa berhingga.</p>
 <h4>Poin bahasan</h4>
 <p>Memeriksa monotonisitas, sifat ekstensif, dan idempotensi secara terpisah. • Memberikan saksi apabila salah satu syarat gagal. • Menggunakan himpunan kuasa berhingga untuk menguji syarat-syarat tersebut.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1849,16 +1849,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada X = {a, b, c}, gunakan kelas ekuivalensi {a, b} dan {c}. Definisikan c(A) sebagai gabungan semua kelas yang beririsan dengan A. Maka, c({a}) = {a, b}, c({b, c}) = X, dan c(∅) = ∅. Pemetaan ini ekstensif, monoton, dan idempoten. Latihan: Tentukan c({c}). Kunci: {c}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pengujian terpisah atas monotonisitas, sifat ekstensif, dan idempotensi, penggunaan saksi kegagalan, serta contoh pada himpunan kuasa berhingga.</p>
+<p>Membahas pengujian terpisah atas monotonisitas, sifat ekstensif, dan idempotensi, penggunaan saksi kegagalan, serta contoh pada himpunan kuasa berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-19B, B33-19C, B33-19D. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-19B, B33-19C, B33-19D. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
 </details>
 <details>
 <summary><h3>B. Unsur tetap tertutup terhadap temu</h3></summary>
 <p><strong>Catatan:</strong> Langkah yang memberi c(m) ≤ m memerlukan keberadaan temu m, sedangkan langkah yang memberi m ≤ c(m) menggunakan sifat ekstensif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa temu sembarang keluarga unsur tetap dari operator penutupan juga merupakan unsur tetap.</p>
+<p>Dapat membuktikan bahwa temu sembarang keluarga unsur tetap dari operator penutupan juga merupakan unsur tetap.</p>
 <h4>Poin bahasan</h4>
 <p>Untuk keluarga unsur tetap xᵢ, monotonisitas memberi c(∧ᵢ xᵢ) ≤ c(xᵢ) = xᵢ. • Sifat ekstensif memberi batas sebaliknya. • Dengan demikian, temu sembarang keluarga unsur tetap juga tetap.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1868,66 +1868,66 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada P({1, 2}), definisikan c(X) = X ∪ {1}. Himpunan tetapnya adalah {{1}, {1, 2}}. Irisan kedua himpunan itu, yaitu {1}, tetap; irisan keluarga kosong adalah {1, 2}, yang juga tetap. Secara umum, jika setiap Xᵢ tetap, maka c(∩ᵢ Xᵢ) ⊆ c(Xᵢ) = Xᵢ untuk semua i; sifat ekstensif memberi kesamaan. Latihan: Tentukan c(∅). Kunci: {1}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada pembuktian bahwa temu keluarga unsur tetap merupakan unsur tetap, termasuk temu keluarga kosong apabila unsur terbesar tersedia.</p>
+<p>Membahas pembuktian bahwa temu keluarga unsur tetap merupakan unsur tetap, termasuk temu keluarga kosong apabila unsur terbesar tersedia.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-19A. Hasilnya dipakai pada B33-19C, B33-19D, B33-19E. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
+<p>Lanjutan B33-19A. Dipakai pada B33-19C, B33-19D, B33-19E. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
 </details>
 <details>
 <summary><h3>C. Operasi gabung pada unsur tetap</h3></summary>
 <p><strong>Catatan:</strong> Pada contoh, gabung biasa {1, 2} bukan unsur tertutup karena penerapan c menambahkan 3.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menetapkan gabung tertutup sebagai c(∨ᵢ xᵢ) dan membuktikan bahwa hasilnya merupakan unsur tertutup terkecil yang berada di atas semua xᵢ.</p>
+<p>Dapat menetapkan gabung tertutup sebagai c(∨ᵢ xᵢ) dan membuktikan bahwa hasilnya merupakan unsur tertutup terkecil yang berada di atas semua xᵢ.</p>
 <h4>Poin bahasan</h4>
-<p>Menetapkan gabung tertutup sebagai join_c xᵢ = c(∨ᵢ xᵢ). • Membuktikan bahwa hasil tersebut tertutup dan merupakan batas atas terkecil di antara unsur tertutup. • Membedakan gabung tertutup dari gabung biasa.</p>
+<p>Menetapkan gabung tertutup sebagai ∨_c xᵢ = c(∨ᵢ xᵢ). • Membuktikan bahwa hasil tersebut tertutup dan merupakan batas atas terkecil di antara unsur tertutup. • Membedakan gabung tertutup dari gabung biasa.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk unsur tetap xᵢ dari operator penutupan c, gabung tertutup didefinisikan sebagai join_c xᵢ = c(∨ᵢ xᵢ), dengan ∨ᵢ xᵢ merupakan gabung biasa di kisi asal.</p>
+<p>Untuk unsur tetap xᵢ dari operator penutupan c, gabung tertutup didefinisikan sebagai ∨_c xᵢ = c(∨ᵢ xᵢ), dengan ∨ᵢ xᵢ merupakan gabung biasa di kisi asal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Tetapkan j = c(∨ᵢ xᵢ). Idempotensi memberi c(j) = j, sehingga j tertutup. Selain itu, xᵢ ≤ j untuk setiap i. 2. Misalkan y unsur tertutup yang menjadi batas atas setiap xᵢ. Maka, ∨ᵢ xᵢ ≤ y. Dengan monotonisitas, j = c(∨ᵢ xᵢ) ≤ c(y) = y. 3. Jadi, j adalah batas atas tertutup terkecil.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada P({1, 2, 3}), definisikan c(X) = X ∪ {3} jika {1, 2} ⊆ X, dan c(X) = X selain itu. Himpunan {1} dan {2} tertutup, tetapi gabung biasa keduanya, yaitu {1, 2}, tidak tertutup. Gabung dalam kisi himpunan tertutup adalah c({1, 2}) = {1, 2, 3}. Latihan: Hitung gabung tertutup {1} dan {2}. Kunci: {1, 2, 3}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup definisi join_c xᵢ = c(∨ᵢ xᵢ), pembuktian sifat tertutup dan batas atas terkecilnya, serta perbedaan antara gabung tertutup dan gabung biasa.</p>
+<p>Membahas definisi ∨_c xᵢ = c(∨ᵢ xᵢ), pembuktian sifat tertutup dan batas atas terkecilnya, serta perbedaan antara gabung tertutup dan gabung biasa.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-19A, B33-19B. Hasilnya dipakai pada B33-19D, B33-19E. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
+<p>Lanjutan B33-19A, B33-19B. Dipakai pada B33-19D, B33-19E. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
 </details>
 <details>
 <summary><h3>D. Rekonstruksi penutupan dari himpunan tertutup</h3></summary>
 <p><strong>Catatan:</strong> Keberadaan unsur terbesar memastikan bahwa keluarga unsur M yang berada di atas setiap x tidak kosong.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membangun operator penutupan dari keluarga yang tertutup terhadap sembarang temu dan memuat unsur terbesar, lalu memeriksa syarat-syaratnya serta menentukan unsur tetapnya.</p>
+<p>Dapat membangun operator penutupan dari keluarga yang tertutup terhadap sembarang temu dan memuat unsur terbesar, lalu memeriksa syarat-syaratnya serta menentukan unsur tetapnya.</p>
 <h4>Poin bahasan</h4>
 <p>Dari keluarga M yang tertutup terhadap sembarang temu dan memuat unsur terbesar, tetapkan c(x) sebagai temu semua unsur M yang berada di atas x. • Memeriksa sifat ekstensif, monoton, dan idempoten pada pemetaan tersebut. • Membuktikan bahwa keluarga unsur tetap c tepat sama dengan M.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan M ⊆ L tertutup terhadap sembarang temu dan memuat unsur terbesar L. Untuk x ∈ L, definisikan c(x) = ∧{m ∈ M : x ≤ m}; yaitu, temu semua unsur M yang berada di atas x.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Keluarga unsur M yang berada di atas x tidak kosong karena memuat unsur terbesar L. Karena M tertutup terhadap sembarang temu, c(x) ∈ M. Selain itu, x ≤ c(x), sehingga c bersifat ekstensif. 2. Jika x ≤ y, setiap unsur M yang berada di atas y juga berada di atas x.</p>
+<p>1. Keluarga unsur M yang berada di atas x tidak kosong karena memuat unsur terbesar L. Karena M tertutup terhadap sembarang temu, c(x) ∈ M. Selain itu, x ≤ c(x), sehingga c bersifat ekstensif. 2. Jika x ≤ y, setiap unsur M di atas y juga di atas x sehingga c(x) ≤ c(y) (monoton). Karena c(x) ∈ M dan c(x) ≤ c(x), diperoleh c(c(x)) = c(x) (idempoten). 3. Jika x ∈ M, x menjadi unsur terkecil di {m ∈ M : x ≤ m}, sehingga c(x) = x dan Fix(c) = M.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada P({1, 2}), ambil keluarga tertutup F = {∅, {1}, {1, 2}}. Definisikan c(X) sebagai irisan semua anggota F yang memuat X. Maka, c(∅) = ∅, c({1}) = {1}, c({2}) = {1, 2}, dan c({1, 2}) = {1, 2}. Pemetaan ini ekstensif, monoton, dan idempoten; himpunan tetapnya tepat F. Latihan: Hitung c({2}). Kunci: {1, 2}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada rekonstruksi operator penutupan dari keluarga M yang tertutup terhadap sembarang temu dan memuat unsur terbesar, pemeriksaan tiga syarat operator penutupan, serta kesamaan antara M dan keluarga unsur tetap.</p>
+<p>Membahas rekonstruksi operator penutupan dari keluarga M yang tertutup terhadap sembarang temu dan memuat unsur terbesar, pemeriksaan tiga syarat operator penutupan, serta kesamaan antara M dan keluarga unsur tetap.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-19A, B33-19B, B33-19C. Hasilnya dipakai pada B33-19E. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
+<p>Lanjutan B33-19A, B33-19B, B33-19C. Dipakai pada B33-19E. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
 </details>
 <details>
 <summary><h3>E. Kesamaan citra dan himpunan unsur tetap</h3></summary>
 <p><strong>Catatan:</strong> Dalam contoh, ∅ tidak berada dalam citra karena setiap hasil c mengandung 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membuktikan bahwa citra operator penutupan sama dengan himpunan unsur tetapnya dan memahami operasi kisi lengkap yang terbentuk pada himpunan tersebut.</p>
+<p>Dapat membuktikan bahwa citra operator penutupan sama dengan himpunan unsur tetapnya dan memahami operasi kisi lengkap yang terbentuk pada himpunan tersebut.</p>
 <h4>Poin bahasan</h4>
 <p>Idempotensi memberi bahwa setiap unsur citra merupakan unsur tetap. • Setiap unsur tetap merupakan citra, sehingga citra sama dengan himpunan unsur tetap. • Himpunan unsur tetap membentuk kisi lengkap dengan temu dan gabung tertutup.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Citra c adalah Im(c) = {c(x) : x ∈ L}, sedangkan himpunan unsur tetapnya adalah Fix(c) = {x ∈ L : c(x) = x}. Untuk operator penutupan, c idempoten, ekstensif, dan monoton.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Jika y = c(x), maka c(y) = c(c(x)) = c(x) = y. Jadi, Im(c) ⊆ Fix(c). 2. Jika y ∈ Fix(c), maka y = c(y), sehingga y merupakan unsur citra. Jadi, Fix(c) ⊆ Im(c) dan Im(c) = Fix(c). 3.</p>
+<p>1. Jika y = c(x), maka c(y) = c(c(x)) = c(x) = y. Jadi, Im(c) ⊆ Fix(c). 2. Jika y ∈ Fix(c), maka y = c(y), sehingga y merupakan unsur citra. Jadi, Fix(c) ⊆ Im(c) dan Im(c) = Fix(c). 3. Simpulkan bahwa operasi temu (irisan) dan gabung tertutup pada Fix(c) sehingga membentuk kisi lengkap.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai C₄ = {0 &lt; a &lt; b &lt; 1}, definisikan c(0) = a, c(a) = a, c(b) = 1, dan c(1) = 1. Pemetaan c monoton, ekstensif, dan idempoten. Citra c adalah Im(c) = {a, 1}, dan himpunan unsur tetapnya tepat Fix(c) = {a, 1}. Dengan urutan yang diwarisi, {a, 1} membentuk kisi lengkap dua unsur. Latihan: Apakah unsur 0 berada dalam Im(c) pada contoh ini? (Kunci: Tidak, karena c(0) = a ≠ 0.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pembuktian Im(c) = Fix(c), serta struktur kisi lengkap pada himpunan unsur tetap dengan urutan yang diwarisi.</p>
+<p>Membahas pembuktian Im(c) = Fix(c), serta struktur kisi lengkap pada himpunan unsur tetap dengan urutan yang diwarisi.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-19A, B33-19B, B33-19C. Hasilnya dipakai pada B33-20D. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
+<p>Lanjutan B33-19A, B33-19B, B33-19C. Dipakai pada B33-20D. Sumber: Davey &amp; Priestley (2002) Bab 2 dan Bab 7.</p>
 </details>
 </details>
 <details>
@@ -1938,45 +1938,45 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Saat menerapkan ekuivalensi adjungsi, pastikan x berasal dari P dan y berasal dari Q; pertukaran domain dapat membuat substitusi untuk memperoleh unit atau counit tidak sah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan adjungsi antara citra langsung dan prapeta serta menurunkan unit dan counit dengan domain yang tepat.</p>
+<p>Mampu membuktikan adjungsi antara citra langsung dan prapeta serta menurunkan unit dan counit dengan domain yang tepat.</p>
 <h4>Poin bahasan</h4>
 <p>Memeriksa kedua implikasi untuk setiap x dan y. • Menuliskan domain dan kodomain setiap peta. • Menurunkan unit dan counit dari ekuivalensi adjungsi.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Koneksi Galois terdiri atas peta monoton f:P→Q dan g:Q→P yang memenuhi f(x)≤y jika dan hanya jika x≤g(y), untuk setiap x∈P dan y∈Q.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Tetapkan domain setiap peta: f:P→Q dan g:Q→P. Periksa bahwa f(x)≤y jika dan hanya jika x≤g(y) untuk setiap x∈P dan y∈Q. 2. Substitusikan y=f(x) ke ekuivalensi tersebut. Karena f(x)≤f(x), diperoleh unit x≤g(f(x)). 3. Substitusikan x=g(y). Karena g(y)≤g(y), diperoleh counit f(g(y))≤y. 4.</p>
+<p>1. Tetapkan domain setiap peta: f:P→Q dan g:Q→P. Periksa bahwa f(x)≤y jika dan hanya jika x≤g(y) untuk setiap x∈P dan y∈Q. 2. Substitusikan y=f(x) ke ekuivalensi tersebut. Karena f(x)≤f(x), diperoleh unit x≤g(f(x)). 3. Substitusikan x=g(y). Karena g(y)≤g(y), diperoleh counit f(g(y))≤y. 4. Terapkan ekuivalensi adjungsi pada peta citra langsung f(A)=u(A) dan prapeta g(B)=u⁻¹(B).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk u:X→Y dengan X={p,q,r}, Y={0,1}, u(p)=u(q)=0, dan u(r)=1, berlaku u({p})={0}. Karena itu, u({p})⊆{0} benar dan {p}⊆u⁻¹({0})={p,q} juga benar. Secara umum, u(A)⊆B jika dan hanya jika setiap x∈A memenuhi u(x)∈B; hal ini setara dengan A⊆u⁻¹(B). Latihan: Apakah u({p,r})⊆{0}? Kunci: Tidak. Himpunan {p,r} juga bukan himpunan bagian dari u⁻¹({0})={p,q}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada pemeriksaan dua arah ekuivalensi f(x)≤y jika dan hanya jika x≤g(y), penetapan domain dan kodomain, serta penurunan unit dan counit.</p>
+<p>Membahas pemeriksaan dua arah ekuivalensi f(x)≤y jika dan hanya jika x≤g(y), penetapan domain dan kodomain, serta penurunan unit dan counit.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-20B, B33-20C, B33-20D. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-20B, B33-20C, B33-20D. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
 </details>
 <details>
 <summary><h3>B. Adjoin kiri mempertahankan semua gabung</h3></summary>
 <p><strong>Catatan:</strong> Pernyataan umum mencakup supremum keluarga tak berhingga maupun keluarga kosong, asalkan supremum yang diperlukan ada di P.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa adjoint kiri mempertahankan semua gabungan supremum yang ada dan menyatakan teorema dual untuk adjoint kanan.</p>
+<p>Mampu membuktikan bahwa adjoint kiri mempertahankan semua gabungan supremum yang ada dan menyatakan teorema dual untuk adjoint kanan.</p>
 <h4>Poin bahasan</h4>
 <p>Menggunakan ekuivalensi f(s)≤y jika dan hanya jika f(xᵢ)≤y untuk setiap i. • Menerapkan sifat universal supremum untuk memperoleh f(s)=supᵢ f(xᵢ). • Menyatakan dengan jelas bahwa supremum yang digunakan harus ada.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Jika f:P→Q merupakan adjoint kiri bagi g:Q→P dan s=supᵢ xᵢ ada di P, maka f(s)=supᵢ f(xᵢ) di Q.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Misalkan s=supᵢ xᵢ ada di P. Karena xᵢ≤s dan f monoton, berlaku f(xᵢ)≤f(s) untuk setiap i. 2. Untuk setiap y∈Q, gunakan adjungsi: f(s)≤y jika dan hanya jika s≤g(y). Karena s supremum keluarga xᵢ, syarat s≤g(y) setara dengan xᵢ≤g(y) untuk setiap i. 3.</p>
+<p>1. Misalkan s=supᵢ xᵢ ada di P. Karena xᵢ≤s dan f monoton, berlaku f(xᵢ)≤f(s) untuk setiap i. 2. Untuk setiap y∈Q, gunakan adjungsi: f(s)≤y jika dan hanya jika s≤g(y). Karena s supremum keluarga xᵢ, syarat s≤g(y) setara dengan xᵢ≤g(y) untuk setiap i. 3. Simpulkan f(s) = supᵢ f(xᵢ) dari sifat universal supremum; secara dual, adjoin kanan mempertahankan semua infimum.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dengan u seperti pada B33-20A, untuk A={p} dan C={r}, berlaku u(A∪C)={0,1}=u(A)∪u(C). Untuk keluarga kosong, u(∅)=∅, sehingga citra langsung juga mempertahankan gabungan kosong. Latihan: Hitung u({p,q}) dan u({q,r}). Kunci: Keduanya masing-masing {0} dan {0,1}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup pembuktian bahwa adjoint kiri mempertahankan supremum yang ada, penggunaan sifat universal supremum, dan pernyataan dual bahwa adjoint kanan mempertahankan infimum yang ada.</p>
+<p>Membahas pembuktian bahwa adjoint kiri mempertahankan supremum yang ada, penggunaan sifat universal supremum, dan pernyataan dual bahwa adjoint kanan mempertahankan infimum yang ada.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-20A. Hasilnya dipakai pada B33-20C. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
+<p>Lanjutan B33-20A. Dipakai pada B33-20C. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
 </details>
 <details>
 <summary><h3>C. Komposisi g∘f sebagai operator penutupan</h3></summary>
 <p><strong>Catatan:</strong> Dalam pembuktian idempotensi, counit diterapkan pada unsur f(x)∈Q sebelum kedua sisinya dipetakan oleh g; urutan ini memastikan bahwa domain setiap operasi sesuai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan sifat penutupan gf dan sifat interior fg dari unit dan counit tanpa mengasumsikan kedua peta saling invers.</p>
+<p>Mampu menurunkan sifat penutupan gf dan sifat interior fg dari unit dan counit tanpa mengasumsikan kedua peta saling invers.</p>
 <h4>Poin bahasan</h4>
 <p>Unit memberikan sifat ekstensif bagi gf, sedangkan monotonisitas f dan g membuat gf monoton. • Counit, setelah diterapkan melalui g, memberikan gfgf≤gf. • Unit dan monotonisitas memberikan arah sebaliknya, sehingga gf idempoten; secara dual, fg merupakan operator interior.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1986,115 +1986,115 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Dengan u(p)=u(q)=0 dan u(r)=1, operator c=u⁻¹u memenuhi c({p})={p,q}. Pengulangan memberi c({p,q})={p,q}, sehingga c²({p})=c({p}). Secara umum, unit dan counit adjungsi memberikan c(A)⊆c²(A) dan c²(A)⊆c(A), sehingga c idempoten. Latihan: Hitung c({r}). Kunci: {r}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup sifat ekstensif dan monoton operator gf, penggunaan counit untuk memperoleh gfgf≤gf, penggunaan unit untuk memperoleh arah sebaliknya, serta sifat kontraktif dan idempoten operator fg.</p>
+<p>Membahas sifat ekstensif dan monoton operator gf, penggunaan counit untuk memperoleh gfgf≤gf, penggunaan unit untuk memperoleh arah sebaliknya, serta sifat kontraktif dan idempoten operator fg.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-20A, B33-20B. Hasilnya dipakai pada B33-20D. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
+<p>Lanjutan B33-20A, B33-20B. Dipakai pada B33-20D. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
 </details>
 <details>
 <summary><h3>D. Penjenuhan citra dan prapeta</h3></summary>
 <p><strong>Catatan:</strong> Himpunan c(A) memuat seluruh unsur yang mempunyai citra sama dengan suatu unsur A, bukan hanya unsur-unsur A itu sendiri.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung operator saturasi citra-prapeta dan mengkarakterisasi himpunan tetapnya sebagai gabungan serat-serat peta.</p>
+<p>Mampu menghitung operator saturasi citra-prapeta dan mengkarakterisasi himpunan tetapnya sebagai gabungan serat-serat peta.</p>
 <h4>Poin bahasan</h4>
 <p>Untuk peta himpunan u:X→Y, operator yang dikaji ialah c(A)=u⁻¹(u(A)). • Himpunan c(A) merupakan gabungan serat-serat u yang beririsan dengan A. • Himpunan tetap c(A)=A tepat ketika A merupakan gabungan serat-serat u.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk peta himpunan u:X→Y dan A⊆X, definisikan c(A)=u⁻¹(u(A)). Serat u di atas y∈Y adalah himpunan u⁻¹({y}).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Untuk x∈X, gunakan definisi prapeta untuk memperoleh x∈c(A) jika dan hanya jika u(x)∈u(A). 2. Uraikan syarat u(x)∈u(A): syarat ini berlaku jika dan hanya jika terdapat a∈A dengan u(x)=u(a). Jadi, c(A) terdiri atas semua unsur yang berada dalam serat yang beririsan dengan A. 3.</p>
+<p>1. Untuk x∈X, gunakan definisi prapeta untuk memperoleh x∈c(A) jika dan hanya jika u(x)∈u(A). 2. Uraikan syarat u(x)∈u(A): syarat ini berlaku jika dan hanya jika terdapat a∈A dengan u(x)=u(a). Jadi, c(A) terdiri atas semua unsur yang berada dalam serat yang beririsan dengan A. 3. Simpulkan bahwa c(A)=A tepat jika A merupakan gabungan serat-serat penuh peta u.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada X={a,b,c,d}, definisikan u(a)=u(b)=1 dan u(c)=u(d)=2. Operator saturasi c(A)=u⁻¹(u(A)) mempunyai himpunan tetap ∅, {a,b}, {c,d}, dan X; setiap himpunan tetap merupakan gabungan serat u. Latihan: Tentukan c({b,c}). Kunci: X={a,b,c,d}.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan terbatas pada peta himpunan u:X→Y, operator c(A)=u⁻¹(u(A)), deskripsi hasilnya melalui serat-serat u, dan karakterisasi himpunan tetap sebagai himpunan jenuh.</p>
+<p>Membahas peta himpunan u:X→Y, operator c(A)=u⁻¹(u(A)), deskripsi hasilnya melalui serat-serat u, dan karakterisasi himpunan tetap sebagai himpunan jenuh.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-19E, B33-20A, B33-20C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
+<p>Lanjutan B33-19E, B33-20A, B33-20C. Dipakai pada B33-20E. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
 </details>
 <details>
 <summary><h3>E. Ketunggalan pemetaan adjoin</h3></summary>
 <p><strong>Catatan:</strong> Langkah antisimetri hanya sah jika kedua pertidaksamaan berada dalam urutan yang sama, yaitu P.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan keunikan adjoint kanan untuk suatu peta pada pasangan urutan yang telah ditetapkan.</p>
+<p>Mampu membuktikan keunikan adjoint kanan untuk suatu peta pada pasangan urutan yang telah ditetapkan.</p>
 <h4>Poin bahasan</h4>
 <p>Jika g dan g′ sama-sama adjoint kanan bagi f, maka x≤g(y) jika dan hanya jika x≤g′(y) untuk setiap x. • Substitusikan x=g(y) dan x=g′(y) untuk memperoleh dua pertidaksamaan. • Gunakan antisimetri untuk menyimpulkan g(y)=g′(y).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk peta f:P→Q, peta g:Q→P disebut adjoint kanan jika f(x)≤y jika dan hanya jika x≤g(y), untuk semua x∈P dan y∈Q.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Ambil sembarang y∈Q. Karena g dan g′ sama-sama adjoint kanan bagi f, untuk setiap x∈P berlaku x≤g(y) jika dan hanya jika f(x)≤y, dan f(x)≤y jika dan hanya jika x≤g′(y). 2. Gabungkan ekuivalensi itu untuk memperoleh x≤g(y) jika dan hanya jika x≤g′(y), untuk setiap x∈P. 3. Pilih x=g(y).</p>
+<p>1. Ambil sembarang y∈Q. Karena g dan g′ sama-sama adjoint kanan bagi f, untuk setiap x∈P berlaku x≤g(y) jika dan hanya jika f(x)≤y, dan f(x)≤y jika dan hanya jika x≤g′(y). 2. Gabungkan ekuivalensi itu untuk memperoleh x≤g(y) jika dan hanya jika x≤g′(y), untuk setiap x∈P. 3. Pilih x=g(y) untuk memperoleh g(y)≤g′(y), lalu pilih x=g′(y) untuk memperoleh g′(y)≤g(y); dengan antisimetri pada P, disimpulkan g(y)=g′(y).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada rantai C₃={0&lt;1&lt;2}, identitas f memiliki adjoint kanan g(x)=x karena f(x)≤y tepat ketika x≤y. Jika h(1)=2, maka h bukan adjoint kanan: untuk x=2 dan y=1, f(2)≤1 salah, tetapi 2≤h(1)=2 benar. Latihan: Tentukan g(1). Kunci: 1.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup keunikan adjoint kanan pada pasangan urutan yang sama, penggunaan dua substitusi untuk memperoleh pertidaksamaan, dan penerapan antisimetri.</p>
+<p>Membahas keunikan adjoint kanan pada pasangan urutan yang sama, penggunaan dua substitusi untuk memperoleh pertidaksamaan, dan penerapan antisimetri.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-20A. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
+<p>Lanjutan B33-20A. Penutup bab ini. Sumber: Davey &amp; Priestley (2002) Bab 7.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 21: Titik tetap pemetaan monoton pada kisi lengkap</h2></summary>
 <p><strong>Catatan:</strong> Teorema Tarski menjamin keberadaan titik tetap tanpa syarat kekontinuan ataupun kontraksi metrik. Definisi Bab: untuk f: L → L monoton pada kisi lengkap L, μ = ∧{x : f(x) ≤ x} dan ν = ∨{x : x ≤ f(x)}. Batas Bab: iterasi berhingga hanya berlaku untuk L berhingga tanpa iterasi transfinit.</p>
 <details>
-<summary><h3>A. Ketakkosongan himpunan unsur prapekat</h3></summary>
+<summary><h3>A. Ketakkosongan himpunan unsur pratetap</h3></summary>
 <p><strong>Catatan:</strong> Langkah dari f(μ)≤p untuk setiap p∈P menuju f(μ)≤μ menggunakan fakta bahwa μ adalah infimum P, bukan sekadar anggota P.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan bahwa himpunan pratetap tidak kosong dan bahwa infimumnya memenuhi f(μ)≤μ pada kisi lengkap.</p>
+<p>Mampu membuktikan bahwa himpunan pratetap tidak kosong dan bahwa infimumnya memenuhi f(μ)≤μ pada kisi lengkap.</p>
 <h4>Poin bahasan</h4>
 <p>Unsur terbesar selalu berada dalam P={x:f(x)≤x}. • Karena P tidak kosong dan kisi lengkap, infimum μ=∧P ada. • Monotonisitas menghasilkan f(μ)≤f(p)≤p untuk setiap p∈P, sehingga f(μ)≤μ.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan f adalah peta monoton pada kisi lengkap L. Definisikan himpunan pratetap P={x∈L:f(x)≤x} dan himpunan pascatetap Q={x∈L:x≤f(x)}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Karena f(⊤)∈L dan ⊤ merupakan unsur terbesar, berlaku f(⊤)≤⊤. Jadi, ⊤∈P dan P tidak kosong. 2. Kelengkapan L menjamin infimum μ=∧P ada. 3. Untuk setiap p∈P, berlaku μ≤p. Dengan monotonisitas f, diperoleh f(μ)≤f(p). Karena p∈P, berlaku f(p)≤p. Jadi, f(μ)≤p untuk setiap p∈P. 4.</p>
+<p>1. Karena f(⊤)∈L dan ⊤ merupakan unsur terbesar, berlaku f(⊤)≤⊤. Jadi, ⊤∈P dan P tidak kosong. 2. Kelengkapan L menjamin infimum μ=∧P ada. 3. Untuk setiap p∈P, berlaku μ≤p. Dengan monotonisitas f, diperoleh f(μ)≤f(p). Karena p∈P, berlaku f(p)≤p. Jadi, f(μ)≤p untuk setiap p∈P. 4. Karena μ=∧P adalah batas bawah terbesar P, simpulkan bahwa f(μ)≤μ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada C₃={0&lt;a&lt;1}, tetapkan f(0)=0, f(a)=1, dan f(1)=1. Pemetaan ini monoton dan himpunan pratetap P={x:f(x)≤x} adalah {0,1}: f(0)=0≤0 dan f(1)=1≤1, sedangkan f(a)=1 tidak memenuhi 1≤a. Karena itu, temu P adalah 0. Unsur terbesar 1 selalu berada di P karena f(1)≤1. Latihan: Tentukan temu P. Kunci: 0.</p>
+<p>Contoh: Pada C₃={0&lt;a&lt;1}, tetapkan f(0)=0, f(a)=1, dan f(1)=1. Pemetaan ini monoton dan himpunan pratetap P={x:f(x)≤x} adalah {0,1}: f(0)=0≤0 dan f(1)=1≤1, sedangkan f(a)=1 tidak memenuhi f(a)≤a (sebab 1≰a). Karena itu, temu P adalah 0. Unsur terbesar 1 selalu berada di P karena f(1)≤1. Latihan: Tentukan temu P. Kunci: 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menggunakan keberadaan unsur terbesar, kelengkapan kisi, definisi P, dan monotonisitas f untuk membuktikan f(μ)≤μ.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar awal bagi subbab berikutnya dalam bab ini. Hasilnya dipakai pada B33-21B, B33-21C, B33-21D. Sumber: A. Tarski, A lattice-theoretical fixpoint theorem and its applications, Pacific Journal of Mathematics 5(2) (1955), 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Dasar awal bab ini. Dipakai pada B33-21B, B33-21C, B33-21D. Sumber: A. Tarski, A lattice-theoretical fixpoint theorem and its applications, Pacific Journal of Mathematics 5(2) (1955), 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Bukti titik tetap terkecil</h3></summary>
 <p><strong>Catatan:</strong> Untuk menyimpulkan bahwa μ adalah titik tetap terkecil, diperlukan kedua bagian pembuktian: μ harus terbukti sebagai titik tetap dan harus terbukti lebih kecil daripada setiap titik tetap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan monotonisitas untuk membuktikan bahwa μ adalah titik tetap terkecil dari peta monoton pada kisi lengkap.</p>
+<p>Mampu menggunakan monotonisitas untuk membuktikan bahwa μ adalah titik tetap terkecil dari peta monoton pada kisi lengkap.</p>
 <h4>Poin bahasan</h4>
 <p>Dari f(μ)≤μ dan monotonisitas, diperoleh f(f(μ))≤f(μ). • Karena itu, f(μ)∈P dan definisi μ=∧P memberikan μ≤f(μ). • Kedua pertidaksamaan menghasilkan f(μ)=μ, dan μ tidak lebih besar daripada titik tetap lain.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan f monoton pada kisi lengkap L, P={x∈L:f(x)≤x}, dan μ=∧P. Jika f(μ)≤μ, maka monotonisitas f memberikan f(f(μ))≤f(μ), sehingga f(μ)∈P.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Mulai dari f(μ)≤μ. Terapkan monotonisitas f pada kedua sisi untuk memperoleh f(f(μ))≤f(μ). 2. Berdasarkan definisi P={x:f(x)≤x}, pertidaksamaan tersebut menunjukkan bahwa f(μ)∈P. 3. Karena μ=∧P, berlaku μ≤f(μ). Gabungkan dengan f(μ)≤μ untuk memperoleh f(μ)=μ. 4.</p>
+<p>1. Mulai dari f(μ)≤μ. Terapkan monotonisitas f pada kedua sisi untuk memperoleh f(f(μ))≤f(μ). 2. Berdasarkan definisi P={x:f(x)≤x}, pertidaksamaan tersebut menunjukkan bahwa f(μ)∈P. 3. Karena μ=∧P, berlaku μ≤f(μ). Gabungkan dengan f(μ)≤μ untuk memperoleh f(μ)=μ. 4. Jika f(z)=z, maka z∈P, sehingga μ=∧P≤z; jadi μ adalah titik tetap terkecil.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃={0&lt;a&lt;1}, definisikan f(0)=a, f(a)=a, dan f(1)=1. Himpunan pratetap P={x:f(x)≤x} adalah {a,1}; temu P adalah a. Karena f monoton dan f(a)=a, unsur a merupakan titik tetap terkecil. Latihan: Tentukan semua titik tetap f. Kunci: {a,1}; yang terkecil adalah a.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penurunan f(f(μ))≤f(μ), keanggotaan f(μ) dalam P, penggunaan μ=∧P untuk memperoleh kesamaan f(μ)=μ, dan pembuktian bahwa μ tidak melebihi titik tetap lain.</p>
+<p>Membahas penurunan f(f(μ))≤f(μ), keanggotaan f(μ) dalam P, penggunaan μ=∧P untuk memperoleh kesamaan f(μ)=μ, dan pembuktian bahwa μ tidak melebihi titik tetap lain.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-21A. Hasilnya dipakai pada B33-21C, B33-21D, B33-21E. Sumber: A. Tarski, A lattice-theoretical fixpoint theorem and its applications, Pacific Journal of Mathematics 5(2) (1955), 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-21A. Dipakai pada B33-21C, B33-21D, B33-21E. Sumber: Tarski (1955), hlm. 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>C. Titik tetap terbesar secara dual</h3></summary>
 <p><strong>Catatan:</strong> Dalam argumen ini, ν≤f(ν) diperoleh dengan menunjukkan bahwa f(ν) merupakan batas atas Q, sedangkan f(ν)≤ν diperoleh setelah membuktikan bahwa f(ν) sendiri berada di Q.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan ν=∨Q dan argumen dual untuk membuktikan keberadaan titik tetap terbesar bagi peta monoton pada kisi lengkap.</p>
+<p>Mampu menggunakan ν=∨Q dan argumen dual untuk membuktikan keberadaan titik tetap terbesar bagi peta monoton pada kisi lengkap.</p>
 <h4>Poin bahasan</h4>
 <p>Gunakan ν=∨Q, dengan Q={x:x≤f(x)}. • Balik argumen titik tetap terkecil dengan memanfaatkan unsur terkecil dan monotonisitas. • Buktikan f(ν)=ν dan bahwa setiap titik tetap tidak melebihi ν.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Misalkan f monoton pada kisi lengkap L dan Q={x∈L:x≤f(x)}. Unsur terkecil ⊥ berada di Q karena ⊥≤f(⊥). Dengan demikian, Q tidak kosong dan supremumnya ν=∨Q ada.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Karena ⊥≤f(⊥), diperoleh ⊥∈Q. Kelengkapan L menjamin ν=∨Q ada. 2. Untuk setiap q∈Q, berlaku q≤ν. Karena q≤f(q) dan f(q)≤f(ν) berdasarkan monotonisitas, diperoleh q≤f(ν). Jadi, ν≤f(ν). 3. Terapkan monotonisitas f pada ν≤f(ν) untuk memperoleh f(ν)≤f(f(ν)). Dengan demikian, f(ν)∈Q. 4.</p>
+<p>1. Karena ⊥≤f(⊥), diperoleh ⊥∈Q. Kelengkapan L menjamin ν=∨Q ada. 2. Untuk setiap q∈Q, berlaku q≤ν. Karena q≤f(q) dan f(q)≤f(ν) berdasarkan monotonisitas, diperoleh q≤f(ν). Jadi, ν≤f(ν). 3. Terapkan monotonisitas f pada ν≤f(ν) untuk memperoleh f(ν)≤f(f(ν)). Dengan demikian, f(ν)∈Q. 4. Diperoleh f(ν)≤ν sehingga f(ν)=ν, dan setiap titik tetap z memenuhi z∈Q sehingga z≤ν.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃={0&lt;a&lt;1}, definisikan f(0)=0, f(a)=a, dan f(1)=a. Himpunan pascatetap Q={x:x≤f(x)} adalah {0,a}; gabungan Q adalah a. Karena f(a)=a, unsur a merupakan titik tetap terbesar. Latihan: Tentukan semua titik tetap f. Kunci: {0,a}; yang terbesar adalah a.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berfokus pada definisi Q, keberadaan ν=∨Q, penggunaan monotonisitas untuk memperoleh ν≤f(ν) dan f(ν)≤ν, serta pembuktian bahwa setiap titik tetap tidak melebihi ν.</p>
+<p>Membahas definisi Q, keberadaan ν=∨Q, penggunaan monotonisitas untuk memperoleh ν≤f(ν) dan f(ν)≤ν, serta pembuktian bahwa setiap titik tetap tidak melebihi ν.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-21A, B33-21B. Hasilnya dipakai pada B33-21D, B33-21E. Sumber: A. Tarski, A lattice-theoretical fixpoint theorem and its applications, Pacific Journal of Mathematics 5(2) (1955), 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-21A, B33-21B. Dipakai pada B33-21D, B33-21E. Sumber: Tarski (1955), hlm. 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Iterasi pemetaan monoton pada kisi berhingga</h3></summary>
 <p><strong>Catatan:</strong> Kesimpulan bahwa iterasi berhenti bergantung pada keberhinggaan L, sedangkan kesimpulan bahwa titik tetap yang dicapai adalah yang terkecil bergantung pada pemilihan unsur terkecil sebagai x₀ dan monotonisitas f.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memulai iterasi dari unsur terkecil, menetapkan x₀ sebagai unsur terkecil dan xₙ₊₁ = f(xₙ), lalu membuktikan bahwa urutannya meningkat pada himpunan berhingga dengan pemetaan monoton.</p>
+<p>Dapat memulai iterasi dari unsur terkecil, menetapkan x₀ sebagai unsur terkecil dan xₙ₊₁ = f(xₙ), lalu membuktikan bahwa urutannya meningkat pada himpunan berhingga dengan pemetaan monoton.</p>
 <h4>Poin bahasan</h4>
 <p>Mulai dengan x₀ sebagai unsur terkecil dan tetapkan xₙ₊₁ = f(xₙ). • Gunakan induksi dan monotonisitas f untuk membuktikan bahwa urutan (xₙ) meningkat. • Karena himpunannya berhingga, iterasi berhenti pada titik tetap terkecil.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2106,14 +2106,14 @@ Kunci: Dua.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini mencakup iterasi x₀ sebagai unsur terkecil, xₙ₊₁ = f(xₙ), pembuktian bahwa urutannya meningkat, serta alasan bahwa keberhinggaan menghasilkan stabilisasi pada titik tetap terkecil.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-21A, B33-21B, B33-21C. Hasilnya dipakai pada B33-21E. Sumber: A. Tarski, A lattice-theoretical fixpoint theorem and its applications, Pacific Journal of Mathematics 5(2) (1955), 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-21A, B33-21B, B33-21C. Dipakai pada B33-21E. Sumber: Tarski (1955), hlm. 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
-<summary><h3>E. Tidak semua unsur prapekat merupakan titik tetap</h3></summary>
+<summary><h3>E. Tidak semua unsur pratetap merupakan titik tetap</h3></summary>
 <p><strong>Catatan:</strong> Pada contoh ini, monotonisitas dapat diperiksa langsung dari urutan nilai 0 ≤ 0 ≤ 1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memberikan pemetaan monoton f pada rantai C₃ dengan f(0) = 0, f(a) = 0, dan f(1) = 1, serta menunjukkan bahwa a merupakan unsur pratetap tetapi bukan titik tetap.</p>
+<p>Dapat memberikan pemetaan monoton f pada rantai C₃ dengan f(0) = 0, f(a) = 0, dan f(1) = 1, serta menunjukkan bahwa a merupakan unsur pratetap tetapi bukan titik tetap.</p>
 <h4>Poin bahasan</h4>
 <p>Tentukan pemetaan monoton pada rantai C₃ dengan f(0) = 0, f(a) = 0, dan f(1) = 1. • Tunjukkan bahwa a memenuhi f(a) ≤ a, tetapi f(a) ≠ a. • Bedakan himpunan unsur pratetap dari himpunan titik tetap.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2123,9 +2123,9 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃, tetapkan f(0) = 0, f(a) = 0, dan f(1) = 1. Pemetaan ini monoton. Unsur a memenuhi f(a) = 0 ≤ a, sehingga a pratetap, tetapi f(a) ≠ a sehingga bukan titik tetap. Contoh ini menunjukkan bahwa himpunan unsur pratetap dapat lebih besar daripada himpunan titik tetap. Latihan: Apakah 1 merupakan titik tetap? Kunci: Ya.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada pemetaan monoton yang ditentukan pada rantai C₃, pemeriksaan unsur pratetap dan titik tetapnya, serta perbedaan kedua himpunan tersebut.</p>
+<p>Membahas pemetaan monoton yang ditentukan pada rantai C₃, pemeriksaan unsur pratetap dan titik tetapnya, serta perbedaan kedua himpunan tersebut.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-21A, B33-21B, B33-21C. Menjadi penutup rangkaian bahasan pada bab ini. Sumber: A. Tarski, A lattice-theoretical fixpoint theorem and its applications, Pacific Journal of Mathematics 5(2) (1955), 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-21A, B33-21B, B33-21C. Penutup bab ini. Sumber: Tarski (1955), hlm. 285–309; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 </details>
 <details>
@@ -2136,7 +2136,7 @@ Kunci: Dua.</p>
 <p><strong>Catatan:</strong> Dalam urutan habis-bagi, temu bukan sekadar unsur yang kebetulan lebih kecil, melainkan pembagi terbesar bersama; gabungnya adalah kelipatan persekutuan terkecil.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membangun relasi habis-bagi pada kisi pembagi 12 dan menghitung semua temu serta gabung dengan menggunakan hubungan antara pembagi terbesar bersama, kelipatan persekutuan terkecil, dan eksponen prima.</p>
+<p>Dapat membangun relasi habis-bagi pada kisi pembagi 12 dan menghitung semua temu serta gabung dengan menggunakan hubungan antara pembagi terbesar bersama, kelipatan persekutuan terkecil, dan eksponen prima.</p>
 <h4>Poin bahasan</h4>
 <p>Bangun relasi habis-bagi pada himpunan pembagi positif 12. • Hitung semua temu dan gabung menggunakan pembagi terbesar bersama dan kelipatan persekutuan terkecil. • Cocokkan operasi tersebut dengan nilai minimum dan maksimum eksponen prima.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2146,16 +2146,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Kisi pembagi D₁₂ = {1, 2, 3, 4, 6, 12} isomorfik dengan C₃ × C₂ melalui pemetaan d = 2ᵅ3ᵝ ↦ (α, β), dengan 0 ≤ α ≤ 2 dan 0 ≤ β ≤ 1. Operasi pembagi terbesar bersama dan kelipatan persekutuan terkecil menjadi nilai minimum dan maksimum koordinat. Dengan demikian, D₁₂ distributif dan modular. Sebagai pembanding, M₃ modular tetapi tidak distributif, sedangkan N₅ tidak modular. Latihan: Apa citra 12 pada pemetaan eksponen tersebut? Kunci: (2, 1).</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup relasi habis-bagi pada D₁₂, perhitungan temu dan gabung melalui pembagi terbesar bersama dan kelipatan persekutuan terkecil, serta pencocokan operasi itu dengan minimum dan maksimum eksponen prima.</p>
+<p>Membahas relasi habis-bagi pada D₁₂, perhitungan temu dan gabung melalui pembagi terbesar bersama dan kelipatan persekutuan terkecil, serta pencocokan operasi itu dengan minimum dan maksimum eksponen prima.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-03C, B33-12D. Hasilnya dipakai pada B33-22B, B33-22C, B33-22D. Sumber: Davey &amp; Priestley (2002) Bab 1-2; Grätzer (2011) Bab 1.</p>
+<p>Lanjutan B33-03C, B33-12D. Dipakai pada B33-22B, B33-22C, B33-22D. Sumber: Davey &amp; Priestley (2002) Bab 1-2; Grätzer (2011) Bab 1.</p>
 </details>
 <details>
 <summary><h3>B. Berkas pemisahan tiga sifat kisi</h3></summary>
 <p><strong>Catatan:</strong> Bedakan sifat yang diuji: kegagalan distributivitas pada M₃ tidak berarti M₃ gagal modularitas, dan kegagalan modularitas pada N₅ ditunjukkan oleh dua hasil yang berbeda pada identitas modular.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membandingkan rantai C₃, M₃, dan N₅ serta memberikan saksi mengenai komplemen, distributivitas, dan modularitas pada ketiga kisi tersebut.</p>
+<p>Dapat membandingkan rantai C₃, M₃, dan N₅ serta memberikan saksi mengenai komplemen, distributivitas, dan modularitas pada ketiga kisi tersebut.</p>
 <h4>Poin bahasan</h4>
 <p>Bandingkan sifat rantai C₃, kisi M₃, dan kisi N₅. • Berikan saksi untuk keberadaan komplemen serta kegagalan distributivitas atau modularitas. • Nyatakan sifat yang berlaku pada masing-masing contoh tanpa menggeneralisasikannya ke semua kisi.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2165,16 +2165,16 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Bandingkan C₃, M₃, dan N₅. C₃ adalah kisi distributif dan modular, tetapi tidak semua unsurnya memiliki komplemen. M₃ modular dan setiap atomnya memiliki komplemen, tetapi tidak distributif. N₅ tidak modular: untuk a ≤ b dan c yang tidak sebanding dengan a maupun b, berlaku a ∨ (c ∧ b) = a, sedangkan (a ∨ c) ∧ b = b. Latihan: Struktur mana yang menjadi contoh kisi modular tetapi tidak distributif? Kunci: M₃.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada perbandingan C₃, M₃, dan N₅, termasuk saksi yang menunjukkan keberadaan komplemen atau kegagalan distributivitas dan modularitas.</p>
+<p>Membahas perbandingan C₃, M₃, dan N₅, termasuk saksi yang menunjukkan keberadaan komplemen atau kegagalan distributivitas dan modularitas.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-22A. Hasilnya dipakai pada B33-22E. Sumber: Davey &amp; Priestley (2002) Bab 2, Bab 4; Grätzer (2011) Bab 5.</p>
+<p>Lanjutan B33-22A. Dipakai pada B33-22E. Sumber: Davey &amp; Priestley (2002) Bab 2, Bab 4; Grätzer (2011) Bab 5.</p>
 </details>
 <details>
 <summary><h3>C. Berkas kongruensi dan hasil bagi</h3></summary>
 <p><strong>Catatan:</strong> Agar operasi pada hasil bagi terdefinisi dengan baik, hasil operasi tidak boleh berubah kelas ketika wakilnya diganti.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat membentuk hasil bagi dari rantai C₃ dengan menggabungkan interval yang ditentukan, lalu menghitung kelas dan operasinya.</p>
+<p>Dapat membentuk hasil bagi dari rantai C₃ dengan menggabungkan interval yang ditentukan, lalu menghitung kelas dan operasinya.</p>
 <h4>Poin bahasan</h4>
 <p>Gabungkan interval {0, a} pada rantai C₃ menjadi satu kelas. • Hitung kelas hasil bagi beserta operasi temu dan gabungnya. • Buktikan bahwa pemetaan hasil bagi surjektif dan bahwa pasangan unsur yang memiliki citra sama tepat merupakan partisi yang ditentukan.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -2184,35 +2184,35 @@ Kunci: Dua.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada C₃ = {0 &lt; a &lt; 1} dengan θ = {{0, a}, {1}}, kelas [0] = {0, a} dan [1] = {1} merupakan interval sehingga q: C₃ → C₃/θ mempertahankan operasi dan menghasilkan dua kelas. Sebagai pembanding pada D₁₂, relasi d θ e jika v₂(d) = v₂(e) membagi D₁₂ menjadi tiga kelas interval {1, 3}, {2, 6}, dan {4, 12}. Latihan: Pada θ di C₃, tentukan hasil [0] ∨ [1] dan periksa apakah [a] = [0]. (Kunci: [0] ∨ [1] = [1]; ya, [a] = [0] = {0, a}.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penggabungan interval {0, a}, penghitungan kelas dan operasi hasil bagi, serta pemetaan surjektif yang mempertahankan temu dan gabung.</p>
+<p>Membahas penggabungan interval {0, a}, penghitungan kelas dan operasi hasil bagi, serta pemetaan surjektif yang mempertahankan temu dan gabung.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-09D, B33-22A. Hasilnya dipakai pada B33-22E. Sumber: Grätzer (2011) Bab 3; Davey &amp; Priestley (2002) Bab 2.</p>
+<p>Lanjutan B33-09D, B33-22A. Dipakai pada B33-22E. Sumber: Grätzer (2011) Bab 3; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
 <details>
 <summary><h3>D. Berkas representasi berhingga</h3></summary>
-<p><strong>Catatan:</strong> Dalam enumerasi, hubungan a &lt; 1 membuat {1} bukan himpunan bawah karena himpunan itu tidak memuat a.</p>
+<p><strong>Catatan:</strong> Dalam enumerasi pada J(D₁₂), hubungan 2 &lt; 4 membuat {4} bukan himpunan bawah karena tidak memuat 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengenumerasi semua himpunan bawah dari J(C₃) = {a, 1}, dengan a &lt; 1, dan menjelaskan representasi kisi C₃ melalui himpunan-himpunan tersebut.</p>
+<p>Dapat mengenumerasi semua himpunan bawah dari J(D₁₂) = {2, 3, 4}, dengan 2 &lt; 4, dan menjelaskan representasi kisi D₁₂ melalui himpunan-himpunan tersebut.</p>
 <h4>Poin bahasan</h4>
-<p>Tentukan J(C₃) = {a, 1}, dengan a &lt; 1. • Tuliskan tiga himpunan bawah dan pemetaan invers gabungnya. • Bedakan jumlah tiga himpunan bawah itu dari empat anggota himpunan kuasa atas himpunan dua unsur.</p>
+<p>Tentukan J(D₁₂) = {2, 3, 4}, dengan 2 &lt; 4. • Tuliskan enam himpunan bawah dan pemetaan invers gabungnya. • Bedakan jumlah enam himpunan bawah itu dari delapan anggota himpunan kuasa P(J(D₁₂)).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk C₃ = {0 &lt; a &lt; 1}, unsur gabung-tak-teruraikan-nya adalah J(C₃) = {a, 1}.</p>
+<p>Untuk D₁₂ = {1, 2, 3, 4, 6, 12}, unsur gabung-tak-teruraikan-nya adalah J(D₁₂) = {2, 3, 4} dengan 2 &lt; 4 dan 3 tak sebanding.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tentukan himpunan unsur gabung-tak-teruraikan J(C₃) = {a, 1} dengan urutan terinduksi a &lt; 1. Langkah 2: Daftarkan semua himpunan bawah J(C₃), yaitu ∅, {a}, dan {a, 1} (sedangkan {1} bukan himpunan bawah karena a &lt; 1).</p>
+<p>Langkah 1: Tentukan J(D₁₂) = {2, 3, 4} dengan urutan terinduksi 2 &lt; 4. Langkah 2: Daftarkan keenam himpunan bawah J(D₁₂), yaitu ∅, {2}, {3}, {2, 4}, {2, 3}, dan {2, 3, 4}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk C₃ = {0 &lt; a &lt; 1}, pemetaan η mengirim 0 ↦ ∅, a ↦ {a}, dan 1 ↦ {a, 1}; hanya terdapat 3 himpunan bawah, berbeda dari 2² = 4 anggota P({a, 1}). Sebagai pembanding dengan antirantai dua unsur, pada D₆ = {1, 2, 3, 6} berlaku J(D₆) = {2, 3} tak sebanding sehingga O(J(D₆)) memiliki 4 himpunan bawah. Latihan: Pada C₃, ke mana unsur a dipetakan oleh η dan apa invers dari {a, 1}? (Kunci: η(a) = {a}; invers {a, 1} adalah a ∨ 1 = 1.)</p>
+<p>Contoh: Pada D₁₂, η mengirim 1↦∅, 2↦{2}, 3↦{3}, 4↦{2,4}, 6↦{2,3}, dan 12↦{2,3,4}; terdapat 6 himpunan bawah, berbeda dari 2³=8 anggota P({2,3,4}). Latihan: Pada D₁₂, ke mana unsur 6 dipetakan oleh η dan apa invers {2,4}? (Kunci: η(6)={2,3}; invers {2,4} adalah 2∨4=4.)</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan mencakup penentuan J(C₃) = {a, 1} dengan a &lt; 1, enumerasi tiga himpunan bawah, pemetaan melalui unsur yang berada di bawah x, dan pemetaan invers berupa gabung.</p>
+<p>Membahas penentuan J(D₁₂) = {2, 3, 4} dengan 2 &lt; 4, enumerasi enam himpunan bawah, pemetaan melalui unsur yang berada di bawah x, dan pemetaan invers berupa gabung.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan konsep dari B33-22A. Hasilnya dipakai pada B33-22E. Sumber: Davey &amp; Priestley (2002) Bab 5; Grätzer (2011) Bab 2.</p>
+<p>Lanjutan B33-22A. Dipakai pada B33-22E. Sumber: Davey &amp; Priestley (2002) Bab 5; Grätzer (2011) Bab 2.</p>
 </details>
 <details>
 <summary><h3>E. Peta wilayah dan batas teori kisi</h3></summary>
 <p><strong>Catatan:</strong> Subbab penutup ini memetakan batas wilayah Buku 33 terhadap buku dan cabang lain agar materi kisi tidak tumpang tindih dengan aljabar Boolean, logika formal, teori grup, atau kriptografi kisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengklasifikasikan topik yang menjadi cakupan Buku 33 versus topik yang diserahkan kepada Buku 32, Logika Matematika, Teori Grup, dan Buku 37.</p>
+<p>Dapat mengklasifikasikan topik yang menjadi cakupan Buku 33 versus topik yang diserahkan kepada Buku 32, Logika Matematika, Teori Grup, dan Buku 37.</p>
 <h4>Poin bahasan</h4>
 <p>• Batas materi inti Buku 33 dari poset hingga titik tetap Tarski; • Pemisahan kesetaraan aljabar dan gelanggang Boolean ke Buku 32; • Pemisahan bentuk normal logika, teori himpunan transfinit, struktur grup, dan kisi geometri kriptografi Buku 37.</p>
 <h4>Definisi &amp; notasi</h4>
