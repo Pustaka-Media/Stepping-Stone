@@ -31,11 +31,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan fungsi tiap koordinatnya, lalu tentukan batas parameternya, kemudian tuliskan kurvanya, misalnya garis dari (0, 0) ke (2, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis dari (0, 0) ke (2, 1) dapat ditulis r(t) = (2t, t) dengan 0 ≤ t ≤ 1. Latihan: tuliskan garis dari (1, 1) ke (3, 5).</p>
+  <p>Contoh: garis dari (0, 0) ke (2, 1) dapat ditulis r(t) = (2t, t) dengan 0 ≤ t ≤ 1. Latihan: tuliskan garis dari (1, 1) ke (3, 5). Kunci: r(t) = (1 + 2t, 1 + 4t) untuk 0 ≤ t ≤ 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parameterisasi yang tidak satu-satu; bentuk seperti itu hanya disebut sebagai catatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai fungsi vektor Buku 15 Bab 3 dan garis lurus Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.1 dan §16.2 kurva parametrik.</p>
+  <p>Subbab ini memakai fungsi vektor Buku 15 Bab 3 dan garis lurus Buku 01 Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §10.1 dan §13.1; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan kurva tanpa batas parameter, sehingga potongan kurvanya tidak jelas.</p>
 
@@ -59,11 +59,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah pertambahan parameternya, lalu tentukan arah tempuhnya, kemudian bandingkan dengan parameter terbalik, misalnya lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r(t) = (cos t, sin t) pada 0 ≤ t ≤ 2π menempuh lingkaran berlawanan arah jarum jam. Latihan: tentukan orientasi r(t) = (cos t, −sin t).</p>
+  <p>Contoh: r(t) = (cos t, sin t) pada 0 ≤ t ≤ 2π menempuh lingkaran berlawanan arah jarum jam. Latihan: tentukan orientasi r(t) = (cos t, −sin t) pada 0 ≤ t ≤ 2π. Kunci: searah jarum jam, berawal di (1, 0) lalu melewati (0, −1) saat t = π/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang menempuh dirinya sendiri; bentuk itu dipecah pada latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan sudut putar Buku 02 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §3.1 kurva parametrik.</p>
+  <p>Subbab ini memakai Subbab A dan sudut putar Buku 02 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §10.1 dan §13.1; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap orientasi tidak berpengaruh, padahal sebagian integral garis bergantung arah.</p>
 
@@ -87,11 +87,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung turunan parameternya, lalu cari titik yang membuatnya nol, kemudian tentukan bagian kurva yang halus, misalnya r(t) = (t², t³).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva r(t) = (t², t³) memiliki turunan (2t, 3t²) yang nol di t = 0 sehingga titik asalnya singular. Latihan: periksa kehalusan r(t) = (t, t²) pada −1 ≤ t ≤ 1.</p>
+  <p>Contoh: kurva r(t) = (t², t³) memiliki turunan (2t, 3t²) yang nol di t = 0 sehingga titik asalnya singular. Latihan: periksa kehalusan r(t) = (t, t²) pada −1 ≤ t ≤ 1. Kunci: r′(t) = (1, 2t) ≠ (0, 0) untuk semua t, sehingga kurva halus.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penanganan titik singular secara formal; titik itu hanya dikecualikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan fungsi vektor Buku 16 Bab 2 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Parametric Curves*, bagian parameterisasi.</p>
+  <p>Subbab ini memakai turunan fungsi vektor Buku 16 Bab 2 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §10.1 dan §13.1; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua kurva halus, sehingga titik singularnya terlewat.</p>
 
@@ -115,11 +115,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung turunan parameternya, lalu hitung panjangnya, kemudian integralkan pada batas parameternya, misalnya r(t) = (t, t²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva r(t) = (t, t²) pada 0 ≤ t ≤ 1 memiliki panjang ≈ 1,479. Latihan: hitung panjang r(t) = (2t, 3t) pada 0 ≤ t ≤ 1.</p>
+  <p>Contoh: kurva r(t) = (t, t²) pada 0 ≤ t ≤ 1 memiliki panjang ∫₀¹ √(1 + 4t²) dt ≈ 1,479. Latihan: hitung panjang r(t) = (2t, 3t) pada 0 ≤ t ≤ 1. Kunci: ‖r′(t)‖ = √(4 + 9) = √13, sehingga panjangnya √13 ≈ 3,606.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral yang tidak memiliki antiturunan dasar; panjang seperti itu dihitung secara numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai panjang busur Buku 13 Bab 5 dan Subbab C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.1 dan §16.2 kurva parametrik.</p>
+  <p>Subbab ini memakai panjang busur Buku 13 Bab 5 dan Subbab C. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §10.1 dan §13.1; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung panjang dengan selisih titik ujung saja, sehingga hasilnya berupa jarak lurus.</p>
 
@@ -143,11 +143,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih penggantian parameternya, lalu hitung turunan barunya, kemudian periksa panjangnya, misalnya t = 2u pada r(t) = (t, t²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penggantian t = 2u pada r(t) = (t, t²) memberi r(u) = (2u, 4u²) dengan panjang yang tetap. Latihan: parameterisasi ulang kurva yang sama dengan t = u + 1.</p>
+  <p>Contoh: penggantian t = 2u pada r(t) = (t, t²) memberi r(u) = (2u, 4u²) (0 ≤ u ≤ 1/2) dengan panjang yang tetap. Latihan: parameterisasi ulang kurva yang sama (0 ≤ t ≤ 1) dengan t = u + 1. Kunci: r(u) = (u + 1, (u + 1)²) dengan −1 ≤ u ≤ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggantian yang tidak monoton; bentuk itu membalik orientasi kurva.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan D serta substitusi Buku 11 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §3.1 kurva parametrik.</p>
+  <p>Subbab ini memakai Subbab A dan D serta substitusi Buku 11 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §10.1 dan §13.1; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai penggantian yang menurun, sehingga orientasi kurvanya terbalik tanpa disadari.</p>
 
@@ -171,11 +171,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa titik awal dan akhirnya, lalu pilih titik awal yang diinginkan, kemudian tuliskan parameternya, misalnya lingkaran mulai dari (1, 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran satuan mulai dari (1, 0) ditulis r(t) = (cos t, sin t) dengan 0 ≤ t ≤ 2π. Latihan: tuliskan lingkaran itu mulai dari (0, 1).</p>
+  <p>Contoh: lingkaran satuan mulai dari (1, 0) ditulis r(t) = (cos t, sin t) dengan 0 ≤ t ≤ 2π. Latihan: tuliskan lingkaran itu mulai dari (0, 1) berlawanan arah jarum jam. Kunci: r(t) = (cos(t + π/2), sin(t + π/2)) = (−sin t, cos t) untuk 0 ≤ t ≤ 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva tertutup dengan banyak lintasan; bentuk itu dihitung per lintasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menutup tinjauan kurva parametrik. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Parametric Curves*, bagian parameterisasi.</p>
+  <p>Subbab ini memakai Subbab B dan menutup tinjauan kurva parametrik. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §10.1 dan §13.1; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap titik awal mengubah bentuk kurva, padahal hanya penulisannya yang berubah.</p>
 
@@ -208,11 +208,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bagi kurvanya menjadi potongan, lalu ambil titik contoh pada setiap potongan, kemudian jumlahkan nilai fungsi dikali panjang potongannya, misalnya f(x, y) = x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f(x, y) = x sepanjang ruas dari (0, 0) ke (1, 0) bernilai 1/2. Latihan: hitung integral f(x, y) = y sepanjang ruas yang sama.</p>
+  <p>Contoh: integral f(x, y) = x sepanjang ruas dari (0, 0) ke (1, 0) bernilai ∫₀¹ t dt = 1/2. Latihan: hitung integral f(x, y) = y sepanjang ruas dari (0, 0) ke (0, 1). Kunci: r(t) = (0, t), ‖r′(t)‖ = 1, sehingga ∫₀¹ t dt = 1/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kekonvergenan jumlah untuk fungsi tak kontinu; fungsi selalu dianggap kontinu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai panjang busur Bab 1 dan jumlah Riemann Buku 10 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 integral garis skalar.</p>
+  <p>Subbab ini memakai panjang busur Bab 1 dan jumlah Riemann Buku 10 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan nilai fungsi tanpa mengalikan panjang potongan, sehingga satuannya salah.</p>
 
@@ -236,11 +236,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti peubahnya, lalu hitung ‖r′(t)‖, kemudian integralkan pada batas parameternya, misalnya f(x, y) = x + y pada r(t) = (t, t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x + y pada r(t) = (t, t) dengan 0 ≤ t ≤ 1 bernilai √2. Latihan: hitung integral x − y pada kurva yang sama.</p>
+  <p>Contoh: integral x + y pada r(t) = (t, t) dengan 0 ≤ t ≤ 1 bernilai ∫₀¹ 2t√2 dt = √2. Latihan: hitung integral x − y pada kurva yang sama. Kunci: pada r(t) = (t, t) berlaku x − y = 0, sehingga hasilnya 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parameterisasi yang tidak halus; kurva selalu dianggap halus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 integral garis fungsi skalar.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab D Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dt sebagai unsur panjang, sehingga hasilnya tidak bergantung pada kecepatan tempuh.</p>
 
@@ -264,11 +264,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan parameternya, lalu hitung panjang turunannya, kemudian integralkan, misalnya f(x, y, z) = z pada heliks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada heliks r(t) = (cos t, sin t, t) dengan 0 ≤ t ≤ 2π bernilai 2√2π² ≈ 27,9. Latihan: hitung integral x pada heliks yang sama.</p>
+  <p>Contoh: integral z pada heliks r(t) = (cos t, sin t, t) dengan 0 ≤ t ≤ 2π bernilai ∫₀²π t√2 dt = 2√2π² ≈ 27,9. Latihan: hitung integral x pada heliks yang sama. Kunci: ∫₀²π cos t · √2 dt = √2[sin t]₀²π = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas heliks dengan jari-jari berubah; bentuknya memerlukan parameterisasi lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan kurva ruang Buku 15 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line Integrals*, bagian integral skalar.</p>
+  <p>Subbab ini memakai Subbab B dan kurva ruang Buku 15 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung panjang turunan dari dua komponen saja, sehingga unsur ds-nya terlalu kecil.</p>
 
@@ -292,11 +292,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pisahkan integrannya, lalu pecah lintasannya bila perlu, kemudian jumlahkan hasilnya, misalnya f = 1 + x pada dua ruas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral 1 + x pada ruas (0, 0) ke (1, 0) lalu ke (1, 1) bernilai 3,5. Latihan: hitung integral 2 + y pada lintasan yang sama.</p>
+  <p>Contoh: integral 1 + x pada ruas (0, 0) ke (1, 0) lalu ke (1, 1) bernilai (1 + 1/2) + (1 + 1) = 3,5. Latihan: hitung integral 2 + y pada lintasan yang sama. Kunci: ruas I memberi ∫₀¹ 2 dt = 2 dan ruas II memberi ∫₀¹ (2 + t) dt = 2,5, sehingga totalnya 4,5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lintasan yang bertumpang tindih; lintasan yang dipakai selalu bersambung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kelinearan Buku 19 Bab 6 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 integral garis skalar.</p>
+  <p>Subbab ini memakai kelinearan Buku 19 Bab 6 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan panjang kedua ruas tanpa menghitung kontribusi fungsi pada tiap ruas.</p>
 
@@ -320,11 +320,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung panjang lintasannya, lalu tentukan nilai fungsi terkecil dan terbesarnya, kemudian apit hasilnya, misalnya f = 2 + x y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral 2 + x y pada ruas dari (0, 0) ke (1, 1) bernilai √2·(2 + 1/3) ≈ 3,30. Latihan: apit hasil integral x y pada ruas yang sama.</p>
+  <p>Contoh: integral 2 + x y pada ruas dari (0, 0) ke (1, 1) bernilai √2·(2 + 1/3) = 7√2/3 ≈ 3,30. Latihan: apit hasil integral x y pada ruas yang sama. Kunci: panjang √2 dan 0 ≤ xy ≤ 1 memberi selang apit [0, √2] ≈ [0, 1,414] (nilai eksak √2/3 ≈ 0,471).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; pemeriksaan bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai taksiran Buku 19 Bab 6 dan Subbab A sampai D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 integral garis fungsi skalar.</p>
+  <p>Subbab ini memakai taksiran Buku 19 Bab 6 dan Subbab A sampai D. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan hasil dengan panjang lintasan saja tanpa mengalikan nilai fungsinya.</p>
 
@@ -348,11 +348,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung panjang kurvanya, lalu kalikan dengan nilai fungsinya, kemudian periksa hasilnya, misalnya f = 3 pada lingkaran berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f = 3 pada lingkaran berjari-jari 2 bernilai 3·4π = 12π. Latihan: hitung integral f = 5 pada lingkaran berjari-jari 1.</p>
+  <p>Contoh: integral f = 3 pada lingkaran berjari-jari 2 bernilai 3·4π = 12π. Latihan: hitung integral f = 5 pada lingkaran berjari-jari 1. Kunci: keliling 2π dikali f = 5 memberi 10π ≈ 31,42.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva tertutup dengan banyak lilitan; bentuk itu dihitung per lilitan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menutup rangkaian definisi integral garis skalar. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line Integrals*, bagian integral skalar.</p>
+  <p>Subbab ini memakai Subbab A dan menutup rangkaian definisi integral garis skalar. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan fungsi tetap sebagai nol pada kurva tertutup karena titik awalnya berimpit dengan titik akhirnya.</p>
 
@@ -385,11 +385,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bentuk kurvanya, lalu pilih parameterisasi bakunya, kemudian hitung turunannya, misalnya ruas dari (0, 1) ke (2, 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ruas dari (0, 1) ke (2, 3) ditulis r(t) = (2t, 1 + 2t) dengan 0 ≤ t ≤ 1 dan ‖r′‖ = 2√2. Latihan: parameterisasi ruas dari (1, 1) ke (4, 5).</p>
+  <p>Contoh: ruas dari (0, 1) ke (2, 3) ditulis r(t) = (2t, 1 + 2t) dengan 0 ≤ t ≤ 1 dan ‖r′‖ = 2√2. Latihan: parameterisasi ruas dari (1, 1) ke (4, 5) dan hitung ‖r′‖. Kunci: r(t) = (1 + 3t, 1 + 4t) untuk 0 ≤ t ≤ 1 dengan ‖r′(t)‖ = √(3² + 4²) = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parameterisasi yang mempercepat tempuh secara tidak seragam; bentuknya tetap sah tetapi kurang ringkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kurva parametrik Bab 1 dan garis lurus Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 evaluasi.</p>
+  <p>Subbab ini memakai kurva parametrik Bab 1 dan garis lurus Buku 01 Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai parameter t yang langsung berupa koordinat, sehingga unsur ds-nya menjadi rumit.</p>
 
@@ -413,11 +413,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi ruasnya, lalu keluarkan ‖r′‖, kemudian integralkan, misalnya f = x + 2y pada ruas (0, 0) ke (2, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x + 2y pada ruas (0, 0) ke (2, 1) bernilai √5·2 = 2√5 ≈ 4,47. Latihan: hitung integral x + y pada ruas yang sama.</p>
+  <p>Contoh: integral x + 2y pada ruas (0, 0) ke (2, 1) bernilai ∫₀¹ 4t√5 dt = 2√5 ≈ 4,47. Latihan: hitung integral x + y pada ruas yang sama. Kunci: r(t) = (2t, t), ‖r′‖ = √5, sehingga ∫₀¹ 3t√5 dt = 3√5/2 ≈ 3,354.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ruas yang arahnya berlawanan; arah tidak memengaruhi integral skalar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 penilaian integral garis.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab B Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan ‖r′‖ padahal bentuknya bergantung parameter, sehingga hasilnya salah.</p>
 
@@ -441,11 +441,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi lingkarannya, lalu keluarkan a, kemudian integralkan dengan identitas sudut, misalnya f = x² pada lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x² pada lingkaran satuan bernilai π karena ∫₀²π cos² t dt = π. Latihan: hitung integral y² pada lingkaran yang sama.</p>
+  <p>Contoh: integral x² pada lingkaran satuan bernilai π karena ∫₀²π cos² t dt = π. Latihan: hitung integral y² pada lingkaran yang sama. Kunci: ∫₀²π sin² t dt = π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lingkaran yang berpusat di luar titik asal; bentuknya memakai parameterisasi bergeser.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan identitas sudut ganda Buku 02 Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line Integrals*, bagian perhitungan dengan parameter.</p>
+  <p>Subbab ini memakai Subbab A dan identitas sudut ganda Buku 02 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan cos² t sepanjang 2π sebagai nol, padahal nilainya π.</p>
 
@@ -469,11 +469,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan penggantiannya, lalu sesuaikan batasnya, kemudian hitung unsurnya, misalnya t = 2u pada ruas satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penggantian t = 2u pada ruas satuan menghasilkan batas 0 ≤ u ≤ 1/2 dengan nilai integral yang tetap. Latihan: kerjakan penggantian t = u + 1 pada kurva yang sama.</p>
+  <p>Contoh: penggantian t = 2u pada ruas satuan menghasilkan batas 0 ≤ u ≤ 1/2 dengan nilai integral yang tetap. Latihan: kerjakan penggantian t = u + 1 pada ∫₀¹ 3t dt. Kunci: batas menjadi −1 ≤ u ≤ 0 untuk ∫₋₁⁰ 3(u + 1) du = 3/2, tetap sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggantian yang menurun; bentuk itu membalik orientasi tetapi tidak mengubah nilai integral skalar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai parameterisasi ulang Bab 1 dan substitusi Buku 11 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 evaluasi.</p>
+  <p>Subbab ini memakai parameterisasi ulang Bab 1 dan substitusi Buku 11 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti parameternya tanpa menyesuaikan batasnya, sehingga nilai integralnya berubah.</p>
 
@@ -497,11 +497,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa simetri integrannya, lalu periksa batas parameternya, kemudian simpulkan hasilnya, misalnya f = x pada lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x pada lingkaran satuan bernilai nol, sedangkan pada seperempat lingkaran bernilai 1. Latihan: periksa integral x y pada lingkaran satuan.</p>
+  <p>Contoh: integral x pada lingkaran satuan bernilai nol, sedangkan pada seperempat lingkaran pertama bernilai 1. Latihan: periksa integral x y pada lingkaran satuan. Kunci: ∫₀²π cos t sin t dt = [½ sin² t]₀²π = 0 (simetri kuadran).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas simetri terhadap garis miring; pemeriksaan memakai sumbu koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan simetri Buku 19 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 penilaian integral garis.</p>
+  <p>Subbab ini memakai Subbab C dan simetri Buku 19 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil bukan nol pada integran ganjil karena perhitungan integralnya panjang.</p>
 
@@ -525,11 +525,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali lintasannya, lalu pecah batas parameternya, kemudian jumlahkan hasilnya, misalnya ruas bolak-balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ruas dari (0, 0) ke (1, 0) lalu kembali memiliki integral f = 1 sebesar 2, bukan 0. Latihan: hitung integral x pada lintasan bolak-balik yang sama.</p>
+  <p>Contoh: ruas dari (0, 0) ke (1, 0) lalu kembali memiliki integral f = 1 sebesar 2, bukan 0. Latihan: hitung integral x pada lintasan bolak-balik yang sama. Kunci: kedua arah memberi ∫₀¹ t dt = 1/2, sehingga totalnya 1/2 + 1/2 = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang menempuh dirinya sendiri tak berhingga kali; bentuk itu tidak muncul pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian evaluasi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line Integrals*, bagian perhitungan dengan parameter.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian evaluasi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integralnya nol karena titik awal dan akhir berimpit, padahal panjang lintasannya berlipat.</p>
 
@@ -562,11 +562,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah lintasannya di titik sambung, lalu hitung tiap ruas, kemudian jumlahkan hasilnya, misalnya kurva huruf L.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva huruf L dari (0, 0) ke (1, 0) lalu ke (1, 1) memberi panjang 2. Latihan: hitung panjang kurva huruf L dari (0, 0) ke (2, 0) lalu ke (2, 3).</p>
+  <p>Contoh: kurva huruf L dari (0, 0) ke (1, 0) lalu ke (1, 1) memberi panjang 1 + 1 = 2. Latihan: hitung panjang kurva huruf L dari (0, 0) ke (2, 0) lalu ke (2, 3). Kunci: panjang = 2 + 3 = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lintasan yang berpotongan di tengah; bentuk itu dipecah pada titik potongnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai penjumlahan lintasan Subbab D Bab 2 dan panjang busur Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 sifat integral garis.</p>
+  <p>Subbab ini memakai penjumlahan lintasan Subbab D Bab 2 dan panjang busur Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan panjang titik sambung sebagai ruas tambahan, sehingga panjangnya kelebihan.</p>
 
@@ -590,11 +590,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama keluarkan konstantanya, lalu pisahkan sukunya, kemudian hitung masing-masing, misalnya 3x + 2y pada ruas satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral 3x + 2y pada ruas dari (0, 0) ke (1, 1) bernilai 5√2/2 ≈ 3,54. Latihan: hitung integral 2x + y pada ruas yang sama.</p>
+  <p>Contoh: integral 3x + 2y pada ruas dari (0, 0) ke (1, 1) bernilai ∫₀¹ 5t√2 dt = 5√2/2 ≈ 3,54. Latihan: hitung integral 2x + y pada ruas yang sama. Kunci: ∫₀¹ 3t√2 dt = 3√2/2 ≈ 2,121.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang tidak kontinu; fungsi selalu dianggap kontinu pada lintasannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kelinearan Subbab D Bab 2 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 sifat dan pemotongan kurva.</p>
+  <p>Subbab ini memakai kelinearan Subbab D Bab 2 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan konstanta dari dalam akar, sehingga unsurnya berubah.</p>
 
@@ -618,11 +618,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tandai titik sudutnya, lalu parameterisasi tiap ruas, kemudian jumlahkan hasilnya, misalnya segitiga dengan tiga ruas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga (0, 0), (1, 0), (0, 1) memiliki keliling 2 + √2 ≈ 3,41. Latihan: hitung keliling segitiga (0, 0), (2, 0), (0, 2).</p>
+  <p>Contoh: segitiga (0, 0), (1, 0), (0, 1) memiliki keliling 2 + √2 ≈ 3,41. Latihan: hitung keliling segitiga (0, 0), (2, 0), (0, 2). Kunci: 2 + 2 + √(2² + 2²) = 4 + 2√2 ≈ 6,828.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang sudutnya membulat; bentuk itu dihitung sebagai satu parameterisasi halus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan parameterisasi ruas Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line Integrals*, bagian sifat aditif.</p>
+  <p>Subbab ini memakai Subbab A dan parameterisasi ruas Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu parameterisasi untuk dua ruas bersudut, sehingga arah di titik sudut terlewat.</p>
 
@@ -646,11 +646,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan integrannya, lalu hitung integral pembandingnya, kemudian simpulkan arah ketaksamaannya, misalnya f = 1 dan g = 1 + x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral 1 + x pada ruas satuan lebih besar daripada integral 1 karena x ≥ 0 pada ruas itu. Latihan: bandingkan integral 2 dan 2 + y pada ruas yang sama.</p>
+  <p>Contoh: integral 1 + x pada ruas satuan lebih besar daripada integral 1 karena x ≥ 0 pada ruas itu. Latihan: bandingkan integral 2 dan 2 + y pada ruas dari (0, 0) ke (0, 1). Kunci: karena y ≥ 0, ∫(2 + y) ds = 2,5 &gt; ∫2 ds = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembandingan dengan integran yang berganti tanda; integran pada contoh selalu positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan ketaksamaan Buku 19 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 sifat integral garis.</p>
+  <p>Subbab ini memakai Subbab B dan ketaksamaan Buku 19 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan nilai fungsi di satu titik saja, sehingga arah ketaksamaannya belum tentu berlaku.</p>
 
@@ -674,11 +674,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama jumlahkan panjang tiap ruas, lalu bandingkan dengan panjang total, kemudian periksa titik sambungnya, misalnya kurva huruf L.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva huruf L dari (0, 0) ke (1, 0) dan ke (1, 1) memiliki panjang total 2 yang sama dengan jumlah kedua ruasnya. Latihan: periksa panjang kurva dari (0, 0) ke (3, 0) dan ke (3, 4).</p>
+  <p>Contoh: kurva huruf L dari (0, 0) ke (1, 0) dan ke (1, 1) memiliki panjang total 2 yang sama dengan jumlah kedua ruasnya. Latihan: periksa panjang kurva dari (0, 0) ke (3, 0) dan ke (3, 4). Kunci: ruas pertama 3 dan ruas kedua 4, sehingga totalnya 3 + 4 = 7 (lebih panjang dari jarak langsung 5).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan numerik dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan C serta taksiran Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 sifat dan pemotongan kurva.</p>
+  <p>Subbab ini memakai Subbab A dan C serta taksiran Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima panjang total yang lebih kecil daripada jumlah ruasnya karena salah satu ruas terlewat.</p>
 
@@ -702,11 +702,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa titik ujung setiap ruasnya, lalu hilangkan ruas berpanjang nol, kemudian jumlahkan sisanya, misalnya ruas dari (1, 1) ke (1, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ruas dari (1, 1) ke (1, 1) menyumbang nol sehingga tidak mengubah integral pada lintasan gabungan. Latihan: periksa lintasan yang memuat ruas dari (2, 0) ke (2, 0).</p>
+  <p>Contoh: ruas dari (1, 1) ke (1, 1) menyumbang nol sehingga tidak mengubah integral pada lintasan gabungan. Latihan: periksa sumbangan ruas dari (2, 0) ke (2, 0) untuk f(x, y) = 5x. Kunci: r(t) = (2, 0) memberi r′(t) = (0, 0), sehingga integralnya 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ruas yang panjangnya menuju nol tetapi tidak nol; bentuk itu tetap dihitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian sifat integral garis. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line Integrals*, bagian sifat aditif.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian sifat integral garis. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung ruas berpanjang nol sebagai ruas biasa, sehingga muncul sumbangan palsu.</p>
 
@@ -739,11 +739,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung integral pada satu arah, lalu hitung pada arah sebaliknya, kemudian bandingkan hasilnya, misalnya f(x, y) = x pada ruas satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x pada ruas dari (0, 0) ke (1, 0) dan sebaliknya sama-sama bernilai 1/2. Latihan: periksa arah pada integral y sepanjang ruas tegak satuan.</p>
+  <p>Contoh: integral x pada ruas dari (0, 0) ke (1, 0) dan sebaliknya sama-sama bernilai 1/2. Latihan: periksa arah pada integral y sepanjang ruas tegak dari (0, 0) ke (0, 1) dan sebaliknya. Kunci: keduanya memberi ∫₀¹ t dt = 1/2 karena unsur ds selalu tak negatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral yang memuat dx atau dy; bentuk itu termasuk integral medan vektor.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 2 dan orientasi kurva Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 orientasi integral skalar.</p>
+  <p>Subbab ini memakai Subbab B Bab 2 dan orientasi kurva Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik tanda hasil karena arah tempuhnya dibalik, padahal integral skalar tidak bergantung arah.</p>
 
@@ -767,11 +767,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih titik awalnya, lalu parameterisasi kurvanya, kemudian hitung integralnya, misalnya lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f = 2 pada lingkaran satuan bernilai 4π, berapa pun titik awalnya. Latihan: hitung integral x² pada lingkaran satuan.</p>
+  <p>Contoh: integral f = 2 pada lingkaran satuan bernilai 4π, berapa pun titik awalnya. Latihan: hitung integral 1 + x² pada lingkaran berjari-jari 2. Kunci: ∫₀²π (1 + 4 cos² t)·2 dt = 2(2π + 4π) = 12π ≈ 37,70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva tertutup dengan arah ganda; bentuk itu dihitung per lintasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan kurva tertutup Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 orientasi kurva.</p>
+  <p>Subbab ini memakai Subbab A dan kurva tertutup Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap titik awal mengubah nilai integral, sehingga hasilnya dihitung ulang tanpa perlu.</p>
 
@@ -795,11 +795,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah tempuhnya, lalu tentukan orientasinya, kemudian catat pada penulisan integralnya, misalnya lingkaran dan segitiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran r(t) = (cos t, sin t) berorientasi positif, sedangkan (cos t, −sin t) berorientasi negatif. Latihan: tentukan orientasi segitiga (0, 0), (1, 0), (0, 1) yang ditempuh berurutan.</p>
+  <p>Contoh: lingkaran r(t) = (cos t, sin t) berorientasi positif, sedangkan (cos t, −sin t) berorientasi negatif. Latihan: tentukan orientasi segitiga (0, 0), (1, 0), (0, 1) yang ditempuh berurutan. Kunci: positif (berlawanan arah jarum jam, daerah segitiga berada di sebelah kiri).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penentuan orientasi untuk kurva yang menempuh dirinya sendiri; bentuk itu tidak dipakai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan arah putar Buku 02 Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Orientation of Curves*, bagian integral skalar.</p>
+  <p>Subbab ini memakai Subbab B dan arah putar Buku 02 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut orientasi searah jarum jam sebagai positif, sehingga penulisan berikutnya terbalik.</p>
 
@@ -823,11 +823,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan lambangnya, lalu sebutkan kurvanya, kemudian hitung seperti biasa, misalnya keliling lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f = 1 pada lingkaran satuan dengan notasi tertutup bernilai 2π, sama dengan kelilingnya. Latihan: hitung integral f = 3 pada lingkaran berjari-jari 2 dengan notasi tertutup.</p>
+  <p>Contoh: integral f = 1 pada lingkaran satuan dengan notasi tertutup bernilai 2π, sama dengan kelilingnya. Latihan: hitung integral f = 3 pada lingkaran berjari-jari 2 dengan notasi tertutup. Kunci: ∮ 3 ds = 3 · 2π(2) = 12π ≈ 37,70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lambang orientasi pada notasi itu; orientasi dicatat terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta notasi integral Buku 10 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 orientasi integral skalar.</p>
+  <p>Subbab ini memakai Subbab B dan C serta notasi integral Buku 10 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap notasi tertutup mengubah aturan perhitungan, sehingga langkahnya tertahan.</p>
 
@@ -851,11 +851,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa unsurnya, lalu periksa ketergantungan arahnya, kemudian bandingkan hasil keduanya, misalnya kerja sepanjang ruas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerja medan tetap sepanjang ruas berubah tanda bila arahnya dibalik, sedangkan integral skalarnya tetap. Latihan: sebutkan unsur yang membuat kerja berubah tanda.</p>
+  <p>Contoh: kerja medan tetap sepanjang ruas berubah tanda bila arahnya dibalik, sedangkan integral skalarnya tetap. Latihan: sebutkan unsur yang membuat kerja berubah tanda. Kunci: unsur dr = r′(t) dt berubah tanda saat orientasi dibalik, sedangkan ds = ‖r′(t)‖ dt tetap.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas medan vektor secara rinci; pembahasannya ada pada Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan jembatan medan vektor Bab 7. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 orientasi kurva.</p>
+  <p>Subbab ini memakai Subbab A dan jembatan medan vektor Bab 7. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik tanda integral skalar karena mengira aturannya sama dengan integral medan vektor.</p>
 
@@ -879,11 +879,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa batas parameternya, lalu hitung panjangnya, kemudian periksa hasil integralnya, misalnya lingkaran dua putaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f = 1 pada lingkaran satuan dengan 0 ≤ t ≤ 4π bernilai 4π, bukan 2π. Latihan: hitung integral yang sama untuk tiga putaran.</p>
+  <p>Contoh: integral f = 1 pada lingkaran satuan dengan 0 ≤ t ≤ 4π bernilai 4π, bukan 2π. Latihan: hitung integral yang sama untuk tiga putaran (0 ≤ t ≤ 6π). Kunci: ∫₀⁶π 1 dt = 6π ≈ 18,85.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang menempuh keliling ke arah berlawanan pada putaran berikutnya; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B sampai E dan menutup rangkaian orientasi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Orientation of Curves*, bagian integral skalar.</p>
+  <p>Subbab ini memakai Subbab B sampai E dan menutup rangkaian orientasi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap dua putaran memberi nilai yang sama dengan satu putaran, sehingga hasilnya terlalu kecil.</p>
 
@@ -916,11 +916,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi kawatnya, lalu tuliskan kepadatannya, kemudian integralkan sepanjang kurva, misalnya kawat lurus panjang 2 dengan kepadatan 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat lurus panjang 2 berkepadatan tetap 3 memiliki massa 6 satuan massa. Latihan: hitung massa kawat lurus panjang 5 berkepadatan tetap 2.</p>
+  <p>Contoh: kawat lurus panjang 2 berkepadatan tetap 3 memiliki massa 6 satuan massa. Latihan: hitung massa kawat lurus panjang 5 berkepadatan tetap 2. Kunci: m = 2 · 5 = 10 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kawat yang kepadatannya tidak kontinu; kepadatan selalu dianggap kontinu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai integral garis skalar Bab 2 dan kepadatan Buku 16 Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 massa kawat.</p>
+  <p>Subbab ini memakai integral garis skalar Bab 2 dan kepadatan Buku 16 Bab 14. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan kepadatan dengan luas penampang, padahal yang dipakai adalah panjang kawat.</p>
 
@@ -944,11 +944,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan kepadatannya, lalu ganti posisinya dengan parameter, kemudian integralkan, misalnya kepadatan 1 + x pada ruas satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat pada ruas (0, 0) ke (1, 0) berkepadatan 1 + x memiliki massa 1,5. Latihan: hitung massa kawat itu bila kepadatan 1 + 2x.</p>
+  <p>Contoh: kawat pada ruas (0, 0) ke (1, 0) berkepadatan 1 + x memiliki massa 1,5. Latihan: hitung massa kawat itu bila kepadatan 1 + 2x. Kunci: m = ∫₀¹ (1 + 2x) dx = [x + x²]₀¹ = 2 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kepadatan yang bergantung pada bahan kawat; kepadatan hanya bergantung posisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 aplikasi massa kawat.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab B Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung rata-rata kepadatan di kedua ujung saja, sehingga kepadatan di tengah kawat terlewat.</p>
 
@@ -972,11 +972,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi lingkarannya, lalu ubah kepadatannya, kemudian integralkan, misalnya kepadatan x² pada lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat lingkaran satuan berkepadatan x² memiliki massa π. Latihan: hitung massa kawat itu bila kepadatan y².</p>
+  <p>Contoh: kawat lingkaran berjari-jari 2 berkepadatan 1 + y² memiliki massa 2∫₀²π (1 + 4 sin² t) dt = 12π. Latihan: hitung massa kawat itu bila kepadatan 2 + x². Kunci: m = 2∫₀²π (2 + 4 cos² t) dt = 2(4π + 4π) = 16π ≈ 50,27.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kawat melingkar dengan jari-jari berubah; bentuknya memerlukan parameterisasi lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab C Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Applications of Line Integrals*, bagian massa kawat.</p>
+  <p>Subbab ini memakai Subbab B dan Subbab C Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan x² sepanjang lingkaran sebagai nol karena menganggapnya ganjil.</p>
 
@@ -1000,11 +1000,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi kurvanya, lalu tuliskan kepadatannya, kemudian integralkan dengan unsur ds ruang, misalnya heliks berkepadatan tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: heliks r(t) = (cos t, sin t, t) dengan 0 ≤ t ≤ 2π dan kepadatan tetap 1 memiliki massa 2√2π ≈ 8,89. Latihan: hitung massa heliks itu bila kepadatan z.</p>
+  <p>Contoh: heliks r(t) = (2 cos t, 2 sin t, t) dengan 0 ≤ t ≤ 2π dan kepadatan tetap 1 memiliki massa 2√5π ≈ 14,05. Latihan: hitung massa heliks itu bila kepadatan z. Kunci: ‖r′(t)‖ = √5, sehingga m = ∫₀²π t√5 dt = 2√5π² ≈ 44,14.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kawat ruang dengan kepadatan yang bergantung pada panjang busurnya sendiri; bentuk itu memerlukan parameterisasi panjang busur.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 massa kawat.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai parameter t sebagai panjang busur, sehingga massanya terlalu kecil.</p>
 
@@ -1028,11 +1028,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung panjang kawatnya, lalu tentukan selang kepadatannya, kemudian apit hasilnya, misalnya kepadatan 1 sampai 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat panjang 3 berkepadatan antara 1 dan 2 bermassa antara 3 dan 6 satuan massa. Latihan: apit massa kawat panjang 4 berkepadatan antara 2 dan 5.</p>
+  <p>Contoh: kawat panjang 3 berkepadatan antara 1 dan 2 bermassa antara 3 dan 6 satuan massa. Latihan: apit massa kawat panjang 4 berkepadatan antara 2 dan 5. Kunci: 2·4 ≤ m ≤ 5·4, sehingga 8 ≤ m ≤ 20 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai taksiran Bab 2 dan Subbab A sampai D. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 aplikasi massa kawat.</p>
+  <p>Subbab ini memakai taksiran Bab 2 dan Subbab A sampai D. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan massa dengan panjang kawat tanpa mengalikan kepadatannya.</p>
 
@@ -1056,11 +1056,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda kepadatannya, lalu cari bagian yang nol, kemudian integralkan pada seluruh lintasan, misalnya kepadatan x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat pada ruas dari (−1, 0) ke (1, 0) berkepadatan x memiliki massa 0 karena kedua bagiannya saling menghapus. Latihan: hitung massa kawat itu bila kepadatan |x|.</p>
+  <p>Contoh: kawat pada ruas dari (−1, 0) ke (1, 0) berkepadatan x memiliki massa 0 karena kedua bagiannya saling menghapus (bukan fungsi kepadatan fisik yang tak negatif). Latihan: hitung massa kawat itu bila kepadatan |x|. Kunci: m = ∫₋₁¹ |x| dx = 2∫₀¹ x dx = 1 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kepadatan negatif; kepadatan selalu tak negatif pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian massa kawat. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Applications of Line Integrals*, bagian massa kawat.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian massa kawat. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap bagian berkepadatan nol tetap menyumbang massa karena panjangnya positif.</p>
 
@@ -1093,11 +1093,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan banyak nilai pada tiap titiknya, lalu kenali jenis medannya, kemudian pilih integral yang sesuai, misalnya suhu dan kecepatan aliran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu ruang adalah medan skalar, sedangkan kecepatan aliran air adalah medan vektor. Latihan: tentukan jenis medan pada tekanan udara dan gaya gravitasi.</p>
+  <p>Contoh: suhu ruang adalah medan skalar, sedangkan kecepatan aliran air adalah medan vektor. Latihan: tentukan jenis medan pada tekanan udara dan gaya gravitasi. Kunci: tekanan udara adalah medan skalar; gaya gravitasi adalah medan vektor.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas operasi turunan pada medan vektor; operasi itu ada pada Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai fungsi dua dan tiga peubah Buku 15 Bab 1 serta Subbab A Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 dan §16.2 pembandingan.</p>
+  <p>Subbab ini memakai fungsi dua dan tiga peubah Buku 15 Bab 1 serta Subbab A Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap medan vektor dapat diintegralkan dengan rumus integral skalar, sehingga hasilnya kehilangan arah.</p>
 
@@ -1121,11 +1121,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan unsur yang dipakai, lalu periksa jenis hasilnya, kemudian pilih rumus yang sesuai, misalnya perbandingan hasil skalar dan vektor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f ds memberi skalar, sedangkan integral F · dr memberi skalar yang berubah tanda bila arahnya dibalik. Latihan: tentukan unsur yang dipakai pada perhitungan usaha.</p>
+  <p>Contoh: integral f ds memberi skalar, sedangkan integral F · dr memberi skalar yang berubah tanda bila arahnya dibalik. Latihan: tentukan unsur yang dipakai pada perhitungan usaha (kerja). Kunci: memakai unsur dr = r′(t) dt pada integral ∫_C F · dr.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas unsur dr pada permukaan; bentuk itu ada pada buku berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan orientasi Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan vektor dan §6.2 integral skalar.</p>
+  <p>Subbab ini memakai Subbab A dan orientasi Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar ds dengan dr, sehingga integral skalar ikut berubah tanda saat arahnya dibalik.</p>
 
@@ -1149,11 +1149,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali topiknya, lalu periksa apakah memerlukan arah medan, kemudian tempatkan pada buku yang sesuai, misalnya usaha dan fluks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: massa kawat tetap di buku ini, sedangkan fluks medan melalui permukaan masuk Buku 24. Latihan: tempatkan topik sirkulasi medan pada buku yang tepat.</p>
+  <p>Contoh: massa kawat tetap di buku ini, sedangkan fluks medan melalui permukaan masuk Buku 24. Latihan: tempatkan topik sirkulasi medan pada buku yang tepat. Kunci: sirkulasi medan vektor termasuk integral garis vektor dan dibahas di Buku 24.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas isi Buku 24 secara rinci; pembagian tugasnya disebut satu per satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta batas berkas Buku 21. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Vector Fields versus Scalar Line Integrals*.</p>
+  <p>Subbab ini memakai Subbab A dan B serta batas berkas Buku 21. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan fluks ke buku ini, sehingga muncul pembahasan medan vektor yang belum siap.</p>
 
@@ -1177,11 +1177,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah permukaannya hasil putar, lalu pilih rumusnya, kemudian tempatkan pada buku yang sesuai, misalnya kerucut dan bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas selimut kerucut hasil putar dihitung dengan rumus Buku 13, sedangkan bola lewat parameterisasi dihitung di Bab 9. Latihan: tempatkan luas permukaan torus pada buku yang tepat.</p>
+  <p>Contoh: luas selimut kerucut hasil putar dihitung dengan rumus Buku 13, sedangkan bola lewat parameterisasi dihitung di Bab 9. Latihan: tempatkan luas permukaan torus r(u, v) = ((R + r cos v) cos u, (R + r cos v) sin u, r sin v) pada buku yang tepat. Kunci: memakai parameterisasi dua peubah di buku ini (Bab 9).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas torus secara rinci; bentuknya hanya dipakai sebagai contoh penempatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan luas benda putar Buku 13 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.1 dan §16.2 pembandingan.</p>
+  <p>Subbab ini memakai Subbab C dan luas benda putar Buku 13 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung luas permukaan parametrik dengan rumus benda putar, sehingga unsurnya tidak sesuai.</p>
 
@@ -1205,11 +1205,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan objeknya, lalu tentukan jenis medannya, kemudian pilih rumusnya, misalnya empat jenis soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva dengan medan skalar memakai ∫f ds, sedangkan kurva dengan medan vektor memakai ∫F · dr. Latihan: pilih rumus untuk permukaan dengan medan skalar.</p>
+  <p>Contoh: kurva dengan medan skalar memakai ∫f ds, sedangkan kurva dengan medan vektor memakai ∫F · dr. Latihan: pilih rumus untuk permukaan S dengan medan skalar g. Kunci: memakai integral permukaan skalar ∬_S g dS.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang memuat kurva dan permukaan sekaligus; bentuk itu dipecah menjadi dua bagian.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Bab 17. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.1 medan vektor dan §6.2 integral skalar.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih rumus permukaan untuk soal kurva karena bentuk soalnya mirip.</p>
 
@@ -1233,11 +1233,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa unsur yang diminta, lalu periksa jenis medannya, kemudian tentukan buku yang menanganinya, misalnya usaha pada pegas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal massa kawat berkepadatan berubah tetap di buku ini meskipun memakai istilah kepadatan linier. Latihan: periksa soal panjang busur heliks dengan istilah keliling.</p>
+  <p>Contoh: soal massa kawat berkepadatan berubah tetap di buku ini meskipun memakai istilah kepadatan linier. Latihan: periksa soal panjang busur heliks dengan istilah keliling lilitan. Kunci: tetap dikerjakan dengan integral panjang busur ∫_C ds di buku ini.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal campuran yang memuat dua buku sekaligus; soal seperti itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta menutup jembatan ke medan vektor. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Vector Fields versus Scalar Line Integrals*.</p>
+  <p>Subbab ini memakai Subbab C dan D serta menutup jembatan ke medan vektor. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.1 dan §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.1 dan §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memindahkan soal ke buku lain hanya karena istilahnya, sehingga pembahasannya terlambat.</p>
 
@@ -1270,11 +1270,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih dua parameternya, lalu tuliskan ketiga koordinatnya, kemudian tentukan daerah parameternya, misalnya bidang z = 2x + 3y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = 2x + 3y ditulis r(u, v) = (u, v, 2u + 3v) dengan daerah parameter seluruh bidang uv. Latihan: tuliskan bidang z = x − y.</p>
+  <p>Contoh: bidang z = 2x + 3y ditulis r(u, v) = (u, v, 2u + 3v) dengan daerah parameter seluruh bidang uv. Latihan: tuliskan bidang z = x − y dalam bentuk parametrik. Kunci: r(u, v) = (u, v, u − v) dengan (u, v) ∈ ℝ².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang tidak dapat ditulis dengan dua parameter global; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai fungsi dua peubah Buku 15 Bab 1 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.6 permukaan parametrik.</p>
+  <p>Subbab ini memakai fungsi dua peubah Buku 15 Bab 1 dan Subbab A Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu parameter untuk permukaan, sehingga hasilnya hanya berupa kurva.</p>
 
@@ -1298,11 +1298,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan terhadap u, lalu turunkan terhadap v, kemudian tafsirkan keduanya sebagai vektor singgung, misalnya bidang miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang r(u, v) = (u, v, 2u + 3v) memiliki r_u = (1, 0, 2) dan r_v = (0, 1, 3). Latihan: hitung kedua vektor singgung bidang z = x − y.</p>
+  <p>Contoh: bidang r(u, v) = (u, v, 2u + 3v) memiliki r_u = (1, 0, 2) dan r_v = (0, 1, 3). Latihan: hitung kedua vektor singgung bidang r(u, v) = (u, v, u − v). Kunci: r_u = (1, 0, 1) dan r_v = (0, 1, −1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik tempat kedua vektor singgung sejajar; titik seperti itu disebutkan sebagai kasus khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan parsial Buku 16 Bab 2 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 permukaan parametrik.</p>
+  <p>Subbab ini memakai turunan parsial Buku 16 Bab 2 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar turunan terhadap u dan v, sehingga arah normalnya terbalik.</p>
 
@@ -1326,11 +1326,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali silangnya, lalu periksa hasil kali titiknya, kemudian tentukan arah normalnya, misalnya bidang miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: normal bidang r(u, v) = (u, v, 2u + 3v) adalah (−2, −3, 1) dengan panjang √14. Latihan: hitung normal bidang z = x − y.</p>
+  <p>Contoh: normal bidang r(u, v) = (u, v, 2u + 3v) adalah (−2, −3, 1) dengan panjang √14. Latihan: hitung normal r_u × r_v bidang z = x − y. Kunci: (1, 0, 1) × (0, 1, −1) = (−1, 1, 1) dengan panjang √3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan arah normal luar dan dalam; arah itu dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hasil kali silang Buku 15 Bab 4 dan Subbab B. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Parametrized Surfaces*.</p>
+  <p>Subbab ini memakai hasil kali silang Buku 15 Bab 4 dan Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai salah satu vektor singgung sebagai normal, sehingga unsurnya salah.</p>
 
@@ -1354,11 +1354,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali silangnya, lalu hitung panjangnya, kemudian kalikan dengan dA parameter, misalnya bidang dan silinder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang miring dengan normal sepanjang √14 memiliki unsur luas √14 du dv. Latihan: hitung unsur luas silinder berjari-jari 2.</p>
+  <p>Contoh: bidang miring dengan normal sepanjang √14 memiliki unsur luas √14 du dv. Latihan: hitung unsur luas silinder berjari-jari 2, r(θ, z) = (2 cos θ, 2 sin θ, z). Kunci: ‖r_θ × r_z‖ = ‖(2 cos θ, 2 sin θ, 0)‖ = 2, sehingga dS = 2 dθ dz.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan dengan faktor luas yang bergantung kedua parameter sekaligus pada contoh panjang; contohnya dibatasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Jacobian Buku 19 Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.6 permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab C dan Jacobian Buku 19 Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan panjang hasil kali silang, sehingga luasnya sama dengan luas daerah parameter.</p>
 
@@ -1382,11 +1382,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan parameternya, lalu hitung kedua turunan parsialnya, kemudian susun unsurnya, misalnya z = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: permukaan z = x² + y² memiliki unsur luas √(1 + 4x² + 4y²) dA. Latihan: susun unsur luas z = x + y.</p>
+  <p>Contoh: permukaan z = x² + y² memiliki unsur luas √(1 + 4x² + 4y²) dA. Latihan: susun unsur luas z = x + y. Kunci: z_x = 1 dan z_y = 1 memberi dS = √(1 + 1 + 1) dA = √3 dA.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan grafik yang menutup dirinya sendiri; bentuk itu memerlukan parameterisasi lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan turunan parsial Buku 16 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab D dan turunan parsial Buku 16 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai unsur √(1 + f_x²) saja, sehingga turunan terhadap y terlewat.</p>
 
@@ -1410,11 +1410,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kebebasan parameternya, lalu hitung hasil kali silangnya, kemudian ganti parameternya bila perlu, misalnya r(u, v) dengan v = u.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: parameterisasi r(u, v) = (u, u, 2u) hanya menghasilkan kurva sehingga unsur luasnya nol. Latihan: periksa parameterisasi r(u, v) = (u, 2u, 3u).</p>
+  <p>Contoh: parameterisasi r(u, v) = (u, u, 2u) hanya menghasilkan kurva sehingga unsur luasnya nol. Latihan: periksa parameterisasi r(u, v) = (u, 2u, 3u). Kunci: r_u = (1, 2, 3) dan r_v = (0, 0, 0) memberi r_u × r_v = (0, 0, 0), merosot menjadi garis.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang parameternya berimpit hanya di satu titik; titik itu tetap dihitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta menutup rangkaian permukaan parametrik. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Parametrized Surfaces*.</p>
+  <p>Subbab ini memakai Subbab C dan D serta menutup rangkaian permukaan parametrik. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima unsur luas nol sebagai hasil yang wajar, padahal parameternya yang salah.</p>
 
@@ -1447,11 +1447,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan parameterisasinya, lalu hitung panjang hasil kali silangnya, kemudian integralkan pada daerah parameternya, misalnya bidang miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = 2x + 3y di atas persegi satuan memiliki luas √14 ≈ 3,74. Latihan: hitung luas bidang z = x − y di atas persegi satuan.</p>
+  <p>Contoh: bidang z = 2x + 3y di atas persegi satuan memiliki luas √14 ≈ 3,74. Latihan: hitung luas bidang z = x − y di atas persegi satuan. Kunci: √(1 + 1² + (−1)²) · 1 = √3 ≈ 1,732.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang tidak reguler; titik singular selalu dikecualikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai unsur luas Bab 8 dan integral lipat Buku 19 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.6 luas permukaan.</p>
+  <p>Subbab ini memakai unsur luas Bab 8 dan integral lipat Buku 19 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan tanda arah pada luas, padahal luas selalu bernilai positif.</p>
 
@@ -1475,11 +1475,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung hasil kali silangnya, lalu cari titik yang membuatnya nol, kemudian kecualikan titik itu, misalnya parameterisasi bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: parameterisasi bola memiliki hasil kali silang ρ² sin φ yang lenyap di kedua kutubnya. Latihan: periksa kutub mana saja yang perlu dikecualikan pada parameterisasi itu.</p>
+  <p>Contoh: parameterisasi bola memiliki hasil kali silang a² sin φ yang lenyap di kedua kutubnya. Latihan: periksa nilai φ mana saja yang membuat hasil kali silang nol pada r(φ, θ) = (a sin φ cos θ, a sin φ sin θ, a cos φ). Kunci: sin φ = 0 terjadi di φ = 0 (kutub utara) dan φ = π (kutub selatan).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian bahwa titik singular tidak mengubah luas; pernyataannya dipakai langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab F Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 luas permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab F Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap parameterisasi dengan hasil kali silang nol tetap sah, sehingga luasnya menjadi nol.</p>
 
@@ -1503,11 +1503,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan parameterisasinya, lalu integralkan unsurnya, kemudian cocokkan dengan rumus baku, misalnya bola berjari-jari 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola berjari-jari 3 memiliki luas 36π, sedangkan selimut silinder berjari-jari 2 dan tinggi 5 memiliki luas 20π. Latihan: hitung luas bola berjari-jari 1.</p>
+  <p>Contoh: bola berjari-jari 3 memiliki luas 36π, sedangkan selimut silinder berjari-jari 2 dan tinggi 5 memiliki luas 20π. Latihan: hitung luas bola berjari-jari 1. Kunci: ∫₀²π∫₀^π sin φ dφ dθ = 2π(2) = 4π ≈ 12,57.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas silinder dengan tutup; luas tutupnya dihitung terpisah sebagai cakram.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan parameterisasi bola Buku 20 Bab 8. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Surface Area*.</p>
+  <p>Subbab ini memakai Subbab A dan parameterisasi bola Buku 20 Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai 2πR² untuk luas bola, sehingga hasilnya setengah dari nilai sebenarnya.</p>
 
@@ -1531,11 +1531,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung kedua turunan parsialnya, lalu susun unsurnya, kemudian integralkan pada proyeksinya, misalnya paraboloid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: paraboloid z = x² + y² di atas cakram satuan memiliki luas (π/6)(5√5 − 1) ≈ 5,33. Latihan: susun integral luas paraboloid itu di atas cakram berjari-jari 2.</p>
+  <p>Contoh: paraboloid z = x² + y² di atas cakram satuan memiliki luas (π/6)(5√5 − 1) ≈ 5,33. Latihan: susun integral luas paraboloid itu di atas cakram berjari-jari 2 dan hitung nilainya. Kunci: ∫₀²π∫₀² √(1 + 4r²) r dr dθ = (π/6)(17√17 − 1) ≈ 36,18.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas grafik yang proyeksinya bertumpuk; bentuk itu dipecah pada lipatannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab E Bab 8 dan integral kutub Buku 20 Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.6 luas permukaan.</p>
+  <p>Subbab ini memakai Subbab E Bab 8 dan integral kutub Buku 20 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan akar pada daerah yang salah, sehingga luasnya tidak sesuai proyeksinya.</p>
 
@@ -1559,11 +1559,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih kasus khususnya, lalu hitung dengan rumus baku, kemudian bandingkan hasilnya, misalnya bidang datar di atas persegi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = 0 di atas persegi satuan memiliki luas 1, sesuai luas perseginya. Latihan: periksa luas bidang z = 2x di atas persegi satuan.</p>
+  <p>Contoh: bidang z = 0 di atas persegi satuan memiliki luas 1, sesuai luas perseginya. Latihan: periksa luas bidang z = 2x di atas persegi satuan. Kunci: √(1 + 2² + 0²) · 1 = √5 ≈ 2,236.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus khusus permukaan yang terpotong; bentuk itu diperiksa pada bagiannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta rumus bangun Buku 13. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 luas permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab C dan D serta rumus bangun Buku 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima luas yang lebih kecil daripada luas proyeksinya, padahal kemiringan selalu memperbesar luas.</p>
 
@@ -1587,11 +1587,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa batas parameternya, lalu bandingkan dengan satu putaran, kemudian sesuaikan batasnya, misalnya silinder dengan sudut 0 sampai 4π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut silinder berjari-jari 1 dengan sudut 0 sampai 4π terhitung seluas 8π, dua kali luas sebenarnya. Latihan: hitung luas selimut itu bila sudutnya 0 sampai 6π.</p>
+  <p>Contoh: selimut silinder berjari-jari 1 tinggi 2 dengan sudut 0 sampai 4π terhitung seluas 8π, dua kali luas sebenarnya. Latihan: hitung luas selimut itu bila sudutnya 0 sampai 6π. Kunci: ∫₀⁶π∫₀² 1 dz dθ = 12π (tiga kali luas sebenarnya).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang menutup dirinya sendiri sebagian; bentuk itu diperiksa potongannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian luas permukaan. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Surface Area*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian luas permukaan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap dua putaran memberi luas yang sama dengan satu putaran, sehingga hasilnya terlalu kecil.</p>
 
@@ -1624,11 +1624,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti z pada integrannya, lalu susun faktor akarnya, kemudian integralkan pada proyeksinya, misalnya g = z pada bidang z = x + y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada bidang z = x + y di atas persegi satuan bernilai √3 ≈ 1,73. Latihan: hitung integral x pada bidang yang sama.</p>
+  <p>Contoh: integral z pada bidang z = x + y di atas persegi satuan bernilai √3 ≈ 1,73. Latihan: hitung integral x pada bidang yang sama. Kunci: ∫₀¹∫₀¹ x√3 dx dy = √3/2 ≈ 0,866.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas grafik yang proyeksinya berimpit; bentuk itu dipecah pada lipatannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai unsur luas Bab 8 dan Subbab D Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 integral permukaan grafik.</p>
+  <p>Subbab ini memakai unsur luas Bab 8 dan Subbab D Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dA sebagai unsur permukaan, sehingga kemiringan permukaannya terlewat.</p>
 
@@ -1652,11 +1652,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung faktor kemiringannya, lalu keluarkan faktor itu, kemudian integralkan pada proyeksinya, misalnya bidang datar z = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x + y pada bidang z = 1 di atas persegi satuan bernilai 1. Latihan: hitung integral x y pada bidang yang sama.</p>
+  <p>Contoh: integral x + y pada bidang z = 1 di atas persegi satuan bernilai 1. Latihan: hitung integral x y pada bidang yang sama. Kunci: dS = dx dy, sehingga ∫₀¹∫₀¹ xy dx dy = (1/2)(1/2) = 1/4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bidang yang tidak dapat ditulis sebagai grafik tegak; bentuk itu memakai Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan unsur luas Subbab E Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 integral permukaan pada grafik.</p>
+  <p>Subbab ini memakai Subbab A dan unsur luas Subbab E Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung integral pada proyeksi lalu lupa mengalikan faktor kemiringannya.</p>
 
@@ -1680,11 +1680,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun faktor akarnya, lalu ubah batasnya ke kutub, kemudian integralkan, misalnya g = z pada paraboloid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada paraboloid z = x² + y² di atas cakram satuan bernilai π(25√5 + 1)/60 ≈ 2,98. Latihan: hitung integral 1 pada paraboloid yang sama.</p>
+  <p>Contoh: integral z pada paraboloid z = x² + y² di atas cakram satuan bernilai π(25√5 + 1)/60 ≈ 2,98. Latihan: hitung integral 1 pada paraboloid yang sama. Kunci: luas paraboloid = ∫₀²π∫₀¹ √(1 + 4r²) r dr dθ = (π/6)(5√5 − 1) ≈ 5,33.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas paraboloid yang terpotong bidang miring; bentuk itu memerlukan batas tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan integral kutub Buku 20 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Surface Integrals on Graphs*.</p>
+  <p>Subbab ini memakai Subbab A dan integral kutub Buku 20 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah integrannya ke kutub tetapi lupa mengubah faktor unsurnya.</p>
 
@@ -1708,11 +1708,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan silindernya sebagai grafik, lalu tentukan proyeksinya, kemudian integralkan pada batas itu, misalnya selimut z = √(1 − x²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: silinder z = √(1 − x²) di atas persegi −1 ≤ x ≤ 1 dan 0 ≤ y ≤ 2 memiliki luas 4. Latihan: hitung luas silinder itu bila tingginya 3.</p>
+  <p>Contoh: silinder z = √(1 − x²) di atas persegi −1 ≤ x ≤ 1 dan 0 ≤ y ≤ 2 memiliki luas ∫₀²∫₋₁¹ (1/√(1 − x²)) dx dy = 2π ≈ 6,283. Latihan: hitung luas silinder itu bila 0 ≤ y ≤ 3. Kunci: ∫₀³ π dy = 3π ≈ 9,425.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas silinder yang tidak dapat ditulis sebagai satu grafik; bentuk itu memakai Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan luas permukaan Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 integral permukaan grafik.</p>
+  <p>Subbab ini memakai Subbab A dan luas permukaan Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan proyeksi silinder sebagai persegi penuh, sehingga bagian yang tidak ada ikut terhitung.</p>
 
@@ -1736,11 +1736,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung luas permukaannya, lalu tentukan selang nilai fungsinya, kemudian apit hasilnya, misalnya g = z pada bidang miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada bidang z = x + y di atas persegi satuan terletak antara 0 dan 2√3 ≈ 3,46. Latihan: apit integral z pada bidang z = 3 di atas persegi satuan.</p>
+  <p>Contoh: integral z pada bidang z = x + y di atas persegi satuan terletak antara 0 dan 2√3 ≈ 3,46. Latihan: apit integral z pada bidang z = 3 di atas persegi satuan. Kunci: z konstan 3 dan luas √(1+0+0)·1 = 1 memberi nilai tepat 3 dalam [3, 3].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan taksiran Bab 9. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 integral permukaan pada grafik.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan taksiran Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan hasil dengan luas proyeksi, padahal pembandingnya harus luas permukaan.</p>
 
@@ -1764,11 +1764,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa posisi bidangnya, lalu tentukan penulisan yang tepat, kemudian susun unsurnya, misalnya bidang x = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang x = 1 di atas 0 ≤ y ≤ 1 dan 0 ≤ z ≤ 1 memiliki luas 1 dan harus ditulis x = f(y, z). Latihan: tuliskan bidang y = 2 dengan cara yang tepat.</p>
+  <p>Contoh: bidang x = 1 di atas 0 ≤ y ≤ 1 dan 0 ≤ z ≤ 1 memiliki luas 1 dan harus ditulis x = f(y, z). Latihan: tuliskan bidang y = 2 di atas 0 ≤ x ≤ 1 dan 0 ≤ z ≤ 1 sebagai grafik beserta unsur luasnya. Kunci: y = 2 dengan y_x = 0, y_z = 0 sehingga dS = dx dz dan luasnya 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bidang miring yang proyeksinya berupa garis; bentuk itu jarang muncul pada contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian integral pada grafik. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Surface Integrals on Graphs*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian integral pada grafik. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa bidang tegak menjadi z = f(x, y), sehingga unsur luasnya menjadi nol.</p>
 
@@ -1801,11 +1801,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti posisinya dengan parameternya, lalu hitung panjang hasil kali silangnya, kemudian integralkan pada daerah parameternya, misalnya g = z pada bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada bola satuan bernilai nol karena bagian atas dan bawahnya saling menghapus. Latihan: hitung integral z² pada bola satuan.</p>
+  <p>Contoh: integral z pada bola satuan bernilai nol karena bagian atas dan bawahnya saling menghapus. Latihan: hitung integral z² pada bola satuan. Kunci: ∫₀²π∫₀^π cos² φ sin φ dφ dθ = 2π(2/3) = 4π/3 ≈ 4,189.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan implisit yang sulit diparameterisasi; bentuk itu memakai Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai permukaan parametrik Bab 8 dan Subbab A Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 permukaan parametrik.</p>
+  <p>Subbab ini memakai permukaan parametrik Bab 8 dan Subbab A Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengevaluasi integrannya pada peubah parameter, bukan pada posisi permukaannya.</p>
 
@@ -1829,11 +1829,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi bolanya, lalu ubah integrannya, kemudian integralkan pada batas sudutnya, misalnya g = z² pada bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z² pada bola satuan bernilai 4π/3. Latihan: hitung integral x² pada bola yang sama.</p>
+  <p>Contoh: integral z² pada bola satuan bernilai 4π/3. Latihan: hitung integral x² pada bola yang sama. Kunci: berdasarkan simetri x² + y² + z² = 1, nilainya sama yaitu 4π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bola yang berpusat di luar titik asal; bentuknya memakai parameterisasi bergeser.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan parameterisasi bola Buku 20 Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 integral pada permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab A dan parameterisasi bola Buku 20 Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor sin φ, sehingga hasilnya terlalu besar di dekat kutub.</p>
 
@@ -1857,11 +1857,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi silindernya, lalu keluarkan faktor a, kemudian integralkan pada sudut dan tingginya, misalnya g = z pada silinder berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada silinder berjari-jari 2 dengan 0 ≤ z ≤ 3 bernilai 18π. Latihan: hitung integral 1 pada silinder yang sama.</p>
+  <p>Contoh: integral z pada silinder berjari-jari 2 dengan 0 ≤ z ≤ 3 bernilai 2·2π·(9/2) = 18π. Latihan: hitung integral 1 pada silinder yang sama. Kunci: luas selimut = 2π(2)(3) = 12π ≈ 37,70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas silinder yang sumbunya bukan sumbu z; bentuk itu memakai parameterisasi lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan parameterisasi silinder Buku 20 Bab 5. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Surface Integrals on Parametrized Surfaces*.</p>
+  <p>Subbab ini memakai Subbab A dan parameterisasi silinder Buku 20 Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai keliling 2π tanpa mengalikan jari-jarinya, sehingga hasilnya terlalu kecil.</p>
 
@@ -1885,11 +1885,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi kerucutnya, lalu susun unsurnya, kemudian integralkan, misalnya g = 1 pada kerucut z = r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerucut z = r dengan 0 ≤ r ≤ 1 memiliki luas selimut π√2 ≈ 4,44. Latihan: hitung luas selimut kerucut z = 2r dengan 0 ≤ r ≤ 1.</p>
+  <p>Contoh: kerucut z = r dengan 0 ≤ r ≤ 1 memiliki luas selimut π√2 ≈ 4,44. Latihan: hitung luas selimut kerucut z = 2r dengan 0 ≤ r ≤ 1. Kunci: dS = √(1 + 4) r dr dθ = √5 r dr dθ memberi ∫₀²π∫₀¹ √5 r dr dθ = π√5 ≈ 7,025.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerucut yang puncaknya tidak di titik asal; bentuknya memakai parameterisasi bergeser.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan geometri kerucut Buku 20 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab A dan geometri kerucut Buku 20 Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai luas alas kerucut sebagai luas selimutnya, sehingga hasilnya terlalu kecil.</p>
 
@@ -1913,11 +1913,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung dengan satu parameterisasi, lalu hitung dengan yang lain, kemudian bandingkan hasilnya, misalnya bidang yang sama dengan dua penulisan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = x + y di atas persegi satuan memberi √3 pada kedua parameterisasi. Latihan: bandingkan penulisan grafik dan parametrik untuk bidang z = 2x.</p>
+  <p>Contoh: bidang z = x + y di atas persegi satuan memberi √3 pada kedua parameterisasi. Latihan: bandingkan penulisan grafik dan parametrik untuk bidang z = 2x di atas persegi satuan. Kunci: grafik dS = √5 dx dy dan parametrik r(u, v) = (u, v, 2u) memberi ‖r_u × r_v‖ = √5, sama-sama menghasilkan √5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parameterisasi yang tidak reguler; bentuk itu dikecualikan seperti pada Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan Subbab A Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 integral pada permukaan parametrik.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan Subbab A Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima dua hasil berbeda dari dua parameterisasi tanpa memeriksa kembali unsurnya.</p>
 
@@ -1941,11 +1941,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan batasnya sebagai limit, lalu integralkan, kemudian ambil limitnya, misalnya bidang tak terbatas dengan kepadatan menurun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral 1/(1 + x²) pada bidang z = 0 sepanjang x tak terbatas bernilai π. Latihan: hitung integral 1/(1 + x²)² pada bidang yang sama.</p>
+  <p>Contoh: integral 1/(1 + x²) pada bidang z = 0 untuk x ∈ ℝ dan 0 ≤ y ≤ 1 bernilai ∫₀¹∫₋∞^∞ (1 + x²)⁻¹ dx dy = π. Latihan: hitung integral 1/(1 + x²)² pada daerah yang sama. Kunci: ∫₀¹ [½(x/(1+x²) + arctan x)]₋∞^∞ dy = π/2 ≈ 1,571.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral yang menuju tak hingga; kasus itu hanya disebut sebagai pembanding.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian integral permukaan parametrik. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Surface Integrals on Parametrized Surfaces*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian integral permukaan parametrik. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap daerah tak terbatas selalu memberi nilai tak hingga, sehingga hasilnya ditolak.</p>
 
@@ -1978,11 +1978,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung vektor normalnya, lalu bagi dengan panjangnya, kemudian pilih arahnya, misalnya bidang datar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = 2x + 3y memiliki normal satuan ±(−2, −3, 1)/√14. Latihan: tuliskan kedua normal satuan bidang z = x − y.</p>
+  <p>Contoh: bidang z = 3x + 4y memiliki normal satuan ±(−3, −4, 1)/√26. Latihan: tuliskan kedua normal satuan bidang z = 2x − 2y. Kunci: ±(−2, 2, 1)/√(4 + 4 + 1) = ±(−2, 2, 1)/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang hanya memiliki satu sisi seperti pita Möbius; bentuk itu disebut sebagai catatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai normal permukaan Bab 8 dan vektor satuan Buku 15 Bab 4. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 orientasi permukaan.</p>
+  <p>Subbab ini memakai normal permukaan Bab 8 dan vektor satuan Buku 15 Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai vektor normal tanpa membaginya dengan panjangnya, sehingga orientasinya tidak satuan.</p>
 
@@ -2006,11 +2006,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan bagian dalamnya, lalu pilih arah menjauhinya, kemudian periksa tandanya, misalnya bola berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola berjari-jari 2 memiliki normal luar sejajar (x, y, z). Latihan: tentukan normal luar tabung pada sisi lengkungnya.</p>
+  <p>Contoh: bola berjari-jari 2 memiliki normal luar sejajar (x, y, z). Latihan: tentukan normal luar tabung x² + y² = R² pada sisi lengkungnya. Kunci: sejajar (x, y, 0), dengan normal satuan (x/R, y/R, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan tertutup dengan beberapa bagian terpisah; tiap bagian dipilih normalnya sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan parameterisasi bola Buku 20 Bab 8. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 orientasi permukaan.</p>
+  <p>Subbab ini memakai Subbab A dan parameterisasi bola Buku 20 Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih normal ke dalam pada sebagian permukaan, sehingga tandanya tidak konsisten.</p>
 
@@ -2034,11 +2034,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih arah normalnya, lalu tuliskan tandanya pada notasi, kemudian hitung integralnya, misalnya bidang dengan dua arah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = x + y dapat ditulis dengan normal ke atas atau ke bawah, masing-masing dengan tanda berbeda. Latihan: tuliskan kedua notasi itu untuk bidang z = 2y.</p>
+  <p>Contoh: bidang z = x + y dapat ditulis dengan normal ke atas (−1, −1, 1)/√3 atau ke bawah (1, 1, −1)/√3. Latihan: tuliskan kedua normal satuan untuk bidang z = 2y. Kunci: ke atas (0, −2, 1)/√5 dan ke bawah (0, 2, −1)/√5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aturan tanda khusus untuk permukaan berpotongan; bentuk itu dibahas pada buku berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan notasi permukaan Bab 11. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Oriented Surfaces*.</p>
+  <p>Subbab ini memakai Subbab A dan notasi permukaan Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan notasi tanpa tanda, sehingga orientasi yang dipakai tidak jelas.</p>
 
@@ -2062,11 +2062,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah tiap bagiannya, lalu bandingkan dengan bagian lain, kemudian betulkan tanda yang terbalik, misalnya silinder dengan tutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: silinder dengan tutup atas memiliki normal mendatar pada selimut dan tegak pada tutupnya. Latihan: periksa konsistensi normal pada tabung dengan dua tutup.</p>
+  <p>Contoh: silinder dengan tutup atas memiliki normal mendatar pada selimut dan tegak (0, 0, 1) pada tutupnya. Latihan: periksa konsistensi normal luar pada tabung dengan dua tutup. Kunci: tutup atas (0, 0, 1), tutup bawah (0, 0, −1), selimut (cos θ, sin θ, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyesuaian tanda pada permukaan yang terpotong; bentuk itu diperiksa bagian demi bagian.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta parameterisasi silinder Buku 20 Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 orientasi permukaan.</p>
+  <p>Subbab ini memakai Subbab B dan C serta parameterisasi silinder Buku 20 Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan dua bagian tanpa memeriksa arah normalnya, sehingga hasilnya tidak konsisten.</p>
 
@@ -2090,11 +2090,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jenis integralnya, lalu periksa ketergantungan orientasinya, kemudian simpulkan pengaruhnya, misalnya luas dan fluks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas bola tidak berubah bila orientasinya dibalik, sedangkan fluksnya berubah tanda. Latihan: tentukan pengaruh orientasi pada massa selimut.</p>
+  <p>Contoh: luas bola tidak berubah bila orientasinya dibalik, sedangkan fluksnya berubah tanda. Latihan: tentukan pengaruh orientasi pada massa selimut. Kunci: tetap sama karena massa memakai integral skalar ∬_S σ dS yang tak bergantung arah normal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral medan vektor secara rinci; pembahasannya ada pada Buku 27.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan orientasi kurva Bab 5. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 orientasi permukaan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan orientasi kurva Bab 5. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik tanda luas karena mengira orientasi memengaruhi integral skalar.</p>
 
@@ -2118,11 +2118,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama telusuri normalnya sepanjang permukaan, lalu periksa apakah arahnya kembali terbalik, kemudian simpulkan orientasinya, misalnya pita Möbius.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pita Möbius tidak dapat diorientasikan sehingga integral berorientasi tidak didefinisikan di atasnya. Latihan: periksa orientasi pita yang dipilin dua kali.</p>
+  <p>Contoh: pita Möbius tidak dapat diorientasikan sehingga integral berorientasi tidak didefinisikan di atasnya. Latihan: periksa orientasi pita yang dipilin dua kali (360°). Kunci: dapat diorientasikan karena memiliki dua sisi berbeda.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian ketidakorientasian; pernyataannya dipakai sebagai pengenalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian orientasi permukaan. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Oriented Surfaces*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian orientasi permukaan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua permukaan dapat diorientasikan, sehingga muncul normal yang berlompatan.</p>
 
@@ -2155,11 +2155,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kemiringan permukaannya, lalu pilih bidang proyeksinya, kemudian susun batasnya, misalnya bidang tegak x = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang x = 1 diproyeksikan pada bidang yz, bukan pada bidang xy. Latihan: pilih bidang proyeksi untuk bidang y = 3.</p>
+  <p>Contoh: bidang x = 1 diproyeksikan pada bidang yz, bukan pada bidang xy. Latihan: pilih bidang proyeksi untuk bidang y = 3. Kunci: bidang xz (karena y = 3 tegak lurus terhadap bidang xz).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas proyeksi miring; bidang proyeksi selalu bidang koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab F Bab 10 serta bidang koordinat pada Buku 15 Bab 1. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 proyeksi permukaan.</p>
+  <p>Subbab ini memakai Subbab F Bab 10 serta bidang koordinat pada Buku 15 Bab 1. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memproyeksikan bidang tegak pada bidang yang memuat arahnya, sehingga proyeksinya menjadi garis.</p>
 
@@ -2183,11 +2183,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari irisan permukaannya, lalu proyeksikan irisannya, kemudian susun batasnya, misalnya bola dan bidang z = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola berjari-jari 2 yang dipotong bidang z = 1 memproyeksikan cakram berjari-jari √3. Latihan: tentukan batas proyeksi bola itu yang dipotong bidang z = 0.</p>
+  <p>Contoh: bola x² + y² + z² = 4 yang dipotong bidang z = 1 memproyeksikan cakram berjari-jari √3 pada bidang xy. Latihan: tentukan batas proyeksi belahan atas bola itu yang dipotong bidang z = 0. Kunci: cakram x² + y² ≤ 4 (jari-jari 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas irisan yang menghasilkan dua kurva terpisah; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A serta irisan permukaan pada Buku 20 Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 proyeksi dan batas.</p>
+  <p>Subbab ini memakai Subbab A serta irisan permukaan pada Buku 20 Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai jari-jari bola sebagai batas proyeksi, sehingga bagian yang terpotong ikut terhitung.</p>
 
@@ -2211,11 +2211,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung faktor kemiringannya, lalu kalikan dengan unsur proyeksi, kemudian integralkan, misalnya bidang miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang z = 2x + 3y di atas persegi satuan memiliki luas √14 kali luas proyeksinya. Latihan: hitung faktor itu untuk bidang z = x − y.</p>
+  <p>Contoh: bidang z = 2x + 2y di atas persegi satuan memiliki luas √(1 + 4 + 4) = 3 kali luas proyeksinya. Latihan: hitung faktor itu untuk bidang z = 3x − 4y. Kunci: √(1 + 3² + (−4)²) = √26 ≈ 5,099.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan yang menutupi proyeksinya lebih dari sekali; bentuk itu dipecah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A serta unsur luas pada Bab 10. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Projecting Surfaces*.</p>
+  <p>Subbab ini memakai Subbab A serta unsur luas pada Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai unsur proyeksi tanpa faktor kemiringan, sehingga luasnya terlalu kecil.</p>
 
@@ -2239,11 +2239,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama selesaikan persamaannya, lalu tentukan cabang yang dipakai, kemudian susun integralnya, misalnya z² + x² = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: permukaan z² + x² = 1 memberi dua cabang z = ±√(1 − x²) pada proyeksi bidang xy. Latihan: tentukan cabang untuk y² + z² = 4.</p>
+  <p>Contoh: permukaan z² + x² = 1 memberi dua cabang z = ±√(1 − x²) pada proyeksi bidang xy. Latihan: tentukan cabang untuk y² + z² = 4 sebagai fungsi (x, z). Kunci: dua cabang y = ±√(4 − z²) pada −2 ≤ z ≤ 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan implisit yang tidak dapat diselesaikan; bentuk itu memakai parameterisasi Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 proyeksi permukaan.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab D Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil satu cabang saja pada permukaan yang memiliki dua cabang, sehingga luasnya setengah.</p>
 
@@ -2267,11 +2267,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ambil beberapa ketinggian, lalu periksa jari-jari irisannya, kemudian cocokkan dengan batas proyeksinya, misalnya kerucut terpotong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerucut terpotong antara z = 1 dan z = 2 memiliki batas proyeksi berupa cincin berjari-jari 1 dan 2. Latihan: periksa batas proyeksi kerucut antara z = 0 dan z = 3.</p>
+  <p>Contoh: kerucut z = r terpotong antara z = 1 dan z = 2 memiliki batas proyeksi berupa cincin 1 ≤ r ≤ 2. Latihan: periksa batas proyeksi kerucut z = r antara z = 0 dan z = 3. Kunci: cakram berjari-jari 3 (0 ≤ r ≤ 3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan dengan potongan mendatar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan geometri kerucut Buku 20 Bab 9. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 proyeksi dan batas.</p>
+  <p>Subbab ini memakai Subbab B dan geometri kerucut Buku 20 Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima batas proyeksi yang tidak berubah terhadap ketinggian pada bangun yang mengecil.</p>
 
@@ -2295,11 +2295,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali bagian yang bertumpuk, lalu pecah permukaannya, kemudian jumlahkan hasilnya, misalnya bola penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola penuh diproyeksikan pada cakram yang sama oleh bagian atas dan bawahnya sehingga dipecah dua. Latihan: periksa proyeksi permukaan z² = x² + y² dengan z ≥ 0.</p>
+  <p>Contoh: bola penuh diproyeksikan pada cakram yang sama oleh bagian atas dan bawahnya sehingga dipecah dua. Latihan: periksa proyeksi permukaan z² = x² + y² (z ≥ 0) pada bidang xy. Kunci: satu cabang tunggal z = √(x² + y²), tidak bertumpuk.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas proyeksi yang bertumpuk lebih dari dua kali; bentuk itu dipecah berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E serta menutup rangkaian proyeksi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Projecting Surfaces*.</p>
+  <p>Subbab ini memakai Subbab A sampai E serta menutup rangkaian proyeksi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan sekali pada proyeksi yang ditutupi dua kali, sehingga hasilnya setengah.</p>
 
@@ -2332,11 +2332,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi selimutnya, lalu tuliskan kepadatannya, kemudian integralkan terhadap unsur luasnya, misalnya selimut silinder berkepadatan tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut silinder berjari-jari 2 dan tinggi 3 berkepadatan tetap 4 memiliki massa 4·12π = 48π. Latihan: hitung massa selimut silinder berjari-jari 1 dan tinggi 4 berkepadatan 2.</p>
+  <p>Contoh: selimut silinder berjari-jari 2 dan tinggi 3 berkepadatan tetap 4 memiliki massa 4·12π = 48π. Latihan: hitung massa selimut silinder berjari-jari 1 dan tinggi 4 berkepadatan 2. Kunci: M = 2·(2π·1·4) = 16π ≈ 50,27.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas selimut dengan ketebalan berubah; selimut selalu dianggap tipis seragam.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai integral permukaan Bab 11 dan kepadatan Buku 16 Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 massa selimut.</p>
+  <p>Subbab ini memakai integral permukaan Bab 11 dan kepadatan Buku 16 Bab 14. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan kepadatan dengan volume silinder, padahal yang dipakai luas selimutnya.</p>
 
@@ -2360,11 +2360,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan kepadatannya, lalu ganti posisinya dengan parameter, kemudian integralkan pada batasnya, misalnya kepadatan z pada silinder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut silinder berjari-jari 2 dengan 0 ≤ z ≤ 3 berkepadatan z memiliki massa 18π. Latihan: hitung massa selimut itu bila kepadatan z².</p>
+  <p>Contoh: selimut silinder berjari-jari 2 dengan 0 ≤ z ≤ 3 berkepadatan z memiliki massa 2·2π·(9/2) = 18π. Latihan: hitung massa selimut itu bila kepadatan z². Kunci: M = 2·2π∫₀³ z² dz = 4π(9) = 36π ≈ 113,10.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kepadatan yang bergantung pada bahan selimut; kepadatan hanya bergantung posisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 11. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 aplikasi massa lapisan.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab C Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rata-rata kepadatan di kedua ujung selimut, sehingga bagian tengahnya terlewat.</p>
 
@@ -2388,11 +2388,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi bolanya, lalu ubah kepadatannya, kemudian integralkan pada batas sudutnya, misalnya kepadatan z² pada bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut bola satuan berkepadatan z² memiliki massa 4π/3. Latihan: hitung massa selimut itu bila kepadatan x².</p>
+  <p>Contoh: selimut bola berjari-jari 2 berkepadatan 1 + z² memiliki massa 4(4π) + 64π/3 = 112π/3 ≈ 117,29. Latihan: hitung massa selimut itu bila kepadatan 2 + y². Kunci: 2(16π) + 64π/3 = 160π/3 ≈ 167,55.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas selimut bola yang hanya sebagian; bentuk itu memakai batas sudut terbatas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab B Bab 11. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Mass of a Thin Shell*.</p>
+  <p>Subbab ini memakai Subbab B dan Subbab B Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor sin φ, sehingga massa di dekat kutub terlalu besar.</p>
 
@@ -2416,11 +2416,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun unsur akarnya, lalu ganti z pada kepadatannya, kemudian integralkan pada proyeksinya, misalnya bidang z = x + y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut bidang z = x + y di atas persegi satuan berkepadatan 1 memiliki massa √3 ≈ 1,73. Latihan: hitung massa selimut itu bila kepadatan z.</p>
+  <p>Contoh: selimut bidang z = 2x + 2y di atas persegi satuan berkepadatan 1 memiliki massa 3. Latihan: hitung massa selimut itu bila kepadatan z. Kunci: ∫₀¹∫₀¹ (2x + 2y)·3 dx dy = 3(1 + 1) = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas selimut grafik yang terpotong bagian lain; bentuk itu memakai batas tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab A Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 massa selimut.</p>
+  <p>Subbab ini memakai Subbab A dan Subbab A Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai luas proyeksi sebagai luas selimut, sehingga massa kemiringan terlewat.</p>
 
@@ -2444,11 +2444,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung luas selimutnya, lalu tentukan selang kepadatannya, kemudian apit hasilnya, misalnya kepadatan 2 sampai 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut seluas 12π berkepadatan antara 2 dan 5 bermassa antara 24π dan 60π. Latihan: apit massa selimut seluas 4π berkepadatan antara 1 dan 3.</p>
+  <p>Contoh: selimut seluas 12π berkepadatan antara 2 dan 5 bermassa antara 24π dan 60π. Latihan: apit massa selimut seluas 4π berkepadatan antara 1 dan 3. Kunci: 1·4π ≤ M ≤ 3·4π, sehingga 4π ≤ M ≤ 12π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; taksiran bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan taksiran Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 aplikasi massa lapisan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan taksiran Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan massa dengan luas proyeksi, padahal pembandingnya luas selimut.</p>
 
@@ -2472,11 +2472,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari lipatan permukaannya, lalu pecah parameternya, kemudian jumlahkan hasil tiap bagian, misalnya selimut z = x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut z = x² pada −1 ≤ x ≤ 1 dan 0 ≤ y ≤ 1 memiliki luas ≈ 2·1,479 = 2,96. Latihan: hitung luas selimut itu bila batasnya 0 ≤ x ≤ 1.</p>
+  <p>Contoh: parameterisasi r(u, v) = (u², v, 0) pada −1 ≤ u ≤ 1 dan 0 ≤ v ≤ 1 melipat dua kali menutupi persegi satuan sehingga ∬ dS = 2. Latihan: hitung integralnya bila 0 ≤ u ≤ 1. Kunci: ∫₀¹∫₀¹ 2u du dv = 1 (luas sebenarnya tanpa lipatan).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lipatan yang berimpit tepat pada satu kurva; kurva itu tidak menambah luas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan Subbab D Bab 10. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Mass of a Thin Shell*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan Subbab D Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan sekali pada lipatan yang menutupi proyeksi dua kali, sehingga luasnya setengah.</p>
 
@@ -2509,11 +2509,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bayangkan zat yang melewati permukaan, lalu perhatikan arah medannya, kemudian hubungkan dengan sudutnya, misalnya aliran air melalui jaring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran air paling besar bila arahnya tegak lurus permukaan jaring. Latihan: jelaskan aliran air yang sejajar permukaan jaring.</p>
+  <p>Contoh: aliran air paling besar bila arahnya tegak lurus permukaan jaring. Latihan: jelaskan aliran air yang sejajar permukaan jaring. Kunci: fluks bernilai nol karena tidak ada komponen kecepatan yang menembus normal permukaan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perhitungan aliran; perhitungannya ada pada Buku 27.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai medan vektor Bab 7 dan permukaan berorientasi Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 aliran.</p>
+  <p>Subbab ini memakai medan vektor Bab 7 dan permukaan berorientasi Bab 12. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap aliran hanya bergantung pada besar medan, sehingga sudutnya terlewat.</p>
 
@@ -2537,11 +2537,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan sudutnya, lalu hitung kosinusnya, kemudian kalikan dengan besar medannya, misalnya medan tegak dan miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan berkekuatan 5 dengan sudut 60° terhadap normal memberi komponen 2,5. Latihan: hitung komponen medan berkekuatan 8 dengan sudut 45°.</p>
+  <p>Contoh: medan berkekuatan 5 dengan sudut 60° terhadap normal memberi komponen 5 cos 60° = 2,5. Latihan: hitung komponen medan berkekuatan 8 dengan sudut 45°. Kunci: 8 cos 45° = 4√2 ≈ 5,657.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aliran pada permukaan yang melengkung tajam; bentuk itu dijumlahkan per potongan kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan hasil kali titik Buku 15 Bab 4. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 gagasan aliran.</p>
+  <p>Subbab ini memakai Subbab A dan hasil kali titik Buku 15 Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai besar medan tanpa kosinus sudut, sehingga aliran yang sejajar permukaan ikut terhitung.</p>
 
@@ -2565,11 +2565,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih normal luarnya, lalu hitung aliran bersihnya, kemudian tafsirkan tandanya, misalnya balon yang mengembang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balon yang mengembang memiliki aliran keluar positif, sedangkan yang mengempis bernilai negatif. Latihan: tafsirkan aliran nol pada permukaan tertutup.</p>
+  <p>Contoh: balon yang mengembang memiliki aliran keluar positif, sedangkan yang mengempis bernilai negatif. Latihan: tafsirkan aliran nol pada permukaan tertutup. Kunci: jumlah fluida yang masuk sama dengan yang keluar (tanpa sumber/lubang bersih).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perhitungan aliran bersih dengan teorema; teoremanya ada pada Buku 28.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan normal luar Bab 12. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Flux as Motivation*.</p>
+  <p>Subbab ini memakai Subbab B dan normal luar Bab 12. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih normal ke dalam, sehingga tanda aliran keluar dan masuk tertukar.</p>
 
@@ -2593,11 +2593,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa sumber di dalamnya, lalu hitung aliran bersihnya, kemudian simpulkan tanda atau nolnya, misalnya pancuran di dalam kotak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kotak tertutup dengan pancuran di dalamnya memiliki aliran bersih nol bila airnya tidak menumpuk. Latihan: jelaskan aliran bersih pada kotak yang bocor.</p>
+  <p>Contoh: kotak tertutup dengan pancuran di dalamnya memiliki aliran bersih nol bila airnya tidak menumpuk. Latihan: jelaskan aliran bersih pada kotak yang bocor. Kunci: aliran bersih positif bila laju keluar melebihi laju masuk (ada sumber di dalam).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian hubungan itu; hubungannya dinyatakan sebagai gambaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan gagasan sumber Buku 24 Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 aliran.</p>
+  <p>Subbab ini memakai Subbab C dan gagasan sumber Buku 24 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap zat yang bergerak di dalam selalu menghasilkan aliran bersih bukan nol.</p>
 
@@ -2621,11 +2621,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali topiknya, lalu periksa apakah memerlukan perhitungan integral medan, kemudian tempatkan pada buku yang sesuai, misalnya fluks dan divergensi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perhitungan fluks medan melalui bola ada di Buku 27, sedangkan teorema divergensinya di Buku 28. Latihan: tempatkan topik sirkulasi medan pada buku yang tepat.</p>
+  <p>Contoh: perhitungan fluks medan melalui bola ada di Buku 27, sedangkan teorema divergensinya di Buku 28. Latihan: tempatkan topik sirkulasi medan pada buku yang tepat. Kunci: sirkulasi medan vektor dibahas pada integral garis vektor di Buku 24 dan Teorema Stokes di Buku 28.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas isi Buku 27 dan Buku 28 secara rinci; pembagian tugasnya disebut satu per satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan batas berkas Buku 21. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 gagasan aliran.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan batas berkas Buku 21. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung fluks di buku ini, sehingga muncul rumus yang belum siap dipakai.</p>
 
@@ -2649,11 +2649,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah putarannya, lalu hitung aliran masuk dan keluarnya, kemudian jumlahkan keduanya, misalnya pusaran air.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pusaran air di dalam kotak tertutup memberi aliran bersih nol meskipun airnya bergerak cepat. Latihan: jelaskan aliran bersih pada pusaran yang disertai bocoran.</p>
+  <p>Contoh: pusaran air di dalam kotak tertutup memberi aliran bersih nol meskipun airnya bergerak cepat. Latihan: jelaskan aliran bersih pada pusaran yang disertai bocoran keluar. Kunci: aliran bersih menjadi positif sebesar debit bocoran yang menembus batas kotak.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perhitungan pusaran secara kuantitatif; contohnya hanya bersifat gambaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta menutup pendahuluan aliran. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Flux as Motivation*.</p>
+  <p>Subbab ini memakai Subbab C dan D serta menutup pendahuluan aliran. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap gerakan cepat selalu berarti aliran bersih besar, padahal arah masuk dan keluarnya dapat saling menghapus.</p>
 
@@ -2686,11 +2686,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah pada integrannya, lalu parameterisasi kurvanya, kemudian tentukan batasnya, misalnya pengintegralan langsung pada ruas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integrannya masih memuat x dan y pada ruas garis, sehingga parameterisasinya belum dipakai. Latihan: periksa integran pada integral garis sepanjang lingkaran.</p>
+  <p>Contoh: integrannya masih memuat x dan y pada ruas garis, sehingga parameterisasinya belum dipakai. Latihan: periksa integran f(x, y) = x + y pada lingkaran r(t) = (cos t, sin t). Kunci: harus diubah menjadi cos t + sin t sebelum diintegralkan terhadap t.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parameterisasi yang rumit; contoh kesalahannya memakai kurva baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai parameterisasi Bab 3 dan integral garis Bab 2. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 dan §16.7 kesalahan lazim.</p>
+  <p>Subbab ini memakai parameterisasi Bab 3 dan integral garis Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan terhadap x lalu memakai batas titik ujung, sehingga nilainya bukan integral garis.</p>
 
@@ -2714,11 +2714,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa unsurnya, lalu bandingkan satuannya, kemudian tambahkan panjang turunannya, misalnya fungsi tetap pada kurva.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f = 1 pada ruas panjang 3 harus bernilai 3, bukan 1 karena unsurnya ds. Latihan: periksa hasil integral f = 2 pada ruas panjang 5.</p>
+  <p>Contoh: integral f = 1 pada ruas panjang 3 harus bernilai 3, bukan 1 karena unsurnya ds. Latihan: periksa hasil integral f = 2 pada ruas panjang 5. Kunci: 2 · 5 = 10 (bukan 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas unsur ds pada permukaan; unsurnya dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan unsur ds Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 dan §6.6 pemeriksaan langkah.</p>
+  <p>Subbab ini memakai Subbab A dan unsur ds Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap dt sama dengan ds pada kurva yang ditempuh dengan kecepatan bukan satu.</p>
 
@@ -2742,11 +2742,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa arah normal tiap bagian, lalu bandingkan tandanya, kemudian betulkan yang terbalik, misalnya tutup dan selimut tabung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tutup tabung memakai normal tegak, sedangkan selimutnya mendatar, sehingga tandanya harus diperiksa terpisah. Latihan: periksa arah normal pada bola berongga.</p>
+  <p>Contoh: tutup tabung memakai normal tegak, sedangkan selimutnya mendatar, sehingga tandanya harus diperiksa terpisah. Latihan: periksa arah normal luar pada bola berongga 1 ≤ ρ ≤ 2. Kunci: kulit luar (ρ = 2) mengarah keluar menjauhi asal; kulit dalam (ρ = 1) mengarah ke titik asal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyesuaian tanda pada teorema; bahasan itu ada pada Buku 28.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan orientasi permukaan Bab 12. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Common Errors in Line and Surface Integrals*.</p>
+  <p>Subbab ini memakai Subbab B dan orientasi permukaan Bab 12. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu normal untuk seluruh bagian permukaan, sehingga tandanya berlompatan.</p>
 
@@ -2770,11 +2770,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama gambar kurvanya, lalu periksa batas parameternya, kemudian sesuaikan batasnya, misalnya lingkaran dan heliks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran penuh memerlukan batas 0 sampai 2π, bukan 0 sampai π. Latihan: periksa batas untuk satu putaran heliks.</p>
+  <p>Contoh: lingkaran penuh memerlukan batas 0 sampai 2π, bukan 0 sampai π. Latihan: periksa batas untuk satu putaran heliks r(t) = (cos t, sin t, t). Kunci: 0 ≤ t ≤ 2π agar sudut θ menempuh satu putaran penuh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kurva yang batasnya bergantung pada sudut; bentuk itu ada pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan batas parameter Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 dan §16.7 kesalahan lazim.</p>
+  <p>Subbab ini memakai Subbab A dan batas parameter Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas 0 sampai π untuk lingkaran penuh, sehingga hasilnya setengah.</p>
 
@@ -2798,11 +2798,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ganti peubahnya, lalu susun batasnya, kemudian periksa peubah yang tersisa, misalnya integral pada paraboloid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral pada paraboloid memerlukan penggantian z = x² + y² sebelum batas kutubnya disusun. Latihan: periksa urutan pada integral permukaan silinder.</p>
+  <p>Contoh: integral pada paraboloid memerlukan penggantian z = x² + y² sebelum batas kutubnya disusun. Latihan: periksa urutan pada integral permukaan silinder z² + y² = 4 dengan 0 ≤ x ≤ 1. Kunci: parameterisasi (x, 2 cos θ, 2 sin θ) dahulu, hitung ‖r_x × r_θ‖ = 2, lalu integralkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas urutan pada integral lipat tiga; urutan itu ada pada Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan Subbab A Bab 10. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 dan §6.6 pemeriksaan langkah.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan Subbab A Bab 10. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyusun batas lebih dahulu lalu mengganti peubah, sehingga batasnya menjadi tidak konsisten.</p>
 
@@ -2826,11 +2826,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa setiap langkahnya, lalu bandingkan dengan kasus khusus, kemudian ulangi bagian yang meragukan, misalnya faktor dua yang terhapus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: faktor dua yang hilang pada unsur luas dapat tertutup oleh batas yang juga salah faktor dua. Latihan: periksa langkah pada integral permukaan bola.</p>
+  <p>Contoh: faktor dua yang hilang pada unsur luas dapat tertutup oleh batas yang juga salah faktor dua. Latihan: periksa langkah pada integral permukaan bola berjari-jari 2. Kunci: pastikan R² = 4 hadir di dS = 4 sin φ dφ dθ dan batas φ ∈ [0, π], θ ∈ [0, 2π].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan formal dengan bukti; pemeriksaan dilakukan dengan kasus khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian kesalahan umum. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Common Errors in Line and Surface Integrals*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian kesalahan umum. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan langkahnya benar hanya karena hasil akhirnya sesuai perkiraan.</p>
 
@@ -2863,11 +2863,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan objeknya, lalu tentukan besarannya, kemudian pilih jenis integralnya, misalnya massa kawat dan massa selimut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: massa kawat memakai integral garis, sedangkan massa selimut memakai integral permukaan. Latihan: tentukan jenis integral untuk massa benda pejal berkepadatan ruang.</p>
+  <p>Contoh: massa kawat memakai integral garis, sedangkan massa selimut memakai integral permukaan. Latihan: tentukan jenis integral untuk massa benda pejal berkepadatan ruang. Kunci: memakai integral lipat tiga ∭_E δ(x, y, z) dV (Buku 19/20).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas objek berupa titik; besaran pada titik dihitung tanpa integral.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kurva Bab 2 dan permukaan Bab 11 serta integral lipat Buku 19 Bab 4. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 sampai §16.7 pemilihan rumus.</p>
+  <p>Subbab ini memakai kurva Bab 2 dan permukaan Bab 11 serta integral lipat Buku 19 Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih integral lipat untuk besaran pada kurva, sehingga muncul peubah yang tidak diperlukan.</p>
 
@@ -2891,11 +2891,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ukur dimensi wilayahnya, lalu pilih unsurnya, kemudian susun integralnya, misalnya kawat, selimut, dan balok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat memakai ds, selimut memakai dS, dan balok memakai dV. Latihan: tentukan unsur yang dipakai pada plat datar tipis.</p>
+  <p>Contoh: kawat memakai ds, selimut memakai dS, dan balok memakai dV. Latihan: tentukan unsur yang dipakai pada plat datar tipis di bidang xy. Kunci: memakai unsur luas datar dA = dx dy (integral lipat dua).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas wilayah berdimensi pecahan seperti fractal; bentuk itu di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan unsur integral Bab 8 serta Buku 19 Bab 2. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 dan §6.6 pemilihan jenis integral.</p>
+  <p>Subbab ini memakai Subbab A dan unsur integral Bab 8 serta Buku 19 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dV pada wilayah dua dimensi, sehingga hasilnya bersatuan salah.</p>
 
@@ -2919,11 +2919,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa satuan fungsinya, lalu cocokkan dengan wilayahnya, kemudian susun integralnya, misalnya tiga jenis kepadatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kepadatan 3 kg/m pada kawat 2 m memberi massa 6 kg, sedangkan kepadatan 3 kg/m² pada selimut 2 m² juga 6 kg. Latihan: tentukan satuan hasil untuk kepadatan ruang 3 kg/m³ pada balok 2 m³.</p>
+  <p>Contoh: kepadatan 3 kg/m pada kawat 2 m memberi massa 6 kg, sedangkan kepadatan 3 kg/m² pada selimut 2 m² juga 6 kg. Latihan: tentukan satuan hasil untuk kepadatan ruang 3 kg/m³ pada balok 2 m³. Kunci: 3 kg/m³ × 2 m³ = 6 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan antarsistem; satuan dibiarkan dalam sistem yang dipakai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan satuan Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Which Integral Do I Need*.</p>
+  <p>Subbab ini memakai Subbab B dan satuan Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satuan kepadatan ruang pada besaran permukaan, sehingga hasilnya tidak sesuai besarannya.</p>
 
@@ -2947,11 +2947,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan barisnya, lalu tentukan kolomnya, kemudian bacalah rumusnya, misalnya empat soal berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sel massa kawat berisi ∫ρ ds, sedangkan sel massa selimut berisi ∬ρ dS. Latihan: bacakan rumus untuk luas permukaan parametrik.</p>
+  <p>Contoh: sel massa kawat berisi ∫ρ ds, sedangkan sel massa selimut berisi ∬σ dS. Latihan: bacakan rumus untuk luas permukaan parametrik r(u, v). Kunci: L(S) = ∬_D ‖r_u × r_v‖ du dv.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang memerlukan dua jenis integral sekaligus; bentuk itu dipecah pada Bab 22.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan peta keputusan Bab 17. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 sampai §16.7 pemilihan rumus.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca tabel tanpa memeriksa satuan fungsinya, sehingga rumus yang dipilih tidak sesuai.</p>
 
@@ -2975,11 +2975,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kerjakan dengan cara pertama, lalu periksa kemungkinan cara kedua, kemudian bandingkan panjang langkahnya, misalnya bidang datar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas bidang datar dapat dihitung sebagai luas proyeksi kali faktor kemiringan atau lewat integral permukaan. Latihan: bandingkan kedua cara untuk bidang z = 2x.</p>
+  <p>Contoh: luas bidang datar dapat dihitung sebagai luas proyeksi kali faktor kemiringan atau lewat integral permukaan. Latihan: bandingkan kedua cara untuk bidang z = 2x di atas [0, 1]×[0, 1]. Kunci: proyeksi luas 1 dikali √5 = √5; integral permukaan ∫₀¹∫₀¹ √5 dx dy = √5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian kesamaan kedua cara; kesamaannya dipakai sebagai pemeriksaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan menutup rangkaian peta keputusan. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 dan §6.6 pemilihan jenis integral.</p>
+  <p>Subbab ini memakai Subbab D dan menutup rangkaian peta keputusan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2, §16.6, dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih cara yang lebih panjang hanya karena sudah terbiasa, sehingga langkahnya berlipat.</p>
 
@@ -3012,11 +3012,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi ruasnya, lalu ubah integrannya, kemudian kalikan dengan panjang ruasnya, misalnya f = x y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x y pada ruas (0, 0) ke (2, 1) bernilai 2√5/3 ≈ 1,49. Latihan: hitung integral x + y pada ruas yang sama.</p>
+  <p>Contoh: integral x y pada ruas (0, 0) ke (2, 1) bernilai ∫₀¹ 2t²√5 dt = 2√5/3 ≈ 1,49. Latihan: hitung integral x² + y pada ruas (0, 0) ke (1, 2). Kunci: r(t) = (t, 2t), ‖r′‖ = √5, sehingga ∫₀¹ (t² + 2t)√5 dt = 4√5/3 ≈ 2,981.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ruas dengan arah berlawanan; arah tidak memengaruhi integral skalar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 3 dan Subbab A Bab 4. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 latihan.</p>
+  <p>Subbab ini memakai Subbab B Bab 3 dan Subbab A Bab 4. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan integrannya dengan panjang proyeksi pada sumbu x, sehingga nilainya terlalu kecil.</p>
 
@@ -3040,11 +3040,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi lingkarannya, lalu sederhanakan integrannya, kemudian integralkan pada 0 sampai 2π, misalnya f = x² + y².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x² + y² pada lingkaran satuan bernilai 2π karena integrannya tetap 1. Latihan: hitung integral x³ pada lingkaran yang sama.</p>
+  <p>Contoh: integral x² + y² pada lingkaran satuan bernilai 2π karena integrannya tetap 1. Latihan: hitung integral x³ pada lingkaran yang sama. Kunci: ∫₀²π cos³ t dt = 0 (fungsi ganjil terhadap x = −x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lingkaran yang berpusat di luar titik asal; bentuknya memakai parameterisasi bergeser.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 3 dan identitas sudut Buku 02 Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 latihan garis.</p>
+  <p>Subbab ini memakai Subbab C Bab 3 dan identitas sudut Buku 02 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integral x³ pada lingkaran penuh bernilai bukan nol karena fungsinya ganjil.</p>
 
@@ -3068,11 +3068,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi parabolanya, lalu susun unsurnya, kemudian integralkan dengan substitusi, misalnya f = y pada 0 ≤ x ≤ 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panjang parabola y = x² dari x = 0 sampai x = 1 adalah ≈ 1,479. Latihan: susun integral f = x pada parabola yang sama.</p>
+  <p>Contoh: panjang parabola y = x² dari x = 0 sampai x = 1 adalah ∫₀¹ √(1 + 4x²) dx ≈ 1,479. Latihan: susun dan hitung integral f = x pada parabola yang sama. Kunci: ∫₀¹ x√(1 + 4x²) dx = (5√5 − 1)/12 ≈ 0,848.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas parabola yang tidak dapat ditulis sebagai fungsi x; bentuk itu memakai parameter lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 1 dan substitusi Buku 11 Bab 2. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Scalar Line Integrals*.</p>
+  <p>Subbab ini memakai Subbab D Bab 1 dan substitusi Buku 11 Bab 2. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap panjang parabola sama dengan panjang talibusurnya, sehingga hasilnya terlalu besar.</p>
 
@@ -3084,25 +3084,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan latihan kurva ruang, lalu memeriksa unsur ds pada tiga komponen.</p>
+  <p>Pembaca mampu menyelesaikan latihan kurva ruang tiga dimensi, lalu menyederhanakan unsur ds dari ketiga turunannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Heliks dan garis ruang</li>
-    <li>Integran yang memuat z</li>
-    <li>Contoh f(x, y, z) = x + z pada heliks</li>
+    <li>Kurva ruang polinomial r(t) = (t, t², (2/3)t³)</li>
+    <li>Penyederhanaan bentuk kuadrat sempurna pada akar ds</li>
+    <li>Contoh f(x, y, z) = 6y pada kurva ruang kubik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kurva ruang memakai parameter dengan tiga komponen sehingga unsurnya memuat ketiga turunannya. Integran yang memuat z berubah menjadi parameter tingginya.</p>
+  <p>Kurva ruang berparameter r(t) = (x(t), y(t), z(t)) memiliki unsur panjang busur ds = √(x′(t)² + y′(t)² + z′(t)²) dt yang memuat ketiga komponennya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama parameterisasi kurvanya, lalu susun unsurnya, kemudian integralkan pada batas parameternya, misalnya f = x + z pada heliks.</p>
+  <p>Hitung r′(t), sederhanakan ‖r′(t)‖ menjadi bentuk tanpa akar bila kuadrat sempurna, lalu evaluasi ∫_a^b f(r(t)) ‖r′(t)‖ dt, misalnya pada kurva kubik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x + z pada heliks r(t) = (cos t, sin t, t) dengan 0 ≤ t ≤ 2π bernilai 2√2π² ≈ 27,9. Latihan: hitung integral z² pada heliks yang sama.</p>
+  <p>Contoh: integral f(x, y, z) = 6y pada r(t) = (t, t², (2/3)t³) (0 ≤ t ≤ 1) memiliki ‖r′(t)‖ = 1 + 2t² sehingga nilainya ∫₀¹ 6t²(1 + 2t²) dt = 22/5 = 4,4. Latihan: hitung integral f(x, y, z) = x pada kurva yang sama. Kunci: ∫₀¹ t(1 + 2t²) dt = [t²/2 + t⁴/2]₀¹ = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas heliks dengan jari-jari berubah; bentuknya memerlukan parameterisasi lain.</p>
+  <p>Pembahasan tidak membahas kurva ruang yang memerlukan integrasi numerik; contoh dipilih agar akar ‖r′(t)‖ tersederhanakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 2 dan kurva ruang Buku 15 Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 latihan.</p>
+  <p>Subbab ini memakai Subbab C Bab 2 dan kurva ruang Buku 15 Bab 3. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung unsur ds dari dua komponen saja, sehingga hasilnya terlalu kecil.</p>
+  <p>Menghitung unsur ds dari dua komponen (x′ dan y′) saja tanpa memasukkan z′(t)², sehingga hasilnya terlalu kecil.</p>
 
   </details>
 
@@ -3124,11 +3124,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama potong lintasannya, lalu parameterisasi tiap ruas, kemudian jumlahkan hasilnya, misalnya segitiga satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f = 1 pada segitiga (0, 0), (1, 0), (0, 1) bernilai 2 + √2 ≈ 3,41, sebesar kelilingnya. Latihan: hitung integral x pada segitiga yang sama.</p>
+  <p>Contoh: integral f = 1 pada segitiga (0, 0), (3, 0), (0, 4) bernilai 3 + 4 + 5 = 12, sebesar kelilingnya. Latihan: hitung integral x pada segitiga yang sama. Kunci: alas 9/2 + sisi tegak 0 + sisi miring 5·(3/2) = 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas lintasan yang berpotongan di tengah; bentuk itu dipecah pada titik potongnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 4 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 latihan garis.</p>
+  <p>Subbab ini memakai Subbab C Bab 4 dan Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan panjang kedua ruas tanpa memeriksa ruas ketiga pada lintasan bersudut.</p>
 
@@ -3152,11 +3152,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah integrannya ke bentuk sudut, lalu pilih identitasnya, kemudian integralkan, misalnya f = x² y² pada lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x² y² pada lingkaran satuan bernilai π/4. Latihan: hitung integral x⁴ pada lingkaran yang sama.</p>
+  <p>Contoh: integral x² y² pada lingkaran satuan bernilai ∫₀²π cos² t sin² t dt = π/4. Latihan: hitung integral x⁴ pada lingkaran yang sama. Kunci: ∫₀²π cos⁴ t dt = 3π/4 ≈ 2,356.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas identitas sudut lipat tiga; bentuk itu jarang muncul pada latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan identitas sudut Buku 02 Bab 6. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Scalar Line Integrals*.</p>
+  <p>Subbab ini memakai Subbab B dan identitas sudut Buku 02 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegralkan hasil kali sinus dan kosinus pada satu putaran sebagai nilai bukan nol.</p>
 
@@ -3180,11 +3180,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa hasil akhirnya, lalu telusuri unsurnya, kemudian perbaiki langkah yang keliru, misalnya kesalahan pada integral sepanjang lingkaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penyelesaian yang memakai ds = dθ pada lingkaran berjari-jari 2 terlalu kecil faktor duanya. Latihan: perbaiki penyelesaian yang memakai batas 0 sampai π untuk lingkaran penuh.</p>
+  <p>Contoh: penyelesaian yang memakai ds = dθ pada lingkaran berjari-jari 2 terlalu kecil faktor duanya. Latihan: perbaiki penyelesaian ∫₀^π 2 dθ untuk keliling lingkaran berjari-jari 2. Kunci: batas harus 0 ≤ θ ≤ 2π sehingga hasilnya ∫₀²π 2 dθ = 4π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian dengan dua kesalahan sekaligus; setiap contoh memuat satu kesalahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai F dan kesalahan umum Bab 16. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 latihan.</p>
+  <p>Subbab ini memakai Subbab A sampai F dan kesalahan umum Bab 16. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mempercayai penyelesaian yang disediakan tanpa menelusuri unsurnya.</p>
 
@@ -3217,11 +3217,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung faktor kemiringannya, lalu keluarkan, kemudian integralkan pada proyeksinya, misalnya f = x pada bidang z = x + y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x pada bidang z = x + y di atas persegi satuan bernilai √3/2 ≈ 0,87. Latihan: hitung integral y pada bidang yang sama.</p>
+  <p>Contoh: integral x pada bidang z = 3x + 4y di atas persegi satuan bernilai ∫₀¹∫₀¹ x√26 dx dy = √26/2 ≈ 2,55. Latihan: hitung integral y pada bidang yang sama. Kunci: ∫₀¹∫₀¹ y√26 dx dy = √26/2 ≈ 2,55.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bidang tegak; bentuk itu memakai proyeksi yang berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 10 dan Subbab B Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.6 dan §16.7 latihan.</p>
+  <p>Subbab ini memakai Subbab A Bab 10 dan Subbab B Bab 13. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan faktor kemiringan yang sebenarnya bergantung posisi pada permukaan melengkung.</p>
 
@@ -3245,11 +3245,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi silindernya, lalu keluarkan faktor a, kemudian integralkan, misalnya f = z pada silinder berjari-jari 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral z pada silinder berjari-jari 3 dengan 0 ≤ z ≤ 2 bernilai 12π. Latihan: hitung integral x² pada silinder yang sama.</p>
+  <p>Contoh: integral z pada silinder berjari-jari 3 dengan 0 ≤ z ≤ 2 bernilai 3·2π·2 = 12π. Latihan: hitung integral x² pada silinder yang sama. Kunci: ∫₀²∫₀²π 9 cos² θ · 3 dθ dz = 2·27π = 54π ≈ 169,65.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas silinder dengan sumbu lain; bentuk itu memakai parameterisasi bergeser.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 11 dan Subbab C Bab 9. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 latihan permukaan.</p>
+  <p>Subbab ini memakai Subbab C Bab 11 dan Subbab C Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan keliling tanpa jari-jari, sehingga hasilnya terlalu kecil.</p>
 
@@ -3273,11 +3273,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi bolanya, lalu ubah integrannya, kemudian integralkan pada batas sudutnya, misalnya f = x² pada bola berjari-jari 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral x² pada bola berjari-jari 2 bernilai 64π/3. Latihan: hitung integral z² pada bola yang sama.</p>
+  <p>Contoh: integral x² pada bola berjari-jari 2 bernilai 64π/3. Latihan: hitung integral z² pada bola yang sama. Kunci: dengan simetri (1/3)∬(x² + y² + z²) dS = (1/3)·4·(16π) = 64π/3 ≈ 67,02.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bola yang hanya sebagian; bentuk itu memakai batas sudut terbatas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 11 dan parameterisasi bola Buku 20 Bab 8. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Surface Integrals*.</p>
+  <p>Subbab ini memakai Subbab B Bab 11 dan parameterisasi bola Buku 20 Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai faktor ρ² sebagai pengganti ρ² sin φ, sehingga hasilnya terlalu besar.</p>
 
@@ -3301,11 +3301,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama selesaikan persamaannya, lalu pilih cabangnya, kemudian integralkan pada proyeksinya, misalnya z² + x² = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang x = 1 ditulis sebagai grafik x = f(y, z) sehingga dihitung pada proyeksi bidang yz. Latihan: tuliskan bidang y = 2 dengan cara yang sama.</p>
+  <p>Contoh: paraboloid x = y² + z² (x ≤ 4) dihitung pada proyeksi cakram y² + z² ≤ 4 di bidang yz dengan dS = √(1 + 4r²) dA. Latihan: tuliskan unsur luas untuk y = 4 − x² − z² (y ≥ 0). Kunci: y_x = −2x, y_z = −2z memberi dS = √(1 + 4x² + 4z²) dx dz di atas x² + z² ≤ 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas permukaan implisit yang tidak dapat diselesaikan; bentuk itu memakai Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 13 dan Subbab A Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.6 dan §16.7 latihan.</p>
+  <p>Subbab ini memakai Subbab D Bab 13 dan Subbab A Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil satu cabang saja pada permukaan dua cabang, sehingga hasilnya setengah.</p>
 
@@ -3329,11 +3329,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari irisan pemotongnya, lalu tentukan batas tiap bagian, kemudian jumlahkan hasilnya, misalnya bola yang dipotong z = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tutup bola berjari-jari 2 di atas z = 1 memiliki luas 4π. Latihan: hitung luas tutup bola berjari-jari 3 di atas z = 1.</p>
+  <p>Contoh: tutup bola berjari-jari 2 di atas z = 1 memiliki luas 4π. Latihan: hitung luas tutup bola berjari-jari 3 di atas z = 1. Kunci: cos φ₀ = 1/3 memberi L = 2π·9·(1 − 1/3) = 12π ≈ 37,70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas potongan miring; bentuk itu memerlukan batas yang lebih rumit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 13 dan Subbab B Bab 9. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 latihan permukaan.</p>
+  <p>Subbab ini memakai Subbab B Bab 13 dan Subbab B Bab 9. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai luas bola penuh untuk tutup yang terpotong, sehingga hasilnya terlalu besar.</p>
 
@@ -3357,11 +3357,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan parameterisasinya, lalu unsurnya, kemudian integrannya, lalu batasnya, dan terakhir hasilnya, misalnya laporan pada silinder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan pada silinder memuat parameterisasi sudut, unsur a du dv, integrannya, batasnya, dan hasil 12π. Latihan: susun laporan untuk latihan pada bola.</p>
+  <p>Contoh: laporan pada silinder memuat parameterisasi sudut, unsur a du dv, integrannya, batasnya, dan hasil 12π. Latihan: susun laporan untuk latihan integral z² pada bola berjari-jari 2. Kunci: parameterisasi bola R = 2, dS = 4 sin φ dφ dθ, integran 4 cos² φ, batas φ ∈ [0, π], θ ∈ [0, 2π], hasil 64π/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas format laporan teknis; susunannya dibatasi pada lima bagian itu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian latihan permukaan. Sumber: MIT OpenCourseWare 18.02SC, *Problem Set: Surface Integrals*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian latihan permukaan. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.6 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil akhir tanpa menyertakan unsur luas yang dipakai.</p>
 
@@ -3394,11 +3394,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan rumus garisnya, lalu rumus permukaannya, kemudian cocokkan unsurnya, misalnya kurva dan permukaan sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral garis memakai ‖r′(t)‖ dt, sedangkan integral permukaan memakai ‖r_u × r_v‖ du dv. Latihan: cocokkan unsur untuk permukaan grafik z = f(x, y).</p>
+  <p>Contoh: integral garis memakai ‖r′(t)‖ dt, sedangkan integral permukaan memakai ‖r_u × r_v‖ du dv. Latihan: cocokkan unsur untuk permukaan grafik z = f(x, y). Kunci: memakai dS = √(1 + f_x² + f_y²) dx dy.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambahkan rumus medan vektor; rumus itu berada di Buku 24 sampai Buku 28.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai rumus Bab 2 dan rumus Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 dan §16.7 tinjauan.</p>
+  <p>Subbab ini memakai rumus Bab 2 dan rumus Bab 11. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar unsur garis dan permukaan, sehingga hasilnya tidak sesuai dimensi wilayahnya.</p>
 
@@ -3422,11 +3422,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan jenis integralnya, lalu periksa ketergantungan orientasinya, kemudian simpulkan perlakuannya, misalnya ruas dan bidang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral f ds pada ruas tidak berubah tanda bila arahnya dibalik, sedangkan integral F · dr berubah. Latihan: bandingkan keduanya pada lingkaran penuh.</p>
+  <p>Contoh: integral f ds pada ruas tidak berubah tanda bila arahnya dibalik, sedangkan integral F · dr berubah. Latihan: bandingkan keduanya pada lingkaran penuh berlawanan vs searah jarum jam. Kunci: ∫_C f ds nilainya sama; ∫_C F · dr berlawanan tanda.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas orientasi pada permukaan tak terorientasi; bentuk itu ada pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 5 dan Bab 12 serta Subbab A. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 dan §6.6 ringkasan.</p>
+  <p>Subbab ini memakai Bab 5 dan Bab 12 serta Subbab A. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memberi tanda negatif pada integral skalar karena arahnya dibalik.</p>
 
@@ -3450,11 +3450,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan objeknya, lalu pilih unsur dan satuan kepadatannya, kemudian hitung massanya, misalnya kawat dan selimut berukuran sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat panjang 2 dengan kepadatan 3 bermassa 6, sedangkan selimut luas 2 dengan kepadatan 3 juga bermassa 6. Latihan: bandingkan satuan kedua hasil itu.</p>
+  <p>Contoh: kawat panjang 2 dengan kepadatan 3 bermassa 6, sedangkan selimut luas 2 dengan kepadatan 3 juga bermassa 6. Latihan: bandingkan satuan kepadatan dan unsur kedua integral itu. Kunci: kawat memakai massa/panjang × ds; selimut memakai massa/luas × dS.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas benda pejal berkepadatan ruang; bentuk itu ada pada Buku 19 Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai massa kawat pada Bab 6 serta massa selimut pada Bab 14. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line and Surface Integrals Recap*.</p>
+  <p>Subbab ini memakai massa kawat pada Bab 6 serta massa selimut pada Bab 14. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan satuan massa kawat sebagai massa per luas, sehingga satuannya tertukar.</p>
 
@@ -3478,11 +3478,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa unsurnya, lalu periksa batasnya, kemudian periksa cabangnya, misalnya tiga kesalahan utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memakai du dv sebagai unsur permukaan membuat luasnya sama dengan luas parameternya. Latihan: sebutkan cara menghindari kesalahan orientasi.</p>
+  <p>Contoh: memakai du dv sebagai unsur permukaan membuat luasnya sama dengan luas parameternya. Latihan: sebutkan cara menghindari kesalahan orientasi pada permukaan tertutup. Kunci: pastikan semua normal bagian mengarah keluar (atau seluruhnya ke dalam).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan pada medan vektor; daftarnya ada pada Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 16 dan Subbab A sampai C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 dan §16.7 tinjauan.</p>
+  <p>Subbab ini memakai Bab 16 dan Subbab A sampai C. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil akhir saja tanpa memeriksa unsur dan batas yang dipakai.</p>
 
@@ -3506,11 +3506,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama kenali objeknya, lalu pilih unsurnya, kemudian tentukan batasnya, hitung, dan periksa hasilnya, misalnya soal gabungan sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal massa selimut diselesaikan lewat lima langkah mulai dari objek permukaan sampai pemeriksaan taksiran. Latihan: terapkan alur itu pada soal panjang kawat.</p>
+  <p>Contoh: soal massa selimut diselesaikan lewat lima langkah mulai dari objek permukaan sampai pemeriksaan taksiran. Latihan: terapkan alur itu pada soal panjang kawat r(t) = (3t, 4t), 0 ≤ t ≤ 1. Kunci: kurva, ds = 5 dt, integran 1, batas [0, 1], hasil 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas alur kerja untuk soal medan vektor; alurnya sedikit berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Bab 17. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.2 dan §6.6 ringkasan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan peta keputusan Bab 17. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung ke perhitungan, sehingga unsur dan batasnya tidak pernah diperiksa.</p>
 
@@ -3534,11 +3534,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pisahkan objeknya, lalu hitung tiap bagian, kemudian gabungkan hasilnya, misalnya rangka kawat dengan selimut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: massa rangka kawat berjumlah 3 dan selimut penutupnya berjumlah 5 memberi massa total 8. Latihan: hitung total bila selimutnya dua kali lebih rapat.</p>
+  <p>Contoh: massa rangka kawat berjumlah 3 dan selimut penutupnya berjumlah 5 memberi massa total 8. Latihan: hitung total bila selimutnya dua kali lebih rapat. Kunci: M_total = 3 + 2(5) = 13 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggabungan lebih dari dua bagian; bentuk itu dipecah berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup tinjauan terpadu. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Line and Surface Integrals Recap*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup tinjauan terpadu. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan hasil dari dua objek tanpa memeriksa satuannya, sehingga gabungannya tidak bermakna.</p>
 
@@ -3571,11 +3571,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa simetrinya, lalu periksa kegenapan integrannya, kemudian simpulkan hasilnya, misalnya integran x pada lingkaran satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: massa kawat lingkaran satuan berkepadatan x adalah nol karena bagian kirinya menghapus bagian kanannya. Latihan: periksa massa kawat itu bila kepadatan |x|.</p>
+  <p>Contoh: massa kawat lingkaran satuan berkepadatan y bernilai nol karena bagian bawah menghapus bagian atas. Latihan: periksa massa kawat itu bila kepadatan |y|. Kunci: ∫₀²π |sin t| dt = 4 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas simetri terhadap garis miring; pemeriksaan memakai sumbu koordinat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai simetri Bab 6 dan Bab 14 serta simetri Buku 19 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 dan §16.7 pemeriksaan hasil.</p>
+  <p>Subbab ini memakai simetri Bab 6 dan Bab 14 serta simetri Buku 19 Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil bukan nol pada integran ganjil karena perhitungannya panjang.</p>
 
@@ -3599,11 +3599,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih kasus eksaknya, lalu hitung dengan rumus yang dipakai, kemudian bandingkan hasilnya, misalnya massa selimut bola satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut bola satuan berkepadatan tetap 2 bermassa 8π, sesuai luas 4π dikali kepadatannya. Latihan: periksa massa selimut bola berjari-jari 2 berkepadatan tetap 1.</p>
+  <p>Contoh: selimut bola satuan berkepadatan tetap 2 bermassa 8π, sesuai luas 4π dikali kepadatannya. Latihan: periksa massa selimut bola berjari-jari 2 berkepadatan tetap 1. Kunci: sama dengan luasnya yaitu 4π(2²) = 16π ≈ 50,27.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus khusus dengan jari-jari pecahan; kasus uji memakai jari-jari bulat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan luas permukaan Bab 9 serta massa Bab 14. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 verifikasi.</p>
+  <p>Subbab ini memakai Subbab A dan luas permukaan Bab 9 serta massa Bab 14. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan massa selimut dengan volume bola, sehingga pembandingnya tidak sesuai.</p>
 
@@ -3627,11 +3627,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan selang integrannya, lalu hitung panjang atau luasnya, kemudian apit hasilnya, misalnya kawat panjang 4 dan selimut luas 6π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat panjang 4 berkepadatan 1 sampai 3 bermassa antara 4 dan 12. Latihan: apit massa selimut luas 6π berkepadatan 2 sampai 4.</p>
+  <p>Contoh: kawat panjang 4 berkepadatan 1 sampai 3 bermassa antara 4 dan 12. Latihan: apit massa selimut luas 6π berkepadatan 2 sampai 4. Kunci: 2·6π ≤ M ≤ 4·6π, sehingga 12π ≤ M ≤ 24π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas galat yang ketat; perkiraan bersifat kasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai taksiran Bab 10 dan Bab 14 serta Subbab B. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Sanity Checks for Integral Results*.</p>
+  <p>Subbab ini memakai taksiran Bab 10 dan Bab 14 serta Subbab B. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan hasil dengan luas proyeksi, padahal pembandingnya luas permukaan sebenarnya.</p>
 
@@ -3655,11 +3655,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan satuan integrannya, lalu kalikan dengan satuan unsurnya, kemudian cocokkan besarannya, misalnya kg/m pada meter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kepadatan 3 kg/m pada kawat 2 m memberi 6 kg, sedangkan kepadatan 3 kg/m² pada selimut 2 m² juga 6 kg. Latihan: tentukan satuan hasil untuk kepadatan ruang pada volume.</p>
+  <p>Contoh: kepadatan 4 kg/m pada kawat 3 m memberi 12 kg, sedangkan kepadatan 5 kg/m² pada selimut 2 m² memberi 10 kg. Latihan: tentukan satuan hasil untuk kepadatan ruang ρ (kg/m³) pada volume V (m³). Kunci: (kg/m³) × m³ = kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas konversi satuan antarsistem; satuan dibiarkan dalam sistem yang dipakai soal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan satuan Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.2 dan §16.7 pemeriksaan hasil.</p>
+  <p>Subbab ini memakai Subbab C dan satuan Bab 20. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan satuan hasil sebagai satuan integrannya saja, sehingga besarannya tidak sesuai.</p>
 
@@ -3683,11 +3683,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa simetrinya, lalu bandingkan dengan kasus eksak, kemudian apit dengan taksiran, misalnya kawat heliks dan selimut bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat heliks berkepadatan 1 bermassa 2√2π ≈ 8,89 dan selimut bola satuan berkepadatan 1 bermassa 4π ≈ 12,57, keduanya lolos ketiga pemeriksaan. Latihan: verifikasi selimut bola berjari-jari 2 berkepadatan z.</p>
+  <p>Contoh: kawat heliks berkepadatan 1 bermassa 2√2π ≈ 8,89 dan selimut bola satuan berkepadatan 1 bermassa 4π ≈ 12,57, keduanya lolos ketiga pemeriksaan. Latihan: verifikasi integral z pada selimut bola berjari-jari 2. Kunci: simetri belahan atas-bawah memberi 0 (di selang [−32π, 32π]).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyusunan baterai pemeriksaan yang lengkap; tiga pemeriksaan itu dianggap memadai.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan kesalahan Bab 16. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 verifikasi.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan kesalahan Bab 16. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hasilnya benar hanya karena lolos satu pemeriksaan yang longgar.</p>
 
@@ -3711,11 +3711,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kelebaran selangnya, lalu pilih pemeriksaan kedua, kemudian ulangi verifikasinya, misalnya selimut berkepadatan hampir tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selang antara 0 dan 100π tidak menyaring kekeliruan pada selimut bola, sehingga perlu parameterisasi kedua. Latihan: tentukan pemeriksaan tambahan untuk kawat parabola.</p>
+  <p>Contoh: selang antara 0 dan 100π tidak menyaring kekeliruan pada selimut bola, sehingga perlu parameterisasi kedua. Latihan: tentukan pemeriksaan tambahan untuk kawat parabola y = x² (0 ≤ x ≤ 1). Kunci: bandingkan hasil terhadap panjang garis lurus √2 ≈ 1,414 sebagai batas bawah.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas verifikasi dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian verifikasi. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Sanity Checks for Integral Results*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup rangkaian verifikasi. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil yang hanya lolos pemeriksaan longgar tanpa memeriksa ulang unsurnya.</p>
 
@@ -3748,11 +3748,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tandai bagian kurvanya, lalu bagian permukaannya, kemudian sebutkan besarannya, misalnya heliks dengan selimut silinder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kasus memuat heliks satu putaran berjari-jari 1 dan selimut silinder berjari-jari 1 setinggi 2. Latihan: sebutkan besaran yang dicari pada masing-masing bagian.</p>
+  <p>Contoh: kasus memuat heliks satu putaran berjari-jari 1 dan selimut silinder berjari-jari 1 setinggi 2. Latihan: sebutkan besaran yang dicari pada masing-masing bagian. Kunci: massa kawat (∫_C ρ ds) pada heliks dan massa selimut (∬_S σ dS) pada silinder serta tutup.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kasus dengan tiga bagian; bentuk itu dipecah berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kurva ruang Bab 1 dan permukaan parametrik Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 studi kasus.</p>
+  <p>Subbab ini memakai kurva ruang Bab 1 dan permukaan parametrik Bab 8. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur besaran kurva dan permukaan dalam satu integral, sehingga unsurnya tidak sesuai.</p>
 
@@ -3776,11 +3776,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi heliksnya, lalu susun unsurnya, kemudian integralkan kepadatannya, misalnya kepadatan z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kawat heliks berjari-jari 1 satu putaran dengan 0 ≤ z ≤ 2π berkepadatan z bermassa √2·2π² ≈ 27,9. Latihan: hitung massa kawat itu bila kepadatan 1.</p>
+  <p>Contoh: kawat heliks berjari-jari 1 satu putaran dengan 0 ≤ z ≤ 2π berkepadatan z bermassa √2·2π² ≈ 27,9. Latihan: hitung massa kawat itu bila kepadatan 1. Kunci: ∫₀²π √2 dt = 2√2π ≈ 8,89 satuan massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas heliks dengan jari-jari berubah; bentuknya memerlukan parameterisasi lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 18 dan massa kawat Bab 6. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 studi kasus gabungan.</p>
+  <p>Subbab ini memakai Subbab D Bab 18 dan massa kawat Bab 6. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai unsur dt sebagai panjang busur, sehingga massanya terlalu kecil.</p>
 
@@ -3804,11 +3804,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama parameterisasi tiap bagian, lalu hitung unsurnya, kemudian jumlahkan massanya, misalnya selimut dan tutup setengah bola.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selimut silinder berjari-jari 1 setinggi 2 berkepadatan 1 bermassa 4π, dan tutup setengah bola berjari-jari 1 bermassa 2π. Latihan: hitung total massa bila kepadatan 2.</p>
+  <p>Contoh: selimut silinder berjari-jari 1 setinggi 2 berkepadatan 1 bermassa 4π, dan tutup setengah bola berjari-jari 1 bermassa 2π. Latihan: hitung total massa kedua bagian itu bila kepadatan 2. Kunci: 2(4π + 2π) = 12π ≈ 37,70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sambungan antara selimut dan tutup; sambungan itu hanya berupa lingkaran tanpa luas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 11 dan Subbab A Bab 14. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Mixed Case Study*.</p>
+  <p>Subbab ini memakai Subbab B Bab 11 dan Subbab A Bab 14. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan luas proyeksi kedua bagian, sehingga lekuk permukaannya terlewat.</p>
 
@@ -3832,11 +3832,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kesamaan besarannya, lalu periksa satuannya, kemudian jumlahkan, misalnya massa total kasus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: massa kawat 27,9 satuan ditambah massa selimut 6π ≈ 18,85 memberi massa total ≈ 46,75 satuan. Latihan: hitung total massa bila kepadatan selimut 2.</p>
+  <p>Contoh: massa kawat 27,9 satuan ditambah massa selimut 6π ≈ 18,85 memberi massa total ≈ 46,75 satuan. Latihan: hitung total massa bila kepadatan selimut menjadi 2. Kunci: 27,9 + 12π ≈ 27,9 + 37,70 = 65,60 satuan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggabungan besaran berbeda jenis; bentuk itu hanya dilaporkan terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta satuan Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §16.7 studi kasus.</p>
+  <p>Subbab ini memakai Subbab B dan C serta satuan Bab 20. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan massa dengan luas karena keduanya bilangan, sehingga hasilnya tidak bermakna.</p>
 
@@ -3860,11 +3860,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung acuannya, lalu bandingkan hasilnya, kemudian tandai selisihnya, misalnya panjang heliks 2√2π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panjang heliks satu putaran berjari-jari 1 adalah 2√2π ≈ 8,89, sesuai hasil integral unsur ds-nya. Latihan: verifikasi luas tutup setengah bola berjari-jari 1.</p>
+  <p>Contoh: panjang heliks satu putaran berjari-jari 1 adalah 2√2π ≈ 8,89, sesuai hasil integral unsur ds-nya. Latihan: verifikasi luas tutup setengah bola berjari-jari 1. Kunci: separuh luas bola satuan 4π adalah 2π, sesuai ∫₀²π∫₀^{π/2} sin φ dφ dθ = 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas acuan untuk bentuk yang tidak baku; kasus memakai bentuk baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan D serta verifikasi Bab 21. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §6.6 studi kasus gabungan.</p>
+  <p>Subbab ini memakai Subbab C dan D serta verifikasi Bab 21. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan hasil dengan acuan yang satuannya berbeda, sehingga selisihnya tidak bermakna.</p>
 
@@ -3888,11 +3888,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa sambungannya, lalu pastikan tidak ada bagian yang dihitung dua kali, kemudian jumlahkan hasilnya, misalnya sambungan pada z = 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sambungan selimut dan tutup pada z = 2 berupa lingkaran berjari-jari 1 sehingga luasnya nol. Latihan: periksa sambungan pada kasus tabung dengan dua tutup.</p>
+  <p>Contoh: sambungan selimut dan tutup pada z = 2 berupa lingkaran berjari-jari 1 sehingga luasnya nol. Latihan: periksa sambungan pada kasus tabung dengan dua tutup. Kunci: dua lingkaran berjari-jari 1 memiliki luas permukaan nol sehingga tidak memengaruhi total massa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sambungan yang memiliki luas bukan nol; bentuk itu justru dihitung sebagai bagian tersendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai E dan menutup studi kasus. Sumber: MIT OpenCourseWare 18.02SC, *Notes: Mixed Case Study*.</p>
+  <p>Subbab ini memakai Subbab A sampai E dan menutup studi kasus. Sumber: Stewart, Clegg, & Watson, *Calculus: Early Transcendentals* 9e (2021), §16.2 dan §16.7; Pembanding: Strang & Herman, *Calculus Vol. 3*, OpenStax (2016), §6.2 dan §6.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung sambungan sebagai bagian berluas, sehingga hasilnya kelebihan.</p>
 
