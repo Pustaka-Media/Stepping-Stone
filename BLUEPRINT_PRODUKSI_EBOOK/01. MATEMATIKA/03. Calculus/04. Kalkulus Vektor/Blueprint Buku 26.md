@@ -11,7 +11,7 @@
 
 <p><strong>Batas bab:</strong> Tanpa pembuktian penuh; gagasan pembuktiannya dibahas pada Bab 3.</p>
 
-<p><strong>Catatan:</strong> Bab ini menyatakan teorema Green sebagai penghubung integral garis tertutup dengan integral ganda di dalamnya.</p>
+<p><strong>Catatan:</strong> Bab ini menyatakan Teorema Green sebagai penghubung antara integral garis tertutup dan integral ganda di dalam wilayah.</p>
 
   <details>
   <summary><h3>A. Pernyataan teorema dalam satu kalimat</h3></summary>
@@ -19,7 +19,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan teorema, lalu menyebutkan kedua sisi yang dihubungkannya.</p>
+  <p>Pembaca mampu menyatakan teorema dan menyebutkan kedua sisi yang dihubungkannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Integral garis tertutup sebagai sisi kiri</li>
@@ -27,17 +27,23 @@
     <li>Contoh wilayah lingkaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green menyatakan bahwa integral garis medan sepanjang batas positif sebuah wilayah sama dengan integral ganda selisih turunan silangnya di dalam wilayah itu.</p>
+  <p>Teorema Green menyatakan bahwa integral garis suatu medan sepanjang batas positif sebuah wilayah sama dengan integral ganda selisih turunan silangnya di dalam wilayah itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Teorema Green menghubungkan sirkulasi pada batas positif C dengan integral ganda curl skalar di wilayah D: ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. <ol><li>Identifikasi wilayah D dan medan ⟨P,Q⟩.</li><li>Tentukan batas positif C, yaitu berarah berlawanan jarum jam.</li><li>Hitung kedua sisi; untuk ⟨−y,x⟩ pada cakram berjari-jari r, keduanya bernilai 2πr².</li></ol></p>
+  <p>Teorema Green menghubungkan sirkulasi pada batas positif C dengan integral ganda curl skalar di wilayah D:
+  ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA.</p>
+  <ol>
+    <li>Identifikasi wilayah D dan medan ⟨P,Q⟩.</li>
+    <li>Tentukan batas positif C, yaitu batas yang berarah berlawanan dengan arah jarum jam.</li>
+    <li>Hitung kedua sisi. Untuk medan ⟨−y,x⟩ pada cakram berjari-jari r, kedua sisi bernilai 2πr².</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada lingkaran satuan memberi sisi garis 2π dan sisi ganda 2 dikali luas π. Latihan: hitung kedua sisi untuk lingkaran berjari-jari 2.</p>
+  <p>Contoh: untuk medan ⟨−y,x⟩ pada lingkaran satuan, P = −y dan Q = x. Integral garisnya bernilai 2π, sedangkan integral gandanya adalah 2 × π = 2π. Latihan: hitung kedua sisi untuk medan ⟨−y,x⟩ pada lingkaran berjari-jari 2. Jawaban: sisi integral garis dan sisi integral ganda masing-masing bernilai 2π(2²) = 8π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan batas berpotongan; contoh memakai batas sederhana.</p>
+  <p>Pembahasan ini menggunakan batas sederhana yang berorientasi positif dan medan dengan turunan parsial yang kontinu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai sirkulasi Buku 24 Bab 8 dan integral lipat dua Buku 19 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 teorema Green.</p>
+  <p>Subbab ini memakai konsep sirkulasi dari Buku 24 Bab 8 dan integral lipat dua dari Buku 19 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4, Teorema Green.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menuliskan teorema dengan tanda negatif pada sisi gandanya.</p>
+  <p>Menuliskan Teorema Green dengan tanda negatif pada integran di sisi gandanya.</p>
 
   </details>
 
@@ -47,25 +53,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan makna, lalu membaca hasilnya sebagai ukuran putaran menyeluruh.</p>
+  <p>Pembaca mampu menjelaskan makna teorema dan membaca hasilnya sebagai ukuran putaran menyeluruh.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sirkulasi sebagai ukuran putaran</li>
-    <li>Luas sebagai penjumlah lokal</li>
+    <li>Luas sebagai penjumlahan kontribusi lokal</li>
     <li>Contoh medan putar tegar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green menyatakan sirkulasi sepanjang batas sebagai penjumlahan putaran lokal di seluruh wilayah. Pada medan putar tegar, penjumlahan itu sebanding luas wilayahnya.</p>
+  <p>Teorema Green menyatakan sirkulasi sepanjang batas sebagai penjumlahan putaran lokal di seluruh wilayah. Pada medan putar tegar, jumlah tersebut sebanding dengan luas wilayah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung putaran lokalnya, lalu jumlahkan pada wilayah, kemudian bandingkan dengan sirkulasi batasnya, misalnya medan putar tegar.</p>
+  <p>Hitung putaran lokal, jumlahkan nilainya pada wilayah dengan integral ganda, lalu bandingkan hasilnya dengan sirkulasi pada batas. Untuk medan ⟨−y,x⟩, putaran lokalnya adalah 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: putaran lokal 2 pada medan ⟨−y, x⟩ dijumlahkan atas luas π menghasilkan sirkulasi 2π. Latihan: hitung untuk wilayah persegi satuan.</p>
+  <p>Contoh: medan ⟨−y,x⟩ memiliki putaran lokal 2. Pada lingkaran satuan yang luasnya π, sirkulasinya adalah 2 × π = 2π. Latihan: hitung sirkulasi medan yang sama pada persegi satuan [0,1] × [0,1]. Jawaban: luas persegi adalah 1, sehingga sirkulasinya 2 × 1 = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tafsir fisis secara rinci; tafsirnya dibatasi pada putaran.</p>
+  <p>Pembahasan ini tidak mengulas tafsir fisis secara terperinci; tafsirnya dibatasi pada konsep putaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan sirkulasi Buku 24 Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 pengantar teorema Green.</p>
+  <p>Subbab ini memakai Subbab A dan konsep sirkulasi dari Buku 24 Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, pengantar Teorema Green.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap sirkulasi bergantung panjang batas saja, padahal bergantung luasnya.</p>
+  <p>Menganggap sirkulasi hanya bergantung pada panjang batas, padahal dalam contoh ini sirkulasi diperoleh dengan menjumlahkan putaran lokal di seluruh luas wilayah.</p>
 
   </details>
 
@@ -75,25 +81,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa wilayah, lalu menentukan kelayakan pemakaian teorema.</p>
+  <p>Pembaca mampu memeriksa suatu wilayah dan menentukan apakah Teorema Green dapat digunakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Wilayah tertutup dan terbatas</li>
     <li>Batas berorientasi positif</li>
-    <li>Contoh cakram dan cincin</li>
+    <li>Contoh cakram, setengah cakram, persegi panjang, segitiga, dan cincin</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green berlaku pada wilayah tertutup terbatas yang batasnya terdiri atas kurva halus dan berorientasi positif. Wilayah berlubang memerlukan penanganan batas tambahan.</p>
+  <p>Teorema Green berlaku pada wilayah tertutup dan terbatas yang batasnya terdiri atas sejumlah berhingga kurva halus sepotong-sepotong dan berorientasi positif. Batas halus sepotong-sepotong dapat memiliki berhingga titik sudut, seperti pada setengah cakram, persegi panjang, dan segitiga. Wilayah berlubang memiliki batas luar dan batas dalam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Teorema Green berlaku jika D tertutup dan terbatas, P dan Q memiliki turunan parsial kontinu pada D, serta ∂D berupa kurva tertutup sepotong-sepotong halus dengan orientasi positif. Untuk wilayah berlubang, ∂D mencakup batas luar dan semua batas lubang; batas luar berarah berlawanan jarum jam, sedangkan batas lubang searah jarum jam.<ol><li>Gambar D dan tandai semua komponen batasnya, termasuk batas setiap lubang.</li><li>Periksa bahwa D terbatas dan tertutup, batasnya sepotong-sepotong halus, serta P, Q dan turunan parsial yang diperlukan kontinu pada D.</li><li>Tetapkan arah positif: cakram memiliki satu batas berlawanan jarum jam, sedangkan cincin memiliki batas luar berlawanan jarum jam dan batas dalam searah jarum jam. Setengah cakram juga memenuhi syarat jika seluruh batasnya, termasuk ruas diameter, halus sepotong-sepotong.</li></ol></p>
+  <p>Teorema Green berlaku jika D tertutup dan terbatas, P dan Q memiliki turunan parsial kontinu pada D, serta ∂D berupa kurva tertutup yang halus sepotong-sepotong dengan orientasi positif. Untuk wilayah berlubang, ∂D mencakup batas luar dan semua batas lubang; batas luar berarah berlawanan dengan arah jarum jam, sedangkan batas lubang berarah searah jarum jam.</p>
+  <ol>
+    <li>Gambar D dan tandai semua komponen batasnya, termasuk batas setiap lubang.</li>
+    <li>Periksa bahwa D tertutup dan terbatas, batasnya halus sepotong-sepotong, serta P, Q dan turunan parsial yang diperlukan kontinu pada D.</li>
+    <li>Tetapkan arah positif. Batas luar cakram berarah berlawanan dengan arah jarum jam, sedangkan batas luar dan batas dalam cincin masing-masing berarah berlawanan dan searah dengan arah jarum jam. Setengah cakram juga memenuhi syarat jika seluruh batasnya, termasuk ruas diameternya, halus sepotong-sepotong.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram memenuhi teorema dengan satu batas, sedangkan cincin memerlukan dua batas berorientasi berlawanan. Latihan: periksa wilayah setengah cakram.</p>
+  <p>Contoh: setengah cakram berjari-jari 1 memiliki luas π/2. Untuk medan ⟨−y,x⟩, curl skalar bernilai 2, sehingga sirkulasi pada batas positifnya adalah 2 × (π/2) = π. Latihan: tentukan apakah persegi panjang [0,2] × [0,3] memenuhi syarat Teorema Green dan hitung sirkulasi medan ⟨−y,x⟩ pada batas positifnya. Jawaban: persegi panjang tersebut memenuhi syarat karena batasnya halus sepotong-sepotong dengan 4 titik sudut. Luasnya 6, sehingga sirkulasinya 2 × 6 = 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan batas tak halus di satu titik; bentuk itu diuji pada latihan.</p>
+  <p>Pembahasan mencakup batas halus sepotong-sepotong dengan berhingga titik sudut, seperti batas setengah cakram, persegi panjang, dan segitiga. Kurva fraktal atau batas dengan tak hingga titik sudut tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan orientasi Buku 24 Bab 9. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Green's Theorem</em>. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+  <p>Subbab ini memakai Subbab A dan konsep orientasi dari Buku 24 Bab 9. Sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sessions 64–67, <em>Notes: Green's Theorem</em>; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai orientasi searah jarum jam pada batas luar sehingga tandanya terbalik.</p>
+  <p>Menggunakan orientasi searah jarum jam pada batas luar sehingga tanda hasil integral terbalik.</p>
 
   </details>
 
@@ -103,25 +114,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih sisi yang lebih ringan, lalu menjelaskan keuntungannya.</p>
+  <p>Pembaca mampu memilih sisi Teorema Green yang lebih mudah dihitung dan menjelaskan keuntungannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggantian integral garis sulit</li>
-    <li>Penggantian integral ganda sulit</li>
-    <li>Contoh keliling bersegi banyak</li>
+    <li>Penggantian integral garis yang sulit</li>
+    <li>Penggantian integral ganda yang sulit</li>
+    <li>Contoh perhitungan pada lingkaran satuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green dapat dipakai dua arah: mengganti integral garis yang sulit dengan integral ganda, atau sebaliknya. Pemilihan arah bergantung pada bentuk wilayah dan medannya.</p>
+  <p>Teorema Green dapat digunakan dua arah: mengganti integral garis yang sulit dengan integral ganda, atau mengganti integral ganda yang sulit dengan integral garis. Pemilihan arah bergantung pada bentuk wilayah dan medannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Teorema Green: ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Untuk poligon beraturan, luasnya juga memenuhi A = Pkeliling² / (4n tan(π/n)), dengan n banyak sisi.<ol><li>Tulis integral garis dan integral gandanya, lalu periksa mana yang lebih mudah berdasarkan medan dan bentuk wilayah.</li><li>Jika integral gandanya lebih mudah, hitung ∬D (∂Q/∂x − ∂P/∂y) dA; jika integral garis lebih mudah, hitung ∮∂D P dx + Q dy.</li><li>Untuk poligon beraturan, bila luas lebih mudah diperoleh, gunakan Pkeliling = √(4nA tan(π/n)); jelaskan mengapa pilihan itu mengurangi perhitungan.</li></ol></p>
+  <p>Teorema Green: ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA.</p>
+  <ol>
+    <li>Tulis integral garis dan integral gandanya, lalu periksa mana yang lebih mudah berdasarkan medan dan bentuk wilayah.</li>
+    <li>Jika integral gandanya lebih mudah, hitung ∬D (∂Q/∂x − ∂P/∂y) dA. Jika integral garis lebih mudah, hitung ∮∂D P dx + Q dy.</li>
+    <li>Pastikan orientasi batas positif dan syarat keberlakuan teorema terpenuhi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keliling segi banyak beraturan lebih mudah dihitung melalui luasnya. Latihan: pilih sisi untuk keliling segitiga sebarang.</p>
+  <p>Contoh: ambil F = ⟨P,Q⟩ = ⟨x⁴ − y, e^(y²) + 2x⟩ dan D berupa lingkaran satuan dengan batas positif C. Turunan silang selisihnya adalah Q_x − P_y = 2 − (−1) = 3. Karena luas lingkaran satuan adalah π, Teorema Green memberikan ∮C P dx + Q dy = ∬D 3 dA = 3π. Latihan: untuk medan ⟨−y,x⟩ pada lingkaran berjari-jari 2, gunakan Teorema Green untuk menghitung sirkulasi. Jawaban: curl skalar bernilai 2 dan luas lingkaran adalah 4π, sehingga sirkulasinya 2 × 4π = 8π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah yang batasnya tidak dapat diparameterisasi; contoh memakai bentuk baku.</p>
+  <p>Pembahasan berfokus pada pemilihan sisi yang lebih mudah untuk wilayah dengan bentuk baku dan batas yang memenuhi syarat Teorema Green.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan peta Buku 24 Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 teorema Green.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan konsep pemilihan strategi integral dari Buku 24 Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4, Teorema Green.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih sisi yang lebih sulit karena mengabaikan bentuk wilayahnya.</p>
+  <p>Memilih sisi yang lebih sulit dihitung karena tidak mempertimbangkan bentuk wilayah dan turunan medan.</p>
 
   </details>
 
@@ -131,7 +147,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali batas berpotongan, lalu memecah wilayahnya.</p>
+  <p>Pembaca mampu mengenali batas yang berpotongan sendiri dan memecahnya menjadi batas wilayah sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas yang berpotongan sendiri</li>
@@ -139,28 +155,26 @@
     <li>Contoh kurva angka delapan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah yang batasnya berpotongan sendiri tidak dapat langsung memakai teorema. Wilayah itu dipecah menjadi bagian sederhana yang masing-masing memenuhi syarat.</p>
+  <p>Jika suatu lintasan batas berpotongan sendiri, lintasan itu tidak langsung memenuhi bentuk batas sederhana yang digunakan dalam Teorema Green. Wilayah yang dibatasi dapat dipisah menjadi bagian-bagian sederhana, lalu teorema diterapkan pada setiap bagian dengan orientasi yang sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tandai titik potongnya, lalu pecah wilayahnya, kemudian terapkan teorema per bagian, misalnya kurva angka delapan.</p>
+  <p>Tandai titik potong, pisahkan wilayah menjadi bagian-bagian sederhana, tentukan orientasi positif untuk setiap bagian, lalu terapkan Teorema Green pada masing-masing bagian. Hasil integral tiap bagian kemudian dijumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva angka delapan dipecah menjadi dua lengkungan yang masing-masing memenuhi teorema. Latihan: pecah wilayah berbentuk dua lingkaran bersinggungan.</p>
+  <p>Contoh: anggap kurva angka delapan membatasi dua cakram satuan yang bertemu di satu titik, dan orientasi masing-masing lingkaran berlawanan dengan arah jarum jam. Untuk medan ⟨−y,x⟩, curl skalar bernilai 2. Luas gabungan kedua cakram adalah 2π, sehingga jumlah sirkulasi pada kedua lingkaran adalah 2 × 2π = 4π. Latihan: pecah dua cakram berjari-jari 1 yang bersinggungan di satu titik, lalu hitung jumlah sirkulasi medan ⟨−y,x⟩ pada kedua batas yang berorientasi positif. Jawaban: setiap cakram menyumbang 2π, sehingga jumlahnya 2π + 2π = 4π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas dengan banyak titik potong; contoh dibatasi satu titik potong.</p>
+  <p>Pembahasan dibatasi pada pemecahan menjadi beberapa wilayah sederhana dengan jumlah titik potong berhingga. Kasus dengan banyak titik potong tidak dibahas secara terperinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup pengantar. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 pengantar teorema Green.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup pengantar. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, pengantar Teorema Green.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan teorema pada batas berpotongan tanpa memecah wilayahnya.</p>
+  <p>Menerapkan teorema pada lintasan yang berpotongan sendiri tanpa memisahkan wilayah dan memeriksa orientasi tiap bagian.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 2: Bentuk Standar Teorema Green</h2></summary>
 
 <p><strong>Batas bab:</strong> Tanpa penurunan bentuk vektor; bentuk itu dibahas pada Bab 7.</p>
 
-<p><strong>Catatan:</strong> Bab ini menuliskan dua bentuk utama teorema beserta kondisi orientasi dan kesesuaiannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan dua bentuk utama teorema Green beserta kondisi orientasi dan penerapannya.</p>
 
   <details>
   <summary><h3>A. Bentuk sirkulasi ∮P dx + Q dy</h3></summary>
@@ -168,25 +182,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan bentuk sirkulasi, lalu memakainya pada satu medan.</p>
+  <p>Pembaca mampu menuliskan bentuk sirkulasi dan menerapkannya pada suatu medan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Notasi P dx + Q dy</li>
-    <li>Integran Q_x − P_y</li>
+    <li>Integran Q<sub>x</sub> − P<sub>y</sub></li>
     <li>Contoh medan ⟨−y, x⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk sirkulasi menyatakan integral garis P dx + Q dy sepanjang batas positif sama dengan integral ganda Q_x − P_y atas wilayahnya. Urutan pengurangan itu bagian dari bentuk standar.</p>
+  <p>Bentuk sirkulasi menyatakan bahwa integral garis P dx + Q dy sepanjang batas positif sama dengan integral ganda Q<sub>x</sub> − P<sub>y</sub> pada wilayah yang dibatasi. Urutan pengurangan tersebut merupakan bagian dari bentuk standar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Tulis medan sebagai F = ⟨P,Q⟩ dan pastikan batas C berorientasi positif, yaitu berlawanan arah jarum jam.</li><li>Hitung turunan lalu bentuk selisih standar: Qₓ − Pᵧ. Untuk F = ⟨−y,x⟩, Qₓ − Pᵧ = 1 − (−1) = 2.</li><li>Gunakan Teorema Green: ∮C P dx + Q dy = ∬D (Qₓ − Pᵧ) dA. Jadi, untuk medan contoh, sirkulasi = 2·luas(D); untuk ⟨−2y,2x⟩, selisih turunannya 4.</li></ol></p>
+  <ol>
+    <li>Tulis medan sebagai F = ⟨P,Q⟩ dan pastikan batas C berorientasi positif, yaitu berlawanan arah jarum jam.</li>
+    <li>Hitung turunannya, lalu bentuk selisih standar Q<sub>x</sub> − P<sub>y</sub>. Untuk F = ⟨−y,x⟩, diperoleh Q<sub>x</sub> − P<sub>y</sub> = 1 − (−1) = 2.</li>
+    <li>Gunakan Teorema Green: ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (Q<sub>x</sub> − P<sub>y</sub>) dA. Untuk F = ⟨−y,x⟩, sirkulasi sama dengan 2 kali luas D. Untuk F = ⟨−2y,2x⟩, selisih turunannya adalah 4.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨−y, x⟩ memberi Q_x − P_y = 2 sehingga hasilnya dua kali luas wilayah. Latihan: hitung untuk ⟨−2y, 2x⟩.</p>
+  <p>Contoh: Untuk F = ⟨−y,x⟩ pada lingkaran satuan, Q<sub>x</sub> − P<sub>y</sub> = 2. Luas lingkaran satuan adalah π, sehingga sirkulasinya 2π. Jawaban: 2π.</p>
+  <p>Latihan: Hitung sirkulasi F = ⟨−2y,2x⟩ pada lingkaran satuan yang berorientasi positif. Jawaban: Q<sub>x</sub> − P<sub>y</sub> = 4, sehingga sirkulasinya 4π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bentuk sirkulasi pada medan ruang; bentuk itu diangkat oleh teorema Stokes.</p>
+  <p>Pembahasan ini tidak mencakup bentuk sirkulasi untuk medan ruang; bentuk tersebut dibahas dalam Teorema Stokes.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai teorema Green Bab 1 dan turunan parsial Buku 23 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 bentuk standar.</p>
+  <p>Subbab ini menggunakan Teorema Green pada Bab 1 dan turunan parsial pada Buku 23 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4, bentuk standar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar urutan menjadi P_y − Q_x sehingga tanda hasilnya terbalik.</p>
+  <p>Menukar urutan menjadi P<sub>y</sub> − Q<sub>x</sub> sehingga tanda hasilnya terbalik.</p>
 
   </details>
 
@@ -196,25 +215,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan bentuk fluks, lalu membedakannya dari bentuk sirkulasi.</p>
+  <p>Pembaca mampu menuliskan bentuk fluks dan membedakannya dari bentuk sirkulasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Notasi P dy − Q dx</li>
-    <li>Integran P_x + Q_y</li>
+    <li>Integran P<sub>x</sub> + Q<sub>y</sub></li>
     <li>Contoh medan radial</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk fluks menyatakan integral garis komponen normal sepanjang batas sama dengan integral ganda divergensi di dalamnya. Integrannya berupa jumlah turunan, bukan selisih.</p>
+  <p>Bentuk fluks menyatakan bahwa integral garis komponen normal yang mengarah ke luar sepanjang batas sama dengan integral ganda divergensi pada wilayah di dalamnya. Integrannya berupa jumlah turunan, bukan selisih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan komponen normalnya, lalu hitung divergensinya, kemudian integralkan atas wilayah, misalnya medan radial.</p>
+  <p>Untuk medan F = ⟨P,Q⟩ dan batas positif C, persamaannya adalah ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub> (P<sub>x</sub> + Q<sub>y</sub>) dA. Prosedurnya:</p>
+  <ol>
+    <li>Nyatakan medan sebagai F = ⟨P,Q⟩ dan pastikan C berorientasi positif, yaitu berlawanan arah jarum jam.</li>
+    <li>Hitung divergensi medan bidang dengan menjumlahkan turunan komponennya: P<sub>x</sub> + Q<sub>y</sub>.</li>
+    <li>Integralkan hasil tersebut pada wilayah D menggunakan persamaan ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub> (P<sub>x</sub> + Q<sub>y</sub>) dA.</li>
+    <li>Untuk medan radial F = ⟨x,y⟩ pada lingkaran satuan, P<sub>x</sub> + Q<sub>y</sub> = 1 + 1 = 2, sehingga fluksnya adalah 2π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y⟩ memberi divergensi 2 sehingga fluks keluar lingkaran satuan 2π. Latihan: hitung fluks ⟨2x, 2y⟩.</p>
+  <p>Contoh: Untuk F = ⟨x,y⟩ pada lingkaran satuan, divergensinya 2. Luas lingkaran satuan adalah π, sehingga fluks keluar sama dengan 2π. Jawaban: 2π.</p>
+  <p>Latihan: Hitung fluks keluar F = ⟨2x,2y⟩ pada lingkaran satuan. Jawaban: Divergensinya 4, sehingga fluksnya 4π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bentuk fluks pada permukaan ruang; bentuk itu menjadi teorema Gauss.</p>
+  <p>Pembahasan ini tidak mencakup bentuk fluks pada permukaan ruang; bentuk tersebut dibahas dalam Teorema Gauss.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan divergensi Buku 23 Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 dua bentuk teorema.</p>
+  <p>Subbab ini menggunakan Subbab A dan konsep divergensi pada Buku 23 Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, dua bentuk teorema.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai selisih turunan pada bentuk fluks sehingga hasilnya nol.</p>
+  <p>Menggunakan selisih turunan pada bentuk fluks, padahal integrannya adalah jumlah turunan.</p>
 
   </details>
 
@@ -224,7 +250,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan orientasi, lalu menyesuaikan tanda hasilnya.</p>
+  <p>Pembaca mampu menentukan orientasi dan menyesuaikan tanda hasil perhitungan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Arah berlawanan jarum jam pada batas luar</li>
@@ -232,17 +258,18 @@
     <li>Contoh dua orientasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kedua bentuk teorema memakai orientasi positif, yaitu arah berlawanan jarum jam pada batas luar. Pada bentuk fluks, arah itu berkaitan dengan normal luar wilayah.</p>
+  <p>Kedua bentuk teorema menggunakan orientasi positif, yaitu arah berlawanan arah jarum jam pada batas luar. Pada bentuk fluks, orientasi tersebut berkaitan dengan normal yang mengarah ke luar wilayah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan orientasi bakunya, lalu periksa arah soal, kemudian sesuaikan tandanya, misalnya dua orientasi berbeda.</p>
+  <p>Tentukan orientasi positif terlebih dahulu, periksa arah yang digunakan dalam soal, lalu sesuaikan tanda. Jika arah lintasan dibalik, nilai integral garis berubah tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil bentuk sirkulasi berubah tanda bila batas ditempuh searah jarum jam. Latihan: tentukan tanda fluks pada batas yang ditempuh terbalik.</p>
+  <p>Contoh: Untuk F = ⟨−y,x⟩ pada lingkaran satuan, sirkulasi dengan orientasi positif adalah 2π. Jika lintasan ditempuh searah jarum jam, sirkulasinya menjadi −2π. Jawaban: −2π.</p>
+  <p>Latihan: Untuk F = ⟨x,y⟩ pada lingkaran satuan, fluks keluar dengan orientasi positif adalah 2π. Berapakah nilai integral fluks jika arah lintasan dibalik? Jawaban: −2π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas orientasi pada wilayah berlubang; bentuknya ada pada Bab 10.</p>
+  <p>Pembahasan ini tidak mencakup orientasi pada wilayah berlubang; materi tersebut dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta orientasi Buku 24 Bab 9. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Forms of Green's Theorem</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
+  <p>Subbab ini menggunakan Subbab A dan B serta materi orientasi pada Buku 24 Bab 9. Sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sesi 64–67, <em>Notes: Forms of Green's Theorem</em>; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage Learning (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar orientasi batas dalam dan luar pada wilayah berlubang.</p>
+  <p>Menukar orientasi batas dalam dan batas luar pada wilayah berlubang.</p>
 
   </details>
 
@@ -252,25 +279,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kedua bentuk, lalu menjelaskan hasilnya berbeda peran.</p>
+  <p>Pembaca mampu menghitung kedua bentuk dan menjelaskan bahwa keduanya mengukur besaran yang berbeda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan integrannya</li>
+    <li>Perbedaan integran</li>
     <li>Kesesuaian hasil pada medan khusus</li>
-    <li>Contoh medan ⟨x, −y⟩</li>
+    <li>Contoh medan ⟨x,y⟩</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kedua bentuk teorema menghitung besaran berbeda pada soal yang sama, yaitu sirkulasi dan fluks. Hasilnya hanya sama pada medan khusus yang memenuhi syarat tertentu.</p>
+  <p>Kedua bentuk teorema menghitung besaran yang berbeda pada soal yang sama, yaitu sirkulasi dan fluks. Nilai keduanya dapat sama hanya pada medan khusus yang memenuhi kondisi tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk F = ⟨P,Q⟩, sirkulasi ialah ∮C P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA, sedangkan fluks ke luar ialah ∮C P dy − Q dx = ∬D (∂P/∂x + ∂Q/∂y) dA. Keduanya mengukur besaran berbeda. Catatan: untuk F = ⟨x,−y⟩ pada lingkaran satuan, kedua hasilnya 0; nilai fluks 2π tidak sesuai dengan medan tersebut.<ol><li>Identifikasi P, Q, wilayah D, dan orientasi positif batas C.</li><li>Hitung sirkulasi dengan ∂Q/∂x − ∂P/∂y dan fluks dengan ∂P/∂x + ∂Q/∂y.</li><li>Bandingkan hasil sebagai sirkulasi dan fluks; untuk F = ⟨−y,x⟩ pada lingkaran satuan, sirkulasi 2π dan fluks 0.</li></ol></p>
+  <p>Untuk F = ⟨P,Q⟩, sirkulasi ialah ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA, sedangkan fluks ke luar ialah ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA. Keduanya mengukur besaran yang berbeda.</p>
+  <ol>
+    <li>Identifikasi P, Q, wilayah D, dan orientasi positif batas C.</li>
+    <li>Hitung sirkulasi menggunakan ∂Q/∂x − ∂P/∂y dan fluks menggunakan ∂P/∂x + ∂Q/∂y.</li>
+    <li>Bandingkan hasilnya sebagai sirkulasi dan fluks. Untuk F = ⟨x,y⟩ pada lingkaran satuan, sirkulasi adalah 0 dan fluksnya 2π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: F = ⟨x, −y⟩ memberi sirkulasi 0 dan fluks 2π pada lingkaran satuan. Latihan: hitung keduanya untuk ⟨−y, x⟩.</p>
+  <p>Contoh: Untuk F = ⟨x,y⟩ pada lingkaran satuan, Q<sub>x</sub> − P<sub>y</sub> = 0, sehingga sirkulasinya 0. Sementara itu, P<sub>x</sub> + Q<sub>y</sub> = 2, sehingga fluksnya 2π. Jawaban: sirkulasi 0 dan fluks 2π.</p>
+  <p>Latihan: Hitung sirkulasi dan fluks F = ⟨−y,x⟩ pada lingkaran satuan. Jawaban: Sirkulasinya 2π karena Q<sub>x</sub> − P<sub>y</sub> = 2; fluksnya 0 karena P<sub>x</sub> + Q<sub>y</sub> = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan yang memberi hasil sama pada kedua bentuk; bentuk itu diuji pada latihan.</p>
+  <p>Pembahasan ini tidak mencakup klasifikasi semua medan yang menghasilkan nilai sirkulasi dan fluks yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 bentuk standar.</p>
+  <p>Subbab ini menggunakan Subbab A dan B serta Subbab C Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4, bentuk standar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap kedua bentuk selalu memberi hasil yang sama.</p>
+  <p>Menganggap kedua bentuk selalu menghasilkan nilai yang sama.</p>
 
   </details>
 
@@ -280,180 +313,170 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali batas keberlakuan, lalu mengalihkan ke teorema yang tepat.</p>
+  <p>Pembaca mampu mengenali batas keberlakuan Teorema Green dan memilih teorema yang sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keterbatasan bentuk bidang</li>
-    <li>Pengalihan ke teorema Stokes</li>
+    <li>Pengalihan ke Teorema Stokes</li>
     <li>Contoh medan ruang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green hanya berlaku pada medan dan wilayah bidang, sehingga bentuk standarnya tidak dapat dipakai langsung pada medan ruang. Soal semacam itu dialihkan ke teorema Stokes.</p>
+  <p>Teorema Green berlaku untuk medan dan wilayah pada bidang, sehingga bentuk standarnya tidak dapat diterapkan langsung pada medan ruang. Soal semacam itu dapat dialihkan ke Teorema Stokes.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Green berlaku untuk medan bidang ⟨P,Q⟩ dan wilayah bidang D: ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. Untuk medan ruang gunakan Teorema Stokes: ∮₍C₎ F·dr = ∬₍S₎ (∇×F)·n dS. <ol><li>Periksa apakah medan dan kurva berada di bidang atau ruang.</li><li>Gunakan Green untuk medan bidang, atau Stokes untuk kurva ruang yang membatasi permukaan S.</li><li>Tentukan permukaan dan orientasi normal n yang konsisten dengan arah C, lalu hitung integral yang sesuai.</li></ol></p>
+  <p>Green berlaku untuk medan bidang F = ⟨P,Q⟩ dan wilayah bidang D: ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Untuk medan ruang, gunakan Teorema Stokes: ∮<sub>C</sub> F·dr = ∬<sub>S</sub> (∇×F)·n dS.</p>
+  <ol>
+    <li>Periksa apakah medan dan kurva berada pada bidang atau di ruang.</li>
+    <li>Gunakan Teorema Green untuk medan bidang atau Teorema Stokes untuk kurva ruang yang membatasi permukaan S.</li>
+    <li>Tentukan permukaan dan orientasi normal n yang konsisten dengan arah C, lalu hitung integral yang sesuai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨z, x, y⟩ pada kurva ruang tidak dapat diselesaikan dengan Green tetapi dengan Stokes. Latihan: tentukan teorema untuk medan ⟨y z, x z, x y⟩ pada segitiga ruang.</p>
+  <p>Contoh: Gunakan F = ⟨z,x,y⟩ dan segitiga dengan titik sudut (0,0,0), (1,0,0), dan (0,1,0), dengan arah batas berlawanan arah jarum jam dilihat dari arah sumbu z positif. Teorema Green tidak dapat langsung digunakan pada medan ruang. Dengan Teorema Stokes, ∇×F = ⟨1,1,1⟩. Fluks curl melalui segitiga tersebut adalah luas segitiga, yaitu 1/2. Jawaban: integral garisnya 1/2.</p>
+  <p>Latihan: Untuk F = ⟨yz,xz,xy⟩ dan segitiga dengan titik sudut (0,0,0), (1,0,0), dan (0,1,0), teorema mana yang digunakan dan berapakah integral garis pada batasnya? Jawaban: Gunakan Teorema Stokes karena medan berada di ruang. Curl F = ⟨0,0,0⟩, sehingga integral garisnya 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pernyataan teorema Stokes; pernyataannya ada pada Buku 27 Bab 1.</p>
+  <p>Pembahasan ini tidak menguraikan pernyataan lengkap Teorema Stokes; materi tersebut dibahas pada Buku 27 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian bentuk standar. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 dua bentuk teorema.</p>
+  <p>Subbab ini menggunakan Subbab A sampai D dan menutup rangkaian bentuk standar. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, dua bentuk teorema.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai bentuk Green pada medan ruang lalu mengabaikan komponen ketiga.</p>
+  <p>Menerapkan bentuk Green pada medan ruang dan mengabaikan komponen ketiga.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 3: Gagasan Bukti dan Pemecahan Wilayah Sederhana</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa bukti formal lengkap; langkah yang dituntut hanya kerangka untuk wilayah tipe I dan tipe II.</p>
+<p><strong>Batas bab:</strong> Kerangka bukti Teorema Green untuk wilayah tipe I dan II serta penggabungan hasil, bukan bukti formal lengkap.</p>
+<p><strong>Catatan:</strong> Intuisi bukti dibangun melalui batas integrasi, orientasi, dan pembatalan integral pada batas bersama.</p>
 
-<p><strong>Catatan:</strong> Bab ini memberi intuisi pembuktian melalui wilayah tipe sederhana lalu penggabungannya.</p>
-
-  <details>
-  <summary><h3>A. Wilayah tipe I dan tipe II</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menggolongkan wilayah, lalu memilih tipe yang sesuai.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Wilayah tipe I dengan batas atas dan bawah</li>
-    <li>Wilayah tipe II dengan batas kiri dan kanan</li>
-    <li>Contoh setengah cakram</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah tipe I dibatasi grafik fungsi x dengan batas atas dan bawah, sedangkan wilayah tipe II dibatasi grafik fungsi y. Penggolongan itu menentukan urutan integrasi yang dipakai pada bukti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama gambar wilayahnya, lalu tentukan batas atas bawah atau kiri kanannya, kemudian golongkan tipenya, misalnya setengah cakram.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setengah cakram di atas sumbu x merupakan wilayah tipe I sekaligus tipe II. Latihan: golongkan wilayah di antara dua parabola.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah yang bukan kedua tipe; wilayah seperti itu dipecah lebih dulu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai integral lipat dua Buku 19 Bab 3 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 gagasan bukti.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua wilayah hanya bertipe I sehingga batas kirinya terlewat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti untuk satu suku bentuk sirkulasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengikuti kerangka bukti, lalu menyusun langkahnya untuk satu suku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Suku P dx dan suku Q dy dipisah</li>
-    <li>Teorema dasar kalkulus pada batas</li>
-    <li>Contoh wilayah tipe I</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kerangka bukti memisahkan kedua suku bentuk sirkulasi. Suku Q dy dibuktikan dengan wilayah tipe I, sedangkan suku P dx dengan wilayah tipe II.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pisahkan sukunya, lalu pilih tipe wilayahnya, kemudian terapkan teorema dasar kalkulus pada batasnya, misalnya wilayah tipe I.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada wilayah tipe I, suku Q dy terbukti melalui integral dalam terhadap y lalu teorema dasar kalkulus. Latihan: susun langkah untuk suku P dx pada wilayah tipe II.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas syarat kehalusan batas secara rinci; batas dianggap halus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan teorema dasar kalkulus Buku 10 Bab 5. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 bukti untuk wilayah sederhana.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai wilayah tipe I untuk membuktikan suku P dx sehingga batasnya tidak sesuai.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penggabungan wilayah menjadi satu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memecah wilayah, lalu menjelaskan pemusnahan batas dalam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemecahan wilayah menjadi bagian sederhana</li>
-    <li>Batas dalam yang saling meniadakan</li>
-    <li>Contoh persegi panjang terbagi dua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah yang rumit dipecah menjadi bagian bertipe sederhana, lalu hasil tiap bagian dijumlahkan. Batas dalam yang berimpit ditempuh dua arah sehingga saling meniadakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pecah wilayahnya, lalu jumlahkan hasil tiap bagian, kemudian periksa batas dalamnya, misalnya persegi panjang terbagi dua.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang terbagi dua garis tegak memberi hasil yang sama dengan dihitung utuh karena batas dalam meniadakan. Latihan: pecah wilayah huruf L menjadi dua persegi panjang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemecahan menjadi lebih dari tiga bagian; contoh dibatasi dua atau tiga bagian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan penjumlahan wilayah Buku 19 Bab 5. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Proving Green's Theorem</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan batas dalam dua kali searah sehingga hasilnya berlipat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengapa orientasi positif muncul</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan asal orientasi, lalu memakainya pada bukti.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Arah tempuh pada batas atas dan bawah</li>
-    <li>Tanda yang berasal dari arah</li>
-    <li>Contoh wilayah tipe I</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Orientasi positif muncul karena batas atas ditempuh ke kanan dan batas bawah ke kiri pada wilayah tipe I. Arah itu menghasilkan tanda yang tepat pada kedua suku.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk wilayah tipe I, D = {(x,y): a ≤ x ≤ b, g₁(x) ≤ y ≤ g₂(x)}, orientasi positif menempuh batas atas ke kanan dan batas bawah ke kiri. Pada bentuk ∮∂D P dx, kontribusi batas atas adalah ∫ₐᵇ P(x,g₂(x)) dx, sedangkan batas bawah adalah −∫ₐᵇ P(x,g₁(x)) dx.<ol><li>Nyatakan batas atas y = g₂(x) dan batas bawah y = g₁(x), dengan a ≤ x ≤ b.</li><li>Ikuti arah positif: batas atas dari x = a ke b, batas bawah dari x = b ke a.</li><li>Susun kontribusi P dx dengan tanda arah: ∫ₐᵇ P(x,g₂(x)) dx − ∫ₐᵇ P(x,g₁(x)) dx. Untuk wilayah tipe II, tentukan arah setiap sisi dengan cara yang sama, sehingga batas tertutup tetap berorientasi berlawanan jarum jam.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas bawah wilayah tipe I ditempuh dari kanan ke kiri sehingga menyumbang tanda negatif. Latihan: tentukan arah batas pada wilayah tipe II.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas orientasi pada wilayah berlubang; bentuknya ada pada Bab 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B serta orientasi Buku 24 Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 gagasan bukti.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempuh batas bawah ke kanan sehingga tanda hasilnya terbalik.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kasus batas: wilayah yang menuntut pemecahan lebih halus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai syarat, lalu memecah wilayah lebih kecil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Wilayah berlubang sebagai batas</li>
-    <li>Pemecahan bertahap</li>
-    <li>Contoh wilayah berbentuk cincin</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah dengan lubang atau batas berlekuk menuntut pemecahan bertahap sebelum bukti dapat dijalankan. Pemecahan itu menjaga agar setiap bagian termasuk tipe sederhana.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Teorema Green diterapkan pada bagian-bagian sederhana Dᵢ: ∮∂Dᵢ P dx + Q dy = ∬Dᵢ (∂Q/∂x − ∂P/∂y) dA. Integral pada sisi pemisah yang dilalui dua kali dengan arah berlawanan saling meniadakan.<ol><li>Tandai lubang, lekukan, atau bagian batas yang membuat wilayah tidak sederhana, lalu pilih garis pemisah yang tidak memotong bagian wilayah secara tidak semestinya.</li><li>Bagi wilayah menjadi bagian sederhana D₁, …, Dₖ dan tentukan orientasi positif setiap batas bagian.</li><li>Terapkan Teorema Green pada setiap Dᵢ, jumlahkan hasilnya, lalu pastikan integral pada batas-batas pemisah saling meniadakan.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin dipecah menjadi empat bagian sederhana agar bukti berlaku di tiap bagian. Latihan: pecah wilayah berbentuk huruf U.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemecahan minimal; jumlah bagian tidak dioptimalkan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian gagasan bukti. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 bukti untuk wilayah sederhana.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan bukti pada wilayah berlubang tanpa memecahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Wilayah tipe I dan tipe II</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Mengenali tipe wilayah, menuliskan batasnya, dan memilih bentuk yang memudahkan integrasi.</p>
+<h4>Poin bahasan</h4>
+<p>Tipe I memakai batas y sebagai fungsi x, tipe II memakai batas x sebagai fungsi y, klasifikasi bergantung pada arah irisan, dan setengah cakram dapat ditulis dalam kedua bentuk.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Tipe I ialah D = {(x,y): a ≤ x ≤ b, g₁(x) ≤ y ≤ g₂(x)} dengan irisan tegak, sedangkan tipe II ialah D = {(x,y): c ≤ y ≤ d, h₁(y) ≤ x ≤ h₂(y)} dengan irisan mendatar; wilayah yang sama dapat memiliki kedua bentuk dan pilihan bentuk bertujuan memudahkan integrasi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Luas tipe I: A(D) = ∫ₐᵇ [g₂(x) − g₁(x)] dx; luas tipe II: A(D) = ∫𝑐ᵈ [h₂(y) − h₁(y)] dy.</p>
+<ol>
+<li>Tetapkan rentang variabel luar, misalnya a ≤ x ≤ b untuk irisan tegak.</li>
+<li>Tentukan batas bawah dan atas tiap irisan: g₁(x) ≤ y ≤ g₂(x).</li>
+<li>Jika irisan mendatar lebih sederhana, gunakan c ≤ y ≤ d dan h₁(y) ≤ x ≤ h₂(y), lalu integralkan panjang irisan yang tidak negatif.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: setengah cakram atas x² + y² ≤ 4, y ≥ 0, bertipe I dengan −2 ≤ x ≤ 2 dan 0 ≤ y ≤ √(4 − x²), sehingga luasnya ∫₋₂² √(4 − x²) dx = 2π; sebagai tipe II, 0 ≤ y ≤ 2 dan −√(4 − y²) ≤ x ≤ √(4 − y²). Latihan: tulis wilayah di bawah y = 3 − x dan di atas sumbu x, 0 ≤ x ≤ 3, sebagai tipe I dan hitung luas. Jawaban: D = {(x,y): 0 ≤ x ≤ 3, 0 ≤ y ≤ 3 − x}; luas = ∫₀³ (3 − x) dx = 9/2.</p>
+<h4>Batas Cakupan</h4>
+<p>Wilayah dengan irisan tegak atau mendatar terputus perlu dipecah sebelum batas integral ditulis.</p>
+<h4>Keterkaitan</h4>
+<p>Menggunakan integral lipat dua Buku 19 Bab 3 dan notasi wilayah Subbab A Bab 1, serta mendukung kerangka bukti Subbab B; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap semua wilayah bertipe I atau menetapkan batas tanpa memeriksa rentang variabel luar, dan pecah wilayah jika irisannya berubah bentuk.</p>
 </details>
 
 <details>
+<summary><h3>B. Bukti untuk satu suku bentuk sirkulasi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Mengikuti kerangka bukti tiap suku integral garis dan menghubungkan teorema dasar kalkulus dengan turunan parsial di wilayah.</p>
+<h4>Poin bahasan</h4>
+<p>Bahasan mencakup pemisahan suku P dx dan Q dy, teorema dasar kalkulus pada batas, pemilihan tipe wilayah untuk tiap suku, dan contoh persegi panjang.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Bentuk sirkulasi pada batas tertutup ialah ∮∂D P dx + Q dy; tinjau tiap suku terpisah, gunakan tipe I untuk Q dy dan tipe II untuk P dx, lalu terapkan teorema dasar kalkulus ketika turunan parsial P dan Q kontinu.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk tipe I, ∫ₐᵇ ∫g₁(x)^g₂(x) ∂Q/∂y dy dx = ∫ₐᵇ [Q(x,g₂(x)) − Q(x,g₁(x))] dx, sesuai dengan kontribusi Q dy pada batas.</p>
+<ol>
+<li>Pisahkan ∮∂D P dx + Q dy dan pilih batas sesuai tiap suku.</li>
+<li>Untuk Q dy, tulis tipe I dengan g₁(x) ≤ y ≤ g₂(x), lalu integralkan ∂Q/∂y terhadap y.</li>
+<li>Gunakan teorema dasar kalkulus untuk memperoleh selisih Q di batas; untuk P dx, gunakan tipe II dan cocokkan selisih P dengan arah batas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Q(x,y) = xy pada 0 ≤ x ≤ 2, 0 ≤ y ≤ 1; integral ganda ∂Q/∂y ialah ∫₀² ∫₀¹ x dy dx = ∫₀² x dx = 2, sama dengan ∫₀² [Q(x,1) − Q(x,0)] dx = ∫₀² x dx = 2. Latihan: untuk P(x,y) = x² pada persegi panjang yang sama, hitung integral ganda ∂P/∂x. Jawaban: ∂P/∂x = 2x, sehingga ∫₀¹ ∫₀² 2x dx dy = ∫₀¹ 4 dy = 4.</p>
+<h4>Batas Cakupan</h4>
+<p>Ini kerangka, bukan bukti formal semua bentuk batas, dan kehalusan batas serta syarat fungsi dianggap memadai bagi teorema dasar kalkulus dan integral.</p>
+<h4>Keterkaitan</h4>
+<p>Menggunakan klasifikasi Subbab A dan teorema dasar kalkulus Buku 10 Bab 5; pemisahan suku menunjukkan kemunculan turunan ∂Q/∂x dan ∂P/∂y dalam Teorema Green; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memakai tipe I untuk semua suku tanpa memeriksa irisan atau membalik urutan pengurangan batas, dan ikuti urutan teorema dasar kalkulus.</p>
+</details>
+
+<details>
+<summary><h3>C. Penggabungan wilayah menjadi satu</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Memecah wilayah, menjumlahkan hasil, dan menjelaskan pembatalan integral pada batas bersama.</p>
+<h4>Poin bahasan</h4>
+<p>Bahasan mencakup pemecahan wilayah menjadi bagian sederhana, penjumlahan integral, pembatalan batas bersama berarah berlawanan, dan persegi panjang yang dibagi dua.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika D = D₁ ∪ D₂ dan bagian dalamnya tak beririsan, ∬D f dA = ∬D₁ f dA + ∬D₂ f dA; batas bersama muncul dengan arah berlawanan sehingga integral garisnya saling meniadakan dan tersisa batas luar D.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk medan (P,Q), ∮∂D₁(P dx + Q dy) + ∮∂D₂(P dx + Q dy) = ∮∂D(P dx + Q dy); pada ruas bersama C, ∫C(P dx + Q dy) + ∫−C(P dx + Q dy) = 0.</p>
+<ol>
+<li>Pilih garis pemisah agar D₁ dan D₂ menutupi D tanpa celah atau tumpang tindih bagian dalam.</li>
+<li>Orientasikan tiap batas positif, dengan wilayah di kiri lintasan.</li>
+<li>Jumlahkan integral batas; pasangkan C dengan −C pada ruas bersama dan pertahankan batas luar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: D = [0,2] × [0,1] dibagi oleh x = 1 menjadi D₁ dan D₂; untuk P = 0, Q = x, integral batas D₁ dan D₂ masing-masing 1, sisi bersama x = 1 menyumbang 1 dan −1, dan jumlahnya 2, sama dengan integral batas luar D. Latihan: [0,3] × [0,2] dibagi oleh y = 1; jika integral batas luar bagian pertama 5 dan bagian kedua 7, sementara sisi bersama menyumbang 3 dan −3, tentukan jumlahnya. Jawaban: 5 + 7 + 3 − 3 = 12; kontribusi bersama saling meniadakan.</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh memakai dua bagian, dan prinsip berlaku untuk banyak bagian jika tiap sisi pemisah dihitung dua kali dengan arah berlawanan.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan kerangka Subbab B dengan sifat aditif integral lipat dua dan integral garis untuk memperluas hasil wilayah sederhana ke wilayah gabungan; sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Notes: Proving Green's Theorem</em>; Thomas, Weir, dan Hass, <em>Thomas' Calculus: Early Transcendentals</em>, edisi ke-14, Pearson (2018), §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memberi arah sama pada batas bersama karena tiap bagian berorientasi positif dan sisi tersebut ditempuh berlawanan arah.</p>
+</details>
+
+<details>
+<summary><h3>D. Mengapa orientasi positif muncul</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menjelaskan tanda integral batas, menentukan arah positif, dan menghubungkannya dengan selisih nilai fungsi di tepi wilayah.</p>
+<h4>Poin bahasan</h4>
+<p>Bahasan mencakup arah batas atas dan bawah tipe I, tanda integral saat arah berubah, orientasi positif berlawanan arah jarum jam, dan kontribusi sisi persegi panjang.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Orientasi positif membuat wilayah berada di kiri lintasan; untuk tipe I, D = {(x,y): a ≤ x ≤ b, g₁(x) ≤ y ≤ g₂(x)}, batas atas ditempuh dari a ke b dan batas bawah dari b ke a, sehingga pembalikan arah mengubah tanda dx dan batas luar berorientasi berlawanan arah jarum jam.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Kontribusi batas atas dan bawah untuk P dx ialah ∫ₐᵇ P(x,g₂(x)) dx − ∫ₐᵇ P(x,g₁(x)) dx; arah sisi kanan dan kiri memberi selisih sepadan untuk Q dy.</p>
+<ol>
+<li>Tetapkan batas y = g₂(x) dan y = g₁(x), dengan a ≤ x ≤ b.</li>
+<li>Ikuti orientasi positif: batas atas dari kiri ke kanan, batas bawah dari kanan ke kiri.</li>
+<li>Ubah lintasan balik batas bawah menjadi −∫ₐᵇ P(x,g₁(x)) dx dan periksa sisi lain dengan aturan wilayah di kiri lintasan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: pada 0 ≤ x ≤ 2, 0 ≤ y ≤ 1, ambil P(x,y) = y; batas atas menyumbang ∫₀² 1 dx = 2, sedangkan batas bawah menyumbang nol karena y = 0, sehingga menempuh batas bawah ke kanan adalah arah keliru. Latihan: untuk Q(x,y) = x pada sisi kanan x = 2, ditempuh dari y = 0 ke 1, hitung kontribusinya. Jawaban: dx = 0, dy bergerak naik, sehingga ∫₀¹ 2 dy = 2.</p>
+<h4>Batas Cakupan</h4>
+<p>Orientasi wilayah berlubang tidak dibahas; batas dalam harus menempatkan wilayah di kiri lintasan sehingga arahnya berlawanan dengan batas luar.</p>
+<h4>Keterkaitan</h4>
+<p>Menjelaskan tanda arah pada kerangka Subbab B dan pembatalan batas bersama Subbab C, serta konvensi integral garis dan teorema integral lain; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menempuh batas bawah ke kanan atau menukar batas kiri dan kanan tanpa mengubah tanda; tetapkan arah lebih dahulu dan gunakan konsisten.</p>
+</details>
+
+<details>
+<summary><h3>E. Kasus batas: wilayah yang menuntut pemecahan lebih halus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Mengenali wilayah yang perlu dipecah, memilih pemecahan, dan memastikan batas internal hilang dari hasil akhir.</p>
+<h4>Poin bahasan</h4>
+<p>Bahasan mencakup wilayah berlubang atau berlekuk, pemecahan menjadi bagian sederhana, pembatalan integral pada garis pemisah, dan wilayah berbentuk huruf U.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Wilayah berlubang atau berlekuk mungkin tak dapat ditulis sebagai satu tipe I atau II dengan satu pasang batas, sehingga pecah menjadi D₁, …, Dₖ, terapkan Teorema Green pada tiap bagian, lalu jumlahkan; sisi pemisah internal saling meniadakan, sedangkan batas lubang tetap bagian batas wilayah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika tiap bagian memenuhi syarat Teorema Green, ∑ᵢ ∮∂Dᵢ (P dx + Q dy) = ∑ᵢ ∬Dᵢ (∂Q/∂x − ∂P/∂y) dA; untuk sisi pemisah C, ∫C(P dx + Q dy) + ∫−C(P dx + Q dy) = 0.</p>
+<ol>
+<li>Gambar batas dan tandai lekukan, lubang, serta irisan yang tak terhubung.</li>
+<li>Pilih pemisah yang menghasilkan bagian sederhana dan menutupi wilayah tepat satu kali.</li>
+<li>Terapkan Teorema Green dengan orientasi positif, jumlahkan hasil, lalu hapus pasangan sisi pemisah berarah berlawanan dan pertahankan batas luar serta batas lubang.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: wilayah U dibagi menjadi batang kiri, batang kanan, dan penghubung bawah; untuk P = 0, Q = x, berlaku ∂Q/∂x − ∂P/∂y = 1, sehingga integral garis batas positif sama dengan luas, yaitu 3 + 3 + 2 = 8 untuk dua batang 1 × 3 dan penghubung bawah 2 × 1 yang belum terhitung. Latihan: wilayah dibagi menjadi tiga bagian sederhana dengan luas 2, 4, dan 5; untuk medan yang sama, tentukan jumlah integral garis batas positif setelah sisi pemisah dibatalkan. Jawaban: ∂Q/∂x − ∂P/∂y = 1, maka integralnya sama dengan luas total, 2 + 4 + 5 = 11.</p>
+<h4>Batas Cakupan</h4>
+<p>Optimasi jumlah bagian tidak dibahas, dan batas sangat tidak teratur memerlukan pemeriksaan kehalusan serta keterhubungan sebelum Teorema Green diterapkan.</p>
+<h4>Keterkaitan</h4>
+<p>Merangkum klasifikasi Subbab A, kerangka bukti Subbab B, pembatalan Subbab C, dan orientasi Subbab D untuk memperluas hasil ke wilayah gabungan yang memenuhi syarat; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menerapkan bukti wilayah sederhana pada wilayah berlubang tanpa memperhitungkan batas dalam atau menghapus batas lubang sebagai pemisah internal; periksa peran dan arah tiap komponen batas.</p>
+</details>
+</details><details>
 <summary><h2>Bab 4: Syarat Kewajiban: Kontinuitas Medan dan Wilayah Tanpa Lubang</h2></summary>
 
 <p><strong>Batas bab:</strong> Tanpa pembuktian syarat; syarat dipakai sebagai daftar periksa sebelum teorema diterapkan.</p>
@@ -466,25 +489,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa syarat, lalu menolak pemakaian teorema bila syarat gagal.</p>
+  <p>Pembaca mampu memeriksa syarat kontinuitas dan menolak pemakaian teorema jika syarat tersebut gagal.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Komponen kontinu pada wilayah dan batas</li>
     <li>Turunan parsial yang kontinu</li>
-    <li>Contoh medan bersuku 1/x</li>
+    <li>Medan yang singular di satu titik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green menuntut komponen medan beserta turunan parsialnya kontinu pada wilayah tertutup dan batasnya. Pelanggaran syarat itu membuat hasil teorema tidak dapat dijamin.</p>
+  <p>Teorema Green mensyaratkan komponen medan dan turunan parsial yang digunakan kontinu pada wilayah tertutup beserta batasnya. Jika syarat gagal di satu titik wilayah, hasil teorema tidak dapat dijamin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Identifikasi wilayah tertutup D dan batasnya ∂D, lalu tentukan semua titik yang harus diperiksa.</li><li>Periksa apakah P, Q, Pₓ, Pᵧ, Qₓ, dan Qᵧ kontinu pada D dan ∂D. Untuk ⟨1/x,0⟩, P tidak terdefinisi pada x = 0, sehingga syarat gagal bila wilayah memuat garis itu.</li><li>Gunakan Teorema Green hanya jika semua syarat kontinuitas terpenuhi. Pada persegi satuan [0,1] × [0,1], medan ⟨1/y,0⟩ tidak memenuhi syarat karena tidak terdefinisi pada sisi y = 0.</li></ol></p>
+  <p>Untuk medan <strong>F</strong> = ⟨P,Q⟩, pemeriksaan turunan mencakup ∂P/∂y dan ∂Q/∂x. Contohnya, medan <strong>F</strong> = ⟨−y/(x²+y²), x/(x²+y²)⟩ tidak terdefinisi di (0,0).</p>
+  <ol>
+    <li>Tentukan wilayah D dan batas ∂D yang harus diperiksa.</li>
+    <li>Periksa P, Q, ∂P/∂y, dan ∂Q/∂x. Untuk medan tersebut, penyebut x²+y² bernilai 0 di (0,0), sehingga medan tidak kontinu di sana.</li>
+    <li>Jika D adalah cakram satuan, titik (0,0) termasuk D; karena itu, jangan terapkan Teorema Green pada seluruh cakram.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨1/x, 0⟩ tidak memenuhi syarat pada wilayah yang memuat x = 0. Latihan: periksa medan ⟨1/y, 0⟩ pada persegi satuan.</p>
+  <p>Contoh: pada D = {(x,y): x²+y² ≤ 1}, medan ⟨−y/(x²+y²), x/(x²+y²)⟩ gagal memenuhi syarat karena tidak terdefinisi di pusat. Latihan: apakah medan ⟨x/(x²+y²), y/(x²+y²)⟩ memenuhi syarat pada cakram satuan? Jawaban: tidak, sebab penyebutnya nol di (0,0), yang termasuk wilayah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas integral tak wajar pada batas; contoh memakai wilayah yang menghindari singularitas.</p>
+  <p>Pembahasan tidak membahas integral tak wajar pada singularitas; medan hanya dapat dipakai pada wilayah yang menghindari titik singularnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 1 dan kontinuitas Buku 09 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 syarat teorema.</p>
+  <p>Subbab ini memakai Subbab A Bab 1 dan konsep kontinuitas. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan teorema meski komponen medan tidak terdefinisi di dalam wilayah.</p>
+  <p>Menerapkan teorema meskipun medan tidak terdefinisi di dalam wilayah.</p>
 
   </details>
 
@@ -494,7 +522,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa batas wilayah, lalu menentukan jumlah batas yang dipakai.</p>
+  <p>Pembaca mampu memeriksa batas wilayah dan menentukan jumlah komponen batas yang harus dihitung.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas tunggal pada wilayah tanpa lubang</li>
@@ -502,17 +530,22 @@
     <li>Contoh cakram dan cincin</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah tanpa lubang memiliki satu batas sehingga teorema dapat diterapkan langsung. Wilayah berlubang memiliki batas tambahan yang harus diperhitungkan.</p>
+  <p>Wilayah tanpa lubang, seperti cakram, memiliki satu komponen batas. Wilayah berlubang, seperti cincin, memiliki batas luar dan batas dalam; keduanya harus disertakan dalam integral garis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menerapkan Teorema Green, batas C harus mengelilingi wilayah D dengan orientasi positif. Cakram memiliki satu batas; cincin memiliki batas luar dan batas dalam, dengan arah batas dalam berlawanan terhadap arah batas luar.<ol><li>Gambar D dan tandai semua komponen batasnya, termasuk setiap lubang.</li><li>Hitung komponen batas: satu untuk cakram dan dua untuk cincin.</li><li>Integralkan pada setiap komponen dengan orientasi positif terhadap D, lalu jumlahkan; pada cincin, batas dalam berarah searah jarum jam jika batas luarnya berlawanan jarum jam.</li></ol></p>
+  <p>Untuk medan ⟨P,Q⟩, Teorema Green menyatakan ∮<sub>C</sub>P dx + Q dy = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y)dA. Orientasi positif membuat wilayah tetap berada di sebelah kiri saat batas dilalui.</p>
+  <ol>
+    <li>Gambarkan D dan tandai setiap komponen batas. Cakram berjari-jari 2 memiliki satu komponen batas; cincin berjari-jari luar 2 dan dalam 1 memiliki dua.</li>
+    <li>Untuk cakram, telusuri batas luar berlawanan arah jarum jam; untuk cincin, telusuri batas dalam searah jarum jam.</li>
+    <li>Hitung integral pada setiap komponen lalu jumlahkan. Pada medan ⟨−y,x⟩, rotasi ∂Q/∂x − ∂P/∂y = 1 − (−1) = 2.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cakram memiliki satu batas, sedangkan cincin memiliki dua batas berorientasi berlawanan. Latihan: periksa batas wilayah berbentuk huruf C.</p>
+  <p>Contoh: untuk cincin 1 ≤ x²+y² ≤ 4 dan medan ⟨−y,x⟩, integral Green ialah 2 kali luas cincin, yaitu 2π(2²−1²)=6π. Latihan: berapa komponen batas cakram berjari-jari 3 dan nilai integral medan ⟨−y,x⟩ di dalamnya? Jawaban: satu komponen batas dan integralnya 2π(3²)=18π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penanganan penuh wilayah berlubang; bentuknya ada pada Bab 10.</p>
+  <p>Subbab ini memperkenalkan batas wilayah berlubang; penanganan lengkapnya dibahas pada bab tentang wilayah berlubang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 syarat berlaku.</p>
+  <p>Subbab ini memakai konsep wilayah dan orientasi dari Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung hanya batas luar pada wilayah berlubang sehingga hasilnya salah.</p>
+  <p>Menghitung hanya batas luar pada wilayah berlubang atau mengarahkan batas dalam secara keliru.</p>
 
   </details>
 
@@ -522,7 +555,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa kehalusan, lalu memecah batas bila perlu.</p>
+  <p>Pembaca mampu memeriksa kehalusan batas dan memecahnya pada titik sudut sebelum menghitung integral garis.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas halus sepotong-sepotong</li>
@@ -530,17 +563,22 @@
     <li>Contoh persegi dan segitiga</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema tetap berlaku pada batas yang halus sepotong-sepotong, asalkan titik sudutnya berhingga. Batas seperti itu dipecah pada titik sudutnya saat integral garis dihitung.</p>
+  <p>Batas halus sepotong-sepotong terdiri atas sejumlah hingga kurva halus yang tersambung. Titik sudut diperbolehkan, asalkan batas dapat dipecah menjadi segmen-segmen halus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tandai titik sudutnya, lalu pecah batasnya, kemudian hitung integral tiap bagian, misalnya persegi dan segitiga.</p>
+  <p>Pada setiap segmen berparameter r(t) = ⟨x(t),y(t)⟩, integral garis medan ⟨P,Q⟩ adalah ∫[P(x(t),y(t))x′(t)+Q(x(t),y(t))y′(t)]dt.</p>
+  <ol>
+    <li>Untuk persegi [0,1] × [0,1], bagi batas menjadi empat sisi dengan parameterisasi terpisah.</li>
+    <li>Ambil medan ⟨P,Q⟩ = ⟨0,x⟩. Pada sisi bawah, kanan, dan atas, nilai integral berturut-turut 0, 1, dan 0.</li>
+    <li>Pada sisi kiri, x=0 sehingga integralnya 0. Jumlah keempat sisi adalah 0+1+0+0=1, sesuai ∬<sub>D</sub>1 dA=1.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas persegi dipecah menjadi empat segmen yang masing-masing halus. Latihan: hitung batas segitiga dengan tiga segmen.</p>
+  <p>Contoh: integral medan ⟨0,x⟩ pada batas persegi satuan berorientasi positif adalah 1. Latihan: hitung integral yang sama pada persegi [0,2] × [0,1]. Jawaban: ∂Q/∂x−∂P/∂y=1, sehingga integralnya sama dengan luas persegi, yaitu 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas dengan tak berhingga titik sudut; bentuk itu di luar cakupan.</p>
+  <p>Pembahasan tidak mencakup batas dengan tak berhingga banyak titik sudut atau bagian yang tidak dapat diparameterkan secara layak.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan batas bersegmen Buku 24 Bab 4. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Hypotheses of Green's Theorem</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
+  <p>Subbab ini menggunakan parameterisasi kurva dan integral garis. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Hypotheses of Green's Theorem</em>; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9 (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung batas bersudut sebagai satu kurva halus.</p>
+  <p>Menghitung batas bersudut sebagai satu kurva halus tanpa memisahkan segmennya.</p>
 
   </details>
 
@@ -550,25 +588,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun daftar, lalu menjalankannya pada satu soal.</p>
+  <p>Pembaca mampu menyusun dan menjalankan daftar periksa pada soal konkret.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Syarat medan, turunan, wilayah, orientasi</li>
+    <li>Syarat medan, turunan, wilayah, dan orientasi</li>
     <li>Urutan pemeriksaan</li>
     <li>Contoh soal lengkap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar periksa memuat empat butir: kontinuitas medan, kontinuitas turunan, kepatuhan wilayah, dan orientasi batas. Keempatnya diperiksa sebelum teorema dipakai.</p>
+  <p>Daftar periksa mencakup kontinuitas komponen medan, kontinuitas turunan yang diperlukan, bentuk wilayah, serta orientasi batas. Semua butir diperiksa sebelum Teorema Green digunakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk ⟨P,Q⟩ pada wilayah D dengan batas positif C, periksa kontinuitas P dan Q, kontinuitas turunan parsial yang diperlukan, kelayakan wilayah, serta orientasi C sebelum memakai ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. <ol><li>Pastikan P, Q, ∂P/∂y, dan ∂Q/∂x kontinu di wilayah yang diperlukan.</li><li>Pastikan D merupakan wilayah bidang yang sesuai untuk penerapan teorema.</li><li>Pastikan C berarah positif; jika medan ⟨y/x,0⟩ pada cakram yang memuat x = 0, catat bahwa medan tidak terdefinisi pada x = 0 sehingga syarat teorema gagal.</li></ol></p>
+  <p>Untuk medan ⟨P,Q⟩ dan batas positif C, gunakan ∮<sub>C</sub>P dx + Q dy = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y)dA.</p>
+  <ol>
+    <li>Periksa P, Q, ∂P/∂y, dan ∂Q/∂x pada wilayah yang diperlukan.</li>
+    <li>Pastikan wilayah sesuai dan batasnya telah mencakup semua komponen.</li>
+    <li>Untuk cakram satuan dan medan ⟨−y,x⟩, komponen serta turunannya kontinu, wilayah terbatas, dan batas positif berlawanan arah jarum jam. Karena ∂Q/∂x−∂P/∂y=2, integralnya 2π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada cakram memenuhi keempat butir sehingga teorema langsung dipakai. Latihan: periksa medan ⟨y/x, 0⟩ pada cakram yang memuat x = 0.</p>
+  <p>Contoh: pada cakram berjari-jari 2 dengan medan ⟨−y,x⟩, semua syarat terpenuhi dan integralnya 2π(2²)=8π. Latihan: apakah medan ⟨−y,x⟩ pada cakram berjari-jari 1/2 lolos pemeriksaan, dan berapa integralnya? Jawaban: ya; turunan dan medan kontinu, batas berorientasi positif, dan integralnya 2π(1/2)²=π/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan otomatis; daftar dijalankan manual.</p>
+  <p>Daftar periksa ini dijalankan secara manual dan tidak membahas pemeriksaan otomatis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan Subbab C Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 syarat teorema.</p>
+  <p>Subbab ini merangkum Subbab A sampai C dan menggunakan orientasi batas dari Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melewati pemeriksaan orientasi sehingga tanda hasilnya terbalik.</p>
+  <p>Melewatkan pemeriksaan orientasi sehingga tanda integral menjadi terbalik.</p>
 
   </details>
 
@@ -578,7 +621,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali wilayah tak terbatas, lalu memakai pendekatan lain.</p>
+  <p>Pembaca mampu mengenali wilayah tak terbatas dan menjelaskan penggunaan pendekatan melalui limit.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Wilayah tak terbatas</li>
@@ -586,503 +629,464 @@
     <li>Contoh setengah bidang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green diturunkan untuk wilayah terbatas sehingga wilayah tak terbatas memerlukan pendekatan melalui limit. Pemakaian langsung pada wilayah tak terbatas tidak sah.</p>
+  <p>Teorema Green dalam bentuk dasar digunakan pada wilayah terbatas dengan batas yang sesuai. Untuk wilayah tak terbatas, pendekatan melalui wilayah terbatas dan limit memerlukan pemeriksaan kekonvergenan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa keterbatasan wilayahnya, lalu tentukan pendekatannya, kemudian hitung melalui limit, misalnya setengah bidang.</p>
+  <p>Misalkan D<sub>R</sub> adalah bagian wilayah tak terbatas yang dipotong pada jarak R. Jika limitnya ada, integral di wilayah tak terbatas dinyatakan sebagai lim<sub>R→∞</sub> ∬<sub>D<sub>R</sub></sub> f(x,y)dA.</p>
+  <ol>
+    <li>Ambil medan ⟨P,Q⟩=⟨0,0⟩ pada setengah bidang y≥0; medan dan turunannya kontinu.</li>
+    <li>Potong wilayah dengan setengah cakram D<sub>R</sub>={x²+y²≤R², y≥0}, yang terbatas dan memiliki batas sepotong-sepotong halus.</li>
+    <li>Untuk setiap R, integral ganda rotasi medan bernilai ∬<sub>D<sub>R</sub></sub>0 dA=0; limit saat R→∞ tetap 0.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah setengah bidang dihitung melalui limit cakram besar yang batasnya menjauh. Latihan: jelaskan langkah untuk wilayah kuadran pertama.</p>
+  <p>Contoh: untuk medan nol pada setengah bidang, setiap pemotongan setengah cakram menghasilkan integral 0, sehingga limitnya 0. Latihan: dengan prosedur yang sama, hitung limit integral medan nol pada kuadran pertama yang dipotong oleh cakram berjari-jari R. Jawaban: untuk setiap R, integralnya 0; limitnya juga 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas kekonvergenan limit secara rinci; contoh memakai medan yang mengecil di jauh.</p>
+  <p>Contoh ini hanya menunjukkan pemotongan wilayah; kekonvergenan limit untuk medan umum harus dibuktikan secara terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian syarat. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 syarat berlaku.</p>
+  <p>Subbab ini melanjutkan daftar periksa Subbab A sampai D dan memperkenalkan pendekatan limit. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan teorema langsung pada wilayah tak terbatas tanpa limit.</p>
+  <p>Menerapkan teorema langsung pada wilayah tak terbatas tanpa membentuk pendekatan terbatas dan memeriksa limit.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 5: Menghitung Luas melalui Integral Garis Tertutup</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa pembahasan luas permukaan; bentuk itu ada pada Buku 21 Bab 7.</p>
-
-<p><strong>Catatan:</strong> Bab ini memakai rumus luas berbasis x dy, y dx, dan setengah selisihnya pada lintasan tertutup.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak membahas luas permukaan. Materinya ada di Buku 21 Bab 7.</p>
+<p><strong>Catatan:</strong> Luas dapat dihitung dengan integral tertutup ∮x dy, ∮−y dx, atau setengah selisihnya. Tanda hasil bergantung pada orientasi.</p>
 
   <details>
   <summary><h3>A. Rumus luas ∮x dy</h3></summary>
-
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memakai rumus, lalu menghitung luas satu wilayah.</p>
+  <p>Menerapkan ∮x dy untuk menghitung luas daerah tertutup berorientasi positif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus ∮x dy</li>
-    <li>Orientasi positif</li>
-    <li>Contoh segitiga (0, 0), (1, 0), (1, 2)</li>
+    <li>Rumus luas ∮x dy</li>
+    <li>Orientasi positif berlawanan arah jarum jam</li>
+    <li>Persegi panjang bertitik sudut (0, 0), (3, 0), (3, 2), (0, 2)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Luas wilayah tertutup sama dengan integral garis x dy sepanjang batas positifnya. Rumus itu diperoleh dari teorema Green dengan P = 0 dan Q = x.</p>
+  <p>Jika C batas sederhana D dan berorientasi positif, teorema Green memberi A(D) = ∬D 1 dA = ∮C x dy. Pilihan P = 0, Q = x menghasilkan ∂Q/∂x − ∂P/∂y = 1. Orientasi searah jarum jam memberi integral negatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan batas positifnya, lalu hitung integral x dy tiap segmen, kemudian jumlahkan hasilnya, misalnya segitiga bersudut tiga titik.</p>
+  <p>Untuk x = x(t), y = y(t), a ≤ t ≤ b, berlaku ∮C x dy = ∫aᵇ x(t)y′(t) dt. Persegi panjang berorientasi positif:</p>
+  <ol>
+    <li>Ruas bawah (t, 0), 0 ≤ t ≤ 3: dy = 0, jadi kontribusinya 0.</li>
+    <li>Ruas kanan (3, t), 0 ≤ t ≤ 2: ∫₀² 3 dt = 6.</li>
+    <li>Ruas atas memberi 0 karena dy = 0; ruas kiri memberi 0 karena x = 0. Jumlahnya 6 = 3 × 2.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga (0, 0), (1, 0), (1, 2) memiliki luas 1 yang juga diperoleh dari ∮x dy. Latihan: hitung luas segitiga (0, 0), (2, 0), (0, 3).</p>
+  <p>Contoh: persegi panjang bertitik sudut (0, 0), (3, 0), (3, 2), (0, 2) memiliki ∮C x dy = 6, yaitu 6 satuan luas. Latihan: hitung luas persegi panjang (0, 0), (4, 0), (4, 1), (0, 1), berorientasi positif. Jawaban: ruas kanan memberi ∫₀¹ 4 dt = 4; ruas lain memberi 0. Luasnya 4 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas yang berpotongan; contoh memakai batas sederhana.</p>
+  <p>Rumus dibahas untuk batas tertutup sederhana dan bersegmen. Pada batas berpotongan atau daerah berlubang, perhatikan orientasi setiap komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai teorema Green Bab 1 dan luas daerah Buku 20 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 rumus luas.</p>
+  <p>Menerapkan teorema Green pada Bab 1 dan berkaitan dengan rumus luas daerah di Buku 20 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, rumus luas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung dengan orientasi negatif sehingga luasnya menjadi negatif.</p>
-
+  <p>Orientasi searah jarum jam memberi hasil negatif. Periksa urutan titik atau arah parameter sebelum menafsirkan hasil sebagai luas.</p>
   </details>
 
   <details>
   <summary><h3>B. Rumus luas ∮−y dx dan bentuk setengah selisih</h3></summary>
-
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan tiga rumus, lalu memilih yang paling ringkas.</p>
+  <p>Membandingkan tiga rumus luas dan memilih yang sesuai dengan parametrik batas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus ∮−y dx</li>
+    <li>Rumus luas ∮−y dx</li>
     <li>Rumus ½∮(x dy − y dx)</li>
-    <li>Contoh lingkaran berjari-jari r</li>
+    <li>Penerapan pada elips</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Luas juga dapat dihitung dengan −y dx atau dengan setengah selisih kedua bentuk. Bentuk setengah selisih sering paling ringkas pada lintasan melingkar.</p>
+  <p>Untuk batas tertutup berorientasi positif, A = ∮C x dy = ∮C −y dx = ½∮C(x dy − y dx). Teorema Green memberi ∂Q/∂x − ∂P/∂y = 1 untuk pilihan (P, Q) = (0, x), (−y, 0), atau (−y/2, x/2). Bentuk setengah selisih berguna saat x dan y berubah pada tiap ruas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama pilih rumus sesuai bentuk batasnya, lalu hitung integralnya, kemudian bandingkan hasilnya, misalnya lingkaran berjari-jari r.</p>
+  <p>Untuk elips x = a cos t, y = b sin t, 0 ≤ t ≤ 2π, dx = −a sin t dt dan dy = b cos t dt.</p>
+  <ol>
+    <li>∮x dy = ∫₀²π ab cos²t dt = abπ.</li>
+    <li>∮−y dx = ∫₀²π ab sin²t dt = abπ.</li>
+    <li>½∮(x dy − y dx) = ½∫₀²π ab(cos²t + sin²t)dt = πab. Pilih bentuk dengan aljabar termudah.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran berjari-jari r memberi luas πr² melalui ketiga bentuk rumus. Latihan: hitung luas elips dengan bentuk setengah selisih.</p>
+  <p>Contoh: elips a = 3, b = 2 memiliki luas πab = 6π. Bentuk setengah selisih memberi integran ½(6 cos²t + 6 sin²t) = 3, sehingga integralnya 6π. Latihan: hitung luas elips a = 4, b = 1. Jawaban: A = πab = 4π satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemilihan rumus secara umum; pemilihan didasarkan pada bentuk batasnya.</p>
+  <p>Pilih rumus berdasarkan kemudahan aljabar parametrik. Bab ini tidak membahas algoritme umum untuk mengoptimalkan perhitungan semua kurva.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan rumus lingkaran Buku 21 Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 luas melalui integral garis.</p>
+  <p>Memperluas rumus ∮x dy pada Subbab A dan menggunakan rumus luas elips. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, luas melalui integral garis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan kedua bentuk lalu membagi dua, padahal rumusnya memakai selisih.</p>
-
+  <p>Bentuk gabungan memakai x dy − y dx, bukan penjumlahan. Jangan hilangkan faktor ½.</p>
   </details>
 
   <details>
   <summary><h3>C. Luas wilayah dengan batas bersegmen</h3></summary>
-
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas, lalu memeriksanya dengan rumus geometri.</p>
+  <p>Memecah batas menjadi ruas, menjumlahkan integralnya, lalu memeriksa hasil dengan geometri.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas bersegmen dan titik sudut</li>
-    <li>Pemeriksaan dengan rumus geometri</li>
-    <li>Contoh segi banyak</li>
+    <li>Urutan titik sudut dan arah segmen</li>
+    <li>Penjumlahan integral tiap ruas</li>
+    <li>Pemeriksaan dengan rumus luas segi banyak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Luas wilayah bersegmen dihitung per segmen lalu dijumlahkan. Hasilnya diperiksa dengan rumus geometri yang sesuai bentuk wilayahnya.</p>
+  <p>Untuk poligon berorientasi positif dengan titik berurutan (xᵢ, yᵢ), A = ½Σᵢ(xᵢyᵢ₊₁ − xᵢ₊₁yᵢ), dengan titik terakhir diikuti titik pertama. Rumus ini setara dengan menjumlahkan integral tiap ruas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun segmen batasnya, lalu hitung integral tiap segmen, kemudian periksa dengan rumus geometri, misalnya segi banyak.</p>
+  <p>Segi empat dengan titik (0, 0), (4, 0), (3, 2), (0, 2) berurutan berlawanan arah jarum jam:</p>
+  <ol>
+    <li>Ruas (0, 0) ke (4, 0): 0 × 0 − 4 × 0 = 0.</li>
+    <li>Ruas (4, 0) ke (3, 2): 4 × 2 − 3 × 0 = 8; ruas (3, 2) ke (0, 2): 3 × 2 − 0 × 2 = 6.</li>
+    <li>Ruas (0, 2) ke (0, 0) memberi 0. Jumlah 14 dibagi dua, jadi luas 7 satuan luas.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi satuan memberi luas 1 melalui empat segmen maupun rumus geometri. Latihan: hitung luas segi enam beraturan berjari-jari 1.</p>
+  <p>Contoh: luas segi empat di atas adalah 7 satuan luas, sesuai luas trapesium ½(4 + 3) × 2 = 7. Latihan: gunakan rumus titik sudut untuk (0, 0), (5, 0), (4, 3), (0, 3), berurutan berlawanan arah jarum jam. Jawaban: jumlah kontribusi 0 + 15 + 12 + 0 = 27; luasnya 27/2 = 13,5 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas segi banyak dengan sisi lengkung; bentuk itu dipecah pada contoh lain.</p>
+  <p>Rumus berlaku untuk poligon sederhana dengan titik berurutan sepanjang batas. Batas melengkung memerlukan parametrik atau integral tersendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan batas bersegmen Bab 4. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Area by Line Integral</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
+  <p>Menerapkan bentuk setengah selisih pada Subbab B dan menghubungkan integral garis dengan luas poligon. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, sesi 64–67, <em>Notes: Area by Line Integral</em>; Thomas, Weir, dan Hass, <em>Thomas' Calculus: Early Transcendentals</em>, edisi ke-14, Pearson (2018), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan segmen tanpa memeriksa arah setiap sisinya.</p>
-
+  <p>Urutan titik harus mengikuti batas. Membalik urutan mengubah tanda; titik yang tidak berurutan dapat menghasilkan luas yang keliru.</p>
   </details>
 
   <details>
   <summary><h3>D. Luas wilayah berlubang dengan beberapa batas</h3></summary>
-
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas, lalu mengurangkan luas lubangnya.</p>
+  <p>Menghitung luas daerah berlubang dengan memperhitungkan orientasi batas luar dan lubang.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas luar dan batas lubang</li>
-    <li>Pengurangan luas</li>
-    <li>Contoh cincin</li>
+    <li>Orientasi berlawanan pada komponen batas</li>
+    <li>Persegi dengan lubang lingkaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Luas wilayah berlubang dihitung dengan menjumlahkan integral garis atas seluruh batasnya, dengan orientasi batas lubang berlawanan. Hasilnya setara dengan luas luar dikurangi luas lubangnya.</p>
+  <p>Untuk daerah D berlubang, batas luar berorientasi berlawanan arah jarum jam dan batas lubang searah jarum jam. A(D) = ∮∂D x dy = −∮∂D y dx = ½∮∂D(x dy − y dx). Integral ∂D menjumlahkan kontribusi batas luar dan semua lubang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk orientasi positif batas wilayah berlubang, luasnya memenuhi A = ∬D 1 dA = ∮∂D x dy = −∮∂D y dx = ½∮∂D (x dy − y dx). Integral batas berarti jumlah integral pada batas luar dan semua batas lubang; batas lubang ditempuh searah jarum jam.<ol><li>Tentukan parametrik batas luar berlawanan jarum jam dan setiap batas lubang searah jarum jam.</li><li>Hitung ∮∂D x dy dengan menjumlahkan integral pada seluruh komponen batas, atau gunakan ½∮∂D (x dy − y dx).</li><li>Periksa hasil dengan luas luar dikurangi luas lubang. Untuk cincin berjari-jari 2 dan 1, A = π(2² − 1²) = 3π.</li></ol></p>
+  <p>Ambil persegi [−3, 3] × [−3, 3] dengan lubang lingkaran berjari-jari 1 berpusat di asal. Batas persegi berorientasi positif; lingkaran searah jarum jam.</p>
+  <ol>
+    <li>Luas batas persegi: Aluar = 6 × 6 = 36.</li>
+    <li>Parametrik lubang x = cos t, y = −sin t, 0 ≤ t ≤ 2π, memberi ∮x dy = ∫₀²π −cos²t dt = −π.</li>
+    <li>Jumlah kontribusinya A(D) = 36 − π. Pemeriksaan geometri: 6 × 6 − π × 1² = 36 − π satuan luas.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin berjari-jari luar 2 dan dalam 1 memberi luas 3π. Latihan: hitung luas cincin berjari-jari luar 3 dan dalam 2.</p>
+  <p>Contoh: persegi sisi 6 dengan lubang berjari-jari 1 memiliki luas 36 − π satuan luas. Latihan: persegi sisi 8 memiliki lubang lingkaran berjari-jari 2 di tengah. Tentukan luas tersisa. Jawaban: 8² − π(2²) = 64 − 4π satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan banyak lubang; contoh memakai satu lubang.</p>
+  <p>Contoh memakai satu lubang. Prinsip sama berlaku untuk beberapa lubang; semua batas lubang berorientasi searah jarum jam.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 rumus luas.</p>
+  <p>Menggunakan rumus luas pada Subbab A dan C serta orientasi batas dalam teorema Green. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, rumus luas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan kedua batas dengan orientasi sama sehingga luas lubangnya bertambah.</p>
-
+  <p>Batas lubang berorientasi berlawanan dengan batas luar. Jika arahnya sama, kontribusi lubang justru menambah luas.</p>
   </details>
 
   <details>
   <summary><h3>E. Kasus batas: lintasan tertutup yang menempuh wilayah dua kali</h3></summary>
-
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan hasil berlipat, lalu memeriksa batas parameternya.</p>
+  <p>Menentukan pengaruh banyaknya putaran lintasan terhadap nilai integral luas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Parameter yang menempuh dua kali</li>
-    <li>Luas yang berlipat</li>
-    <li>Contoh lingkaran dua putaran</li>
+    <li>Parameter menempuh batas lebih dari sekali</li>
+    <li>Hubungan jumlah putaran dan hasil integral</li>
+    <li>Lingkaran satuan dengan beberapa putaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lintasan yang menempuh batas dua kali menghasilkan luas berlipat dua. Keadaan itu dikenali dari batas parameter yang melebihi satu putaran.</p>
+  <p>Integral garis bergantung pada lintasan berparameter dan jumlah penelusuran batas. Jika kurva berorientasi positif ditempuh n kali, integralnya n kali nilai satu putaran. Bedakan luas geometris dari luas berorientasi yang dihitung berulang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa batas parameternya, lalu tentukan banyak putarannya, kemudian sesuaikan hasilnya, misalnya lingkaran dua putaran.</p>
+  <p>Lingkaran satuan x = cos t, y = sin t, 0 ≤ t ≤ 4π, ditempuh dua putaran berlawanan arah jarum jam. Gunakan ∮x dy = ∫x(t)y′(t)dt.</p>
+  <ol>
+    <li>Turunkan y = sin t, sehingga dy = cos t dt.</li>
+    <li>Kalikan x dengan y′: x(t)y′(t) = cos²t.</li>
+    <li>∫₀⁴π cos²t dt = [t/2 + sin(2t)/4]₀⁴π = 2π, dua kali luas geometris π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran satuan yang ditempuh dua putaran memberi luas 2π, bukan π. Latihan: hitung untuk tiga putaran.</p>
+  <p>Contoh: dua putaran lingkaran satuan memberi integral luas 2π, sedangkan luas geometrisnya π. Latihan: hitung ∮x dy untuk tiga putaran positif, 0 ≤ t ≤ 6π. Jawaban: ∫₀⁶π cos²t dt = 3π; luas geometris yang ditutupi tetap π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lintasan yang menempuh sebagian wilayah dua kali; contoh memakai putaran penuh.</p>
+  <p>Dibahas putaran penuh searah. Penelusuran sebagian berulang atau pembalikan arah memerlukan analisis jumlah lilitan dan orientasi lebih terperinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian luas. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 luas melalui integral garis.</p>
+  <p>Melengkapi rumus luas Subbab A sampai D: integral garis menghitung kontribusi lintasan, bukan hanya luas geometris yang ditutupi. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, luas melalui integral garis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerima luas berlipat tanpa memeriksa banyaknya putaran parameternya.</p>
-
+  <p>Hasil integral tidak selalu sama dengan luas geometris. Periksa interval parameter dan jumlah putaran.</p>
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 6: Sirkulasi sepanjang Keliling dan Tafsirnya</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa pembahasan vortisitas secara mikroskopik; tafsirnya dibatasi pada sirkulasi menyeluruh.</p>
+<p><strong>Batas bab:</strong> Pembahasan terbatas pada sirkulasi menyeluruh dan tidak mencakup vortisitas mikroskopik.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penghitungan sirkulasi medan pada batas wilayah dan tafsir fisiknya.</p>
 
-<p><strong>Catatan:</strong> Bab ini menghitung sirkulasi medan sepanjang batas wilayah beserta pembacaan fisiknya.</p>
-
-  <details>
-  <summary><h3>A. Sirkulasi sebagai sisi kiri teorema</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung sirkulasi, lalu menyetarakannya dengan sisi ganda.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Integral garis sepanjang batas</li>
-    <li>Penyetaraan dengan integral ganda</li>
-    <li>Contoh medan ⟨−y, x⟩</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi sepanjang batas wilayah adalah sisi kiri teorema Green. Nilainya sama dengan integral ganda selisih turunan silang di dalam wilayah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sirkulasi pada batas berorientasi positif adalah ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Untuk medan F = ⟨−y, x⟩, integran Green bernilai ∂x/∂x − ∂(−y)/∂y = 2.<ol><li>Tentukan P dan Q, lalu hitung integran ∂Q/∂x − ∂P/∂y.</li><li>Hitung sisi yang lebih mudah. Untuk persegi satuan, integral ganda bernilai ∬D 2 dA = 2.</li><li>Verifikasi dengan sisi lainnya; untuk batas persegi satuan berorientasi berlawanan arah jarum jam, sirkulasinya juga 2.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada keliling persegi satuan memberi sirkulasi 2 dari kedua sisi. Latihan: hitung pada persegi berukuran dua.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas sirkulasi pada batas berlubang; bentuknya ada pada Bab 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 2 dan sirkulasi Buku 24 Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 sirkulasi batas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung sisi ganda dengan selisih terbalik sehingga hasilnya negatif.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tafsir sirkulasi pada aliran fluida</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan hasil, lalu menyebutkan ciri aliran yang berputar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sirkulasi besar pada aliran berputar</li>
-    <li>Sirkulasi nol pada aliran irrotasional</li>
-    <li>Contoh dua aliran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi besar menandakan aliran berputar menyeluruh sepanjang batas, sedangkan sirkulasi nol menandakan aliran irrotasional di dalam wilayah. Tafsir itu dipakai membaca pola aliran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Hitung sirkulasi positif dengan Γ = ∮∂D P dx + Q dy = ∬D (Qₓ − Pᵧ) dA.</li><li>Tafsirkan tanda dan besar Γ sebagai ukuran putaran bersih sepanjang batas: nilai positif menunjukkan kecenderungan putaran berlawanan arah jarum jam, sedangkan nilai negatif menunjukkan kecenderungan searah jarum jam.</li><li>Untuk ⟨−y,x⟩ pada lingkaran satuan, Qₓ − Pᵧ = 2 sehingga Γ = 2π. Untuk ⟨−2y,2x⟩, Γ = 4π. Nilai Γ = 0 berarti putaran bersihnya nol, tetapi tidak dengan sendirinya membuktikan bahwa aliran irrotasional di setiap titik.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran ⟨−y, x⟩ memberi sirkulasi 2π sedangkan aliran radial memberi 0. Latihan: tafsirkan sirkulasi aliran ⟨−2y, 2x⟩.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas aliran dengan putaran berlawanan di dalam wilayah; bentuk itu diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir putaran Buku 23 Bab 7. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 sirkulasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan aliran lurus dari sirkulasi nol pada satu batas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sirkulasi pada wilayah yang terbagi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memakai sifat penjumlahan, lalu menghitung sirkulasi wilayah gabungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penjumlahan sirkulasi dua bagian</li>
-    <li>Batas dalam yang meniadakan</li>
-    <li>Contoh persegi panjang terbagi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi wilayah gabungan sama dengan jumlah sirkulasi bagiannya karena batas dalam ditempuh dua arah. Sifat itu memudahkan perhitungan wilayah tak beraturan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika D = D₁ ∪ D₂ dan bagian-bagiannya hanya berbagi batas dalam, sirkulasi pada batas luar gabungan memenuhi ∮∂D P dx + Q dy = ∮∂D₁ P dx + Q dy + ∮∂D₂ P dx + Q dy. Integral pada batas bersama saling meniadakan karena ditempuh dalam arah berlawanan.<ol><li>Partisi wilayah menjadi bagian-bagian sederhana dan tandai batas yang dipakai bersama.</li><li>Hitung sirkulasi tiap bagian, atau gunakan ∬Dᵢ (∂Q/∂x − ∂P/∂y) dA.</li><li>Jumlahkan hasilnya; pastikan kontribusi batas bersama berlawanan tanda. Untuk persegi panjang berukuran 2 × 1 pada medan yang dimaksud, hasil gabungan maupun jumlah bagian adalah 4.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang berukuran dua kali satu memberi sirkulasi 4 baik dihitung utuh maupun terbagi. Latihan: hitung wilayah huruf L pada medan yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemecahan minimal; jumlah bagian tidak dioptimalkan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan penggabungan wilayah Bab 3. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Circulation around a Boundary</em>. Sumber: Marsden &amp; Tromba, <em>Vector Calculus</em>, ed. 6, W.H. Freeman (2012), §8.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan batas dalam dua kali sehingga hasilnya berlipat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sirkulasi dan putaran lokal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghubungkan keduanya, lalu menjelaskan peran sebaran putaran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Putaran lokal yang tersebar</li>
-    <li>Penjumlahan atas wilayah</li>
-    <li>Contoh putaran yang mengecil ke tepi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi batas merupakan penjumlahan putaran lokal di seluruh wilayah. Sebaran putaran yang mengecil ke tepi memberi sirkulasi lebih kecil daripada putaran tetap.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung putaran lokalnya, lalu integralkan atas wilayah, kemudian bandingkan dengan putaran tetap, misalnya medan yang melemah ke tepi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ memberi putaran tetap 2 sehingga sirkulasinya dua kali luas. Latihan: hitung untuk medan ⟨−y, x⟩(1 − r).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan dengan putaran berlawanan tanda dalam satu wilayah; bentuk itu diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir curl Buku 23 Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 sirkulasi batas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sirkulasi hanya ditentukan nilai putaran di batas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kasus batas: sirkulasi nol pada wilayah dengan putaran berlawanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan hasil nol, lalu memakai pemisahan wilayah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Putaran berlawanan yang seimbang</li>
-    <li>Pemisahan wilayah</li>
-    <li>Contoh medan berganti tanda</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi batas dapat nol meski di dalam wilayah ada putaran, karena bagian yang berlawanan saling meniadakan. Pemisahan wilayah memperlihatkan kedua bagian itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika curl skalar berubah tanda, integral ganda ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA dapat bernilai nol karena kontribusi bagian-bagian wilayah saling meniadakan, meskipun curl tidak nol di tiap bagian. Untuk ⟨P,Q⟩ = sign(x)⟨−y,x⟩, curl pada x ≠ 0 ialah 2 sign(x). <ol><li>Pisahkan D menjadi D₊ = D ∩ {x > 0} dan D₋ = D ∩ {x < 0}.</li><li>Hitung integral curl pada tiap bagian; untuk cakram simetris, kontribusinya sama besar dan berlawanan tanda.</li><li>Jumlahkan kontribusi dan, bila memakai Green, periksa batas pemisah x = 0; untuk medan ini komponen tangensial pada batas pemisah bernilai nol.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan yang berputar berlawanan di dua belahan memberi sirkulasi total nol. Latihan: periksa medan ⟨−y, x⟩·tanda(x).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan dengan sebaran putaran rumit; contoh memakai dua belahan sederhana.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian sirkulasi batas. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 sirkulasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan tidak ada putaran karena sirkulasi totalnya nol.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sirkulasi pada batas segitiga dan pemeriksaan luas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung sirkulasi segitiga, lalu memeriksanya dengan luasnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sirkulasi per sisi segitiga</li>
-    <li>Pemeriksaan dengan luas segitiga</li>
-    <li>Contoh segitiga (0, 0), (1, 0), (1, 2)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi segitiga dihitung per sisi lalu diperiksa melalui hubungannya dengan luas. Pemeriksaan itu menangkap kekeliruan arah pada salah satu sisi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung sirkulasi tiap sisinya, lalu jumlahkan, kemudian periksa dengan luasnya, misalnya segitiga bersudut tiga titik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada segitiga (0, 0), (1, 0), (1, 2) memberi sirkulasi 2, yaitu dua kali luasnya. Latihan: hitung untuk segitiga (0, 0), (2, 0), (0, 2).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas segitiga dengan orientasi negatif; contoh memakai arah baku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab A Bab 5. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Circulation around a Boundary</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan sisi tanpa memeriksa arah tempuhnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Sirkulasi sebagai sisi kiri teorema</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung sirkulasi dan menyamakannya dengan sisi ganda Teorema Green.</p>
+<h4>Poin bahasan</h4><p>Integral garis batas, kesetaraan dengan integral ganda, dan medan ⟨−y, x⟩.</p>
+<h4>Definisi &amp; notasi</h4><p>Sirkulasi batas adalah sisi kiri Teorema Green dan setara dengan integral ganda selisih turunan silang di wilayah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk batas berorientasi positif, ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA; pada F = ⟨−y, x⟩, integrannya ∂x/∂x − ∂(−y)/∂y = 2.</p>
+<ol>
+<li>Tentukan P dan Q, lalu hitung ∂Q/∂x − ∂P/∂y.</li>
+<li>Hitung sisi yang lebih mudah; pada persegi satuan, ∬D 2 dA = 2.</li>
+<li>Verifikasi sisi lainnya: sirkulasi pada persegi satuan berorientasi berlawanan arah jarum jam juga 2.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk F = ⟨−y, x⟩ pada keliling persegi satuan [0,1] × [0,1], sirkulasi = 2 × 1 = 2. <strong>Jawaban:</strong> 2. <strong>Latihan:</strong> Hitung sirkulasi pada [0,2] × [0,2]. <strong>Jawaban:</strong> Curl = 2 dan luas = 4, sehingga sirkulasi = 2 × 4 = 8.</p>
+<h4>Batas Cakupan</h4><p>Sirkulasi pada batas wilayah berlubang dibahas di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Memakai Subbab A Bab 2 dan konsep sirkulasi dalam Buku 24 Bab 8; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4 tentang sirkulasi batas.</p>
+<h4>Kesalahan umum</h4><p>Membalik urutan selisih turunan pada sisi ganda sehingga hasilnya negatif.</p>
 </details>
 
 <details>
+<summary><h3>B. Tafsir sirkulasi pada aliran fluida</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan sirkulasi dan mengenali ciri aliran berputar.</p>
+<h4>Poin bahasan</h4><p>Sirkulasi besar pada aliran berputar, sirkulasi nol pada aliran irrotasional, dan contoh kedua aliran.</p>
+<h4>Definisi &amp; notasi</h4><p>Sirkulasi menyatakan putaran bersih aliran pada batas, tetapi nilai nol pada satu batas tidak membuktikan aliran irrotasional di seluruh wilayah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung sirkulasi dengan Γ = ∮∂D P dx + Q dy = ∬D (Qₓ − Pᵧ) dA.</li>
+<li>Tafsirkan tanda dan besar Γ sebagai putaran bersih: positif menunjukkan kecenderungan berlawanan arah jarum jam, negatif searah jarum jam.</li>
+<li>Pada cakram satuan, F = ⟨−y, x⟩ memberi Qₓ − Pᵧ = 2 dan Γ = 2π, sedangkan F = ⟨−2y, 2x⟩ memberi Γ = 4π.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada cakram satuan, F = ⟨−y, x⟩ memiliki curl 2 dan sirkulasi 2π, sedangkan medan radial F = ⟨x, y⟩ memiliki curl dan sirkulasi 0. <strong>Jawaban:</strong> Masing-masing 2π dan 0. <strong>Latihan:</strong> Tafsirkan sirkulasi F = ⟨−2y, 2x⟩ pada cakram satuan. <strong>Jawaban:</strong> Curl = 4, sirkulasi positif = 4π, sehingga putaran bersih berlawanan arah jarum jam.</p>
+<h4>Batas Cakupan</h4><p>Aliran dengan putaran berlawanan di berbagai bagian wilayah tidak dibahas terperinci.</p>
+<h4>Keterkaitan</h4><p>Memakai Subbab A dan tafsir putaran dalam Buku 23 Bab 7; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 tentang sirkulasi.</p>
+<h4>Kesalahan umum</h4><p>Menganggap sirkulasi nol pada satu batas membuktikan aliran tidak berputar di setiap titik.</p>
+</details>
+
+<details>
+<summary><h3>C. Sirkulasi pada wilayah yang terbagi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjumlahkan sirkulasi bagian-bagian wilayah gabungan.</p>
+<h4>Poin bahasan</h4><p>Penjumlahan sirkulasi dua bagian, peniadaan batas dalam, dan persegi panjang terbagi.</p>
+<h4>Definisi &amp; notasi</h4><p>Sirkulasi gabungan adalah jumlah sirkulasi bagian-bagiannya; batas dalam saling meniadakan karena ditempuh berlawanan arah, sehingga berguna untuk wilayah tak beraturan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika D = D₁ ∪ D₂ dengan batas dalam bersama, ∮∂D P dx + Q dy = ∮∂D₁ P dx + Q dy + ∮∂D₂ P dx + Q dy; integral pada batas bersama saling meniadakan karena arah tempuh berlawanan.</p>
+<ol>
+<li>Bagi wilayah menjadi bagian sederhana dan tandai batas bersama.</li>
+<li>Hitung sirkulasi tiap bagian atau gunakan ∬Dᵢ (∂Q/∂x − ∂P/∂y) dA.</li>
+<li>Jumlahkan hasil dan pastikan batas bersama saling meniadakan; F = ⟨−y, x⟩ pada persegi panjang 2 × 1 memiliki sirkulasi 4, baik dihitung sekaligus maupun sebagai gabungan dua bagian.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> F = ⟨−y, x⟩ pada [0,2] × [0,1] memiliki curl 2 dan luas 2. <strong>Jawaban:</strong> Sirkulasi = 2 × 2 = 4. <strong>Latihan:</strong> Hitung sirkulasi pada wilayah L, [0,2] × [0,2] dikurangi [1,2] × [1,2]. <strong>Jawaban:</strong> Luas = 4 − 1 = 3, sehingga sirkulasi = 2 × 3 = 6.</p>
+<h4>Batas Cakupan</h4><p>Pemecahan wilayah dengan jumlah bagian paling sedikit tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Memakai Subbab A dan konsep penggabungan wilayah dalam Bab 3; sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sesi 64–67, <em>Notes: Circulation around a Boundary</em>; Marsden dan Tromba, <em>Vector Calculus</em>, edisi ke-6, W.H. Freeman (2012), §8.1.</p>
+<h4>Kesalahan umum</h4><p>Menghitung kontribusi batas dalam dua kali, padahal keduanya saling meniadakan.</p>
+</details>
+
+<details>
+<summary><h3>D. Sirkulasi dan putaran lokal</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan sirkulasi dengan putaran lokal dan sebarannya.</p>
+<h4>Poin bahasan</h4><p>Sebaran putaran lokal, penjumlahan pada wilayah, dan putaran yang berubah terhadap jarak dari pusat.</p>
+<h4>Definisi &amp; notasi</h4><p>Sirkulasi batas merupakan integral putaran lokal di seluruh wilayah, sehingga perubahan sebaran putaran memengaruhi totalnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung putaran lokal, integralkan di seluruh wilayah, lalu tafsirkan sirkulasi sebagai jumlah kontribusinya.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> F = ⟨−y, x⟩ pada cakram berjari-jari 2 memiliki curl tetap 2 dan luas 4π. <strong>Jawaban:</strong> Sirkulasi = 2 × 4π = 8π. <strong>Latihan:</strong> Pada cakram satuan, hitung sirkulasi F = ⟨−y(1 − r), x(1 − r)⟩, dengan r = √(x² + y²). <strong>Jawaban:</strong> Untuk r &gt; 0, curl = 2 − 3r; sirkulasi = ∫₀¹ (2 − 3r)2πr dr = −2π/3.</p>
+<h4>Batas Cakupan</h4><p>Sebaran putaran yang berganti tanda di banyak bagian wilayah tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Memakai Subbab A dan tafsir curl dalam Buku 23 Bab 7; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4 tentang sirkulasi batas.</p>
+<h4>Kesalahan umum</h4><p>Menganggap sirkulasi hanya ditentukan putaran pada batas, bukan sebaran di seluruh wilayah.</p>
+</details>
+
+<details>
+<summary><h3>E. Kasus batas: sirkulasi nol pada wilayah dengan putaran berlawanan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan sirkulasi nol dan menerapkan pemisahan wilayah.</p>
+<h4>Poin bahasan</h4><p>Keseimbangan putaran berlawanan, pemisahan wilayah, dan medan berganti tanda.</p>
+<h4>Definisi &amp; notasi</h4><p>Sirkulasi batas dapat nol meski wilayah memiliki putaran apabila kontribusi berlawanan saling meniadakan, dan pemisahan wilayah memperlihatkannya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika curl skalar berubah tanda, ∬D (∂Q/∂x − ∂P/∂y) dA dapat nol karena kontribusi bagian-bagian saling meniadakan; untuk F = ⟨P,Q⟩ = sign(x)⟨−y,x⟩, curl pada x ≠ 0 ialah 2 sign(x), tetapi P = −y sign(x) tidak kontinu pada x = 0. Terapkan Teorema Green terpisah pada D₊ dan D₋; pada batas bersama x = 0, dx = 0 dan Q(0,y) = 0, sehingga integral garisnya nol.</p>
+<ol>
+<li>Pisahkan D menjadi D₊ = D ∩ {x &gt; 0} dan D₋ = D ∩ {x &lt; 0}.</li>
+<li>Hitung integral curl tiap bagian; pada cakram simetris terhadap sumbu y, kontribusinya sama besar dan berlawanan tanda.</li>
+<li>Saat menerapkan Teorema Green pada kedua bagian, periksa batas pemisah x = 0, tempat dx = 0 dan Q(0,y) = 0.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada cakram satuan, F = sign(x)⟨−y,x⟩ memiliki curl 2 di kanan sumbu y dan −2 di kirinya. <strong>Jawaban:</strong> Tiap setengah cakram luasnya π/2, sehingga sirkulasi total = 2(π/2) − 2(π/2) = 0. <strong>Latihan:</strong> Periksa medan yang sama pada [−1,1] × [−1,1]. <strong>Jawaban:</strong> Luas tiap bagian 2; kontribusinya 2 × 2 = 4 dan −2 × 2 = −4, sehingga total 0.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada dua bagian sederhana, bukan sebaran putaran rumit.</p>
+<h4>Keterkaitan</h4><p>Memakai Subbab A sampai D dan menutup rangkaian sirkulasi batas; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 tentang sirkulasi.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan tidak ada putaran di wilayah hanya karena sirkulasi totalnya nol.</p>
+</details>
+
+<details>
+<summary><h3>F. Sirkulasi pada batas segitiga dan pemeriksaan luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung sirkulasi segitiga dan memeriksanya dengan luas.</p>
+<h4>Poin bahasan</h4><p>Sirkulasi pada sisi segitiga, pemeriksaan dengan luas, dan segitiga (0, 0), (2, 0), (0, 3).</p>
+<h4>Definisi &amp; notasi</h4><p>Sirkulasi segitiga dapat dihitung per sisi dan diperiksa dengan Teorema Green untuk menemukan kesalahan arah sisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung integral garis tiap sisi sesuai orientasi positif, jumlahkan, lalu bandingkan dengan integral ganda curl di dalam segitiga.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk F = ⟨2y, 5x⟩ pada segitiga berorientasi positif dengan titik (0, 0), (2, 0), dan (0, 3), luas = 3 dan curl = 5 − 2 = 3; sirkulasi pada sisi berturut-turut ialah 0 dari (0,0) ke (2,0), 9 dari (2,0) ke (0,3), dan 0 dari (0,3) ke (0,0). <strong>Jawaban:</strong> Total = 9, sesuai curl 3 × luas 3. <strong>Latihan:</strong> Hitung sirkulasi F = ⟨−y, x⟩ pada segitiga berorientasi positif dengan titik (0, 0), (2, 0), dan (0, 2). <strong>Jawaban:</strong> Curl = 2 dan luas = 2, sehingga sirkulasi = 2 × 2 = 4.</p>
+<h4>Batas Cakupan</h4><p>Contoh hanya memakai orientasi positif, yaitu berlawanan arah jarum jam.</p>
+<h4>Keterkaitan</h4><p>Memakai Subbab A dan Subbab A Bab 5; sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sesi 64–67, <em>Notes: Circulation around a Boundary</em>; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage Learning (2021), §16.4.</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan integral sisi tanpa memeriksa arah tempuh.</p>
+</details>
+</details><details>
 <summary><h2>Bab 7: Bentuk Fluks Teorema Green (Fluks Melalui Batas)</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa fluks permukaan ruang; bentuk ruangnya menjadi teorema Gauss pada Buku 28.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak membahas fluks permukaan dalam ruang. Bentuk teorema untuk ruang dibahas sebagai teorema Gauss pada Buku 28.</p>
 
-<p><strong>Catatan:</strong> Bab ini memakai bentuk normal teorema Green untuk menghitung aliran melalui batas wilayah.</p>
+<p><strong>Catatan:</strong> Bab ini menggunakan bentuk normal teorema Green untuk menghitung aliran melalui batas wilayah.</p>
 
-  <details>
-  <summary><h3>A. Pernyataan bentuk fluks</h3></summary>
+<details>
+<summary><h3>A. Pernyataan bentuk fluks</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyatakan bentuk fluks, lalu menyebutkan integrannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Integral garis komponen normal</li>
-    <li>Integran divergensi</li>
-    <li>Contoh medan radial</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk fluks menyatakan integral garis komponen normal medan sepanjang batas sama dengan integral ganda divergensinya di dalam wilayah. Integrannya jumlah turunan, bukan selisih.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan komponen normalnya, lalu hitung divergensinya, kemudian integralkan atas wilayah, misalnya medan radial.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y⟩ memberi fluks 2π keluar lingkaran satuan. Latihan: hitung fluks ⟨3x, 3y⟩ pada lingkaran berjari-jari 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penurunan bentuk fluks dari bentuk sirkulasi; penurunannya hanya disarikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 2 dan divergensi Buku 23 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 bentuk fluks.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai selisih turunan sehingga hasilnya nol pada medan radial.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Komponen normal dan vektor singgung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun komponen normal, lalu menjelaskan asalnya dari vektor singgung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Vektor singgung satuan</li>
-    <li>Normal luar dari putaran singgung</li>
-    <li>Contoh lingkaran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Komponen normal diperoleh dengan memutar vektor singgung satuan seperempat putaran ke arah luar. Pada lingkaran berpusat, normalnya sejajar vektor posisi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika kurva berorientasi positif diparameterkan oleh r(t) = ⟨x(t), y(t)⟩, vektor singgung satuannya ialah T = ⟨x′(t), y′(t)⟩/‖r′(t)‖. Normal luar diperoleh dengan memutar T seperempat putaran searah jarum jam: n = ⟨Tᵧ, −Tₓ⟩. Pada lingkaran berpusat di asal, normal luar sejajar ⟨x,y⟩.<ol><li>Tentukan arah lintasan dan hitung r′(t) = ⟨x′(t), y′(t)⟩.</li><li>Normalkan vektor singgung: T = r′(t)/‖r′(t)‖.</li><li>Untuk orientasi berlawanan jarum jam, ambil n = ⟨Tᵧ, −Tₓ⟩. Pada lingkaran satuan r(t) = ⟨cos t, sin t⟩, T = ⟨−sin t, cos t⟩ dan n = ⟨cos t, sin t⟩. Pada persegi, hitung normal tiap sisi dengan memutar vektor singgung sisi ke arah luar.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lingkaran satuan, vektor singgung berlawanan jarum jam memberi normal luar sejajar posisi. Latihan: tentukan normal luar pada persegi satuan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas normal pada batas berlekuk tajam; bentuk itu dipecah pada titik sudutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan vektor singgung Buku 21 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 bentuk normal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memutar vektor singgung ke arah dalam sehingga tandanya terbalik.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Fluks keluar dan fluks masuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menafsirkan tanda, lalu menentukan apakah aliran keluar atau masuk.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tanda positif untuk aliran keluar</li>
-    <li>Tanda negatif untuk aliran masuk</li>
-    <li>Contoh medan menyusut</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fluks bertanda positif berarti aliran keluar wilayah, sedangkan tanda negatif berarti aliran masuk. Tanda itu dibaca dari divergensi yang menjadi integrannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Fluks keluar memenuhi ∮∂D F · n ds = ∬D ∇ · F dA = ∬D (∂P/∂x + ∂Q/∂y) dA. Nilai positif berarti fluks bersih keluar, sedangkan nilai negatif berarti fluks bersih masuk.<ol><li>Untuk F = ⟨P, Q⟩, hitung divergensi ∇ · F = ∂P/∂x + ∂Q/∂y.</li><li>Integralkan divergensi pada wilayah: ∬D ∇ · F dA; tentukan tanda hasilnya.</li><li>Tafsirkan tanda: hasil negatif berarti aliran bersih masuk. Misalnya, F = ⟨−2x, −2y⟩ pada lingkaran satuan memberi fluks −4π, yakni aliran masuk sebesar 4π.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−x, −y⟩ berdivergensi −2 sehingga fluksnya masuk sebesar 2π pada lingkaran satuan. Latihan: tafsirkan fluks medan ⟨−2x, −2y⟩.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan sumber dan serapan bercampur; bentuk itu diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir divergensi Buku 23 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Flux Form of Green's Theorem</em>. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membuang tanda negatif sehingga aliran masuk ditulis keluar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Fluks pada wilayah bersegmen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fluks, lalu menjumlahkan sumbangan tiap sisi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Fluks per sisi bersegmen</li>
-    <li>Penjumlahan aljabar sisi</li>
-    <li>Contoh persegi satuan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fluks pada wilayah bersegmen dihitung per sisi dengan komponen normal masing-masing. Hasil tiap sisi dijumlahkan secara aljabar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Uraikan batas tertutup menjadi sisi-sisi berorientasi positif dan tentukan normal satuan keluar n pada setiap sisi.</li><li>Untuk tiap sisi Cᵢ, hitung fluks Φᵢ = ∫Cᵢ F·n ds. Pada persegi satuan dengan F = ⟨x,y⟩, fluks sisi kanan, atas, kiri, dan bawah berturut-turut adalah 1, 1, 0, dan 0.</li><li>Jumlahkan secara aljabar: Φ = Σᵢ Φᵢ. Untuk contoh tersebut, Φ = 1 + 1 + 0 + 0 = 2; untuk F = ⟨2x,0⟩ pada persegi satuan, fluksnya 2.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y⟩ pada persegi satuan memberi fluks 2 dari keempat sisinya. Latihan: hitung fluks ⟨2x, 0⟩ pada persegi yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas sisi lengkung pada wilayah bersegmen; bentuk itu dipecah menjadi busur.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan batas bersegmen Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 bentuk fluks.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai normal yang sama untuk semua sisi sehingga tandanya salah.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kasus batas: fluks nol pada wilayah dengan aliran melintas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan hasil nol, lalu menunjuk aliran yang masuk dan keluar seimbang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Aliran masuk sama dengan keluar</li>
-    <li>Divergensi nol di dalam wilayah</li>
-    <li>Contoh aliran seragam</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fluks batas dapat nol meski ada aliran melintas wilayah, karena aliran yang masuk sama dengan yang keluar. Keadaan itu ditandai divergensi nol di seluruh wilayah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung divergensinya, lalu periksa keseimbangan alirannya, kemudian tafsirkan hasilnya, misalnya aliran seragam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran seragam ⟨1, 0⟩ memberi fluks nol pada persegi satuan. Latihan: periksa aliran seragam pada lingkaran satuan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas aliran dengan divergensi nol setempat; bentuk itu diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian bentuk fluks. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 bentuk normal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan tidak ada aliran karena fluksnya nol.</p>
-
-  </details>
-
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyatakan bentuk fluks teorema Green dan mengidentifikasi integrannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Integral garis komponen normal</li>
+<li>Integran berupa divergensi</li>
+<li>Contoh medan radial</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Bentuk fluks menyamakan integral garis komponen normal medan pada batas dengan integral ganda divergensi di dalam wilayah. Integrannya berupa jumlah turunan parsial. Untuk medan <em>F</em> = ⟨<em>P</em>, <em>Q</em>⟩ pada wilayah <em>D</em> dengan batas tertutup sederhana dan berorientasi positif, berlaku ∮<sub>∂D</sub> <em>F</em> · <em>n</em> ds = ∬<sub>D</sub> (∂<em>P</em>/∂<em>x</em> + ∂<em>Q</em>/∂<em>y</em>) dA.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Samakan integral batas dengan integral divergensi, lalu evaluasi integral pada wilayah.</p>
+<ol>
+<li>Tentukan medan <em>F</em> = ⟨<em>P</em>, <em>Q</em>⟩ dan wilayah <em>D</em>, lalu tuliskan persamaan fluks ∮<sub>∂D</sub> <em>F</em> · <em>n</em> ds = ∬<sub>D</sub> ∇ · <em>F</em> dA.</li>
+<li>Hitung divergensi ∇ · <em>F</em> = ∂<em>P</em>/∂<em>x</em> + ∂<em>Q</em>/∂<em>y</em>.</li>
+<li>Integralkan divergensi pada <em>D</em>. Misalnya, untuk <em>F</em> = ⟨<em>x</em>, <em>y</em>⟩ pada cakram satuan, divergensinya 2 dan fluksnya 2 × π = 2π.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Untuk <em>F</em> = ⟨<em>x</em>, <em>y</em>⟩ pada lingkaran satuan, ∇ · <em>F</em> = 2. Luas cakram satuan π, sehingga fluks keluar 2π. Jawaban: 2π.</p>
+<p>Latihan: Hitung fluks keluar <em>F</em> = ⟨3<em>x</em>, 3<em>y</em>⟩ pada lingkaran berjari-jari 1. Jawaban: ∇ · <em>F</em> = 6, sehingga fluksnya 6π.</p>
+<h4>Batas Cakupan</h4>
+<p>Penurunan bentuk fluks dari bentuk sirkulasi tidak dibahas; persamaan teorema Green hanya diringkas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan Subbab B Bab 2 dan konsep divergensi pada Buku 23 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, bentuk fluks.</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan selisih, bukan jumlah turunan, sehingga divergensi medan radial keliru dihitung nol.</p>
 </details>
 
 <details>
+<summary><h3>B. Komponen normal dan vektor singgung</h3></summary>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyusun komponen normal dan menghubungkannya dengan vektor singgung.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Vektor singgung satuan</li>
+<li>Normal luar dari putaran vektor singgung</li>
+<li>Contoh lingkaran</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada batas berorientasi positif, normal diperoleh dengan memutar vektor singgung satuan seperempat putaran searah jarum jam. Pada lingkaran berpusat di asal, normal luar sejajar dengan vektor posisi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika kurva berorientasi positif diparameterkan oleh <em>r</em>(<em>t</em>) = ⟨<em>x</em>(<em>t</em>), <em>y</em>(<em>t</em>)⟩, vektor singgung satuannya ialah <em>T</em> = ⟨<em>x</em>′(<em>t</em>), <em>y</em>′(<em>t</em>)⟩/‖<em>r</em>′(<em>t</em>)‖. Normal luar ialah <em>n</em> = ⟨<em>T</em><sub>y</sub>, −<em>T</em><sub>x</sub>⟩.</p>
+<ol>
+<li>Tentukan arah lintasan dan hitung <em>r</em>′(<em>t</em>) = ⟨<em>x</em>′(<em>t</em>), <em>y</em>′(<em>t</em>)⟩.</li>
+<li>Normalkan vektor singgung dengan menghitung <em>T</em> = <em>r</em>′(<em>t</em>)/‖<em>r</em>′(<em>t</em>)‖.</li>
+<li>Untuk orientasi berlawanan arah jarum jam, tentukan normal luar dengan <em>n</em> = ⟨<em>T</em><sub>y</sub>, −<em>T</em><sub>x</sub>⟩. Pada lingkaran satuan, <em>r</em>(<em>t</em>) = ⟨cos <em>t</em>, sin <em>t</em>⟩, sehingga <em>T</em> = ⟨−sin <em>t</em>, cos <em>t</em>⟩ dan <em>n</em> = ⟨cos <em>t</em>, sin <em>t</em>⟩. Untuk persegi, tentukan normal luar pada tiap sisi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Pada lingkaran satuan dengan parameter <em>r</em>(<em>t</em>) = ⟨cos <em>t</em>, sin <em>t</em>⟩, normal luar ialah ⟨cos <em>t</em>, sin <em>t</em>⟩. Jawaban: normal luar sama dengan vektor posisi di setiap titik lingkaran.</p>
+<p>Latihan: Tentukan normal luar pada sisi atas persegi satuan [0, 1] × [0, 1] jika sisi itu dilintasi dari kiri ke kanan. Jawaban: vektor singgung satuannya ⟨1, 0⟩, sehingga normal luar ⟨0, −1⟩ untuk arah tersebut. Agar batas berorientasi positif, sisi atas harus dilintasi dari kanan ke kiri; normal luarnya tetap ⟨0, 1⟩.</p>
+<h4>Batas Cakupan</h4>
+<p>Normal di titik sudut tajam tidak dibahas. Pada wilayah bersegmen, tentukan normal tiap sisi; normal di titik sudut tidak diperlukan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan Subbab A dan konsep vektor singgung pada Buku 21 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, bentuk normal.</p>
+<h4>Kesalahan umum</h4>
+<p>Memutar vektor singgung ke arah dalam, sehingga normal dan tanda fluks terbalik.</p>
+</details>
+
+<details>
+<summary><h3>C. Fluks keluar dan fluks masuk</h3></summary>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menafsirkan tanda fluks sebagai aliran bersih keluar atau masuk.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tanda positif untuk aliran bersih keluar</li>
+<li>Tanda negatif untuk aliran bersih masuk</li>
+<li>Contoh medan yang mengarah ke dalam</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fluks positif menunjukkan aliran bersih keluar, sedangkan fluks negatif menunjukkan aliran bersih masuk. Tandanya dapat ditentukan melalui integral divergensi di dalam wilayah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Fluks keluar memenuhi ∮<sub>∂D</sub> <em>F</em> · <em>n</em> ds = ∬<sub>D</sub> ∇ · <em>F</em> dA = ∬<sub>D</sub> (∂<em>P</em>/∂<em>x</em> + ∂<em>Q</em>/∂<em>y</em>) dA. Nilai positif berarti fluks bersih keluar, sedangkan nilai negatif berarti fluks bersih masuk.</p>
+<ol>
+<li>Untuk <em>F</em> = ⟨<em>P</em>, <em>Q</em>⟩, hitung divergensi ∇ · <em>F</em> = ∂<em>P</em>/∂<em>x</em> + ∂<em>Q</em>/∂<em>y</em>.</li>
+<li>Hitung ∬<sub>D</sub> ∇ · <em>F</em> dA, lalu tentukan tanda hasilnya.</li>
+<li>Tafsirkan tanda hasil. Misalnya, untuk <em>F</em> = ⟨−2<em>x</em>, −2<em>y</em>⟩ pada lingkaran satuan, divergensinya −4 dan fluksnya −4π. Artinya, fluks bersih masuk besarnya 4π.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Medan ⟨−<em>x</em>, −<em>y</em>⟩ memiliki divergensi −2. Pada lingkaran satuan, fluksnya −2π. Jawaban: fluks bersih masuk sebesar 2π.</p>
+<p>Latihan: Tafsirkan fluks medan ⟨−2<em>x</em>, −2<em>y</em>⟩ pada lingkaran satuan. Jawaban: fluksnya −4π, sehingga fluks bersih masuk sebesar 4π.</p>
+<h4>Batas Cakupan</h4>
+<p>Kasus dengan sumber dan serapan bercampur tidak dibahas terperinci; integral divergensi pada seluruh wilayah tetap dapat digunakan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan Subbab A dan penafsiran divergensi pada Buku 23 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Double Integrals and Line Integrals in the Plane</em>, Sesi 64–67, catatan <em>Flux Form of Green's Theorem</em>; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghilangkan tanda negatif hasil integral sehingga aliran masuk keliru disebut aliran keluar.</p>
+</details>
+
+<details>
+<summary><h3>D. Fluks pada wilayah bersegmen</h3></summary>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung dan menjumlahkan fluks pada setiap sisi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Fluks pada setiap sisi wilayah bersegmen</li>
+<li>Penjumlahan aljabar kontribusi sisi</li>
+<li>Contoh persegi satuan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Hitung fluks tiap sisi menggunakan komponen normalnya, lalu jumlahkan semua hasil secara aljabar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Uraikan batas tertutup menjadi sisi-sisi berorientasi positif, lalu tentukan normal satuan keluar tiap sisi.</li>
+<li>Untuk setiap sisi <em>C</em><sub>i</sub>, hitung fluks Φ<sub>i</sub> = ∫<sub>Cᵢ</sub> <em>F</em> · <em>n</em> ds. Pada persegi satuan [0, 1] × [0, 1] dengan <em>F</em> = ⟨<em>x</em>, <em>y</em>⟩, fluks pada sisi kanan, atas, kiri, dan bawah berturut-turut adalah 1, 1, 0, dan 0.</li>
+<li>Jumlahkan semua kontribusi: Φ = Σ<sub>i</sub> Φ<sub>i</sub>. Untuk contoh tersebut, Φ = 1 + 1 + 0 + 0 = 2. Untuk <em>F</em> = ⟨2<em>x</em>, 0⟩ pada persegi satuan, fluks totalnya 2.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Pada persegi satuan [0, 1] × [0, 1], medan ⟨<em>x</em>, <em>y</em>⟩ memberi fluks 1 pada sisi kanan dan atas, serta 0 pada sisi kiri dan bawah. Jawaban: fluks totalnya 2.</p>
+<p>Latihan: Hitung fluks medan ⟨2<em>x</em>, 0⟩ pada persegi satuan yang sama. Jawaban: sisi kanan memberi fluks 2, sedangkan sisi kiri, atas, dan bawah masing-masing memberi 0. Jadi, fluks totalnya 2.</p>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan langsung pada sisi lengkung tidak dibahas. Batas yang memuat busur dapat dibagi menjadi beberapa bagian dan dihitung terpisah.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan Subbab B dan konsep batas bersegmen pada Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, bentuk fluks.</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan arah normal yang sama pada semua sisi, padahal normal luar berubah arah di tiap sisi.</p>
+</details>
+
+<details>
+<summary><h3>E. Kasus batas: fluks nol pada wilayah dengan aliran melintas</h3></summary>
+
+<p><strong>Brief:</strong></p>
+
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan bahwa fluks total nol dapat terjadi saat aliran masuk dan keluar seimbang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Aliran masuk dan keluar seimbang</li>
+<li>Divergensi nol di dalam wilayah</li>
+<li>Contoh aliran seragam</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Fluks batas dapat bernilai nol meskipun medan melintasi wilayah, misalnya ketika aliran masuk sama dengan aliran keluar. Jika divergensi nol di seluruh wilayah, teorema Green bentuk fluks memberi fluks total nol.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Hitung divergensi, integralkan pada wilayah, lalu tafsirkan hasilnya sebagai fluks bersih. Untuk aliran seragam <em>F</em> = ⟨1, 0⟩, divergensinya nol; aliran masuk dan keluar melalui batas tertutup saling menyeimbangkan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Medan seragam ⟨1, 0⟩ pada persegi satuan memiliki divergensi nol. Fluks sisi kanan adalah 1 dan sisi kiri −1, sedangkan sisi atas dan bawah masing-masing 0. Jawaban: fluks totalnya 1 − 1 + 0 + 0 = 0, meskipun medan mengalir melintasi persegi.</p>
+<p>Latihan: Periksa fluks medan seragam ⟨1, 0⟩ pada lingkaran satuan. Jawaban: divergensinya nol, sehingga fluks totalnya 0. Aliran masuk dan keluar pada bagian batas yang berbeda saling menyeimbangkan.</p>
+<h4>Batas Cakupan</h4>
+<p>Medan dengan divergensi nol yang berubah nilainya antartitik tidak dibahas terperinci. Integral divergensi pada wilayah tetap menentukan fluks total.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan Subbab A sampai D dan menutup rangkaian pembahasan bentuk fluks. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, bentuk normal.</p>
+<h4>Kesalahan umum</h4>
+<p>Fluks total nol bukan berarti tidak ada aliran, melainkan aliran bersih melalui seluruh batas seimbang.</p>
+</details>
+
+</details><details>
 <summary><h2>Bab 8: Parameterisasi Tertutup dan Pilihan Orientasi yang Tepat</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa orientasi permukaan ruang; aturan itu ada pada Buku 27 Bab 3.</p>
+<p><strong>Batas bab:</strong> Orientasi permukaan ruang tidak dibahas; lihat Buku 27 Bab 3.</p>
 
-<p><strong>Catatan:</strong> Bab ini melatih memilih arah parameterisasi agar orientasi batas konsisten dengan wilayahnya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pemilihan arah parameterisasi agar orientasi batas sesuai wilayah.</p>
 
   <details>
   <summary><h3>A. Arah baku berlawanan jarum jam</h3></summary>
@@ -1090,25 +1094,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa arah, lalu menyesuaikan parameterisasinya.</p>
+  <p>Memeriksa arah lintasan dan menyesuaikan parameterisasi dengan orientasi positif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Arah baku pada batas luar</li>
-    <li>Parameter sudut yang menaik</li>
-    <li>Contoh lingkaran dua arah</li>
+    <li>Arah positif batas luar</li>
+    <li>Parameter sudut menaik</li>
+    <li>Dua arah lingkaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas luar wilayah ditempuh berlawanan jarum jam dengan wilayah di sebelah kiri. Parameter sudut yang menaik memberi arah itu secara alami.</p>
+  <p>Batas luar berorientasi positif jika ditempuh berlawanan arah jarum jam, sehingga wilayah berada di kiri. Pada lingkaran berpusat di asal, sudut yang meningkat menghasilkan arah ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Orientasi positif pada batas luar berarti bergerak berlawanan arah jarum jam, sehingga wilayah tetap di sebelah kiri. Untuk lingkaran berjari-jari r berpusat di titik asal, parametrisasinya r(t) = ⟨r cos t, r sin t⟩, 0 ≤ t ≤ 2π.<ol><li>Periksa arah lintasan terhadap wilayah; batas luar harus berorientasi positif.</li><li>Untuk lingkaran, gunakan x = r cos t dan y = r sin t dengan t menaik dari 0 sampai 2π.</li><li>Substitusikan dx = −r sin t dt dan dy = r cos t dt ke integral garis; untuk arah sebaliknya, turunkan t dari 2π ke 0 atau ubah tanda integral.</li></ol></p>
+  <p>Untuk lingkaran berjari-jari r, gunakan r(t) = (r cos t, r sin t), 0 ≤ t ≤ 2π. Turunannya r′(t) = (−r sin t, r cos t). Integral garisnya ∮<sub>C</sub> P dx + Q dy = ∫<sub>0</sub><sup>2π</sup> [P(r(t))(−r sin t) + Q(r(t))r cos t] dt.</p>
+  <ol>
+    <li>Pastikan wilayah berada di kiri lintasan; batas luar positif ditempuh berlawanan arah jarum jam.</li>
+    <li>Substitusikan x = r cos t dan y = r sin t, dengan t meningkat dari 0 hingga 2π.</li>
+    <li>Gunakan dx = −r sin t dt dan dy = r cos t dt dalam integral garis.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: parameter sudut menaik pada lingkaran memberi orientasi positif. Latihan: tentukan parameter untuk arah sebaliknya.</p>
+  <p>Contoh: lingkaran berjari-jari 2 dan F = (−y/2, x/2). Untuk sudut menaik, P dx + Q dy = (y/2)dy + (x/2)dx. Integral ∮<sub>C</sub> P dx + Q dy = πr² = 4π; arah terbalik memberi −4π.</p>
+  <p>Latihan: lingkaran berjari-jari 3 berorientasi positif. Hitung integral F = (−y/2, x/2).<br>Jawaban: πr² = 9π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas orientasi pada batas dalam wilayah berlubang; bentuknya ada pada Bab 10.</p>
+  <p>Fokus pada batas luar. Orientasi batas dalam wilayah berlubang dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 2 dan orientasi Buku 24 Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 orientasi batas.</p>
+  <p>Memakai Subbab C Bab 2 dan orientasi Buku 24 Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, orientasi batas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai parameter sudut menurun sehingga tanda hasilnya terbalik.</p>
+  <p>Memakai sudut menurun tanpa menyadari bahwa arah dan tanda integral berbalik.</p>
 
   </details>
 
@@ -1118,25 +1128,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa aturan, lalu menentukan arah batas pada bentuk tak lazim.</p>
+  <p>Menentukan arah batas tak lazim dengan aturan wilayah di kiri.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Wilayah di sebelah kiri penelusuran</li>
-    <li>Pemeriksaan pada bentuk huruf L</li>
-    <li>Contoh batas berlekuk</li>
+    <li>Wilayah di kiri lintasan</li>
+    <li>Pemeriksaan bentuk L</li>
+    <li>Batas berlekuk</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan orientasi menyatakan wilayah harus berada di sebelah kiri saat batas ditempuh. Aturan itu menentukan arah pada bentuk batas yang tidak lazim.</p>
+  <p>Orientasi positif menempatkan wilayah D di kiri saat batas C ditempuh. Aturan ini berlaku pula pada batas berlekuk berbentuk L atau U.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Orientasi positif batas C ditentukan oleh aturan bahwa wilayah D selalu berada di sebelah kiri saat C ditempuh. Dengan orientasi ini, ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. <ol><li>Gambar batas dan tandai bagian dalam wilayah.</li><li>Pilih arah tempuh pada tiap segmen agar bagian dalam selalu berada di kiri.</li><li>Untuk batas tertutup sederhana, periksa bahwa arah keseluruhan berlawanan jarum jam; terapkan aturan yang sama pada batas berbentuk U.</li></ol></p>
+  <p>Untuk medan F = (P,Q) yang terdiferensialkan pada D dan batasnya, Teorema Green menyatakan ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Batas C harus berorientasi positif.</p>
+  <ol>
+    <li>Sketsakan batas dan tandai wilayahnya.</li>
+    <li>Pilih arah tiap sisi agar wilayah berada di kiri saat sisi ditempuh.</li>
+    <li>Periksa arah keseluruhan; batas sederhana tertutup positif berarah berlawanan jarum jam.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas huruf L ditempuh sehingga bagian dalamnya selalu di kiri. Latihan: tentukan arah batas huruf U.</p>
+  <p>Contoh: wilayah L bertitik batas berurutan (0,0), (3,0), (3,1), (1,1), (1,3), (0,3), lalu kembali ke (0,0). Wilayah berada di kiri. Untuk F = (0,x), ∂Q/∂x − ∂P/∂y = 1. Luasnya 3 + 2 = 5, sehingga ∮<sub>C</sub> x dy = 5.</p>
+  <p>Latihan: persegi panjang [0,2] × [0,3] berorientasi positif. Hitung ∮<sub>C</sub> x dy.<br>Jawaban: ∂Q/∂x = 1 dan luasnya 6, jadi integralnya 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas aturan untuk batas dengan banyak komponen; contoh dibatasi satu komponen.</p>
+  <p>Fokus pada batas satu komponen; batas dengan beberapa komponen dibahas terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan orientasi Buku 24 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 parameterisasi batas.</p>
+  <p>Memakai Subbab A dan orientasi Buku 24 Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, parameterisasi batas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih arah yang menempatkan wilayah di sebelah kanan.</p>
+  <p>Menempatkan wilayah di kanan atau memakai Teorema Green tanpa memeriksa orientasi.</p>
 
   </details>
 
@@ -1146,25 +1162,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun parameter, lalu menyesuaikannya dengan orientasi yang diminta.</p>
+  <p>Menyusun parameter sesuai arah soal atau mengubah tanda hasil dengan tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Parameter yang mengikuti arah soal</li>
-    <li>Penyesuaian tanda hasil</li>
-    <li>Contoh sketsa berlawanan baku</li>
+    <li>Parameter sesuai arah soal</li>
+    <li>Penyesuaian tanda</li>
+    <li>Elips berarah terbalik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Parameter disusun agar arah tempuhnya sesuai permintaan soal, atau hasilnya disesuaikan tandanya bila arahnya berlawanan baku. Kedua cara itu memberi jawaban yang sama.</p>
+  <p>Urutan nilai parameter menentukan arah lintasan. Membalik arah mengubah tanda integral garis, bukan besar nilainya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk integral garis pada kurva C, membalik arah lintasan mengubah tanda: ∫−C F · dr = −∫C F · dr. Karena itu, hasil berorientasi baku berlawanan jarum jam untuk sketsa searah jarum jam harus dikalikan −1, atau parametriknya disusun langsung searah jarum jam.<ol><li>Baca arah lintasan yang diminta dan bandingkan dengan orientasi baku, yaitu berlawanan jarum jam untuk batas luar.</li><li>Jika arah parametrik sesuai permintaan, hitung ∫ₐᵇ F(r(t)) · r′(t) dt. Jika tidak, balik batas parameter atau pertahankan parameter lalu ubah tanda hasil.</li><li>Periksa konsistensi: sirkulasi baku 2π pada arah searah jarum jam bernilai −2π; hasil 6 pada arah baku menjadi −6 pada arah sebaliknya.</li></ol></p>
+  <p>Jika −C adalah C dengan arah terbalik, ∫<sub>−C</sub> F · dr = −∫<sub>C</sub> F · dr. Untuk elips x = a cos t dan y = b sin t, 0 ≤ t ≤ 2π memberi arah berlawanan jarum jam. Mengganti t dengan −t membalik arah.</p>
+  <ol>
+    <li>Catat arah yang diminta dan bandingkan dengan parameterisasi.</li>
+    <li>Jika arahnya sesuai, hitung ∫<sub>α</sub><sup>β</sup> F(r(t)) · r′(t) dt.</li>
+    <li>Jika berlawanan, balik batas integral atau ubah tanda hasil.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sirkulasi baku 2π pada sketsa searah jarum jam ditulis −2π. Latihan: sesuaikan hasil 6 untuk sketsa sebaliknya.</p>
+  <p>Contoh: elips x = 3 cos t, y = 2 sin t, 0 ≤ t ≤ 2π, berarah berlawanan jarum jam. Untuk F = (y,0), ∮<sub>C</sub> y dx = ∫<sub>0</sub><sup>2π</sup> (2 sin t)(−3 sin t) dt = −6π. Arah terbalik memberi 6π.</p>
+  <p>Latihan: integral pada arah baku bernilai 7. Berapa nilainya jika arah dibalik?<br>Jawaban: −7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas soal tanpa sketsa; arah pada soal selalu dinyatakan.</p>
+  <p>Arah lintasan dinyatakan dalam soal atau terbaca dari parameter yang diberikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B serta Subbab C Bab 2. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Orienting the Boundary</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
+  <p>Memakai Subbab A, Subbab B, dan Subbab C Bab 2. Sumber: MIT OpenCourseWare 18.02SC, Unit 3: <em>Double Integrals and Line Integrals in the Plane</em>, sesi 64–67, <em>Notes: Orienting the Boundary</em>; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage Learning (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan penyesuaian tanda saat arah soal berlawanan baku.</p>
+  <p>Melupakan perubahan tanda saat arah parameter berbeda dari yang diminta.</p>
 
   </details>
 
@@ -1174,25 +1196,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memecah batas, lalu menyusun parameter tiap bagian.</p>
+  <p>Memecah batas poligon di titik sudut dan memberi parameter pada tiap sisi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Titik sudut sebagai pemecah</li>
+    <li>Titik sudut memecah lintasan</li>
     <li>Parameter linear tiap sisi</li>
-    <li>Contoh segitiga</li>
+    <li>Contoh segi empat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas bersudut dipecah pada titik sudutnya, lalu tiap sisi diparameterisasi secara linear. Penyusunan itu menjaga arah tempuhnya tetap sesuai orientasi wilayah.</p>
+  <p>Batas poligon terdiri atas ruas garis yang diparameterisasi dari satu titik sudut ke titik berikutnya. Urutan titik menentukan orientasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk batas poligon berorientasi positif, ∮∂D P dx + Q dy = Σᵢ ∫₀¹ [P(rᵢ(t))xᵢ′(t) + Q(rᵢ(t))yᵢ′(t)] dt. Sisi dari titik Aᵢ ke Aᵢ₊₁ dapat diparameterkan dengan rᵢ(t) = Aᵢ + t(Aᵢ₊₁ − Aᵢ), 0 ≤ t ≤ 1.<ol><li>Catat titik-titik sudut poligon dalam urutan yang sesuai dengan orientasi positif, yaitu berlawanan arah jarum jam.</li><li>Untuk setiap sisi dari Aᵢ = (xᵢ, yᵢ) ke Aᵢ₊₁ = (xᵢ₊₁, yᵢ₊₁), gunakan x(t) = xᵢ + t(xᵢ₊₁ − xᵢ) dan y(t) = yᵢ + t(yᵢ₊₁ − yᵢ), dengan 0 ≤ t ≤ 1.</li><li>Substitusikan parameter ke P dx + Q dy, integralkan dari 0 sampai 1 untuk tiap sisi, lalu jumlahkan semua hasilnya.</li></ol></p>
+  <p>Untuk sisi dari A<sub>i</sub> = (x<sub>i</sub>, y<sub>i</sub>) ke A<sub>i+1</sub> = (x<sub>i+1</sub>, y<sub>i+1</sub>), gunakan r<sub>i</sub>(t) = A<sub>i</sub> + t(A<sub>i+1</sub> − A<sub>i</sub>), 0 ≤ t ≤ 1. Integral batas poligon ialah Σ<sub>i</sub> ∫<sub>0</sub><sup>1</sup> [P(r<sub>i</sub>(t))x′<sub>i</sub>(t) + Q(r<sub>i</sub>(t))y′<sub>i</sub>(t)] dt.</p>
+  <ol>
+    <li>Tulis titik sudut berurutan; untuk orientasi positif, urutkan berlawanan arah jarum jam.</li>
+    <li>Untuk tiap sisi, hitung Δx = x<sub>i+1</sub> − x<sub>i</sub> dan Δy = y<sub>i+1</sub> − y<sub>i</sub>.</li>
+    <li>Gunakan x(t) = x<sub>i</sub> + tΔx, y(t) = y<sub>i</sub> + tΔy, 0 ≤ t ≤ 1, lalu jumlahkan integral sisi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas segitiga dipecah menjadi tiga sisi berparameter linear. Latihan: susun parameter batas persegi panjang.</p>
+  <p>Contoh: persegi bertitik (0,0), (2,0), (2,2), (0,2), berorientasi positif. Untuk F = (0,x), hanya sisi kanan menyumbang: x = 2 dan dy = 2 dt. Jadi ∮<sub>C</sub> x dy = ∫<sub>0</sub><sup>1</sup> 2(2) dt = 4.</p>
+  <p>Latihan: gunakan titik (0,0), (3,0), (3,1), (0,1) dan F = (0,x). Hitung integral kelilingnya.<br>Jawaban: ∂Q/∂x = 1 dan luasnya 3, sehingga integralnya 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas dengan sudut tumpul berganda; contoh memakai segitiga dan persegi.</p>
+  <p>Fokus pada poligon sederhana, bukan titik potong batas atau poligon dengan beberapa komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan batas bersegmen Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 orientasi batas.</p>
+  <p>Memakai Subbab B dan pembahasan batas bersegmen pada Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, orientasi batas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memparameterisasi seluruh batas bersudut sebagai satu kurva halus.</p>
+  <p>Mengabaikan arah sisi atau memakai parameter yang tidak menghubungkan titik sudut berurutan.</p>
 
   </details>
 
@@ -1202,36 +1230,40 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan orientasi, lalu mengatur arah batas lubangnya.</p>
+  <p>Menentukan orientasi batas luar dan lubang pada wilayah berlubang.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Orientasi batas luar</li>
-    <li>Orientasi batas lubang yang berlawanan</li>
-    <li>Contoh cincin</li>
+    <li>Arah berlawanan pada batas lubang</li>
+    <li>Lubang tak bulat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada wilayah berlubang, batas lubang ditempuh searah jarum jam agar wilayah tetap di sebelah kiri. Arah itu berlawanan dengan batas luarnya.</p>
+  <p>Batas luar wilayah berlubang ditempuh berlawanan arah jarum jam, sedangkan batas lubang searah jarum jam. Dengan begitu, wilayah selalu berada di kiri lintasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Tentukan semua komponen batas wilayah berlubang: batas luar dan setiap batas lubang.</li><li>Orientasikan batas luar berlawanan arah jarum jam dan setiap batas lubang searah jarum jam, sehingga wilayah selalu berada di sebelah kiri arah gerak.</li><li>Hitung integral pada tiap komponen dengan arah tersebut, lalu jumlahkan. Untuk cincin berjari-jari luar 2 dan dalam 1, gunakan C = C_luar ∪ C_dalam dengan C_luar berlawanan arah jarum jam dan C_dalam searah jarum jam; untuk dua lubang, kedua batas lubang berarah searah jarum jam.</li></ol></p>
+  <p>Jika batas terdiri atas C<sub>0</sub>, C<sub>1</sub>, ..., C<sub>n</sub>, maka ∮<sub>∂D</sub> P dx + Q dy = Σ<sub>j=0</sub><sup>n</sup> ∮<sub>C<sub>j</sub></sub> P dx + Q dy. C<sub>0</sub> ialah batas luar; C<sub>1</sub> hingga C<sub>n</sub> ialah batas lubang dengan orientasi sesuai.</p>
+  <ol>
+    <li>Identifikasi batas luar dan semua lubang pada sketsa.</li>
+    <li>Orientasikan batas luar berlawanan arah jarum jam.</li>
+    <li>Orientasikan batas lubang searah jarum jam, lalu hitung dan jumlahkan integral tiap komponen.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin berjari-jari luar 2 dan dalam 1 memakai batas luar berlawanan jarum jam dan batas dalam searah jarum jam. Latihan: tentukan arah untuk wilayah dengan dua lubang.</p>
+  <p>Contoh: persegi berukuran 6 × 4 dengan lubang persegi 2 × 1 di tengah memiliki luas bersih 24 − 2 = 22. Untuk F = (0,x), ∂Q/∂x = 1. Batas luar berarah berlawanan jarum jam dan batas lubang searah jarum jam. Teorema Green memberi ∮<sub>∂D</sub> x dy = 22.</p>
+  <p>Latihan: persegi panjang 5 × 3 dengan lubang persegi 1 × 1. Hitung ∮<sub>∂D</sub> x dy untuk orientasi positif dan F = (0,x).<br>Jawaban: luas bersih 15 − 1 = 14, sehingga integralnya 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penanganan penuh wilayah berlubang; rinciannya ada pada Bab 10.</p>
+  <p>Orientasi beberapa komponen diperkenalkan di sini. Penerapan Teorema Green pada wilayah berlubang dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian orientasi batas. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 parameterisasi batas.</p>
+  <p>Memakai Subbab A sampai D dan melengkapi rangkaian orientasi batas. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, parameterisasi batas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai arah yang sama pada batas luar dan batas lubang.</p>
+  <p>Memberi arah sama pada batas luar dan lubang sehingga wilayah tidak selalu di kiri.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 9: Penilaian Integral Garis Rumit melalui Teorema Green</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa penanganan batas yang tidak dapat diparameterisasi; contoh memakai batas yang dapat diparameterisasi.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak membahas penanganan batas yang tidak dapat diparameterisasi. Contoh-contohnya menggunakan batas yang dapat diparameterisasi.</p>
 
-<p><strong>Catatan:</strong> Bab ini menukar integral garis sulit dengan integral lipat yang lebih ringan dievaluasi.</p>
+<p><strong>Catatan:</strong> Bab ini menggunakan Teorema Green untuk mengubah integral garis yang sulit menjadi integral lipat yang lebih mudah dihitung.</p>
 
   <details>
   <summary><h3>A. Langkah penukaran integral garis ke integral ganda</h3></summary>
@@ -1239,25 +1271,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan langkah, lalu memilih sisi yang lebih ringan.</p>
+  <p>Pembaca mampu menerapkan langkah-langkah Teorema Green dan memilih bentuk perhitungan yang lebih ringan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemilihan teorema dan bentuknya</li>
     <li>Perhitungan selisih turunan</li>
-    <li>Contoh segitiga (0, 0), (1, 0), (1, 2)</li>
+    <li>Contoh persegi panjang [1, 3] × [0, 2]</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penukaran dimulai dari pemilihan bentuk teorema, lalu perhitungan selisih turunan, dan diakhiri integral lipat atas wilayah. Urutan itu memastikan integrannya sudah benar sebelum wilayahnya dihitung.</p>
+  <p>Penukaran dimulai dengan memilih bentuk Teorema Green, dilanjutkan dengan menghitung selisih turunan, lalu diakhiri dengan menghitung integral lipat pada wilayah. Urutan ini memastikan integran ditentukan dengan benar sebelum batas wilayah digunakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan bentuk teoremanya, lalu hitung integrannya, kemudian integralkan atas wilayah, misalnya segitiga bersudut tiga titik.</p>
+  <p>Untuk medan vektor F = ⟨P, Q⟩ dan batas tertutup berorientasi positif, Teorema Green menyatakan ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Hitung selisih turunan tersebut, lalu integralkan pada wilayah D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bentuk x y dx + x² y³ dy pada segitiga (0, 0), (1, 0), (1, 2) memberi hasil 2/3. Latihan: hitung medan ⟨−y, x⟩ pada segitiga yang sama.</p>
+  <p>Contoh: ambil F = ⟨y², 3xy⟩ dan D = [1, 3] × [0, 2], dengan batas C berorientasi positif. Selisih turunannya adalah ∂(3xy)/∂x − ∂(y²)/∂y = 3y − 2y = y. Maka ∮<sub>C</sub> y² dx + 3xy dy = ∫<sub>1</sub><sup>3</sup>∫<sub>0</sub><sup>2</sup> y dy dx = 4. Catatan: untuk medan dan persegi panjang yang ditentukan, hasilnya 4, bukan 16. Latihan: hitung integral garis medan F = ⟨−y, x⟩ pada batas persegi panjang [0, 2] × [0, 1] yang berorientasi positif. Jawaban: selisih turunannya 1 − (−1) = 2, luas wilayahnya 2, sehingga integral garisnya 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan batas lengkung rumit; contoh memakai segitiga dan lingkaran.</p>
+  <p>Pembahasan tidak mencakup wilayah dengan batas lengkung yang rumit. Contoh menggunakan persegi panjang, segitiga, dan lingkaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 2 dan integral lipat dua Buku 19 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 contoh penilaian.</p>
+  <p>Subbab ini menggunakan Subbab A Bab 2 dan materi integral lipat dua Buku 19 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, contoh penilaian.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengintegralkan atas wilayah yang salah sehingga batasnya tertukar.</p>
+  <p>Kesalahan yang umum terjadi adalah menggunakan batas integral yang tidak sesuai dengan wilayah.</p>
 
   </details>
 
@@ -1267,25 +1299,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung integral garis rumit, lalu menyederhanakannya dengan luas.</p>
+  <p>Pembaca mampu menghitung integral garis yang rumit dan menyederhanakannya dengan menggunakan luas wilayah.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Medan berpangkat tiga pada lingkaran</li>
     <li>Penyederhanaan melalui luas</li>
-    <li>Contoh ∮y³ dx − x³ dy</li>
+    <li>Contoh medan dengan curl skalar konstan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Integral garis dengan komponen berpangkat tinggi pada lingkaran dapat disederhanakan menjadi hasil kali tetapan dengan luas. Penyederhanaan itu memanfaatkan selisih turunan yang tetap.</p>
+  <p>Integral garis dengan komponen berpangkat tinggi pada lingkaran dapat disederhanakan menjadi hasil kali curl skalar konstan dengan luas wilayah. Penyederhanaan ini menggunakan Teorema Green.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung selisih turunannya, lalu kalikan dengan luas wilayahnya, kemudian periksa orientasinya, misalnya ∮y³ dx − x³ dy.</p>
+  <p>Hitung ∂Q/∂x − ∂P/∂y. Jika hasilnya konstan, kalikan konstanta tersebut dengan luas wilayah dan perhatikan orientasi batasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∮y³ dx − x³ dy pada lingkaran berjari-jari 2 bernilai −24π. Latihan: hitung pada lingkaran berjari-jari 1.</p>
+  <p>Contoh: untuk F = ⟨y³ − 3y, 3xy² + x⟩ pada batas cakram berjari-jari 2 yang berorientasi positif, diperoleh ∂Q/∂x − ∂P/∂y = (3y² + 1) − (3y² − 3) = 4. Luas cakram adalah 4π, sehingga integral garisnya bernilai 4 × 4π = 16π. Latihan: gunakan medan yang sama pada batas cakram berjari-jari 1 dengan orientasi positif. Jawaban: curl skalar tetap 4 dan luas cakram π, sehingga integral garisnya 4π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas komponen berpangkat dengan selisih tidak tetap; bentuk itu dipecah per suku.</p>
+  <p>Pembahasan tidak mengulas medan yang curl skalarnya tidak konstan. Untuk medan semacam itu, integral ganda perlu dihitung sesuai bentuk integrannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan luas lingkaran Buku 21 Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 contoh penerapan.</p>
+  <p>Subbab ini menggunakan Subbab A dan rumus luas lingkaran Buku 21 Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, contoh penerapan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan tanda negatif pada hasil yang berasal dari orientasi negatif.</p>
+  <p>Kesalahan yang umum terjadi adalah mengabaikan tanda yang ditentukan oleh orientasi batas.</p>
 
   </details>
 
@@ -1295,25 +1327,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memecah wilayah, lalu menghitung integral lipatnya.</p>
+  <p>Pembaca mampu menguraikan wilayah dan menghitung integral lipatnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Wilayah campuran segmen dan busur</li>
-    <li>Pemecahan urutan integrasi</li>
+    <li>Wilayah yang terdiri atas segmen dan busur</li>
+    <li>Pemilihan urutan integrasi</li>
     <li>Contoh setengah cakram</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah campuran dipecah menurut urutan integrasi yang paling ringan. Pemecahan itu menentukan batas integral lipatnya.</p>
+  <p>Wilayah campuran dapat diuraikan berdasarkan urutan integrasi yang paling sederhana. Penguraian ini menentukan batas integral lipat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Setengah cakram satuan di atas sumbu x ialah D = {(x,y): −1 ≤ x ≤ 1, 0 ≤ y ≤ √(1 − x²)}. Dengan urutan dy dx, batas integral lipatnya langsung mengikuti irisan vertikal wilayah.<ol><li>Gambar D dan tentukan batas x dari titik paling kiri ke paling kanan, yaitu −1 ≤ x ≤ 1.</li><li>Untuk setiap x tetap, tentukan batas y: 0 ≤ y ≤ √(1 − x²).</li><li>Tulis integral sebagai ∬D f(x,y) dA = ∫₋₁¹ ∫₀^√(1−x²) f(x,y) dy dx; untuk f(x,y) = x, nilainya 0 karena integran ganjil terhadap x.</li></ol></p>
+  <p>Setengah cakram satuan di atas sumbu x adalah D = {(x, y): −1 ≤ x ≤ 1, 0 ≤ y ≤ √(1 − x²)}. Dengan urutan dy dx, batas integral mengikuti irisan vertikal wilayah tersebut.</p>
+  <ol>
+    <li>Tentukan batas x dari titik paling kiri hingga paling kanan, yaitu −1 ≤ x ≤ 1.</li>
+    <li>Untuk setiap x tetap, tentukan batas y, yaitu 0 ≤ y ≤ √(1 − x²).</li>
+    <li>Tulis integral sebagai ∬<sub>D</sub> f(x, y) dA = ∫<sub>−1</sub><sup>1</sup>∫<sub>0</sub><sup>√(1−x²)</sup> f(x, y) dy dx.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setengah cakram satuan di atas sumbu x diintegralkan dengan batas y dari 0 sampai akar. Latihan: hitung integral lipat x atas wilayah itu.</p>
+  <p>Contoh: hitung integral ∬<sub>D</sub> x dA pada setengah cakram satuan di atas sumbu x. Karena integran x ganjil terhadap x dan batas wilayah simetris terhadap sumbu y, nilainya 0. Latihan: hitung ∬<sub>D</sub> y dA pada wilayah yang sama. Jawaban: ∫<sub>−1</sub><sup>1</sup>∫<sub>0</sub><sup>√(1−x²)</sup> y dy dx = ½∫<sub>−1</sub><sup>1</sup>(1 − x²) dx = 2/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan batas berbentuk akar rumit; contoh dibatasi bentuk baku.</p>
+  <p>Pembahasan tidak membahas wilayah dengan batas yang melibatkan bentuk akar rumit. Contoh dibatasi pada bentuk baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan urutan integrasi Buku 19 Bab 4. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Evaluating Hard Line Integrals</em>. Sumber: Marsden &amp; Tromba, <em>Vector Calculus</em>, ed. 6, W.H. Freeman (2012), §8.1.</p>
+  <p>Subbab ini menggunakan Subbab A dan materi urutan integrasi Buku 19 Bab 4. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Double Integrals and Line Integrals in the Plane</em>, sesi 64–67, catatan <em>Evaluating Hard Line Integrals</em>; Marsden dan Tromba, <em>Vector Calculus</em>, edisi ke-6, W.H. Freeman (2012), §8.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih urutan integrasi yang memerlukan pemecahan lebih banyak.</p>
+  <p>Kesalahan yang umum terjadi adalah memilih urutan integrasi yang memerlukan penguraian wilayah lebih banyak.</p>
 
   </details>
 
@@ -1323,25 +1360,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali integrannya, lalu menyimpulkan hasilnya tanpa menghitung.</p>
+  <p>Pembaca mampu mengenali integran yang bernilai nol dan menyimpulkan hasil integral tanpa perhitungan panjang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Selisih turunan nol</li>
-    <li>Hasil nol pada semua lintasan tertutup</li>
+    <li>Selisih turunan bernilai nol</li>
+    <li>Hasil nol pada lintasan tertutup dalam kondisi yang sesuai</li>
     <li>Contoh medan konservatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila selisih turunannya nol di seluruh wilayah, integral garis tertutupnya nol. Pengenalan itu menghemat perhitungan sepenuhnya.</p>
+  <p>Jika selisih turunan bernilai nol di seluruh wilayah yang dibatasi oleh lintasan tertutup sederhana, Teorema Green menyatakan bahwa integral garis pada lintasan tersebut bernilai nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung selisih turunannya, lalu periksa hasilnya nol, kemudian simpulkan hasil integralnya, misalnya medan konservatif.</p>
+  <p>Hitung ∂Q/∂x − ∂P/∂y. Jika hasilnya nol di seluruh wilayah dan batasnya tertutup sederhana, integral garisnya bernilai nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨2x, 2y⟩ memberi selisih nol sehingga integral tertutupnya nol. Latihan: periksa medan ⟨y², 2x y⟩.</p>
+  <p>Contoh: untuk F = ⟨2x, 2y⟩ pada lingkaran satuan berorientasi positif, diperoleh ∂Q/∂x − ∂P/∂y = 0 − 0 = 0. Jadi, integral garisnya adalah 0. Latihan: periksa F = ⟨y², 2xy⟩ pada batas persegi panjang [0, 1] × [0, 2] berorientasi positif. Jawaban: ∂Q/∂x − ∂P/∂y = 2y − 2y = 0, sehingga integral garisnya 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah berlubang dengan selisih nol; bentuk itu ada pada Bab 6.</p>
+  <p>Pembahasan tidak mencakup wilayah berlubang dengan curl skalar nol. Kasus tersebut dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan sifat konservatif Buku 25 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 contoh penilaian.</p>
+  <p>Subbab ini menggunakan Subbab A dan sifat medan konservatif Buku 25 Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, contoh penilaian.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung integral panjang padahal selisih turunannya sudah nol.</p>
+  <p>Kesalahan yang umum terjadi adalah menghitung integral secara panjang padahal selisih turunannya sudah bernilai nol.</p>
 
   </details>
 
@@ -1351,36 +1388,39 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai beban, lalu mempertahankan integral garis langsung.</p>
+  <p>Pembaca mampu menilai beban perhitungan dan mempertahankan bentuk integral garis jika bentuk itu lebih sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Integral lipat yang lebih sulit</li>
-    <li>Pemilihan sisi berdasarkan beban</li>
-    <li>Contoh medan sederhana pada batas rumit</li>
+    <li>Pemilihan bentuk berdasarkan beban perhitungan</li>
+    <li>Contoh medan sederhana pada batas tertutup berlekuk</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penukaran ke integral lipat tidak selalu meringankan, terutama bila wilayahnya sulit diintegralkan. Pada kasus seperti itu integral garis langsung lebih cepat.</p>
+  <p>Penukaran menjadi integral lipat tidak selalu meringankan perhitungan, terutama jika batas wilayah sulit ditentukan. Dalam keadaan tersebut, integral garis langsung dapat menjadi pilihan yang lebih cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan integral garis ∮₍C₎ P dx + Q dy dengan integral ganda ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. Pilih bentuk yang integrannya dan batasnya paling sederhana; medan tetap ⟨1,0⟩ pada batas tertutup memberi integral garis ∮₍C₎ dx = 0. <ol><li>Tulis bentuk integral garis dan bentuk integral ganda yang terkait.</li><li>Nilai kesulitan memparametrisasi setiap segmen C dan menyusun batas integral pada D.</li><li>Pilih bentuk yang lebih ringan; untuk ⟨1,0⟩ pada batas huruf L, gunakan langsung ∮₍C₎ dx = 0 karena C tertutup.</li></ol></p>
+  <p>Bandingkan integral garis ∮<sub>C</sub> P dx + Q dy dengan integral ganda ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Pilih bentuk dengan integran dan batas yang lebih sederhana. Untuk medan konstan F = ⟨1, 0⟩ pada lintasan tertutup, ∮<sub>C</sub> dx = 0.</p>
+  <ol>
+    <li>Tuliskan bentuk integral garis dan integral ganda yang terkait.</li>
+    <li>Nilai kesulitan memparametrisasi setiap segmen C dan menyusun batas integral pada D.</li>
+    <li>Pilih bentuk yang lebih sederhana. Untuk F = ⟨1, 0⟩ pada batas tertutup berbentuk huruf L, gunakan ∮<sub>C</sub> dx = 0.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan tetap pada batas berlekuk lebih cepat dihitung langsung karena integrannya sederhana. Latihan: pilih sisi untuk medan ⟨1, 0⟩ pada batas huruf L.</p>
+  <p>Contoh: ambil batas tertutup berbentuk huruf L dengan titik sudut berurutan (0, 0), (2, 0), (2, 1), (1, 1), (1, 2), (0, 2), lalu kembali ke (0, 0). Untuk medan F = ⟨1, 0⟩, integral garisnya adalah ∮<sub>C</sub> dx = 0 karena lintasan tertutup. Latihan: pilih cara menghitung integral medan F = ⟨1, 0⟩ pada batas persegi panjang [0, 3] × [0, 2] berorientasi positif. Jawaban: gunakan integral garis langsung, ∮<sub>C</sub> dx = 0. Teorema Green juga memberi hasil yang sama karena curl skalarnya 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas perbandingan waktu secara rinci; penilaian memakai bentuk aljabar.</p>
+  <p>Pembahasan tidak membandingkan waktu perhitungan secara terperinci. Penilaian didasarkan pada bentuk aljabar dan kerumitan batas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian penilaian. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 contoh penerapan.</p>
+  <p>Subbab ini menggunakan Subbab A sampai D dan menutup rangkaian pembahasan tentang penilaian integral garis. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, contoh penerapan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar ke integral lipat tanpa menilai kesulitan wilayahnya.</p>
+  <p>Kesalahan yang umum terjadi adalah mengubah integral garis menjadi integral lipat tanpa menilai kerumitan wilayahnya.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 10: Wilayah dengan Beberapa Lubang dan Perluasan Teorema</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa perhitungan bilangan lilit; pembahasan dibatasi pada satu atau dua lubang.</p>
+<p><strong>Batas bab:</strong> Terbatas pada wilayah dengan satu atau dua lubang; tidak mencakup perhitungan bilangan lilit.</p>
 
-<p><strong>Catatan:</strong> Bab ini menangani wilayah berlubang dengan membatasi medan dan menjumlahkan batasnya.</p>
+<p><strong>Catatan:</strong> Hitung integral pada wilayah berlubang dengan membatasi medan pada wilayah dan menjumlahkan integral di sepanjang batasnya.</p>
 
   <details>
   <summary><h3>A. Memecah wilayah berlubang dengan potongan</h3></summary>
@@ -1388,25 +1428,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memotong wilayah, lalu menjelaskan batas bantu yang saling meniadakan.</p>
+  <p>Pembaca mampu memotong wilayah dan menjelaskan pembatalan kontribusi batas bantu.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Potongan dari lubang ke batas luar</li>
-    <li>Batas bantu dua arah</li>
+    <li>Orientasi berlawanan pada kedua sisinya</li>
     <li>Contoh cincin</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah berlubang dipecah dengan potongan yang menghubungkan lubang ke batas luar. Batas bantu potongan itu ditempuh dua arah sehingga saling meniadakan.</p>
+  <p>Potong wilayah berlubang melalui kurva yang menghubungkan batas lubang ke batas luar. Pada batas wilayah hasil potongan, kedua sisi potongan ditempuh dengan arah berlawanan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Potongan yang menghubungkan lubang ke batas luar dapat mengubah wilayah berlubang menjadi wilayah simpel terhubung. Dalam jumlah integral garis pada batas-batas bagian, setiap sisi potongan muncul dua kali dengan arah berlawanan, sehingga ∫C F · dr + ∫−C F · dr = 0.<ol><li>Gambar satu potongan dari batas lubang ke batas luar; untuk beberapa lubang, buat potongan yang menghubungkan setiap lubang ke jaringan potongan atau batas luar.</li><li>Bagi wilayah sepanjang potongan dan tandai arah positif batas setiap bagian, termasuk arah pada kedua sisi potongan.</li><li>Jumlahkan integral pada semua batas bagian. Hapus kontribusi potongan yang saling meniadakan, ∫C F · dr + ∫−C F · dr = 0, sehingga tersisa batas luar dan batas lubang dengan orientasi yang benar.</li></ol></p>
+  <p>Jika C adalah satu sisi potongan, kontribusi kedua sisinya saling meniadakan: ∫<sub>C</sub> F · dr + ∫<sub>−C</sub> F · dr = 0.</p>
+  <ol>
+    <li>Buat potongan dari setiap lubang ke batas luar atau jaringan potongan.</li>
+    <li>Bagi wilayah dan tandai orientasi positif setiap bagian, termasuk kedua sisi potongan.</li>
+    <li>Jumlahkan integral batas. Potongan saling meniadakan; tersisa batas luar dan batas lubang dengan orientasi sesuai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin dipotong satu kali menjadi wilayah simpel terhubung dengan dua batas. Latihan: potong wilayah dengan dua lubang.</p>
+  <p><strong>Contoh:</strong> Pada cincin yang dipotong sepanjang satu ruas, integral pada satu sisi potongan bernilai 5. Sisi berorientasi sebaliknya bernilai −5, sehingga jumlahnya 5 + (−5) = 0.</p>
+  <p><strong>Latihan:</strong> Wilayah dengan dua lubang dipotong melalui dua ruas. Kontribusi pada satu sisi setiap ruas berturut-turut 3 dan −2. Tentukan jumlah kontribusi seluruh sisi potongan.</p>
+  <p><strong>Jawaban:</strong> Sisi berlawanan bernilai −3 dan 2. Jumlah kontribusi ialah 3 − 3 − 2 + 2 = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas potongan berbentuk lengkung; contoh memakai potongan lurus.</p>
+  <p>Hanya membahas potongan lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 1 dan penggabungan wilayah Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 wilayah berlubang.</p>
+  <p>Menggunakan konsep batas dan integral garis dari Subbab A Bab 1 serta penggabungan wilayah dari Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan batas bantu dua kali searah sehingga hasilnya berlipat.</p>
+  <p>Menggunakan arah yang sama pada kedua sisi potongan, padahal orientasinya berlawanan.</p>
 
   </details>
 
@@ -1416,25 +1463,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung sirkulasi, lalu menjumlahkan batas luar dan batas lubang.</p>
+  <p>Pembaca mampu menghitung sirkulasi batas dan menjumlahkannya dengan orientasi benar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas luar berlawanan jarum jam</li>
-    <li>Batas lubang searah jarum jam</li>
+    <li>Batas luar berorientasi berlawanan arah jarum jam</li>
+    <li>Batas lubang berorientasi searah jarum jam</li>
     <li>Contoh cincin</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi wilayah berlubang sama dengan jumlah integral atas batas luar dan seluruh batas lubang dengan orientasi masing-masing. Orientasi batas lubang berlawanan dengan batas luar.</p>
+  <p>Sirkulasi wilayah berlubang adalah jumlah integral garis pada batas luar dan semua batas lubang. Orientasi positifnya berlawanan arah jarum jam pada batas luar dan searah jarum jam pada batas lubang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk wilayah berlubang, ∮∂D P dx + Q dy mencakup batas luar dan semua batas lubang. Batas luar berorientasi berlawanan arah jarum jam, sedangkan batas lubang berorientasi searah jarum jam. Untuk F = ⟨−y, x⟩ pada cincin, sirkulasi totalnya 2π(R² − r²).<ol><li>Daftar batas luar dan setiap batas lubang, lalu tetapkan orientasi positif masing-masing.</li><li>Hitung integral garis pada tiap batas; untuk lingkaran berjari-jari ρ dengan orientasi berlawanan arah jarum jam, medan ⟨−y, x⟩ memberi 2πρ².</li><li>Jumlahkan dengan tanda orientasi yang benar. Pada cincin dengan R = 2 dan r = 1, hasilnya 2π(4 − 1) = 6π.</li></ol></p>
+  <p>Untuk medan F = ⟨P, Q⟩ pada D, Teorema Green menyatakan ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (Q<sub>x</sub> − P<sub>y</sub>) dA. Batas ∂D mencakup batas luar dan semua lubang dengan orientasi positif wilayah.</p>
+  <ol>
+    <li>Daftar batas luar dan lubang, lalu tetapkan orientasi positif.</li>
+    <li>Hitung integral garis tiap batas atau integral ganda pada wilayah jika Teorema Green dapat diterapkan.</li>
+    <li>Jumlahkan dengan orientasi benar. Untuk F = ⟨x − 2y, 3x + y⟩, Q<sub>x</sub> − P<sub>y</sub> = 3 − (−2) = 5.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada cincin berjari-jari luar 2 dan dalam 1 memberi sirkulasi 2π(4 − 1). Latihan: hitung untuk jari-jari luar 3 dan dalam 1.</p>
+  <p><strong>Contoh:</strong> Pada cincin berjari-jari luar R = 3 dan dalam r = 1, ambil F = ⟨x − 2y, 3x + y⟩. Karena Q<sub>x</sub> − P<sub>y</sub> = 5 dan luas cincin π(3<sup>2</sup> − 1<sup>2</sup>) = 8π, sirkulasi totalnya 5 · 8π = 40π.</p>
+  <p><strong>Latihan:</strong> Hitung sirkulasi medan F = ⟨x − 2y, 3x + y⟩ pada cincin berjari-jari luar 2 dan dalam 1.</p>
+  <p><strong>Jawaban:</strong> Q<sub>x</sub> − P<sub>y</sub> = 5 dan luas cincin π(2<sup>2</sup> − 1<sup>2</sup>) = 3π. Sirkulasinya 5 · 3π = 15π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan banyak lubang sekaligus; contoh dibatasi dua lubang.</p>
+  <p>Terbatas pada wilayah dengan satu atau dua lubang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab C Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 perluasan wilayah.</p>
+  <p>Menggunakan Subbab A serta konsep orientasi dan Teorema Green dari Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan batas lubang tanpa membalik orientasinya.</p>
+  <p>Mengabaikan orientasi batas lubang yang berlawanan dengan batas luar.</p>
 
   </details>
 
@@ -1444,25 +1498,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan teorema, lalu menjelaskan hasil yang bertahan meski lubangnya mengecil.</p>
+  <p>Pembaca mampu menerapkan Teorema Green dan menjelaskan sirkulasi yang tetap saat ukuran lubang berubah.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Singularitas di dalam lubang</li>
-    <li>Integran nol di luar lubang</li>
+    <li>Rotasi nol di luar lubang</li>
     <li>Contoh medan kebalikan jarak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila singularitas medan berada di dalam lubang, integrannya nol di seluruh wilayah sehingga sirkulasinya berasal dari batas lubang saja. Hasilnya tidak bergantung besar lubangnya.</p>
+  <p>Jika singularitas berada di dalam lubang, medan dapat terdefinisi dan memiliki turunan parsial kontinu pada wilayah berlubang. Untuk F = ⟨−y, x⟩/(x<sup>2</sup> + y<sup>2</sup>), rotasi Q<sub>x</sub> − P<sub>y</sub> nol di luar titik asal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa letak singularitasnya, lalu hitung integralnya, kemudian bandingkan dua ukuran lubang, misalnya medan kebalikan jarak.</p>
+  <p>Pastikan singularitas berada di dalam lubang, bukan pada wilayah atau batas. Jika syarat Teorema Green terpenuhi, integral ganda rotasi nol, sehingga jumlah sirkulasi batas berorientasi positif wilayah nol. Sirkulasi batas luar CCW sama dengan batas lubang CCW, tetapi batas lubang berorientasi positif wilayah dilalui CW, sehingga tandanya negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x, 0⟩/r² memberi sirkulasi 2π untuk lubang berjari-jari berapa pun. Latihan: hitung untuk lubang berjari-jari 0,5.</p>
+  <p><strong>Contoh:</strong> Untuk F = ⟨−y, x⟩/(x<sup>2</sup> + y<sup>2</sup>) pada cincin berpusat di asal dengan jari-jari dalam 1 dan luar 2, sirkulasi setiap lingkaran berjari-jari ρ berorientasi CCW adalah 2π untuk ρ &gt; 0. Jadi, sirkulasi batas luar CCW dan batas lubang CCW masing-masing 2π. Dalam orientasi positif wilayah, batas luar CCW dan batas lubang CW memberi 2π − 2π = 0.</p>
+  <p><strong>Latihan:</strong> Untuk medan yang sama pada cincin berjari-jari dalam 0,5 dan luar 3, hitung sirkulasi batas luar dan batas lubang jika keduanya berorientasi CCW.</p>
+  <p><strong>Jawaban:</strong> Kedua lingkaran memiliki sirkulasi 2π. Jadi, batas luar CCW = 2π dan batas lubang CCW = 2π. Jika batas lubang berorientasi CW sesuai orientasi positif wilayah, kontribusinya −2π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas singularitas ganda; contoh memakai satu titik singular.</p>
+  <p>Hanya mencakup satu titik singular.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Subbab A Buku 25 Bab 11. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Multiply Connected Regions</em>. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+  <p>Menggunakan Subbab B serta konsep medan dan integral garis. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Double Integrals and Line Integrals in the Plane</em>, sesi 64–67, <em>Notes: Multiply Connected Regions</em>; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengharapkan hasil bergantung ukuran lubang padahal integrannya nol.</p>
+  <p>Menganggap dua sirkulasi CCW saling meniadakan. Keduanya 2π; pembatalan terjadi karena batas lubang pada orientasi positif dilalui CW.</p>
 
   </details>
 
@@ -1472,25 +1528,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun batas gabungan, lalu menghitung hasil akhirnya.</p>
+  <p>Pembaca mampu menyusun, mengorientasikan, dan mengintegralkan komponen batas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas gabungan dari beberapa komponen</li>
-    <li>Penjumlahan aljabar</li>
+    <li>Batas dengan beberapa komponen</li>
+    <li>Penjumlahan aljabar integral</li>
     <li>Contoh wilayah berbentuk huruf C</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah dengan batas bercabang disusun sebagai gabungan beberapa komponen batas. Hasil integralnya dijumlahkan secara aljabar menurut orientasi tiap komponen.</p>
+  <p>Batas wilayah dapat terdiri atas beberapa kurva atau segmen. Integral batas gabungan adalah jumlah integral setiap komponen sesuai orientasinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Gambarkan batas wilayah dan pecah menjadi komponen atau segmen yang tidak saling tumpang tindih; catat titik awal, titik akhir, dan arah setiap bagian.</li><li>Berikan orientasi positif pada setiap bagian: wilayah harus berada di sebelah kiri saat batas dilalui. Hitung integral garis tiap bagian, atau gunakan Teorema Green bila syaratnya terpenuhi.</li><li>Jumlahkan hasil secara aljabar: ∮∂D P dx + Q dy = Σᵢ ∫Cᵢ P dx + Q dy. Untuk wilayah berbentuk C, hitung batas luar dan sisi-sisi lekukan dengan orientasi yang menjaga wilayah di sebelah kiri; untuk tapal kuda, susun dan orientasikan semua segmen batas dengan cara yang sama.</li></ol></p>
+  <ol>
+    <li>Gambarkan batas dan bagi menjadi komponen atau segmen tak tumpang tindih. Catat titik awal, akhir, dan arah setiap bagian.</li>
+    <li>Tetapkan orientasi agar wilayah berada di sebelah kiri lintasan. Hitung integral tiap bagian atau gunakan Teorema Green jika syarat terpenuhi.</li>
+    <li>Jumlahkan secara aljabar: ∮<sub>∂D</sub> P dx + Q dy = Σ<sub>i</sub> ∫<sub>Cᵢ</sub> P dx + Q dy.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah huruf C memiliki batas luar dan satu lekukan yang dihitung terpisah. Latihan: susun batas wilayah berbentuk tapal kuda.</p>
+  <p><strong>Contoh:</strong> Batas berbentuk C terdiri atas tiga komponen. Jika integralnya berturut-turut 4, −1, dan 2, integral batas gabungan adalah 4 + (−1) + 2 = 5.</p>
+  <p><strong>Latihan:</strong> Batas wilayah berbentuk tapal kuda terdiri atas empat segmen. Nilai integral berturut-turut 3, 2, −4, dan 1. Tentukan integral batas gabungan.</p>
+  <p><strong>Jawaban:</strong> Integral batas gabungan adalah 3 + 2 − 4 + 1 = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas dengan cabang lebih dari tiga; contoh dibatasi dua atau tiga komponen.</p>
+  <p>Terbatas pada dua atau tiga komponen, atau segmen dengan orientasi jelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B serta orientasi Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 wilayah berlubang.</p>
+  <p>Menggunakan Subbab A dan B serta konsep orientasi dari Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggabungkan dua komponen batas tanpa memperhatikan arahnya.</p>
+  <p>Menjumlahkan integral komponen tanpa memperhatikan arah lintasan.</p>
 
   </details>
 
@@ -1500,362 +1562,315 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa persinggungan, lalu memisahkan wilayahnya.</p>
+  <p>Pembaca mampu memeriksa persinggungan dan menentukan apakah wilayah perlu dibagi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Lubang yang bersinggungan</li>
-    <li>Wilayah yang terpecah</li>
+    <li>Lubang bersinggungan</li>
+    <li>Keterhubungan wilayah tersisa</li>
     <li>Contoh dua lubang bersinggungan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lubang yang bersinggungan membuat wilayah terpecah menjadi bagian yang tidak lagi berlubang. Wilayah seperti itu dihitung per bagian.</p>
+  <p>Persinggungan dua lubang tidak selalu memecah wilayah tersisa. Periksa bentuk dan keterhubungannya sebelum menerapkan Teorema Green. Jika wilayah terbagi menjadi beberapa bagian yang memenuhi syarat, hitung tiap bagian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika lubang bersinggungan, periksa bentuk wilayah tersisa sebelum menerapkan Teorema Green. Persinggungan dapat mengubah keterhubungan wilayah atau membuat batas bertemu; jangan menganggap wilayah otomatis terbagi menjadi bagian tanpa lubang. Pada setiap bagian yang memenuhi syarat teorema, gunakan ∮C P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA dengan orientasi batas yang sesuai.<ol><li>Gambar batas luar dan semua lubang, lalu tandai titik persinggungan dan komponen wilayah yang tersisa.</li><li>Periksa apakah wilayah tersisa benar-benar terpisah menjadi bagian-bagian sederhana; jika ya, pisahkan wilayah pada titik atau garis batas yang tepat.</li><li>Terapkan Teorema Green pada tiap bagian yang memenuhi syarat dan jumlahkan hasilnya, dengan memperhatikan arah setiap batas.</li></ol></p>
+  <p>Untuk setiap bagian D yang memenuhi syarat Teorema Green, gunakan ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA dengan orientasi batas yang sesuai.</p>
+  <ol>
+    <li>Gambarkan batas luar dan lubang, lalu tandai titik persinggungan.</li>
+    <li>Periksa apakah wilayah tersisa benar-benar terpisah. Persinggungan tidak otomatis memecah wilayah.</li>
+    <li>Terapkan Teorema Green pada setiap bagian yang memenuhi syarat, lalu jumlahkan dengan arah batas yang benar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua lubang bersinggungan membagi wilayah menjadi dua bagian simpel terhubung. Latihan: periksa tiga lubang bersinggungan.</p>
+  <p><strong>Contoh:</strong> Di dalam cakram berjari-jari 5 terdapat dua lubang berjari-jari 1, berpusat di (−1, 0) dan (1, 0). Keduanya bersinggungan di (0, 0). Persinggungan tidak membagi wilayah tersisa: daerah atas dan bawah titik singgung masih dapat terhubung melalui sisi luar kedua lubang.</p>
+  <p><strong>Latihan:</strong> Di dalam cakram berjari-jari 6 terdapat dua lubang berjari-jari 1, berpusat di (−2, 0) dan (2, 0). Apakah keduanya bersinggungan?</p>
+  <p><strong>Jawaban:</strong> Jarak pusatnya 4, sedangkan jumlah jari-jarinya 1 + 1 = 2. Karena 4 &gt; 2, kedua lubang tidak bersinggungan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lubang yang berimpit sebagian; contoh memakai persinggungan di satu titik.</p>
+  <p>Tidak mencakup lubang yang berimpit sebagian; paling banyak dua lubang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian wilayah berlubang. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 perluasan wilayah.</p>
+  <p>Menggunakan Subbab A sampai D dan menutup pembahasan wilayah berlubang. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memperlakukan dua lubang bersinggungan sebagai satu lubang.</p>
+  <p>Menganggap persinggungan dua lubang pasti memisahkan wilayah tersisa.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 11: Aplikasi Sirkulasi dan Fluks pada Medan Fluida Sederhana</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa penyelesaian persamaan gerak fluida; medan kecepatan diberikan sebagai titik tolak.</p>
+<p><strong>Batas bab:</strong> Bab ini menghitung sirkulasi dan fluks dari medan kecepatan yang diberikan, tanpa menyelesaikan persamaan gerak fluida.</p>
+<p><strong>Catatan:</strong> Dua bentuk Teorema Green menggambarkan putaran dan aliran keluar; orientasi positif batas selalu berlawanan arah jarum jam.</p>
 
-<p><strong>Catatan:</strong> Bab ini membaca gerak putar dan aliran keluar wilayah dari dua bentuk teorema.</p>
-
-  <details>
-  <summary><h3>A. Membaca pusaran dan sumber dari medan kecepatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih bentuk teorema, lalu menafsirkan hasilnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sirkulasi untuk pusaran</li>
-    <li>Fluks untuk sumber</li>
-    <li>Contoh dua medan kecepatan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi dibaca sebagai ukuran pusaran, sedangkan fluks sebagai ukuran sumber di dalam wilayah. Pemilihan bentuk teorema mengikuti besaran yang ditanyakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama kenali besaran yang ditanyakan, lalu pilih bentuknya, kemudian tafsirkan hasilnya, misalnya dua medan kecepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ memberi sirkulasi 2π dan fluks 0 pada lingkaran satuan. Latihan: tafsirkan kedua besaran untuk medan ⟨x, y⟩.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas aliran tak tetap; medan kecepatan pada contoh tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 2 dan Subbab A Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 aplikasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai bentuk sirkulasi untuk besaran fluks sehingga tafsirnya tertukar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Wilayah dengan sumber di dalam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fluks, lalu membandingkannya dengan besar sumbernya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Divergensi positif sebagai sumber</li>
-    <li>Fluks sebanding besar sumber</li>
-    <li>Contoh medan dengan sumber tetap</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah yang memuat sumber memiliki fluks positif yang besarnya bergantung pada divergensi dan luas wilayahnya. Perbandingan itu memperlihatkan peran keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung divergensinya, lalu kalikan dengan luas wilayahnya, kemudian bandingkan dengan fluks batasnya, misalnya medan dengan sumber tetap.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨2x, 2y⟩ memberi fluks 2 dikali luas wilayah. Latihan: hitung fluks pada lingkaran berjari-jari 3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas sumber terlokalisasi; contoh memakai sumber tersebar merata.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsir sumber Buku 23 Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 penerapan aliran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan fluks dengan divergensi tanpa mengalikannya dengan luas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Wilayah dengan putaran merata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung sirkulasi, lalu menjelaskan hasilnya sebanding luas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Putaran merata di dalam wilayah</li>
-    <li>Sirkulasi sebanding luas</li>
-    <li>Contoh medan putar tegar</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah dengan putaran merata memiliki sirkulasi sebanding luasnya. Faktor kesebandingannya adalah nilai putaran lokal medannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung putaran lokalnya, lalu kalikan dengan luas wilayahnya, kemudian periksa satuannya, misalnya medan putar tegar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: putaran 2 pada medan ⟨−y, x⟩ memberi sirkulasi 2π untuk lingkaran satuan. Latihan: hitung untuk luas 9π.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas putaran yang berubah tanda; bentuk itu diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 6. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Applications of Green's Theorem</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan putaran dengan keliling sehingga hasilnya terlalu besar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan dua wilayah pada medan yang sama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan hasil, lalu menjelaskan peran luas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dua wilayah berbeda luas</li>
-    <li>Rasio hasil sebanding rasio luas</li>
-    <li>Contoh lingkaran dua jari-jari</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada medan dengan putaran atau divergensi merata, hasil kedua bentuk teorema sebanding luas wilayahnya. Perbandingan dua wilayah karena itu sama dengan perbandingan luasnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung hasil wilayah pertama, lalu wilayah kedua, kemudian bandingkan rasionya, misalnya lingkaran dua jari-jari.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sirkulasi pada lingkaran jari-jari 2 empat kali sirkulasi pada jari-jari 1. Latihan: bandingkan fluks medan ⟨2x, 2y⟩ pada kedua lingkaran itu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan bentuk berbeda; contoh memakai lingkaran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C serta Subbab B Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 aplikasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan hasil berdasarkan keliling wilayahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kasus batas: wilayah yang memuat sumber dan pusaran sekaligus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kedua besaran, lalu menjelaskan bahwa keduanya tidak saling mengganggu.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sumber dan putaran dalam satu medan</li>
-    <li>Perhitungan kedua bentuk terpisah</li>
-    <li>Contoh medan gabungan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Medan dapat memuat sumber dan putaran sekaligus sehingga kedua bentuk teorema memberi hasil bukan nol. Kedua besaran itu dihitung terpisah dan tidak saling mengganggu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk medan ⟨P,Q⟩, fluks keluar dan sirkulasi memenuhi dua bentuk Teorema Green: ∮₍C₎ P dy − Q dx = ∬₍D₎ (∂P/∂x + ∂Q/∂y) dA dan ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. Pada ⟨x − y,x + y⟩, divergensi dan curl skalar sama-sama 2, sehingga keduanya bernilai 2π pada cakram satuan. <ol><li>Hitung divergensi ∂P/∂x + ∂Q/∂y dan curl skalar ∂Q/∂x − ∂P/∂y secara terpisah.</li><li>Integralkan divergensi untuk fluks dan curl skalar untuk sirkulasi di D.</li><li>Untuk ⟨2x − y,x + 2y⟩ pada cakram satuan, kedua besaran itu masing-masing 4π dan 2π.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x − y, x + y⟩ memberi fluks 2π dan sirkulasi 2π pada lingkaran satuan. Latihan: hitung kedua besaran untuk medan ⟨2x − y, x + 2y⟩.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan dengan sumber dan putaran yang bergantung posisi; contoh memakai bentuk tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian aplikasi. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 penerapan aliran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap medan dengan sumber otomatis tidak berputar.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Membaca pusaran dan sumber dari medan kecepatan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Membedakan sirkulasi dan fluks, memilih bentuk Teorema Green, serta menafsirkan tandanya.</p>
+<h4>Poin bahasan</h4>
+<p>Sirkulasi mengukur kecenderungan putar, sedangkan fluks mengukur aliran bersih keluar. Keduanya dapat berbeda pada medan yang sama.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk <strong>F</strong> = ⟨P,Q⟩ pada D berbatas positif C, sirkulasi ialah ∮<sub>C</sub> P dx + Q dy dan fluks keluar ialah ∮<sub>C</sub> P dy − Q dx. Keduanya terkait dengan curl skalar ∂Q/∂x − ∂P/∂y dan divergensi ∂P/∂x + ∂Q/∂y. Tanda positif menunjukkan putaran berlawanan arah jarum jam atau aliran bersih keluar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y) dA dan ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub>(∂P/∂x + ∂Q/∂y) dA.</p>
+<ol>
+<li>Tentukan apakah yang diminta sirkulasi atau fluks keluar.</li>
+<li>Untuk sirkulasi, hitung ∂Q/∂x − ∂P/∂y; untuk fluks, hitung ∂P/∂x + ∂Q/∂y.</li>
+<li>Integralkan pada D, lalu tafsirkan tanda dan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: F = ⟨−2y, 2x⟩ pada cakram satuan memiliki curl 2 − (−2) = 4 dan divergensi 0 + 0 = 0. Karena luasnya π, sirkulasi = 4π dan fluks keluar = 0. Latihan: untuk F = ⟨x, y⟩ pada cakram berjari-jari 2, hitung sirkulasi dan fluks keluar. Jawaban: curl = 0, divergensi = 2, luas = 4π, sirkulasi = 0, dan fluks keluar = 8π.</p>
+<h4>Batas Cakupan</h4>
+<p>Medan diasumsikan cukup mulus pada wilayah dan batasnya. Interpretasi fluida bersifat kualitatif dan tidak mencakup sifat fisik seperti viskositas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan integral garis dan turunan parsial dari bab sebelumnya sebagai dasar perbandingan medan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage, 2021, §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan tertukar antara bentuk sirkulasi dan fluks atau mengabaikan orientasi batas. Tentukan dahulu besaran yang diminta.</p>
 </details>
 
 <details>
+<summary><h3>B. Wilayah dengan sumber di dalam</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung fluks keluar saat divergensi positif dan membandingkannya dengan luas wilayah.</p>
+<h4>Poin bahasan</h4>
+<p>Divergensi positif menandakan sumber bersih. Fluks total merupakan integral divergensi dan pada cakram sederhana dapat ditentukan dari luas.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk F = ⟨P,Q⟩, div F = ∂P/∂x + ∂Q/∂y. Divergensi positif di D menandakan aliran bersih keluar; fluks total bergantung pada luas dan sebaran divergensi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub>(∂P/∂x + ∂Q/∂y) dA; jika div F = k konstan, fluks keluar = k · Luas(D).</p>
+<ol>
+<li>Turunkan P terhadap x dan Q terhadap y, lalu jumlahkan untuk memperoleh div F.</li>
+<li>Jika hasilnya k konstan, tentukan luas D dan hitung k · Luas(D).</li>
+<li>Nilai positif berarti fluks bersih keluar, sedangkan nilai negatif berarti ke dalam.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: F = ⟨3x, 3y⟩ pada cakram berjari-jari 2 memiliki div F = 3 + 3 = 6 dan luas 4π, sehingga fluks keluar = 6(4π) = 24π. Latihan: hitung fluks keluar F = ⟨2x, 2y⟩ pada cakram berjari-jari 3. Jawaban: divergensi = 4, luas = 9π, dan fluks keluar = 36π.</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh menggunakan divergensi konstan agar hubungannya dengan luas terlihat langsung. Jika divergensi berubah terhadap posisi, hitung integral ganda dengan batas yang sesuai.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan bentuk fluks Teorema Green dan mengembangkan konsep sumber dari Subbab A. Divergensi mengukur aliran bersih setempat. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax, 2016, §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Fluks bukan sekadar nilai divergensi: divergensi bersifat lokal, sedangkan fluks total adalah integralnya pada seluruh wilayah.</p>
+</details>
+
+<details>
+<summary><h3>C. Wilayah dengan putaran merata</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung sirkulasi saat curl skalar konstan dan menjelaskan hubungannya dengan luas.</p>
+<h4>Poin bahasan</h4>
+<p>Curl skalar mengukur putaran lokal, sedangkan sirkulasi mengintegralkannya pada wilayah. Medan putar tegar pada cakram menjadi contoh langsung.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk F = ⟨P,Q⟩, curl skalar ialah ∂Q/∂x − ∂P/∂y. Jika nilainya konstan c, sirkulasi pada batas positif C sama dengan c dikalikan luas D; tanda c menunjukkan arah kecenderungan putar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y) dA; untuk curl skalar konstan c, sirkulasi = c · Luas(D).</p>
+<ol>
+<li>Hitung ∂Q/∂x − ∂P/∂y dengan urutan tersebut.</li>
+<li>Tentukan luas wilayah yang dibatasi C.</li>
+<li>Kalikan curl skalar konstan dengan luas dan tafsirkan tandanya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: F = ⟨−3y, 3x⟩ memiliki curl skalar = 3 − (−3) = 6. Pada cakram berjari-jari 2, luasnya 4π sehingga sirkulasi = 24π. Latihan: curl skalar tetap −2 pada wilayah berluas 5; tentukan sirkulasinya. Jawaban: (−2)(5) = −10, sehingga sirkulasi = −10.</p>
+<h4>Batas Cakupan</h4>
+<p>Hubungan langsung dengan luas berlaku bila curl skalar konstan. Jika curl berubah tanda atau besar, sirkulasi ditentukan oleh integral keseluruhan dan dapat mengalami pembatalan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini melengkapi pembacaan sumber pada Subbab B dengan pembacaan putaran. Keduanya berasal dari turunan komponen medan, tetapi memakai kombinasi berbeda. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Applications of Green's Theorem</em>; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage, 2021, §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan mengalikan curl dengan keliling karena Teorema Green mengintegralkan curl terhadap luas, bukan panjang batas.</p>
+</details>
+
+<details>
+<summary><h3>D. Membandingkan dua wilayah pada medan yang sama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Membandingkan sirkulasi atau fluks pada dua wilayah dan menentukan kapan perbandingan luas berlaku.</p>
+<h4>Poin bahasan</h4>
+<p>Jika curl atau divergensi konstan, perbandingan hasil pada dua wilayah mengikuti rasio luas, termasuk untuk cakram berjari-jari berbeda.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika curl skalar konstan c, sirkulasi pada D ialah cA; jika divergensi konstan k, fluks keluar ialah kA. Untuk D<sub>1</sub> dan D<sub>2</sub>, rasio hasil sama dengan A<sub>1</sub>/A<sub>2</sub> bila c atau k tidak nol.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk curl konstan c, Γ<sub>1</sub>/Γ<sub>2</sub> = A<sub>1</sub>/A<sub>2</sub>; untuk divergensi konstan k, Φ<sub>1</sub>/Φ<sub>2</sub> = A<sub>1</sub>/A<sub>2</sub>; luas cakram berjari-jari r ialah πr².</p>
+<ol>
+<li>Tentukan besaran yang dibandingkan dan pastikan curl atau divergensinya konstan.</li>
+<li>Hitung luas kedua wilayah; untuk cakram gunakan πr².</li>
+<li>Gunakan rasio luas dan periksa tanda faktor konstan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: F = ⟨−y, x⟩ memiliki curl skalar = 2. Cakram berjari-jari 1 memiliki sirkulasi 2π, sedangkan cakram berjari-jari 3 memiliki sirkulasi 18π. Rasionya 9, sama dengan rasio luas 9π/π. Latihan: untuk F = ⟨2x, 2y⟩, bandingkan fluks keluar pada cakram berjari-jari 1 dan 4. Jawaban: divergensi = 4, fluksnya 4π dan 64π, sehingga rasio fluks wilayah besar terhadap kecil = 16.</p>
+<h4>Batas Cakupan</h4>
+<p>Perbandingan luas tidak langsung berlaku jika curl atau divergensi berubah terhadap posisi; kedua integral ganda harus dihitung terpisah.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai rumus Subbab B dan C untuk membandingkan hasil tanpa menghitung ulang batas, termasuk saat luas diketahui tetapi bentuk wilayah sulit. Sumber: Thomas, Weir, dan Hass, <em>Thomas' Calculus</em>, edisi ke-14, Pearson, 2018, §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Untuk nilai lokal konstan, rasio sirkulasi atau fluks mengikuti rasio luas, bukan keliling; luas cakram berbanding dengan kuadrat jari-jari.</p>
+</details>
+
+<details>
+<summary><h3>E. Kasus batas: wilayah yang memuat sumber dan pusaran sekaligus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung fluks dan sirkulasi dari medan gabungan serta membedakan turunan yang menentukan keduanya.</p>
+<h4>Poin bahasan</h4>
+<p>Medan dapat memiliki divergensi dan curl skalar tak nol. Karena itu, bentuk fluks dan sirkulasi perlu diterapkan terpisah, termasuk pada medan linear di cakram.</p>
+<h4>Definisi &amp; notasi</h4>
+<p>Medan dapat memiliki sumber bersih sekaligus kecenderungan berputar. Divergensi menentukan fluks keluar dan curl skalar menentukan sirkulasi, sehingga nilai salah satunya tidak menentukan nilai yang lain.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Fluks keluar = ∬<sub>D</sub>(∂P/∂x + ∂Q/∂y) dA dan sirkulasi = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y) dA. Untuk F = ⟨2x − y, x + 3y⟩ pada cakram satuan, divergensi = 2 + 3 = 5 dan curl skalar = 1 − (−1) = 2; karena luas cakram π, fluks = 5π dan sirkulasi = 2π.</p>
+<ol>
+<li>Identifikasi P dan Q dari komponen medan.</li>
+<li>Hitung div F = ∂P/∂x + ∂Q/∂y dan curl skalar = ∂Q/∂x − ∂P/∂y secara terpisah.</li>
+<li>Integralkan masing-masing hasil pada D; jika konstan, kalikan dengan luas D.</li>
+<li>Laporkan fluks dan sirkulasi sebagai jawaban berbeda beserta tanda dan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: F = ⟨x − 2y, 4x + 2y⟩ pada cakram berjari-jari 2 memiliki divergensi = 1 + 2 = 3 dan curl skalar = 4 − (−2) = 6. Luasnya 4π, maka fluks keluar = 12π dan sirkulasi = 24π. Latihan: hitung kedua besaran untuk F = ⟨3x − y, 2x + y⟩ pada cakram satuan. Jawaban: divergensi = 3 + 1 = 4, curl skalar = 2 − (−1) = 3, fluks keluar = 4π, dan sirkulasi = 3π.</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh memakai komponen linear sehingga divergensi dan curl skalar konstan. Medan dengan singularitas atau komponen yang tidak terdiferensialkan perlu diperiksa sebelum Teorema Green diterapkan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggabungkan penafsiran sumber pada Subbab B dan putaran pada Subbab C untuk menegaskan bahwa fluks dan sirkulasi memberi informasi berbeda tentang medan yang sama. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax, 2016, §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Adanya sumber tidak meniadakan putaran, atau sebaliknya. Hitung divergensi dan curl skalar secara mandiri, lalu gunakan bentuk Teorema Green yang sesuai.</p>
+</details>
+
+</details><details>
 <summary><h2>Bab 12: Kesalahan Umum Penerapan Teorema Green</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa daftar kesalahan pada teorema Stokes dan Gauss; daftar itu ada pada Buku 27 dan Buku 28.</p>
-
-<p><strong>Catatan:</strong> Bab ini menghimpun kesalahan orientasi, lupa syarat kontinuitas, dan tertukarnya bentuk P dx dan bentuk fluks.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak membahas kesalahan pada teorema Stokes dan Gauss; daftarnya terdapat pada Buku 27 dan Buku 28.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kesalahan orientasi, kelalaian memeriksa kontinuitas, dan kekeliruan membedakan bentuk sirkulasi dengan fluks.</p>
 
   <details>
   <summary><h3>A. Orientasi batas yang terbalik</h3></summary>
 
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali gejala, lalu memperbaiki tanda hasilnya.</p>
+  <p>Mengenali orientasi terbalik dan memperbaiki tanda hasil integral garis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gejala tanda yang berlawanan</li>
-    <li>Pemeriksaan arah batas</li>
-    <li>Contoh persegi dua arah</li>
-  </ul>
+  <p>Tanda hasil, pemeriksaan arah batas, dan persegi dengan orientasi searah atau berlawanan arah jarum jam.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Orientasi terbalik membuat hasil teorema berbeda tanda dari hasil integral garis langsung. Gejala itu terlihat saat kedua sisi dibandingkan.</p>
+  <p>Orientasi batas terbalik membalik tanda hasil integral garis dibandingkan orientasi positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung integral garisnya, lalu bandingkan dengan sisi gandanya, kemudian periksa arah batasnya, misalnya persegi dua arah.</p>
+  <p>Hitung integral, bandingkan dengan hasil berorientasi positif, lalu periksa arah penelusuran batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas persegi yang ditempuh searah jarum jam memberi hasil −2, bukan 2. Latihan: perbaiki hasil −6 pada medan putar tegar.</p>
+  <p>Contoh: untuk F = ⟨−y, x⟩ pada persegi satuan [0,1] × [0,1], orientasi positif memberi 2, sedangkan orientasi searah jarum jam memberi −2. Jawaban: −2. Latihan: hitung integral F = ⟨−y, x⟩ pada persegi [0,2] × [0,2] dengan orientasi searah jarum jam. Jawaban: −8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas orientasi pada wilayah berlubang; bentuknya ada pada Subbab E.</p>
+  <p>Orientasi wilayah berlubang dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C Bab 2 dan orientasi Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 kekeliruan lazim.</p>
+  <p>Menggunakan materi Subbab C Bab 2 dan orientasi Bab 8; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai arah searah jarum jam pada batas luar tanpa membalik tanda hasilnya.</p>
-
+  <p>Menggunakan orientasi searah jarum jam pada batas luar tanpa membalik tanda hasil.</p>
   </details>
 
   <details>
   <summary><h3>B. Menukar bentuk sirkulasi dengan bentuk fluks</h3></summary>
 
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan keduanya, lalu memilih bentuk yang sesuai soal.</p>
+  <p>Membedakan bentuk sirkulasi dan fluks serta memilih bentuk yang sesuai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perbedaan integrannya</li>
-    <li>Gejala hasil nol yang mencurigakan</li>
-    <li>Contoh medan radial dan putar</li>
-  </ul>
+  <p>Perbedaan integran, hasil nol yang perlu diperiksa, serta medan radial dan medan putar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk sirkulasi memakai selisih turunan, sedangkan bentuk fluks memakai jumlahnya. Menukar keduanya memberi hasil yang berbeda peran, misalnya fluks nol pada medan putar tegar.</p>
+  <p>Sirkulasi memakai ∂Q/∂x − ∂P/∂y, sedangkan fluks memakai ∂P/∂x + ∂Q/∂y; pertukaran keduanya mengubah hasil, dan fluks medan putar tegar bernilai nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama kenali besaran yang diminta, lalu pilih bentuknya, kemudian periksa integrannya, misalnya medan radial dan putar.</p>
+  <p>Tentukan besaran yang diminta: gunakan bentuk sirkulasi untuk integral P dx + Q dy dan bentuk fluks untuk aliran keluar melalui batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ memberi sirkulasi 2π namun fluks 0 sehingga bentuk yang dipakai harus sesuai soal. Latihan: pilih bentuk untuk medan ⟨x, y⟩.</p>
+  <p>Contoh: pada lingkaran satuan berorientasi positif, F = ⟨−y, x⟩ memiliki sirkulasi 2π dan fluks 0. Jawaban: untuk sirkulasi, hasilnya 2π. Latihan: pilih bentuk Teorema Green untuk aliran keluar F = ⟨x, y⟩ melalui lingkaran satuan dan tentukan nilainya. Jawaban: bentuk fluks, 2π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bentuk lain teorema; hanya dua bentuk standar yang dipakai.</p>
+  <p>Pembahasan mencakup dua bentuk standar Teorema Green.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 2 dan Subbab C Bab 7. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 pemeriksaan hasil.</p>
+  <p>Menggunakan materi Subbab A Bab 2 dan Subbab C Bab 7; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai bentuk sirkulasi untuk soal aliran keluar.</p>
-
+  <p>Menggunakan bentuk sirkulasi untuk soal aliran keluar.</p>
   </details>
 
   <details>
   <summary><h3>C. Lupa memeriksa kontinuitas medan</h3></summary>
 
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa syarat, lalu menolak pemakaian teorema.</p>
+  <p>Memeriksa kontinuitas dan menghindari penerapan teorema saat syaratnya gagal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Medan bersingularitas di dalam wilayah</li>
-    <li>Hasil teorema yang menyimpang</li>
-    <li>Contoh medan 1/x</li>
-  </ul>
+  <p>Singularitas di dalam wilayah, hasil teorema yang menyimpang, dan medan berlubang di titik (1,0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Medan dengan singularitas di dalam wilayah tidak memenuhi syarat teorema sehingga hasilnya tidak sah. Pemeriksaan kontinuitas harus dijalankan sebelum teorema dipakai.</p>
+  <p>Singularitas di dalam wilayah menggagalkan syarat Teorema Green, sehingga kontinuitas medan dan turunan parsialnya harus diperiksa sebelum teorema digunakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sebelum memakai Teorema Green, pastikan P, Q dan turunan parsialnya kontinu pada seluruh wilayah D, bukan hanya pada batasnya. Jika medan memiliki singularitas di dalam D, syarat teorema gagal dan kesamaan ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA tidak dapat digunakan langsung.<ol><li>Tentukan seluruh titik di D tempat P, Q, ∂P/∂y atau ∂Q/∂x tidak terdefinisi atau tidak kontinu.</li><li>Bandingkan titik-titik tersebut dengan D, termasuk bagian dalam dan batas wilayah.</li><li>Jika ada singularitas di D, tolak pemakaian langsung Teorema Green. Medan ⟨1/x, 0⟩ pada persegi yang memuat x = 0 gagal memenuhi syarat; medan ⟨0, 1/y⟩ pada persegi satuan [0,1] × [0,1] juga singular pada y = 0.</li></ol></p>
+  <p>Pastikan P, Q, dan turunan parsialnya kontinu pada seluruh D; jika tidak, kesamaan ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA tidak dapat langsung digunakan.<ol><li>Temukan titik di D tempat P, Q, ∂P/∂y, atau ∂Q/∂x tidak terdefinisi atau tidak kontinu.</li><li>Periksa apakah titik tersebut berada di bagian dalam atau pada batas D.</li><li>Jika ada singularitas di D, jangan gunakan teorema langsung; F = ⟨−y, x−1⟩/((x−1)² + y²) singular di (1,0), yang berada di dalam persegi [0,2] × [−1,1].</li></ol></p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨1/x, 0⟩ pada persegi yang memuat x = 0 tidak memenuhi syarat teorema. Latihan: periksa medan ⟨0, 1/y⟩ pada persegi satuan.</p>
+  <p>Contoh: F = ⟨−y, x−1⟩/((x−1)² + y²) pada persegi [0,2] × [−1,1] tidak terdefinisi di (1,0) di dalam persegi. Jawaban: Teorema Green tidak dapat diterapkan langsung. Latihan: periksa G = ⟨0, 1/y⟩ pada persegi [0,1] × [0,1]. Jawaban: G tidak terdefinisi pada y = 0 di batas, sehingga syarat kontinuitas gagal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penanganan singularitas melalui lubang; bentuknya ada pada Bab 10.</p>
+  <p>Penanganan singularitas dengan mengeluarkan lubang dari wilayah dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 4 dan Subbab C Bab 10. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Common Errors with Green's Theorem</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
+  <p>Menggunakan materi Subbab A Bab 4 dan Subbab C Bab 10; sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sessions 64–67, <em>Notes: Common Errors with Green's Theorem</em>; Thomas, Weir, dan Hass, <em>Thomas' Calculus: Early Transcendentals</em>, edisi ke-14, Pearson (2018), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan teorema pada wilayah yang memuat titik singular medan.</p>
-
+  <p>Menerapkan Teorema Green pada wilayah yang memuat singularitas medan.</p>
   </details>
 
   <details>
   <summary><h3>D. Mengabaikan batas lubang</h3></summary>
 
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung batas lengkap, lalu memperbaiki hasilnya.</p>
+  <p>Menghitung semua batas wilayah berlubang dan memperbaiki hasil yang mengabaikan batas lubang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas lubang yang terlewat</li>
-    <li>Selisih hasil dengan perhitungan langsung</li>
-    <li>Contoh cincin</li>
-  </ul>
+  <p>Batas lubang yang terlewat, perbedaan hasil dengan perhitungan langsung, serta wilayah berbatas elips dan berlubang lingkaran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah berlubang menuntut perhitungan seluruh batasnya, bukan hanya batas luar. Batas yang terlewat membuat hasilnya terlalu besar.</p>
+  <p>Wilayah berlubang memiliki batas luar dan dalam yang harus dihitung dengan orientasi tepat agar hasil tidak keliru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada wilayah berlubang, gunakan seluruh batas dengan orientasinya: ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Batas luar berorientasi berlawanan arah jarum jam dan batas lubang searah jarum jam. Untuk F = ⟨−y, x⟩ pada cincin, hasilnya 2π(R² − r²), bukan 2πR².<ol><li>Identifikasi batas luar dan semua batas lubang; jangan menganggap batas luar sebagai satu-satunya batas.</li><li>Hitung integral setiap batas dengan orientasi yang sesuai, atau hitung integral ganda pada seluruh wilayah berlubang.</li><li>Jumlahkan hasilnya. Untuk R = 2 dan r = 1, sirkulasi adalah 2π(4 − 1) = 6π, bukan 8π.</li></ol></p>
+  <p>Gunakan seluruh batas dalam ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA; batas luar berorientasi berlawanan arah jarum jam dan batas lubang searah jarum jam, sementara untuk F = ⟨−y, 2x⟩, ∂Q/∂x − ∂P/∂y = 2 − (−1) = 3.<ol><li>Identifikasi batas luar dan semua lubang.</li><li>Hitung integral pada seluruh wilayah atau jumlahkan integral di setiap komponen batas dengan orientasi tepat.</li><li>Untuk wilayah di dalam elips 4x² + y² = 16 dan di luar lingkaran x² + y² = 1, luasnya 8π − π = 7π, sehingga sirkulasi F = ⟨−y, 2x⟩ adalah 3 × 7π = 21π.</li></ol></p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin berjari-jari luar 2 dan dalam 1 memberi sirkulasi 6π, bukan 8π. Latihan: hitung untuk jari-jari luar 3 dan dalam 1.</p>
+  <p>Contoh: sirkulasi F = ⟨−y, 2x⟩ di dalam elips 4x² + y² = 16 dan di luar lingkaran x² + y² = 1. Jawaban: 21π. Latihan: hitung sirkulasi medan yang sama pada cincin berjari-jari luar 3 dan dalam 1. Jawaban: 3π(9 − 1) = 24π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan banyak lubang; contoh dibatasi satu lubang.</p>
+  <p>Pembahasan berfokus pada wilayah dengan satu lubang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 10 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 kekeliruan lazim.</p>
+  <p>Menggunakan materi Subbab B Bab 10 dan Subbab A bab ini; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung hanya batas luar pada wilayah berlubang.</p>
-
+  <p>Menghitung hanya batas luar wilayah berlubang.</p>
   </details>
 
   <details>
   <summary><h3>E. Kasus batas: dua kekeliruan yang saling menutupi</h3></summary>
 
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa kekeliruan berganda, lalu memakai perbandingan dua jalur.</p>
+  <p>Memeriksa kekeliruan yang terjadi bersamaan dengan membandingkan dua jalur perhitungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan tanda dan batas yang berpasangan</li>
-    <li>Perbandingan dua jalur perhitungan</li>
-    <li>Contoh wilayah bersegmen</li>
-  </ul>
+  <p>Kesalahan tanda dan batas yang berpasangan, perbandingan dua jalur, serta wilayah bersegmen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan orientasi dan kesalahan batas dapat saling menutupi sehingga hasilnya tampak benar. Perbandingan dua jalur perhitungan memunculkan keduanya.</p>
+  <p>Kesalahan orientasi dan penentuan batas dapat saling menutupi; bandingkan integral garis langsung dengan hasil Teorema Green untuk mendeteksinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Hitung integral garis langsung dengan membagi ∂D menjadi segmen berorientasi positif: Γ_garis = Σᵢ ∫Cᵢ P dx + Q dy.</li><li>Hitung jalur Teorema Green secara terpisah: Γ_lipat = ∬D (Qₓ − Pᵧ) dA. Untuk F = ⟨2x,2y⟩, Qₓ − Pᵧ = 0, sehingga Γ_lipat = 0.</li><li>Bandingkan kedua hasil, lalu periksa orientasi setiap segmen, batas wilayah, dan titik tempat turunan tidak kontinu. Kesamaan hasil belum cukup jika syarat teorema gagal atau integran nol menutupi kesalahan pada sebagian wilayah.</li></ol></p>
+  <p><ol><li>Hitung integral garis langsung dengan membagi batas berorientasi positif menjadi segmen: Γ<sub>garis</sub> = Σᵢ ∫<sub>Cᵢ</sub> P dx + Q dy.</li><li>Hitung terpisah dengan Teorema Green: Γ<sub>lipat</sub> = ∬D (Qₓ − Pᵧ) dA; untuk F = ⟨2x, 2y⟩, Qₓ − Pᵧ = 0.</li><li>Bandingkan hasil dan periksa orientasi, batas wilayah, serta kontinuitas turunan; hasil sama belum menjamin benar jika syarat teorema gagal atau integran nol.</li></ol></p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil yang sama pada kedua jalur tetap perlu diperiksa bila integrannya nol di sebagian wilayah. Latihan: periksa hasil pada medan ⟨2x, 2y⟩ di wilayah bersegmen.</p>
+  <p>Contoh: untuk F = ⟨2x, 2y⟩ pada persegi [0,1] × [0,1] berorientasi positif, hitung integral garis dan integral ganda Teorema Green. Jawaban: keduanya 0 karena Qₓ − Pᵧ = 0. Latihan: hitung keduanya untuk medan sama pada persegi [0,2] × [0,1] berorientasi positif. Jawaban: keduanya 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan otomatis; perbandingan dilakukan manual.</p>
+  <p>Pemeriksaan dilakukan secara manual, bukan otomatis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian kesalahan umum. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 pemeriksaan hasil.</p>
+  <p>Menggunakan materi Subbab A sampai D dan menutup rangkaian kesalahan umum; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerima hasil yang cocok pada dua jalur tanpa memeriksa integrannya.</p>
-
+  <p>Menerima hasil dua jalur yang cocok tanpa memeriksa integran dan syarat teorema.</p>
   </details>
 
   <details>
   <summary><h3>F. Menghitung integral lipat dengan batas terbalik</h3></summary>
 
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun batas, lalu memperbaiki urutan integrasinya.</p>
+  <p>Menyusun batas integral lipat dengan benar dan memperbaiki urutannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas atas dan bawah tertukar</li>
-    <li>Gejala hasil negatif pada luas</li>
-    <li>Contoh wilayah tipe I</li>
-  </ul>
+  <p>Batas atas dan bawah tertukar, luas bernilai negatif, dan wilayah tipe I.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas integral lipat yang tertukar membalik tanda hasil, termasuk pada luas yang seharusnya positif. Penyusunan batas dari bawah ke atas perlu diperiksa sebelum integrasi.</p>
+  <p>Batas integral lipat yang tertukar membalik tanda dan dapat menghasilkan luas negatif, sehingga batas harus disusun dari bawah ke atas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk wilayah tipe I, batas harus ditulis dari kurva bawah ke kurva atas: ∬D 1 dA = ∫ₐᵇ ∫g₁(x)^g₂(x) 1 dy dx, dengan g₁(x) ≤ g₂(x). Membalik batas dalam menghasilkan tanda negatif.<ol><li>Tentukan rentang x dan identifikasi kurva bawah g₁ serta kurva atas g₂.</li><li>Periksa bahwa batas dalam tersusun menaik, yaitu g₁(x) ≤ g₂(x); jika tertukar, tukar posisinya atau sertakan tanda minus.</li><li>Hitung ulang integral. Untuk 0 ≤ x ≤ 1 dan wilayah antara y = 0 dan y = 2x, batas yang benar ialah ∫₀¹∫₀²ˣ 1 dy dx; untuk 0 ≤ x ≤ 1 dan wilayah antara y = 1 dan y = 3, gunakan ∫₀¹∫₁³ 1 dy dx.</li></ol></p>
+  <p>Untuk wilayah tipe I, ∬D 1 dA = ∫ₐᵇ ∫<sub>g₁(x)</sub><sup>g₂(x)</sup> 1 dy dx dengan g₁(x) ≤ g₂(x); membalik batas dalam tanpa mengubah tanda menghasilkan nilai negatif.<ol><li>Tentukan rentang x dan kurva bawah g₁ serta kurva atas g₂.</li><li>Pastikan g₁(x) ≤ g₂(x); jika tertukar, tukar batas atau sertakan tanda minus.</li><li>Untuk 0 ≤ x ≤ 1, 0 ≤ y ≤ 2x, gunakan ∫₀¹∫₀²ˣ 1 dy dx; untuk 0 ≤ x ≤ 1, 1 ≤ y ≤ 3, gunakan ∫₀¹∫₁³ 1 dy dx.</li></ol></p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah di antara y = 0 dan y = 2x dengan batas tertukar memberi luas negatif. Latihan: perbaiki batas untuk wilayah di antara y = 1 dan y = 3.</p>
+  <p>Contoh: wilayah 0 ≤ x ≤ 1 dan 0 ≤ y ≤ 2x memiliki luas ∫₀¹∫₀²ˣ 1 dy dx = 1; menukar batas y tanpa mengubah tanda memberi −1. Jawaban: luasnya 1. Latihan: hitung luas wilayah 0 ≤ x ≤ 1 dan 1 ≤ y ≤ 3. Jawaban: ∫₀¹∫₁³ 1 dy dx = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas berbentuk fungsi implisit; contoh memakai fungsi eksplisit.</p>
+  <p>Pembahasan memakai fungsi eksplisit dan tidak mencakup batas berbentuk fungsi implisit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 4 dan integral lipat dua Buku 19 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 kekeliruan lazim.</p>
+  <p>Menggunakan materi Subbab A Bab 4 dan integral lipat dua Buku 19 Bab 3; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan hasil integrasi dengan batas yang tidak berurutan.</p>
-
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 13: Peta Keputusan: Pakai Teorema Green atau Integrasi Langsung</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa peta keputusan untuk teorema Stokes; peta itu ada pada Buku 27 Bab 12.</p>
-
-<p><strong>Catatan:</strong> Bab ini menyusun kriteria memilih antara integral garis langsung dan jalan pintas teorema.</p>
+<p><strong>Batas bab:</strong> Peta keputusan untuk Teorema Stokes tidak dibahas; lihat Buku 27 Bab 12.</p>
+<p><strong>Catatan:</strong> Bab ini membantu memilih antara integral garis langsung dan Teorema Green.</p>
 
   <details>
   <summary><h3>A. Kriteria pertama: bentuk batas wilayah</h3></summary>
@@ -1863,25 +1878,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai bentuk batas, lalu memilih metode yang sesuai.</p>
+  <p>Menilai bentuk batas dan memilih metode yang sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas bersegmen banyak</li>
+    <li>Batas dengan banyak segmen</li>
     <li>Batas lengkung berparameter rumit</li>
-    <li>Contoh dua batas</li>
+    <li>Perbandingan dua metode</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas dengan banyak segmen atau parameter rumit biasanya lebih ringan diselesaikan melalui integral lipat. Kriteria pertama karena itu adalah bentuk batas wilayahnya.</p>
+  <p>Banyak ruas atau parameterisasi rumit dapat membuat integral garis panjang. Jika curl skalar dan wilayah D mudah ditulis, Teorema Green dapat menyederhanakannya menjadi integral lipat. Pilihan bergantung pada bentuk kedua integral.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Banyaknya segmen dan kerumitan parameter batas C membantu menentukan metode: jika parametrisasinya merepotkan tetapi curl skalar sederhana, gunakan ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA sebagai pengganti ∮₍C₎ P dx + Q dy. <ol><li>Hitung atau perkirakan jumlah segmen dan kerumitan parametrisasi C.</li><li>Bandingkan beban menghitung integral garis dengan beban menetapkan batas integral ganda pada D.</li><li>Pilih metode yang lebih sederhana; untuk lingkaran satuan, parametrisasinya x = cos t, y = sin t, 0 ≤ t ≤ 2π, sehingga bandingkan langsung dengan integral ganda pada cakram.</li></ol></p>
+  <p>Untuk F = ⟨P,Q⟩ dan batas positif berorientasi berlawanan arah jarum jam, ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA.</p>
+  <ol>
+    <li>Periksa jumlah ruas dan kerumitan parameterisasi C.</li>
+    <li>Hitung curl skalar ∂Q/∂x − ∂P/∂y dan periksa kemudahan batas integral pada D.</li>
+    <li>Bandingkan beban hitung. Pada lingkaran satuan, x = cos t, y = sin t, 0 ≤ t ≤ 2π; bandingkan integral garis dengan integral lipat pada cakram x² + y² ≤ 1.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas segi enam beraturan lebih ringan diselesaikan dengan integral lipat. Latihan: pilih metode untuk batas lingkaran satuan.</p>
+  <p>Contoh: F = ⟨−y/2,x/2⟩ pada segi enam beraturan berluas 3√3/2 memiliki curl 1. Green langsung memberi 3√3/2, tanpa menghitung enam ruas. Latihan: pada lingkaran satuan, F = ⟨−y,x⟩ memiliki curl 2. Berapa integral garisnya? Jawaban: 2π, sebab luas cakram π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas batas dengan parameter rumit yang tak dapat ditulis; contoh memakai bentuk baku.</p>
+  <p>Perbandingan ini berlaku untuk batas yang dapat dinyatakan jelas. Batas yang tidak terdefinisi atau wilayah yang tidak memenuhi syarat Green perlu diperiksa lebih lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 4 dan Subbab D Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 strategi.</p>
+  <p>Memakai Subbab A Bab 4 dan Subbab D Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memparameterisasi batas bersegmen banyak padahal integral lipat lebih ringan.</p>
+  <p>Memilih Green hanya karena batas memiliki banyak ruas, tanpa memeriksa curl dan batas integral lipat.</p>
 
   </details>
 
@@ -1891,25 +1911,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai integrannya, lalu memilih sisi yang lebih ringan.</p>
+  <p>Membandingkan kerumitan integran integral garis dan integral lipat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Integran sederhana pada integral lipat</li>
-    <li>Integran rumit pada integral garis</li>
-    <li>Contoh dua medan</li>
+    <li>Curl skalar sederhana</li>
+    <li>Parameter yang menyederhanakan integral garis</li>
+    <li>Pemilihan berdasarkan perhitungan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Integran yang sederhana lebih murah diintegralkan berulang, sedangkan integrannya yang rumit lebih baik dihindari. Kriteria kedua karena itu menyangkut bentuk integrannya.</p>
+  <p>Bandingkan integran setelah substitusi. Curl sederhana dapat menguntungkan integral lipat; parameter batas yang menyederhanakan P dx + Q dy dapat menguntungkan integral garis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membandingkan cara menghitung, gunakan Green: ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Sisi lipat biasanya lebih ringan jika ∂Q/∂x − ∂P/∂y sederhana; sisi garis dapat lebih ringan jika substitusi parameter pada P dx + Q dy menyederhanakan integran.<ol><li>Hitung atau sederhanakan integran lipat ∂Q/∂x − ∂P/∂y.</li><li>Periksa kompleksitas integral garis dengan parameter batas, yaitu ∫(P(x(t),y(t))x′(t) + Q(x(t),y(t))y′(t)) dt.</li><li>Pilih sisi dengan integran dan batas integral yang lebih sederhana. Untuk ⟨x³y², x²y³⟩, curl skalar ialah ∂(x²y³)/∂x − ∂(x³y²)/∂y = 2xy³ − 2x³y, lalu bandingkan pengintegralan ini dengan substitusi pada tiap sisi batas.</li></ol></p>
+  <p>Gunakan ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Untuk x = x(t), y = y(t), integran garis menjadi [P(x(t),y(t))x′(t) + Q(x(t),y(t))y′(t)] dt.</p>
+  <ol>
+    <li>Hitung ∂Q/∂x − ∂P/∂y.</li>
+    <li>Substitusikan parameter batas ke P dx + Q dy dan sederhanakan.</li>
+    <li>Pilih integran yang lebih ringan. Untuk F = ⟨x³y²,x²y³⟩, curl ialah 2xy³ − 2x³y; pada daerah simetris terhadap pertukaran x dan y, kedua suku dapat saling meniadakan dalam integral lipat.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selisih turunan yang tetap jauh lebih ringan daripada komponen berpangkat tinggi pada lintasan. Latihan: pilih sisi untuk medan ⟨x³ y², x² y³⟩.</p>
+  <p>Contoh: pada lingkaran satuan, F = ⟨−y/2,x/2⟩ dan x = cos t, y = sin t memberi P dx + Q dy = (1/2)dt. Integral langsung ∫<sub>0</sub><sup>2π</sup>(1/2)dt = π. Green memberi curl 1 pada cakram berluas π, hasil yang sama. Latihan: untuk F = ⟨x,y⟩ pada lingkaran satuan, tentukan curl dan integral garis. Jawaban: curl 0 dan integral garis 0, sebab medan merupakan gradien dari (x² + y²)/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas integrannya yang tak terintegralkan secara elementer; contoh memakai bentuk polinomial.</p>
+  <p>Contoh memakai medan yang dapat diturunkan dan diintegralkan dengan aturan biasa. Integran yang tampak sederhana belum tentu membuat seluruh integral mudah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 strategi perhitungan.</p>
+  <p>Memakai Subbab A dan Subbab D Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih integral lipat untuk integrannya yang rumit tanpa memeriksa komponennya.</p>
+  <p>Memilih integral lipat karena tampak ringkas, tanpa membandingkan batas dan integran setelah disederhanakan.</p>
 
   </details>
 
@@ -1919,25 +1944,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa syarat, lalu menolak teorema bila syarat gagal.</p>
+  <p>Memeriksa syarat Green dan menolak penerapan yang tidak sah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kontinuitas medan</li>
-    <li>Wilayah tanpa lubang atau dengan batas lengkap</li>
-    <li>Contoh medan bersingularitas</li>
+    <li>Kontinuitas medan dan turunan parsial</li>
+    <li>Kesesuaian wilayah dan batas</li>
+    <li>Singularitas di dalam wilayah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema hanya dipakai bila syarat kontinuitas dan wilayah terpenuhi. Bila syarat gagal, integrasi langsung atau pemecahan wilayah menjadi pilihan.</p>
+  <p>Green berlaku pada wilayah bidang dengan batas sederhana dan tertutup, jika P, Q, serta turunan parsial relevan kontinu pada wilayah tersebut. Medan yang tidak terdefinisi di dalam wilayah atau pada batas memerlukan pemeriksaan khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa syaratnya, lalu putuskan pemakaian teorema, kemudian pilih alternatifnya, misalnya medan bersingularitas.</p>
+  <p>Rumus yang diuji ialah ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Rumus ini tidak menggantikan pemeriksaan domain medan.</p>
+  <ol>
+    <li>Temukan titik tempat P, Q, atau turunannya tidak terdefinisi atau tidak kontinu.</li>
+    <li>Periksa apakah titik tersebut berada pada D atau ∂D. Jika ya, jangan terapkan Green tanpa pembenaran tambahan.</li>
+    <li>Gunakan integral langsung atau uraikan wilayah dengan batas tambahan. Untuk F = ⟨−y/(x²+y²),x/(x²+y²)⟩, asal adalah singularitas; integral pada lingkaran yang mengelilinginya harus ditangani langsung atau melalui wilayah berlubang beserta semua batasnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨1/x, 0⟩ pada wilayah yang memuat x = 0 harus dihitung langsung. Latihan: putuskan metode untuk medan ⟨0, 1/y⟩.</p>
+  <p>Contoh: pada lingkaran satuan berorientasi positif, x = cos t, y = sin t memberi F = ⟨−sin t,cos t⟩ dan F·r′(t) = 1. Integral garisnya ∫<sub>0</sub><sup>2π</sup>1 dt = 2π. Green tidak berlaku langsung pada seluruh cakram karena medan tidak terdefinisi di asal. Latihan: apakah Green langsung berlaku pada cakram satuan untuk F = ⟨x²,y²⟩? Jawaban: ya, komponen dan turunannya kontinu pada seluruh cakram.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah berlubang dengan potongan; bentuknya ada pada Bab 10.</p>
+  <p>Ini pemeriksaan awal, bukan pembahasan lengkap wilayah berlubang dan orientasi tiap komponennya. Penanganannya memerlukan batas yang lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 4 dan Subbab A Bab 12. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: When to Use Green's Theorem</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
+  <p>Memakai Subbab A Bab 4 dan Subbab A Bab 12. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Notes: When to Use Green's Theorem</em>; Thomas, Weir, dan Hass, <em>Thomas' Calculus: Early Transcendentals</em> edisi ke-14, Pearson (2018), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai teorema meski syarat kontinuitasnya gagal.</p>
+  <p>Menghitung curl dan memakai Green tanpa memeriksa medan pada seluruh wilayah.</p>
 
   </details>
 
@@ -1947,25 +1977,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan peta, lalu memutuskan metode pada satu soal.</p>
+  <p>Menjalankan pemeriksaan berurutan untuk memilih metode.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan berurutan tiga kriteria</li>
-    <li>Keputusan akhir metode</li>
-    <li>Contoh soal lengkap</li>
+    <li>Pemeriksaan syarat Green</li>
+    <li>Perbandingan integran dan batas</li>
+    <li>Keputusan melalui perhitungan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Peta keputusan memeriksa syarat lebih dulu, lalu bentuk integrannya, kemudian bentuk batasnya. Urutan itu mencegah pemakaian metode yang tidak sah.</p>
+  <p>Periksa syarat Green lebih dahulu. Jika terpenuhi, bandingkan curl dan batas wilayah dengan parameterisasi batas. Urutan ini mencegah penggunaan teorema yang tidak sah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk F = ⟨P, Q⟩, uji Teorema Green dengan ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Pastikan terlebih dahulu turunan parsial kontinu pada wilayah dan batasnya; setelah itu bandingkan bentuk integran dan batas untuk memilih perhitungan yang lebih ringan.<ol><li>Periksa bahwa P dan Q memiliki turunan parsial kontinu pada wilayah tertutup yang dipakai dan bahwa batasnya memenuhi syarat Green.</li><li>Hitung ∂Q/∂x − ∂P/∂y, lalu lihat apakah integran mudah diintegralkan pada D.</li><li>Bandingkan dengan integral pada batas. Untuk F = ⟨−y, x⟩, integrannya 2, sehingga pada segitiga berluas A hasilnya 2A; pilih integral ganda jika luas segitiga mudah diperoleh.</li></ol></p>
+  <p>Untuk F = ⟨P,Q⟩, Teorema Green menyatakan ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA jika syaratnya terpenuhi.</p>
+  <ol>
+    <li>Pastikan P, Q, dan turunan parsialnya kontinu pada wilayah serta batas.</li>
+    <li>Hitung curl skalar dan periksa kemudahan integral lipat.</li>
+    <li>Bandingkan dengan parameterisasi batas. Untuk F = ⟨−y,x⟩ pada segitiga bertitik sudut (0,0), (2,0), dan (0,3), curl 2 dan luas 3, sehingga Green memberi 6.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada segitiga memenuhi syarat dan integrannya tetap sehingga integral lipat dipilih. Latihan: putuskan metode untuk medan ⟨y³, x³⟩ pada persegi.</p>
+  <p>Contoh: medan pada segitiga di atas mulus dan curl-nya konstan. Integral lipat ∬<sub>D</sub>2 dA = 2(3) = 6, sehingga Green ringkas. Latihan: untuk F = ⟨0,x²⟩ pada persegi panjang 0 ≤ x ≤ 2, 0 ≤ y ≤ 1, tentukan integral positif sepanjang batas. Jawaban: curl = 2x; integralnya ∬<sub>D</sub>2x dA = ∫<sub>0</sub><sup>2</sup>∫<sub>0</sub><sup>1</sup>2x dy dx = 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penilaian beban secara kuantitatif; penilaian memakai bentuk aljabar.</p>
+  <p>Kemudahan dinilai secara kualitatif. Jika batas memiliki beberapa komponen atau orientasi tidak positif, periksa setiap komponen dan tandanya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan peta Buku 25 Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 strategi.</p>
+  <p>Merangkum Subbab A sampai C dan memakai peta Buku 25 Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memeriksa bentuk batas lebih dulu sehingga syarat teorema terlewat.</p>
+  <p>Memeriksa bentuk batas sebelum memastikan syarat Green terpenuhi.</p>
 
   </details>
 
@@ -1975,62 +2010,66 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih metode, lalu memakai pemeriksaan silang sebagai keuntungan.</p>
+  <p>Menggunakan satu metode dan memeriksa hasilnya dengan metode lain.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Beban setara pada kedua metode</li>
-    <li>Pemeriksaan silang antarmetode</li>
-    <li>Contoh wilayah persegi</li>
+    <li>Kemudahan kedua metode</li>
+    <li>Pemeriksaan silang</li>
+    <li>Pengaruh luas dan orientasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian soal memberi beban setara pada kedua metode sehingga pilihan bebas. Pada kasus itu kedua metode dipakai sebagai pemeriksaan silang.</p>
+  <p>Jika integral garis dan integral lipat sama-sama sederhana, gunakan salah satunya untuk menghitung dan satunya lagi untuk memeriksa nilai serta tanda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Periksa apakah integral garis langsung dan integral ganda sama-sama sederhana; pilih salah satunya sebagai perhitungan pertama.</li><li>Hitung metode pertama, lalu hitung metode kedua sebagai pemeriksaan silang. Untuk F = ⟨−y,x⟩ pada persegi satuan, integral garis bernilai 2, dan integral Green memberi ∬D 2 dA = 2.</li><li>Bandingkan nilai dan orientasi. Pada persegi dengan luas 2, medan yang sama memberi Γ = ∬D 2 dA = 4; jika “persegi dua satuan” berarti panjang sisi 2, luasnya 4 dan hasilnya 8.</li></ol></p>
+  <p>Untuk F = ⟨−y,x⟩, curl skalar ialah ∂x/∂x − ∂(−y)/∂y = 1 − (−1) = 2. Maka, untuk batas positif, ∮<sub>∂D</sub> −y dx + x dy = 2A, dengan A luas D.</p>
+  <ol>
+    <li>Pastikan syarat Green terpenuhi; tentukan luas dan orientasi.</li>
+    <li>Hitung salah satu integral. Pada persegi panjang 0 ≤ x ≤ 2, 0 ≤ y ≤ 3, Green memberi 2A = 2(6) = 12.</li>
+    <li>Periksa dengan metode lain. Jika orientasi dibalik, integral garis menjadi −12.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada persegi satuan memberi hasil 2 dari kedua metode. Latihan: periksa hasil 4 pada persegi dua satuan.</p>
+  <p>Contoh: pada persegi panjang 0 ≤ x ≤ 2, 0 ≤ y ≤ 3, Green memberi ∬<sub>D</sub>2 dA = 2(2)(3) = 12. Perhitungan langsung pada empat ruas juga menghasilkan 12. Latihan: tentukan integral positif F = ⟨−y,x⟩ pada persegi panjang 0 ≤ x ≤ 4, 0 ≤ y ≤ 1. Jawaban: luas 4, jadi integralnya 2(4) = 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan silang untuk soal bersingularitas; bentuk itu dihitung satu metode saja.</p>
+  <p>Pemeriksaan silang berlaku jika syarat teorema, batas, dan orientasi sudah dipastikan. Green tidak dapat diterapkan langsung pada wilayah yang memuat singularitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian peta keputusan. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 strategi perhitungan.</p>
+  <p>Memakai Subbab A sampai D dan menutup rangkaian peta keputusan. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih satu metode tanpa memanfaatkan kesempatan pemeriksaan silang.</p>
+  <p>Mengabaikan orientasi, lalu menganggap tanda negatif sebagai kesalahan hitung.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 14: Latihan Terpadu Teorema Green</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa latihan pada wilayah berlubang berlapis; bentuk itu dibatasi pada Bab 10.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak mencakup latihan pada wilayah berlubang berlapis. Bentuk tersebut dibahas di Bab 10.</p>
 
 <p><strong>Catatan:</strong> Bab ini menggabungkan penilaian integral garis, luas, dan fluks dalam satu rangkaian latihan.</p>
 
   <details>
-  <summary><h3>A. Latihan sirkulasi pada segitiga</h3></summary>
+  <summary><h3>A. Latihan sirkulasi pada sektor kuadran I</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung sirkulasi, lalu memeriksanya dengan integral lipat.</p>
+  <p>Pembaca mampu menghitung sirkulasi pada batas sektor dan memeriksanya menggunakan integral lipat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Parameterisasi tiga segmen</li>
+    <li>Parameterisasi dua jari-jari dan busur lingkaran</li>
     <li>Pemeriksaan dengan integral lipat</li>
-    <li>Contoh segitiga (0, 0), (1, 0), (1, 2)</li>
+    <li>Contoh sektor kuadran I dengan jari-jari 2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sirkulasi segitiga dihitung per segmen lalu diperiksa dengan integral lipat. Pemeriksaan itu menangkap kekeliruan tanda pada salah satu segmen.</p>
+  <p>Sirkulasi pada batas sektor dihitung dengan memperhatikan orientasi setiap bagian batas. Pemeriksaan menggunakan Teorema Green membantu mendeteksi kesalahan tanda atau arah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama parameterisasi ketiga segmennya, lalu jumlahkan hasilnya, kemudian periksa dengan integral lipat, misalnya segitiga bersudut tiga titik.</p>
+  <p>Untuk medan F = ⟨P,Q⟩ pada batas positif C, sirkulasi memenuhi ∮C P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Pada sektor kuadran I berjari-jari 2, batas positif ditempuh dari pusat ke (2,0), dilanjutkan sepanjang busur menuju (0,2), lalu kembali ke pusat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada segitiga (0, 0), (1, 0), (1, 2) memberi sirkulasi 2 dari kedua jalur. Latihan: hitung medan ⟨−2y, 2x⟩ pada segitiga yang sama.</p>
+  <p>Contoh: Untuk F = ⟨y, 4x⟩ pada sektor kuadran I berjari-jari 2, rotasi medan adalah ∂(4x)/∂x − ∂y/∂y = 4 − 1 = 3. Luas sektor tersebut adalah π, sehingga sirkulasinya 3π. Jawaban eksplisit: ∮C y dx + 4x dy = 3π.</p>
+  <p>Latihan: Hitung sirkulasi F = ⟨2y, 5x⟩ pada sektor yang sama. Kunci jawaban: rotasinya 5 − 2 = 3 dan luas sektor π, sehingga sirkulasinya 3π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas segitiga dengan titik sudut pecahan; latihan memakai bilangan bulat.</p>
+  <p>Latihan pada subbab ini menggunakan satu sektor lingkaran sederhana di kuadran I, bukan gabungan beberapa sektor atau busur dengan jari-jari berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 2 dan Subbab A Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 latihan.</p>
+  <p>Subbab ini memakai Subbab A Bab 2 dan Subbab A Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4, latihan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan segmen tanpa memeriksa arah tiap sisinya.</p>
+  <p>Mengabaikan orientasi positif pada busur atau menggunakan luas sektor yang keliru saat menerapkan Teorema Green.</p>
 
   </details>
 
@@ -2040,7 +2079,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas, lalu membandingkan hasil ketiga rumus.</p>
+  <p>Pembaca mampu menghitung luas dan membandingkan hasil dari tiga rumus yang setara.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus x dy, y dx, dan setengah selisih</li>
@@ -2048,17 +2087,23 @@
     <li>Contoh elips</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Luas yang sama dihitung melalui tiga rumus untuk memastikan hasilnya konsisten. Perbandingan itu juga memperlihatkan rumus mana yang paling ringkas.</p>
+  <p>Luas wilayah yang sama dapat dihitung melalui tiga rumus. Kesamaan hasilnya menjadi pemeriksaan atas perhitungan dan orientasi kurva.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kurva batas C berorientasi positif, tiga rumus luas yang setara ialah A = ∮C x dy, A = −∮C y dx, dan A = ½∮C (x dy − y dx). Untuk elips x = a cos t, y = b sin t, 0 ≤ t ≤ 2π, ketiganya memberi A = πab.<ol><li>Tentukan parameterisasi C dengan orientasi berlawanan arah jarum jam dan hitung dx serta dy.</li><li>Hitung tiga integral luas: ∮C x dy, −∮C y dx, dan ½∮C (x dy − y dx).</li><li>Bandingkan hasilnya. Untuk lingkaran berjari-jari 1,5, ketiga rumus harus memberi luas π(1,5)² = 9π/4.</li></ol></p>
+  <p>Untuk kurva batas C berorientasi positif, tiga rumus luas yang setara ialah A = ∮C x dy, A = −∮C y dx, dan A = ½∮C (x dy − y dx). Untuk elips x = a cos t, y = b sin t, 0 ≤ t ≤ 2π, ketiganya memberi A = πab.</p>
+  <ol>
+    <li>Tentukan parameterisasi C dengan orientasi berlawanan arah jarum jam, lalu hitung dx dan dy.</li>
+    <li>Hitung tiga integral luas: ∮C x dy, −∮C y dx, dan ½∮C (x dy − y dx).</li>
+    <li>Bandingkan hasilnya. Untuk lingkaran berjari-jari 1,5, setiap rumus harus menghasilkan luas π(1,5)² = 9π/4.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: elips dengan setengah sumbu 2 dan 1 memberi luas 2π dari ketiga rumus. Latihan: hitung luas lingkaran berjari-jari 1,5.</p>
+  <p>Contoh: Elips dengan setengah sumbu 2 dan 1 memiliki luas π × 2 × 1 = 2π. Jawaban eksplisit: ketiga rumus menghasilkan luas 2π.</p>
+  <p>Latihan: Hitung luas lingkaran berjari-jari 1,5. Kunci jawaban: A = π(1,5)² = 9π/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas luas wilayah tak tertutup; rumus hanya berlaku pada batas tertutup.</p>
+  <p>Rumus di subbab ini diterapkan pada kurva tertutup sederhana yang membatasi wilayah terhingga; lintasan terbuka tidak digunakan untuk menghitung luas wilayah dengan cara ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C Bab 5. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 latihan gabungan.</p>
+  <p>Subbab ini memakai Subbab A sampai C Bab 5. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, latihan gabungan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai rumus luas pada lintasan yang belum tertutup.</p>
+  <p>Mengubah arah kurva tanpa menyesuaikan tanda pada rumus integral luas.</p>
 
   </details>
 
@@ -2068,7 +2113,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung fluks, lalu memeriksanya dengan divergensi.</p>
+  <p>Pembaca mampu menghitung fluks keluar dan memeriksanya menggunakan divergensi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fluks per sisi bersegmen</li>
@@ -2076,17 +2121,23 @@
     <li>Contoh persegi panjang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fluks wilayah bersegmen dihitung per sisi lalu diperiksa dengan integral lipat divergensinya. Pemeriksaan itu menangkap kekeliruan normal pada salah satu sisi.</p>
+  <p>Fluks keluar pada batas wilayah bersegmen dapat dihitung sisi demi sisi, lalu diperiksa dengan integral lipat divergensi. Pemeriksaan ini membantu mendeteksi kekeliruan dalam arah normal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Fluks keluar medan ⟨P,Q⟩ pada batas positif C dapat dihitung per sisi atau diperiksa dengan ∬₍D₎ (∂P/∂x + ∂Q/∂y) dA = ∮₍C₎ P dy − Q dx. Pada persegi panjang [0,2] × [0,1], medan ⟨2x,0⟩ memiliki divergensi 2 dan fluks total 4. <ol><li>Parametrisasi setiap sisi C dan hitung fluks keluar dengan integral P dy − Q dx.</li><li>Jumlahkan fluks dari semua sisi, dengan arah batas positif berlawanan jarum jam.</li><li>Periksa hasil melalui integral divergensi; untuk persegi panjang [0,2] × [0,1], ∬₍D₎ 2 dA = 4.</li></ol></p>
+  <p>Fluks keluar medan ⟨P,Q⟩ pada batas positif C dapat dihitung dengan integral ∮C P dy − Q dx atau diperiksa dengan ∬D (∂P/∂x + ∂Q/∂y) dA. Pada persegi panjang [0,2] × [0,1], medan ⟨2x,0⟩ memiliki divergensi 2 dan fluks total 4.</p>
+  <ol>
+    <li>Parametrisasikan setiap sisi C dan hitung fluks menggunakan integral P dy − Q dx.</li>
+    <li>Jumlahkan fluks dari semua sisi dengan arah batas positif berlawanan arah jarum jam.</li>
+    <li>Periksa hasil melalui integral divergensi. Untuk persegi panjang [0,2] × [0,1], ∬D 2 dA = 4.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, y⟩ pada persegi panjang 2 kali 1 memberi fluks 4 dari kedua jalur. Latihan: hitung medan ⟨2x, 0⟩ pada persegi yang sama.</p>
+  <p>Contoh: Medan ⟨x,y⟩ pada persegi panjang berukuran 2 × 1 memiliki divergensi 2 dan luas 2. Jawaban eksplisit: fluks keluar adalah 2 × 2 = 4.</p>
+  <p>Latihan: Hitung fluks keluar medan ⟨2x,0⟩ pada persegi panjang yang sama. Kunci jawaban: divergensinya 2 dan luas wilayahnya 2, sehingga fluksnya 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan sisi lengkung; latihan memakai wilayah bersegmen.</p>
+  <p>Wilayah yang digunakan di sini dibatasi oleh ruas-ruas garis lurus. Batas melengkung tidak termasuk dalam latihan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 7 dan Subbab C Bab 11. Sumber: MIT OpenCourseWare 18.02SC, <em>Problem Set: Green's Theorem</em>. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+  <p>Subbab ini memakai Subbab A Bab 7 dan Subbab C Bab 11. Sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sessions 64–67, <em>Problem Set: Green's Theorem</em>. Sumber lain: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai normal yang sama untuk sisi yang berlawanan arah.</p>
+  <p>Menggunakan orientasi normal yang tidak mengarah keluar dari wilayah pada setiap sisi.</p>
 
   </details>
 
@@ -2096,25 +2147,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung dua batas, lalu memeriksa hasilnya.</p>
+  <p>Pembaca mampu menghitung kontribusi batas luar dan batas lubang, lalu memeriksa hasilnya menggunakan Teorema Green.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas luar dan lubang</li>
-    <li>Pemeriksaan dengan pengurangan luas</li>
-    <li>Contoh cincin</li>
+    <li>Pemeriksaan berdasarkan selisih luas</li>
+    <li>Contoh persegi berlubang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Latihan wilayah berlubang menuntut perhitungan dua batas dengan orientasi berlawanan. Hasilnya diperiksa dengan pengurangan luas atau divergensi.</p>
+  <p>Untuk wilayah berlubang, orientasi positif menempatkan batas luar berlawanan arah jarum jam dan batas lubang searah jarum jam. Integral pada batas keseluruhan dapat diperiksa melalui integral ganda pada wilayah yang tersisa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada cincin berjari-jari luar R dan dalam r, orientasi positif menempuh lingkaran luar berlawanan jarum jam dan lingkaran dalam searah jarum jam. Untuk sirkulasi, Green memberi ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA; untuk fluks keluar, ∮∂D P dy − Q dx = ∬D (∂P/∂x + ∂Q/∂y) dA.<ol><li>Tuliskan integral batas luar dan batas dalam dengan arah positif yang berlawanan, lalu hitung keduanya atau gunakan rumus Green yang sesuai.</li><li>Untuk fluks medan ⟨x,y⟩, divergensinya 2, sehingga fluks cincin adalah ∬D 2 dA = 2π(R² − r²).</li><li>Periksa dengan perhitungan batas: pada lingkaran berjari-jari ρ, fluks keluar medan ⟨x,y⟩ adalah 2πρ². Selisih untuk R = 2 dan r = 1 ialah 8π − 2π = 6π.</li></ol></p>
+  <p>Untuk sirkulasi, Teorema Green menyatakan ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Untuk fluks keluar, berlaku ∮∂D P dy − Q dx = ∬D (∂P/∂x + ∂Q/∂y) dA. Pada persegi berlubang [-2,2]² \ [-1,1]², luas wilayah adalah 16 − 4 = 12.</p>
+  <ol>
+    <li>Tentukan orientasi positif untuk batas luar dan batas lubang, lalu gunakan rumus Green yang sesuai.</li>
+    <li>Untuk medan F = ⟨−y,3x⟩, hitung rotasi ∂(3x)/∂x − ∂(−y)/∂y = 3 − (−1) = 4.</li>
+    <li>Kalikan rotasi dengan luas wilayah: 4 × 12 = 48. Hasil ini merupakan sirkulasi pada batas positif keseluruhan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada cincin berjari-jari luar 2 dan dalam 1 memberi sirkulasi 6π. Latihan: hitung fluks medan ⟨x, y⟩ pada cincin yang sama.</p>
+  <p>Contoh: Medan F = ⟨−y,3x⟩ pada wilayah [-2,2]² \ [-1,1]² memiliki rotasi 4 dan luas wilayah 12. Jawaban eksplisit: sirkulasinya 4 × 12 = 48.</p>
+  <p>Latihan: Hitung fluks keluar medan F = ⟨x,y⟩ pada wilayah yang sama. Kunci jawaban: divergensinya 1 + 1 = 2, sehingga fluksnya 2 × 12 = 24.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lubang dengan bentuk tak beraturan; latihan memakai lingkaran.</p>
+  <p>Contoh subbab ini menggunakan satu lubang berbentuk persegi yang terletak di dalam persegi luar. Lubang dengan batas melengkung atau lebih dari satu komponen tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 10 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 latihan.</p>
+  <p>Subbab ini memakai Subbab B Bab 10 dan Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4, latihan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan kedua batas dengan orientasi yang sama.</p>
+  <p>Memperlakukan batas lubang seolah-olah memiliki orientasi yang sama dengan batas luar.</p>
 
   </details>
 
@@ -2124,213 +2181,128 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun laporan, lalu melengkapi kelima bagiannya.</p>
+  <p>Pembaca mampu menyusun laporan perhitungan yang mencakup lima bagian utama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Metode, integrannya, hasil, verifikasi, tafsiran</li>
-    <li>Pemeriksaan tiap bagian</li>
+    <li>Metode, integran, hasil, verifikasi, dan tafsiran</li>
+    <li>Pemeriksaan setiap bagian</li>
     <li>Contoh laporan lengkap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan latihan memuat metode yang dipilih, integrannya, hasil hitung, verifikasi, dan tafsiran. Kelima bagian itu diperiksa sebelum laporan ditutup.</p>
+  <p>Laporan latihan mencatat metode yang dipilih, integran yang digunakan, hasil hitung, verifikasi, serta tafsiran hasil. Susunan ini memperjelas cara memperoleh kesimpulan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Laporan dapat memeriksa identitas ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA, atau identitas fluks ∮∂D F · n ds = ∬D ∇ · F dA. Laporan lengkap mencantumkan metode, integran, hasil, verifikasi, dan tafsiran.<ol><li>Nyatakan metode yang dipilih dan tulis integrannya, yaitu ∂Q/∂x − ∂P/∂y untuk sirkulasi atau ∇ · F untuk fluks.</li><li>Tunjukkan perhitungan dan hasil numeriknya, beserta wilayah dan orientasi yang digunakan.</li><li>Verifikasi dengan menghitung sisi teorema yang lain, lalu tafsirkan hasil, misalnya tanda fluks menunjukkan aliran bersih keluar atau masuk.</li></ol></p>
+  <p>Laporan dapat memeriksa identitas ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA atau identitas fluks ∮∂D F · n ds = ∬D ∇ · F dA. Laporan lengkap memuat metode, integran, hasil, verifikasi, dan tafsiran.</p>
+  <ol>
+    <li>Nyatakan metode yang dipilih dan tulis integrannya, yaitu ∂Q/∂x − ∂P/∂y untuk sirkulasi atau ∇ · F untuk fluks.</li>
+    <li>Tampilkan perhitungan dan hasil numerik, termasuk wilayah serta orientasi yang digunakan.</li>
+    <li>Verifikasi dengan menghitung sisi lain dari teorema, kemudian tafsirkan hasil, misalnya tanda fluks menunjukkan aliran bersih keluar atau masuk.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan memuat metode teorema, integrannya 2, hasil 2, verifikasi dengan integral garis, dan tafsiran putaran. Latihan: susun laporan untuk latihan fluks.</p>
+  <p>Contoh: Pada lingkaran satuan dengan orientasi positif dan medan F = ⟨−y,x⟩, metodenya adalah Teorema Green, integrannya 1, dan luas wilayahnya π. Jawaban eksplisit: sirkulasi adalah π. Verifikasi langsung pada batas dengan x = cos t dan y = sin t, untuk 0 ≤ t ≤ 2π, juga menghasilkan ∮C (−y dx + x dy) = ∫₀²π 1 dt = 2π. Koreksi: perhitungan batas tersebut menghasilkan 2π, sedangkan integral ganda rotasi 2 pada luas π juga menghasilkan 2π; dengan demikian hasil yang benar adalah 2π.</p>
+  <p>Latihan: Susun laporan untuk fluks medan F = ⟨x,y⟩ pada persegi panjang [0,2] × [0,1]. Kunci jawaban: metode yang digunakan adalah Teorema Green untuk fluks; integrannya div F = 2; hasil integral ganda adalah 2 × 2 = 4; verifikasi pada batas juga menghasilkan 4; tafsirannya adalah fluks bersih sebesar 4 mengarah keluar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan dibatasi pada verifikasi silang integral garis vs. integral ganda serta struktur laporan lima bagian, tanpa membahas format publikasi atau perangkat lunak pelaporan.</p>
+  <p>Subbab ini menilai kelengkapan penalaran dari pemilihan teorema hingga penafsiran nilai akhir. Penyajian data dalam format artikel ilmiah atau penggunaan perangkat lunak tidak menjadi bagian latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan terpadu. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 latihan gabungan.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan terpadu. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, latihan gabungan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melaporkan hasil tanpa verifikasi sehingga kekeliruan tanda tidak terlacak.</p>
+  <p>Mencampuradukkan rotasi untuk sirkulasi dengan divergensi untuk fluks, sehingga integral yang digunakan tidak sesuai dengan besaran yang dicari.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 15: Latihan Luas melalui Integral Garis</h2></summary>
+<p><strong>Batas bab:</strong> Luas permukaan lengkung dibahas dalam Buku 21 Bab 7.</p>
+<p><strong>Catatan:</strong> Teorema Green menghitung luas daerah tertutup; orientasi batas positif menghasilkan integral positif.</p>
 
-<p><strong>Batas bab:</strong> Tanpa latihan luas permukaan lengkung; bentuk itu ada pada Buku 21 Bab 7.</p>
-
-<p><strong>Catatan:</strong> Bab ini khusus melatih perhitungan luas daerah tertutup melalui berbagai bentuk rumus teorema.</p>
-
-  <details>
-  <summary><h3>A. Latihan luas segitiga dan segi banyak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas, lalu memeriksanya dengan rumus geometri.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rumus setengah selisih pada segitiga</li>
-    <li>Pemeriksaan dengan rumus geometri</li>
-    <li>Contoh segitiga sebarang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas segitiga dapat dihitung dengan rumus integral garis lalu diperiksa dengan rumus setengah alas kali tinggi. Pemeriksaan itu memastikan tanda dan orientasinya benar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun batas segitiganya, lalu hitung integral garisnya, kemudian periksa dengan rumus geometri, misalnya segitiga sebarang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga dengan titik (0, 0), (3, 0), (0, 2) memiliki luas 3 dari kedua cara. Latihan: hitung segitiga (1, 1), (4, 1), (1, 5).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas segi banyak dengan sisi lengkung; latihan dibatasi sisi lurus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 5 dan luas segitiga Buku 20 Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 latihan luas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan sisi tanpa memperhatikan arah penelusurannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan luas wilayah lengkung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas, lalu memakai parameterisasi baku.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Parameterisasi lingkaran dan elips</li>
-    <li>Rumus setengah selisih</li>
-    <li>Contoh elips dengan sumbu 3 dan 2</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Wilayah lengkung paling ringkas dihitung dengan parameterisasi baku dan rumus setengah selisih. Bentuk itu menghindari integral yang rumit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Parameterisasikan batas lengkung tertutup C secara positif sebagai r(t) = ⟨x(t),y(t)⟩, dengan a ≤ t ≤ b.</li><li>Hitung luas menggunakan A = ½∮C (x dy − y dx) = ½∫ₐᵇ [x(t)y′(t) − y(t)x′(t)] dt. Untuk elips x = a cos t, y = b sin t, 0 ≤ t ≤ 2π, rumus ini menghasilkan A = πab.</li><li>Substitusikan parameter dan periksa bahwa luas positif. Elips dengan setengah sumbu 3 dan 2 memiliki luas 6π; lingkaran berjari-jari 4 memiliki luas ½∫₀²π 16 dt = 16π.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: elips dengan setengah sumbu 3 dan 2 memiliki luas 6π. Latihan: hitung luas lingkaran berjari-jari 4 dengan rumus yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas wilayah dengan batas lengkung tak baku; latihan memakai elips dan lingkaran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 5 dan kurva parametrik Buku 21 Bab 1. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 latihan luas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar setengah sumbu pada elips sehingga hasilnya tertukar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan luas wilayah berlubang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung dua batas, lalu memeriksanya dengan pengurangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dua batas dengan orientasi berlawanan</li>
-    <li>Pemeriksaan dengan pengurangan luas</li>
-    <li>Contoh cincin persegi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas wilayah berlubang diperiksa dengan mengurangkan luas lubang dari luas luarnya. Kesamaan hasil kedua cara itu menjadi pemeriksaan yang kuat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk wilayah berlubang, batas luar berorientasi berlawanan arah jarum jam dan batas lubang searah jarum jam. Luasnya dapat dihitung dengan A = ½∮∂D (x dy − y dx), atau diperiksa dengan A = A_luar − A_lubang.<ol><li>Gambar batas luar dan batas lubang, lalu tetapkan orientasi positif masing-masing terhadap wilayah tersisa.</li><li>Hitung luas melalui integral pada kedua batas, atau hitung luas luar dan kurangi luas lubang.</li><li>Bandingkan kedua hasil. Untuk cincin persegi dengan sisi luar 5 dan sisi lubang 3, luasnya 5² − 3² = 16.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin persegi berukuran luar 4 dan lubang 2 memiliki luas 12 dari kedua cara. Latihan: hitung cincin berukuran luar 5 dan lubang 3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lubang berbentuk tak beraturan; latihan memakai bentuk baku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D Bab 5 dan Subbab B Bab 10. Sumber: MIT OpenCourseWare 18.02SC, <em>Problem Set: Area by Line Integral</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menambahkan luas lubang alih-alih menguranginya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan luas dari parameterisasi tak baku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas, lalu memeriksa hasilnya dengan sketsa.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Parameterisasi kurva tertutup tak baku</li>
-    <li>Pemeriksaan dengan sketsa</li>
-    <li>Contoh kurva berbentuk tetes</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kurva tertutup tak baku diparameterisasi menurut bentuknya, lalu luasnya diperiksa dengan sketsa kasar. Pemeriksaan itu menangkap hasil yang jauh menyimpang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama parameterisasi kurvanya, lalu hitung integral garisnya, kemudian periksa dengan sketsa, misalnya kurva berbentuk tetes.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kurva yang membatasi wilayah seluas kira-kira 3 satuan harus memberi hasil mendekati 3. Latihan: periksa hasil 30 untuk wilayah yang tampak kecil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas kurva dengan parameterisasi tidak halus; latihan memakai kurva halus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan pemeriksaan sketsa Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 latihan luas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerima hasil jauh dari taksiran sketsa tanpa memeriksa parameternya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan gabungan luas dan sirkulasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih rumus, lalu menjelaskan hubungan luas dengan sirkulasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hubungan sirkulasi dan luas pada medan putar</li>
-    <li>Pemilihan rumus yang tepat</li>
-    <li>Contoh satu wilayah dua besaran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada medan putar tegar, sirkulasi sama dengan dua kali luas sehingga satu perhitungan dapat dipakai untuk keduanya. Latihan ini menggabungkan kedua besaran pada satu wilayah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung luasnya, lalu kalikan dua untuk sirkulasi, kemudian periksa dengan integral garis, misalnya satu wilayah dua besaran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah seluas 3 memberi sirkulasi 6 pada medan putar tegar. Latihan: hitung sirkulasi untuk wilayah seluas 7.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan putar tak seragam; contoh memakai putaran tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan luas. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 latihan luas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan luas dengan sembarang faktor tanpa memeriksa medannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan luas dari titik sudut poligon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung luas poligon, lalu memeriksanya dengan rumus titik sudut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rumus dari daftar titik sudut</li>
-    <li>Urutan titik yang konsisten</li>
-    <li>Contoh poligon empat titik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas poligon dapat dihitung dari daftar titik sudutnya melalui integral garis. Urutan titiknya harus konsisten agar orientasinya benar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun daftar titiknya, lalu hitung integral tiap sisi, kemudian periksa dengan rumus luas poligon, misalnya poligon empat titik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poligon (0, 0), (2, 0), (2, 2), (0, 1) memiliki luas 3. Latihan: hitung luas poligon (0, 0), (3, 0), (2, 2), (1, 2).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas poligon yang memotong dirinya sendiri; latihan memakai poligon sederhana.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan orientasi Bab 8. Sumber: MIT OpenCourseWare 18.02SC, <em>Problem Set: Area by Line Integral</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyusun titik sudut tidak berurutan sehingga sisi-sisinya bersilangan.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Latihan luas segitiga dan segi banyak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung luas segitiga dengan integral garis dan memeriksanya secara geometri.</p>
+<h4>Poin bahasan</h4><p>Setengah selisih koordinat, pemeriksaan dengan setengah alas kali tinggi, serta urutan titik dan orientasi batas.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk kurva tertutup berorientasi positif, A = ½∮<sub>∂D</sub>(x dy − y dx), setara dengan setengah nilai mutlak determinan dua vektor sisi segitiga. Orientasi searah jarum jam menghasilkan integral negatif, sehingga luasnya nilai mutlak integral.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk titik berurutan (x<sub>1</sub>,y<sub>1</sub>), (x<sub>2</sub>,y<sub>2</sub>), (x<sub>3</sub>,y<sub>3</sub>): A = ½|x<sub>1</sub>y<sub>2</sub> + x<sub>2</sub>y<sub>3</sub> + x<sub>3</sub>y<sub>1</sub> − y<sub>1</sub>x<sub>2</sub> − y<sub>2</sub>x<sub>3</sub> − y<sub>3</sub>x<sub>1</sub>|.</p>
+<ol><li>Urutkan titik sepanjang keliling, misalnya berlawanan arah jarum jam.</li><li>Substitusikan (1,1), (4,1), (1,5): A = ½|1·1 + 4·5 + 1·1 − 1·4 − 1·1 − 5·1| = 6.</li><li>Periksa dengan alas 3 dan tinggi 4: A = ½·3·4 = 6 satuan luas.</li></ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Segitiga (0,0), (3,0), (0,2) memiliki A = ½|3·2| = 3, sesuai ½·3·2 = 3. <strong>Latihan mandiri:</strong> Hitung luas segitiga (1,1), (4,1), (1,5). <strong>Jawaban:</strong> A = ½·3·4 = 6 satuan luas.</p>
+<h4>Batas Cakupan</h4><p>Mencakup segitiga dan segi banyak bersisi lurus, bukan batas melengkung.</p>
+<h4>Keterkaitan</h4><p>Menggunakan orientasi batas pada Subbab A Bab 5 dan menghubungkan integral garis dengan luas segitiga di Buku 20 Bab 2. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage, 2021, §16.4.</p>
+<h4>Kesalahan umum</h4><p>Urutan titik menentukan tanda integral: arah searah jarum jam memberi nilai negatif, tetapi luas tetap positif.</p>
 </details>
 
 <details>
-<summary><h2>Bab 16: Tinjauan Kaitan Curl, Sirkulasi, dan Green</h2></summary>
+<summary><h3>B. Latihan luas wilayah lengkung</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung luas berbatas lengkung dengan parameterisasi dan rumus setengah selisih.</p>
+<h4>Poin bahasan</h4><p>Parameterisasi lingkaran dan elips, rumus luas integral garis, serta pemeriksaan memakai setengah sumbu.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika batas tertutup C diparameterisasikan positif sebagai r(t) = (x(t),y(t)), a ≤ t ≤ b, maka A = ½∫<sub>a</sub><sup>b</sup>[x(t)y′(t) − y(t)x′(t)]dt. Elips berpusat di asal dengan setengah sumbu u, v memiliki x = u cos t, y = v sin t.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rumus luas parametrik: A = ½∫<sub>a</sub><sup>b</sup>(xy′ − yx′)dt.</p>
+<ol><li>Pilih parameterisasi dan interval yang menelusuri batas sekali dengan orientasi positif.</li><li>Hitung turunan dan integran; untuk elips, xy′ − yx′ = (u cos t)(v cos t) − (v sin t)(−u sin t) = uv.</li><li>Integralkan pada 0 ≤ t ≤ 2π: A = ½∫<sub>0</sub><sup>2π</sup>uv dt = πuv; jika u = 3 dan v = 2, luasnya 6π.</li></ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Elips dengan setengah sumbu 3 dan 2 memiliki A = π·3·2 = 6π satuan luas. <strong>Latihan mandiri:</strong> Hitung luas lingkaran berjari-jari 4 dengan x = 4 cos t, y = 4 sin t. <strong>Jawaban:</strong> xy′ − yx′ = 16, sehingga A = ½∫<sub>0</sub><sup>2π</sup>16 dt = 16π satuan luas.</p>
+<h4>Batas Cakupan</h4><p>Menggunakan parameterisasi baku lingkaran dan elips; kurva tak halus dan batas terbuka tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Menggunakan parameterisasi kurva pada Subbab B Bab 5 dan rumus luas integral garis. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax, 2016, §6.4.</p>
+<h4>Kesalahan umum</h4><p>Bedakan panjang sumbu dan setengah sumbu: untuk panjang 6 dan 4, gunakan u = 3 dan v = 2 dalam πuv.</p>
+</details>
 
-<p><strong>Batas bab:</strong> Tanpa rangkuman teorema Stokes; rangkumannya ada pada Buku 27 Bab 13.</p>
+<details>
+<summary><h3>C. Latihan luas wilayah berlubang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung luas wilayah berlubang dengan orientasi batas tepat dan memeriksanya lewat pengurangan luas.</p>
+<h4>Poin bahasan</h4><p>Orientasi berlawanan pada batas luar dan lubang, integral pada dua komponen batas, serta luas luar dikurangi luas lubang.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk wilayah D dengan satu lubang, batas luar ditelusuri berlawanan arah jarum jam dan batas lubang searah jarum jam. Maka A = ½∮<sub>∂D</sub>(x dy − y dx) sama dengan luas luar dikurangi luas lubang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pemeriksaan geometri: A = A<sub>luar</sub> − A<sub>lubang</sub>; integral positif pada batas lingkaran berjari-jari R bernilai πR².</p>
+<ol><li>Tentukan batas luar dan lubang serta arah penelusuran positif untuk daerah tersisa.</li><li>Hitung luas tiap bagian; cincin persegi bersisi luar 5 dan lubang 3 memiliki luas 25 dan 9.</li><li>Kurangkan: A = 25 − 9 = 16 satuan luas; orientasi lubang memberi kontribusi integral −9.</li></ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Cincin persegi bersisi luar 4 dan lubang 2 memiliki luas 4² − 2² = 12 satuan luas. <strong>Latihan mandiri:</strong> Hitung luas cincin persegi bersisi luar 5 dan lubang 3. <strong>Jawaban:</strong> A = 5² − 3² = 25 − 9 = 16 satuan luas.</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada satu lubang sederhana, bukan lubang tak beraturan atau banyak komponen.</p>
+<h4>Keterkaitan</h4><p>Mengembangkan orientasi batas dari Subbab D Bab 5 dan menghubungkan integral garis dengan pengurangan luas. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus</em>, edisi ke-14, Pearson, 2018, §16.4.</p>
+<h4>Kesalahan umum</h4><p>Jangan menambahkan luas lubang atau menelusurinya searah dengan batas luar.</p>
+</details>
 
-<p><strong>Catatan:</strong> Bab ini merangkum hubungan curl lokal dengan sirkulasi global yang diwujudkan teorema Green.</p>
+<details>
+<summary><h3>D. Latihan luas dari parameterisasi tak baku</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung luas dari parameterisasi tak baku dan memeriksanya berdasarkan bentuk daerah.</p>
+<h4>Poin bahasan</h4><p>Substitusi parameter ke rumus luas, batas parameter kurva tertutup, serta pemeriksaan luas dan simetri.</p>
+<h4>Definisi &amp; notasi</h4><p>Parameterisasi tak baku dapat digunakan jika kurva tertutup, cukup mulus, dan ditelusuri sekali. Luas bertanda A = ½∫(xy′ − yx′)dt, bernilai positif untuk orientasi berlawanan arah jarum jam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan A = ½∫<sub>a</sub><sup>b</sup>(xy′ − yx′)dt.</p>
+<ol><li>Catat x(t), y(t), interval, dan arah; untuk x = 2 cos t, y = sin 2t, gunakan 0 ≤ t ≤ 2π.</li><li>Turunkan: x′ = −2 sin t dan y′ = 2 cos 2t; maka xy′ − yx′ = 4 cos t cos 2t + 2 sin t sin 2t = 2 cos t.</li><li>Hitung A bertanda: ½∫<sub>0</sub><sup>2π</sup>2 cos t dt = 0. Ini menunjukkan lintasan bertumpang tindih atau tidak membatasi satu daerah sederhana; periksa sketsa dan lintasan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk x = 2 cos(2t), y = 3 sin(2t), 0 ≤ t ≤ π, diperoleh xy′ − yx′ = 12, sehingga A = ½∫<sub>0</sub><sup>π</sup>12 dt = 6π satuan luas. <strong>Latihan mandiri:</strong> Hitung luas x = 3 cos t, y = 2 sin t, 0 ≤ t ≤ 2π. <strong>Jawaban:</strong> xy′ − yx′ = 6, sehingga A = ½·6·2π = 6π satuan luas.</p>
+<h4>Batas Cakupan</h4><p>Mencakup kurva terparameterisasi yang cukup mulus; titik sudut dan lintasan berpotongan diri perlu pemeriksaan tambahan.</p>
+<h4>Keterkaitan</h4><p>Memakai rumus parametrik Subbab B dan keterampilan membaca sketsa dari Bab 1. Contoh elips menunjukkan perubahan laju parameter tidak mengubah luas jika batas ditelusuri sekali. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage, 2021, §16.4.</p>
+<h4>Kesalahan umum</h4><p>Integral nol tidak selalu berarti tak ada daerah karena penelusuran berulang atau beberapa lobus dapat saling meniadakan.</p>
+</details>
+
+<details>
+<summary><h3>E. Latihan gabungan luas dan sirkulasi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan luas dan sirkulasi, memilih rumus tepat, serta menjelaskan hubungan pada medan tertentu.</p>
+<h4>Poin bahasan</h4><p>Hubungan sirkulasi dan luas pada medan putar tegar, pemilihan komponen medan dalam teorema Green, serta pemeriksaan dengan integral garis langsung.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk F = ⟨P,Q⟩, teorema Green menyatakan ∮<sub>∂D</sub>(P dx + Q dy) = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y)dA. Pada F = ⟨−ωy, ωx⟩, ∂Q/∂x − ∂P/∂y = 2ω, sehingga Γ = 2ωA, khusus untuk medan tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan Γ = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y)dA; khusus F = ⟨−ωy, ωx⟩, Γ = 2ωA.</p>
+<ol><li>Tentukan P dan Q, lalu hitung ∂Q/∂x − ∂P/∂y; untuk ω = 3, P = −3y dan Q = 3x, hasilnya 3 − (−3) = 6.</li><li>Hitung luas wilayah; persegi panjang berukuran 4 kali 2 memiliki A = 8.</li><li>Kalikan rotasi dengan luas: Γ = 6·8 = 48; integral garis berorientasi positif harus sama.</li></ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk F = ⟨−2y, 2x⟩ dan wilayah berluas 3, ∂Q/∂x − ∂P/∂y = 2 − (−2) = 4, sehingga Γ = 4·3 = 12. <strong>Latihan mandiri:</strong> Hitung sirkulasi F = ⟨−3y, 3x⟩ pada persegi panjang berukuran 4 kali 2. <strong>Jawaban:</strong> A = 8 dan rotasi medan 6, jadi Γ = 6·8 = 48.</p>
+<h4>Batas Cakupan</h4><p>Hubungan sirkulasi dan luas berlaku untuk medan putar tegar dengan ω konstan, sedangkan rotasi medan umum dapat berubah menurut titik.</p>
+<h4>Keterkaitan</h4><p>Merangkum latihan luas Subbab A sampai D dan menerapkan teorema Green untuk sirkulasi. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax, 2016, §6.4.</p>
+<h4>Kesalahan umum</h4><p>Faktor pengali luas ialah rotasi medan, ∂Q/∂x − ∂P/∂y, dengan tanda mengikuti orientasi batas.</p>
+</details>
+
+<details>
+<summary><h3>F. Latihan luas dari titik sudut poligon</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung luas poligon dari titik sudut dan memeriksa urutannya.</p>
+<h4>Poin bahasan</h4><p>Rumus luas poligon dari koordinat, penelusuran sisi berurutan, serta pemeriksaan tanda dan luas.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk poligon sederhana dengan titik berurutan (x<sub>1</sub>,y<sub>1</sub>), …, (x<sub>n</sub>,y<sub>n</sub>), hubungkan titik terakhir ke pertama. A = ½|Σ<sub>i=1</sub><sup>n</sup>(x<sub>i</sub>y<sub>i+1</sub> − y<sub>i</sub>x<sub>i+1</sub>)|, dengan indeks n+1 berarti 1, adalah bentuk diskret integral garis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kontribusi sisi dari titik i ke titik berikutnya ialah x<sub>i</sub>y<sub>i+1</sub> − y<sub>i</sub>x<sub>i+1</sub>.</p>
+<ol><li>Urutkan titik sudut mengelilingi batas dan ulangi titik pertama di akhir.</li><li>Hitung jumlah diagonal turun dan naik; untuk (0,0), (2,0), (2,2), (0,1), jumlah pertama 0 + 2 + 2 + 0 = 4, kedua 0 + 0 + 0 + 0 = 0.</li><li>Ambil setengah nilai mutlak selisih: A = ½|4 − 0| = 2 satuan luas; jika selisih bertanda negatif, periksa orientasi.</li></ol>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poligon (0,0), (2,0), (2,2), (0,1) memiliki A = ½|4 − 0| = 2 satuan luas. <strong>Latihan mandiri:</strong> Hitung luas poligon (0,0), (3,0), (2,2), (1,2), dalam urutan tersebut. <strong>Jawaban:</strong> Jumlah pertama 0 + 6 + 4 + 0 = 10, kedua 0 + 0 + 2 + 0 = 2, sehingga A = ½|10 − 2| = 4 satuan luas.</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk poligon sederhana dengan titik berurutan di keliling; poligon berpotongan diri tidak dibahas karena luas bertanda dapat saling meniadakan.</p>
+<h4>Keterkaitan</h4><p>Menerapkan rumus luas segi banyak Subbab A dengan perhitungan langsung dari koordinat. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage, 2021, §16.4.</p>
+<h4>Kesalahan umum</h4><p>Urutkan titik agar sisi tidak menyilang, lalu hubungkan titik terakhir ke titik pertama.</p>
+</details>
+</details><details>
+<summary><h2>Bab 16: Tinjauan Kaitan Curl, Sirkulasi, dan Teorema Green</h2></summary>
+
+<p><strong>Batas bab:</strong> Bab ini tidak merangkum teorema Stokes; rangkuman tersebut terdapat dalam Buku 27, Bab 13.</p>
+
+<p><strong>Catatan:</strong> Bab ini merangkum hubungan antara curl lokal dan sirkulasi global melalui Teorema Green.</p>
 
   <details>
   <summary><h3>A. Curl sebagai kerapatan sirkulasi</h3></summary>
@@ -2338,25 +2310,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan hubungan, lalu memakainya untuk menaksir sirkulasi.</p>
+  <p>Pembaca mampu menjelaskan hubungan antara curl dan sirkulasi, lalu menggunakannya untuk menaksir sirkulasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Curl sebagai putaran per satuan luas</li>
-    <li>Penaksiran sirkulasi kecil</li>
+    <li>Penaksiran sirkulasi pada wilayah kecil</li>
     <li>Contoh medan putar tegar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Curl dapat dibaca sebagai kerapatan sirkulasi sehingga sirkulasi kecil sebanding curl dikali luasnya. Gagasan itu menjelaskan mengapa integral ganda curl memberi sirkulasi menyeluruh.</p>
+  <p>Curl dapat ditafsirkan sebagai kerapatan sirkulasi. Karena itu, pada wilayah kecil, sirkulasi dapat ditaksir dengan mengalikan curl dengan luas wilayah tersebut. Gagasan ini menjelaskan mengapa integral lipat curl menghasilkan sirkulasi pada batas wilayah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu kalikan dengan luas kecil, kemudian bandingkan dengan sirkulasi sesungguhnya, misalnya medan putar tegar.</p>
+  <p>Hitung curl medan, kalikan nilainya dengan luas wilayah kecil untuk memperoleh taksiran sirkulasi, lalu bandingkan hasilnya dengan sirkulasi sesungguhnya jika nilainya dapat dihitung, misalnya pada medan putar tegar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl 2 pada medan putar tegar memberi sirkulasi 0,02 pada wilayah seluas 0,01. Latihan: taksir sirkulasi wilayah seluas 0,5.</p>
+  <p>Contoh: jika curl bernilai 2 pada medan putar tegar dan luas wilayahnya 0,01, sirkulasinya adalah 2 × 0,01 = 0,02. Latihan: jika curl bernilai 2 dan luas wilayahnya 0,5, taksiran sirkulasinya adalah 2 × 0,5 = 1. Jawaban: 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penurunan formal kerapatan sirkulasi; gagasannya dipakai secara intuitif.</p>
+  <p>Pembahasan ini tidak menurunkan secara formal penafsiran curl sebagai kerapatan sirkulasi; gagasan tersebut digunakan secara intuitif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai tafsir curl Buku 23 Bab 7 dan Subbab A Bab 1. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 tinjauan.</p>
+  <p>Subbab ini menggunakan penafsiran curl dalam Buku 23, Bab 7, dan Bab 1, Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, tinjauan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengalikan curl dengan keliling alih-alih luas wilayah.</p>
+  <p>Mengalikan curl dengan keliling, bukan dengan luas wilayah.</p>
 
   </details>
 
@@ -2366,25 +2338,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun alur, lalu menjelaskan peran penjumlahan.</p>
+  <p>Pembaca mampu menyusun alur dari informasi lokal ke hasil global dan menjelaskan peran penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Curl lokal pada setiap titik</li>
-    <li>Penjumlahan atas wilayah</li>
-    <li>Contoh wilayah terbagi</li>
+    <li>Penjumlahan di seluruh wilayah</li>
+    <li>Contoh wilayah yang terbagi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Alur dari lokal ke global berjalan melalui penjumlahan curl pada potongan kecil wilayah. Batas dalam potongan saling meniadakan sehingga yang tersisa hanya batas luar.</p>
+  <p>Alur dari lokal ke global dilakukan dengan menjumlahkan sirkulasi pada potongan-potongan kecil wilayah. Batas-batas dalam antara potongan yang bersebelahan saling meniadakan, sehingga yang tersisa hanya batas luar wilayah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama bagi wilayah menjadi potongan, lalu jumlahkan sirkulasi potongannya, kemudian periksa batas dalamnya, misalnya wilayah terbagi.</p>
+  <p>Bagi wilayah menjadi beberapa potongan, jumlahkan sirkulasi di sepanjang batas setiap potongan, lalu periksa bahwa setiap batas dalam dilalui dalam dua arah yang berlawanan dan saling meniadakan. Contohnya, jika wilayah dibagi menjadi dua bagian, batas bersama kedua bagian tidak menyumbang sirkulasi bersih.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah yang dibagi dua memberi jumlah sirkulasi sama dengan sirkulasi batas luarnya. Latihan: jelaskan alur untuk wilayah terbagi empat.</p>
+  <p>Contoh: sebuah wilayah dibagi menjadi dua potongan. Jika sirkulasi pada batas luar potongan pertama adalah 5 dan pada batas luar potongan kedua adalah 7, sedangkan kontribusi pada batas bersama saling meniadakan, sirkulasi pada batas luar seluruh wilayah adalah 5 + 7 = 12. Latihan: sebuah wilayah dibagi menjadi empat potongan dengan kontribusi bersih pada batas luar masing-masing sebesar 2, 3, 4, dan 5. Berapakah sirkulasi pada batas luar seluruh wilayah jika semua batas dalam saling meniadakan? Jawaban: 2 + 3 + 4 + 5 = 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penjumlahan limit secara formal; alurnya dijelaskan melalui potongan berhingga.</p>
+  <p>Pembahasan ini tidak menguraikan penjumlahan limit secara formal; alur dijelaskan melalui sejumlah potongan yang berhingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan penggabungan wilayah Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 rangkuman.</p>
+  <p>Subbab ini menggunakan Subbab A dan konsep penggabungan wilayah dalam Bab 3. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, rangkuman.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan sirkulasi potongan tanpa meniadakan batas dalamnya.</p>
+  <p>Menjumlahkan sirkulasi pada potongan-potongan tanpa memperhitungkan bahwa kontribusi pada batas dalam saling meniadakan.</p>
 
   </details>
 
@@ -2394,25 +2366,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan tiga besaran, lalu menyebutkan hubungannya.</p>
+  <p>Pembaca mampu membandingkan tiga besaran dan menyatakan hubungan di antara ketiganya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Curl, sirkulasi, dan luas</li>
-    <li>Hubungan pada medan putar tetap</li>
-    <li>Contoh tiga besaran satu wilayah</li>
+    <li>Hubungan pada medan dengan curl tetap</li>
+    <li>Contoh tiga besaran pada satu wilayah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Curl, sirkulasi, dan luas terhubung melalui teorema Green: sirkulasi adalah integral curl atas luas. Rangkuman itu menyatukan ketiga besaran yang dibahas pada bab-bab sebelumnya.</p>
+  <p>Teorema Green menghubungkan curl, sirkulasi, dan luas: sirkulasi pada batas adalah integral curl skalar di seluruh wilayah. Hubungan ini menyatukan ketiga besaran yang dibahas pada bab-bab sebelumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dalam Teorema Green, curl skalar menghubungkan sirkulasi dengan luas: ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. Jika curl skalar bernilai tetap c, maka sirkulasi sama dengan c kali luas wilayah. <ol><li>Hitung curl skalar ∂Q/∂x − ∂P/∂y.</li><li>Tentukan luas A wilayah D dan integralkan curl di atasnya.</li><li>Jika curl = 3 dan A = 4, sirkulasi ialah 3 × 4 = 12; jika curl = 5 dan A = 2, sirkulasi ialah 10.</li></ol></p>
+  <p>Dalam Teorema Green, curl skalar menghubungkan sirkulasi dengan luas: ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Jika curl skalar bernilai tetap c, sirkulasi sama dengan c dikalikan luas wilayah. Langkah-langkahnya sebagai berikut:</p>
+  <ol>
+    <li>Hitung curl skalar, yaitu ∂Q/∂x − ∂P/∂y.</li>
+    <li>Tentukan luas A wilayah D, lalu integralkan curl skalar di atas wilayah tersebut.</li>
+    <li>Jika curl = 3 dan A = 4, sirkulasi adalah 3 × 4 = 12. Jika curl = 5 dan A = 2, sirkulasi adalah 5 × 2 = 10.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: curl 3 pada wilayah seluas 4 memberi sirkulasi 12. Latihan: hitung sirkulasi bila curl 5 dan luas 2.</p>
+  <p>Contoh: curl bernilai 3 pada wilayah seluas 4, sehingga sirkulasinya adalah 3 × 4 = 12. Latihan: hitung sirkulasi jika curl bernilai 5 dan luas wilayahnya 2. Jawaban: 5 × 2 = 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan dengan curl berubah tanda; bentuk itu diuji pada latihan.</p>
+  <p>Pembahasan ini tidak mengulas secara terperinci medan dengan curl yang berubah tanda. Contoh tersebut dapat dikaji dengan mengintegralkan curl pada setiap bagian wilayah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta Subbab D Bab 6. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Review of Green's Theorem</em>. Sumber: Stewart, Clegg, &amp; Watson, <em>Calculus: Early Transcendentals</em>, ed. 9, Cengage Learning (2021), §16.4.</p>
+  <p>Subbab ini menggunakan Subbab A dan B serta Bab 6, Subbab D. Sumber: MIT OpenCourseWare 18.02SC, Unit 3: Double Integrals and Line Integrals in the Plane, Sessions 64–67, <em>Notes: Review of Green's Theorem</em>. Sumber lainnya: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage Learning (2021), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar peran curl dan sirkulasi pada rangkuman.</p>
+  <p>Menukar peran curl dan sirkulasi dalam hubungan tersebut.</p>
 
   </details>
 
@@ -2422,25 +2399,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan kedua bentuk, lalu memilih yang sesuai.</p>
+  <p>Pembaca mampu membandingkan dua bentuk Teorema Green dan memilih bentuk yang sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bentuk sirkulasi dan bentuk fluks</li>
-    <li>Perbedaan integrannya</li>
-    <li>Contoh satu medan dua besaran</li>
+    <li>Perbedaan integran</li>
+    <li>Contoh satu medan untuk menghitung dua besaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kedua bentuk teorema Green berbagi wilayah dan orientasi tetapi berbeda integrannya. Rangkuman itu memudahkan pemilihan bentuk pada soal baru.</p>
+  <p>Kedua bentuk Teorema Green menggunakan wilayah dan orientasi batas yang sama, tetapi integrannya berbeda. Bentuk sirkulasi menggunakan ∂Q/∂x − ∂P/∂y, sedangkan bentuk fluks menggunakan ∂P/∂x + ∂Q/∂y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama kenali besaran yang dicari, lalu pilih bentuknya, kemudian periksa integrannya, misalnya satu medan dua besaran.</p>
+  <p>Berbeda dari prosedur pada Bab 12.B yang berfokus pada penghitungan besaran yang diminta, di sini langkah pertama adalah menentukan apakah soal meminta sirkulasi atau fluks. Untuk medan F = ⟨P, Q⟩ pada batas berorientasi positif C dari wilayah D, gunakan langkah konkret berikut:</p>
+  <ol>
+    <li>Untuk sirkulasi, hitung ∂Q/∂x − ∂P/∂y, lalu integralkan di atas D.</li>
+    <li>Untuk fluks ke luar, hitung ∂P/∂x + ∂Q/∂y, lalu integralkan di atas D.</li>
+    <li>Jika wilayahnya lingkaran satuan, gunakan luas π. Untuk medan F = ⟨x − y, x + y⟩, curl skalar adalah 1 − (−1) = 2 dan divergensinya adalah 1 + 1 = 2. Jadi, sirkulasi dan fluks ke luar masing-masing bernilai 2π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x − y, x + y⟩ memberi sirkulasi 2π dan fluks 2π pada lingkaran satuan. Latihan: hitung kedua besaran untuk medan ⟨2x, −2y⟩.</p>
+  <p>Contoh: untuk medan ⟨x − y, x + y⟩ pada lingkaran satuan, curl skalar dan divergensi sama-sama bernilai 2. Karena luas lingkaran satuan adalah π, sirkulasi dan fluks ke luar masing-masing bernilai 2π. Latihan: hitung sirkulasi dan fluks ke luar medan ⟨2x, −2y⟩ pada lingkaran satuan. Jawaban: curl skalar = 0 − 0 = 0 dan divergensi = 2 + (−2) = 0, sehingga sirkulasi = 0 dan fluks ke luar = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bentuk ketiga teorema; hanya dua bentuk standar yang dirangkum.</p>
+  <p>Pembahasan ini tidak membahas bentuk ketiga teorema; hanya dua bentuk standar yang dirangkum.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 2 dan Subbab A Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 tinjauan.</p>
+  <p>Subbab ini menggunakan Bab 2, Subbab A, dan Bab 7, Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4, tinjauan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai integrannya yang satu untuk besaran yang lain.</p>
+  <p>Menggunakan integran untuk sirkulasi ketika yang dicari adalah fluks, atau sebaliknya.</p>
 
   </details>
 
@@ -2450,36 +2432,38 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membatasi rangkuman, lalu menambahkan batas lubangnya.</p>
+  <p>Pembaca mampu membatasi penggunaan rangkuman dan memperhitungkan batas lubang.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas lubang yang harus dihitung</li>
-    <li>Rangkuman yang perlu disesuaikan</li>
+    <li>Penyesuaian rangkuman</li>
     <li>Contoh cincin</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rangkuman curl dan sirkulasi harus disesuaikan pada wilayah berlubang karena batas lubang ikut menyumbang sirkulasi. Tanpa penyesuaian itu hasilnya terlalu besar.</p>
+  <p>Rangkuman hubungan curl dan sirkulasi harus diterapkan dengan memperhitungkan setiap batas pada wilayah berlubang. Batas lubang turut menyumbang sirkulasi dan orientasinya berlawanan dengan orientasi batas luar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk wilayah berlubang, Teorema Green tetap memakai seluruh ∂D: ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA. Batas luar berorientasi berlawanan jarum jam dan batas lubang searah jarum jam; kontribusi lubang tidak boleh dihilangkan.<ol><li>Identifikasi batas luar dan setiap batas lubang, lalu tetapkan orientasi positif masing-masing.</li><li>Hitung sirkulasi pada setiap batas dengan orientasi tersebut, atau integralkan curl skalar ∂Q/∂x − ∂P/∂y di wilayah berlubang.</li><li>Jumlahkan kontribusi semua batas dan cocokkan dengan integral lipat. Untuk medan ⟨−y,x⟩, curl skalar bernilai 2; pada cincin berjari-jari 2 dan 1, sirkulasinya 2π(2² − 1²) = 6π, bukan 8π. Untuk jari-jari 3 dan 2, hasilnya 2π(3² − 2²) = 10π.</li></ol></p>
+  <p>Untuk wilayah berlubang, Teorema Green berlaku pada seluruh ∂D: ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Batas luar berorientasi berlawanan arah jarum jam, sedangkan batas lubang berorientasi searah jarum jam. Jangan menghilangkan kontribusi batas lubang.</p>
+  <ol>
+    <li>Identifikasi batas luar dan setiap batas lubang, lalu tentukan orientasi positif masing-masing.</li>
+    <li>Hitung sirkulasi pada setiap batas dengan orientasi tersebut, atau integralkan curl skalar ∂Q/∂x − ∂P/∂y di seluruh wilayah berlubang.</li>
+    <li>Jumlahkan kontribusi pada semua batas dan cocokkan hasilnya dengan integral lipat. Untuk medan ⟨−3y, 2x⟩, curl skalar bernilai 2 − (−3) = 5. Pada cincin berjari-jari dalam 2 dan luar 4, luasnya adalah π(4² − 2²) = 12π. Jadi, sirkulasinya adalah 5 × 12π = 60π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin berjari-jari luar 2 dan dalam 1 memberi sirkulasi 6π, bukan 8π. Latihan: sesuaikan rangkuman untuk jari-jari luar 3 dan dalam 2.</p>
+  <p>Contoh: untuk medan ⟨−3y, 2x⟩ pada cincin dengan jari-jari dalam 2 dan luar 4, curl skalar = 5 dan luas cincin = 12π. Sirkulasinya adalah 5 × 12π = 60π. Latihan: untuk medan yang sama pada cincin dengan jari-jari dalam 1 dan luar 3, hitung sirkulasi menggunakan Teorema Green. Jawaban: luas cincin = π(3² − 1²) = 8π, sehingga sirkulasi = 5 × 8π = 40π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lubang dengan singularitas di dalamnya; bentuknya ada pada Bab 10.</p>
+  <p>Pembahasan ini tidak mengulas lubang dengan singularitas di dalamnya; kasus tersebut dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian tinjauan. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 rangkuman.</p>
+  <p>Subbab ini menggunakan Subbab A sampai D dan menutup rangkaian tinjauan. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, rangkuman.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai rangkuman tanpa menghitung batas lubang pada wilayah berlubang.</p>
+  <p>Menerapkan rangkuman tanpa menghitung kontribusi batas lubang pada wilayah berlubang.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 17: Persiapan Teorema Stokes dari Sisi Dua Dimensi</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa pernyataan teorema Stokes; pernyataannya ada pada Buku 27 Bab 1.</p>
-
-<p><strong>Catatan:</strong> Bab ini menunjukkan pola yang akan diangkat teorema Stokes ke permukaan ruang.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak menyatakan teorema Stokes; lihat Buku 27 Bab 1.</p>
+<p><strong>Catatan:</strong> Pola teorema Green di sini kelak diperluas Stokes ke permukaan ruang.</p>
 
   <details>
   <summary><h3>A. Pola Green yang diangkat ke permukaan</h3></summary>
@@ -2487,25 +2471,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan pola, lalu menjelaskan perpindahan dari bidang ke permukaan.</p>
+  <p>Mengenali hubungan batas dan bagian dalam, serta peralihannya dari bidang ke permukaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas wilayah bidang</li>
     <li>Batas permukaan ruang</li>
-    <li>Contoh bidang datar dalam ruang</li>
+    <li>Bidang datar di ruang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema Green menghubungkan batas wilayah bidang dengan integral luasnya, sedangkan teorema Stokes menghubungkan batas permukaan dengan integral curl atas permukaan itu. Polanya sama dengan wilayah yang dinaikkan dimensinya.</p>
+  <p>Teorema Green menghubungkan integral garis pada batas tertutup C dengan integral ganda pada wilayah D. Pola Stokes menghubungkan batas permukaan S dengan integral curl di atasnya. Peralihan ini juga menyesuaikan besaran dan unsur luas, bukan hanya gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama kenali batasnya, lalu tentukan permukaannya, kemudian bandingkan pola kedua teorema, misalnya bidang datar dalam ruang.</p>
+  <p>Bentuk Green ialah ∮<sub>C</sub>P dx + Q dy = ∬<sub>D</sub>(∂Q/∂x − ∂P/∂y) dA. Pola ruang membandingkan integral medan pada batas dengan integral komponen curl searah normal permukaan.</p>
+  <ol>
+    <li>Ambil P = −y dan Q = x pada cakram berjari-jari 2. Maka ∂Q/∂x − ∂P/∂y = 1 − (−1) = 2.</li>
+    <li>Luas D adalah 4π, sehingga ∬<sub>D</sub>2 dA = 8π.</li>
+    <li>C adalah kurva dan D wilayah. Di ruang, kurva batas berdimensi satu, permukaannya dua.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga pada bidang z = 0 memakai Green, sedangkan segitiga pada bidang miring memerlukan Stokes. Latihan: tentukan batas segitiga pada bidang x + y + z = 1.</p>
+  <p>Contoh: F = ⟨−y, x, 0⟩ pada cakram z = 0 berjari-jari 1 memiliki curl F = ⟨0, 0, 2⟩. Dengan normal ⟨0, 0, 1⟩, integral pola curl bernilai 2π. Latihan: gunakan pola Green untuk P = −y, Q = x pada cakram berjari-jari 3. Jawaban: ∬<sub>D</sub>2 dA = 2(9π) = 18π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas orientasi permukaan; aturannya ada pada Buku 27 Bab 3.</p>
+  <p>Bab ini tidak membuktikan Stokes atau membahas lengkap orientasi permukaan; lihat Buku 27 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai teorema Green Bab 1 dan permukaan parametrik Buku 21 Bab 6. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 menuju Stokes.</p>
+  <p>Memakai teorema Green Bab 1 dan permukaan parametrik Buku 21 Bab 6. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4 menuju Stokes.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap Green berlaku pada permukaan miring tanpa penyesuaian.</p>
+  <p>Menerapkan Green langsung pada permukaan miring tanpa memperhitungkan normal dan unsur luas.</p>
 
   </details>
 
@@ -2515,25 +2504,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun batas, lalu menjelaskan orientasinya terhadap permukaan.</p>
+  <p>Menentukan arah batas segitiga pada bidang miring sesuai arah normal.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas segitiga pada bidang miring</li>
-    <li>Arah tempuh terhadap normal</li>
-    <li>Contoh bidang x + y + z = 1</li>
+    <li>Arah lintasan terhadap normal</li>
+    <li>Bidang x + y + z = 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Batas permukaan miring ditempuh sehingga permukaan berada di sebelah kiri arah normalnya. Aturan itu memperluas orientasi positif pada bidang.</p>
+  <p>Orientasi positif batas ditentukan oleh normal pilihan. Bidang x + y + z = 1 memiliki normal searah ⟨1, 1, 1⟩. Membalik normal berarti membalik arah lintasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan normal permukaannya, lalu susun arah batasnya, kemudian hitung integralnya, misalnya bidang x + y + z = 1.</p>
+  <p>Untuk titik berurutan A, B, C pada bidang, normal dihitung dengan n = (B − A) × (C − A). Arah lintasan cocok jika hasil kali silang searah normal pilihan.</p>
+  <ol>
+    <li>Ambil A = (1, 0, 0), B = (0, 1, 0), C = (0, 0, 1). Maka B − A = ⟨−1, 1, 0⟩ dan C − A = ⟨−1, 0, 1⟩.</li>
+    <li>(B − A) × (C − A) = ⟨1, 1, 1⟩. Urutan A, B, C cocok dengan normal tersebut.</li>
+    <li>Untuk normal ⟨−1, −1, −1⟩, balik urutannya, misalnya A, C, B.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga (1, 0, 0), (0, 1, 0), (0, 0, 1) memiliki batas berarah sesuai normal bidangnya. Latihan: tentukan arah batas untuk normal sebaliknya.</p>
+  <p>Contoh: A = (2, 0, 0), B = (0, 2, 0), C = (0, 0, 2) memberi (B − A) × (C − A) = ⟨4, 4, 4⟩. Urutan A, B, C cocok dengan normal ⟨1, 1, 1⟩. Latihan: apakah urutan A = (1, 0, 0), C = (0, 0, 1), B = (0, 1, 0) cocok dengan normal ⟨1, 1, 1⟩? Jawaban: tidak; arahnya ⟨−1, −1, −1⟩.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas permukaan dengan batas bercabang; contoh memakai segitiga.</p>
+  <p>Hanya membahas batas segitiga sederhana, bukan permukaan berbatas bercabang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan bidang datar Buku 22 Bab 4. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 jembatan ke Stokes.</p>
+  <p>Menggunakan pola Subbab A dan pengetahuan bidang datar Buku 22 Bab 4. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 jembatan ke Stokes.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih arah batas yang menempatkan permukaan di kanan normalnya.</p>
+  <p>Membalik normal tanpa membalik batas, sehingga orientasinya tidak konsisten.</p>
 
   </details>
 
@@ -2543,25 +2537,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung integran, lalu menjelaskan komponen curl yang dipakai.</p>
+  <p>Menghitung curl dan menentukan komponennya yang berperan pada bidang datar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Curl penuh pada permukaan miring</li>
+    <li>Curl medan vektor</li>
     <li>Komponen normal pada bidang datar</li>
-    <li>Contoh bidang miring</li>
+    <li>Bidang miring</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada permukaan miring, seluruh komponen curl berperan melalui hasil kali titik dengan normalnya. Pada bidang datar mendatar, hanya komponen tegak yang berperan seperti pada teorema Green.</p>
+  <p>Untuk F = ⟨P, Q, R⟩, curl F = ⟨R<sub>y</sub> − Q<sub>z</sub>, P<sub>z</sub> − R<sub>x</sub>, Q<sub>x</sub> − P<sub>y</sub>⟩. Pada bidang bernormal n, kontribusinya ditentukan oleh curl F · n; bidang miring dapat melibatkan beberapa komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung curl-nya, lalu tentukan normal permukaannya, kemudian hitung hasil kali titiknya, misalnya bidang miring.</p>
+  <p>Jika r(u,v) memparametrisasikan bidang, vektor luas berarahnya r<sub>u</sub> × r<sub>v</sub>. Integrannya ialah (curl F) · (r<sub>u</sub> × r<sub>v</sub>).</p>
+  <ol>
+    <li>Ambil F = ⟨0, 0, xy⟩. Maka curl F = ⟨x, −y, 0⟩, sebab R<sub>y</sub> = x dan R<sub>x</sub> = y.</li>
+    <li>Parametrisasikan z = x + y sebagai r(u,v) = ⟨u, v, u + v⟩. Maka r<sub>u</sub> × r<sub>v</sub> = ⟨−1, −1, 1⟩.</li>
+    <li>Dengan x = u dan y = v, hasil kali titiknya ⟨u, −v, 0⟩ · ⟨−1, −1, 1⟩ = v − u.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada bidang z = 0 hanya komponen z curl yang berperan. Latihan: tentukan komponen yang berperan pada bidang y = 0.</p>
+  <p>Contoh: pada z = 0, normal ⟨0, 0, 1⟩ memilih komponen z curl. Untuk F = ⟨−y, x, 0⟩, curl F = ⟨0, 0, 2⟩, sehingga komponen terkait bernilai 2. Latihan: untuk G = ⟨0, 0, xy⟩, tentukan komponen curl pada y = 0 dengan normal ⟨0, 1, 0⟩. Jawaban: curl G = ⟨x, −y, 0⟩; komponen normal −y = 0 pada y = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas permukaan lengkung; contoh memakai bidang datar.</p>
+  <p>Hanya membahas bidang datar; permukaan lengkung dibahas pada Buku 27 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai curl Buku 23 Bab 6 dan normal permukaan Buku 21 Bab 6. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Preparing for Stokes' Theorem</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
+  <p>Memakai curl dari Buku 23 Bab 6 dan normal permukaan dari Buku 21 Bab 6. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Notes: Preparing for Stokes' Theorem</em>; Thomas, Weir, dan Hass, <em>Thomas' Calculus: Early Transcendentals</em>, edisi ke-14, Pearson (2018), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai hanya komponen z curl pada permukaan miring.</p>
+  <p>Mengambil hanya komponen z curl pada bidang miring; komponen yang berkontribusi ditentukan oleh hasil kali titik dengan normal.</p>
 
   </details>
 
@@ -2571,25 +2570,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan penggantian, lalu memakainya pada satu contoh.</p>
+  <p>Menjelaskan unsur luas permukaan dan menghitung faktor proyeksi pada bidang miring.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Unsur luas permukaan</li>
     <li>Proyeksi pada bidang koordinat</li>
-    <li>Contoh bidang miring dengan normal tetap</li>
+    <li>Bidang miring bernormal tetap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada teorema Stokes, unsur luas permukaan menggantikan unsur luas wilayah bidang. Unsur itu memuat faktor proyeksi yang bergantung arah normalnya.</p>
+  <p>Integral permukaan memakai dS, bukan dA. Untuk r(u,v), dS = |r<sub>u</sub> × r<sub>v</sub>| du dv. Pada grafik z = g(x,y), dS = √(1 + g<sub>x</sub><sup>2</sup> + g<sub>y</sub><sup>2</sup>) dA.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan unsur luas permukaannya, lalu hitung integrannya, kemudian bandingkan dengan proyeksinya, misalnya bidang miring dengan normal tetap.</p>
+  <p>Pada bidang z = ax + by + c, faktor luas terhadap proyeksi xy ialah √(1 + a<sup>2</sup> + b<sup>2</sup>). Dengan normal satuan n = ⟨−a, −b, 1⟩/√(1 + a<sup>2</sup> + b<sup>2</sup>), berlaku dS = dA/|n · k|.</p>
+  <ol>
+    <li>Ambil z = 2x + 2y dengan proyeksi xy; a = 2 dan b = 2.</li>
+    <li>Faktor luasnya √(1 + 2<sup>2</sup> + 2<sup>2</sup>) = 3, sehingga dS = 3 dA.</li>
+    <li>Jika luas proyeksi 5, luas permukaan terkait 3 × 5 = 15 satuan luas.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bidang dengan normal ⟨1, 1, 1⟩/√3 memiliki faktor proyeksi √3 terhadap bidang xy. Latihan: hitung faktor proyeksi untuk normal ⟨0, 0, 1⟩.</p>
+  <p>Contoh: bidang z = x + 2y di atas persegi panjang proyeksi 2 × 1 memiliki faktor √6 dan luas 2√6. Latihan: hitung faktor luas bidang z = 3x di atas proyeksi seluas 4. Jawaban: faktor √10, luas 4√10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas unsur luas pada permukaan lengkung; bentuknya ada pada Buku 27 Bab 4.</p>
+  <p>Hanya bidang bernormal tetap; unsur luas permukaan lengkung dibahas pada Buku 27 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan unsur luas Buku 21 Bab 6. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 menuju Stokes.</p>
+  <p>Menggunakan hasil kali titik Subbab C dan unsur luas Buku 21 Bab 6. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4 menuju Stokes.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan faktor proyeksi sehingga hasilnya terlalu kecil.</p>
+  <p>Menyamakan luas proyeksi dengan luas bidang miring tanpa faktor kemiringan.</p>
 
   </details>
 
@@ -2599,185 +2603,141 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali batas proyeksi, lalu memecah permukaannya.</p>
+  <p>Mengenali proyeksi tidak tunggal dan membagi permukaan agar perhitungan sah.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Permukaan yang melipat</li>
-    <li>Pemecahan menjadi bagian tunggal</li>
+    <li>Pemecahan menjadi bagian berproyeksi tunggal</li>
     <li>Contoh setengah bola</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Permukaan yang melipat tidak dapat diproyeksikan tunggal ke bidang koordinat sehingga dipecah menjadi bagian yang masing-masing tunggal. Pemecahan itu menjaga agar parameternya tetap sah.</p>
+  <p>Proyeksi tunggal berarti tiap titik proyeksi berasal dari paling banyak satu titik permukaan. Permukaan terlipat dapat memiliki beberapa titik di atas titik proyeksi yang sama, sehingga perlu dibagi menjadi bagian berproyeksi tunggal. Parametrisasi reguler memenuhi r<sub>u</sub> × r<sub>v</sub> ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung integral pada permukaan yang diproyeksikan ke bidang koordinat, setiap bagian harus memiliki proyeksi tunggal dan parameterisasi reguler. Jika permukaan dinyatakan r(u,v), syarat reguler adalah rᵤ × rᵥ ≠ 0; pemecahan diperlukan jika satu proyeksi tidak mencakup permukaan secara tunggal.<ol><li>Pilih bidang proyeksi dan periksa apakah setiap titik proyeksi berpadanan dengan tepat satu titik permukaan; periksa pula bahwa parameterisasi tidak singular.</li><li>Jika proyeksi melipat atau tidak tunggal, bagi permukaan menjadi bagian S₁, …, Sₖ yang masing-masing memiliki proyeksi tunggal dan parameterisasi sah.</li><li>Hitung integral pada tiap bagian dengan parametrisasi dan arah normal yang konsisten, lalu jumlahkan hasilnya.</li></ol></p>
+  <p>Untuk gabungan S<sub>1</sub>, ..., S<sub>k</sub>, ∬<sub>S</sub> f dS = Σ<sub>i=1</sub><sup>k</sup> ∬<sub>Sᵢ</sub> f dS.</p>
+  <ol>
+    <li>Periksa apakah proyeksi tiap bagian tunggal dan r<sub>u</sub> × r<sub>v</sub> tidak nol.</li>
+    <li>Jika proyeksi tidak tunggal, bagi permukaan pada kurva lipatan agar setiap bagian dapat diproyeksikan dengan sah.</li>
+    <li>Hitung integral tiap bagian dengan parametrisasi masing-masing, lalu jumlahkan dengan orientasi konsisten.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setengah bola dipecah menjadi dua bagian agar proyeksinya tunggal. Latihan: pecah permukaan berbentuk pelana menjadi dua bagian.</p>
+  <p>Contoh: bola satuan z<sup>2</sup> = 1 − x<sup>2</sup> − y<sup>2</sup> tidak memiliki proyeksi xy tunggal: titik cakram umumnya berpadanan dengan titik di belahan atas dan bawah. Bagi menjadi grafik z = √(1 − x<sup>2</sup> − y<sup>2</sup>) dan z = −√(1 − x<sup>2</sup> − y<sup>2</sup>). Latihan: bagi tabung x<sup>2</sup> + y<sup>2</sup> = 4, 0 ≤ z ≤ 3, menjadi bagian yang dapat diproyeksikan ke xz. Jawaban: gunakan setengah tabung y ≥ 0 dan y ≤ 0; masing-masing dinyatakan y = ±√(4 − x<sup>2</sup>) di atas daerah proyeksi yang sesuai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemecahan optimal; jumlah bagian tidak dioptimalkan.</p>
+  <p>Tidak mencari pembagian dengan bagian paling sedikit; tujuannya memastikan tiap bagian dapat dihitung secara sah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan Subbab A sampai C serta menutup rangkaian persiapan. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 jembatan ke Stokes.</p>
+  <p>Menerapkan unsur luas Subbab D, normal Subbab C, serta pola batas Subbab A sampai C. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 jembatan ke Stokes.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memproyeksikan permukaan melipat sebagai satu bagian.</p>
+  <p>Memperlakukan permukaan terlipat sebagai satu grafik, sehingga titik permukaan terlewat atau terhitung lebih dari sekali.</p>
 
   </details>
 
-</details>
-
-<details>
+</details><details>
 <summary><h2>Bab 18: Verifikasi: Membandingkan Dua Jalur Perhitungan</h2></summary>
+<p><strong>Batas bab:</strong> Pemeriksaan numerik dilakukan manual tanpa perangkat lunak.</p>
+<p><strong>Catatan:</strong> Bab ini memeriksa teorema dengan membandingkan integral garis dan integral lipat.</p>
 
-<p><strong>Batas bab:</strong> Tanpa pemeriksaan numerik dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
-
-<p><strong>Catatan:</strong> Bab ini memeriksa hasil teorema dengan membandingkan jalur integral garis dan integral lipatnya.</p>
-
-  <details>
-  <summary><h3>A. Menyusun dua jalur perhitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun kedua jalur, lalu membandingkan hasilnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jalur integral garis per segmen</li>
-    <li>Jalur integral lipat</li>
-    <li>Contoh segitiga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Verifikasi disusun dengan menghitung integral garis per segmen dan integral lipat atas wilayahnya. Kesamaan hasil kedua jalur menjadi bukti kecocokan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Untuk jalur garis, orientasikan setiap sisi batas positif dan hitung Γ_garis = Σᵢ ∫Cᵢ P dx + Q dy.</li><li>Untuk jalur lipat, hitung Γ_lipat = ∬D (Qₓ − Pᵧ) dA. Pada segitiga dengan titik (0,0), (1,0), (1,2) dan F = ⟨−y,x⟩, Qₓ − Pᵧ = 2 dan luas segitiga = 1, sehingga Γ_lipat = 2.</li><li>Bandingkan hasil kedua jalur. Untuk F = ⟨−2y,2x⟩ pada segitiga yang sama, Qₓ − Pᵧ = 4, sehingga jalur lipat bernilai 4 dan integral garis harus menghasilkan 4.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨−y, x⟩ pada segitiga (0, 0), (1, 0), (1, 2) memberi 2 pada kedua jalur. Latihan: verifikasi medan ⟨−2y, 2x⟩ pada segitiga yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas verifikasi untuk wilayah berlubang; bentuknya ada pada Subbab D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 9 dan Subbab A Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 verifikasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan hasil dua jalur yang sama-sama memakai integral lipat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membandingkan dua bentuk teorema</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung dua bentuk, lalu menjelaskan beda hasilnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bentuk sirkulasi dan bentuk fluks</li>
-    <li>Beda integrannya</li>
-    <li>Contoh satu medan dua hasil</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perbandingan dua bentuk teorema memperlihatkan bahwa keduanya menghitung besaran berbeda pada wilayah yang sama. Hasilnya tidak seharusnya sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk F = ⟨P,Q⟩, bentuk sirkulasi memberi ∮C P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA, sedangkan bentuk fluks ke luar memberi ∮C P dy − Q dx = ∬D (∂P/∂x + ∂Q/∂y) dA. Kedua hasil mengukur besaran berbeda dan tidak harus sama.<ol><li>Identifikasi P, Q, wilayah D, dan orientasi positif C.</li><li>Hitung sirkulasi dari turunan ∂Q/∂x − ∂P/∂y, lalu hitung fluks dari ∂P/∂x + ∂Q/∂y.</li><li>Jelaskan makna masing-masing hasil. Untuk F = ⟨−2y,2x⟩ pada lingkaran satuan, sirkulasi 4π dan fluks 0.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x, −y⟩ memberi sirkulasi 0 dan fluks 2π pada lingkaran satuan. Latihan: hitung kedua bentuk untuk medan ⟨−2y, 2x⟩.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan yang memberi kedua hasil sama; bentuk itu diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab D Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 pemeriksaan hasil.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kedua bentuk harus memberi hasil yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa tanda dan orientasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa tanda, lalu melacak sumber perbedaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tanda dari arah batas</li>
-    <li>Tanda dari selisih turunan</li>
-    <li>Contoh dua orientasi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perbedaan tanda antara kedua jalur biasanya berasal dari orientasi batas atau urutan pengurangan turunan. Pemeriksaan tanda dijalankan sebelum mencari penyebab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dengan orientasi positif, ∮₍C₎ P dx + Q dy = ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. Jika arah C dibalik, integral garis berubah tanda; menukar urutan turunan pada curl skalar juga membalik tandanya. <ol><li>Pastikan C ditempuh berlawanan arah jarum jam; jika searah jarum jam, balik tanda integral garis.</li><li>Periksa bahwa urutan turunan yang dipakai ialah ∂Q/∂x − ∂P/∂y.</li><li>Untuk medan putar tegar ⟨−y,x⟩ pada lingkaran satuan, hasil positifnya 2π; hasil −4 pada jalur tersebut harus diperiksa terhadap orientasi dan perhitungan, lalu disesuaikan dengan arah positif.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil −2 pada jalur garis dan 2 pada jalur lipat menandakan orientasi batas yang terbalik. Latihan: perbaiki hasil −4 pada medan putar tegar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penyebab lain selain tanda; penyebab aljabar diuji pada latihan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab A Bab 12. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Verifying with Two Routes</em>. Sumber: Marsden &amp; Tromba, <em>Vector Calculus</em>, ed. 6, W.H. Freeman (2012), §8.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membuang tanda negatif tanpa melacak sumbernya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil pada wilayah berlubang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa batas lengkap, lalu mencocokkan hasil kedua jalur.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas luar dan lubang pada jalur garis</li>
-    <li>Integral lipat di luar lubang</li>
-    <li>Contoh cincin</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada wilayah berlubang, jalur garis harus memuat batas lubangnya sedangkan jalur lipat berjalan di luar lubang. Kesamaan hasil keduanya memastikan batas sudah lengkap.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada wilayah berlubang, bandingkan integral garis pada semua komponen batas dengan integral lipat hanya pada wilayah di luar lubang. Untuk sirkulasi, ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA; untuk fluks keluar, ∮∂D P dy − Q dx = ∬D (∂P/∂x + ∂Q/∂y) dA.<ol><li>Hitung integral garis dengan memasukkan batas luar berlawanan jarum jam dan setiap batas lubang searah jarum jam.</li><li>Hitung integral lipat pada D, dengan lubang dikeluarkan dari daerah integrasi dan integran berupa curl untuk sirkulasi atau divergensi untuk fluks.</li><li>Samakan kedua hasil sebagai pemeriksaan kelengkapan batas. Untuk medan ⟨x,y⟩ pada cincin berjari-jari 2 dan 1, fluks garis dan integral divergensi sama-sama 2π(4 − 1) = 6π.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin berjari-jari luar 2 dan dalam 1 memberi sirkulasi 6π pada kedua jalur. Latihan: verifikasi fluks pada cincin yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lebih dari satu lubang; contoh dibatasi satu lubang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab B Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 verifikasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung jalur garis tanpa batas lubang sehingga hasilnya tidak cocok.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kasus batas: verifikasi yang cocok secara kebetulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali kecocokan palsu, lalu menambah pemeriksaan ketiga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Integran nol pada sebagian wilayah</li>
-    <li>Pemeriksaan pada wilayah lebih kecil</li>
-    <li>Contoh wilayah bersegmen</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecocokan dua jalur dapat terjadi secara kebetulan bila integrannya nol pada sebagian wilayah. Pemeriksaan pada wilayah lebih kecil memunculkan kekeliruan yang tersisa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung kedua jalur, lalu ulangi pada wilayah lebih kecil, kemudian bandingkan hasilnya, misalnya wilayah bersegmen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: wilayah yang dibagi dua memberi hasil sama pada kedua jalur meski salah pada satu bagian. Latihan: periksa bagian kiri wilayah itu secara terpisah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan menyeluruh; pemeriksaan tambahan dilakukan pada bagian yang meragukan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian verifikasi. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 pemeriksaan hasil.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti pada satu kecocokan tanpa memeriksa bagian wilayah yang integrannya nol.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Menyusun dua jalur perhitungan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun dan membandingkan dua jalur perhitungan.</p>
+<h4>Poin bahasan</h4><p>Integral garis tiap segmen, integral lipat, dan contoh trapesium.</p>
+<h4>Definisi &amp; notasi</h4><p>Verifikasi menghitung integral garis pada tiap segmen batas dan integral lipat di wilayahnya; hasil sama menunjukkan kesesuaian dengan teorema Green.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Orienteer setiap sisi positif, berlawanan arah jarum jam, lalu hitung Γ<sub>garis</sub> = Σ<sub>i</sub> ∫<sub>Cᵢ</sub> P dx + Q dy.</li>
+<li>Hitung Γ<sub>lipat</sub> = ∬<sub>D</sub> (Q<sub>x</sub> − P<sub>y</sub>) dA. Pada trapesium bertitik (0,0), (3,0), (2,2), (0,2), dengan F = ⟨y, 2x⟩, integrannya 2 − 1 = 1 dan luasnya ((3 + 2)/2) × 2 = 5, sehingga Γ<sub>lipat</sub> = 5.</li>
+<li>Bandingkan hasil; integral garis pada sisi-sisi trapesium tersebut juga 5.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk F = ⟨y, 2x⟩ pada trapesium bertitik (0,0), (3,0), (2,2), (0,2), luasnya 5 dan Q<sub>x</sub> − P<sub>y</sub> = 1; integral lipat dan garis sama-sama 5. <strong>Jawaban:</strong> Kedua jalur menghasilkan 5.</p>
+<p><strong>Latihan:</strong> Verifikasikan F = ⟨2y, 4x⟩ pada trapesium yang sama. <strong>Jawaban:</strong> Q<sub>x</sub> − P<sub>y</sub> = 4 − 2 = 2, maka integral lipatnya 2 × 5 = 10 dan integral garisnya juga 10.</p>
+<h4>Batas Cakupan</h4><p>Wilayah berlubang dibahas pada Subbab D.</p>
+<h4>Keterkaitan</h4><p>Menggunakan Subbab A Bab 9 dan Subbab A Bab 14; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4 tentang verifikasi.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan hasil yang sama-sama dihitung dengan integral lipat, bukan melalui jalur berbeda.</p>
 </details>
 
 <details>
+<summary><h3>B. Membandingkan dua bentuk teorema</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kedua bentuk teorema dan menjelaskan perbedaan hasilnya.</p>
+<h4>Poin bahasan</h4><p>Bentuk sirkulasi dan fluks, perbedaan integran, serta satu medan dengan dua hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>Kedua bentuk teorema menghitung besaran berbeda pada wilayah sama, sehingga hasilnya tidak harus sama.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk F = ⟨P,Q⟩, sirkulasi ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA, sedangkan fluks ke luar ∮<sub>C</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA; keduanya mengukur besaran berbeda.</p>
+<ol>
+<li>Identifikasi P, Q, wilayah D, dan orientasi positif C.</li>
+<li>Hitung sirkulasi dengan ∂Q/∂x − ∂P/∂y dan fluks dengan ∂P/∂x + ∂Q/∂y.</li>
+<li>Jelaskan makna hasil; untuk F = ⟨3x, −y⟩ pada lingkaran satuan, sirkulasi 0 dan fluks ke luar 2π.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk F = ⟨3x, −y⟩ pada lingkaran satuan, Q<sub>x</sub> − P<sub>y</sub> = 0 dan P<sub>x</sub> + Q<sub>y</sub> = 3 − 1 = 2; luas cakram π, sehingga sirkulasi 0 dan fluks ke luar 2π. <strong>Jawaban:</strong> Sirkulasi = 0; fluks ke luar = 2π.</p>
+<p><strong>Latihan:</strong> Hitung kedua bentuk untuk F = ⟨−2y, 2x⟩ pada lingkaran satuan. <strong>Jawaban:</strong> Q<sub>x</sub> − P<sub>y</sub> = 2 − (−2) = 4, sehingga sirkulasi = 4π; P<sub>x</sub> + Q<sub>y</sub> = 0, sehingga fluks ke luar = 0.</p>
+<h4>Batas Cakupan</h4><p>Kasus kedua bentuk bernilai sama tidak dibahas khusus, tetapi dapat diuji dengan menghitung masing-masing.</p>
+<h4>Keterkaitan</h4><p>Menggunakan Subbab A dan Subbab D Bab 2; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 tentang pemeriksaan hasil.</p>
+<h4>Kesalahan umum</h4><p>Menganggap bentuk sirkulasi dan fluks harus menghasilkan nilai sama.</p>
+</details>
+
+<details>
+<summary><h3>C. Memeriksa tanda dan orientasi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa tanda dan menentukan sumber perbedaan hasil.</p>
+<h4>Poin bahasan</h4><p>Tanda dari arah batas, urutan pengurangan turunan, dan contoh dua orientasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Perbedaan tanda biasanya berasal dari orientasi batas atau urutan pengurangan turunan, yang perlu diperiksa terlebih dahulu.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk orientasi positif, ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA; membalik arah C atau urutan pengurangan turunan pada curl skalar membalik tanda.</p>
+<ol>
+<li>Pastikan C berlawanan arah jarum jam; jika searah jarum jam, integral garis negatif dari hasil orientasi positif.</li>
+<li>Pastikan urutan turunan adalah ∂Q/∂x − ∂P/∂y.</li>
+<li>Untuk ⟨−y, x⟩ pada lingkaran satuan, curl skalar = 1 − (−1) = 2 dan hasil orientasi positif 2π; hasil −2π menunjukkan arah batas terbalik.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk F = ⟨−y, x⟩ pada lingkaran satuan, arah berlawanan jarum jam memberi 2π dan arah searah jarum jam memberi −2π. <strong>Jawaban:</strong> Hasil −2π untuk arah berlawanan jarum jam menandakan kesalahan tanda atau orientasi; hasil benar 2π.</p>
+<p><strong>Latihan:</strong> Periksa hasil −4π untuk F = ⟨−2y, 2x⟩ pada lingkaran satuan dengan orientasi positif. <strong>Jawaban:</strong> Curl skalar = 2 − (−2) = 4, sehingga hasil benar 4π; −4π menunjukkan arah batas terbalik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas tanda dan orientasi, bukan kesalahan aljabar lain.</p>
+<h4>Keterkaitan</h4><p>Menggunakan Subbab A dan Subbab A Bab 12; sumber: MIT OpenCourseWare 18.02SC, Unit 3: <em>Double Integrals and Line Integrals in the Plane</em>, sesi 64–67, catatan <em>Verifying with Two Routes</em>; Marsden dan Tromba, <em>Vector Calculus</em>, edisi ke-6, W.H. Freeman (2012), §8.1.</p>
+<h4>Kesalahan umum</h4><p>Menghilangkan tanda negatif tanpa menelusuri apakah penyebabnya orientasi atau urutan turunan.</p>
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil pada wilayah berlubang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa semua komponen batas dan mencocokkan kedua jalur.</p>
+<h4>Poin bahasan</h4><p>Batas luar dan lubang pada jalur garis, integral lipat di luar lubang, serta contoh cakram dengan dua lubang.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada wilayah berlubang, integral garis mencakup batas luar dan semua batas lubang, sedangkan integral lipat mencakup wilayah di luar lubang; orientasi positifnya berlawanan arah jarum jam pada batas luar dan searah jarum jam pada lubang.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk sirkulasi, ∮<sub>∂D</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA; untuk fluks ke luar, ∮<sub>∂D</sub> P dy − Q dx = ∬<sub>D</sub> (∂P/∂x + ∂Q/∂y) dA.</p>
+<ol>
+<li>Hitung integral garis pada batas luar berarah berlawanan jarum jam dan tiap batas lubang berarah searah jarum jam.</li>
+<li>Hitung integral lipat pada D setelah lubang dikeluarkan, menggunakan curl untuk sirkulasi atau divergensi untuk fluks.</li>
+<li>Bandingkan hasil dan pastikan semua batas dihitung; cakram berjari-jari 4 dengan dua lubang berjari-jari 1 berpusat di (−2,0) dan (2,0) memiliki luas 16π − 2π = 14π.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk F = ⟨−y, x⟩ pada cakram berjari-jari 4 dengan dua lubang berjari-jari 1 di (−2,0) dan (2,0), curl skalar 2 dan integral lipat 2 × 14π = 28π; batas luar memberi 2 × 16π = 32π, sedangkan tiap lubang berorientasi searah jarum jam memberi −2π, sehingga jumlah batas 32π − 2π − 2π = 28π. <strong>Jawaban:</strong> Kedua jalur menghasilkan 28π.</p>
+<p><strong>Latihan:</strong> Untuk F = ⟨x, y⟩ pada wilayah sama, hitung fluks ke luar dengan kedua jalur. <strong>Jawaban:</strong> Divergensi 1 + 1 = 2, sehingga integral lipat 2 × 14π = 28π; batas luar memberi 2 × 16π = 32π, tiap lubang −2π, dan jumlahnya 32π − 2π − 2π = 28π.</p>
+<h4>Batas Cakupan</h4><p>Contoh hanya memakai dua lubang berbentuk cakram.</p>
+<h4>Keterkaitan</h4><p>Menggunakan Subbab A dan Subbab B Bab 10; sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>, edisi ke-9, Cengage (2021), §16.4 tentang verifikasi.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan batas lubang atau salah menentukan orientasi integral garis.</p>
+</details>
+
+<details>
+<summary><h3>E. Kasus batas: verifikasi yang cocok secara kebetulan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali bahwa hasil total cocok atau nol belum menyingkap kesalahan lokal, lalu memeriksa subwilayah.</p>
+<h4>Poin bahasan</h4><p>Integran yang saling meniadakan, pemeriksaan subwilayah, dan contoh wilayah yang dibagi dua.</p>
+<h4>Definisi &amp; notasi</h4><p>Kontribusi positif dan negatif dapat saling meniadakan hingga integral total nol, sementara pemeriksaan subwilayah mengungkap kontribusi tiap bagian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung integral pada seluruh wilayah dan tiap subwilayah; jumlah integral subwilayah harus sama dengan integral keseluruhan meskipun kontribusi berbeda dan saling meniadakan.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Jika curl skalar x pada persegi D = [−1,1] × [−1,1], maka ∬<sub>D</sub> x dA = 0 karena bagian kiri dan kanan saling meniadakan; integral pada [0,1] × [−1,1] adalah 1 dan pada [−1,0] × [−1,1] adalah −1. <strong>Jawaban:</strong> Integral total = 0, dengan kontribusi kanan 1 dan kiri −1.</p>
+<p><strong>Latihan:</strong> Untuk F = ⟨0, x²/2⟩ pada persegi [−1,1] × [−1,1], curl skalar x; hitung integral pada separuh kanan dan kiri. <strong>Jawaban:</strong> Integral kanan 1 dan kiri −1; jumlahnya 0, sama dengan integral seluruh persegi.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan subwilayah menelaah kontribusi yang saling meniadakan dan melengkapi, bukan menggantikan, verifikasi menyeluruh pada batas dan wilayah.</p>
+<h4>Keterkaitan</h4><p>Menggunakan Subbab A sampai D dan menutup rangkaian verifikasi; sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 tentang pemeriksaan hasil.</p>
+<h4>Kesalahan umum</h4><p>Menganggap integral total nol berarti integran nol di seluruh wilayah atau menerima kecocokan tanpa memeriksa tiap bagian.</p>
+</details>
+</details><details>
 <summary><h2>Bab 19: Latihan Aplikasi Lintas Topik: Sirkulasi dan Fluks pada Bidang Planar</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa soal permukaan ruang; soal semacam itu ada pada Buku 27 Bab 11.</p>
+<p><strong>Batas bab:</strong> Bab ini tidak memuat soal tentang permukaan di ruang. Soal semacam itu dibahas dalam Buku 27 Bab 11.</p>
 
-<p><strong>Catatan:</strong> Bab ini menyajikan soal yang menuntut pemilihan bentuk teorema dan orientasi yang tepat.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan soal yang menuntut pemilihan bentuk Teorema Green dan orientasi yang tepat.</p>
 
   <details>
   <summary><h3>A. Soal pemilihan bentuk teorema</h3></summary>
@@ -2785,25 +2745,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih bentuk, lalu menjelaskan dasarnya pada soal cerita.</p>
+  <p>Pembaca mampu memilih bentuk Teorema Green yang tepat dan menjelaskan alasannya berdasarkan soal cerita.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kata kunci aliran keluar</li>
     <li>Kata kunci putaran</li>
-    <li>Contoh dua soal cerita</li>
+    <li>Dua contoh soal cerita</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita memuat kata kunci yang menunjukkan besaran yang dicari: aliran keluar menandakan fluks, sedangkan putaran menandakan sirkulasi. Kata kunci itu menentukan bentuk teorema yang dipakai.</p>
+  <p>Soal cerita memuat kata kunci yang menunjukkan besaran yang dicari. Aliran keluar menandakan fluks, sedangkan putaran menandakan sirkulasi. Kata kunci tersebut membantu menentukan bentuk teorema yang digunakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bentuk sirkulasi Teorema Green adalah ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA, sedangkan bentuk fluks adalah ∮∂D F · n ds = ∬D ∇ · F dA. Kata tentang aliran keluar atau menyebar menunjuk pada fluks; kata tentang putaran menunjuk pada sirkulasi.<ol><li>Baca besaran yang diminta dan tandai kata kunci, seperti “keluar”, “menyebar”, atau “putaran”.</li><li>Pilih bentuk teorema: gunakan fluks dan divergensi untuk aliran keluar atau menyebar; gunakan sirkulasi dan turunan silang untuk putaran.</li><li>Periksa medan dan wilayah, lalu tulis integral yang sesuai. Asap yang menyebar dari cerobong menunjuk pada fluks keluar, sehingga gunakan ∮∂D F · n ds = ∬D ∇ · F dA.</li></ol></p>
+  <p>Bentuk sirkulasi Teorema Green adalah ∮∂D P dx + Q dy = ∬D (∂Q/∂x − ∂P/∂y) dA, sedangkan bentuk fluks adalah ∮∂D F · n ds = ∬D ∇ · F dA. Kata-kata seperti “keluar” atau “menyebar” menunjukkan fluks, sedangkan kata “putaran” menunjukkan sirkulasi.</p>
+  <ol>
+    <li>Baca besaran yang diminta dan tandai kata kunci, seperti “keluar”, “menyebar”, atau “putaran”.</li>
+    <li>Pilih bentuk teorema: gunakan fluks dan divergensi untuk aliran keluar atau menyebar; gunakan sirkulasi dan turunan silang untuk putaran.</li>
+    <li>Periksa medan dan wilayah, lalu tulis integral yang sesuai. Misalnya, untuk F = ⟨x, y⟩ pada cakram berjari-jari 2, pertanyaan tentang aliran keluar menggunakan bentuk fluks, dengan divergensi 2 dan hasil 2 kali luas cakram, yaitu 8π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal tentang air yang keluar dari wadah dibaca sebagai fluks, sedangkan soal tentang kincir dibaca sebagai sirkulasi. Latihan: pilih bentuk untuk soal tentang asap yang menyebar dari cerobong.</p>
+  <p>Contoh: air mengalir keluar dari wadah berbentuk cakram berjari-jari 1 dengan medan F = ⟨x, y⟩. Besaran yang dicari adalah fluks keluar; karena divergensinya 2, fluksnya 2π. Jawaban: 2π. Latihan: asap menyebar dari cerobong yang penampangnya berupa cakram berjari-jari 2 dan dimodelkan oleh F = ⟨x, y⟩. Pilih bentuk teorema dan hitung aliran keluarnya. Jawaban: gunakan bentuk fluks; hasilnya 8π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas soal dengan dua besaran sekaligus; bentuk itu dipecah pada Subbab D.</p>
+  <p>Pembahasan ini tidak membahas soal yang meminta dua besaran sekaligus; soal seperti itu dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 11 dan Subbab A Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 latihan campuran.</p>
+  <p>Subbab ini menggunakan materi Subbab A Bab 11 dan Subbab A Bab 2. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4, latihan campuran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih bentuk sirkulasi untuk soal aliran keluar.</p>
+  <p>Memilih bentuk sirkulasi untuk soal yang menanyakan aliran keluar.</p>
 
   </details>
 
@@ -2813,25 +2778,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan arah, lalu menghitung hasil dengan tanda yang benar.</p>
+  <p>Pembaca mampu menetapkan arah orientasi dan menghitung hasil dengan tanda yang benar.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Arah baku pada batas luar</li>
     <li>Penyesuaian tanda hasil</li>
-    <li>Contoh sketsa searah jarum jam</li>
+    <li>Contoh batas searah jarum jam</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal sering menetapkan arah batas yang berlawanan baku sehingga hasilnya perlu disesuaikan tandanya. Penetapan arah dijalankan sebelum integral dihitung.</p>
+  <p>Orientasi positif pada batas luar suatu wilayah adalah berlawanan arah jarum jam. Jika soal menetapkan arah searah jarum jam, hasil integral garis berlawanan tanda dengan hasil untuk orientasi positif. Tetapkan arah sebelum menghitung integral.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama baca arah pada soalnya, lalu hitung dengan arah baku, kemudian sesuaikan tandanya, misalnya sketsa searah jarum jam.</p>
+  <p>Tentukan arah yang diminta. Hitung integral dengan orientasi positif, kemudian ubah tanda hasil jika orientasi yang diminta berlawanan arah jarum jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sirkulasi baku 2π pada sketsa searah jarum jam ditulis −2π. Latihan: sesuaikan hasil 8 untuk arah sebaliknya.</p>
+  <p>Contoh: untuk F = ⟨0, x²⟩ pada persegi [0,1] × [0,1], Teorema Green memberikan sirkulasi berlawanan arah jarum jam sebesar ∬[0,1]×[0,1] 2x dA = 1. Karena itu, sirkulasi searah jarum jam adalah −1. Jawaban: berlawanan arah jarum jam 1 dan searah jarum jam −1. Latihan: jika sirkulasi berorientasi positif bernilai 8, tentukan nilainya untuk orientasi searah jarum jam. Jawaban: −8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas soal tanpa sketsa; arah selalu dinyatakan pada soal.</p>
+  <p>Pembahasan ini tidak membahas soal tanpa informasi arah; arah batas dinyatakan pada soal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai orientasi Bab 8 dan Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 soal campuran.</p>
+  <p>Subbab ini menggunakan materi orientasi pada Bab 8 dan Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, soal campuran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan arah pada sketsa sehingga tanda hasilnya berlawanan.</p>
+  <p>Mengabaikan arah pada gambar atau soal sehingga tanda hasil menjadi keliru.</p>
 
   </details>
 
@@ -2841,25 +2806,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memisahkan lubang, lalu menghitung dua batas dengan arah berlawanan.</p>
+  <p>Pembaca mampu memisahkan kontribusi batas luar dan batas lubang, lalu menghitung keduanya dengan orientasi yang sesuai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Lubang sebagai sumbangan negatif</li>
+    <li>Lubang sebagai sumbangan yang dikurangkan</li>
     <li>Orientasi berlawanan pada batas lubang</li>
     <li>Contoh lubang persegi di dalam persegi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal dengan lubang di tengah wilayah menuntut batas luar dan batas lubang dihitung dengan arah berlawanan. Sumbangan lubang karena itu mengurangi hasil batas luarnya.</p>
+  <p>Untuk wilayah berlubang, orientasi positif pada batas luar berlawanan arah jarum jam, sedangkan orientasi positif pada batas lubang searah jarum jam. Dengan demikian, kontribusi lubang dikurangkan dari kontribusi wilayah utuh yang mencakup lubang tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung batas luarnya, lalu batas lubang dengan arah berlawanan, kemudian jumlahkan hasilnya, misalnya lubang persegi di dalam persegi.</p>
+  <p>Hitung kontribusi batas luar, kemudian kurangi kontribusi bagian lubang. Untuk medan dengan rotasi konstan, cara ini setara dengan mengalikan rotasi medan dengan luas wilayah yang tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sirkulasi medan ⟨−y, x⟩ pada cincin persegi berukuran luar 4 dan lubang 2 bernilai 2(16 − 4) = 24. Latihan: hitung untuk lubang berukuran 1.</p>
+  <p>Contoh: medan F = ⟨−y, x⟩ memiliki rotasi ∂Q/∂x − ∂P/∂y = 2. Wilayahnya berupa persegi luar dengan panjang sisi 4 dan lubang persegi terpusat dengan panjang sisi 2. Luas wilayah tersisa adalah 4² − 2² = 12, sehingga sirkulasinya 2 × 12 = 24. Jawaban: 24. Latihan: untuk medan yang sama, hitung sirkulasi jika panjang sisi lubang adalah 1. Jawaban: 2 × (4² − 1²) = 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas lubang yang letaknya tidak di tengah; kasus memakai lubang terpusat.</p>
+  <p>Pembahasan ini berfokus pada lubang yang terletak di tengah wilayah. Contoh menggunakan persegi dengan lubang persegi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B Bab 10 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, <em>Problem Set: Circulation and Flux</em>. Sumber: Thomas, Weir, &amp; Hass, <em>Thomas' Calculus: Early Transcendentals</em>, ed. 14, Pearson (2018), §16.4.</p>
+  <p>Subbab ini menggunakan materi Subbab B Bab 10 dan Subbab A. Sumber: MIT OpenCourseWare 18.02SC, Unit 3: <em>Double Integrals and Line Integrals in the Plane</em>, Sesi 64–67, <em>Problem Set: Circulation and Flux</em>; Thomas, Weir, dan Hass, <em>Thomas' Calculus: Early Transcendentals</em>, edisi ke-14, Pearson (2018), §16.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung lubang dengan arah yang sama sehingga hasilnya bertambah.</p>
+  <p>Menghitung kontribusi batas lubang dengan orientasi yang sama seperti batas luar sehingga kontribusinya ditambahkan, bukan dikurangkan.</p>
 
   </details>
 
@@ -2869,25 +2834,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung kedua besaran, lalu menyusun jawabannya terpisah.</p>
+  <p>Pembaca mampu menghitung sirkulasi dan fluks secara terpisah serta menyajikan kedua hasil dengan jelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perhitungan sirkulasi dan fluks terpisah</li>
+    <li>Perhitungan sirkulasi dan fluks secara terpisah</li>
     <li>Penyusunan jawaban</li>
-    <li>Contoh medan gabungan</li>
+    <li>Contoh medan pada cakram</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal dengan dua besaran dijawab dengan menghitung keduanya secara terpisah. Penyusunan jawaban menjaga agar kedua hasil tidak tertukar.</p>
+  <p>Jika soal meminta sirkulasi dan fluks sekaligus, hitung kedua besaran secara terpisah. Beri label yang jelas agar hasilnya tidak tertukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p><ol><li>Identifikasi P dan Q, lalu hitung sirkulasi dengan Γ = ∬D (Qₓ − Pᵧ) dA.</li><li>Hitung fluks secara terpisah dengan Φ = ∬D (Pₓ + Qᵧ) dA. Untuk F = ⟨3x − y, x + 3y⟩, Qₓ − Pᵧ = 1 − (−1) = 2 dan Pₓ + Qᵧ = 3 + 3 = 6.</li><li>Laporkan kedua besaran dengan label yang jelas. Pada lingkaran satuan, Γ = 2π dan Φ = 6π; jangan menukar hasil sirkulasi dan fluks.</li></ol></p>
+  <ol>
+    <li>Identifikasi P dan Q, lalu hitung sirkulasi dengan Γ = ∬D (Qₓ − Pᵧ) dA.</li>
+    <li>Hitung fluks keluar secara terpisah dengan Φ = ∬D (Pₓ + Qᵧ) dA.</li>
+    <li>Laporkan sirkulasi dan fluks dengan label yang jelas. Untuk F = ⟨2x − y, 3x + 2y⟩, rotasinya adalah 3 − (−1) = 4 dan divergensinya adalah 2 + 2 = 4. Pada cakram berjari-jari 2, luasnya 4π, sehingga kedua besaran bernilai 16π.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: medan ⟨x − y, x + y⟩ memberi sirkulasi 2π dan fluks 2π pada lingkaran satuan. Latihan: hitung keduanya untuk medan ⟨3x − y, x + 3y⟩.</p>
+  <p>Contoh: untuk F = ⟨2x − y, 3x + 2y⟩ pada lingkaran berjari-jari 2 dengan orientasi positif, sirkulasi adalah 4 × 4π = 16π dan fluks keluar adalah 4 × 4π = 16π. Jawaban: sirkulasi 16π dan fluks keluar 16π. Latihan: untuk F = ⟨x − y, x + y⟩ pada lingkaran satuan, hitung kedua besaran. Jawaban: rotasi 2 dan divergensi 2, sehingga sirkulasi 2π dan fluks keluar 2π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas medan dengan sumber dan putaran yang bergantung posisi; contoh memakai bentuk tetap.</p>
+  <p>Pembahasan ini berfokus pada medan yang rotasi dan divergensinya konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab E Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 latihan campuran.</p>
+  <p>Subbab ini menggunakan materi Subbab A dan Subbab E Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4, latihan campuran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar kedua hasil pada jawaban akhir.</p>
+  <p>Menukar hasil sirkulasi dan fluks pada jawaban akhir.</p>
 
   </details>
 
@@ -2897,175 +2866,176 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan soal gabungan, lalu memeriksa dengan tiga cara.</p>
+  <p>Pembaca mampu menyelesaikan soal gabungan dan memeriksa hasilnya melalui tiga cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan tanda, syarat, dan besaran</li>
-    <li>Penyusunan langkah soal gabungan</li>
+    <li>Pemeriksaan tanda, syarat, dan besar hasil</li>
+    <li>Urutan penyelesaian soal gabungan</li>
     <li>Contoh soal lengkap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal gabungan diselesaikan dengan urutan tetap, lalu hasilnya diperiksa melalui tanda, syarat teorema, dan taksiran besar. Ketiga pemeriksaan itu menangkap kesalahan berbeda.</p>
+  <p>Soal gabungan diselesaikan dengan urutan yang teratur. Setelah itu, hasil diperiksa dari sisi tanda, syarat teorema, dan kewajaran besar hasil. Ketiga pemeriksaan tersebut membantu menemukan jenis kesalahan yang berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan soal dengan Teorema Green setelah memastikan medan cukup mulus dan batas wilayah sesuai. Untuk sirkulasi gunakan ∬D (∂Q/∂x − ∂P/∂y) dA; untuk fluks ke luar gunakan ∬D (∂P/∂x + ∂Q/∂y) dA. Periksa hasil melalui orientasi, syarat teorema, dan taksiran besar.<ol><li>Tentukan P, Q, wilayah D, seluruh komponen batas, dan besaran yang diminta; periksa bahwa medan memiliki turunan parsial kontinu pada wilayah.</li><li>Hitung integral lipat yang sesuai dengan batas wilayah dan perhatikan orientasi batas luar serta batas lubang.</li><li>Periksa tanda berdasarkan orientasi, kesesuaian syarat Green, dan kewajaran besar hasil. Untuk F = ⟨x,y⟩, divergensinya 2, sehingga fluks ke luar pada wilayah berlubang ialah 2 kali luas wilayah tersisa.</li></ol></p>
+  <p>Gunakan Teorema Green setelah memastikan medan cukup mulus dan batas wilayah sesuai. Untuk sirkulasi, gunakan ∬D (∂Q/∂x − ∂P/∂y) dA. Untuk fluks keluar, gunakan ∬D (∂P/∂x + ∂Q/∂y) dA.</p>
+  <ol>
+    <li>Tentukan P, Q, wilayah D, seluruh komponen batas, dan besaran yang diminta. Pastikan turunan parsial medan kontinu pada wilayah tersebut.</li>
+    <li>Hitung integral lipat yang sesuai dengan batas wilayah. Perhatikan orientasi batas luar dan batas lubang.</li>
+    <li>Periksa tanda berdasarkan orientasi, kesesuaian syarat Teorema Green, dan kewajaran besar hasil. Misalnya, untuk F = ⟨x, y⟩, divergensinya 2, sehingga fluks keluar pada wilayah berlubang sama dengan 2 kali luas wilayah yang tersisa.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal pada medan putar tegar dengan wilayah bersegmen memberi hasil yang lolos ketiga pemeriksaan. Latihan: selesaikan soal pada medan ⟨x, y⟩ dengan wilayah berlubang.</p>
+  <p>Contoh: untuk F = ⟨x, y⟩ pada persegi [−2,2] × [−2,2] yang memiliki lubang persegi terpusat dengan panjang sisi 2, luas wilayah tersisa adalah 16 − 4 = 12. Karena divergensinya 2, fluks keluar adalah 2 × 12 = 24. Jawaban: 24. Latihan: untuk medan yang sama, hitung fluks keluar jika panjang sisi lubang adalah 1. Jawaban: luas wilayah tersisa 16 − 1 = 15, sehingga fluks keluar 2 × 15 = 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan manual.</p>
+  <p>Pembahasan ini tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan dilakukan secara manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup rangkaian latihan lintas topik. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 soal campuran.</p>
+  <p>Subbab ini menggunakan materi Subbab A sampai D dan menutup rangkaian latihan lintas topik. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4, soal campuran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melewati pemeriksaan syarat sehingga teorema dipakai pada wilayah yang salah.</p>
+  <p>Melewatkan pemeriksaan syarat sehingga teorema diterapkan pada wilayah atau medan yang tidak memenuhi ketentuannya.</p>
 
   </details>
 
+</details><details>
+<summary><h2>Bab 20: Studi Kasus: Menyelesaikan Integral Sulit dengan Teorema Green</h2></summary>
+
+<p><strong>Batas bab:</strong> Kasus ini membahas integral garis pada batas lingkaran dan segitiga, dengan medan yang memuat eksponensial, trigonometri, dan polinomial berpangkat tinggi.</p>
+<p><strong>Catatan:</strong> Teorema Green menyederhanakan integral garis yang rumit; hasilnya kemudian diperiksa secara langsung.</p>
+
+<details>
+<summary><h3>A. Membaca soal integral garis kasus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Mengenali komponen medan dan menilai beban perhitungan integral garis langsung.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Komponen eksponensial, trigonometri, dan polinomial</li>
+<li>Batas wilayah berupa lingkaran</li>
+<li>Integral garis pada cakram berjari-jari 2</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Tulis medan vektor sebagai F = ⟨P, Q⟩ dan integral garis sebagai ∮<sub>C</sub> P dx + Q dy. Di sini, P = e<sup>x²</sup> − y³/3 dan Q = cos(y²) + x³/3. Kurva C membatasi cakram D: x² + y² ≤ 4 dan berorientasi positif.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Identifikasi P, Q, kurva, dan orientasinya, lalu nilai beban parametrisasinya. Untuk lingkaran berjari-jari 2, gunakan x = 2 cos t dan y = 2 sin t, 0 ≤ t ≤ 2π. Substitusi komponen eksponensial, trigonometri, dan kubik menghasilkan beberapa integral terpisah.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk F = ⟨e<sup>x²</sup> − y³/3, cos(y²) + x³/3⟩ pada lingkaran x² + y² = 4 berorientasi positif, parametrisasi langsung menghasilkan empat suku. <strong>Kunci jawaban:</strong> Perhitungan langsung cukup berat; Teorema Green lebih efisien dan integralnya 8π.</p>
+<p><strong>Latihan:</strong> Sebutkan P, Q, dan jari-jari wilayah untuk medan tersebut pada batas positif lingkaran x² + y² = 4. <strong>Kunci jawaban:</strong> P = e<sup>x²</sup> − y³/3, Q = cos(y²) + x³/3, dan jari-jari 2.</p>
+<h4>Batas Cakupan</h4>
+<p>Kasus dibatasi pada medan tersebut dan wilayah cakram serta segitiga dalam bab ini. Kasus polinomial Bab 9.B tidak diulang.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai konsep integral garis dan orientasi batas dari bab sebelumnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan orientasi positif atau menganggap integral garis langsung selalu lebih mudah daripada integral ganda.</p>
 </details>
 
 <details>
-<summary><h2>Bab 20: Studi Kasus: Menyelesaikan Integral Sulit dengan Teorema Green</h2></summary>
+<summary><h3>B. Menyusun integrannya melalui teorema</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menentukan dan menyederhanakan integran Teorema Green dari komponen medan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bentuk Teorema Green untuk sirkulasi</li>
+<li>Selisih turunan silang</li>
+<li>Integran x² + y² pada kasus ini</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk batas positif berorientasi berlawanan arah jarum jam, Teorema Green menyatakan ∮<sub>C</sub> P dx + Q dy = ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Selisih turunan silang menjadi integran sirkulasi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk P = e<sup>x²</sup> − y³/3 dan Q = cos(y²) + x³/3, diperoleh ∂Q/∂x = x² dan ∂P/∂y = −y². Jadi, ∂Q/∂x − ∂P/∂y = x² + y².</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Tentukan integran Green untuk F = ⟨e<sup>x²</sup> − y³/3, cos(y²) + x³/3⟩. <strong>Kunci jawaban:</strong> ∂Q/∂x − ∂P/∂y = x² − (−y²) = x² + y².</p>
+<p><strong>Latihan:</strong> Hitung ∂Q/∂x − ∂P/∂y di (1, 2). <strong>Kunci jawaban:</strong> 1² + 2² = 5.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokusnya ialah bentuk sirkulasi Teorema Green untuk medan dan wilayah dalam kasus ini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai P dan Q dari Subbab A serta turunan parsial. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan ∂P/∂y − ∂Q/∂x, sehingga tanda integran terbalik.</p>
+</details>
 
-<p><strong>Batas bab:</strong> Kasus dibatasi pada integral garis dengan komponen polinomial berpangkat tinggi atas wilayah segitiga atau lingkaran.</p>
+<details>
+<summary><h3>C. Memilih koordinat untuk integral lipat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Memilih koordinat sesuai bentuk wilayah dan menyusun batas integral dengan benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Koordinat Kartesius pada segitiga</li>
+<li>Koordinat kutub pada cakram</li>
+<li>Integral pada cakram dan segitiga</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pilih koordinat berdasarkan bentuk wilayah. Pada cakram, koordinat kutub mengubah x² + y² menjadi r². Untuk segitiga bertitik sudut (0, 0), (1, 0), dan (1, 1), batas Kartesiusnya 0 ≤ x ≤ 1 dan 0 ≤ y ≤ x.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pada cakram, gunakan x = r cos θ, y = r sin θ, dan dA = r dr dθ. Pada segitiga, integral untuk integran x² + y² ialah ∫₀¹ ∫₀ˣ (x² + y²) dy dx.</p>
+<ol>
+<li>Kenali wilayah dan pilih koordinat yang menyederhanakan batas.</li>
+<li>Pada cakram berjari-jari 2, gunakan 0 ≤ r ≤ 2 dan 0 ≤ θ ≤ 2π.</li>
+<li>Pada segitiga, ∫₀¹ ∫₀ˣ (x² + y²) dy dx = ∫₀¹ (x³ + x³/3) dx = 1/4 + 1/12 = 1/3. Untuk y² saja, ∫₀¹ ∫₀ˣ y² dy dx = 1/12.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Hitung integral Green untuk integran x² + y² pada cakram x² + y² ≤ 4. <strong>Kunci jawaban:</strong> Dalam koordinat kutub, ∫₀²π ∫₀² r² · r dr dθ = 2π · 4 = 8π.</p>
+<p><strong>Latihan:</strong> Hitung ∫₀¹ ∫₀ˣ (x² + y²) dy dx pada segitiga bertitik sudut (0, 0), (1, 0), dan (1, 1). <strong>Kunci jawaban:</strong> ∫₀¹ (x³ + x³/3) dx = 4/3 · 1/4 = 1/3.</p>
+<h4>Batas Cakupan</h4>
+<p>Kasus ini memakai koordinat Kartesius untuk segitiga dan kutub untuk cakram. Wilayah lain tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai integran Subbab B dan konsep koordinat kutub. Sumber: MIT OpenCourseWare 18.02SC, Unit 3, <em>Double Integrals and Line Integrals in the Plane</em>; Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Melupakan faktor r pada unsur luas dA = r dr dθ dalam koordinat kutub.</p>
+</details>
 
-<p><strong>Catatan:</strong> Bab ini menuntun penyelesaian satu integral garis rumit yang lebih efisien diselesaikan lewat teorema.</p>
+<details>
+<summary><h3>D. Menghitung dan menafsirkan hasil</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung integral ganda hasil Teorema Green dan menafsirkan tandanya berdasarkan orientasi batas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Integral ganda pada cakram</li>
+<li>Integral ganda pada segitiga</li>
+<li>Tanda hasil dan orientasi batas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk orientasi positif, sirkulasi pada batas sama dengan ∬<sub>D</sub> (∂Q/∂x − ∂P/∂y) dA. Integrannya x² + y², sehingga pada cakram berjari-jari 2 hasilnya 8π. Nilai positif sesuai dengan orientasi berlawanan arah jarum jam.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan batas wilayah yang sesuai. Pada cakram x² + y² ≤ 4, hasilnya ∫₀²π ∫₀² r³ dr dθ = 8π. Pada segitiga bertitik sudut (0, 0), (1, 0), dan (1, 1), hasilnya ∫₀¹ ∫₀ˣ (x² + y²) dy dx = 1/3. Tafsirkan tanda dengan memperhatikan orientasi batas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Tentukan sirkulasi F = ⟨e<sup>x²</sup> − y³/3, cos(y²) + x³/3⟩ pada batas positif cakram x² + y² ≤ 4. <strong>Kunci jawaban:</strong> Teorema Green memberi ∬<sub>D</sub> (x² + y²) dA = 8π.</p>
+<p><strong>Latihan:</strong> Tentukan sirkulasi medan yang sama pada batas positif segitiga bertitik sudut (0, 0), (1, 0), dan (1, 1). <strong>Kunci jawaban:</strong> ∬<sub>D</sub> (x² + y²) dA = ∫₀¹ ∫₀ˣ (x² + y²) dy dx = 1/3.</p>
+<h4>Batas Cakupan</h4>
+<p>Penafsiran tanda dibatasi pada sirkulasi dan orientasi positif atau negatif. Tafsir fisis lebih lanjut tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai batas integral Subbab C dan bentuk Teorema Green Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> edisi ke-9, Cengage (2021), §16.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan orientasi saat membandingkan integral garis dengan integral ganda.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Membaca soal integral garis kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca soal, lalu menilai kesulitan jalur langsung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Komponen berpangkat tinggi</li>
-    <li>Batas wilayah kasus</li>
-    <li>Contoh ∮y³ dx − x³ dy</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal kasus memuat komponen berpangkat tinggi sehingga jalur langsung memerlukan perhitungan panjang. Penilaian itu menjadi alasan pemakaian teorema.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tuliskan komponennya, lalu nilai beban jalur langsungnya, kemudian catat batas wilayahnya, misalnya ∮y³ dx − x³ dy.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∮y³ dx − x³ dy pada lingkaran menuntut integrasi pangkat tiga bila dihitung langsung. Latihan: nilai beban soal ∮x⁵ dy pada persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas soal dengan komponen trigonometri; kasus memakai polinomial.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 9 dan Subbab A Bab 5. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 studi kasus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih jalur langsung tanpa menilai bebannya lebih dulu.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun integrannya melalui teorema</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun integrannya, lalu menyederhanakannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan bentuk teorema</li>
-    <li>Perhitungan selisih turunan</li>
-    <li>Contoh integrannya −3(x² + y²)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Langkah kedua adalah menyusun integrannya melalui selisih turunan silangnya. Penyederhanaan integrannya menentukan kemudahan integral lipat berikutnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan P dan Q, lalu hitung selisih turunannya, kemudian sederhanakan integrannya, misalnya integrannya −3(x² + y²).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bentuk y³ dx − x³ dy memberi integrannya −3(x² + y²). Latihan: susun integrannya untuk bentuk x⁴ dy − y⁴ dx.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas integrannya yang tak dapat disederhanakan; kasus memakai bentuk kuadrat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Subbab A Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 studi kasus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung jumlah turunan alih-alih selisihnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memilih koordinat untuk integral lipat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih koordinat, lalu menyusun batas integralnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Koordinat kartesius untuk wilayah segitiga</li>
-    <li>Koordinat kutub untuk wilayah lingkaran</li>
-    <li>Contoh dua wilayah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan koordinat mengikuti bentuk wilayahnya: segitiga memakai kartesius, sedangkan lingkaran memakai kutub. Pilihan itu memangkas batas integral lipatnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih koordinat yang menyederhanakan batas wilayah D dan integran pada ∬₍D₎ (∂Q/∂x − ∂P/∂y) dA. Untuk lingkaran gunakan x = r cos θ, y = r sin θ, dA = r dr dθ; untuk segitiga, batas Kartesius sering lebih langsung. <ol><li>Kenali bentuk D dan pilih koordinat yang membuat batasnya sederhana.</li><li>Tulis batas integral dan unsur luas yang sesuai; untuk segitiga dengan titik (0,0), (1,0), (1,1), gunakan 0 ≤ x ≤ 1 dan 0 ≤ y ≤ x.</li><li>Integralkan fungsi yang diberikan; untuk −3(x² + y²) pada segitiga itu, hasilnya ∫₀¹∫₀ˣ −3(x² + y²) dy dx = −5/4.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran berjari-jari 2 pada integrannya −3(x² + y²) dihitung dengan koordinat kutub dan memberi −24π. Latihan: hitung integrannya −3(x² + y²) pada segitiga (0, 0), (1, 0), (1, 1).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas koordinat lain seperti elips; kasus memakai kartesius dan kutub.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan koordinat kutub Buku 20 Bab 3. Sumber: MIT OpenCourseWare 18.02SC, <em>Notes: Case Study with Green's Theorem</em>. Sumber: Strang &amp; Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai koordinat kartesius pada lingkaran sehingga batasnya menjadi akar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghitung dan menafsirkan hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung hasil, lalu menafsirkan tandanya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Perhitungan integral lipat</li>
-    <li>Tafsir tanda hasil</li>
-    <li>Contoh hasil −24π</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hasil integral lipat dihitung dengan batas yang sudah disusun, lalu tandanya ditafsirkan menurut orientasi batasnya. Tanda negatif menandakan putaran berlawanan arah baku.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah batas integral lipat ditentukan, hitung ∬D (∂Q/∂x − ∂P/∂y) dA untuk sirkulasi, atau ∬D (∂P/∂x + ∂Q/∂y) dA untuk fluks keluar. Tanda hasil sirkulasi bergantung pada orientasi batas: nilai negatif untuk orientasi positif menunjukkan sirkulasi bersih searah jarum jam.<ol><li>Masukkan batas wilayah yang benar ke integral lipat, termasuk pengurangan lubang jika D berlubang.</li><li>Hitung integral dan periksa tanda hasilnya terhadap orientasi batas positif.</li><li>Tafsirkan tanda: hasil −24π pada lingkaran berjari-jari 2 berarti sirkulasi bersih berlawanan dengan arah positif, yaitu searah jarum jam; hasil 12 berarti sirkulasi bersih positif. Tanda sirkulasi menyatakan orientasi bersih, bukan dengan sendirinya arah medan di setiap titik.</li></ol></p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil −24π pada lingkaran berjari-jari 2 menandakan putaran berlawanan arah medan pada arah baku. Latihan: tafsirkan hasil 12 pada kasus segitiga.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tafsir fisis lanjutan; tafsirnya dibatasi pada arah putaran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan Subbab A Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §16.4 studi kasus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membuang tanda negatif sehingga arah putarannya tertukar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Verifikasi dan laporan kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi hasil, lalu menyusun laporan kasusnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Verifikasi dengan satu segmen</li>
-    <li>Pemeriksaan tanda dan satuan</li>
-    <li>Contoh laporan kasus</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hasil kasus diverifikasi dengan menghitung satu segmen pada jalur langsung atau dengan membandingkan dua bentuk teorema. Laporan memuat soal, integrannya, hasil, dan verifikasinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung ulang integral ganda atas cakram berjari-jari 2: ∬_D (−6x − 6y) dA atau −3 ∬_D (x² + y²) dA dalam koordinat polar, lalu verifikasi satu segmen garis/busur pada ∂D dan periksa tanda orientasi serta satuan fluks/sirkulasi sebelum menyusun laporan lima bagian (soal, integran, domain, hasil, dan verifikasi).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan memuat integrannya −3(x² + y²), hasil −24π, dan verifikasi melalui perbandingan dua bentuk. Latihan: susun laporan untuk kasus segitiga.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan dibatasi pada verifikasi silang integral garis vs. integral ganda serta struktur laporan lima bagian, tanpa membahas format publikasi atau perangkat lunak pelaporan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menutup studi kasus buku ini. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4 studi kasus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melaporkan hasil tanpa verifikasi sehingga kekeliruan tanda tidak terlacak.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Verifikasi dan laporan kasus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Memverifikasi hasil Teorema Green dengan parametrisasi dan menyusun laporan kasus lengkap.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Verifikasi langsung pada seluruh lingkaran</li>
+<li>Pemeriksaan orientasi dan hasil</li>
+<li>Laporan berisi medan, wilayah, perhitungan, dan kesimpulan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Verifikasi langsung berarti menyubstitusikan parametrization ke integral P dx + Q dy. Untuk lingkaran berjari-jari 2 berorientasi positif, gunakan r(t) = ⟨2 cos t, 2 sin t⟩, 0 ≤ t ≤ 2π.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Dengan x = 2 cos t, y = 2 sin t, dx = −2 sin t dt, dan dy = 2 cos t dt, integral menjadi empat suku:
+<span>∫₀²π e<sup>4 cos²t</sup>(−2 sin t) dt</span>,
+<span>∫₀²π (8/3) sin⁴t dt</span>,
+<span>∫₀²π 2 cos t cos(4 sin²t) dt</span>, dan
+<span>∫₀²π (16/3) cos⁴t dt</span>.
+Suku pertama bernilai 0: substitusi u = cos t memberi nilai antiturunan yang sama di kedua batas. Suku kedua bernilai 4π karena ∫₀²π sin⁴t dt = 3π/4. Suku ketiga bernilai 0 karena merupakan turunan dari sin(4 sin²t). Suku keempat bernilai 4π karena ∫₀²π cos⁴t dt = 3π/4. Jadi, integral langsung bernilai 8π, sesuai dengan Teorema Green.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Verifikasi integral F = ⟨e<sup>x²</sup> − y³/3, cos(y²) + x³/3⟩ pada lingkaran x² + y² = 4 memakai r(t) = ⟨2 cos t, 2 sin t⟩. <strong>Kunci jawaban:</strong> Keempat suku berturut-turut bernilai 0, 4π, 0, dan 4π. Jumlahnya 8π.</p>
+<p><strong>Latihan:</strong> Susun kesimpulan laporan untuk medan yang sama pada segitiga bertitik sudut (0, 0), (1, 0), dan (1, 1). <strong>Kunci jawaban:</strong> Medan F = ⟨e<sup>x²</sup> − y³/3, cos(y²) + x³/3⟩ memiliki integran Green x² + y². Pada batas positif segitiga tersebut, sirkulasinya 1/3.</p>
+<h4>Batas Cakupan</h4>
+<p>Verifikasi langsung dilakukan untuk cakram melalui parametrisasinya, bukan dengan membandingkan dua bentuk teorema atau menghitung ulang integral lipat. Pemeriksaan berfokus pada hasil dan orientasi, bukan format publikasi atau perangkat lunak pelaporan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai hasil Subbab A sampai D dan menutup kasus dengan pemeriksaan langsung. Sumber: Strang dan Herman, <em>Calculus Volume 3</em>, OpenStax (2016), §6.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghilangkan P dx atau Q dy saat substitusi parametrik, atau memakai tanda dx dan dy yang tidak sesuai arah lintasan.</p>
+</details>
 </details>
