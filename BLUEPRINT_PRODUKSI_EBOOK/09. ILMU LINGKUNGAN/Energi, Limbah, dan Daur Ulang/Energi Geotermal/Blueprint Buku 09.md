@@ -253,7 +253,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur rekonstruksi: (1) kumpulkan minimal 10–15 data pasangan bidang sesar dan gores-garis homogen; (2) plot pada proyeksi stereografis untuk mengestimasi orientasi sumbu sigma_1, sigma_2, dan sigma_3; (3) hitung nilai T_d dan slip tendency T_s = tau / sigma_n untuk setiap himpunan sesar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada rezim sesar geser di suatu lapangan Sumatra, inversi struktur menunjukkan sigma_1 horizontal berarah N015°E dan sigma_3 horizontal berarah N105°E. Jika terdapat dua himpunan sesar, yakni Himpunan A (N010°E/85°E) dan Himpunan B (N100°E/85°N), maka Himpunan A yang hampir sejajar sigma_1 (tegak lurus sigma_3) mengalami tegangan normal minimum sehingga memiliki T_d jauh lebih tinggi dan lebih permeabel. Latihan: Untuk menembus rekahan terbuka Himpunan A (N010°E/85°E) secara tegak lurus saat pengeboran berarah, ke arah mana azimut sumur sebaiknya diarahkan? (jawaban: tegak lurus jurus sesar, yaitu ke arah N100°E atau N280°E).</p>
+<p>Contoh: Pada rezim sesar geser di suatu lapangan Sumatra, inversi struktur menunjukkan sigma_1 horizontal berarah N015°E dan sigma_3 horizontal berarah N105°E. Jika terdapat dua himpunan sesar, yakni Himpunan A (N010°E/85°E) dan Himpunan B (N100°E/85°N), maka pada sigma_1 = 45 MPa dan sigma_3 = 20 MPa, Himpunan A yang hampir tegak lurus sigma_3 memiliki sigma_n = 21 MPa sehingga T_d = (45 - 21)/(45 - 20) = 0,96, sedangkan Himpunan B (sigma_n = 43 MPa) hanya memiliki T_d = (45 - 43)/(45 - 20) = 0,08. Latihan: Untuk menembus rekahan terbuka Himpunan A (N010°E/85°E) secara tegak lurus saat pengeboran berarah, ke arah mana azimut sumur sebaiknya diarahkan? (jawaban: tegak lurus jurus sesar, yaitu ke arah N100°E atau N280°E).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya mencakup analisis tegangan tektonik untuk memprediksi zona permeabel eksplorasi; perhitungan kestabilan lubang bor (geomechanics drilling) saat operasi pengeboran di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
@@ -285,7 +285,7 @@
 <p>Menjadi dokumen keluaran utama disiplin geologi yang akan digabungkan dengan hasil geokimia (Bab 5–8) dan geofisika (Bab 9–13) di Bab 15.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggambar sesar secara vertikal tegak lurus (dip 90°) di penampang hanya karena kurangnya pengukuran kemiringan bidang sesar di lapangan.</p>
-<p><strong>Sumber:</strong> J. R. McClay, The Mapping of Geological Structures, Geological Society of London Handbook, Wiley (1991); Badan Standarisasi Nasional, Pedoman Pemetaan Geologi Panas Bumi.</p>
+<p><strong>Sumber:</strong> J. R. McClay, The Mapping of Geological Structures, Geological Society of London Handbook, Wiley (1991); H. K. Gupta &amp; S. Roy, Geothermal Energy (2007), Bab 5.</p>
 </details>
 </details>
 <details>
@@ -831,7 +831,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur hitung: (1) pilih persamaan tanpa kehilangan uap bila air mendingin konduktif tanpa mendidih, atau persamaan kehilangan uap maksimum bila mata air mendidih kuat di 100 °C; (2) koreksi bila pH &gt; 8.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Mata air klorida mendidih memiliki SiO2 = 450 mg/L (log10(450) = 2,6532). Dengan kuarsa tanpa kehilangan uap: T = 1309 / (5,19 - 2,6532) - 273,15 = 242.9 °C; dengan kehilangan uap maksimum: T = 1522 / (5,75 - 2,6532) - 273,15 = 218.3 °C. Latihan: Hitung T kuarsa tanpa kehilangan uap jika SiO2 = 316 mg/L (log10 = 2,50) (jawaban: 1309 / 2,69 - 273,15 = 213,5 °C).</p>
+<p>Contoh: Mata air klorida mendidih memiliki SiO2 = 450 mg/L (log10(450) = 2,6532). Dengan kuarsa tanpa kehilangan uap: T = 1309 / (5,19 - 2,6532) - 273,15 = 242,9 °C; dengan kehilangan uap maksimum: T = 1522 / (5,75 - 2,6532) - 273,15 = 218,3 °C. Latihan: Hitung T kuarsa tanpa kehilangan uap jika SiO2 = 316 mg/L (log10 = 2,50) (jawaban: 1309 / 2,69 - 273,15 = 213,5 °C).</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada rentang 150–250 °C untuk kuarsa; di atas ~260 °C silika mudah mengendap saat naik sehingga dapat merendahkan estimasi.</p>
 <h4>Keterkaitan</h4>
@@ -857,7 +857,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur seleksi: (1) bila geotermometer kuarsa menghasilkan T &lt; 150 °C atau batuan reservoar berupa basal/granit berumur muda, uji suhu menggunakan persamaan kalsedon; (2) cek apakah SiO2 melampaui kurva silika amorf pada suhu mata air.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Mata air hangat bersuhu keluar 58 °C mengandung SiO2 = 110 mg/L (log10(110) = 2,0414). Geotermometer kalsedon memberi T = 1032 / (4,69 - 2,0414) - 273,15 = 116.5 °C, lebih realistis untuk sistem entalpi menengah dibanding kuarsa (~142,6 °C). Latihan: Hitung T kalsedon jika SiO2 = 100 mg/L (log10 = 2,0) (jawaban: 1032 / 2,69 - 273,15 = 110,5 °C).</p>
+<p>Contoh: Mata air hangat bersuhu keluar 58 °C mengandung SiO2 = 110 mg/L (log10(110) = 2,0414). Geotermometer kalsedon memberi T = 1032 / (4,69 - 2,0414) - 273,15 = 116,5 °C, lebih realistis untuk sistem entalpi menengah dibanding kuarsa (~142,6 °C). Latihan: Hitung T kalsedon jika SiO2 = 100 mg/L (log10 = 2,0) (jawaban: 1032 / 2,69 - 273,15 = 110,5 °C).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada estimasi suhu kesetimbangan silika bawah permukaan untuk eksplorasi awal.</p>
 <h4>Keterkaitan</h4>
@@ -883,7 +883,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur aplikasi: (1) pastikan sampel lolos uji diagram Na–K–Mg (Subbab 6C); (2) hitung rasio berat Na/K; (3) bandingkan hasil Fournier dan Giggenbach.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Air klorida matang memiliki Na = 1.100 mg/L dan K = 130 mg/L (Na/K = 8,4615; log10(Na/K) = 0,9274). Fournier (1979) memberi T = 1217 / (1,483 + 0,9274) - 273,15 = 231.7 °C; Giggenbach (1988) memberi T = 1390 / (1,750 + 0,9274) - 273,15 = 246.0 °C. Latihan: Hitung T Na–K Fournier (1979) jika Na = 1.000 mg/L dan K = 100 mg/L (jawaban: 1217 / 2,483 - 273,15 = 217,0 °C).</p>
+<p>Contoh: Air klorida matang memiliki Na = 1.100 mg/L dan K = 130 mg/L (Na/K = 8,4615; log10(Na/K) = 0,9274). Fournier (1979) memberi T = 1217 / (1,483 + 0,9274) - 273,15 = 231,7 °C; Giggenbach (1988) memberi T = 1390 / (1,750 + 0,9274) - 273,15 = 246,0 °C. Latihan: Hitung T Na–K Fournier (1979) jika Na = 1.000 mg/L dan K = 100 mg/L (jawaban: 1217 / 2,483 - 273,15 = 217,0 °C).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya akurat untuk fluida bersuhu &gt; 150–180 °C yang telah setimbang dengan feldspar; tidak berlaku untuk air asam atau air kaya Mg.</p>
 <h4>Keterkaitan</h4>
@@ -904,11 +904,11 @@
 <li>Satuan molalitas (mol/kg) dalam persamaan Na–K–Ca</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Persamaan Fournier &amp; Truesdell (1973) dengan konsentrasi dalam mol/kg: T = 1647 / [log10(Na/K) + beta·log10(sqrt(Ca)/K) + 2,24] - 273,15, dengan beta = 4/3 untuk T &lt; 100 °C dan beta = 1/3 untuk T &gt; 100 °C.</p>
+<p>Persamaan Fournier &amp; Truesdell (1973) dengan konsentrasi dalam mol/kg: T = 1647 / [log10(Na/K) + beta·log10(sqrt(Ca)/Na) + 2,24] - 273,15, dengan beta = 4/3 untuk T &lt; 100 °C dan beta = 1/3 untuk T &gt; 100 °C.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur hitung: (1) konversi Na, K, Ca dari mg/L ke mol/kg; (2) hitung terlebih dahulu memakai beta = 4/3; (3) bila hasilnya &gt; 100 °C atau log10(sqrt(Ca)/K) negatif, hitung ulang memakai beta = 1/3; (4) terapkan koreksi Mg bila R = 100·Mg/(Mg+Ca+K) dalam ekuivalen &gt; 5%.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sampel air panas memiliki Na = 0,0478 mol/kg, K = 0,00332 mol/kg, dan Ca = 0,0010 mol/kg (sqrt(Ca) = 0,03162). Maka log10(Na/K) = log10(14,40) = 1,158 dan log10(sqrt(Ca)/K) = log10(9,525) = 0,979. Uji beta = 4/3 memberi penyebut 1,158 + 1,305 + 2,24 = 4,703 -&gt; T = 77,0 °C (&lt; 100 °C, konsisten). Bila Ca jauh lebih kecil (misal 0,00005 mol/kg, sqrt(Ca)/K = 2,13), beta = 4/3 memberi &gt; 100 °C sehingga harus beralih ke beta = 1/3. Latihan: Mengapa hilangnya Ca akibat pengendapan kalsit/travertin di permukaan menaikkan suhu semu Na–K–Ca? (jawaban: menurunnya Ca memperkecil suku log10(sqrt(Ca)/K) sehingga penyebut mengecil dan T tampak lebih tinggi).</p>
+<p>Contoh: Sampel air panas memiliki Na = 0,0478 mol/kg, K = 0,00332 mol/kg, dan Ca = 0,0010 mol/kg (sqrt(Ca) = 0,03162). Maka log10(Na/K) = log10(14,40) = 1,158 dan sqrt(Ca)/Na = 0,03162 / 0,0478 = 0,6615 (log10 = -0,1795). Uji beta = 4/3 memberi penyebut 1,158 + (4/3)(-0,1795) + 2,24 = 3,159 -&gt; T = 248,2 °C (&gt; 100 °C, sehingga wajib beralih ke beta = 1/3). Dengan beta = 1/3, penyebut = 1,158 + (1/3)(-0,1795) + 2,24 = 3,338 -&gt; T = 220,2 °C. Latihan: Mengapa hilangnya Ca akibat pengendapan kalsit/travertin di permukaan menaikkan suhu semu Na–K–Ca? (jawaban: menurunnya Ca memperkecil suku log10(sqrt(Ca)/Na) sehingga penyebut mengecil dan T tampak lebih tinggi).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak valid bila air mengalami pengendapan kalsit masif sebelum sampling atau memiliki Mg sangat tinggi (R &gt; 50).</p>
 <h4>Keterkaitan</h4>
@@ -933,7 +933,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur interpretasi ganda: (1) hitung T_NaK, T_KMg, dan T_SiO2 secara bersamaan; (2) bila T_NaK &gt;&gt; T_KMg, air telah mendingin atau tercampur air kaya Mg di zona dangkal; (3) bila T_NaK ≈ T_KMg ≈ T_SiO2, air naik sangat cepat dari reservoar dalam.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Mata air memiliki K = 100 mg/L dan Mg = 0,10 mg/L, sehingga K^2/Mg = 10.000 / 0,10 = 100.000 (log10 = 5,0). Suhu K–Mg adalah T = 4410 / (14,0 - 5,0) - 273,15 = 4410 / 9,0 - 273,15 = 216.9 °C. Jika pada sampel yang sama T_NaK = 245 °C dan T_KMg = 217 °C, selisih 28 °C menunjukkan kesetimbangan dangkal parsial yang masih sangat prospektif. Latihan: Hitung T_KMg jika K = 50 mg/L dan Mg = 0,25 mg/L (K^2/Mg = 10.000, log10 = 4,0) (jawaban: 4410 / 10,0 - 273,15 = 167,85 °C).</p>
+<p>Contoh: Mata air memiliki K = 100 mg/L dan Mg = 0,10 mg/L, sehingga K^2/Mg = 10.000 / 0,10 = 100.000 (log10 = 5,0). Suhu K–Mg adalah T = 4410 / (14,0 - 5,0) - 273,15 = 4410 / 9,0 - 273,15 = 216,9 °C. Jika pada sampel yang sama T_NaK = 245 °C dan T_KMg = 217 °C, selisih 28 °C menunjukkan kesetimbangan dangkal parsial yang masih sangat prospektif. Latihan: Hitung T_KMg jika K = 50 mg/L dan Mg = 0,25 mg/L (K^2/Mg = 10.000, log10 = 4,0) (jawaban: 4410 / 10,0 - 273,15 = 167,85 °C).</p>
 <h4>Batas Cakupan</h4>
 <p>K–Mg sangat sensitif terhadap kontaminasi Mg dari batuan permukaan atau air tanah dangkal.</p>
 <h4>Keterkaitan</h4>
@@ -958,7 +958,7 @@
 <li>Fungsi geotermometer CO2–Ar dan H2–Ar serta kesetimbangan D'Amore &amp; Panichi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Grid FT–HSH memplot L_FT = log10(CH4/CO2) + 4·log10(H2/CO2) atau kombinasi log10(H2/Ar) terhadap log10(CO2/Ar) atau rasio H2/H2S untuk membaca temperatur reservoar dan fraksi uap secara bersamaan.</p>
+<p>Grid FT–HSH Giggenbach memplot parameter reaksi Fischer–Tropsch FT = 4·log10(H2/H2O) - log10(CH4/CO2) (atau dengan gas mulia Ar: FT = 4·log10(H2/Ar) - log10(CH4/CO2)) bersama pasangan sumbu log10(H2/Ar) terhadap log10(CO2/Ar) untuk membaca temperatur reservoar dan fraksi uap secara bersamaan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur analisis gas: (1) gunakan data gas fumarol yang telah dikoreksi udara (Subbab 5E); (2) hitung rasio molar H2/Ar dan CO2/Ar atau CH4/CO2; (3) plot pada grid kesetimbangan fasa cair–uap untuk memperoleh suhu T dan fraksi uap y.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1039,7 +1039,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur grafik silika–entalpi: (1) plot titik air dingin (H_c, SiO2_c) dan mata air campuran (H_s, SiO2_s); (2) tarik garis lurus dari titik air dingin melalui titik-titik mata air hingga memotong kurva kelarutan kuarsa; (3) baca entalpi induk H_h di titik potong dan konversi menjadi suhu T_h.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Air dingin memiliki T_c = 25 °C (H_c = 105 kJ/kg, SiO2_c = 30 mg/L). Dua mata air campuran menunjukkan (H_s1 = 293 kJ/kg [70 °C], SiO2 = 165 mg/L) dan (H_s2 = 398 kJ/kg [95 °C], SiO2 = 240 mg/L). Garis lurus melalui titik-titik ini memotong kurva kuarsa (tanpa kehilangan uap) di H_h ≈ 1.085 kJ/kg (T_h ≈ 250 °C, SiO2_h ≈ 480 mg/L). Fraksi air dingin pada mata air 2 adalah X = (1.085 - 398)/(1.085 - 105) = 0,70 (70% air dingin). Latihan: Hitung fraksi air dingin X jika H_h = 1.000 kJ/kg, H_s = 400 kJ/kg, dan H_c = 100 kJ/kg (jawaban: (1000-400)/(1000-100) = 0,67 atau 67%).</p>
+<p>Contoh: Air dingin memiliki T_c = 25 °C (H_c = 105 kJ/kg, SiO2_c = 30 mg/L). Dua mata air campuran menunjukkan (H_s1 = 293 kJ/kg [70 °C], SiO2 = 116 mg/L) dan (H_s2 = 398 kJ/kg [95 °C], SiO2 = 165 mg/L). Garis lurus melalui titik-titik ini memotong kurva kuarsa (tanpa kehilangan uap) di H_h ≈ 1.085 kJ/kg (T_h ≈ 250 °C, SiO2_h ≈ 480 mg/L). Fraksi air dingin pada mata air 2 adalah X = (1.085 - 398)/(1.085 - 105) = 0,70 (70% air dingin). Latihan: Hitung fraksi air dingin X jika H_h = 1.000 kJ/kg, H_s = 400 kJ/kg, dan H_c = 100 kJ/kg (jawaban: (1000-400)/(1000-100) = 0,67 atau 67%).</p>
 <h4>Batas Cakupan</h4>
 <p>Model gagal apabila terjadi pengendapan silika amorf setelah pencampuran atau bila air dingin berbeda kompartemen.</p>
 <h4>Keterkaitan</h4>
@@ -1224,7 +1224,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur dasar: (1) injeksikan arus DC/bolak-balik frekuensi sangat rendah melalui A–B; (2) ukur beda potensial Delta V pada M–N; (3) hitung K dari jarak antar-elektroda; (4) kalikan K dengan resistansi terukur Delta V / I.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengukuran bentangan Schlumberger dengan AB/2 = 200 m dan MN/2 = 20 m (MN = 40 m) memiliki K = pi · (200^2 - 20^2) / 40 = 3110.2 m. Jika arus I = 0,5 A menghasilkan Delta V = 0,045 V, maka rho_a = 3110.2 × (0,045 / 0,5) = 279.9 Ω·m. Latihan: Hitung rho_a jika K = 1.570 m, I = 1,0 A, dan Delta V = 0,020 V (jawaban: 31,4 Ω·m).</p>
+<p>Contoh: Pengukuran bentangan Schlumberger dengan AB/2 = 200 m dan MN/2 = 20 m (MN = 40 m) memiliki K = pi · (200^2 - 20^2) / 40 = 3.110,2 m. Jika arus I = 0,5 A menghasilkan Delta V = 0,045 V, maka rho_a = 3.110,2 × (0,045 / 0,5) = 279,9 Ω·m. Latihan: Hitung rho_a jika K = 1.570 m, I = 1,0 A, dan Delta V = 0,020 V (jawaban: 31,4 Ω·m).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada aplikasi eksplorasi geotermal darat, bukan uji logging listrik lubang bor dalam.</p>
 <h4>Keterkaitan</h4>
@@ -1407,7 +1407,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur reduksi: (1) hitung g_teori dari lintang stasiun; (2) terapkan koreksi udara bebas (+) dan Bouguer (-); (3) hitung koreksi medan TC dari DEM resolusi tinggi hingga radius 20–50 km; (4) pilih densitas reduksi optimal melalui plot silang CBA vs. elevasi (metode Nettleton).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Stasiun di elevasi h = 850 m dengan g_obs - g_teori = -140,00 mGal, densitas reduksi rho = 2,67 g/cm^3, dan TC = +8,40 mGal. Koreksi udara bebas = 0,3086 × 850 = +262.31 mGal; koreksi Bouguer = 0,04193 × 2,67 × 850 = -95.16 mGal. Maka CBA = -140,00 + 262.31 - 95.16 + 8,40 = 35.55 mGal. Latihan: Mengapa koreksi medan (TC) selalu bertanda positif? (jawaban: karena baik bukit di atas stasiun maupun lembah di bawah stasiun sama-sama mengurangi tarikan gravitasi ke bawah dibanding lempeng datar tak hingga, sehingga harus ditambahkan kembali).</p>
+<p>Contoh: Stasiun di elevasi h = 850 m dengan g_obs - g_teori = -140,00 mGal, densitas reduksi rho = 2,67 g/cm^3, dan TC = +8,40 mGal. Koreksi udara bebas = 0,3086 × 850 = +262,31 mGal; koreksi Bouguer = 0,04193 × 2,67 × 850 = -95,16 mGal. Maka CBA = -140,00 + 262,31 - 95,16 + 8,40 = 35,55 mGal. Latihan: Mengapa koreksi medan (TC) selalu bertanda positif? (jawaban: karena baik bukit di atas stasiun maupun lembah di bawah stasiun sama-sama mengurangi tarikan gravitasi ke bawah dibanding lempeng datar tak hingga, sehingga harus ditambahkan kembali).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas reduksi CBA standar untuk pemetaan struktur eksplorasi.</p>
 <h4>Keterkaitan</h4>
@@ -1563,7 +1563,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur estimasi Curie: (1) bagi peta aeromagnetik regional menjadi jendela persegi 80–120 km yang saling tumpang-tindih; (2) hitung spektrum daya radial rata-rata untuk tiap jendela; (3) tentukan Z_0 dan Z_t; (4) hitung Z_b = 2·Z_0 - Z_t dan gradien termal rata-rata dT/dz ≈ 580 °C / Z_b.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Analisis spektral jendela aeromagnetik 100 × 100 km di suatu busur vulkanik menghasilkan kedalaman sentroid Z_0 = 8,5 km dan kedalaman puncak lapisan magnetik Z_t = 2,0 km. Kedalaman titik Curie adalah Z_b = 2(8,5) - 2,0 = 15.0 km, mengindikasikan gradien termal regional sekitar 580 / 15,0 = 38,7 °C/km (lebih panas daripada kerak benua normal ~25 °C/km). Latihan: Hitung Z_b jika Z_0 = 7,0 km dan Z_t = 1,5 km (jawaban: 2(7,0) - 1,5 = 12,5 km).</p>
+<p>Contoh: Analisis spektral jendela aeromagnetik 100 × 100 km di suatu busur vulkanik menghasilkan kedalaman sentroid Z_0 = 8,5 km dan kedalaman puncak lapisan magnetik Z_t = 2,0 km. Kedalaman titik Curie adalah Z_b = 2(8,5) - 2,0 = 15,0 km, mengindikasikan gradien termal regional sekitar 580 / 15,0 = 38,7 °C/km (lebih panas daripada kerak benua normal ~25 °C/km). Latihan: Hitung Z_b jika Z_0 = 7,0 km dan Z_t = 1,5 km (jawaban: 2(7,0) - 1,5 = 12,5 km).</p>
 <h4>Batas Cakupan</h4>
 <p>Membutuhkan cakupan data aeromagnetik regional luas (&gt; 80 × 80 km), sehingga tidak dapat dihitung dari survei darat kecil 5 × 5 km.</p>
 <h4>Keterkaitan</h4>
@@ -1676,7 +1676,7 @@
 <p>Memvalidasi langsung arah tegangan tektonik dari analisis sesar permukaan (Subbab 2D) dan tipe sistem (Subbab 1C).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung mekanisme fokal dari kejadian dengan jumlah pembacaan polaritas P kurang dari 8 stasiun yang tersebar merata.</p>
-<p><strong>Sumber:</strong> G. R. Foulger, Geothermics 11 (1982); R. Julian et al., Monitoring steam zones using Vp/Vs ratios, GRC Transactions (1996).</p>
+<p><strong>Sumber:</strong> B. R. Julian, A. Ross, G. R. Foulger &amp; J. R. Evans, Three-dimensional seismic image of a geothermal reservoir: The Geysers, California, Geophysical Research Letters 23(6) (1996), hlm. 685–688; G. R. Foulger, Geothermics 11 (1982).</p>
 </details>
 <details>
 <summary><h3>D. Tomografi seismik lokal untuk pencitraan zona atenuasi tinggi dan anomali kecepatan</h3></summary>
@@ -1748,7 +1748,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur evaluasi fluks: (1) ukur gradien temperatur pada zona konduktif stabil di sumur dangkal; (2) ukur k_th pada sampel inti batuan jenuh air dari kedalaman yang sama; (3) kalikan untuk memperoleh q yang bebas efek variasi jenis batuan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah sumur gradien mencatat kenaikan suhu dari 45 °C pada kedalaman 100 m menjadi 185 °C pada kedalaman 300 m (selang 200 m, gradien dT/dz = 140 / 200 = 0,70 °C/m). Jika konduktivitas termal batuan lempung–tuf terukur k_th = 1,65 W/(m·K), maka fluks panas konduktifnya adalah q = 1,65 × 0,70 = 1.155 W/m^2 (1.155 mW/m^2, hampir 18 kali rata-rata kerak normal ~65 mW/m^2). Latihan: Hitung fluks panas jika dT/dz = 0,25 °C/m dan k_th = 2,0 W/(m·K) (jawaban: 0,50 W/m^2 atau 500 mW/m^2).</p>
+<p>Contoh: Sebuah sumur gradien mencatat kenaikan suhu dari 45 °C pada kedalaman 100 m menjadi 185 °C pada kedalaman 300 m (selang 200 m, gradien dT/dz = 140 / 200 = 0,70 °C/m). Jika konduktivitas termal batuan lempung–tuf terukur k_th = 1,65 W/(m·K), maka fluks panas konduktifnya adalah q = 1,65 × 0,70 = 1,155 W/m^2 (1.155 mW/m^2, hampir 18 kali rata-rata kerak normal ~65 mW/m^2). Latihan: Hitung fluks panas jika dT/dz = 0,25 °C/m dan k_th = 2,0 W/(m·K) (jawaban: 0,50 W/m^2 atau 500 mW/m^2).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas konduksi panas vertikal untuk evaluasi sumur gradien eksplorasi, bukan perpindahan panas penukar kalor pembangkit.</p>
 <h4>Keterkaitan</h4>
@@ -1905,7 +1905,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur delimitasi: (1) konturkan elevasi dasar konduktor 10 Ω·m; (2) tarik batas poligon zona upflow di sekitar puncak kubah konduktor; (3) batasi area reservoar prospektif di dalam kontur batas tudung terpadu dan sesar pembatas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kontur dasar konduktor 10 Ω·m membentuk kubah memuncak pada +450 mdpl di utara lalu menukik ke -100 mdpl di selatan searah kemunculan mata air klorida. Poligon upflow seluas 3,5 km^2 ditetapkan di sekitar puncak kubah utara. Latihan: Apa indikasi bahwa zona di luar kontur konduktor tidak termasuk tubuh reservoar panas utama? (jawaban: ketiadaan tudung lempung penyekat yang menandakan tidak adanya sirkulasi hidrotermal suhu tinggi).</p>
+<p>Contoh: Kontur dasar konduktor 10 Ω·m membentuk kubah memuncak pada +450 mdpl di utara lalu menukik ke -100 mdpl di selatan searah kemunculan mata air klorida. Poligon upflow seluas 3,5 km^2 dengan perkiraan ketebalan efektif 900 m (volume target V = 3,5 × 0,9 = 3,15 km^3) ditetapkan di sekitar puncak kubah utara. Latihan: Apa indikasi bahwa zona di luar kontur konduktor tidak termasuk tubuh reservoar panas utama? (jawaban: ketiadaan tudung lempung penyekat yang menandakan tidak adanya sirkulasi hidrotermal suhu tinggi).</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada geometri eksplorasi; pembaruan batas reservoar pasca-uji sumur produksi di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
@@ -2062,7 +2062,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur volumetrik: (1) tentukan luas A dan ketebalan h dari model konseptual (Bab 15); (2) hitung c_sat dari porositas phi dan densitas/kalor jenis batuan-fluida; (3) tentukan suhu rata-rata T_R dan suhu cut-off T_r; (4) konversi ke MWe dengan R_g, eta_u, F, dan L (umumnya 30 tahun).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Reservoar memiliki A = 6 km^2 (6×10^6 m^2), h = 1.000 m (V = 6×10^9 m^3), phi = 0,08, rho_r = 2.650 kg/m^3, c_r = 0,90 kJ/(kg·K), rho_f = 800 kg/m^3, c_f = 4,80 kJ/(kg·K), T_R = 250 °C, dan T_r = 150 °C. Maka c_sat = 0,92(2.650)(0,90) + 0,08(800)(4,80) = 2501.4 kJ/(m^3·K). Panas tersimpan q_R = 6×10^9 × 2501400 × 100 = 1.501e+18 J. Dengan R_g = 0,20, eta_u = 0,12, F = 0,90, dan L = 30 tahun (9.4608e+08 s), potensi listriknya adalah 42.3 MWe. Latihan: Apa dampak jika suhu cut-off T_r dinaikkan dari 150 °C menjadi 180 °C pada contoh di atas? (jawaban: selisih suhu turun dari 100 K menjadi 70 K sehingga potensi turun 30% menjadi sekitar 29,6 MWe).</p>
+<p>Contoh: Reservoar memiliki A = 6 km^2 (6×10^6 m^2), h = 1.000 m (V = 6×10^9 m^3), phi = 0,08, rho_r = 2.650 kg/m^3, c_r = 0,90 kJ/(kg·K), rho_f = 800 kg/m^3, c_f = 4,80 kJ/(kg·K), T_R = 250 °C, dan T_r = 150 °C. Maka c_sat = 0,92(2.650)(0,90) + 0,08(800)(4,80) = 2.501,4 kJ/(m^3·K). Panas tersimpan q_R = 6×10^9 × 2.501.400 × 100 = 1,501 × 10^18 J. Dengan R_g = 0,20, eta_u = 0,12, F = 0,90, dan L = 30 tahun (9,4608 × 10^8 s), potensi listriknya adalah 42,3 MWe. Latihan: Apa dampak jika suhu cut-off T_r dinaikkan dari 150 °C menjadi 180 °C pada contoh di atas? (jawaban: selisih suhu turun dari 100 K menjadi 70 K sehingga potensi turun 30% menjadi sekitar 29,6 MWe).</p>
 <h4>Batas Cakupan</h4>
 <p>Menghitung kapasitas potensi sumber daya statis; optimasi efisiensi siklus turbin dan pemipaan pembangkit di luar cakupan buku ini (dirujuk ke Buku 08 dan Buku 10).</p>
 <h4>Keterkaitan</h4>
@@ -2087,7 +2087,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur Monte Carlo: (1) tetapkan nilai minimum, paling mungkin (most likely), dan maksimum untuk A, h, T_R, phi, dan R_g berdasarkan model 3G; (2) jalankan 10.000 iterasi acak; (3) ekstrak persentil kumulatif P90, P50, dan P10 serta grafik sensitivitas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Simulasi Monte Carlo 10.000 iterasi dengan A = 4–6–9 km^2, h = 700–1.000–1.300 m, dan T_R = 225–250–270 °C menghasilkan P90 = 26 MWe, P50 = 42 MWe, dan P10 = 64 MWe. Pada grafik tornado, variasi ketebalan h dan luas A menyumbang 70% ragam hasil, menunjukkan bahwa penambahan stasiun MT di pinggir prospek paling efektif mempersempit ketidakpastian. Latihan: Nilai persentil mana yang lazim dijadikan acuan awal batas aman rencana kapasitas sebelum pengeboran? (jawaban: P90 atau rentang P90–P50).</p>
+<p>Contoh: Simulasi Monte Carlo 10.000 iterasi dengan A = 4–6–9 km^2, h = 700–1.000–1.300 m, dan T_R = 225–250–270 °C menghasilkan P90 = 26 MWe, P50 = 42 MWe, dan P10 = 64 MWe (rasio P50/P90 = 1,62 dan rentang sebaran relatif (P10 - P90)/P50 = 90,5%). Pada grafik tornado, variasi ketebalan h dan luas A menyumbang 70% ragam hasil, menunjukkan bahwa penambahan stasiun MT di pinggir prospek paling efektif mempersempit ketidakpastian. Latihan: Nilai persentil mana yang lazim dijadikan acuan awal batas aman rencana kapasitas sebelum pengeboran? (jawaban: P90 atau rentang P90–P50).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada pemodelan ketidakpastian sumber daya eksplorasi, bukan pemodelan risiko finansial investasi pembangkit.</p>
 <h4>Keterkaitan</h4>
@@ -2149,7 +2149,7 @@
 <h4>Kesalahan umum</h4>
 <p>Memobilisasi tim MT sebelum peta geologi dan sebaran manifestasi selesai, sehingga grid survei salah posisi dan harus ditambah ulang.</p>
 <p><strong>Catatan:</strong> Siapkan selalu rencana kontingensi cuaca dan logistik pengangkut baterai MT pada medan dengan akses jalan terbatas.</p>
-<p><strong>Sumber:</strong> H. K. Gupta &amp; S. Roy, Geothermal Energy (2007), Bab 5; Badan Geologi KESDM, Pedoman Survei 3G.</p>
+<p><strong>Sumber:</strong> H. K. Gupta &amp; S. Roy, Geothermal Energy: An Alternative Resource for the 21st Century, Elsevier (2007), Bab 5; W. Cumming (2009).</p>
 </details>
 <details>
 <summary><h3>B. Penganggaran biaya survei 3G dan slim hole terhadap nilai informasi (VOI)</h3></summary>
@@ -2200,7 +2200,7 @@
 <p>Menjamin integritas data untuk pemodelan Bab 15 dan audit SNI Bab 16.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima laporan akhir konsultan hanya berupa dokumen PDF dan gambar penampang tanpa data mentah numerik maupun file grid 3D.</p>
-<p><strong>Sumber:</strong> W. Cumming (2009); Badan Geologi KESDM, Standar Basis Data Panas Bumi Nasional.</p>
+<p><strong>Sumber:</strong> W. Cumming, Geothermal resource conceptual models using surface exploration data, Proceedings 34th Workshop on Geothermal Reservoir Engineering, Stanford University (2009); SNI 6009:2017 (BSN).</p>
 </details>
 <details>
 <summary><h3>D. Transisi dokumen eksplorasi menuju keputusan investasi pemboran eksplorasi</h3></summary>
@@ -2280,7 +2280,7 @@
 <h4>Kesalahan umum</h4>
 <p>Mencari-cari mata air klorida secara sia-sia dan menolak potensi lapangan hanya karena geotermometer kation air asam memberikan hasil kacau.</p>
 <p><strong>Catatan:</strong> Pada sistem dominasi uap, keutuhan penutup tudung lempung sangat krusial menjaga tekanan uap tetap terperangkap.</p>
-<p><strong>Sumber:</strong> M. P. Hochstein &amp; P. R. L. Browne (2000); D. E. White et al. (1971); Studi MT Kamojang dalam Surveys in Geophysics / GRC Transactions.</p>
+<p><strong>Sumber:</strong> I. B. Raharjo, V. Maris, P. E. Wannamaker &amp; D. S. Chapman, Resistivity Structures of Lahendong and Kamojang Geothermal Systems Revealed from 3-D Magnetotelluric Inversions: A Comparative Study, Proceedings World Geothermal Congress (2010), Paper No. 1371; D. E. White et al., Economic Geology 66(1) (1971).</p>
 </details>
 <details>
 <summary><h3>B. Sistem dua-fasa vulkanik terjal: karakterisasi tudung lempung dan sesar di Wayang Windu dan Patuha</h3></summary>
@@ -2331,7 +2331,7 @@
 <p>Menghubungkan langsung konsep sesar pull-apart Bab 1–2, geotermometer air Bab 7, dan karakter tudung Sumatra Bab 4 &amp; 9.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengebor menjauhi koridor sesar bukaan hanya karena topografi di luar sesar lebih landai untuk konstruksi tapak.</p>
-<p><strong>Sumber:</strong> Dyaksa et al., GRC Transactions (2016); Sutrisno et al., Base of Clay Cap Temperature Characterization in Sumatra Island, GRC Transactions / PGE (2020).</p>
+<p><strong>Sumber:</strong> D. A. Dyaksa, I. Ramadhan &amp; N. Ganefianto, Magnetotelluric Reliability for Exploration Drilling Stage: Study Cases in Muara Laboh and Rantau Dedap Geothermal Project, Sumatra, Indonesia, Proceedings 41st Workshop on Geothermal Reservoir Engineering, Stanford University (2016); M. T. Arifin et al., Base of Clay Cap Temperature Characterization in Sumatra Island, Study Case in PGE Fields, GRC Transactions Vol. 48 (2024).</p>
 </details>
 <details>
 <summary><h3>D. Sistem geotermal busur Sulawesi dan Indonesia Timur: Lahendong dan potensi non-vulkanik</h3></summary>
@@ -2356,7 +2356,7 @@
 <p>Mengaplikasikan penanganan *coast effect* MT (Subbab 9D), geotermometer suhu menengah (Bab 7), dan rasio gas (Bab 8).</p>
 <h4>Kesalahan umum</h4>
 <p>Menginterpretasi konduktor dalam dekat pantai pada inversi MT 2D sebagai sumber panas magmatik raksasa tanpa memodelkan efek air laut.</p>
-<p><strong>Sumber:</strong> G. Muñoz (2014); Badan Geologi KESDM, Potensi Panas Bumi Indonesia Timur (2022).</p>
+<p><strong>Sumber:</strong> I. B. Raharjo et al., Proceedings World Geothermal Congress (2010), Paper No. 1371; G. Muñoz, Surveys in Geophysics 35 (2014); Badan Geologi KESDM, Laporan Tahunan PSDMBP (2022).</p>
 </details>
 <details>
 <summary><h3>E. Rangkuman pelajaran lapangan Indonesia: penyebab sumur kering dan strategi mitigasi</h3></summary>
