@@ -1,1438 +1,1890 @@
-<h1>Simbol dan Notasi pada Gambar Mesin</h1>
-<h2>Daftar Bab Buku 16</h2>
-<p><strong>Batas Cakupan:</strong> Representasi ulir menurut ISO 6410-1 dan notasi metrik ISO 965-1; representasi pegas ulir tekan dan tarik (ISO 2162-1); representasi roda gigi dan spline (ISO 2203); simbol pengelasan di garis penunjuk (ISO 2553:2019); simbol muka dan kekasaran Ra/Rz menurut ISO 21920-1:2021 dan pembacaan arsip ISO 1302:2002; arsiran material (ISO 128-50); simbol lancip dan kemiringan (ISO 3040); simbol diameter, jari-jari, bola, chamfer, counterbore, dan countersink (ISO 129-1); arah pengerjaan (lay) dan larangan proses; dan notasi heat treatment dan kekerasan (ISO 15787). TIDAK membahas proyeksi ortogonal dasar (Buku 14), aksonometri (Buku 15), sistem toleransi lengkap GD&amp;T (Buku 17–18), dan fisika tribologi muka (Buku 72).</p>
+<h1>Pangkat dan Sifatnya</h1>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA | Cabang 02. Aritmatika | Rumpun 07. Pangkat, Akar &amp; Operasi Lanjut | Blueprint Buku 26.</p>
+<p><strong>Batas Cakupan Buku:</strong> Buku <em>Pangkat dan Sifatnya</em> membahas secara utuh perpangkatan dengan eksponen bilangan bulat (positif, nol, dan negatif), lima sifat pokok eksponen (perkalian, pembagian, pangkat dari pangkat, pangkat dari hasil kali, dan pangkat pada pecahan), penentuan tanda pada basis negatif, pengenalan variabel berpangkat suku tunggal, urutan operasi berpangkat, pangkat sepuluh sebagai fondasi sistem desimal, pola tabel eksponen, diagnosis kesalahan lazim, perbandingan bilangan berpangkat, serta soal cerita dan uji komprehensif. Operasi penarikan akar kuadrat dan akar pangkat tiga diserahkan ke <em>Buku 27</em>; konversi bilangan sangat besar dan sangat kecil ke notasi ilmiah penuh diserahkan ke <em>Buku 28</em>; operasi campuran kompleks dengan bentuk akar serta FPB/KPK prima diserahkan ke <em>Buku 29</em>; dan terapan geometri serta pertumbuhan lanjutan diserahkan ke <em>Buku 30</em>.</p>
+<h2>Daftar Bab Buku 26</h2>
+<ol>
+  <li>Bab 1: Arti pangkat (6 subbab)</li>
+  <li>Bab 2: Pangkat bilangan kecil (5 subbab)</li>
+  <li>Bab 3: Pangkat nol (7 subbab)</li>
+  <li>Bab 4: Pangkat negatif (5 subbab)</li>
+  <li>Bab 5: Sifat perkalian pangkat (6 subbab)</li>
+  <li>Bab 6: Sifat pembagian pangkat (5 subbab)</li>
+  <li>Bab 7: Pangkat dari pangkat (7 subbab)</li>
+  <li>Bab 8: Pangkat pada hasil kali (6 subbab)</li>
+  <li>Bab 9: Pangkat pada pecahan (5 subbab)</li>
+  <li>Bab 10: Menyederhanakan bentuk berpangkat (7 subbab)</li>
+  <li>Bab 11: Pangkat bilangan negatif (5 subbab)</li>
+  <li>Bab 12: Pangkat pada variabel (6 subbab)</li>
+  <li>Bab 13: Urutan operasi berpangkat (5 subbab)</li>
+  <li>Bab 14: Pangkat sepuluh (7 subbab)</li>
+  <li>Bab 15: Pola pada tabel eksponen (6 subbab)</li>
+  <li>Bab 16: Kesalahan lazim pangkat (5 subbab)</li>
+  <li>Bab 17: Soal cerita berpangkat (6 subbab)</li>
+  <li>Bab 18: Perbandingan dan pengurutan bilangan berpangkat (5 subbab)</li>
+  <li>Bab 19: Menguji pangkat (7 subbab)</li>
+</ol>
+
 <details>
-<summary><h2>Bab 1: Representasi Ulir menurut ISO 6410 pada Tampak Luar dan Potong</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas aturan konvensional gambar ulir luar, ulir dalam, dan sambungan berulir.</p>
-<details><summary><h3>A. Konvensi Garis Puncak dan Garis Akar Ulir Luar pada Tampak Memanjang</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan garis tebal dan garis tipis pada representasi ulir luar tanpa gambar profil heliks nyata.</p>
-<h4>Poin bahasan</h4><ul><li>Puncak ulir (major diameter d) digambar dengan garis tebal (tipe A).</li><li>Akar ulir (minor diameter d1) digambar dengan garis tipis (tipe B).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 6410-1:1993, ulir tidak digambar gigi heliks sebenarnya, melainkan disederhanakan dengan dua garis sejajar sumbu di tampak memanjang: garis tebal bagi puncak ulir (d) dan garis tipis bagi akar ulir (d1/d3).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jarak antar garis tebal dan garis tipis di gambar ulir harus mendekati tinggi ulir nyata H1, atau minimal dua kali tebal garis tebal dan tidak kurang dari 0,7 mm agar tetap terbaca saat dicetak.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk baut M20 x 2,5 (d = 20 mm, pitch P = 2,5 mm), diameter akar kira-kira d - 1,227*P = 16,93 mm; pada skala 1:1 garis tebal berjarak 20 mm dan garis tipis di dalamnya berjarak 16,93 mm (selisih sisi 1,53 mm > 0,7 mm). <strong>Latihan:</strong> Pada tampak memanjang ulir luar M16, garis jenis apa dipakai bagi diameter mayor dan diameter minor? <strong>Kunci:</strong> Diameter mayor (puncak) pakai garis tebal; diameter minor (akar) pakai garis tipis.</p>
-<h4>Batas Cakupan</h4><p>Konvensi Garis Puncak dan Garis Akar Ulir Luar pada Tampak Memanjang; tanpa 1.B.</p>
-<h4>Keterkaitan</h4><p>Buku 15 ke 1.B (ISO 6410-1:1993; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menggambar akar ulir dengan garis putus-putus atau buat garis tebal pada diameter kecil sementara garis tipis di luar.</p>
+<summary><h2>Bab 1: Arti pangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meletakkan fondasi definisi eksponen bulat positif sebagai perkalian berulang, membedakan peran basis dan eksponen, serta memperkenalkan pangkat dua dan pangkat tiga sebelum masuk ke nilai pangkat bilangan kecil pada Bab 2.</p>
+  <details>
+  <summary><h3>A. Perkalian berulang sebagai bentuk pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan penyederhanaan penulisan perkalian faktor yang sama menjadi notasi pangkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah perkalian berulang bilangan bulat positif menjadi notasi eksponen dan menguraikan kembali bentuk pangkat ke perkalian faktornya.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi faktor pengali yang berulang; penghitungan banyaknya faktor; penyetaraan antara bentuk panjang dan bentuk ringkas $a^n$; perbedaan mendasar dengan penjumlahan berulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $a \in \mathbb{R}$ dan $n \in \mathbb{Z}^+$, bentuk $a^n$ menyatakan hasil kali $n$ faktor yang masing-masing bernilai $a$: $a^n = \underbrace{a \cdot a \cdots a}_{n\text{ faktor}}$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung berapa kali faktor $a$ muncul pada perkalian berulang.
+2. Tulis $a$ sebagai basis dan cacah faktor $n$ sebagai superskrip: $a \times a \times \dots \times a = a^n$.
+3. Untuk menguraikan $a^n$, kalikan $a$ sebanyak $n$ kali secara berurutan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $4 \times 4 \times 4 = 4^3 = 64$, bukan $4 \times 3 = 12$.
+Latihan: (1) Tuliskan $7 \times 7 \times 7 \times 7 \times 7$ dalam bentuk pangkat ($7^5$). (2) Uraikan $6^4$ menjadi perkalian berulang lalu hitung nilainya ($6 \times 6 \times 6 \times 6 = 1.296$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas eksponen bulat positif $n \ge 2$ pada basis bilangan cacah/bulat positif; eksponen nol ($n=0$) ditunda ke Bab 3 dan eksponen negatif ke Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Bertumpu pada penguasaan perkalian bilangan cacah dan menjadi prasyarat langsung untuk mengenal istilah basis dan eksponen di Subbab 1B.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan basis dengan eksponen, misalnya menganggap $4^3 = 4 \times 3 = 12$ alih-alih $4 \times 4 \times 4 = 64$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membedakan basis dan eksponen</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan fungsi simbolik bilangan pokok (basis) dan pangkat (eksponen) serta ketidaksifat-komutatifan perpangkatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menamai basis dan eksponen pada ekspresi $a^n$ serta membuktikan lewat hitungan bahwa $a^n \neq n^a$ secara umum.</p>
+  <h4>Poin bahasan</h4><p>Istilah basis (bilangan pokok) dan eksponen (pangkat); pembacaan lisan baku ('a pangkat n'); uji ketidaksamaan $a^n$ terhadap $n^a$ untuk pasangan bilangan kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada $a^n$, $a$ disebut <strong>basis</strong> (faktor yang dikalikan) dan $n$ disebut <strong>eksponen</strong> (pencacah banyaknya faktor $a$). Kasus khusus $a^1 = a$ untuk setiap $a \in \mathbb{R}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan angka yang berada di posisi bawah sebagai basis $a$.
+2. Tentukan angka superskrip di kanan atas sebagai eksponen $n$.
+3. Uji pertukaran posisi dengan menghitung $a^n$ dan $n^a$ secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $2^5$, basisnya $2$ dan eksponennya $5$ sehingga $2^5 = 32$, sedangkan $5^2 = 25$; jelas $2^5 \neq 5^2$.
+Latihan: (1) Identifikasi basis dan eksponen dari $9^3$ (basis $9$, eksponen $3$). (2) Bandingkan nilai $3^4$ dan $4^3$ ($81$ vs $64$).</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas basis bertanda negatif (Bab 11) atau basis berupa variabel huruf (Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan definisi perkalian berulang di Subbab 1A dan menjadi landasan pembacaan notasi pangkat dua di Subbab 1C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perpangkatan bersifat komutatif seperti perkalian sehingga menyamakan $3^4$ dengan $4^3$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Konsep pangkat dua atau kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Mengkhususkan pembahasan eksponen 2 serta hubungannya dengan susunan persegi satuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan dan menghitung pangkat dua bilangan bulat positif menggunakan perkalian berulang maupun susunan kisi persegi.</p>
+  <h4>Poin bahasan</h4><p>Notasi $a^2$; istilah 'kuadrat'; model geometris persegi $a \times a$; daftar kuadrat sempurna 1 sampai 12.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Pangkat dua</strong> atau <strong>kuadrat</strong> suatu bilangan $a$ adalah hasil kali dua faktor $a$, ditulis $a^2 = a \cdot a$. Nilai $1, 4, 9, 16, \dots$ disebut bilangan kuadrat sempurna (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil bilangan pokok $a$.
+2. Kalikan $a$ dengan dirinya sendiri satu kali: $a^2 = a \times a$.
+3. Periksa hasilnya dengan memvisualisasikan grid $a$ baris $\times$ $a$ kolom.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Petak taman berbentuk persegi bersisi $9\text{ m}$ memuat $9^2 = 9 \times 9 = 81\text{ m}^2$.
+Latihan: (1) Hitung $11^2$ dan $12^2$ ($121$ dan $144$). (2) Tentukan bilangan yang kuadratnya bernilai $49$ ($7$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penarikan akar kuadrat $\sqrt{a}$ (cakupan Buku 27) maupun rumus luas bangun datar gabungan (cakupan Buku 30).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan istilah basis-eksponen dari Subbab 1B dan berlanjut ke pangkat tiga di Subbab 1D.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $9^2$ sebagai $9 \times 2 = 18$ atau tertukar dengan keliling persegi $4 \times 9 = 36$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Konsep pangkat tiga atau kubik</h3></summary>
+  <p><strong>Catatan:</strong> Mengkhususkan pembahasan eksponen 3 serta keterkaitannya dengan susunan kubus satuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan, membaca, dan menghitung pangkat tiga bilangan bulat positif secara tepat.</p>
+  <h4>Poin bahasan</h4><p>Notasi $a^3$; istilah 'kubik'; model tumpukan kubus $a \times a \times a$; perbandingan laju pertumbuhan nilai $a^3$ terhadap $a^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Pangkat tiga</strong> atau <strong>kubik</strong> suatu bilangan $a$ adalah hasil kali tiga faktor $a$, ditulis $a^3 = a \cdot a \cdot a$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung $a^2 = a \times a$ sebagai langkah antara.
+2. Kalikan hasil tersebut dengan $a$ sekali lagi: $a^3 = (a \times a) \times a$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $6^3 = (6 \times 6) \times 6 = 36 \times 6 = 216$.
+Latihan: (1) Hitung $4^3$ dan $7^3$ ($64$ dan $343$). (2) Bandingkan selisih $5^3 - 5^2$ ($125 - 25 = 100$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas akar pangkat tiga $\sqrt[3]{a}$ (cakupan Buku 27) atau konversi satuan volume $\text{cm}^3$ ke liter (cakupan Buku 30).</p>
+  <h4>Keterkaitan</h4><p>Memperluas konsep pangkat dua di Subbab 1C dan menyiapkan keterampilan penulisan hasil pangkat di Subbab 1E.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $6^3 = 6 \times 3 = 18$ atau berhenti pada $6 \times 6 = 36$ karena lupa faktor ketiga.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menulis dan membaca hasil perpangkatan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi dua arah antara notasi eksponensial, bentuk faktor, dan nilai numerik baku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyajikan tabel padanan bentuk pangkat, bentuk perkalian berulang, dan nilai baku dengan penulisan superskrip yang benar.</p>
+  <h4>Poin bahasan</h4><p>Tiga representasi pangkat (eksponen, faktor, nilai); aturan penulisan superskrip; kehati-hatian pada eksponen 1 ($a^1 = a$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap ekspresi $a^n$ ($n \in \mathbb{Z}^+$) memiliki tiga bentuk setara: <strong>bentuk eksponen</strong> ($a^n$), <strong>bentuk perkalian berulang</strong> ($a \cdot a \cdots a$), dan <strong>nilai standar</strong> (hasil kali tunggal) (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis bentuk eksponen $a^n$.
+2. Jabarkan $n$ faktor $a$ secara eksplisit.
+3. Kalikan dari kiri ke kanan hingga diperoleh satu nilai standar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $3^4 = 3 \times 3 \times 3 \times 3 = 81$, sedangkan $8^1 = 8$.
+Latihan: Lengkapi tiga bentuk setara untuk $2^6$ ($2 \times 2 \times 2 \times 2 \times 2 \times 2 = 64$) dan $10^3$ ($10 \times 10 \times 10 = 1.000$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada basis bilangan bulat positif dan eksponen 1 sampai 6 agar komputasi manual tetap ringkas.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Subbab 1A–1D dan menyiapkan penerapan pada konteks nyata di Subbab 1F.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $3^4$ sejajar menjadi $34$ akibat ukuran angka eksponen tidak ditempatkan sebagai superskrip.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan perkalian berulang pada pembelahan dan lipatan</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan notasi pangkat dengan situasi nyata pelipatan kertas dan pembelahan sel sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan masalah penggandaan diskret sederhana ke bentuk pangkat $a^n$ dan menafsirkan nilainya.</p>
+  <h4>Poin bahasan</h4><p>Pemodelan pelipatan kertas menjadi $2^n$ lapisan; model pembelahan biner pada langkah ke-$n$; verifikasi hasil terhadap kondisi awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika suatu kuantitas awal $1$ unit mengganda menjadi $r$ kali lipat pada setiap tahap diskret sebanyak $n$ tahap, maka jumlah akhirnya adalah $r^n$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi faktor pengganda tiap tahap sebagai basis $r$.
+2. Hitung banyaknya tahap sebagai eksponen $n$.
+3. Susun model $r^n$ dan hitung nilai perkalian berulangnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Selembar kertas dilipat $4$ kali berturut-turut menghasilkan $2^4 = 2 \times 2 \times 2 \times 2 = 16$ lapisan.
+Latihan: Sebuah bakteri membelah menjadi $2$ setiap jam; mulai dari $1$ sel, hitung jumlah sel setelah $5$ jam ($2^5 = 32$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk kondisi awal $1$ unit dengan $n$ bulat kecil; fungsi eksponensial $A_0 r^t$ dibahas pada Buku 30.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan menjadi jembatan menuju penghitungan cepat pangkat bilangan kecil di Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan $2 + 2 + 2 + 2 = 8$ alih-alih mengalikan $2 \times 2 \times 2 \times 2 = 16$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Representasi Ulir Luar pada Tampak Sumbu dan Lingkaran 3/4</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar tampak depan searah sumbu ulir pakai lingkar penuh dan busur tiga perempat.</p>
-<h4>Poin bahasan</h4><ul><li>Lingkaran luar (puncak ulir) digambar penuh dengan garis tebal.</li><li>Lingkaran dalam (akar ulir) digambar busur tipis sepanjang sekitar tiga perempat (270 deg).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada pandangan aksial ulir luar menurut ISO 6410-1, puncak ulir tampak lingkar kontinu tebal penuh, sementara akar ulir digambar garis tipis terputus seperempat keliling (busur ~270 derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Celah seperempat lingkar pada busur akar ulir dilarang berhenti tepat di garis sumbu X atau Y kaku jika mengganggu kejelasan; letakkan celah terbuka di kuadran kanan-atas sekitar 45 derajat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tampak aksial batang baut M24 memperlihatkan lingkar luar berdiameter 24 mm dengan garis tebal penuh dan busur dalam berdiameter ~20,7 mm dengan garis tipis terputus 90 derajat di kuadran kanan-atas. <strong>Latihan:</strong> Berapa perkiraan panjang busur garis tipis di tampak aksial akar ulir luar menurut ISO 6410-1? <strong>Kunci:</strong> Sekitar tiga perempat keliling lingkar (270 derajat).</p>
-<h4>Batas Cakupan</h4><p>Representasi Ulir Luar pada Tampak Sumbu dan Lingkaran 3/4; tanpa 1.C.</p>
-<h4>Keterkaitan</h4><p>1.A ke 1.C (ISO 6410-1:1993; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menggambar kedua lingkar konsentris penuh tertutup hingga ulir luar tampak seperti pipa berlubang atau cincin biasa.</p>
-</details>
-<details><summary><h3>C. Representasi Ulir Dalam (Lubang Berulir) pada Tampak Penampang dan Tersembunyi</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membalik posisi garis tebal dan garis tipis tepat bagi ulir dalam dalam gambar potongan.</p>
-<h4>Poin bahasan</h4><ul><li>Puncak ulir dalam (lubang bor minor D1) digambar dengan garis tebal.</li><li>Akar ulir dalam (diameter mayor D di daging logam) digambar dengan garis tipis.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada ulir dalam dipotong menurut ISO 6410-1, diameter kecil (D1, lubang bor awal) ialah puncak ulir langsung terlihat hingga digambar garis tebal, sementara diameter nominal (D) berada di material dan digambar garis tipis.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan arsiran kritis: garis arsiran 45 derajat WAJIB diteruskan melintasi garis tipis akar ulir hingga berhenti tepat di garis tebal puncak ulir (D1); di tampak aksial potongan, lingkaran dalam garis tebal penuh dan lingkar luar tipis 3/4 keliling.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Lubang berulir M12 x 1,75 (D = 12 mm, bor awal D1 = 10,2 mm) pada penampang: jarak dua garis tebal ialah 10,2 mm, jarak dua garis tipis di luarnya 12 mm, dan garis arsiran menembus garis 12 mm lalu berhenti di garis 10,2 mm. <strong>Latihan:</strong> Di manakah garis arsiran harus berhenti di gambar potong lubang berulir? <strong>Kunci:</strong> Berhenti tepat di garis tebal (diameter minor / puncak ulir dalam), melintasi garis tipis akar ulir.</p>
-<h4>Batas Cakupan</h4><p>Representasi Ulir Dalam pada Tampak Penampang dan Tersembunyi; tanpa 1.D.</p>
-<h4>Keterkaitan</h4><p>1.B ke 1.D (ISO 6410-1:1993; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menghentikan garis arsiran di garis tipis diameter luar hingga material di sekitar gigi ulir tampak terpisah dari badan benda.</p>
-</details>
-<details><summary><h3>D. Sambungan Ulir Luar dan Ulir Dalam Terpasang (Assembled Threaded Parts)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar pasangan baut dan mur/lubang berulir sedang terpasang di gambar penampang.</p>
-<h4>Poin bahasan</h4><ul><li>Prioritas ulir luar: di area bertemunya baut dan lubang, garis ulir luar menutupi ulir dalam.</li><li>Garis tebal dan tipis lubang berulir hanya tampak di bagian sisa ulir tidak terisi baut.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 6410-1 Klausul 4.3 menetapkan pada representasi potong bagian berulir saling terpasang, ulir luar selalu ditampilkan menutupi (menyembunyikan) ulir dalam.</p>
-<h4>Rumus &amp; prosedur</h4><p>Panjang keterlibatan ulir L_e digambar sesuai ulir luar (garis tebal luar + garis tipis dalam, badan baut utuh tanpa arsiran); di bawah ujung baut tidak terisi, ulir dalam kembali terlihat (garis tebal dalam + garis tipis luar + arsiran hingga garis tebal).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Baut M10 masuk sedalam 15 mm ke lubang berulir dengan kedalaman ulir penuh 22 mm. Sepanjang 0–15 mm tampak batang baut utuh berdiameter 10 mm; pada kedalaman 15–22 mm tampak rongga ulir dalam dengan lubang bor 8,5 mm (garis tebal) dan diameter 10 mm (garis tipis). <strong>Latihan:</strong> Pada gambar potong sambungan baut dan lubang berulir terpasang, ulir mana diprioritaskan terlihat di daerah pertemuan? <strong>Kunci:</strong> Ulir luar (baut) selalu ditampilkan menutupi ulir dalam (lubang).</p>
-<h4>Batas Cakupan</h4><p>Sambungan Ulir Luar dan Ulir Dalam Terpasang; tanpa 1.E.</p>
-<h4>Keterkaitan</h4><p>1.C ke 1.E (ISO 6410-1:1993; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menggambar arsiran pelat menembus badan baut atau menampilkan garis ulir dalam di atas tangkai baut.</p>
-</details>
-<details><summary><h3>E. Penggambaran Ujung Lubang Bor (Cone 120 Derajat) dan Runout Ulir (Thread Runout)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menampilkan ujung lancip mata bor 120 derajat dan garis miring keluar ulir (runout) standar.</p>
-<h4>Poin bahasan</h4><ul><li>Sudut puncak mata bor konvensional digambar 120 derajat di dasar lubang buntu.</li><li>Runout ulir digambar dengan garis miring tipis 30 derajat dari garis akar ke garis puncak.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Lubang ulir buntu dibuat lewat pengeboran lebih dalam daripada panjang ulir; ujung bor konvensional digambar buat sudut kerucut 120 derajat, dan jarak antar ujung ulir penuh dengan dasar lubang harus mencukupi ruang runout tap.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kedalaman bor minimum L_bor = L_ulir + 0,5*D (atau minimal 3–4 pitch P bagi runout tap standar); sudut kerucut dasar lubang di gambar teknik selalu digambar 120 derajat (60 deg dari garis sumbu).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Lubang ulir M10 x 1,5 dengan panjang ulir efektif 20 mm dibor sedalam L_bor = 20 + 5 = 25 mm hingga bahu silinder bor, ditambah kerucut ujung bor 120 derajat sepanjang ~2,5 mm. <strong>Latihan:</strong> Berapa besar sudut kerucut standar digambar pada dasar lubang bor buntu? <strong>Kunci:</strong> 120 derajat (masing-masing 60 derajat ke garis sumbu).</p>
-<h4>Batas Cakupan</h4><p>Penggambaran Ujung Lubang Bor dan Runout Ulir; tanpa 1.F.</p>
-<h4>Keterkaitan</h4><p>1.D ke 1.F (ISO 6410-1:1993; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menggambar dasar lubang bor rata 180 derajat atau ujung lancip terlalu tajam seperti 60 derajat.</p>
-</details>
-<details><summary><h3>F. Chamfer Ujung Baut dan Lubang Berulir pada Gambar Kerja</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar dan menghilangkan garis chamfer tepat di tampak memanjang dan tampak aksial.</p>
-<h4>Poin bahasan</h4><ul><li>Chamfer ujung ulir luar/dalam memudahkan awal pemasangan dan mencegah rusaknya ulir pertama.</li><li>Pada tampak aksial, lingkar chamfer diabaikan agar tidak mengacaukan lingkar 3/4.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ujung poros berulir atau mulut lubang berulir umumnya diberi talang (chamfer) 45 derajat hingga mencapai sedikit di bawah akar ulir; di tampak aksial menurut ISO 6410-1, garis tepi chamfer tidak digambar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tinggi chamfer c ≈ 1*P (atau 0,1*D), bersudut 45 derajat memotong dari diameter puncak d menuju diameter akar d1; garis batas akhir ulir penuh tetap tegak lurus sumbu di ujung dalam ulir.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Baut M16 x 2 punya chamfer ujung 2 x 45 deg. Pada tampak samping terlihat kemiringan 45 deg di ujung, tapi di tampak depan searah sumbu hanya terlihat lingkar penuh Ø16 (tebal) dan busur 3/4 akar Ø13,5 (tipis). <strong>Latihan:</strong> Mengapa lingkar chamfer di ujung baut tidak digambar pada pandangan aksial ulir? <strong>Kunci:</strong> Sesuai ISO 6410-1, penghilangan lingkar chamfer mencegah kerancuan dengan lingkar puncak dan busur 3/4 akar ulir.</p>
-<h4>Batas Cakupan</h4><p>Chamfer Ujung Baut dan Lubang Berulir pada Gambar Kerja; tanpa Bab 2.A.</p>
-<h4>Keterkaitan</h4><p>1.E ke Bab 2.A (ISO 6410-1:1993; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menggambar tiga lingkar konsentris di tampak aksial sebab ikut gambar lingkar diameter dalam chamfer.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 2: Notasi Ringkas Ulir Metrik dan Batas Panjang Ulir Berguna</h2></summary>
-<p><strong>Catatan:</strong> Bab ini uraikan penulisan kode penunjukan ulir metrik ISO (ISO 965-1 / ISO 6410-1) dan.</p>
-<details><summary><h3>A. Struktur Penunjukan Ulir Metrik ISO: Kasar (Coarse) vs Halus (Fine)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis kode ulir metrik standar lengkap di garis penunjuk atau dimensi.</p>
-<h4>Poin bahasan</h4><ul><li>Ulir kasar (coarse): cukup huruf M dan diameter nominal (misal M12), pitch boleh dihilangkan.</li><li>Ulir halus (fine): wajib mencantumkan simbol 'x' dan nilai pitch di mm (misal M12 x 1,25).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Penunjukan ulir metrik ISO terdiri atas huruf M, diameter nominal D di milimeter, dan bagi ulir halus diikuti tanda kali 'x' dan jarak puncak (pitch) P; arah kanan (RH) ialah bawaan dan tidak ditulis.</p>
-<h4>Rumus &amp; prosedur</h4><p>Format lengkap: M [Diameter] x [Pitch] - [Kelas Toleransi] - [LH jika kiri]. Untuk ulir kekasaran standar (ISO 261), M16 otomatis berarti pitch 2,0 mm.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar poros pompa tertera 'M24 x 1,5 - 6g - LH': berarti ulir metrik luar diameter 24 mm, pitch halus 1,5 mm, kelas toleransi poros 6g, dan berulir kiri (Left Hand). <strong>Latihan:</strong> Kapan nilai pitch wajib dicantumkan setelah tanda 'x' pada notasi ulir metrik ISO? <strong>Kunci:</strong> Wajib dicantumkan pada ulir halus (fine pitch) atau ulir non-standar, sementara pada ulir kekasaran standar cukup ditulis M diikuti diameter.</p>
-<h4>Batas Cakupan</h4><p>Struktur Penunjukan Ulir Metrik ISO: Kasar vs Halus; tanpa 2.B.</p>
-<h4>Keterkaitan</h4><p>Bab 1.F ke 2.B (ISO 6410-1:1993; ISO 965-1:2013).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'M12 x 1,75' bagi ulir kasar atau lupa tulis pitch pada ulir halus hingga bengkel pakai tap kasar.</p>
+<summary><h2>Bab 2: Pangkat bilangan kecil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih kelancaran menghitung dan mengenali pola angka satuan pada perpangkatan basis kecil (2, 3, dan 5) serta penyusunan tabel referensi cepat sebelum masuk ke sifat pangkat nol pada Bab 3.</p>
+  <details>
+  <summary><h3>A. Perpangkatan basis 2 secara berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Membahas deret nilai $2^1$ hingga $2^{10}$ melalui penggandaan beruntun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung dan mengingat nilai perpangkatan basis $2$ dari $2^1$ hingga $2^{10}$ melalui teknik penggandaan.</p>
+  <h4>Poin bahasan</h4><p>Relasi rekursif $2^{n+1} = 2 \cdot 2^n$; nilai patokan $2^5 = 32$ dan $2^{10} = 1.024$; pola digit terakhir $2, 4, 8, 6$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap $n \in \mathbb{Z}^+$, <strong>pangkat basis 2</strong> memenuhi $2^n = 2 \cdot 2^{n-1}$ dengan nilai awal $2^1 = 2$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Mulai dari $2^1 = 2$.
+2. Gandakan hasil sebelumnya untuk setiap kenaikan eksponen sebesar $1$: $2, 4, 8, 16, 32, 64, 128, 256, 512, 1.024$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari $2^6 = 64$, nilai $2^7$ diperoleh dengan $64 \times 2 = 128$ tanpa mengulang dari awal.
+Latihan: (1) Tentukan $2^8$ dan $2^9$ ($256$ dan $512$). (2) Tentukan eksponen $n$ jika $2^n = 1.024$ ($n=10$).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada eksponen $1 \le n \le 10$ dan tidak membahas sistem bilangan biner komputer secara khusus.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam model penggandaan dari Bab 1 dan menjadi pembanding bagi perpangkatan basis 3 di Subbab 2B.</p>
+  <h4>Kesalahan umum</h4><p>Melompati satu langkah penggandaan sehingga menuliskan $2^7 = 256$ padahal $2^7 = 128$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perpangkatan basis 3 secara berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Membahas deret nilai $3^1$ hingga $3^6$ dan laju pertumbuhannya dibanding basis 2.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perpangkatan basis $3$ dari $3^1$ hingga $3^6$ secara akurat dan mengeceknya lewat kelipatan tiga.</p>
+  <h4>Poin bahasan</h4><p>Relasi $3^{n+1} = 3 \cdot 3^n$; nilai $3^1=3$ hingga $3^6=729$; uji habis dibagi 3 pada setiap hasil pangkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perpangkatan basis $3$ adalah barisan $3^n$ dengan $3^1 = 3$ dan setiap suku berikutnya tiga kali suku sebelumnya (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Susun $3^1 = 3$, $3^2 = 9$, $3^3 = 27$.
+2. Kalikan $3$ secara bertahap untuk suku lanjutan: $3^4 = 81$, $3^5 = 243$, $3^6 = 729$.
+3. Verifikasi bahwa jumlah digit hasil selalu habis dibagi $3$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $3^5 = 3^4 \times 3 = 81 \times 3 = 243$ (jumlah digit $2+4+3=9$, habis dibagi $3$).
+Latihan: (1) Hitung $3^6$ ($729$). (2) Hitung selisih $3^4 - 2^4$ ($81 - 16 = 65$).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada $1 \le n \le 6$ dan belum membahas sifat penjumlahan eksponen seperti $3^2 \cdot 3^3$ (Bab 5).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan teknik berantai dari Subbab 2A dan berpasangan dengan basis 5 di Subbab 2C.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $3^4 = 27 \times 3 = 71$ karena salah penjumlahan simpanan $20 \times 3 + 7 \times 3$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perpangkatan basis 5 secara berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Membahas deret nilai $5^1$ hingga $5^5$ serta ciri digit akhirnya yang selalu 5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perpangkatan basis $5$ dari $5^1$ hingga $5^5$ dan memverifikasi keabsahan digit satuan serta dua digit terakhirnya.</p>
+  <h4>Poin bahasan</h4><p>Nilai $5^1 = 5, 5^2 = 25, 5^3 = 125, 5^4 = 625, 5^5 = 3.125$; kekhasan akhiran $25$ untuk $n \ge 2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perpangkatan basis $5$ dengan eksponen bulat positif menghasilkan bilangan berakhiran $5$, dan untuk $n \ge 2$ dua digit terakhirnya selalu $25$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Mulai dari $5^1 = 5$ dan $5^2 = 25$.
+2. Kalikan hasil sebelumnya dengan $5$ menggunakan pemecahan nilai tempat, misalnya $125 \times 5 = (100+25)\times 5 = 625$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $5^4 = 125 \times 5 = 625$ dan $5^5 = 625 \times 5 = 3.125$.
+Latihan: (1) Hitung $5^3 + 5^2$ ($125 + 25 = 150$). (2) Tentukan $n$ jika $5^n = 625$ ($n=4$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada $1 \le n \le 5$; aturan pembagian $5^m / 5^n$ dibahas pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi trio basis prima kecil (2, 3, 5) sebelum mengamati pola angka satuan di Subbab 2D.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan $625 \times 5$ menjadi $3.025$ karena lupa menambahkan simpanan $100$ dari $25 \times 5 = 125$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pola angka satuan pada perpangkatan bilangan kecil</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati periodisitas digit terakhir (modulo 10) pada pangkat basis 2, 3, dan 5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menemukan siklus angka satuan dari perpangkatan basis $2$, $3$, dan $5$ untuk mengecek kewajaran hasil hitung.</p>
+  <h4>Poin bahasan</h4><p>Siklus periode 4 pada basis $2$ ($2, 4, 8, 6$); siklus periode 4 pada basis $3$ ($3, 9, 7, 1$); siklus periode 1 pada basis $5$ ($5$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Angka satuan dari $a^n$ membentuk barisan berulang (periodik) bergantung pada sisa pembagian $n$ oleh panjang siklusnya (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis $4$ hingga $6$ suku pertama $a^1, a^2, a^3, \dots$ dan catat digit satuannya.
+2. Identifikasi panjang siklus pengulangan.
+3. Gunakan sisa bagi eksponen oleh panjang siklus untuk memprediksi digit satuan $a^n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Angka satuan $2^n$ berulang $2, 4, 8, 6$; karena $9 = 4(2) + 1$, maka $2^9 = 512$ berakhiran $2$.
+Latihan: (1) Tentukan angka satuan $3^7$ menggunakan siklus $3, 9, 7, 1$ (sisa $3$, satuan $7$). (2) Periksa apakah $2^6 = 62$ mungkin benar (salah, seharusnya berakhiran $4$).</p>
+  <h4>Batas Cakupan</h4><p>Eksplorasi pada Subbab 2D hanya mencakup basis $2, 3, 5$ untuk verifikasi tabel kecil tanpa notasi kongruensi modulo formal $\equiv \pmod{10}$; perluasan siklus ke seluruh basis $2$–$9$ dan eksponen besar (seperti $7^{22}$) menjadi cakupan Subbab 15C.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan data hitung Subbab 2A–2C dan menjadi dasar penyusunan tabel referensi di Subbab 2E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira siklus digit satuan basis 2 adalah $2, 4, 6, 8$ sehingga salah memprediksi $2^3$ atau $2^4$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menghitung dan membandingkan nilai melalui tabel pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum nilai pangkat basis 2, 3, 4, 5, dan 6 dalam tabel matriks untuk perbandingan laju pertumbuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel pangkat bilangan kecil ($a \in \{2,3,4,5,6\}, n \in \{1..4\}$) dan memakainya untuk menyelesaikan operasi penjumlahan atau pengurangan antar-pangkat.</p>
+  <h4>Poin bahasan</h4><p>Struktur baris (basis) dan kolom (eksponen); kesetaraan silang seperti $4^2 = 2^4 = 16$; evaluasi ekspresi seperti $3^3 + 2^5$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel pangkat adalah matriks nilai $a^n$ dengan baris menyatakan basis $a$ dan kolom menyatakan eksponen $n$, digunakan untuk pembacaan cepat dan verifikasi silang (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Isi kolom $n=1$ dengan nilai basisnya.
+2. Isi kolom berikutnya dengan mengalikan sel sebelah kiri oleh basis barisnya.
+3. Untuk menghitung $a^m \pm b^k$, baca masing-masing nilai sel lalu jumlahkan atau kurangkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari tabel diperoleh $3^4 = 81$ dan $4^3 = 64$, sehingga $3^4 - 4^3 = 81 - 64 = 17$.
+Latihan: (1) Susun tabel $a \in \{2,3,4,5\}$ untuk $n=1..4$. (2) Hitung $5^3 - 2^6$ menggunakan tabel ($125 - 64 = 61$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan eksponen $n=0$ (Bab 3) dan belum menggabungkan sifat perkalian pangkat (Bab 5).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dan mempersiapkan pola pembagian mundur untuk menemukan arti $a^0$ pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar membaca baris dan kolom pada tabel, misalnya mengambil nilai $4^3$ di sel $3^4$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Penulisan Kelas Toleransi Ulir Luar (g, h) dan Ulir Dalam (G, H)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami arti huruf kecil bagi baut dan huruf kapital bagi mur pada kode toleransi ulir ISO 965-1.</p>
-<h4>Poin bahasan</h4><ul><li>Huruf kecil (misal 6g, 4h) menandakan toleransi ulir luar (baut/poros).</li><li>Huruf kapital (misal 6H, 5H) menandakan toleransi ulir dalam (mur/lubang).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 965-1 pakai angka tingkat toleransi dan huruf posisi penyimpangan: huruf kecil (e, f, g, h) khusus ulir luar, sementara huruf kapital (G, H) khusus ulir dalam.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kombinasi paling umum di industri mesin umum ialah 6H/6g (kualitas sedang/normal bagi panjang keterlibatan normal N). Pasangan ulir ditulis 6H/6g.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Notasi 'M10 - 6H' pada rumah katup berarti lubang ulir kasar M10 (pitch 1,5 mm) dengan toleransi lubang kualitas 6 posisi H (penyimpangan dasar nol). <strong>Latihan:</strong> Pada kode ulir 'M20 x 2 - 6g', apakah fitur itu ulir luar atau ulir dalam, dan bagaimana kita mengetahuinya? <strong>Kunci:</strong> Ulir luar (eksternal), sebab pakai huruf kecil 'g' bagi posisi toleransinya.</p>
-<h4>Batas Cakupan</h4><p>Penulisan Kelas Toleransi Ulir Luar dan Ulir Dalam; tanpa 2.C.</p>
-<h4>Keterkaitan</h4><p>2.A ke 2.C (ISO 6410-1:1993; ISO 965-1:2013).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'M10 - 6h' di lubang berulir atau 'M10 - 6H' pada batang baut.</p>
-</details>
-<details><summary><h3>C. Notasi Ulir Banyak Jalan (Multi-Start Threads): Lead (Ph) dan Pitch (P)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis notasi ulir berjalur ganda atau tiga jalan tanpa membingungkan antar lead dan pitch.</p>
-<h4>Poin bahasan</h4><ul><li>Lead (Ph) ialah jarak aksial satu putaran penuh; Pitch (P) ialah jarak antar-gigi berdekatan.</li><li>Hubungan: Ph = n * P (n = jumlah jalan/start).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada ulir multi-start (umum pada ulir daya trapesium atau sekrup penggerak cepat), jarak tempuh satu putaran (Lead, Ph) lebih besar daripada jarak antar-puncak gigi berdekatan (Pitch, P).</p>
-<h4>Rumus &amp; prosedur</h4><p>Rumus jumlah jalan: n = Ph / P. Penulisan standar ISO mencantumkan Lead diikuti Pitch dalam kurung: contoh Tr40 x 14 (P7) berarti diameter 40 mm, lead 14 mm, pitch 7 mm, hingga n = 14 / 7 = 2 start.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sekrup penggerak meja punya diameter 32 mm, pitch gigi 4 mm, dan 3 jalur (3-start). Lead Ph = 3 x 4 = 12 mm, ditulis 'Tr32 x 12 (P4)'. <strong>Latihan:</strong> Jika sebuah ulir tertulis 'Tr24 x 10 (P5)', berapa jumlah jalur (start) ulir tersebut? <strong>Kunci:</strong> 2 jalur (2-start), sebab n = Lead / Pitch = 10 / 5 = 2.</p>
-<h4>Batas Cakupan</h4><p>Notasi Ulir Banyak Jalan: Lead dan Pitch; tanpa 2.D.</p>
-<h4>Keterkaitan</h4><p>2.B ke 2.D (ISO 6410-1:1993; ISO 965-1:2013).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'Tr32 x 4' bagi ulir 3-start hingga bengkel memotong hanya 1 jalur.</p>
-</details>
-<details><summary><h3>D. Menentukan Panjang Ulir Berguna dan Batas Kedalaman</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung dan memberi ukuran panjang ulir efektif agar baut tidak mentok sebelum menjepit.</p>
-<h4>Poin bahasan</h4><ul><li>Panjang ulir berguna b tidak termasuk zona runout dan chamfer akhir.</li><li>Syarat keterlibatan ulir minimum: baja-ke-baja >= 1,0*D; baja-ke-aluminium/besi cor >= 1,5–2,0*D.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang ulir berguna ialah panjang penuh ulir berprofil sempurna bisa dimasukki pasangan; dimensi di gambar selalu menunjuk ke panjang ulir berguna (garis batas tebal), bukan sampai akhir runout.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk lubang buntu berulir: L_bor >= L_ulir_berguna + 4*P, dan panjang masuk baut L_masuk <= L_ulir_berguna - 1,5*P agar ujung baut tidak membentur runout belum penuh.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Baut M12 (P = 1,75 mm) dipasang pada blok aluminium (butuh L_masuk >= 1,5*12 = 18 mm). Tetapkan panjang ulir berguna = 22 mm dan kedalaman bor = 22 + 4*1,75 = 29 mm (dibulatkan 30 mm). <strong>Latihan:</strong> Mengapa kedalaman lubang bor di lubang ulir buntu wajib lebih dalam daripada panjang ulir berguna? <strong>Kunci:</strong> Untuk menyediakan ruang bebas bagi ujung tirus tap (tap lead/chamfer) dan serpihan geram agar panjang ulir berguna tercapai penuh tanpa mematahkan tap.</p>
-<h4>Batas Cakupan</h4><p>Menentukan Panjang Ulir Berguna dan Batas Kedalaman; tanpa 2.E.</p>
-<h4>Keterkaitan</h4><p>2.C ke 2.E (ISO 6410-1:1993; ISO 965-1:2013).</p>
-<h4>Kesalahan umum</h4><p>Menyamakan kedalaman lubang bor tepat sama dengan panjang ulir berguna hingga tap menabrak dasar lubang dan patah.</p>
-</details>
-<details><summary><h3>E. Notasi Gabungan Lubang Bor dan Ulir pada Garis Penunjuk (Callout)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis notasi ringkas lubang ulir tembus dan buntu pakai simbol di ISO 129-1.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol kedalaman (panah ke bawah dengan garis atas) menggantikan kata 'DEEP'.</li><li>Format lubang buntu: M10 x 20 (atau M10 [kedalaman] 20) dengan diameter dan kedalaman bor pendahulu.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk menghemat ruang gambar, notasi ulir dalam dan kedalaman lubang bornya digabung pada satu garis penunjuk (leader line) menunjuk ke lingkar lubang di tampak atas atau tampak depan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Urutan callout lubang buntu: [Jumlah]x [Kode Ulir] [Simbol Kedalaman] [L_ulir] / [Ø Bor] [Simbol Kedalaman] [L_bor], atau dipisah jelas agar operator CNC/bor mudah baca urutan perkakas.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Empat lubang baut penutup ditulis '4x M8 [simbol kedalaman] 16 / Ø6,8 [simbol kedalaman] 22', artinya bor Ø6,8 mm sedalam 22 mm lalu tap M8 hingga kedalaman ulir penuh 16 mm. <strong>Latihan:</strong> Informasi apa saja wajib ada pada notasi lubang berulir buntu agar operator bisa mengerjakannya tanpa bertanya? <strong>Kunci:</strong> Ukuran/kode ulir, panjang ulir berguna (dalam tap), dan ukuran/dalam lubang bor (atau gambar ukuran terpisah di tampak potong).</p>
-<h4>Batas Cakupan</h4><p>Notasi Gabungan Lubang Bor dan Ulir pada Garis Penunjuk; tanpa 2.F.</p>
-<h4>Keterkaitan</h4><p>2.D ke 2.F (ISO 6410-1:1993; ISO 965-1:2013).</p>
-<h4>Kesalahan umum</h4><p>Hanya tulis 'M8' di lubang buntu tanpa menyebutkan kedalaman ulir atau tembus (THRU).</p>
-</details>
-<details><summary><h3>F. Representasi Ringkas Ulir pada Baut dan Sekrup Berukuran Sangat Kecil (<= 6 mm)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menerapkan penyederhanaan ISO 6410-3 untuk gambar rakitan di mana garis akar terlalu rapat.</p>
-<h4>Poin bahasan</h4><ul><li>Jika selisih puncak-akar di kertas gambar <= 0,7 mm, gambar ulir boleh disederhanakan.</li><li>Penggunaan kode notasi penunjukan di garis penunjuk meski detail akar tidak digambar terpisah.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada gambar rakitan berskala kecil (misal 1:5 atau 1:10), jarak antar garis puncak dan akar sekrup M4 atau M6 jadi lebih kecil dari 0,7 mm dan akan menyatu hitam saat dicetak.</p>
-<h4>Rumus &amp; prosedur</h4><p>ISO 6410-1 memperbolehkan representasi sederhana (hanya menampilkan garis sumbu dan kontur silinder/kepala baut) selama notasi ukuran ulir (misal 'M5 x 12') tertulis jelas di daftar bagian atau garis penunjuk.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sekrup M4 (d = 4 mm, akar ~3,14 mm; selisih sisi 0,43 mm) digambar pada skala 1:2 (selisih di kertas hanya 0,21 mm < 0,7 mm). Garis akar tipis dihilangkan pada rakitan dan cukup dilabeli di BOM. <strong>Latihan:</strong> Kapan garis akar ulir tipis boleh dihilangkan di representasi sederhana di gambar rakitan? <strong>Kunci:</strong> Ketika jarak antar garis puncak dan garis akar pada skala gambar di kertas lebih kecil dari dua kali tebal garis tebal atau kurang dari 0,7 mm.</p>
-<h4>Batas Cakupan</h4><p>Representasi Ringkas Ulir pada Baut dan Sekrup Berukuran Sangat Kecil; tanpa 2.G.</p>
-<h4>Keterkaitan</h4><p>2.E ke 2.G (ISO 6410-1:1993; ISO 6410-3:1993).</p>
-<h4>Kesalahan umum</h4><p>Memaksakan gambar garis akar tipis berjarak 0,2 mm dari garis luar hingga tinta menyatu jadi satu garis tebal buram.</p>
-</details>
-<details><summary><h3>G. Verifikasi Kecocokan Pasangan Ulir pada Gambar Kerja dan BOM</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan konsistensi kode ulir antar gambar detail komponen, gambar rakitan, dan daftar bagian.</p>
-<h4>Poin bahasan</h4><ul><li>Pemeriksaan kecocokan diameter nominal dan pitch antar baut dan lubang.</li><li>Verifikasi panjang ulir bebas pada baut ke tebal flens + kedalaman ulir.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Kegagalan rakit sering terjadi sebab ulir lubang ditulis M12 halus (M12 x 1,25) di gambar bodi, sementara daftar bagian memesan baut M12 kekasaran standar (pitch 1,75 mm).</p>
-<h4>Rumus &amp; prosedur</h4><p>Audit silang: cek setiap pasangan pengencang (M_lubang == M_baut, P_lubang == P_baut), dan cek L_baut = t_flens + t_ring + L_masuk_efektif.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Flens tebal 14 mm diikat ke rumah pompa berulir 'M10 x 1,25' dengan target masuk 15 mm. Panjang baut minimum = 14 + 2 (ring) + 15 = 31 mm; pilih baut standar panjang 30 mm (masuk 14 mm) atau 35 mm jika kedalaman ulir rumah >= 20 mm, dan pastikan baut ber-pitch 1,25. <strong>Latihan:</strong> Apa dua parameter ulir wajib identik antar gambar lubang berulir dan spesifikasi baut pada BOM? <strong>Kunci:</strong> Diameter nominal (M) dan jarak puncak/pitch (P) ulir.</p>
-<h4>Batas Cakupan</h4><p>Verifikasi Kecocokan Pasangan Ulir pada Gambar Kerja dan BOM; tanpa Bab 3.A.</p>
-<h4>Keterkaitan</h4><p>2.F ke Bab 3.A (ISO 6410-1:1993; ISO 965-1:2013).</p>
-<h4>Kesalahan umum</h4><p>Memesan baut M10 standar (pitch 1,5) bagi lubang digambar M10 x 1,25.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 3: Representasi Pegas Ulir Tekan dan Tarik pada Gambar Kerja</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas standar ISO 2162-1:1993 bagi gambar pegas ulir silindris di tampilan.</p>
-<details><summary><h3>A. Tiga Mode Representasi Pegas menurut ISO 2162-1: Penuh, Potong, dan Simbolik</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih cara gambar pegas paling efisien sesuai jenis gambar (detail vs rakitan).</p>
-<h4>Poin bahasan</h4><ul><li>Representasi penuh: memperlihatkan lilitan nyata.</li><li>Representasi penampang: menampilkan lingkar potong kawat di atas dan bawah.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 2162-1:1993 menetapkan tiga tingkat penyederhanaan gambar pegas ulir silindris (tekan dan tarik): tampilan detail lengkap, tampilan penampang, dan tampilan simbolik sederhana.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampilan simbolik, pegas digambar dengan garis tebal tipe A berbentuk zig-zag bersudut sama antar garis batas atas dan bawah diameter rata-rata pegas, tanpa perlu gambar lingkar kawat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar rakitan katup pengaman berskala 1:2, pegas tekan berdiameter kawat 2,5 mm digambar simbolik dengan garis zig-zag kontinu dan satu garis sumbu di tengah, sementara di gambar detail pegas terpisah digambar penampang. <strong>Latihan:</strong> Sebutkan tiga mode representasi pegas ulir menurut ISO 2162-1:1993! <strong>Kunci:</strong> Representasi penuh (detailed), representasi potong (sectional), dan representasi simbolik/sederhana (simplified).</p>
-<h4>Batas Cakupan</h4><p>Tiga Mode Representasi Pegas menurut ISO 2162-1: Penuh, Potong, dan Simbolik; tanpa 3.B.</p>
-<h4>Keterkaitan</h4><p>Bab 2.G ke 3.B (ISO 2162-1/2:1993).</p>
-<h4>Kesalahan umum</h4><p>Menggambar setiap lilitan 3D heliks manual dengan elips rumit di gambar rakitan besar.</p>
+<summary><h2>Bab 3: Pangkat nol</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun pemahaman konseptual dan aljabar mengapa a^0 = 1 untuk setiap basis tak-nol, menjelaskan kasus tak terdefinisi 0^0 pada aritmatika dasar, serta mengujinya lewat pola pembagian.</p>
+  <details>
+  <summary><h3>A. Arti eksponen nol pada bilangan tak-nol</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan aturan definisi $a^0 = 1$ dengan syarat mutlak $a \neq 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan definisi pangkat nol $a^0 = 1$ ($a \neq 0$) dan menerapkannya pada bilangan bulat maupun pecahan tak-nol.</p>
+  <h4>Poin bahasan</h4><p>Definisi $a^0 = 1$ untuk $a \neq 0$; syarat pengecualian basis nol; penerapan pada basis besar maupun pecahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap bilangan real $a \neq 0$, <strong>eksponen nol</strong> didefinisikan sebagai $a^0 = 1$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa apakah basis $a$ bernilai nol atau tidak.
+2. Jika $a \neq 0$, tetapkan langsung nilai $a^0 = 1$ tanpa bergantung pada besar kecilnya $a$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $7^0 = 1$, $250^0 = 1$, dan $(3/4)^0 = 1$.
+Latihan: Tentukan nilai dari $19^0$, $1.000^0$, dan $5^0 + 8^0$ ($1$, $1$, dan $2$).</p>
+  <h4>Batas Cakupan</h4><p>Bentuk tak tentu $0^0$ tidak digunakan dalam perhitungan aritmatika dasar; pangkat negatif dibahas di Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan tabel eksponen Bab 2 dengan menambah kolom $n=0$ di sebelah kiri $n=1$ dan mengantar pembuktiannya di Subbab 3B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $a^0 = 0$ karena mengira pangkat nol berarti dikalikan nol.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pembuktian alasan hasil pangkat nol sama dengan satu</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan $a^0 = 1$ melalui pembagian dua bilangan berpangkat identik $a^m / a^m$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dua alasan logis mengapa $a^0 = 1$ ($a \neq 0$): konsistensi pembagian $a^m / a^m$ dan hukum pengurangan eksponen.</p>
+  <h4>Poin bahasan</h4><p>Fakta aritmatika $a^m / a^m = 1$ ($a \neq 0$); kaidah pembagian pangkat $a^m / a^m = a^{m-m} = a^0$; alasan pembagian dengan nol terlarang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsistensi sifat pembagian mensyaratkan $\frac{a^m}{a^m} = a^{m-m} = a^0$; di sisi lain, setiap bilangan tak-nol dibagi dirinya sendiri bernilai $1$, sehingga $a^0 = 1$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil sembarang $a \neq 0$ dan $m \in \mathbb{Z}^+$, misalnya $m=3$.
+2. Hitung $\frac{a^3}{a^3} = 1$.
+3. Terapkan pengurangan eksponen: $\frac{a^3}{a^3} = a^{3-3} = a^0$.
+4. Simpulkan $a^0 = 1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{5^2}{5^2} = \frac{25}{25} = 1$, sedangkan $5^{2-2} = 5^0$, sehingga $5^0 = 1$.
+Latihan: Tunjukkan bahwa $4^0 = 1$ menggunakan hasil bagi $\frac{4^3}{4^3}$ ($\frac{64}{64} = 1 = 4^{3-3} = 4^0$).</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan penuh sifat pembagian $a^m/a^n$ untuk $m \neq n$ dibahas sistematis pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Memberi dasar rasional bagi definisi Subbab 3A dan berlanjut ke contoh numerik campuran di Subbab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membuktikan $0^0 = 1$ dengan $0^3 / 0^3$, yang tidak sah karena pembagian dengan $0$ tak terdefinisi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Evaluasi ekspresi aritmatika dengan eksponen nol</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kombinasi operasi tambah, kurang, dan kali yang memuat suku berpangkat nol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan ekspresi campuran yang memuat $a^0$ dan koefisien pengali di luar tanda pangkat.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan $k \cdot a^0$ dan $(k \cdot a)^0$; operasi penjumlahan suku berpangkat nol; prioritas evaluasi eksponen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam $k \cdot a^0$ ($a \neq 0$), eksponen $0$ hanya mengenai basis $a$, sehingga $k \cdot a^0 = k \cdot 1 = k$, sedangkan $(k \cdot a)^0 = 1$ jika $k \cdot a \neq 0$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi cakupan tanda kurung pada setiap suku berpangkat nol.
+2. Ganti setiap faktor $a^0$ ($a \neq 0$) dengan $1$.
+3. Kalikan atau jumlahkan koefisien yang tersisa sesuai urutan operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $6 \cdot 5^0 = 6 \cdot 1 = 6$, sedangkan $(6 \cdot 5)^0 = 30^0 = 1$.
+Latihan: Hitung nilai $3 \cdot 7^0 + (2 \cdot 9)^0 - 4^0$ ($3 + 1 - 1 = 3$).</p>
+  <h4>Batas Cakupan</h4><p>Belum menyertakan basis variabel huruf berkoefisien seperti $5x^0$ (cakupan Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan definisi Subbab 3A–3B dan menyiapkan identifikasi jebakan pada Subbab 3D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan $6 \cdot 5^0$ dengan $1$ karena menganggap koefisien $6$ ikut dipangkatkan nol.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghindari jebakan nol dan tanda kurung pada pangkat nol</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kesalahan konseptual $a^0 = 0$, $0^0$, serta perbedaan $-a^0$ dan $(-a)^0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi dan memperbaiki kesalahan evaluasi pada bentuk $a^0$, $-a^0$, $(-a)^0$, dan $0^0$.</p>
+  <h4>Poin bahasan</h4><p>Kontras $-5^0 = -(5^0) = -1$ vs $(-5)^0 = 1$; status $0^0$ yang tak terdefinisi dalam aljabar dasar; kekeliruan $a^0 = 0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanpa tanda kurung, tanda minus di depan $-a^0$ berarti lawan dari $a^0$, yakni $-a^0 = -(a^0) = -1$ ($a \neq 0$), sedangkan $(-a)^0 = 1$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk $-a^0$, hitung $a^0 = 1$ lebih dahulu lalu beri tanda negatif menjadi $-1$.
+2. Untuk $(-a)^0$, seluruh basis $-a$ berpangkat nol sehingga hasilnya $1$.
+3. Untuk $0^0$, nyatakan 'tak terdefinisi' pada konteks aritmatika dasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $-8^0 = -1$, tetapi $(-8)^0 = 1$; selisihnya $(-8)^0 - (-8^0) = 1 - (-1) = 2$.
+Latihan: Periksa benar atau salah: (1) $-12^0 = 1$ (salah, $-1$). (2) $(-12)^0 = 1$ (benar).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konvensi $0^0 = 1$ pada kombinatorika diskret atau kalkulus limit (di luar cakupan aritmatika).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat kepekaan tanda yang kelak didalami lagi pada pangkat bilangan negatif di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan absennya tanda kurung pada $-8^0$ dan menuliskan hasilnya $+1$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memverifikasi pangkat nol dengan pola pembagian mundur</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan tabel penurunan eksponen dari $n=4$ menuju $n=0$ untuk mengonfirmasi $a^0=1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun pola pembagian mundur oleh basis $a$ untuk memverifikasi secara induktif bahwa $a^0 = 1$.</p>
+  <h4>Poin bahasan</h4><p>Barisan eksponen menurun $a^4, a^3, a^2, a^1, a^0$; aturan transisi membagi $a$ di setiap langkah; kecocokan pola lintas basis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penurunan eksponen sebesar $1$ satuan pada basis $a \neq 0$ ekuivalen dengan membagi nilai suku sebelumnya oleh $a$: $a^{n-1} = \frac{a^n}{a}$ (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis nilai $a^3, a^2, a^1$.
+2. Bagi setiap nilai dengan $a$ untuk melangkah ke kanan/bawah.
+3. Langkah dari $a^1 = a$ menghasilkan $a^0 = a \div a = 1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk basis $4$: $4^3 = 64 \xrightarrow{\div 4} 4^2 = 16 \xrightarrow{\div 4} 4^1 = 4 \xrightarrow{\div 4} 4^0 = 1$.
+Latihan: Buat pola pembagian mundur mulai $10^3 = 1.000$ hingga $10^0$ untuk membuktikan $10^0 = 1$ ($1.000 \to 100 \to 10 \to 1$).</p>
+  <h4>Batas Cakupan</h4><p>Berhenti tepat di $n=0$; kelanjutan pola melewati $n=0$ menuju $n=-1, -2$ menjadi pokok bahasan Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 3 secara langsung ke konsep pangkat negatif pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangi hasil dengan $a$ alih-alih membagi dengan $a$, sehingga keliru mendapatkan $4^1 - 4 = 0$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Makna pangkat nol pada keadaan awal pertumbuhan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan arti $t=0$ pada model pertumbuhan atau pelipatan di dunia nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan $r^0 = 1$ sebagai faktor pengali keadaan awal ($t = 0$) sebelum proses penggandaan dimulai.</p>
+  <h4>Poin bahasan</h4><p>Tahap ke-$0$ sebagai titik awal pengamatan; faktor pengali $1$ berarti kuantitas awal belum berubah; contoh budaya sel atau lipatan kertas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam model diskret $N(t) = N_0 \cdot r^t$, saat $t = 0$ berlaku $N(0) = N_0 \cdot r^0 = N_0 \cdot 1 = N_0$, yang berarti kondisi awal sebelum ada tahap penggandaan (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan nilai awal $N_0$ pada $t=0$.
+2. Substitusi $t=0$ ke model $N_0 \cdot r^t$.
+3. Gunakan $r^0 = 1$ untuk memverifikasi bahwa $N(0) = N_0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum kertas dilipat ($n=0$), jumlah lapisannya adalah $2^0 = 1$ lembar utuh.
+Latihan: Jika $50$ bakteri mengganda $3$ kali setiap jam ($50 \cdot 3^t$), buktikan jumlah awal pada $t=0$ adalah $50$ ($50 \cdot 3^0 = 50$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk menafsirkan titik awal $t=0$; pemodelan laju pertumbuhan kontinu dibahas di Buku 30.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali konteks aplikasi Subbab 1F dengan definisi pangkat nol.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pada $t=0$ tidak ada benda sama sekali ($0$) karena menyangka $r^0 = 0$.</p>
+  </details>
+  <details>
+  <summary><h3>G. Verifikasi jawaban pada soal pangkat nol</h3></summary>
+  <p><strong>Catatan:</strong> Melatih teknik cek silang hasil hitungan yang mengandung eksponen nol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi kebenaran jawaban soal pangkat nol melalui substitusi ulang dan pemeriksaan syarat basis tak-nol.</p>
+  <h4>Poin bahasan</h4><p>Daftar periksa 3 langkah (cek basis $\neq 0$, cek cakupan kurung, cek koefisien); koreksi langkah demi langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi ekspresi eksponen nol adalah proses audit tiga syarat: memastikan basis tak-nol, mengisolasi ruang lingkup kurung, dan mengevaluasi $a^0 = 1$ sebelum perkalian skalar (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lingkari setiap basis yang memiliki pangkat $0$.
+2. Pastikan basis tersebut $\neq 0$.
+3. Ganti hanya bagian $a^0$ dengan $1$, lalu hitung ulang dari awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang siswa menulis $2 + 3 \cdot 4^0 = 5 \cdot 1 = 5$. Audit: urutan operasi mendahulukan $4^0=1$ dan perkalian $3 \cdot 1 = 3$, baru ditambah $2$, jadi jawaban benar adalah $2 + 3 = 5$ (bukan $(2+3)\cdot 1$).
+Latihan: Audit jawaban $10 - 3 \cdot 5^0 = 35$: salah atau benar? (Salah, mendahulukan $10 - 3$; yang benar $10 - 3(1) = 7$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada soal aritmatika pangkat nol tanpa pangkat negatif atau variabel.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3 dengan kontrol kualitas sebelum melangkah ke eksponen negatif pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek hasil akhir tanpa memeriksa apakah langkah aljabar/urutannya sah.</p>
+  </details>
 </details>
-<details><summary><h3>B. Representasi Penampang dan Garis Tengah (Long Spring Break) bagi Pegas Panjang</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar pegas tekan dengan lilitan banyak pakai garis potong tengah.</p>
-<h4>Poin bahasan</h4><ul><li>Jika pegas punya lebih dari 4 lilitan, bagian tengah boleh dipotong dengan dua garis zig-zag/putus.</li><li>Menampilkan minimal 2 lilitan ujung atas dan 2 lilitan ujung bawah penuh.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk pegas berjumlah lilitan banyak, ISO 2162-1 mengizinkan gambar hanya satu atau dua lilitan di kedua ujung, sementara bagian tengahnya dihubungkan dengan garis tipis berlanjut atau diputus.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampilan penampang, lingkar potong kawat di sisi atas dan bawah diberi arsiran 45 derajat (atau dihitamkan solid jika diameter gambar kawat < 2 mm); garis penghubung belakang antar sisi atas dan bawah dihilangkan jika pakai representasi potong sederhana.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pegas tekan dengan n_t = 18 lilitan dan panjang bebas L0 = 140 mm digambar dengan 2 lilitan ujung kiri dan 2 lilitan ujung kanan, lalu diputus di tengah dengan catatan 'n_t = 18 lilitan'. <strong>Latihan:</strong> Bagaimana perlakuan arsiran potong kawat pegas jika diameter kawat pada kertas gambar berukuran kecil (<= 2 mm)? <strong>Kunci:</strong> Lingkaran potong kawat boleh dihitamkan penuh alih-alih diberi garis arsiran 45 derajat.</p>
-<h4>Batas Cakupan</h4><p>Representasi Penampang dan Garis Tengah bagi Pegas Panjang; tanpa 3.C.</p>
-<h4>Keterkaitan</h4><p>3.A ke 3.C (ISO 2162-1/2:1993).</p>
-<h4>Kesalahan umum</h4><p>Menggambar ke-18 lilitan penuh satu per satu hingga memakan seluruh lebar kertas A3.</p>
-</details>
-<details><summary><h3>C. Ujung Pegas Tekan (Closed & Ground) vs Kait Pegas Tarik (Hooks & Loops)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan gambar ujung pegas tekan rata tergerinda dengan berbagai bentuk kait pegas tarik.</p>
-<h4>Poin bahasan</h4><ul><li>Pegas tekan: ujung tertutup dan digerinda rata (closed and ground) agar tegak lurus sumbu.</li><li>Pegas tarik: ujung kait penuh (full loop), setengah kait, atau kait putar (swivel hook).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Bentuk ujung pegas sangat tetapkan fungsi tumpuan; pegas tekan presisi umumnya berujung tertutup dan digerinda rata (rata tegak lurus bidang dudukan), sementara pegas tarik punya kait pengait beban.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada gambar pegas tekan: tunjukkan jarak sudut rata (ground flat) dan pastikan panjang bebas L0 diukur dari muka luar ujung rata kiri ke muka luar ujung rata kanan; pada pegas tarik L0 diukur dari dalam kait ke dalam kait.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pegas tekan diameter luar De = 25 mm, kawat d = 3 mm, ujung 'closed & ground', L0 = 60 mm. Gambar memperlihatkan lilitan ujung menempel rata di garis vertikal batas L0 = 60 mm. <strong>Latihan:</strong> Dari titik manakah panjang bebas (L0) pegas tarik standar diukur menurut ISO 2162-1? <strong>Kunci:</strong> Dari sisi dalam permukaan tumpu kait satu ke sisi di muka tumpu kait di ujung lainnya.</p>
-<h4>Batas Cakupan</h4><p>Ujung Pegas Tekan vs Kait Pegas Tarik; tanpa 3.D.</p>
-<h4>Keterkaitan</h4><p>3.B ke 3.D (ISO 2162-1/2:1993).</p>
-<h4>Kesalahan umum</h4><p>Mengukur panjang bebas pegas tarik dari ujung luar kawat kait bukan dari titik tumpu di kait tempat pin pengait bekerja.</p>
-</details>
-<details><summary><h3>D. Tabel Data dan Grafik Karakteristik Gaya-Defleksi (F-s) pada Gambar Detail Pegas</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun kotak data wajib dan diagram beban di gambar pegas menurut ISO 2162-2.</p>
-<h4>Poin bahasan</h4><ul><li>Parameter wajib: diameter kawat d, diameter rata-rata D (atau luar De), jumlah lilitan aktif n dan total n_t.</li><li>Beban kerja F1, F2 pada panjang terpasang L1, L2 dan panjang padat L_c.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sesuai ISO 2162-2, gambar detail pegas tidak cukup hanya berupa gambar geometri, tapi wajib disertai tabel spesifikasi dan (bila kritis) diagram gaya ke panjang terpasang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Rumus kekakuan pegas tekan: k = (G * d^4) / (8 * D^3 * n) dengan F = k * (L0 - L). Panjang padat perkiraan bagi ujung tertutup & digerinda: L_c <= (n_t - 0,5) * d.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pegas baja (G = 81.500 MPa) punya d = 2 mm, D = 16 mm, n = 10, n_t = 12, L0 = 50 mm. Kekakuan k = (81500 * 16) / (8 * 4096 * 10) = 3,98 N/mm. Pada L1 = 40 mm, gaya F1 = 39,8 N; panjang padat L_c ≈ 11,5 * 2 = 23 mm. <strong>Latihan:</strong> Jika sebuah pegas tekan berujung tertutup dan digerinda rata punya total 12 lilitan (2 lilitan ujung tidak aktif), nilai lilitan mana dipakai bagi menghitung konstanta kekakuan k? <strong>Kunci:</strong> Jumlah lilitan aktif n = 10 lilitan.</p>
-<h4>Batas Cakupan</h4><p>Tabel Data dan Grafik Karakteristik Gaya-Defleksi pada Gambar Detail Pegas; tanpa 3.E.</p>
-<h4>Keterkaitan</h4><p>3.C ke 3.E (ISO 2162-1/2:1993).</p>
-<h4>Kesalahan umum</h4><p>Menghitung gaya pegas pakai jumlah lilitan total n_t alih-alih jumlah lilitan aktif n.</p>
-</details>
-<details><summary><h3>E. Menghindari Kesalahan Interseksi Pegas pada Gambar Rakitan Berpenampang</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan pegas digambar di lubang atau di luar poros panduan tidak berbenturan.</p>
-<h4>Poin bahasan</h4><ul><li>Celah radial antar diameter luar pegas De dan lubang rumah D_lubang.</li><li>Celah radial antar diameter dalam pegas Di dan poros pemandu d_poros.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Saat pegas tekan dimampatkan menuju panjang padatnya, diameter kumparannya sedikit memuai; oleh sebab itu gambar rakitan harus memeriksa celah radial ke lubang atau batang pemandu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Syarat kelonggaran praktis: D_lubang >= 1,05 * De dan d_poros <= 0,90 * Di (dengan Di = De - 2*d), hingga pegas tidak menggesek atau macet saat bekerja.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pegas punya De = 20 mm dan d = 2,5 mm hingga Di = 15 mm. Diameter lubang panduan dibuat minimal 1,05 * 20 = 21 mm (atau 22 mm), dan jika pakai poros tengah, diameter poros maksimal 0,90 * 15 = 13,5 mm (pilih 13 mm). <strong>Latihan:</strong> Mengapa lubang rumah pegas tekan harus dibuat sedikit lebih besar daripada diameter luar bebas pegas? <strong>Kunci:</strong> Karena diameter kumparan pegas tekan akan sedikit memuai/membesar saat pegas mengalami kompresi aksial.</p>
-<h4>Batas Cakupan</h4><p>Menghindari Kesalahan Interseksi Pegas pada Gambar Rakitan Berpenampang; tanpa Bab 4.A.</p>
-<h4>Keterkaitan</h4><p>3.D ke Bab 4.A (ISO 2162-1/2:1993).</p>
-<h4>Kesalahan umum</h4><p>Merancang lubang rumah tepat 20,0 mm bagi pegas berdiameter luar 20,0 mm hingga pegas terjepit saat dikompresi.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 4: Representasi Roda Gigi dan Spline dengan Notasi Ringkas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas konvensi penggambaran roda gigi lurus, heliks, kerucut, dan poros beralur.</p>
-<details><summary><h3>A. Tiga Lingkaran Dasar Roda Gigi menurut ISO 2203: Puncak, Jarak Bagi (Pitch), dan Kaki</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar profil roda gigi tanpa gambar gigi involut satu per satu.</p>
-<h4>Poin bahasan</h4><ul><li>Lingkaran kepala/puncak (tip circle, da): garis tebal (tipe A).</li><li>Lingkaran jarak bagi/referensi (pitch circle, d): garis bertitik tipis (tipe G).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 2203:1973 melarang gambar puluhan gigi involut satu per satu di gambar standar; gantinya, roda gigi digambar silinder solid dengan tiga garis khusus mewakili diameter puncak, pitch, dan kaki.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk roda gigi lurus metrik modul m dan jumlah gigi z: diameter referensi d = m * z, diameter puncak da = m * (z + 2), dan diameter kaki df = m * (z - 2,5).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Roda gigi lurus m = 3 mm, z = 24 gigi: d = 72 mm (digambar garis-titik tipis tipe G), da = 78 mm (garis tebal tipe A), dan df = 64,5 mm (garis tipis atau hanya di tampak potong dengan garis tebal bagi dasar gigi). <strong>Latihan:</strong> Jenis garis apa dipakai bagi gambar lingkar jarak bagi roda gigi menurut ISO 2203? <strong>Kunci:</strong> Garis tipis bertitik-garis (thin chain / center line, tipe G).</p>
-<h4>Batas Cakupan</h4><p>Tiga Lingkaran Dasar Roda Gigi menurut ISO 2203: Puncak, Jarak Bagi, dan Kaki; tanpa 4.B.</p>
-<h4>Keterkaitan</h4><p>Bab 3.E ke 4.B (ISO 2203:1973; ISO 6413:1988).</p>
-<h4>Kesalahan umum</h4><p>Menggambar 24 gigi manual di AutoCAD atau kertas hingga gambar penuh garis rapat dan tidak terbaca.</p>
+<summary><h2>Bab 4: Pangkat negatif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas domain eksponen ke bilangan bulat negatif melalui pola pembagian berulang, mendefinisikan kebalikan a^(-n) = 1/a^n untuk a tidak sama dengan nol, dan melatih perhitungan nilainya.</p>
+  <details>
+  <summary><h3>A. Arti eksponen negatif dari pola pembagian</h3></summary>
+  <p><strong>Catatan:</strong> Melanjutkan pola pembagian mundur melewati $n=0$ menuju $n=-1, -2, -3$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memahami bahwa eksponen negatif tidak menghasilkan bilangan negatif, melainkan pecahan kebalikan yang semakin kecil.</p>
+  <h4>Poin bahasan</h4><p>Lanjutan barisan $a^2, a^1, a^0, a^{-1}, a^{-2}$; makna tanda minus pada eksponen sebagai pembagian berulang; kepositifan nilai $a^{-n}$ untuk $a &gt; 0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam perpangkatan $a^{-n}$ dengan $a \neq 0$ dan $n \in \mathbb{Z}^+$, tanda negatif pada eksponen menyatakan <strong>pembagian berulang</strong> oleh $a$ sebanyak $n$ kali mulai dari $1$ (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lanjutkan tabel pembagian oleh $a$ dari $a^0 = 1$.
+2. $a^{-1} = 1 \div a = \frac{1}{a}$.
+3. $a^{-2} = \frac{1}{a} \div a = \frac{1}{a^2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk basis $2$: $2^0 = 1$, $2^{-1} = \frac{1}{2}$, $2^{-2} = \frac{1}{4}$, $2^{-3} = \frac{1}{8}$. Semua bernilai positif.
+Latihan: Lanjutkan pola $3^1=3, 3^0=1$ hingga $3^{-3}$ ($1/3, 1/9, 1/27$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas basis bilangan positif; basis bilangan negatif dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung pola pembagian mundur di Subbab 3E dan menyiapkan aturan kebalikan formal di Subbab 4B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $2^{-3}$ bernilai negatif, seperti $-8$ atau $-6$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menulis pangkat negatif sebagai kebalikan positif</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan identitas formal $a^{-n} = \frac{1}{a^n}$ dan $\frac{1}{a^{-n}} = a^n$ untuk $a \neq 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah bentuk pangkat negatif menjadi pecahan berpangkat positif dan sebaliknya dengan syarat $a \neq 0$.</p>
+  <h4>Poin bahasan</h4><p>Identitas $a^{-n} = 1/a^n$; kebalikan pada penyebut $1/a^{-n} = a^n$; pangkat negatif pada pecahan $(a/b)^{-n} = (b/a)^n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap bilangan real $a \neq 0$ dan bilangan bulat positif $n$, berlaku $a^{-n} = \frac{1}{a^n}$ dan $\frac{1}{a^{-n}} = a^n$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pindahkan basis berpangkat negatif dari pembilang ke penyebut sambil mengubah tanda eksponennya menjadi positif: $a^{-n} = \frac{1}{a^n}$.
+2. Jika berada di penyebut, naikkan ke pembilang dengan tanda eksponen positif: $\frac{1}{a^{-n}} = a^n$.
+3. Untuk pecahan: $\left(\frac{a}{b}\right)^{-n} = \left(\frac{b}{a}\right)^n$ ($a, b \neq 0$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $5^{-2} = \frac{1}{5^2} = \frac{1}{25}$, sedangkan $\frac{1}{4^{-3}} = 4^3 = 64$.
+Latihan: Ubah ke pangkat positif lalu hitung: (1) $6^{-2}$ ($1/36$), (2) $(2/3)^{-3}$ ($(3/2)^3 = 27/8$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyederhanaan ekspresi multi-variabel kompleks (ditunda ke Bab 10 dan Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Memformalkan temuan pola Subbab 4A dan langsung dipakai menghitung nilai pada Subbab 4C.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah $5^{-2}$ menjadi $\frac{1}{5^{-2}}$ (lupa menghilangkan tanda minus pada eksponen setelah dipindah ke penyebut).</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung nilai desimal dan pecahan pangkat negatif</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi hasil pangkat negatif ke pecahan sederhana maupun bentuk desimal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung nilai pasti ekspresi pangkat negatif dalam bentuk pecahan paling sederhana maupun desimal.</p>
+  <h4>Poin bahasan</h4><p>Konversi $a^{-n}$ ke pecahan $1/a^n$; penjumlahan dua pangkat negatif seperti $2^{-1} + 2^{-2}$; padanan desimal untuk basis 2, 5, dan 10.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai numerik $a^{-n}$ ($a \neq 0$) adalah hasil bagi $1$ oleh $a^n$, yang dapat dinyatakan sebagai pecahan biasa maupun desimal berakhir/berulang (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ubah setiap suku $a^{-n}$ menjadi $\frac{1}{a^n}$.
+2. Hitung $a^n$ di penyebut.
+3. Jika menjumlahkan beberapa suku, samakan penyebutnya atau ubah ke desimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $2^{-1} + 2^{-3} = \frac{1}{2} + \frac{1}{8} = \frac{4}{8} + \frac{1}{8} = \frac{5}{8} = 0,625$.
+Latihan: Hitung nilai dari $5^{-2} + 5^{-1}$ dalam pecahan ($6/25$) dan desimal ($0,24$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada eksponen kecil ($-4 \le -n \le -1$) tanpa kalkulator.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus Subbab 4B dan menjadi pembanding bagi jebakan tanda di Subbab 4D.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan eksponen pada penjumlahan: mengira $2^{-1} + 2^{-3} = 2^{-4}$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghindari kesalahan tanda dan koefisien pada pangkat negatif</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan koefisien di depan pangkat negatif ($k \cdot a^{-n}$) serta tanda minus di luar pangkat ($-a^{-n}$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan nilai $k \cdot a^{-n}$, $(k \cdot a)^{-n}$, dan $-a^{-n}$ tanpa memindahkan faktor yang bukan basis.</p>
+  <h4>Poin bahasan</h4><p>Posisi koefisien $k$ tetap di pembilang pada $k \cdot a^{-n} = k/a^n$; posisi $-a^{-n} = -1/a^n$; bahaya membalik tanda nilai menjadi negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada $k \cdot a^{-n}$ ($a \neq 0$), hanya basis $a$ yang berpangkat $-n$, sehingga $k \cdot a^{-n} = \frac{k}{a^n}$, bukan $\frac{1}{k \cdot a^n}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pisahkan koefisien $k$ dari basis berpangkat negatif $a^{-n}$.
+2. Pertahankan $k$ di pembilang dan pindahkan hanya $a^n$ ke penyebut.
+3. Untuk $-a^{-n}$, pertahankan tanda minus di depan pecahan: $-\frac{1}{a^n}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $3 \cdot 2^{-2} = 3 \cdot \frac{1}{4} = \frac{3}{4}$, bukan $\frac{1}{3 \cdot 4} = \frac{1}{12}$.
+Latihan: Bandingkan nilai $-4^{-2}$ ($-1/16$) dan $(-4)^{-2}$ ($1/16$).</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas pangkat negatif pada bentuk variabel campuran seperti $3x^{-2}y^3$ (Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Meluruskan konsep sebelum pemeriksaan hasil di Subbab 4E.</p>
+  <h4>Kesalahan umum</h4><p>Ikut memindahkan koefisien $3$ ke penyebut saat mengubah $3 \cdot 2^{-2}$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa kewajaran hasil pangkat negatif</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengecekan besar kecil nilai ($0 &lt; a^{-n} &lt; 1$ untuk $a &gt; 1$) serta uji perkalian balik $a^n \cdot a^{-n} = 1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji kebenaran nilai $a^{-n}$ menggunakan batas rentang nilai dan perkalian dengan kebalikannya $a^n$.</p>
+  <h4>Poin bahasan</h4><p>Uji batas: jika $a &gt; 1$ dan $n \ge 1$, maka $0 &lt; a^{-n} &lt; 1$; uji invers: $a^n \times a^{-n} = 1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena $a^n$ dan $a^{-n}$ saling berkebalikan untuk $a \neq 0$, hasil kali keduanya wajib sama dengan $1$: $a^n \cdot \frac{1}{a^n} = 1$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek apakah basis $a &gt; 1$; jika ya, hasilnya harus lebih kecil dari $1$ dan lebih besar dari $0$.
+2. Kalikan hasil hitungan Anda dengan $a^n$; jika produknya tidak sama dengan $1$, perbaiki langkah sebelumnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika hasil $3^{-2}$ diperoleh $\frac{1}{9}$, cek dengan mengalikan $3^2 = 9$: $9 \times \frac{1}{9} = 1$ (valid).
+Latihan: Periksa klaim $2^{-4} = \frac{1}{8}$ dengan mengalikan terhadap $2^4 = 16$ ($16 \times 1/8 = 2 \neq 1$, jadi salah; seharusnya $1/16$).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada verifikasi pangkat negatif tunggal sebelum masuk ke hukum operasi perkalian pangkat di Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 dan mengantisipasi hukum $a^m \cdot a^n = a^{m+n}$ pada kasus $a^n \cdot a^{-n} = a^0 = 1$ di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menerima jawaban $2^{-4} = 1/8$ atau $-16$ tanpa menguji apakah hasil kalinya dengan $16$ bernilai $1$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Representasi Roda Gigi pada Tampak Penampang Aksial</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar roda gigi di potongan memanjang sesuai aturan gigi roda gigi tidak ikut diarsir.</p>
-<h4>Poin bahasan</h4><ul><li>Gigi roda gigi dianggap seperti rusuk: tidak diarsir meski terpotong bidang potong aksial.</li><li>Garis akar gigi (df) di tampak potong digambar garis tebal.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sesuai ISO 2203, di gambar potong aksial roda gigi, area di antara lingkar puncak (da) dan lingkar kaki (df) mewakili ruang gigi dibiarkan putih tanpa arsiran, sementara badan hub/web di bawah df diarsir penuh.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampak potong aksial, garis diameter kaki df berubah jadi garis tebal sebab jadi batas akhir area arsiran badan roda gigi.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada potongan aksial roda gigi m = 3 mm, z = 24 (da = 78, d = 72, df = 64,5 mm), bagian dari Ø20 (lubang poros) hingga Ø64,5 mm diarsir 45 deg, sementara jalur antar Ø64,5 hingga Ø78 mm dibiarkan kosong tidak diarsir dengan garis tengah Ø72 bertipe garis-titik. <strong>Latihan:</strong> Mengapa area antar diameter kaki (df) dan diameter puncak (da) dibiarkan tanpa arsiran pada potong aksial roda gigi? <strong>Kunci:</strong> Karena ikut aturan pengecualian gigi/rusuk (ISO 2203 & ISO 128-3) agar batas dalam gigi terlihat jelas dengan garis diameter kaki tebal.</p>
-<h4>Batas Cakupan</h4><p>Representasi Roda Gigi pada Tampak Penampang Aksial; tanpa 4.C.</p>
-<h4>Keterkaitan</h4><p>4.A ke 4.C (ISO 2203:1973; ISO 6413:1988).</p>
-<h4>Kesalahan umum</h4><p>Mengarsir area gigi antar df dan da hingga tampak seperti roda pejal biasa bukan roda bergigi.</p>
-</details>
-<details><summary><h3>C. Simbol Arah Gigi pada Roda Gigi Heliks, Miring Ganda (Herringbone), dan Kerucut</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menambahkan tiga garis tipis miring di tengah muka gigi bagi bedakan jenis gigi tanpa gambar gigi penuh.</p>
-<h4>Poin bahasan</h4><ul><li>Gigi lurus: tidak butuh simbol arah garis (atau garis sejajar sumbu jika perlu).</li><li>Gigi heliks kiri/kanan: tiga garis tipis miring sesuai arah kemiringan sudut heliks beta.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk bedakan roda gigi lurus, heliks kanan, heliks kiri, atau herringbone di tampak samping tanpa gambar alur gigi penuh, ISO 2203 pakai simbol tiga garis tipis sejajar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tiga garis tipis pendek berjarak seragam digambar di muka silinder tampak samping (yang tidak terpotong) tepat melintasi garis sumbu dengan kemiringan sesuai arah gigi (miring ke kanan atas = heliks kanan, miring ke kiri atas = heliks kiri).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Roda gigi heliks kanan bersudut beta = 15 deg digambar di tampak depan (muka lebar gigi) dengan 3 garis tipis paralel miring 15 deg ke kanan atas di sekitar garis sumbu tengah. <strong>Latihan:</strong> Bagaimana cara bedakan roda gigi heliks kanan dan heliks kiri visual pada representasi konvensional tampak samping? <strong>Kunci:</strong> Dengan gambar tiga garis tipis sejajar bersudut beta miring sesuai arah kemiringan gigi (ke kanan atau ke kiri).</p>
-<h4>Batas Cakupan</h4><p>Simbol Arah Gigi pada Roda Gigi Heliks, Miring Ganda, dan Kerucut; tanpa 4.D.</p>
-<h4>Keterkaitan</h4><p>4.B ke 4.D (ISO 2203:1973; ISO 6413:1988).</p>
-<h4>Kesalahan umum</h4><p>Lupa mencantumkan simbol arah heliks di tampak samping hingga bengkel tidak tahu apakah pasangan gigi berulir kanan atau kiri.</p>
-</details>
-<details><summary><h3>D. Pasangan Dua Roda Gigi Saling Bertaut (Meshing Gears) pada Gambar Rakitan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar dua roda gigi berpasangan dengan jarak pusat teoretis dan prioritas garis di zona taut.</p>
-<h4>Poin bahasan</h4><ul><li>Lingkaran jarak bagi (d1 dan d2) bersinggungan tepat di titik pitch (pitch point).</li><li>Jarak sumbu pusat teoritis: a = (d1 + d2) / 2 = m * (z1 + z2) / 2.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ketika dua roda gigi bertaut digambar di tampak aksial atau tampak potong menurut ISO 2203, kedua lingkar pitch (garis-titik tipis) harus bersinggungan tepat di satu titik.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampak potong aksial pasangan roda gigi bertaut, gigi roda penggerak (pinion) digambar utuh (garis puncak tebal menerus menimpa zona taut), sementara garis puncak gigi pasangan di zona tumpang-tindih digambar putus-putus.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pinion z1 = 20 dan roda z2 = 40 bermodul m = 2,5 mm: d1 = 50 mm, d2 = 100 mm. Jarak pusat a = (50 + 100) / 2 = 75 mm. Kedua lingkar garis-titik Ø50 dan Ø100 bersinggungan tepat pada jarak 25 mm dari pusat pinion. <strong>Latihan:</strong> Jika pinion z1 = 18 dan roda z2 = 36 punya modul m = 4 mm, berapa jarak pusat teoretis (a) di gambar rakitan? <strong>Kunci:</strong> a = 4 * (18 + 36) / 2 = 108 mm.</p>
-<h4>Batas Cakupan</h4><p>Pasangan Dua Roda Gigi Saling Bertaut pada Gambar Rakitan; tanpa 4.E.</p>
-<h4>Keterkaitan</h4><p>4.C ke 4.E (ISO 2203:1973; ISO 6413:1988).</p>
-<h4>Kesalahan umum</h4><p>Menggambar lingkar puncak luar (da1 dan da2) bersinggungan alih-alih lingkar pitch (d1 dan d2) hingga gigi tidak masuk bertaut.</p>
-</details>
-<details><summary><h3>E. Representasi Konvensional Poros dan Lubang Beralur (Splines & Serrations, ISO 6413)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar spline lurus dan involut menurut ISO 6413:1988.</p>
-<h4>Poin bahasan</h4><ul><li>Diameter puncak (major), diameter pitch (garis-titik), dan diameter kaki (minor) digambar seperti roda gigi.</li><li>Penggambaran hanya 1–2 gigi profil penuh di tampak aksial jika perlu detail profil.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 6413:1988 menyederhanakan gambar poros dan hub berspline pakai konvensi garis mirip dengan roda gigi: garis tebal bagi batas puncak, garis-titik tipis bagi diameter referensi, dan garis tipis bagi batas kaki.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampak memanjang, panjang penuh alur efektif dan panjang runout pisau freis (hob runout) harus dibedakan dengan garis miring atau garis batas tegak.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros spline involut ISO 4156 (20 x 1,25 x 14) digambar di tampak ujung hanya menampilkan 2 alur gigi di puncak atas sementara sisanya diwakili lingkar tebal, garis-titik, dan lingkar kaki tipis. <strong>Latihan:</strong> Standar ISO mana mengatur representasi konvensional poros dan lubang spline di gambar teknik? <strong>Kunci:</strong> ISO 6413:1988.</p>
-<h4>Batas Cakupan</h4><p>Representasi Konvensional Poros dan Lubang Beralur; tanpa 4.F.</p>
-<h4>Keterkaitan</h4><p>4.D ke 4.F (ISO 2203:1973; ISO 6413:1988).</p>
-<h4>Kesalahan umum</h4><p>Menggambar semua 14 gigi involut dengan garis tebal satu per satu di seluruh keliling poros spline.</p>
-</details>
-<details><summary><h3>F. Tabel Data Pembuatan Roda Gigi (Gear Data Block) pada Sudut Gambar Detail</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun kotak data manufaktur roda gigi (modul, jumlah gigi, sudut tekan, profil geser) di lembar gambar.</p>
-<h4>Poin bahasan</h4><ul><li>Daftar parameter wajib: modul (m), jumlah gigi (z), sudut tekan (alpha = 20 deg).</li><li>Koefisien pergeseran profil (x), arah & sudut heliks (beta), kelas akurasi (ISO 1328).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Karena gigi roda gigi tidak digambar nyata di lembar kerja, bengkel pembuat roda gigi (gear hobbing/shaping) mengandalkan tabel data roda gigi di sudut kanan gambar detail.</p>
-<h4>Rumus &amp; prosedur</h4><p>Isi minimum tabel data roda gigi: Profil gigi (ISO 53), Modul normal m_n, Jumlah gigi z, Sudut tekan normal alpha_n = 20 deg, Sudut heliks beta, Pergeseran profil x, dan Diameter referensi d.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tabel roda gigi lurus mencantumkan: m = 3 mm, z = 24, alpha = 20 deg, x = 0, d = 72 mm, kualitas gigi ISO 1328 Kelas 7, dan ukuran rentang 3 gigi W3 = 23,15 +/- 0,03 mm. <strong>Latihan:</strong> Mengapa tabel data proses buat roda gigi wajib ada di gambar detail roda gigi pakai representasi konvensional? <strong>Kunci:</strong> Karena representasi konvensional hanya gambar silinder ringkas hingga data geometri involut (modul, jumlah gigi, sudut tekan, akurasi) hanya bisa dibaca dari tabel.</p>
-<h4>Batas Cakupan</h4><p>Tabel Data Pembuatan Roda Gigi pada Sudut Gambar Detail; tanpa Bab 5.A.</p>
-<h4>Keterkaitan</h4><p>4.E ke Bab 5.A (ISO 2203:1973; ISO 6413:1988).</p>
-<h4>Kesalahan umum</h4><p>Hanya mencantumkan diameter puncak da di gambar roda gigi tanpa menyertakan modul m dan jumlah gigi z di tabel.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 5: Simbol Las menurut ISO 2553 pada Garis Penunjuk Sambungan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas standar global simbol pengelasan ISO 2553:2019 (Sistem A/ISO dan rasio.</p>
-<details><summary><h3>A. Anatomi Simbol Las ISO 2553: Garis Panah, Garis Referensi Ganda, dan Ekor</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membaca dan menempatkan simbol las di sisi panah atau sisi berlawanan.</p>
-<h4>Poin bahasan</h4><ul><li>Garis panah (arrow line) menunjuk tepat ke sambungan las.</li><li>Garis referensi terdiri dari garis kontinu penuh dan garis identitas putus-putus (ISO Sistem A).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 2553:2019 (Sistem A), garis referensi punya dua garis sejajar: satu garis kontinu penuh dan satu garis putus-putus (identification line). Simbol di sisi garis penuh berlaku bagi sisi panah, sementara simbol di sisi garis putus-putus berlaku bagi sisi seberang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan simetri: jika pengelasan identik di kedua sisi (misal las sudut ganda simetris), garis putus-putus dihilangkan dan simbol dasar diletakkan tepat simetris di kedua sisi garis penuh; jika pengelasan di sekeliling keliling tertutup, tambahkan lingkar kecil di titik tekuk panah-referensi.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Simbol las sudut (segitiga siku-siku) berukuran a5 diletakkan di atas garis penuh sementara garis putus-putus berada di bawahnya: artinya las sudut tebal tenggorokan a = 5 mm dibuat di sisi panah saja. Jika segitiga diletakkan di sisi garis putus-putus, las dibuat di sisi belakang sambungan. <strong>Latihan:</strong> Pada sistem ISO 2553:2019 (Sistem A) dengan garis referensi ganda, di mana simbol diletakkan jika las berada di sisi berlawanan? <strong>Kunci:</strong> Diletakkan di sisi garis identitas putus-putus (dashed identification line).</p>
-<h4>Batas Cakupan</h4><p>Anatomi Simbol Las ISO 2553: Garis Panah, Garis Referensi Ganda, dan Ekor; tanpa 5.B.</p>
-<h4>Keterkaitan</h4><p>Bab 4.F ke 5.B (ISO 2553:2019; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Meletakkan simbol las di sisi garis putus-putus padahal bermaksud mengelas sisi ditunjuk langsung oleh ujung panah.</p>
+<summary><h2>Bab 5: Sifat perkalian pangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas aturan perkalian bilangan berpangkat dengan basis yang sama (a^m * a^n = a^(m+n)), pembuktiannya melalui penguraian faktor, serta penerapannya pada bilangan bulat positif, nol, dan negatif.</p>
+  <details>
+  <summary><h3>A. Syarat basis sama pada perkalian pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa sifat penjumlahan eksponen hanya berlaku jika basisnya identik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali pasangan faktor berpangkat yang memiliki basis sama dan membedakannya dari pasangan berbasis berbeda.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi kesamaan basis pada $a^m \cdot a^n$; kasus $2^3 \cdot 3^2$ yang tidak bisa digabung langsung; penyamaan basis kecil (misal $4 = 2^2$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat perkalian pangkat hanya berlaku secara langsung pada perkalian dua atau lebih bentuk pangkat yang memiliki <strong>basis sama persis</strong> (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa basis masing-masing faktor pada perkalian.
+2. Jika basisnya sama ($a$ dan $a$), siap digabung.
+3. Jika berbeda (misalnya $2^3 \cdot 5^2$), hitung terpisah atau ubah ke basis sama jika memungkinkan (misalnya $4^2 = (2^2)^2$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $3^2 \cdot 3^4$ berbasis sama ($3$), sedangkan $3^2 \cdot 5^4$ berbasis berbeda dan tidak boleh digabung menjadi $15^6$.
+Latihan: Kelompokkan yang berbasis sama dari $2^3 \cdot 5^2 \cdot 2^4 \cdot 5^1$ ($2^3 \cdot 2^4$ dan $5^2 \cdot 5^1$).</p>
+  <h4>Batas Cakupan</h4><p>Konversi basis seperti $4 = 2^2$ hanya disinggung ringan sebagai pengenalan; aturan $(a^m)^n$ dibahas penuh di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Membuka Bab 5 setelah definisi pangkat bulat di Bab 1–4 dan mengantar aturan penjumlahan eksponen di Subbab 5B.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan basis pada $3^2 \cdot 5^4$ menjadi $15^6$ atau menjumlahkan eksponennya padahal basis berbeda.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menjumlahkan eksponen pada perkalian basis sama</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan rumus inti $a^m \cdot a^n = a^{m+n}$ untuk eksponen bulat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan perkalian pangkat berbasis sama dengan menjumlahkan eksponennya sambil mempertahankan basis.</p>
+  <h4>Poin bahasan</h4><p>Rumus $a^m \cdot a^n = a^{m+n}$; kasus faktor tanpa eksponen tertulis ($a = a^1$); perluasan ke tiga faktor $a^m \cdot a^n \cdot a^p = a^{m+n+p}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a$ bilangan real ($a \neq 0$ bila ada eksponen $\le 0$) dan $m, n \in \mathbb{Z}$, maka $a^m \cdot a^n = a^{m+n}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan semua faktor berbasis sama $a$.
+2. Pertahankan basis $a$ (jangan dikalikan $a \times a$).
+3. Jumlahkan seluruh eksponen: $m + n + \dots$ (ingat $a$ berarti $a^1$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $2^3 \cdot 2^4 \cdot 2 = 2^{3+4+1} = 2^8 = 256$.
+Latihan: Sederhanakan menjadi satu bentuk pangkat: (1) $7^2 \cdot 7^5$ ($7^7$), (2) $5^4 \cdot 5^{-2}$ ($5^2 = 25$).</p>
+  <h4>Batas Cakupan</h4><p>Belum menyertakan basis variabel majemuk seperti $(2x^3)(5x^4)$ (cakupan Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan prasyarat Subbab 5A dan dilanjutkan dengan latihan terpadu di Subbab 5C.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan basisnya juga sehingga menulis $2^3 \cdot 2^4 = 4^7$ atau mengalikan eksponennya menjadi $2^{12}$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Sifat perkalian pada eksponen nol dan negatif</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penerapan $a^m \cdot a^n = a^{m+n}$ ketika melibatkan pangkat $0$ dan pangkat negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjumlahkan eksponen bertanda positif, nol, dan negatif secara aljabar pada perkalian basis sama.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi $a^m \cdot a^{-n} = a^{m-n}$; bukti konsistensi $a^n \cdot a^{-n} = a^0 = 1$; bentuk hasil berpangkat negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum penjumlahan eksponen $a^m \cdot a^n = a^{m+n}$ berlaku seragam untuk seluruh bilangan bulat $m, n \in \mathbb{Z}$ selama $a \neq 0$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis jumlah eksponen sesuai tanda masing-masing: $m + (-n)$.
+2. Hitung penjumlahan bilangan bulatnya.
+3. Jika hasil eksponen negatif, nyatakan dalam pangkat positif $\frac{1}{a^k}$ bila diminta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $3^{-5} \cdot 3^2 = 3^{-5+2} = 3^{-3} = \frac{1}{27}$, dan $4^3 \cdot 4^{-3} = 4^0 = 1$.
+Latihan: Sederhanakan dan hitung nilainya: (1) $2^{-4} \cdot 2^6$ ($2^2=4$), (2) $10^2 \cdot 10^{-4}$ ($10^{-2} = 0,01$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas eksponen pecahan (seperti $a^{1/2} \cdot a^{1/3}$).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3 dan Bab 4 ke dalam satu hukum perkalian yang utuh.</p>
+  <h4>Kesalahan umum</h4><p>Salah menjumlahkan bilangan bulat negatif, misalnya $-5 + 2 = -7$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Membuktikan sifat perkalian lewat penguraian faktor</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi aturan $a^m \cdot a^n = a^{m+n}$ dengan menguraikan seluruh faktor pengalinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan kebenaran aturan $a^m \cdot a^n = a^{m+n}$ secara langsung dengan menjabarkan faktor-faktornya.</p>
+  <h4>Poin bahasan</h4><p>Penjabaran $m$ faktor diikuti $n$ faktor; sifat asosiatif perkalian; penghitungan total $m+n$ faktor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Secara konstruktif untuk $m, n \in \mathbb{Z}^+$, $a^m \cdot a^n = (\underbrace{a \cdots a}_{m}) \cdot (\underbrace{a \cdots a}_{n}) = \underbrace{a \cdots a}_{m+n} = a^{m+n}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uraikan $a^m$ menjadi $m$ faktor $a$.
+2. Uraikan $a^n$ menjadi $n$ faktor $a$.
+3. Gabungkan deretan perkalian dan hitung jumlah seluruh faktor $a$ yang muncul.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $5^2 \cdot 5^3 = (5 \cdot 5) \cdot (5 \cdot 5 \cdot 5) = 5 \cdot 5 \cdot 5 \cdot 5 \cdot 5 = 5^5 = 3.125$.
+Latihan: Uraikan $6^3 \cdot 6^2$ dan buktikan bahwa nilainya sama dengan $6^5 = 7.776$.</p>
+  <h4>Batas Cakupan</h4><p>Metode penguraian faktor penuh berlaku langsung untuk eksponen bulat positif; eksponen negatif diuji lewat pecahan.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan alasan di balik Subbab 5B dan mencegah kekeliruan antara $a^{m+n}$ dengan $a^{m \cdot n}$.</p>
+  <h4>Kesalahan umum</h4><p>Menguraikan $5^2 \cdot 5^3$ tetapi tetap menulis $5^6$ karena mengalikan banyaknya faktor alih-alih menjumlahkannya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menyimpulkan aturan dan menguji kesetaraan bentuk</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan generalisasi sifat perkalian pangkat dan menguji bentuk ekuivalennya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyimpulkan aturan umum perkalian pangkat dan memecah satu bentuk pangkat menjadi hasil kali beberapa pangkat berbasis sama.</p>
+  <h4>Poin bahasan</h4><p>Generalisasi $a^m \cdot a^n = a^{m+n}$; dekomposisi pangkat (misal $2^7 = 2^3 \cdot 2^4$); uji benar-salah pernyataan kesetaraan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesetaraan eksponensial bersifat dua arah: menggabungkan $a^m \cdot a^n \to a^{m+n}$ maupun memecah $a^{m+n} \to a^m \cdot a^n$ untuk mempermudah hitungan (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk memecah $a^k$, pilih dua bilangan bulat $m, n$ dengan $m + n = k$.
+2. Tulis ulang sebagai $a^m \cdot a^n$.
+3. Cek kembali apakah penjumlahan eksponen mengembalikan $k$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menghitung $2^8$ dari nilai yang sudah dihafal, pecah $2^8 = 2^4 \cdot 2^4 = 16 \times 16 = 256$.
+Latihan: Nyatakan $3^9$ sebagai hasil kali dua pangkat basis $3$ dalam dua cara berbeda (misal $3^4 \cdot 3^5$ dan $3^2 \cdot 3^7$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk pemecahan pada satu basis yang sama; pemecahan basis komposit seperti $6^n = 2^n \cdot 3^n$ dibahas di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Mengonsolidasikan Subbab 5A–5D sebelum aplikasi kontekstual di Subbab 5F.</p>
+  <h4>Kesalahan umum</h4><p>Memecah $2^8$ menjadi $2^2 \cdot 2^4$ karena mengalikan $2 \times 4 = 8$ alih-alih menjumlahkan $4 + 4 = 8$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan perkalian pangkat pada kapasitas data dan berlipat ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan $a^m \cdot a^n = a^{m+n}$ pada perhitungan kelipatan kapasitas memori biner dan pertumbuhan dua tahap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan masalah berantai dua tahap yang memiliki faktor pengganda sama menggunakan perkalian pangkat.</p>
+  <h4>Poin bahasan</h4><p>Penggandaan dua fase ($2^m \cdot 2^n$); perbandingan kapasitas kelipatan $2^{10}$ (KiB/MiB); penafsiran selisih eksponen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika suatu proses mengganda sebesar $r^m$ pada tahap pertama lalu melanjutkan faktor $r^n$ pada tahap kedua, faktor totalnya adalah $r^m \cdot r^n = r^{m+n}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Nyatakan faktor tahap pertama sebagai $r^m$ dan tahap kedua sebagai $r^n$.
+2. Kalikan keduanya menjadi $r^{m+n}$.
+3. Hitung nilai akhir atau nyatakan dalam bentuk pangkat tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah koloni berlipat $2^3$ kali pada pagi hari dan $2^4$ kali pada sore hari; total kelipatannya adalah $2^3 \cdot 2^4 = 2^7 = 128$ kali.
+Latihan: Jika $1\text{ KiB} = 2^{10}\text{ byte}$ dan $1\text{ MiB} = 2^{10}\text{ KiB}$, nyatakan $1\text{ MiB}$ dalam byte berpangkat basis $2$ ($2^{20}\text{ byte}$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem prefiks SI desimal ($10^3$) vs biner secara mendalam (pengenalan pangkat sepuluh di Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan kebalikannya (pembagian pangkat) di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan hasil $2^3 + 2^4 = 8 + 16 = 24$ pada proses multiplikatif berantai.</p>
+  </details>
 </details>
-<details><summary><h3>B. Simbol Dasar Kampuh Las: Las Sudut (Fillet), Kampuh V, Bevel, dan Las Titik</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali bentuk simbol elementer sambungan las tumpul (butt) dan las sudut (fillet).</p>
-<h4>Poin bahasan</h4><ul><li>Las sudut (fillet): segitiga siku-siku dengan sisi tegak selalu di sisi kiri.</li><li>Las kampuh V (single-V butt): simbol huruf V; kampuh V ganda: simbol X.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 2553 mendefinisikan simbol dasar (elementary symbols) menyerupai bentuk potong melintang alur las akan dibuat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan sisi tegak: di simbol las sudut (fillet) dan single-bevel, garis vertikal simbol WAJIB selalu berada di sisi kiri, tidak pernah di kanan, terlepas dari arah panah menghadap ke kiri atau ke kanan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada sambungan T di mana hanya pelat vertikal diserong (bevel), simbol single-bevel digambar dengan kaki vertikal di kiri, dan garis panah patah menunjuk langsung ke pelat vertikal harus diserong. <strong>Latihan:</strong> Pada simbol las sudut (fillet) standar ISO 2553, di sisi mana kaki vertikal segitiga siku-siku wajib berada? <strong>Kunci:</strong> Selalu di sisi kiri.</p>
-<h4>Batas Cakupan</h4><p>Simbol Dasar Kampuh Las: Las Sudut, Kampuh V, Bevel, dan Las Titik; tanpa 5.C.</p>
-<h4>Keterkaitan</h4><p>5.A ke 5.C (ISO 2553:2019; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Membalik segitiga las sudut menghadap ke kanan agar serasi dengan arah garis panah ke kanan.</p>
-</details>
-<details><summary><h3>C. Dimensi Las Sudut: Tebal Tenggorokan (a) vs Panjang Kaki (z/s) di Depan Simbol</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan notasi dimensi 'a' dan 'z' pada las sudut agar kekuatan las sesuai perhitungan struktur.</p>
-<h4>Poin bahasan</h4><ul><li>'a' ialah tinggi/tebal tenggorokan desain (throat thickness); 'z' ialah panjang kaki las (leg length).</li><li>Hubungan bagi las sudut sama kaki: a = z * sin(45 deg) = 0,707 * z.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Kesalahan antar 'a' dan 'z' berbahaya sebab memengaruhi kapasitas beban las hingga 30%. Di standar ISO 2553, huruf 'a' atau 'z' wajib ditulis tepat di depan angka dimensi di sisi kiri simbol las.</p>
-<h4>Rumus &amp; prosedur</h4><p>Konversi wajib: z = a / 0,707 = 1,414 * a. Jika gambar mencantumkan 'a5' (tenggorokan 5 mm), maka panjang kaki las di lapangan minimal z = 1,414 * 5 = 7,1 mm.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelat tebal 10 mm disambung las sudut dengan notasi 'a6' di depan simbol segitiga. Juru las harus menyetel panjang kaki minimal z = 6 / 0,707 = 8,5 mm pada kedua muka pelat. <strong>Latihan:</strong> Jika gambar ISO 2553 mencantumkan notasi 'a7' di simbol las sudut, berapa panjang kaki las (z) harus dicapai pada las sama kaki? <strong>Kunci:</strong> z = 7 / 0,707 ≈ 9,9 mm (atau 10 mm).</p>
-<h4>Batas Cakupan</h4><p>Dimensi Las Sudut: Tebal Tenggorokan vs Panjang Kaki di Depan Simbol; tanpa 5.D.</p>
-<h4>Keterkaitan</h4><p>5.B ke 5.D (ISO 2553:2019; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Menulis hanya angka '6' tanpa huruf 'a' atau 'z' di depannya (sistem ISO mewajibkan huruf pengenal a atau z).</p>
-</details>
-<details><summary><h3>D. Notasi Panjang Las Terputus (Intermittent Welds): n x l (e)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis dan baca spesifikasi las selang-seling (chain) dan las zigzag (staggered).</p>
-<h4>Poin bahasan</h4><ul><li>Format ISO 2553: n x l (e) di sisi KANAN simbol dasar las.</li><li>n = jumlah segmen las, l = panjang tiap segmen las, (e) = jarak kosong antar segmen.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk pelat tipis atau sambungan tidak kritis kedap cairan, pengelasan putus-putus mengurangi distorsi panas; dimensi panjangnya ditulis di sisi kanan simbol dasar las.</p>
-<h4>Rumus &amp; prosedur</h4><p>Panjang total segmen + celah bagi n segmen: L_total = n * l + (n - 1) * e. Penulisan di gambar: misal 'a4 [segitiga] 5 x 50 (100)' berarti 5 segmen las sepanjang 50 mm masing-masing dengan jarak celah 100 mm di antara segmen.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada penguat balok sepanjang 650 mm, perlu 5 segmen las panjang 50 mm (5*50 = 250 mm) dan 4 celah masing-masing 100 mm (4*100 = 400 mm), total 650 mm. Ditulis 'a4 [simbol] 5 x 50 (100)'. <strong>Latihan:</strong> Dalam notasi las terputus ISO 2553 '4 x 60 (120)', apa arti angka '120' di tanda kurung? <strong>Kunci:</strong> Panjang jarak/celah kosong (e = 120 mm) di antara dua segmen las berurutan.</p>
-<h4>Batas Cakupan</h4><p>Notasi Panjang Las Terputus: n x l; tanpa 5.E.</p>
-<h4>Keterkaitan</h4><p>5.C ke 5.E (ISO 2553:2019; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Mengira angka dalam kurung '(100)' ialah jarak dari pusat-ke-pusat (pitch) seperti di standar AWS Amerika, padahal di ISO 2553 '(e)' ialah panjang celah kosong antar ujung segmen.</p>
-</details>
-<details><summary><h3>E. Simbol Tambahan: Rata Permukaan (Flush), Cembung, Cekung, dan Las Lapangan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menambahkan simbol pelengkap profil muka las dan lokasi pengelasan di lokasi proyek.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol muka rata (flush): garis lurus horizontal di atas simbol dasar.</li><li>Simbol cembung (convex) dan cekung (concave) sesuai lengkungnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Simbol pelengkap (supplementary symbols) mengatur kontur akhir muka las setelah pengelasan dan apakah pengelasan dibuat di bengkel atau di lokasi instalasi (lapangan).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika las kampuh V harus digerinda rata dengan muka pelat (misal bagi muka geser atau estetika), tambahkan garis datar di atas simbol V dan tulis kode metode pengerjaan 'G' (grinding) atau 'M' (machining) bila perlu.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sambungan pipa baja struktural di lokasi susunan diberi lingkar kecil (keliling penuh) + bendera hitam (las lapangan) + kode proses '111' (SMAW) pada ekor simbol. <strong>Latihan:</strong> Di mana letak simbol bendera las lapangan (field weld) di simbol las ISO 2553? <strong>Kunci:</strong> Tepat pada titik pertemuan (tekukan) antar garis panah dan garis referensi.</p>
-<h4>Batas Cakupan</h4><p>Simbol Tambahan: Rata Permukaan, Cembung, Cekung, dan Las Lapangan; tanpa 5.F.</p>
-<h4>Keterkaitan</h4><p>5.D ke 5.F (ISO 2553:2019; ISO 4063:2023).</p>
-<h4>Kesalahan umum</h4><p>Menggambar bendera putih atau salah meletakkan bendera di ujung ekor bukan di titik tekuk antar garis panah dan garis referensi.</p>
-</details>
-<details><summary><h3>F. Penulisan Kode Proses Las (ISO 4063) dan Posisi Pengelasan di Ekor Simbol</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencantumkan nomor proses pengelasan ISO 4063 dan tingkat kualitas ISO 5817 di ekor (tail) simbol.</p>
-<h4>Poin bahasan</h4><ul><li>Kode proses umum: 111 (SMAW/MMA), 131 (MIG), 135 (MAG/CO2), 141 (TIG/GTAW).</li><li>Tingkat kualitas las baja menurut ISO 5817: B (ketat), C (menengah), D (moderat).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ekor berbentuk huruf V terbuka (tail) di ujung garis referensi dipakai bagi menyisipkan informasi non-geometris seperti nomor proses pengelasan menurut ISO 4063 dan syarat inspeksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika semua las di gambar pakai satu proses sama, kode proses boleh ditulis di catatan umum gambar tanpa mengulang ekor pada setiap simbol.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ekor simbol bertuliskan '135 / ISO 5817-B' menginstruksikan bengkel bagi mengelas dengan proses MAG (135) dan menjaga hasil las memenuhi syarat inspeksi kualitas tinggi Kelas B. <strong>Latihan:</strong> Kode angka ISO 4063 berapa mewakili proses las MAG (Metal Active Gas) dan TIG (Tungsten Inert Gas)? <strong>Kunci:</strong> 135 bagi las MAG dan 141 bagi las TIG.</p>
-<h4>Batas Cakupan</h4><p>Penulisan Kode Proses Las dan Posisi Pengelasan di Ekor Simbol; tanpa 5.G.</p>
-<h4>Keterkaitan</h4><p>5.E ke 5.G (ISO 2553:2019; ISO 4063:2023).</p>
-<h4>Kesalahan umum</h4><p>Menulis kode proses tanpa garis ekor V atau mencampur kode AWS (GMAW) dengan aturan dimensi ISO tanpa keterangan standar pada kop gambar.</p>
-</details>
-<details><summary><h3>G. Perbedaan Kunci ISO 2553 Sistem A (Eropa) vs Sistem B (Amerika/AWS A2.4)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghindari salah baca gambar antar-kontraktor ketika menerima gambar berstandar AWS vs ISO.</p>
-<h4>Poin bahasan</h4><ul><li>Sistem A (ISO): garis referensi ganda (penuh + putus-putus), wajib awalan 'a' atau 'z'.</li><li>Sistem B (AWS): hanya satu garis referensi tunggal (bawah garis = arrow side, atas garis = other side).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 2553:2019 mengakui dua sistem paralel (Sistem A dan Sistem B), tapi keduanya TIDAK BOLEH dicampur di satu gambar sama dan wajib dinyatakan di kop gambar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada Sistem B (AWS A2.4), simbol selalu duduk di bawah garis referensi bagi arrow side dan di atas garis referensi bagi other side; panjang kaki fillet ditulis angka langsung tanpa huruf 'z', dan jarak las putus-putus pakai pitch pusat-ke-pusat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Notasi Sistem B '6 [fillet] 50-150' setara dengan notasi Sistem A 'z6 [fillet] n x 50 (100)' sebab celah kosong e = pitch 150 - panjang las 50 = 100 mm. <strong>Latihan:</strong> Mengapa Sistem A dan Sistem B di ISO 2553 dilarang dicampur di gambar sama? <strong>Kunci:</strong> Karena posisi sisi panah/lawan dan definisi dimensi panjang las terputus (celah vs pitch) berbeda dan akan memicu galat fabrikasi fatal.</p>
-<h4>Batas Cakupan</h4><p>Perbedaan Kunci ISO 2553 Sistem A vs Sistem B; tanpa Bab 6.A.</p>
-<h4>Keterkaitan</h4><p>5.F ke Bab 6.A (ISO 2553:2019; Giesecke et al. (2016)).</p>
-<h4>Kesalahan umum</h4><p>Membaca gambar Sistem B (AWS) dengan aturan Sistem A atau mencampur simbol garis ganda dengan notasi l-p di satu lembar.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 6: Simbol Tekstur Permukaan menurut ISO 21920-1:2021 dan Warisan ISO 1302</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas peralihan standar tekstur muka terbaru ISO 21920-1:2021 beserta.</p>
-<details><summary><h3>A. Tiga Simbol Grafis Dasar Tekstur Permukaan: Terbuka, Hapus Material, dan Dilarang Hapus</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih simbol centang dasar sesuai izin proses mesin atau pembentukan.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol dasar terbuka (centang V tanpa palang): proses bebas (material boleh/tidak dihapus).</li><li>Simbol segitiga tertutup (palang atas): penghapusan material wajib (pemesinan, gerinda).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Baik ISO 21920-1:2021 atau ISO 1302:2002 pakai bentuk dasar dua kaki bersudut 60 derajat (kaki kanan dua kali lebih panjang) dengan tiga variasi izin penghapusan material.</p>
-<h4>Rumus &amp; prosedur</h4><p>Simbol grafis dasar berdiri sendiri tidak lengkap bagi inspeksi; jika ada persyaratan nilai kekasaran atau proses, tambahkan garis horizontal (bahu/extension arm) ke kanan dari puncak kaki panjang.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Permukaan silinder hasil bubut wajib pakai simbol segitiga tertutup (material removal required) dengan bahu horizontal bertuliskan batas Ra; sementara bodi blok hasil pengecoran pasir pakai simbol lingkar di V. <strong>Latihan:</strong> Simbol grafis tekstur muka mana memperlihatkan penghapusan material (pemesinan) DILARANG? <strong>Kunci:</strong> Simbol centang dasar dengan lingkar kecil di antara kedua kakinya.</p>
-<h4>Batas Cakupan</h4><p>Tiga Simbol Grafis Dasar Tekstur Permukaan: Terbuka, Hapus Material, dan Dilarang Hapus; tanpa 6.B.</p>
-<h4>Keterkaitan</h4><p>Bab 5.G ke 6.B (ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Memakai simbol centang terbuka tanpa palang padahal muka wajib dimesin bagi dudukan bantalan.</p>
+<summary><h2>Bab 6: Sifat pembagian pangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas aturan pembagian dua bilangan berpangkat dengan basis sama tak-nol (a^m / a^n = a^(m-n)), penyederhanaan pecahan melalui pencoretan faktor, serta latihan bertingkat dengan eksponen bulat.</p>
+  <details>
+  <summary><h3>A. Pencoretan faktor pada pembagian basis sama</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan pembagian pangkat $a^m \div a^n$ sebagai penyederhanaan pecahan dengan mencoret faktor sekutu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan pembagian dua pangkat berbasis sama tak-nol dengan mencoret faktor yang sama pada pembilang dan penyebut.</p>
+  <h4>Poin bahasan</h4><p>Penulisan $a^m \div a^n$ sebagai pecahan $\frac{a^m}{a^n}$; syarat penyebut $a \neq 0$; pencoretan faktor sekutu satu per satu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $a \neq 0$, pecahan $\frac{a^m}{a^n}$ disederhanakan dengan membagi pembilang dan penyebut oleh faktor persekutuan $a$ sebanyak $\min(m, n)$ kali (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis pembagian dalam bentuk pecahan $\frac{a^m}{a^n}$ ($a \neq 0$).
+2. Uraikan faktor $a$ pada pembilang dan penyebut.
+3. Coret pasangan $a$ di atas dan bawah ($\frac{a}{a}=1$), lalu hitung sisa faktornya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{5^5}{5^2} = \frac{5 \cdot 5 \cdot 5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^3 = 125$.
+Latihan: Gunakan pencoretan faktor untuk menyederhanakan $\frac{4^6}{4^4}$ ($4^2 = 16$) dan $\frac{7^2}{7^5}$ ($1/7^3$).</p>
+  <h4>Batas Cakupan</h4><p>Belum mengoperasikan pembagian dengan eksponen negatif pada pembilang atau penyebut (dibahas di Subbab 6C).</p>
+  <h4>Keterkaitan</h4><p>Menjadi lawan langsung dari perkalian di Bab 5 dan landasan intuisi rumus pengurangan eksponen di Subbab 6B.</p>
+  <h4>Kesalahan umum</h4><p>Mencoret seluruh faktor di pembilang dan menganggap sisanya $0$ alih-alih $1$ (misal $\frac{3^2}{3^4} = \frac{0}{3^2}$).</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengurangkan eksponen pada pembagian basis sama</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan sifat hasil bagi $\frac{a^m}{a^n} = a^{m-n}$ untuk $a \neq 0$ dan $m, n \in \mathbb{Z}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan aturan $\frac{a^m}{a^n} = a^{m-n}$ ($a \neq 0$) untuk kasus $m &gt; n$, $m = n$, maupun $m &lt; n$.</p>
+  <h4>Poin bahasan</h4><p>Rumus $\frac{a^m}{a^n} = a^{m-n}$; kasus $m=n$ mengonfirmasi $a^0=1$; kasus $m &lt; n$ menghasilkan eksponen negatif atau $\frac{1}{a^{n-m}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a$ bilangan real tak-nol ($a \neq 0$) dan $m, n \in \mathbb{Z}$, maka <strong>sifat hasil bagi eksponen</strong> menyatakan $\frac{a^m}{a^n} = a^{m-n}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan basis pembilang dan penyebut sama serta tidak bernilai nol.
+2. Kurangkan eksponen penyebut dari eksponen pembilang: $m - n$.
+3. Jika $m &lt; n$, tulis hasilnya $a^{m-n}$ atau langsung $\frac{1}{a^{n-m}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{3^7}{3^4} = 3^{7-4} = 3^3 = 27$, sedangkan $\frac{3^4}{3^7} = 3^{4-7} = 3^{-3} = \frac{1}{27}$.
+Latihan: Sederhanakan $\frac{6^8}{6^5}$ ($6^3 = 216$) dan $\frac{2^3}{2^7}$ ($2^{-4} = 1/16$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk satu basis tunggal; pembagian pecahan berpangkat $(a/b)^m$ dibahas pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Memformalkan pencoretan Subbab 6A dan langsung dipakai pada eksponen bertanda di Subbab 6C.</p>
+  <h4>Kesalahan umum</h4><p>Membagi eksponennya ($\frac{3^8}{3^2} = 3^4$) atau membalik urutan pengurangan ($n - m$).</p>
+  </details>
+  <details>
+  <summary><h3>C. Pembagian pangkat dengan eksponen negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan ketelitian tanda saat menghitung $m - (-n)$ pada pembagian pangkat negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung $\frac{a^m}{a^n}$ ketika salah satu atau kedua eksponen bernilai negatif tanpa kesalahan tanda.</p>
+  <h4>Poin bahasan</h4><p>Pengurangan bilangan negatif $m - (-n) = m + n$; alternatif menggeser pangkat negatif lebih dulu; verifikasi dengan dua cara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam $\frac{a^m}{a^{-n}}$ ($a \neq 0$), mengurangkan eksponen negatif sama dengan menjumlahkan lawannya: $\frac{a^m}{a^{-n}} = a^{m - (-n)} = a^{m+n}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis pengurangan dengan tanda kurung eksplisit: $a^{\text{atas} - (\text{bawah})}$.
+2. Ubah $- (-n)$ menjadi $+n$.
+3. Cek ulang dengan memindahkan pangkat negatif ke sisi seberang lalu menjumlahkan eksponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{5^2}{5^{-3}} = 5^{2 - (-3)} = 5^{2+3} = 5^5 = 3.125$. Cek: $5^2 \cdot 5^3 = 5^5$.
+Latihan: Hitung $\frac{2^{-3}}{2^{-5}}$ ($2^{-3 - (-5)} = 2^2 = 4$) dan $\frac{4^{-2}}{4^1}$ ($4^{-3} = 1/64$).</p>
+  <h4>Batas Cakupan</h4><p>Belum menggabungkan perkalian dan pembagian berantai dalam satu soal campuran besar (Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 4 dengan Subbab 6B dan menyiapkan verifikasi hasil di Subbab 6D.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $2 - (-3) = 2 - 3 = -1$ karena lupa mengubah tanda kurang bertemu negatif.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa hasil pembagian pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan perkalian balik (penyebut $\times$ hasil bagi $=$ pembilang) sebagai uji validitas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil pembagian pangkat dengan mengalikan kembali hasil bagi oleh penyebutnya.</p>
+  <h4>Poin bahasan</h4><p>Uji invers perkalian: $q = \frac{a^m}{a^n} \iff q \cdot a^n = a^m$; pengecekan besar kecil hasil terhadap $1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Suatu hasil penyederhanaan $a^k$ dari $\frac{a^m}{a^n}$ ($a \neq 0$) sah jika dan hanya jika $a^k \cdot a^n = a^{k+n} = a^m$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil hasil bagi $a^k$ yang diperoleh.
+2. Kalikan dengan penyebut $a^n$ menggunakan sifat Bab 5: $a^{k+n}$.
+3. Pastikan eksponen $k+n$ tepat sama dengan $m$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Klaim $\frac{3^8}{3^2} = 3^4$ diuji dengan $3^4 \cdot 3^2 = 3^{4+2} = 3^6 \neq 3^8$, sehingga salah; hasil yang sah adalah $3^6$.
+Latihan: Uji kebenaran $\frac{7^{-1}}{7^3} = 7^{-4}$ dengan mengalikan $7^{-4} \cdot 7^3$ ($7^{-1}$, sah).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada uji basis tunggal tak-nol sebelum latihan bertingkat di Subbab 6E.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat perkalian Bab 5 sebagai alat audit untuk pembagian Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menguji hasil pembagian dengan membagi ulang, bukan mengalikannya dengan penyebut.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan bertingkat pembagian pangkat berantai</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan perkalian di pembilang/penyebut lalu menyederhanakannya lewat pembagian berbasis sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan ekspresi pecahan bertingkat berbasis sama seperti $\frac{a^p \cdot a^q}{a^r \cdot a^s}$ secara sistematis.</p>
+  <h4>Poin bahasan</h4><p>Penyederhanaan pembilang dan penyebut secara terpisah lebih dahulu; penerapan pengurangan eksponen; pengubahan hasil akhir ke pangkat positif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk rasional eksponen $\frac{a^p \cdot a^q}{a^r \cdot a^s}$ ($a \neq 0$) disederhanakan menjadi $a^{(p+q)-(r+s)}$ melalui komposisi sifat perkalian dan pembagian (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jumlahkan eksponen di pembilang: $p+q$.
+2. Jumlahkan eksponen di penyebut: $r+s$.
+3. Kurangkan total penyebut dari total pembilang: $(p+q) - (r+s)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{2^5 \cdot 2^3}{2^4 \cdot 2^2} = \frac{2^{5+3}}{2^{4+2}} = \frac{2^8}{2^6} = 2^{8-6} = 2^2 = 4$.
+Latihan: Sederhanakan dan hitung: (1) $\frac{3^4 \cdot 3^{-1}}{3^2}$ ($3^1 = 3$), (2) $\frac{5^2 \cdot 5^3}{5^7}$ ($5^{-2} = 1/25$).</p>
+  <h4>Batas Cakupan</h4><p>Belum melibatkan pangkat dari pangkat $(a^m)^n$ yang baru diperkenalkan pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi batu loncatan untuk aturan pangkat dari pangkat di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mencoret angka basis secara sembarangan, misalnya menyederhanakan $\frac{2^5 \cdot 2^3}{2^4}$ dengan mencoret $2$ satu kali saja.</p>
+  </details>
 </details>
-<details><summary><h3>B. Perubahan Utama dari ISO 1302:2002 ke ISO 21920-1:2021</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami pembaruan penulisan spesifikasi lengkap di standar ISO 21920-1:2021.</p>
-<h4>Poin bahasan</h4><ul><li>ISO 21920-1 menggantikan ISO 1302 standar tunggal spesifikasi tekstur muka profil.</li><li>Parameter kekasaran standar (default): Ra dan Rz tanpa perlu mencantumkan filter/panjang sampel jika pakai nilai default ISO 21920-3.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 21920-1:2021 menyatukan aturan indikasi tekstur muka profil (sebelumnya di ISO 1302) dan menghubungkannya dengan aturan default evaluasi di ISO 21920-3 hingga indikasi gambar jadi lebih ringkas dan tidak ambigu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada ISO 21920-1, aturan toleransi default bagi Ra ialah aturan 16% (atau aturan maks jika ditandai 'max'), dan parameter ditulis dengan huruf tipe profil, parameter, dan batas angka (misal 'Ra 1,6').</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar baru 2021, tulisan di atas bahu simbol cukup 'Ra 1,6' (pakai filter dan cutoff default dari ISO 21920-3); jika ingin aturan batas maksimum mutlak (0% melebihi batas), ditulis 'Ra max 1,6'. <strong>Latihan:</strong> Standar ISO terbaru apa resmi menggantikan ISO 1302 bagi spesifikasi tekstur muka profil? <strong>Kunci:</strong> ISO 21920-1:2021.</p>
-<h4>Batas Cakupan</h4><p>Perubahan Utama dari ISO 1302:2002 ke ISO 21920-1:2021; tanpa 6.C.</p>
-<h4>Keterkaitan</h4><p>6.A ke 6.C (ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Tetap merujuk ISO 1302:2002 pada kop gambar proyek baru menuntut kepatuhan standar mutakhir ISO 21920.</p>
-</details>
-<details><summary><h3>C. Posisi Informasi pada Simbol Lengkap ISO 21920-1:2021</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menempatkan parameter Ra/Rz, metode manufaktur, arah pengerjaan (lay), dan kelonggaran mesin di posisi tepat.</p>
-<h4>Poin bahasan</h4><ul><li>Di atas garis horizontal (atas): nilai batas atas/bawah parameter kasar (Ra, Rz) dan proses manufaktur.</li><li>Di bawah garis horizontal atau di posisi kanan-bawah: arah pengerjaan (lay) dan machining allowance.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 21920-1 menetapkan tata letak tetap di sekitar simbol centang dan garis bahunya agar pembaca tidak tertukar antar batas kekasaran, proses, lay, dan sisa material (machining allowance).</p>
-<h4>Rumus &amp; prosedur</h4><p>Posisi standar: (1) Batas parameter profil (misal U Ra 1,6 / L Ra 0,4) di atas bahu; (2) Metode pengerjaan (misal 'gerinda') di atas garis tambahan bila terpisah; (3) Simbol arah lay di bawah bahu kanan; (4) Sisa pengerjaan (misal '2') di kiri kaki simbol.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sebuah poros gerinda membutuhkan Ra antar 0,4 dan 0,8 mikrometer, arah lay sejajar sumbu ('='), dengan kelonggaran gerinda 0,3 mm: angka 0,3 diletakkan di sisi kiri simbol V, 'U Ra 0,8' dan 'L Ra 0,4' di atas bahu, dan '=' di bawah bahu. <strong>Latihan:</strong> Di posisi manakah nilai sisa pengerjaan mesin (machining allowance) ditempatkan di simbol permukaan? <strong>Kunci:</strong> Di sebelah kiri kaki simbol dasar tekstur permukaan.</p>
-<h4>Batas Cakupan</h4><p>Posisi Informasi pada Simbol Lengkap ISO 21920-1:2021; tanpa 6.D.</p>
-<h4>Keterkaitan</h4><p>6.B ke 6.D (ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menulis nilai kelonggaran mesin (machining allowance) di atas bahu hingga dikira nilai Ra di mikrometer.</p>
-</details>
-<details><summary><h3>D. Indikasi Simbol Umum di Sudut Kanan Atas Gambar (General Surface Texture)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghindari pengulangan simbol pada setiap muka dengan menempatkan simbol umum di dekat kop gambar.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol umum berlaku bagi seluruh muka TIDAK diberi simbol khusus.</li><li>Format: simbol umum diikuti tanda kurung berisi simbol dasar/khusus ada di gambar.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jika 80% muka benda punya persyaratan kasar sama (misal hasil bubut standar Ra 3,2), tak perlu menaruh puluhan simbol Ra 3,2 di seluruh gambar; cukup taruh satu simbol umum di dekat kepala gambar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan kurung ISO 21920-1: setelah simbol umum utama, letakkan simbol grafis umum di tanda kurung bagi menandakan ada muka lain di gambar punya simbol khusus berbeda.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Di atas kop gambar tertulis simbol wajib mesin 'Ra 3,2' diikuti '([simbol wajib mesin])', sementara di bantalan poros hanya tertulis 'Ra 0,8'. Artinya seluruh muka benda selain dudukan bantalan harus dimesin maksimal Ra 3,2. <strong>Latihan:</strong> Apa fungsi tanda kurung setelah simbol kasar umum di dekat kepala gambar? <strong>Kunci:</strong> Menunjukkan selain kasar umum tersebut, terdapat persyaratan tekstur muka khusus lain dicantumkan langsung di muka tertentu di gambar.</p>
-<h4>Batas Cakupan</h4><p>Indikasi Simbol Umum di Sudut Kanan Atas Gambar; tanpa 6.E.</p>
-<h4>Keterkaitan</h4><p>6.C ke 6.E (ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menempatkan simbol umum tanpa tanda kurung ketika ada simbol khusus lain pada gambar, atau menempelkan simbol Ra 3,2 di setiap garis tepi.</p>
-</details>
-<details><summary><h3>E. Penempatan Simbol pada Garis Kontur, Garis Ekstensi, atau Garis Penunjuk (Leader)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan orientasi kaki simbol selalu menyentuh muka dari sisi luar material.</p>
-<h4>Poin bahasan</h4><ul><li>Ujung lancip V selalu menyentuh garis kontur benda atau garis ekstensi dari sisi luar (udara).</li><li>Simbol harus bisa dibaca dari bawah atau dari sisi kanan gambar (sama seperti teks ukuran).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Orientasi simbol muka ikut arah baca standar gambar teknik (dari bawah atau kanan), dengan puncak sudut 60 derajat menunjuk tepat ke muka dimaksud dari sisi luar benda.</p>
-<h4>Rumus &amp; prosedur</h4><p>Dilarang meletakkan simbol di area terarsir/daging benda menunjuk keluar; gunakan garis ekstensi atau leader line jika garis kontur terlalu padat oleh garis ukur.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada lubang bor berdiameter kecil Ø12 mm, sebab ruang di lubang sempit, ditarik garis ekstensi keluar dari tepi lubang lalu simbol segitiga 'Ra 1,6' diletakkan tegak menghadap garis ekstensi. <strong>Latihan:</strong> Dari arah mana saja simbol dan teks tekstur muka harus bisa dibaca di gambar teknik? <strong>Kunci:</strong> Dari sisi bawah atau dari sisi kanan lembar gambar (konsisten dengan aturan orientasi dimensi).</p>
-<h4>Batas Cakupan</h4><p>Penempatan Simbol pada Garis Kontur, Garis Ekstensi, atau Garis Penunjuk; tanpa Bab 7.A.</p>
-<h4>Keterkaitan</h4><p>6.D ke Bab 7.A (ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Membalik simbol terbalik ke bawah hingga hanya bisa dibaca dari atas atau menempatkan puncak simbol di daging logam.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 7: Nilai Kekasaran Ra pada Simbol Permukaan dan Posisi Penulisannya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas seleksi nilai kekasaran rata-rata aritmetik Ra realistis sesuai proses.</p>
-<details><summary><h3>A. Definisi Parameter Ra dan Rz dan Kapan Memilih Keduanya</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami arti fisik Ra dan Rz bagi cegah seleksi muka terlalu halus dan mahal.</p>
-<h4>Poin bahasan</h4><ul><li>Ra: rata-rata simpangan profil dari garis tengah di mikrometer.</li><li>Rz: tinggi rata-rata puncak-ke-lembah di 5 panjang sampel.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ra mengukur kasar rata-rata keseluruhan hingga kurang sensitif ke satu goresan tajam atau puncak tunggal, sementara Rz menangkap tinggi total puncak-lembah penting bagi keausan segel atau retak lelah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Perkiraan konversi empiris bagi muka mesin umum (non-periodik): Rz ≈ 4 * Ra hingga 6 * Ra (misal Ra 1,6 um berkisar Rz 6,3–10 um, tapi tiada konversi matematis eksak sebab bergantung bentuk profil).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros penggerak segel bibir (oil seal) mensyaratkan 'Ra 0,4' dan 'Rz max 2,5' agar tiada puncak tajam merobek bibir karet segel meskipun rata-rata Ra-nya rendah. <strong>Latihan:</strong> Mengapa parameter Rz sering ditambahkan bersama Ra di muka geser atau dudukan segel karet? <strong>Kunci:</strong> Karena Rz mendeteksi puncak-puncak tajam ekstrem bisa merusak segel meskipun nilai rata-rata Ra sudah terlihat kecil.</p>
-<h4>Batas Cakupan</h4><p>Definisi Parameter Ra dan Rz dan Kapan Memilih Keduanya; tanpa 7.B.</p>
-<h4>Keterkaitan</h4><p>Bab 6.E ke 7.B (ISO 21920-1/3:2021).</p>
-<h4>Kesalahan umum</h4><p>Menganggap nilai Rz selalu persis 4 kali Ra bagi semua proses seperti honing atau EDM.</p>
+<summary><h2>Bab 7: Pangkat dari pangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hukum (a^m)^n = a^(m*n), perbedaannya yang tegas terhadap notasi menara pangkat tanpa kurung a^(m^n), serta penerapannya pada konversi basis bilangan kecil.</p>
+  <details>
+  <summary><h3>A. Mengalikan eksponen pada bentuk berkurung</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan aturan $(a^m)^n = a^{m \cdot n}$ untuk bilangan bulat $m, n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan pangkat yang dipangkatkan lagi $(a^m)^n$ dengan mengalikan kedua eksponennya.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi kurung pada $(a^m)^n$; rumus perkalian eksponen $m \cdot n$; berlakunya aturan untuk eksponen negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a$ bilangan real ($a \neq 0$ bila ada eksponen $\le 0$) dan $m, n \in \mathbb{Z}$, maka <strong>sifat pangkat dari pangkat</strong> menyatakan $(a^m)^n = a^{m \cdot n}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan bentuk memuat tanda kurung $(a^m)^n$.
+2. Pertahankan basis $a$.
+3. Kalikan eksponen dalam dan luar: $m \times n$, sehingga diperoleh $a^{mn}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(2^3)^4 = 2^{3 \times 4} = 2^{12} = 4.096$, dan $(5^{-2})^3 = 5^{-6} = \frac{1}{15.625}$.
+Latihan: Sederhanakan: (1) $(3^2)^5$ ($3^{10}$), (2) $(4^{-1})^{-3}$ ($4^3 = 64$).</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas lebih dari satu faktor di dalam kurung seperti $(2a^3)^4$ (cakupan Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan sifat perkalian Bab 5 dan menjadi dasar pembedaan bentuk berkurung di Subbab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan eksponen pada $(2^3)^4$ menjadi $2^{3+4} = 2^7$, tertukar dengan $2^3 \cdot 2^4$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membedakan $(a^m)^n$ berkurung dan menara pangkat $a^{m^n}$</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perbedaan krusial antara pangkat berkurung $(a^m)^n$ dan pangkat bertingkat tanpa kurung $a^{m^n}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi dengan benar ekspresi dengan kurung $(a^m)^n$ maupun tanpa kurung $a^{m^n}$ (evaluasi dari atas ke bawah).</p>
+  <h4>Poin bahasan</h4><p>Asosiatif kanan pada $a^{m^n} = a^{(m^n)}$; perbandingan $(2^3)^2$ vs $2^{3^2}$; alasan matematis perlunya tanda kurung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk $(a^m)^n$ mengevaluasi $(a^m)$ terlebih dahulu lalu memangkatkannya dengan $n$ ($a^{mn}$), sedangkan notasi tanpa kurung $a^{m^n}$ bermakna $a^{(m^n)}$ karena eksponen bertumpuk dievaluasi dari atas ke bawah (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jika ada kurung $(a^m)^n$, kalikan $m \times n$.
+2. Jika tanpa kurung $a^{m^n}$, hitung dulu $k = m^n$, lalu hitung $a^k$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(2^3)^2 = 2^{3 \times 2} = 2^6 = 64$, sedangkan $2^{3^2} = 2^{(3^2)} = 2^9 = 512$.
+Latihan: Bandingkan nilai $(3^2)^3$ ($3^6 = 729$) dengan $3^{2^3}$ ($3^8 = 6.561$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya sampai tiga tingkat eksponen kecil agar tetap dapat dihitung manual.</p>
+  <h4>Keterkaitan</h4><p>Mempertegas peran tanda kurung dari Subbab 7A dan menyiapkan pembuktiannya di Subbab 7C.</p>
+  <h4>Kesalahan umum</h4><p>Membaca $2^{3^2}$ dari kiri ke kanan sebagai $(2^3)^2 = 64$ alih-alih $2^9 = 512$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membuktikan aturan $(a^m)^n$ dengan penguraian</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan $(a^m)^n = a^{mn}$ lewat penjabaran $n$ buah kelompok $a^m$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi rumus $(a^m)^n = a^{mn}$ menggunakan penjabaran faktor berulang.</p>
+  <h4>Poin bahasan</h4><p>Penguraian $(a^m)^n$ menjadi $n$ faktor $a^m$; penerapan sifat perkalian berulang $m + m + \dots + m = mn$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $m, n \in \mathbb{Z}^+$, $(a^m)^n = \underbrace{a^m \cdot a^m \cdots a^m}_{n\text{ kali}} = a^{\overbrace{m+m+\dots+m}^{n\text{ suku}}} = a^{mn}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uraikan $(a^m)^n$ menjadi perkalian $a^m$ sebanyak $n$ kali.
+2. Terapkan penjumlahan eksponen $m$ sebanyak $n$ suku.
+3. Ubah penjumlahan berulang $n$ kali $m$ menjadi $m \cdot n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(4^2)^3 = 4^2 \cdot 4^2 \cdot 4^2 = 4^{2+2+2} = 4^6 = 4.096$, cocok dengan $4^{2 \times 3} = 4^6$.
+Latihan: Jabarkan $(5^3)^2$ dan tunjukkan nilainya sama dengan $5^6 = 15.625$.</p>
+  <h4>Batas Cakupan</h4><p>Bukti langsung lewat penjumlahan berulang dibatasi untuk $n \in \mathbb{Z}^+$; untuk $n &lt; 0$ digunakan sifat kebalikan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan Bab 5 sebagai bukti formal dari rumus Subbab 7A.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguraikan eksponen luar ke nilai basisnya, misalnya $(4^2)^3 = 4^2 \cdot 3$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Mengubah basis komposit menjadi pangkat dari basis prima</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan ulang $4^n, 8^n, 9^n, 27^n$ ke basis prima $2$ atau $3$ memakai $(a^m)^n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah basis $4, 8, 9, 16, 25, 27$ ke basis prima terkecil guna menyamakan basis dalam perkalian atau pembagian.</p>
+  <h4>Poin bahasan</h4><p>Substitusi $4=2^2, 8=2^3, 9=3^2, 27=3^3$; penerapan $(a^m)^n$; penyederhanaan operasi lintas basis seperti $8^2 \cdot 2^4$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi basis memanfaatkan sifat pangkat dari pangkat: jika $b = p^k$, maka $b^n = (p^k)^n = p^{kn}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Nyatakan basis komposit $b$ sebagai pangkat bilangan prima $p^k$.
+2. Kurung $p^k$ lalu beri pangkat semula $n$: $(p^k)^n$.
+3. Kalikan eksponennya menjadi $p^{kn}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $8^3 \cdot 2^5 = (2^3)^3 \cdot 2^5 = 2^9 \cdot 2^5 = 2^{14}$.
+Latihan: Sederhanakan ke basis tunggal: (1) $27^2 \cdot 9^{-1}$ ($3^6 \cdot 3^{-2} = 3^4 = 81$), (2) $\frac{16^2}{4^3}$ ($2^8 / 2^6 = 4$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada basis bilangan komposit yang merupakan pangkat sempurna dari satu bilangan prima.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan $(a^m)^n$ secara langsung untuk memperluas jangkauan Bab 5 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan eksponen setelah mengganti basis, misal menulis $8^3 = 2^{3+3} = 2^6$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan bertahap dua dan tiga tingkat kurung</h3></summary>
+  <p><strong>Catatan:</strong> Melatih ketelitian mengerjakan pangkat bersarang seperti $((a^m)^n)^p$ dan pangkat negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan bentuk pangkat bersarang hingga tiga lapis tanda kurung dengan tepat.</p>
+  <h4>Poin bahasan</h4><p>Penerapan berulang $((a^m)^n)^p = a^{mnp}$; kombinasi dengan perkalian berbasis sama; konversi hasil akhir ke pangkat positif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk tiga lapisan pangkat berkurung, sifat $(a^m)^n = a^{mn}$ diterapkan beruntun sehingga $((a^m)^n)^p = a^{m \cdot n \cdot p}$ ($a \neq 0$ jika ada eksponen $\le 0$) (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sederhanakan dari kurung paling dalam atau kalikan seluruh eksponennya sekaligus: $m \cdot n \cdot p$.
+2. Perhatikan tanda negatif tiap eksponen.
+3. Ubah ke $\frac{1}{a^k}$ jika eksponen akhir negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $((2^{-1})^3)^2 = (2^{-3})^2 = 2^{-6} = \frac{1}{64}$.
+Latihan: Sederhanakan $((3^2)^{-1})^{-2}$ ($3^4 = 81$) dan $(5^2)^3 \cdot (5^{-1})^4$ ($5^6 \cdot 5^{-4} = 25$).</p>
+  <h4>Batas Cakupan</h4><p>Belum menyertakan koefisien berbeda di dalam kurung (dibahas di Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan Subbab 7A–7D sebelum aplikasi nyata di Subbab 7F.</p>
+  <h4>Kesalahan umum</h4><p>Salah menentukan tanda hasil kali dua eksponen negatif, misal $(-1)(-2) = -2$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan pangkat dari pangkat pada kubus dan paket data</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan masalah bertingkat seperti ukuran kubus yang sisinya juga berpangkat atau pengelompokan unit memori.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal kontekstual yang memangkatkan besaran yang sudah berbentuk eksponen.</p>
+  <h4>Poin bahasan</h4><p>Volume kubus bersisi $2^k$ cm; kapasitas blok memori $(2^m)^n$; penafsiran angka akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika suatu besaran dasar berukuran $a^m$ dipangkatkan lagi sebanyak $n$ dimensi atau tingkat pengelompokan, nilai totalnya adalah $(a^m)^n = a^{mn}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis ukuran dasar dalam bentuk pangkat $a^m$.
+2. Kenakan pangkat dimensi/tingkat $n$ di luar kurung: $(a^m)^n$.
+3. Kalikan $m \times n$ lalu hitung atau nyatakan dalam bentuk pangkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah kubus memiliki panjang rusuk $2^3\text{ cm}$. Volumenya adalah $(2^3)^3 = 2^9 = 512\text{ cm}^3$.
+Latihan: Jika $1$ rak menyimpan $4^2$ kotak dan tiap kotak berisi $4^2$ kartu, hitung total kartu dalam basis $2$ ($(2^4)^2 = 2^8 = 256$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemodelan pangkat bertingkat; konversi satuan metrik-kubik dibahas lebih lanjut di Buku 30.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan Subbab 7A dengan konteks nyata sebelum verifikasi di Subbab 7G.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung volume kubus bersisi $2^3$ sebagai $(2^3) \times 3 = 24\text{ cm}^3$ alih-alih $(2^3)^3 = 512\text{ cm}^3$.</p>
+  </details>
+  <details>
+  <summary><h3>G. Audit kesalahan antara $a^m \cdot a^n$ dan $(a^m)^n$</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pemeriksaan mandiri untuk membedakan kapan eksponen dijumlahkan dan kapan dikalikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit ekspresi campuran yang menggabungkan perkalian pangkat dan pangkat dari pangkat tanpa tertukar aturan.</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi visual: dua basis sejajar ($a^m \cdot a^n$) vs satu basis berkurung ($(a^m)^n$); cek numerik pada basis $2$ atau $3$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Audit aturan eksponen menguji apakah operator menghubungkan dua faktor berpangkat ($a^m \cdot a^n = a^{m+n}$) atau satu pangkat yang dipangkatkan lagi ($(a^m)^n = a^{mn}$) (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung jumlah kemunculan basis $a$: jika muncul dua kali ($a^m \cdot a^n$), jumlahkan eksponen; jika satu kali di dalam kurung ($(a^m)^n$), kalikan eksponen.
+2. Uji dengan $a=2$ bila ragu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memeriksa klaim $(2^2)^3 \cdot 2^4 = 2^{6} \cdot 2^4 = 2^{10}$ (benar) vs klaim keliru $(2^2)^3 \cdot 2^4 = 2^5 \cdot 2^4 = 2^9$ (salah di langkah pertama).
+Latihan: Temukan dan perbaiki galat pada $(3^3)^2 \cdot 3^2 = 3^5 \cdot 3^2 = 3^{10}$ (seharusnya $3^6 \cdot 3^2 = 3^8$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk satu basis tanpa koefisien majemuk.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan menyiapkan perluasan aturan ke beberapa faktor di dalam kurung pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Membalik kedua aturan sekaligus: mengalikan eksponen pada $a^m \cdot a^n$ dan menjumlahkannya pada $(a^m)^n$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Deret Angka Standar Ra (0,025 s.d. 50 um) dan Kemampuan Proses Pemesinan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih nilai Ra dari deret angka baku sesuai proses bengkel (bubut, frais, gerinda, lapping).</p>
-<h4>Poin bahasan</h4><ul><li>Deret baku ISO (um): 0,025; 0,05; 0,1; 0,2; 0,4; 0,8; 1,6; 3,2; 6,3; 12,5; 25; 50.</li><li>Bubut/frais biasa: Ra 1,6–6,3 um; Gerinda silindris/datar: Ra 0,2–0,8 um; Lapping/honing: Ra 0,05–0,2 um.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menentukan nilai Ra harus merujuk pada deret angka standar (rasio ~2x per tingkat) agar bengkel bisa mencocokkannya dengan komparator kekasaran standar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Panduan seleksi cepat: muka bebas/tidak kontak ke Ra 12,5 atau 6,3; muka kontak statis / dudukan baut ke Ra 3,2; dudukan bantalan / roda gigi ke Ra 0,8–1,6; jurnal poros presisi / segel ke Ra 0,2–0,4.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sebuah tutup kotak roda gigi di bagian luar tidak bersentuhan dengan bagian apa pun. Memasang 'Ra 0,4' memaksa proses gerinda mahal; menggantinya jadi 'Ra 6,3' menghemat waktu mesin hingga 60% tanpa mengurangi fungsi. <strong>Latihan:</strong> Nilai Ra standar berapa lazim dicapai oleh proses pembubutan/pengefraisan halus biasa tanpa perlu gerinda? <strong>Kunci:</strong> Ra 1,6 atau Ra 3,2 mikrometer.</p>
-<h4>Batas Cakupan</h4><p>Deret Angka Standar Ra dan Kemampuan Proses Pemesinan; tanpa 7.C.</p>
-<h4>Keterkaitan</h4><p>7.A ke 7.C (ISO 21920-1/3:2021).</p>
-<h4>Kesalahan umum</h4><p>Menetapkan angka sembarang seperti 'Ra 1,0' atau 'Ra 2,5' tiada di deret komparator standar, atau pasang 'Ra 0,4' di seluruh badan benda.</p>
-</details>
-<details><summary><h3>C. Kaitan Kekasaran Permukaan Ra dengan Tingkat Toleransi Ukuran (IT Grade)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan nilai kekasaran Ra konsisten dengan toleransi dimensi diminta pada fitur sama.</p>
-<h4>Poin bahasan</h4><ul><li>Aturan konsistensi: kekasaran Rz dilarang melebihi atau menghabiskan sebagian besar pita toleransi IT.</li><li>Semakin sempit toleransi (misal IT6–IT7), semakin halus Ra diperlukan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tidak masuk akal meminta toleransi diameter ketat ±0,010 mm (IT6) jika muka punya puncak kekasaran Rz sebesar 12 um (0,012 mm), sebab kasar saja sudah melebihi batas toleransi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan praktis desain: total tinggi profil Rz <= (10% hingga 25%) dari nilai pita toleransi IT fitur.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros Ø30 h6 punya toleransi 13 um (IT6). Batas Rz maksimum sekitar 25% * 13 = 3,25 um, bersesuaian dengan Ra 0,4–0,8 um (dicapai dengan gerinda silindris). <strong>Latihan:</strong> Mengapa muka dengan toleransi ketat IT6 atau IT7 dilarang punya kekasaran Ra 6,3 um? <strong>Kunci:</strong> Karena tinggi puncak-ke-lembah (Rz ~ 25–30 um) akan melampaui seluruh rentang pita toleransi dimensinya hingga ukuran aktual tidak bisa diukur presisi.</p>
-<h4>Batas Cakupan</h4><p>Kaitan Kekasaran Permukaan Ra dengan Tingkat Toleransi Ukuran; tanpa 7.D.</p>
-<h4>Keterkaitan</h4><p>7.B ke 7.D (ISO 21920-1/3:2021).</p>
-<h4>Kesalahan umum</h4><p>Menentukan toleransi lubang Ø40 H6 (+0,016 / 0) tapi memberi simbol kasar kekasaran Ra 6,3 (Rz ~ 25–30 um).</p>
-</details>
-<details><summary><h3>D. Aturan Evaluasi 16% vs Aturan Maksimum (max) pada Inspeksi Kekasaran</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami kriteria lulus/gagal saat QC mengukur kasar pakai profilometer stylus.</p>
-<h4>Poin bahasan</h4><ul><li>Aturan 16% (default jika tidak ditulis 'max'): maksimal 16% hasil ukur boleh melebihi batas, asal nilai pertama di bawah batas.</li><li>Aturan 'max': 0% hasil ukur boleh melebihi batas (setiap titik uji harus <= batas).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dalam pemeriksaan metrologi (ISO 21920-3), muka tidak seragam sempurna; aturan default 16% beri kelonggaran statistik bagi satu penyimpangan kecil selama rata-rata ukur memenuhi syarat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Prosedur uji 16% (ISO 21920-3): lakukan 1 ukur; jika <= batas maka LULUS. Jika tidak, lakukan hingga 3–12 ukur di titik berbeda; lulus jika tidak lebih dari 16% (misal <= 1 dari 6) melebihi batas.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada inspeksi poros dengan syarat 'Ra 0,8' (tanpa kata max), ukur pertama terbaca 0,85 um. QC mengambil 5 titik tambahan dan mendapat 0,68; 0,72; 0,74; 0,71; 0,76 um. Jika 1 dari 6 titik melampaui batas (16,7% > 16%), ambil 6 titik tambahan (total 12 pengukuran); lulus jika maksimal 2 dari 12 pengukuran melampaui batas (ISO 21920-3). <strong>Latihan:</strong> Bagaimana cara menuliskan batas kekasaran Ra 0,8 di gambar jika TIDAK satupun titik ukur boleh melampaui 0,8 um? <strong>Kunci:</strong> Menambahkan penanda 'max' pada indikasi, yaitu 'Ra max 0,8'.</p>
-<h4>Batas Cakupan</h4><p>Aturan Evaluasi 16% vs Aturan Maksimum pada Inspeksi Kekasaran; tanpa 7.E.</p>
-<h4>Keterkaitan</h4><p>7.C ke 7.E (ISO 21920-1/3:2021).</p>
-<h4>Kesalahan umum</h4><p>Langsung menolak batch produksi setelah satu kali pembacaan stylus sedikit di atas batas pada spesifikasi non-max.</p>
-</details>
-<details><summary><h3>E. Kesalahan Penulisan Satuan dan Penempatan Angka Ra pada Gambar</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghindari penulisan kata 'um' atau 'mikron' salah tempat dan simbol lama N1–N12.</p>
-<h4>Poin bahasan</h4><ul><li>Pada sistem ISO 21920-1 / ISO 1302, nilai Ra selalu di mikrometer (um) dan satuannya TIDAK ditulis.</li><li>Kelas kekasaran lama N1–N12 (misal N7 = Ra 1,6) sudah tidak dianjurkan di gambar baru.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Satuan standar bagi parameter profil R di simbol kekasaran ISO ialah mikrometer (um), hingga mencantumkan 'um' di simbol (misal 'Ra 1,6 um') tidak perlu dan dianggap tidak baku.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan penulisan satuan ISO 21920-1: nilai Ra, Rz, dan Rt selalu dinyatakan dalam mikrometer (um) implisit tanpa menulis "um" atau "mikron" di bahu simbol; untuk kode arsip N1–N12 rujuk tabel konversi di Subbab 14.B.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Saat memperbarui gambar lama tahun 1990 bertuliskan 'N6', ubahlah jadi 'Ra 0,8' menurut ISO 21920-1 agar operator modern langsung mengenali target pengukurannya. <strong>Latihan:</strong> Dalam satuan apakah nilai parameter Ra selalu dinyatakan di simbol kekasaran ISO tanpa perlu ditulis satuannya? <strong>Kunci:</strong> Mikrometer (um).</p>
-<h4>Batas Cakupan</h4><p>Kesalahan Penulisan Satuan dan Penempatan Angka Ra pada Gambar; tanpa 7.F.</p>
-<h4>Keterkaitan</h4><p>7.D ke 7.F (ISO 21920-1/3:2021).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'Ra 1,6 mm' (salah satuan 1000 kali lipat!) atau mencantumkan kode usang 'N7' di gambar desain baru.</p>
-</details>
-<details><summary><h3>F. Penetapan Kekasaran Permukaan pada Elemen Berpasangan (Bushing, Segel, Bantalan)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih nilai Ra tepat bagi bagian standar mesin sesuai rekomendasi katalog pabrikan.</p>
-<h4>Poin bahasan</h4><ul><li>Dudukan bantalan gelinding (SKF/FAG): umumnya Ra 0,8 um bagi poros dan Ra 1,6 um bagi rumah.</li><li>Jurnal segel bibir putar (oil seal): Ra 0,2–0,8 um (ideal Ra 0,4 um) tanpa alur heliks.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Katalog bagian standar seperti bantalan gelinding dan segel fluida tetapkan batas kekasaran maksimum pasangannya; mengabaikan angka ini membatalkan garansi umur pakai komponen.</p>
-<h4>Rumus &amp; prosedur</h4><p>Selalu rujuk katalog pabrikan (misal SKF Rolling Bearings Catalogue) sebelum tetapkan simbol Ra pada dudukan bantalan: poros IT5/IT6 mensyaratkan Ra <= 0,8 um, rumah IT7 mensyaratkan Ra <= 1,6 um.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada poros pompa berdiameter Ø35 k5 tempat dudukan bantalan bola 6207, diberikan simbol wajib mesin 'Ra 0,8'; pada area segel Ø30 h8 diberikan 'Ra 0,4' dengan arah lay melingkar tanpa lead. <strong>Latihan:</strong> Mengapa kekasaran Ra terlalu kasar di poros dudukan press-fit bantalan berbahaya bagi kekuatan sambungan? <strong>Kunci:</strong> Karena puncak-puncak kasar tinggi akan tergerus saat pemasangan hingga mengurangi interferensi efektif dan melemahkan daya cengkeram press-fit.</p>
-<h4>Batas Cakupan</h4><p>Penetapan Kekasaran Permukaan pada Elemen Berpasangan; tanpa Bab 8.A.</p>
-<h4>Keterkaitan</h4><p>7.E ke Bab 8.A (ISO 21920-1/3:2021).</p>
-<h4>Kesalahan umum</h4><p>Memberi nilai kekasaran terlalu kasar (Ra 3,2) pada dudukan bantalan presisi hingga interferensi susut (press fit) berkurang akibat puncak kasar tergerus rata saat ditekan.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 8: Arsiran Standar Material Logam, Plastik, dan Cairan pada Penampang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kode visual arsiran berbagai jenis material di gambar potong sesuai ISO.</p>
-<details><summary><h3>A. Aturan Dasar Arsiran ISO 128-50:2001 vs Arsiran Khusus Material</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami ISO 128-50 mengutamakan arsiran garis miring seragam 45 derajat bagi semua material padat kecuali perlu pembedaan.</p>
-<h4>Poin bahasan</h4><ul><li>Arsiran baku ISO 128-50: garis tipis sejajar bersudut 45 derajat ke sumbu utama.</li><li>Dalam gambar rakitan modern, pembedaan material lebih diutamakan lewat daftar bagian (BOM), bukan pola arsiran rumit.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 128-50:2001 menetapkan cara standar merepresentasikan area terpotong pada semua jenis material padat ialah garis tipis kontinu sejajar bersudut 45 derajat, dan jenis material dijelaskan di daftar bagian.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika dua bagian padat bersebelahan pada bidang potong sama, bedakan keduanya dengan arah sudut berlawanan (+45 deg vs -45 deg) atau jarak garis berbeda (misal 3 mm vs 1,5 mm).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada potongan rakitan bodi besi cor dengan selongsong perunggu, bodi besi cor diarsir +45 deg jarak 3 mm, dan selongsong perunggu diarsir -45 deg jarak 1,5 mm dengan spesifikasi material tercantum pada BOM. <strong>Latihan:</strong> Menurut ISO 128-50:2001, bagaimana cara utama bedakan dua bagian bersebelahan di gambar potong rakitan? <strong>Kunci:</strong> Dengan bedakan arah sudut arsiran (+45 derajat dan -45 derajat) atau kerapatan jarak garis arsirannya.</p>
-<h4>Batas Cakupan</h4><p>Aturan Dasar Arsiran ISO 128-50:2001 vs Arsiran Khusus Material; tanpa 8.B.</p>
-<h4>Keterkaitan</h4><p>Bab 7.F ke 8.B (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan pola arsiran batu bata atau kayu rumit manual di gambar mekanikal tanpa ikut proporsi skala.</p>
+<summary><h2>Bab 8: Pangkat pada hasil kali</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas sifat distributif pangkat terhadap perkalian (ab)^m = a^m * b^m, penerapannya untuk menyederhanakan perkalian koefisien dan pangkat, serta kontras tegas terhadap (a + b)^m.</p>
+  <details>
+  <summary><h3>A. Distribusi pangkat ke setiap faktor dalam perkalian</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan aturan $(ab)^m = a^m b^m$ dan perluasannya untuk tiga faktor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendistribusikan eksponen di luar kurung ke seluruh faktor yang dihubungkan oleh perkalian di dalam kurung.</p>
+  <h4>Poin bahasan</h4><p>Rumus $(ab)^m = a^m b^m$; penerapan pada koefisien angka dan faktor pangkat $(k \cdot a^p)^m = k^m a^{pm}$; kasus $(abc)^m$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap bilangan real $a, b$ ($a, b \neq 0$ jika $m \le 0$) dan $m \in \mathbb{Z}$, <strong>sifat pangkat dari hasil kali</strong> menyatakan $(ab)^m = a^m \cdot b^m$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi seluruh faktor pengali di dalam tanda kurung (termasuk koefisien angka).
+2. Berikan eksponen luar $m$ kepada masing-masing faktor.
+3. Jika faktor sudah berpangkat $a^p$, kalikan eksponennya menjadi $a^{pm}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(2 \cdot 3)^4 = 2^4 \cdot 3^4 = 16 \times 81 = 1.296$, sama dengan $6^4 = 1.296$.
+Latihan: Jabarkan dan hitung: (1) $(2 \cdot 5)^3$ ($8 \times 125 = 1.000$), (2) $(3 \cdot 2^2)^2$ ($3^2 \cdot 2^4 = 9 \times 16 = 144$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk operasi perkalian di dalam kurung; penjumlahan $(a+b)^m$ dilarang keras didistribusikan langsung.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 7 dari satu basis menjadi beberapa faktor di dalam kurung.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memangkatkan faktor pertama (koefisien), misalnya menulis $(3 \cdot 2^2)^2 = 3 \cdot 2^4$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menggabungkan dua pangkat berbeda basis dengan eksponen sama</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan arah kebalikan $a^m \cdot b^m = (ab)^m$ untuk mempermudah hitungan mental.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan perkalian dua bilangan berbeda basis namun sama eksponennya melalui pengelompokan $(ab)^m$.</p>
+  <h4>Poin bahasan</h4><p>Arah balik $a^m \cdot b^m = (ab)^m$; trik hitung cepat pasangan $2^m \cdot 5^m = 10^m$; pemecahan faktor komposit $6^m = 2^m \cdot 3^m$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat kebalikan $(ab)^m = a^m b^m$ memungkinkan penggabungan dua basis berbeda $a$ dan $b$ selama eksponennya identik $m$: $a^m \cdot b^m = (a \cdot b)^m$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek apakah eksponen kedua faktor sama persis ($m$).
+2. Kalikan kedua basis di dalam kurung: $(a \cdot b)^m$.
+3. Hitung nilai hasil kali basis terlebih dahulu, lalu pangkatkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $2^5 \cdot 5^5 = (2 \cdot 5)^5 = 10^5 = 100.000$, jauh lebih cepat daripada menghitung $32 \times 3.125$.
+Latihan: Hitung cepat: (1) $4^3 \cdot 25^3$ ($100^3 = 1.000.000$), (2) $2^6 \cdot 5^4$ ($2^2 \cdot (2 \cdot 5)^4 = 4 \cdot 10^4 = 40.000$).</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas notasi ilmiah penuh (cakupan Buku 28); hanya memanfaatkan perkalian berbasis $10$.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kegunaan dua arah dari rumus Subbab 8A dan menyiapkan pembuktian di Subbab 8C.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan $2^4 \cdot 5^3$ langsung menjadi $10^7$ padahal eksponennya tidak sama.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membuktikan sifat $(ab)^m$ lewat sifat komutatif dan asosiatif</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa $(ab)^m = a^m b^m$ sah sedangkan $(a+b)^m \neq a^m + b^m$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan $(ab)^m = a^m b^m$ dengan penguraian faktor dan memberi contoh tandingan terhadap $(a+b)^2 \neq a^2 + b^2$.</p>
+  <h4>Poin bahasan</h4><p>Penguraian $(ab)^m = (ab)(ab)\cdots(ab)$; pengelompokan ulang $a$ dan $b$; contoh tandingan $(3+4)^2 = 49 \neq 9 + 16 = 25$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena perkalian bersifat komutatif dan asosiatif, $m$ salinan $(ab)$ dapat ditata ulang menjadi $m$ faktor $a$ dikali $m$ faktor $b$, menghasilkan $a^m b^m$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jabarkan $(ab)^m$ menjadi $m$ pasangan kurung $(ab)$.
+2. Kumpulkan seluruh $a$ di kiri dan seluruh $b$ di kanan.
+3. Untuk membantah $(a+b)^m = a^m+b^m$, uji dengan $a=3, b=4, m=2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(2 \cdot 7)^3 = (2 \cdot 7)(2 \cdot 7)(2 \cdot 7) = (2 \cdot 2 \cdot 2)(7 \cdot 7 \cdot 7) = 2^3 \cdot 7^3$. Sebaliknya, $(2+7)^2 = 81 \neq 2^2 + 7^2 = 53$.
+Latihan: Buktikan $(3 \cdot 5)^2 = 3^2 \cdot 5^2$ ($225 = 9 \cdot 25$) lewat penguraian dan tunjukkan bahwa $(3+5)^2 \neq 3^2 + 5^2$ ($64 \neq 34$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penjabaran binomial $(a+b)^2 = a^2 + 2ab + b^2$ secara aljabar penuh (cakupan Aljabar).</p>
+  <h4>Keterkaitan</h4><p>Menjamin dasar logis bagi Subbab 8A–8B sebelum generalisasi pada Subbab 8D.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan sifat distributif eksponen ke tanda tambah atau kurang di dalam kurung.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menyederhanakan hasil kali faktor komposit ke faktor prima</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bilangan komposit berpangkat seperti $12^4$ atau $18^3$ menjadi pangkat faktor prima.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memfaktorkan basis komposit lalu mendistribusikan eksponennya untuk menyederhanakan pecahan atau perkalian.</p>
+  <h4>Poin bahasan</h4><p>Faktorisasi prima basis ($12 = 2^2 \cdot 3$); distribusi $(2^2 \cdot 3)^4 = 2^8 \cdot 3^4$; pencoretan faktor prima pada pecahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menggabungkan faktorisasi prima dengan $(ab)^m = a^m b^m$ dan $(a^m)^n = a^{mn}$ mengubah setiap bilangan komposit berpangkat menjadi hasil kali pangkat prima (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Faktorkan basis komposit menjadi perkalian pangkat prima.
+2. Pangkatkan setiap faktor prima dengan eksponen luar.
+3. Gabungkan atau coret basis prima yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{12^3}{3^3 \cdot 2^4} = \frac{(2^2 \cdot 3)^3}{3^3 \cdot 2^4} = \frac{2^6 \cdot 3^3}{3^3 \cdot 2^4} = 2^{6-4} \cdot 3^{3-3} = 2^2 \cdot 1 = 4$.
+Latihan: Sederhanakan $\frac{15^4}{3^4 \cdot 5^2}$ ($5^2 = 25$) dan nyatakan $18^3$ dalam faktor prima ($2^3 \cdot 3^6$).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada bilangan komposit kecil dengan maksimal dua atau tiga faktor prima berbeda.</p>
+  <h4>Keterkaitan</h4><p>Mengombinasikan Bab 6, Bab 7, dan Bab 8 dalam satu teknik aljabar aritmatika.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $12^3 = (2^2 \cdot 3)^3 = 2^2 \cdot 3^3$ (lupa mengalikan eksponen pada $2^2$).</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan variasi eksponen positif dan negatif pada hasil kali</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penyederhanaan $(a^p b^q)^m$ ketika eksponen bernilai negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendistribusikan eksponen negatif maupun positif ke dua faktor di dalam kurung serta menuliskan hasil akhirnya dalam pangkat positif.</p>
+  <h4>Poin bahasan</h4><p>Distribusi $(a^p b^q)^{-m} = a^{-pm} b^{-qm}$; pengubahan tiap faktor berpangkat negatif ke penyebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat $(a^p b^q)^m = a^{pm} b^{qm}$ berlaku untuk seluruh $p, q, m \in \mathbb{Z}$ dengan $a, b \neq 0$ apabila muncul eksponen tak-positif (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kalikan eksponen luar $m$ ke masing-masing eksponen faktor di dalam kurung.
+2. Pertahankan posisi tiap basis sebelum mengubah pangkat negatif.
+3. Pindahkan faktor dengan eksponen negatif ke penyebut (atau sebaliknya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(2^2 \cdot 3^{-1})^{-2} = 2^{-4} \cdot 3^{2} = \frac{3^2}{2^4} = \frac{9}{16}$.
+Latihan: Hitung nilai dari $(5^{-1} \cdot 2^3)^{-2}$ ($5^2 / 2^6 = 25/64$).</p>
+  <h4>Batas Cakupan</h4><p>Belum menyertakan bentuk pecahan di dalam kurung (cakupan Bab 9).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 4, Bab 7, dan Bab 8 sebagai latihan penguatan sebelum aplikasi di Subbab 8F.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah tanda hanya pada salah satu faktor di dalam kurung saat eksponen luar negatif.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan pangkat hasil kali pada skala luas dan penskalaan paket</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan $(k \cdot s)^2$ atau $(k \cdot s)^3$ ketika panjang sisi atau dimensi diperbesar sebesar faktor $k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perubahan hasil kuadrat atau kubik ketika faktor pengali skala dikenakan pada suatu ukuran.</p>
+  <h4>Poin bahasan</h4><p>Efek skala $k$ pada kuadrat $(ks)^2 = k^2 s^2$; efek skala $k$ pada kubik $(ks)^3 = k^3 s^3$; perbandingan rasio sebelum dan sesudah penskalaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika suatu besaran dasar $s$ diperbesar menjadi $k \cdot s$, maka nilai pangkat ke-$m$-nya berubah menjadi $(k \cdot s)^m = k^m \cdot s^m$, yaitu $k^m$ kali nilai semula (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tuliskan ukuran baru sebagai hasil kali faktor skala $k$ dan ukuran awal $s$: $ks$.
+2. Pangkatkan sesuai dimensi ($m=2$ atau $m=3$): $(ks)^m = k^m s^m$.
+3. Bandingkan faktor pengali $k^m$ terhadap ukuran awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika panjang rusuk kotak kubus $s = 5\text{ cm}$ diperbesar $3$ kali menjadi $(3 \cdot 5)\text{ cm}$, volumenya menjadi $(3 \cdot 5)^3 = 3^3 \cdot 5^3 = 27 \times 125 = 3.375\text{ cm}^3$ ($27$ kali volume awal).
+Latihan: Jika ukuran kertas persegi $s$ diperbesar $2$ kali, berapa kali lipat luasnya bertambah? ($2^2 = 4$ kali).</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau faktor skala pada bentuk persegi/kubus sederhana sebagai ilustrasi $(ks)^m$; aplikasi geometri penuh dibahas di Buku 30.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyiapkan pembagian pada pecahan berpangkat di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jika sisi diperbesar $3$ kali maka volume hanya bertambah $3$ kali, bukan $3^3 = 27$ kali.</p>
+  </details>
 </details>
-<details><summary><h3>B. Pola Arsiran Tradisional (Besi Cor, Baja, Kuningan/Perunggu, Aluminium, Plastik)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali pola arsiran material klasik masih sering dijumpai di gambar lama atau standar ANSI.</p>
-<h4>Poin bahasan</h4><ul><li>Besi cor / logam umum: garis tipis sejajar 45 deg seragam.</li><li>Baja: garis 45 deg berpasangan (dua garis berdekatan lalu renggang).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Meskipun ISO modern membolehkan arsiran tunggal, banyak perusahaan manufaktur dan arsip gambar lama masih pakai pola pembeda material (ANSI Y14.2 / DIN 201 lama) bagi pembacaan cepat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pengenalan pola cepat: (1) Aluminium/paduan ringan: garis silang kotak-kotak miring atau sudut 45 deg bergantian; (2) Isolator/plastik/karet: garis kisi silang (cross-hatch) atau arsiran putus-putus menyilang; (3) Cairan: garis horizontal putus-putus.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Saat baca gambar katup arsip tahun 1998, badan katup berarsir miring tunggal (besi cor), dudukannya berarsir garis-putus-garis bergantian (perunggu), dan pakingnya dihitamkan/silang (karet). <strong>Latihan:</strong> Dalam konvensi pola arsiran material klasik, jenis material apa umumnya diwakili oleh selang-seling garis kontinu dan garis putus-putus? <strong>Kunci:</strong> Kuningan, perunggu, atau paduan tembaga.</p>
-<h4>Batas Cakupan</h4><p>Pola Arsiran Tradisional; tanpa 8.C.</p>
-<h4>Keterkaitan</h4><p>8.A ke 8.C (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Mengartikan arsiran garis ganda (pola baja) galat gambar garis tidak terhapus.</p>
-</details>
-<details><summary><h3>C. Representasi Penampang Cairan, Tanah, Beton, dan Kaca pada Gambar Teknik Mesin</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar batas level cairan di tangki, bak oli, dan pondasi beton mesin.</p>
-<h4>Poin bahasan</h4><ul><li>Cairan di tangki/bak: garis tipis horizontal terputus-putus sejajar muka atas cairan.</li><li>Beton pondasi mesin: pola titik dan segitiga kecil tak beraturan di area dasar.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada gambar instalasi pompa, kotak roda gigi berpelumas rendam, atau tangki hidrolik, level cairan dan pondasi beton sering ditampilkan di gambar penampang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Garis batas atas cairan digambar dengan garis tebal (atau garis gelombang tipis jika bergejolak), dan area di bawahnya diisi garis tipis horizontal putus-putus semakin jarang ke bawah.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada potongan bak oli mesin, level maksimum dan minimum oli ditandai garis horizontal, sementara area oli di bawahnya diisi pola garis putus-putus mendatar agar tidak tertukar dengan dinding logam diarsir 45 deg. <strong>Latihan:</strong> Bagaimana orientasi garis arsiran standar bagi memperlihatkan cairan di tangki di gambar penampang? <strong>Kunci:</strong> Garis-garis tipis mendatar (horizontal) terputus-putus sejajar muka atas cairan.</p>
-<h4>Batas Cakupan</h4><p>Representasi Penampang Cairan, Tanah, Beton, dan Kaca pada Gambar Teknik Mesin; tanpa 8.D.</p>
-<h4>Keterkaitan</h4><p>8.B ke 8.D (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Mengarsir tangki berisi oli dengan garis miring 45 derajat seperti dinding baja hingga tangki terlihat pejal penuh logam.</p>
-</details>
-<details><summary><h3>D. Arsiran Pelat Tipis, Gasket, dan Area Sempit (Penghitaman Solid)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menangani area terpotong tipis (<= 2 mm di kertas) di mana garis 45 derajat sulit digambar.</p>
-<h4>Poin bahasan</h4><ul><li>Penampang tipis (gasket, pelat tipis, profil baja tipis) dihitamkan penuh.</li><li>Berikan celah putih tipis (~0,7 mm) di antara dua bagian tipis berhimpit agar batasnya tetap terlihat.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 128-50 mengizinkan area potong terlalu sempit bagi diarsir 45 derajat agar dihitamkan penuh, dengan syarat meninggalkan ruang putih tipis di antara dua bagian berdekatan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan jarak celah: jika dua pelat tipis tebal 1,5 mm pada skala gambar disambung berhimpit, hitamkan kedua pelat tapi sisakan garis celah putih selebar minimal 0,7 mm di garis kontak keduanya.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada potongan penutup pompa dengan gasket karet tebal 1 mm, gasket dihitamkan solid di antara dua flens besi cor berarsir 45 deg hingga posisi gasket langsung menonjol. <strong>Latihan:</strong> Apa syarat wajib saat menghitamkan penuh dua bagian tipis saling menempel di gambar penampang? <strong>Kunci:</strong> Menyisakan celah putih tipis (minimal ~0,7 mm) di antara kedua bagian agar batas masing-masing bagian tetap terlihat.</p>
-<h4>Batas Cakupan</h4><p>Arsiran Pelat Tipis, Gasket, dan Area Sempit; tanpa 8.E.</p>
-<h4>Keterkaitan</h4><p>8.C ke 8.E (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Menghitamkan dua pelat atau gasket berhimpit tanpa menyisakan celah putih hingga menyatu jadi satu balok hitam tebal.</p>
-</details>
-<details><summary><h3>E. Arsiran Area Sangat Luas (Partial Hatching / Border Hatching)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghemat waktu dan menjaga kebersihan visual saat memotong blok atau pelat besar.</p>
-<h4>Poin bahasan</h4><ul><li>Untuk area potong luas, arsiran cukup digambar di sepanjang tepi keliling dalam area.</li><li>Lebar pita arsiran tepi sekitar 5–10 mm dari batas kontur dalam.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada potongan rangka mesin besar atau blok cetakan lebar, mengarsir seluruh luasan bisa buat gambar jadi terlalu gelap dan menutupi garis dimensi atau catatan.</p>
-<h4>Rumus &amp; prosedur</h4><p>ISO 128-50 membolehkan arsiran terbatas pada zona tepi di sekeliling kontur area terpotong, dengan menjaga sudut 45 derajat dan jarak garis sama di seluruh sisi tepi.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar potong blok dasar mesin pres berukuran 800 x 500 mm di kertas A2, arsiran 45 deg hanya ditarik selebar 8 mm sepanjang keliling dalam potongan blok. <strong>Latihan:</strong> Bagaimana teknik arsiran dianjurkan ISO 128-50 bagi area potong luas agar gambar tetap bersih? <strong>Kunci:</strong> Mengarsir hanya pada pita tepi di sepanjang keliling dalam batas area potong terpotong.</p>
-<h4>Batas Cakupan</h4><p>Arsiran Area Sangat Luas; tanpa 8.F.</p>
-<h4>Keterkaitan</h4><p>8.D ke 8.F (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Menghentikan arsiran tepi acak dengan garis batas baru di blok hingga tampak seolah-olah ada rongga kosong di tengah blok.</p>
-</details>
-<details><summary><h3>F. Memutus Garis Arsiran di Sekitar Angka Dimensi dan Catatan (Interruption of Hatching)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjaga keterbacaan angka ukuran terpaksa diletakkan di area berarsir.</p>
-<h4>Poin bahasan</h4><ul><li>Usahakan selalu meletakkan angka dimensi di luar area terarsir.</li><li>Jika terpaksa berada di area arsiran, garis arsiran WAJIB diputus di sekitar angka teks.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-50 dan ISO 129-1, garis arsiran dilarang melintasi angka dimensi atau tulisan teks agar angka tidak salah baca (misal angka 3 tampak seperti 8).</p>
-<h4>Rumus &amp; prosedur</h4><p>Buat celah kosong persegi panjang bersih di sekeliling angka ukuran selebar sekitar 1–1,5 mm di luar batas huruf sebelum gambar atau mengetik angka itu di area terarsir.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Angka tebal dinding '12' terpaksa ditempatkan di arsiran rumah pompa; garis-garis miring 45 deg di sekitar angka '12' diputus rapi buat jendela putih kecil di sekitar teks. <strong>Latihan:</strong> Apa wajib dibuat jika sebuah angka ukuran tidak bisa dihindari dan harus diletakkan di area diarsir? <strong>Kunci:</strong> Memutus garis-garis arsiran di sekeliling angka ukuran itu agar angka tetap terbaca jelas.</p>
-<h4>Batas Cakupan</h4><p>Memutus Garis Arsiran di Sekitar Angka Dimensi dan Catatan; tanpa 8.G.</p>
-<h4>Keterkaitan</h4><p>8.E ke 8.G (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Menumpuk angka dimensi langsung di atas garis arsiran miring rapat tanpa memutus arsirannya.</p>
-</details>
-<details><summary><h3>G. Keselarasan Arsiran Bagian Sama pada Bidang Potong Berbeda</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjaga konsistensi visual ketika satu bagian terbelah jadi beberapa pulau potong (misal flens atas dan bawah).</p>
-<h4>Poin bahasan</h4><ul><li>Satu bagian sama di dua area terpisah harus pakai sudut dan jarak arsiran IDENTIK.</li><li>Jika satu benda muncul pada dua tampak potong berbeda di lembar sama, gunakan pola arsiran sama.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada potongan pipa atau rumah bantalan simetris, dinding atas dan dinding bawah ialah bagian dari satu bagian tunggal; oleh sebab itu arsirannya harus punya kemiringan, jarak, dan sejajar persis sama.</p>
-<h4>Rumus &amp; prosedur</h4><p>Dalam CAD atau manual, pastikan garis arsiran dinding atas sejajar (dan idealnya ialah perpanjangan garis dari) arsiran dinding bawah di tunggal sama.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sebuah flens pipa dipotong penuh: flens atas, leher atas, leher bawah, dan flens bawah semuanya pakai sudut +45 deg dan jarak 3 mm sama persis, sementara pipa pasangannya pakai -45 deg. <strong>Latihan:</strong> Bagaimana seharusnya arah dan jarak arsiran pada dinding atas dan dinding bawah dari satu selongsong tunggal di gambar penampang? <strong>Kunci:</strong> Harus sama persis (sudut dan jarak kerapatan identik) sebab keduanya ialah bagian dari satu bagian sama.</p>
-<h4>Batas Cakupan</h4><p>Keselarasan Arsiran Bagian Sama pada Bidang Potong Berbeda; tanpa Bab 9.A.</p>
-<h4>Keterkaitan</h4><p>8.F ke Bab 9.A (ISO 128-50:2001; ISO 128-3:2022).</p>
-<h4>Kesalahan umum</h4><p>Mengarsir dinding atas pipa +45 derajat dan dinding bawah pipa sama -45 derajat hingga tampak seperti dua bagian terpisah.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 9: Simbol Lancip (Taper) dan Kemiringan (Slope) pada Poros dan Baji</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas definisi matematis dan penulisan simbol tirus/lancip (taper) dan.</p>
-<details><summary><h3>A. Perbedaan Definisi Lancip (Taper, C) vs Kemiringan (Slope, S)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan rasio ketirusan simetris pada kerucut/poros dengan kemiringan satu sisi pada baji/balok.</p>
-<h4>Poin bahasan</h4><ul><li>Taper (C) ialah rasio perubahan diameter penuh ke panjang aksial: C = (D - d) / L.</li><li>Slope (S) ialah rasio perubahan tinggi satu sisi ke panjang alas: S = (H - h) / L.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 3040:2016 bedakan tegas antar taper (ketirusan dua sisi simetris ke sumbu, seperti ujung poros Morse taper) dan slope (kemiringan satu muka ke bidang datar referensi, seperti baji atau pelat miring).</p>
-<h4>Rumus &amp; prosedur</h4><p>Rumus dasar: Taper C = (D - d) / L = 2 * tan(alpha/2) = 1 : x (atau persen); Slope S = (H - h) / L = tan(beta) = 1 : y.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ujung poros berdiameter besar D = 40 mm dan diameter kecil d = 30 mm sepanjang L = 100 mm. Nilai taper C = (40 - 30) / 100 = 10 / 100 = 1 : 10 (atau 10%), dengan sudut setengah tan(alpha/2) = 0,05 ke alpha/2 = 2,862 deg (sudut penuh alpha = 5,725 deg). <strong>Latihan:</strong> Jika sebuah poros tirus punya D = 50 mm, d = 40 mm, dan panjang L = 50 mm, berapa nilai Taper (C) dan rasio 1 : x-nya? <strong>Kunci:</strong> C = (50 - 40) / 50 = 0,2 atau rasio 1 : 5 (20%).</p>
-<h4>Batas Cakupan</h4><p>Perbedaan Definisi Lancip vs Kemiringan; tanpa 9.B.</p>
-<h4>Keterkaitan</h4><p>Bab 8.G ke 9.B (ISO 3040:2016).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan rumus tan(alpha) = (D - d) / L bagi taper simetris hingga sudut kerucut dihitung jadi dua kali lebih besar.</p>
+<summary><h2>Bab 9: Pangkat pada pecahan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas sifat pemangkatan pecahan (a/b)^m = a^m / b^m dengan b != 0, perluasan ke pangkat negatif (a/b)^(-m) = (b/a)^m, serta pemeriksaan nilai pecahan berpangkat.</p>
+  <details>
+  <summary><h3>A. Memangkatkan pembilang dan penyebut pada pecahan</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan aturan $(a/b)^m = a^m / b^m$ untuk $b \neq 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memangkatkan pecahan dengan mendistribusikan eksponen ke pembilang dan penyebutnya secara tepat.</p>
+  <h4>Poin bahasan</h4><p>Rumus $\left(\frac{a}{b}\right)^m = \frac{a^m}{b^m}$; syarat mutlak $b \neq 0$; penyederhanaan pecahan sebelum memangkatkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a, b$ bilangan real dengan $b \neq 0$ dan $m \in \mathbb{Z}^+$, maka <strong>sifat pangkat dari hasil bagi</strong> menyatakan $\left(\frac{a}{b}\right)^m = \frac{a^m}{b^m}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sederhanakan pecahan $\frac{a}{b}$ terlebih dahulu jika pembilang dan penyebut memiliki FPB $&gt; 1$.
+2. Pangkatkan pembilang $a^m$ dan penyebut $b^m$ secara terpisah.
+3. Hitung nilai masing-masing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\left(\frac{2}{3}\right)^4 = \frac{2^4}{3^4} = \frac{16}{81}$, dan $\left(\frac{6}{10}\right)^2 = \left(\frac{3}{5}\right)^2 = \frac{9}{25}$.
+Latihan: Hitung nilai dari $\left(\frac{3}{4}\right)^3$ ($27/64$) dan $\left(\frac{10}{15}\right)^3$ ($8/27$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pecahan biasa dengan $b \neq 0$; bilangan desimal dan persen dihindari kecuali diubah ke pecahan lebih dahulu.</p>
+  <h4>Keterkaitan</h4><p>Menjadi padanan pembagian bagi sifat perkalian Bab 8 dan menyiapkan contoh pangkat nol serta negatif di Subbab 9B.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memangkatkan pembilang saja, misalnya menulis $\left(\frac{2}{3}\right)^4 = \frac{16}{3}$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pangkat negatif dan pangkat nol pada pecahan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan eksponen $0$ dan eksponen negatif pada pecahan $\left(\frac{a}{b}\right)^{-m} = \left(\frac{b}{a}\right)^m$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung pangkat nol dan pangkat negatif dari suatu pecahan tak-nol menggunakan sifat pembalikan pembilang-penyebut.</p>
+  <h4>Poin bahasan</h4><p>Aturan $(a/b)^0 = 1$ ($a,b \neq 0$); penurunan $(a/b)^{-m} = (b/a)^m$; kasus pecahan satuan $(1/b)^{-m} = b^m$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $a, b \neq 0$ dan $m \in \mathbb{Z}^+$, berlaku $\left(\frac{a}{b}\right)^{-m} = \frac{a^{-m}}{b^{-m}} = \frac{b^m}{a^m} = \left(\frac{b}{a}\right)^m$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk eksponen $0$ (dengan $a \neq 0, b \neq 0$), hasilnya langsung $1$.
+2. Untuk eksponen $-m$, tukar posisi pembilang dan penyebut menjadi $\frac{b}{a}$ sambil mengubah eksponen menjadi $+m$.
+3. Hitung $\frac{b^m}{a^m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\left(\frac{3}{5}\right)^{-2} = \left(\frac{5}{3}\right)^2 = \frac{25}{9}$, dan $\left(\frac{1}{2}\right)^{-4} = 2^4 = 16$.
+Latihan: Hitung $\left(\frac{2}{7}\right)^{-2}$ ($49/4$) dan $\left(\frac{4}{9}\right)^0 + \left(\frac{1}{3}\right)^{-2}$ ($1 + 9 = 10$).</p>
+  <h4>Batas Cakupan</h4><p>Belum melibatkan variabel atau pangkat bertumpuk di dalam pecahan (Subbab 9C/Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 3 dan Bab 4 dengan definisi Subbab 9A.</p>
+  <h4>Kesalahan umum</h4><p>Membalik pecahan $\frac{3}{5}$ menjadi $\frac{5}{3}$ tetapi tetap mempertahankan tanda negatif pada eksponennya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membuktikan dan memeriksa kewajaran pangkat pecahan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $\left(\frac{a}{b}\right)^m = \frac{a^m}{b^m}$ serta menguji sifat pengecilan nilai pecahan murni.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat pangkat pecahan dengan perkalian berulang serta memeriksa kewajaran hasil ($0 &lt; (a/b)^m &lt; a/b$ untuk $0 &lt; a &lt; b$ dan $m \ge 2$).</p>
+  <h4>Poin bahasan</h4><p>Penjabaran $\frac{a}{b} \cdot \frac{a}{b} \cdots \frac{a}{b}$; uji besaran untuk pecahan murni ($&lt; 1$) vs pecahan tak murni ($&gt; 1$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dari definisi perkalian pecahan, $\left(\frac{a}{b}\right)^m = \underbrace{\frac{a}{b} \cdots \frac{a}{b}}_{m\text{ kali}} = \frac{a^m}{b^m}$; jika $0 &lt; \frac{a}{b} &lt; 1$ dan $m \ge 2$, maka $\left(\frac{a}{b}\right)^m &lt; \frac{a}{b}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jabarkan pecahan sebanyak $m$ faktor lalu kalikan pembilang sesama pembilang dan penyebut sesama penyebut.
+2. Cek kewajaran: pecahan di antara $0$ dan $1$ harus mengecil saat dipangkatkan positif $&gt;1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\left(\frac{1}{2}\right)^3 = \frac{1}{2} \cdot \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{8} &lt; \frac{1}{2}$. Jika hasil lebih besar dari $\frac{1}{2}$, dipastikan salah.
+Latihan: Periksa apakah $\left(\frac{2}{3}\right)^4 = \frac{16}{12}$ masuk akal ($16/12 &gt; 1$, mustahil karena $2/3 &lt; 1$; seharusnya $16/81$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk basis pecahan positif (Sumber: Tohir dkk., 2022, Bab 1).</p>
+  <h4>Keterkaitan</h4><p>Memberikan alat verifikasi cepat bagi Subbab 9A–9B sebelum menyimpulkan aturan gabungan di Subbab 9D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira memangkatkan bilangan selalu membuat nilainya bertambah besar, padahal untuk $0 &lt; x &lt; 1$ nilainya justru mengecil.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menggabungkan dua pecahan ber-eksponen sama</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan arah kebalikan $\frac{a^m}{b^m} = \left(\frac{a}{b}\right)^m$ untuk menyederhanakan pembagian bilangan besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan pembagian dua pangkat berbeda basis yang bereksponen sama melalui penyatuan pecahan $\left(\frac{a}{b}\right)^m$.</p>
+  <h4>Poin bahasan</h4><p>Arah balik $\frac{a^m}{b^m} = \left(\frac{a}{b}\right)^m$; penyederhanaan pecahan sebelum pemangkatan; perbandingan efisiensi hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk $\frac{a^m}{b^m}$ ($b \neq 0$) dapat ditulis ulang sebagai $\left(\frac{a}{b}\right)^m$ agar pembagian $a \div b$ diselesaikan lebih dahulu sebelum pemangkatan (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan pembilang dan penyebut memiliki eksponen sama $m$.
+2. Satukan ke dalam satu kurung $\left(\frac{a}{b}\right)^m$.
+3. Bagi $a$ oleh $b$ (atau sederhanakan), lalu pangkatkan hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{18^4}{6^4} = \left(\frac{18}{6}\right)^4 = 3^4 = 81$, tanpa perlu menghitung $18^4 = 104.976$.
+Latihan: Hitung cepat $\frac{24^3}{8^3}$ ($3^3 = 27$) dan $\frac{15^5}{30^5}$ ($(1/2)^5 = 1/32$).</p>
+  <h4>Batas Cakupan</h4><p>Eksponen pembilang dan penyebut harus sama atau disamakan terlebih dahulu.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi arah balik hasil kali pada Subbab 8B dan menyiapkan latihan terpadu di Subbab 9E.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan eksponennya juga setelah membagi basis, misalnya $\frac{18^4}{6^4} = 3^{4-4} = 3^0$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan gabungan pangkat pecahan dan perkalian berantai</h3></summary>
+  <p><strong>Catatan:</strong> Melatih soal campuran yang memadukan $\left(\frac{a^p}{b^q}\right)^m$ dengan faktor pengali atau pembagi lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan ekspresi pecahan berpangkat yang memuat pangkat di dalam dan di luar tanda kurung secara bertahap.</p>
+  <h4>Poin bahasan</h4><p>Penerapan $\left(\frac{a^p}{b^q}\right)^m = \frac{a^{pm}}{b^{qm}}$; penggabungan faktor sejenis; penulisan hasil akhir paling sederhana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $b \neq 0$ dan $p, q, m \in \mathbb{Z}$ ($a \neq 0$ bila ada eksponen $\le 0$), berlaku $\left(\frac{a^p}{b^q}\right)^m = \frac{a^{pm}}{b^{qm}}$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kalikan eksponen luar $m$ dengan eksponen pembilang $p$ dan eksponen penyebut $q$.
+2. Gabungkan basis yang sama jika ada faktor tambahan.
+3. Ubah eksponen negatif ke positif dengan menukar posisi pembilang-penyebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\left(\frac{2^2}{3^1}\right)^3 \cdot \frac{3^4}{2^5} = \frac{2^6}{3^3} \cdot \frac{3^4}{2^5} = 2^{6-5} \cdot 3^{4-3} = 2 \cdot 3 = 6$.
+Latihan: Sederhanakan $\left(\frac{5^2}{2^3}\right)^{-1} \cdot \frac{5^3}{2^2}$ ($\frac{2^3}{5^2} \cdot \frac{5^3}{2^2} = 2 \cdot 5 = 10$).</p>
+  <h4>Batas Cakupan</h4><p>Belum menggunakan tanda negatif pada basis bilangan (Bab 11) atau variabel aljabar majemuk (Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 dan mengantar integrasi seluruh lima sifat eksponen di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengalikan eksponen pembilang dengan $m$ dan lupa mengalikan eksponen penyebut.</p>
+  </details>
 </details>
-<details><summary><h3>B. Anatomi Simbol Grafis Taper dan Slope dan Arah Lancipnya</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menempatkan simbol segitiga sama kaki (taper) dan segitiga siku-siku (slope) searah dengan bentuk benda.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol taper: segitiga sama kaki dengan garis sumbu tengah di dalamnya, ujung lancip menunjuk arah mengecil.</li><li>Simbol slope: segitiga siku-siku, kaki datar sejajar garis referensi dan sisi miring mengarah sesuai lereng.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 3040:2016 mewajibkan arah orientasi simbol grafis taper atau slope di gambar wajib serasi dengan arah mengecilnya kerucut atau arah turunnya kemiringan benda.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika diameter mengecil ke kanan pada gambar, maka ujung lancip simbol taper harus menghadap ke kanan; jika diameter mengecil ke kiri, ujung lancip simbol harus menghadap ke kiri.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar poros bubut ujung tirusnya mengecil ke arah kiri, garis penunjuk ditarik ke atas muka tirus dan diberi simbol '[<] 1 : 20' dengan ujung lancip mengarah ke kiri. <strong>Latihan:</strong> Bagaimana aturan arah hadap ujung lancip simbol taper menurut ISO 3040:2016? <strong>Kunci:</strong> Ujung lancip simbol harus menghadap ke arah sama dengan mengecilnya benda tirus pada gambar.</p>
-<h4>Batas Cakupan</h4><p>Anatomi Simbol Grafis Taper dan Slope dan Arah Lancipnya; tanpa 9.C.</p>
-<h4>Keterkaitan</h4><p>9.A ke 9.C (ISO 3040:2016).</p>
-<h4>Kesalahan umum</h4><p>Selalu gambar simbol taper menghadap ke kanan seperti simbol tetap tanpa cek apakah poros di gambar mengecil ke kiri atau ke kanan.</p>
-</details>
-<details><summary><h3>C. Metode Pemberian Ukuran Kerucut: Diameter Dasar, Panjang, dan Toleransi Ketirusan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghindari penumpukan dimensi berlebih (over-dimensioning) saat tetapkan ukuran kerucut.</p>
-<h4>Poin bahasan</h4><ul><li>Kerucut membutuhkan tepat 3 parameter geometris: misal D, L, dan Taper C (atau D, d, L).</li><li>Jangan mencantumkan keempat nilai (D, d, L, dan sudut/taper) dimensi eksak sekaligus.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Secara geometri, sebuah kerucut terdefinisi penuh oleh tiga besaran bebas; mencantumkan D, d, L, dan C semuanya tanpa tanda referensi '(...)' menyebabkan konflik toleransi saat inspeksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tiga kombinasi baku ISO 3040: (1) D, L, dan simbol Taper C; (2) d, L, dan simbol Taper C; atau (3) D_referensi pada bidang ukur (basic) beserta jarak aksial bertoleransi dan sudut/taper.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros tirus 1:10 sepanjang 60 mm ditentukan dengan D = 30 +/- 0,05 mm (di pangkal), L = 60 +/- 0,2 mm, dan simbol '[taper] 1 : 10'; diameter ujung kecil d tidak diberi toleransi terpisah (atau ditulis '(24)' referensi). <strong>Latihan:</strong> Berapa jumlah parameter geometris bebas cukup bagi mendefinisikan ukuran kerucut tanpa over-dimensioning? <strong>Kunci:</strong> Tiga parameter bebas (misal diameter besar D, panjang L, dan rasio taper C).</p>
-<h4>Batas Cakupan</h4><p>Metode Pemberian Ukuran Kerucut: Diameter Dasar, Panjang, dan Toleransi Ketirusan; tanpa 9.D.</p>
-<h4>Keterkaitan</h4><p>9.B ke 9.D (ISO 3040:2016).</p>
-<h4>Kesalahan umum</h4><p>Memberi toleransi ketat pada D, d, L, dan sudut sekaligus hingga tidak mungkin memenuhi keempat syarat.</p>
-</details>
-<details><summary><h3>D. Tabel Ketirusan Standar Mesin (Morse Taper, ISO 7/24 Steep Taper, dan Pin Taper 1:50)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali rasio tirus standar pada perkakas mesin dan pin pasak bagi dicantumkan notasi katalog.</p>
-<h4>Poin bahasan</h4><ul><li>Pin tirus standar (ISO 2339): selalu punya rasio Taper 1 : 50.</li><li>Morse Taper (MT0–MT6): berkisar 1 : 19,002 hingga 1 : 20,047.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Industri permesinan pakai ketirusan standar: ketirusan landai (~1:20 dan 1:50) mengunci sendiri oleh gesekan (self-locking), sementara ketirusan curam (7:24) mudah dilepas otomatis oleh mesin CNC.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada gambar bagian standar seperti lubang spindel BT40 atau lubang pin tirus Ø8, cukup cantumkan kode tirus standar bersama simbol ISO 3040 atau penunjukan DIN/ISO terkait.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Lubang pengunci pin tirus di poros pakai pin Ø6 x 40 mm ISO 2339: lubang direamer dengan tirus '[taper] 1 : 50' dengan diameter kecil d = 6,0 mm. <strong>Latihan:</strong> Berapakah rasio taper standar bagi pin tirus menurut ISO 2339 dan bagi pemegang pahat CNC steep taper? <strong>Kunci:</strong> 1 : 50 bagi pin tirus ISO 2339, dan 7 : 24 bagi steep taper pemegang pahat CNC.</p>
-<h4>Batas Cakupan</h4><p>Tabel Ketirusan Standar Mesin; tanpa 9.E.</p>
-<h4>Keterkaitan</h4><p>9.C ke 9.E (ISO 3040:2016).</p>
-<h4>Kesalahan umum</h4><p>Menukar rasio pin tirus 1:50 dengan rasio baji standar 1:100 di gambar perakitan.</p>
-</details>
-<details><summary><h3>E. Penerapan Simbol Slope pada Baji (Keys/Wedges) dan Sirip Coran</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan dimensi kemiringan satu sisi pada pasak tirus (taper keys) dan kemiringan cetakan cor.</p>
-<h4>Poin bahasan</h4><ul><li>Pasak tirus standar (ISO 2491/2492): kemiringan punggung selalu Slope 1 : 100.</li><li>Kemiringan tarik cetakan cor: umumnya 1–3 derajat (atau rasio slope) agar pola mudah keluar.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Berbeda dari poros kerucut, pasak baji (gib-head key / taper key) dan balok pengganjal hanya miring pada satu muka atasnya hingga wajib pakai simbol Slope (segitiga siku-siku).</p>
-<h4>Rumus &amp; prosedur</h4><p>Dengan panjang pasak L = 120 mm dan Slope 1 : 100, selisih tinggi antar ujung tebal dan ujung tipis ialah delta_H = 120 * (1/100) = 1,2 mm.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Alur pasak pada hub roda gigi bagi pasak tirus 16 x 10 mm digambar dengan simbol slope menghadap arah mengecil '[slope] 1 : 100' di sisi atas alur pasak. <strong>Latihan:</strong> Jika sebuah pasak baji sepanjang 150 mm punya kemiringan Slope 1 : 100, berapa selisih tebal antar ujung pangkal dan ujung lancipnya? <strong>Kunci:</strong> 1,5 mm (150 x 1/100).</p>
-<h4>Batas Cakupan</h4><p>Penerapan Simbol Slope pada Baji dan Sirip Coran; tanpa Bab 10.A.</p>
-<h4>Keterkaitan</h4><p>9.D ke Bab 10.A (ISO 3040:2016).</p>
-<h4>Kesalahan umum</h4><p>Memakai simbol taper (segitiga sama kaki) bagi alur pasak baji satu sisi hingga bengkel memiringkan kedua sisi alur.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 10: Simbol Diameter, Jari-Jari, Bola, dan Busur pada Notasi Ukuran Awal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas simbol pengenal bentuk (shape indicators) menurut ISO 129-1:2018 sebelum.</p>
-<details><summary><h3>A. Penggunaan Simbol Diameter (Ø) dan Penekanan Bentuk Silindris pada Tampak Samping</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan simbol Ø selalu dicantumkan saat bentuk lingkar tidak terlihat langsung di tampak.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol Ø diletakkan tepat di depan angka ukuran tanpa spasi (misal Ø40).</li><li>Wajib dipakai di tampak memanjang silinder agar pembaca tahu benda bulat, bukan balok persegi.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 129-1:2018, simbol Ø (lingkar dicoret garis miring 60–75 deg) menandakan fitur silindris atau lubang bundar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Penggunaan simbol Ø di tampak memanjang menghemat satu tampak ortogonal tambahan pada benda simetris.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar poros bertingkat, seluruh diameter diukur di tampak memanjang pakai awalan 'Ø' (misal Ø25, Ø32, Ø40), hingga tampak aksial ujung poros tak perlu digambar lagi jika tiada alur pasak. <strong>Latihan:</strong> Kapan simbol Ø wajib dicantumkan di depan angka ukuran di tampak ortogonal? <strong>Kunci:</strong> Setiap kali mengukur fitur berbentuk lingkaran/silinder, terutama di tampak di mana bentuk lingkarannya tidak terlihat lingkar (tampak memanjang).</p>
-<h4>Batas Cakupan</h4><p>Penggunaan Simbol Diameter dan Penekanan Bentuk Silindris pada Tampak Samping; tanpa 10.B.</p>
-<h4>Keterkaitan</h4><p>Bab 9.E ke 10.B (ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Menulis '25' saja tanpa simbol Ø di tampak samping silinder hingga bengkel mengira potong poros berbentuk bujur sangkar 25 x 25 mm.</p>
+<summary><h2>Bab 10: Menyederhanakan bentuk berpangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan kelima sifat eksponen (perkalian, pembagian, pangkat dari pangkat, pangkat hasil kali, pangkat pecahan) beserta pangkat nol dan negatif menjadi alur penyederhanaan bertahap yang terstruktur.</p>
+  <details>
+  <summary><h3>A. Peta keputusan lima sifat dasar eksponen</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kerangka pilihan sifat yang tepat berdasarkan struktur ekspresi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih urutan sifat eksponen yang paling efisien untuk menyederhanakan ekspresi campuran.</p>
+  <h4>Poin bahasan</h4><p>Urutan prioritas penyederhanaan: dalam kurung $\to$ pangkat luar kurung $\to$ perkalian/pembagian basis sama $\to$ hilangkan pangkat negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyederhanaan bentuk eksponen adalah pengubahan ekspresi hingga setiap basis hanya muncul paling banyak satu kali, tidak ada kurung berpangkat, dan seluruh eksponen bernilai positif (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sederhanakan bagian di dalam setiap tanda kurung terlebih dahulu.
+2. Hilangkan tanda kurung dengan sifat $(a^m)^n$, $(ab)^m$, atau $(a/b)^m$.
+3. Gabungkan basis sama lewat $a^m \cdot a^n$ dan $a^m / a^n$.
+4. Ubah sisa eksponen negatif menjadi positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\frac{(2^2 \cdot 3)^2}{2^3 \cdot 3^2}$, langkah 2 menghasilkan $\frac{2^4 \cdot 3^2}{2^3 \cdot 3^2}$, lalu langkah 3 menghasilkan $2^{4-3} \cdot 3^0 = 2$.
+Latihan: Tentukan urutan langkah terbaik untuk menyederhanakan $\frac{(5^2)^3 \cdot 5^{-4}}{5^1}$ ($5^6 \cdot 5^{-4} / 5^1 = 5$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk ekspresi perkalian dan pembagian (suku tunggal/monomial), bukan penjumlahan antar-pangkat seperti $2^4 + 2^3$.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 3 sampai Bab 9 ke dalam satu prosedur baku dan langsung dipraktikkan di Subbab 10B.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan eksponen pada operasi tambah seperti $2^3 + 2^4 = 2^7$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Penyederhanaan bertahap ekspresi pecahan pangkat campuran</h3></summary>
+  <p><strong>Catatan:</strong> Memandu langkah demi langkah penyederhanaan pecahan berpangkat multi-basis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengeksekusi penyederhanaan ekspresi pecahan multi-basis dengan menuliskan setiap transformasi baris demi baris.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan setiap basis prima; penyederhanaan pembilang dan penyebut sebelum pengurangan eksponen; penulisan hasil ringkas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ekspresi rasional multi-basis berbentuk $\frac{a^{p_1} b^{q_1}}{a^{p_2} b^{q_2}}$ ($a,b \neq 0$) disederhanakan per kelompok basis identik menjadi $a^{p_1-p_2} b^{q_1-q_2}$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Buka semua kurung berpangkat.
+2. Kelompokkan faktor berdasarkan basis yang sama.
+3. Terapkan penjumlahan eksponen di pembilang/penyebut lalu pengurangan antar-keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{(2^3 \cdot 5^2)^2}{2^4 \cdot 5^5} = \frac{2^6 \cdot 5^4}{2^4 \cdot 5^5} = 2^{6-4} \cdot 5^{4-5} = 2^2 \cdot 5^{-1} = \frac{4}{5}$.
+Latihan: Sederhanakan $\frac{(3^2 \cdot 2)^3}{3^4 \cdot 2^2}$ ($3^2 \cdot 2^1 = 18$).</p>
+  <h4>Batas Cakupan</h4><p>Basis berupa bilangan bulat positif kecil; variabel huruf dibahas khusus di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Mengimplementasikan algoritma Subbab 10A dan dilanjutkan dengan metode pemeriksaan di Subbab 10C.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan eksponen milik basis $2$ dengan eksponen milik basis $5$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Dua jalur verifikasi hasil penyederhanaan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketepatan hasil penyederhanaan dengan dua cara: hitung nilai langsung vs aturan eksponen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil penyederhanaan eksponen dengan menghitung nilai numerik ekspresi awal pada kasus bilangan kecil.</p>
+  <h4>Poin bahasan</h4><p>Uji evaluasi langsung untuk eksponen kecil; pengecekan paritas (ganjil/genap) hasil; perbandingan dua urutan penyederhanaan berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua ekspresi eksponen dikatakan ekuivalen apabila penyederhanaan dengan urutan sifat yang berbeda—maupun evaluasi numerik langsung—menghasilkan nilai yang identik (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Catat hasil akhir penyederhanaan (misal $18$).
+2. Hitung ekspresi awal secara langsung jika angkanya kecil (misal $\frac{(9 \cdot 2)^3}{81 \cdot 4}$).
+3. Cocokkan apakah kedua hasil bernilai sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{(3 \cdot 2)^2}{3 \cdot 2^2} = \frac{6^2}{3 \cdot 4} = \frac{36}{12} = 3$. Secara sifat: $3^{2-1} \cdot 2^{2-2} = 3^1 \cdot 2^0 = 3$ (cocok).
+Latihan: Verifikasi bahwa $\frac{(2^2)^3}{2^4} = 4$ menggunakan evaluasi numerik langsung ($64 / 16 = 4$).</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi numerik langsung dibatasi pada angka yang masih terjangkau tanpa kalkulator.</p>
+  <h4>Keterkaitan</h4><p>Menjamin keandalan prosedur Subbab 10B sebelum membedah kesalahan lazim di Subbab 10D.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan langkah yang sama persis untuk mengecek ulang, sehingga kesalahan konseptual ikut terulang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kesalahan lazim saat menggabungkan beberapa sifat</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi kesalahan mencoret suku penjumlahan atau memindahkan faktor ber-eksponen positif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kekeliruan pencoretan pada bentuk penjumlahan dan kesalahan perpindahan eksponen negatif.</p>
+  <h4>Poin bahasan</h4><p>Larangan mencoret suku pada $\frac{2^3 + 2^5}{2^3}$; perbedaan $\frac{a^{-2} + b}{c}$ vs $\frac{a^{-2} b}{c}$; faktorisasi suku sekutu sebagai solusi sah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pencoretan faktor di pembilang dan penyebut hanya sah apabila pembilang dan penyebut berbentuk <strong>hasil kali</strong>, bukan penjumlahan/pengurangan (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa apakah ada tanda $+$ atau $-$ di luar pangkat pada pembilang/penyebut.
+2. Jika ada, JANGAN coret atau geser antar-sisi pecahan.
+3. Keluarkan faktor persekutuan terlebih dahulu (misal $2^3(1 + 2^2)$) sebelum mencoret.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{2^3 + 2^5}{2^3} \neq 2^5$. Yang benar: $\frac{2^3(1 + 2^2)}{2^3} = 1 + 4 = 5$.
+Latihan: Perbaiki kesalahan $\frac{3^4 - 3^2}{3^2} = 3^2 = 9$ (yang benar: $\frac{3^2(3^2 - 1)}{3^2} = 8$).</p>
+  <h4>Batas Cakupan</h4><p>Faktorisasi hanya dilakukan dengan mengeluarkan pangkat terkecil dari basis yang sama.</p>
+  <h4>Keterkaitan</h4><p>Meluruskan batasan pemakaian sifat pecahan sebelum latihan terpadu di Subbab 10E.</p>
+  <h4>Kesalahan umum</h4><p>Mencoret $2^3$ dengan $2^3$ pada $\frac{2^3 + 2^5}{2^3}$ lalu menyisakan $2^5$ (atau $1 + 2^5$).</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan bertingkat penyederhanaan bentuk majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan soal bertingkat dari 2 sifat hingga 4 sifat sekaligus dengan hasil akhir eksponen positif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan ekspresi majemuk yang menggabungkan basis komposit, tanda kurung, dan eksponen negatif.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi pemfaktoran basis + distribusi pangkat + pembagian + penghilangan eksponen negatif; soal tantangan 3 basis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyederhanaan penuh ekspresi majemuk menuntut konsistensi urutan operasi dan konversi akhir seluruh eksponen negatif ke bentuk pecahan positif (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ubah basis komposit ($4, 6, 8, 9, 10, 12$) ke faktor prima.
+2. Buka seluruh kurung.
+3. Gabungkan eksponen tiap basis prima lalu tulis hasil akhir dengan pangkat positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{6^3 \cdot 4^{-1}}{8 \cdot 9} = \frac{(2 \cdot 3)^3 \cdot (2^2)^{-1}}{2^3 \cdot 3^2} = \frac{2^3 \cdot 3^3 \cdot 2^{-2}}{2^3 \cdot 3^2} = 2^{3-2-3} \cdot 3^{3-2} = 2^{-2} \cdot 3^1 = \frac{3}{4}$.
+Latihan: Sederhanakan $\frac{10^3 \cdot 2^{-2}}{5^2 \cdot 4}$ ($\frac{2^3 \cdot 5^3 \cdot 2^{-2}}{5^2 \cdot 2^2} = \frac{5}{2}$).</p>
+  <h4>Batas Cakupan</h4><p>Eksponen tetap berupa bilangan bulat dan basis berupa bilangan bulat positif.</p>
+  <h4>Keterkaitan</h4><p>Menguji ketuntasan penguasaan Subbab 10A–10D sebelum aplikasi dan pemeriksaan mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan eksponen saat menguraikan $4^{-1} = (2^2)^{-1} = 2^{-2}$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan penyederhanaan pangkat pada perbandingan rasio ukuran</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan penyederhanaan eksponen untuk membandingkan dua besaran besar berbentuk pangkat tanpa menghitung nilai penuhnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan rasio perbandingan antara dua besaran berbentuk pangkat komposit secara efisien.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan kapasitas memori atau skala produksi berbentuk pangkat; penyederhanaan rasio $A : B$ sebagai pembagian pangkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio dua kuantitas berpangkat $A$ dan $B$ dihitung sebagai pecahan $\frac{A}{B}$ yang disederhanakan memakai hukum eksponen sebelum dievaluasi (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis perbandingan sebagai $\frac{A}{B}$.
+2. Samakan basis prima pembilang dan penyebut.
+3. Kurangkan eksponen untuk memperoleh rasio sederhana.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Perbandingan $16^3$ terhadap $8^4$: $\frac{16^3}{8^4} = \frac{(2^4)^3}{(2^3)^4} = \frac{2^{12}}{2^{12}} = 1$, artinya kedua besaran sama persis ($4.096$).
+Latihan: Berapa kali lebih besar $9^4$ dibanding $27^2$? ($\frac{3^8}{3^6} = 3^2 = 9$ kali).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas soal cerita notasi ilmiah astronomi (cakupan Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan manfaat praktis penyederhanaan bentuk pangkat pada perbandingan angka besar.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $16^3$ lebih besar daripada $8^4$ hanya karena basis $16 &gt; 8$ tanpa menyamakan basis.</p>
+  </details>
+  <details>
+  <summary><h3>G. Pemeriksaan hasil akhir terhadap syarat bentuk sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah hasil penyederhanaan sudah memenuhi keempat kriteria bentuk baku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit jawaban akhir penyederhanaan terhadap empat kriteria: tanpa kurung, satu basis per jenis, tanpa eksponen nol, dan tanpa eksponen negatif.</p>
+  <h4>Poin bahasan</h4><p>Checklist 4 kriteria bentuk sederhana; uji substitusi basis; koreksi sisa eksponen negatif di penyebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Suatu bentuk eksponen dinyatakan <strong>selesai disederhanakan</strong> apabila: (1) bebas tanda kurung berpangkat, (2) setiap basis muncul tepat satu kali, (3) tidak memuat pangkat $0$, dan (4) seluruh eksponen bernilai positif (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa ada/tidaknya kurung yang masih berpangkat.
+2. Periksa apakah basis yang sama masih terpisah.
+3. Ganti $a^0$ dengan $1$ dan pindahkan $a^{-n}$ ke seberang garis pecahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jawaban $\frac{2^3 \cdot 5^0}{3^{-2}}$ belum selesai karena masih ada $5^0$ dan $3^{-2}$; bentuk finalnya adalah $2^3 \cdot 3^2 = 8 \cdot 9 = 72$.
+Latihan: Audit jawaban $2^4 \cdot 2^{-1} \cdot 7^{-2}$ hingga memenuhi keempat syarat ($2^3 / 7^2 = 8/49$).</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk kriteria bentuk sederhana eksponen bilangan bulat.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 sebelum beralih ke tantangan tanda pada basis bilangan negatif di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menghentikan pengerjaan saat masih tersisa faktor seperti $5^0$ atau $3^{-2}$ di penyebut.</p>
+  </details>
 </details>
-<details><summary><h3>B. Simbol Jari-Jari (R) dan Busur Terkontrol (CR) vs Diameter pada Lubang vs Fillet</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan kapan harus pakai simbol R (busur <= 180 deg) dan kapan harus pakai Ø (lingkar > 180 deg).</p>
-<h4>Poin bahasan</h4><ul><li>Lingkaran penuh atau busur lebih dari 180 derajat (atau lubang bor) wajib pakai Diameter Ø.</li><li>Busur fillet, pojok tumpul, dan busur <= 180 derajat pakai Jari-Jari R.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Aturan emas seleksi simbol ISO 129-1: fitur dibuat dengan mata bor, reamer, atau bubut penuh (> 180 deg) selalu diukur dengan Diameter Ø, sementara lengkung sudut (fillet/round) atau alur ujung setengah lingkar diukur dengan Radius R.</p>
-<h4>Rumus &amp; prosedur</h4><p>Garis ukur radius hanya punya SATU mata panah menyentuh kelengkungan busur (dari di atau luar), dengan garis tarik mengarah ke titik pusat lengkungnya.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Alur pasak buntu di poros lebar 10 mm punya dua ujung setengah lingkaran; jari-jari ujungnya boleh diukur R5 atau lebih baik lebar alur 10 mm otomatis tetapkan R5; fillet sudut bahu poros ditulis 'R2'. <strong>Latihan:</strong> Berapa jumlah mata panah di garis ukur jari-jari (R) menurut ISO 129-1:2018? <strong>Kunci:</strong> Hanya satu mata panah menyentuh lengkung busur.</p>
-<h4>Batas Cakupan</h4><p>Simbol Jari-Jari dan Busur Terkontrol vs Diameter pada Lubang vs Fillet; tanpa 10.C.</p>
-<h4>Keterkaitan</h4><p>10.A ke 10.C (ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Mengukur lubang bor dengan jari-jari 'R8' alih-alih 'Ø16', atau gambar dua mata panah di garis ukur radius.</p>
-</details>
-<details><summary><h3>C. Simbol Bujur Sangkar (□), Bola (SØ dan SR), dan Ketebalan Pelat (t)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis notasi bentuk bujur sangkar, ujung bulat bola (spherical), dan tebal pelat tipis.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol persegi '□' (misal □20) memperlihatkan potong bujur sangkar di tampak samping.</li><li>Simbol bola 'SØ' dan 'SR' bagi muka bola 3D.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Simbol bentuk ISO 129-1 memungkinkan benda berbentuk persegi, bola, atau pelat datar seragam dijelaskan cukup di satu tampak saja.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis 'SØ' bagi bola penuh (> 180 deg, misal kepala tuas bulat SØ30) dan 'SR' bagi ujung lengkung bola parsial (<= 180 deg, misal ujung baut bundar SR15).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kunci pas ujung persegi 14 x 14 mm diukur di tampak memanjang dengan tulisan '□14' (dibantu garis diagonal tipis bersilang di muka datar persegi); pelat penguat tebal 6 mm cukup diberi catatan 't=6'. <strong>Latihan:</strong> Simbol apa dipakai bagi memperlihatkan jari-jari muka berbentuk bola (spherical) di gambar teknik? <strong>Kunci:</strong> Simbol SR.</p>
-<h4>Batas Cakupan</h4><p>Simbol Bujur Sangkar, Bola, dan Ketebalan Pelat; tanpa 10.D.</p>
-<h4>Keterkaitan</h4><p>10.B ke 10.D (ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'Ø30' pada kepala tuas berbentuk bola 3D hingga dibuat silinder datar, bukan bola.</p>
-</details>
-<details><summary><h3>D. Simbol Panjang Busur vs Panjang Tali Busur</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan ukur panjang melengkung sepanjang keliling busur dengan jarak lurus antar-ujung.</p>
-<h4>Poin bahasan</h4><ul><li>Panjang busur ditandai dengan simbol topi lengkung di atas angka (atau di depan angka pada ISO 129-1:2018).</li><li>Garis ukur panjang busur digambar melengkung konsentris dengan busur bendanya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada pelat lengkung atau segmen roda gigi, panjang bentangan muka melengkung berbeda dari jarak lurus antar kedua titik ujung.</p>
-<h4>Rumus &amp; prosedur</h4><p>Rumus hubungan: panjang busur s = R * theta (theta di radian) = (pi * R * alpha_deg) / 180; panjang tali busur c = 2 * R * sin(alpha_deg / 2). Pada ISO 129-1:2018, simbol topi lengkung diletakkan di depan atau di atas angka ukuran busur.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelat lengkung radius R = 100 mm dengan sudut 60 derajat punya panjang tali busur c = 2 * 100 * sin(30 deg) = 100,0 mm, sementara panjang busurnya s = (pi * 100 * 60) / 180 = 104,72 mm. <strong>Latihan:</strong> Jika radius lengkung R = 80 mm membentang sudut 90 derajat, berapa panjang busur dan panjang tali busurnya? <strong>Kunci:</strong> Panjang busur s = 125,66 mm; panjang tali busur c = 113,14 mm.</p>
-<h4>Batas Cakupan</h4><p>Simbol Panjang Busur vs Panjang Tali Busur; tanpa 10.E.</p>
-<h4>Keterkaitan</h4><p>10.C ke 10.E (ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Menggambar garis ukur lurus bagi nilai panjang busur 104,72 mm hingga operator mengira jarak lurusnya 104,72 mm.</p>
-</details>
-<details><summary><h3>E. Garis Diagonal Silang (Crossed Diagonals) bagi Menandai Bidang Datar pada Silinder</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan dua garis tipis menyilang bagi menandai muka datar di poros bulat.</p>
-<h4>Poin bahasan</h4><ul><li>Dua garis tipis kontinu menyilang buat huruf X pada bidang persegi di atas silinder.</li><li>Membedakan muka datar rata dari muka silindris tanpa perlu tampak potong.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ketika sebuah poros silindris diberi dua atau empat bidang datar (flats) bagi kunci pas, di tampak memanjang bidang datar itu tampak seperti persegi panjang biasa mudah disangka silinder; garis silang tipis memperjelas muka itu datar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tarik dua garis tipis (tipe B) dari sudut ke sudut di area persegi panjang bidang datar itu (berlaku pula di muka datar bujur sangkar □).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros Ø24 mm punya ujung segi empat bagi kunci pas selebar 17 mm sepanjang 20 mm. Pada tampak depan, area 17 x 20 mm diberi garis diagonal tipis menyilang dan ukuran '□17'. <strong>Latihan:</strong> Apa fungsi dua garis tipis menyilang (huruf X) di tampak memanjang sebuah poros? <strong>Kunci:</strong> Menunjukkan area persegi itu ialah bidang datar rata (flat), bukan muka silinder melengkung.</p>
-<h4>Batas Cakupan</h4><p>Garis Diagonal Silang bagi Menandai Bidang Datar pada Silinder; tanpa 10.F.</p>
-<h4>Keterkaitan</h4><p>10.D ke 10.F (ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Menggambar garis silang tipis itu dengan garis tebal hingga tampak seperti alur huruf X dipahat pada benda.</p>
-</details>
-<details><summary><h3>F. Dimensi Jari-Jari Besar Titik Pusatnya di Luar Kertas (Foreshortened Radius)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar garis ukur radius berpusat jauh dengan garis patah zig-zag.</p>
-<h4>Poin bahasan</h4><ul><li>Jika pusat busur terlalu jauh di luar batas kertas, garis ukur dipatahkan dua kali sejajar.</li><li>Segmen ujung menyentuh busur tetap harus mengarah lurus ke titik pusat sebenarnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Busur berjari-jari besar (misal R = 450 mm pada pelat bodi) punya pusat di luar kertas A3; ISO 129-1 menyediakan metode garis patah (jogged line) agar angka ukuran tetap berada di gambar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tarik garis dari busur mengarah ke pusat sebenarnya, patahkan tegak lurus 90 derajat atau miring 45 derajat di tengah, lalu lanjutkan sejajar arah semula.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Lengkung R320 pada pelat penutup hanya membentang selebar 120 mm di lembar A4; garis ukur R320 ditarik 25 mm dari busur mengarah ke pusat, dipatahkan dua kali, dan angka 'R320' ditulis di segmen lurusnya. <strong>Latihan:</strong> Bagian mana dari garis ukur radius patah wajib tetap mengarah lurus ke titik pusat geometris busur sebenarnya? <strong>Kunci:</strong> Segmen ujung garis ukur menyentuh lengkung busur (beserta mata panahnya).</p>
-<h4>Batas Cakupan</h4><p>Dimensi Jari-Jari Besar Titik Pusatnya di Luar Kertas; tanpa Bab 11.A.</p>
-<h4>Keterkaitan</h4><p>10.E ke Bab 11.A (ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Menggeser titik pusat busur ke di kertas palsu hingga panah radius tak lagi tegak lurus ke kelengkungan busur.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 11: Notasi Chamfer dan Counterbore dan Countersink pada Lubang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas notasi ringkas fitur persiapan lubang dan tepi (chamfer, counterbore.</p>
-<details><summary><h3>A. Notasi Chamfer 45 Derajat (C) vs Chamfer Non-45 Derajat pada Tepi Poros dan Lubang</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis ukuran chamfer bagi sudut 45 deg atau sudut khusus (misal 30 deg atau 60 deg).</p>
-<h4>Poin bahasan</h4><ul><li>Chamfer 45 deg: ditulis dengan panjang kaki x sudut, misal '2 x 45 deg' atau awalan 'C2' (ISO 129-1:2018).</li><li>Chamfer non-45 deg: panjang aksial dan sudut wajib ditulis terpisah pada gambar.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 129-1:2018 mengizinkan penyederhanaan penulisan talang bersudut 45 derajat pakai format '[lebar] x 45 deg' atau kode singkat 'C[lebar]' di garis penunjuk.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika sudut chamfer bukan 45 derajat (misal 30 deg bagi jalan masuk segel bibir), gambar garis ukur panjang aksial (misal 3 mm) dan garis ukur sudut 30 deg terpisah.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ujung poros Ø30 mm diberi talang 45 deg selebar 1,5 mm, ditulis '1,5 x 45 deg' atau 'C1,5'. Sementara mulut lubang masuk segel bersudut 20 deg sepanjang 2 mm diukur terpisah '2 mm' dan '20 deg'. <strong>Latihan:</strong> Kapan notasi singkat 'C2' boleh dipakai bagi chamfer menurut ISO 129-1:2018? <strong>Kunci:</strong> Hanya ketika sudut chamfer tepat 45 derajat dengan lebar kaki 2 mm.</p>
-<h4>Batas Cakupan</h4><p>Notasi Chamfer 45 Derajat vs Chamfer Non-45 Derajat pada Tepi Poros dan Lubang; tanpa 11.B.</p>
-<h4>Keterkaitan</h4><p>Bab 10.F ke 11.B (ISO 129-1:2018; ISO 273:1979).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'C3 x 30 deg' atau pakai simbol 'C' bagi sudut bukan 45 derajat.</p>
+<summary><h2>Bab 11: Pangkat bilangan negatif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkhususkan pembahasan pada basis bilangan negatif, membedakan secara tegas antara (-a)^n dan -a^n, serta merumuskan aturan paritas eksponen genap dan ganjil.</p>
+  <details>
+  <summary><h3>A. Menentukan tanda hasil pada $(-a)^n$ dan $-a^n$</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan peran tanda kurung ketika basis bernilai negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan cakupan basis pada $(-a)^n$ (basis negatif) versus $-a^n$ (lawan dari $a^n$).</p>
+  <h4>Poin bahasan</h4><p>Identifikasi basis pada $(-3)^2$ vs $-3^2$; pembacaan simbolik $-(a^n)$; penerapan pada eksponen genap dan ganjil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam $(-a)^n$, tanda negatif berada di dalam kurung sehingga menjadi bagian dari basis: $(-a)^n = (-a)\cdot(-a)\cdots(-a)$. Sebaliknya, pada $-a^n$, eksponen hanya berlaku pada $a$, sehingga $-a^n = -(a^n)$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jika ada kurung $(-a)^n$, ulangi faktor $(-a)$ sebanyak $n$ kali.
+2. Jika tidak ada kurung $-a^n$, hitung $a^n$ lebih dahulu lalu kalikan hasilnya dengan $-1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(-3)^4 = (-3)(-3)(-3)(-3) = 81$, sedangkan $-3^4 = -(3 \cdot 3 \cdot 3 \cdot 3) = -81$.
+Latihan: Hitung nilai dari $(-5)^2$, $-5^2$, $(-2)^3$, dan $-2^3$ ($25, -25, -8, -8$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk eksponen bulat dan basis bilangan real negatif.</p>
+  <h4>Keterkaitan</h4><p>Mengembangkan ketelitian tanda dari Subbab 3D dan menjadi dasar aturan paritas di Subbab 11B.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan $-5^2$ dengan $(-5)^2$ sehingga keliru memperoleh $+25$ untuk $-5^2$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Aturan eksponen genap dan ganjil pada basis negatif</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan pola tanda $(-) \times (-) = (+)$ untuk eksponen genap dan ganjil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan tanda positif atau negatif hasil $(-a)^n$ ($a &gt; 0$) secara cepat berdasarkan paritas eksponen $n$.</p>
+  <h4>Poin bahasan</h4><p>Basis negatif berpangkat genap bernilai positif; basis negatif berpangkat ganjil bernilai negatif; berlakunya aturan untuk eksponen negatif genap/ganjil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $a &gt; 0$ dan $n \in \mathbb{Z}$: jika $n$ <strong>genap</strong>, maka $(-a)^n = a^n &gt; 0$; jika $n$ <strong>ganjil</strong>, maka $(-a)^n = -a^n &lt; 0$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan tanda minus ikut di dalam kurung $(-a)^n$.
+2. Cek apakah $n$ bilangan genap atau ganjil.
+3. Jika genap hasilnya bertanda $+$, jika ganjil hasilnya bertanda $-$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(-2)^6 = +64$ (genap), $(-2)^5 = -32$ (ganjil), dan $(-2)^{-4} = \frac{1}{(-2)^4} = \frac{1}{16} &gt; 0$ (genap).
+Latihan: Tentukan tanda dan nilai dari $(-1)^{99}$ ($-1$), $(-1)^{100}$ ($+1$), dan $(-3)^{-3}$ ($-1/27$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas akar dari bilangan negatif seperti $\sqrt{-4}$ (bukan bilangan real; Sumber: Tohir dkk., 2022, Bab 1).</p>
+  <h4>Keterkaitan</h4><p>Mempercepat penentuan tanda setelah Subbab 11A dan diterapkan pada contoh campuran di Subbab 11C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira eksponen negatif seperti $(-2)^{-4}$ otomatis menghasilkan nilai negatif.</p>
+  </details>
+  <details>
+  <summary><h3>C. Operasi sifat pangkat pada basis bilangan negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan sifat perkalian, pembagian, dan pangkat dari pangkat pada basis bertanda negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan sifat eksponen secara aman pada basis negatif, termasuk saat menjumpai bentuk $(-a)^m \cdot a^n$.</p>
+  <h4>Poin bahasan</h4><p>Perkalian $(-a)^m \cdot (-a)^n = (-a)^{m+n}$; penyamaan tanda basis sebelum menggabung (misal $(-2)^4 = 2^4$); kehati-hatian pada $(-2)^3 \cdot 2^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat-sifat eksponen berlaku langsung pada basis $(-a)$ selama seluruh faktor memiliki basis $(-a)$ yang identik; jika bercampur dengan $+a$, ubah dulu $(-a)^n$ menjadi $\pm a^n$ sesuai paritas $n$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jika semua faktor berbasis $(-a)$, gabungkan eksponennya seperti biasa.
+2. Jika bercampur antara $(-a)$ dan $a$, tentukan tanda $(-a)^n$ terlebih dahulu sebelum menggabungkan eksponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(-2)^3 \cdot 2^4 = -(2^3) \cdot 2^4 = -2^{3+4} = -2^7 = -128$. Sementara $(-2)^2 \cdot (-2)^3 = (-2)^5 = -32$.
+Latihan: Hitung $(-3)^4 \cdot (-3)^{-2}$ ($9$) dan $(-2)^4 \cdot 2^3$ ($2^7 = 128$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk basis bilangan bulat/pecahan negatif, belum melibatkan variabel negatif $(-x)^n$ secara luas (Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 5–7 dengan aturan paritas Subbab 11B.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan $(-2)^3 \cdot 2^4$ menjadi $(-2)^7$ atau $2^7$ tanpa mengecek apakah basisnya benar-benar sama.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa tanda hasil pada ekspresi campuran bertanda minus</h3></summary>
+  <p><strong>Catatan:</strong> Melatih verifikasi tanda pada ekspresi seperti $-(-2)^3$ atau $(-3)^2 - 3^2$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit tanda positif/negatif pada ekspresi bertingkat yang memuat tanda minus di dalam dan di luar kurung sekaligus.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi $-(-a)^n$ untuk $n$ genap dan ganjil; selisih $(-a)^n - a^n$; penelusuran dua lapis tanda minus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ekspresi $-(-a)^n$, tanda minus di luar kurung tidak melebur dengan tanda minus di dalam kurung sebelum pangkat $n$ dievaluasi (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tutup sementara tanda minus di luar kurung dan hitung $(-a)^n$.
+2. Terapkan tanda minus di luar kurung sebagai perkalian dengan $-1$.
+3. Jangan pernah mencoret dua tanda minus ($-(-a)^n \neq a^n$) sebelum pemangkatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $-(-2)^4 = -(16) = -16$, sedangkan $-(-2)^3 = -(-8) = +8$.
+Latihan: Hitung nilai dari $(-4)^2 - (-4^2)$ ($16 - (-16) = 32$) dan $-(-3)^3$ ($27$).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada ketepatan tanda pada bilangan real bulat.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan umum pada urutan operasi sebelum kesimpulan di Subbab 11E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua tanda minus pada $-(-2)^4$ langsung saling meniadakan menjadi $+2^4 = +16$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan keputusan tanda pada pangkat bilangan negatif</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum matriks keputusan tanda untuk empat bentuk $(-a)^n, -a^n, -(-a)^n$, dan $(-a)^{-n}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyimpulkan dan menerapkan matriks keputusan tanda hasil perpangkatan untuk segala kombinasi kurung dan paritas.</p>
+  <h4>Poin bahasan</h4><p>Tabel 4 kasus tanda ($a &gt; 0$); perbandingan $n$ genap vs $n$ ganjil; latihan verifikasi cepat tanpa kalkulator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penentuan tanda hasil perpangkatan ditentukan oleh dua hal: posisi tanda minus (di dalam atau di luar kurung) dan paritas eksponen $n$ (genap atau ganjil) (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek kurung: jika minus di luar ($-a^n$), hasil selalu negatif ($a&gt;0$).
+2. Jika minus di dalam ($(-a)^n$), positif untuk $n$ genap dan negatif untuk $n$ ganjil.
+3. Jika ada minus luar dan dalam ($-(-a)^n$), balik tanda hasil langkah 2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $a=5$: $-5^2 = -25$, $(-5)^2 = 25$, $-(-5)^2 = -25$, $-(-5)^3 = 125$.
+Latihan: Isi nilai tanpa salah tanda untuk $a=2, n=3$ dan $a=2, n=4$ pada keempat bentuk tersebut (untuk $n=3$: $-8, -8, 8, -1/8$; untuk $n=4$: $-16, 16, -16, 1/16$).</p>
+  <h4>Batas Cakupan</h4><p>Menutup bahasan basis bilangan negatif sebelum beralih ke basis variabel huruf di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat penting untuk menangani ekspresi aljabar seperti $(-2x)^3$ vs $-2x^3$ pada Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengaplikasikan aturan paritas genap/ganjil pada bentuk tanpa kurung $-a^n$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Simbol Counterbore (⌴) bagi Kepala Baut Socket Head Cap Screw (SHCS)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis callout lubang bertingkat rata untuk membenamkan kepala baut silindris rata permukaan.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol counterbore: bentuk huruf U persegi terbuka ke atas '⌴'.</li><li>Urutan notasi: diameter lubang tembus, diikuti simbol counterbore, diameter counterbore, dan kedalaman.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Counterbore ialah pembesaran lubang silindris berdasar rata di mulut lubang agar kepala baut soket (ISO 4762 / DIN 912) tenggelam rata di bawah muka pelat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Format callout ISO 129-1 / ASME Y14.5: 'Ø[D_tembus] THRU / [⌴] Ø[D_cb] [kedalaman] [h_cb]'. Cek katalog baut ISO 4762 sebelum tetapkan D_cb dan h_cb.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk baut SHCS M8 (diameter kepala 13 mm, tinggi kepala 8 mm), lubang tembus normal Ø9 mm, counterbore dipilih Ø15 mm (kelonggaran 2 mm) dan kedalaman 9 mm (agar kepala 8 mm tenggelam 1 mm): ditulis 'Ø9 THRU / ⌴ Ø15 ↓ 9'. <strong>Latihan:</strong> Mengapa di counterbore dibuat 0,5–1 mm lebih dalam daripada tinggi kepala baut SHCS? <strong>Kunci:</strong> Agar kepala baut benar-benar tenggelam rata (atau sedikit di bawah muka pelat) meski ada toleransi tinggi kepala baut dan ring.</p>
-<h4>Batas Cakupan</h4><p>Simbol Counterbore bagi Kepala Baut Socket Head Cap Screw; tanpa 11.C.</p>
-<h4>Keterkaitan</h4><p>11.A ke 11.C (ISO 129-1:2018; ISO 273:1979).</p>
-<h4>Kesalahan umum</h4><p>Membuat diameter counterbore persis sama dengan diameter kepala baut (13,0 mm) hingga kepala baut tersangkut.</p>
-</details>
-<details><summary><h3>C. Simbol Spotface (SF) bagi Permukaan Dudukan Baut pada Benda Cor/Tempa</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan fungsi dan notasi spotface dari counterbore di muka kasar.</p>
-<h4>Poin bahasan</h4><ul><li>Spotface meratakan muka kasar coran/tempa hanya secukupnya (~1–2 mm) bagi dudukan rata baut/ring.</li><li>Simbol spotface: simbol counterbore dengan huruf 'SF' di dalamnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Berbeda dari counterbore membenamkan seluruh kepala baut, spotface hanya membuang kulit kasar coran atau kemiringan kecil di sekitar lubang agar ring dan mur duduk tegak lurus sumbu lubang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Diameter spotface dipilih >= diameter luar ring standar (ISO 7089) + 2 mm agar seluruh muka ring menempel penuh di bidang datar hasil frais spotface.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Lubang baut M12 (ring Ø24 mm) pada flens besi cor diberi callout 'Ø13,5 THRU / [SF] Ø26', menginstruksikan bengkel memfrais rata Ø26 mm hingga muka coran bersih rata. <strong>Latihan:</strong> Apa beda fungsional utama antar counterbore dan spotface? <strong>Kunci:</strong> Counterbore dibuat cukup dalam untuk membenamkan kepala baut, sementara spotface hanya meratakan muka luar kasar agar ring/kepala baut duduk rata tegak lurus.</p>
-<h4>Batas Cakupan</h4><p>Simbol Spotface bagi Permukaan Dudukan Baut pada Benda Cor/Tempa; tanpa 11.D.</p>
-<h4>Keterkaitan</h4><p>11.B ke 11.D (ISO 129-1:2018; ISO 273:1979).</p>
-<h4>Kesalahan umum</h4><p>Membuat spotface terlalu kecil dari diameter ring hingga ring menggantung di tepi muka coran kasar.</p>
-</details>
-<details><summary><h3>D. Simbol Countersink (⌵) bagi Sekrup Kepala Benam</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis notasi lubang tirus countersink sesuai sudut kepala sekrup metrik (90 deg) vs inci (82 deg).</p>
-<h4>Poin bahasan</h4><ul><li>Simbol countersink: bentuk huruf V '⌵'.</li><li>Urutan notasi: diameter lubang tembus, diikuti simbol '⌵', diameter mulut atas, dan sudut.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Countersink buat kerucut di mulut lubang bagi kepala sekrup rata (countersunk); mencantumkan sudut tepat krusial agar kepala sekrup tidak menonjol atau bergoyang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Format callout: 'Ø[D_tembus] THRU / [⌵] Ø[D_atas] x 90°'. Diameter mulut atas D_atas dipilih sedikit lebih besar (+0,2 hingga +0,5 mm) dari diameter maksimum kepala sekrup.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sekrup kepala benam metrik M6 (ISO 10642: d_k = 12 mm, sudut 90 deg) pada pelat baja tebal 8 mm diberi callout 'Ø6,6 THRU / ⌵ Ø12,4 x 90°'. <strong>Latihan:</strong> Berapakah sudut countersink standar bagi sekrup kepala benam metrik ISO? <strong>Kunci:</strong> 90 derajat.</p>
-<h4>Batas Cakupan</h4><p>Simbol Countersink bagi Sekrup Kepala Benam; tanpa 11.E.</p>
-<h4>Keterkaitan</h4><p>11.C ke 11.E (ISO 129-1:2018; ISO 273:1979).</p>
-<h4>Kesalahan umum</h4><p>Memakai mata bor countersink 82 derajat bagi sekrup metrik 90 derajat hingga sekrup hanya bertumpu di tepi luar kepalanya.</p>
-</details>
-<details><summary><h3>E. Kombinasi Lubang Buntu Bertingkat dan Urutan Penulisan Callout</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun callout multi-baris logis dari lubang kecil ke fitur mulut atas atau sebaliknya.</p>
-<h4>Poin bahasan</h4><ul><li>Konsistensi urutan penulisan: fitur lubang utama di baris 1, fitur mulut (CB/CS) di baris 2.</li><li>Penggunaan simbol di '↓' bagi tiap fitur tidak tembus.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada pelat tipis, membuat counterbore terlalu dalam menyisakan daging logam terlalu tipis di bawah kepala baut bisa jebol saat baut dikencangkan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Syarat kekuatan dasar counterbore: tebal sisa pelat t_sisa = t_pelat - h_cb harus >= 0,5 * d_baut (atau dicek tegangan geser keliling F_preload / (pi * D_cb * t_sisa)).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelat tebal 14 mm dibor bagi baut SHCS M8 (tinggi kepala 8 mm, h_cb = 8,5 mm). Tebal sisa t_sisa = 14 - 8,5 = 5,5 mm (> 0,5*8 = 4 mm, aman). <strong>Latihan:</strong> Jika pelat tebal 12 mm butuh counterbore sedalam 9 mm bagi baut M8, mengapa desain itu berisiko gagal? <strong>Kunci:</strong> Karena sisa tebal pelat di bawah kepala baut hanya 3 mm (< 0,5 * d_baut = 4 mm) hingga berisiko jebol/sobek saat baut dikencangkan.</p>
-<h4>Batas Cakupan</h4><p>Kombinasi Lubang Buntu Bertingkat dan Urutan Penulisan Callout; tanpa 11.F.</p>
-<h4>Keterkaitan</h4><p>11.D ke 11.F (ISO 129-1:2018; ISO 273:1979).</p>
-<h4>Kesalahan umum</h4><p>Membuat counterbore sedalam 9 mm pada pelat tebal 10 mm hingga hanya menyisakan daging 1 mm di bawah kepala baut.</p>
-</details>
-<details><summary><h3>F. Notasi Lubang Pusat (Center Holes) pada Poros Bubut menurut ISO 6411</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggambar dan menuliskan kode lubang senter (Type A, B, R) pada kedua ujung poros bagi pembubutan/penggerindaan.</p>
-<h4>Poin bahasan</h4><ul><li>Tiga tipe lubang senter ISO 6411: Tipe A (tanpa chamfer pelindung), Tipe B (dengan chamfer 120 deg pelindung), Tipe R (lengkung).</li><li>Tiga status keberadaan: tetap ada di produk akhir, boleh tetap/dibuang, atau wajib dibuang.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Poros panjang dibubut atau digerinda di antara dua senter (between centers) membutuhkan lubang senter di kedua ujungnya; ISO 6411:1982 menyederhanakan penunjukannya dengan simbol garis penunjuk khusus.</p>
-<h4>Rumus &amp; prosedur</h4><p>Simbol status ISO 6411: segitiga terbuka = lubang senter perlu di akhir; garis tegak di ujung panah = boleh tetap/tidak; palang tutup di depan = lubang senter dilarang ada di barang jadi.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros presisi Ø40 x 400 mm membutuhkan lubang senter Tipe B (terlindung chamfer 120 deg agar benturan tidak merusak kerucut 60 deg) dengan bor Ø3,15 mm dan mulut Ø10 mm: ditulis 'ISO 6411 - B 3,15 / 10'. <strong>Latihan:</strong> Tipe lubang senter ISO 6411 mana dilengkapi chamfer pelindung 120 derajat bagi melindungi muka tumpu 60 derajat? <strong>Kunci:</strong> Tipe B.</p>
-<h4>Batas Cakupan</h4><p>Notasi Lubang Pusat pada Poros Bubut menurut ISO 6411; tanpa 11.G.</p>
-<h4>Keterkaitan</h4><p>11.E ke 11.G (ISO 6411:1982; ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Menggambar detail kerucut 60 deg dan 120 deg lubang senter penuh padahal cukup pakai simbol garis ISO 6411.</p>
-</details>
-<details><summary><h3>G. Verifikasi Kecocokan Dimensi Kepala Pengencang Katalog ke Lubang</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memeriksa kecocokan lubang bebas (clearance hole ISO 273) dan counterbore ke tabel standar.</p>
-<h4>Poin bahasan</h4><ul><li>Seri lubang bebas ISO 273: Fine (ketat), Medium (sedang/umum), Coarse (longgar).</li><li>Untuk baut M10: Fine = Ø10,5; Medium = Ø11; Coarse = Ø12 mm.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Diameter lubang tembus bagi baut tidak dibuat sama persis dengan diameter baut, melainkan ikut seri ISO 273 (Fine, Medium, Coarse) bagi mengkompensasi toleransi jarak antar-lubang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk pola 4 baut dengan toleransi jarak lubang biasa (+/- 0,2 mm), gunakan lubang bebas seri Medium ISO 273 (sekitar 1,1 * d bagi baut M6–M12).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tutup flens diikat 6 baut M12: pilih lubang tembus ISO 273 seri Medium = Ø13,5 mm (bukan Ø12 mm), dan jika pakai baut SHCS M12 (kepala Ø18 mm, tinggi 12 mm), gunakan counterbore Ø20 ↓ 13. <strong>Latihan:</strong> Berapakah diameter lubang bebas seri Medium menurut ISO 273 bagi baut M10 dan M12? <strong>Kunci:</strong> Ø11 mm bagi M10 dan Ø13,5 mm bagi M12.</p>
-<h4>Batas Cakupan</h4><p>Verifikasi Kecocokan Dimensi Kepala Pengencang Katalog ke Lubang; tanpa Bab 12.A.</p>
-<h4>Keterkaitan</h4><p>11.F ke Bab 12.A (ISO 129-1:2018; ISO 273:1979).</p>
-<h4>Kesalahan umum</h4><p>Menggambar lubang baut M12 berdiameter tepat Ø12,0 mm hingga baut M12 macet tak bisa masuk.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 12: Penerapan Gabungan Simbol pada Satu Gambar Kerja Poros Berulir</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memadukan seluruh simbol dipelajari (ulir, chamfer, kekasaran, alur pasak, dan.</p>
-<details><summary><h3>A. Pemetaan Fitur Kritis Poros: Jurnal Bantalan, Ujung Berulir, Bahu, dan Alur Pasak</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengidentifikasi simbol tepat bagi setiap segmen fungsional di poros bertingkat.</p>
-<h4>Poin bahasan</h4><ul><li>Ujung berulir: garis puncak tebal, akar tipis, notasi metrik ISO, dan chamfer ujung.</li><li>Jurnal bantalan: toleransi diameter presisi (misal k5/m5) dan simbol kekasaran Ra 0,8.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Satu gambar detail poros transmisi ialah arena integrasi nyata di mana simbol ISO 6410 (ulir), ISO 21920-1 (kekasaran), ISO 129-1 (chamfer/diameter), dan ISO 6411 (lubang senter) bekerja bersama.</p>
-<h4>Rumus &amp; prosedur</h4><p>Urutan penetapan simbol di poros: (1) Tetapkan simbol kasar umum di kanan atas (misal Ra 3,2); (2) Beri simbol kasar khusus hanya pada jurnal bantalan (Ra 0,8) dan jurnal segel (Ra 0,4); (3) Pasang simbol ulir dan chamfer di ujung.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros motor listrik memiliki: ujung berulir M20 - 6g + C2, jurnal bantalan Ø25 k5 (Ra 0,8), bahu dengan undercut DIN 509 E0,8x0,3, segmen roda gigi Ø30 h6 + alur pasak 8 mm, dan lubang senter ISO 6411-B 2,5/8 di kedua ujung. <strong>Latihan:</strong> Mengapa simbol kasar khusus seperti Ra 0,4 atau Ra 0,8 hanya diletakkan pada segmen jurnal bantalan dan segel, sementara sisanya ikut simbol umum? <strong>Kunci:</strong> Untuk menekan biaya dan waktu mesin gerinda hanya di muka benar-benar berfungsi presisi.</p>
-<h4>Batas Cakupan</h4><p>Pemetaan Fitur Kritis Poros: Jurnal Bantalan, Ujung Berulir, Bahu, dan Alur Pasak; tanpa 12.B.</p>
-<h4>Keterkaitan</h4><p>Bab 11.G ke 12.B (ISO 6411:1982; DIN 509:2006).</p>
-<h4>Kesalahan umum</h4><p>Memasang simbol Ra 0,8 di setiap bagian poros termasuk muka bebas tidak bersentuhan dengan bagian lain.</p>
+<summary><h2>Bab 12: Pangkat pada variabel</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas penggunaan sifat eksponen bilangan bulat dari basis angka ke basis variabel tunggal dan majemuk (monomial), dengan tetap menjaga batas agar tidak masuk ke operasi polinomial suku banyak atau persamaan kuadrat.</p>
+  <details>
+  <summary><h3>A. Notasi variabel berpangkat dan peran koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan variabel sebagai basis pangkat ($x^n$) dan membedakannya dari koefisien ($kx^n$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan koefisien, basis variabel, dan eksponen pada suku tunggal seperti $5x^3$ dan $(5x)^3$.</p>
+  <h4>Poin bahasan</h4><p>Arti $x^n = x \cdot x \cdots x$; perbedaan $5x^3$ vs $(5x)^3$; syarat $x \neq 0$ ketika eksponen $\le 0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam suku tunggal $kx^n$ ($k$ konstanta, $x$ variabel), eksponen $n$ hanya mengikat basis $x$, bukan koefisien $k$; untuk $x^0 = 1$ atau $x^{-n} = 1/x^n$ disyaratkan $x \neq 0$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi koefisien di depan variabel.
+2. Tentukan apakah koefisien berada di dalam tanda kurung bersama variabel atau tidak.
+3. Uraikan hanya bagian yang berada di dalam cakupan pangkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $5x^3 = 5 \cdot x \cdot x \cdot x$, sedangkan $(5x)^3 = 5^3 \cdot x^3 = 125x^3$. Untuk $x=2$, $5(2)^3 = 40$ sedangkan $(5 \cdot 2)^3 = 1.000$.
+Latihan: Nyatakan tanpa kurung dan hitung nilai pada $x=3$: (1) $2x^4$ ($162$), (2) $(2x)^3$ ($8x^3 = 216$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas suku tunggal (monomial), belum membahas penjumlahan suku banyak atau pemfaktoran (cakupan Aljabar).</p>
+  <h4>Keterkaitan</h4><p>Mengalihkan konsep basis angka dari Bab 1–11 ke notasi simbolik variabel.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $5x^3$ berarti $(5x)^3$ sehingga mengkalikan $5$ sebanyak tiga kali.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyederhanakan perkalian dan pembagian suku tunggal bervariabel</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan hukum eksponen pada perkalian dan pembagian monomial seperti $(3x^2)(4x^5)$ dan $\frac{12x^5}{4x^2}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengalikan dan membagi suku tunggal bervariabel dengan memisahkan operasi koefisien dan operasi eksponen variabel sejenis.</p>
+  <h4>Poin bahasan</h4><p>Perkalian koefisien dikali koefisien, variabel sejenis dijumlahkan eksponennya; pembagian koefisien dibagi koefisien, eksponen variabel dikurangkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk menyederhanakan hasil kali atau bagi monomial, gunakan sifat komutatif-asosiatif untuk mengelompokkan koefisien numerik secara terpisah dari masing-masing variabel sejenis (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kalikan atau bagi koefisien angka seperti aritmatika biasa.
+2. Untuk setiap huruf variabel yang sama, jumlahkan eksponen (jika dikali) atau kurangkan eksponen (jika dibagi).
+3. Pastikan penyebut variabel tidak bernilai nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(3x^2 y^4)(5x^3 y) = (3 \cdot 5)(x^{2+3})(y^{4+1}) = 15x^5 y^5$. Dan $\frac{18a^6}{6a^2} = 3a^{6-2} = 3a^4$ ($a \neq 0$).
+Latihan: Sederhanakan: (1) $(4p^3)(-2p^4)$ ($-8p^7$), (2) $\frac{24m^5 n^2}{8m^2 n^4}$ ($3m^3 / n^2$, $m, n \neq 0$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya perkalian dan pembagian monomial; penjumlahan $3x^2 + 4x^2$ hanya disinggung sebagai batas bahwa eksponennya tidak berubah.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5 dan Bab 6 ke variabel dan menyiapkan bentuk lebih kompleks di Subbab 12C.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan koefisien saat mengalikan, misal menulis $(3x^2)(5x^3) = 8x^5$, atau menjumlahkan eksponen pada $x^2 + x^3 = x^5$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pangkat dari hasil kali dan pecahan bervariabel</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan $(k x^a y^b)^m$ dan $\left(\frac{k x^a}{y^b}\right)^m$ dengan eksponen positif maupun negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memangkatkan suku tunggal dan pecahan bervariabel dengan tetap memangkatkan koefisien angkanya.</p>
+  <h4>Poin bahasan</h4><p>Distribusi $(k x^a)^m = k^m x^{am}$; pecahan $\left(\frac{2x^3}{y^2}\right)^3 = \frac{8x^9}{y^6}$; penanganan tanda negatif koefisien dalam kurung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat memangkatkan monomial atau pecahan aljabar, eksponen luar wajib diterapkan pada koefisien konstanta maupun setiap variabel pembilang dan penyebut (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.5, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pangkatkan koefisien angka (beserta tandanya jika di dalam kurung) dengan eksponen luar.
+2. Kalikan eksponen setiap variabel dengan eksponen luar.
+3. Ubah eksponen negatif ke positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(-2x^3 y^2)^3 = (-2)^3 x^{9} y^{6} = -8x^9 y^6$. Dan $\left(\frac{3a^2}{b^3}\right)^{-2} = \left(\frac{b^3}{3a^2}\right)^2 = \frac{b^6}{9a^4}$ ($a, b \neq 0$).
+Latihan: Sederhanakan: (1) $(4m^2 n^{-1})^2$ ($16m^4 / n^2$), (2) $\left(\frac{2p}{q^2}\right)^4$ ($16p^4 / q^8$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemangkatan suku dua seperti $(x + y)^2$.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 8, Bab 9, dan Bab 11 ke dalam bentuk aljabar dasar.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memangkatkan koefisien $3$ pada $\left(\frac{3a^2}{b^3}\right)^2$, sehingga menulis $\frac{3a^4}{b^6}$ alih-alih $\frac{9a^4}{b^6}$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menguji penyederhanaan variabel dengan substitusi nilai</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengecekan kesetaraan bentuk aljabar berpangkat dengan memasukkan bilangan uji kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji kebenaran hasil penyederhanaan variabel menggunakan substitusi nilai kecil ($x=2, y=3$) pada bentuk awal dan bentuk akhir.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan nilai uji aman (hindari $0$ dan $1$); evaluasi bentuk awal vs bentuk sederhana; penemuan galat koefisien atau eksponen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji substitusi numerik memverifikasi kesamaan dua ekspresi aljabar dengan mengevaluasi keduanya pada nilai variabel non-trivial (seperti $2$ dan $3$, bukan $0$ atau $1$ yang menyamarkan kesalahan pangkat) (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pilih bilangan bulat kecil $\ge 2$ untuk setiap variabel (misal $x=2, y=3$).
+2. Hitung nilai ekspresi sebelum disederhanakan.
+3. Hitung nilai ekspresi hasil penyederhanaan dan pastikan nilainya sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menguji $(2x^2)^3 = 8x^6$, substitusi $x=2$: bentuk awal $(2 \cdot 4)^3 = 8^3 = 512$, bentuk akhir $8 \cdot 2^6 = 8 \cdot 64 = 512$ (cocok). Jika keliru menulis $2x^6$, didapat $128 \neq 512$.
+Latihan: Uji kebenaran $\frac{6x^4}{2x^2} = 3x^2$ dengan $x=3$ ($486 / 18 = 27$ dan $3(9) = 27$, sah).</p>
+  <h4>Batas Cakupan</h4><p>Uji substitusi merupakan pengecekan cepat untuk mendeteksi kesalahan, bukan pengganti bukti aljabar umum.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan mekanisme kontrol kualitas yang sesuai kaidah matematika untuk Subbab 12B–12C.</p>
+  <h4>Kesalahan umum</h4><p>Memilih $x=1$ untuk uji substitusi, karena $1^2 = 1^5 = 1$ sehingga kesalahan eksponen tidak terdeteksi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan terpadu penyederhanaan ekspresi variabel bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan soal campuran yang menggabungkan perkalian, pembagian, pangkat kurung, dan pangkat negatif pada 2–3 variabel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan ekspresi aljabar rasional berpangkat hingga seluruh eksponen bernilai positif.</p>
+  <h4>Poin bahasan</h4><p>Urutan kerja pada $\frac{(a^p b^q)^r \cdot a^s}{a^t b^u}$; pemisahan koefisien dan setiap variabel; syarat domain tak-nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk akhir penyederhanaan ekspresi monomial rasional tidak memuat kurung berpangkat, tidak memuat variabel kembar terpisah, dan hanya menggunakan eksponen positif dengan syarat penyebut tak-nol (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Buka kurung menggunakan aturan Bab 7 dan Bab 8.
+2. Gabungkan variabel sejenis di pembilang.
+3. Bagi dengan penyebut melalui pengurangan eksponen.
+4. Pindahkan variabel ber-eksponen negatif ke sisi seberang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{(2x^2 y^{-1})^3}{4x^4 y^2} = \frac{8x^6 y^{-3}}{4x^4 y^2} = 2x^{6-4} y^{-3-2} = 2x^2 y^{-5} = \frac{2x^2}{y^5}$ ($x, y \neq 0$).
+Latihan: Sederhanakan $\frac{(3a^{-1} b^2)^2 \cdot a^3}{9b^5}$ ($\frac{9a^{-2} b^4 \cdot a^3}{9b^5} = \frac{a}{b}$, $a, b \neq 0$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyentuh persamaan eksponen (mencari nilai $x$ dari $2^x = 16$) atau bentuk akar.</p>
+  <h4>Keterkaitan</h4><p>Mengonsolidasikan seluruh keterampilan aljabar eksponen sebelum aplikasi rumus di Subbab 12F.</p>
+  <h4>Kesalahan umum</h4><p>Memindahkan koefisien $2$ ke penyebut bersama $y^{-5}$ pada $2x^2 y^{-5}$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan variabel berpangkat pada rumus luas, volume, dan rasio aljabar</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan penyederhanaan variabel berpangkat untuk menyusun dan membandingkan ekspresi geometris sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dan menyederhanakan ekspresi ukuran yang dinyatakan dalam variabel berpangkat (seperti sisi $2x$ atau $3a^2$).</p>
+  <h4>Poin bahasan</h4><p>Luas persegi bersisi $kx$; volume kubus bersisi $kx^2$; perbandingan dua volume berbentuk variabel berpangkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus ukuran geometris dengan panjang sisi berupa suku tunggal $s = kx^m$ menghasilkan luas $s^2 = k^2 x^{2m}$ dan volume $s^3 = k^3 x^{3m}$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Substitusi ekspresi sisi $kx^m$ ke dalam rumus kuadrat ($s^2$) atau kubik ($s^3$).
+2. Terapkan $(kx^m)^p = k^p x^{mp}$.
+3. Jika membandingkan dua bangun, bagi kedua ekspresi hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kubus A bersisi $x$ dan kubus B bersisi $3x$. Perbandingan volumenya adalah $\frac{(3x)^3}{x^3} = \frac{27x^3}{x^3} = 27 : 1$ ($x &gt; 0$).
+Latihan: Nyatakan luas persegi bersisi $4a^2\text{ cm}$ dalam bentuk sederhana ($16a^4\text{ cm}^2$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk mengekspresikan rumus dalam suku tunggal; pembuktian geometri dan bangun kompleks dibahas di Buku 30.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi jembatan menuju aturan urutan operasi campuran pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menulis luas persegi bersisi $4a^2$ sebagai $4a^4$ (lupa mengkuadratkan angka $4$).</p>
+  </details>
 </details>
-<details><summary><h3>B. Penempatan Tampak Potong Lokal / Tampak Penampang Putar pada Alur Pasak Poros</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menampilkan kedalaman alur pasak dan diameter poros tanpa harus gambar tampak samping utuh.</p>
-<h4>Poin bahasan</h4><ul><li>Alur pasak di poros cukup ditunjukkan dengan potong diputar (revolved) atau potong dipindah (removed section).</li><li>Dimensi kedalaman alur pasak diukur dari sisi seberang diameter poros (d - t1) agar mudah dicek dengan mikrometer/kaliper.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk baca kedalaman alur pasak di poros tanpa tampak aksial penuh, standar menyarankan satu potong potong melintang lokal (removed section A-A) tepat lewat alur pasak.</p>
-<h4>Rumus &amp; prosedur</h4><p>Rumus dimensi ukur bengkel alur pasak (pasak sejajar ISO 2491): ukur tinggi total sisa dari punggung poros ke dasar alur (d - t1), bukan di t1 saja, sebab ujung tepi lengkung atas tak bisa diukur langsung oleh kaliper.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros Ø30 mm pakai pasak 8 x 7 mm (dalam alur poros t1 = 4,0 mm). Pada potong A-A, lebar alur ditulis '8 N9' dan jarak dari dasar alur ke tepi bawah poros ditulis '26,0 -0,2 / 0' (30 - 4 = 26 mm). <strong>Latihan:</strong> Mengapa dimensi kedalaman alur pasak di poros sebaiknya diukur dari sisi diameter seberang (d - t1) di gambar penampang? <strong>Kunci:</strong> Karena sisi seberang poros punya titik singgung padat mudah diukur akurat dengan mikrometer atau jangka sorong dibandingkan tepi bukaan alur melengkung.</p>
-<h4>Batas Cakupan</h4><p>Penempatan Tampak Potong Lokal / Tampak Penampang Putar pada Alur Pasak Poros; tanpa 12.C.</p>
-<h4>Keterkaitan</h4><p>12.A ke 12.C (ISO 2491:1974; ISO 2492:1974).</p>
-<h4>Kesalahan umum</h4><p>Memberi ukuran kedalaman alur pasak hanya dari tepi lengkung busur atasnya hingga teknisi kesulitan mencari titik nol ukur.</p>
-</details>
-<details><summary><h3>C. Notasi Alur Pembebas Gerinda (Undercut) Bahu Poros menurut DIN 509</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis notasi ringkas alur pembebas di sudut bahu poros agar batu gerinda tidak menabrak muka tegak bahu.</p>
-<h4>Poin bahasan</h4><ul><li>Undercut Tipe E (bagi bidang silinder saja digerinda) dan Tipe F (silinder dan muka bahu ikut digerinda).</li><li>Notasi baku: misal 'DIN 509 - F 0,8 x 0,3' atau tampak diperbesar (Detail X skala 5:1).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut siku bahu poros tidak pernah tajam sempurna; jika bantalan gelinding menempel ke bahu punya radius fillet besar, bantalan miring. Undercut tipe E atau F menyelesaikan masalah ini.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika ruang di gambar terlalu kecil bagi memberi 5 ukuran kecil alur undercut (R0,8, kedalaman 0,3, lebar 2,5 mm), gunakan lingkar Detail 'X' diperbesar 5:1 atau cantumkan kode standar DIN 509.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada bahu dudukan bantalan Ø25 k5, digambar undercut kecil berlabel 'Detail Y (5:1)' atau notasi 'DIN 509 - E 0,8 x 0,3', disertai simbol kekasaran Ra 0,8 pada silinder dan Ra 1,6 di muka bahu. <strong>Latihan:</strong> Apa beda utama antar undercut bahu poros DIN 509 Tipe E dan Tipe F? <strong>Kunci:</strong> Tipe E hanya memotong ke di diameter silinder (bagi penggerindaan silinder saja), sementara Tipe F memotong baik ke silinder atau ke muka tegak bahu (bila kedua muka digerinda).</p>
-<h4>Batas Cakupan</h4><p>Notasi Alur Pembebas Gerinda Bahu Poros menurut DIN 509; tanpa 12.D.</p>
-<h4>Keterkaitan</h4><p>12.B ke 12.D (ISO 6411:1982; DIN 509:2006).</p>
-<h4>Kesalahan umum</h4><p>Menggambar sudut bahu poros tajam 90 derajat tanpa radius atau undercut (menimbulkan konsentrasi tegangan patah lelah).</p>
-</details>
-<details><summary><h3>D. Integrasi Simbol Ulir, Alur Cincin Penahan (Circlip), dan Kekasaran pada Ujung Poros</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengatur jarak dan toleransi antar alur circlip, segmen ulir, dan chamfer agar pemasangan tidak terganggu.</p>
-<h4>Poin bahasan</h4><ul><li>Alur circlip (DIN 471 / ISO): lebar m (H13) dan diameter dasar alur d2 bertoleransi (misal h11).</li><li>Jarak sisa bahu ujung 'n' di luar alur circlip harus cukup kuat menahan gaya aksial tanpa jebol.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Selain ulir, ujung poros sering pakai alur circlip (retaining ring); setiap elemen kecil ini harus punya jarak bebas dan simbol kasar memadai agar tidak jadi titik awal retak lelah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk alur circlip di poros Ø25 mm (DIN 471): diameter dasar alur d2 = 23,9 -0,21/0 mm, lebar alur m = 1,3 +0,14/0 mm, dan kekasaran dasar alur minimal Ra 3,2 dengan sudut dasar tajam/radius kecil sesuai spesifikasi cincin.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ujung poros berulir M20 punya alur pembebas ulir DIN 76-A di pangkal ulir hingga mur pengunci M20 bisa berputar penuh menempel rata ke muka bahu bantalan. <strong>Latihan:</strong> Mengapa alur pembebas ulir sering dibuat di pangkal segmen ulir luar berbatasan dengan bahu poros? <strong>Kunci:</strong> Agar mur atau bagian berulir bisa dikencangkan hingga menempel penuh di muka bahu tanpa terganjal bagian runout ulir belum terbentuk sempurna.</p>
-<h4>Batas Cakupan</h4><p>Integrasi Simbol Ulir, Alur Cincin Penahan, dan Kekasaran pada Ujung Poros; tanpa 12.E.</p>
-<h4>Keterkaitan</h4><p>12.C ke 12.E (DIN 471; ISO 6410-1:1993).</p>
-<h4>Kesalahan umum</h4><p>Menggambar alur circlip tanpa batas tebal bahu ujung atau mengasumsikan mur pengunci bisa berputar sampai akhir tanpa runout/undercut ulir.</p>
-</details>
-<details><summary><h3>E. Daftar Periksa Audit Simbol Gabungan pada Gambar Detail Poros</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melakukan pemeriksaan mandiri kelengkapan seluruh simbol di gambar poros sebelum dikirim ke bengkel.</p>
-<h4>Poin bahasan</h4><ul><li>Cek ulir: garis tebal/tipis benar, kode M + toleransi + panjang ulir berguna lengkap.</li><li>Cek kekasaran: simbol umum di kop ada, simbol khusus hanya di jurnal/segel.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sebelum merilis gambar poros, perancang harus menjaga tiada simbol bertabrakan dengan angka dimensi dan seluruh informasi produksi tersedia tanpa asumsi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Checklist 5-poin: (1) Standar umum & Ra umum terisi; (2) Semua diameter punya Ø; (3) Ulir lengkap kode + panjang; (4) Alur pasak & undercut terbaca di penampang/detail; (5) Material & keras (jika ada) tertulis.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada audit gambar poros penggerak: ditemukan satu diameter tanpa Ø (diperbaiki jadi Ø35), angka Ra 0,8 tertutup arsiran (arsiran diputus), dan kode lubang senter ISO 6411 ditambahkan di kedua ujung. <strong>Latihan:</strong> Apa risiko jika sebuah gambar poros tidak mencantumkan simbol kasar umum atau khusus? <strong>Kunci:</strong> Bengkel tidak punya acuan batas kekasaran proses hingga bisa menghasilkan muka terlalu kasar (merusak segel/bantalan) atau terlalu halus (biaya membengkak).</p>
-<h4>Batas Cakupan</h4><p>Daftar Periksa Audit Simbol Gabungan pada Gambar Detail Poros; tanpa Bab 13.A.</p>
-<h4>Keterkaitan</h4><p>12.D ke Bab 13.A (ISO 6410-1:1993; ISO 21920-1:2021; ISO 129-1:2018).</p>
-<h4>Kesalahan umum</h4><p>Mengirim gambar poros ke bengkel CNC tanpa kejelasan apakah lubang senter boleh dibiarkan atau harus dibuang setelah gerinda.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 13: Kesalahan Penempatan Simbol Las dan Permukaan Lazim Terjadi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas galat interpretasi dan posisi simbol las (ISO 2553) dan tekstur muka (ISO.</p>
-<details><summary><h3>A. Salah Sisi Panah vs Sisi Lawan pada Garis Referensi Las</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencegah pengelasan di sisi pelat salah akibat keliru baca garis putus-putus ISO 2553.</p>
-<h4>Poin bahasan</h4><ul><li>Pada ISO Sistem A: garis penuh = sisi panah; garis putus-putus = sisi berlawanan.</li><li>Pada AWS Sistem B: bawah garis = sisi panah; atas garis = sisi berlawanan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Kesalahan paling sering di gambar las ialah mengira 'di bawah garis' selalu berarti sisi panah di sistem ISO Sistem A, padahal di ISO 2553 Sistem A posisi sisi panah ditentukan oleh garis KONTINU PENUH, bukan atas/bawah!</p>
-<h4>Rumus &amp; prosedur</h4><p>Selalu periksa letak garis putus-putus (identification line): jika garis putus-putus digambar di ATAS garis penuh, maka simbol di bawah menempel di garis penuh (= sisi panah), dan simbol di atas menempel di garis putus-putus (= sisi lawan).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Juru las baca simbol segitiga di atas garis putus-putus dan mengira itu sisi lawan (benar), tapi di gambar berikutnya garis putus-putus diletakkan di bawah dan segitiga di atas garis penuh; itu justru berarti SISI PANAH! <strong>Latihan:</strong> Pada ISO 2553 Sistem A, apakah simbol diletakkan di ATAS garis referensi selalu berarti 'sisi lawan'? <strong>Kunci:</strong> Tidak selalu; tetapkan sisi lawan ialah sisi punya garis identitas putus-putus, bukan sekadar posisi atas atau bawah.</p>
-<h4>Batas Cakupan</h4><p>Salah Sisi Panah vs Sisi Lawan pada Garis Referensi Las; tanpa 13.B.</p>
-<h4>Keterkaitan</h4><p>Bab 12.E ke 13.B (ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Selalu menganggap 'atas garis = sisi lawan' tanpa mengecek apakah garis atas itu garis penuh atau garis putus-putus.</p>
+<summary><h2>Bab 13: Urutan operasi berpangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan prioritas evaluasi eksponen dalam hierarki urutan operasi aritmatika (kurung, pangkat, kali/bagi, tambah/kurang) serta peran tanda kurung dalam mengubah makna ekspresi.</p>
+  <details>
+  <summary><h3>A. Prioritas pangkat sebelum perkalian, pembagian, tambah, dan kurang</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan evaluasi eksponen tepat setelah tanda kurung dalam tata urutan operasi (PEMDAS/KABATAKU).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi ekspresi aritmatika campuran dengan mendahulukan perpangkatan sebelum perkalian, pembagian, penjumlahan, dan pengurangan.</p>
+  <h4>Poin bahasan</h4><p>Empat tingkat hierarki (Kurung $\to$ Eksponen $\to$ Kali/Bagi $\to$ Tambah/Kurang); contoh $2 \cdot 3^2$ vs $(2 \cdot 3)^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam konvensi <strong>urutan operasi</strong> baku, perpangkatan berada pada tingkat kedua: dikerjakan setelah operasi di dalam tanda kurung dan sebelum perkalian, pembagian, penjumlahan, serta pengurangan (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Selesaikan ekspresi di dalam tanda kurung terlebih dahulu.
+2. Hitung semua bentuk pangkat dari kiri ke kanan.
+3. Lakukan perkalian dan pembagian dari kiri ke kanan.
+4. Akhiri dengan penjumlahan dan pengurangan dari kiri ke kanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $5 + 2 \cdot 3^2 = 5 + 2 \cdot 9 = 5 + 18 = 23$, bukan $5 + 6^2 = 41$ dan bukan $7 \cdot 9 = 63$.
+Latihan: Hitung nilai dari $4 \cdot 2^3 - 10 \div 2$ ($32 - 5 = 27$) dan $18 - 3 \cdot 2^2$ ($6$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan operasi akar (cakupan Buku 27 dan Buku 29).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan pangkat ke dalam aturan hitung campuran yang sebelumnya dipelajari tanpa eksponen.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan $2 \cdot 3 = 6$ sebelum memangkatkannya pada $2 \cdot 3^2$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Peran tanda kurung dalam menggeser urutan perpangkatan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan ekspresi dengan angka sama yang dibedakan oleh letak tanda kurung.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi dan menghitung perbedaan hasil akibat penambahan atau pemindahan tanda kurung pada operasi berpangkat.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan $(a + b)^2$ vs $a^2 + b^2$; $(k \cdot a)^n$ vs $k \cdot a^n$; kurung bertingkat $[\dots]^n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda kurung berfungsi sebagai pengelompok paksa yang memindahkan operasi penjumlahan, pengurangan, atau perkalian di dalamnya ke prioritas tertinggi sebelum eksponen luar diterapkan (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cari pasangan kurung terdalam lebih dahulu.
+2. Selesaikan seluruh operasi di dalam kurung menjadi satu nilai tunggal.
+3. Baru terapkan eksponen yang menempel di luar kurung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $(3 + 4)^2 = 7^2 = 49$, sedangkan $3 + 4^2 = 3 + 16 = 19$ dan $3^2 + 4^2 = 9 + 16 = 25$.
+Latihan: Bandingkan nilai $(10 - 6)^3$ ($64$) dengan $10 - 6^3$ ($-206$) serta $(2 \cdot 5)^2$ ($100$) dengan $2 \cdot 5^2$ ($50$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada dua lapis tanda kurung dengan eksponen bulat kecil.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan fungsi kurung dari Subbab 13A dan menyiapkan evaluasi ekspresi campuran di Subbab 13C.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda kurung pada $(3 + 4)^2$ lalu mendistribusikan kuadrat menjadi $3^2 + 4^2 = 25$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Evaluasi ekspresi campuran dengan pecahan dan pangkat negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan hitung campuran yang memuat garis pecahan, kurung, pangkat nol, dan pangkat negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi ekspresi bertingkat yang menggabungkan garis pembagi pecahan sebagai pengelompok implisit dengan eksponen bulat.</p>
+  <h4>Poin bahasan</h4><p>Garis pecahan sebagai kurung implisit bagi pembilang dan penyebut; kombinasi $a^0$ dan $a^{-n}$ dalam hitung campuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis pecahan horizontal $\frac{A}{B}$ bertindak sebagai tanda pengelompok implisit: hitung seluruh ekspresi pembilang $A$ dan penyebut $B$ masing-masing sesuai urutan operasi sebelum membagi $A \div B$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung pembilang secara utuh (kurung $\to$ pangkat $\to$ kali/bagi $\to$ tambah/kurang).
+2. Hitung penyebut secara utuh dengan urutan yang sama.
+3. Bagi hasil pembilang oleh hasil penyebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{3^2 + 4 \cdot 2^0}{5^2 - 12} = \frac{9 + 4(1)}{25 - 12} = \frac{13}{13} = 1$.
+Latihan: Hitung nilai dari $\frac{2^4 - 6}{2^1 + 3^1}$ ($10/5 = 2$) dan $8 \cdot 2^{-2} + 3^2$ ($2 + 9 = 11$).</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas operasi campuran panjang dengan akar atau FPB/KPK prima (cakupan Buku 29).</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 3, Bab 4, dan Subbab 13A–13B sebelum teknik verifikasi di Subbab 13D.</p>
+  <h4>Kesalahan umum</h4><p>Mencoret angka di pembilang dan penyebut yang masih terikat operasi tambah, seperti mencoret $2$ pada $\frac{2^4 - 6}{2^1 + 3^1}$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa langkah urutan operasi baris demi baris</h3></summary>
+  <p><strong>Catatan:</strong> Melatih metode audit penulisan vertikal satu operasi per baris untuk melacak kesalahan urutan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan evaluasi ekspresi secara vertikal satu transformasi per baris dan menemukan baris tempat kesalahan urutan terjadi.</p>
+  <h4>Poin bahasan</h4><p>Format vertikal satu langkah per baris; penandaan operasi aktif; pelacakan galat langkah demi langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi bertahap vertikal adalah prosedur menuliskan kembali seluruh ekspresi pada setiap baris sambil mengeksekusi tepat satu tingkat prioritas operasi per langkah (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Salin ekspresi asli di baris 1.
+2. Garisbawahi hanya operasi dengan prioritas tertinggi.
+3. Tulis hasilnya di baris 2 sambil menyalin bagian lain tanpa diubah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memeriksa $20 - 2(3^2 - 5)$: baris 1 $= 20 - 2(9 - 5)$, baris 2 $= 20 - 2(4)$, baris 3 $= 20 - 8 = 12$. (Salah jika baris 1 langsung menjadi $18(3^2 - 5)$).
+Latihan: Audit langkah salah pada $4 + 3 \cdot 2^3 \to 7 \cdot 2^3 \to 7 \cdot 8 = 56$ (seharusnya $4 + 3 \cdot 8 = 28$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada ekspresi numerik hingga 4–5 operasi.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan disiplin kerja yang dipakai ulang di Bab 16 dan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengerjakan penjumlahan di kiri lebih dulu karena kebiasaan membaca dari kiri ke kanan tanpa memperhatikan prioritas pangkat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menyimpulkan hierarki prioritas dan menulis ekspresi dengan kurung tepat</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penerjemahan kalimat instruksi hitung ke ekspresi berpangkat dengan tanda kurung yang tepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun ekspresi matematis berpangkat dari deskripsi verbal menggunakan tanda kurung hanya di tempat yang diperlukan.</p>
+  <h4>Poin bahasan</h4><p>Penerjemahan frasa 'kuadrat dari jumlah' vs 'jumlah dari kuadrat'; penghindaran kurung mubazir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penulisan ekspresi yang akurat membedakan frasa 'kuadrat dari $(a + b)$' yakni $(a+b)^2$ dari 'jumlah $a^2$ dan $b^2$' yakni $a^2+b^2$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi operasi mana yang dikerjakan terakhir atau lebih dulu dalam kalimat.
+2. Tambahkan tanda kurung jika operasi berprioritas rendah (tambah/kurang/kali) harus dikerjakan sebelum pangkat.
+3. Cek kembali hasil ekspresi terhadap deskripsi verbal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 'Kalikan $3$ dengan kuadrat dari $(2 + 5)$' ditulis $3 \cdot (2 + 5)^2 = 3 \cdot 49 = 147$. Sebaliknya 'kuadrat dari hasil kali $3$ dan $2$, ditambah $5$' ditulis $(3 \cdot 2)^2 + 5 = 41$.
+Latihan: Tuliskan ekspresi dan hitung nilainya untuk 'selisih antara $5^3$ dan kuadrat dari $(3 + 4)$' ($125 - 49 = 76$).</p>
+  <h4>Batas Cakupan</h4><p>Menutup bahasan urutan operasi dasar sebelum beralih ke perpangkatan basis sepuluh pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan kemampuan pemodelan ekspresi untuk soal cerita pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menulis 'kuadrat dari jumlah $2$ dan $5$' sebagai $2 + 5^2 = 27$ alih-alih $(2 + 5)^2 = 49$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Kesalahan Garis Panah Patah (Broken Arrow) pada Sambungan Kampuh Bevel/J</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan garis panah menunjuk tepat ke pelat harus diserong (bevel), bukan ke pelat datar.</p>
-<h4>Poin bahasan</h4><ul><li>Pada sambungan asimetris (single-bevel, single-J), hanya satu pelat dipersiapkan tepinya.</li><li>Garis panah wajib dipatahkan (broken arrow) menunjuk ke muka pelat diserong.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada sambungan T di mana pelat tegak harus diserong 45 derajat sementara pelat datar alas dibiarkan rata, tanpa broken arrow bengkel tidak tahu pelat mana harus digerinda miring.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan ISO 2553: jika hanya satu bagian dipreparasi kampuh, tarik garis panah menyentuh langsung muka bagian dikerjakan dan patahkan arah garis panah menuju garis referensi.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelat vertikal tebal 16 mm disambung tegak ke pelat dasar 20 mm dengan single-bevel butt weld. Ujung panah patah menunjuk ke tepi bawah pelat vertikal hingga bengkel mem-bevel pelat vertikal, bukan pelat dasar. <strong>Latihan:</strong> Kapan garis panah patah wajib dipakai di simbol las ISO 2553? <strong>Kunci:</strong> Ketika hanya salah satu dari dua pelat pada sambungan (misal single-bevel atau single-J) harus dipersiapkan/diserong tepinya.</p>
-<h4>Batas Cakupan</h4><p>Kesalahan Garis Panah Patah pada Sambungan Kampuh Bevel/J; tanpa 13.C.</p>
-<h4>Keterkaitan</h4><p>13.A ke 13.C (ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menarik garis panah lurus ke sudut pertemuan pelat tanpa mematahkan panah ke pelat di-bevel.</p>
-</details>
-<details><summary><h3>C. Simbol Permukaan Ditempatkan Terbalik atau di Dalam Area Arsiran/Daging Material</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memperbaiki orientasi simbol muka agar selalu menunjuk dari udara ke muka benda.</p>
-<h4>Poin bahasan</h4><ul><li>Ujung lancip V simbol muka wajib menyentuh muka dari sisi luar (udara).</li><li>Teks kekasaran dilarang menghadap ke kiri atau terbalik 180 derajat.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dalam gambar CAD, memutar blok simbol muka sembarang sering menghasilkan angka 'Ra 1,6' terbalik (upside down) atau kaki simbol menembus ke dalam daging logam.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan orientasi baca ISO 129-1 / ISO 21920-1: teks selalu terbaca dari bawah (0 deg) atau dari kanan (+90 deg CCW); jangan pernah di sudut antar +90 deg dan +270 deg buat teks terbalik.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar CAD dinding kiri balok vertikal, blok simbol 'Ra 1,6' diputar +180 deg hingga angka terbalik dan kaki V masuk ke arsiran; perancang memperbaikinya menjadi +90 deg CCW dari sisi kiri (udara). <strong>Latihan:</strong> Jika blok simbol pada sisi atas alur dalam CAD ikut terputar 180 deg saat tampak dirotasi hingga teks 'Ra 0,8' terbaca terbalik dari atas, berapa sudut orientasi baca yang benar menurut ISO 129-1? <strong>Kunci:</strong> Putar kembali ke 0 deg (terbaca dari bawah) atau +90 deg CCW (terbaca dari kanan), dan pastikan ujung V menyentuh kontur dari sisi udara.</p>
-<h4>Batas Cakupan</h4><p>Simbol Permukaan Ditempatkan Terbalik atau di Dalam Area Arsiran/Daging Material; tanpa 13.D.</p>
-<h4>Keterkaitan</h4><p>13.B ke 13.D (ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Meletakkan simbol V di area potong berarsir mengarah keluar ke tepi benda.</p>
-</details>
-<details><summary><h3>D. Menumpuk Simbol Kekasaran pada Garis Ukuran atau Garis Panah Salah</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghindari penempelan simbol muka di atas garis ekstensi dimensi tidak terhubung ke muka target.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol muka boleh duduk di atas garis ekstensi (extension line) memperpanjang kontur muka target.</li><li>Jangan menempelkan simbol di atas garis ukuran (dimension line) berpanah.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menempelkan simbol kasar tepat di tengah garis dimensi menyebabkan ketidakjelasan muka mana dari kedua garis ekstensi dimaksud.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika menempatkan simbol di garis ekstensi, pastikan garis ekstensi itu ialah perpanjangan langsung dari muka benda dituju; bila ragu, gunakan garis penunjuk (leader line) berakhir panah ke permukaan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada flens berdiameter Ø80 mm, simbol 'Ra 0,8' ditaruh pada perpanjangan garis kontur muka flens, bukan di atas garis ukuran tebal flens '15'. <strong>Latihan:</strong> Mengapa simbol muka dilarang ditempelkan di garis dimensi punya mata panah? <strong>Kunci:</strong> Karena garis dimensi menghubungkan dua muka atau garis ekstensi berbeda hingga jadi ambigu muka mana dikenai syarat kekasaran.</p>
-<h4>Batas Cakupan</h4><p>Menumpuk Simbol Kekasaran pada Garis Ukuran atau Garis Panah Salah; tanpa 13.E.</p>
-<h4>Keterkaitan</h4><p>13.C ke 13.E (ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menempatkan simbol Ra di atas garis ukuran panjang '100' hingga tidak jelas apakah bagi muka kiri atau muka kanan.</p>
-</details>
-<details><summary><h3>E. Kesalahan Menentukan Simbol Kekasaran Berlebihan (Over-Finishing) dan Konflik dengan Proses</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyelaraskan syarat kekasaran di gambar dengan kemampuan proses manufaktur tertera.</p>
-<h4>Poin bahasan</h4><ul><li>Konflik umum: meminta simbol 'dilarang hapus material' (lingkaran) tapi pasang Ra 0,4 mustahil dicapai coran pasir.</li><li>Konflik las: meminta simbol las rata (flush) tapi tidak menambah simbol muka hasil gerinda.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Memasukkan nilai kekasaran bertentangan dengan proses pembentukan diminta di simbol sama buat bengkel mengalami jalan buntu teknis.</p>
-<h4>Rumus &amp; prosedur</h4><p>Validasi pasangan proses-kekasaran: pengecoran pasir ke Ra 12,5–25; pengecoran presisi ke Ra 1,6–6,3; bubut/frais ke Ra 0,8–6,3; gerinda ke Ra 0,1–0,8.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar mencantumkan simbol lingkar (tanpa pemesinan) dengan tulisan 'Ra 0,8' di atas bahu bagi bagian hasil tempa panas. Karena tempa panas hanya mencapai Ra 6,3–12,5, syarat itu mustahil dipenuhi tanpa pemesinan. <strong>Latihan:</strong> Mengapa kombinasi simbol lingkar (dilarang membuang material) dan nilai Ra 0,4 tidak realistis bagi bagian hasil pengecoran pasir? <strong>Kunci:</strong> Karena pengecoran pasir fisik hanya hasil kekasaran sekitar Ra 12,5–25 um, hingga Ra 0,4 tidak mungkin dicapai tanpa penghapusan material (pemesinan/gerinda).</p>
-<h4>Batas Cakupan</h4><p>Kesalahan Menentukan Simbol Kekasaran Berlebihan dan Konflik dengan Proses; tanpa 13.F.</p>
-<h4>Keterkaitan</h4><p>13.D ke 13.F (ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Memasang simbol dilarang penghapusan material bersama angka Ra 0,4 di coran pasir.</p>
-</details>
-<details><summary><h3>F. Mengabaikan Panjang Efektif Las dan Simbol Keliling pada Sambungan Struktural</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan sambungan tertutup dan sudut tidak terputus akibat lupa simbol keliling.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol lingkar kecil di titik tekuk panah-referensi mewajibkan las menerus mengelilingi seluruh profil.</li><li>Tanpa simbol keliling, las hanya berlaku pada segmen rusuk ditunjuk langsung oleh panah.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada pengelasan pelat buhul atau pipa kotak (RHS/SHS) ke pelat dasar, jika simbol keliling tidak digambar, juru las hanya mengelas satu sisi ditunjuk panah dan meninggalkan tiga sisi lainnya terbuka.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika sambungan membutuhkan pengelasan kedap udara/air atau transfer momen penuh di seluruh keliling kontak, wajib tambahkan lingkar kecil berdiameter ~3–4 mm tepat di pertemuan garis panah dan garis referensi.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tiang baja kotak 100 x 100 x 5 mm dilas ke pelat dasar dengan notasi las sudut 'a5' dan lingkar keliling di tekuk panah. Juru las mengelas keempat sisi kotak menerus tanpa putus di sudut. <strong>Latihan:</strong> Apa fungsi lingkar kecil diletakkan tepat pada titik tekuk antar garis panah dan garis referensi di simbol las ISO 2553? <strong>Kunci:</strong> Menandakan las harus dibuat menerus mengelilingi seluruh keliling sambungan.</p>
-<h4>Batas Cakupan</h4><p>Mengabaikan Panjang Efektif Las dan Simbol Keliling pada Sambungan Struktural; tanpa Bab 14.A.</p>
-<h4>Keterkaitan</h4><p>13.E ke Bab 14.A (ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menganggap juru las otomatis mengelas seluruh keliling pipa kotak padahal gambar hanya memperlihatkan panah ke satu sisi tanpa lingkar keliling.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 14: Membaca Gambar Lama Bersimbol ISO 1302 pada Arsip Bengkel</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membantu teknisi dan perancang membaca, menerjemahkan, dan memperbarui gambar arsip.</p>
-<details><summary><h3>A. Evolusi Simbol Kekasaran ISO 1302 (1978 ke 1992 ke 2002) hingga ISO 21920-1:2021</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali perubahan bentuk bahu, posisi angka, dan kode N di gambar arsip lintas dekade.</p>
-<h4>Poin bahasan</h4><ul><li>ISO 1302:1978/1992: angka nilai Ra diletakkan di atas kaki kanan tanpa garis bahu horizontal jika hanya angka tunggal.</li><li>ISO 1302:2002: mewajibkan garis bahu horizontal dan penulisan huruf parameter 'Ra 1,6'.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Di bengkel manufaktur dan pemeliharaan mesin tua, perancang sering menemukan gambar cetak biru tahun 1980–2000 pakai simbol ISO 1302 versi lama tanpa kata 'Ra' atau pakai kode N.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan konversi cepat arsip 1978/1992 ke 2021: angka tunggal '3,2' di atas simbol centang tanpa kode huruf selalu berarti parameter Ra 3,2 um; kode 'N7' berarti Ra 1,6 um.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar poros pompa tahun 1988 memuat simbol segitiga tertutup dengan angka '0,8' di lekukan atas dan 'N8' di pojok kanan atas. Diterjemahkan ke standar modern jadi 'Ra 0,8' khusus dan 'Ra 3,2' umum. <strong>Latihan:</strong> Pada gambar arsip ISO 1302 tahun 1980-an, jika tertulis angka tunggal '1,6' di atas simbol kasar tanpa huruf parameter, parameter apa diwakilinya? <strong>Kunci:</strong> Parameter kekasaran Ra sebesar 1,6 mikrometer.</p>
-<h4>Batas Cakupan</h4><p>Evolusi Simbol Kekasaran ISO 1302 hingga ISO 21920-1:2021; tanpa 14.B.</p>
-<h4>Keterkaitan</h4><p>Bab 13.F ke 14.B (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Mengira angka tunggal '3,2' di gambar lama tahun 1985 ialah Rz 3,2 atau kelonggaran mesin 3,2 mm.</p>
+<summary><h2>Bab 14: Pangkat sepuluh</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perpangkatan basis sepuluh (10^n) untuk eksponen positif, nol, dan negatif sebagai fondasi nilai tempat sistem desimal, tanpa masuk ke konversi bilangan sangat besar atau sangat kecil ke notasi ilmiah penuh (cakupan Buku 28).</p>
+  <details>
+  <summary><h3>A. Nilai pangkat sepuluh dengan eksponen positif</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan $10^n$ ($n \in \mathbb{Z}^+$) dengan jumlah angka nol di belakang angka $1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan nilai $10^n$ secara langsung dari eksponen positif $n$ dan membaca nama bilangannya (ribu, juta, miliar).</p>
+  <h4>Poin bahasan</h4><p>Pola $10^1 = 10, 10^2 = 100, 10^3 = 1.000, 10^6 = 1.000.000, 10^9 = 1.000.000.000$; hubungan eksponen $n$ dengan cacah nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap bilangan bulat positif $n$, $10^n$ bernilai angka $1$ diikuti tepat $n$ buah angka nol (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis angka $1$.
+2. Tambahkan angka $0$ di sebelah kanan sebanyak $n$ buah.
+3. Kelompokkan tiga digit dari kanan dengan titik pemisah ribuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $10^4 = 10.000$ (empat angka nol: sepuluh ribu), $10^6 = 1.000.000$ (enam angka nol: satu juta).
+Latihan: Nyatakan dalam angka baku: (1) $10^5$ ($100.000$), (2) $10^7$ ($10.000.000$); nyatakan $1.000.000.000$ sebagai pangkat sepuluh ($10^9$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas $10^n$ murni (koefisien $1$); penulisan $a \times 10^n$ untuk $1 \le a &lt; 10$ dibahas di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan sistem nilai tempat desimal dan menjadi dasar perkalian pangkat sepuluh negatif di Subbab 14B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $10^3$ berarti $10$ diikuti tiga nol sehingga keliru menulis $10.000$ ($10^4$).</p>
+  </details>
+  <details>
+  <summary><h3>B. Nilai pangkat sepuluh nol dan negatif dalam desimal</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan $10^0 = 1$ dan $10^{-n} = 0,0\dots 1$ pada sistem desimal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah $10^{-n}$ ke bentuk pecahan persepuluhan/perseratusan maupun desimal dan sebaliknya.</p>
+  <h4>Poin bahasan</h4><p>Pola $10^0 = 1$, $10^{-1} = 0,1$, $10^{-2} = 0,01$, $10^{-3} = 0,001$; posisi angka $1$ tepat $n$ tempat di kanan koma.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk eksponen negatif $-n$ ($n \in \mathbb{Z}^+$), $10^{-n} = \frac{1}{10^n}$ berupa bilangan desimal dengan angka $1$ berada pada tempat desimal ke-$n$ di belakang koma (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis $0,$ di awal.
+2. Sisipkan $(n - 1)$ buah angka $0$ di belakang koma.
+3. Tempatkan angka $1$ sebagai digit ke-$n$ setelah koma.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $10^{-3} = \frac{1}{1.000} = 0,001$ (ada dua nol setelah koma, angka $1$ di posisi ke-$3$).
+Latihan: Ubah ke desimal: (1) $10^{-4}$ ($0,0001$), (2) $10^{-1}$ ($0,1$). Ubah $0,00001$ ke bentuk $10^k$ ($10^{-5}$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada bentuk tunggal $10^{-n}$; belum mengonversi bilangan desimal umum seperti $0,0045$ ke notasi ilmiah (Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 4 khusus untuk basis $10$ dan menyiapkan penulisan bentuk baku nilai tempat di Subbab 14C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $10^{-3} = 0,0001$ karena menyisipkan $3$ buah nol setelah koma.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menguraikan bilangan bulat dengan jumlah kelipatan pangkat sepuluh</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bentuk panjang (expanded form) bilangan desimal memakai $10^n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan bilangan cacah dalam bentuk penjumlahan nilai tempat berbasis pangkat sepuluh.</p>
+  <h4>Poin bahasan</h4><p>Nilai tempat satuan ($10^0$), puluhan ($10^1$), ratusan ($10^2$), ribuan ($10^3$); dekomposisi bilangan seperti $4.705$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam sistem desimal basis $10$, setiap bilangan cacah $d_k \dots d_1 d_0$ dapat diuraikan sebagai $\sum_{i=0}^{k} d_i \cdot 10^i$ (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi posisi setiap digit dari kanan ke kiri mulai indeks $0$.
+2. Kalikan setiap digit tak-nol dengan $10^{\text{posisi}}$.
+3. Jumlahkan seluruh sukunya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $4.705 = 4 \cdot 10^3 + 7 \cdot 10^2 + 0 \cdot 10^1 + 5 \cdot 10^0 = 4 \cdot 10^3 + 7 \cdot 10^2 + 5 \cdot 10^0$.
+Latihan: Tuliskan bentuk panjang pangkat sepuluh dari $82.309$ ($8\cdot 10^4 + 2\cdot 10^3 + 3\cdot 10^2 + 9\cdot 10^0$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk memahami struktur nilai tempat desimal, bukan konversi antar-basis (biner/oktal).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Subbab 14A–14B dengan struktur bilangan desimal yang sudah dikenal pembaca.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan digit satuan dengan $10^1$ alih-alih $10^0$, sehingga menggeser seluruh eksponen satu tingkat terlalu tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Operasi perkalian dan pembagian antar-pangkat sepuluh</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan hukum eksponen pada $10^m \cdot 10^n$, $10^m / 10^n$, dan $(10^m)^n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perkalian, pembagian, dan pemangkatan berulang pada basis $10$ dengan menjumlahkan, mengurangkan, atau mengalikan eksponen.</p>
+  <h4>Poin bahasan</h4><p>Operasi $10^m \cdot 10^n = 10^{m+n}$; $\frac{10^m}{10^n} = 10^{m-n}$; $(10^m)^n = 10^{mn}$; gabungan eksponen positif dan negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh hukum eksponen bilangan bulat berlaku pada basis $10$: perkalian menambah eksponen (menggeser koma ke kanan pada desimal), pembagian mengurang eksponen (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Terapkan sifat perkalian, pembagian, atau pangkat dari pangkat pada eksponen basis $10$.
+2. Pertahankan basis $10$ (jangan diubah menjadi $100$).
+3. Konversi hasil akhir ke bilangan baku jika diminta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{10^5 \cdot 10^{-2}}{(10^2)^2} = \frac{10^3}{10^4} = 10^{-1} = 0,1$.
+Latihan: Sederhanakan menjadi $10^k$: (1) $10^4 \cdot 10^{-6} \cdot 10^3$ ($10^1 = 10$), (2) $\frac{10^{-2}}{10^{-5}}$ ($10^3 = 1.000$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya mengoperasikan basis $10$ murni tanpa koefisien desimal $a \times 10^n$ (cakupan Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5–7 pada basis $10$ sebelum latihan variasi di Subbab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $10^3 \cdot 10^2 = 100^5$ karena mengalikan kedua basis sepuluh.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan konversi satuan metrik sederhana berbasis pangkat sepuluh</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan tangga kelipatan $10$ (kilo $10^3$, hekto $10^2$, senti $10^{-2}$, mili $10^{-3}$) dengan operasi eksponen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan faktor pengali tangga satuan metrik ($10^3$, $10^{-2}$, $10^{-3}$) dalam bentuk pangkat sepuluh dan menghitung konversinya.</p>
+  <h4>Poin bahasan</h4><p>Padanan awalan: kilo ($10^3$), senti ($10^{-2}$), mili ($10^{-3}$); konversi memakai selisih eksponen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam Sistem Internasional (SI), setiap tangga awalan metrik berselisih kelipatan $10^1$, sehingga perpindahan $k$ tangga ekuivalen dengan mengalikan $10^{\pm k}$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Nyatakan hubungan awal ke satuan dasar dalam pangkat sepuluh (misal $1\text{ km} = 10^3\text{ m}$, $1\text{ mm} = 10^{-3}\text{ m}$).
+2. Bagi atau kalikan menggunakan aturan pangkat sepuluh untuk mencari rasio antar-awalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Berapa milimeter dalam $1\text{ km}$? Rasio $= \frac{10^3\text{ m}}{10^{-3}\text{ m}} = 10^{3 - (-3)} = 10^6\text{ mm}$ ($1.000.000\text{ mm}$).
+Latihan: Nyatakan $1\text{ km}^2$ dalam $\text{m}^2$ menggunakan $(10^3)^2$ ($10^6\text{ m}^2$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya sebagai ilustrasi aplikasi eksponen $10^n$; konversi satuan lintas sistem lengkap dibahas di Buku 31–37 (Rumpun Pengukuran).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Subbab 14A–14D dengan konteks pengukuran nyata sebelum aplikasi di Subbab 14F.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $\frac{10^3}{10^{-3}} = 10^{3-3} = 10^0 = 1$ karena salah mengurangkan tanda negatif.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan pangkat sepuluh pada skala penduduk, jarak, dan kapasitas</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan besaran berorde besar (juta $10^6$, miliar $10^9$) melalui rasio pangkat sepuluh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dua besaran orde besar berbasis kelipatan $10^n$ dengan menyederhanakan pangkat sepuluhnya.</p>
+  <h4>Poin bahasan</h4><p>Rasio populasi atau anggaran dalam kelipatan $10^6$ dan $10^9$; penghitungan nol tanpa salah hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan orde besaran antara $10^m$ dan $10^n$ menyatakan bahwa $10^m$ bernilai $10^{m-n}$ kali lebih besar daripada $10^n$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ubah istilah juta ($10^6$) dan miliar ($10^9$) ke pangkat sepuluh.
+2. Bagi besaran besar oleh besaran pembanding dengan mengurangkan eksponennya.
+3. Tafsirkan hasil sebagai kelipatan atau persentase.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Anggaran sebesar $10^9$ rupiah (1 miliar) dibanding $10^6$ rupiah (1 juta) adalah $\frac{10^9}{10^6} = 10^3 = 1.000$ kali lipat.
+Latihan: Jika suatu wilayah berpenduduk $10^7$ jiwa dan tiap orang rata-rata menggunakan $10^2$ liter air per hari, nyatakan total kebutuhan air harian dalam pangkat sepuluh ($10^9$ liter).</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan kelipatan $10^n$ bulat tanpa faktor pengali desimal (misal $2,4 \times 10^7$ ditunda ke Buku 28).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Buku 26 menuju Buku 28 (<em>Bilangan Berpangkat Besar dan Notasi Ilmiah</em>).</p>
+  <h4>Kesalahan umum</h4><p>Mengira $10^9$ hanya $3$ kali lebih besar daripada $10^6$ karena melihat $9 - 6 = 3$ tanpa basis $10$.</p>
+  </details>
+  <details>
+  <summary><h3>G. Memeriksa ketepatan jumlah nol dan posisi koma pada pangkat sepuluh</h3></summary>
+  <p><strong>Catatan:</strong> Melatih audit cepat konversi antara $10^n$ dan angka desimalnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji hasil konversi $10^n$ ($n \in \mathbb{Z}$) dengan menghitung ulang jumlah nol atau pergeseran koma dari $1,0$.</p>
+  <h4>Poin bahasan</h4><p>Aturan hitung nol untuk $n &gt; 0$; aturan hitung posisi digit di kanan koma untuk $n &lt; 0$; uji kali balik $10^n \cdot 10^{-n} = 1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan konversi pangkat sepuluh memverifikasi bahwa jumlah nol pada $10^n$ ($n&gt;0$) tepat $n$, sedangkan posisi angka $1$ pada $10^{-n}$ ($n&gt;0$) tepat di tempat desimal ke-$n$ (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk $10^n$ ($n&gt;0$), hitung total angka $0$ di belakang $1$; harus sama dengan $n$.
+2. Untuk $10^{-n}$ ($n&gt;0$), hitung total digit di belakang koma (termasuk angka $1$); harus sama dengan $n$.
+3. Uji $10^n \times 10^{-n} = 1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Klaim $10^{-4} = 0,00001$: di belakang koma ada $5$ digit ($00001$), berarti itu $10^{-5}$, bukan $10^{-4}$ (seharusnya $0,0001$).
+Latihan: Audit apakah $10^6 \times 10^{-4} = 100$ benar ($10^{6-4} = 10^2 = 100$, benar).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 14 sebelum mempelajari pola pada tabel eksponen secara umum di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan pembahasan pangkat sepuluh dan mengantar pengamatan pola lintas basis di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan 'jumlah nol setelah koma' dengan nilai $|n|$ pada pangkat sepuluh negatif.</p>
+  </details>
 </details>
-<details><summary><h3>B. Konversi Kelas Kekasaran N1–N12 dan Simbol Segitiga Lama (▽, ▽▽, ▽▽▽)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menerjemahkan kode N-grade dan simbol satu hingga empat segitiga terbalik dari arsip sangat tua (DIN 140).</p>
-<h4>Poin bahasan</h4><ul><li>Satu segitiga (▽): pengerjaan kasar (~Ra 25–50 um).</li><li>Dua segitiga (▽▽): pengerjaan setengah halus/bubut (~Ra 3,2–6,3 um).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sebelum simbol centang ISO 1302 diadopsi luas, gambar teknik Eropa dan Indonesia pakai simbol segitiga terbalik dan huruf N1–N12; memahaminya penting saat jalankan reverse engineering suku cadang mesin tua.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tabel konversi ringkas: N12=50, N11=25, N10=12,5, N9=6,3, N8=3,2, N7=1,6, N6=0,8, N5=0,4, N4=0,2, N3=0,1, N2=0,05, N1=0,025 um.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar cetak biru mesin bubut tahun 1975, jurnal bantalan ditandai simbol tiga segitiga '▽▽▽' dan bodi luar satu segitiga '▽'. Saat digambar ulang di CAD modern, dikonversi jadi Ra 0,8 bagi jurnal dan Ra 25 bagi bodi. <strong>Latihan:</strong> Nilai kekasaran Ra berapa di mikrometer setara dengan kelas lama N8 dan N6? <strong>Kunci:</strong> N8 setara dengan Ra 3,2 um, dan N6 setara dengan Ra 0,8 um.</p>
-<h4>Batas Cakupan</h4><p>Konversi Kelas Kekasaran N1–N12 dan Simbol Segitiga Lama; tanpa 14.C.</p>
-<h4>Keterkaitan</h4><p>14.A ke 14.C (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menghitung rumus konversi terbalik atau tetap menjaga simbol segitiga terbalik di gambar CAD revisi baru.</p>
-</details>
-<details><summary><h3>C. Membaca Posisi Sisa Pengerjaan, Panjang Sampel, dan Arah Lay pada Arsip ISO 1302</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali tata letak angka di sekitar simbol ISO 1302:1992/2002 agar tidak tertukar.</p>
-<h4>Poin bahasan</h4><ul><li>Posisi a: nilai kekasaran Ra (atau kode N).</li><li>Posisi b: metode produksi / perlakuan muka (di atas bahu).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Standar ISO 1302:1992 dan 2002 pakai skema huruf posisi a–e di sekitar simbol dasar bagi menampung semua informasi tekstur.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa apakah angka di bawah garis bahu ialah huruf/simbol arah lay (seperti '=', '⊥', 'X', 'M', 'C', 'R') atau angka panjang sampel (seperti '0,8' atau '2,5' mm di bawah bahu kiri).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar arsip ISO 1302:1992 terdapat simbol segitiga tertutup dengan 'Ra 0,8' di atas bahu, 'gerinda' di atasnya lagi, '0,8' di bawah bahu kiri (cutoff 0,8 mm), '=' di bawah simbol, dan '0,4' di sisi kiri kaki V (kelonggaran gerinda 0,4 mm). <strong>Latihan:</strong> Dalam skema posisi simbol ISO 1302 lama, di manakah letak nilai panjang sampel (sampling length / cutoff) ditempatkan? <strong>Kunci:</strong> Di bawah garis bahu horizontal, di sisi kanan kaki panjang simbol.</p>
-<h4>Batas Cakupan</h4><p>Membaca Posisi Sisa Pengerjaan, Panjang Sampel, dan Arah Lay pada Arsip ISO 1302; tanpa 14.D.</p>
-<h4>Keterkaitan</h4><p>14.B ke 14.D (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Membaca angka '0,8' di bawah garis bahu (panjang cutoff 0,8 mm) nilai kekasaran Ra 0,8.</p>
-</details>
-<details><summary><h3>D. Simbol Arah Pengerjaan (Lay) pada Arsip Lama dan Padanannya di ISO 21920-1</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memetakan simbol arah pengerjaan (lay) pada gambar arsip ISO 1302 dan JIS B 0031 lama ke notasi ISO 21920-1.</p>
-<h4>Poin bahasan</h4><ul><li>Perbedaan posisi penulisan simbol lay pada kaki kiri/bawah bahu di arsip ISO 1302:1992 vs posisi standar di bawah garis ekstensi ISO 21920-1.</li><li>Pemetaan simbol lama JIS B 0031 (seperti '=' atau tanda gelombang) ke simbol lay ISO 21920-1 tanpa mengubah makna arah proyeksi tampak.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada arsip lama, simbol lay sering ditempatkan di bawah garis horizontal bahu tanpa kode parameter lengkap; dalam ISO 21920-1:2021, posisi itu dipetakan konsisten pada tampak tempat simbol menempel.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa standar acuan di blok judul arsip (ISO 1302 atau JIS B 0031), identifikasi tampak proyeksi tempat simbol menempel, lalu pindahkan simbol lay ke bawah bahu garis ekstensi ISO 21920-1.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar arsip tahun 1998 memakai blok judul JIS dengan simbol '=' di bawah bahu '▽▽▽'; saat direvisi ke ISO 21920-1, nilainya dikonversi menjadi 'Ra 1,6' dengan '=' tetap di bawah bahu pada tampak yang sama. <strong>Latihan:</strong> Mengapa orientasi simbol lay '=' atau '⊥' pada arsip lama wajib diperiksa pada tampak proyeksi tempat simbol menempel sebelum disalin ke gambar baru? <strong>Kunci:</strong> Karena arah sejajar ('=') atau tegak lurus ('⊥') selalu mengacu pada bidang proyeksi tampak tempat simbol menempel, bukan orientasi lembaran kertas (ISO 21920-1; rincian tujuh jenis lay dibahas di Bab 17).</p>
-<h4>Batas Cakupan</h4><p>Simbol Arah Pengerjaan pada Arsip Lama dan Padanannya di ISO 21920-1; tanpa 14.E.</p>
-<h4>Keterkaitan</h4><p>14.C ke 14.E (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Memasang simbol '=' di tampak depan padahal alur lay harus melingkar ke lubang pusat.</p>
-</details>
-<details><summary><h3>E. Memperbarui Kop Gambar dan Catatan Standar saat Redrawing Arsip Lama</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melakukan migrasi gambar arsip dari ISO 1302 ke ISO 21920-1 tertib tanpa mengubah niat desain.</p>
-<h4>Poin bahasan</h4><ul><li>Perbarui referensi standar di kop gambar (dari ISO 1302 jadi ISO 21920-1).</li><li>Konversi semua kode N1–N12 dan segitiga jadi nilai Ra/Rz eksplisit.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Saat mendigitalisasi ulang gambar arsip kertas ke CAD modern, jangan menyalin simbol usang mentah; lakukan konversi terdokumentasi ke ISO 21920-1:2021.</p>
-<h4>Rumus &amp; prosedur</h4><p>Catat di tabel revisi gambar: 'Redrawn from DWG-1989; surface texture codes N6–N9 converted to ISO 21920-1 Ra equivalents without functional change.'</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar rumah pompa tahun 1991 direvisi ke CAD: simbol umum '▽▽ (N8)' di pojok kanan diubah jadi simbol ISO 21920-1 'Ra 3,2', dan simbol '▽▽▽ (N6)' pada dudukan bantalan jadi 'Ra 0,8'. <strong>Latihan:</strong> Langkah dokumentasi apa wajib dicatat di blok revisi saat memperbarui simbol kasar usang di gambar arsip ke standar ISO 21920-1? <strong>Kunci:</strong> Mencatat kode lama (seperti N-grade atau segitiga) telah dikonversi ke nilai Ra/Rz ekuivalen menurut ISO 21920-1 tanpa mengubah fungsi desain.</p>
-<h4>Batas Cakupan</h4><p>Memperbarui Kop Gambar dan Catatan Standar saat Redrawing Arsip Lama; tanpa 14.F.</p>
-<h4>Keterkaitan</h4><p>14.D ke 14.F (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Mencampur simbol segitiga lama dengan simbol baru 'Ra 1,6' pada satu lembar gambar revisi sama.</p>
-</details>
-<details><summary><h3>F. Perbedaan Simbol Kekasaran Arsip Berbasis Standar JIS B 0031 dan ASME Y14.36M</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali gambar arsip pabrikan Jepang (JIS) dan Amerika (ASME) pakai satuan mikroinci (uin).</p>
-<h4>Poin bahasan</h4><ul><li>Gambar ASME/ANSI lama sering pakai satuan mikroinci (uin), bukan mikrometer (um).</li><li>Konversi cepat: 1 um ≈ 39,37 uin. Jadi 63 uin ≈ Ra 1,6 um; 32 uin ≈ Ra 0,8 um.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Bahaya terbesar saat baca gambar arsip dari Amerika Serikat ialah tertukarnya satuan mikrometer dan mikroinci: angka '32' di gambar ASME berarti 32 mikroinci (0,8 um), bukan 32 mikrometer.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tabel konversi wajib ASME uin ke ISO um: 125 uin = 3,2 um; 63 uin = 1,6 um; 32 uin = 0,8 um; 16 uin = 0,4 um; 8 uin = 0,2 um.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar suku cadang mesin Amerika mencantumkan angka '63' di atas simbol centang tanpa kata 'um'. Karena kop gambar merujuk ASME Y14.36M (inci), nilainya ialah 63 uin = Ra 1,6 um (hasil bubut halus). <strong>Latihan:</strong> Jika gambar teknik lama berstandar ASME (satuan inci) mencantumkan nilai kekasaran '32' tanpa satuan, berapa nilai ekuivalen Ra di mikrometer? <strong>Kunci:</strong> Sekitar Ra 0,8 mikrometer (32 mikroinci / 39,37 ≈ 0,81 um).</p>
-<h4>Batas Cakupan</h4><p>Perbedaan Simbol Kekasaran Arsip Berbasis Standar JIS B 0031 dan ASME Y14.36M; tanpa 14.G.</p>
-<h4>Keterkaitan</h4><p>14.E ke 14.G (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Membaca angka '63' di gambar ASME inci 63 mikrometer atau '16' 16 um.</p>
-</details>
-<details><summary><h3>G. Audit Lapangan: Mencocokkan Simbol Arsip dengan Komparator Kekasaran Bengkel</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memverifikasi hasil konversi arsip di lantai produksi pakai pelat komparator taktil-visual atau profilometer.</p>
-<h4>Poin bahasan</h4><ul><li>Pembandingan taktil dengan pelat komparator standar (bubut, frais, gerinda).</li><li>Kalibrasi pembacaan Rz vs Ra pada profilometer portabel bagi bagian tua.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Saat bengkel mereproduksi suku cadang mesin tua dari gambar arsip, inspeksi awal pakai komparator kekasaran atau profilometer digital menjaga interpretasi simbol lama sudah tepat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Setel profilometer portabel pada cutoff lambda_c sesuai ISO 21920-3 (misal 0,8 mm bagi Ra 0,1–2,0 um; 2,5 mm bagi Ra 2,0–10 um).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk memverifikasi hasil gerinda jurnal poros arsip bertuliskan 'N6', profilometer diatur pada cutoff 0,8 mm dan panjang evaluasi 4,0 mm; hasil ukur Ra 0,68 um (< 0,8 um) dinyatakan LULUS. <strong>Latihan:</strong> Berapakah panjang gelombang cutoff (lambda_c) standar pada profilometer bagi mengevaluasi kekasaran Ra antar 0,1 hingga 2,0 mikrometer? <strong>Kunci:</strong> 0,8 mm (menurut ISO 21920-3 / ISO 4288).</p>
-<h4>Batas Cakupan</h4><p>Audit Lapangan: Mencocokkan Simbol Arsip dengan Komparator Kekasaran Bengkel; tanpa Bab 15.A.</p>
-<h4>Keterkaitan</h4><p>14.F ke Bab 15.A (ISO 1302:2002; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Mengukur muka kekasaran Ra 6,3 dengan cutoff terlalu pendek (0,25 mm) hingga nilai kekasaran terbaca terlalu rendah dan menipu QC.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 15: Hubungan Simbol Permukaan dengan Fisika Tekstur Buku 72</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjembatani simbol grafis tekstur muka di Buku 16 dengan fisika tribologi.</p>
-<details><summary><h3>A. Pengaruh Kekasaran Ra dan Rz ke Koefisien Gesek, Keausan Awal (Run-In), dan Pelumasan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami alasan fisis di balik seleksi simbol Ra dan Rz pada pasangan gesek bergerak.</p>
-<h4>Poin bahasan</h4><ul><li>Puncak asperitas (asperities) terlalu tinggi merusak lapisan film oli hidrodinamik.</li><li>Permukaan terlalu licin justru gagal menahan kantong oli pelumas.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dalam tribologi (Buku 72), dua muka logam terlihat halus sebenarnya dipenuhi puncak dan lembah mikroskopis (asperitas); simbol Ra di gambar teknik mengendalikan tinggi rata-rata puncak ini agar pelumasan bekerja optimal.</p>
-<h4>Rumus &amp; prosedur</h4><p>Rasio film pelumas lambda = h_min / sqrt(Rq1^2 + Rq2^2), dengan Rq ≈ 1,25 * Ra; pelumasan hidrodinamik penuh tercapai bila lambda > 3.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bantalan luncur punya tebal film oli minimum h_min = 4,5 um. Dengan poros Ra 0,4 (Rq ≈ 0,5 um) dan bushing Ra 0,8 (Rq ≈ 1,0 um), Rq_gab = sqrt(0,25 + 1,0) = 1,12 um, hingga lambda = 4,5 / 1,12 = 4,0 (> 3, aman tanpa kontak logam). <strong>Latihan:</strong> Mengapa muka dinding silinder mesin bakar justru tidak dibuat licin sempurna melainkan di-honing buat alur silang? <strong>Kunci:</strong> Karena lembah mikroskopis alur silang (cross-hatch) jadi kantong penahan oli pelumas bagi mencegah lecet (scuffing) pada ring piston.</p>
-<h4>Batas Cakupan</h4><p>Pengaruh Kekasaran Ra dan Rz ke Koefisien Gesek, Keausan Awal, dan Pelumasan; tanpa 15.B.</p>
-<h4>Keterkaitan</h4><p>Bab 14.G ke 15.B (ISO 21920-1:2021; Bhushan (2013)).</p>
-<h4>Kesalahan umum</h4><p>Memasang simbol kasar terlalu kasar (Ra 3,2) pada jurnal bantalan luncur hingga lambda < 1 dan terjadi keausan adhesif cepat.</p>
+<summary><h2>Bab 15: Pola pada tabel eksponen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penalaran induktif melalui tabel eksponen: melihat pola pertumbuhan multiplikatif, siklus digit satuan, selisih berurutan, dan validasi prediksi terhadap rumus.</p>
+  <details>
+  <summary><h3>A. Menyusun tabel eksponen dua arah dari $n = -3$ hingga $n = 5$</h3></summary>
+  <p><strong>Catatan:</strong> Membuat tabel lengkap yang menyandingkan eksponen negatif, nol, dan positif untuk beberapa basis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel nilai $a^n$ untuk $a \in \{2, 3, 4, 5, 10\}$ dan $n \in \{-3, \dots, 5\}$ secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Kolom pusat $n=0$ bernilai $1$; pergerakan ke kanan dikali $a$; pergerakan ke kiri dibagi $a$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel eksponen dua arah adalah susunan nilai $a^n$ berindeks $n \in \mathbb{Z}$ yang memperlihatkan simetri kebalikan antara $a^n$ dan $a^{-n}$ di sekitar titik pusat $a^0 = 1$ (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Isi kolom $n=0$ dengan $1$ untuk semua baris basis.
+2. Ke arah positif ($n=1..5$), kalikan beruntun oleh basis $a$.
+3. Ke arah negatif ($n=-1..-3$), tulis kebalikan $1/a^n$ dari kolom positif yang bersesuaian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Baris basis $3$: $\frac{1}{27}, \frac{1}{9}, \frac{1}{3}, 1, 3, 9, 27, 81, 243$. Terlihat pasangan $3^{-2} \cdot 3^2 = \frac{1}{9} \cdot 9 = 1$.
+Latihan: Lengkapi baris basis $4$ untuk $n = -2$ sampai $n = 4$ ($1/16, 1/4, 1, 4, 16, 64, 256$).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada basis bulat positif kecil agar pecahan pada sisi negatif tetap sederhana.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan tabel Bab 2 dengan pangkat nol (Bab 3) dan pangkat negatif (Bab 4).</p>
+  <h4>Kesalahan umum</h4><p>Membuat sisi negatif menjadi bilangan bertanda minus (misal $-3, -9, -27$) alih-alih pecahan kebalikan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengamati rasio konstan dan selisih berurutan pada tabel</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan pola perkalian (geometris) pada eksponen dari pola penjumlahan (aritmetis).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa perpangkatan bertumbuh melalui rasio pengali tetap $a$, sedangkan selisih antar-suku terus membesar.</p>
+  <h4>Poin bahasan</h4><p>Rasio suku berurutan $\frac{a^{n+1}}{a^n} = a$; selisih $a^{n+1} - a^n = (a-1)a^n$; kontras dengan barisan linear.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada tabel $a^n$, perbandingan dua suku berurutan selalu konstan sebesar $a$ (pertumbuhan multiplikatif), berbeda dari kelipatan $a \cdot n$ yang selisihnya konstan (pertumbuhan aditif) (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung selisih $a^{n+1} - a^n$ untuk beberapa $n$ berturutan (terlihat tidak tetap).
+2. Hitung hasil bagi $a^{n+1} \div a^n$ (selalu tepat sama dengan $a$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tabel $2^n$ ($2, 4, 8, 16, 32$), selisihnya $2, 4, 8, 16$ (terus berlipat), sedangkan rasionya selalu $2$.
+Latihan: Hitung selisih dan rasio empat suku pertama $5^n$ ($5, 25, 125, 625$): selisih $20, 100, 500$; rasio selalu $5$.</p>
+  <h4>Batas Cakupan</h4><p>Belum masuk ke rumus umum deret geometri (cakupan Aljabar/Barisan).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan ciri khas pertumbuhan pangkat dari tabel Subbab 15A dan menjadi bekal prediksi di Subbab 15C.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba memprediksi suku berikutnya dengan menambahkan selisih sebelumnya (ekstrapolasi linear).</p>
+  </details>
+  <details>
+  <summary><h3>C. Memprediksi suku lanjut dan digit satuan eksponen besar</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan pola tabel untuk memprediksi nilai $a^{n+1}$ dan angka satuan dari $a^{20}$ atau $a^{50}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi digit satuan dan suku terdekat pada tabel eksponen tanpa menghitung seluruh perkalian dari awal.</p>
+  <h4>Poin bahasan</h4><p>Ekstrapolasi satu langkah $a^{n+1} = a \cdot a^n$; prediksi digit satuan basis $2, 3, 4, 7, 9$ melalui siklus panjang $2$ atau $4$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prediksi digit satuan pangkat besar memanfaatkan pengulangan periodik sisa pembagian eksponen terhadap panjang siklus digit satuan basis tersebut (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Catat digit satuan $a^1, a^2, a^3, a^4, a^5$ hingga pola mulai berulang.
+2. Tentukan panjang siklus $p$ (misal $p=4$ untuk basis $7$: $7, 9, 3, 1$).
+3. Bagi eksponen target $N$ dengan $p$; sisa bagi menentukan posisi pada siklus (sisa $0$ berarti posisi ke-$p$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Digit satuan $7^n$ berulang $7, 9, 3, 1$ ($p=4$). Untuk $7^{22}$, $22 \div 4 = 5$ sisa $2$, sehingga digit satuannya adalah urutan ke-$2$, yaitu $9$.
+Latihan: Prediksi angka satuan dari $3^{25}$ (sisa $1 \to 3$) dan $4^{30}$ (siklus $4, 6$, genap $\to 6$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya memprediksi digit satuan atau suku terdekat, bukan mencari nilai desimal penuh pangkat raksasa.</p>
+  <h4>Keterkaitan</h4><p>Memperluas pola digit satuan Subbab 2D ke seluruh basis $2$–$9$ dan diuji kebenarannya di Subbab 15D.</p>
+  <h4>Kesalahan umum</h4><p>Salah membaca sisa bagi $0$ (habis dibagi $p$): mengira urutan ke-$0$ berarti suku pertama, padahal seharusnya suku terakhir siklus (ke-$p$).</p>
+  </details>
+  <details>
+  <summary><h3>D. Memverifikasi prediksi pola dengan rumus sifat pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Menguji hasil prediksi tabel menggunakan hukum eksponen seperti $a^{2k} = (a^k)^2$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi kebenaran prediksi pola tabel melalui sifat perkalian atau pangkat dari pangkat.</p>
+  <h4>Poin bahasan</h4><p>Uji silang pola digit satuan pada eksponen kecil (misal $7^6 = (7^3)^2$); pengecekan kesesuaian suku ke-$n$ dengan rasio tabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi deduktif mengonfirmasi bahwa hasil yang ditebak dari pola induktif tabel tidak bertentangan dengan hukum aljabar eksponen $(a^m)^n = a^{mn}$ dan $a^m \cdot a^n = a^{m+n}$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji rumus prediksi pada kasus kecil yang bisa dihitung atau diketahui digit satuannya.
+2. Pecah eksponen memakai $a^{2k} = (a^k)^2$ atau $a^{m+n} = a^m \cdot a^n$ untuk mencocokkan digit satuannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Prediksi $3^6$ berakhiran $9$ (siklus $3, 9, 7, 1$; $6 \div 4$ sisa $2$). Cek: $3^6 = (3^3)^2 = 27^2$; karena $7 \times 7 = 49$, digit satuannya pasti $9$ (terbukti).
+Latihan: Verifikasi prediksi angka satuan $2^8$ ($6$) menggunakan $2^8 = (2^4)^2 = 16^2$.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi penuh dibatasi pada kasus yang masih bisa dipecah ke pangkat kecil.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan penalaran induktif Subbab 15C dengan bukti deduktif Bab 5 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pola beberapa suku pertama pasti berlaku selamanya tanpa menguji keabsahan mekanisme perkaliannya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menjelaskan sebab matematis munculnya pola pada tabel</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa digit satuan hanya bergantung pada digit satuan sebelumnya dan mengapa pangkat genap selalu berakhiran tertentu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara logis alasan munculnya siklus digit satuan dan kesamaan nilai antar-kolom pada tabel eksponen (misal $4^n = 2^{2n}$).</p>
+  <h4>Poin bahasan</h4><p>Ketergantungan digit satuan hanya pada hasil kali dua digit satuan; identitas lintas baris $4^n = 2^{2n}$ dan $9^n = 3^{2n}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam perkalian bilangan bulat, digit satuan hasil kali sepenuhnya ditentukan oleh digit satuan kedua faktornya; sementara kesamaan antar-baris tabel muncul karena basis komposit merupakan pangkat basis prima (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tunjukkan bahwa digit puluhan/ratusan tidak memengaruhi digit satuan saat dikalikan lagi oleh $a$.
+2. Tunjukkan bahwa setiap nilai di baris $4^n$ muncul di baris $2^k$ pada eksponen genap $k=2n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Semua nilai $9^1=9, 9^2=81, 9^3=729$ muncul tepat pada kolom genap baris $3^n$ ($3^2=9, 3^4=81, 3^6=729$) karena $9^n = (3^2)^n = 3^{2n}$.
+Latihan: Jelaskan mengapa baris $8^n$ selalu muncul pada kelipatan tiga eksponen baris $2^n$.</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan tetap dalam bahasa aritmatika dasar tanpa teori grup siklik.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kembali Subbab 7D (konversi basis) dengan pola visual tabel eksponen.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kesamaan nilai seperti $4^2 = 2^4 = 16$ hanya kebetulan, bukan akibat $4 = 2^2$.</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan pola tabel eksponen pada teka-teki dan estimasi pertumbuhan</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan tabel eksponen untuk menaksir kapan suatu pertumbuhan berlipat melampaui batas tertentu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memanfaatkan tabel eksponen untuk menentukan langkah ke-$n$ saat suatu kuantitas mengganda melampaui ambang target.</p>
+  <h4>Poin bahasan</h4><p>Pencarian ambang $a^n \ge T$ dari tabel; teka-teki angka satuan $a^n + b^m$; estimasi jumlah digit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah ambang pertumbuhan diskret mencari bilangan bulat terkecil $n$ sehingga $a^n \ge T$ dengan menelusuri baris tabel eksponen yang relevan (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan basis pengali $a$ dan target ambang $T$.
+2. Telusuri tabel $a^n$ hingga menemukan nilai pertama yang $\ge T$.
+3. Baca nilai eksponen $n$ yang bersesuaian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pesan berantai dikirim ke $3$ orang pada tahap $1$, lalu tiap penerima meneruskan ke $3$ orang baru. Pada tahap ke berapa penerima baru melampaui $500$ orang? Dari tabel basis $3$: $3^5 = 243 &lt; 500$, $3^6 = 729 &gt; 500$, jadi pada tahap ke-$6$.
+Latihan: Tentukan angka satuan dari $2^{13} + 5^{10}$ menggunakan pola tabel ($2 + 5 = 7$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggunakan logaritma ($n = \log_a T$), cukup pencarian berurutan dari tabel.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menyiapkan diagnosis kesalahan sistematis pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Membagi $500$ dengan $3$ secara linear dan menjawab tahap ke-$167$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Simbol Kurva Rasio Material (Rmr / Abbott-Firestone) bagi Permukaan Bantalan Kritis</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenal parameter Rk, Rpk, dan Rvk melengkapi Ra pada aplikasi otomotif dan hidrolik.</p>
-<h4>Poin bahasan</h4><ul><li>Rpk: puncak tajam cepat aus saat run-in.</li><li>Rk: inti beban penahan gesekan jangka panjang.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dua muka bisa punya nilai Ra persis sama (misal Ra 0,8 um), tapi satu muka berprofil puncak tajam (cepat aus) dan satu lagi berprofil plateau datar berlembah dalam (tahan lama).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada ISO 21920-1/2, muka plateau-honed dikendalikan dengan parameter keluarga Rk (ISO 13565-2 / ISO 21920-2): batasi Rpk kecil agar keausan awal minimal, dan pertahankan Rvk cukup bagi retensi oli.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Liner silinder hidrolik mensyaratkan 'Ra 0,4' sekaligus 'Rpk max 0,3' dan 'Rvk 0,8–1,5' di simbol gambar agar batang piston meluncur mulus tanpa menggores segel. <strong>Latihan:</strong> Parameter kekasaran fungsional apa mengukur di lembah penahan oli di bawah inti profil permukaan? <strong>Kunci:</strong> Rvk.</p>
-<h4>Batas Cakupan</h4><p>Simbol Kurva Rasio Material bagi Permukaan Bantalan Kritis; tanpa 15.C.</p>
-<h4>Keterkaitan</h4><p>15.A ke 15.C (ISO 21920-1:2021; Bhushan (2013)).</p>
-<h4>Kesalahan umum</h4><p>Hanya mengandalkan Ra bagi muka plateau-honed padahal Ra tak bisa bedakan puncak tajam dari lembah penahan oli.</p>
-</details>
-<details><summary><h3>C. Dampak Arah Pengerjaan (Lay) ke Keausan Segel Dinamis dan Alur Kebocoran</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghubungkan simbol arah lay di gambar dengan mekanisme kebocoran dan gesekan di Buku 72.</p>
-<h4>Poin bahasan</h4><ul><li>Alur lay sejajar arah gerak/radial menciptakan saluran kapiler kebocoran fluida.</li><li>Alur heliks (lead) dari bubut umpan kontinu di poros memompa oli keluar melewati segel bibir!</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Segel bibir putar (rotary shaft lip seal) sangat peka ke arah goresan mikro (shaft lead); simbol arah lay di gambar poros melindungi sistem dari kebocoran oli akibat efek pemompaan ulir mikro.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk jurnal segel putar (ISO 6194-1), gunakan simbol proses 'plunge grind' (gerinda tusuk tanpa gerak makan aksial) dengan arah lay melingkar ('C' atau '⊥' di tampak memanjang) dan Ra 0,2–0,6 um.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros pompa dibubut halus hingga Ra 0,4 um tapi punya alur umpan heliks 0,05 mm/putaran. Saat berputar, oli bocor terus. Masalah selesai setelah gambar direvisi tambah simbol 'plunge ground, zero lead'. <strong>Latihan:</strong> Mengapa alur gerinda atau bubut berbentuk heliks (lead) pada jurnal poros bisa menyebabkan kebocoran pada segel bibir putar? <strong>Kunci:</strong> Karena alur heliks bekerja seperti sekrup mikro memompa fluida pelumas keluar melewati bibir segel saat poros berputar.</p>
-<h4>Batas Cakupan</h4><p>Dampak Arah Pengerjaan ke Keausan Segel Dinamis dan Alur Kebocoran; tanpa 15.D.</p>
-<h4>Keterkaitan</h4><p>15.B ke 15.D (ISO 21920-1:2021; Bhushan (2013)).</p>
-<h4>Kesalahan umum</h4><p>Mengizinkan gerak makan memanjang (traverse feed) pada pembubutan/penggerindaan jurnal segel oli.</p>
-</details>
-<details><summary><h3>D. Kekasaran Permukaan dan Konsentrasi Tegangan pada Umur Lelah (Fatigue Life)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami bagaimana goresan kekasaran bekerja takikan mikro (micro-notches) pemicu patah lelah.</p>
-<h4>Poin bahasan</h4><ul><li>Komponen beban dinamis bolak-balik (poros engkol, batang torak) sensitif ke faktor muka K_a.</li><li>Semakin kekasaran muka dan semakin tinggi kekuatan tarik baja, semakin anjlok batas lelahnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Di Buku 72 dan desain kekuatan lelah (Marin equation), faktor modifikasi muka K_a langsung bergantung pada kehalusan pengerjaan muka ditetapkan oleh simbol Ra di Buku 16.</p>
-<h4>Rumus &amp; prosedur</h4><p>Persamaan faktor muka Marin: K_a = a * (S_ut)^b, di mana bagi baja S_ut = 800 MPa: muka gerinda (a=1,58, b=-0,085) memberi K_a = 0,895, sementara muka as-forged kasar (a=272, b=-0,995) anjlok jadi K_a = 0,35.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada fillet bahu poros berbeban lentur putar, menaikkan kualitas muka dari bubut kasar (Ra 6,3) jadi gerinda halus (Ra 0,4) meningkatkan faktor K_a dari ~0,75 jadi ~0,90 (+20% ketahanan lelah). <strong>Latihan:</strong> Mengapa kehalusan muka (Ra rendah) penting pada daerah fillet bahu poros menerima beban lentur putar? <strong>Kunci:</strong> Karena goresan muka kasar bertindak takikan mikro konsentrasi tegangan mempercepat inisiasi retak lelah (menurunkan faktor muka K_a).</p>
-<h4>Batas Cakupan</h4><p>Kekasaran Permukaan dan Konsentrasi Tegangan pada Umur Lelah; tanpa 15.E.</p>
-<h4>Keterkaitan</h4><p>15.C ke 15.E (ISO 21920-1:2021; Bhushan (2013)).</p>
-<h4>Kesalahan umum</h4><p>Membiarkan bekas pahat kasar atau tanda stempel ketok (stamp mark) pada zona fillet bahu poros berbeban dinamis.</p>
-</details>
-<details><summary><h3>E. Kekasaran Kontak Statis, Tahanan Termal, dan Kekakuan Sambungan Baut</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghubungkan simbol muka dengan kontak mekanis statis dan perpindahan panas antar-pelat.</p>
-<h4>Poin bahasan</h4><ul><li>Luas kontak nyata (real area of contact) hanya sebagian kecil dari luas kontak nominal.</li><li>Kekasaran tinggi memperbesar tahanan kontak termal pada pendingin/heat sink.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tidak semua kontak statis menuntut muka halus: penukar panas menuntut muka halus agar konduksi panas maksimal, sementara sambungan struktur gesek justru membutuhkan kasar terkontrol.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada sambungan baut gesek tinggi, muka kontak diberi simbol pembersihan semprot pasir (sandblasting) tanpa cat agar koefisien gesek mu >= 0,45–0,50.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelat dasar heatsink CPU diberi syarat 'Ra 0,8' dan kerataan tinggi bagi meminimalkan rongga udara mikro pengisolasi panas; sebaliknya pelat sambungan jembatan baja diberi catatan 'Sandblasted Sa 2,5, no paint' bagi gesekan tinggi. <strong>Latihan:</strong> Mengapa muka pelat sambungan baut gesek tinggi dilarang dihaluskan hingga mengilap? <strong>Kunci:</strong> Karena muka terlalu licin menurunkan koefisien gesek statis hingga sambungan mudah tergelincir saat menerima beban geser.</p>
-<h4>Batas Cakupan</h4><p>Kekasaran Kontak Statis, Tahanan Termal, dan Kekakuan Sambungan Baut; tanpa Bab 16.A.</p>
-<h4>Keterkaitan</h4><p>15.D ke Bab 16.A (ISO 21920-1:2021; Bhushan (2013)).</p>
-<h4>Kesalahan umum</h4><p>Memoles muka sambungan baut gesek hingga mengilap atau mengecatnya dengan cat licin.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 16: Studi Penutup: Melengkapi Simbol pada Gambar Detail Roda Gigi Lurus</h2></summary>
-<p><strong>Catatan:</strong> Bab studi kasus ini mempraktikkan pemasangan seluruh simbol baku Buku 16 pada satu gambar.</p>
-<details><summary><h3>A. Menetapkan Tampak Utama (Potongan Aksial + Tampak Depan Alur Pasak) Roda Gigi</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun tata letak tampak gambar roda gigi lurus sesuai ISO 2203 dan ISO 128-3.</p>
-<h4>Poin bahasan</h4><ul><li>Tampak potongan aksial penuh tampak utama (memperlihatkan profil hub, lubang, dan bahu).</li><li>Tampak depan sebagian atau penuh bagi menampilkan alur pasak di lubang hub.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Roda gigi lurus m = 3 mm, z = 28 (d = 84 mm, da = 90 mm, df = 76,5 mm) dengan lubang poros Ø25 H7 dan alur pasak 8 mm bisa dijelaskan tuntas dengan satu tampak potong aksial dan satu tampak muka lubang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampak potong aksial: arsir badan roda gigi dari Ø25 hingga Ø76,5 mm (df), biarkan jalur gigi antar Ø76,5 dan Ø90 mm (da) putih tak terarsir dengan garis tengah pitch Ø84 bertipe garis-titik tipis.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jarak pusat ke puncak gigi ialah 45 mm (da = 90 mm), garis pitch pada radius 42 mm (d = 84 mm), dan garis akar tebal pada radius 38,25 mm (df = 76,5 mm); lebar gigi b = 25 mm. <strong>Latihan:</strong> Pada tampak potong aksial roda gigi m = 3 mm, z = 28 gigi, di diameter berapakah garis batas luar area arsiran badan roda gigi berhenti? <strong>Kunci:</strong> Pada diameter kaki gigi df = m * (z - 2,5) = 3 * 25,5 = 76,5 mm.</p>
-<h4>Batas Cakupan</h4><p>Menetapkan Tampak Utama Roda Gigi; tanpa 16.B.</p>
-<h4>Keterkaitan</h4><p>Bab 15.E ke 16.B (ISO 2203:1973; ISO 13715:2017).</p>
-<h4>Kesalahan umum</h4><p>Mengarsir bagian gigi antar Ø76,5 dan Ø90 mm di tampak potong aksial.</p>
+<summary><h2>Bab 16: Kesalahan lazim pangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengonsolidasikan lima kategori kesalahan paling sering dalam materi perpangkatan—meliputi kesalahan arti pangkat, penjumlahan basis, perkalian eksponen, tanda negatif, serta pencoretan penjumlahan—beserta protokol diagnosis mandirinya.</p>
+  <details>
+  <summary><h3>A. Menjumlahkan atau mengalikan basis pada $a^m \cdot a^n$</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar kesalahan $2^3 \cdot 2^4 = 4^7$ dan $a^m + a^n = a^{m+n}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali dan memperbaiki dua kesalahan klasik: mengalikan basis pada $a^m \cdot a^n$ dan menjumlahkan eksponen pada $a^m + a^n$.</p>
+  <h4>Poin bahasan</h4><p>Kontras $2^3 \cdot 2^4 = 2^7$ vs $4^7$; kontras $2^3 + 2^3 = 2 \cdot 2^3 = 2^4$ vs $2^6$; uji nilai kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam perkalian $a^m \cdot a^n$, basis $a$ berperan sebagai jenis faktor pengali yang tetap dipertahankan ($a^{m+n}$), sedangkan penjumlahan $a^m + a^n$ tidak memiliki rumus penjumlahan eksponen kecuali $m=n$ ($2a^m$) atau difaktorkan (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek operator: jika kali ($\cdot$) dan basis sama, pertahankan basis dan jumlahkan eksponen.
+2. Jika tambah ($+$), hitung masing-masing atau faktorkan pangkat terkecil; JANGAN jumlahkan eksponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $2^3 \cdot 2^4 = 8 \times 16 = 128 = 2^7$, sedangkan $4^7 = 16.384$ (salah besar). Sementara $3^2 + 3^2 = 9 + 9 = 18 \neq 3^4 = 81$.
+Latihan: Perbaiki pernyataan salah: (1) $5^2 \cdot 5^3 = 25^5$ ($5^5$), (2) $2^4 + 2^4 = 2^8$ ($2^5 = 32$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk kesalahan operasi dasar antar-pangkat.</p>
+  <h4>Keterkaitan</h4><p>Meninjau ulang Bab 1 dan Bab 5 dari sudut pandang pencegahan miskonsepsi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua suku berpangkat sama yang dijumlahkan ($2^4 + 2^4$) menghasilkan $2^{4+4}$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Salah mengalikan atau menjumlahkan eksponen pada $(a^m)^n$ dan $(ab)^m$</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kesalahan tertukarnya aturan $(a^m)^n = a^{mn}$ dengan $a^m \cdot a^n = a^{m+n}$ serta lupa memangkatkan koefisien.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengoreksi kekeliruan operasi eksponen pada pangkat berkurung dan distribusi ke koefisien.</p>
+  <h4>Poin bahasan</h4><p>Galat $(2^3)^4 = 2^7$; galat $(3x^2)^2 = 3x^4$; galat $(a+b)^2 = a^2 + b^2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan prosedural kurung berpangkat muncul ketika eksponen luar tidak didistribusikan ke seluruh faktor pengali di dalam kurung atau justru dijumlahkan dengan eksponen dalam (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan setiap faktor di dalam kurung (termasuk angka koefisien) mendapat pangkat luar.
+2. Kalikan eksponen dalam dengan eksponen luar hanya bila dihubungkan oleh tanda kurung $(a^m)^n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Koreksi $(3 \cdot 2^2)^3$: hasil salah $3 \cdot 2^6 = 192$; hasil benar $3^3 \cdot 2^6 = 27 \times 64 = 1.728$.
+Latihan: Temukan galat pada $(4^2)^3 \cdot 4^2 = 4^5 \cdot 4^2 = 4^{10}$ lalu hitung nilai benarnya ($4^6 \cdot 4^2 = 4^8 = 65.536$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada kesalahan distribusi kurung pada monomial dan angka.</p>
+  <h4>Keterkaitan</h4><p>Mengulang kembali poin kritis Bab 7, Bab 8, dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pangkat pada $(3x^2)^2$ hanya mengenai bagian bervariabel $x^2$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Salah tanda pada basis negatif dan eksponen negatif</h3></summary>
+  <p><strong>Catatan:</strong> Membedah dua miskonsepsi tanda: $-a^n$ vs $(-a)^n$, dan $a^{-n}$ yang dikira bernilai negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendiagnosis dan memperbaiki kesalahan tanda yang bersumber dari tanda kurung yang hilang atau eksponen negatif.</p>
+  <h4>Poin bahasan</h4><p>Galat $-4^2 = 16$; galat $3^{-2} = -9$ atau $-6$; galat $\frac{1}{2^{-3}} = -8$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekeliruan tanda terjadi akibat mencampuradukkan peran tanda minus sebagai <strong>tanda bilangan negatif</strong> (pada basis $-a$), <strong>operator lawan</strong> (pada $-a^n$), dan <strong>operator kebalikan</strong> (pada eksponen $a^{-n}$) (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §2.1, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jika tanda minus ada di eksponen ($a^{-n}$), ubah jadi pecahan $\frac{1}{a^n}$ tanpa mengubah tanda positif/negatif basis.
+2. Jika tanda minus di depan basis tanpa kurung ($-a^n$), simpan di luar hasil $a^n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Koreksi $-2^4 + 2^{-2}$: jawaban salah $16 + (-4) = 12$; jawaban benar $-16 + \frac{1}{4} = -15\frac{3}{4}$.
+Latihan: Perbaiki kesalahan ganda pada $(-3)^2 - 3^{-2} = 9 - (-9) = 18$ (seharusnya $9 - 1/9 = 8\frac{8}{9}$).</p>
+  <h4>Batas Cakupan</h4><p>Khusus untuk operasi bilangan real tanpa bilangan imajiner.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4 dan Bab 11 dalam satu sesi diagnosis kesalahan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap eksponen negatif dan basis negatif memiliki efek tanda yang saling menghilangkan seperti $2^{-3} = (-2)^3$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Protokol tiga langkah memeriksa jawaban pangkat secara mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan prosedur standar pemeriksaan jawaban sebelum mengumpulkan pekerjaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan audit mandiri 3 tahap (uji kurung/tanda, uji aturan eksponen, uji substitusi angka kecil) pada setiap soal pangkat.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: Audit tanda dan kurung; Tahap 2: Audit kecocokan sifat eksponen; Tahap 3: Uji kewajaran besar kecil hasil atau substitusi $x=2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Protokol audit mandiri adalah rangkaian pengecekan terstruktur—disusun sebagai adaptasi prosedur pemeriksaan atas materi eksponen bulat pada Marecek dkk. (2020, <em>Prealgebra 2e</em>, §10.5)—untuk memvalidasi ekspresi berpangkat melalui konsistensi aturan dan uji numerik independen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek setiap tanda minus dan kurung (apakah basis negatif atau lawan, apakah eksponen negatif sudah dibalik?).
+2. Cek aturan tiap langkah (kali $\to$ tambah eksponen, bagi $\to$ kurang eksponen, kurung $\to$ kali eksponen).
+3. Uji hasil akhir dengan angka kecil atau perkiraan orde besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mengaudit $\frac{2^3 \cdot 2^{-1}}{2^{-2}} = 2^0 = 1$. Cek tahap 2: pembilang $2^{3-1} = 2^2$; dibagi $2^{-2}$ menjadi $2^{2-(-2)} = 2^4 = 16 \neq 1$ (galat ditemukan di pengurangan eksponen negatif).
+Latihan: Terapkan 3 tahap audit untuk menguji klaim $(3x^2)^{-1} = 3/x^2$ dengan $x=2$ (awal $1/12 \neq 3/4$; benar $1/(3x^2)$).</p>
+  <h4>Batas Cakupan</h4><p>Dirancang untuk pemeriksaan cepat manual tanpa alat bantu kalkulator.</p>
+  <h4>Keterkaitan</h4><p>Menyusun kerangka kerja yang akan dipakai pada latihan bertingkat di Subbab 16E dan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pemeriksaan selesai hanya dengan membaca ulang tulisan tanpa menghitung lewat jalur alternatif.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan bertingkat mencari dan memperbaiki galat (Error Analysis)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan soal analisis galat yang memuat 1 hingga 3 kesalahan tersembunyi sekaligus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menemukan letak kesalahan pertama dalam suatu penyelesaian soal pangkat, menjelaskan alasannya, dan menuliskan perbaikan yang sah.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi baris galat pertama; klasifikasi jenis galat (basis, eksponen, tanda, urutan); penulisan ulang solusi benar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis galat (<em>error analysis</em>) adalah metode diagnostik untuk mengevaluasi argumen matematis orang lain guna mencegah pengulangan miskonsepsi yang sama (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Baca solusi dari baris pertama ke bawah.
+2. Tandai baris pertama yang melanggar aturan.
+3. Sebutkan aturan yang dilanggar dan lanjutkan hitungan dari baris terakhir yang masih benar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solusi siswa: $\frac{(2 \cdot 3^2)^2}{2^2} = \frac{2 \cdot 3^4}{2^2} = \frac{3^4}{2} = \frac{81}{2}$. Baris galat pertama: langkah 1, lupa memangkatkan $2$ di dalam kurung; seharusnya $\frac{2^2 \cdot 3^4}{2^2} = 3^4 = 81$.
+Latihan: Temukan galat pada $-5^2 + 5^0 = 25 + 0 = 25$ (dua galat: $-5^2 = -25$ dan $5^0 = 1$, hasil benar $-24$).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 16 sebelum penerapan pada soal cerita kontekstual di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat ketahanan terhadap jebakan soal sebelum masuk ke pemodelan soal cerita Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengganti jawaban akhir tanpa menyadari baris mana yang mulai menyimpang.</p>
+  </details>
 </details>
-<details><summary><h3>B. Memasang Simbol Kekasaran Permukaan ISO 21920-1 pada Gigi, Lubang Hub, dan Muka Samping</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan simbol muka tepat bagi setiap muka fungsional roda gigi.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol umum di kanan atas: wajib mesin Ra 3,2 (bagi muka samping hub dan badan).</li><li>Permukaan profil gigi (area pitch/flank): Ra 1,6 (atau Ra 0,8 jika gigi digerinda).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Penempatan simbol kasar pada roda gigi harus bedakan muka bebas dari muka presisi (lubang H7 dan muka kontak gigi involut).</p>
-<h4>Rumus &amp; prosedur</h4><p>Simbol kekasaran bagi profil gigi diletakkan di garis tipis lingkar pitch (atau perpanjangan garis kontur diameter puncak/pitch di tampak potong) sesuai ISO 2203 dan ISO 21920-1.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar detail roda gigi m=3, z=28: sudut kanan atas diberi simbol umum 'Ra 3,2 ([simbol khusus])'; garis pitch Ø84 diberi simbol 'Ra 1,6'; lubang Ø25 H7 diberi simbol 'Ra 0,8'. <strong>Latihan:</strong> Di garis manakah simbol kasar bagi profil gigi roda gigi lazim ditempelkan di gambar konvensional? <strong>Kunci:</strong> Pada garis lingkar jarak bagi atau di garis ukur/konturnya.</p>
-<h4>Batas Cakupan</h4><p>Memasang Simbol Kekasaran Permukaan ISO 21920-1 pada Gigi, Lubang Hub, dan Muka Samping; tanpa 16.C.</p>
-<h4>Keterkaitan</h4><p>16.A ke 16.C (ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Meletakkan simbol Ra 0,4 di seluruh muka roda gigi hingga biaya produksi melambung tidak wajar.</p>
-</details>
-<details><summary><h3>C. Menambahkan Simbol Chamfer, Ulir Sekrup Pengunci (Set Screw), dan Alur Pasak</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melengkapi fitur pengikatan hub roda gigi ke poros pakai alur pasak sejajar dan sekrup pengunci M6.</p>
-<h4>Poin bahasan</h4><ul><li>Lubang berulir radial M6 - 6H pada bos hub bagi sekrup pengunci (set screw).</li><li>Chamfer 1 x 45 deg (C1) pada kedua tepi mulut lubang Ø25 H7 dan tepi puncak gigi.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Roda gigi terpasang di poros dengan pasak sejajar butuh dimensi alur pasak tepat dan chamfer di ujung lubang agar mudah masuk ke poros tanpa menggores.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk poros Ø25 mm (pasak 8 x 7 mm ISO 2491), tinggi dari dasar lubang bawah ke puncak alur pasak hub ialah D + t2 = 25 + 3,3 = 28,3 +0,2/0 mm, lebar alur 8 JS9.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada bos hub selebar 20 mm, lubang ulir radial 'M6 - 6H THRU' menembus hingga puncak alur pasak; di kedua ujung lubang Ø25 H7 diberi notasi chamfer 'C1'. <strong>Latihan:</strong> Untuk lubang hub berdiameter Ø25 mm dengan kedalaman alur pasak hub t2 = 3,3 mm, berapakah ukuran total (D + t2) harus dicantumkan di gambar? <strong>Kunci:</strong> 28,3 mm (25 + 3,3 mm).</p>
-<h4>Batas Cakupan</h4><p>Menambahkan Simbol Chamfer, Ulir Sekrup Pengunci, dan Alur Pasak; tanpa 16.D.</p>
-<h4>Keterkaitan</h4><p>16.B ke 16.D (ISO 2491:1974; ISO 6410-1:1993).</p>
-<h4>Kesalahan umum</h4><p>Mengukur tinggi alur pasak hub hanya sebesar t2 = 3,3 mm dari lengkung atas lubang Ø25 hingga tak bisa diukur langsung dengan kaliper.</p>
-</details>
-<details><summary><h3>D. Menyusun Tabel Data Roda Gigi (Gear Data Table) dan Catatan Perlakuan Panas</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melengkapi gambar detail roda gigi dengan blok data involut dan spesifikasi pengerasan permukaan.</p>
-<h4>Poin bahasan</h4><ul><li>Data wajib: m=3, z=28, alpha=20 deg, beta=0 deg (lurus), x=0, d=84 mm, ISO 1328 Kelas 7.</li><li>Material: baja paduan 20MnCr5 atau AISI 4140.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tanpa tabel data roda gigi dan catatan heat treatment, bengkel roda gigi tidak tahu parameter pahat hobbing, toleransi kelonggaran gigi (backlash/W_k), atau proses pengerasan setelah pemotongan gigi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung ukuran rentang gigi (base tangent length W_k) bagi z=28, m=3, alpha=20 deg: jumlah gigi terukur k = 4, W4 ≈ m * cos(20 deg) * [pi*(k - 0,5) + z * inv(20 deg)] = 3 * 0,9397 * [3,5*pi + 28*0,014904] = 32,17 mm.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Blok data roda gigi di sudut kanan atas mencantumkan m=3, z=28, alpha=20 deg, x=0, d=84,000 mm, W4 = 32,17 -0,05/-0,10 mm, dan catatan 'Case harden teeth to 58–62 HRC, case depth 0,6–0,8 mm'. <strong>Latihan:</strong> Mengapa heat treatment pengerasan muka (case hardening) perlu disertai spesifikasi kedalaman lapisan kekerasan (case depth) dan nilai HRC? <strong>Kunci:</strong> Agar muka gigi tahan aus dan beban kontak tinggi sementara inti gigi tetap ulet menahan beban kejut tanpa patah getas.</p>
-<h4>Batas Cakupan</h4><p>Menyusun Tabel Data Roda Gigi dan Catatan Perlakuan Panas; tanpa 16.E.</p>
-<h4>Keterkaitan</h4><p>16.C ke 16.E (ISO 1328-1:2013; ISO 15787:2001).</p>
-<h4>Kesalahan umum</h4><p>Lupa mencantumkan rentang inspeksi (W_k atau ukuran atas pin) hingga QC tidak punya acuan saat memeriksa tebal gigi.</p>
-</details>
-<details><summary><h3>E. Menambahkan Simbol Pengecualian Tepi Tak Terdefinisi (ISO 13715) bagi Burrs</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menetapkan aturan deburring tepi tajam gigi dan alur pasak agar tidak melukai tangan atau merusak poros.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol ISO 13715 di dekat kop gambar mengatur batas tepi luar (burrs) dan tepi dalam (undercut).</li><li>Contoh: simbol tepi umum '-0,3' berarti semua tepi tajam dipatahkan (deburred) maksimal 0,3 mm.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Proses pemotongan gigi (hobbing) dan alur pasak meninggalkan tepi tajam dan geram (burr); standar ISO 13715:2017 menyediakan simbol ringkas bagi mewajibkan penghilangan tepi tajam di seluruh benda.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis simbol umum ISO 13715 di pojok gambar (misal tanda '-' dengan nilai 0,1 hingga 0,4 mm) bagi menyatakan semua tepi luar wajib bebas burr dan dipatahkan di batas 0,1–0,4 mm.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar roda gigi mencantumkan simbol umum ISO 13715 '-0,3' di sisi simbol kasar umum, hingga bengkel wajib jalankan deburring di semua tepi gigi dan alur pasak tanpa perlu gambar ratusan chamfer kecil. <strong>Latihan:</strong> Standar ISO mana dipakai bagi beri simbol batas tepi tajam/geram (burr) dan undercut tepi di gambar? <strong>Kunci:</strong> ISO 13715:2017.</p>
-<h4>Batas Cakupan</h4><p>Menambahkan Simbol Pengecualian Tepi Tak Terdefinisi bagi Burrs; tanpa 16.F.</p>
-<h4>Keterkaitan</h4><p>16.D ke 16.F (ISO 2203:1973; ISO 13715:2017).</p>
-<h4>Kesalahan umum</h4><p>Membiarkan gambar tanpa instruksi penghilangan tepi tajam hingga tepi gigi penuh geram tajam yang berbahaya.</p>
-</details>
-<details><summary><h3>F. Audit Final Gambar Detail Roda Gigi Lurus Sebelum Rilis Produksi</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melakukan pemeriksaan akhir kesesuaian seluruh simbol, ukuran, dan catatan di gambar studi kasus.</p>
-<h4>Poin bahasan</h4><ul><li>Pastikan semua 3 lingkar roda gigi (da, d, df) sesuai aturan garis ISO 2203.</li><li>Pastikan tabel data roda gigi, kekerasan, kasar umum & khusus, dan alur pasak lengkap.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tahap akhir mengonfirmasi gambar roda gigi lurus sudah bisa dikerjakan oleh operator CNC bubut, mesin hobbing gigi, unit heat treatment, dan tim QC tanpa klarifikasi tambahan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Uji silang: periksa kecocokan Ø25 H7 dan alur pasak 8 JS9 ke poros pasangan di Bab 12, dan pastikan ukuran puncak da = 90 mm diberi toleransi bebas (misal h11).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Setelah audit final pada lembar A3 roda gigi lurus: semua simbol ISO 2203, ISO 21920-1, ISO 6410-1, ISO 13715, dan ISO 15787 terbaca bersih dan lolos pemeriksaan. <strong>Latihan:</strong> Apa dampak langsung bagi bengkel jika diameter puncak roda gigi (da) tidak diberi toleransi atau tidak diperiksa ke jarak pusat pasangan? <strong>Kunci:</strong> Jika diameter puncak terlalu besar atau jarak pusat terlalu sempit, ujung gigi bisa menyentuh dasar gigi pasangan (bottoming) dan menyebabkan roda gigi macet atau patah.</p>
-<h4>Batas Cakupan</h4><p>Audit Final Gambar Detail Roda Gigi Lurus Sebelum Rilis Produksi; tanpa Bab 17.A.</p>
-<h4>Keterkaitan</h4><p>16.E ke Bab 17.A (ISO 2203:1973; ISO 1328-1:2013; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Merilis gambar roda gigi tanpa mengecek apakah lubang poros dan alur pasaknya cocok dengan spesifikasi poros pasangannya.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 17: Simbol Arah Pengerjaan (Lay) dan Panjang Sampel pada Notasi Permukaan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mendalami pakai simbol arah pengerjaan (lay) dan panjang gelombang cutoff /.</p>
-<details><summary><h3>A. Makna Geometris Tujuh Simbol Arah Pengerjaan (Lay) pada Permukaan Logam</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami bentuk alur fisik dari simbol =, ⊥, X, M, C, R, dan P di muka komponen.</p>
-<h4>Poin bahasan</h4><ul><li>'=' sejajar garis kontur tampak tempat simbol menempel.</li><li>'⊥' tegak lurus garis kontur tampak tempat simbol menempel.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Arah lay ialah arah dominan pola muka yang ditinggalkan oleh proses produksi utama (pahat bubut, roda gerinda, batu honing, atau sandblasting).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pemilihan simbol harus cek TAMPAK mana simbol itu diletakkan: alur gerinda datar bolak-balik akan tampak '=' jika dilihat sejajar gerak meja, tapi tampak '⊥' jika dilihat dari sisi sampingnya.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Permukaan meja mesin frais yang harus punya alur bekas gerinda memanjang sepanjang sumbu panjang meja diberi simbol '=' di tampak depan memanjang. <strong>Latihan:</strong> Simbol arah lay mana yang dipakai bagi muka hasil lapping atau superfinishing yang goresannya acak ke segala arah? <strong>Kunci:</strong> Simbol 'M' (multi-directional).</p>
-<h4>Batas Cakupan</h4><p>Makna Geometris Tujuh Simbol Arah Pengerjaan pada Permukaan Logam; tanpa 17.B.</p>
-<h4>Keterkaitan</h4><p>Bab 16.F ke 17.B (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Meletakkan simbol '=' tanpa memeriksa apakah di tampak gambar itu garis tepinya sejajar atau tegak lurus arah alur yang diinginkan.</p>
+<summary><h2>Bab 17: Soal cerita berpangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penerjemahan masalah kontekstual (pelipatan, pembelahan diskret, skala ukuran, dan kapasitas data) ke model bilangan berpangkat bulat serta penafsiran hasilnya.</p>
+  <details>
+  <summary><h3>A. Memilih operasi pangkat yang tepat dari teks masalah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan situasi aditif (penjumlahan/perkalian biasa) dari situasi multiplikatif berulang (pangkat).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi apakah suatu soal cerita memodelkan penjumlahan berulang ($k \cdot n$) atau perkalian berulang ($a^n$).</p>
+  <h4>Poin bahasan</h4><p>Kata kunci multiplikatif ('mengganda dua kali lipat setiap jam', 'bercabang tiga setiap tingkat'); kata kunci aditif ('bertambah 5 tiap hari').</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan model eksponensial $a^n$ dilakukan apabila laju perubahan berupa <strong>faktor pengali tetap</strong> antar-tahap, bukan selisih penjumlahan tetap (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Baca perubahan dari tahap 1 ke tahap 2 ke tahap 3.
+2. Jika selisihnya konstan, gunakan perkalian/linear.
+3. Jika rasionya konstan ($\times r$ tiap tahap), gunakan model pangkat $r^n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 'Setiap $1$ cabang pohon bertunas menjadi $3$ cabang baru tiap tahun' adalah model pangkat $3^n$, sedangkan 'bertambah $3$ cabang tiap tahun' adalah model $1 + 3n$.
+Latihan: Tentukan jenis model dan hasil tahap ke-$4$: (1) menabung Rp10.000/hari (linear, Rp40.000), (2) sel membelah $2$ tiap jam dari $1$ sel (pangkat $2^4 = 16$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan model pangkat bulat sederhana, bukan persamaan diferensial atau bunga majemuk finansial.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali Subbab 1F dan Bab 15 ke dalam kerangka pemecahan soal cerita.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan perkalian linear $3 \times 4 = 12$ pada masalah percabangan $3^4 = 81$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyusun langkah penyelesaian soal cerita berpangkat</h3></summary>
+  <p><strong>Catatan:</strong> Memecah soal cerita multi-tahap menjadi identifikasi diketahui, model pangkat, dan eksekusi sifat eksponen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun alur 4 langkah penyelesaian soal cerita berpangkat secara terstruktur.</p>
+  <h4>Poin bahasan</h4><p>Penentuan nilai awal $N_0$, basis pengali $r$, dan jumlah tahap $t$; penggunaan sifat eksponen untuk menyederhanakan hitungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model pertumbuhan atau peluruhan diskret bertahap dinyatakan sebagai $N(t) = N_0 \cdot r^t$ dengan $N_0$ kuantitas awal ($t=0$), $r$ faktor pengali per tahap, dan $t \in \mathbb{Z}^+$ cacah tahap (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Catat nilai awal $N_0$ saat $t=0$.
+2. Tentukan faktor pengali $r$ dan banyaknya tahap $t$ (cek selang waktu $\div$ periode).
+3. Susun $N_0 \cdot r^t$.
+4. Hitung dengan sifat pangkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah koloni berawal dari $5$ bakteri dan membelah menjadi $2$ setiap $20$ menit. Setelah $2$ jam ($120 \div 20 = 6$ tahap), jumlahnya $5 \cdot 2^6 = 5 \cdot 64 = 320$ bakteri.
+Latihan: Jika $3$ peserta masing-masing mengirim undangan ke $3$ orang baru tiap putaran hingga $4$ putaran, hitung penerima pada putaran ke-$4$ ($3 \cdot 3^4 = 3^5 = 243$ penerima baru).</p>
+  <h4>Batas Cakupan</h4><p>Cacah tahap $t$ selalu merupakan bilangan bulat pas tanpa pecahan periode.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan hukum Bab 5 dan Bab 13 ke dalam soal cerita sebelum tahap verifikasi di Subbab 17C.</p>
+  <h4>Kesalahan umum</h4><p>Salah menghitung jumlah tahap $t$, misalnya menganggap $2$ jam berarti $t=2$ padahal periode pembelahannya $20$ menit ($t=6$).</p>
+  </details>
+  <details>
+  <summary><h3>C. Memeriksa kelayakan dan satuan hasil soal cerita</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengecekan jawaban soal cerita dengan menyusun daftar tahap manual singkat atau cek satuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil soal cerita berpangkat melalui penelusuran tabel tahap $t=0, 1, 2, \dots$ dan kesesuaian satuan.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi $t=0 \to t=1 \to t=2$; pengecekan satuan ($\text{cm}^2, \text{cm}^3$, sel, orang); pembulatan tidak perlu karena bilangan bulat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi kontekstual menguji kecocokan nilai model $N(t)$ pada $t=0, 1, 2$ terhadap deskripsi cerita dan memastikan satuan akhir konsisten dengan pertanyaan (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji kondisi $t=0$ dan $t=1$ dari rumus yang disusun; pastikan cocok dengan soal.
+2. Cek orde besarnya (misal penggandaan $6$ kali pasti $&gt; 2^5 = 32$).
+3. Cantumkan satuan lengkap pada kalimat akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada soal $5$ bakteri membelah $2$ tiap $20$ menit: $t=0 \to 5$, $t=1 \to 10$, $t=2 \to 20$. Rumus $5 \cdot 2^t$ cocok ($5 \cdot 2^1 = 10$, $5 \cdot 2^2 = 20$), sehingga $t=6 \to 320$ bakteri valid.
+Latihan: Periksa apakah klaim 'kertas dilipat $5$ kali menjadi $10$ lapis' masuk akal (tidak; $t=1\to 2, t=2\to 4, t=3\to 8$, jadi $t=5 \to 32$ lapis).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pengecekan masalah diskret berpangkat bulat.</p>
+  <h4>Keterkaitan</h4><p>Menjamin keandalan solusi Subbab 17B sebelum merumuskan kesimpulan di Subbab 17D.</p>
+  <h4>Kesalahan umum</h4><p>Salah menggeser indeks awal ($t=1$ dianggap $N_0$), sehingga seluruh hasil meleset satu faktor $r$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menulis kesimpulan kontekstual dan penafsiran eksponen negatif</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perumusan kalimat kesimpulan yang menjawab tepat pertanyaan soal, termasuk soal peluruhan setengah ($2^{-t}$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan kesimpulan akhir yang jelas untuk soal pertumbuhan maupun penyusutan separuh/sepertiga bertahap.</p>
+  <h4>Poin bahasan</h4><p>Model penyusutan separuh $\left(\frac{1}{2}\right)^t = 2^{-t}$; kalimat kesimpulan lengkap dengan konteks waktu/tahap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyusutan bertahap dengan faktor pembagi $d$ ($d &gt; 1$) selama $t$ tahap dimodelkan sebagai $N_0 \cdot d^{-t} = \frac{N_0}{d^t}$, dan kesimpulan wajib menyatakan kuantitas serta waktu berlakunya (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis jawaban numerik atau bentuk pangkat paling sederhana.
+2. Nyatakan dalam kalimat utuh yang menjawab 'berapa', 'apa', dan 'kapan'.
+3. Jika berbentuk pecahan penyusutan, sertakan arti sisanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak $640\text{ g}$ bahan menyusut menjadi separuhnya setiap hari. Setelah $4$ hari, sisanya $640 \cdot 2^{-4} = \frac{640}{16} = 40\text{ g}$. Kesimpulan: Setelah $4$ hari, massa bahan yang tersisa adalah $40\text{ g}$.
+Latihan: Jika $81\text{ liter}$ larutan berkurang menjadi sepertiganya setiap tahap, tulis kesimpulan sisa larutan setelah $3$ tahap ($81 \cdot 3^{-3} = 3\text{ liter}$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas waktu paruh radioaktif dengan eksponen pecahan atau kontinu (cakupan Kimia/Fisika).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pangkat negatif Bab 4 dan pecahan Bab 9 ke penafsiran soal cerita.</p>
+  <h4>Kesalahan umum</h4><p>Menjawab hanya berupa angka '40' tanpa satuan atau konteks penyusutan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Merancang soal cerita serupa dari ekspresi pangkat yang diberikan</h3></summary>
+  <p><strong>Catatan:</strong> Membalik proses: diberikan ekspresi seperti $4 \cdot 3^5$ atau $(2^3)^2$, pembaca menyusun soal ceritanya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menciptakan soal cerita realistis dan konsisten secara matematis dari ekspresi pangkat yang diketahui.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan koefisien ke jumlah awal, basis ke faktor lipat/cabang, eksponen ke jumlah tahap/dimensi; uji balik penyelesaian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyusunan soal balik (<em>problem posing</em>) mengonversi struktur simbolik $N_0 \cdot r^t$ atau $(a^m)^n$ menjadi narasi terdefinisi baik dengan kondisi awal, aturan perubahan, dan pertanyaan yang tunggal tafsir (Van de Walle dkk., <em>Elementary and Middle School Mathematics</em>, 2015, Bab 23).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan peran tiap angka pada ekspresi (misal $4 \cdot 3^5$: $4$ benda awal, berlipat $3$, selama $5$ tahap).
+2. Tulis skenario nyata yang wajar.
+3. Selesaikan sendiri soal tersebut untuk memastikan jawabannya tepat $4 \cdot 3^5 = 972$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari $(2^2)^3$, buat soal: 'Sebuah kubus memiliki panjang rusuk $2^2\text{ cm}$. Berapa $\text{cm}^3$ volumenya?' Jawab: $(2^2)^3 = 2^6 = 64\text{ cm}^3$.
+Latihan: Susunlah satu soal cerita untuk ekspresi $10 \cdot 2^4$ dan tuliskan penyelesaiannya ($160$).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga konteks tetap sederhana dan masuk akal pada skala bilangan bulat kecil.</p>
+  <h4>Keterkaitan</h4><p>Menguji pemahaman mendalam tentang makna setiap komponen ekspresi pangkat.</p>
+  <h4>Kesalahan umum</h4><p>Menyusun cerita penjumlahan ($10 + 2 + 2 + 2 + 2$) padahal ekspresi targetnya perkalian pangkat ($10 \cdot 2^4$).</p>
+  </details>
+  <details>
+  <summary><h3>F. Penerapan soal cerita perbandingan dua laju pertumbuhan berpangkat</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua skenario pertumbuhan berpangkat (misal $2^6$ vs $4^3$, atau $3^4$ vs $2^6$) dalam konteks nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dua skenario pertumbuhan atau penyimpanan berbasis pangkat dan menentukan mana yang lebih besar serta selisih/rasionya.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan dua model $A(t)$ dan $B(t)$ pada tahap tertentu; penyederhanaan rasio antar-model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan dua skenario berpangkat dilakukan dengan menyamakan basis jika memungkinkan atau menghitung nilai kedua model pada tahap $t$ yang sama lalu mencari selisih atau rasionya (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Susun model pangkat untuk skenario A dan skenario B.
+2. Hitung atau samakan basis keduanya.
+3. Nyatakan pemenang perbandingan beserta selisih atau rasio kelipatannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Paket A mengganda $2$ kali tiap jam selama $6$ jam ($2^6$), sedangkan Paket B mengganda $4$ kali tiap jam selama $3$ jam ($4^3$). Karena $4^3 = (2^2)^3 = 2^6 = 64$, keduanya menghasilkan jumlah sama.
+Latihan: Bandingkan jumlah penerima setelah $4$ putaran antara skema $3$ cabang ($3^4$) dan $2$ cabang ($2^4$): mana lebih banyak dan berapa selisihnya? ($81 - 16 = 65$ lebih banyak skema $3$ cabang).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 17 sebelum membahas perbandingan umum pada Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 7, Bab 10, dan Bab 17 sebagai pengantar teknik perbandingan pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka $4^3$ lebih kecil daripada $2^6$ hanya karena eksponen $3 &lt; 6$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Pemilihan Arah Lay bagi Aplikasi Geser Linier, Segel Statis, dan Segel Dinamis</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan arah lay optimal bagi meminimalkan gesekan atau mencegah kebocoran fluida.</p>
-<h4>Poin bahasan</h4><ul><li>Gerak geser bolak-balik (slideways): alur lay sejajar arah gerak ('=') mengurangi gesekan dan keausan.</li><li>Segel statis/gasket flens: alur lay konsentris ('C') memutus jalur bocor radial.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Arah goresan mikro yang salah bisa menurunkan umur bagian atau menyebabkan kebocoran meskipun nilai Ra-nya sudah memenuhi target.</p>
-<h4>Rumus &amp; prosedur</h4><p>Prinsip arah geser: usahakan alur lay sejajar dengan arah gerak relatif pada bantalan luncur linier, dan tegak lurus ke arah aliran potensi bocor di muka segel statis.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada dudukan rel pemandu mesin CNC, muka geser diberi simbol 'Ra 0,4' dan lay '=' searah sumbu rel; di muka flens pipa tekanan tinggi diberi simbol 'Ra 1,6' dan lay 'C'. <strong>Latihan:</strong> Mengapa arah lay sejajar gerak ('=') lebih baik daripada tegak lurus gerak ('⊥') di muka rel luncur linier? <strong>Kunci:</strong> Karena alur sejajar gerak tidak menghalangi pergerakan pelumas di sepanjang rel dan mengurangi efek pengikisan puncak oleh bagian pasangan.</p>
-<h4>Batas Cakupan</h4><p>Pemilihan Arah Lay bagi Aplikasi Geser Linier, Segel Statis, dan Segel Dinamis; tanpa 17.C.</p>
-<h4>Keterkaitan</h4><p>17.A ke 17.C (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Membuat alur finishing radial ('R') di muka dudukan paking pompa bertekanan tinggi.</p>
-</details>
-<details><summary><h3>C. Hubungan Panjang Sampel (lr), Panjang Evaluasi (ln), dan Cutoff Filter (lambda_c)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami parameter ukur metrologi yang tetapkan pembacaan alat ukur kekasaran.</p>
-<h4>Poin bahasan</h4><ul><li>Panjang sampel / cutoff (lambda_c atau lr): panjang dasar bagi memisahkan kasar (roughness) dari gelombang (waviness).</li><li>Panjang evaluasi standar (ln): default terdiri atas 5 kali panjang sampel (ln = 5 * lr).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Alat ukur profilometer memisahkan kasar frekuensi tinggi dari gelombang muka frekuensi rendah pakai filter Gaussian dengan panjang cutoff lambda_c.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tabel standar ISO 21920-3 (bagi profil non-periodik Ra): Ra <= 0,02 ke lambda_c = 0,08 mm; 0,02 < Ra <= 0,1 ke 0,25 mm; 0,1 < Ra <= 2,0 ke 0,8 mm; 2,0 < Ra <= 10 ke 2,5 mm; Ra > 10 ke 8,0 mm.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk menguji muka dengan batas 'Ra 3,2' (berada di rentang 2,0–10 um), teknisi QC wajib pilih cutoff lambda_c = 2,5 mm dengan panjang evaluasi ln = 5 * 2,5 = 12,5 mm. <strong>Latihan:</strong> Berapa panjang evaluasi total (ln) standar jika panjang cutoff (lambda_c) yang dipakai ialah 0,8 mm? <strong>Kunci:</strong> 4,0 mm (5 x 0,8 mm).</p>
-<h4>Batas Cakupan</h4><p>Hubungan Panjang Sampel, Panjang Evaluasi, dan Cutoff Filter; tanpa 17.D.</p>
-<h4>Keterkaitan</h4><p>17.B ke 17.D (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Mengukur semua jenis muka hanya dengan satu setelan default 0,8 mm pada alat ukur tanpa melihat nilai Ra targetnya.</p>
-</details>
-<details><summary><h3>D. Kapan Panjang Cutoff dan Filter Harus Dicantumkan Secara Eksplisit pada Simbol</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengetahui kapan aturan default ISO 21920-3 sudah cukup dan kapan cutoff khusus harus ditulis.</p>
-<h4>Poin bahasan</h4><ul><li>Jika pakai aturan default ISO 21920-3, cutoff TIDAK perlu ditulis di simbol.</li><li>Cutoff wajib ditulis jika perancang membutuhkan nilai non-default (misal di muka tipis/pendek).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada fitur sempit seperti tepi ring setebal 2,5 mm, panjang evaluasi default 4,0 mm atau 12,5 mm tidak muat di muka benda; di kasus ini perancang harus tetapkan cutoff lebih pendek.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika panjang muka uji L_muka < ln_default, pilih cutoff lambda_c yang lebih kecil agar 5 * lambda_c <= L_muka, dan tuliskan batas panjang evaluasi di simbol.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Permukaan segel cincin hanya selebar 3,0 mm dengan target Ra 0,8 (default ln = 4,0 mm tidak muat). Perancang menetapkan cutoff 0,25 mm (ln = 1,25 mm) pada simbol. <strong>Latihan:</strong> Mengapa nilai cutoff/panjang evaluasi perlu dituliskan jika lebar muka kerja lebih sempit dari panjang evaluasi standar? <strong>Kunci:</strong> Karena alat ukur profilometer tidak bisa menempuh panjang evaluasi standar (misal 4,0 mm atau 12,5 mm) di muka yang terlalu sempit.</p>
-<h4>Batas Cakupan</h4><p>Kapan Panjang Cutoff dan Filter Harus Dicantumkan Secara Eksplisit pada Simbol; tanpa 17.E.</p>
-<h4>Keterkaitan</h4><p>17.C ke 17.E (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Memasang syarat Ra 3,2 (butuh ln = 12,5 mm) pada bahu sempit selebar 3 mm tanpa menyesuaikan panjang sampel/evaluasi.</p>
-</details>
-<details><summary><h3>E. Membedakan Kekasaran (Roughness, R) dan Gelombang Permukaan (Waviness, W)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami beda antar profil R dan profil W di muka hasil pemesinan.</p>
-<h4>Poin bahasan</h4><ul><li>Kekasaran (R): ketidakteraturan jarak pendek akibat geometri pahat/butiran gerinda.</li><li>Gelombang (W): ketidakteraturan jarak lebih panjang akibat getaran mesin (chatter) atau lenturan benda kerja.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sebuah muka bisa lolos uji Ra 0,4 (kasar mikro halus), tapi tetap bocor atau berisik jika punya gelombang muka (waviness) besar akibat spindel mesin yang bergetar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Profil primer (P) dipisahkan oleh filter lambda_c jadi bagian kasar (R, panjang gelombang < lambda_c) dan bagian gelombang (W, panjang gelombang > lambda_c hingga lambda_f).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada rel pemandu presisi mesin gerinda, selain 'Ra 0,4', gambar mencantumkan batas gelombang 'Wt max 2,0' agar getaran panjang tidak buat meja goyang. <strong>Latihan:</strong> Pada inspeksi permukaan, jenis cacat apa yang umumnya jadi penyebab utama terbentuknya profil gelombang (waviness, W)? <strong>Kunci:</strong> Getaran mesin/pahat (chatter), ketidakseimbangan spindel, atau defleksi benda kerja saat pemesinan.</p>
-<h4>Batas Cakupan</h4><p>Membedakan Kekasaran dan Gelombang Permukaan; tanpa 17.F.</p>
-<h4>Keterkaitan</h4><p>17.D ke 17.F (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Mengira profilometer dengan cutoff 0,8 mm mampu mendeteksi gelombang chatter berjarak puncak 5 mm.</p>
-</details>
-<details><summary><h3>F. Penulisan Simbol Arah Lay pada Permukaan Lengkung dan Lubang Silindris</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan lokasi dan orientasi simbol lay bagi silinder luar dan lubang dalam.</p>
-<h4>Poin bahasan</h4><ul><li>Pada tampak memanjang silinder bubut/gerinda silindris, bekas putaran tegak lurus sumbu tampak '⊥'.</li><li>Pada tampak ujung aksial silinder yang dibubut muka (facing), bekas putaran tampak 'C'.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Orientasi simbol lay selalu merujuk di garis muka tempat simbol diletakkan di tampak proyeksi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tampak memanjang tabung silinder hidrolik yang di-honing, garis sumbu mendatar dan dinding tabung mendatar; goresan honing bersudut ~45 deg di dinding digambar dengan simbol 'X' di garis dinding.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tabung silinder hidrolik di gambar tampak memanjang diberi simbol segitiga tertutup 'Ra 0,4' dengan keterangan 'honed' di atas bahu dan simbol 'X' di bawah bahu. <strong>Latihan:</strong> Simbol arah lay apa yang tepat dicantumkan di tampak memanjang tabung silinder hidrolik yang mengalami proses honing bersilang? <strong>Kunci:</strong> Simbol 'X'.</p>
-<h4>Batas Cakupan</h4><p>Penulisan Simbol Arah Lay pada Permukaan Lengkung dan Lubang Silindris; tanpa 17.G.</p>
-<h4>Keterkaitan</h4><p>17.E ke 17.G (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Memakai simbol 'C' di tampak memanjang silinder padahal di tampak itu garis putar melingkar terlihat garis tegak lurus tepi ('⊥').</p>
-</details>
-<details><summary><h3>G. Verifikasi Arah Lay di Bengkel Menggunakan Inspeksi Visual dan Mikroskop Permukaan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan operator bengkel dan tim QC kuasai cara memverifikasi simbol lay di luar nilai Ra.</p>
-<h4>Poin bahasan</h4><ul><li>Arah lay (=, ⊥, X, C) diperiksa visual/optik dengan pencahayaan miring atau mikroskop saku.</li><li>Profilometer stylus standar mengukur tegak lurus ke arah lay dominan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Aturan dasar metrologi kekasaran: jarum stylus profilometer WAJIB digerakkan tegak lurus ke arah lay; menggeser stylus sejajar alur bekas pahat hanya baca satu lembah hingga nilai Ra tampak kecil palsu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika simbol arah lay ialah '=' di tampak depan, maka arah gerak jarum stylus profilometer harus tegak lurus ke garis tampak.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Saat QC mengukur poros bubut (lay melingkar tegak lurus sumbu), ujung jarum stylus digerakkan sejajar sumbu memanjang poros (memotong melintang alur-alur putaran bubut). <strong>Latihan:</strong> Bagaimanakah arah gerak jarum stylus profilometer yang benar relatif ke arah lay muka saat mengukur Ra? <strong>Kunci:</strong> Tegak lurus ke arah lay yang dominan (kecuali di muka acak multi-arah).</p>
-<h4>Batas Cakupan</h4><p>Verifikasi Arah Lay di Bengkel Menggunakan Inspeksi Visual dan Mikroskop Permukaan; tanpa Bab 18.A.</p>
-<h4>Keterkaitan</h4><p>17.F ke Bab 18.A (ISO 21920-1:2021; ASME Y14.36M-2018).</p>
-<h4>Kesalahan umum</h4><p>Menggerakkan jarum stylus sejajar dengan alur pahat sebab mengira arah jarum harus ikut garis lay.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 18: Simbol Pengerjaan Permukaan dengan Mesin dan Larangan Proses Tertentu pada Notasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pencantuman metode manufaktur wajib dan larangan proses atau material.</p>
-<details><summary><h3>A. Mencantumkan Metode Pemesinan Wajib (Gerinda, Honing, Lapping, Broaching) pada Simbol</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis nama proses manufaktur di atas garis bahu simbol muka saat metode produksi bersifat kritis.</p>
-<h4>Poin bahasan</h4><ul><li>Jika fungsi bagian menuntut proses tertentu (misal 'gerinda' atau 'lapping'), tulis di atas bahu.</li><li>Jangan tulis nama proses jika berbagai proses lain boleh dipakai asalkan nilai Ra tercapai.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 21920-1:2021 memungkinkan perancang tetapkan metode manufaktur khusus (manufacturing method) di atas garis horizontal simbol bila sifat fungsional muka (seperti tegangan sisa tekan atau pola pori) bergantung di proses.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hanya cantumkan nama proses (misal 'ground', 'honed', 'lapped') bila proses lain yang hasil Ra sama akan gagal; jika tidak, biarkan bengkel pilih proses paling ekonomis.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada cam lobe poros nok, selain 'Ra 0,2', ditulis 'ground' di atas garis tambahan bahu simbol bagi mencegah pemolesan kimia atau EDM yang tidak memberi profil kontak yang diinginkan. <strong>Latihan:</strong> Kapan nama proses manufaktur khusus (seperti 'lapped' atau 'ground') layak ditulis di atas bahu simbol permukaan? <strong>Kunci:</strong> Hanya ketika fungsi bagian langsung bergantung pada karakteristik khusus yang dihasilkan proses tersebut, bukan sekadar bagi mencapai angka Ra.</p>
-<h4>Batas Cakupan</h4><p>Mencantumkan Metode Pemesinan Wajib pada Simbol; tanpa 18.B.</p>
-<h4>Keterkaitan</h4><p>Bab 17.G ke 18.B (ISO 21920-1:2021; Kalpakjian &amp; Schmid (2020)).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'CNC Milling' pada setiap simbol kasar biasa hingga membatasi fleksibilitas bengkel.</p>
+<summary><h2>Bab 18: Perbandingan dan pengurutan bilangan berpangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih teknik membandingkan dan mengurutkan bilangan berpangkat bulat tanpa harus menghitung nilai penuhnya, dengan menyamakan basis, menyamakan eksponen, atau memanfaatkan sifat kebalikan pada eksponen negatif.</p>
+  <details>
+  <summary><h3>A. Membandingkan bilangan berpangkat dengan basis sama</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan ketaksamaan antara $a^m$ dan $a^n$ berdasarkan sifat monoton fungsi pangkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dua bilangan berpangkat berbasis sama ($a &gt; 1$ maupun $0 &lt; a &lt; 1$) hanya dari perbandingan eksponennya.</p>
+  <h4>Poin bahasan</h4><p>Keteraturan naik untuk $a &gt; 1$ ($m &gt; n \iff a^m &gt; a^n$); pembalikan arah untuk $0 &lt; a &lt; 1$ ($m &gt; n \iff a^m &lt; a^n$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk basis $a &gt; 1$ dan $m, n \in \mathbb{Z}$, berlaku $a^m &gt; a^n \iff m &gt; n$; sebaliknya untuk $0 &lt; a &lt; 1$, berlaku $a^m &gt; a^n \iff m &lt; n$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa apakah basis $a &gt; 1$ atau $0 &lt; a &lt; 1$.
+2. Jika $a &gt; 1$, bilangan dengan eksponen lebih besar bernilai lebih besar.
+3. Jika $0 &lt; a &lt; 1$, bilangan dengan eksponen lebih besar justru bernilai lebih kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $3^7 &gt; 3^5$ karena basis $3 &gt; 1$ dan $7 &gt; 5$. Sebaliknya, $(1/2)^4 &lt; (1/2)^2$ karena $0 &lt; 1/2 &lt; 1$ dan $4 &gt; 2$ ($1/16 &lt; 1/4$).
+Latihan: Sisipkan tanda $&lt;$ atau $&gt;$: (1) $5^{-2}$ ... $5^{-4}$ ($&gt;$), (2) $(2/3)^3$ ... $(2/3)^5$ ($&gt;$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk basis bilangan positif; tidak membahas basis negatif yang tandanya berganti-ganti (Sumber: Tohir dkk., 2022, Bab 1).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan pemahaman nilai pangkat Bab 1–4 dan Bab 9 untuk perbandingan tanpa hitung penuh.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $(1/2)^4 &gt; (1/2)^2$ hanya karena melihat eksponen $4 &gt; 2$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membandingkan bilangan berpangkat dengan eksponen sama</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan $a^n$ dan $b^n$ pada eksponen positif maupun negatif yang identik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dua bilangan berpangkat berbeda basis yang memiliki eksponen sama secara cepat.</p>
+  <h4>Poin bahasan</h4><p>Untuk $a, b &gt; 0$ dan $n &gt; 0$, $a &gt; b \iff a^n &gt; b^n$; pembalikan arah untuk eksponen negatif $-n$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a, b &gt; 0$ dan $n \in \mathbb{Z}^+$, maka $a &gt; b \iff a^n &gt; b^n$, sedangkan untuk eksponen negatif berlaku $a &gt; b \iff a^{-n} &lt; b^{-n}$ (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan kedua bilangan memiliki eksponen yang sama persis.
+2. Jika eksponen positif, basis yang lebih besar menghasilkan nilai lebih besar.
+3. Jika eksponen negatif, basis yang lebih besar menghasilkan nilai lebih kecil karena menjadi penyebut yang lebih besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $7^{10} &gt; 6^{10}$ karena eksponen $10 &gt; 0$ dan $7 &gt; 6$. Namun $7^{-2} &lt; 6^{-2}$ karena $\frac{1}{49} &lt; \frac{1}{36}$.
+Latihan: Bandingkan tanpa menghitung penuh: (1) $11^8$ ... $9^8$ ($&gt;$), (2) $4^{-3}$ ... $5^{-3}$ ($&gt;$).</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada basis positif $a, b &gt; 0$ (Sumber: Marecek dkk., 2020, §10.5).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 18A sebelum membandingkan pangkat yang basis dan eksponennya sama-sama berbeda di Subbab 18C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $7^{-2} &gt; 6^{-2}$ karena lupa bahwa $7^2$ berada di posisi penyebut pecahan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membandingkan pangkat berbeda basis dan eksponen dengan menyamakan faktor</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan $8^4$ vs $4^6$, atau $2^{30}$ vs $3^{20}$ dengan menyamakan eksponen atau basisnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dua bilangan berpangkat besar yang berbeda basis dan eksponen dengan mengubahnya ke basis sama atau eksponen sama menggunakan $(a^m)^n$.</p>
+  <h4>Poin bahasan</h4><p>Penyamaan basis prima ($8^4 = 2^{12}$ vs $16^3 = 2^{12}$); penyamaan eksponen lewat FPB eksponen ($2^{30} = (2^3)^{10} = 8^{10}$ vs $3^{20} = (3^2)^{10} = 9^{10}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua bilangan berpangkat $a^p$ dan $b^q$ dengan basis prima berbeda dapat dibandingkan dengan memecah eksponen memakai FPB($p, q$) menjadi $(a^{p/d})^d$ dan $(b^{q/d})^d$ (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek apakah kedua basis berasal dari basis prima yang sama; jika ya, samakan basis.
+2. Jika basis prima berbeda, cari faktor persekutuan terbesar $d$ dari kedua eksponen.
+3. Tulis ulang sebagai $(a^{p/d})^d$ dan $(b^{q/d})^d$, lalu bandingkan nilai di dalam kurung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Membandingkan $2^{30}$ dan $3^{20}$: FPB$(30, 20) = 10$, maka $2^{30} = (2^3)^{10} = 8^{10}$ dan $3^{20} = (3^2)^{10} = 9^{10}$. Karena $8 &lt; 9$, jelas $2^{30} &lt; 3^{20}$.
+Latihan: Tentukan mana yang lebih besar: (1) $5^{20}$ vs $2^{50}$ ($25^{10}$ vs $32^{10} \to 2^{50}$ lebih besar), (2) $27^4$ vs $9^6$ ($3^{12} = 3^{12}$, sama).</p>
+  <h4>Batas Cakupan</h4><p>Eksponen dipilih agar memiliki faktor persekutuan yang mudah dihitung manual.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan hukum pangkat dari pangkat (Bab 7) secara kreatif pada soal perbandingan.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan $2^{30}$ dan $3^{20}$ hanya dari besarnya eksponen $30 &gt; 20$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Mengurutkan daftar bilangan berpangkat bulat campuran</h3></summary>
+  <p><strong>Catatan:</strong> Mengurutkan 4–5 bilangan berpangkat yang mencampurkan eksponen positif, nol, negatif, dan basis bertanda minus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengurutkan himpunan bilangan berpangkat campuran (negatif, pecahan, $1$, dan positif) dari terkecil ke terbesar atau sebaliknya.</p>
+  <h4>Poin bahasan</h4><p>Pengelompokan ke 4 zona nilai ($&lt; 0$, antara $0$ dan $1$, tepat $1$, dan $&gt; 1$); pembandingan internal tiap zona.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengurutan cepat bilangan berpangkat mengelompokkan kandidat ke dalam empat zona garis bilangan: bernilai negatif ($&lt; 0$), pecahan murni ($0 &lt; x &lt; 1$), satuan ($x = 1$), dan lebih dari satu ($x &gt; 1$) (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pisahkan bilangan bernilai negatif di urutan paling kiri.
+2. Kelompokkan bilangan di antara $0$ dan $1$ (pangkat negatif dari basis $&gt; 1$).
+3. Tempatkan nilai $1$ (pangkat nol), lalu urutkan bilangan $&gt; 1$ di paling kanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Urutkan dari terkecil: $2^3, (-3)^2, 5^0, 2^{-2}, -2^3$. Zona negatif: $-2^3 = -8$. Zona $(0,1)$: $2^{-2} = 1/4$. Zona $1$: $5^0 = 1$. Zona $&gt;1$: $2^3 = 8 &lt; (-3)^2 = 9$. Urutan: $-2^3, 2^{-2}, 5^0, 2^3, (-3)^2$.
+Latihan: Urutkan dari terbesar ke terkecil: $3^{-1}, (-2)^3, 4^0, 2^4, 3^2$ ($2^4, 3^2, 4^0, 3^{-1}, (-2)^3$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan bentuk akar $\sqrt{a}$ (cakupan Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan seluruh makna pangkat Bab 1–4 dan tanda Bab 11 dalam satu keterampilan pengurutan.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan $2^{-2}$ di sebelah kiri $0$ karena mengira pangkat negatif bernilai negatif.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penerapan perbandingan pangkat pada pemilihan kapasitas dan penaksiran</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan perbandingan pangkat untuk mengambil keputusan cepat dalam konteks kapasitas atau efisiensi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dua penawaran atau spesifikasi berbasis pangkat tanpa menghitung nilai desimal penuh.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan dua ukuran paket $2^n$ vs $4^m$ atau $3^k$ vs $5^m$; penaksiran rasio selisih orde.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengambilan keputusan berbasis perbandingan eksponen mengonversi dua alternatif ke basis atau eksponen seragam guna menentukan opsi optimal dengan usaha hitung minimal (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Nyatakan kedua pilihan dalam ekspresi eksponen.
+2. Samakan basis atau samakan eksponen memakai $(a^m)^n$.
+3. Bandingkan dan nyatakan pilihan yang lebih besar/efisien.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pilihan kapasitas arsip A sebesar $4^8\text{ KB}$ dan B sebesar $8^5\text{ KB}$. Ubah ke basis $2$: A $= (2^2)^8 = 2^{16}$, sedangkan B $= (2^3)^5 = 2^{15}$. Maka kapasitas A lebih besar ($2$ kali kapasitas B).
+Latihan: Bandingkan $10^6$ bit terhadap $2^{20}$ bit dengan memanfaatkan $2^{10} = 1.024 &gt; 10^3$ ($2^{20} = (2^{10})^2 &gt; (10^3)^2 = 10^6$, jadi $2^{20}$ lebih besar).</p>
+  <h4>Batas Cakupan</h4><p>Menutup bahasan perbandingan sebelum evaluasi menyeluruh pada Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani soal perbandingan langsung ke uji terpadu pada Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memilih $8^5$ lebih besar daripada $4^8$ hanya karena melihat angka basis $8 &gt; 4$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Simbol Larangan Pembuangan Material (As-Cast / As-Forged / As-Rolled) dan Kapan Memakainya</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan simbol lingkar di muka yang harus tetap menjaga kulit asli coran, tempa, atau lembaran.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol centang dengan lingkaran: penghapusan material dilarang.</li><li>Melindungi lapisan kulit keras hasil tempa dingin atau lapisan pelindung pelat galvanis.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Simbol larangan penghapusan material (lingkar di centang) menginstruksikan bengkel bagi tidak membubut atau menggerinda muka tersebut, misal bagi menjaga tebal pelat atau lapisan pelapis bawaan pabrik.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika benda hasil coran punya muka yang dilarang dimesin (misal rusuk logo atau kulit cor pelindung), pasang simbol lingkar di muka itu dan simbol segitiga tertutup hanya di muka yang wajib dimesin.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelat baja tahan karat muka BA (Bright Annealed) ditekuk jadi tutup pelindung: seluruh muka diberi simbol lingkar 'As-rolled / No machining' agar bengkel tidak menggerinda lapisan pasif permukaannya. <strong>Latihan:</strong> Mengapa muka pelat hasil pengerolan dingin presisi atau coran tertentu diberi simbol lingkar (larangan penghapusan material)? <strong>Kunci:</strong> Untuk menjaga bengkel tidak mengikis tebal asli atau merusak lapisan kulit keras/pelapis bawaan muka.</p>
-<h4>Batas Cakupan</h4><p>Simbol Larangan Pembuangan Material dan Kapan Memakainya; tanpa 18.C.</p>
-<h4>Keterkaitan</h4><p>18.A ke 18.C (ISO 21920-1:2021; Kalpakjian &amp; Schmid (2020)).</p>
-<h4>Kesalahan umum</h4><p>Menggambar simbol terbuka tanpa lingkar hingga bengkel ikut membubut muka yang seharusnya dibiarkan asli.</p>
-</details>
-<details><summary><h3>C. Notasi Larangan Proses Tertentu (misal: No Chrome, No EDM, No Sandblasting, Free of Burrs)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menuliskan larangan proses manufaktur yang bisa merusak sifat kelelahan atau fungsi bagian di catatan gambar.</p>
-<h4>Poin bahasan</h4><ul><li>Proses EDM (Electrical Discharge Machining) meninggalkan lapisan putih getas yang menurunkan umur lelah.</li><li>Sandblasting/shot-peening dilarang pada area ulir atau lubang presisi H7.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Beberapa proses produksi modern seperti Wire-EDM atau pelapisan listrik tertentu bisa menimbulkan retak mikro atau kerapuhan hidrogen pada baja berkekuatan sangat tinggi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika suatu proses dilarang pada fitur tertentu atau seluruh komponen, cantumkan larangan di dekat simbol muka atau di Catatan Umum Gambar dengan huruf kapital tegas.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada gambar pegas daun dan bagian dirgantara bertegangan tinggi (> 1000 MPa), dicantumkan catatan 'NO ELECTROPLATING / NO ACID PICKLING' dan 'NO EDM ON FILLETS' bagi mencegah retak patah getas. <strong>Latihan:</strong> Mengapa proses EDM (Electrical Discharge Machining) sering dilarang atau dibatasi di muka bagian beban lelah tinggi tanpa proses finishing lanjutan? <strong>Kunci:</strong> Karena panas busur listrik EDM buat lapisan putih yang keras, getas, dan penuh retak mikro yang menurunkan kekuatan lelah komponen.</p>
-<h4>Batas Cakupan</h4><p>Notasi Larangan Proses Tertentu; tanpa 18.D.</p>
-<h4>Keterkaitan</h4><p>18.B ke 18.D (ISO 21920-1:2021; Kalpakjian &amp; Schmid (2020)).</p>
-<h4>Kesalahan umum</h4><p>Mengizinkan bengkel memotong profil roda gigi atau fillet kritis dengan Wire-EDM tanpa perintah penghilangan recast layer.</p>
-</details>
-<details><summary><h3>D. Notasi Pelapisan Permukaan (Coating/Plating) dan Kapan Toleransi Diukur (Sebelum vs Sesudah)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan di gambar apakah ukuran dan kekasaran berlaku sebelum atau sesudah proses pelapisan (galvanis, anodizing, krom).</p>
-<h4>Poin bahasan</h4><ul><li>Pelapisan menambah tebal (misal seng 5–12 um, hard chrome 20–50 um, hard anodize 25–50 um).</li><li>Wajib ditulis: 'Dimensions apply BEFORE plating' atau 'AFTER plating'.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Kesalahan paling mahal pada produk berlapis pelindung ialah tidak menyebutkan apakah diameter poros Ø20 h6 diukur sebelum atau sesudah pelapisan krom/nikel; penambahan lapisan 20 um (40 um pada diameter) langsung buat poros gagal masuk ke lubang.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan baku: jika pelapisan > 5 um dan toleransi fitur ketat (<= IT7), tulis eksplisit di blok catatan: 'All dimensions and tolerances apply AFTER coating unless noted otherwise' dan beri keterangan area yang harus ditutup (masking) saat pelapisan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Batang piston hidrolik Ø40 f7 dilapisi hard chrome tebal 25 um: gambar mencantumkan 'Hard Chrome 25–30 um, finish grind AFTER plating to Ø40 f7, Ra 0,2' dan catatan 'Mask M20 thread before plating'. <strong>Latihan:</strong> Mengapa gambar bagian yang mengalami pelapisan (plating/anodizing) wajib menyebutkan apakah toleransi ukuran berlaku SEBELUM atau SESUDAH pelapisan? <strong>Kunci:</strong> Karena tebal lapisan (sering 10–50 mikrometer per sisi) bisa menggeser dimensi aktual keluar dari pita toleransi presisi dan buat bagian tak bisa dirakit.</p>
-<h4>Batas Cakupan</h4><p>Notasi Pelapisan Permukaan dan Kapan Toleransi Diukur; tanpa 18.E.</p>
-<h4>Keterkaitan</h4><p>18.C ke 18.E (ISO 21920-1:2021; Kalpakjian &amp; Schmid (2020)).</p>
-<h4>Kesalahan umum</h4><p>Memberi toleransi H7 di lubang lalu mengirimnya ke proses hot-dip galvanizing (tebal seng ~80 um) tanpa instruksi masking atau tap ulang.</p>
-</details>
-<details><summary><h3>E. Penggunaan Simbol Grafis 'Masking' dan Area Bebas Cat pada Gambar Konstruksi</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menandai area kontak listrik, muka geser, atau muka datum yang harus bebas cat (no paint).</p>
-<h4>Poin bahasan</h4><ul><li>Gunakan garis rantai tebal (thick chain line, tipe J ISO 128-2) di luar garis kontur bagi menandai area perlakuan khusus.</li><li>Area yang ditandai garis tipe J diberi catatan 'DO NOT PAINT / MASK BEFORE COATING'.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Menurut ISO 128-2:2020, garis tebal bertitik-garis (thick chain / tipe J) digambar sedikit di luar garis kontur muka bagi memperlihatkan area yang dikenai perlakuan muka khusus atau area yang wajib dilindungi (masking) dari cat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gambar garis tipe J sejajar kontur pada jarak 1–2 mm di luar muka target, lalu hubungkan dengan garis penunjuk bertuliskan instruksi masking.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Rangka mesin dicat powder coating RAL 7035, kecuali muka dudukan rel linier yang ditandai garis tipe J di atas konturnya dengan catatan 'KEEP FREE OF PAINT (MASKING AREA)'. <strong>Latihan:</strong> Jenis garis apa menurut ISO 128-2 yang dipakai di sisi luar kontur benda bagi menandai area yang harus di-masking atau diberi perlakuan khusus? <strong>Kunci:</strong> Garis tebal bertitik-garis (thick chain line, tipe J).</p>
-<h4>Batas Cakupan</h4><p>Penggunaan Simbol Grafis 'Masking' dan Area Bebas Cat pada Gambar Konstruksi; tanpa Bab 19.A.</p>
-<h4>Keterkaitan</h4><p>18.D ke Bab 19.A (ISO 128-2:2020; ISO 21920-1:2021; Kalpakjian &amp; Schmid (2020)).</p>
-<h4>Kesalahan umum</h4><p>Mencat seluruh rangka mesin termasuk lubang berulir dan muka dudukan bantalan presisi.</p>
-</details>
-</details>
+
 <details>
-<summary><h2>Bab 19: Notasi Perlakuan Panas dan Kekerasan pada Gambar Detail</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas standar ISO 15787:2001 tentang penulisan heat treatment, keras (HRC, HV.</p>
-<details><summary><h3>A. Skala Kekerasan Standar (HRC, HV, HBW) dan Pemilihan Skala yang Tepat per Material</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih skala uji kekerasan yang sesuai jenis material, tebal lapisan, dan rentang kekerasannya.</p>
-<h4>Poin bahasan</h4><ul><li>HRC (Rockwell C): standar bagi baja yang dikeraskan (20–70 HRC).</li><li>HV (Vickers): standar bagi lapisan tipis (case hardening, nitriding) dan rentang luas.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>ISO 15787:2001 melarang penulisan kekerasan tanpa skala (misal hanya tulis 'Kekerasan 60' atau 'RC 60' yang tidak baku); penulisan wajib ikut kode skala ISO (HRC, HV 10, HBW 10/3000).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pemilihan cepat: baja perkakas/poros dikeraskan menyeluruh ke HRC (misal 58–62 HRC); lapisan tipis nitriding/carburizing ke HV dengan beban uji (misal 650–750 HV 1); rumah besi cor/baja anil ke HBW (misal 180–220 HBW).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Poros transmisi 42CrMo4 yang di-quench and temper (Q&T) ditulis '28–32 HRC' atau '280–320 HBW', sementara bagian jurnal yang di-induction harden ditulis '54–58 HRC'. <strong>Latihan:</strong> Skala uji kekerasan apa yang paling tepat dipakai bagi mengukur lapisan pengerasan muka yang tipis (misal lapisan nitriding)? <strong>Kunci:</strong> Skala Vickers beban rendah (HV, misal HV 0,5 atau HV 1).</p>
-<h4>Batas Cakupan</h4><p>Skala Kekerasan Standar dan Pemilihan Skala yang Tepat per Material; tanpa 19.B.</p>
-<h4>Keterkaitan</h4><p>Bab 18.E ke 19.B (ISO 15787:2001; ISO 18265:2013).</p>
-<h4>Kesalahan umum</h4><p>Mengukur kekerasan lapisan nitriding tipis 0,2 mm dengan uji Rockwell C (beban 150 kgf) hingga indentor menembus lapisan kekerasan dan baca angka lunak palsu.</p>
+<summary><h2>Bab 19: Menguji pangkat</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum evaluasi menyeluruh atas seluruh kompetensi Buku 26: soal cepat definisi, soal campuran sifat eksponen dan urutan operasi, soal cerita, protokol pemeriksaan jawaban, serta strategi pemilihan metode.</p>
+  <details>
+  <summary><h3>A. Uji cepat definisi, pangkat nol, negatif, dan tanda</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketepatan refleks pada konsep dasar $a^n$, $a^0$, $a^{-n}$, $-a^n$, dan $(-a)^n$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjawab soal konseptual singkat tentang nilai dan tanda pangkat bilangan bulat dengan akurasi penuh.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi cepat 1-langkah untuk Bab 1–4 dan Bab 11; pembedaan $-a^n$ vs $(-a)^n$; pangkat $0$ dan negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji cepat definisi mengukur ketepatan penerapan langsung aksioma dasar eksponen bulat tanpa proses penyederhanaan panjang (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek tanda kurung dan posisi tanda minus.
+2. Terapkan definisi $a^0=1$ ($a\neq 0$) dan $a^{-n}=1/a^n$ ($a\neq 0$).
+3. Hitung nilai pangkat kecil secara langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung cepat: $7^0 = 1$, $-3^2 = -9$, $(-3)^2 = 9$, $2^{-4} = \frac{1}{16}$.
+Latihan: Jawab cepat tanpa kalkulator: (1) $(-2)^5$ ($-32$), (2) $-4^0$ ($-1$), (3) $5^{-2}$ ($1/25$), (4) $(2/3)^{-1}$ ($3/2$).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada soal satu hingga dua operasi dasar.</p>
+  <h4>Keterkaitan</h4><p>Menguji fondasi Bab 1–4 dan Bab 11 sebelum soal campuran di Subbab 19B.</p>
+  <h4>Kesalahan umum</h4><p>Terburu-buru mengerjakan soal cepat sehingga tertukar antara $-3^2$ dan $(-3)^2$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Uji campuran sifat eksponen dan urutan operasi</h3></summary>
+  <p><strong>Catatan:</strong> Menguji integrasi kelima sifat eksponen, konversi basis, variabel tunggal, dan urutan operasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan dan menghitung soal campuran multi-sifat yang melibatkan angka maupun variabel.</p>
+  <h4>Poin bahasan</h4><p>Soal gabungan perkalian, pembagian, pangkat kurung, basis komposit, variabel, dan urutan operasi (Bab 5–13).</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji campuran mengevaluasi kemampuan memilih dan mengurutkan sifat eksponen serta hierarki operasi secara konsisten dalam satu persoalan terpadu (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pisahkan apakah ekspresi berbentuk perkalian/pembagian murni (gunakan sifat eksponen) atau memuat tambah/kurang (gunakan urutan operasi).
+2. Ubah basis komposit bila perlu.
+3. Sajikan hasil akhir dengan eksponen positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $\frac{(2x^2)^3 \cdot 3^0}{4x^4} = \frac{8x^6 \cdot 1}{4x^4} = 2x^2$ ($x \neq 0$), sedangkan $3 + 2 \cdot 5^2 - (-2)^3 = 3 + 50 - (-8) = 61$.
+Latihan: Selesaikan: (1) $\frac{9^2 \cdot 3^{-1}}{27}$ ($1$), (2) $(2a^{-2} b)^3 \cdot a^7$ ($8ab^3$, $a \neq 0$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan bentuk akar atau konversi notasi ilmiah penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengonsolidasikan Bab 5–14 sebelum uji soal cerita di Subbab 19C.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan sifat penjumlahan eksponen pada ekspresi yang dihubungkan oleh tanda tambah atau kurang.</p>
+  </details>
+  <details>
+  <summary><h3>C. Uji terpadu soal cerita pangkat dan tabel pola</h3></summary>
+  <p><strong>Catatan:</strong> Menguji pemodelan masalah nyata, pangkat sepuluh, dan prediksi pola tabel dalam bentuk soal terapan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal cerita multi-langkah yang memadukan model pangkat, pola tabel, dan perbandingan rasio.</p>
+  <h4>Poin bahasan</h4><p>Pemodelan pertumbuhan/penyusutan diskret; perbandingan rasio kelipatan $10^n$ dan $2^n$; penafsiran satuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji terpadu soal cerita menilai kemampuan mentransformasikan konteks non-matematis menjadi ekspresi berpangkat yang tepat dan menafsirkan kembali hasilnya (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kuantitas awal, basis pengali/pembagi, dan cacah tahap.
+2. Sederhanakan model dengan hukum eksponen sebelum menghitung angka besar.
+3. Verifikasi kondisi $t=0$ dan $t=1$, lalu tulis kesimpulan bersatuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tangki A menampung $10^4$ liter dan Tangki B menampung $2^4 \cdot 5^4$ liter. Karena $2^4 \cdot 5^4 = (2 \cdot 5)^4 = 10^4$, keduanya berkapasitas sama persis ($10.000$ liter).
+Latihan: Suatu berkas berukuran $2^{10}\text{ KB}$ disalin ke $4$ folder, tiap folder berisi $2^3$ salinan cadangan; nyatakan total ukuran dalam pangkat basis $2$ ($2^{15}\text{ KB}$).</p>
+  <h4>Batas Cakupan</h4><p>Tetap dalam lingkup eksponen bulat tanpa akar atau geometri kompleks.</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 14, Bab 15, Bab 17, dan Bab 18 secara bersamaan.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung nilai numerik raksasa secara manual padahal sifat eksponen dapat menyederhanakannya langsung.</p>
+  </details>
+  <details>
+  <summary><h3>D. Protokol pemeriksaan akhir jawaban uji pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengecekan silang seluruh tipe soal uji menggunakan estimasi orde, paritas tanda, dan substitusi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa lembar jawaban uji pangkat untuk menemukan dan mengoreksi kekeliruan tanda, eksponen, atau nilai.</p>
+  <h4>Poin bahasan</h4><p>Uji paritas tanda pada basis negatif; uji rentang nilai pecahan/pangkat negatif; uji substitusi $x=2$ pada jawaban bervariabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan akhir adalah tahap verifikasi independen terhadap hasil uji melalui jalur perhitungan berbeda dari jalur pengerjaan awal (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk angka, cek tanda ($+/-$) dan rentang ($&gt;1$ atau antara $0$ dan $1$).
+2. Untuk variabel, masukkan $x=2$ ke soal awal dan jawaban akhir.
+3. Untuk soal cerita, cek apakah jawaban masuk akal pada konteksnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika hasil $\left(\frac{2}{5}\right)^3$ tertulis $\frac{8}{5}$, uji batas menunjukkan $\frac{8}{5} &gt; 1$ padahal $\frac{2}{5} &lt; 1$, sehingga pasti salah (seharusnya $\frac{8}{125}$).
+Latihan: Periksa jawaban $(3x^2)^2 = 3x^4$ dengan substitusi $x=2$ (soal awal $12^2 = 144$, jawaban $3(16)=48 \neq 144$; benar $9x^4$).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk pengecekan mandiri tanpa kunci jawaban.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik audit Bab 16 pada set soal evaluasi Subbab 19A–19C.</p>
+  <h4>Kesalahan umum</h4><p>Mengulang perhitungan dengan cara yang sama persis sehingga kesalahan konseptual tidak pernah tertangkap.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memilih strategi hitung paling efisien untuk beragam soal pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua strategi (hitung langsung vs ubah basis/gabung eksponen) untuk memilih jalur tercepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih dan menjelaskan strategi paling efisien (faktorisasi basis, penggabungan eksponen sama, atau hitung langsung) sesuai struktur soal.</p>
+  <h4>Poin bahasan</h4><p>Kapan menghitung langsung ($2^3 + 3^2$); kapan menyamakan basis ($8^3 / 4^4$); kapan menggabungkan eksponen sama ($2^5 \cdot 5^5$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi penyelesaian masalah eksponen bergantung pada pengenalan struktur ekspresi: operasi tambah/kurang menuntut evaluasi nilai atau faktorisasi sekutu, sedangkan perkalian/pembagian memprioritaskan penyamaan basis atau penyamaan eksponen (Marecek &amp; Anthony-Smith, 2020, <em>Elementary Algebra 2e</em>, §6.2, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Amati operator utama: tambah/kurang $\to$ hitung nilai atau faktorkan; kali/bagi $\to$ cek kesamaan basis atau kesamaan eksponen.
+2. Jika basis berbeda dan eksponen berbeda pada perkalian, cek apakah basis dapat difaktorkan ke prima yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menghitung $4^4 \cdot 25^4$, strategi tercepat adalah menggabungkan eksponen sama: $(4 \cdot 25)^4 = 100^4 = 10^8 = 100.000.000$. Sebaliknya, untuk $2^4 + 5^2$, strategi tercepat adalah hitung langsung: $16 + 25 = 41$.
+Latihan: Pilih strategi tercepat dan selesaikan: (1) $\frac{27^3}{9^4}$ (samakan basis $3$: $3^9 / 3^8 = 3$), (2) $2^6 \cdot 5^6$ (gabung eksponen: $10^6$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan strategi aritmatika dan aljabar dasar.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh teknik Buku 26 dan mempersiapkan pemakaiannya pada bab akar (Buku 27).</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan satu strategi untuk semua soal, misalnya menghitung $4^4 = 256$ dan $25^4 = 390.625$ secara manual.</p>
+  </details>
+  <details>
+  <summary><h3>F. Simulasi asesmen terapan pangkat pada masalah komputasi dan sehari-hari</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan mini-asesmen terapan yang menggabungkan kapasitas biner, pangkat sepuluh, dan penyusutan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuntaskan rangkaian soal terapan lintas bab (kapasitas data $2^n$, kelipatan $10^n$, dan penyusutan $r^{-t}$) secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Konversi kapasitas biner $2^{10}$ vs desimal $10^3$; evaluasi efisiensi penyimpanan; perbandingan laju pertumbuhan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Asesmen terapan pangkat menguji transfer konsep dari notasi simbolik ke perhitungan praktis kelipatan daya tampung dan perubahan skala bertahap (Tohir dkk., 2022, <em>Matematika Kelas VIII</em>, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Terjemahkan besaran terapan ke bentuk basis $2$ atau basis $10$.
+2. Gunakan sifat eksponen untuk membandingkan atau membagi besaran.
+3. Tafsirkan hasil numerik beserta satuannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah sistem mencadangkan $2^8$ berkas per jam selama $2^2$ jam, menghasilkan $2^8 \cdot 2^2 = 2^{10} = 1.024$ berkas. Jika tiap berkas berukuran $10^3\text{ byte}$, total datanya $1.024 \times 10^3 = 1.024.000\text{ byte}$.
+Latihan: Bandingkan $2^{10}$ ($1.024$) dan $10^3$ ($1.000$); tentukan selisihnya ($24$) untuk menjelaskan perbedaan MiB dan MB.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konversi notasi ilmiah penuh (Buku 28) maupun akar kuadrat/kubik (Buku 27).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan jembatan penutup antara Buku 26 dan buku-buku lanjutan Rumpun 07.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan $2^{10} \cdot 10^3$ menjadi $20^{13}$ karena mengalikan basis yang berbeda eksponen.</p>
+  </details>
+  <details>
+  <summary><h3>G. Refleksi kesiapan menuju akar, notasi ilmiah, dan operasi lanjut</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kesiapan prasyarat pembaca sebelum melanjutkan ke Buku 27, 28, 29, dan 30.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan penguasaan seluruh sifat eksponen bulat dan kesiapan prasyaratnya untuk mempelajari bentuk akar serta notasi ilmiah.</p>
+  <h4>Poin bahasan</h4><p>Peta prasyarat: kuadrat/kubik $\to$ Buku 27 (Akar); pangkat sepuluh &amp; negatif $\to$ Buku 28 (Notasi Ilmiah); urutan operasi &amp; faktor prima $\to$ Buku 29; terapan skala $\to$ Buku 30.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemetaan kesiapan akhir memverifikasi penguasaan empat kompetensi inti eksponen bulat ($a^n$, $a^0$, $a^{-n}$, dan 5 hukum eksponen) sebagai fondasi wajib topik lanjutan Rumpun 07 (Marecek dkk., 2020, <em>Prealgebra 2e</em>, §10.2, §10.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji ulang 5 kompetensi utama (definisi, nol/negatif, lima sifat, tanda minus, urutan operasi).
+2. Jika masih ada skor di bawah target pada salah satu kompetensi, ulangi subbab bab terkait sebelum berpindah ke Buku 27.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penguasaan $(3 \cdot 10^2)^2 = 9 \cdot 10^4$ menandakan kesiapan penuh masuk ke Buku 28 (<em>Bilangan Berpangkat Besar dan Notasi Ilmiah</em>), sedangkan penguasaan $12^2 = 144$ menyiapkan Buku 27 (<em>Akar Kuadrat dan Akar Pangkat Tiga</em>).
+Latihan: Selesaikan soal diagnostik akhir: $\frac{(-2)^4 \cdot 10^3}{2^2 \cdot 10^1}$ ($4 \cdot 10^2 = 400$).</p>
+  <h4>Batas Cakupan</h4><p>Menutup seluruh cakupan Buku 26 dan mengarahkan transisi resmi ke Buku 27–30.</p>
+  <h4>Keterkaitan</h4><p>Menutup Blueprint Buku 26 dan menjadi titik sambung langsung dengan Buku 27 (<em>Akar Kuadrat dan Akar Pangkat Tiga</em>).</p>
+  <h4>Kesalahan umum</h4><p>Melompat ke operasi bentuk akar atau notasi ilmiah sebelum tuntas membedakan $(-a)^n$ vs $-a^n$ dan aturan $a^{-n}$.</p>
+  </details>
 </details>
-<details><summary><h3>B. Penulisan Rentang Kekerasan dan Definisi Kedalaman Lapisan Keras (CHD / NHD / SHD)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis batas bawah-atas keras dan kedalaman kasus pengerasan menurut ISO 15787:2001.</p>
-<h4>Poin bahasan</h4><ul><li>Jangan pernah tulis satu angka tunggal (misal '60 HRC'); selalu tulis rentang (misal '58–62 HRC').</li><li>Kode kedalaman ISO 15787: CHD (Case Hardening Depth, batas 550 HV1), NHD, SHD (Surface Hardening Depth / induksi).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tidak ada tungku heat treatment yang hasil kekerasan eksak satu angka; rentang minimal 4–5 poin HRC (atau 50–100 HV) wajib diberikan agar proses bisa dicapai.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada ISO 15787:2001, CHD diukur dari muka hingga di mana keras turun mencapai 550 HV1; bagi pengerasan induksi/nyala (SHD), batas kekerasannya ialah 0,8 * keras muka minimum.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Roda gigi baja 16MnCr5 diberi spesifikasi heat treatment: 'Carburized & Hardened: Surface 58–62 HRC, CHD = 0,7–1,0 mm, Core 30–38 HRC'. <strong>Latihan:</strong> Apa kepanjangan dan fungsi kode CHD dan SHD pada spesifikasi heat treatment menurut ISO 15787:2001? <strong>Kunci:</strong> CHD ialah Case Hardening Depth (kedalaman pengerasan karburisasi/karbonitriding), dan SHD ialah Surface Hardening Depth (dalam pengerasan induksi atau nyala api).</p>
-<h4>Batas Cakupan</h4><p>Penulisan Rentang Kekerasan dan Definisi Kedalaman Lapisan Keras; tanpa 19.C.</p>
-<h4>Keterkaitan</h4><p>19.A ke 19.C (ISO 15787:2001; ISO 18265:2013).</p>
-<h4>Kesalahan umum</h4><p>Menulis 'Hardness: 60 HRC' tanpa toleransi rentang hingga vendor heat treatment menolak order atau meminta revisi gambar.</p>
-</details>
-<details><summary><h3>C. Menandai Area Pengerasan Lokal (Selective Hardening) dengan Garis Rantai Tebal (Tipe J)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menunjukkan hanya bagian tertentu (misal ujung cam atau jurnal bantalan) yang dikeraskan, bukan seluruh benda.</p>
-<h4>Poin bahasan</h4><ul><li>Area yang dikeraskan ditandai garis rantai tebal (tipe J) tepat di luar kontur permukaannya.</li><li>Jika area simetris, cukup tandai di satu sisi atau beri panjang jarak aksial bertoleransi.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Mengeraskan seluruh panjang poros berulir bisa buat ulir jadi getas dan sulit dirakit; oleh sebab itu ISO 15787 pakai garis tipe J bagi membatasi zona pengerasan lokal.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tarik garis rantai tebal (tipe J) sepanjang zona pengerasan (misal sepanjang jurnal bantalan Ø40 dan Ø45), beri ukuran panjang zona (misal 65 +/- 2 mm), dan hubungkan dengan leader bertuliskan '54–58 HRC, SHD 1,5–2,5 mm'.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada poros nok sepanjang 350 mm, hanya muka bubungan cam yang ditandai garis tipe J bagi pengerasan induksi '55–60 HRC, SHD 2 mm', sementara ujung berulir M16 dibiarkan lunak (~28 HRC). <strong>Latihan:</strong> Bagaimana cara membatasi grafis di gambar hanya bagian jurnal tertentu di poros yang boleh dikeraskan induksi? <strong>Kunci:</strong> Menggambar garis tebal bertitik-garis (garis tipe J) sejajar di luar kontur zona yang dikeraskan disertai ukuran panjang zona dan spesifikasi HRC/SHD-nya.</p>
-<h4>Batas Cakupan</h4><p>Menandai Area Pengerasan Lokal dengan Garis Rantai Tebal; tanpa 19.D.</p>
-<h4>Keterkaitan</h4><p>19.B ke 19.D (ISO 15787:2001; ISO 18265:2013).</p>
-<h4>Kesalahan umum</h4><p>Mencelupkan seluruh poros berulir ke dalam proses karburisasi tanpa menandai zona lunak atau anti-carburizing paint.</p>
-</details>
-<details><summary><h3>D. Urutan Penunjukan Kondisi Perlakuan Panas Baku di Blok Catatan Gambar</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis instruksi heat treatment (annealing, normalizing, Q&T, stress relieving) jelas dan ringkas.</p>
-<h4>Poin bahasan</h4><ul><li>Struktur standar ISO 15787: [Kondisi/Proses] + [Kekerasan/Kekuatan] + [Kedalaman jika permukaan].</li><li>Stress relieving (penghilang tegangan sisa) wajib bagi rangka las presisi sebelum mesin akhir.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Perancang mekanikal tetapkan HASIL akhir metalurgi yang dibutuhkan (kondisi proses, rentang kekerasan, di kasus), bukan mengunci parameter tungku vendor kecuali bagi standar dirgantara khusus.</p>
-<h4>Rumus &amp; prosedur</h4><p>Contoh format catatan ISO 15787: 'Material: 42CrMo4; Heat Treatment: Quenched & Tempered to 28–32 HRC' atau bagi rangka las: 'Stress-relief annealed at 580–620 deg C prior to finish machining'.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Rangka meja mesin hasil las pelat baja S355 diberi catatan: '1. Weld all joints per ISO 2553; 2. Stress-relief anneal; 3. Finish machine datum surfaces to Ra 1,6.' <strong>Latihan:</strong> Mengapa rangka mesin hasil pengelasan yang punya muka presisi wajib diberi instruksi 'stress-relief annealing' sebelum mesin akhir? <strong>Kunci:</strong> Untuk melepaskan tegangan sisa pengelasan hingga rangka tidak melengkung atau berubah ukuran setelah muka presisinya difrais.</p>
-<h4>Batas Cakupan</h4><p>Urutan Penunjukan Kondisi Perlakuan Panas Baku di Blok Catatan Gambar; tanpa 19.E.</p>
-<h4>Keterkaitan</h4><p>19.C ke 19.E (ISO 15787:2001; ISO 18265:2013).</p>
-<h4>Kesalahan umum</h4><p>Memerintahkan vendor memanaskan baja ke suhu spesifik yang salah bagi paduan terkait alih-alih tetapkan target kekerasan dan proses bakunya.</p>
-</details>
-<details><summary><h3>E. Titik Uji Kekerasan (Testing Points) yang Tidak Merusak Permukaan Fungsional</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan lokasi uji indentasi keras agar bekas tekan berlian/bola tidak merusak muka segel atau bantalan.</p>
-<h4>Poin bahasan</h4><ul><li>Bekas uji kekerasan HRC/HBW meninggalkan cekungan kecil pada logam.</li><li>Tandai titik uji di area non-kritis (misal muka ujung poros atau sisi samping hub) dengan simbol titik uji.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pengujian kekerasan merusak muka lokal sebesar 0,1–1 mm; gambar profesional bisa menetapkan zona uji resmi di area aman.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tempatkan tanda panah atau lingkar kecil berlabel 'Hardness test point' di muka datar bahu luar atau ujung poros yang tidak bersentuhan dengan bantalan atau segel.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada roda gigi presisi, area uji kekerasan 58–62 HRC diletakkan di muka samping badan gigi (dekat diameter pitch) di satu titik referensi, bukan di atas profil involut aktif gigi. <strong>Latihan:</strong> Mengapa titik pengujian keras (hardness test point) sebaiknya tidak ditempatkan di muka segel dinamis atau profil aktif gigi roda gigi? <strong>Kunci:</strong> Karena indentor uji kekerasan meninggalkan bekas cekungan permanen yang bisa merusak penyegelan atau memicu konsentrasi tegangan kontak pada gigi.</p>
-<h4>Batas Cakupan</h4><p>Titik Uji Kekerasan yang Tidak Merusak Permukaan Fungsional; tanpa 19.F.</p>
-<h4>Keterkaitan</h4><p>19.D ke 19.F (ISO 15787:2001; ISO 18265:2013).</p>
-<h4>Kesalahan umum</h4><p>Menguji kekerasan Rockwell C tepat di tengah jurnal segel oli hingga meninggalkan lubang cekungan yang buat segel bocor.</p>
-</details>
-<details><summary><h3>F. Konversi Perkiraan Kekerasan (HRC, HV, HBW, dan Kuat Tarik Rm) Menurut ISO 18265</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan tabel konversi kekerasan resmi ISO 18265 saat membandingkan laporan uji bengkel dengan spesifikasi gambar.</p>
-<h4>Poin bahasan</h4><ul><li>Konversi hanya berlaku akurat bagi baja karbon/paduan rendah non-austenitik.</li><li>Acuan cepat baja: 30 HRC ≈ 302 HV ≈ 286 HBW ≈ 965 MPa; 45 HRC ≈ 446 HV ≈ 421 HBW; 60 HRC ≈ 697 HV.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Apabila bengkel hanya punya alat uji Vickers atau Brinell sementara gambar meminta HRC, ISO 18265 menyediakan tabel konversi resmi beserta catatan ketidakpastiannya.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika jalankan konversi bagi penerimaan QC, catat di laporan inspeksi nilai konversi mengacu pada ISO 18265 Tabel A.1.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Gambar poros meminta '28–32 HRC' (Q&T). Vendor hanya punya alat uji Brinell dan melaporkan hasil '275–295 HBW'. Dicek di ISO 18265: 275 HBW ≈ 28,8 HRC dan 295 HBW ≈ 31,2 HRC, hingga dinyatakan LULUS. <strong>Latihan:</strong> Berdasarkan ISO 18265 bagi baja paduan rendah, sekitar berapakah nilai kekerasan Vickers (HV) yang setara dengan 60 HRC? <strong>Kunci:</strong> Sekitar 697 HV.</p>
-<h4>Batas Cakupan</h4><p>Konversi Perkiraan Kekerasan Menurut ISO 18265; tanpa Bab 20.A.</p>
-<h4>Keterkaitan</h4><p>19.E ke Bab 20.A (ISO 15787:2001; ISO 18265:2013).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan tabel konversi baja bagi material aluminium atau kuningan, atau menganggap 10 HRC = 100 HV linier.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 20: Latihan Mengubah Catatan Teks Bengkel jadi Simbol Baku Gambar</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini melatih penerjemahan instruksi teks lisan/catatan bengkel yang panjang jadi.</p>
-<details><summary><h3>A. Prinsip Eliminasi Teks Panjang Berbahasa Lokal Menjadi Simbol Grafis Universal</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengubah paragraf instruksi bengkel jadi notasi simbolik yang dipahami lintas negara tanpa penerjemah.</p>
-<h4>Poin bahasan</h4><ul><li>Teks panjang rentan salah terjemah dan memenuhi ruang gambar.</li><li>Simbol ISO 129-1, 2553, 21920-1, 3040, dan 6410 bersifat universal global.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tujuan utama seluruh Buku 16 ialah menggantikan deskripsi kalimat panjang di gambar dengan bahasa simbolik standar ISO yang ringkas dan tidak ambigu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan konversi: identifikasi kata kerja manufaktur di teks ('bor', 'ulir', 'las keliling', 'digerinda halus', 'tirus'), lalu petakan ke simbol ISO padanannya.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kalimat panjang 'Bor lubang tembus Ø11 lalu lebarkan bagian atas rata Ø17,5 sedalam 11 mm untuk kepala baut L M10' diringkas menjadi simbol universal: 'Ø11 THRU / ⌴ Ø17,5 ↓ 11'. <strong>Latihan:</strong> Mengapa simbol grafis ISO lebih diunggulkan daripada kalimat instruksi panjang di gambar teknik? <strong>Kunci:</strong> Karena simbol grafis lebih ringkas, seragam (lintas bahasa), dan menghilangkan ambiguitas tata bahasa.</p>
-<h4>Batas Cakupan</h4><p>Prinsip Eliminasi Teks Panjang Berbahasa Lokal Menjadi Simbol Grafis Universal; tanpa 20.B.</p>
-<h4>Keterkaitan</h4><p>Bab 19.F ke 20.B (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menulis kedua-duanya (simbol baku sekaligus kalimat panjang yang mengulang hal sama) hingga gambar sesak dan berisiko kontradiksi saat direvisi.</p>
-</details>
-<details><summary><h3>B. Latihan 1: Mengonversi Catatan Lubang Berulir, Counterbore, dan Chamfer</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengubah instruksi mesin lubang pengencang jadi callout ISO 6410-1 dan ISO 129-1.</p>
-<h4>Poin bahasan</h4><ul><li>Contoh teks: 'Buat 4 lubang tap M10 ulir kasar sedalam 20 mm, bor sedalam 26 mm, tepi atas di-chamfer 1x45'.</li><li>Hasil simbol: '4x M10 ↓ 20 / Ø8,5 ↓ 26' ditambah 'C1' (atau '1x45°') pada tepi mulut.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Penghitungan diameter bor awal ulir metrik standar (D_bor = D - P) menjaga callout yang ditulis perancang langsung siap pakai oleh operator mesin bor/CNC.</p>
-<h4>Rumus &amp; prosedur</h4><p>Rumus cepat diameter mata bor ulir metrik ISO: D_bor ≈ D - P (bagi M10 x 1,5 ke Ø8,5 mm; bagi M12 x 1,75 ke Ø10,2 mm).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Teks bengkel: 'Empat lubang sekrup benam metrik M8 tembus di sekeliling flens'. Diubah menjadi: '4x Ø9 THRU / ⌵ Ø17,2 x 90°' (sesuai ISO 273 dan ISO 10642). <strong>Latihan:</strong> Jika bengkel diminta buat lubang tap 'M12 x 1,75' sedalam 24 mm, berapa diameter mata bor awal dan kedalaman bor minimum (tambah ~4 pitch)? <strong>Kunci:</strong> Diameter mata bor Ø10,2 mm (12 - 1,75 = 10,25 ke bor standar 10,2 mm) dan kedalaman bor minimum ~31 mm (24 + 4*1,75).</p>
-<h4>Batas Cakupan</h4><p>Latihan 1: Mengonversi Catatan Lubang Berulir, Counterbore, dan Chamfer; tanpa 20.C.</p>
-<h4>Keterkaitan</h4><p>20.A ke 20.C (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Lupa mencantumkan jumlah pengulangan '6x' atau pakai sudut countersink 82 derajat bagi sekrup metrik.</p>
-</details>
-<details><summary><h3>C. Latihan 2: Mengonversi Instruksi Pengelasan Kompleks ke Simbol ISO 2553</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menerjemahkan deskripsi pengelasan lapangan ke garis referensi ganda ISO 2553.</p>
-<h4>Poin bahasan</h4><ul><li>Teks: 'Las sudut keliling di lokasi pemasangan dengan kaki las 8 mm pakai las listrik elektroda terbungkus'.</li><li>Konversi dimensi kaki z=8 mm ke tenggorokan a = 0,707 * 8 = 5,6 mm (atau tulis langsung z8).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Mengonversi instruksi pengelasan membutuhkan ketelitian bedakan sisi panah, tebal tenggorokan vs kaki, las keliling, las lapangan, dan nomor proses ISO 4063.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa 5 elemen: (1) Garis penuh vs putus-putus; (2) Dimensi 'a' atau 'z' di kiri segitiga; (3) Simbol bentuk segitiga siku-siku tegak di kiri; (4) Lingkaran keliling & bendera di tekuk; (5) Kode proses di ekor.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Teks: 'Las sudut putus-putus kedua sisi berselang-seling (zigzag), 4 segmen panjang 40 mm, jarak antar las 80 mm, tenggorokan 5 mm, proses MAG'. Diubah jadi simbol las fillet zigzag di kedua sisi dengan 'a5' di kiri dan '4 x 40 (80)' di kanan, dan '135' di ekor. <strong>Latihan:</strong> Dalam simbol ISO 2553 bagi instruksi 'las TIG pada kampuh V, diratakan muka dengan gerinda', elemen apa saja yang muncul? <strong>Kunci:</strong> Simbol dasar V, garis datar rata (flush) di atas V (bersama kode proses gerinda bila perlu), dan kode proses '141' di ekor simbol.</p>
-<h4>Batas Cakupan</h4><p>Latihan 2: Mengonversi Instruksi Pengelasan Kompleks ke Simbol ISO 2553; tanpa 20.D.</p>
-<h4>Keterkaitan</h4><p>20.B ke 20.D (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Salah menempatkan angka '4 x 40 (80)' di sisi kiri simbol segitiga atau lupa menggeser segitiga bagi pola zig-zag.</p>
-</details>
-<details><summary><h3>D. Latihan 3: Mengonversi Syarat Kehalusan Permukaan dan Perlakuan Panas</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggabungkan catatan pengerjaan permukaan, larangan proses, dan heat treatment jadi simbol ISO 21920-1 dan ISO 15787.</p>
-<h4>Poin bahasan</h4><ul><li>Teks: 'Permukaan harus digerinda halus maksimal Ra 0,4 di semua titik, arah alur sejajar poros, sisa gerinda 0,3 mm'.</li><li>Simbol ISO 21920-1: segitiga tertutup, '0,3' di kiri kaki, 'Ra max 0,4' dan 'ground' di atas bahu, '=' di bawah bahu.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ketepatan menerjemahkan kata 'maksimal di semua titik' jadi 'Ra max 0,4' (bukan 'Ra 0,4' biasa) mengubah aturan inspeksi QC dari aturan 16% jadi 0% toleransi berlebih.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk zona pengerasan lokal, gunakan garis tipe J (ISO 128-2) + '54–58 HRC / SHD 1,5–2,0' sesuai ISO 15787.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Teks: 'Permukaan coran dibiarkan asli dilarang dibubut'. Dikonversi jadi simbol centang dengan lingkar di dalamnya (ISO 21920-1). <strong>Latihan:</strong> Terjemahkan catatan bengkel 'dinding luar dikeraskan induksi 58–62 HRC sedalam 1,0–1,5 mm dan digerinda maksimal Ra 0,4 di semua titik' menjadi kombinasi notasi ISO 15787 dan ISO 21920-1! <strong>Kunci:</strong> Tandai zona dengan garis tipe J (ISO 128-2) bertuliskan '58–62 HRC / SHD 1,0–1,5' (ISO 15787) dan pasang simbol tekstur tertutup dengan 'Ra max 0,4' serta 'ground' di atas bahu (ISO 21920-1).</p>
-<h4>Batas Cakupan</h4><p>Latihan 3: Mengonversi Syarat Kehalusan Permukaan dan Perlakuan Panas; tanpa 20.E.</p>
-<h4>Keterkaitan</h4><p>20.C ke 20.E (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Menghilangkan kata 'max' saat menerjemahkan syarat ketat 'tidak ada titik yang boleh melebihi Ra 0,4'.</p>
-</details>
-<details><summary><h3>E. Latihan 4: Mengonversi Catatan Ketirusan Poros, Baji, dan Pelapisan Permukaan</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengubah teks deskripsi tirus dan anti-korosi jadi simbol ISO 3040 dan ISO 128-2.</p>
-<h4>Poin bahasan</h4><ul><li>Teks: 'Ujung poros dibubut tirus mengecil ke kanan 1 mm setiap panjang 10 mm'.</li><li>Simbol ISO 3040: simbol taper menghadap ke kanan + '1 : 10'.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Mengecek arah hadap simbol taper dan bedakan antar taper (dua sisi) dengan slope (satu sisi) ialah poin penilaian utama latihan konversi ini.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung rasio langsung dari deskripsi: jika 'naik 2 mm di panjang 200 mm pada satu sisi baji', maka Slope S = 2 / 200 = 1 : 100 (pakai simbol segitiga siku-siku).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Teks: 'Poros ujung tirus diameter pangkal 30 mm mengecil ke kiri jadi 25 mm di panjang 100 mm'. Taper C = (30-25)/100 = 1:20; digambar simbol taper lancip ke kiri '1 : 20', ukuran Ø30 dan panjang 100. <strong>Latihan:</strong> Jika sebuah baji baja sepanjang 100 mm bertambah tebal 1 mm dari ujung kiri ke ujung kanan hanya di sisi atasnya, simbol dan rasio apa yang dipakai? <strong>Kunci:</strong> Simbol Slope (kemiringan satu sisi) menghadap mengecil ke kiri dengan rasio '1 : 100'.</p>
-<h4>Batas Cakupan</h4><p>Latihan 4: Mengonversi Catatan Ketirusan Poros, Baji, dan Pelapisan Permukaan; tanpa 20.F.</p>
-<h4>Keterkaitan</h4><p>20.D ke 20.F (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Mencantumkan '1 : 10' pakai simbol slope padahal benda berupa poros bundar tirus simetris.</p>
-</details>
-<details><summary><h3>F. Daftar Periksa Audit Kelengkapan Simbol Gambar Kerja Mesin (Production Release Gate)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjalankan audit menyeluruh ke lembar gambar sebelum disetujui bagi diproduksi.</p>
-<h4>Poin bahasan</h4><ul><li>Standar acuan di kop gambar konsisten (misal ISO 21920-1, ISO 2553 Sistem A, ISO 2768-mK).</li><li>Tidak ada konflik antar simbol kekasaran, proses, toleransi, dan pelapisan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sebuah gambar siap produksi harus bebas dari catatan teks ambigu dan menjaga semua simbol Buku 16 selaras dengan dimensi dan toleransi di Buku 17–18.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan matriks audit 6-lensa: (1) Ulir & pengencang; (2) Pegas & roda gigi; (3) Las ISO 2553; (4) Tekstur muka & lay; (5) Bentuk, chamfer, taper & arsiran; (6) Pelapisan & heat treatment.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada rilis akhir gambar rakitan poros dan roda gigi: kop gambar mencantumkan ISO 5456-2 (Proyeksi E), ISO 21920-1 (Ra umum 3,2), ISO 13715 (-0,3), dan setiap simbol khusus terverifikasi lolos tanpa tumpang-tindih. <strong>Latihan:</strong> Mengapa keselarasan referensi standar di kop gambar (title block) dengan simbol di badan gambar wajib diaudit sebelum rilis produksi? <strong>Kunci:</strong> Karena beda versi atau sistem standar (misal ISO vs AWS pada las, atau mikrometer vs mikroinci pada kekasaran) bisa membalik arti simbol dan menyebabkan cacat produksi massal.</p>
-<h4>Batas Cakupan</h4><p>Daftar Periksa Audit Kelengkapan Simbol Gambar Kerja Mesin; tanpa 20.G.</p>
-<h4>Keterkaitan</h4><p>20.E ke 20.G (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Meloloskan gambar ke produksi meskipun di kop tercantum 'ISO 1302' sementara simbol di gambar pakai sintaks baru 'Ra max 0,8' atau mencampur Sistem A dan B di simbol las.</p>
-</details>
-<details><summary><h3>G. Jembatan Menuju Buku 17–18 (Ukuran, Toleransi ISO, dan GD&amp;T)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memetakan bagaimana simbol Buku 16 berpasangan dengan sistem pemberian ukuran dan toleransi geometris pada buku selanjutnya.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol bentuk (Ø, R, SØ, C) di Buku 16 jadi awalan wajib bagi angka dimensi di Buku 17.</li><li>Nilai kekasaran Ra/Rz di Buku 16 harus konsisten dengan kelas toleransi IT (Buku 17) dan toleransi bentuk/posisi GD&T (Buku 18).</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Penguasaan simbol dan notasi pada Buku 16 melengkapi keterampilan gambar bentuk (Buku 13–15) dan jadi pintu gerbang langsung ke penentuan dimensi fungsional (Buku 17) dan toleransi geometris GD&T (Buku 18).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada bagian nyata, setiap muka datum (A, B, C pada GD&T Buku 18) butuh syarat kerataan dan kehalusan muka (Buku 16) agar benda bisa bertumpu stabil saat inspeksi CMM.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Lubang bantalan Ø40 H7 (Buku 17) mensyaratkan silindrisitas 0,005 mm (Buku 18) dan kekasaran Ra 0,8 um (Buku 16); ketiganya bekerja satu kesatuan menjaga performa mesin. <strong>Latihan:</strong> Mengapa syarat kekasaran (Buku 16) berkaitan langsung dengan penentuan kelas toleransi dimensi IT (Buku 17)? <strong>Kunci:</strong> Karena ketidakrataan muka (Rz) harus jauh lebih kecil daripada pita toleransi dimensi agar ukuran aktual fitur bisa diukur dan memenuhi fungsi rakitan.</p>
-<h4>Batas Cakupan</h4><p>Jembatan Menuju Buku 17–18; tanpa Buku 17.</p>
-<h4>Keterkaitan</h4><p>20.F ke Buku 17 (ISO 129-1:2018; ISO 2553:2019; ISO 21920-1:2021).</p>
-<h4>Kesalahan umum</h4><p>Mempelajari toleransi geometris GD&T di Buku 18 tanpa kuasai simbol datum tekstur permukaan, ulir, dan chamfer dari Buku 16.</p>
-</details>
-</details>
+
 <h2>Daftar Pustaka</h2>
 <ul>
-<li>ISO 6410-1:1993, <em>Technical drawings — Screw threads and threaded parts — Part 1: General conventions</em>, ISO.</li>
-<li>ISO 965-1:2013, <em>ISO general purpose metric screw threads — Tolerances — Part 1: Principles and basic data</em>, ISO.</li>
-<li>ISO 2162-1:1993 &amp; ISO 2162-2:1993, <em>Technical product documentation — Springs</em>, ISO.</li>
-<li>ISO 2203:1973, <em>Technical drawings — Conventional representation of gears</em>, ISO.</li>
-<li>ISO 6413:1988, <em>Technical drawings — Representation of splines and serrations</em>, ISO.</li>
-<li>ISO 2553:2019, <em>Welding and allied processes — Symbolic representation on drawings — Welded joints</em>, ISO.</li>
-<li>ISO 21920-1:2021 &amp; ISO 21920-3:2021, <em>Geometrical product specifications (GPS) — Surface texture: Profile</em>, ISO.</li>
-<li>ISO 1302:2002 (arsip), <em>Geometrical Product Specifications (GPS) — Indication of surface texture in technical product documentation</em>, ISO.</li>
-<li>ISO 128-2:2020, ISO 128-3:2022, &amp; ISO 128-50:2001, <em>Technical product documentation (TPD) — General principles of representation</em>, ISO.</li>
-<li>ISO 129-1:2018, <em>Technical product documentation (TPD) — Presentation of dimensions and tolerances — Part 1: General principles</em>, ISO.</li>
-<li>ISO 3040:2016, <em>Geometrical product specifications (GPS) — Dimensioning and tolerancing — Cones</em>, ISO.</li>
-<li>ISO 6411:1982, <em>Technical drawings — Simplified representation of centre holes</em>, ISO.</li>
-<li>ISO 13715:2017, <em>Technical product documentation — Edges of undefined shape — Indication and dimensioning</em>, ISO.</li>
-<li>ISO 15787:2001, <em>Technical product documentation — Heat-treated ferrous parts — Presentation and indications</em>, ISO.</li>
-<li>ISO 18265:2013, <em>Metallic materials — Conversion of hardness values</em>, ISO.</li>
-<li>Giesecke, F. E., et al. (2016), <em>Technical Drawing with Engineering Graphics</em> (15th ed.), Pearson.</li>
-<li>Budynas, R. G., &amp; Nisbett, J. K. (2020), <em>Shigley's Mechanical Engineering Design</em> (11th ed.), McGraw-Hill.</li>
-<li>Kalpakjian, S., &amp; Schmid, S. R. (2020), <em>Manufacturing Engineering and Technology</em> (8th ed.), Pearson.</li>
-<li>Bhushan, B. (2013), <em>Principles and Applications of Tribology</em> (2nd ed.), John Wiley &amp; Sons.</li>
-<li>ISO 261:1998, ISO 273:1979, ISO 286-1:2010, ISO 1101:2017, ISO 1328-1:2013, ISO 2339:1986, ISO 2491:1974, ISO 2492:1974, ISO 2901:2016, ISO 4063:2023, ISO 4762:2004, ISO 6194-1:2007, &amp; ISO 10642:2019 (standar pendukung komponen &amp; proses), ISO.</li>
-<li>ASME Y14.5-2018 &amp; ASME Y14.36M-2018; JIS B 0031:2003; DIN 509:2006 &amp; DIN 471 (acuan pembanding internasional).</li>
+  <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em>. Houston: OpenStax, Rice University. ISBN 978-1-951693-19-0 (digital) / 978-1-975076-43-6 (cetak). Tautan: <a href="https://openstax.org/books/prealgebra-2e/pages/10-2-use-multiplication-properties-of-exponents">https://openstax.org/books/prealgebra-2e/pages/10-2-use-multiplication-properties-of-exponents</a></li>
+  <li>Marecek, L., &amp; Anthony-Smith, M. (2020). <em>Elementary Algebra 2e</em>. Houston: OpenStax, Rice University. ISBN 978-1-951693-33-6 (digital) / 978-1-975076-46-7 (cetak). Tautan: <a href="https://openstax.org/books/elementary-algebra-2e/pages/6-2-use-multiplication-properties-of-exponents">https://openstax.org/books/elementary-algebra-2e/pages/6-2-use-multiplication-properties-of-exponents</a></li>
+  <li>Tohir, M., As'ari, A. R., Anam, A. C., &amp; Taufiq, I. (2022). <em>Matematika untuk SMP/MTs Kelas VIII</em> (Bab 1: Bilangan Berpangkat). Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. ISBN 978-602-427-919-6.</li>
+  <li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2015). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (9th ed., Bab 23). Boston: Pearson.</li>
 </ul>
