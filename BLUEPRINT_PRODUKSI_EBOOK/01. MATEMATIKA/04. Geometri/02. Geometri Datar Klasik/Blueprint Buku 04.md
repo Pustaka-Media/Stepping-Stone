@@ -565,7 +565,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Seorang siswa menulis bahwa dua sudut segitiga berukuran $48^\circ$ dan $76^\circ$, sehingga sudut ketiga adalah $66^\circ$. Periksa hasilnya.</p>
-<p><strong>Kunci:</strong> Hasil siswa salah, sebab $48^\circ + 76^\circ + 66^\circ = 190^\circ \neq 180^\circ$. Sudut ketiga yang benar ialah $180^\circ - 48^\circ - 76^\circ = 56^\circ$. Sudut ketiga yang benar ialah $180^\circ-48^\circ-76^\circ=56^\circ$.</p>
+<p><strong>Kunci:</strong> Hasil siswa salah, sebab $48^\circ + 76^\circ + 66^\circ = 190^\circ \neq 180^\circ$. Sudut ketiga yang benar ialah $180^\circ - 48^\circ - 76^\circ = 56^\circ$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan dibatasi pada soal sudut segitiga dan pasangan sudut berpelurus; verifikasi pembuktian geometri yang lebih lanjut tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -972,7 +972,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Dua ruas lintasan memiliki panjang $7$ km dan $11$ km. Agar ketiga ruas membatasi daerah segitiga, tentukan rentang panjang ruas ketiga $x$. Latihan: tentukan nilai $x$ bilangan bulat yang mungkin jika dua ruas lainnya panjangnya $4$ km dan $9$ km.</p>
-<p><strong>Kunci:</strong> $|11-7|&lt;x&lt;11+7$, sehingga $4&lt;x&lt;18$ km. Untuk latihan, $5\leq x\leq12$ km untuk nilai bulat.</p>
+<p><strong>Kunci:</strong> $|11-7|&lt;x&lt;11+7$, sehingga $4&lt;x&lt;18$ km. Untuk latihan, $5<x<13$ km, sehingga nilai bulat yang mungkin adalah $6\leq x\leq12$ km.</p>
 <h4>Batas Cakupan</h4>
 <p>Penerapan dibatasi pada lintasan dan jarak dalam geometri datar. Bab ini tidak membahas geometri bola, koordinat, atau sifat segi empat dan lingkaran.</p>
 <h4>Keterkaitan</h4>
@@ -2489,7 +2489,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Segitiga sama sisi memiliki panjang sisi $8$ cm. Tentukan keliling, tinggi, dan luasnya. Latihan: tentukan keliling dan luas segitiga sama sisi dengan panjang sisi $4$ cm.</p>
-<p><strong>Kunci:</strong> Untuk $s=8$ cm, $K=3(8)=24$ cm, $h=\frac{\sqrt{3}}{2}(8)=3\sqrt{3}$ cm, dan $L=\frac{1}{2}(8)(4\sqrt{3})=9\sqrt{3}$ cm$^2$. Untuk $s=4$ cm, $K=12$ cm dan $L=4\sqrt{3}$ cm$^2$.</p>
+<p><strong>Kunci:</strong> Untuk $s=8$ cm, $K=3(8)=24$ cm, $h=\frac{\sqrt{3}}{2}(8)=4\sqrt{3}$ cm, dan $L=\frac{1}{2}(8)(4\sqrt{3})=16\sqrt{3}$ cm$^2$. Untuk $s=4$ cm, $K=12$ cm dan $L=4\sqrt{3}$ cm$^2$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pemeriksaan sisi serta perhitungan keliling, tinggi, dan luas segitiga sama sisi; rumus luas bangun segi empat dan bahasan lingkaran tidak termasuk di sini.</p>
 <h4>Keterkaitan</h4>
@@ -2654,9 +2654,9 @@
 <li>Periksa tanda, satuan, dan kewajaran panjang terhadap sisi-sisi lain.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Seorang siswa menyatakan bahwa sisi miring segitiga dengan kaki $9$ cm dan $12$ cm adalah $14$ cm. Periksa jawabannya.</p>
-<p><strong>Kunci:</strong> $9^2+12^2=81+144=225$, sedangkan $14^2=196$. Nilainya tidak sama, jadi jawaban $14$ cm salah. Sisi miring yang benar ialah $\sqrt{225}=15$ cm.</p>
-<h4>Batas Cakupan</h4>
+<p>Seorang siswa menyatakan bahwa sisi miring segitiga dengan kaki $12$ cm dan $16$ cm adalah $20$ cm. Periksa jawabannya.</p>
+<p><strong>Kunci:</strong> $12^2+16^2=144+256=400$, sedangkan $20^2=400$. Nilainya sama, jadi jawaban $20$ cm benar. Sisi miring yang benar ialah $\sqrt{400}=20$ cm.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini memeriksa jawaban yang diperoleh melalui teorema Pythagoras; kriteria kongruensi dan kesebangunan bukan alat utama pemeriksaan yang dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan menghubungkan prosedur hitung dengan makna geometris dan menjadi bagian penting dalam menyelesaikan soal kontekstual.</p>
@@ -2996,8 +2996,8 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah segitiga memiliki sudut $A=50^\circ$ dan $B=60^\circ$. Tentukan sudut $C$.</p>
-<p><strong>Kunci:</strong> $C=180^\circ-50^\circ-60^\circ=70^\circ$.</p>
-<p>Latihan: sketsakan segitiga dengan sisi $AB=5$ cm dan $AC=7$ cm, lalu jelaskan mengapa kedua data itu saja belum menentukan satu nilai pasti untuk $BC$. Untuk latihan sketsa: karena besar $\angle A$ belum diketahui, panjang $BC$ dapat bervariasi dalam rentang $2\text{ cm} < BC < 12\text{ cm}$ sesuai ketaksamaan segitiga.</p>
+<p><strong>Kunci:</strong> $C=180^\circ-50^\circ-60^\circ=70^\circ$. Untuk latihan sketsa: karena besar $\angle A$ belum diketahui, panjang $BC$ dapat bervariasi dalam rentang $2\text{ cm} < BC < 12\text{ cm}$ sesuai ketaksamaan segitiga.</p>
+<p>Latihan: sketsakan segitiga dengan sisi $AB=5$ cm dan $AC=7$ cm, lalu jelaskan mengapa kedua data itu saja belum menentukan satu nilai pasti untuk $BC$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pembentukan model segitiga dari teks, bukan pemodelan bangun datar umum atau pengukuran lapangan dengan alat khusus.</p>
 <h4>Keterkaitan</h4>
@@ -3406,9 +3406,9 @@
 <li>Uji kembali setiap hasil terhadap informasi awal.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Segitiga sama kaki memiliki dua sudut alas masing-masing $52^\circ$. Tentukan sudut puncaknya. Sebagai latihan, pada segitiga siku-siku dengan sisi siku-siku $9$ cm dan $12$ cm, tentukan sisi miring dan jelaskan mengapa rumus yang digunakan berlaku. (Sumber: Euclid, 1956, Prop. I.5; Marecek dkk., 2020, Bab 9.3)</p>
-<p><strong>Kunci:</strong> Sudut puncak ialah $180^\circ-52^\circ-52^\circ=76^\circ$. Sisi miring pada latihan ialah $\sqrt{9^2+12^2}=15$ cm karena kedua panjang yang diketahui merupakan sisi siku-siku.</p>
-<h4>Batas Cakupan</h4>
+<p>Segitiga sama kaki memiliki dua sudut alas masing-masing $52^\circ$. Tentukan sudut puncaknya. Sebagai latihan, pada segitiga siku-siku dengan sisi siku-siku $10$ cm dan $24$ cm, tentukan sisi miring dan jelaskan mengapa rumus yang digunakan berlaku. (Sumber: Euclid, 1956, Prop. I.5; Marecek dkk., 2020, Bab 9.3)</p>
+<p><strong>Kunci:</strong> Sudut puncak ialah $180^\circ-52^\circ-52^\circ=76^\circ$. Sisi miring pada latihan ialah $\sqrt{10^2+24^2}=26$ cm karena kedua panjang yang diketahui merupakan sisi siku-siku.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas penggabungan sifat dasar segitiga, bukan pembuktian lengkap semua kriteria kongruensi atau kesebangunan.</p>
 <h4>Keterkaitan</h4>
 <p>Soal campuran menerapkan bekal Subbab A dan menyiapkan pembaca untuk menerjemahkan informasi verbal menjadi model segitiga pada Subbab C.</p>
