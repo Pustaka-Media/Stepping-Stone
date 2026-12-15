@@ -1092,7 +1092,7 @@
 
   <details>
   <summary><h3>C. Pola pada tabel perkalian dan kisi koordinat</h3></summary>
-  <p><strong>Catatan:</strong> Mengungkap simetri, pola kelipatan pada diagonal utama, dan selisih sel pada tabel perkalian $n 	imes n$.</p>
+  <p><strong>Catatan:</strong> Mengungkap simetri, pola kelipatan pada diagonal utama, dan selisih sel pada tabel perkalian <em>n</em> &times; <em>n</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung jumlah sel pada baris, kolom, diagonal, atau persegi dalam tabel perkalian serta memanfaatkan simetrinya.</p>
@@ -1431,7 +1431,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Susun dugaan aturan dari 3 suku pertama. 2. Hitung prediksi untuk suku ke-4 dan ke-5 menggunakan dugaan tersebut. 3. Bandingkan dengan data soal; jika berbeda, revisi dugaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Barisan 1, 2, 4, 8, 16, ... vs 1, 2, 4, 8, 15, ... (banyak daerah oleh 1..5 titik pada lingkaran? Sebenarnya 1, 2, 4, 8, 16 untuk 1..5 titik adalah 2<sup>n&minus;1</sup>, namun titik ke-6 menghasilkan 31 bukan 32!). Dugaan 2<sup>n&minus;1</sup> gagal di n = 6. Latihan: Barisan 2, 4, 6, 10, 16, ... memiliki tiga suku awal 2, 4, 6. Mengapa aturan u<sub>n</sub> = 2n salah? Kunci: Untuk n = 4 rumus memberi 8, padahal suku ke-4 adalah 10 (aturan sebenarnya adalah penjumlahan dua suku sebelumnya: 2+4=6, 4+6=10, 6+10=16).</p>
+  <p>Contoh: Diberikan barisan 1, 4, 9, 22, 49, .... Tiga suku pertamanya (1, 4, 9) memunculkan dugaan aturan kuadrat u<sub>n</sub> = n<sup>2</sup>, tetapi uji pada suku ke-4 memberi 4<sup>2</sup> = 16 &ne; 22 dan suku ke-5 memberi 5<sup>2</sup> = 25 &ne; 49 (rumus sebenarnya adalah u<sub>n</sub> = n<sup>2</sup> + (n&minus;1)(n&minus;2)(n&minus;3)). Dugaan u<sub>n</sub> = n<sup>2</sup> wajib ditolak. Latihan: Barisan 2, 4, 6, 10, 16, ... memiliki tiga suku awal 2, 4, 6. Mengapa aturan u<sub>n</sub> = 2n salah? Kunci: Untuk n = 4 rumus memberi 8, padahal suku ke-4 adalah 10 (aturan sebenarnya adalah penjumlahan dua suku sebelumnya: 2+4=6, 4+6=10, 6+10=16).</p>
   <h4>Batas Cakupan</h4>
   <p>Menekankan disiplin verifikasi heuristik; pembuktian deduktif formal dengan induksi dibahas di Buku 42.</p>
   <h4>Keterkaitan</h4>
@@ -1541,7 +1541,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Reduksi setiap suku terhadap m atau cari siklus sisanya. 2. Hitung jumlah sisa dalam 1 siklus penuh (sering habis dibagi m). 3. Kalikan banyak siklus penuh lalu tambah sisa suku ekornya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung sisa pembagian 1<sup>1</sup> + 2<sup>2</sup> + 3<sup>3</sup> + ... + 12<sup>12</sup> jika dibagi 5 (atau jumlah 100 bilangan asli pertama mod 7). Untuk 1 + 2 + ... + 100 mod 7: satu siklus 7 suku berjumlah 1+2+3+4+5+6+0 = 21 &equiv; 0 (mod 7). Karena 100 = 7&times;14 + 2, tersisa 1 + 2 = 3 (mod 7). Latihan: Tentukan digit satuan dari 1! + 2! + 3! + ... + 50!. Kunci: Mulai 5! = 120, semua n! (n &ge; 5) berdigit satuan 0; jadi cukup hitung 1! + 2! + 3! + 4! = 1 + 2 + 6 + 24 = 33 &rarr; digit satuan 3.</p>
+  <p>Contoh: Hitung sisa pembagian jumlah 100 bilangan asli pertama (1 + 2 + ... + 100) jika dibagi 7. satu siklus 7 suku berjumlah 1+2+3+4+5+6+0 = 21 &equiv; 0 (mod 7). Karena 100 = 7&times;14 + 2, tersisa 1 + 2 = 3 (mod 7). Latihan: Tentukan digit satuan dari 1! + 2! + 3! + ... + 50!. Kunci: Mulai 5! = 120, semua n! (n &ge; 5) berdigit satuan 0; jadi cukup hitung 1! + 2! + 3! + 4! = 1 + 2 + 6 + 24 = 33 &rarr; digit satuan 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada penjumlahan dan perkalian berhingga dengan modulus bilangan bulat positif.</p>
   <h4>Keterkaitan</h4>
