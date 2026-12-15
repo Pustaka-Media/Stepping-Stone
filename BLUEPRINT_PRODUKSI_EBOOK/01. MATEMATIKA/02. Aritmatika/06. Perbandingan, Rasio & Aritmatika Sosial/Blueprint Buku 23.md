@@ -600,7 +600,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memahami bahwa bilangan penyebut n yang lebih kecil berarti nilai pecahan 1/n (skala) lebih besar.</li>
-    <li>Mengklasifikasikan rentang skala peta rupabumi (detail &lt;= 1:10.000, menengah 1:25.000–1:50.000, kecil &lt;= 1:250.000).</li>
+    <li>Mengklasifikasikan rentang skala peta rupabumi: skala besar/detail (&gt;= 1:10.000, penyebut n &lt;= 10.000), skala menengah (1:25.000–1:50.000), dan skala kecil (&lt;= 1:250.000, penyebut n &gt;= 250.000).</li>
     <li>Menentukan skala yang sesuai untuk tujuan pengamatan wilayah sempit vs provinsi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2014,7 +2014,7 @@
   <h4>Keterkaitan</h4>
   <p>Melatih keterampilan hitung tematik sebelum aplikasi harian di Subbab 12F. Merujuk pada Kraak &amp; Ormeling, Cartography (2010).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan radius lingkaran proporsional secara linear terhadap nilai alih-alih luas lingkaran (akar kuadrat nilai).</p>
+  <p>Membuat radius simbol lingkaran sebanding secara linear dengan nilai data; seharusnya luas lingkaranlah yang sebanding dengan nilai data sehingga radiusnya sebanding dengan akar kuadrat nilai.</p>
 
   </details>
 
@@ -2276,7 +2276,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Soal menanyakan luas masing-masing petak jagung dan kacang dari contoh Subbab 14A. Simpulan: 'Luas nyata kebun seluruhnya 80 m^2, terdiri atas 48 m^2 petak jagung dan 32 m^2 petak kacang.' Latihan: Tulis simpulan utuh jika soal menanyakan jarak sebenarnya dan waktu tempuh untuk Jp = 6 cm pada skala 1 : 500.000 dengan kecepatan 60 km/jam. Kunci: Js = 30 km, waktu = 30/60 = 0,5 jam (30 menit); 'Jarak sebenarnya kedua kota adalah 30 km dan dapat ditempuh dalam waktu 30 menit.'</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada kelengkapan penyajian jawaban soal cerita.</p>
+  <p>Fokus pada kelengkapan penyajian jawaban soal cerita; penggunaan kecepatan konstan hanya sebagai operasi aritmetika bantu durasi perjalanan, sedangkan konsep formal laju dan perbandingan berbalik nilai kecepatan–waktu dibahas pada Buku 22.</p>
   <h4>Keterkaitan</h4>
   <p>Menyempurnakan hasil Subbab 14B sebelum variasi soal di Subbab 14D. Merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.6.</p>
   <h4>Kesalahan umum</h4>
@@ -2656,7 +2656,7 @@
   <h4>Batas Cakupan</h4>
   <p>Gambar dibuat secara manual di kertas milimeter/gambar atau perangkat lunak gambar 2D sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Mewujudkan tabel perhitungan Subbab 16B menjadi produk visual sebelum penyajian di Subbab 16D. Merujuk pada BSN, SNI 6502.2:2010 (2010) terkait kelengkapan legenda dan skala.</p>
+  <p>Mewujudkan tabel perhitungan Subbab 16B menjadi produk visual sebelum penyajian di Subbab 16D. Merujuk pada BSN, SNI 6502.2:2010 (2010) — khusus peta rupabumi, digunakan di sini sebagai analogi kelengkapan legenda dan skala batang.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan arah mata angin atau menggambar ukuran meja secara kira-kira tanpa mengikuti skala denah.</p>
 
@@ -2801,7 +2801,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jarak rute di peta 1 : 250.000 adalah 12 cm -&gt; Js = 30 km. Dengan sepeda berkecepatan 15 km/jam dan istirahat 20 menit, t_jalan = 30 / 15 = 2 jam, total durasi = 2 jam 20 menit. Jika berangkat pukul 07.00, tiba pukul 09.20. Latihan: Jarak jalur jalan kaki di peta 1 : 25.000 adalah 18 cm; jika berjalan dengan kecepatan 3 km/jam tanpa henti mulai pukul 06.30, pukul berapa tiba? Kunci: Js = 18 x 25.000 cm = 4,5 km; t = 4,5 / 3 = 1,5 jam (1 jam 30 menit); tiba pukul 08.00.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kecepatan rata-rata diasumsikan konstan sepanjang perjalanan.</p>
+  <p>Kecepatan rata-rata diasumsikan konstan sepanjang perjalanan hanya sebagai operasi aritmetika bantu durasi perjalanan; konsep formal laju dan perbandingan berbalik nilai kecepatan–waktu dibahas pada Buku 22.</p>
   <h4>Keterkaitan</h4>
   <p>Mengintegrasikan jarak rute Subbab 17B dengan laju perjalanan sebelum uji hasil di Subbab 17D. Merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII, Kemendikbudristek (2022), Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -2974,7 +2974,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ekstrak semua data per domain. 2) Selesaikan berurutan dari skala -&gt; jarak/luas -&gt; rasio/kadar/waktu. 3) Rangkum jawaban seluruh sub-pertanyaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tim survei menempuh rute 8 cm pada peta skala 1 : 150.000 (Js = 12 km) dengan kecepatan 4 km/jam (t = 3 jam). Setiap peserta membawa 1,5 liter minuman elektrolit berasio bubuk : air = 1 : 14 (100 ml bubuk + 1.400 ml air). Latihan: Jika rute pulang menempuh jarak 12 km pada kecepatan 6 km/jam dan tim terdiri atas 4 orang, berapa ml total bubuk elektrolit yang diperlukan untuk pulang saja dengan takaran sama? Kunci: 4 x 100 ml = 400 ml (dengan durasi pulang 2 jam).</p>
+  <p>Contoh: Tim survei menempuh rute 8 cm pada peta skala 1 : 150.000 (Js = 12 km) dengan kecepatan 4 km/jam (t = 3 jam). Setiap peserta membawa 1,5 liter minuman elektrolit berasio konsentrat sirup elektrolit : air = 1 : 14 (100 ml konsentrat + 1.400 ml air). Latihan: Jika rute pulang menempuh jarak 12 km pada kecepatan 6 km/jam dan tim terdiri atas 4 orang, berapa ml total bubuk elektrolit yang diperlukan untuk pulang saja dengan takaran sama? Kunci: 4 x 100 ml = 400 ml (dengan durasi pulang 2 jam).</p>
   <h4>Batas Cakupan</h4>
   <p>Semua parameter laju dan rasio dianggap tetap selama skenario berlangsung.</p>
   <h4>Keterkaitan</h4>
