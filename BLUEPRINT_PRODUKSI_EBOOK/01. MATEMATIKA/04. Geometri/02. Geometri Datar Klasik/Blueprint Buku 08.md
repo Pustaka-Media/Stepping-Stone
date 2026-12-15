@@ -2,1353 +2,3448 @@
 
 <h2>Daftar Bab Buku 08</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku &ldquo;Kesebangunan dan Kekongruenan&rdquo; menguraikan teori dan penerapan kekongruenan serta kesebangunan dalam geometri datar Euklides secara berjenjang: (1) hakikat kongruen dan korespondensi titik sudut; (2) postulat dan teorema kekongruenan segitiga (SSS, SAS, ASA, AAS, serta kasus siku-siku HL dan bahaya kasus ambigu SSA); (3) hakikat sebangun dan faktor skala; (4) perbandingan sisi serta kekekalan sudut pada bangun sebangun; (5) teorema kesebangunan segitiga (AA, SAS~, SSS~) dan Teorema Thales (Basic Proportionality Theorem); hingga (6) penerapan pada bayangan dan tinggi benda, foto dan peta berskala, rasio luas ($k^2$) dan volume ($k^3$), identifikasi kesalahan lazim, soal cerita terapan, proyek pengukuran lapangan, penaksiran jarak tak langsung, dan uji validitas kesebangunan. Seluruh pembahasan dibatasi pada geometri datar Euklides dan tidak mengambil alih topik segitiga umum (Buku 04), sifat khusus segiempat (Buku 05), lingkaran (Buku 06), rumus dasar luas dan keliling (Buku 07), maupun Teorema Pythagoras dan triple-nya (Buku 09).</p>
-
-<p><strong>Sumber Rujukan Utama:</strong> Euclid (<em>Elements</em>, Buku I Proposisi I.4, I.8, I.26 dan Buku VI Proposisi VI.2, VI.4&ndash;VI.7, VI.19, Clark University); NCERT (<em>Mathematics Class X</em>, Ch. 6: <em>Triangles</em>); Kemendikdasmen RI (<em>Modul Pembelajaran Matematika SMP Kelas IX: Kesebangunan dan Kekongruenan</em>); serta referensi kriteria kekongruenan dan kesebangunan modern.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Kesebangunan dan Kekongruenan" menguraikan rangkaian bab berikut: arti kekongruenan; kriteria kongruen SSS, SAS, dan ASA; arti kesebangunan; perbandingan sisi bangun sebangun; kesamaan sudut bangun sebangun; kesebangunan segitiga; garis sejajar dalam segitiga; bayangan dan tinggi benda; skala foto dan peta; perbandingan luas bangun sebangun ($k^2$); perbandingan volume bangun ruang sebangun ($k^3$); kesalahan lazim kesebangunan; soal cerita; proyek pengukuran tinggi tiang; taksiran dengan kesebangunan; serta evaluasi penguasaan kesebangunan — seluruhnya dibatasi pada konsep kesebangunan dan kekongruenan dalam geometri Euclid beserta penerapannya. Buku-buku lain dalam kelompok 02. Geometri Datar Klasik yang sama — Buku 04 ("Segitiga dan Sifatnya"); Buku 05 ("Segi Empat dan Segi Banyak"); Buku 06 ("Lingkaran dan Bagiannya"); serta Rumpun 04. Geometri Ruang — membahas pokoknya masing-masing dan tidak diulang secara mendalam di sini. Bahasan di luar daftar bab itu bukan bagian dari buku ini.</p>
 
 <details>
-<summary><h2>Bab 1: Arti Kongruen dan Korespondensi Satu-Satu</h2></summary>
-<p><strong>Catatan:</strong> Bab ini meletakkan fondasi konsep kekongruenan sebagai kesamaan bentuk dan ukuran melalui transformasi kaku (isometri) serta korespondensi satu-satu antar titik sudut poligon, tanpa langsung masuk ke uji segitiga khusus (Bab 2–4).</p>
-  <details>
-  <summary><h3>A. Makna Bentuk dan Ukuran yang Tepat Sama</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan kekongruenan secara intuitif dan formal melalui konsep himpitan tepat (superposisi) dua bangun datar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan arti dua bangun datar kongruen serta membedakan kesamaan bentuk-ukuran dari kesamaan luas semata.</p>
-  <h4>Poin bahasan</h4><p>Pengertian intuitif menimpitkan dua bangun; perbedaan 'sama bentuk dan sama ukuran' versus 'sama luas'; simbol kekongruenan $\cong$; sifat refleksif, simetris, dan transitif kekongruenan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua bangun datar $F_1$ dan $F_2$ disebut kongruen ($F_1 \cong F_2$) apabila keduanya memiliki bentuk dan ukuran yang identik. Jika $F_1$ digeser, diputar, atau dicerminkan hingga berimpit dengan $F_2$, seluruh tepi dan titik sudutnya saling menutupi tepat (Kemendikdasmen RI, 2021).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji himpitan: (1) identifikasi semua sisi dan sudut pada $F_1$ dan $F_2$; (2) terapkan isometri (translasi, rotasi, refleksi) untuk memetakan $F_1$ ke $F_2$; (3) verifikasi bahwa seluruh pasangan sisi dan sudut yang bersesuaian tepat sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua kartu identitas berukuran $8{,}56\text{ cm} \times 5{,}40\text{ cm}$ adalah kongruen ($K_1 \cong K_2$). Sebaliknya, persegi bersisi $6\text{ cm}$ ($L=36\text{ cm}^2$) dan persegi panjang $9\text{ cm} \times 4\text{ cm}$ ($L=36\text{ cm}^2$) tidak kongruen meski luasnya sama. Latihan: Selidiki apakah persegi panjang $12\text{ cm} \times 5\text{ cm}$ kongruen dengan persegi panjang $10\text{ cm} \times 6\text{ cm}$. Kunci: Tidak kongruen, karena pasangan panjang sisinya berbeda ($12 \neq 10$ dan $5 \neq 6$) meski luas keduanya $60\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan makna kekongruenan bangun datar; pembuktian kriteria segitiga (SSS, SAS, ASA) dibahas pada Bab 2–4.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar seluruh bab kekongruenan (Bab 2–4) dan pembanding utama bagi konsep kesebangunan pada Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua bangun yang luasnya sama otomatis kongruen, padahal bentuk dan panjang sisi penyusunnya dapat berbeda.</p>
-  </details>
-  <details>
-  <summary><h3>B. Korespondensi Satu-Satu Antar Titik Sudut</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan pentingnya urutan penamaan titik sudut saat menuliskan pernyataan kekongruenan poligon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan korespondensi satu-satu antar titik sudut dua poligon kongruen dan menuliskannya dalam urutan yang tepat.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan bijektif $A \leftrightarrow P$, $B \leftrightarrow Q$, $C \leftrightarrow R$; pengaruh urutan huruf pada pernyataan $\triangle ABC \cong \triangle PQR$; membaca pasangan sisi dan sudut dari urutan notasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Notasi $\triangle ABC \cong \triangle PQR$ menyatakan korespondensi berurutan: $A \leftrightarrow P$, $B \leftrightarrow Q$, dan $C \leftrightarrow R$. Akibatnya $\angle A = \angle P$, $\angle B = \angle Q$, $\angle C = \angle R$, serta $AB = PQ$, $BC = QR$, dan $AC = PR$ (Kemendikdasmen RI, Modul 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penulisan: (1) tentukan pasangan sudut yang sama besar; (2) urutkan nama titik sudut pada bangun pertama; (3) susun nama titik sudut bangun kedua mengikuti posisi sudut padanannya secara tepat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $\triangle KLM \cong \triangle XYZ$ dengan $KL = 7\text{ cm}$, $LM = 9\text{ cm}$, dan $\angle L = 65^\circ$, maka $XY = 7\text{ cm}$, $YZ = 9\text{ cm}$, dan $\angle Y = 65^\circ$. Latihan: Diketahui segiempat $ABCD \cong PQRS$ dengan $AB = 5\text{ cm}$, $BC = 8\text{ cm}$, dan $\angle D = 110^\circ$. Tentukan panjang $PQ$, $QR$, dan besar $\angle S$. Kunci: $PQ = 5\text{ cm}$, $QR = 8\text{ cm}$, dan $\angle S = 110^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada penentuan dan pembacaan korespondensi titik sudut poligon sederhana. (Sumber: Kemendikdasmen RI (2021), Modul Pembelajaran Matematika SMP Kelas IX.)</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab 1A dan menjadi syarat mutlak sebelum membaca kriteria sisi-sudut pada Bab 2–4.</p>
-  <h4>Kesalahan umum</h4><p>Menukar urutan huruf pada pernyataan kekongruenan (misalnya menulis $\triangle ABC \cong \triangle QPR$ padahal $A$ berpadanan dengan $P$), sehingga pasangan sisi yang disamakan menjadi keliru.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kekekalan Panjang Sisi dan Besar Sudut pada Isometri</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan kekongruenan dengan transformasi kaku (translasi, rotasi, refleksi) yang menjaga jarak dan sudut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa dua bangun yang diputar, digeser, atau dicerminkan tetap kongruen.</p>
-  <h4>Poin bahasan</h4><p>Invarian isometri terhadap panjang ruas garis dan besar sudut; orientasi langsung (translasi, rotasi) vs orientasi terbalik (refleksi); perbedaan isometri dengan dilatasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suatu transformasi kaku (isometri) $T$ memetakan setiap pasangan titik $(X, Y)$ ke $(X', Y')$ sedemikian hingga jarak $X'Y' = XY$ dan besar sudut $\angle X'Y'Z' = \angle XYZ$. Karena itu, bayangan hasil translasi, rotasi, atau refleksi selalu kongruen dengan bangun asalnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi isometri: (1) amati perubahan posisi atau orientasi bangun; (2) periksa apakah terjadi peregangan/pengecilan ukuran; (3) jika ukuran tidak berubah, simpulkan hubungan kongruen melalui korespondensi titik bayangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Segitiga $ABC$ dicerminkan terhadap sumbu-$Y$ menghasilkan $\triangle A'B'C'$. Meskipun orientasinya terbalik, $A'B' = AB$, $B'C' = BC$, $A'C' = AC$, sehingga $\triangle ABC \cong \triangle A'B'C'$. Latihan: Jika belah ketupat $EFGH$ dirotasi $90^\circ$ searah jarum jam menjadi $E'F'G'H'$ dengan $EF = 6\text{ cm}$ dan $\angle E = 50^\circ$, tentukan panjang $F'G'$ dan besar $\angle E'$. Kunci: $F'G' = 6\text{ cm}$ (karena semua sisi belah ketupat sama) dan $\angle E' = 50^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rumus matriks transformasi geometri analitik; fokus pada konsep invarian panjang dan sudut secara geometris. (Sumber: Kemendikdasmen RI (2021), Modul Pembelajaran Matematika SMP Kelas IX.)</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan sifat posisi bangun datar dari Subbab 1A–1B dengan pemahaman mengapa orientasi gambar tidak membatalkan kekongruenan.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bangun yang dicerminkan (terbalik kiri-kanan) atau diputar tidak lagi kongruen karena arah hadapnya berbeda.</p>
-  </details>
-  <details>
-  <summary><h3>D. Syarat Kekongruenan Dua Poligon Umum</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan dua syarat perlu dan cukup bagi kekongruenan segibanyak ($n \ge 4$) secara umum.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji apakah dua segiempat atau segilima kongruen dengan memeriksa kesamaan seluruh sudut dan sisi yang bersesuaian.</p>
-  <h4>Poin bahasan</h4><p>Dua syarat simultan kekongruenan poligon: (1) sudut bersesuaian sama besar, dan (2) sisi bersesuaian sama panjang; contoh tandingan jika hanya satu syarat terpenuhi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua poligon dengan jumlah sisi sama kongruen jika dan hanya jika terdapat korespondensi satu-satu antar titik sudutnya sehingga (i) semua pasangan sudut bersesuaian sama besar dan (ii) semua pasangan sisi bersesuaian sama panjang (rasio $k = 1$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji poligon ($n \ge 4$): (1) pastikan jumlah sisi sama; (2) periksa seluruh $n$ pasang sudut bersesuaian; (3) periksa seluruh $n$ pasang sisi bersesuaian; (4) kedua syarat harus terpenuhi sekaligus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi bersisi $5\text{ cm}$ dan belah ketupat bersisi $5\text{ cm}$ bersudut $60^\circ$ memiliki semua sisi sama panjang, tetapi sudutnya berbeda ($90^\circ \neq 60^\circ$), sehingga tidak kongruen. Latihan: Dua trapesium sama kaki memiliki sisi sejajar $6\text{ cm}$ dan $10\text{ cm}$ serta kaki $5\text{ cm}$, namun sudut alas trapesium pertama $66{,}4^\circ$ dan kedua $70^\circ$ tidak mungkin terjadi sekaligus—jelaskan mengapa memeriksa semua sisi dan sudut tetap wajib pada segiempat umum! Kunci: Pada segiempat, empat sisi yang sama panjang belum mengunci sudut (berbeda dengan segitiga yang kaku), sehingga persegi dan belah ketupat bersisi sama tetap bisa tidak kongruen.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada poligon cembung sederhana; teorema khusus segitiga diuraikan di Bab 2–4. (Sumber: Kemendikdasmen RI (2021), Modul Pembelajaran Matematika SMP Kelas IX.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan logis mengapa segitiga hanya butuh 3 unsur (Bab 2–4), sedangkan segiempat butuh syarat lebih banyak.</p>
-  <h4>Kesalahan umum</h4><p>Menggeneralisasi kriteria SSS segitiga ke segiempat dengan menganggap empat sisi sama panjang otomatis membuat dua segiempat kongruen.</p>
-  </details>
-  <details>
-  <summary><h3>E. Sifat Kekongruenan sebagai Relasi Ekuivalensi dan Aplikasinya</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan sifat refleksif, simetris, dan transitif kekongruenan dalam pembuktian berantai sederhana.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerapkan sifat refleksif ($AB = AB$), simetris, dan transitif dalam menyusun pembuktian kekongruenan dasar.</p>
-  <h4>Poin bahasan</h4><p>Sifat refleksif ($F \cong F$, ruas garis berimpit), sifat simetris ($F_1 \cong F_2 \Rightarrow F_2 \cong F_1$), sifat transitif ($F_1 \cong F_2 \land F_2 \cong F_3 \Rightarrow F_1 \cong F_3$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam pembuktian dua segitiga yang berbagi sisi atau sudut: sisi persekutuan memenuhi $PQ = PQ$ (refleksif), sedangkan jika $\triangle A \cong \triangle B$ dan $\triangle B \cong \triangle C$, maka semua ukuran $\triangle A$ sama dengan $\triangle C$ (transitif).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pembuktian berantai: (1) identifikasi sisi atau sudut yang berimpit sebagai unsur refleksif; (2) hubungkan dua bangun melalui bangun perantara jika pengukuran langsung tidak tersedia; (3) tulis kesimpulan berurutan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua ubin lantai dicetak dari cetakan yang sama ($U_1 \cong M$ dan $U_2 \cong M$). Dengan sifat simetris dan transitif, $U_1 \cong U_2$ tanpa perlu menimpitkan keduanya secara langsung. Latihan: Pada layang-layang $ABCD$ dengan $AB = AD$ dan $CB = CD$, diagonal $AC$ membagi layang-layang menjadi $\triangle ABC$ dan $\triangle ADC$. Unsur mana yang memenuhi sifat refleksif? Kunci: Sisi diagonal $AC$ pada $\triangle ABC$ sama dengan $AC$ pada $\triangle ADC$ ($AC = AC$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penggunaan logika relasi ekuivalensi sebelum memasuki pembuktian formal dua-kolom pada Bab 2–4. (Sumber: Kemendikdasmen RI (2021), Modul Pembelajaran Matematika SMP Kelas IX.)</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembaca memahami langkah 'sisi berimpit' dan 'sudut bertolak belakang' yang sering dipakai pada Bab 2–4.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencantumkan alasan 'berimpit' atau 'sifat refleksif' ketika memakai sisi persekutuan dalam bukti kekongruenan.</p>
-  </details>
-  <details>
-  <summary><h3>F. Identifikasi Bangun Kongruen pada Pola Ubin dan Simetri Lipat</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan konsep himpitan tepat dan isometri pada pengubinan bidang serta sumbu simetri lipat bangun datar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan bagian-bagian simetris yang saling kongruen akibat refleksi terhadap sumbu simetri.</p>
-  <h4>Poin bahasan</h4><p>Sumbu simetri lipat sebagai garis cermin; pembagian bangun simetris menjadi dua bagian kongruen; contoh ubin identik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika garis $l$ adalah sumbu simetri bangun $F$, maka pencerminan terhadap $l$ memetakan satu belahan $F_1$ tepat menimpit belahan $F_2$, sehingga $F_1 \cong F_2$ (Kemendikdasmen RI, 2021).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji simetri lipat: (1) tentukan garis lipat $l$; (2) pasangkan titik sudut yang saling bertemu saat dilipat; (3) simpulkan kesamaan sisi dan sudut berpadanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Garis diagonal persegi membagi persegi menjadi dua segitiga siku-siku sama kaki yang kongruen. Latihan: Mengapa diagonal persegi panjang (yang bukan persegi) membagi persegi panjang menjadi dua segitiga kongruen meskipun diagonal tersebut bukan sumbu simetri lipat? Kunci: Karena berlaku rotasi $180^\circ$ (simetri putar) yang memetakan satu segitiga tepat menimpit segitiga lainnya.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan simetri lipat dan putar sebagai contoh isometri.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab 1C–1E sebelum memasuki kriteria SSS di Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Mengira garis yang membagi bangun menjadi dua bagian kongruen selalu merupakan sumbu simetri lipat.</p>
-  </details>
-</details>
+<summary><h2>Bab 1: Arti dan Syarat Kekongruenan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas arti kekongruenan, korespondensi unsur, kriteria pembuktian, dan penerapannya pada segitiga; fokusnya adalah kesamaan bentuk dan ukuran, bukan kesebangunan yang memperbolehkan perubahan skala. Pembahasan menggunakan fakta dasar tentang segitiga seperlunya, tetapi tidak menggantikan kajian jenis, sifat, dan konstruksi segitiga dalam Buku 04 Segitiga, sifat bangun segi empat dalam Buku 05 Segi Empat, atau teorema khusus lingkaran dalam Buku 06 Lingkaran. Bab ini terbatas pada geometri datar dan tidak membahas bangun ruang dalam Rumpun 04 Geometri Ruang.</p>
 
 <details>
-<summary><h2>Bab 2: Kongruen Sisi-Sisi-Sisi (SSS)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kriteria kekongruenan Sisi-Sisi-Sisi (SSS) sebagai konsekuensi kekakuan struktur segitiga dalam geometri Euklides (Proposisi I.8 Euclid), lengkap dengan konstruksi jangka-penggaris dan pembuktian dua segitiga berimpit.</p>
-  <details>
-  <summary><h3>A. Ketegaran Segitiga dan Bunyi Kriteria SSS</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan alasan geometris mengapa tiga panjang sisi secara unik mengunci bentuk dan besar seluruh sudut segitiga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyatakan kriteria kekongruenan Sisi-Sisi-Sisi (SSS) serta syarat ketaksamaan segitiga yang menyertainya.</p>
-  <h4>Poin bahasan</h4><p>Bunyi kriteria SSS; sifat kekakuan (rigidity) segitiga dibanding segiempat; kaitan dengan Euclid's Elements Proposisi I.8; prasyarat ketaksamaan segitiga ($a + b > c$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria SSS menyatakan bahwa jika tiga sisi suatu segitiga sama panjang dengan tiga sisi segitiga lainnya ($AB = DE$, $BC = EF$, $AC = DF$), maka $\triangle ABC \cong \triangle DEF$ (Euclid, Proposisi I.8). Ketiga sisi tersebut harus terlebih dahulu memenuhi ketaksamaan segitiga ($a + b > c$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemeriksaan SSS: (1) urutkan panjang sisi kedua segitiga dari terpendek hingga terpanjang; (2) cocokkan pasangan sisi terpendek, sedang, dan terpanjang; (3) jika ketiga pasangan sama panjang, simpulkan $\triangle_1 \cong \triangle_2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ bersisi $5\text{ cm}, 7\text{ cm}, 9\text{ cm}$ dan $\triangle PQR$ bersisi $9\text{ cm}, 5\text{ cm}, 7\text{ cm}$. Setelah diurutkan, $5=5$, $7=7$, $9=9$, sehingga $\triangle ABC \cong \triangle PQR$ (SSS). Latihan: Diketahui $\triangle KLM$ bersisi $6\text{ cm}, 8\text{ cm}, 10\text{ cm}$ dan $\triangle XYZ$ bersisi $6\text{ cm}, 8\text{ cm}, 11\text{ cm}$. Apakah keduanya kongruen? Kunci: Tidak kongruen, karena pasangan sisi terpanjang berbeda ($10 \neq 11$).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan kriteria SSS dan uji panjang sisi langsung; sisi berimpit dan aplikasi khusus dibahas di subbab berikutnya. (Sumber: Euclid, Elements Buku I Proposisi I.8 (Clark University); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi kriteria pertama dari rangkaian kriteria segitiga kongruen (SSS di Bab 2, SAS di Bab 3, ASA/AAS/HL di Bab 4).</p>
-  <h4>Kesalahan umum</h4><p>Mencocokkan sisi berdasarkan posisi gambar (kiri dengan kiri, kanan dengan kanan) alih-alih mengurutkan panjang sisinya ketika salah satu segitiga terotasi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Konstruksi Jangka-Penggaris dan Ketunggalan Segitiga SSS</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan secara konstruktif mengapa hanya ada satu segitiga (hingga kekongruenan) yang dapat dibentuk dari tiga panjang sisi tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan langkah konstruksi segitiga dari tiga ruas garis $a, b, c$ menggunakan jangka dan penggaris tanpa skala.</p>
-  <h4>Poin bahasan</h4><p>Titik potong dua busur lingkaran; dua titik potong simetris menghasilkan dua segitiga yang saling kongruen melalui refleksi; bukti intuitif Proposisi I.7 dan I.8 Euclid.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan ruas $BC = a$, buat busur berpusat di $B$ berjari-jari $c$ dan busur berpusat di $C$ berjari-jari $b$. Jika $|b - c| < a < b + c$, kedua lingkaran berpotongan di tepat dua titik $A$ dan $A'$ yang simetris terhadap garis $BC$, menghasilkan $\triangle ABC \cong \triangle A'BC$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konstruksi: (1) lukis ruas alas $BC = a$; (2) jangka bukaan $c$ dari $B$; (3) jangka bukaan $b$ dari $C$ hingga memotong busur pertama di $A$; (4) hubungkan $AB$ dan $AC$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Melukis segitiga bersisi $a = 8\text{ cm}$, $b = 6\text{ cm}$, $c = 5\text{ cm}$. Karena $5 + 6 = 11 > 8$, kedua busur berpotongan membentuk segitiga tunggal (bayangan bawah $A'$ hanya pencerminan dari $A$). Latihan: Apa yang terjadi saat mencoba melukis segitiga bersisi $3\text{ cm}, 4\text{ cm}, 8\text{ cm}$? Kunci: Kedua busur berjari-jari $3\text{ cm}$ dan $4\text{ cm}$ tidak berpotongan pada alas $8\text{ cm}$ karena $3 + 4 = 7 < 8$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada logika ketunggalan konstruksi SSS; tidak membahas konstruksi garis bagi atau garis berat secara terpisah. (Sumber: Euclid, Elements Buku I Proposisi I.8 (Clark University); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Memperkuat pemahaman Subbab 2A bahwa tiga sisi mengunci besar ketiga sudut secara otomatis.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua titik perpotongan busur (di atas dan di bawah alas) menghasilkan dua segitiga yang berbeda bentuk atau tidak kongruen.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pembuktian Segitiga Berbagi Sisi dengan Kriteria SSS</h3></summary>
-  <p><strong>Catatan:</strong> Melatih penyusunan bukti formal untuk dua segitiga yang menempel pada satu sisi persekutuan (diagonal segiempat atau garis simetri).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun bukti langkah demi langkah menggunakan sifat refleksif sisi persekutuan dan kriteria SSS.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi sisi yang diketahui sama panjang; penggunaan sisi berimpit ($BD = BD$); penarikan kesimpulan sudut bersesuaian sama besar (CPCTC — Corresponding Parts of Congruent Triangles are Congruent).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika dua segitiga berbagi sisi $BD$, maka: (1) $AB = CD$ (diketahui); (2) $AD = CB$ (diketahui); (3) $BD = BD$ (berimpit/refleksif). Oleh karena itu $\triangle ABD \cong \triangle CDB$ (SSS), yang berakibat $\angle A = \angle C$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah bukti formal: (1) tulis pernyataan diketahui; (2) nyatakan sisi berimpit; (3) sebutkan kriteria SSS dan urutan titik sudut yang tepat; (4) turunkan kesamaan sudut dari hasil kongruen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada layang-layang $PQRS$ dengan $PQ = PS$ dan $RQ = RS$, buktikan $\angle Q = \angle S$. Bukti: Pada $\triangle PQR$ dan $\triangle PSR$, $PQ = PS$, $RQ = RS$, dan $PR = PR$ (berimpit), sehingga $\triangle PQR \cong \triangle PSR$ (SSS), akibatnya $\angle Q = \angle S$. Latihan: Pada jajargenjang $KLMN$ ($KL = NM$, $KN = LM$), diagonal $KM$ membagi bangun menjadi dua segitiga. Buktikan $\triangle KLM \cong \triangle MNK$. Kunci: $KL = MN$, $LM = NK$, dan $KM = MK$ (berimpit), sehingga $\triangle KLM \cong \triangle MNK$ (SSS).</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada konfigurasi dua segitiga yang berbagi satu sisi penuh; kasus berbagi sebagian sisi atau bertolak belakang dibahas pada Bab 3 dan 4. (Sumber: Euclid, Elements Buku I Proposisi I.8 (Clark University); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan sifat refleksif dari Subbab 1E dan menjadi dasar pembuktian sudut sama pada segitiga sama kaki atau layang-layang.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan sudut $\angle ABD$ dengan $\angle CDB$ sebelum membuktikan kedua segitiga kongruen (kesalahan logika melingkar), atau salah menuliskan korespondensi titik sudut pada jajargenjang.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menurunkan Besar Sudut dari Kesimpulan Kongruen SSS</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan akibat kekongruenan SSS (CPCTC) untuk menghitung besar sudut yang tidak diketahui.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan besar sudut pada satu segitiga berdasarkan sudut padanannya pada segitiga kedua setelah dibuktikan kongruen dengan SSS.</p>
-  <h4>Poin bahasan</h4><p>Prinsip bagian bersesuaian dari segitiga kongruen; menentukan sudut yang berhadapan dengan sisi sama panjang; jumlah sudut segitiga $180^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setelah $\triangle ABC \cong \triangle DEF$ terbukti lewat SSS, sudut yang terletak di hadapan sisi sama panjang pasti sama besar: jika $BC = EF$, maka $\angle A = \angle D$; jika $AC = DF$, maka $\angle B = \angle E$; dan $\angle C = 180^\circ - (\angle A + \angle B)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung sudut: (1) buktikan SSS dengan mengurutkan sisi; (2) pasangkan setiap sudut dengan sisi di hadapannya; (3) pindahkan nilai sudut yang diketahui dan gunakan $\sum \angle = 180^\circ$ bila perlu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ bersisi $AB=6, BC=8, AC=10$ dan $\triangle PQR$ bersisi $PQ=8, QR=10, PR=6$. Sudut $\angle B = 90^\circ$ (di hadapan sisi $10$). Karena $AC = QR = 10$, maka $\angle P = \angle B = 90^\circ$. Latihan: Diketahui $\triangle ABC \cong \triangle FDE$ (SSS) dengan $AB = 7$, $BC = 9$, $AC = 11$, $\angle A = 54^\circ$, dan $\angle B = 78^\circ$. Tentukan besar $\angle E$. Kunci: $A \leftrightarrow F$, $B \leftrightarrow D$, $C \leftrightarrow E$, maka $\angle E = \angle C = 180^\circ - (54^\circ + 78^\circ) = 48^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggunakan rumus aturan kosinus atau trigonometri (yang menjadi cakupan cabang Trigonometri). (Sumber: Euclid, Elements Buku I Proposisi I.8 (Clark University); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan korespondensi titik sudut (Subbab 1B) dengan hasil uji SSS (Subbab 2A–2C).</p>
-  <h4>Kesalahan umum</h4><p>Memasangkan sudut secara keliru karena tidak memperhatikan sisi mana yang berada di hadapan sudut tersebut.</p>
-  </details>
-  <details>
-  <summary><h3>E. Aplikasi Kekakuan Rangka Batang (Truss) dengan Prinsip SSS</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan sifat ketegaran segitiga SSS dalam analisis stabilitas rangka konstruksi sederhana (jembatan rangka, atap, penyangga).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa rangka segitiga lebih stabil daripada rangka segiempat dan menghitung kebutuhan panjang batang penggandaan.</p>
-  <h4>Poin bahasan</h4><p>Stabilitas mekanis rangka segitiga; deformasi rangka segiempat menjadi belah ketupat/jajargenjang; penambahan batang diagonal sebagai pengunci dua segitiga SSS.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suatu rangka segiempat dengan 4 engsel dapat berubah sudut tanpa mengubah panjang sisi (tidak kaku). Penambahan 1 batang diagonal membagi segiempat menjadi 2 segitiga yang panjang ketiga sisinya tetap, sehingga sudut-sudutnya terkunci secara matematis oleh kriteria SSS.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur desain pengaku rangka: (1) identifikasi poligon rangka dengan $n \ge 4$ sisi; (2) hitung jumlah diagonal pengunci minimum $n - 3$ agar seluruh bidang terbagi menjadi segitiga; (3) pastikan panjang batang sesuai ketaksamaan segitiga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pintu pagar persegi panjang berukuran $120\text{ cm} \times 90\text{ cm}$ melendut karena engselnya longgar. Dengan memasang satu palang diagonal sepanjang $150\text{ cm}$ ($\sqrt{120^2 + 90^2} = 150\text{ cm}$), bingkai terbagi menjadi dua segitiga bersisi $(90, 120, 150)\text{ cm}$ yang terkunci kaku oleh SSS. Latihan: Sebuah rangka segilima berengsel membutuhkan paling sedikit berapa batang diagonal tambahan agar seluruh bentuknya kaku? Kunci: $5 - 3 = 2$ batang diagonal yang membagi segilima menjadi 3 segitiga.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas aspek geometris kekakuan segitiga SSS; tidak menghitung gaya tarik-tekan atau tegangan material (cakupan Teknik Mesin/Sipil). (Sumber: Euclid, Elements Buku I Proposisi I.8 (Clark University); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 2 dengan penerapan nyata prinsip ketegaran SSS yang diperkenalkan pada Subbab 2A.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap memasang palang mendatar di tengah persegi panjang (membentuk dua persegi panjang kecil) sudah mengunci sudut siku-siku, padahal dua persegi panjang tetap bisa miring menjadi jajargenjang.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Kongruen Sisi-Sudut-Sisi (SAS)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan kriteria Sisi-Sudut-Sisi (SAS, Proposisi I.4 Euclid) dengan penekanan kritis pada syarat sudut apit serta bahaya kasus ambigu Sisi-Sisi-Sudut (SSA) yang tidak menjamin kekongruenan.</p>
-  <details>
-  <summary><h3>A. Konsep Sudut Apit dan Postulat SAS</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan posisi sudut apit di antara dua sisi serta menyatakan kriteria SAS secara formal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi apakah suatu sudut benar-benar mengapit dua sisi yang diketahui dan menerapkan kriteria SAS.</p>
-  <h4>Poin bahasan</h4><p>Pengertian sudut apit (included angle); bunyi kriteria SAS; kedudukan SAS sebagai aksioma/postulat dalam geometri modern (atau Proposisi I.4 dalam Euclid).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria SAS menyatakan bahwa jika dua sisi dan satu sudut apit pada $\triangle ABC$ berturut-turut sama dengan dua sisi dan sudut apit pada $\triangle DEF$ ($AB = DE$, $\angle B = \angle E$, $BC = EF$), maka $\triangle ABC \cong \triangle DEF$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji SAS: (1) tandai dua sisi yang diketahui panjangnya pada masing-masing segitiga; (2) periksa titik pertemuan kedua sisi tersebut; (3) pastikan sudut yang diketahui sama besar terletak tepat di titik pertemuan (mengapit kedua sisi).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$, $AB = 8\text{ cm}$, $BC = 10\text{ cm}$, dan $\angle B = 50^\circ$. Pada $\triangle PQR$, $PQ = 8\text{ cm}$, $QR = 10\text{ cm}$, dan $\angle Q = 50^\circ$. Karena $\angle B$ mengapit $AB, BC$ dan $\angle Q$ mengapit $PQ, QR$, maka $\triangle ABC \cong \triangle PQR$ (SAS). Latihan: Pada $\triangle KLM$, $KL = 6\text{ cm}$, $KM = 9\text{ cm}$, dan $\angle L = 40^\circ$. Dapatkah langsung disimpulkan kongruen dengan segitiga lain yang punya sisi $6, 9$ dan sudut $40^\circ$ lewat SAS? Kunci: Tidak, karena sudut apit bagi $KL$ dan $KM$ adalah $\angle K$, bukan $\angle L$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada identifikasi sudut apit dan penerapan langsung SAS; kasus sudut tidak mengapit dibahas tuntas di Subbab 3B. (Sumber: Euclid, Elements Buku I Proposisi I.4–I.5; Varsity Tutors (SSA Ambiguity).)</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan kriteria SSS (Bab 2) menuju kombinasi sisi dan sudut.</p>
-  <h4>Kesalahan umum</h4><p>Melihat ada dua sisi sama dan satu sudut sama lalu langsung menyimpulkan SAS tanpa mengecek letak sudut tersebut.</p>
-  </details>
-  <details>
-  <summary><h3>B. Bahaya Kasus Ambigu Sisi-Sisi-Sudut (SSA)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan dengan contoh tandingan geometris bahwa Sisi-Sisi-Sudut (SSA) bukan kriteria kekongruenan yang sah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggambar atau menjelaskan dua segitiga berbeda yang memiliki dua sisi dan satu sudut bukan apit yang sama besar.</p>
-  <h4>Poin bahasan</h4><p>Definisi kasus SSA; konstruksi busur lingkaran yang memotong sinar garis di dua titik (segitiga lancip dan segitiga tumpul); alasan penolakan SSA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan $\angle A$ lancip, sisi $c = AB$ (berdekatan dengan $\angle A$), dan sisi $a = BC$ (di hadapan $\angle A$) dengan $c \sin A < a < c$. Lingkaran berpusat di $B$ berjari-jari $a$ memotong sinar $AC$ di dua titik berbeda $C_1$ dan $C_2$, menghasilkan $\triangle ABC_1 \not\cong \triangle ABC_2$ meskipun keduanya memenuhi SSA yang sama (Varsity Tutors).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur deteksi jebakan SSA: (1) periksa apakah sudut yang sama berada di hadapan salah satu sisi, bukan di antara keduanya; (2) jika ya, nyatakan 'SSA — tidak cukup untuk menyimpulkan kongruen' kecuali ada informasi tambahan (misalnya sudut siku-siku pada Bab 4E).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh tandingan: Dua segitiga sama-sama memiliki $\angle A = 30^\circ$, $AB = 10\text{ cm}$, dan sisi di depan $\angle A$ sepanjang $BC = 6\text{ cm}$. Karena $10 \sin 30^\circ = 5 < 6 < 10$, terbentuk satu segitiga tumpul ($\angle C_1 \approx 123{,}6^\circ$) dan satu segitiga lancip ($\angle C_2 \approx 56{,}4^\circ$) yang jelas tidak kongruen. Latihan: Jelaskan mengapa SSA gagal menjamin kekongruenan pada kasus di atas. Kunci: Sisi $6\text{ cm}$ dapat berayun ke dua posisi berbeda pada alas sinar sudut $30^\circ$, menghasilkan dua segitiga dengan panjang sisi ketiga yang berbeda.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rumus Hukum Sinus secara penuh; cukup menekankan konstruksi geometris dua titik potong. (Sumber: Euclid, Elements Buku I Proposisi I.4–I.5; Varsity Tutors (SSA Ambiguity).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengaman konseptual bagi Subbab 3A dan membedakannya dari kasus khusus siku-siku HL pada Bab 4E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira SSA sah sebagai syarat kekongruenan segitiga umum.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pembuktian SAS dengan Sudut Bertolak Belakang dan Garis Sejajar</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan SAS pada konfigurasi dua segitiga yang bertemu di satu titik sudut (bentuk kupu-kupu/jam pasir).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menemukan sudut apit tersembunyi melalui sifat sudut bertolak belakang atau sudut dalam berseberangan untuk membuktikan kongruen SAS.</p>
-  <h4>Poin bahasan</h4><p>Sifat sudut bertolak belakang sama besar; sudut dalam berseberangan pada dua garis sejajar; identifikasi dua pasang sisi yang mengapit sudut pertemuan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika ruas garis $AE$ dan $BD$ berpotongan di titik tengah $C$, maka $AC = EC$, $BC = DC$, dan $\angle ACB = \angle ECD$ (bertolak belakang). Dengan demikian $\triangle ACB \cong \triangle ECD$ menurut kriteria SAS (Kemendikbud K13).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pembuktian: (1) catat panjang sisi di sekitar titik potong $C$; (2) tulis alasan kesamaan sudut ($\angle ACB = \angle ECD$ bertolak belakang); (3) terapkan SAS dan pastikan urutan huruf korespondensi tepat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruas $PQ$ dan $RS$ saling membagi dua sama panjang di titik $O$ ($PO = OQ$ dan $RO = OS$). Karena $\angle POR = \angle QOS$ (bertolak belakang), maka $\triangle POR \cong \triangle QOS$ (SAS), sehingga $PR = QS$. Latihan: Pada segiempat $ABCD$ dengan $AB = CD$ dan $AB \parallel CD$, tarik diagonal $BD$. Buktikan bahwa $\triangle ABD \cong \triangle CDB$. Kunci: $AB = CD$, $\angle ABD = \angle CDB$ (dalam berseberangan karena $AB \parallel CD$), dan $BD = BD$ (berimpit), sehingga $\triangle ABD \cong \triangle CDB$ (SAS).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada bukti kekongruenan SAS yang memanfaatkan sifat dasar sudut berpotongan/sejajar. (Sumber: Euclid, Elements Buku I Proposisi I.4–I.5; Varsity Tutors (SSA Ambiguity).)</p>
-  <h4>Keterkaitan</h4><p>Melatih pencarian informasi tersirat sebelum beralih ke kriteria dua sudut pada Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua sudut yang tampak berhadapan selalu bertolak belakang padahal garis pembentuknya tidak lurus.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menurunkan Sifat Segitiga Sama Kaki Melalui SAS</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan Teorema Segitiga Sama Kaki (Pons Asinorum / Proposisi I.5 Euclid) menggunakan kriteria SAS.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa sudut-sudut alas segitiga sama kaki sama besar dengan membandingkan $\triangle ABC$ dan $\triangle ACB$ atau lewat garis bagi sudut puncak.</p>
-  <h4>Poin bahasan</h4><p>Bukti klasik Pappus ($\triangle ABC \cong \triangle ACB$); bukti garis bagi sudut puncak $AD$ membagi $\triangle ABD \cong \triangle ACD$; akibat $BD = CD$ dan $AD \perp BC$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada $\triangle ABC$ dengan $AB = AC$, pandang korespondensi $A \leftrightarrow A$, $B \leftrightarrow C$, $C \leftrightarrow B$. Diperoleh $AB = AC$, $\angle A = \angle A$ (refleksif), $AC = AB$, sehingga $\triangle ABC \cong \triangle ACB$ (SAS). Akibatnya $\angle B = \angle C$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembuktian: (1) definisikan dua segitiga padanan (baik via refleksi diri $\triangle ABC \leftrightarrow \triangle ACB$ maupun via garis bagi $\angle A$); (2) tunjukkan dua sisi dan sudut apitnya sama; (3) simpulkan kesamaan sudut alas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $\triangle PQR$ sama kaki dengan $PQ = PR$ dan $\angle P = 40^\circ$, bukti SAS menghasilkan $\angle Q = \angle R = \frac{180^\circ - 40^\circ}{2} = 70^\circ$. Latihan: Jika garis $AD$ membagi dua sudut puncak $\angle BAC$ pada segitiga sama kaki $ABC$ ($AB = AC$), buktikan bahwa $AD$ juga merupakan garis tinggi ($AD \perp BC$). Kunci: $\triangle ABD \cong \triangle ACD$ (SAS: $AB=AC$, $\angle BAD = \angle CAD$, $AD=AD$), maka $\angle ADB = \angle ADC$; karena keduanya berpelurus ($180^\circ$), masing-masing $90^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penurunan sifat segitiga sama kaki lewat SAS; sifat lengkap segitiga sudah dibahas di Buku 04. (Sumber: Euclid, Elements Buku I Proposisi I.4–I.5; Varsity Tutors (SSA Ambiguity).)</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan kekuatan kriteria SAS sebagai alat pembuktian teoretis dalam geometri klasik.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan garis tinggi, garis berat, dan garis bagi selalu berimpit pada semua segitiga, padahal hal ini hanya berlaku khusus pada sisi puncak segitiga sama kaki atau segitiga sama sisi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pengukuran Jarak Terhalang Rintangan dengan Prinsip SAS</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan konfigurasi segitiga kongruen SAS di lapangan untuk mengukur jarak dua titik yang terhalang danau atau bangunan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang metode pengukuran jarak tak langsung menggunakan patok, tali ukur, dan sudut bertolak belakang (SAS).</p>
-  <h4>Poin bahasan</h4><p>Metode cermin/jam pasir di lapangan; penentuan titik bantu $O$ yang segaris; penyamaan dua jarak terukur terhadap $O$; penyimpulan jarak asli sama dengan jarak bayangan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk mengukur lebar danau $AB$, pilih titik $O$ di daratan yang dapat melihat $A$ dan $B$. Perpanjang $AO$ ke $A'$ dengan $OA' = OA$, dan perpanjang $BO$ ke $B'$ dengan $OB' = OB$. Karena $\angle AOB = \angle A'OB'$ (bertolak belakang), maka $\triangle AOB \cong \triangle A'OB'$ (SAS), sehingga $AB = A'B'$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lapangan: (1) tentukan titik pengamatan $O$; (2) ukur $OA$ dan buat titik $A'$ segaris di seberang $O$ sejauh $OA$; (3) ukur $OB$ dan buat $B'$ segaris di seberang $O$ sejauh $OB$; (4) ukur langsung ruas darat $A'B'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jarak $OA = 45\text{ m}$ diperpanjang ke $OA' = 45\text{ m}$, $OB = 38\text{ m}$ diperpanjang ke $OB' = 38\text{ m}$. Jika hasil ukur $A'B' = 52\text{ m}$, maka lebar danau $AB = 52\text{ m}$. Latihan: Mengapa titik $A', O, A$ dan $B', O, B$ harus benar-benar lurus? Kunci: Agar sudut $\angle AOB$ dan $\angle A'OB'$ benar-benar bertolak belakang dan sama besar sehingga SAS berlaku.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pengukuran jarak menggunakan segitiga kongruen (skala $1:1$); pengukuran memakai segitiga sebangun dibahas di Bab 10 dan 16–17. (Sumber: Euclid, Elements Buku I Proposisi I.4–I.5; Varsity Tutors (SSA Ambiguity).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi aplikasi langsung Subbab 3C dan pembanding bagi metode kesebangunan di paruh kedua buku.</p>
-  <h4>Kesalahan umum</h4><p>Membuat perpanjangan $OA'$ dan $OB'$ tidak segaris dengan $OA$ dan $OB$, sehingga sudut apitnya tidak lagi sama.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 4: Kongruen Sudut-Sisi-Sudut (ASA), AAS, dan Kasus Siku-Siku (HL)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melengkapi seluruh kriteria kekongruenan segitiga dengan membahas Sudut-Sisi-Sudut (ASA), Sudut-Sudut-Sisi (AAS), serta kriteria khusus segitiga siku-siku Sisi Miring-Kaki (HL), sekaligus merangkum batas validitas kelima kriteria.</p>
-  <details>
-  <summary><h3>A. Kriteria Sudut-Sisi-Sudut (ASA) dan Sisi Apit</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan kriteria ASA (Proposisi I.26 Euclid bagian pertama) dan membedakan peran sisi apit di antara dua sudut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji kekongruenan dua segitiga dengan kriteria ASA serta mengenali posisi sisi apit yang tepat.</p>
-  <h4>Poin bahasan</h4><p>Pengertian sisi apit (included side) antara dua sudut; bunyi kriteria ASA; ilustrasi penentuan titik potong dua sinar sudut yang tunggal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria ASA menyatakan bahwa jika dua sudut dan sisi apit di antara kedua sudut tersebut pada $\triangle ABC$ berturut-turut sama dengan dua sudut dan sisi apit pada $\triangle DEF$ ($\angle A = \angle D$, $AB = DE$, $\angle B = \angle E$), maka $\triangle ABC \cong \triangle DEF$ (Euclid, Proposisi I.26).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji ASA: (1) identifikasi dua sudut yang diketahui sama besar pada kedua segitiga; (2) periksa ruas sisi yang menghubungkan kedua titik sudut tersebut; (3) jika sisi penghubung tersebut sama panjang, simpulkan kongruen ASA.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ diketahui $\angle A = 45^\circ$, $AB = 12\text{ cm}$, $\angle B = 70^\circ$. Pada $\triangle PQR$ diketahui $\angle P = 45^\circ$, $PQ = 12\text{ cm}$, $\angle Q = 70^\circ$. Karena $AB$ diapit $\angle A, \angle B$ dan $PQ$ diapit $\angle P, \angle Q$, maka $\triangle ABC \cong \triangle PQR$ (ASA). Latihan: Diketahui $\angle K = 50^\circ$, $\angle L = 60^\circ$, dan $KL = 8\text{ cm}$ pada $\triangle KLM$; sedangkan pada $\triangle XYZ$, $\angle X = 50^\circ$, $\angle Y = 60^\circ$, dan $YZ = 8\text{ cm}$. Apakah dapat langsung disimpulkan kongruen ASA? Kunci: Tidak bisa langsung ASA karena $KL$ diapit $\angle K$ dan $\angle L$, sedangkan $YZ$ bukan sisi apit antara $\angle X$ dan $\angle Y$ (harus dicek urutan padanan sisinya).</p>
-  <h4>Batas Cakupan</h4><p>Membahas kriteria ASA dengan sisi yang benar-benar mengapit kedua sudut; penurunan ke AAS dibahas pada Subbab 4B. (Sumber: Euclid, Elements Buku I Proposisi I.26; Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi SSS (Bab 2) dan SAS (Bab 3) dengan kriteria berbasis dua sudut dan satu sisi.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap sisi manapun yang sama panjang sudah memenuhi ASA tanpa memeriksa apakah sisi tersebut diapit oleh kedua sudut yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penurunan Kriteria Sudut-Sudut-Sisi (AAS) dari ASA</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa dua sudut dan satu sisi tidak apit (AAS) tetap sah menjamin kekongruenan melalui sifat jumlah sudut segitiga $180^\circ$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menurunkan AAS dari ASA dan menerapkan AAS secara cermat dengan memperhatikan korespondensi sisi terhadap sudutnya.</p>
-  <h4>Poin bahasan</h4><p>Bukti AAS melalui $\angle C = 180^\circ - (\angle A + \angle B)$; pentingnya sisi sama panjang berada di hadapan sudut yang bersesuaian; perbedaan AAS dengan AAA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\angle A = \angle D$, $\angle B = \angle E$, dan $BC = EF$ (sisi di hadapan $\angle A$ dan $\angle D$), maka $\angle C = 180^\circ - (\angle A + \angle B) = 180^\circ - (\angle D + \angle E) = \angle F$. Karena $\angle B = \angle E$, $BC = EF$, dan $\angle C = \angle F$, maka $\triangle ABC \cong \triangle DEF$ menurut ASA (sehingga AAS terbukti sah).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji AAS: (1) pastikan dua pasang sudut sama besar; (2) periksa sisi yang sama panjang; (3) pastikan sisi tersebut terletak di hadapan pasangan sudut yang sama besar (bukan satu di depan $\angle A$ dan satu lagi di depan $\angle B$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ memiliki $\angle A = 50^\circ$, $\angle B = 60^\circ$, $BC = 9\text{ cm}$ (di depan $\angle A$). $\triangle PQR$ memiliki $\angle P = 50^\circ$, $\angle Q = 60^\circ$, $QR = 9\text{ cm}$ (di depan $\angle P$). Maka $\triangle ABC \cong \triangle PQR$ (AAS). Latihan: Jika pada contoh di atas $\triangle PQR$ justru diketahui $PR = 9\text{ cm}$ (di depan $\angle Q$), apakah tetap kongruen dengan $\triangle ABC$? Kunci: Tidak kongruen, karena sisi $9\text{ cm}$ pada $\triangle ABC$ berhadapan dengan sudut $50^\circ$, sedangkan pada $\triangle PQR$ berhadapan dengan sudut $60^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada validitas dan syarat korespondensi AAS; tidak membahas segitiga bola di luar bidang datar. (Sumber: Euclid, Elements Buku I Proposisi I.26; Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan ASA (Subbab 4A) dan membedakannya dari kasus tiga sudut AAA pada Subbab 4D.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan dua segitiga lewat AAS hanya karena ada dua sudut sama dan satu sisi sama, tanpa mengecek bahwa sisi tersebut berhadapan dengan sudut yang sama besar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kriteria Khusus Segitiga Siku-Siku: Sisi Miring-Kaki (HL)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa kasus SSA yang umumnya ambigu menjadi sah dan tunggal apabila sudutnya bernilai $90^\circ$ dan sisi terpanjangnya adalah hipotenusa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menggunakan kriteria Hypotenuse-Leg (HL) untuk menguji kekongruenan dua segitiga siku-siku.</p>
-  <h4>Poin bahasan</h4><p>Definisi hipotenusa dan kaki siku-siku; kondisi SSA dengan sudut $90^\circ$ di depan sisi terpanjang (hipotenusa); sketsa bukti lewat Teorema Pythagoras atau penempelan kaki sama panjang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria HL menyatakan bahwa jika pada dua segitiga siku-siku ($\angle C = \angle F = 90^\circ$) panjang hipotenusa sama ($AB = DE$) dan satu pasang kaki sama panjang ($AC = DF$), maka panjang kaki kedua pun sama ($BC = \sqrt{AB^2 - AC^2} = \sqrt{DE^2 - DF^2} = EF$), sehingga $\triangle ABC \cong \triangle DEF$ (lewat SSS).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji HL: (1) pastikan kedua segitiga memiliki sudut siku-siku $90^\circ$; (2) pastikan sisi di hadapan sudut $90^\circ$ (hipotenusa) sama panjang; (3) pastikan salah satu pasang kaki siku-siku sama panjang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ siku-siku di $C$ dengan $AB = 13\text{ cm}$ dan $AC = 5\text{ cm}$; $\triangle PQR$ siku-siku di $R$ dengan $PQ = 13\text{ cm}$ dan $QR = 5\text{ cm}$. Dengan HL, $\triangle ABC \cong \triangle QPR$ (kaki $BC = PR = 12\text{ cm}$). Latihan: Mengapa pada $\triangle ABC$ siku-siku di $C$ dan $\triangle DEF$ siku-siku di $F$, jika diketahui $AC = DF = 6\text{ cm}$ dan $BC = EF = 8\text{ cm}$, kriteria yang dipakai bukan HL melainkan SAS? Kunci: Karena yang diketahui adalah kedua kaki yang mengapit sudut $90^\circ$, bukan hipotenusa dan satu kaki.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penggunaan kriteria HL; pembuktian mendalam Teorema Pythagoras merupakan cakupan Buku 09. (Sumber: Euclid, Elements Buku I Proposisi I.26; Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Menjawab pengecualian kasus SSA dari Subbab 3B dan melengkapi daftar kriteria kekongruenan segitiga.</p>
-  <h4>Kesalahan umum</h4><p>Memakai label HL pada dua segitiga siku-siku padahal sisi yang sama adalah kedua kaki siku-siku (seharusnya SAS), atau keliru mengidentifikasi kaki sebagai hipotenusa.</p>
-  </details>
-  <details>
-  <summary><h3>D. Mengapa Sudut-Sudut-Sudut (AAA) Tidak Menjamin Kekongruenan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bahwa tiga sudut sama besar hanya mengunci bentuk (sebangun), bukan ukuran (kongruen).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan informasi sudut yang mengunci bentuk dari informasi sisi yang mengunci skala ukuran.</p>
-  <h4>Poin bahasan</h4><p>Contoh dua segitiga sama sisi berukuran berbeda; syarat minimal satu pasang sisi sama panjang untuk kekongruenan; AAA sebagai jembatan menuju kesebangunan (Bab 5 dan 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap kriteria kekongruenan yang sah (SSS, SAS, ASA, AAS, HL) minimal memuat satu pasang sisi yang sama panjang untuk mengunci skala ukuran. Pada AAA ($\angle A = \angle D, \angle B = \angle E, \angle C = \angle F$), seluruh sudut sama besar tetapi panjang sisi dapat diperbesar dengan faktor skala $k \neq 1$, sehingga $\triangle ABC \sim \triangle DEF$ namun belum tentu kongruen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) cek apakah ada minimal 1 informasi panjang sisi yang disamakan; (2) jika hanya sudut yang diketahui sama (AAA), nyatakan bahwa segitiga hanya dijamin sebangun, tidak cukup untuk kongruen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Segitiga sama sisi bersisi $4\text{ cm}$ dan segitiga sama sisi bersisi $10\text{ cm}$ memiliki keenam sudut sebesar $60^\circ$ (AAA terpenuhi), tetapi jelas tidak kongruen. Latihan: Dua segitiga siku-siku sama-sama memiliki sudut lancip $35^\circ$ dan $55^\circ$. Informasi minimal apa yang harus ditambahkan agar keduanya kongruen? Kunci: Minimal panjang salah satu pasang sisi yang bersesuaian harus diketahui sama (misalnya kedua hipotenusanya sama panjang, sehingga memenuhi AAS/ASA).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas rumus kesebangunan secara penuh karena Bab 5–8 khusus mengupas kesebangunan. (Sumber: Euclid, Elements Buku I Proposisi I.26; Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi transisi konseptual langsung dari Bab 1–4 (Kekongruenan) menuju Bab 5–8 (Kesebangunan).</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan AAA dengan ASA atau AAS karena sama-sama punya tiga huruf dan sudut yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>E. Matriks Keputusan Pemilihan Kriteria Kekongruenan</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun kerangka diagnostik terpadu untuk memilih di antara SSS, SAS, ASA, AAS, dan HL pada berbagai soal campuran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menganalisis informasi tersurat dan tersirat pada gambar segitiga lalu memilih kriteria kekongruenan yang paling efisien.</p>
-  <h4>Poin bahasan</h4><p>Rekapitulasi 5 kriteria sah (SSS, SAS, ASA, AAS, HL) dan 2 kriteria tidak sah (SSA, AAA); teknik menandai gambar (tick marks & arc marks); pembuktian berantai dengan CPCTC.</p>
-  <h4>Definisi &amp; notasi</h4><p>Alur keputusan: (1) tandai sisi/sudut diketahui + unsur tersirat (sisi berimpit, sudut bertolak belakang, sudut sejajar); (2) hitung jumlah sisi sama ($3 \to \text{SSS}$; $2 \to \text{cek apit: ya=SAS, tidak=cek siku-siku HL}$; $1 \to \text{cek 2 sudut: apit=ASA, tak apit=AAS}$; $0 \to \text{AAA gagal}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemecahan soal: (1) pindahkan seluruh data teks ke sketsa; (2) temukan unsur tersembunyi; (3) jalankan pohon keputusan 5 kriteria; (4) tulis bukti korespondensi dan simpulkan panjang/sudut target.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada belah ketupat $ABCD$ dengan diagonal $AC$ dan $BD$ berpotongan di $O$, untuk membuktikan $\triangle AOB \cong \triangle COB$, tersedia $AB = CB$ (sisi belah ketupat), $AO = CO$ (diagonal saling membagi dua), dan $BO = BO$ (berimpit) $\to$ SSS; atau $\angle AOB = \angle COB = 90^\circ$ $\to$ HL. Latihan: Sebutkan semua kombinasi tiga huruf dari S dan A yang TIDAK menjamin kekongruenan segitiga umum beserta alasannya. Kunci: AAA (hanya menjamin sebangun/bentuk sama, ukuran bebas) dan SSA (kasus ambigu, bisa membentuk dua segitiga berbeda bila sudut di depan sisi yang lebih pendek).</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh pembahasan kekongruenan sebelum masuk ke kesebangunan pada Bab 5. (Sumber: Euclid, Elements Buku I Proposisi I.26; Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Merangkum Bab 1–4 menjadi satu sistem pemecahan masalah yang siap dipakai pada soal pembuktian.</p>
-  <h4>Kesalahan umum</h4><p>Memilih kriteria sebelum melengkapi unsur tersirat pada gambar sehingga salah mengira data kurang.</p>
-  </details>
-  <details>
-  <summary><h3>F. Aplikasi Kriteria ASA dan AAS pada Pengukuran Jarak Garis Pantai</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan satu baseline ukur di darat dan dua sudut bidik (ASA) untuk mengukur jarak kapal atau titik di seberang teluk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memodelkan triangulasi sudut-sisi-sudut sederhana dengan cerminan segitiga kongruen di darat.</p>
-  <h4>Poin bahasan</h4><p>Baseline darat $AB$; dua sudut bidik $\alpha$ dan $\beta$ ke target $C$; pencerminan $\triangle ABC'$ di sisi darat yang memenuhi ASA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dengan mengukur alas $AB$ dan sudut $\angle CAB = \alpha$, $\angle CBA = \beta$, lalu mereplikasi $\angle C'AB = \alpha$ dan $\angle C'BA = \beta$ di darat, diperoleh $\triangle ABC \cong \triangle ABC'$ menurut ASA (Euclid, Proposisi I.26).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur lapangan: (1) tetapkan baseline $AB$; (2) catat sudut $\alpha$ dan $\beta$ ke titik target $C$; (3) bentuk sudut sama di sisi darat untuk menemukan titik bayangan $C'$; (4) ukur $AC'$ sebagai $AC$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Baseline $AB = 50\text{ m}$, $\alpha = 55^\circ$, $\beta = 65^\circ$; di darat terbentuk $AC' = 48\text{ m}$ dan $BC' = 43\text{ m}$, maka jarak titik ke kapal $AC = 48\text{ m}$. Latihan: Mengapa teknik ini tidak memerlukan pelayaran ke titik $C$? Kunci: Karena dua sudut dan satu sisi apit $AB$ sudah mengunci segitiga secara tunggal lewat ASA.</p>
-  <h4>Batas Cakupan</h4><p>Menggunakan metode replikasi segitiga kongruen (skala $1:1$), tanpa rumus Hukum Sinus. (Sumber: Euclid, Elements Buku I Proposisi I.26; Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi aplikasi SAS lapangan (Subbab 3E) dengan versi berbasis sudut (ASA).</p>
-  <h4>Kesalahan umum</h4><p>Mengukur $\alpha$ dan $\beta$ dari titik berbeda tanpa memastikan $AB$ merupakan sisi apit kedua sudut tersebut.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Arti Sebangun dan Faktor Skala</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memulai bagian kedua buku dengan mendefinisikan kesebangunan bangun datar melalui dilatasi/faktor skala $k$ serta korespondensi sudut yang sama dan rasio sisi yang konstan.</p>
-  <details>
-  <summary><h3>A. Konsep Pembesaran, Pengecilan, dan Faktor Skala</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan kesebangunan sebagai transformasi kesamaan bentuk tanpa keharusan ukuran yang sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan makna kesebangunan ($\sim$) dan menghitung faktor skala $k$ antara dua bangun sebangun.</p>
-  <h4>Poin bahasan</h4><p>Simbol kesebangunan $\sim$; hubungan antara pembesaran ($k > 1$), pengecilan ($0 < k < 1$), dan kekongruenan sebagai kasus khusus kesebangunan ($k = 1$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua bangun datar sebangun ($F_1 \sim F_2$) jika keduanya memiliki bentuk yang sama, yakni satu bangun dapat diperoleh dari bangun lainnya melalui transformasi kaku diikuti dilatasi (perbesaran/pengecilan seragam) dengan faktor skala $k > 0$. Kekongruenan adalah kesebangunan dengan $k = 1$ (Kemendikdasmen RI, Modul 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rumus faktor skala dari bangun asal $F_1$ ke bangun bayangan $F_2$: $k = \frac{\text{panjang sisi pada } F_2}{\text{panjang sisi bersesuaian pada } F_1}$. Jika $k > 1$, terjadi pembesaran; jika $0 < k < 1$, terjadi pengecilan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi panjang berukuran $6\text{ cm} \times 4\text{ cm}$ diperbesar dengan $k = 2{,}5$ menjadi $15\text{ cm} \times 10\text{ cm}$. Latihan: Foto berukuran $4\text{ cm} \times 6\text{ cm}$ diperkecil menjadi $2\text{ cm} \times 3\text{ cm}$. Berapa faktor skala pengecilannya? Kunci: $k = \frac{2}{4} = \frac{3}{6} = 0{,}5$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pengenalan arti sebangun dan faktor skala linear; rasio luas ($k^2$) dan volume ($k^3$) dibahas pada Bab 12 dan 13. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP; NCERT (Ch. 6).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar bagi seluruh Bab 6–18 yang membahas kesebangunan dan penerapannya.</p>
-  <h4>Kesalahan umum</h4><p>Membalik pembilang dan penyebut pada faktor skala sehingga tertukar antara skala pembesaran ($k = 2$) dan pengecilan ($k = 1/2$).</p>
-  </details>
-  <details>
-  <summary><h3>B. Dua Syarat Mutlak Kesebangunan Poligon</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan definisi formal kesebangunan dua poligon dengan jumlah sisi sama ($n \ge 3$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji kesebangunan dua poligon dengan memeriksa kesamaan sudut bersesuaian dan kesamaan rasio seluruh sisi bersesuaian.</p>
-  <h4>Poin bahasan</h4><p>Syarat (1) sudut bersesuaian sama besar; syarat (2) perbandingan sisi bersesuaian bernilai konstan; contoh tandingan persegi vs persegi panjang dan persegi vs belah ketupat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Poligon $P_1$ dan $P_2$ dengan $n$ sisi dikatakan sebangun ($P_1 \sim P_2$) apabila terdapat korespondensi satu-satu antar titik sudut sedemikian hingga: (1) $\angle A_i = \angle A'_i$ untuk semua $i = 1, \dots, n$, dan (2) $\frac{A'_1 A'_2}{A_1 A_2} = \frac{A'_2 A'_3}{A_2 A_3} = \dots = \frac{A'_n A'_1}{A_n A_1} = k$ (NCERT, Ch. 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji poligon: (1) periksa seluruh pasangan sudut bersesuaian; (2) hitung rasio tiap pasangan sisi bersesuaian; (3) pastikan semua rasio bernilai sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi $4\text{ cm}$ dan persegi panjang $4\text{ cm} \times 8\text{ cm}$ memiliki semua sudut $90^\circ$, tetapi rasio sisinya $\frac{4}{4}=1 \neq \frac{8}{4}=2$, sehingga tidak sebangun. Sebaliknya, persegi $4\text{ cm}$ dan belah ketupat $8\text{ cm}$ bersudut $60^\circ$ punya rasio sisi konstan $2$, tetapi sudutnya berbeda ($90^\circ \neq 60^\circ$), sehingga tidak sebangun (NCERT, Fig. 6.7). Latihan: Apakah dua segitiga sama sisi selalu sebangun? Apakah dua belah ketupat selalu sebangun? Kunci: Dua segitiga sama sisi selalu sebangun (semua sudut $60^\circ$ dan rasio sisi sama), sedangkan dua belah ketupat belum tentu sebangun karena sudut-sudutnya bisa berbeda.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada segibanyak umum; penyederhanaan khusus segitiga (AA, SAS~, SSS~) dibahas di Bab 8. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP; NCERT (Ch. 6).)</p>
-  <h4>Keterkaitan</h4><p>Memperluas syarat kekongruenan poligon (Subbab 1D) dari $k = 1$ menjadi $k > 0$ sembarang.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semua persegi panjang selalu sebangun satu sama lain hanya karena seluruh sudutnya siku-siku.</p>
-  </details>
-  <details>
-  <summary><h3>C. Korespondensi Sisi dan Urutan Penamaan Bangun Sebangun</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan cara membaca dan menulis korespondensi titik sudut pada pernyataan kesebangunan poligon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan sisi yang bersesuaian dari notasi $ABCD \sim EFGH$ tanpa tertipu posisi gambar yang terputar atau terbalik.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan urutan huruf dalam notasi $\sim$; cara membaca sisi bersesuaian dari pasangan huruf bersebelahan; cara mencocokkan sisi terpendek ke terpendek dan terpanjang ke terpanjang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika tertulis segiempat $ABCD \sim PQRS$, maka otomatis $\angle A = \angle P$, $\angle B = \angle Q$, $\angle C = \angle R$, $\angle D = \angle S$, serta $\frac{AB}{PQ} = \frac{BC}{QR} = \frac{CD}{RS} = \frac{DA}{SP}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pencocokan: (1) bila notasi diberikan, ikuti urutan huruf secara ketat; (2) bila hanya gambar tanpa notasi, pasangkan sudut yang sama besar terlebih dahulu, atau urutkan panjang sisi masing-masing bangun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $KLMN \sim WXYZ$ dengan $KL = 6$, $LM = 9$, dan $WX = 10$. Maka $\frac{6}{10} = \frac{9}{XY} \Rightarrow XY = 15$. Latihan: Segitiga $ABC \sim PQR$ dengan $AB = 5$, $BC = 7$, $AC = 8$, dan $PQ = 15$. Hitung keliling $\triangle PQR$. Kunci: $k = \frac{15}{5} = 3$, sehingga $QR = 21$, $PR = 24$, dan keliling $\triangle PQR = 15 + 21 + 24 = 60$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada pengaitan korespondensi notasi kesebangunan bangun datar. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP; NCERT (Ch. 6).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi padanan langsung Subbab 1B dalam konteks kesebangunan.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan sisi horizontal dengan sisi horizontal pada gambar yang diputar $90^\circ$, bukan berdasarkan urutan sudut yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>D. Bangun Datar yang Pasti Sebangun vs Bersyarat</h3></summary>
-  <p><strong>Catatan:</strong> Mengklasifikasikan keluarga bangun datar yang selalu sebangun dan yang memerlukan syarat tambahan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan bangun datar yang selalu sebangun (lingkaran, persegi, poligon beraturan bersisi $n$ sama) dari bangun yang bersyarat.</p>
-  <h4>Poin bahasan</h4><p>Lingkaran selalu sebangun; poligon beraturan dengan $n$ sisi sama (segitiga sama sisi, persegi, segilima beraturan) selalu sebangun; segitiga siku-siku dan persegi panjang tidak selalu sebangun.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suatu poligon beraturan bersisi $n$ memiliki seluruh sudut dalam sebesar $\frac{(n-2) \cdot 180^\circ}{n}$ dan semua sisi sama panjang $s$. Dua poligon beraturan dengan $n$ sama otomatis memiliki sudut bersesuaian sama besar dan semua rasio sisi $\frac{s_2}{s_1}$ konstan, sehingga pasti sebangun.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur klasifikasi: (1) cek apakah sudut-sudut bangun dikunci oleh definisinya; (2) cek apakah perbandingan antar sisi di dalam bangun tersebut juga tetap; (3) jika keduanya terkunci, keluarga bangun tersebut selalu sebangun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Semua persegi selalu sebangun karena semua sudut $90^\circ$ dan rasio antar sisi dalam satu persegi selalu $1:1:1:1$. Namun dua jajargenjang belum tentu sebangun. Latihan: Tentukan mana yang pasti sebangun: (a) dua lingkaran berjari-jari $3\text{ cm}$ dan $7\text{ cm}$; (b) dua segitiga sama kaki dengan sudut puncak $40^\circ$ dan $50^\circ$; (c) dua segienam beraturan. Kunci: (a) Pasti sebangun; (b) Tidak sebangun karena sudut-sudutnya berbeda ($40^\circ, 70^\circ, 70^\circ$ vs $50^\circ, 65^\circ, 65^\circ$); (c) Pasti sebangun.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sifat busur dan tali busur lingkaran (cakupan Buku 06). (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP; NCERT (Ch. 6).)</p>
-  <h4>Keterkaitan</h4><p>Memperkuat pemahaman dua syarat kesebangunan dari Subbab 5B melalui contoh keluarga geometri.</p>
-  <h4>Kesalahan umum</h4><p>Mengira semua segitiga sama kaki atau semua segitiga siku-siku selalu sebangun satu sama lain.</p>
-  </details>
-  <details>
-  <summary><h3>E. Sifat Ekuivalensi Kesebangunan dan Perbandingan Keliling</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan sifat refleksif, simetris, transitif kesebangunan serta menunjukkan bahwa rasio keliling sama dengan faktor skala $k$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menggunakan fakta bahwa perbandingan keliling dua bangun sebangun sama dengan faktor skala panjang sisinya.</p>
-  <h4>Poin bahasan</h4><p>Sifat transitif $F_1 \sim F_2 \land F_2 \sim F_3 \Rightarrow F_1 \sim F_3$; penurunan rumus keliling $K_2 = k \cdot K_1$ dari penjumlahan sisi bersesuaian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $a'_i = k \cdot a_i$ untuk setiap sisi $i = 1, \dots, n$, maka keliling bangun kedua adalah $K_2 = \sum_{i=1}^n a'_i = \sum_{i=1}^n k \cdot a_i = k \sum_{i=1}^n a_i = k \cdot K_1$. Jadi $\frac{K_2}{K_1} = k$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung keliling: (1) temukan faktor skala $k$ dari satu pasang sisi bersesuaian; (2) kalikan keliling bangun asal dengan $k$ untuk memperoleh keliling bangun sebangun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Segilima $P_1$ berkeliling $34\text{ cm}$ dan sisi terpendek $4\text{ cm}$. Segilima $P_2 \sim P_1$ memiliki sisi terpendek $10\text{ cm}$. Maka $k = \frac{10}{4} = 2{,}5$, dan keliling $P_2 = 2{,}5 \times 34 = 85\text{ cm}$. Latihan: Keliling dua poligon sebangun berturut-turut $24\text{ cm}$ dan $36\text{ cm}$. Jika salah satu sisi poligon pertama panjangnya $6\text{ cm}$, berapa panjang sisi bersesuaian pada poligon kedua? Kunci: $k = \frac{36}{24} = 1{,}5$, sehingga panjang sisi bersesuaiannya $6 \times 1{,}5 = 9\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas keliling (dimensi-1); perbandingan luas ($k^2$) dibahas terpisah di Bab 12. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP; NCERT (Ch. 6).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi penutup Bab 5 sekaligus jembatan menuju teknik perhitungan perbandingan sisi pada Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Mengira perbandingan keliling ikut dikuadratkan menjadi $k^2$ seperti perbandingan luas.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Perbandingan Sisi Sebangun</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperdalam keterampilan aljabar proporsi pada bangun sebangun, termasuk perbandingan sisi antar bangun, perbandingan rasio internal dalam satu bangun, pemanfaatan sifat proporsi, dan penentuan panjang sisi yang hilang.</p>
-  <details>
-  <summary><h3>A. Menyusun Persamaan Proporsi Antar Bangun Sebangun</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah pernyataan kesebangunan menjadi persamaan pecahan berantai dan menyelesaikan panjang sisi yang belum diketahui.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun proporsi $\frac{a_1}{a_2} = \frac{b_1}{b_2}$ secara konsisten dan menyelesaikannya lewat perkalian silang.</p>
-  <h4>Poin bahasan</h4><p>Persamaan rasio berantai; konsistensi arah perbandingan (Bangun 1 di pembilang, Bangun 2 di penyebut); perkalian silang yang sah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dari $ABCD \sim PQRS$, diperoleh $\frac{AB}{PQ} = \frac{BC}{QR} = \frac{CD}{RS} = \frac{DA}{SP} = \frac{1}{k}$. Untuk mencari nilai $x$, pilih dua pecahan yang salah satunya memuat $x$ dan lainnya memuat dua bilangan diketahui.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur aljabar proporsi: (1) tetapkan arah rasio (misal $\frac{\text{besar}}{\text{kecil}}$); (2) masukkan pasangan sisi bersesuaian; (3) lakukan perkalian silang; (4) cek kewajaran hasil (nilai sisi positif).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $PQRS \sim KLMN$ dengan $PQ = 12$, $QR = 18$, $KL = 8$, dan $LM = x$. Maka $\frac{12}{8} = \frac{18}{x} \Rightarrow 12x = 144 \Rightarrow x = 12$. Latihan: Jika $ABCD \sim EFGH$ dengan $AB = 15\text{ cm}$, $BC = 20\text{ cm}$, dan $EF = 9\text{ cm}$, tentukan panjang $FG$. Kunci: $\frac{15}{9} = \frac{20}{FG} \Rightarrow FG = \frac{9 \times 20}{15} = 12\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penyusunan proporsi linear dasar; persamaan kuadrat dari proporsi dibahas bila relevan pada aplikasi lanjutan. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab 5C dengan teknik perhitungan numerik yang lebih sistematis.</p>
-  <h4>Kesalahan umum</h4><p>Membalik arah satu pecahan (pembilang bangun A di kiri, tetapi penyebut bangun A di kanan) saat menyusun proporsi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kesetaraan Rasio Antar Bangun dan Rasio Internal Bangun</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa kesamaan rasio sisi antar dua bangun ($\frac{a'}{a} = \frac{b'}{b}$) ekuivalen dengan kesamaan rasio antar sisi di dalam masing-masing bangun ($\frac{a'}{b'} = \frac{a}{b}$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi rasio internal (rasio aspek) suatu bangun sebangun dan menggunakannya untuk menghitung sisi.</p>
-  <h4>Poin bahasan</h4><p>Sifat aljabar proporsi ($\frac{p}{q} = \frac{r}{s} \iff \frac{p}{r} = \frac{q}{s}$); rasio aspek persegi panjang; bentuk kanonik perbandingan $a : b : c$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\frac{A'B'}{AB} = \frac{B'C'}{BC} = k$, maka $A'B' = k \cdot AB$ dan $B'C' = k \cdot BC$, sehingga rasio internal $\frac{A'B'}{B'C'} = \frac{k \cdot AB}{k \cdot BC} = \frac{AB}{BC}$. Rasio bentuk internal bangun bersifat invarian di bawah dilatasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur rasio internal: (1) hitung perbandingan dua sisi dalam bangun pertama (misal $p : l$); (2) terapkan rasio yang sama pada bangun kedua untuk menemukan sisi yang hilang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi panjang berukuran $16\text{ cm} \times 10\text{ cm}$ memiliki rasio internal $8 : 5$. Jika persegi panjang sebangun memiliki lebar $15\text{ cm}$, maka panjangnya memenuhi $\frac{p}{15} = \frac{8}{5} \Rightarrow p = 24\text{ cm}$. Latihan: Sisi-sisi sebuah segitiga berbanding $3 : 4 : 5$. Jika segitiga yang sebangun dengannya memiliki sisi terpanjang $35\text{ cm}$, hitung kedua sisi lainnya. Kunci: $k = \frac{35}{5} = 7$, sehingga kedua sisi lainnya $3 \times 7 = 21\text{ cm}$ dan $4 \times 7 = 28\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada manipulasi rasio panjang sisi poligon; rasio sudut tidak mengikuti proporsi ini karena sudut tetap sama. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Memperkaya strategi Subbab 6A sehingga pembaca dapat memilih cara paling ringkas.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan perbandingan sisi secara selisih ($p' - l' = p - l$) alih-alih secara rasio ($p' / l' = p / l$).</p>
-  </details>
-  <details>
-  <summary><h3>C. Mengubah Rasio dalam Bentuk Aljabar dan Variabel</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan masalah perbandingan sisi sebangun yang panjang sisinya dinyatakan dalam bentuk aljabar linear seperti $(2x + 3)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memecahkan persamaan proporsi yang memuat variabel $x$ pada satu atau dua ruas serta memvalidasi syarat panjang sisi positif.</p>
-  <h4>Poin bahasan</h4><p>Substitusi ekspresi linear ke dalam proporsi; penyederhanaan rasio sebelum perkalian silang; uji syarat $sisi > 0$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\frac{2x + 1}{15} = \frac{x + 2}{10}$, sederhanakan penyebut atau kalikan silang: $10(2x + 1) = 15(x + 2) \Rightarrow 20x + 10 = 15x + 30 \Rightarrow 5x = 20 \Rightarrow x = 4$. Panjang sisi masing-masing adalah $9$ dan $6$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) pasangkan sisi bersesuaian secara tepat; (2) sederhanakan koefisien pecahan bila memungkinkan; (3) selesaikan persamaan linear; (4) substitusikan kembali nilai $x$ untuk memastikan seluruh panjang sisi bernilai positif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua segiempat sebangun memiliki pasangan sisi bersesuaian $AB = 3x - 2$, $PQ = 10$, $BC = x + 4$, dan $QR = 8$. Dari $\frac{3x - 2}{10} = \frac{x + 4}{8}$, diperoleh $24x - 16 = 10x + 40 \Rightarrow 14x = 56 \Rightarrow x = 4$, sehingga $AB = 10$ dan $BC = 8$. Latihan: Diketahui $\triangle ABC \sim \triangle DEF$ dengan $AB = 2x + 4$, $DE = 12$, $BC = x + 5$, dan $EF = 9$. Tentukan nilai $x$ dan panjang $AB$. Kunci: $\frac{2x+4}{12} = \frac{x+5}{9} \Rightarrow 18x + 36 = 12x + 60 \Rightarrow 6x = 24 \Rightarrow x = 4$, maka $AB = 2(4) + 4 = 12$.</p>
-  <h4>Batas Cakupan</h4><p>Membatasi model aljabar pada persamaan linear satu variabel dan kuadrat sederhana tanpa kompleksitas sistem non-linear. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menggunakan teknik proporsi Subbab 6A–6B pada konteks aljabar SMP/SMA.</p>
-  <h4>Kesalahan umum</h4><p>Berhenti pada nilai $x$ tanpa memeriksa apakah $x$ membuat panjang sisi menjadi nol atau negatif, serta lupa menjawab panjang sisi yang ditanyakan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbandingan Unsur Sekunder: Garis Tinggi, Garis Bagi, dan Garis Berat</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa pada dua segitiga sebangun, perbandingan garis tinggi, garis bagi, dan garis berat yang bersesuaian juga sama dengan faktor skala $k$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggunakan faktor skala $k$ untuk menghitung panjang garis tinggi atau garis berat pada segitiga sebangun.</p>
-  <h4>Poin bahasan</h4><p>Garis tinggi ($t$), garis bagi ($b$), dan garis berat ($m$) pada segitiga sebangun; bukti ringkas melalui kesebangunan sub-segitiga AA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\triangle ABC \sim \triangle DEF$ dengan faktor skala $k$, dan $CD, FG$ adalah garis tinggi dari sudut bersesuaian $C$ dan $F$, maka pada $\triangle ADC$ dan $\triangle DGF$ berlaku $\angle A = \angle D$ serta $\angle ADC = \angle DGF = 90^\circ$. Jadi $\triangle ADC \sim \triangle DGF$, sehingga $\frac{FG}{CD} = \frac{DF}{AC} = k$. Hal yang sama berlaku untuk garis bagi dan garis berat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penerapan: (1) tentukan faktor skala $k$ dari sisi bersesuaian; (2) pastikan garis tinggi/berat/bagi ditarik dari titik sudut yang berkorespondensi; (3) kalikan unsur sekunder tersebut dengan $k$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC \sim \triangle PQR$ dengan $AB = 10\text{ cm}$ dan $PQ = 15\text{ cm}$. Jika garis tinggi dari $C$ ke $AB$ panjangnya $6\text{ cm}$, maka garis tinggi dari $R$ ke $PQ$ adalah $\frac{15}{10} \times 6 = 9\text{ cm}$. Latihan: Diketahui $\triangle KLM \sim \triangle XYZ$ dengan perbandingan sisi $2 : 5$. Jika panjang garis berat dari $K$ ke sisi $LM$ adalah $8\text{ cm}$, tentukan panjang garis berat dari $X$ ke sisi $YZ$. Kunci: $\frac{5}{2} \times 8 = 20\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada kesebandingan unsur sekunder linear (garis tinggi, berat, bagi); tidak membahas rumus panjang garis berat (Apollonius). (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Memperluas sifat perbandingan keliling (Subbab 5E) ke seluruh ruas garis istimewa di dalam segitiga.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan garis tinggi dari sudut $A$ pada segitiga pertama dengan garis tinggi dari sudut $E$ (yang bukan padanan $A$) pada segitiga kedua.</p>
-  </details>
-  <details>
-  <summary><h3>E. Membongkar Kesalahan Persepsi pada Pengurangan atau Penambahan Sisi (Bingkai Foto)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa menambah atau mengurangi lebar yang sama di semua sisi persegi panjang (seperti bingkai foto) umumnya merusak kesebangunan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah sebuah bingkai persegi panjang sebangun dengan foto di dalamnya dengan menguji rasio sisi setelah ditambah margin seragam.</p>
-  <h4>Poin bahasan</h4><p>Margin seragam $d$; perubahan rasio $\frac{p + 2d}{l + 2d} \neq \frac{p}{l}$ untuk $p \neq l$; syarat khusus agar bingkai sebangun dengan bagian dalam (margin tidak seragam).</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan foto berukuran $p \times l$ ($p \neq l$) dengan bingkai selebar $d$ di keempat sisi. Ukuran luarnya $(p + 2d) \times (l + 2d)$. Agar sebangun, haruslah $\frac{p + 2d}{p} = \frac{l + 2d}{l} \iff p l + 2dl = p l + 2dp \iff d(l - p) = 0$, yang mustahil untuk $d > 0$ dan $p \neq l$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur desain bingkai sebangun: (1) tetapkan faktor skala $k$ untuk ukuran luar; (2) hitung lebar margin atas-bawah $d_l = \frac{(k-1)l}{2}$ dan kiri-kanan $d_p = \frac{(k-1)p}{2}$; (3) verifikasi bahwa $d_p \neq d_l$ jika $p \neq l$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Foto $20\text{ cm} \times 30\text{ cm}$ diberi bingkai selebar $5\text{ cm}$ di semua sisi sehingga luarnya $30\text{ cm} \times 40\text{ cm}$. Karena $\frac{30}{20} = 1{,}5$ sedangkan $\frac{40}{30} \approx 1{,}33$, persegi panjang luar dan dalam TIDAK sebangun. Latihan: Foto berukuran $12\text{ cm} \times 18\text{ cm}$ ingin diberi bingkai dengan margin atas-bawah $3\text{ cm}$ agar persegi panjang luar sebangun dengan foto. Berapa margin kiri-kanan yang diperlukan? Kunci: Lebar luar $12 + 2(3) = 18\text{ cm}$ ($k = \frac{18}{12} = 1{,}5$), maka panjang luar harus $18 \times 1{,}5 = 27\text{ cm}$, sehingga margin kiri-kanan adalah $\frac{27 - 18}{2} = 4{,}5\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas bingkai persegi panjang datar; konteks pemetaan dan foto udara lebih lanjut dibahas pada Bab 11. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi penguat Subbab 6B tentang perbedaan rasio dengan penjumlahan konstan.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap memberi jarak $5\text{ cm}$ di semua tepi persegi panjang otomatis menghasilkan persegi panjang yang sebangun.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Sudut Sama pada Bangun Sebangun</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas prinsip kekekalan besar sudut di bawah dilatasi/kesebangunan, cara memetakan sudut yang terotasi atau terefleksi, serta penggunaan hubungan sudut pada garis sejajar untuk menemukan kesebangunan.</p>
-  <details>
-  <summary><h3>A. Invarian Besar Sudut di Bawah Dilatasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa pembesaran atau pengecilan bangun datar mengubah panjang sisi tetapi mempertahankan besar seluruh sudut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan bahwa sudut ditentukan oleh bukaan dua sinar garis, bukan oleh panjang kaki sudutnya.</p>
-  <h4>Poin bahasan</h4><p>Definisi sudut sebagai ukuran rotasi dua sinar; sifat kekekalan sudut pada kesebangunan ($\angle A' = \angle A$); ketidakbergantungan besar sudut terhadap faktor skala $k$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika poligon $P' \sim P$ dengan faktor skala $k > 0$, maka untuk setiap titik sudut bersesuaian berlaku $\angle A' = \angle A$. Mengalikan panjang sisi dengan $k$ memperpanjang kaki sudut secara proporsional tanpa mengubah kemiringan relatif kedua kaki tersebut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi sudut: (1) konfirmasi bahwa dua bangun sebangun; (2) cocokkan titik sudut yang bersesuaian; (3) salin besar sudutnya secara langsung ($\times 1$, bukan $\times k$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Segitiga dengan sudut $30^\circ, 60^\circ, 90^\circ$ diperbesar dengan faktor skala $k = 5$. Besar sudut segitiga hasil pembesaran tetap $30^\circ, 60^\circ, 90^\circ$, bukan $150^\circ, 300^\circ, 450^\circ$. Latihan: Layang-layang $ABCD$ memiliki $\angle A = 100^\circ$, $\angle B = 95^\circ$, dan $\angle C = 70^\circ$. Jika $PQRS \sim ABCD$ dengan faktor skala $k = 3$, tentukan besar $\angle S$. Kunci: Pada $ABCD$, $\angle D = 360^\circ - (100^\circ + 95^\circ + 70^\circ) = 95^\circ$, sehingga $\angle S = \angle D = 95^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada sifat sudut dalam poligon datar sebangun; pembuktian kriteria AA dibahas di Bab 8. (Sumber: Euclid, Elements Buku VI Proposisi VI.4; Kemendikdasmen RI (Modul 1).)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pembahasan sisi pada Bab 6 dengan menegaskan peran sudut sebagai penentu bentuk.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan besar sudut dengan faktor skala $k$ saat bangun diperbesar atau dibagi $k$ saat bangun diperkecil.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menentukan Sudut Bersesuaian dari Perbandingan Sisi</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan ukuran relatif sisi (terpendek, sedang, terpanjang) dengan letak sudut bersesuaian apabila orientasi bangun tidak sejajar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan pasangan sudut yang sama besar pada dua segitiga sebangun hanya dari panjang sisi-sisinya.</p>
-  <h4>Poin bahasan</h4><p>Aturan korespondensi sudut-sisi: sudut terbesar menghadap sisi terpanjang dan sudut terkecil menghadap sisi terpendek; membaca urutan sudut dari rasio sisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada $\triangle ABC$ dan $\triangle PQR$ yang sebangun, jika $\frac{AB}{QR} = \frac{BC}{RP} = \frac{AC}{QP}$, maka sudut di hadapan sisi padanan pasti sama: $\angle C = \angle P$ (di depan $AB, QR$), $\angle A = \angle Q$ (di depan $BC, RP$), dan $\angle B = \angle R$ (di depan $AC, QP$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan sudut: (1) urutkan panjang sisi kedua bangun dari terkecil ke terbesar; (2) pasangkan sisi yang sebanding; (3) identifikasi sudut di seberang masing-masing sisi sebagai pasangan sudut yang sama besar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ bersisi $6, 8, 10$ dan $\triangle XYZ$ bersisi $9, 12, 15$ ($XY=12, YZ=15, XZ=9$). Sisi terpendek $6$ (di depan $\angle C$ atau $\angle A$ tergantung label; misal $AB=6, BC=8, AC=10$) berpadanan dengan $XZ=9$. Maka sudut di depan $AB$ ($\angle C$) sama dengan sudut di depan $XZ$ ($\angle Y$). Latihan: Diketahui $\triangle KLM$ dengan $KL=4, LM=5, KM=6$ sebangun dengan $\triangle DEF$ dengan $DE=12, EF=8, DF=10$. Sudut manakah pada $\triangle DEF$ yang sama besar dengan $\angle K$? Kunci: Urutan sisi $4:5:6$ berpadanan dengan $8:10:12$, jadi $KL \leftrightarrow EF$, $LM \leftrightarrow DF$, $KM \leftrightarrow DE$. Sudut $\angle K$ menghadap $LM=5$, yang berpadanan dengan $DF=10$, sehingga $\angle K = \angle E$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada segitiga dan poligon yang telah diketahui sebangun berdasarkan panjang sisi. (Sumber: Euclid, Elements Buku VI Proposisi VI.4; Kemendikdasmen RI (Modul 1).)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan perbandingan panjang sisi (Bab 6) dengan identifikasi sudut (Subbab 7A).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap sudut di sebelah kiri pada gambar pertama otomatis sama dengan sudut di sebelah kiri pada gambar kedua tanpa mengecek rasio sisi.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pasangan Sudut pada Konfigurasi Segitiga Bertumpuk dan Jam Pasir</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi pasangan sudut sama besar ketika dua bangun sebangun berbagi sudut atau dibentuk oleh garis sejajar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menemukan pasangan sudut sehadap, dalam berseberangan, dan sudut berimpit dalam satu diagram gabungan.</p>
-  <h4>Poin bahasan</h4><p>Sudut berimpit (shared angle); sudut sehadap pada garis sejajar (konfigurasi segitiga bertumpuk); sudut dalam berseberangan dan bertolak belakang (konfigurasi jam pasir).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $DE \parallel BC$ pada $\triangle ABC$ dengan $D \in AB$ dan $E \in AC$, maka $\angle A$ berimpit, $\angle ADE = \angle ABC$ (sehadap), dan $\angle AED = \angle ACB$ (sehadap). Jika $AB \parallel CD$ dengan $AD$ dan $BC$ berpotongan di $O$, maka $\angle AOB = \angle COD$ (bertolak belakang) dan $\angle OAB = \angle ODC$ (dalam berseberangan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis diagram: (1) cari tanda panah sejajar ($\parallel$) atau sudut persekutuan; (2) tandai sudut sama dengan simbol busur ($1, 2, 3$ garis); (3) susun korespondensi huruf sesuai tanda busur tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle PQR$, titik $S$ pada $PQ$ dan $T$ pada $PR$ memenuhi $ST \parallel QR$. Karena $\angle P = \angle P$ dan $\angle PST = \angle PQR$, maka urutan korespondensi sebangunnya adalah $\triangle PST \sim \triangle PQR$. Latihan: Pada trapesium $ABCD$ dengan $AB \parallel CD$, diagonal $AC$ dan $BD$ berpotongan di $O$. Tuliskan urutan titik sudut yang tepat untuk menyatakan kesebangunan $\triangle AOB$ dengan segitiga di seberangnya. Kunci: $\angle OAB = \angle OCD$ dan $\angle OBA = \angle ODC$ (dalam berseberangan), serta $\angle AOB = \angle COD$ (bertolak belakang), sehingga $\triangle AOB \sim \triangle COD$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada identifikasi sudut sama; pembuktian kesebangunan AA dan Teorema Thales dibahas lengkap di Bab 8 dan 9. (Sumber: Euclid, Elements Buku VI Proposisi VI.4; Kemendikdasmen RI (Modul 1).)</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembaca mengenali pola gambar klasik yang sering muncul pada Bab 8–10.</p>
-  <h4>Kesalahan umum</h4><p>Menulis korespondensi $\triangle AOB \sim \triangle DOC$ pada trapesium $AB \parallel CD$ padahal $A$ berpadanan dengan $C$, bukan $D$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Sudut pada Segitiga Siku-Siku dengan Garis Tinggi ke Hipotenusa</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis pasangan sudut komplemen ketika garis tinggi ditarik dari sudut siku-siku ke sisi miring.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menunjukkan kesamaan sudut-sudut lancip pada ketiga segitiga siku-siku yang terbentuk akibat garis tinggi ke hipotenusa.</p>
-  <h4>Poin bahasan</h4><p>Sudut saling berpenyiku ($\alpha + \beta = 90^\circ$); tiga segitiga sebangun: $\triangle ABC \sim \triangle CBD \sim \triangle ACD$ (untuk $\angle C = 90^\circ$, $CD \perp AB$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $\triangle ABC$ siku-siku di $C$ dan $CD \perp AB$. Jika $\angle A = \alpha$, maka $\angle B = 90^\circ - \alpha = \beta$. Pada $\triangle ACD$, $\angle ACD = 90^\circ - \alpha = \beta$. Pada $\triangle CBD$, $\angle BCD = 90^\circ - \beta = \alpha$. Jadi ketiga segitiga memiliki himpunan sudut tepat $\{\alpha, \beta, 90^\circ\}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan: (1) beri label $\alpha$ pada $\angle A$ dan $\beta = 90^\circ - \alpha$ pada $\angle B$; (2) isi sudut komplemen di puncak $C$ dan di titik kaki $D$; (3) baca pasangan sisi di depan $\alpha$, $\beta$, dan $90^\circ$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $\angle A = 32^\circ$ pada $\triangle ABC$ siku-siku di $C$ dengan $CD \perp AB$, maka $\angle B = 58^\circ$, $\angle ACD = 58^\circ$, dan $\angle BCD = 32^\circ$. Latihan: Pada konfigurasi yang sama, tuliskan urutan korespondensi kesebangunan antara $\triangle ACD$ dan $\triangle CBD$. Kunci: Pada $\triangle ACD$: sudut $\alpha$ di $A$, $\beta$ di $C$, $90^\circ$ di $D$. Pada $\triangle CBD$: sudut $\alpha$ di $C$, $\beta$ di $B$, $90^\circ$ di $D$. Jadi $\triangle ACD \sim \triangle CBD$.</p>
-  <h4>Batas Cakupan</h4><p>Membahas pemetaan sudutnya; penurunan rumus panjang sisi ($CD^2 = AD \cdot DB$) dipelajari pada subbab kesebangunan segitiga di Bab 8. (Sumber: Euclid, Elements Buku VI Proposisi VI.4; Kemendikdasmen RI (Modul 1).)</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan pemanfaatan konsep komplemen sudut dalam membangun kesebangunan tersembunyi.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengira $\angle ACD = \angle A$ dan $\angle BCD = \angle B$, padahal justru bersilang ($\alpha$ dan $\beta$ bertukar tempat).</p>
-  </details>
-  <details>
-  <summary><h3>E. Aljabar Sudut pada Bangun Sebangun</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan soal pencarian besar sudut yang dinyatakan dalam variabel aljabar pada dua poligon sebangun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun persamaan linear dari kesamaan sudut bersesuaian dan jumlah sudut dalam poligon.</p>
-  <h4>Poin bahasan</h4><p>Persamaan $\angle A = \angle P$ untuk mencari nilai variabel; jumlah sudut segiempat $360^\circ$ dan segitiga $180^\circ$; verifikasi besar sudut positif dan kurang dari $180^\circ$ (poligon cembung).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika segiempat $ABCD \sim PQRS$ dengan $\angle A = (3x + 10)^\circ$, $\angle P = (5x - 20)^\circ$, dan $\angle B = 85^\circ$, maka $3x + 10 = 5x - 20 \Rightarrow 2x = 30 \Rightarrow x = 15$, sehingga $\angle A = \angle P = 55^\circ$ dan $\angle Q = \angle B = 85^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyelesaian: (1) pasangkan sudut bersesuaian sesuai urutan notasi; (2) samakan kedua ekspresi sudut (jangan dikali faktor skala); (3) gunakan jumlah sudut poligon $(n-2)\cdot 180^\circ$ untuk mencari sudut tersisa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle KLM \sim \triangle XYZ$ dengan $\angle K = (2x + 15)^\circ$, $\angle X = (4x - 25)^\circ$, dan $\angle Y = 70^\circ$. Diperoleh $2x + 15 = 4x - 25 \Rightarrow x = 20$, sehingga $\angle K = \angle X = 55^\circ$ dan $\angle M = \angle Z = 180^\circ - (55^\circ + 70^\circ) = 55^\circ$. Latihan: Diketahui $ABCD \sim EFGH$ dengan $\angle A = 80^\circ$, $\angle F = 110^\circ$, $\angle C = (3y - 5)^\circ$, dan $\angle H = (2y + 15)^\circ$. Tentukan nilai $y$ dan besar $\angle D$. Kunci: $\angle C = \angle G$ tidak langsung diberikan, tetapi $\angle A + \angle B + \angle C + \angle D = 360^\circ$ dengan $\angle B = \angle F = 110^\circ$ dan $\angle D = \angle H = 2y + 15$. Maka $80 + 110 + (3y - 5) + (2y + 15) = 360 \Rightarrow 5y + 200 = 360 \Rightarrow y = 32$, dan $\angle D = 2(32) + 15 = 79^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada persamaan aljabar linear satu variabel untuk besar sudut. (Sumber: Euclid, Elements Buku VI Proposisi VI.4; Kemendikdasmen RI (Modul 1).)</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 7 sebelum masuk ke kriteria formal kesebangunan segitiga pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan dua sudut yang tidak berkorespondensi saat menyusun persamaan aljabar.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 8: Kesebangunan Segitiga (AA, SAS~, SSS~)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merumuskan tiga kriteria kesebangunan segitiga (AA, SAS~, SSS~) beserta pembuktian klasiknya dalam Euclid's Elements Buku VI dan penerapannya pada segitiga siku-siku dengan garis tinggi.</p>
-  <details>
-  <summary><h3>A. Kriteria Sudut-Sudut (AA) dan Implikasinya</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan mengapa dua pasang sudut yang sama besar sudah cukup menjamin dua segitiga sebangun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menggunakan kriteria kesebangunan Sudut-Sudut (AA) pada berbagai konfigurasi segitiga.</p>
-  <h4>Poin bahasan</h4><p>Penurunan AA dari AAA via jumlah sudut $180^\circ$; Proposisi VI.4 Euclid (segitiga sama sudut memiliki sisi-sisi di sekitar sudut sama yang sebanding); efisiensi uji AA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria AA menyatakan bahwa jika dua sudut pada $\triangle ABC$ sama besar dengan dua sudut pada $\triangle DEF$ ($\angle A = \angle D$ dan $\angle B = \angle E$), maka sudut ketiga otomatis sama ($\angle C = \angle F = 180^\circ - \angle A - \angle B$). Menurut Proposisi VI.4 Euclid, sisi-sisi yang bersesuaian pasti sebanding, sehingga $\triangle ABC \sim \triangle DEF$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji AA: (1) temukan minimal dua pasang sudut sama besar (diketahui langsung, bertolak belakang, berimpit, atau sejajar); (2) nyatakan $\triangle_1 \sim \triangle_2$ (AA); (3) susun proporsi sisi untuk menghitung panjang yang dicari.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ dan $\triangle EDC$, $\angle B = \angle D = 90^\circ$ dan $\angle ACB = \angle ECD$ (bertolak belakang). Maka $\triangle ABC \sim \triangle EDC$ (AA). Jika $AB = 6$, $BC = 8$, dan $CD = 4$, maka $\frac{ED}{6} = \frac{4}{8} \Rightarrow ED = 3$. Latihan: Pada trapesium $PQRS$ ($PQ \parallel RS$), diagonal berpotongan di $T$ dengan $PQ = 14$, $RS = 21$, dan $PT = 6$. Hitung panjang $RT$. Kunci: $\triangle PTQ \sim \triangle RTS$ (AA), sehingga $\frac{RT}{PT} = \frac{RS}{PQ} \Rightarrow \frac{RT}{6} = \frac{21}{14} \Rightarrow RT = 9$.</p>
-  <h4>Batas Cakupan</h4><p>Membahas kriteria AA secara khusus; kriteria perbandingan sisi (SAS~ dan SSS~) diuraikan pada Subbab 8B–8C. (Sumber: Euclid, Elements Buku VI Proposisi VI.4–VI.8; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menggunakan temuan sudut sama dari Bab 7 untuk membuktikan kesebangunan segitiga tanpa harus mengukur semua sisi.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap AA berlaku juga untuk segiempat (padahal segiempat dengan keempat sudut sama belum tentu sebangun).</p>
-  </details>
-  <details>
-  <summary><h3>B. Kriteria Sisi-Sudut-Sisi Sebangun (SAS~)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kriteria SAS~ (Proposisi VI.6 Euclid) dengan penekanan pada kesebandingan dua pasang sisi dan kesamaan sudut apitnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji kesebangunan dua segitiga ketika diketahui dua pasang sisi dan satu sudut di antara keduanya.</p>
-  <h4>Poin bahasan</h4><p>Syarat rasio sisi apit $\frac{AB}{DE} = \frac{BC}{EF}$ dan $\angle B = \angle E$; pembuktian ringkas Proposisi VI.6 Euclid; perbedaan dengan SSA~.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika dua pasang sisi bersesuaian memiliki perbandingan sama ($\frac{AB}{DE} = \frac{BC}{EF} = k$) dan sudut yang diapit kedua sisi tersebut sama besar ($\angle B = \angle E$), maka $\triangle ABC \sim \triangle DEF$ menurut kriteria SAS~ (Euclid, Proposisi VI.6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji SAS~: (1) identifikasi sudut apit yang sama besar ($ngle B = ngle E$); (2) pasangkan dua sisi pengapit dari masing-masing segitiga (pendek dengan pendek, panjang dengan panjang); (3) cek apakah kedua rasio bernilai sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$, $AB = 6$, $AC = 9$, $\angle A = 50^\circ$. Pada $\triangle PQR$, $PQ = 10$, $PR = 15$, $\angle P = 50^\circ$. Karena $\frac{6}{10} = \frac{9}{15} = \frac{3}{5}$ dan $\angle A = \angle P$, maka $\triangle ABC \sim \triangle PQR$ (SAS~). Latihan: Diketahui $\triangle ABC$ dengan $AB = 8$, $BC = 12$, $\angle B = 40^\circ$ dan $\triangle DEF$ dengan $DE = 12$, $EF = 16$, $\angle E = 40^\circ$. Apakah keduanya sebangun? Kunci: Rasio sisinya $\frac{8}{12} = \frac{2}{3}$ sedangkan $\frac{12}{16} = \frac{3}{4}$. Karena $\frac{2}{3} \neq \frac{3}{4}$, kedua segitiga tidak sebangun.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada kasus dua sisi mengapit sudut yang sama; kasus perbandingan tiga sisi dibahas di Subbab 8C. (Sumber: Euclid, Elements Buku VI Proposisi VI.4–VI.8; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi analog langsung kriteria SAS kekongruenan (Bab 3) dalam konteks rasio kesebangunan.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan sisi secara asal tanpa mencocokkan pendek-dengan-pendek dan panjang-dengan-panjang di sekitar sudut apit.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kriteria Sisi-Sisi-Sisi Sebangun (SSS~)</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan kriteria SSS~ (Proposisi VI.5 Euclid) untuk membuktikan kesebangunan hanya dari panjang ketiga sisi segitiga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji kesebangunan dua segitiga ketika hanya diketahui panjang seluruh sisinya tanpa informasi sudut.</p>
-  <h4>Poin bahasan</h4><p>Syarat tiga rasio sama $\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}$; prosedur mengurutkan sisi; kesimpulan bahwa sudut-sudut bersesuaian otomatis sama besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika ketiga pasangan sisi bersesuaian dari $\triangle ABC$ dan $\triangle DEF$ memiliki perbandingan yang sama ($\frac{AB}{DE} = \frac{BC}{EF} = \frac{AC}{DF} = k$), maka $\triangle ABC \sim \triangle DEF$ menurut kriteria SSS~ (Euclid, Proposisi VI.5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji SSS~: (1) urutkan ketiga panjang sisi segitiga pertama: $s_1 \le s_2 \le s_3$; (2) urutkan ketiga panjang sisi segitiga kedua: $t_1 \le t_2 \le t_3$; (3) hitung $\frac{s_1}{t_1}$, $\frac{s_2}{t_2}$, dan $\frac{s_3}{t_3}$; (4) jika ketiganya sama, simpulkan sebangun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ bersisi $4, 6, 7\text{ cm}$ dan $\triangle PQR$ bersisi $14, 8, 12\text{ cm}$. Setelah diurutkan: $\frac{4}{8} = \frac{6}{12} = \frac{7}{14} = \frac{1}{2}$, maka $\triangle ABC \sim \triangle PQR$ (SSS~). Latihan: $\triangle KLM$ bersisi $5, 7, 9$ dan $\triangle XYZ$ bersisi $10, 14, 17$. Apakah keduanya sebangun? Kunci: Tidak sebangun, karena $\frac{5}{10} = \frac{7}{14} = 0{,}5$, tetapi $\frac{9}{17} \approx 0{,}529 \neq 0{,}5$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada segitiga; pada segiempat, rasio seluruh sisi sama belum cukup karena sudut tetap harus diperiksa. (Sumber: Euclid, Elements Buku VI Proposisi VI.4–VI.8; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi tiga kriteria utama kesebangunan segitiga (AA, SAS~, SSS~).</p>
-  <h4>Kesalahan umum</h4><p>Hanya memeriksa dua pasang rasio sisi lalu berhenti tanpa mengecek pasangan sisi ketiga.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kesebangunan pada Segitiga Siku-Siku dan Teorema Garis Tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus klasik panjang garis tinggi dan proyeksi sisi siku-siku (rata-rata geometrik) dari kesebangunan tiga segitiga siku-siku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menurunkan dan menggunakan rumus $CD^2 = AD \cdot DB$, $AC^2 = AD \cdot AB$, dan $BC^2 = BD \cdot AB$ melalui kesebangunan AA.</p>
-  <h4>Poin bahasan</h4><p>Kesebangunan $\triangle ABC \sim \triangle ACD \sim \triangle CBD$ (Subbab 7D); konsep rata-rata geometrik (mean proportional); catatan Proposisi VI.8 Euclid.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dari $\triangle ACD \sim \triangle CBD$ (AA), diperoleh $\frac{AD}{CD} = \frac{CD}{BD} \Rightarrow CD^2 = AD \cdot BD$. Dari $\triangle ABC \sim \triangle ACD$, diperoleh $\frac{AB}{AC} = \frac{AC}{AD} \Rightarrow AC^2 = AD \cdot AB$. Dari $\triangle ABC \sim \triangle CBD$, diperoleh $\frac{AB}{BC} = \frac{BC}{BD} \Rightarrow BC^2 = BD \cdot AB$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur aplikasi: (1) pastikan sudut puncak $90^\circ$ dan garis $CD$ tegak lurus hipotenusa $AB$; (2) identifikasi segmen $AD$, $BD$, dan $AB = AD + BD$; (3) pilih rumus rata-rata geometrik yang sesuai dengan ruas yang ditanyakan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ siku-siku di $C$ dengan $CD \perp AB$, diketahui $AD = 4\text{ cm}$ dan $BD = 9\text{ cm}$. Maka $CD = \sqrt{4 \times 9} = 6\text{ cm}$, $AC = \sqrt{4 \times 13} = 2\sqrt{13}\text{ cm}$, dan $BC = \sqrt{9 \times 13} = 3\sqrt{13}\text{ cm}$. Latihan: Diketahui $AD = 3\text{ cm}$ dan $CD = 6\text{ cm}$ pada konfigurasi yang sama. Tentukan panjang $BD$ dan $AB$. Kunci: $CD^2 = AD \cdot BD \Rightarrow 36 = 3 \cdot BD \Rightarrow BD = 12\text{ cm}$, sehingga $AB = 3 + 12 = 15\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas penurunan berbasis kesebangunan AA; tidak mengambil alih bukti luas Teorema Pythagoras (Buku 09). (Sumber: Euclid, Elements Buku VI Proposisi VI.4–VI.8; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan langsung pemetaan sudut dari Subbab 7D dan kriteria AA dari Subbab 8A.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan rumus $CD^2 = AD \cdot BD$ pada segitiga yang sudut puncaknya bukan $90^\circ$ atau garis $CD$-nya bukan garis tinggi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rangkuman Kriteria dan Kasus SSA pada Kesebangunan (Proposisi VI.7)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan tabel kriteria kekongruenan vs kesebangunan dan menjelaskan syarat khusus agar SSA~ berlaku (Proposisi VI.7 Euclid).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan kriteria kekongruenan dan kesebangunan secara utuh serta memahami alasan kasus ambigu SSA~.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan langsung SSS/SAS/ASA/AAS/HL vs AA/SAS~/SSS~; syarat Proposisi VI.7 Euclid (sudut tak apit kedua segitiga sama-sama lancip atau sama-sama tidak lancip terhadap sisi yang bersesuaian).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam kesebangunan, SSA~ tidak berlaku secara umum kecuali memenuhi syarat tambahan Proposisi VI.7 Euclid: sudut yang tersisa di hadapan sisi lainnya harus keduanya kurang dari $90^\circ$ atau keduanya tidak kurang dari $90^\circ$ (misalnya pada segitiga siku-siku, yang menjadi HL~).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan kriteria kesebangunan: (1) cek apakah ada 2 sudut sama $\to$ AA; (2) cek apakah ada 1 sudut sama + 2 sisi mengapit sebanding $\to$ SAS~; (3) cek apakah 3 pasang sisi sebanding $\to$ SSS~; (4) tolak SSA~ umum.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $XY = 6$, $YZ = 9$, $\angle X = 40^\circ$ dan $PQ = 10$, $QR = 15$, $\angle P = 40^\circ$. Karena sudut yang diketahui ($\angle X$ dan $\angle P$) tidak mengapit kedua sisi ($XY, YZ$ dan $PQ, QR$), ini adalah kasus SSA~ yang dapat menghasilkan dua segitiga berbeda. Latihan: Sebutkan 3 kriteria sah untuk kesebangunan segitiga beserta informasi minimum yang dibutuhkan masing-masing. Kunci: AA (2 pasang sudut sama), SAS~ (2 pasang sisi sebanding dan 1 pasang sudut apit sama), dan SSS~ (3 pasang sisi sebanding).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 8 sebelum memasuki Teorema Thales dan garis sejajar dalam segitiga di Bab 9. (Sumber: Euclid, Elements Buku VI Proposisi VI.4–VI.8; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh kriteria kesebangunan segitiga yang akan dipakai terus pada Bab 9–18.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan notasi SAS (butuh sisi sama panjang) dengan SAS~ (butuh sisi sebanding).</p>
-  </details>
-  <details>
-  <summary><h3>F. Penerapan Kesebangunan Segitiga pada Mekanisme Pantograf dan Pembesaran Gambar</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan prinsip kerja alat mekanis pantograf yang menggambar ulang bangun dengan faktor skala tertentu menggunakan kesebangunan jajargenjang-segitiga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan mengapa titik pena pantograf selalu menghasilkan bayangan sebangun dari pola asli.</p>
-  <h4>Poin bahasan</h4><p>Rangka batang bersendi pantograf; titik tumpu tetap $O$, jarum penunjuk $P$, dan pena gambar $Q$; bukti kolinearitas $O, P, Q$ lewat SAS~.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada pantograf dengan titik tumpu $O$, lengan $OA$ dan $AB$ serta batang sejajar $CP \parallel AB$ dan $PD \parallel OA$ membentuk $O, P, Q$ segaris serta $\triangle OCP \sim \triangle OAQ$ (SAS~), sehingga $\frac{OQ}{OP} = \frac{OA}{OC} = k$ konstan (Kemendikdasmen RI, Modul 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung skala pantograf: (1) tentukan panjang lengan total $OA$ dan posisi engsel $OC$; (2) hitung faktor pembesaran $k = \frac{OA}{OC}$; (3) kalikan ukuran gambar asli dengan $k$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $OC = 12\text{ cm}$ dan $OA = 36\text{ cm}$, maka faktor pembesaran pantograf adalah $k = \frac{36}{12} = 3$. Latihan: Jika $k$ diinginkan bernilai $2{,}5$ dan panjang batang $OA = 50\text{ cm}$, pada jarak berapa dari $O$ engsel $C$ harus dipasang? Kunci: $OC = \frac{50}{2{,}5} = 20\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pembuktian kesebangunan geometris pantograf, bukan dinamika engsel mekanik. (Sumber: Euclid, Elements Buku VI Proposisi VI.4–VI.8; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi aplikasi nyata kriteria SAS~ (Subbab 8B) pada alat gambar klasik.</p>
-  <h4>Kesalahan umum</h4><p>Memasang batang penghubung tidak sejajar sehingga perbandingan $OQ/OP$ berubah-ubah saat pena digerakkan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Garis Sejajar dalam Segitiga (Teorema Thales / BPT)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas Teorema Proporsionalitas Dasar (Basic Proportionality Theorem / Teorema Thales, Proposisi VI.2 Euclid), kebalikannya, perbandingan segmen sejajarnya, serta perluasan ke tiga garis sejajar yang dipotong dua transversal dan trapesium.</p>
-  <details>
-  <summary><h3>A. Teorema Proporsionalitas Dasar (Teorema Thales / BPT)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan dan menerapkan Teorema 6.1 (BPT): garis sejajar salah satu sisi segitiga membagi dua sisi lainnya dengan perbandingan sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyatakan, membuktikan secara ringkas dengan luas segitiga, dan menghitung panjang segmen menggunakan Teorema Thales.</p>
-  <h4>Poin bahasan</h4><p>Bunyi Teorema Thales (Proposisi VI.2 Euclid / Teorema 6.1 NCERT); pembuktian berbasis perbandingan luas $\triangle ADE$ terhadap $\triangle BDE$ dan $\triangle CDE$; bentuk pecahan $\frac{AD}{DB} = \frac{AE}{EC}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika garis $DE$ memotong sisi $AB$ di $D$ dan $AC$ di $E$ serta $DE \parallel BC$, maka $\frac{AD}{DB} = \frac{AE}{EC}$ (NCERT, Teorema 6.1). Bukti: tarik $BE, CD$ dan garis tinggi $EN \perp AB, DM \perp AC$; maka $\frac{L(\triangle ADE)}{L(\triangle BDE)} = \frac{AD}{DB}$ dan $\frac{L(\triangle ADE)}{L(\triangle CDE)} = \frac{AE}{EC}$. Karena $\triangle BDE$ dan $\triangle CDE$ beralas sama $DE$ di antara garis sejajar $DE \parallel BC$, luasnya sama, sehingga $\frac{AD}{DB} = \frac{AE}{EC}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung BPT: (1) pastikan $DE \parallel BC$; (2) identifikasi segmen atas ($AD, AE$) dan segmen bawah ($DB, EC$); (3) selesaikan $\frac{AD}{DB} = \frac{AE}{EC}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ dengan $DE \parallel BC$, diketahui $AD = 4\text{ cm}$, $DB = 6\text{ cm}$, dan $AE = 5\text{ cm}$. Maka $\frac{4}{6} = \frac{5}{EC} \Rightarrow EC = \frac{30}{4} = 7{,}5\text{ cm}$ (Varsity Tutors). Latihan: Jika $AD = 3\text{ cm}$, $AB = 12\text{ cm}$, dan $EC = 15\text{ cm}$ dengan $DE \parallel BC$, tentukan panjang $AE$. Kunci: $DB = 12 - 3 = 9\text{ cm}$, maka $\frac{3}{9} = \frac{AE}{15} \Rightarrow AE = 5\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membandingkan segmen pada kedua sisi miring ($AD, DB, AE, EC$); perbandingan sisi sejajar $DE$ dan $BC$ dibahas pada Subbab 9B. (Sumber: Euclid, Elements Buku VI Proposisi VI.2; NCERT, Mathematics Class X Teorema 6.1–6.2.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi konsekuensi langsung kesebangunan $\triangle ADE \sim \triangle ABC$ (Bab 8) sekaligus pendalaman khusus garis sejajar.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan $\frac{AD}{DB} = \frac{DE}{BC}$, padahal segmen bagian $DB$ bukan sisi segitiga penuh.</p>
-  </details>
-  <details>
-  <summary><h3>B. Perbandingan Segmen Penuh vs Segmen Bagian (Menghitung Sisi Sejajar)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan rasio segmen bagian ($\frac{AD}{DB}$) dari rasio sisi penuh segitiga ($\frac{AD}{AB} = \frac{DE}{BC}$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih rasio yang tepat ketika soal menanyakan panjang garis sejajar $DE$ atau alas $BC$.</p>
-  <h4>Poin bahasan</h4><p>Kesebangunan $\triangle ADE \sim \triangle ABC$; alasan mengapa $\frac{DE}{BC} = \frac{AD}{AB} = \frac{AD}{AD + DB}$, bukan $\frac{AD}{DB}$; Teorema Garis Tengah Segitiga sebagai kasus khusus $1:2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena $DE \parallel BC$, maka $\triangle ADE \sim \triangle ABC$ (AA), sehingga $\frac{AD}{AB} = \frac{AE}{AC} = \frac{DE}{BC}$. Jika $D$ titik tengah $AB$ ($AD = DB$), maka $\frac{AD}{AB} = \frac{1}{2}$, sehingga $DE = \frac{1}{2} BC$ (Teorema Midsegment).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung $DE$ atau $BC$: (1) selalu gunakan panjang sisi segitiga kecil ($AD$) dibagi panjang sisi segitiga besar ($AB = AD + DB$); (2) samakan dengan $\frac{DE}{BC}$; (3) jangan pernah memakai $DB$ sebagai penyebut saat menghitung $DE$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada contoh Subbab 9A ($AD = 4, DB = 6$), jika $BC = 15\text{ cm}$, maka $AB = 4 + 6 = 10\text{ cm}$, sehingga $\frac{DE}{15} = \frac{4}{10} \Rightarrow DE = 6\text{ cm}$. Latihan: Diketahui $DE \parallel BC$ dengan $AD = 5\text{ cm}$, $DB = 3\text{ cm}$, dan $DE = 10\text{ cm}$. Hitung panjang $BC$. Kunci: $AB = 5 + 3 = 8\text{ cm}$, maka $\frac{5}{8} = \frac{10}{BC} \Rightarrow BC = 16\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pembedaan segmen bagian dan segmen penuh pada segitiga. (Sumber: Euclid, Elements Buku VI Proposisi VI.2; NCERT, Mathematics Class X Teorema 6.1–6.2.)</p>
-  <h4>Keterkaitan</h4><p>Menjawab jebakan paling sering muncul pada Subbab 9A.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $\frac{AD}{DB} = \frac{DE}{BC}$ sehingga panjang $DE$ atau $BC$ meleset jauh dari nilai sebenarnya.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kebalikan Teorema Thales (Menguji Kesejajaran Garis)</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan perbandingan segmen untuk membuktikan bahwa suatu garis memotong segitiga sejajar dengan alasnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji kesejajaran garis $DE$ terhadap $BC$ dari data panjang segmen $AD, DB, AE, EC$.</p>
-  <h4>Poin bahasan</h4><p>Bunyi kebalikan BPT (Teorema 6.2 NCERT); langkah bukti dengan metode kontradiksi/koinsidensi titik $E'$; uji kesamaan rasio numerik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika sebuah garis memotong dua sisi segitiga dengan perbandingan yang sama ($\frac{AD}{DB} = \frac{AE}{EC}$), maka garis tersebut pasti sejajar dengan sisi ketiga ($DE \parallel BC$) (NCERT, Teorema 6.2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji kesejajaran: (1) hitung nilai pecahan $\frac{AD}{DB}$; (2) hitung nilai pecahan $\frac{AE}{EC}$; (3) jika kedua nilai sama persis, simpulkan $DE \parallel BC$; jika berbeda, tidak sejajar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$, titik $D$ pada $AB$ dan $E$ pada $AC$ memiliki $AD = 3{,}9\text{ cm}$, $DB = 3\text{ cm}$, $AE = 3{,}6\text{ cm}$, $EC = 2{,}4\text{ cm}$. Diperoleh $\frac{3{,}9}{3} = 1{,}3$ sedangkan $\frac{3{,}6}{2{,}4} = 1{,}5$. Karena $1{,}3 \neq 1{,}5$, $DE$ tidak sejajar $BC$. Latihan: Jika $AD = 6\text{ cm}$, $AB = 10\text{ cm}$, $AE = 9\text{ cm}$, dan $AC = 15\text{ cm}$, selidiki apakah $DE \parallel BC$. Kunci: $DB = 4$ dan $EC = 6$, maka $\frac{6}{4} = 1{,}5$ dan $\frac{9}{6} = 1{,}5$; karena sama, terbukti $DE \parallel BC$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada uji kesejajaran dalam satu bidang segitiga. (Sumber: Euclid, Elements Buku VI Proposisi VI.2; NCERT, Mathematics Class X Teorema 6.1–6.2.)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi hubungan dua arah antara kesejajaran dan proporsionalitas (Subbab 9A–9B).</p>
-  <h4>Kesalahan umum</h4><p>Salah menghitung panjang segmen bawah ketika yang diberikan di soal adalah panjang sisi penuh ($AB$ dan $AC$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Tiga Garis Sejajar Dipotong Dua Transversal</h3></summary>
-  <p><strong>Catatan:</strong> Memperluas Teorema Thales dari satu segitiga menjadi tiga atau lebih garis sejajar yang memotong dua garis transversal sembarang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang segmen yang dipotong oleh tiga garis sejajar pada dua transversal serta membagi ruas garis menjadi $n$ bagian sama secara geometris.</p>
-  <h4>Poin bahasan</h4><p>Generalisasi Teorema Thales ($\frac{AB}{BC} = \frac{DE}{EF}$); bukti dengan menarik garis diagonal bantu memotong garis sejajar tengah; konstruksi membagi ruas garis menjadi $n$ bagian sama panjang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika tiga garis sejajar $l_1 \parallel l_2 \parallel l_3$ memotong transversal $t_1$ di $A, B, C$ dan transversal $t_2$ di $D, E, F$, maka $\frac{AB}{BC} = \frac{DE}{EF}$. Bukti: tarik garis $AF$ memotong $l_2$ di $G$; dari $\triangle ACF$ diperoleh $\frac{AB}{BC} = \frac{AG}{GF}$, dan dari $\triangle FDA$ diperoleh $\frac{AG}{GF} = \frac{DE}{EF}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) pastikan ketiga garis pembatas sejajar; (2) pasangkan segmen yang diapit garis sejajar yang sama pada masing-masing transversal; (3) selesaikan proporsi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiga jalan sejajar memotong Jalan Utama dengan jarak blok $40\text{ m}$ dan $60\text{ m}$. Jika jarak blok pertama di Jalan Samping adalah $50\text{ m}$, jarak blok keduanya adalah $\frac{40}{60} = \frac{50}{x} \Rightarrow x = 75\text{ m}$. Latihan: Jelaskan cara membagi ruas garis $PQ$ menjadi 3 bagian sama panjang tanpa penggaris berskala. Kunci: Buat sinar bantu $PR$, tandai $3$ titik berjarak sama $P_1, P_2, P_3$ dengan jangka, hubungkan $P_3Q$, lalu buat garis sejajar $P_3Q$ melalui $P_1$ dan $P_2$ hingga memotong $PQ$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas jarak tegak lurus antargaris sejajar kecuali saat berfungsi sebagai tinggi. (Sumber: Euclid, Elements Buku VI Proposisi VI.2; NCERT, Mathematics Class X Teorema 6.1–6.2.)</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi BPT (Subbab 9A) ke kasus garis transversal yang tidak berpotongan di satu titik dalam gambar.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap segmen pada transversal miring harus sama panjang dengan segmen pada transversal tegak lurus, padahal yang sama adalah perbandingannya.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rumus Garis Sejajar Tengah pada Trapesium</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus panjang garis sejajar yang membagi kaki trapesium dengan perbandingan $m : n$ menggunakan kesebangunan segitiga atau perpanjangan sisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang garis tengah atau garis sekat sejajar pada trapesium sembarang secara sistematis.</p>
-  <h4>Poin bahasan</h4><p>Pembuktian rumus $EF = \frac{m \cdot AB + n \cdot CD}{m + n}$ (atau bentuk diagonal trapesium); kasus khusus $m = n$ (garis tengah trapesium $= \frac{AB + CD}{2}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada trapesium $ABCD$ ($CD \parallel AB$), titik $E$ pada $AD$ dan $F$ pada $BC$ dengan $EF \parallel AB$ serta $\frac{DE}{EA} = \frac{m}{n}$. Dengan menarik diagonal $AC$ memotong $EF$ di $G$, diperoleh $EG = \frac{m}{m+n} AB$ dan $GF = \frac{n}{m+n} CD$, sehingga $EF = \frac{m \cdot AB + n \cdot CD}{m + n}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung $EF$: (1) identifikasi sisi sejajar atas ($CD$) dan bawah ($AB$); (2) catat rasio jarak dari atas ($m$) dan dari bawah ($n$); (3) kalikan silang tiap sisi sejajar dengan rasio seberangnya lalu bagi $(m + n)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Trapesium $ABCD$ memiliki $CD = 10\text{ cm}$, $AB = 22\text{ cm}$, dan $EF \parallel AB$ dengan $DE = 2\text{ cm}, EA = 4\text{ cm}$ ($m=2, n=4$). Maka $EF = \frac{2(22) + 4(10)}{2 + 4} = \frac{44 + 40}{6} = 14\text{ cm}$. Latihan: Pada trapesium yang sama, jika $DE = 3\text{ cm}$ dan $EA = 1\text{ cm}$, hitung panjang $EF$. Kunci: $EF = \frac{3(22) + 1(10)}{3 + 1} = \frac{76}{4} = 19\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penurunan rumus via BPT/kesebangunan; tidak membahas luas trapesium (cakupan Buku 07). (Sumber: Euclid, Elements Buku VI Proposisi VI.2; NCERT, Mathematics Class X Teorema 6.1–6.2.)</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 9 sebagai aplikasi puncak Teorema Thales sebelum masuk ke aplikasi fisik dan pengukuran (Bab 10–18).</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan $m$ dengan sisi atas $CD$ dan $n$ dengan sisi bawah $AB$ (terbalik bobotnya, sehingga garis yang dekat ke atas malah bernilai dekat ke panjang bawah).</p>
-  </details>
-  <details>
-  <summary><h3>F. Teorema Garis Bagi Sudut Segitiga dan Rasio Sisi yang Berdekatan</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan Teorema Garis Bagi Sudut Dalam ($\frac{BD}{DC} = \frac{AB}{AC}$) melalui perpanjangan garis sejajar sesuai Teorema Thales.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menghitung panjang segmen pembagian sisi oleh garis bagi sudut dalam segitiga.</p>
-  <h4>Poin bahasan</h4><p>Garis bagi sudut $AD$ pada $\triangle ABC$; konstruksi garis bantu $CE \parallel AD$ memotong perpanjangan $BA$ di $E$; bukti $\triangle ACE$ sama kaki dan penerapan BPT.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $AD$ membagi $\angle BAC$ sama besar dan memotong $BC$ di $D$, tarik $CE \parallel DA$ hingga memotong perpanjangan $BA$ di $E$. Diperoleh $\angle ACE = \angle CAD = \angle DAB = \angle AEC$, sehingga $AE = AC$. Dari Teorema Thales pada $\triangle BCE$, $\frac{BD}{DC} = \frac{BA}{AE} = \frac{AB}{AC}$ (NCERT, Ch. 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) pastikan $AD$ membagi dua sudut puncak sama besar (bukan garis tinggi/berat); (2) susun $\frac{BD}{DC} = \frac{AB}{AC}$; (3) selesaikan panjang segmen dengan $BD + DC = BC$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ dengan $AB = 10\text{ cm}$, $AC = 15\text{ cm}$, dan $BC = 20\text{ cm}$, garis bagi $AD$ membagi $BC$ menjadi $\frac{BD}{DC} = \frac{10}{15} = \frac{2}{3}$. Maka $BD = \frac{2}{5} \times 20 = 8\text{ cm}$ dan $DC = 12\text{ cm}$. Latihan: Jika $AB = 6\text{ cm}$, $AC = 9\text{ cm}$, dan $BD = 4\text{ cm}$, hitung panjang $DC$ dan $BC$. Kunci: $\frac{4}{DC} = \frac{6}{9} \Rightarrow DC = 6\text{ cm}$, sehingga $BC = 4 + 6 = 10\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada garis bagi sudut dalam; garis bagi sudut luar tidak dibahas. (Sumber: Euclid, Elements Buku VI Proposisi VI.2; NCERT, Mathematics Class X Teorema 6.1–6.2.)</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi brilian Teorema Thales (Subbab 9A) dengan satu garis bantu sejajar.</p>
-  <h4>Kesalahan umum</h4><p>Mengira garis bagi sudut selalu membagi sisi di hadapannya sama panjang ($BD = DC$), padahal itu hanya terjadi bila $AB = AC$.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 10: Bayangan dan Tinggi Benda (Aplikasi Kesebangunan Optik)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas aplikasi klasik kesebangunan segitiga siku-siku pada pembentukan bayangan sinar matahari/lampu serta metode cermin pantul untuk mengukur tinggi benda yang tidak dapat dijangkau langsung.</p>
-  <details>
-  <summary><h3>A. Model Segitiga Siku-Siku pada Bayangan Sinar Matahari</h3></summary>
-  <p><strong>Catatan:</strong> Memodelkan sinar matahari yang jatuh sejajar pada dua benda vertikal di tanah datar sebagai dua segitiga siku-siku sebangun AA.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan kesebangunan segitiga bayangan sinar matahari dan menghitung tinggi benda dari panjang bayangannya.</p>
-  <h4>Poin bahasan</h4><p>Asumsi sinar matahari sejajar pada waktu yang sama; sudut elevasi sinar $\theta$ sama pada kedua benda; benda tegak lurus tanah ($90^\circ$); kesebangunan AA.</p>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan tiang setinggi $h_1$ membentuk bayangan $b_1$ dan menara setinggi $h_2$ membentuk bayangan $b_2$ pada saat yang sama di tanah datar. Karena sudut datang sinar $\theta$ sama dan sudut tiang terhadap tanah $90^\circ$, berlaku $\triangle_1 \sim \triangle_2$ (AA), sehingga $\frac{h_2}{h_1} = \frac{b_2}{b_1}$ (Varsity Tutors).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) pastikan pengukuran bayangan dilakukan pada waktu yang sama dan di bidang datar; (2) samakan satuan panjang (meter/sentimeter); (3) selesaikan $\frac{h_2}{b_2} = \frac{h_1}{b_1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tongkat setinggi $1{,}6\text{ m}$ membentuk bayangan $2\text{ m}$. Pada saat sama, bayangan pohon panjangnya $5\text{ m}$. Maka tinggi pohon $h = 5 \times \frac{1{,}6}{2} = 4\text{ m}$. Latihan: Seorang siswa setinggi $150\text{ cm}$ berdiri di samping tugu dan menghasilkan bayangan $120\text{ cm}$, sedangkan bayangan tugu adalah $6{,}4\text{ m}$. Berapa tinggi tugu? Kunci: $h = 6{,}4 \times \frac{1{,}5}{1{,}2} = 8\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada kasus sinar sejajar (matahari) di tanah datar; lampu sorot dekat dan tanah miring dibahas pada Subbab 10B dan 10D. (Sumber: Varsity Tutors (Thales's Shadow Problem); Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kriteria AA (Bab 8A) dengan kisah Thales mengukur Piramida Agung Giza.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan tinggi dengan panjang bayangan tanpa menyamakan satuan sentimeter dan meter terlebih dahulu.</p>
-  </details>
-  <details>
-  <summary><h3>B. Bayangan dari Sumber Cahaya Titik (Lampu Jalan dan Proyektor)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kesebangunan segitiga bertumpuk ketika sumber cahaya berasal dari titik dekat (lampu jalan atau senter), bukan sinar sejajar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan model sumber cahaya titik (lampu) dari model sinar matahari dan menghitung panjang bayangan yang terbentuk.</p>
-  <h4>Poin bahasan</h4><p>Konfigurasi segitiga bertumpuk dengan titik puncak di sumber lampu; peran jarak orang ke tiang lampu ($d$) dalam panjang total alas ($d + b$); rumus $\frac{h_{\text{orang}}}{h_{\text{lampu}}} = \frac{b}{d + b}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika lampu berada di puncak tiang setinggi $H$ dan orang setinggi $h$ berdiri sejauh $d$ dari kaki tiang, maka ujung bayangan orang berjarak $d + b$ dari kaki tiang (dengan $b$ panjang bayangan orang). Dari $\triangle_{\text{kecil}} \sim \triangle_{\text{besar}}$ (AA), diperoleh $\frac{b}{d + b} = \frac{h}{H}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung bayangan lampu: (1) gambar segitiga besar dari lampu ke tanah dan segitiga kecil dari kepala orang ke ujung bayangan; (2) pastikan alas segitiga besar adalah $d + b$, bukan $d$; (3) selesaikan proporsi untuk $b$ atau $H$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiang lampu setinggi $4{,}5\text{ m}$ menyinari anak setinggi $1{,}5\text{ m}$ yang berdiri $4\text{ m}$ dari tiang. Dari $\frac{b}{4 + b} = \frac{1{,}5}{4{,}5} = \frac{1}{3}$, diperoleh $3b = 4 + b \Rightarrow 2b = 4 \Rightarrow b = 2\text{ m}$. Latihan: Jika anak setinggi $1{,}6\text{ m}$ berdiri $3\text{ m}$ dari tiang lampu dan bayangannya sepanjang $2\text{ m}$, berapa tinggi tiang lampu tersebut? Kunci: $\frac{2}{3 + 2} = \frac{1{,}6}{H} \Rightarrow H = \frac{5 \times 1{,}6}{2} = 4\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada model geometris sumber cahaya titik stasioner; laju perubahan bayangan ($db/dt$) adalah cakupan laju terkait di Kalkulus. (Sumber: Varsity Tutors (Thales's Shadow Problem); Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Membandingkan model segitiga terpisah (Subbab 10A) dengan model segitiga bertumpuk (Bab 9B).</p>
-  <h4>Kesalahan umum</h4><p>Menulis rasio $\frac{b}{d} = \frac{h}{H}$ (lupa menjumlahkan $d + b$ sebagai alas segitiga besar).</p>
-  </details>
-  <details>
-  <summary><h3>C. Metode Cermin Datar dan Hukum Pemantulan untuk Mengukur Tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan hukum pemantulan cahaya (sudut datang = sudut pantul) untuk membentuk dua segitiga siku-siku sebangun tanpa perlu menunggu bayangan matahari.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggunakan cermin datar di tanah untuk menghitung tinggi gedung dari tinggi mata pengamat dan jaraknya ke cermin.</p>
-  <h4>Poin bahasan</h4><p>Hukum pemantulan (sudut datang = sudut pantul terhadap normal cermin); kesamaan sudut elevasi ke cermin; kesebangunan AA antara segitiga pengamat-cermin dan segitiga gedung-cermin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pengamat bermata setinggi $h_m$ berdiri sejauh $d_1$ dari cermin datar di tanah hingga melihat puncak gedung setinggi $H$ yang berjarak $d_2$ di sisi seberang cermin. Karena sudut datang sama dengan sudut pantul terhadap bidang datar tanah, maka $\triangle_{\text{pengamat}} \sim \triangle_{\text{gedung}}$ (AA), sehingga $\frac{H}{d_2} = \frac{h_m}{d_1}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur metode cermin: (1) letakkan cermin mendatar di tanah; (2) mundur sejauh $d_1$ hingga puncak benda tampak tepat di tanda pusat cermin; (3) ukur tinggi mata dari tanah ($h_m$), jarak mata ke cermin ($d_1$), dan jarak cermin ke dasar benda ($d_2$); (4) hitung $H = h_m \cdot \frac{d_2}{d_1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tinggi mata Rina dari tanah adalah $1{,}5\text{ m}$. Ia berdiri $2\text{ m}$ di depan cermin dan melihat puncak tiang bendera yang berjarak $12\text{ m}$ di belakang cermin. Maka tinggi tiang adalah $H = 1{,}5 \times \frac{12}{2} = 9\text{ m}$. Latihan: Jika jarak cermin ke pohon $15\text{ m}$, jarak pengamat ke cermin $2{,}5\text{ m}$, dan tinggi mata pengamat $160\text{ cm}$, berapa tinggi pohon? Kunci: $H = 1{,}6 \times \frac{15}{2{,}5} = 9{,}6\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan tanah antara kaki pengamat, cermin, dan dasar gedung benar-benar mendatar dan cermin sejajar tanah. (Sumber: Varsity Tutors (Thales's Shadow Problem); Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi alternatif praktis Subbab 10A saat cuaca mendung atau di dalam ruangan.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan tinggi total badan pengamat bukan tinggi mata dari tanah ($h_m$), sehingga hasil taksiran selalu lebih tinggi dari sebenarnya.</p>
-  </details>
-  <details>
-  <summary><h3>D. Koreksi Bayangan pada Bidang Miring dan Undakan</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis perubahan panjang bayangan ketika bayangan jatuh pada tangga atau permukaan tanah yang miring, atau menabrak dinding.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memodelkan bayangan terpotong dinding menggunakan segitiga sebangun atau memisahkan tinggi vertikal dari bagian bayangan yang menempel di dinding.</p>
-  <h4>Poin bahasan</h4><p>Bayangan terpotong dinding (menggambar garis sejajar tanah dari puncak bayangan di dinding); kesebangunan segitiga atas; perbedaan panjang bayangan di bidang datar vs miring.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika tiang setinggi $H$ berjarak $d$ dari dinding dan bayangannya naik setinggi $y$ pada dinding vertikal (atau menabrak tiang lain), tarik garis bantu mendatar dari tinggi $y$ ke tiang utama. Bagian atas tiang setinggi $(H - y)$ membentuk segitiga sebangun terhadap panjang mendatar $d$ dengan rasio kemiringan sinar $\frac{h_1}{b_1}$, sehingga $H - y = d \cdot \frac{h_1}{b_1} \Rightarrow y = H - d \cdot \frac{h_1}{b_1}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur bayangan terpotong dinding: (1) tentukan rasio sinar matahari $\frac{h_1}{b_1}$ dari benda acuan; (2) kurangi tinggi benda $H$ dengan proyeksi bayangan di jarak $d$; (3) selisihnya adalah tinggi bayangan pada dinding.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiang $6\text{ m}$ berdiri $4\text{ m}$ di depan dinding. Pada saat sama, tongkat $1{,}5\text{ m}$ berbayangan $2\text{ m}$. Di tanah datar, bayangan tiang seharusnya $8\text{ m}$, namun terpotong dinding pada jarak $4\text{ m}$. Tinggi bayangan pada dinding adalah $y = 6 - 4 \times \frac{1{,}5}{2} = 6 - 3 = 3\text{ m}$. Latihan: Jika pohon setinggi $10\text{ m}$ berjarak $6\text{ m}$ dari tembok dan rasio tinggi-ke-bayangan adalah $2 : 3$, setinggi berapa bayangan pohon jatuh di tembok? Kunci: $y = 10 - 6 \times \frac{2}{3} = 10 - 4 = 6\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada dinding vertikal yang tegak lurus tanah datar. (Sumber: Varsity Tutors (Thales's Shadow Problem); Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Mengembangkan model Subbab 10A untuk mengatasi situasi lapangan yang tidak ideal.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap tinggi bayangan di dinding sama dengan sisa panjang bayangan mendatar ($8 - 4 = 4\text{ m}$), padahal sinar miring sehingga $y = 4 \times \frac{h_1}{b_1}$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Alat Bidik Sederhana (Tongkat Penggaris / Sighting Stick)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan cara menaksir tinggi bangunan menggunakan penggaris atau pensil yang dipegang vertikal pada jarak lengan lurus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi gedung dari panjang penggaris yang menutupi tampak gedung dan jarak lengan mata-ke-penggaris.</p>
-  <h4>Poin bahasan</h4><p>Segitiga sebangun dengan titik puncak di mata pengamat; jarak mata ke penggaris ($d_{\text{lengan}}$); tinggi tampak pada penggaris ($p$); jarak pengamat ke gedung ($D$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat mata membidik pangkal dan puncak gedung melalui dua tanda pada penggaris yang berjarak $d_{\text{lengan}}$ dari mata, terbentuk segitiga kecil (alas $d_{\text{lengan}}$, tinggi $p$) yang sebangun dengan segitiga besar (alas $D$, tinggi $H$). Jadi $\frac{H}{D} = \frac{p}{d_{\text{lengan}}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur bidik: (1) ukur jarak mata ke penggaris yang dipegang tegak lurus ($d_{\text{lengan}}$); (2) baca tinggi bayangan gedung pada penggaris ($p$); (3) ukur jarak ke gedung ($D$); (4) hitung $H = D \cdot \frac{p}{d_{\text{lengan}}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jarak mata ke penggaris $60\text{ cm}$ ($0{,}6\text{ m}$), tinggi gedung di penggaris terbaca $12\text{ cm}$ ($0{,}12\text{ m}$), dan jarak pengamat ke gedung $90\text{ m}$. Maka $H = 90 \times \frac{0{,}12}{0{,}6} = 18\text{ m}$. Latihan: Seorang pengamat memegang pensil sepanjang $15\text{ cm}$ sejauh $50\text{ cm}$ di depan matanya hingga ujung-ujung pensil tepat menutupi menara yang berjarak $120\text{ m}$. Tentukan taksiran tinggi menara. Kunci: $H = 120 \times \frac{15}{50} = 36\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas alat bidik garis lurus sejajar mata; penggunaan klinometer sudut trigonometri berada di luar cakupan buku ini. (Sumber: Varsity Tutors (Thales's Shadow Problem); Kemendikdasmen RI (2021).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung menuju proyek pengukuran lapangan di Bab 16 dan taksiran cepat di Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Memegang penggaris miring (tidak tegak lurus garis pandang mendatar) sehingga nilai $p$ memendek atau memanjang secara keliru.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Foto, Model Skala, dan Peta</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas penerapan faktor skala linear pada pencetakan dan pembesaran foto, pembacaan skala peta geografis, serta pembuatan model arsitektur/maket berskala tanpa mencampurinya dengan rasio luas ($k^2$, Bab 12).</p>
-  <details>
-  <summary><h3>A. Skala Pencetakan Foto dan Pembesaran Proporsional</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan kesebangunan persegi panjang untuk menghitung ukuran cetak foto agar tidak terpotong (cropped) atau terdistorsi (gepeng).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran foto hasil pembesaran/pengecilan dan menentukan faktor pembesaran persen.</p>
-  <h4>Poin bahasan</h4><p>Rasio aspek foto ($3:2$, $4:3$, $16:9$); konversi ukuran piksel atau cm secara proporsional; pembesaran dalam persen ($k \times 100\%$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Foto asli berukuran $p_0 \times l_0$ tetap sebangun jika dicetak menjadi $p \times l$ dengan $\frac{p}{p_0} = \frac{l}{l_0} = k$. Dalam percetakan, faktor skala sering dinyatakan dalam persen: $\text{Skala (\%)} = k \times 100\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) pastikan foto tidak dipotong; (2) hitung $k = \frac{\text{sisi baru}}{\text{sisi lama}}$; (3) kalikan sisi satunya dengan $k$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Foto berukuran $4\text{ cm} \times 6\text{ cm}$ diperbesar sehingga sisi panjangnya menjadi $15\text{ cm}$. Maka $k = \frac{15}{6} = 2{,}5$ ($250\%$), dan lebarnya menjadi $4 \times 2{,}5 = 10\text{ cm}$. Latihan: Foto berukuran $10\text{ cm} \times 15\text{ cm}$ diperkecil pada mesin fotokopi dengan setelan $60\%$. Berapa ukuran foto hasilnya? Kunci: $k = 0{,}6$, sehingga ukurannya $(10 \times 0{,}6)\text{ cm} \times (15 \times 0{,}6)\text{ cm} = 6\text{ cm} \times 9\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas ukuran panjang dan lebar foto; perubahan luas kertas foto dibahas pada Bab 12. (Sumber: Kemendikdasmen RI (2021), Modul Kesebangunan & Skala Peta.)</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung perbandingan sisi dan rasio internal dari Bab 6A–6B pada konteks fotografi sehari-hari.</p>
-  <h4>Kesalahan umum</h4><p>Menetapkan mesin fotokopi pada angka $200\%$ lalu mengira luas kertas hanya naik dua kali lipat (padahal panjang dan lebar masing-masing dikali 2, sehingga luas naik 4 kali lipat).</p>
-  </details>
-  <details>
-  <summary><h3>B. Menangani Foto yang Tidak Sebangun (Crop vs Letterbox)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis apa yang terjadi saat foto berasio aspek $3:2$ dipaksa dicetak pada kertas berasio $4:3$ atau $16:9$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung bagian panjang/lebar yang terpotong (crop) atau lebar sisa putih (letterbox) agar foto tetap proporsional.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan rasio aspek sumber vs target; metode Fit (penuh di dalam, menyisakan margin) vs Fill/Crop (memenuhi kertas, memotong tepi).</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan foto berasio $p_0 : l_0$ yang dicetak pada bingkai $P \times L$. Pada mode Fit, dipilih $k = \min\left(\frac{P}{p_0}, \frac{L}{l_0}\right)$; pada mode Fill/Crop, dipilih $k = \max\left(\frac{P}{p_0}, \frac{L}{l_0}\right)$, dan panjang bagian yang terpotong pada dimensi berlebih adalah $k \cdot \text{sisi}_0 - \text{sisi}_{\text{bingkai}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur analisis cetak: (1) hitung dua kandidat skala $k_p = \frac{P}{p_0}$ dan $k_l = \frac{L}{l_0}$; (2) jika $k_p = k_l$, foto pas sempurna; (3) jika berbeda, gunakan $k_{\min}$ untuk tanpa potong atau $k_{\max}$ untuk penuh bingkai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Foto $4\text{ cm} \times 6\text{ cm}$ ($3:2$) dicetak pada kertas $8\text{ cm} \times 10\text{ cm}$ ($5:4$) tanpa distorsi. Dengan $k_l = \frac{8}{4} = 2$ dan $k_p = \frac{10}{6} \approx 1{,}67$: jika penuh kertas ($k = 2$), ukuran foto menjadi $8\text{ cm} \times 12\text{ cm}$ sehingga $2\text{ cm}$ sisi panjang terpotong; jika utuh ($k = 1{,}67$), ukuran menjadi $6{,}67\text{ cm} \times 10\text{ cm}$ dengan sisa putih $1{,}33\text{ cm}$. Latihan: Layar $16:9$ berukuran $32\text{ cm} \times 18\text{ cm}$ menampilkan foto $4:3$ secara utuh (Fit) setinggi $18\text{ cm}$. Berapa lebar foto pada layar dan lebar pita hitam di kiri-kanan? Kunci: Lebar foto $= 18 \times \frac{4}{3} = 24\text{ cm}$; total pita hitam $= 32 - 24 = 8\text{ cm}$ ($4\text{ cm}$ di kiri dan $4\text{ cm}$ di kanan).</p>
-  <h4>Batas Cakupan</h4><p>Membatasi pembahasan pada aspek rasio persegi panjang dua dimensi. (Sumber: Kemendikdasmen RI (2021), Modul Kesebangunan & Skala Peta.)</p>
-  <h4>Keterkaitan</h4><p>Mengembangkan kesadaran kritis Subbab 6E tentang perbedaan rasio bentuk pada media digital dan cetak.</p>
-  <h4>Kesalahan umum</h4><p>Menarik foto hingga memenuhi kertas $8 \times 10$ tanpa memotong, yang justru merusak kesebangunan (gambar menjadi gepeng/lonjong).</p>
-  </details>
-  <details>
-  <summary><h3>C. Skala Peta Numerik, Skala Batang, dan Konversi Satuan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan arti skala peta $1 : n$ serta konversi akurat antara jarak peta (cm) dan jarak sebenarnya (km atau m).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung jarak sebenarnya, jarak pada peta, dan faktor skala peta dengan konversi satuan metrik yang benar.</p>
-  <h4>Poin bahasan</h4><p>Notasi skala peta $1 : n$ (rasio panjang tanpa satuan, misal $1\text{ cm}$ mewakili $n\text{ cm}$); hubungan $1\text{ km} = 100.000\text{ cm}$; skala batang grafis yang tahan fotokopi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Skala peta $S = \frac{J_p}{J_s} = \frac{1}{n}$, di mana $J_p$ adalah jarak pada peta dan $J_s$ adalah jarak sebenarnya dalam satuan yang sama. Karena $1\text{ km} = 10^5\text{ cm}$, skala $1 : 250.000$ berarti $1\text{ cm}$ di peta mewakili $2{,}5\text{ km}$ di lapangan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung skala peta: (1) samakan seluruh satuan menjadi cm terlebih dahulu; (2) terapkan $J_s = J_p \times n$ atau $J_p = \frac{J_s}{n}$; (3) ubah $J_s$ ke meter atau kilometer di langkah akhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada peta berskala $1 : 500.000$, jarak kota A dan B adalah $6{,}4\text{ cm}$. Jarak sebenarnya $J_s = 6{,}4 \times 500.000\text{ cm} = 3.200.000\text{ cm} = 32\text{ km}$. Latihan: Jarak dua pelabuhan sebenarnya adalah $45\text{ km}$. Jika digambar pada peta berskala $1 : 1.500.000$, berapa cm jarak keduanya di peta? Kunci: $45\text{ km} = 4.500.000\text{ cm}$, maka $J_p = \frac{4.500.000}{1.500.000} = 3\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas peta datar berskala seragam (skala kecil/lokal tanpa proyeksi lengkung bumi); perhitungan luas wilayah di peta dibahas di Bab 12. (Sumber: Kemendikdasmen RI (2021), Modul Kesebangunan & Skala Peta.)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan faktor skala $k = 1/n$ (Bab 5A) dengan aplikasi kartografi.</p>
-  <h4>Kesalahan umum</h4><p>Salah jumlah nol saat mengubah kilometer ke sentimeter ($1\text{ km}$ dikira $10.000\text{ cm}$, bukan $100.000\text{ cm}$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Perubahan Skala Peta Akibat Fotokopi atau Zoom</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung skala baru suatu peta apabila peta aslinya diperbesar atau diperkecil dengan faktor tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan penyebut skala baru saat peta diperbesar $m$ kali atau diperkecil dengan rasio tertentu.</p>
-  <h4>Poin bahasan</h4><p>Hubungan terbalik antara ukuran gambar peta dan penyebut skala $n$; rumus $S_{\text{baru}} = m \cdot S_{\text{lama}} = \frac{m}{n}$; ketangguhan skala batang dibanding skala angka.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika peta berskala awal $1 : n$ diperbesar dengan faktor linear $m$ ($m > 1$), maka jarak $1\text{ cm}$ pada peta lama menjadi $m\text{ cm}$ pada peta baru untuk jarak lapangan yang sama ($n\text{ cm}$). Jadi skala baru adalah $\frac{m}{n} = 1 : \frac{n}{m}$. Sebaliknya, jika diperkecil menjadi $\frac{1}{m}$, skalanya menjadi $1 : (n \cdot m)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung skala baru: (1) identifikasi faktor perubahan linear $m$; (2) bagi penyebut skala lama $n$ dengan $m$; (3) uji kembali dengan satu jarak lapangan contoh agar tidak terbalik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Peta berskala $1 : 200.000$ diperbesar $2$ kali lipat. Skala barunya menjadi $1 : \frac{200.000}{2} = 1 : 100.000$ (peta lebih detail, penyebut lebih kecil). Latihan: Sebuah denah berskala $1 : 400$ diperkecil di mesin fotokopi menjadi $50\%$ ($m = 0{,}5$). Berapa skala denah yang baru? Kunci: Penyebut baru $= \frac{400}{0{,}5} = 800$, sehingga skala baru adalah $1 : 800$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pembesaran/pengecilan linear yang seragam; tidak membahas proyeksi peta non-seragam. (Sumber: Kemendikdasmen RI (2021), Modul Kesebangunan & Skala Peta.)</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan Subbab 11C dengan masalah umum yang sering keliru dalam kartografi dasar.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan penyebut skala dengan $2$ saat peta diperbesar $2$ kali ($1 : 200.000$ dikira menjadi $1 : 400.000$, padahal itu berarti diperkecil).</p>
-  </details>
-  <details>
-  <summary><h3>E. Denah Bangunan dan Maket Arsitektur Berskala</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan skala denah arsitektur untuk mengonversi panjang komponen bangunan (pintu, koridor, tinggi atap) antara maket dan bangunan nyata.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan skala yang paling efisien untuk menggambar denah pada kertas tertentu dan menghitung ukuran komponen nyata.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan skala denah ($1:50$, $1:100$, $1:200$) sesuai ukuran kertas (A4/A3); konversi satuan meter-ke-sentimeter pada gambar teknik dasar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk menggambar bangunan berukuran nyata $P_{\text{nyata}} \times L_{\text{nyata}}$ ke kertas berukuran efektif $P_{\text{kertas}} \times L_{\text{kertas}}$, syarat penyebut skala minimum $n$ adalah $n \ge \max\left(\frac{P_{\text{nyata}}}{P_{\text{kertas}}}, \frac{L_{\text{nyata}}}{L_{\text{kertas}}}\right)$ (dalam satuan sama).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan skala denah: (1) ubah ukuran lahan/gedung ke cm; (2) bagi dengan panjang dan lebar ruang gambar kertas; (3) bulatkan ke atas ke skala standar terdekat ($1:50, 1:100, 1:200, 1:500$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lapangan berukuran $40\text{ m} \times 25\text{ m}$ ($4000\text{ cm} \times 2500\text{ cm}$) akan digambar pada area kerja $25\text{ cm} \times 18\text{ cm}$. Rasio minimum adalah $\max(\frac{4000}{25}, \frac{2500}{18}) = \max(160, 138{,}9) = 160$. Skala standar yang muat adalah $1 : 200$ (ukuran gambar $20\text{ cm} \times 12{,}5\text{ cm}$). Latihan: Pada denah berskala $1 : 150$, panjang teras digambar $4{,}4\text{ cm}$. Berapa meter panjang teras sebenarnya? Kunci: $4{,}4 \times 150 = 660\text{ cm} = 6{,}6\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Membatasi pembahasan pada skala panjang denah; luas lantai dan volume beton masuk pada Bab 12 dan 13. (Sumber: Kemendikdasmen RI (2021), Modul Kesebangunan & Skala Peta.)</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan menyiapkan peralihan ke perbandingan berdimensi dua pada Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Memilih skala $1 : 100$ untuk kasus contoh di atas karena hanya mengecek sisi pendek ($2500/18$) tanpa mengecek sisi panjang ($4000/25$).</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 12: Perbandingan Luas Bangun Sebangun ($k^2$)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membuktikan secara geometris dan aljabar mengapa perbandingan luas dua bangun sebangun sama dengan kuadrat faktor skala ($k^2$, Proposisi VI.19 Euclid), serta menerapkannya pada segitiga bertumpuk, trapesium, dan luas wilayah peta.</p>
-  <details>
-  <summary><h3>A. Bukti Mengapa Perbandingan Luas Mengikuti Kuadrat Faktor Skala ($k^2$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan hukum kuadrat luas dari rumus dasar persegi panjang dan segitiga tanpa mengulang materi definisi luas (Buku 07).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menjelaskan alasan matematis di balik $L_2 = k^2 \cdot L_1$ pada bangun datar sebangun.</p>
-  <h4>Poin bahasan</h4><p>Penurunan $L_2 = (k a)(k t) = k^2 (a t)$ pada segitiga dan poligon terpartisi segitiga; Proposisi VI.19 Euclid (perbandingan luas segitiga sebangun adalah rasio ganda dari sisi bersesuaian).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $\triangle A'B'C' \sim \triangle ABC$ dengan faktor skala $k$, maka alas $a' = k \cdot a$ dan garis tinggi $t' = k \cdot t$ (Subbab 6D). Oleh karena itu, $L' = \frac{1}{2} a' t' = \frac{1}{2} (k a)(k t) = k^2 \left(\frac{1}{2} a t\right) = k^2 L$. Karena setiap poligon dapat dipecah menjadi segitiga-segitiga sebangun, $\frac{L_2}{L_1} = k^2$ berlaku umum.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung luas sebangun: (1) tentukan faktor skala linear $k = \frac{s_2}{s_1}$; (2) kuadratkan menjadi $k^2$; (3) kalikan luas bangun pertama dengan $k^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua segitiga sebangun memiliki sisi bersesuaian $4\text{ cm}$ dan $12\text{ cm}$ ($k = 3$). Jika luas segitiga kecil $10\text{ cm}^2$, maka luas segitiga besar adalah $3^2 \times 10 = 90\text{ cm}^2$. Latihan: Dua segilima sebangun memiliki sisi bersesuaian $5\text{ cm}$ dan $8\text{ cm}$. Jika luas segilima kecil $50\text{ cm}^2$, tentukan luas segilima besar. Kunci: $k = \frac{8}{5} = 1{,}6$, sehingga luas segilima besar $= (1{,}6)^2 \times 50 = 2{,}56 \times 50 = 128\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada bangun datar sebangun; bangun yang hanya memiliki tinggi sama tanpa sebangun tidak mengikuti $k^2$. (Sumber: Euclid, Elements Buku VI Proposisi VI.19; NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Mengkontraskan dimensi-1 keliling ($k$, Subbab 5E) dengan dimensi-2 luas ($k^2$).</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan luas secara langsung dengan faktor skala $k$ (menulis $3 \times 10 = 30\text{ cm}^2$ pada contoh di atas).</p>
-  </details>
-  <details>
-  <summary><h3>B. Mencari Faktor Skala Panjang dari Perbandingan Luas ($\sqrt{L_2 / L_1}$)</h3></summary>
-  <p><strong>Catatan:</strong> Membalik rumus rasio luas untuk menemukan faktor skala linear $k$ dan panjang sisi ketika yang diketahui adalah luas kedua bangun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan rasio sisi atau keliling dua bangun sebangun dari perbandingan luasnya menggunakan akar kuadrat.</p>
-  <h4>Poin bahasan</h4><p>Ekstraksi akar kuadrat $k = \sqrt{\frac{L_2}{L_1}}$ ($k > 0$); menghubungkan luas langsung ke keliling ($K_2 = \sqrt{L_2/L_1} \cdot K_1$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Diketahui dua bangun sebangun dengan luas $L_1$ dan $L_2$. Karena $\frac{L_2}{L_1} = k^2$ dan $k > 0$, maka faktor skala panjangnya adalah $k = \sqrt{\frac{L_2}{L_1}}$. Dengan demikian $\frac{s_2}{s_1} = \frac{K_2}{K_1} = \sqrt{\frac{L_2}{L_1}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur terbalik: (1) sederhanakan pecahan $\frac{L_2}{L_1}$ terlebih dahulu agar mudah diakarkan; (2) tarik akar kuadrat untuk memperoleh $k$; (3) gunakan $k$ untuk menghitung sisi atau keliling.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Luas dua segitiga sebangun adalah $18\text{ cm}^2$ dan $50\text{ cm}^2$. Sederhanakan $\frac{50}{18} = \frac{25}{9}$, maka $k = \sqrt{\frac{25}{9}} = \frac{5}{3}$. Jika alas segitiga kecil $6\text{ cm}$, alas segitiga besar $6 \times \frac{5}{3} = 10\text{ cm}$. Latihan: Luas dua persegi panjang sebangun adalah $24\text{ cm}^2$ dan $96\text{ cm}^2$. Jika keliling persegi panjang kecil $20\text{ cm}$, berapa keliling persegi panjang besar? Kunci: $\frac{96}{24} = 4 \Rightarrow k = \sqrt{4} = 2$, sehingga keliling besar $= 2 \times 20 = 40\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Memastikan bentuk pecahan disederhanakan sebelum diakarkan agar akar rasional atau bentuk akar sederhana terlihat jelas. (Sumber: Euclid, Elements Buku VI Proposisi VI.19; NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi operasi invers dari Subbab 12A.</p>
-  <h4>Kesalahan umum</h4><p>Lupa menarik akar kuadrat sehingga langsung memakai $\frac{L_2}{L_1}$ sebagai rasio panjang sisi atau keliling.</p>
-  </details>
-  <details>
-  <summary><h3>C. Luas Segitiga Atas vs Luas Trapesium Bawah pada Segitiga Bertumpuk</h3></summary>
-  <p><strong>Catatan:</strong> Memecahkan masalah klasik di mana garis sejajar memotong segitiga menjadi segitiga kecil di atas dan trapesium di bawah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memisahkan luas segitiga kecil ($L_{\triangle \text{kecil}}$) dari luas trapesium ($L_{\text{trapesium}} = L_{\triangle \text{besar}} - L_{\triangle \text{kecil}}$) tanpa menganggap trapesium sebangun dengan segitiga.</p>
-  <h4>Poin bahasan</h4><p>Kesebangunan $\triangle ADE \sim \triangle ABC$ ($DE \parallel BC$); rasio luas $\frac{L(\triangle ADE)}{L(\triangle ABC)} = \left(\frac{AD}{AB}\right)^2$; luas trapesium $BCED = L(\triangle ABC) - L(\triangle ADE)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $DE \parallel BC$ dengan $\frac{AD}{AB} = \frac{m}{m + n}$, maka $\frac{L(\triangle ADE)}{L(\triangle ABC)} = \frac{m^2}{(m+n)^2}$. Akibatnya, perbandingan luas segitiga atas terhadap trapesium bawah adalah $\frac{L(\triangle ADE)}{L(BCED)} = \frac{m^2}{(m+n)^2 - m^2}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur soal potongan sejajar: (1) jangan bandingkan luas $\triangle ADE$ langsung dengan trapesium memakai kuadrat $\frac{AD}{DB}$; (2) selalu bandingkan $\triangle ADE$ dengan $\triangle ABC$ memakai $\left(\frac{AD}{AB}\right)^2$; (3) kurangkan untuk mendapatkan luas trapesium.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ dengan $DE \parallel BC$, $AD = 2\text{ cm}$ dan $DB = 3\text{ cm}$ ($AB = 5\text{ cm}$). Maka $\frac{L(\triangle ADE)}{L(\triangle ABC)} = \left(\frac{2}{5}\right)^2 = \frac{4}{25}$. Jika $L(\triangle ADE) = 16\text{ cm}^2$, maka $L(\triangle ABC) = 100\text{ cm}^2$, sehingga luas trapesium $BCED = 100 - 16 = 84\text{ cm}^2$. Latihan: Jika $D$ dan $E$ adalah titik tengah sisi $AB$ dan $AC$ pada $\triangle ABC$ berluas $48\text{ cm}^2$, tentukan luas $\triangle ADE$ dan luas trapesium $BCED$. Kunci: $\frac{AD}{AB} = \frac{1}{2} \Rightarrow L(\triangle ADE) = \frac{1}{4} \times 48 = 12\text{ cm}^2$, dan $L(BCED) = 48 - 12 = 36\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada potongan sejajar satu segitiga; pembagian trapesium umum oleh diagonal dibahas pada subbab berikutnya. (Sumber: Euclid, Elements Buku VI Proposisi VI.19; NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Teorema Thales (Bab 9A–9B) dengan hukum kuadrat luas (Subbab 12A).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap $\frac{L(\triangle ADE)}{L(BCED)} = \left(\frac{AD}{DB}\right)^2 = \frac{4}{9}$, padahal trapesium $BCED$ tidak sebangun dengan $\triangle ADE$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbandingan Luas pada Trapesium yang Dipotong Kedua Diagonalnya</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis empat segitiga yang terbentuk oleh perpotongan dua diagonal trapesium menggunakan hubungan kesebangunan $k^2$ dan segitiga beralas segaris.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung luas keempat sub-segitiga di dalam trapesium jika panjang kedua sisi sejajar dan salah satu luas segitiga diketahui.</p>
-  <h4>Poin bahasan</h4><p>Kesebangunan segitiga atas-bawah $\triangle AOB \sim \triangle COD$ ($k = \frac{AB}{CD}$); kesamaan luas dua segitiga sayap ($L(\triangle AOD) = L(\triangle BOC)$); sifat rata-rata geometrik $L_{\text{sayap}} = \sqrt{L_{\text{atas}} \cdot L_{\text{bawah}}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada trapesium $ABCD$ ($CD \parallel AB$) dengan diagonal berpotongan di $O$: (1) $\triangle AOB \sim \triangle COD$ sehingga $\frac{L(\triangle AOB)}{L(\triangle COD)} = \left(\frac{AB}{CD}\right)^2$; (2) karena $L(\triangle ACD) = L(\triangle BCD)$, maka $L(\triangle AOD) = L(\triangle BOC)$; (3) dari rasio alas segaris $\frac{AO}{OC} = \frac{AB}{CD}$, diperoleh $L_{\text{sayap}} = \sqrt{L(\triangle AOB) \cdot L(\triangle COD)}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung trapesium berdiagonal: (1) hitung rasio sisi sejajar $k = \frac{AB}{CD}$; (2) gunakan $k^2$ antara $\triangle AOB$ dan $\triangle COD$; (3) hitung luas segitiga sayap dengan $\frac{L_{\text{sayap}}}{L_{\text{atas}}} = k$ atau $\sqrt{L_{\text{atas}} L_{\text{bawah}}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Trapesium $ABCD$ ($CD \parallel AB$) punya $CD = 4\text{ cm}$ dan $AB = 12\text{ cm}$ ($k = 3$). Jika $L(\triangle COD) = 5\text{ cm}^2$, maka $L(\triangle AOB) = 3^2 \times 5 = 45\text{ cm}^2$, dan $L(\triangle AOD) = L(\triangle BOC) = \sqrt{5 \times 45} = 15\text{ cm}^2$. Total luas trapesium $= 5 + 45 + 15 + 15 = 80\text{ cm}^2$. Latihan: Jika $CD = 6\text{ cm}$, $AB = 9\text{ cm}$, dan $L(\triangle COD) = 12\text{ cm}^2$, hitung luas $\triangle AOB$ dan luas seluruh trapesium. Kunci: $k = \frac{9}{6} = 1{,}5 \Rightarrow L(\triangle AOB) = 2{,}25 \times 12 = 27\text{ cm}^2$; $L_{\text{sayap}} = \sqrt{12 \times 27} = 18\text{ cm}^2$; luas total $= 12 + 27 + 18 + 18 = 75\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada trapesium dengan dua diagonal berpotongan; sifat umum trapesium tetap di Buku 05 dan 07. (Sumber: Euclid, Elements Buku VI Proposisi VI.19; NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan kolaborasi antara kesebangunan jam pasir (Subbab 7C) dan hukum kuadrat luas (Subbab 12A).</p>
-  <h4>Kesalahan umum</h4><p>Mengira kedua segitiga sayap ($\triangle AOD$ dan $\triangle BOC$) sebangun satu sama lain, padahal keduanya hanya memiliki luas yang sama, bukan sebangun.</p>
-  </details>
-  <details>
-  <summary><h3>E. Menghitung Luas Wilayah Sebenarnya dari Peta dan Biaya Material Bidang</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan hukum $k^2$ pada perhitungan luas danau/lahan di peta berskala $1 : n$ serta estimasi kebutuhan cat atau bahan lembaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengonversi luas pada peta ($\text{cm}^2$) menjadi luas lapangan ($\text{m}^2$ atau $\text{km}^2$) dengan mengkuadratkan faktor skala peta.</p>
-  <h4>Poin bahasan</h4><p>Faktor skala luas peta $n^2$; konversi $1\text{ m}^2 = 10^4\text{ cm}^2$ dan $1\text{ km}^2 = 10^{10}\text{ cm}^2$; perhitungan kebutuhan cat/kain sebanding dengan $k^2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada peta berskala $1 : n$, luas sebenarnya memenuhi $L_s = L_p \times n^2$ (dalam $\text{cm}^2$), lalu dibagi $10^{10}$ untuk menjadi $\text{km}^2$ (atau dibagi $10^4$ untuk menjadi $\text{m}^2$). Demikian pula, jika lukisan diperbesar dengan skala $k$, kebutuhan cat (luas permukaan) meningkat $k^2$ kali lipat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung luas peta: (1) hitung luas bangun pada peta dalam $\text{cm}^2$; (2) kalikan dengan $n^2$ (bukan $n$!); (3) konversikan $\text{cm}^2$ ke $\text{m}^2$ ($\div 10.000$) atau $\text{km}^2$ ($\div 10^{10}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebidang tanah berbentuk persegi panjang pada denah berskala $1 : 500$ berukuran $6\text{ cm} \times 4\text{ cm}$ ($L_p = 24\text{ cm}^2$). Luas sebenarnya $L_s = 24 \times 500^2 = 24 \times 250.000 = 6.000.000\text{ cm}^2 = 600\text{ m}^2$. Latihan: Taman kota pada peta berskala $1 : 20.000$ memiliki luas $15\text{ cm}^2$. Berapa $\text{km}^2$ luas taman tersebut sebenarnya? Kunci: $L_s = 15 \times (20.000)^2 = 15 \times 4 \times 10^8 = 6 \times 10^9\text{ cm}^2 = 0{,}6\text{ km}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas luas wilayah pada peta dan permukaan bidang datar. (Sumber: Euclid, Elements Buku VI Proposisi VI.19; NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pembahasan peta dari Bab 11C dengan aspek luas dua dimensi sebelum berlanjut ke volume tiga dimensi (Bab 13).</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan luas peta hanya dengan $n$ (bukan $n^2$), atau salah membagi $1\text{ km}^2$ dengan $10^5\text{ cm}^2$ alih-alih $10^{10}\text{ cm}^2$.</p>
-  </details>
-  <details>
-  <summary><h3>F. Aplikasi Perbandingan Luas pada Pembagian Lahan dan Tata Letak Desain</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan masalah pembagian bidang segitiga menjadi dua bagian sama luas dengan garis sejajar alas menggunakan hukum $k^2$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan posisi garis sejajar alas agar luas segitiga atas tepat setengah (atau fraksi $p/q$) dari luas segitiga besar.</p>
-  <h4>Poin bahasan</h4><p>Persamaan $\left(\frac{AD}{AB}\right)^2 = \frac{1}{2} \Rightarrow AD = \frac{1}{\sqrt{2}} AB$; generalisasi fraksi luas $p/q$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Agar garis $DE \parallel BC$ membagi $\triangle ABC$ menjadi $\triangle ADE$ dan trapesium $BCED$ dengan luas sama besar, haruslah $\frac{L(\triangle ADE)}{L(\triangle ABC)} = \frac{1}{2}$, sehingga $\frac{AD}{AB} = \frac{1}{\sqrt{2}} \approx 0{,}707$ (Euclid, Proposisi VI.19).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan batas potong: (1) tentukan fraksi luas atas yang diinginkan $f = \frac{L_{\text{atas}}}{L_{\text{total}}}$; (2) ambil akar kuadrat $\sqrt{f}$; (3) kalikan panjang sisi $AB$ dengan $\sqrt{f}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebidang taman segitiga memiliki sisi miring jalan $AB = 20\text{ m}$ dan akan dibagi dua sama luas oleh jalan setapak $DE \parallel BC$. Jarak titik $D$ dari puncak $A$ adalah $20 \times \frac{1}{\sqrt{2}} = 10\sqrt{2} \approx 14{,}14\text{ m}$. Latihan: Jika diinginkan luas $\triangle ADE$ hanya $\frac{1}{9}$ luas $\triangle ABC$, pada jarak berapa dari $A$ titik $D$ harus dipasang jika $AB = 18\text{ m}$? Kunci: $\frac{AD}{18} = \sqrt{\frac{1}{9}} = \frac{1}{3} \Rightarrow AD = 6\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pembagian dengan garis sejajar salah satu sisi segitiga. (Sumber: Euclid, Elements Buku VI Proposisi VI.19; NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Subbab 12B–12C pada masalah desain tata ruang nyata.</p>
-  <h4>Kesalahan umum</h4><p>Memasang garis pembagi tepat di titik tengah sisi ($AD = 0{,}5 AB$), yang justru menghasilkan luas atas $\frac{1}{4}$ dan luas bawah $\frac{3}{4}$.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Perbandingan Volume Bangun Sebangun ($k^3$)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melengkapi hierarki dimensi kesebangunan ($k^1, k^2, k^3$) dengan menurunkan hukum pangkat tiga volume dan massa pada bangun ruang sebangun serta penerapannya pada maket dan desain wadah.</p>
-  <details>
-  <summary><h3>A. Hukum Pangkat Tiga Volume pada Bangun Ruang Sebangun ($k^3$)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa apabila ketiga dimensi linear (panjang, lebar, tinggi) suatu benda diperbesar $k$ kali, volumenya meningkat $k^3$ kali.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merumuskan dan menghitung perbandingan volume dua bangun ruang sebangun menggunakan faktor skala $k^3$.</p>
-  <h4>Poin bahasan</h4><p>Definisi bangun ruang sebangun (semua rusuk bersesuaian berbanding $k$ dan sudut ruang sama); penurunan $V_2 = (k p)(k l)(k t) = k^3 V_1$; berlaku pula pada bola dan kerucut sebangun.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk dua bangun ruang sebangun dengan faktor skala panjang $k = \frac{s_2}{s_1}$, perbandingan luas permukaannya adalah $\frac{A_2}{A_1} = k^2$, sedangkan perbandingan volumenya adalah $\frac{V_2}{V_1} = k^3$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung volume sebangun: (1) pastikan bangun ruang benar-benar sebangun (bukan hanya tinggi saja yang diperbesar); (2) hitung $k = \frac{s_2}{s_1}$; (3) pangkat tigakan menjadi $k^3$; (4) kalikan volume awal dengan $k^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Miniatur mobil dibuat sebangun dengan mobil asli pada skala $1 : 20$. Jika volume tangki miniatur adalah $15\text{ cm}^3$, maka volume tangki mobil asli adalah $15 \times 20^3 = 15 \times 8.000 = 120.000\text{ cm}^3 = 120\text{ liter}$. Latihan: Dua bola masing-masing berjari-jari $3\text{ cm}$ dan $6\text{ cm}$. Berapa perbandingan luas permukaan dan perbandingan volume kedua bola tersebut? Kunci: $k = \frac{6}{3} = 2$, sehingga rasio luas permukaan $2^2 = 4 : 1$ dan rasio volume $2^3 = 8 : 1$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada rasio kesebangunan volume; rumus volume spesifik bangun ruang merupakan cakupan cabang Geometri Ruang. (Sumber: Kemendikdasmen RI (2021); Euclid, Elements Buku XII (perbandingan ruang sebangun).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi ekstensi alami dari Bab 5E ($k$) dan Bab 12A ($k^2$).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap jika panjang botol diperbesar $2$ kali secara sebangun, isinya hanya bertambah $2$ kali atau $4$ kali, padahal bertambah $8$ kali.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menghubungkan Volume, Luas Permukaan, dan Panjang Melalui Akar Pangkat Tiga</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan konversi tiga arah antara rasio panjang ($k$), rasio luas permukaan ($k^2$), dan rasio volume ($k^3$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menemukan rasio panjang atau luas permukaan dua bangun ruang sebangun apabila hanya perbandingan volumenya yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Ekstraksi akar pangkat tiga $k = \sqrt[3]{V_2 / V_1}$; konversi berantai $V \to k \to A = k^2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika diketahui dua bangun ruang sebangun memiliki volume $V_1$ dan $V_2$, maka faktor skala linearnya adalah $k = \sqrt[3]{\frac{V_2}{V_1}}$, dan perbandingan luas permukaannya adalah $\frac{A_2}{A_1} = \left(\frac{V_2}{V_1}\right)^{2/3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konversi berantai: (1) sederhanakan rasio $\frac{V_2}{V_1}$; (2) hitung akar pangkat tiga untuk mendapat $k$; (3) kuadratkan $k$ jika yang ditanyakan adalah luas permukaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua patung sebangun memiliki volume $27\text{ cm}^3$ dan $125\text{ cm}^3$. Maka $k = \sqrt[3]{\frac{125}{27}} = \frac{5}{3}$. Jika tinggi patung kecil $12\text{ cm}$, tinggi patung besar $12 \times \frac{5}{3} = 20\text{ cm}$, dan rasio luas permukaannya $\left(\frac{5}{3}\right)^2 = \frac{25}{9}$. Latihan: Dua kaleng sebangun bervolume $100\text{ ml}$ dan $800\text{ ml}$. Jika untuk mengecat permukaan luar kaleng kecil dibutuhkan $20\text{ g}$ cat, berapa gram cat untuk kaleng besar? Kunci: $\frac{V_2}{V_1} = 8 \Rightarrow k = \sqrt[3]{8} = 2 \Rightarrow k^2 = 4$, sehingga butuh $4 \times 20 = 80\text{ g}$ cat.</p>
-  <h4>Batas Cakupan</h4><p>Membatasi rasio pada bilangan yang mudah disederhanakan atau bentuk pangkat rasional sederhana. (Sumber: Kemendikdasmen RI (2021); Euclid, Elements Buku XII (perbandingan ruang sebangun).)</p>
-  <h4>Keterkaitan</h4><p>Melengkapi operasi terbalik Bab 12B pada dimensi ruang.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil akar kuadrat dari rasio volume alih-alih akar pangkat tiga, atau lupa menguadratkan kembali hasil $k$ saat mencari luas permukaan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Hubungan Volume dan Massa pada Benda Bermaterial Homogen</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan faktor skala volume $k^3$ dengan massa benda apabila kedua bangun sebangun terbuat dari bahan bermassa jenis sama ($\rho$ konstan).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung massa benda berskala dari massa benda asli (atau sebaliknya) untuk bahan yang seragam.</p>
-  <h4>Poin bahasan</h4><p>Hubungan massa $m = \rho \cdot V$; untuk bahan sejenis ($\rho_1 = \rho_2$), berlaku $\frac{m_2}{m_1} = \frac{V_2}{V_1} = k^3$; peringatan bahwa benda berongga tidak mengikuti aturan massa padat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Apabila dua benda padat sebangun terbuat dari material homogen dengan massa jenis $\rho$ yang sama, maka $\frac{m_2}{m_1} = \frac{\rho V_2}{\rho V_1} = \frac{V_2}{V_1} = k^3$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung massa: (1) pastikan kedua benda padat (tidak berongga dengan ketebalan tak berskala) dan bermaterial sama; (2) hitung $k^3$; (3) kalikan massa awal dengan $k^3$ dan perhatikan satuan (gram vs kilogram).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah patung perunggu padat setinggi $20\text{ cm}$ bermassa $1{,}5\text{ kg}$. Jika dibuat versi sebangun dengan bahan perunggu padat yang sama setinggi $60\text{ cm}$ ($k = 3$), maka massanya adalah $1{,}5 \times 3^3 = 1{,}5 \times 27 = 40{,}5\text{ kg}$. Latihan: Sebuah dadu kayu padat bersisi $2\text{ cm}$ bermassa $6\text{ gram}$. Berapa massa dadu kayu padat sejenis yang bersisi $6\text{ cm}$? Kunci: $k = \frac{6}{2} = 3 \Rightarrow k^3 = 27$, sehingga massanya $6 \times 27 = 162\text{ gram}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk benda padat homogen; tidak membahas fisika dinamika fluida atau mekanika material lanjutan. (Sumber: Kemendikdasmen RI (2021); Euclid, Elements Buku XII (perbandingan ruang sebangun).)</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan dampak dramatis penskalaan kubik pada berat struktur dan kemasan.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap miniatur skala $1:10$ dari bahan yang sama hanya memiliki berat $1/10$ dari benda asli (padahal beratnya $1/1000$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Frustum Kerucut dan Limas Terpancung Sebangun</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung volume sisa bagian bawah kerucut atau limas yang dipotong sejajar alas menggunakan selisih volume sebangun ($1 - k^3$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung volume kerucut/limas terpancung (frustum) dengan memandang bagian atas yang terpotong sebangun terhadap bangun ruang utuh.</p>
-  <h4>Poin bahasan</h4><p>Kesebangunan kerucut kecil atas dengan kerucut utuh ($k = \frac{h_{\text{atas}}}{h_{\text{utuh}}} = \frac{r_{\text{atas}}}{r_{\text{utuh}}}$); rumus rasio volume frustum $V_{\text{frustum}} = V_{\text{utuh}} - V_{\text{atas}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sebuah kerucut atau limas utuh bervolume $V$ dipotong sejajar alas pada ketinggian yang menyisakan bagian atas dengan skala $k = \frac{h_{\text{atas}}}{h_{\text{utuh}}}$ ($0 < k < 1$). Volume bagian atas adalah $k^3 V$, sehingga volume bagian bawah (frustum) adalah $(1 - k^3) V$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung frustum: (1) tentukan rasio tinggi $k = \frac{h_{\text{atas}}}{h_{\text{utuh}}}$; (2) hitung volume bagian atas $k^3 V$; (3) kurangkan dari volume utuh $V$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gelas kerucut penuh berisi $270\text{ ml}$ air hingga tinggi $H$. Air diminum hingga tingginya tersisa $\frac{2}{3} H$. Volume air yang tersisa adalah $\left(\frac{2}{3}\right)^3 \times 270 = \frac{8}{27} \times 270 = 80\text{ ml}$, sehingga yang diminum adalah $270 - 80 = 190\text{ ml}$. Latihan: Limas persegi utuh bervolume $320\text{ cm}^3$ dipotong sejajar alas tepat di tengah-tengah tingginya ($k = \frac{1}{2}$). Berapa volume limas terpancung di bagian bawah? Kunci: Volume puncak atas $= \left(\frac{1}{2}\right)^3 \times 320 = 40\text{ cm}^3$, sehingga volume bagian bawah $= 320 - 40 = 280\text{ cm}^3$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada metode rasio kesebangunan $k^3$ untuk potongan sejajar alas. (Sumber: Kemendikdasmen RI (2021); Euclid, Elements Buku XII (perbandingan ruang sebangun).)</p>
-  <h4>Keterkaitan</h4><p>Menjadi padanan ruang dimensi-3 bagi masalah segitiga-trapesium bertumpuk pada Subbab 12C.</p>
-  <h4>Kesalahan umum</h4><p>Mengira memotong limas tepat di setengah tingginya akan membagi volume menjadi dua bagian sama besar ($160\text{ cm}^3$ dan $160\text{ cm}^3$).</p>
-  </details>
-  <details>
-  <summary><h3>E. Implikasi Penskalaan pada Kemasan, Tangki, dan Prinsip Kuadrat-Kubik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan konsekuensi perbedaan pertumbuhan luas ($k^2$) vs volume ($k^3$) terhadap efisiensi bahan kemasan dan batas ukuran struktur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menganalisis efisiensi rasio luas permukaan terhadap volume saat ukuran wadah diperbesar atau diperkecil secara sebangun.</p>
-  <h4>Poin bahasan</h4><p>Rasio luas permukaan per satuan volume ($A/V \propto 1/k$); efisiensi bahan kemasan pada wadah besar vs wadah kecil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika wadah sebangun diperbesar dengan faktor skala $k > 1$, kebutuhan bahan dinding tumbuh seperti $k^2$, sedangkan kapasitas isinya tumbuh seperti $k^3$. Rasio bahan per liter isi turun menjadi $\frac{A_2 / V_2}{A_1 / V_1} = \frac{k^2}{k^3} = \frac{1}{k}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur analisis efisiensi: (1) hitung rasio kapasitas volume $k^3$; (2) hitung rasio luas bahan $k^2$; (3) bandingkan biaya bahan per liter antara dua ukuran kemasan sebangun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kotak karton sebangun diperbesar $k = 2$ kali panjang rusuknya. Kapasitas isinya naik $2^3 = 8$ kali lipat, tetapi karton yang dibutuhkan hanya naik $2^2 = 4$ kali lipat (hemat bahan $50\%$ per liter isi). Latihan: Sebuah akuarium balok berkapasitas $10\text{ liter}$ dibuat versi sebangunnya dengan kapasitas $80\text{ liter}$. Berapa kali lipat luas kaca yang dibutuhkan? Kunci: $k^3 = \frac{80}{10} = 8 \Rightarrow k = 2$, sehingga luas kaca meningkat $k^2 = 4$ kali lipat.</p>
-  <h4>Batas Cakupan</h4><p>Membatasi analisis pada geometri rasio $k^2$ dan $k^3$, tanpa memasuki biomekanika atau termodinamika mendalam. (Sumber: Kemendikdasmen RI (2021); Euclid, Elements Buku XII (perbandingan ruang sebangun).)</p>
-  <h4>Keterkaitan</h4><p>Menutup rangkaian Bab 12–13 dengan sintesis menyeluruh perbandingan dimensi 1, 2, dan 3.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan biaya kemasan selalu proporsional langsung dengan kapasitas volume kemasan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 14: Kesalahan Lazim dan Miskonsepsi dalam Kesebangunan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini didedikasikan sebagai klinik diagnostik untuk mengenali, membuktikan kesalahannya, dan memperbaiki enam jenis miskonsepsi yang paling sering muncul dalam soal kesebangunan dan kekongruenan.</p>
-  <details>
-  <summary><h3>A. Salah Memetakan Urutan Sisi Bersesuaian pada Gambar Terputar</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kekeliruan membaca korespondensi sisi ketika dua segitiga digambar dalam orientasi terputar atau terbalik (refleksi).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kesalahan pencocokan sisi secara visual dan memperbaikinya lewat tanda sudut yang sama.</p>
-  <h4>Poin bahasan</h4><p>Bias orientasi visual (mengira sisi mendatar selalu berpadanan dengan sisi mendatar); strategi penandaan sudut dan pengurutan panjang sisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada $\triangle ABC$ dan $\triangle EDC$ dengan $AB \parallel DE$ dan $AD, BE$ berpotongan di $C$: $\angle A = \angle D$ dan $\angle B = \angle E$ (dalam berseberangan). Maka sisi di depan $\angle A$ ($BC$) berpadanan dengan sisi di depan $\angle D$ ($EC$), bukan $DC$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koreksi: (1) beri tanda busur pada pasangan sudut yang sama; (2) tulis korespondensi huruf; (3) pasangkan sisi yang berada di hadapan sudut bertanda sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh kesalahan: Pada $\triangle ABC$ ($\angle A = 40^\circ, \angle B = 60^\circ$) dan $\triangle PQR$ ($\angle P = 60^\circ, \angle Q = 40^\circ$), siswa menulis $\frac{AB}{PQ} = \frac{BC}{QR}$. Ini salah karena $BC$ menghadap $40^\circ$ ($\angle A$) sedangkan $QR$ menghadap $60^\circ$ ($\angle P$). Yang benar adalah $\frac{BC}{PR} = \frac{AC}{QR}$. Latihan: Pada $\triangle ABC$ dan $\triangle ADE$ ($D \in AC, E \in AB$) dengan $\angle ADE = \angle ABC$, tuliskan korespondensi sebangun dan rasio sisi yang benar! Kunci: $\angle A = \angle A$, $\angle ADE = \angle ABC$, maka $\triangle ADE \sim \triangle ABC$ dan $\frac{AD}{AB} = \frac{AE}{AC} = \frac{DE}{BC}$ (perhatikan $AD$ berpadanan dengan $AB$, bukan $AC$!).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada perbaikan kesalahan orientasi dalam pembuktian dan proporsi. (Sumber: Kemendikdasmen RI, Modul Kesebangunan di SMP; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Mengonsolidasikan pelajaran Bab 5C dan 7B–7C dalam format deteksi galat.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai posisi visual gambar ('kiri dengan kiri') tanpa memverifikasi sudut di hadapan sisi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Mencampuradukkan Segmen Bagian dengan Sisi Penuh pada Segitiga Bertumpuk</h3></summary>
-  <p><strong>Catatan:</strong> Membongkar kesalahan menyamakan rasio $\frac{AD}{DB}$ dengan $\frac{DE}{BC}$ pada konfigurasi Thales.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan kapan rasio $\frac{AD}{DB} = \frac{AE}{EC}$ sah dipakai dan kapan wajib memakai $\frac{AD}{AD+DB} = \frac{DE}{BC}$.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan sisi miring terpotong (BPT) vs perbandingan sisi sejajar (segitiga sebangun penuh); uji kewajaran angka ($DE < BC$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $DE \parallel BC$, $\frac{AD}{DB} = \frac{AE}{EC}$ benar karena keduanya merupakan segmen terpotong pada kaki sudut $A$. Namun untuk sisi sejajar, $DE$ adalah sisi utuh $\triangle ADE$ sedangkan $BC$ adalah sisi utuh $\triangle ABC$, sehingga wajib memakai $\frac{AD}{AB} = \frac{DE}{BC}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur cek cepat: (1) tanyakan: apakah $DE$ atau $BC$ muncul dalam proporsi?; (2) jika YA, pastikan penyebut pada sisi miring adalah panjang penuh dari puncak $A$ sampai alas ($AB$), bukan segmen bawah ($DB$); (3) cek kewajaran: $DE$ harus lebih kecil dari $BC$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh kesalahan: Diketahui $AD = 4, DB = 2, DE = 6$, dicari $BC$. Jika siswa keliru menulis $\frac{4}{2} = \frac{6}{BC}$, hasilnya $BC = 3 < 6$ (mustahil karena alas bawah lebih panjang dari $DE$). Koreksi: $AB = 4 + 2 = 6 \Rightarrow \frac{4}{6} = \frac{6}{BC} \Rightarrow BC = 9$. Latihan: Temukan letak kesalahan pada langkah berikut: '$AD = 3, DB = 6, BC = 12$, maka $\frac{3}{6} = \frac{DE}{12} \Rightarrow DE = 6$' dan hitung nilai $DE$ yang benar! Kunci: Salah memakai $DB=6$ sebagai penyebut; seharusnya $AB = 3 + 6 = 9$, sehingga $\frac{3}{9} = \frac{DE}{12} \Rightarrow DE = 4$.</p>
-  <h4>Batas Cakupan</h4><p>Dibatasi pada konfigurasi segitiga bertumpuk dengan garis sejajar. (Sumber: Kemendikdasmen RI, Modul Kesebangunan di SMP; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi penguat kritis atas Subbab 9A–9B.</p>
-  <h4>Kesalahan umum</h4><p>Tidak mengecek kewajaran akhir apakah panjang ruas dalam segitiga ($DE$) lebih pendek daripada alasnya ($BC$).</p>
-  </details>
-  <details>
-  <summary><h3>C. Mengira Penambahan Panjang Tetap Menjaga Kesebangunan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kekeliruan berpikir aditif (menambah $c$ cm pada semua sisi) vs berpikir multiplikatif (mengalikan semua sisi dengan $k$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara numerik bahwa menambah atau mengurangi bilangan yang sama pada sisi poligon mengubah bentuknya kecuali poligon sama sisi.</p>
-  <h4>Poin bahasan</h4><p>Operasi dilatasi (perkalian skala $k$) vs operasi translasi panjang ($+c$); bukti kontradiksi $\frac{a+c}{a} \neq \frac{b+c}{b}$ bila $a \neq b$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika segitiga bersisi $3, 4, 5$ ditambah masing-masing $2\text{ cm}$ menjadi $5, 6, 7$, maka $\frac{5}{3} = 1{,}67$, $\frac{6}{4} = 1{,}50$, dan $\frac{7}{5} = 1{,}40$. Karena rasionya tidak konstan, segitiga $5, 6, 7$ tidak sebangun dengan $3, 4, 5$ (bahkan bukan siku-siku lagi!).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian: (1) periksa apakah dua bangun dihubungkan oleh penjumlahan ($+c$) atau perkalian ($\times k$); (2) jika penjumlahan, hitung rasio tiap pasangan sisi untuk membuktikan tidak sebangun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh kesalahan: Seseorang mengira persegi panjang $10\text{ cm} \times 6\text{ cm}$ sebangun dengan $14\text{ cm} \times 10\text{ cm}$ karena kedua sisi sama-sama bertambah $4\text{ cm}$. Kenyataannya $\frac{14}{10} = 1{,}4 \neq \frac{10}{6} \approx 1{,}67$. Latihan: Sebuah foto $8\text{ cm} \times 12\text{ cm}$ dikurangi panjang dan lebarnya masing-masing $2\text{ cm}$ menjadi $6\text{ cm} \times 10\text{ cm}$. Apakah foto hasilnya sebangun? Kunci: Tidak sebangun, karena $\frac{6}{8} = 0{,}75$ sedangkan $\frac{10}{12} \approx 0{,}833$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada perbedaan penalaran aditif dan multiplikatif dalam geometri kesebangunan. (Sumber: Kemendikdasmen RI, Modul Kesebangunan di SMP; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Memperluas studi kasus bingkai foto pada Subbab 6E ke seluruh jenis poligon.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan selisih sisi untuk menguji kesebangunan dua bangun datar.</p>
-  </details>
-  <details>
-  <summary><h3>D. Mengalikan Besar Sudut atau Luas secara Linear dengan $k$</h3></summary>
-  <p><strong>Catatan:</strong> Mengoreksi dua kesalahan dimensi yang berlawanan: mengira sudut ikut dikali $k$ (seharusnya $k^0 = 1$) dan mengira luas hanya dikali $k$ (seharusnya $k^2$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan besaran geometri menurut pangkat faktor skalanya ($k^0$ untuk sudut, $k^1$ untuk panjang/keliling, $k^2$ untuk luas, $k^3$ untuk volume).</p>
-  <h4>Poin bahasan</h4><p>Tabel dimensi skala: Sudut ($\times 1$), Panjang/Keliling/Garis Tinggi ($\times k$), Luas ($\times k^2$), Volume ($\times k^3$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Di bawah faktor skala $k$: sudut bersifat invarian ($ngle' = k^0 ngle = ngle$); besaran panjang (sisi, diagonal, keliling, jari-jari) dikali $k^1$; besaran luas dikali $k^2$; dan besaran volume dikali $k^3$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit satuan jawaban: (1) lihat satuan besaran yang ditanyakan ($^\circ$, $\text{cm}$, $\text{cm}^2$, atau $\text{cm}^3$); (2) sesuaikan pangkat faktor skala dengan pangkat satuannya ($0, 1, 2,$ atau $3$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh kesalahan: 'Segitiga bersudut $25^\circ, 65^\circ, 90^\circ$ dan luas $12\text{ cm}^2$ diperbesar $2$ kali; maka sudutnya jadi $50^\circ, 130^\circ, 180^\circ$ dan luasnya $24\text{ cm}^2$.' Perbaikan: sudut tetap $25^\circ, 65^\circ, 90^\circ$ ($k^0$), dan luasnya menjadi $2^2 \times 12 = 48\text{ cm}^2$ ($k^2$). Latihan: Jika panjang rusuk kubus diperbesar $3$ kali, tentukan faktor pengali untuk: (a) sudut pojoknya, (b) diagonal sisinya, (c) luas permukaannya, dan (d) volumenya. Kunci: (a) $1$ kali (tetap $90^\circ$), (b) $3$ kali, (c) $9$ kali, (d) $27$ kali.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk seluruh bangun datar dan bangun ruang sebangun dalam buku ini. (Sumber: Kemendikdasmen RI, Modul Kesebangunan di SMP; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menyatukan aturan Bab 7A, 12A, dan 13A dalam satu panduan anti-galat dimensi.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan $k$ pada soal luas peta atau lupa mempertahankan besar sudut saat membaca gambar besar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Mengasumsikan Dua Bangun Sebangun Tanpa Bukti Kriteria</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan jebakan menyimpulkan kesebangunan hanya karena gambar tampak mirip secara visual tanpa memenuhi AA, SAS~, atau SSS~.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memeriksa kecukupan syarat minimal sebelum menyusun persamaan proporsi pada soal geometri.</p>
-  <h4>Poin bahasan</h4><p>Contoh trapesium/segitiga yang tampak sebangun tetapi tidak memenuhi AA atau SAS~; kekeliruan menyamakan dua segitiga hanya karena memiliki 1 pasang sudut sama.</p>
-  <h4>Definisi &amp; notasi</h4><p>Memiliki satu pasang sudut yang sama besar ($\angle A = \angle D$) dan satu pasang rasio sisi ($\frac{AB}{DE} = k$) TIDAK cukup untuk menyimpulkan $\triangle ABC \sim \triangle DEF$. Diperlukan minimal sudut kedua sama (AA) atau rasio sisi apit kedua sama (SAS~).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi pra-proporsi: (1) sebelum menulis $\frac{a_1}{a_2} = \frac{b_1}{b_2}$, tuliskan dulu kriteria yang mengesahkan kesebangunan (AA, SAS~, atau SSS~); (2) jika kriteria belum terpenuhi, cari sudut atau sisi tambahan dari sifat garis sejajar/bertolak belakang; (3) jika tidak ada, nyatakan data tidak cukup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh kesalahan: Pada $\triangle ABC$ dan $\triangle ADE$ ($D \in AB, E \in AC$), siswa langsung menulis $\frac{AD}{AB} = \frac{DE}{BC}$ padahal di soal TIDAK disebutkan $DE \parallel BC$ dan tidak diketahui $\angle ADE = \angle B$. Latihan: Pada trapesium $ABCD$ ($AB \parallel CD$), apakah $\triangle ABC$ pasti sebangun dengan $\triangle ADC$? Jelaskan! Kunci: Tidak pasti sebangun; keduanya hanya memiliki satu pasang sudut sama ($\angle BAC = \angle DCA$ karena $AB \parallel CD$), namun belum tentu sudut keduanya sama kecuali pada kasus khusus.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada disiplin pembuktian sebelum perhitungan. (Sumber: Kemendikdasmen RI, Modul Kesebangunan di SMP; Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali kriteria sah Bab 8 dengan ketelitian pemecahan masalah.</p>
-  <h4>Kesalahan umum</h4><p>Langsung memakai perbandingan sisi dari gambar yang terlihat mirip tanpa menuliskan bukti AA, SAS~, atau SSS~.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Soal Cerita Terapan Kesebangunan dan Kekongruenan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih strategi penerjemahan narasi soal cerita dunia nyata ke dalam sketsa geometris, identifikasi model kongruen atau sebangun, penyelesaian aljabar, dan verifikasi konteks.</p>
-  <details>
-  <summary><h3>A. Strategi Mengubah Narasi Soal Cerita Menjadi Sketsa Geometri</h3></summary>
-  <p><strong>Catatan:</strong> Mengajarkan metode sistematis membaca soal cerita, mengekstrak informasi tegak lurus/sejajar tersirat, dan menggambar model segitiga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menerjemahkan kalimat deskriptif ('tiang tegak', 'dinding sejajar', 'pandangan mata ke puncak') menjadi diagram bertanda lengkap.</p>
-  <h4>Poin bahasan</h4><p>Kata kunci geometris dalam narasi ('tegak lurus' $\to 90^\circ$, 'sejajar' $\to \parallel$, 'segaris' $\to$ sudut bertolak belakang/berimpit); pelabelan variabel dan satuan seragam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam pemodelan soal cerita: $H$ tinggi objek target, $h$ tinggi pengamat/patok, $d$ jarak horizontal terukur, dan $x$ jarak tak diketahui. Langkah kritis ialah memastikan semua objek vertikal diasumsikan membentuk sudut $90^\circ$ terhadap bidang datar sehingga terbentuk kesebangunan AA.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur 4 langkah: (1) baca dan garisbawahi semua ukuran + kata kunci posisi; (2) gambar sketsa dengan garis bantu horizontal/vertikal; (3) buktikan kesebangunan/kekongruenan pada sketsa; (4) selesaikan dan tafsirkan hasil dalam satuan asli.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 'Seorang pengamat bermata $1{,}6\text{ m}$ berdiri $20\text{ m}$ dari tiang bendera, di antara mereka ada pagar setinggi $2{,}4\text{ m}$ berjarak $4\text{ m}$ dari pengamat. Mata pengamat, puncak pagar, dan puncak tiang segaris.' Sketsa: tarik garis mendatar sejajar tanah setinggi $1{,}6\text{ m}$ dari mata pengamat! Segitiga kecil punya alas $4\text{ m}$ dan tinggi $(2{,}4 - 1{,}6) = 0{,}8\text{ m}$; segitiga besar punya alas $20\text{ m}$ dan tinggi $(H - 1{,}6)$. Maka $\frac{H - 1{,}6}{20} = \frac{0{,}8}{4} = 0{,}2 \Rightarrow H - 1{,}6 = 4 \Rightarrow H = 5{,}6\text{ m}$. Latihan: Jika pada soal di atas jarak pagar ke pengamat diganti menjadi $5\text{ m}$, berapa tinggi tiang bendera? Kunci: $\frac{H - 1{,}6}{20} = \frac{0{,}8}{5} = 0{,}16 \Rightarrow H = 3{,}2 + 1{,}6 = 4{,}8\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada soal cerita yang dapat diselesaikan dengan geometri datar kesebangunan tanpa trigonometri. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan seluruh alat Bab 1–14 ke dalam pemecahan masalah berbasis teks.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengurangi tinggi mata pengamat ($1{,}6\text{ m}$) dari tinggi pagar atau lupa menambahkannya kembali di akhir perhitungan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Soal Cerita Bidang Perekayasaan, Konstruksi Atap, dan Tangga Bertingkat</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan soal cerita teknis mengenai kemiringan atap pelana, tangga sandar, dan penopang diagonal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memodelkan penampang atap dan penyangga vertikal di bawah kasau miring sebagai segitiga siku-siku sebangun bertumpuk.</p>
-  <h4>Poin bahasan</h4><p>Kemiringan konstan kasau atap; penopang vertikal sejajar terhadap sumbu simetri atap; jarak dari ujung atap ke tiap tiang penyangga.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada setengah penampang atap segitiga siku-siku dengan bentang setengah alas $L$ dan tinggi puncak $T$, tiang penyangga vertikal berjarak $x$ dari ujung atap memiliki tinggi $t = T \cdot \frac{x}{L}$ (dari $\triangle_{\text{kecil}} \sim \triangle_{\text{besar}}$ AA).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung penyangga atap: (1) gambar setengah penampang atap sebagai segitiga siku-siku; (2) ukur jarak $x$ dari sudut atap (bukan dari tengah!); (3) hitung $t = \frac{x}{L} \cdot T$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Atap pelana simetris berbentang total $12\text{ m}$ (setengah alas $L = 6\text{ m}$) memiliki tinggi puncak $3\text{ m}$. Penyangga vertikal dipasang $2\text{ m}$ dari tepi luar atap. Tingginya adalah $t = \frac{2}{6} \times 3 = 1\text{ m}$. Latihan: Tangga sepanjang $5\text{ m}$ bersandar pada dinding vertikal hingga ketinggian $4\text{ m}$ (jarak kaki tangga ke dinding $3\text{ m}$). Seseorang menaiki tangga sejauh $3{,}5\text{ m}$ sepanjang tangga dari bawah. Berapa ketinggian posisinya dari lantai? Kunci: Karena titik pada tangga membentuk segitiga sebangun dengan tangga utuh ($k = \frac{3{,}5}{5} = 0{,}7$), ketinggiannya adalah $0{,}7 \times 4 = 2{,}8\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas geometri penampang statis; analisis beban struktur merupakan cakupan Teknik Sipil. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menerapkan kesebangunan segitiga bertumpuk (Bab 9B) pada masalah pertukangan dan arsitektur.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan bentang penuh $12\text{ m}$ alih-alih setengah bentang $6\text{ m}$ untuk atap simetris, atau mengukur $x$ dari titik tengah lalu langsung memasukkannya ke rasio ujung.</p>
-  </details>
-  <details>
-  <summary><h3>C. Soal Cerita Geometri Jalur Sungai, Jalan, dan Dua Segitiga Berpotongan</h3></summary>
-  <p><strong>Catatan:</strong> Memecahkan masalah jarak melintasi sungai atau jurang menggunakan konfigurasi dua segitiga sebangun bertolak belakang (jam pasir).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang sketsa dua segitiga sebangun berpotongan dan menghitung lebar rintangan dari pengukuran di satu tepi.</p>
-  <h4>Poin bahasan</h4><p>Konfigurasi jam pasir ($\triangle AOB \sim \triangle COD$); penentuan titik bidik segaris di seberang sungai; kesejajaran dua garis patok di tepi daratan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk mengukur lebar sungai $AB$ (tegak lurus tepi sungai), buat ruas darat $BC$ sepanjang tepi, lanjutkan ke $CD$ dengan arah berlawanan garis pandang atau buat $DE \perp CD$ di daratan sehingga $A, C, E$ segaris. Karena $\angle B = \angle D = 90^\circ$ dan $\angle ACB = \angle ECD$ (bertolak belakang), $\triangle ABC \sim \triangle EDC$, maka $AB = DE \cdot \frac{BC}{CD}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) pastikan garis di tepi seberang dan garis di tepi pengamat sejajar (sama-sama tegak lurus garis ukur sungai); (2) pastikan tiga titik ($A, C, E$) segaris; (3) terapkan proporsi sisi bersesuaian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mengukur lebar sungai $AB$, pengamat membuat $BC = 12\text{ m}$ di tepi sungai, melanjutkannya lurus ke $CD = 4\text{ m}$, lalu berjalan tegak lurus menjauhi sungai ke $E$ hingga $E, C, A$ segaris dengan jarak $DE = 7\text{ m}$. Maka lebar sungai $AB = 7 \times \frac{12}{4} = 21\text{ m}$. Latihan: Pada sketsa serupa dengan $BC = 18\text{ m}$, $CD = 6\text{ m}$, dan $AB$ diketahui $24\text{ m}$, berapa jarak $DE$ yang harus diukur pengamat? Kunci: $\frac{24}{DE} = \frac{18}{6} = 3 \Rightarrow DE = 8\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pengukuran sungai bertepi lurus atau dapat didekati garis lurus. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Memperluas metode SAS kekongruenan (Subbab 3E) menjadi metode kesebangunan yang jauh lebih hemat ruang darat ($CD$ bisa lebih pendek dari $BC$).</p>
-  <h4>Kesalahan umum</h4><p>Membalik rasio $\frac{BC}{CD}$ menjadi $\frac{CD}{BC}$ sehingga lebar sungai hasilnya lebih kecil daripada jarak $DE$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Soal Cerita Penggabungan Skala Gambar, Luas, dan Biaya Anggaran</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan pembacaan denah berskala, perhitungan luas berskala ($k^2$), dan penghitungan biaya material dalam satu soal cerita terpadu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan masalah multi-tahap dari ukuran gambar denah hingga total biaya pembelian bahan atau pengecatan.</p>
-  <h4>Poin bahasan</h4><p>Alur konversi: ukuran denah $\to$ ukuran nyata ($\times n$) $\to$ luas nyata ($\times n^2$) $\to$ jumlah unit bahan (pembulatan ke atas) $\to$ total biaya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Total biaya $= \lceil \frac{L_{\text{nyata}}}{C_{\text{per unit}}} \rceil \times \text{Harga satuan}$, dengan $L_{\text{nyata}} = L_{\text{denah}} \times n^2$ (setelah disesuaikan ke satuan $\text{m}^2$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur multi-tahap: (1) hitung luas nyata terlebih dahulu; (2) bagi dengan daya sebar per kaleng/kotak ubin; (3) bulatkan ke atas ke bilangan bulat jika bahan dijual per kemasan utuh; (4) kalikan dengan harga satuan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada denah $1 : 200$, halaman berbentuk segitiga siku-siku digambar dengan alas $6\text{ cm}$ dan tinggi $4\text{ cm}$ ($L_p = 12\text{ cm}^2$). Luas sebenarnya $= 12 \times 200^2 = 480.000\text{ cm}^2 = 48\text{ m}^2$. Jika 1 karung rumput menutupi $10\text{ m}^2$ seharga Rp150.000,00, dibutuhkan $\lceil 48/10 \rceil = 5$ karung dengan biaya Rp750.000,00. Latihan: Ruang aula pada denah $1 : 100$ berukuran $8\text{ cm} \times 15\text{ cm}$. Jika biaya keramik Rp120.000,00 per $\text{m}^2$, berapa total biaya keramiknya? Kunci: Ukuran nyata $8\text{ m} \times 15\text{ m} = 120\text{ m}^2$; total biaya $= 120 \times \text{Rp}120.000,00 = \text{Rp}14.400.000,00$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas diskon bertingkat atau pajak konstruksi; fokus pada rantai konversi skala dan luas. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 11E dan Bab 12E dalam konteks pengambilan keputusan nyata.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan biaya per $\text{m}^2$ langsung dengan luas di denah, atau lupa membulatkan jumlah kemasan cat ke atas.</p>
-  </details>
-  <details>
-  <summary><h3>E. Soal Cerita Pemisahan Kasus Kongruen vs Sebangun</h3></summary>
-  <p><strong>Catatan:</strong> Melatih kepekaan membedakan soal cerita yang menuntut kekongruenan tepat ($k = 1$, misal mencetak suku cadang) dari soal yang menuntut kesebangunan ($k \neq 1$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah suatu masalah nyata memerlukan syarat kongruen atau cukup sebangun serta menjustifikasi alasannya.</p>
-  <h4>Poin bahasan</h4><p>Konteks industri yang menuntut kongruen (suku cadang, ubin berpola, cetakan) vs konteks yang cukup sebangun (desain logo responsif, peta, miniatur).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada masalah penggandaan komponen identik, toleransi ukuran menuntut $k = 1$ (SSS/SAS/ASA). Pada masalah penskalaan desain atau pengukuran tak langsung, cukup dipenuhi kesebangunan (AA/SAS~/SSS~) dengan $k > 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur keputusan: (1) identifikasi apakah objek kedua harus dapat menimpit/menggantikan objek pertama secara fisik ($\to$ kongruen); (2) jika objek hanya meniru bentuk atau memproyeksikan ukuran ($\to$ sebangun).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengrajin kaca harus memotong kaca jendela segitiga pengganti yang pecah agar pas masuk ke bingkai lama. Cukupkah ia hanya mencatat ketiga sudut bingkai (AAA)? Tidak, ia wajib mengukur panjang sisi (SSS atau SAS/ASA) karena kaca pengganti harus KONGRUEN, bukan sekadar sebangun. Latihan: Seorang desainer membuat spanduk besar dari file logo kecil $10\text{ cm} \times 15\text{ cm}$ menjadi lebar $2\text{ m}$. Prinsip mana yang dipakai dan berapa panjang spanduk tersebut? Kunci: Prinsip kesebangunan ($k = \frac{200}{10} = 20$), sehingga panjang spanduk $= 15 \times 20 = 300\text{ cm} = 3\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada penalaran pemilihan konsep dalam soal cerita. (Sumber: Kemendikdasmen RI (2021); NCERT, Mathematics Class X Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju kegiatan proyek praktis pada Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kriteria AAA untuk membuat komponen pengganti yang seharusnya butuh ukuran panjang persis.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 16: Proyek Mengukur Tinggi Tiang dan Lebar Lapangan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini dirancang sebagai panduan proyek lapangan terstruktur yang memadukan instrumen sederhana (meteran, tongkat, cermin, patok) dengan pencatatan data, pengulangan pengukuran, dan evaluasi galat.</p>
-  <details>
-  <summary><h3>A. Perencanaan Proyek, Persiapan Alat, dan Keamanan Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun rencana kerja proyek pengukuran tinggi tiang bendera atau pohon menggunakan minimal dua metode kesebangunan berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar alat, membagi peran pengamatan, dan menetapkan langkah keselamatan di area terbuka.</p>
-  <h4>Poin bahasan</h4><p>Daftar perlengkapan (meteran gulung, tongkat $1{,}5\text{ m}$, cermin datar, lakban penanda, kalkulator, lembar catat); penentuan lokasi datar dan bebas halangan; pembagian peran (pengukur, pembidik, pencatat).</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyek membandingkan minimal dua metode independen: Metode 1 (Bayangan Matahari, Bab 10A) dan Metode 2 (Cermin Datar, Bab 10C) atau Metode 3 (Alat Bidik, Bab 10E) pada objek yang sama untuk validasi silang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur persiapan: (1) survei lokasi untuk memastikan tanah datar dan dasar tiang dapat diukur jaraknya; (2) kalibrasi tongkat ukur tegak lurus tanah (pakai benang unting-unting bila ada); (3) siapkan tabel pengamatan minimal 3 kali pengulangan per metode.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mengukur tiang bendera sekolah setinggi $\approx 9\text{ m}$, siapkan meteran $30\text{ m}$, tongkat lurus $150\text{ cm}$, cermin saku $10\text{ cm} \times 10\text{ cm}$ yang diberi tanda silang di tengahnya, serta lembar kerja. Latihan: Mengapa proyek wajib memilih jam pengukuran antara pukul $08.30–10.30$ atau $14.30–16.00$ untuk Metode Bayangan, bukan tepat pukul $12.00$ siang di daerah khatulistiwa? Kunci: Pada tengah hari di sekitar khatulistiwa, sudut matahari hampir $90^\circ$ sehingga bayangan terlalu pendek/hampir nol dan galat relatif pengukuran bayangan menjadi sangat besar.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada proyek pendidikan di lingkungan sekolah atau lapangan terbuka yang aman. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP (Aktivitas Pengukuran).)</p>
-  <h4>Keterkaitan</h4><p>Mengoperasionalkan teori Bab 10 menjadi protokol kerja lapangan nyata.</p>
-  <h4>Kesalahan umum</h4><p>Melakukan pengukuran metode bayangan pada dua waktu yang terpisah jauh (misal jeda 30 menit antara mengukur tongkat dan tiang) sehingga sudut matahari sudah bergeser.</p>
-  </details>
-  <details>
-  <summary><h3>B. Eksekusi Metode Bayangan Tongkat Secara Simultan</h3></summary>
-  <p><strong>Catatan:</strong> Melaksanakan pengukuran bayangan tongkat acuan dan tiang secara bersamaan serta mencatat hasil pada tabel terstruktur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengambil data bayangan secara simultan, menjaga ketegaklurusan tongkat, dan menghitung tinggi tiang beserta nilai rata-ratanya.</p>
-  <h4>Poin bahasan</h4><p>Teknik menegakkan tongkat tegak lurus tanah; pengukuran ujung bayangan yang jelas; pencatatan 3 kali ulangan; perhitungan rata-rata $H_{\text{bayangan}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk tiap pengulangan $i = 1, 2, 3$, catat tinggi tongkat $h_t$, panjang bayangan tongkat $b_t^{(i)}$, dan panjang bayangan tiang $b_T^{(i)}$. Hitung $H_i = h_t \cdot \frac{b_T^{(i)}}{b_t^{(i)}}$, lalu ambil rata-rata $\bar{H} = \frac{H_1 + H_2 + H_3}{3}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur eksekusi: (1) tegakkan tongkat acuan tepat di sebelah tiang; (2) pada hitungan serentak, tandai ujung bayangan tongkat dan ujung bayangan tiang; (3) ukur kedua panjang bayangan dari titik pusat dasar masing-masing; (4) ulangi 3 kali dalam selang waktu singkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh data: $h_t = 1{,}50\text{ m}$; ulangan 1: $b_t = 1{,}20\text{ m}, b_T = 7{,}24\text{ m} \to H_1 = 9{,}05\text{ m}$; ulangan 2: $b_t = 1{,}21\text{ m}, b_T = 7{,}22\text{ m} \to H_2 = 8{,}95\text{ m}$; ulangan 3: $b_t = 1{,}20\text{ m}, b_T = 7{,}20\text{ m} \to H_3 = 9{,}00\text{ m}$. Rata-rata $\bar{H} = 9{,}00\text{ m}$. Latihan: Jika ujung bayangan tiang jatuh di atas selokan sedalam $20\text{ cm}$ dari permukaan tanah datar, bagaimana cara mengatasinya? Kunci: Letakkan papan datar sejajar tanah atau ukur bayangan pada waktu matahari sedikit lebih tinggi agar bayangan jatuh di permukaan tanah datar.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan permukaan tanah di sekitar dasar tiang rata dan mendatar. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP (Aktivitas Pengukuran).)</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Subbab 10A dalam protokol pengukuran berulang yang meminimalkan galat acak.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur panjang bayangan dari tepi luar tiang yang berdiameter tebal, bukan dari garis tengah sumbu tiang.</p>
-  </details>
-  <details>
-  <summary><h3>C. Eksekusi Metode Cermin Datar dengan Variasi Jarak</h3></summary>
-  <p><strong>Catatan:</strong> Melaksanakan pengukuran tinggi tiang menggunakan cermin datar di tiga posisi jarak cermin yang berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memposisikan cermin dengan benar, mengukur tinggi mata dari tanah, dan melakukan triangulasi hasil dari tiga jarak berbeda.</p>
-  <h4>Poin bahasan</h4><p>Penentuan titik tanda tengah cermin; pengukuran tinggi mata $h_m$ secara tegak; variasi jarak cermin ke tiang ($d_2 = 8\text{ m}, 10\text{ m}, 12\text{ m}$); perhitungan rata-rata $H_{\text{cermin}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada setiap posisi cermin $j = 1, 2, 3$, ukur jarak cermin ke pusat dasar tiang ($d_{2,j}$) dan jarak kaki pengamat ke tanda tengah cermin ($d_{1,j}$). Hitung $H_j = h_m \cdot \frac{d_{2,j}}{d_{1,j}}$ dan hitung rata-ratanya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur eksekusi cermin: (1) buat garis silang kecil di tengah cermin dengan spidol/lakban; (2) letakkan cermin mendatar pada jarak $d_2$; (3) pengamat berdiri tegak dan bergerak maju/mundur sampai puncak tiang terlihat tepat di persilangan cermin; (4) ukur $d_1$ dari ujung sepatu tepat di bawah mata ke titik silang cermin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh data: $h_m = 1{,}55\text{ m}$. Posisi 1: $d_2 = 9{,}00\text{ m}, d_1 = 1{,}54\text{ m} \to H_1 = 9{,}06\text{ m}$. Posisi 2: $d_2 = 12{,}00\text{ m}, d_1 = 2{,}08\text{ m} \to H_2 = 8{,}94\text{ m}$. Posisi 3: $d_2 = 15{,}00\text{ m}, d_1 = 2{,}56\text{ m} \to H_3 = 9{,}08\text{ m}$. Rata-rata $\bar{H} = 9{,}03\text{ m}$. Latihan: Mengapa jarak $d_1$ yang terlalu kecil (misalnya $30\text{ cm}$) membuat hasil metode cermin sangat sensitif terhadap kesalahan ukur? Kunci: Karena kesalahan ukur $d_1$ sebesar $3\text{ cm}$ saja pada $d_1 = 30\text{ cm}$ sudah menimbulkan galat relatif $10\%$ ($\approx 0{,}9\text{ m}$ pada tiang $9\text{ m}$).</p>
-  <h4>Batas Cakupan</h4><p>Menghindari penggunaan cermin cembung/cekung yang membelokkan bayangan. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP (Aktivitas Pengukuran).)</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Subbab 10C sebagai pembanding independen atas Subbab 16B.</p>
-  <h4>Kesalahan umum</h4><p>Menundukkan kepala saat melihat cermin sehingga $h_m$ saat membidik lebih rendah daripada $h_m$ yang diukur ketika berdiri tegak.</p>
-  </details>
-  <details>
-  <summary><h3>D. Proyek Pengukuran Lebar Lapangan atau Sungai dengan Patok Sebangun</h3></summary>
-  <p><strong>Catatan:</strong> Merancang dan mengeksekusi pengukuran jarak horizontal yang terhalang menggunakan konfigurasi jam pasir sebangun di lapangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memasang patok sudut siku-siku di lapangan dan menghitung jarak target terhalang dari hasil ukur darat.</p>
-  <h4>Poin bahasan</h4><p>Pemasangan sudut $90^\circ$ di lapangan (memakai segitiga siku-siku $3$-$4$-$5$ atau alat ukur siku); pelurusan tiga titik dengan tongkat bidik; perhitungan jarak target.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan konfigurasi Subbab 15C dengan perbandingan jarak $BC : CD$ yang dipilih praktis (misal $3 : 1$ atau $4 : 1$). Lebar rintangan dihitung sebagai $AB = DE \cdot \frac{BC}{CD}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur lapangan: (1) tetapkan titik $B$ tepat di seberang objek $A$; (2) buat sudut $90^\circ$ di $B$ dan pasang patok $C$ serta $D$ segaris; (3) buat sudut $90^\circ$ di $D$; (4) geser patok $E$ pada garis tegak lurus di $D$ sampai pengamat melihat $E, C, A$ segaris; (5) ukur $DE$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh proyek: Mengukur lebar kolam $AB$ tanpa menyeberang. Dipasang $BC = 12\text{ m}$ dan $CD = 3\text{ m}$ ($\text{rasio } 4 : 1$). Setelah membidik $E, C, A$ segaris, terukur $DE = 4{,}65\text{ m}$. Maka $AB = 4{,}65 \times 4 = 18{,}60\text{ m}$. Latihan: Jika $C$ ditempatkan di titik tengah $BD$ ($BC = CD = 8\text{ m}$), kriteria mana yang berlaku dan berapa panjang $DE$ untuk kolam selebar $18{,}60\text{ m}$? Kunci: Berlaku kekongruenan ASA ($\angle B = \angle D = 90^\circ$, $BC = CD$, $\angle ACB = \angle ECD$), sehingga $DE = 18{,}60\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada area lapang dengan jarak pandang lurus yang tidak terhalang semak tinggi. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP (Aktivitas Pengukuran).)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori Subbab 3E dan 15C menjadi praktik pengukuran horizontal.</p>
-  <h4>Kesalahan umum</h4><p>Memasang garis $BD$ tidak benar-benar tegak lurus terhadap $AB$, sehingga $\angle B \neq 90^\circ$ dan kedua segitiga tidak sebangun.</p>
-  </details>
-  <details>
-  <summary><h3>E. Analisis Sumber Galat, Konsistensi Antar-Metode, dan Laporan Proyek</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan hasil antar-metode, menghitung selisih persentase, dan mengevaluasi sumber ketidakpastian pengukuran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun laporan proyek yang menyajikan data mentah, perhitungan, perbandingan antar-metode, dan rekomendasi perbaikan akurasi.</p>
-  <h4>Poin bahasan</h4><p>Selisih relatif antar-metode $\frac{|H_{\text{bayangan}} - H_{\text{cermin}}|}{\bar{H}} \times 100\%$; identifikasi galat sistematis (tanah miring, ujung tiang tak tepat di atas pusat dasar) vs galat acak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rata-rata gabungan dua metode $H_{\text{gab}} = \frac{\bar{H}_1 + \bar{H}_2}{2}$, dengan simpangan relatif $\delta = \frac{|\bar{H}_1 - \bar{H}_2|}{H_{\text{gab}}} \times 100\%$. Proyek dinyatakan konsisten baik jika $\delta < 5\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelaporan: (1) tabulasikan seluruh data ulangan; (2) hitung rata-rata tiap metode dan selisih relatifnya; (3) jelaskan 2–3 sumber galat fisik yang paling berpengaruh; (4) tulis kesimpulan tinggi/lebar objek dalam rentang taksiran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari Subbab 16B ($\bar{H}_1 = 9{,}00\text{ m}$) dan Subbab 16C ($\bar{H}_2 = 9{,}03\text{ m}$), diperoleh $H_{\text{gab}} = 9{,}015\text{ m}$ dengan selisih relatif $\frac{0{,}03}{9{,}015} \times 100\% \approx 0{,}33\% < 5\%$, menunjukkan konsistensi tinggi. Latihan: Jika Metode Bayangan memberi $11{,}4\text{ m}$ dan Metode Cermin memberi $12{,}6\text{ m}$, berapa persen selisih relatifnya terhadap rata-rata gabungan, dan apakah sudah memenuhi batas $< 5\%$? Kunci: Rata-rata gabungan $12{,}0\text{ m}$, selisih $1{,}2\text{ m}$, persentase $\frac{1{,}2}{12{,}0} \times 100\% = 10\%$ (belum memenuhi $< 5\%$, perlu cek ulang kemiringan tanah atau posisi mata).</p>
-  <h4>Batas Cakupan</h4><p>Menggunakan statistik deskriptif sederhana (rata-rata dan selisih persen) tanpa uji hipotesis statistika lanjutan. (Sumber: Kemendikdasmen RI, Modul Pembelajaran Kesebangunan di SMP (Aktivitas Pengukuran).)</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan menyiapkan kepekaan estimasi cepat pada Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menghapus data ulangan yang agak berbeda tanpa alasan teknis atau hanya melaporkan satu metode tanpa pembanding.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Taksiran Cepat Menggunakan Prinsip Kesebangunan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih keterampilan estimasi mental (back-of-the-envelope) di kehidupan sehari-hari—mulai dari metode lompatan ibu jari (thumb-jump), objek pembanding (mobil, pintu, lantai), hingga taksiran jarak di peta tanpa kalkulator.</p>
-  <details>
-  <summary><h3>A. Metode Ibu Jari (Thumb-Jump) untuk Menaksir Jarak Mendatar</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan prinsip kesebangunan mata–ibu jari–objek (rasio panjang lengan terhadap jarak antar pupil mata $\approx 10 : 1$) untuk menaksir jarak jauh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mempraktikkan metode lompatan ibu jari dan menghitung taksiran jarak benda berdasarkan lebar objek yang diketahui.</p>
-  <h4>Poin bahasan</h4><p>Rasio fisiologis standar jarak lengan ke ibu jari terhadap jarak antar dua pupil mata ($\approx 10 : 1$); kesebangunan dua segitiga sama kaki dengan puncak di ibu jari (konfigurasi jam pasir).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika jarak mata ke ibu jari adalah $L$ dan jarak antar kedua pupil mata adalah $e$ (umumnya $L / e \approx 10$), maka ketika ibu jari dibidik bergantian dengan mata kiri dan mata kanan, pergeseran tampak di latar belakang sejauh $W$ memenuhi $\frac{D}{W} = \frac{L}{e} \approx 10$, sehingga jarak objek $D \approx 10 W$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur taksiran: (1) julurkan tangan lurus dengan ibu jari tegak; (2) bidik tepi objek dengan mata kanan (mata kiri tertutup), lalu ganti ke mata kiri tanpa menggerakkan ibu jari; (3) taksir lebar pergeseran $W$ di lokasi objek (misal selebar 1 mobil $\approx 4\text{ m}$ atau 1 rumah $\approx 8\text{ m}$); (4) kalikan $W$ dengan $10$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat membidik gedung di seberang lembah, ibu jari bergeser selebar kira-kira 3 bagian mobil berjajar ($W \approx 3 \times 4{,}5\text{ m} = 13{,}5\text{ m}$). Maka jarak gedung ditaksir $D \approx 10 \times 13{,}5 = 135\text{ m}$. Latihan: Jika pergeseran ibu jari mencakup lebar 2 ruko yang masing-masing lebarnya $5\text{ m}$, berapa taksiran jarak ruko tersebut dari pengamat? Kunci: $W = 2 \times 5 = 10\text{ m}$, sehingga $D \approx 10 \times 10 = 100\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Merupakan metode taksiran kasar ($\pm 10–20\%$); untuk pengukuran presisi tetap gunakan Bab 16. (Sumber: Kemendikdasmen RI (2021); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan kesebangunan jam pasir (Subbab 7C dan 15C) secara langsung tanpa alat ukur fisik.</p>
-  <h4>Kesalahan umum</h4><p>Menggerakkan lengan atau kepala saat berganti mata kiri dan kanan, sehingga pergeseran $W$ menjadi tidak valid.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menaksir Tinggi Bangunan dari Objek Pembanding di Foto atau Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan skala lokal dari benda berdimensi standar (pintu, tinggi orang, mobil, tingkat lantai gedung) pada foto tampak lurus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan tinggi atau lebar struktur besar menggunakan rasio piksel/penggaris terhadap objek pembanding di bidang yang sama.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan objek pembanding yang berada pada bidang jarak sama (minimal perspektif); tinggi standar (pintu $\approx 2{,}1\text{ m}$, satu lantai gedung $\approx 3{,}2–3{,}5\text{ m}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada foto yang diambil tegak lurus dari jarak jauh, dua benda pada kedalaman yang sama mengalami faktor skala foto $k$ yang identik. Maka $\frac{H_{\text{target}}}{H_{\text{acuan}}} = \frac{h_{\text{foto, target}}}{h_{\text{foto, acuan}}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur taksir foto: (1) temukan objek standar yang berdiri di bidang yang sama dengan target (misal orang atau pintu di dasar tugu); (2) ukur keduanya di layar/foto (dalam mm atau piksel); (3) hitung $H_{\text{target}} = H_{\text{acuan}} \times \text{rasio ukuran foto}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada foto sebuah gapura, tinggi orang dewasa di bawah gapura terbaca $12\text{ mm}$ dan tinggi total gapura terbaca $54\text{ mm}$. Dengan asumsi tinggi orang $1{,}7\text{ m}$, tinggi gapura ditaksir $1{,}7 \times \frac{54}{12} = 1{,}7 \times 4{,}5 = 7{,}65\text{ m}$. Latihan: Pada foto tampak depan sebuah gudang, tinggi pintu masuk (standar $2{,}2\text{ m}$) adalah $20\text{ piksel}$ sedangkan tinggi atap gudang $95\text{ piksel}$. Berapa taksiran tinggi gudang? Kunci: $2{,}2 \times \frac{95}{20} = 2{,}2 \times 4{,}75 = 10{,}45\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Menghindari penggunaan foto sudut lebar jarak dekat yang mengalami distorsi perspektif kuat. (Sumber: Kemendikdasmen RI (2021); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan skala foto (Bab 11A) dengan teknik pembidikan cepat (Bab 10E).</p>
-  <h4>Kesalahan umum</h4><p>Memakai objek pembanding yang berdiri jauh di depan atau jauh di belakang target (efek perspektif membuat objek dekat tampak lebih besar).</p>
-  </details>
-  <details>
-  <summary><h3>C. Taksiran Cepat Waktu dan Jarak pada Peta Menggunakan Pembulatan Skala</h3></summary>
-  <p><strong>Catatan:</strong> Melatih perhitungan cepat jarak dan luas di peta tanpa kalkulator melalui pembulatan faktor skala dan bilangan kompatibel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menaksir jarak rute dan luas wilayah peta dalam hitungan detik menggunakan aturan konversi $1 : 100.000 = 1\text{ cm} : 1\text{ km}$.</p>
-  <h4>Poin bahasan</h4><p>Patokan mental $1 : 100.000 \iff 1\text{ cm} = 1\text{ km}$; penskalaan proporsional ke $1 : 50.000$ ($0{,}5\text{ km/cm}$) atau $1 : 250.000$ ($2{,}5\text{ km/cm}$); koreksi jalur berliku ($\times 1{,}2$ hingga $1{,}3$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dengan patokan $S_0 = 1 : 100.000 \to 1\text{ cm} \equiv 1\text{ km}$, setiap skala $1 : n$ memberikan konversi cepat $c = \frac{n}{100.000}\text{ km/cm}$. Untuk jarak peta $d_{\text{cm}}$, jarak lurus $\approx d_{\text{cm}} \cdot c$, dan jarak jalan berliku umumnya $1{,}2 \text{ s.d. } 1{,}3$ kali jarak lurus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur taksiran peta: (1) coret 5 angka nol pada penyebut skala $n$ untuk mendapat km per cm; (2) kalikan dengan ukuran panjang lebar jari/penggaris pada peta; (3) kalikan dengan faktor kelok bila menaksir jarak tempuh jalan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada peta $1 : 250.000$ ($2{,}5\text{ km/cm}$), jarak lurus dua kota selebar 3 jari ($\approx 4{,}5\text{ cm}$). Jarak lurus $\approx 4{,}5 \times 2{,}5 = 11{,}25\text{ km}$; jarak jalan raya $\approx 1{,}25 \times 11{,}25 \approx 14\text{ km}$. Latihan: Pada peta $1 : 50.000$, lebar danau adalah $3\text{ cm}$ dan panjangnya $4\text{ cm}$. Berapa taksiran cepat luas danau tersebut dalam $\text{km}^2$? Kunci: $1\text{ cm} = 0{,}5\text{ km}$, sehingga ukuran nyatanya $1{,}5\text{ km} \times 2\text{ km} = 3\text{ km}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk taksiran cepat peta skala menengah-besar; tidak menggantikan pengukuran GIS. (Sumber: Kemendikdasmen RI (2021); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menyederhanakan perhitungan formal Bab 11C dan 12E menjadi keterampilan mental cepat.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencoret tepat 5 nol (malah mencoret 4 atau 6 nol) saat mengubah skala cm ke km/cm.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menaksir Kapasitas dan Berat Benda Serupa dengan Faktor Skala</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan taksiran pangkat tiga ($k^3$) untuk memperkirakan isi atau berat benda berukuran berbeda tanpa timbangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menaksir volume atau berat buah, kemasan, atau wadah dengan membandingkan diameter/tingginya terhadap ukuran acuan.</p>
-  <h4>Poin bahasan</h4><p>Taksiran rasio diameter $k$; pembulatan pangkat tiga ($1{,}25^3 \approx 2$, $1{,}5^3 \approx 3{,}4$, $2^3 = 8$); perbandingan nilai ekonomis ukuran kemasan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika diameter benda B sekitar $1{,}25$ kali benda A yang sebangun, volumenya hampir $2$ kali lipat ($1{,}25^3 \approx 1{,}95$). Jika diameternya $1{,}5$ kali, volumenya sekitar $3{,}4$ kali ($1{,}5^3 = 3{,}375$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur taksir cepat: (1) bandingkan lebar/diameter benda target terhadap acuan ($k$); (2) gunakan patokan $1{,}25^3 \approx 2$, $1{,}5^3 \approx 3{,}4$, $2^3 = 8$; (3) kalikan dengan isi/berat acuan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Semangka berdiameter $16\text{ cm}$ beratnya $2\text{ kg}$. Semangka sejenis berdiameter $24\text{ cm}$ ($k = 1{,}5$) akan memiliki berat sekitar $3{,}375 \times 2 = 6{,}75\text{ kg}$ (hampir $7\text{ kg}$, bukan $3\text{ kg}$!). Latihan: Pizza berdiameter $20\text{ cm}$ dijual Rp40.000,00 dan pizza sebangun (ketebalan sama!) berdiameter $30\text{ cm}$ dijual Rp80.000,00. Mana yang lebih hemat per $\text{cm}^2$? Kunci: Karena ketebalan sama, ini masalah luas ($k^2$): $k = 1{,}5 \Rightarrow k^2 = 2{,}25$. Luas pizza $30\text{ cm}$ adalah $2{,}25$ kali lipat ($\approx$ Rp90.000 senilai), sedangkan harganya hanya $2$ kali lipat (Rp80.000), jadi pizza $30\text{ cm}$ lebih hemat!</p>
-  <h4>Batas Cakupan</h4><p>Membedakan secara cermat kapan benda berskala 2D (ketebalan tetap $\to k^2$) dan kapan berskala 3D (semua dimensi berubah $\to k^3$). (Sumber: Kemendikdasmen RI (2021); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menerapkan hukum dimensi Bab 12 dan 13 ke keputusan sehari-hari yang intuitif.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap pizza $30\text{ cm}$ hanya $1{,}5$ kali lebih banyak daripada pizza $20\text{ cm}$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Evaluasi Batas Akurasi dan Kapan Taksiran Tidak Berlaku</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi kondisi lapangan atau asumsi geometris yang membuat taksiran kesebangunan menyimpang jauh dari kenyataan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menilai keandalan suatu hasil taksiran dan mengenali kapan taksiran harus diganti dengan pengukuran langsung.</p>
-  <h4>Poin bahasan</h4><p>Sensitivitas galat pada sudut sangat kecil/sangat besar; efek permukaan tanah miring; efek ketidaksamaan bentuk (bukan sebangun); batas toleransi estimasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika sudut bidik sangat landai ($\text{rasio } h/d < 0{,}05$) atau terlalu curam ($d$ sangat kecil), galat kecil pada pengukuran jarak menghasilkan galat taksiran tinggi $\Delta H = \Delta d \cdot \frac{h}{d}$ atau $\Delta H = H \cdot \frac{\Delta d_1}{d_1}$ yang membesar drastis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit taksiran: (1) cek apakah dua bangun benar-benar sebangun (sudut $90^\circ$ dan permukaan datar terpenuhi); (2) cek rentang rasio agar tidak ekstrem; (3) nyatakan rentang taksiran (misal $18\text{ m} \pm 2\text{ m}$) alih-alih angka tunggal palsu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Seseorang menaksir tinggi pohon di lereng bukit dengan asumsi tanah datar memakai bayangan di tanah yang miring turun $15^\circ$. Bayangan di lereng menjadi jauh lebih panjang daripada proyeksi mendatarnya, sehingga taksiran tinggi pohon meleset terlalu tinggi. Latihan: Mengapa taksiran berat buah jeruk dari diameternya menggunakan $k^3$ bisa meleset jika jeruk yang lebih besar ternyata berkulit jauh lebih tebal dan berongga? Kunci: Karena syarat kesebangunan struktur dalam dan homogenitas massa jenis (Subbab 13C) tidak lagi terpenuhi.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada literasi batas validitas model matematika di dunia nyata. (Sumber: Kemendikdasmen RI (2021); Varsity Tutors.)</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 17 dengan sikap kritis terhadap asumsi model sebelum masuk ke pengujian formal di Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai angka desimal hasil taksiran kasar (misal $135{,}42\text{ m}$) seolah-olah akurat hingga sentimeter.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 18: Menguji Kesebangunan dan Kekongruenan Secara Komprehensif</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menyajikan metodologi pengujian lengkap (audit pembuktian dan verifikasi numerik) untuk menguji apakah dua bangun datar benar-benar kongruen, sebangun, atau tidak keduanya dalam berbagai konfigurasi gabungan.</p>
-  <details>
-  <summary><h3>A. Algoritma Pengujian Kekongruenan vs Kesebangunan Poligon</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun alur uji baku untuk membedakan status hubungan dua bangun datar (Kongruen, Sebangun Non-Kongruen, atau Tidak Sebangun).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjalankan alur uji berjenjang secara konsisten pada segitiga maupun poligon berjumlah sisi $n \ge 4$.</p>
-  <h4>Poin bahasan</h4><p>Pohon keputusan status dua bangun: cek jumlah sisi $\to$ uji kriteria segitiga (SSS/SAS/ASA/AAS/HL lalu AA/SAS~/SSS~) atau syarat ganda poligon $\to$ cek nilai $k$ ($k=1$ kongruen; $k \neq 1$ sebangun).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua bangun datar berada pada tepat satu dari tiga kelas hubungan: (1) Kongruen ($k = 1$, memenuhi syarat sudut dan sisi sama); (2) Sebangun tetapi tidak kongruen ($k \neq 1$, memenuhi syarat sudut sama dan rasio sisi konstan); (3) Tidak sebangun (gagal di kesamaan sudut atau gagal di kekonstanan rasio sisi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengujian: (1) tentukan jenis bangun (segitiga atau segibanyak); (2) jalankan uji sudut dan rasio sisi sesuai jenis bangun; (3) jika lolos kesebangunan, cek apakah $k = 1$; (4) simpulkan status akhir beserta bukti kriterianya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Segiempat $A$ bersisi $4, 6, 4, 6$ bersudut $90^\circ$ semua; segiempat $B$ bersisi $6, 9, 6, 9$ bersudut $90^\circ$ semua. Kedua bangun memiliki semua sudut $90^\circ$ dan rasio sisi $\frac{6}{4} = \frac{9}{6} = 1{,}5$ konstan ($k \neq 1$), sehingga statusnya Sebangun (tidak kongruen). Latihan: Tentukan status pasangan bangun berikut: (a) $\triangle_1$ bersisi $5, 12, 13$ dan $\triangle_2$ bersisi $13, 5, 12$; (b) belah ketupat bersisi $6$ bersudut $60^\circ, 120^\circ$ dan persegi bersisi $6$. Kunci: (a) Kongruen (SSS, $k=1$); (b) Tidak sebangun (sudut berbeda $60^\circ \neq 90^\circ$).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada bangun datar poligon Euklides. (Sumber: Euclid, Elements Buku I & VI; Kemendikdasmen RI (2021); NCERT Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menyatukan seluruh klasifikasi dari Bab 1–8 menjadi satu prosedur uji terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Menjawab 'Tidak kongruen' tanpa memeriksa apakah bangun tersebut masih memenuhi syarat 'Sebangun'.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menulis Pembuktian Formal Dua-Kolom dan Paragraf Geometri</h3></summary>
-  <p><strong>Catatan:</strong> Melatih penyusunan bukti geometris yang runtut dari premis diketahui hingga kesimpulan kesebangunan atau kekongruenan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun bukti dua-kolom (Pernyataan | Alasan) yang sah tanpa lompatan logika maupun penalaran melingkar.</p>
-  <h4>Poin bahasan</h4><p>Format bukti dua-kolom; urutan logis: Diketahui $\to$ Sifat Garis/Sudut $\to$ Kriteria Kongruen/Sebangun $\to$ CPCTC / Proporsi Sisi; larangan circular reasoning.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap baris pernyataan dalam bukti formal wajib ditopang oleh salah satu dari empat alasan sah: (1) Diketahui dalam soal; (2) Definisi/sifat bangun (misal diagonal persegi panjang sama panjang); (3) Aksioma/Teorema sebelumnya (misal sudut bertolak belakang, sudut dalam berseberangan); (4) Kriteria yang baru dibuktikan (SSS, SAS, ASA, AAS, HL, AA, SAS~, SSS~).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur menulis bukti: (1) tulis tujuan akhir ('Akan dibuktikan...'); (2) identifikasi segitiga yang memuat ruas/sudut target; (3) kumpulkan tepat 3 syarat (kongruen) atau 2–3 syarat (sebangun) secara berurutan; (4) tutup dengan kesimpulan yang diminta.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle ABC$ dengan titik $D, E$ pada $AB, AC$ dan $DE \parallel BC$, buktikan $AD \cdot AC = AE \cdot AB$. Bukti: (1) $DE \parallel BC$ (Diketahui); (2) $\angle ADE = \angle ABC$ dan $\angle AED = \angle ACB$ (Sudut sehadap); (3) $\triangle ADE \sim \triangle ABC$ (Kriteria AA); (4) $\frac{AD}{AB} = \frac{AE}{AC}$ (Sisi bersesuaian segitiga sebangun sebanding); (5) $AD \cdot AC = AE \cdot AB$ (Perkalian silang). Latihan: Buktikan bahwa pada jajargenjang $ABCD$ dengan perpanjangan $BC$ ke $E$ dan garis $AE$ memotong $CD$ di $F$, berlaku $\triangle ADF \sim \triangle ECF$. Kunci: $AD \parallel BE$ (sisi sejajar jajargenjang), maka $\angle DAF = \angle CEF$ (dalam berseberangan) dan $\angle AFD = \angle EFC$ (bertolak belakang), sehingga $\triangle ADF \sim \triangle ECF$ (AA).</p>
-  <h4>Batas Cakupan</h4><p>Membatasi bukti pada geometri sintetis Euklides datar. (Sumber: Euclid, Elements Buku I & VI; Kemendikdasmen RI (2021); NCERT Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan keterampilan pembuktian yang dimulai pada Bab 2C dan 3C.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kesimpulan yang hendak dibuktikan sebagai salah satu alasan di tengah langkah bukti.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menguji Kesebangunan pada Koordinat Kartesius Sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi kesebangunan dua poligon yang diberikan melalui koordinat titik-titik sudutnya menggunakan jarak dan kemiringan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji apakah dua segitiga pada bidang koordinat sebangun dengan menghitung panjang sisi atau membandingkan rasio selisih koordinat.</p>
-  <h4>Poin bahasan</h4><p>Penghitungan panjang sisi mendatar/tegak dari koordinat; rasio $\Delta x$ dan $\Delta y$ untuk sudut siku-siku/sejajar; verifikasi dilatasi berpusat di titik asal $(x, y) \mapsto (kx, ky)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika titik sudut poligon pertama $(x_i, y_i)$ dipetakan menjadi $(k x_i + a, k y_i + b)$ dengan $k > 0$, maka panjang setiap sisi bertambah $k$ kali dan kemiringan tiap sisi tetap sama, sehingga poligon kedua pasti sebangun dengan poligon pertama (dan kongruen jika $k = 1$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji koordinat: (1) hitung panjang sisi-sisi masing-masing segitiga menggunakan selisih koordinat (dan rumus jarak bila miring); (2) cek apakah perbandingan sisi terurut sama (SSS~); (3) atau cek kesamaan kemiringan garis untuk sudut siku-siku.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $\triangle ABC$ berkoordinat $A(0,0), B(3,0), C(0,4)$ bersisi $3, 4, 5$. $\triangle PQR$ berkoordinat $P(1,1), Q(7,1), R(1,9)$ bersisi mendatar $6$, tegak $8$, dan miring $\sqrt{6^2 + 8^2} = 10$. Karena $\frac{6}{3} = \frac{8}{4} = \frac{10}{5} = 2$, maka $\triangle ABC \sim \triangle PQR$ (SSS~). Latihan: Segitiga $K(0,0), L(4,0), M(4,3)$ dan segitiga $X(2,2), Y(2,10), Z(8,10)$. Apakah keduanya sebangun? Kunci: Sisi $\triangle KLM$ adalah $4, 3, 5$; pada $\triangle XYZ$, $XY = 8$, $YZ = 6$, dan $\angle Y = 90^\circ$ (sejajar sumbu), sehingga $XZ = 10$. Karena $6:8:10 = 3:4:5$, keduanya sebangun (SAS~ atau SSS~).</p>
-  <h4>Batas Cakupan</h4><p>Hanya menggunakan koordinat sederhana untuk verifikasi kesebangunan; tidak membahas geometri analitik lingkaran atau irisan kerucut. (Sumber: Euclid, Elements Buku I & VI; Kemendikdasmen RI (2021); NCERT Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri klasik dengan representasi koordinat dasar.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap menggeser koordinat $(x+2, y+3)$ mengubah ukuran segitiga (padahal itu hanya translasi, $k = 1$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Uji Ketahanan Konsep pada Konfigurasi Majemuk</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan soal tantangan yang menggabungkan beberapa segitiga kongruen dan sebangun sekaligus dalam satu gambar (misal segiempat dengan beberapa garis potong).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengurai gambar kompleks menjadi sub-segitiga yang relevan dan membuktikan hubungan berantai antar-subsegitiga tersebut.</p>
-  <h4>Poin bahasan</h4><p>Teknik dekomposisi gambar (menjiplak sub-segitiga terpisah); penentuan pasangan segitiga perantara; penggabungan rasio berantai.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam konfigurasi majemuk, jika $X$ sulit dihubungkan langsung ke $Z$, cari segitiga perantara $Y$ sedemikian hingga $X \sim Y$ (atau $X \cong Y$) dan $Y \sim Z$, lalu terapkan sifat transitif untuk menurunkan perbandingan sisi yang dicari.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur dekomposisi: (1) warnai atau pisahkan dua segitiga yang memuat ruas diketahui dan ruas ditanyakan; (2) bila tidak langsung sebangun, cari pasangan segitiga ketiga yang berbagi sisi atau sudut dengan keduanya; (3) susun rantai rasio.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada persegi panjang $ABCD$ dengan $AB = 12$ dan $BC = 9$, diagonal $AC$ ($= 15$) ditarik, lalu garis dari $D$ tegak lurus $AC$ memotong $AC$ di $E$ dan $AB$ di $F$. Untuk mencari $DE$ dan $AF$: dari $\triangle ADC \sim \triangle AED$ (AA), $DE = \frac{AD \cdot DC}{AC} = \frac{9 \times 12}{15} = 7{,}2$. Dari $\triangle ADF \sim \triangle CDA$ (karena $\angle ADF = 90^\circ - \angle EDC = \angle ACD$ dan $\angle DAF = \angle ADC = 90^\circ$), maka $\frac{AF}{AD} = \frac{AD}{DC} \Rightarrow AF = \frac{81}{12} = 6{,}75$. Latihan: Pada konfigurasi persegi panjang $ABCD$ di atas ($AB=12, BC=9$), tentukan panjang segmen $AE$ pada diagonal $AC$. Kunci: Dari $\triangle AED \sim \triangle ADC$, $AD^2 = AE \cdot AC \Rightarrow 9^2 = AE \cdot 15 \Rightarrow AE = \frac{81}{15} = 5{,}4$.</p>
-  <h4>Batas Cakupan</h4><p>Membatasi kompleksitas pada gabungan segitiga dan segiempat klasik tingkat olimpiade dasar/menengah. (Sumber: Euclid, Elements Buku I & VI; Kemendikdasmen RI (2021); NCERT Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menguji penguasaan seluruh strategi pembuktian dan perhitungan dari Bab 1–17.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba memakai satu persamaan proporsi tunggal pada gambar majemuk tanpa mengidentifikasi pasangan segitiga mana yang benar-benar sebangun.</p>
-  </details>
-  <details>
-  <summary><h3>E. Daftar Periksa Audit Mandiri Sebelum Menyelesaikan Masalah Kesebangunan</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan daftar periksa akhir (checklist) untuk memastikan setiap langkah pembuktian dan perhitungan bebas dari galat logika, korespondensi, maupun dimensi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melakukan verifikasi mandiri terhadap solusi soal kekongruenan dan kesebangunan sebelum menyimpulkan jawaban akhir.</p>
-  <h4>Poin bahasan</h4><p>Lima pos audit solusi: (1) verifikasi kriteria sah (hindari SSA dan AAA untuk kongruen); (2) verifikasi urutan korespondensi titik sudut; (3) verifikasi kesamaan satuan dan rasio penuh vs segmen bagian; (4) verifikasi pangkat dimensi ($k^0, k^1, k^2, k^3$); (5) uji kewajaran angka.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap jawaban akhir wajib lolos uji kewajaran: pada pembesaran ($k > 1$), panjang/luas/volume bayangan harus lebih besar dari asal ($s' > s, L' > L, V' > V$); pada segitiga siku-siku, hipotenusa harus tetap sisi terpanjang; pada segitiga bertumpuk, ruas sejajar dalam $DE$ wajib lebih pendek dari alas $BC$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit mandiri: (1) cek ulang kriteria yang ditulis; (2) substitusi balik hasil ke persamaan proporsi awal untuk memastikan kedua ruas bernilai sama; (3) pastikan satuan dan pembulatan sesuai permintaan soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh audit: Diperoleh panjang sisi sejajar dalam $DE = 14\text{ cm}$ padahal alas segitiga $BC = 10\text{ cm}$ ($AD < AB$). Uji kewajaran langsung mendeteksi kesalahan (seharusnya $DE < 10\text{ cm}$), sehingga siswa dapat melacak kembali apakah ia terbalik menulis rasio $\frac{AD}{AB}$. Latihan: Seorang siswa menghitung luas peta dengan skala $1 : 1000$ untuk daerah $2\text{ cm} \times 3\text{ cm}$ dan mendapat hasil $60\text{ m}^2$. Jalankan audit dimensi dan jelaskan kesalahannya! Kunci: Luas peta $6\text{ cm}^2$; dengan faktor skala $1000$, luas sebenarnya adalah $6 \times 1000^2 = 6.000.000\text{ cm}^2 = 600\text{ m}^2$. Siswa hanya mengalikan dengan $1000$ atau salah mengonversi $1\text{ m}^2 = 10.000\text{ cm}^2$, bukan $100.000$.</p>
-  <h4>Batas Cakupan</h4><p>Menutup seluruh Buku 08 sebagai rangkuman metodologis pengendalian mutu pemecahan masalah. (Sumber: Euclid, Elements Buku I & VI; Kemendikdasmen RI (2021); NCERT Ch. 6.)</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan seluruh materi Buku 08 dan menyiapkan pembaca menuju Buku 09 (Teorema Pythagoras).</p>
-  <h4>Kesalahan umum</h4><p>Berhenti menghitung begitu angka keluar dari kalkulator tanpa menguji kewajaran geometri maupun dimensinya.</p>
-  </details>
-  <details>
-  <summary><h3>F. Uji Konsistensi Geometri Dinamis pada Dilatasi dan Perubahan Parameter</h3></summary>
-  <p><strong>Catatan:</strong> Mengevaluasi bagaimana perubahan satu parameter (seperti menggeser satu titik sudut atau mengubah skala) memengaruhi kekongruenan dan kesebangunan poligon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memprediksi apakah suatu modifikasi geometris mempertahankan kekongruenan, mempertahankan kesebangunan, atau merusak keduanya.</p>
-  <h4>Poin bahasan</h4><p>Analisis sensitivitas bentuk terhadap perubahan koordinat/sisi; mempertahankan rasio vs menggeser posisi; ringkasan keterhubungan ke Buku 09.</p>
-  <h4>Definisi &amp; notasi</h4><p>Transformasi $(x, y) \mapsto (ax + b, cy + d)$ mempertahankan kesebangunan jika dan hanya jika $|a| = |c| > 0$, dan mempertahankan kekongruenan jika dan hanya jika $|a| = |c| = 1$ (Varsity Tutors, 2024).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji modifikasi: (1) periksa apakah skala sumbu-$X$ ($a$) dan sumbu-$Y$ ($c$) sama besar; (2) jika $a \neq c$, terjadi peregangan tak seragam yang merusak kesebangunan; (3) jika $a = c = 1$, bangun tetap kongruen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Mengubah $(x, y) \mapsto (2x, 3y)$ pada persegi $2 \times 2$ menghasilkan persegi panjang $4 \times 6$ yang tidak sebangun dengan persegi asal karena $2 \neq 3$. Latihan: Jika sebuah segitiga pada bidang koordinat dikenai aturan $(x, y) \mapsto (2x - 5, 2y + 3)$, apakah segitiga hasilnya sebangun atau kongruen dengan asalnya? Kunci: Sebangun dengan faktor skala $k = 2$ (tidak kongruen karena $k \neq 1$).</p>
-  <h4>Batas Cakupan</h4><p>Menutup Buku 08 dan tidak memasuki aljabar linear matriks umum.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Subbab 18C dengan perspektif transformasi menyeluruh.</p>
-  <h4>Kesalahan umum</h4><p>Mengira pergeseran $(+5, -3)$ memengaruhi faktor skala kesebangunan $k$.</p>
-  </details>
-</details>
-
-<h2>Daftar Pustaka Utama</h2>
+<summary><h3>A. Makna Kekongruenan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan kekongruenan sebagai kesamaan bentuk dan ukuran yang mempertahankan panjang serta besar sudut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menjelaskan arti kekongruenan dan membedakannya dari kesamaan bentuk yang hanya berlaku hingga faktor skala.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bangun kongruen dapat saling menutupi tepat setelah dipindahkan, diputar, atau dicerminkan.</li>
+<li>Panjang sisi dan besar sudut yang bersesuaian sama.</li>
+<li>Kongruensi berbeda dari kesebangunan: kongruensi mempertahankan ukuran, sedangkan kesebangunan dapat mengubah ukuran dengan faktor skala.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua bangun disebut kongruen jika terdapat korespondensi unsur yang mempertahankan panjang dan besar sudut, sehingga keduanya dapat dibuat berimpit melalui isometri. Notasi $\triangle ABC \cong \triangle DEF$ menyatakan korespondensi berurutan $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Dengan demikian, $AB=DE$, $BC=EF$, $AC=DF$, dan sudut-sudut yang bersesuaian sama besar. Kongruensi segitiga sebagai kecocokan bentuk dan ukuran dibahas dalam sumber berikut (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<h4>Rumus &amp; prosedur</h4>
 <ol>
-  <li>Euclid. <em>Elements</em>, Buku I (Proposisi I.4, I.5, I.7, I.8, I.26), Buku VI (Proposisi VI.2, VI.4&ndash;VI.8, VI.19), dan Buku XII (Proposisi XII.12, XII.18). Terjemahan dan komentar oleh David E. Joyce, Clark University: <a href="http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI7.html">http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI7.html</a>.</li>
-  <li>National Council of Educational Research and Training (NCERT). <em>Mathematics: Textbook for Class X</em>, Chapter 6: <em>Triangles</em> (Basic Proportionality Theorem / Thales&rsquo;s Theorem &amp; Similarity Criteria). New Delhi: NCERT: <a href="https://ncert.nic.in/textbook/pdf/jemh106.pdf">https://ncert.nic.in/textbook/pdf/jemh106.pdf</a>.</li>
-  <li>Kementerian Pendidikan dan Kebudayaan / Kemendikdasmen RI. <em>Modul Pembelajaran Matematika SMP Kelas IX Semester Genap: Kesebangunan dan Kekongruenan</em>: <a href="https://repositori.kemendikdasmen.go.id/21416/1/MATEMATIKA_IX_20210203.pdf">https://repositori.kemendikdasmen.go.id/21416/1/MATEMATIKA_IX_20210203.pdf</a>.</li>
-  <li>Kementerian Pendidikan dan Kebudayaan / Kemendikdasmen RI. <em>Modul Pembelajaran Kesebangunan di SMP (MGMP Matematika)</em>: <a href="https://repositori.kemendikdasmen.go.id/15144/1/11.PEMBELAJARAN%20KESEBANGUNAN%20DI%20SMP.pdf">https://repositori.kemendikdasmen.go.id/15144/1/11.PEMBELAJARAN%20KESEBANGUNAN%20DI%20SMP.pdf</a>.</li>
-  <li>Varsity Tutors. <em>Solving Problems Using Congruence and Similarity Criteria</em> (SSS, SAS, ASA, AAS, SSA Ambiguity, dan Thales&rsquo;s Shadow Problem): <a href="https://www.varsitytutors.com/learner/subjects/geometry/lessons/congruence-and-similarity-to-solve-problems">https://www.varsitytutors.com/learner/subjects/geometry/lessons/congruence-and-similarity-to-solve-problems</a>.</li>
+<li>Catat urutan titik pada kedua segitiga; urutan itu menetapkan pasangan unsur.</li>
+<li>Periksa apakah sisi-sisi dan sudut-sudut yang bersesuaian sama.</li>
+<li>Nyatakan kesimpulan dengan simbol kongruensi dan urutan titik yang tepat; jangan menyamakan kongruensi dengan kesebangunan $\triangle ABC\sim\triangle DEF$.</li>
 </ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Segitiga $ABC$ memiliki panjang sisi $5$, $7$, dan $8$ cm. Segitiga $DEF$ memiliki panjang $DE=5$ cm, $EF=7$ cm, dan $DF=8$ cm. Dengan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$, kedua segitiga kongruen.</p>
+<p><strong>Kunci:</strong> $\triangle ABC\cong\triangle DEF$ karena ketiga sisi yang bersesuaian sama panjang; korespondensinya ialah $AB\leftrightarrow DE$, $BC\leftrightarrow EF$, dan $AC\leftrightarrow DF$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menetapkan arti kekongruenan dan notasinya, tetapi belum membuktikan kriteria-kriteria yang dapat digunakan untuk menyimpulkan kekongruenan.</p>
+<h4>Keterkaitan</h4>
+<p>Makna dan korespondensi unsur menjadi dasar untuk memilih serta menuliskan kriteria kekongruenan pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah menganggap urutan huruf pada notasi kongruensi tidak penting, atau menyimpulkan kongruensi hanya karena dua bangun tampak sama bentuknya tanpa memeriksa ukurannya.</p>
+</details>
+
+<details>
+<summary><h3>B. Korespondensi dan Unsur Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca menentukan pasangan titik, sisi, dan sudut sebelum menggunakan informasi kekongruenan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membaca korespondensi dari notasi kongruensi dan menentukan ukuran unsur yang belum diketahui secara benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan nama titik menentukan pasangan titik yang bersesuaian.</li>
+<li>Sisi dan sudut bersesuaian mengikuti pasangan titik pada kedua ujung sisi atau titik sudutnya.</li>
+<li>Kesamaan unsur hanya dapat digunakan setelah korespondensinya ditetapkan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle PQR\cong\triangle XYZ$, korespondensi titiknya ialah $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$. Maka $PQ=XY$, $QR=YZ$, $PR=XZ$, serta $\angle P=\angle X$, $\angle Q=\angle Y$, dan $\angle R=\angle Z$. Kesamaan panjang sisi dan sudut bersesuaian mengikuti definisi kongruensi (Sumber: Heinold, 2018).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pasangkan titik-titik menurut urutan pada notasi kongruensi.</li>
+<li>Untuk sisi, cocokkan kedua titik ujungnya; untuk sudut, cocokkan titik sudut serta kedua kaki sudutnya.</li>
+<li>Salin ukuran unsur ke unsur pasangannya, dengan satuan yang sesuai untuk panjang dan derajat untuk sudut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $\triangle PQR\cong\triangle XYZ$, $PQ=9$ cm, $QR=12$ cm, $PR=15$ cm, dan $\angle Q=68^\circ$. Tentukan $XY$, $YZ$, $XZ$, dan $\angle Y$.</p>
+<p><strong>Kunci:</strong> Dari korespondensi $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$, diperoleh $XY=9$ cm, $YZ=12$ cm, $XZ=15$ cm, dan $\angle Y=68^\circ$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menggunakan notasi kongruensi untuk membaca unsur bersesuaian; pembuktian bahwa dua segitiga kongruen melalui kriteria tertentu dibahas pada subbab-subbab selanjutnya.</p>
+<h4>Keterkaitan</h4>
+<p>Penentuan korespondensi yang benar diperlukan dalam setiap penerapan kriteria kongruensi, khususnya ketika data diberikan dalam urutan yang tidak langsung terlihat.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memasangkan sisi hanya berdasarkan posisinya pada gambar. Gambar dapat diputar atau dicerminkan; pasangan yang sah ditentukan oleh notasi atau oleh informasi geometris yang diberikan.</p>
+</details>
+
+<details>
+<summary><h3>C. Kriteria Sisi-Sisi-Sisi (SSS)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pembuktian kekongruenan segitiga ketika ketiga pasang sisi bersesuaian sama panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menerapkan kriteria SSS dan menyatakan korespondensi segitiga secara tepat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesamaan tiga pasang sisi bersesuaian cukup untuk menjamin kekongruenan dua segitiga.</li>
+<li>Korespondensi harus konsisten pada ketiga pasang sisi.</li>
+<li>Kesimpulan SSS berlaku untuk segitiga, bukan sebagai aturan umum untuk sembarang bangun.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria SSS menyatakan bahwa jika tiga sisi suatu segitiga masing-masing sama panjang dengan tiga sisi segitiga lain yang bersesuaian, maka kedua segitiga kongruen. Secara simbolis, jika $AB=DE$, $BC=EF$, dan $AC=DF$, maka $\triangle ABC\cong\triangle DEF$. Kriteria SSS merupakan salah satu kriteria kekongruenan segitiga (Sumber: Euclid, 1956, Prop. I.8).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan korespondensi titik yang diusulkan.</li>
+<li>Periksa kesamaan ketiga pasang sisi yang bersesuaian.</li>
+<li>Jika ketiganya sama, simpulkan kongruensi dengan menyebutkan kriteria SSS.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Segitiga $ABC$ memiliki sisi $AB=6$ cm, $BC=10$ cm, dan $AC=11$ cm. Segitiga $DEF$ memiliki $DE=6$ cm, $EF=10$ cm, dan $DF=11$ cm. Tentukan apakah kedua segitiga kongruen.</p>
+<p><strong>Kunci:</strong> Ya. $AB=DE$, $BC=EF$, dan $AC=DF$, sehingga $\triangle ABC\cong\triangle DEF$ berdasarkan kriteria SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya menggunakan kesamaan tiga pasang sisi sebagai kriteria. Kasus yang melibatkan sudut atau sisi siku-siku dibahas melalui kriteria lain.</p>
+<h4>Keterkaitan</h4>
+<p>SSS menyediakan cara membuktikan kongruensi tanpa perlu mengetahui besar sudut. Kriteria ini melengkapi pembahasan SAS dan kriteria berbasis sudut.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyatakan SSS hanya karena tiga panjang sisi dari kedua segitiga sama sebagai kumpulan angka; pastikan sisi-sisi tersebut benar-benar dipasangkan sesuai korespondensi titik.</p>
+</details>
+
+<details>
+<summary><h3>D. Kriteria Sisi-Sudut-Sisi (SAS)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa dua sisi dan sudut apit yang bersesuaian menentukan kekongruenan segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat mengenali sudut apit dan menggunakan kriteria SAS tanpa tertukar dengan data dua sisi dan sudut yang tidak diapit.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dua sisi bersesuaian harus sama panjang.</li>
+<li>Sudut yang diketahui harus terletak di antara kedua sisi tersebut.</li>
+<li>Posisi sudut menentukan apakah data memenuhi kriteria SAS.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria SAS menyatakan bahwa jika dua sisi dan sudut apit pada satu segitiga sama dengan dua sisi dan sudut apit yang bersesuaian pada segitiga lain, kedua segitiga kongruen. Contohnya, $AB=DE$, $AC=DF$, dan $\angle A=\angle D$ mengakibatkan $\triangle ABC\cong\triangle DEF$. Kriteria SAS didasarkan pada kesamaan dua sisi serta sudut apit (Sumber: Euclid, 1956, Prop. I.4).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pasangkan dua sisi yang diketahui panjangnya.</li>
+<li>Pastikan sudut yang diketahui merupakan sudut apit di antara kedua sisi tersebut pada masing-masing segitiga.</li>
+<li>Nyatakan kekongruenan dengan kriteria SAS dan tulis urutan titik sesuai korespondensi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada $\triangle GHI$ dan $\triangle JKL$, diketahui $GH=13$ cm, $GI=17$ cm, $\angle HGI=42^\circ$, $JK=13$ cm, $JL=17$ cm, dan $\angle KJL=42^\circ$. Tentukan hubungan kedua segitiga.</p>
+<p><strong>Kunci:</strong> Sudut yang diketahui masing-masing diapit oleh sisi-sisi yang sama panjang: $GH=JK$, $GI=JL$, dan $\angle HGI=\angle KJL$. Maka $\triangle GHI\cong\triangle JKL$ berdasarkan SAS, dengan korespondensi $G\leftrightarrow J$, $H\leftrightarrow K$, dan $I\leftrightarrow L$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya mengesahkan data dua sisi dan sudut apit. Data dua sisi dan sudut yang bukan sudut apit tidak otomatis memenuhi SAS.</p>
+<h4>Keterkaitan</h4>
+<p>Pemeriksaan letak sudut pada SAS menegaskan pentingnya korespondensi unsur yang dibahas sebelumnya dan menjadi pembanding bagi kriteria berbasis dua sudut.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah menggunakan SAS ketika sudut yang diketahui tidak terletak di antara dua sisi yang diketahui. Kesamaan dua sisi dan satu sudut yang tidak diapit saja tidak menjamin kongruensi.</p>
+</details>
+
+<details>
+<summary><h3>E. Kriteria Sudut-Sisi-Sudut, Sudut-Sudut-Sisi, dan Hipotenusa-Kaki</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum kriteria berbasis dua sudut dan sisi serta kriteria khusus untuk segitiga siku-siku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membedakan ASA, AAS, dan HL serta memilih kriteria yang sesuai dengan data segitiga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>ASA menggunakan dua sudut dan sisi apit yang bersesuaian.</li>
+<li>AAS menggunakan dua sudut dan satu sisi bersesuaian yang bukan sisi apit.</li>
+<li>HL berlaku khusus untuk segitiga siku-siku dengan hipotenusa dan satu kaki yang bersesuaian sama panjang.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>ASA adalah kriteria sudut-sisi-sudut; AAS adalah kriteria sudut-sudut-sisi. Pada kedua kriteria itu, kesamaan dua sudut menentukan kesamaan sudut ketiga karena jumlah sudut segitiga $180^\circ$. HL (hipotenusa-kaki) menyatakan bahwa dua segitiga siku-siku kongruen jika hipotenusa dan satu pasang kaki bersesuaian sama panjang. ASA dan AAS termasuk kriteria kongruensi segitiga, sedangkan HL dikhususkan untuk segitiga siku-siku (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Jika data memuat dua sudut dan satu sisi, tentukan apakah sisi itu sisi apit (ASA) atau bukan (AAS).</li>
+<li>Jika kedua segitiga siku-siku, identifikasi hipotenusa sebagai sisi di hadapan sudut siku-siku, lalu periksa kesamaan hipotenusa dan satu kaki (HL).</li>
+<li>Pastikan sisi dan sudut yang dibandingkan bersesuaian sebelum menyatakan kongruensi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga siku-siku memiliki hipotenusa masing-masing $20$ cm dan $20$ cm, serta satu kaki bersesuaian masing-masing $12$ cm dan $12$ cm. Apakah kedua segitiga kongruen?</p>
+<p><strong>Kunci:</strong> Ya. Keduanya segitiga siku-siku, hipotenusanya sama panjang, dan satu pasang kakinya sama panjang. Jadi, kedua segitiga kongruen berdasarkan HL.</p>
+<h4>Batas Cakupan</h4>
+<p>HL hanya berlaku untuk segitiga siku-siku. Subbab ini tidak mengembangkan perhitungan sisi dengan Teorema Pythagoras, kecuali jika diperlukan untuk mengenali unsur yang diketahui.</p>
+<h4>Keterkaitan</h4>
+<p>ASA dan AAS melengkapi SSS serta SAS dengan data sudut. HL menyediakan jalan khusus untuk segitiga siku-siku dan tidak boleh digeneralisasi ke segitiga sembarang.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyebut setiap sisi pada segitiga siku-siku sebagai hipotenusa; hipotenusa selalu berhadapan dengan sudut siku-siku. Jangan pula menggunakan HL jika yang diketahui hanya satu kaki tanpa kesamaan hipotenusa.</p>
+</details>
+
+<details>
+<summary><h3>F. Menerapkan Kekongruenan pada Pengukuran Tidak Langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kriteria kongruensi untuk menentukan panjang yang tidak mudah diukur secara langsung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memodelkan situasi pengukuran sebagai dua segitiga, menetapkan korespondensinya, lalu menggunakan kekongruenan untuk memperoleh ukuran yang dicari.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gambar dan keterangan harus menunjukkan unsur yang diketahui serta pasangan titik yang bersesuaian.</li>
+<li>Kesimpulan pengukuran tidak langsung memerlukan kriteria kongruensi yang sah.</li>
+<li>Hasil panjang dinyatakan dengan satuan yang sama seperti data panjang.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengukuran tidak langsung menggunakan hubungan geometris untuk memperoleh panjang yang tidak diukur secara langsung. Dalam subbab ini, hubungan tersebut dibuktikan melalui kekongruenan segitiga; setelah segitiga terbukti kongruen, sisi-sisi bersesuaiannya sama panjang. Penggunaan kesebangunan dan perbandingan untuk pengukuran tidak langsung merupakan topik berbeda (Sumber: Heinold, 2018).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Buat sketsa berlabel dan nyatakan panjang yang dicari.</li>
+<li>Identifikasi dua segitiga yang dapat dibandingkan serta pasangan titik bersesuaiannya.</li>
+<li>Pilih kriteria kongruensi yang dipenuhi oleh data, lalu tuliskan pembuktiannya.</li>
+<li>Gunakan kesamaan sisi bersesuaian untuk menentukan panjang yang dicari dan sertakan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga siku-siku $MNO$ dan $RST$ digunakan untuk membandingkan dua ruas yang sulit diukur langsung. Diketahui $\angle M=\angle R=90^\circ$, $NO=ST=25$ m, dan $MO=RT=7$ m. Tentukan panjang $MN$ jika kedua segitiga dipasangkan dengan korespondensi $M\leftrightarrow R$, $N\leftrightarrow S$, dan $O\leftrightarrow T$, serta $RS=24$ m.</p>
+<p><strong>Kunci:</strong> Kedua segitiga siku-siku memiliki hipotenusa yang sama panjang ($NO=ST=25$ m) dan satu kaki bersesuaian yang sama panjang ($MO=RT=7$ m), sehingga kongruen berdasarkan HL. Karena $MN\leftrightarrow RS$, diperoleh $MN=RS=24$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Penerapan ini terbatas pada pengukuran datar yang dapat dimodelkan dengan segitiga kongruen. Pengukuran melalui skala dan perbandingan pada segitiga sebangun tidak dibahas di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggabungkan arti kongruensi, korespondensi unsur, dan pemilihan kriteria. Keterampilan tersebut menjadi bekal untuk membedakan kapan masalah pengukuran memerlukan kongruensi dan kapan memerlukan kesebangunan.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan dua segitiga kongruen hanya karena gambar tampak sama atau karena satu panjang bersesuaian sama. Tuliskan data yang memenuhi suatu kriteria dan pastikan korespondensi sisi yang digunakan untuk memperoleh jawaban benar.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Kekongruenan Segitiga dengan Kriteria Sisi-Sisi-Sisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kriteria SSS untuk membuktikan kekongruenan segitiga, menetapkan korespondensi titik dan sisi, serta menggunakan kekongruenan untuk menentukan ukuran yang belum diketahui. Pembahasan memakai konsep dasar segitiga tanpa mengulang klasifikasi dan sifat segitiga yang menjadi fokus Buku 04, tidak mengembangkan sifat segi empat atau lingkaran yang menjadi fokus Buku 05 dan Buku 06, dan terbatas pada geometri datar, bukan geometri ruang dalam Rumpun 04.</p>
+
+<details>
+<summary><h3>A. Kriteria Kekongruenan Sisi-Sisi-Sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan kapan kesamaan panjang ketiga pasang sisi cukup untuk menyimpulkan dua segitiga kongruen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menyatakan kriteria SSS dan menggunakannya untuk membuktikan kekongruenan dua segitiga dengan korespondensi sisi yang tepat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kriteria SSS: ketiga pasang sisi yang bersesuaian sama panjang.</li>
+<li>Makna sisi bersesuaian dan urutan penulisan nama segitiga.</li>
+<li>Perbedaan antara bukti kekongruenan dan pengukuran dari gambar.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga kongruen jika keduanya dapat dibuat berimpit melalui gerak kaku; bentuk dan ukurannya sama. Kriteria SSS menyatakan bahwa jika tiga pasang sisi bersesuaian sama panjang, kedua segitiga kongruen. Notasi $\triangle ABC \cong \triangle DEF$ menetapkan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan pasangan titik yang bersesuaian berdasarkan tanda atau informasi pada soal.</li>
+<li>Periksa kesamaan panjang ketiga pasang sisi bersesuaian.</li>
+<li>Jika semuanya sama, simpulkan kekongruenan dengan kriteria SSS dan tulis urutan nama segitiga sesuai korespondensinya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $AB=5$ cm, $BC=7$ cm, $CA=8$ cm, serta $DE=5$ cm, $EF=7$ cm, dan $FD=8$ cm. Tentukan apakah kedua segitiga kongruen.</p>
+<p><strong>Kunci:</strong> $AB=DE$, $BC=EF$, dan $CA=FD$. Jadi, $\triangle ABC \cong \triangle DEF$ berdasarkan SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas kriteria SSS untuk segitiga; pembuktian dengan kriteria lain, seperti SAS atau ASA, tidak diuraikan.</p>
+<h4>Keterkaitan</h4>
+<p>Kriteria ini menjadi dasar untuk menyusun korespondensi dan menggunakan kesamaan unsur pada subbab berikutnya. (Sumber: Euclid, 1956, Prop. I.8)</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan SSS hanya dari bentuk gambar atau dari kesamaan dua pasang sisi; kriteria mensyaratkan tiga pasang sisi bersesuaian yang sama panjang.</p>
+</details>
+
+<details>
+<summary><h3>B. Menentukan Korespondensi Sisi dan Titik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca membaca urutan korespondensi agar pernyataan kekongruenan dan kesamaan unsur tidak tertukar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memasangkan titik, sisi, dan sudut yang bersesuaian sebelum menerapkan kriteria SSS atau menggunakan akibat kekongruenan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan huruf dalam notasi kekongruenan menyatakan korespondensi titik.</li>
+<li>Sisi bersesuaian ditentukan oleh pasangan titik ujungnya.</li>
+<li>Kesamaan panjang sisi yang bersesuaian mengikuti kekongruenan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle PQR \cong \triangle XYZ$, maka $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$. Dengan demikian, $PQ\leftrightarrow XY$, $QR\leftrightarrow YZ$, dan $RP\leftrightarrow ZX$. Urutan penulisan harus konsisten dengan pasangan tersebut.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat urutan korespondensi titik dari pernyataan kongruen atau dari informasi sisi.</li>
+<li>Pasangkan sisi berdasarkan dua titik ujungnya, bukan berdasarkan letak visualnya.</li>
+<li>Gunakan pasangan yang telah ditetapkan untuk menuliskan kesamaan panjang sisi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $\triangle PQR \cong \triangle XYZ$, dengan $PQ=9$ cm, $QR=11$ cm, dan $RP=13$ cm. Tuliskan panjang sisi-sisi segitiga $XYZ$.</p>
+<p><strong>Kunci:</strong> Dari urutan korespondensi, $PQ\leftrightarrow XY$, $QR\leftrightarrow YZ$, dan $RP\leftrightarrow ZX$. Jadi, $XY=9$ cm, $YZ=11$ cm, dan $ZX=13$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokusnya adalah membaca dan menggunakan korespondensi pada segitiga kongruen; pembuktian kongruensi tetap mengacu pada kriteria yang sesuai.</p>
+<h4>Keterkaitan</h4>
+<p>Korespondensi yang benar diperlukan untuk menerapkan SSS dan menjadi dasar penggunaan unsur bersesuaian pada soal gabungan. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan lazim ialah memasangkan sisi hanya karena tampak berada pada posisi serupa di gambar. Gunakan urutan huruf atau pasangan titik ujung, bukan orientasi gambar.</p>
+</details>
+
+<details>
+<summary><h3>C. Membedakan Kekongruenan dan Kesebangunan melalui Sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan kesamaan panjang sisi pada segitiga kongruen dari perbandingan sisi pada segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan apakah data sisi menunjukkan kekongruenan atau kesebangunan, serta menyatakan faktor skala dengan arah perbandingan yang jelas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kekongruenan mempertahankan panjang sisi; kesebangunan mempertahankan perbandingan sisi bersesuaian.</li>
+<li>Faktor skala harus dihitung dari sisi-sisi yang bersesuaian.</li>
+<li>Kesamaan rasio tidak berarti segitiga kongruen kecuali faktor skalanya satu.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Segitiga kongruen memiliki sisi bersesuaian sama panjang. Segitiga sebangun memiliki sisi bersesuaian sebanding dan sudut bersesuaian sama besar. Jika panjang sisi segitiga kedua dibandingkan dengan segitiga pertama, faktor skalanya ditulis $k=\frac{\text{sisi kedua}}{\text{sisi pertama}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan pasangan sisi yang dibandingkan memang bersesuaian.</li>
+<li>Hitung rasio sisi bersesuaian dengan arah perbandingan yang dinyatakan.</li>
+<li>Jika ketiga sisi bersesuaian sama, gunakan SSS untuk menyimpulkan kongruen; jika rasionya sama tetapi bukan satu, data menunjukkan kesebangunan, bukan kekongruenan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah segitiga memiliki sisi $6$ cm, $10$ cm, dan $12$ cm. Segitiga lain memiliki sisi $9$ cm, $15$ cm, dan $18$ cm dengan urutan sisi bersesuaian yang sama. Tentukan hubungan kedua segitiga dan faktor skala dari segitiga pertama ke segitiga kedua.</p>
+<p><strong>Kunci:</strong> Rasio sisi bersesuaian adalah $\frac{9}{6}=\frac{15}{10}=\frac{18}{12}=\frac{3}{2}$. Kedua segitiga sebangun dengan faktor skala $\frac{3}{2}$, tetapi tidak kongruen karena panjang sisi bersesuaiannya tidak sama.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya membandingkan kriteria berbasis sisi untuk segitiga; pembahasan rasio luas bangun sebangun tidak menjadi fokusnya.</p>
+<h4>Keterkaitan</h4>
+<p>Pembedaan ini mencegah penggunaan SSS untuk data yang hanya memenuhi kesebangunan dan melengkapi pemahaman tentang faktor skala. (Sumber: Euclid, 1956, Prop. VI.5)</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyebut dua segitiga kongruen hanya karena ketiga rasio sisinya sama; rasio yang sama dapat menunjukkan segitiga sebangun dengan ukuran berbeda.</p>
+</details>
+
+<details>
+<summary><h3>D. Menentukan Panjang yang Belum Diketahui</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan kekongruenan SSS untuk menentukan panjang sisi yang belum diketahui secara terstruktur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menemukan panjang sisi yang belum diketahui dengan mengidentifikasi sisi bersesuaian dan menerapkan kesamaan panjang akibat kekongruenan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesamaan sisi bersesuaian pada segitiga kongruen.</li>
+<li>Penggunaan kriteria SSS untuk menguji pasangan segitiga.</li>
+<li>Penulisan satuan dan alasan pada setiap kesimpulan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika dua segitiga kongruen, setiap pasangan sisi bersesuaian memiliki panjang yang sama. Variabel, misalnya $x$, menyatakan panjang yang belum diketahui dan harus ditentukan dari kesamaan sisi yang tepat.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tetapkan korespondensi titik dari data atau tanda pada diagram.</li>
+<li>Gunakan tiga pasang sisi untuk memeriksa atau menyatakan SSS.</li>
+<li>Samakan panjang sisi yang memuat variabel dengan panjang sisi bersesuaiannya, lalu selesaikan persamaan.</li>
+<li>Periksa bahwa nilai yang diperoleh positif dan sesuai satuan panjang.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga kongruen memiliki sisi bersesuaian $LM=4x+1$ cm dan $ST=25$ cm. Jika $LM\leftrightarrow ST$, tentukan $x$ dan panjang sisi tersebut.</p>
+<p><strong>Kunci:</strong> Karena sisi bersesuaian sama panjang, $4x+1=25$. Maka $4x=24$, sehingga $x=6$. Panjang sisi itu adalah $25$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Penggunaan variabel dibatasi pada kesamaan sisi bersesuaian dalam segitiga kongruen; penyelesaian sistem persamaan yang lebih luas tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan kriteria dan korespondensi yang telah dipelajari untuk menyelesaikan masalah ukuran. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Kesalahan umum</h4>
+<p>Pastikan sisi yang disamakan benar-benar bersesuaian. Menyamakan dua sisi yang hanya berdekatan pada gambar tidak memiliki dasar tanpa informasi korespondensi.</p>
+</details>
+
+<details>
+<summary><h3>E. Menyusun Bukti dan Memeriksa Kriteria SSS</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum cara menyajikan bukti SSS dan menilai apakah data yang tersedia cukup untuk menyimpulkan kekongruenan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menulis bukti singkat berdasarkan tiga pasang sisi bersesuaian dan menolak kesimpulan SSS apabila salah satu pasangan belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemisahan antara informasi yang diketahui dan kesimpulan.</li>
+<li>Urutan bukti: korespondensi, tiga kesamaan sisi, lalu kriteria SSS.</li>
+<li>Data yang kurang tidak dapat digantikan dengan perkiraan visual.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Bukti SSS menyatakan secara eksplisit tiga kesamaan sisi bersesuaian sebelum menyimpulkan kekongruenan. Pernyataan $\triangle ABC \cong \triangle DEF$ hanya sah jika urutan hurufnya sesuai dengan korespondensi titik yang digunakan dalam bukti.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis informasi sisi yang diketahui dan tentukan korespondensi titik.</li>
+<li>Daftarkan ketiga pasangan sisi bersesuaian beserta kesamaannya.</li>
+<li>Simpulkan kekongruenan dengan menyebut kriteria SSS; jika satu pasangan belum diketahui, nyatakan bahwa SSS belum dapat diterapkan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui pada dua segitiga, $UV=14$ cm dan $XY=14$ cm, $VW=17$ cm dan $YZ=17$ cm, serta $WU=19$ cm dan $ZX=19$ cm. Susun kesimpulan dengan korespondensi yang tepat.</p>
+<p><strong>Kunci:</strong> $UV\leftrightarrow XY$, $VW\leftrightarrow YZ$, dan $WU\leftrightarrow ZX$. Ketiga pasang sisi bersesuaian sama panjang, sehingga $\triangle UVW \cong \triangle XYZ$ berdasarkan SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menutup pembuktian menggunakan SSS; pembuktian dengan kriteria kekongruenan lain dan teorema yang lebih lanjut tidak dikembangkan.</p>
+<h4>Keterkaitan</h4>
+<p>Penulisan bukti yang lengkap menyatukan kriteria SSS, korespondensi, dan penggunaan kesamaan sisi dalam satu argumen. (Sumber: Heinold, 2018)</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap dua segitiga kongruen karena tampak sama pada diagram. Bukti harus menyebutkan tiga kesamaan sisi bersesuaian dan urutan korespondensi yang benar.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Kekongruenan Sisi-Sudut-Sisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kriteria sisi-sudut-sisi (SAS), penetapan korespondensi, penentuan panjang sisi, pembuktian, serta pembedaan kongruensi dari kesebangunan. Bab ini memakai konsep segitiga sebagai objek geometri tanpa mengulang cakupan Buku 04 Segitiga, tidak membahas klasifikasi segi empat dari Buku 05 Segi Empat atau sifat lingkaran dari Buku 06 Lingkaran, dan tidak mencakup bangun maupun pengukuran dalam Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Kriteria Kongruensi Sisi-Sudut-Sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan kapan dua segitiga dapat dinyatakan kongruen berdasarkan dua sisi dan sudut apit yang bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengenali data SAS dan menggunakannya untuk menyimpulkan kekongruenan dua segitiga dengan korespondensi titik yang tepat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dua pasang sisi bersesuaian sama panjang.</li>
+<li>Sudut yang diketahui adalah sudut apit di antara kedua sisi tersebut.</li>
+<li>Kesimpulan kongruensi menyatakan kesamaan bentuk dan ukuran, bukan sekadar kesamaan sudut.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga kongruen jika terdapat korespondensi titik yang memasangkan semua sisi dan sudut bersesuaian dengan ukuran sama. Kriteria SAS menyatakan bahwa dua sisi dan sudut apit yang bersesuaian sama menjamin kongruensi. Notasi $\triangle ABC \cong \triangle DEF$ menetapkan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. (Sumber: Euclid, 1956, Prop. I.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pasangkan titik-titik yang bersesuaian berdasarkan urutan atau tanda pada gambar.</li>
+<li>Periksa kesamaan panjang kedua pasang sisi yang mengapit sudut.</li>
+<li>Pastikan sudut yang dibandingkan berada di antara kedua sisi tersebut.</li>
+<li>Nyatakan kriteria SAS, lalu tulis kesimpulan kongruensi dengan urutan titik yang konsisten.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada $\triangle ABC$ dan $\triangle DEF$, diketahui $AB=5$ cm, $AC=8$ cm, $\angle A=40^\circ$, $DE=5$ cm, $DF=8$ cm, dan $\angle D=40^\circ$. Apakah kedua segitiga kongruen?</p>
+<p><strong>Kunci:</strong> Ya. $AB=DE$, $AC=DF$, dan sudut apit $\angle A=\angle D$. Maka $\triangle ABC\cong\triangle DEF$ dengan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, $C\leftrightarrow F$ berdasarkan SAS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya menetapkan kriteria SAS; pembuktian kongruensi menggunakan kriteria lain dan penerapan pada bangun selain segitiga tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Kriteria ini menjadi dasar untuk memasangkan sisi dan sudut bersesuaian sebelum menentukan panjang yang belum diketahui.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah menggunakan dua sisi dan sudut yang bukan sudut apit, atau menyimpulkan kongruensi hanya karena dua sisi bersesuaian sama panjang.</p>
+</details>
+
+<details>
+<summary><h3>B. Menentukan Korespondensi Unsur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca membaca urutan titik dan tanda pada gambar agar unsur bersesuaian tidak tertukar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menetapkan pasangan titik, sisi, dan sudut bersesuaian sebelum menerapkan kriteria SAS atau menggunakan akibat kongruensi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan huruf pada notasi kongruensi menyatakan korespondensi titik.</li>
+<li>Tanda ruas dan busur sudut menunjukkan unsur yang sama besar.</li>
+<li>Sisi bersesuaian menghubungkan pasangan titik yang bersesuaian.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle PQR\cong\triangle XYZ$, maka korespondensinya ialah $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$. Akibatnya, $PQ\leftrightarrow XY$, $QR\leftrightarrow YZ$, $PR\leftrightarrow XZ$, serta sudut pada titik yang bersesuaian sama besar. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat urutan titik pada pernyataan kongruensi.</li>
+<li>Pasangkan titik menurut posisi huruf, bukan semata-mata menurut letaknya pada gambar.</li>
+<li>Turunkan pasangan sisi dan sudut dari pasangan titik tersebut.</li>
+<li>Periksa kesesuaian pasangan dengan tanda atau data yang diberikan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $\triangle PQR\cong\triangle XYZ$, dengan $PQ=7$ cm, $QR=9$ cm, dan $PR=11$ cm. Tentukan panjang $XY$, $YZ$, dan $XZ$.</p>
+<p><strong>Kunci:</strong> Dari korespondensi $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$, diperoleh $XY=PQ=7$ cm, $YZ=QR=9$ cm, dan $XZ=PR=11$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas korespondensi unsur dalam segitiga kongruen, bukan pengukuran panjang melalui koordinat atau sifat bangun lain.</p>
+<h4>Keterkaitan</h4>
+<p>Korespondensi yang benar diperlukan agar penggunaan SAS dan pemindahan panjang sisi pada subbab berikutnya sah.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyamakan sisi hanya karena keduanya tampak berhadapan pada gambar; gunakan urutan notasi atau tanda yang diberikan.</p>
+</details>
+
+<details>
+<summary><h3>C. Menentukan Panjang Sisi dengan SAS</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan kekongruenan SAS untuk menentukan panjang sisi yang belum diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membuktikan kongruensi dengan SAS, menetapkan sisi yang bersesuaian, lalu menentukan panjang sisi yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>SAS membuktikan kongruensi, bukan langsung menghitung sisi yang belum diketahui.</li>
+<li>Sisi bersesuaian pada segitiga kongruen memiliki panjang yang sama.</li>
+<li>Urutan korespondensi harus dipastikan sebelum menyalin nilai panjang.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC\cong\triangle DEF$, sisi bersesuaian sama panjang, misalnya $BC=EF$. Pernyataan ini merupakan akibat kongruensi setelah kriteria yang sesuai dibuktikan, bukan asumsi yang berdiri sendiri. (Sumber: Euclid, 1956, Prop. I.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Susun data dua sisi dan sudut apit untuk setiap segitiga.</li>
+<li>Buktikan kongruensi menggunakan SAS.</li>
+<li>Tulis korespondensi titik dengan urutan yang benar.</li>
+<li>Samakan panjang sisi-sisi yang bersesuaian dan selesaikan nilai yang ditanyakan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga kongruen menurut SAS dengan korespondensi $A\leftrightarrow M$, $B\leftrightarrow N$, dan $C\leftrightarrow O$. Jika $BC=13$ cm, tentukan $NO$.</p>
+<p><strong>Kunci:</strong> $BC$ bersesuaian dengan $NO$. Karena segitiga kongruen, $NO=BC=13$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak membahas penyelesaian panjang sisi melalui kesebangunan, teorema Pythagoras, atau rumus koordinat.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan kriteria pada Subbab A dan korespondensi pada Subbab B untuk memperoleh informasi panjang.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap semua sisi yang posisinya tampak serupa pada gambar pasti bersesuaian; pastikan korespondensi lebih dahulu.</p>
+</details>
+
+<details>
+<summary><h3>D. Pembuktian Kekongruenan dalam Konfigurasi Geometri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun bukti SAS dengan menghubungkan informasi sisi dan sudut yang diberikan dalam suatu konfigurasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyusun bukti singkat yang menyebutkan kesamaan dua sisi, kesamaan sudut apit, dan kesimpulan kongruensi secara berurutan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Informasi kesamaan dapat berasal dari tanda pada gambar atau pernyataan soal.</li>
+<li>Sisi yang sama pada kedua segitiga dapat dinyatakan sebagai sisi bersama.</li>
+<li>Setiap kesimpulan harus disertai alasan yang mendukungnya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Sisi bersama adalah ruas yang menjadi sisi bagi kedua segitiga yang dibandingkan; panjang ruas itu sama dengan dirinya sendiri. Jika dua sisi bersesuaian dan sudut apitnya sama, kriteria SAS dapat digunakan untuk membuktikan kongruensi. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan dua segitiga yang akan dibandingkan.</li>
+<li>Catat dua pasang sisi bersesuaian yang sama panjang beserta alasannya.</li>
+<li>Catat kesamaan sudut apit dan alasannya.</li>
+<li>Tarik kesimpulan kongruensi dengan SAS dan tulis urutan korespondensi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Segitiga $RST$ dan $TSU$ memiliki $RS=SU$, $RT=TU$, serta $\angle SRT=\angle SUT$. Diketahui kedua sudut tersebut merupakan sudut apit bagi pasangan sisi yang dibandingkan. Apakah kedua segitiga kongruen?</p>
+<p><strong>Kunci:</strong> Ya. Diketahui $RS=SU$, $RT=TU$, dan sudut apit $\angle SRT=\angle SUT$. Dengan korespondensi $R\leftrightarrow U$, $S\leftrightarrow S$, dan $T\leftrightarrow T$, diperoleh $\triangle RST\cong\triangle UST$ berdasarkan SAS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi bukti pada konfigurasi yang menyediakan data SAS; pembuktian dengan kriteria lain tidak dikembangkan.</p>
+<h4>Keterkaitan</h4>
+<p>Susunan bukti ini memperluas penggunaan SAS dari pembacaan data langsung menjadi penalaran geometri yang dapat diperiksa.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah memakai sudut yang bukan sudut apit atau menuliskan urutan titik kongruen yang tidak sesuai dengan pasangan unsur.</p>
+</details>
+
+<details>
+<summary><h3>E. Membedakan Kongruensi dan Kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan syarat dan kesimpulan kongruensi dengan kesebangunan agar faktor skala tidak keliru diterapkan pada SAS.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan kesamaan ukuran pada kongruensi dari kesamaan bentuk dengan faktor skala pada kesebangunan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Segitiga kongruen memiliki sisi bersesuaian sama panjang dan sudut bersesuaian sama besar.</li>
+<li>Segitiga sebangun memiliki sudut bersesuaian sama besar dan sisi bersesuaian sebanding.</li>
+<li>Rasio sisi bersesuaian pada segitiga sebangun tetap, tetapi tidak harus bernilai satu.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam kesebangunan, $\triangle ABC\sim\triangle DEF$ menyatakan sudut bersesuaian sama besar dan sisi bersesuaian sebanding. Faktor skala $k$ adalah rasio panjang sisi bersesuaian; pada kongruensi, panjang sisi bersesuaian sama sehingga faktor skalanya $1$. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah data menyatakan sisi bersesuaian sama panjang atau hanya sebanding.</li>
+<li>Untuk kongruensi SAS, pastikan dua sisi sama panjang dan sudut apit sama besar.</li>
+<li>Untuk kesebangunan, bandingkan rasio sisi bersesuaian serta sudut yang bersesuaian.</li>
+<li>Pilih simbol kesimpulan yang tepat: $\cong$ untuk kongruen dan $\sim$ untuk sebangun.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi bersesuaian $6$ cm dan $15$ cm. Tentukan faktor skala dari segitiga pertama ke segitiga kedua dan nyatakan apakah kedua segitiga kongruen.</p>
+<p><strong>Kunci:</strong> Faktor skalanya $k=\frac{15}{6}=\frac{5}{2}$. Karena $k\ne1$, kedua segitiga tidak kongruen; keduanya hanya dinyatakan sebangun berdasarkan informasi yang diberikan.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya membedakan konsep dan notasinya; pembahasan lengkap kriteria kesebangunan dan penerapan faktor skala berada di bagian kesebangunan.</p>
+<h4>Keterkaitan</h4>
+<p>Pembedaan ini mencegah penggunaan perbandingan sisi pada soal kongruensi dan penggunaan kesamaan panjang pada soal kesebangunan tanpa dasar.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan kongruensi hanya dari sudut-sudut yang sama besar; informasi tersebut dapat menunjukkan kesebangunan tanpa menjamin ukuran yang sama.</p>
+</details>
+
+<details>
+<summary><h3>F. Menilai Keabsahan Bukti SAS</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pemeriksaan bukti dengan menguji kecocokan data, sudut apit, dan korespondensi sebelum menerima kesimpulan SAS.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menemukan langkah pertama yang tidak sah dalam bukti SAS dan memperbaikinya dengan alasan yang tepat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Data yang digunakan harus benar-benar bersesuaian.</li>
+<li>Sudut yang dipakai harus diapit oleh dua sisi yang diketahui sama.</li>
+<li>Kesimpulan kongruensi wajib mempertahankan urutan korespondensi.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Bukti SAS sah apabila dua pasang sisi yang bersesuaian sama panjang dan sudut apit yang bersesuaian sama besar. Jika salah satu unsur tersebut tidak tersedia atau salah dipasangkan, kesimpulan SAS belum terbukti. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tandai klaim setiap baris dan alasan yang menyertainya.</li>
+<li>Periksa bahwa kedua sisi yang dibandingkan benar-benar bersesuaian.</li>
+<li>Pastikan sudut yang digunakan berada di antara kedua sisi tersebut.</li>
+<li>Jika syarat terpenuhi, tulis kesimpulan dan korespondensi; jika tidak, nyatakan data belum cukup untuk SAS.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Seorang siswa menyatakan $\triangle JKL\cong\triangle MNP$ karena $JK=MN$, $JL=MP$, dan $\angle K=\angle N$. Apakah alasan SAS itu sah?</p>
+<p><strong>Kunci:</strong> Tidak. Sisi yang dipasangkan adalah $JK$ dan $JL$, yang bertemu di $J$; sudut apitnya ialah $\angle J$, bukan $\angle K$. Data yang diberikan tidak memenuhi SAS sebagaimana ditulis. Siswa harus membuktikan kesamaan sudut apit yang benar atau memakai kriteria lain yang syaratnya terpenuhi.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini memeriksa keabsahan argumen SAS, bukan mencari kriteria pengganti ketika data soal tidak cukup.</p>
+<h4>Keterkaitan</h4>
+<p>Pemeriksaan ini merangkum kriteria SAS, korespondensi, dan penyusunan bukti dari subbab-subbab sebelumnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menganggap setiap sudut yang sama besar dapat menjadi sudut apit, atau menerima kesimpulan kongruensi tanpa memeriksa urutan titik.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Kekongruenan dengan Kriteria Sudut-Sisi-Sudut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kriteria sudut-sisi-sudut (ASA), penetapan korespondensi, serta penggunaan kekongruenan untuk menentukan unsur segitiga yang bersesuaian; pembahasan kesebangunan dibatasi pada perbandingan dengan kekongruenan. Bab ini menggunakan sifat segitiga yang diperlukan tanpa mengulang materi dasar Buku 04 Segitiga, tidak mengembangkan klasifikasi dan sifat Buku 05 Segi Empat atau Buku 06 Lingkaran, serta tidak membahas bangun tiga dimensi dalam Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Kriteria Sudut-Sisi-Sudut (ASA)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan kapan dua segitiga dapat dipastikan kongruen berdasarkan dua sudut dan sisi apit yang bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat mengidentifikasi data ASA, memeriksa bahwa sisi yang diketahui mengapit kedua sudut yang diketahui, dan menyusun alasan kekongruenan secara runtut.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dua sudut bersesuaian dan sisi yang terletak di antara keduanya.</li>
+<li>Kriteria ASA menjamin bentuk dan ukuran segitiga ditentukan secara tunggal hingga kongruensi.</li>
+<li>Perbedaan antara sisi apit dan sisi yang tidak mengapit kedua sudut.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga kongruen jika dapat dipasangkan sehingga semua sisi dan sudut yang bersesuaian sama. Kriteria ASA menyatakan bahwa dua sudut dan sisi apit yang bersesuaian pada satu segitiga sama dengan unsur bersesuaian pada segitiga lain, maka kedua segitiga kongruen. Notasi $\triangle ABC \cong \triangle DEF$ menetapkan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. (Sumber: Euclid, 1956, Prop. I.26)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pasangkan titik-titik yang bersesuaian berdasarkan tanda sudut dan sisi.</li>
+<li>Pastikan sisi yang diketahui berada di antara dua sudut yang diketahui.</li>
+<li>Nyatakan kesamaan kedua sudut dan sisi apit, lalu simpulkan kekongruenan dengan ASA.</li>
+<li>Gunakan jumlah sudut segitiga hanya jika diperlukan untuk menentukan sudut ketiga.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada $\triangle ABC$ dan $\triangle DEF$, diketahui $\angle A=48^\circ$, $\angle B=67^\circ$, $AB=9$ cm, $\angle D=48^\circ$, $\angle E=67^\circ$, dan $DE=9$ cm. Sisi $AB$ dan $DE$ masing-masing mengapit pasangan sudut yang diketahui, sehingga $\triangle ABC\cong\triangle DEF$ dengan ASA.</p>
+<p><strong>Kunci:</strong> Latihan: Pada $\triangle GHI$ dan $\triangle JKL$, diketahui $\angle G=35^\circ$, $\angle H=105^\circ$, $GH=12$ cm, $\angle J=35^\circ$, $\angle K=105^\circ$, dan $JK=12$ cm. Apakah kedua segitiga kongruen? Ya. Sudut-sudut bersesuaian sama dan sisi apitnya sama, maka $\triangle GHI\cong\triangle JKL$ dengan ASA.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya menetapkan kriteria ASA untuk segitiga; pembuktian kriteria kongruensi lain dan teori konstruksi tidak menjadi bahasan utama.</p>
+<h4>Keterkaitan</h4>
+<p>Kriteria ASA menjadi dasar untuk menetapkan korespondensi dan menurunkan kesamaan unsur lain pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah memakai ASA ketika sisi yang diketahui bukan sisi apit, atau menuliskan urutan titik pada notasi kongruensi tanpa mencocokkan unsur bersesuaian.</p>
+</details>
+
+<details>
+<summary><h3>B. Menetapkan Korespondensi Unsur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca mencocokkan titik, sudut, dan sisi sebelum menyatakan dua segitiga kongruen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan urutan korespondensi yang benar dari informasi sudut dan sisi, kemudian menuliskan notasi kongruensi yang konsisten.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Korespondensi titik menentukan pasangan sudut dan sisi yang bersesuaian.</li>
+<li>Urutan nama segitiga pada notasi kongruensi tidak boleh dipilih sembarang.</li>
+<li>Tanda pada gambar perlu dibaca bersama posisi relatif unsur, bukan hanya bentuk visual.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle PQR\cong\triangle XYZ$, korespondensinya adalah $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$. Dengan demikian, $PQ\leftrightarrow XY$, $QR\leftrightarrow YZ$, dan $PR\leftrightarrow XZ$. Kesamaan ukuran tanpa korespondensi yang dinyatakan tidak cukup untuk menafsirkan pasangan unsur. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tandai sudut-sudut yang sama dan cocokkan titik sudutnya.</li>
+<li>Cocokkan sisi berdasarkan dua titik ujung yang bersesuaian.</li>
+<li>Tulis nama kedua segitiga dengan urutan titik yang mempertahankan pasangan tersebut.</li>
+<li>Periksa kembali bahwa setiap sisi dan sudut pada notasi mengikuti urutan korespondensi yang sama.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui korespondensi $M\leftrightarrow R$, $N\leftrightarrow S$, dan $O\leftrightarrow T$. Notasi yang konsisten ialah $\triangle MNO\cong\triangle RST$; akibatnya $MN\leftrightarrow RS$, $NO\leftrightarrow ST$, dan $MO\leftrightarrow RT$.</p>
+<p><strong>Kunci:</strong> Latihan: Jika $U\leftrightarrow A$, $V\leftrightarrow C$, dan $W\leftrightarrow B$, tuliskan notasi kongruensi serta pasangan sisi $VW$. Jawaban: $\triangle UVW\cong\triangle ACB$ dan $VW\leftrightarrow CB$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas pembacaan dan penulisan korespondensi, bukan pembuktian seluruh kriteria kongruensi segitiga.</p>
+<h4>Keterkaitan</h4>
+<p>Korespondensi yang tepat memungkinkan kesimpulan tentang sisi dan sudut bersesuaian diterapkan tanpa tertukar.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menyalin urutan nama titik dari gambar tanpa memeriksa pasangan unsur, sehingga kesimpulan tentang sisi bersesuaian menjadi keliru.</p>
+</details>
+
+<details>
+<summary><h3>C. Menentukan Unsur Bersesuaian dari Kekongruenan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan kekongruenan untuk memperoleh panjang sisi dan besar sudut yang belum diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memanfaatkan kesamaan unsur bersesuaian untuk menentukan nilai yang belum diketahui serta membedakan kesamaan panjang dari kesamaan besar sudut.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sisi bersesuaian pada segitiga kongruen mempunyai panjang sama.</li>
+<li>Sudut bersesuaian pada segitiga kongruen mempunyai besar sama.</li>
+<li>Kesimpulan hanya sah setelah korespondensi dan kekongruenan dibuktikan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Apabila $\triangle ABC\cong\triangle DEF$ dengan korespondensi sesuai urutan penulisan, maka $AB=DE$, $BC=EF$, $AC=DF$, serta sudut-sudut bersesuaian sama besar. Persamaan panjang berlaku untuk ukuran sisi, sedangkan persamaan sudut berlaku untuk ukuran sudut. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan korespondensi dari notasi kongruensi atau tanda pada gambar.</li>
+<li>Identifikasi unsur yang bersesuaian dengan besaran yang ditanyakan.</li>
+<li>Samakan ukuran unsur bersesuaian dan selesaikan persamaan yang terbentuk.</li>
+<li>Periksa bahwa hasil memenuhi makna besaran, misalnya panjang positif dan besar sudut sesuai konteks segitiga.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika $\triangle ABC\cong\triangle DEF$, $AB=3x+2$ dan $DE=17$, maka $AB=DE$ memberi $3x+2=17$, sehingga $x=5$.</p>
+<p><strong>Kunci:</strong> Latihan: Dalam dua segitiga kongruen, sudut yang bersesuaian berukuran $4y+6^\circ$ dan $70^\circ$. Tentukan $y$. Karena sudut bersesuaian sama, $4y+6=70$, sehingga $y=16$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini tidak membahas penyelesaian sistem persamaan yang lebih rumit atau sifat khusus bangun selain segitiga.</p>
+<h4>Keterkaitan</h4>
+<p>Kesamaan unsur bersesuaian merupakan penggunaan langsung hasil pembuktian kongruensi, termasuk pembuktian dengan ASA.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menyamakan unsur yang letaknya tampak serupa tetapi tidak bersesuaian, atau menggunakan persamaan sisi sebelum kongruensi dibenarkan.</p>
+</details>
+
+<details>
+<summary><h3>D. Membedakan Kekongruenan dan Kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan kesamaan ukuran pada segitiga kongruen dengan kesamaan bentuk dan perbandingan sisi pada segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membedakan kongruen dari sebangun, menentukan faktor skala dari pasangan sisi bersesuaian, serta menafsirkan kasus kongruen sebagai faktor skala satu.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Segitiga kongruen mempunyai sisi dan sudut bersesuaian yang sama.</li>
+<li>Segitiga sebangun mempunyai sudut bersesuaian sama dan sisi bersesuaian sebanding.</li>
+<li>Faktor skala membandingkan panjang sisi bersesuaian dengan urutan yang ditetapkan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk segitiga sebangun, $\triangle ABC\sim\triangle DEF$ menyatakan sudut bersesuaian sama dan perbandingan sisi bersesuaian tetap. Jika panjang pada segitiga kedua dibagi panjang pasangan pada segitiga pertama, hasilnya faktor skala $k$. Kekongruenan adalah kasus khusus dengan $k=1$. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tetapkan korespondensi titik sebelum menulis perbandingan sisi.</li>
+<li>Hitung $k=\dfrac{\text{panjang sisi pada bayangan}}{\text{panjang sisi asal}}$ menggunakan pasangan sisi bersesuaian.</li>
+<li>Kalikan panjang sisi asal dengan $k$ untuk memperoleh panjang sisi bayangan.</li>
+<li>Periksa apakah $k=1$; jika demikian, panjang sisi bersesuaian sama dan ukuran segitiga sama.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi bersesuaian 6 cm dan 15 cm, dengan sisi 15 cm pada segitiga bayangan. Faktor skalanya $k=15/6=2{,}5$. Sisi lain pada segitiga asal yang panjangnya 8 cm menjadi $8(2{,}5)=20$ cm pada bayangan.</p>
+<p><strong>Kunci:</strong> Latihan: Sebuah sisi 14 cm pada segitiga asal bersesuaian dengan sisi 7 cm pada segitiga bayangan. Tentukan faktor skala dan nyatakan apakah ukurannya membesar atau mengecil. Jawaban: $k=7/14=0{,}5$; bayangan mengecil.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya menggunakan faktor skala untuk membedakan kesebangunan dan kekongruenan pada segitiga; rasio luas dan bangun ruang tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Pembedaan ini mencegah penggunaan istilah kongruen untuk dua bangun yang hanya memiliki bentuk sama, tetapi ukuran berbeda.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah membalik urutan pembilang dan penyebut faktor skala tanpa mengubah interpretasinya, atau menganggap sudut-sudut sama sudah membuktikan kekongruenan.</p>
+</details>
+
+<details>
+<summary><h3>E. Penerapan Gabungan Kriteria ASA dan Korespondensi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum penggunaan ASA, korespondensi, dan kesamaan unsur untuk menyelesaikan soal segitiga secara berurutan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menyusun pembuktian singkat yang menghubungkan data sudut dan sisi apit dengan kesimpulan kongruensi, lalu menentukan unsur lain yang bersesuaian.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemisahan data, alasan kriteria, dan kesimpulan.</li>
+<li>Penerapan ASA setelah korespondensi titik dipastikan.</li>
+<li>Penarikan kesimpulan tentang sisi atau sudut bersesuaian setelah kongruensi terbukti.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pembuktian kongruensi harus menyebutkan pasangan unsur yang sama dan kriteria yang digunakan. Setelah $\triangle ABC\cong\triangle DEF$ ditetapkan, urutan notasi menjadi dasar untuk memilih sisi atau sudut bersesuaian dalam kesimpulan lanjutan. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat pasangan sudut dan sisi yang diberikan.</li>
+<li>Pastikan sisi yang diketahui merupakan sisi apit dari dua sudut yang digunakan.</li>
+<li>Tulis korespondensi dan simpulkan kekongruenan dengan ASA.</li>
+<li>Gunakan korespondensi tersebut untuk menyatakan kesamaan unsur lain yang ditanyakan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada $\triangle RST$ dan $\triangle UVW$, diketahui $\angle R=\angle U$, $RS=UV$, dan $\angle S=\angle V$. Karena sisi yang sama berada di antara pasangan sudut yang sama, $\triangle RST\cong\triangle UVW$ dengan ASA. Korespondensinya $R\leftrightarrow U$, $S\leftrightarrow V$, dan $T\leftrightarrow W$, sehingga $RT=UW$.</p>
+<p><strong>Kunci:</strong> Latihan: Pada $\triangle PQR$ dan $\triangle XYZ$, diketahui $\angle P=\angle X$, $PQ=XY$, dan $\angle Q=\angle Y$. Apakah dapat disimpulkan bahwa $PR=XZ$? Jawaban: Ya. $PQ$ dan $XY$ adalah sisi apit bagi sudut-sudut yang sama, sehingga $\triangle PQR\cong\triangle XYZ$ dengan ASA. Dari korespondensi $P\leftrightarrow X$, $Q\leftrightarrow Y$, $R\leftrightarrow Z$, diperoleh $PR=XZ$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menggabungkan konsep yang telah dibahas, tetapi tidak memperkenalkan kriteria kongruensi baru atau memperluas materi ke bangun lain.</p>
+<h4>Keterkaitan</h4>
+<p>Rangkaian ini menutup bab dengan menghubungkan kriteria ASA, penulisan korespondensi, dan penentuan unsur bersesuaian.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menyimpulkan kesamaan sisi sebelum menetapkan korespondensi atau memakai ASA ketika sisi yang diberikan tidak mengapit kedua sudut yang digunakan.</p>
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Arti Kesebangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas makna kesebangunan, kriteria untuk mengenalinya, perbandingan sisi bersesuaian, faktor skala, dan penerapan pengukuran tidak langsung. Pembahasan memakai segitiga sebagai model utama tanpa mengulang klasifikasi dan sifat segitiga dalam Buku 04, sifat segi empat dalam Buku 05, atau teorema khusus lingkaran dalam Buku 06; transformasi dan kesebangunan bangun ruang juga berada di luar cakupan karena termasuk Rumpun 04 Geometri Ruang.</p>
+
+  <details>
+  <summary><h3>A. Makna Kesebangunan dan Pasangan Unsur Bersesuaian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan kesebangunan sebagai kesamaan bentuk dengan ukuran yang dapat berbeda serta menjelaskan korespondensi unsur-unsurnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menjelaskan syarat kesebangunan, menentukan urutan korespondensi titik, dan membedakan kesebangunan dari kekongruenan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian sebanding.</li>
+    <li>Urutan nama titik menyatakan korespondensi, misalnya $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$.</li>
+    <li>Bangun kongruen merupakan kasus khusus bangun sebangun dengan faktor skala $1$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua poligon sebangun apabila sudut-sudut bersesuaiannya sama besar dan panjang sisi-sisi bersesuaiannya memiliki satu rasio yang sama. Notasi $\triangle ABC\sim\triangle DEF$ menyatakan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. (Sumber: Euclid, 1956, Def. VI.1)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan korespondensi titik dari tanda sudut, urutan nama, atau informasi pada gambar.</li>
+    <li>Pastikan sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian mempunyai rasio yang sama.</li>
+    <li>Bedakan kesebangunan dari kekongruenan: kesebangunan mempertahankan bentuk, sedangkan kekongruenan juga mempertahankan ukuran.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua segitiga memiliki sisi bersesuaian $3$, $4$, $5$ dan $6$, $8$, $10$, serta sudut-sudut bersesuaian sama besar. Tentukan apakah keduanya sebangun dan apakah keduanya kongruen.</p>
+  <p><strong>Kunci:</strong> Rasio sisi bersesuaian ialah $6/3=8/4=10/5=2$, sehingga sisi-sisinya sebanding dan sudut-sudutnya sama besar. Kedua segitiga sebangun, tetapi tidak kongruen karena panjang sisi bersesuaian tidak sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini menetapkan arti dan notasi kesebangunan; pembuktian kriteria khusus dibahas pada subbab berikutnya. Sifat khusus segitiga, segi empat, dan lingkaran yang tidak diperlukan untuk definisi ini tidak diuraikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Korespondensi unsur menjadi dasar untuk menerapkan kriteria kesebangunan dan menyusun perbandingan sisi pada subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang perlu dihindari ialah memasangkan sisi berdasarkan letaknya pada gambar tanpa memeriksa korespondensi titik, atau menyatakan dua bangun kongruen hanya karena keduanya sebangun.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kriteria Kesebangunan Segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan kriteria sudut-sudut, sisi-sisi-sisi, dan sisi-sudut-sisi untuk menetapkan kesebangunan segitiga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memilih kriteria kesebangunan yang sesuai dengan informasi yang diberikan dan menyatakan korespondensi segitiga secara tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria AA: dua pasang sudut bersesuaian sama besar.</li>
+    <li>Kriteria SSS: tiga pasang sisi bersesuaian sebanding.</li>
+    <li>Kriteria SAS: dua pasang sisi bersesuaian sebanding dan sudut apitnya sama besar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria AA menjamin kesamaan sudut ketiga karena jumlah sudut dalam segitiga sama dengan $180^\circ$. Pada SAS, sudut yang diketahui harus merupakan sudut apit antara dua sisi yang dibandingkan. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Catat unsur yang diketahui dan tentukan pasangan unsur bersesuaian.</li>
+    <li>Gunakan AA jika dua pasang sudut bersesuaian sama besar.</li>
+    <li>Gunakan SSS jika ketiga rasio sisi bersesuaian sama.</li>
+    <li>Gunakan SAS jika dua rasio sisi bersesuaian sama dan sudut apitnya sama besar.</li>
+    <li>Tuliskan kesimpulan kesebangunan dengan urutan titik yang mencerminkan korespondensi tersebut.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua segitiga masing-masing memiliki sisi yang mengapit sudut $6$ dan $8$, serta $9$ dan $12$. Sudut apit kedua pasangan sisi sama besar. Tentukan kriteria yang dapat digunakan dan rasio skala dari segitiga pertama ke segitiga kedua.</p>
+  <p><strong>Kunci:</strong> Rasio sisi yang mengapit sudut sama ialah $9/6=12/8=3/2$. Karena sudut apitnya sama besar, kriteria SAS menyatakan kedua segitiga sebangun. Faktor skala dari segitiga pertama ke kedua adalah $3/2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas kriteria kesebangunan segitiga. Kriteria kekongruenan dan pembuktian sifat segitiga yang tidak diperlukan untuk penerapan kriteria tersebut tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Setelah kesebangunan dapat ditetapkan, sisi-sisi bersesuaian dapat digunakan untuk membentuk proporsi dan mencari panjang yang belum diketahui.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menggunakan SAS apabila sudut yang diketahui bukan sudut apit, atau menyimpulkan kesebangunan dari dua pasang sisi sebanding tanpa informasi sudut yang memadai.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Menentukan Panjang Sisi Bersesuaian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan proporsi sisi bersesuaian untuk menentukan panjang yang belum diketahui pada bangun sebangun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memasangkan sisi dengan benar, menyusun proporsi yang konsisten, dan menyelesaikan perhitungan panjang sisi beserta satuannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rasio sisi bersesuaian bernilai sama pada bangun sebangun.</li>
+    <li>Urutan korespondensi menentukan sisi mana yang dibandingkan.</li>
+    <li>Perkalian silang dapat digunakan untuk menyelesaikan proporsi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $\triangle ABC\sim\triangle DEF$, maka sisi yang bersesuaian memenuhi $\frac{AB}{DE}=\frac{BC}{EF}=\frac{CA}{FD}$. Panjang-panjang dalam satu rasio harus ditulis dengan urutan bangun yang konsisten. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tetapkan korespondensi titik dan sisi.</li>
+    <li>Tuliskan rasio sisi bersesuaian dalam urutan yang sama.</li>
+    <li>Substitusikan panjang yang diketahui dan variabel untuk panjang yang dicari.</li>
+    <li>Selesaikan proporsi, lalu periksa satuan dan kewajaran hasil.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua segitiga sebangun memiliki sisi bersesuaian $7$ cm dan $14$ cm. Jika sisi lain pada segitiga kecil panjangnya $9$ cm, tentukan panjang sisi bersesuaiannya pada segitiga besar.</p>
+  <p><strong>Kunci:</strong> Faktor skala dari kecil ke besar ialah $14/7=2$. Panjang sisi yang dicari adalah $9\times2=18$ cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan dibatasi pada proporsi sisi bangun yang kesebangunannya sudah diketahui atau dapat dibuktikan. Pembahasan teorema khusus segitiga siku-siku tidak termasuk di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Proporsi sisi menjadi alat hitung pada soal kesebangunan dan menjadi dasar untuk menguji apakah data panjang yang diberikan konsisten.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan lazim meliputi membalik hanya satu rasio, memasangkan sisi yang tidak bersesuaian, dan menghilangkan satuan panjang pada jawaban.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa Kesebangunan melalui Perbandingan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan pengujian kesebangunan dari sekadar penggunaan proporsi untuk mencari panjang yang belum diketahui.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memeriksa konsistensi rasio sisi dan menentukan apakah data mendukung kesebangunan dengan kriteria yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan sisi harus memakai pasangan yang bersesuaian.</li>
+    <li>Kesamaan rasio tiga pasang sisi mendukung kriteria SSS.</li>
+    <li>Kesamaan dua rasio saja tidak cukup tanpa informasi sudut yang sesuai untuk SAS.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sisi-sisi bersesuaian $a_1,a_2,a_3$ dan $b_1,b_2,b_3$, pengujian SSS dilakukan dengan memeriksa apakah $\frac{a_1}{b_1}=\frac{a_2}{b_2}=\frac{a_3}{b_3}$. Kesamaan rasio harus disertai korespondensi sisi yang benar. (Sumber: Euclid, 1956, Prop. VI.5)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis tiga pasangan sisi bersesuaian berdasarkan urutan titik.</li>
+    <li>Hitung rasio setiap pasangan dengan arah pembagian yang sama.</li>
+    <li>Jika ketiga rasio sama, simpulkan kesebangunan berdasarkan SSS.</li>
+    <li>Jika rasio tidak sama, jangan simpulkan SSS; periksa apakah tersedia kriteria lain yang sah.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Periksa apakah segitiga dengan sisi $10$, $15$, $20$ sebangun dengan segitiga yang sisi bersesuaiannya $15$, $21$, $30$.</p>
+  <p><strong>Kunci:</strong> Rasio sisi bersesuaian adalah $15/10=3/2$, $21/15=7/5$, dan $30/20=3/2$. Karena rasio kedua berbeda dari dua rasio lainnya, ketiga rasio tidak sama. Data tersebut tidak memenuhi kriteria SSS, sehingga kesebangunan tidak dapat disimpulkan berdasarkan sisi-sisi itu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian ini membahas kesebangunan segitiga melalui data sisi atau sudut yang tersedia, bukan pembuktian kesebangunan semua jenis poligon.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemeriksaan rasio memastikan bahwa proporsi yang akan dipakai pada perhitungan panjang memang didasarkan pada kesebangunan yang dapat dipertanggungjawabkan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menganggap dua rasio yang kebetulan sama sudah membuktikan kesebangunan melalui SSS; kriteria tersebut memerlukan tiga pasang sisi bersesuaian sebanding.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Faktor Skala dan Dampaknya pada Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan faktor skala sebagai rasio panjang bersesuaian dan menjelaskan penggunaannya untuk memperbesar atau memperkecil bangun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menghitung faktor skala dengan arah yang dinyatakan jelas serta menggunakannya untuk menentukan panjang pada hasil pembesaran atau pengecilan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor skala adalah rasio panjang pada bangun hasil terhadap panjang bersesuaian pada bangun asal.</li>
+    <li>Nilai faktor skala bergantung pada arah perbandingan yang dipilih.</li>
+    <li>Untuk bangun sebangun, semua panjang bersesuaian dikalikan faktor skala yang sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika panjang pada bangun asal adalah $p$ dan panjang bersesuaiannya pada bangun hasil adalah $p'$, faktor skala dari asal ke hasil ialah $k=p'/p$. Jika $k&gt;1$, terjadi pembesaran; jika $0&lt;k&lt;1$, terjadi pengecilan. (Sumber: Heinold, 2018)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Nyatakan bangun asal dan bangun hasil agar arah faktor skala tidak ambigu.</li>
+    <li>Hitung $k=\frac{\text{panjang pada bangun hasil}}{\text{panjang bersesuaian pada bangun asal}}$.</li>
+    <li>Kalikan panjang lain pada bangun asal dengan $k$ untuk memperoleh panjang bersesuaiannya pada bangun hasil.</li>
+    <li>Periksa bahwa rasio panjang yang dipakai tidak mencampur satuan yang berbeda.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah bangun diperbesar sehingga sisi yang semula $11$ cm menjadi $33$ cm. Tentukan faktor skalanya dan panjang sisi lain yang semula $13$ cm.</p>
+  <p><strong>Kunci:</strong> Faktor skala dari bangun asal ke hasil ialah $k=33/11=3$. Sisi yang semula $13$ cm menjadi $13\times3=39$ cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas faktor skala untuk panjang pada bangun datar. Perubahan luas dan volume, termasuk skala bangun ruang, tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Faktor skala merangkum seluruh perbandingan sisi bersesuaian dan memudahkan penerapan kesebangunan pada peta, gambar, serta pengukuran tidak langsung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang sering terjadi ialah menggunakan kebalikan faktor skala tanpa mengubah arah perbandingan, atau menganggap faktor skala panjang sebagai faktor perubahan luas. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Penerapan Kesebangunan untuk Pengukuran Tidak Langsung</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan kesebangunan segitiga untuk memperoleh ukuran yang sulit diukur secara langsung, khususnya melalui perbandingan bayangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membangun model segitiga sebangun dari situasi pengukuran, memilih data yang bersesuaian, dan menafsirkan hasil dengan satuan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sinar matahari yang dianggap sejajar membentuk sudut-sudut bersesuaian yang sama.</li>
+    <li>Objek tegak dan bayangannya membentuk segitiga siku-siku.</li>
+    <li>Perbandingan tinggi terhadap panjang bayangan sama untuk objek yang diukur dalam kondisi cahaya yang sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika dua objek tegak terkena sinar sejajar pada saat yang sama, segitiga yang terbentuk oleh tinggi dan bayangannya sebangun berdasarkan AA. Dengan tinggi $h$ dan panjang bayangan $s$, berlaku rasio $\frac{h_1}{s_1}=\frac{h_2}{s_2}$. (Sumber: Heinold, 2018)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gambarkan objek, tanah, dan arah sinar sehingga pasangan segitiga dapat dikenali.</li>
+    <li>Pastikan kedua objek tegak dan kondisi sinar memungkinkan sudut bersesuaian sama.</li>
+    <li>Pasangkan tinggi dengan tinggi dan bayangan dengan bayangan, lalu susun proporsi.</li>
+    <li>Selesaikan panjang yang dicari dan nyatakan hasil beserta satuannya serta asumsi pengukuran.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tongkat setinggi $18$ cm memiliki bayangan sepanjang $24$ cm. Pada saat yang sama, bayangan sebuah pohon panjangnya $120$ cm. Tentukan tinggi pohon.</p>
+  <p><strong>Kunci:</strong> Karena sinar dianggap sejajar, segitiga yang dibentuk tongkat dan pohon sebangun. Misalkan tinggi pohon $h$. Maka $\frac{18}{24}=\frac{h}{120}$, sehingga $h=120\times\frac{18}{24}=90$ cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penerapan dibatasi pada model segitiga sebangun di bidang datar dan asumsi sinar sejajar. Pengukuran dengan alat survei atau pemodelan perspektif tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan kriteria kesebangunan, proporsi sisi, dan faktor skala dalam penyelesaian masalah kontekstual.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyusun rasio tinggi terhadap bayangan dengan urutan yang berbeda, mencampur satuan, atau mengabaikan bahwa pengukuran bayangan harus dilakukan pada kondisi cahaya yang sebanding.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Perbandingan Sisi pada Segitiga Sebangun</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas korespondensi sisi, proporsi, faktor skala, dan penerapannya untuk menentukan atau memeriksa panjang pada segitiga sebangun. Bab ini menggunakan pengetahuan tentang sifat segitiga dari Buku 04 dan bangun segi empat dari Buku 05 hanya sebagai prasyarat, tanpa mengulang pembahasan klasifikasi atau sifat lengkap bangun tersebut; unsur lingkaran dari Buku 06 tidak menjadi pokok bahasan. Pembahasan dibatasi pada geometri datar dan tidak mencakup kesebangunan atau pengukuran bangun ruang dalam Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Menentukan Panjang Sisi yang Belum Diketahui</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan kesebangunan segitiga untuk menentukan panjang sisi yang belum diketahui melalui perbandingan sisi-sisi yang bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menetapkan korespondensi titik dan sisi pada dua segitiga sebangun, menyusun proporsi yang benar, lalu menentukan panjang yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan korespondensi dalam notasi kesebangunan.</li>
+<li>Proporsi antara sisi-sisi yang bersesuaian.</li>
+<li>Penyelesaian persamaan proporsi dan pemeriksaan kewajaran hasil.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga sebangun memiliki sudut-sudut bersesuaian yang sama besar dan sisi-sisi bersesuaian yang sebanding. Notasi $\triangle ABC \sim \triangle DEF$ menyatakan korespondensi $A \leftrightarrow D$, $B \leftrightarrow E$, dan $C \leftrightarrow F$; karena itu, $AB$ bersesuaian dengan $DE$, $BC$ dengan $EF$, dan $AC$ dengan $DF$. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan dan tuliskan pasangan titik yang bersesuaian sebelum membandingkan panjang sisi.</li>
+<li>Susun rasio sisi bersesuaian dalam urutan yang konsisten, misalnya $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$.</li>
+<li>Substitusikan panjang yang diketahui, lalu selesaikan persamaan untuk sisi yang dicari.</li>
+<li>Periksa bahwa hasil positif, menggunakan satuan yang sesuai, dan konsisten dengan faktor perbesaran atau pengecilan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: $\triangle ABC \sim \triangle DEF$, dengan $AB=6$ cm, $DE=15$ cm, dan $BC=10$ cm. Tentukan $EF$. Korespondensi memberi $\frac{AB}{DE}=\frac{BC}{EF}$, sehingga $\frac{6}{15}=\frac{10}{EF}$ dan $6EF=150$. Jadi, $EF=25$ cm.</p>
+<p>Latihan: Dua segitiga sebangun memiliki sisi bersesuaian $GH=14$ cm dan $JK=35$ cm. Jika sisi yang bersesuaian dengan $GH$ pada segitiga kedua adalah $JL=20$ cm, tentukan sisi pada segitiga pertama yang bersesuaian dengan $JL$.</p>
+<p><strong>Kunci:</strong> Faktor dari segitiga pertama ke segitiga kedua adalah $\frac{35}{14}=\frac{5}{2}$. Jika panjang yang dicari $x$, maka $\frac{x}{20}=\frac{14}{35}$, sehingga $x=8$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas penentuan satu panjang dari proporsi sisi segitiga yang sudah diketahui sebangun; pembuktian kesebangunan dan penerapan di luar segitiga dibahas hanya sejauh diperlukan.</p>
+<h4>Keterkaitan</h4>
+<p>Penentuan panjang bergantung pada ketepatan korespondensi sisi, yang menjadi fokus Subbab B. Hasilnya kemudian dapat dipakai untuk memeriksa apakah suatu kumpulan panjang konsisten dengan kesebangunan.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah memasangkan sisi berdasarkan posisi gambar, bukan berdasarkan korespondensi titik, atau membalik hanya satu rasio sehingga proporsi tidak konsisten. Urutan sisi pada semua rasio harus mengikuti pasangan bersesuaian yang sama.</p>
+</details>
+
+<details>
+<summary><h3>B. Menetapkan Pasangan Sisi yang Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca mengenali sisi bersesuaian dari informasi sudut dan urutan notasi kesebangunan sebelum menyusun perbandingan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengidentifikasi pasangan titik, sudut, dan sisi bersesuaian serta menjelaskan dasar pemilihannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna urutan huruf dalam notasi segitiga sebangun.</li>
+<li>Penentuan korespondensi melalui sudut-sudut yang sama besar.</li>
+<li>Penggunaan korespondensi untuk menyusun rasio sisi dengan urutan konsisten.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Sisi bersesuaian adalah sisi yang menghubungkan pasangan titik bersesuaian. Jika $\triangle PQR \sim \triangle XYZ$, maka $P \leftrightarrow X$, $Q \leftrightarrow Y$, dan $R \leftrightarrow Z$; akibatnya $PQ \leftrightarrow XY$, $QR \leftrightarrow YZ$, dan $PR \leftrightarrow XZ$. Kesamaan dua sudut bersesuaian dapat menetapkan kesebangunan segitiga melalui kriteria AA. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat informasi sudut yang sama besar atau gunakan urutan notasi kesebangunan yang diberikan.</li>
+<li>Pasangkan titik yang bersesuaian, kemudian tuliskan pasangan sisi yang menghubungkan titik-titik tersebut.</li>
+<li>Susun rasio sisi dengan urutan korespondensi yang sama pada pembilang dan penyebut.</li>
+<li>Uji konsistensi: setiap titik harus memiliki tepat satu pasangan dan setiap sisi harus dipasangkan dengan sisi yang menghubungkan pasangan titik terkait.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Dalam $\triangle PQR$ dan $\triangle XYZ$, diketahui $\angle P=\angle X$ dan $\angle Q=\angle Y$. Maka $\angle R=\angle Z$ dan kedua segitiga sebangun. Pasangannya ialah $P \leftrightarrow X$, $Q \leftrightarrow Y$, $R \leftrightarrow Z$; jadi $PQ \leftrightarrow XY$, $QR \leftrightarrow YZ$, dan $PR \leftrightarrow XZ$.</p>
+<p>Latihan: Diketahui $\triangle MNO \sim \triangle RST$, dengan $MN=18$ cm, $NO=27$ cm, dan $RS=30$ cm. Tentukan sisi pada segitiga kedua yang bersesuaian dengan $NO$.</p>
+<p><strong>Kunci:</strong> Urutan notasi memberi $M \leftrightarrow R$, $N \leftrightarrow S$, dan $O \leftrightarrow T$. Dengan demikian, $NO$ bersesuaian dengan $ST$. Panjangnya tidak dapat ditentukan dari data yang diberikan karena faktor skala belum diketahui; jawaban yang dapat dipastikan adalah nama sisi $ST$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berfokus pada identifikasi korespondensi dan tidak mengembangkan pembuktian seluruh kriteria kesebangunan atau pembahasan kekongruenan secara lengkap.</p>
+<h4>Keterkaitan</h4>
+<p>Korespondensi yang benar merupakan prasyarat penyusunan proporsi pada Subbab A dan pemeriksaan rasio pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bahwa sisi yang tampak sama posisi pada gambar pasti bersesuaian. Gambar dapat diputar, dicerminkan, atau tidak dibuat menurut skala; gunakan notasi dan informasi sudut.</p>
+</details>
+
+<details>
+<summary><h3>C. Memeriksa Kesebandingan Sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan rasio sisi bersesuaian untuk menguji konsistensi panjang terhadap kesebangunan, tanpa menggantikan pemeriksaan kriteria sudut atau sisi yang diperlukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung dan membandingkan rasio sisi bersesuaian serta menyimpulkan secara tepat apakah data panjang memenuhi syarat kesebandingan sisi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rasio sisi bersesuaian dan faktor skala.</li>
+<li>Pemeriksaan kesamaan beberapa rasio.</li>
+<li>Perbedaan antara bukti kesebandingan sisi dan kesimpulan kesebangunan segitiga.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk segitiga-segitiga dengan korespondensi yang sudah ditetapkan, rasio sisi bersesuaian harus sama jika kedua segitiga sebangun. Faktor skala $k$ dari segitiga pertama ke segitiga kedua adalah perbandingan panjang sisi kedua terhadap sisi pertama yang bersesuaian. Kesamaan tiga rasio sisi dapat menjadi dasar kriteria SSS untuk kesebangunan segitiga. (Sumber: Euclid, 1956, Prop. VI.5)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tetapkan korespondensi titik dan sisi terlebih dahulu.</li>
+<li>Hitung rasio setiap pasangan sisi bersesuaian dalam arah yang sama.</li>
+<li>Bandingkan nilai rasio; jika semuanya sama, data panjang memenuhi kriteria kesebangunan SSS.</li>
+<li>Jika rasio berbeda, simpulkan bahwa data tersebut tidak memenuhi kriteria SSS; jangan mengubah pasangan sisi untuk memaksakan hasil.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Sisi-sisi dua segitiga yang bersesuaian berturut-turut berukuran $9$ cm, $12$ cm, $15$ cm dan $21$ cm, $28$ cm, $35$ cm. Rasio sisi kedua terhadap pertama ialah $\frac{21}{9}=\frac{28}{12}=\frac{35}{15}=\frac{7}{3}$. Jadi, ketiga pasang sisi sebanding dan segitiga memenuhi kriteria SSS.</p>
+<p>Latihan: Tiga pasang sisi bersesuaian berukuran $16$ cm dan $40$ cm, $22$ cm dan $55$ cm, serta $26$ cm dan $65$ cm. Apakah rasio ketiga pasang sisi sama?</p>
+<p><strong>Kunci:</strong> Rasio sisi kedua terhadap pertama berturut-turut adalah $\frac{40}{16}=\frac{5}{2}$, $\frac{55}{22}=\frac{5}{2}$, dan $\frac{65}{26}=\frac{5}{2}$. Ketiganya sama; data memenuhi kesebandingan sisi dan kriteria SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan rasio di sini menggunakan pasangan sisi yang sudah ditetapkan. Pembuktian korespondensi dan kriteria kesebangunan selain SSS tidak diuraikan sebagai pokok utama.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan korespondensi dari Subbab B dan mendukung penggunaan faktor skala secara terarah pada Subbab D.</p>
+<h4>Kesalahan umum</h4>
+<p>Rasio yang dibandingkan harus memiliki arah yang sama. Nilai $\frac{\text{sisi kedua}}{\text{sisi pertama}}$ tidak boleh dibandingkan dengan $\frac{\text{sisi pertama}}{\text{sisi kedua}}$ pada pasangan lain.</p>
+</details>
+
+<details>
+<summary><h3>D. Menggunakan Faktor Skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menafsirkan faktor skala sebagai pengali panjang untuk berpindah antara dua segitiga sebangun dan menggunakannya untuk menentukan panjang atau ukuran hasil perubahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan faktor skala dari pasangan sisi bersesuaian, menggunakannya dalam arah yang tepat, serta menjelaskan pengaruhnya terhadap panjang sisi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala sebagai rasio panjang bersesuaian.</li>
+<li>Perbedaan faktor pembesaran dan faktor pengecilan bergantung pada arah perbandingan.</li>
+<li>Hubungan faktor skala dengan seluruh panjang sisi pada segitiga sebangun.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika panjang sisi pada bangun hasil dibandingkan dengan panjang sisi bersesuaian pada bangun asal, faktor skala didefinisikan sebagai $k=\frac{\text{panjang hasil}}{\text{panjang asal}}$. Untuk segitiga sebangun, setiap panjang sisi hasil sama dengan $k$ kali panjang sisi asal; faktor skala tidak mengubah bentuk, tetapi mengubah ukuran. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan secara eksplisit bangun asal dan bangun hasil.</li>
+<li>Hitung $k=\frac{\text{sisi hasil}}{\text{sisi asal}}$ menggunakan satu pasangan sisi bersesuaian yang diketahui.</li>
+<li>Kalikan panjang sisi asal dengan $k$ untuk mendapatkan panjang hasil, atau bagi panjang hasil dengan $k$ untuk mendapatkan panjang asal.</li>
+<li>Periksa arah perubahan: jika $k&gt;1$, terjadi pembesaran; jika $0&lt;k&lt;1$, terjadi pengecilan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Sebuah segitiga diperbesar dengan faktor skala $k=\frac{13}{5}$. Jika salah satu sisi asal panjangnya $10$ cm, panjang sisi hasil adalah $10 \times \frac{13}{5}=26$ cm.</p>
+<p>Latihan: Sebuah segitiga hasil pembesaran memiliki sisi bersesuaian sepanjang $33$ cm, sedangkan sisi pada segitiga asal panjangnya $11$ cm. Tentukan faktor skalanya dan panjang sisi hasil yang bersesuaian dengan sisi asal sepanjang $17$ cm.</p>
+<p><strong>Kunci:</strong> Faktor skalanya $k=\frac{33}{11}=3$. Panjang sisi hasil yang ditanyakan adalah $17 \times 3=51$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala dalam subbab ini diterapkan pada panjang sisi segitiga sebangun. Rasio luas dan rasio volume tidak dibahas sebagai pokok perhitungan di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala merangkum rasio yang diperiksa pada Subbab C dan menjadi alat praktis untuk soal pengukuran tidak langsung pada Subbab E.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan kebalikan faktor skala tanpa mengubah arah perhitungan. Nyatakan terlebih dahulu mana ukuran asal dan mana ukuran hasil, lalu gunakan $k$ secara konsisten.</p>
+</details>
+
+<details>
+<summary><h3>E. Menerapkan Perbandingan Sisi dalam Pengukuran Tidak Langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kesebangunan dan proporsi sisi untuk memperkirakan panjang yang sulit diukur langsung, dengan data dan korespondensi yang dinyatakan jelas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membuat model dua segitiga sebangun dari situasi pengukuran, menyusun proporsi yang sesuai, dan menafsirkan hasil beserta satuannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemodelan situasi pengukuran menggunakan segitiga sebangun.</li>
+<li>Penggunaan sisi bersesuaian untuk memperoleh panjang tidak diketahui.</li>
+<li>Pemeriksaan asumsi, satuan, dan kewajaran hasil.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengukuran tidak langsung melalui kesebangunan menggunakan dua segitiga yang memiliki sudut-sudut bersesuaian sama besar sehingga sisi-sisi bersesuaian sebanding. Pada metode bayangan, kesebangunan hanya dapat digunakan jika geometri situasi memastikan sudut yang diperlukan sama, misalnya sinar datang dianggap sejajar dan tegak lurus benda terhadap tanah. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan situasi dan tandai sudut serta sisi yang diketahui dan yang dicari.</li>
+<li>Jelaskan alasan kedua segitiga sebangun dan tetapkan korespondensi titik.</li>
+<li>Susun perbandingan sisi bersesuaian dengan urutan yang konsisten, kemudian selesaikan untuk panjang yang dicari.</li>
+<li>Tafsirkan hasil dalam konteks soal dan cantumkan satuan; nyatakan asumsi pengukuran yang digunakan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: Pada saat yang sama, sebuah tongkat setinggi $4$ m memiliki bayangan sepanjang $6$ m. Bayangan pohon panjangnya $21$ m. Dengan asumsi sinar matahari sejajar dan kedua benda tegak lurus tanah, segitiga yang terbentuk sebangun. Jika tinggi pohon $h$, maka $\frac{h}{21}=\frac{4}{6}$, sehingga $h=14$ m.</p>
+<p>Latihan: Sebuah penanda vertikal setinggi $3$ m memiliki bayangan sepanjang $8$ m. Pada waktu yang sama, bayangan sebuah menara panjangnya $32$ m. Dengan asumsi yang sama, tentukan tinggi menara.</p>
+<p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga $\frac{h}{32}=\frac{3}{8}$. Maka $8h=96$ dan $h=12$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh pengukuran dibatasi pada pemodelan segitiga sebangun dan proporsi sisi. Teknik survei, ketidakpastian alat, serta pengukuran pada permukaan tidak datar tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Penerapan ini merangkum penetapan korespondensi, pemeriksaan proporsi, dan penggunaan faktor skala dari subbab-subbab sebelumnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membandingkan tinggi dengan bayangan dari dua situasi waktu atau arah cahaya yang berbeda tanpa alasan bahwa sudutnya sama. Pastikan pula panjang yang dibandingkan benar-benar bersesuaian dan seluruh satuan telah disamakan.</p>
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Sudut Sama dan Kesebangunan Segitiga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan sudut-sudut bersesuaian pada segitiga sebangun, penetapan korespondensi titik dan sisi, perbandingan sisi, faktor skala, serta penerapannya. Pembahasan menggunakan sifat segitiga yang diperlukan, tetapi tidak mengulang klasifikasi dan teori segitiga yang menjadi fokus Buku 04; tidak membahas sifat khusus segi empat dari Buku 05 atau lingkaran dari Buku 06. Kesebangunan bangun ruang dan perbandingan ukuran tiga dimensi berada di luar cakupan Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Sudut Bersesuaian dan Kriteria AA</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana kesamaan dua pasang sudut pada segitiga menetapkan kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat mengenali sudut bersesuaian dan menggunakan kriteria AA untuk membuktikan bahwa dua segitiga sebangun.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sudut bersesuaian ditentukan berdasarkan urutan korespondensi titik, bukan berdasarkan letak gambar.</li>
+<li>Jumlah sudut dalam segitiga adalah $180^\circ$; karena itu, kesamaan dua pasang sudut mengakibatkan kesamaan pasangan sudut ketiga.</li>
+<li>Kriteria AA menyatakan bahwa dua segitiga sebangun jika dua pasang sudut bersesuaiannya sama besar.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\angle A=\angle D$ dan $\angle B=\angle E$, maka pasangan titik yang bersesuaian ialah $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Kriteria AA memberikan $\triangle ABC\sim\triangle DEF$. Tanda $\sim$ menyatakan kesebangunan, bukan kekongruenan. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat sudut-sudut yang diketahui sama besar dan tentukan pasangan titiknya.</li>
+<li>Jika diperlukan, hitung sudut ketiga dengan jumlah sudut segitiga, yaitu $180^\circ$.</li>
+<li>Tulis nama segitiga dalam urutan korespondensi yang benar, lalu simpulkan kesebangunan dengan kriteria AA.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada $\triangle ABC$, diketahui $\angle A=47^\circ$ dan $\angle B=68^\circ$. Pada $\triangle DEF$, diketahui $\angle D=47^\circ$ dan $\angle E=68^\circ$. Tentukan sudut ketiga dan nyatakan hubungan kedua segitiga.</p>
+<p><strong>Kunci:</strong> $\angle C=180^\circ-47^\circ-68^\circ=65^\circ$ dan $\angle F=180^\circ-47^\circ-68^\circ=65^\circ$. Karena $\angle A=\angle D$ dan $\angle B=\angle E$, maka $\triangle ABC\sim\triangle DEF$ menurut AA.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membuktikan kesebangunan melalui sudut, tetapi belum menggunakan panjang sisi untuk menentukan faktor skala atau panjang yang belum diketahui.</p>
+<h4>Keterkaitan</h4>
+<p>Kesimpulan AA menetapkan korespondensi yang diperlukan saat membandingkan sisi bersesuaian pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan kesebangunan hanya karena satu pasang sudut sama. Pastikan dua pasang sudut bersesuaian diketahui sama, dan tulis urutan titik secara konsisten.</p>
+</details>
+
+<details>
+<summary><h3>B. Korespondensi Titik dan Sisi Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penetapan pasangan titik, sudut, dan sisi yang bersesuaian sebelum perbandingan dibuat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membaca notasi kesebangunan dan memasangkan sisi bersesuaian tanpa bergantung pada orientasi atau ukuran gambar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan huruf pada notasi kesebangunan menentukan korespondensi titik.</li>
+<li>Sisi bersesuaian menghubungkan pasangan titik yang bersesuaian.</li>
+<li>Gambar dapat diputar, dicerminkan, atau tidak dibuat menurut skala; korespondensi ditentukan oleh informasi matematis.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada $\triangle PQR\sim\triangle XYZ$, korespondensinya ialah $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$. Dengan demikian, $PQ\leftrightarrow XY$, $QR\leftrightarrow YZ$, dan $PR\leftrightarrow XZ$. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Selaraskan urutan titik pada kedua nama segitiga yang dinyatakan sebangun.</li>
+<li>Pasangkan setiap titik pada posisi urutan yang sama.</li>
+<li>Pasangkan sisi berdasarkan kedua ujungnya; jangan memasangkan sisi hanya karena tampak sama arah pada gambar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $\triangle PQR\sim\triangle XYZ$, dengan $PQ=13$, $QR=17$, dan $PR=19$. Tuliskan sisi-sisi yang bersesuaian dengan ketiga sisi tersebut.</p>
+<p><strong>Kunci:</strong> Dari urutan kesebangunan, $P\leftrightarrow X$, $Q\leftrightarrow Y$, dan $R\leftrightarrow Z$. Jadi, $PQ\leftrightarrow XY$, $QR\leftrightarrow YZ$, dan $PR\leftrightarrow XZ$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berfokus pada korespondensi dan notasi; pembuktian kesebangunan dan penghitungan rasio sisi dibahas pada subbab lain.</p>
+<h4>Keterkaitan</h4>
+<p>Korespondensi yang benar menjadi prasyarat untuk menyusun proporsi sisi pada kesebangunan.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah memasangkan sisi berdasarkan posisi visual atau panjang yang tampak. Notasi kesebangunan, bukan bentuk gambar di halaman, menentukan korespondensi.</p>
+</details>
+
+<details>
+<summary><h3>C. Perbandingan Sisi pada Segitiga Sebangun</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa semua rasio panjang sisi bersesuaian pada segitiga sebangun bernilai sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menuliskan dan menggunakan proporsi sisi bersesuaian setelah kesebangunan serta korespondensi titik ditetapkan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sisi bersesuaian pada segitiga sebangun memiliki rasio panjang yang sama.</li>
+<li>Proporsi harus membandingkan sisi dengan urutan korespondensi yang konsisten.</li>
+<li>Kesamaan rasio panjang tidak berarti panjang sisi-sisinya sama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC\sim\triangle DEF$, maka $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. Semua panjang pada satu rasio harus dinyatakan dalam satuan yang sama. Hubungan proporsional ini mengikuti sifat segitiga-segitiga sebangun. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan pasangan titik dan sisi bersesuaian.</li>
+<li>Tulis rasio sisi-sisi dengan urutan yang sama, misalnya sisi segitiga pertama dibagi sisi bersesuaian pada segitiga kedua.</li>
+<li>Substitusikan panjang yang diketahui dan selesaikan persamaan untuk panjang yang belum diketahui.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Jika $AB=21$, $DE=14$, dan $BC=30$, tentukan $EF$.</p>
+<p><strong>Kunci:</strong> $\frac{AB}{DE}=\frac{BC}{EF}$, sehingga $\frac{21}{14}=\frac{30}{EF}$. Maka $21EF=420$ dan $EF=20$.</p>
+<h4>Batas Cakupan</h4>
+<p>Proporsi ini berlaku setelah kesebangunan dan korespondensi sisi dibenarkan; subbab ini tidak menganggap kesamaan panjang sebagai syarat kesebangunan.</p>
+<h4>Keterkaitan</h4>
+<p>Perbandingan sisi menjadi dasar untuk menentukan faktor skala dan mencari ukuran yang belum diketahui.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membalik hanya satu rasio di dalam proporsi. Jika pembilang dan penyebut suatu rasio ditukar, rasio-rasio lainnya harus diubah dengan cara yang konsisten.</p>
+</details>
+
+<details>
+<summary><h3>D. Faktor Skala dan Perubahan Panjang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mendefinisikan faktor skala sebagai rasio panjang sisi bersesuaian dan membedakan pembesaran dari pengecilan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menghitung faktor skala dari dua panjang bersesuaian dan menggunakannya untuk menentukan panjang lain.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala membandingkan ukuran bangun hasil dengan ukuran bangun asal menurut urutan yang dinyatakan.</li>
+<li>Nilai faktor skala bergantung pada arah perbandingan yang dipilih.</li>
+<li>Panjang berubah menurut faktor skala, sedangkan luas berubah menurut kuadrat faktor skala.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk segitiga hasil dan segitiga asal, faktor skala panjang didefinisikan sebagai $k=\frac{\text{panjang sisi hasil}}{\text{panjang sisi asal}}$. Jika $k&gt;1$, terjadi pembesaran; jika $0&lt;k&lt;1$, terjadi pengecilan. Rasio luas bangun-bangun sebangun adalah kuadrat rasio sisi bersesuaian. (Sumber: Euclid, 1956, Prop. VI.19-20)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun asal dan bangun hasil sesuai pertanyaan.</li>
+<li>Hitung $k$ menggunakan sepasang panjang sisi bersesuaian dalam urutan hasil dibagi asal.</li>
+<li>Kalikan panjang sisi asal dengan $k$ untuk memperoleh panjang sisi hasil, atau bagi dengan $k$ untuk memperoleh panjang asal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah segitiga diperbesar sehingga sisi sepanjang $16$ menjadi $28$. Jika sisi lain pada segitiga asal panjangnya $25$, tentukan panjang sisi bersesuaiannya setelah diperbesar.</p>
+<p><strong>Kunci:</strong> Faktor skala $k=\frac{28}{16}=\frac{7}{4}$. Panjang sisi hasil ialah $25\cdot\frac{7}{4}=\frac{175}{4}=43{,}75$.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala di sini diterapkan pada panjang segitiga dan hubungan luas bangun datar sebangun; rasio volume dan luas permukaan bangun ruang tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala merangkum semua perbandingan sisi bersesuaian dan memudahkan pemecahan soal pengukuran tidak langsung.</p>
+<h4>Kesalahan umum</h4>
+<p>Pastikan definisi faktor skala menyebutkan hasil dibagi asal atau sebaliknya. Mengganti arah rasio tanpa mengubah operasi dapat menghasilkan panjang yang keliru. (Sumber: Euclid, 1956, Prop. VI.4).</p>
+</details>
+
+<details>
+<summary><h3>E. Menentukan Panjang yang Belum Diketahui</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan proporsi sisi untuk menghitung panjang yang tidak diketahui pada segitiga-segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membangun persamaan proporsi yang sesuai, menyelesaikannya, dan menafsirkan hasil dalam konteks panjang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Panjang yang dicari harus dipasangkan dengan sisi yang bersesuaian.</li>
+<li>Kesebangunan dapat ditetapkan melalui informasi sudut atau melalui kriteria sisi yang sah.</li>
+<li>Hasil hitung perlu diperiksa terhadap satuan dan ukuran yang diketahui.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Panjang sisi bersesuaian pada segitiga sebangun memiliki rasio yang sama. Misalnya, jika $AB\leftrightarrow DE$ dan $BC\leftrightarrow EF$, maka $\frac{AB}{DE}=\frac{BC}{EF}$. Untuk segitiga siku-siku, kesebangunan juga dapat muncul dari sudut-sudut yang sama, termasuk akibat garis tinggi ke hipotenusa. (Sumber: Euclid, 1956, Prop. VI.8)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan alasan kedua segitiga sebangun dan catat korespondensi titiknya.</li>
+<li>Pilih dua pasang sisi bersesuaian, lalu tulis satu proporsi dengan orientasi konsisten.</li>
+<li>Selesaikan persamaan dan periksa apakah nilai panjang positif serta sesuai satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi bersesuaian $GH=33$ dan $JK=22$. Jika sisi yang bersesuaian dengan $HI$ panjangnya $14$, tentukan $HI$.</p>
+<p><strong>Kunci:</strong> Faktor perbandingan dari segitiga pertama ke segitiga kedua ialah $\frac{22}{33}=\frac{2}{3}$. Maka $14=\frac{2}{3}HI$, sehingga $HI=14\cdot\frac{3}{2}=21$.</p>
+<h4>Batas Cakupan</h4>
+<p>Soal dibatasi pada panjang sisi segitiga yang hubungan kesebangunannya telah diketahui atau dapat dibuktikan; pembahasan lengkap Teorema Pythagoras berada di luar fokus subbab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggabungkan korespondensi, proporsi sisi, dan faktor skala menjadi prosedur untuk menemukan ukuran yang belum diketahui.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyamakan sisi yang tidak bersesuaian atau menganggap gambar yang tidak berskala sebagai sumber ukuran. Gunakan data dan korespondensi yang telah ditetapkan.</p>
+</details>
+
+<details>
+<summary><h3>F. Pengukuran Tidak Langsung dengan Kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan segitiga-segitiga sebangun untuk memperkirakan panjang atau tinggi yang sulit diukur secara langsung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memodelkan situasi pengukuran tidak langsung dengan segitiga sebangun dan menjelaskan asumsi yang diperlukan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengukuran bayangan dapat membentuk segitiga-segitiga sebangun apabila sinar matahari dianggap sejajar.</li>
+<li>Perbandingan tinggi dan panjang bayangan mengikuti korespondensi sisi.</li>
+<li>Skala peta atau foto menghubungkan ukuran pada representasi dengan ukuran sebenarnya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika objek dan bayangannya membentuk segitiga-segitiga dengan sudut yang sama, rasio tinggi terhadap panjang bayangan sama pada kedua segitiga. Model ini mengandaikan permukaan datar dan arah sinar yang sejajar secara memadai. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan situasi sebagai dua segitiga dan tandai sisi yang bersesuaian.</li>
+<li>Nyatakan alasan kesebangunan, misalnya kesamaan sudut akibat sinar sejajar serta sudut siku-siku pada permukaan datar.</li>
+<li>Tulis proporsi tinggi terhadap bayangan, hitung ukuran yang dicari, dan nyatakan hasil beserta satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada saat yang sama, sebuah tongkat setinggi $9$ m memiliki bayangan sepanjang $6$ m. Bayangan sebuah pohon pada permukaan datar memiliki panjang $42$ m. Dengan menganggap sinar matahari sejajar, tentukan tinggi pohon.</p>
+<p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga $\frac{9}{6}=\frac{h}{42}$. Maka $h=42\cdot\frac{9}{6}=63$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh mengasumsikan kondisi pengukuran ideal dan tidak membahas galat alat, kemiringan permukaan, atau koreksi perspektif yang rumit.</p>
+<h4>Keterkaitan</h4>
+<p>Pengukuran tidak langsung menerapkan kriteria sudut dan proporsi sisi pada situasi nyata.</p>
+<h4>Kesalahan umum</h4>
+<p>Pastikan kedua pengukuran bayangan dilakukan pada waktu yang sama atau dalam kondisi arah cahaya yang setara. Jangan menyusun rasio tinggi dengan panjang bayangan yang tidak bersesuaian.</p>
+</details>
+
+<details>
+<summary><h3>G. Pemeriksaan dan Penalaran Kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum cara memeriksa klaim kesebangunan, mengaudit proporsi, dan membedakan kesebangunan dari kekongruenan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menilai apakah bukti kesebangunan dan perhitungan panjang menggunakan syarat serta korespondensi yang benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>AA membuktikan kesebangunan melalui dua pasang sudut bersesuaian yang sama.</li>
+<li>SSS dan SAS dapat digunakan jika perbandingan sisi atau sudut apit memenuhi syaratnya.</li>
+<li>Segitiga kongruen memiliki bentuk dan ukuran yang sama; segitiga sebangun memiliki bentuk sama tetapi ukurannya dapat berbeda.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kesebangunan menyatakan kesamaan bentuk melalui sudut bersesuaian yang sama dan sisi bersesuaian yang proporsional. Kekongruenan, ditulis $\cong$, menyatakan kesamaan bentuk sekaligus ukuran; kesebangunan ditulis $\sim$. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah kriteria yang digunakan benar-benar didukung oleh data: AA, SSS, atau SAS untuk kesebangunan.</li>
+<li>Verifikasi urutan korespondensi titik sebelum menulis rasio sisi.</li>
+<li>Uji proporsi dengan substitusi balik dan periksa kewajaran hasil serta satuannya.</li>
+<li>Nyatakan kesimpulan dengan tepat: kesebangunan tidak otomatis berarti kekongruenan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah pengerjaan menyatakan $\triangle LMN\sim\triangle RST$ dengan korespondensi $L\leftrightarrow R$, $M\leftrightarrow S$, dan $N\leftrightarrow T$. Diketahui $LM=44$, $RS=33$, $MN=36$, dan $ST=27$. Periksa apakah dua pasang sisi yang diberikan konsisten dengan kesebangunan.</p>
+<p><strong>Kunci:</strong> $\frac{LM}{RS}=\frac{44}{33}=\frac{4}{3}$ dan $\frac{MN}{ST}=\frac{36}{27}=\frac{4}{3}$. Kedua rasio konsisten dengan faktor perbandingan yang sama. Data ini mendukung kesebangunan dari dua pasang rasio sisi, tetapi belum cukup sendirian untuk membuktikan kesebangunan SSS; diperlukan rasio sisi ketiga, atau kriteria lain yang sah.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan ini menilai kesahihan kriteria dan hitungan dalam kesebangunan segitiga; pembuktian formal geometri yang lebih luas dan topik transformasi tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menyatukan kriteria sudut, korespondensi, proporsi, faktor skala, dan penerapan yang telah dipelajari dalam bab.</p>
+<h4>Kesalahan umum</h4>
+<p>Dua rasio sisi yang sama belum cukup untuk membuktikan kesebangunan segitiga tanpa informasi tambahan. Jangan pula menyimpulkan kekongruenan hanya dari kesamaan sudut.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Kesebangunan Segitiga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengenali kesebangunan segitiga, memasangkan sisi bersesuaian, menggunakan perbandingan sisi dan faktor skala, serta menerapkannya pada pengukuran tidak langsung. Bab ini menggunakan sifat dasar segitiga seperlunya, tetapi tidak mengulang pembahasan jenis dan sifat segitiga dalam Buku 04, sifat segi empat dalam Buku 05, atau unsur dan teorema lingkaran dalam Buku 06; pembahasan dibatasi pada geometri datar dan tidak mencakup kesebangunan bangun ruang dalam Rumpun 04 Geometri Ruang.</p>
+
+  <details>
+  <summary><h3>A. Kriteria Kesebangunan Segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan kriteria yang cukup untuk membuktikan bahwa dua segitiga sebangun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memilih dan menerapkan kriteria kesebangunan dengan menyebutkan korespondensi titik secara tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria sudut-sudut (AA): dua pasang sudut bersesuaian sama besar.</li>
+    <li>Kriteria sisi-sudut-sisi (SAS): dua pasang sisi bersesuaian sebanding dan sudut apitnya sama besar.</li>
+    <li>Kriteria sisi-sisi-sisi (SSS): ketiga pasang sisi bersesuaian sebanding.</li>
+    <li>Korespondensi titik menentukan pasangan sudut dan sisi yang dibandingkan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua segitiga sebangun apabila sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian sebanding. Notasi $\triangle ABC \sim \triangle DEF$ menyatakan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Kriteria AA cukup karena jumlah sudut dalam segitiga adalah $180^\circ$; sudut ketiga juga sama besar. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tetapkan korespondensi titik berdasarkan informasi sudut atau sisi yang diberikan.</li>
+    <li>Periksa apakah data memenuhi AA, SAS, atau SSS; untuk SAS, sudut yang diketahui harus merupakan sudut apit kedua sisi yang dibandingkan.</li>
+    <li>Setelah kriteria terpenuhi, tulis kesimpulan kesebangunan dengan urutan titik yang konsisten.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $\triangle ABC$, diketahui $\angle A=38^\circ$ dan $\angle B=67^\circ$. Pada $\triangle DEF$, diketahui $\angle D=38^\circ$ dan $\angle E=67^\circ$. Tentukan apakah kedua segitiga sebangun dan tuliskan korespondensinya.</p>
+  <p><strong>Kunci:</strong> Kedua pasang sudut sama besar, sehingga kriteria AA berlaku. Sudut ketiga masing-masing $180^\circ-38^\circ-67^\circ=75^\circ$. Maka $\triangle ABC\sim\triangle DEF$, dengan $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membahas pembuktian kesebangunan segitiga, bukan pembuktian kekongruenan atau klasifikasi segitiga secara menyeluruh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kriteria kesebangunan menjadi dasar untuk menentukan pasangan sisi pada subbab berikutnya. Kesebangunan tidak menyatakan bahwa panjang sisi sama, melainkan bahwa perbandingan sisi bersesuaian sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyimpulkan kesebangunan hanya dari satu pasang sudut, atau menggunakan kriteria SAS dengan sudut yang bukan sudut apit. Urutan huruf dalam notasi juga tidak boleh mengubah korespondensi yang telah ditetapkan.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Korespondensi dan Perbandingan Sisi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca memasangkan sisi bersesuaian dan menyusun proporsi tanpa mencampur urutan korespondensi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menentukan panjang sisi yang belum diketahui pada dua segitiga sebangun menggunakan perbandingan sisi bersesuaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan sisi bersesuaian ditentukan dari korespondensi titik.</li>
+    <li>Rasio sisi bersesuaian bernilai sama.</li>
+    <li>Proporsi dapat diselesaikan dengan perkalian silang setelah pasangan sisi dipastikan benar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $\triangle ABC\sim\triangle DEF$, maka $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. Setiap pecahan membandingkan sisi dalam urutan korespondensi yang sama. Panjang sisi harus dinyatakan dalam satuan yang seragam sebelum dibandingkan. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tulis korespondensi titik dan pasangkan sisi yang bersesuaian.</li>
+    <li>Susun dua rasio dengan urutan segitiga yang konsisten.</li>
+    <li>Substitusikan panjang yang diketahui, lalu selesaikan proporsi.</li>
+    <li>Periksa bahwa hasil positif dan sebanding dengan ukuran segitiga yang diketahui.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Diketahui $\triangle ABC\sim\triangle DEF$, dengan $AB=6$ cm, $DE=9$ cm, dan $BC=8$ cm. Tentukan $EF$.</p>
+  <p><strong>Kunci:</strong> Karena $AB\leftrightarrow DE$ dan $BC\leftrightarrow EF$, berlaku $\frac{6}{9}=\frac{8}{EF}$. Maka $6EF=72$, sehingga $EF=12$ cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokusnya adalah proporsi sisi setelah kesebangunan diketahui; pembuktian kriteria kesebangunan telah dibahas pada Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Perbandingan sisi juga muncul ketika sebuah garis sejajar salah satu sisi segitiga membentuk segitiga kecil yang sebangun dengan segitiga semula.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan utama ialah membandingkan sisi yang tidak bersesuaian atau membalik hanya satu rasio. Jika rasio pertama memakai sisi segitiga kecil dibagi sisi segitiga besar, rasio berikutnya harus memakai urutan yang sama.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Garis Sejajar dan Proporsi Sisi Segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan kesebangunan untuk memperoleh hubungan proporsional ketika sebuah garis sejajar dengan salah satu sisi segitiga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membentuk proporsi dari segitiga yang dipotong garis sejajar dan menggunakannya untuk menentukan panjang ruas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sudut sehadap atau sudut dalam berseberangan pada garis sejajar.</li>
+    <li>Kesebangunan segitiga kecil dan segitiga besar.</li>
+    <li>Perbandingan ruas pada dua sisi segitiga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam $\triangle ABC$, jika $D$ terletak pada $AB$, $E$ terletak pada $AC$, dan $DE\parallel BC$, maka $\triangle ADE\sim\triangle ABC$. Akibatnya, $\frac{AD}{AB}=\frac{AE}{AC}=\frac{DE}{BC}$. (Sumber: Euclid, 1956, Prop. VI.2)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Pastikan garis yang diberikan benar-benar sejajar dengan sisi ketiga segitiga.</li>
+    <li>Gunakan kesamaan sudut untuk menetapkan $\triangle ADE\sim\triangle ABC$.</li>
+    <li>Tulis rasio sisi bersesuaian dengan urutan kecil terhadap besar secara konsisten.</li>
+    <li>Selesaikan proporsi untuk panjang yang ditanyakan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $\triangle ABC$, titik $D$ berada pada $AB$ dan titik $E$ pada $AC$, dengan $DE\parallel BC$. Diketahui $AD=5$ cm, $AB=13$ cm, dan $AC=26$ cm. Tentukan $AE$.</p>
+  <p><strong>Kunci:</strong> Karena $\triangle ADE\sim\triangle ABC$, $\frac{AD}{AB}=\frac{AE}{AC}$. Jadi $\frac{5}{13}=\frac{AE}{26}$, sehingga $13AE=130$ dan $AE=10$ cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada garis sejajar yang memotong dua sisi segitiga dan proporsi yang dihasilkannya; teorema garis sejajar dalam konfigurasi lain tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan kriteria AA dengan perbandingan sisi. Hasilnya dapat digunakan untuk menentukan panjang tanpa mengukur sisi secara langsung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan ruas kecil dengan seluruh sisi, misalnya menggunakan $AD$ berpasangan dengan $AC$. Pasangan yang benar harus mengikuti korespondensi titik: $AD\leftrightarrow AB$ dan $AE\leftrightarrow AC$.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Faktor Skala dan Perubahan Ukuran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menafsirkan faktor skala sebagai rasio panjang sisi bersesuaian serta membedakan pembesaran dari pengecilan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menentukan faktor skala, menggunakannya untuk mencari panjang bersesuaian, dan menjelaskan arti nilainya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor skala adalah rasio panjang pada satu bangun terhadap panjang bersesuaian pada bangun acuan.</li>
+    <li>Nilai faktor skala bergantung pada arah perbandingan yang dipilih.</li>
+    <li>Keliling bangun sebangun berubah dengan faktor $k$; luasnya berubah dengan faktor $k^2$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk dua segitiga sebangun, jika perbandingan panjang segitiga hasil terhadap segitiga acuan adalah tetap, rasio tersebut disebut faktor skala $k$. Dengan pilihan arah itu, sisi hasil sama dengan $k$ kali sisi acuan. Rasio luas dua bangun sebangun adalah kuadrat rasio sisi bersesuaian. (Sumber: Euclid, 1956, Prop. VI.19-20)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Tentukan segitiga acuan dan segitiga hasil sebelum menghitung rasio.</li>
+    <li>Hitung $k=\frac{\text{panjang sisi hasil}}{\text{panjang sisi acuan}}$ menggunakan sisi bersesuaian.</li>
+    <li>Kalikan panjang sisi acuan dengan $k$ untuk memperoleh panjang sisi hasil.</li>
+    <li>Untuk luas, kalikan luas acuan dengan $k^2$; jangan menggunakan $k$ langsung.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah segitiga diperbesar dengan faktor skala $k=\frac{7}{4}$. Jika salah satu sisi pada segitiga acuan panjangnya $12$ cm dan luasnya $32$ cm$^2$, tentukan sisi bersesuaian dan luas segitiga hasil.</p>
+  <p><strong>Kunci:</strong> Panjang sisi hasil $=\frac{7}{4}\times12=21$ cm. Luas hasil $=\left(\frac{7}{4}\right)^2\times32=\frac{49}{16}\times32=98$ cm$^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Faktor luas dibahas sebagai akibat kesebangunan segitiga; rasio volume dan pembahasan bangun ruang tidak termasuk cakupan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Faktor skala merangkum semua rasio sisi bersesuaian dan memudahkan pemodelan peta, gambar, atau ukuran benda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Nilai $k$ dapat berubah jika arah perbandingan dibalik, sehingga arah itu harus dinyatakan. Untuk luas, kesalahan yang sering terjadi ialah menggunakan $k$ alih-alih $k^2$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pengukuran Tidak Langsung dengan Kesebangunan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan segitiga sebangun untuk menentukan panjang yang sulit diukur secara langsung.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memodelkan pengukuran bayangan sebagai dua segitiga sebangun, menyusun rasio yang sesuai, dan menafsirkan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Objek tegak dan bayangannya membentuk segitiga siku-siku bersama arah sinar matahari.</li>
+    <li>Sudut elevasi matahari sama untuk objek-objek pada lokasi dan waktu yang sama.</li>
+    <li>Perbandingan tinggi dan panjang bayangan dapat digunakan untuk mencari tinggi yang tidak diketahui.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika dua objek tegak terkena sinar sejajar pada saat yang sama, segitiga yang dibentuk tinggi objek dan bayangannya sebangun. Untuk tinggi $h_1,h_2$ dan panjang bayangan $s_1,s_2$, berlaku $\frac{h_1}{s_1}=\frac{h_2}{s_2}$, selama pengukuran menggunakan satuan yang sama dan kondisi sinar sebanding. (Sumber: Heinold, 2018)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi tinggi dan bayangan pada objek acuan serta objek yang dicari.</li>
+    <li>Pastikan pengukuran dilakukan pada kondisi sinar matahari yang sama dan objek berdiri tegak.</li>
+    <li>Tulis proporsi tinggi terhadap bayangan dengan urutan yang konsisten.</li>
+    <li>Selesaikan proporsi dan nyatakan hasil beserta satuannya.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tiang setinggi $1{,}8$ m memiliki bayangan sepanjang $2{,}4$ m. Pada saat yang sama, bayangan sebuah pohon panjangnya $9{,}6$ m. Tentukan tinggi pohon.</p>
+  <p><strong>Kunci:</strong> Dengan kesebangunan, $\frac{1{,}8}{2{,}4}=\frac{h}{9{,}6}$. Maka $h=\frac{1{,}8\times9{,}6}{2{,}4}=7{,}2$ m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model ini mengasumsikan permukaan relatif datar, objek tegak, serta sinar matahari dapat dianggap sejajar. Pengaruh medan tidak rata dan ketidakpastian alat ukur tidak dihitung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan ini menggunakan kriteria AA dan proporsi sisi dari subbab sebelumnya, lalu menafsirkan hasil sebagai ukuran nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan memasangkan tinggi dengan tinggi atau bayangan dengan tinggi. Rasio harus membandingkan besaran sejenis pada kedua objek, dan satuan panjang harus diseragamkan.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Pemecahan Masalah Terpadu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengintegrasikan pembuktian kesebangunan, korespondensi sisi, dan penggunaan faktor skala dalam satu masalah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memilih informasi yang relevan, membuktikan kesebangunan, dan menyelesaikan masalah dengan menyajikan alasan pada setiap tahap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan data yang membuktikan kesebangunan dari data yang hanya membantu perhitungan.</li>
+    <li>Menyatakan korespondensi titik sebelum menyusun rasio.</li>
+    <li>Memeriksa hasil terhadap hubungan geometri dan satuan yang digunakan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemecahan masalah terpadu tetap mengikuti definisi kesebangunan: sudut bersesuaian sama besar dan sisi bersesuaian sebanding. Notasi $\triangle ABC\sim\triangle DEF$ menetapkan urutan korespondensi; seluruh proporsi harus mengikuti urutan tersebut. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Gambar atau baca diagram, lalu tandai sudut dan sisi yang diketahui.</li>
+    <li>Pilih kriteria kesebangunan yang didukung data dan tulis alasannya.</li>
+    <li>Tetapkan korespondensi titik, kemudian susun proporsi sisi.</li>
+    <li>Selesaikan besaran yang ditanyakan dan uji kewajaran hasil.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua segitiga sebangun memiliki korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Diketahui $AB=15$ cm, $DE=10$ cm, dan $AC=21$ cm. Tentukan $DF$.</p>
+  <p><strong>Kunci:</strong> Karena $AB\leftrightarrow DE$ dan $AC\leftrightarrow DF$, berlaku $\frac{DE}{AB}=\frac{DF}{AC}$. Jadi $\frac{10}{15}=\frac{DF}{21}$, sehingga $15DF=210$ dan $DF=14$ cm. Nilai ini lebih kecil daripada $AC$, sesuai faktor skala $\frac{10}{15}=\frac{2}{3}$ dari segitiga pertama ke segitiga kedua.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini merangkum penerapan kesebangunan segitiga pada geometri datar; konstruksi formal, koordinat, dan kesebangunan bangun ruang tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyatukan kriteria kesebangunan, proporsi sisi, garis sejajar, faktor skala, dan pengukuran tidak langsung yang telah dibahas sebelumnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menulis proporsi sebelum menetapkan korespondensi titik. Kesimpulan kesebangunan harus didukung kriteria yang sah, bukan sekadar kemiripan gambar atau hasil hitungan yang tampak cocok.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Garis Sejajar dalam Segitiga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan proporsi yang timbul ketika sebuah garis sejajar dengan salah satu sisi segitiga memotong dua sisi lainnya, termasuk kebalikan teorema, kesebangunan, dan faktor skala. Pembahasan memakai konsep dasar segitiga seperlunya, tetapi tidak mengulang klasifikasi dan sifat umum segitiga dalam Buku 04, sifat segi empat dalam Buku 05, maupun teorema lingkaran dalam Buku 06; bangun ruang dan perbandingan volumenya juga berada di luar cakupan karena termasuk Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Rasio dan Proporsi pada Pembagian Sisi Segitiga</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membangun cara membaca rasio ruas-ruas sisi sebelum menerapkan teorema garis sejajar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyatakan rasio dua ruas sisi secara konsisten, membedakan ruas bagian dari sisi utuh, dan menyelesaikan proporsi sederhana yang diperlukan dalam teorema garis sejajar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rasio sebagai perbandingan dua besaran sejenis.</li>
+<li>Perbedaan antara ruas bagian, seperti $AD$, dan sisi utuh, seperti $AB$.</li>
+<li>Proporsi setara dan penggunaan perkalian silang.</li>
+<li>Penulisan rasio dengan urutan yang sesuai dengan pasangan ruas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk titik $D$ pada ruas $AB$, rasio $AD:DB$ membandingkan dua bagian sisi, sedangkan $AD:AB$ membandingkan satu bagian dengan sisi utuh. Jika $a:b=c:d$, keempat besaran harus dipasangkan dengan urutan yang bermakna sama. Dalam bab ini, panjang ruas dianggap positif. Rasio ruas-ruas sisi segitiga menjadi dasar bagi teorema proporsionalitas garis sejajar (Sumber: Euclid, 1956, Prop. VI.2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan ruas yang dibandingkan dan tulis nama ruas dalam urutan yang sama dengan soal.</li>
+<li>Pastikan setiap ruas yang dipasangkan mewakili posisi sepadan; jangan mencampur ruas bagian dengan sisi utuh tanpa alasan.</li>
+<li>Susun persamaan rasio, misalnya $\frac{a}{b}=\frac{c}{d}$.</li>
+<li>Gunakan perkalian silang, lalu periksa apakah hasilnya memenuhi persamaan awal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Diketahui $AD=6$ dan $DB=9$. Tentukan rasio $AD:DB$ dan $AD:AB$. Karena $AB=6+9=15$, diperoleh $AD:DB=6:9=2:3$ dan $AD:AB=6:15=2:5$.</p>
+<p><strong>Latihan:</strong> Diketahui $AD=8$ dan $DB=12$. Tentukan rasio $AD:DB$ dan $AD:AB$ dalam bentuk paling sederhana.</p>
+<p><strong>Kunci:</strong> $AB=8+12=20$. Maka $AD:DB=8:12=2:3$ dan $AD:AB=8:20=2:5$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya membahas makna rasio dan proporsi ruas sisi. Pembuktian teorema garis sejajar, kesebangunan lengkap, sifat segitiga umum, segi empat, lingkaran, dan bangun ruang tidak dikembangkan di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Rasio dan proporsi menjadi perangkat hitung pada subbab berikutnya, saat garis sejajar membagi dua sisi segitiga secara proporsional.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menyamakan $AD:DB$ dengan $AD:AB$ atau menukar urutan pembilang dan penyebut hanya pada salah satu rasio dalam proporsi.</p>
+</details>
+
+<details>
+<summary><h3>B. Teorema Garis Sejajar dan Perbandingan Ruas Sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan teorema proporsionalitas pada garis yang sejajar dengan satu sisi segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menggunakan kesebandingan ruas sisi yang dibentuk oleh garis sejajar untuk menentukan panjang yang belum diketahui, dengan memasangkan ruas secara benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Konfigurasi segitiga $ABC$ dengan $D$ pada $AB$, $E$ pada $AC$, dan $DE\parallel BC$.</li>
+<li>Kesebandingan ruas pada kedua sisi yang dipotong garis sejajar.</li>
+<li>Hubungan antara ruas bagian dan sisi utuh.</li>
+<li>Pemeriksaan hasil dengan substitusi kembali ke proporsi.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $D$ terletak pada $AB$, $E$ terletak pada $AC$, dan $DE\parallel BC$, maka ruas-ruas yang bersesuaian memenuhi $\frac{AD}{AB}=\frac{AE}{AC}=\frac{DE}{BC}$ serta $\frac{AD}{DB}=\frac{AE}{EC}$. Teorema ini berlaku untuk konfigurasi titik yang disebutkan; pasangan ruas harus disusun menurut posisi bersesuaian (Sumber: Euclid, 1956, Prop. VI.2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Nyatakan terlebih dahulu bahwa $DE\parallel BC$ dan identifikasi titik pada masing-masing sisi.</li>
+<li>Pilih proporsi yang memuat ruas diketahui dan ruas yang dicari, misalnya $\frac{AD}{AB}=\frac{AE}{AC}$.</li>
+<li>Substitusikan panjang yang diketahui dan selesaikan persamaan.</li>
+<li>Periksa apakah panjang sisi utuh lebih besar daripada panjang ruas bagiannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Pada $\triangle ABC$, $DE\parallel BC$, $AD=7$, $AB=21$, dan $AE=10$. Tentukan $AC$. Dari $\frac{AD}{AB}=\frac{AE}{AC}$ diperoleh $\frac{7}{21}=\frac{10}{AC}$, sehingga $AC=30$.</p>
+<p><strong>Latihan:</strong> Pada konfigurasi yang sama, diketahui $AD=11$, $AB=33$, dan $AE=14$. Tentukan $AC$.</p>
+<p><strong>Kunci:</strong> $\frac{11}{33}=\frac{14}{AC}$, sehingga $\frac{1}{3}=\frac{14}{AC}$ dan $AC=42$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus subbab ini adalah proporsi yang langsung dihasilkan oleh garis sejajar dalam segitiga. Pembahasan tidak mencakup garis-garis pada bangun selain konfigurasi tersebut atau perbandingan ukuran bangun ruang.</p>
+<h4>Keterkaitan</h4>
+<p>Teorema pada subbab ini memberi dasar untuk menguji apakah suatu garis benar-benar sejajar berdasarkan perbandingan ruas, yang dibahas pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menggunakan $AD:AB$ pada satu sisi tetapi memasangkannya dengan $EC:AC$ pada sisi lain; pasangan yang tepat adalah bagian terhadap sisi utuh pada kedua sisi, atau bagian terhadap bagian sisanya pada kedua sisi.</p>
+</details>
+
+<details>
+<summary><h3>C. Kebalikan Teorema Garis Sejajar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara menyimpulkan kesejajaran dari proporsi ruas sisi yang memenuhi syarat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan apakah dua titik pada sisi-sisi segitiga membagi sisi secara sebanding, lalu menggunakan kebalikan teorema untuk menyimpulkan bahwa ruas penghubungnya sejajar dengan sisi ketiga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kebalikan teorema garis sejajar dalam segitiga.</li>
+<li>Perbandingan ruas bagian pada dua sisi segitiga.</li>
+<li>Pembedaan antara kesimpulan dari kesejajaran dan kesimpulan menuju kesejajaran.</li>
+<li>Pengujian proporsi sebelum menarik kesimpulan geometri.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan $D$ berada pada $AB$ dan $E$ berada pada $AC$. Jika $\frac{AD}{DB}=\frac{AE}{EC}$, maka kebalikan teorema proporsionalitas menyatakan $DE\parallel BC$. Kesamaan rasio harus berlaku untuk ruas bagian yang bersesuaian pada kedua sisi, bukan untuk pasangan ruas yang dipilih secara sembarang (Sumber: Euclid, 1956, Prop. VI.2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan titik-titik berada pada sisi yang dinyatakan dalam konfigurasi.</li>
+<li>Susun rasio bagian pada sisi pertama dan sisi kedua dengan urutan yang bersesuaian.</li>
+<li>Bandingkan kedua rasio secara eksak, bukan hanya berdasarkan gambar.</li>
+<li>Jika rasio sama, simpulkan bahwa ruas penghubung sejajar dengan sisi ketiga; jika tidak sama, teorema ini tidak membenarkan kesimpulan tersebut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Titik $D$ pada $AB$ dan $E$ pada $AC$ memenuhi $AD=13$, $DB=17$, $AE=26$, dan $EC=34$. Karena $\frac{AD}{DB}=\frac{13}{17}$ dan $\frac{AE}{EC}=\frac{26}{34}=\frac{13}{17}$, maka $DE\parallel BC$.</p>
+<p><strong>Latihan:</strong> Titik $D$ pada $AB$ dan $E$ pada $AC$ memenuhi $AD=16$, $DB=24$, $AE=20$, dan $EC=30$. Tentukan apakah $DE\parallel BC$ dapat disimpulkan.</p>
+<p><strong>Kunci:</strong> $\frac{AD}{DB}=\frac{16}{24}=\frac{2}{3}$ dan $\frac{AE}{EC}=\frac{20}{30}=\frac{2}{3}$. Kedua rasio sama, sehingga berdasarkan kebalikan teorema, $DE\parallel BC$.</p>
+<h4>Batas Cakupan</h4>
+<p>Kesimpulan kesejajaran hanya ditarik ketika letak titik dan kesamaan rasio memenuhi syarat teorema. Subbab ini tidak membahas pembuktian melalui gradien koordinat atau sifat garis pada bangun lain.</p>
+<h4>Keterkaitan</h4>
+<p>Kebalikan teorema melengkapi penerapan pada subbab B: subbab B berangkat dari kesejajaran untuk memperoleh proporsi, sedangkan subbab ini berangkat dari proporsi untuk memperoleh kesejajaran.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah menyimpulkan sejajar hanya karena satu pasang ruas tampak sebanding pada gambar, tanpa memeriksa rasio kedua sisi secara numerik atau aljabar.</p>
+</details>
+
+<details>
+<summary><h3>D. Kesebangunan dan Faktor Skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan garis sejajar dalam segitiga dengan kesebangunan dua segitiga dan faktor skala panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan mengapa garis sejajar menghasilkan segitiga-segitiga sebangun, menentukan faktor skala, dan menggunakan faktor tersebut untuk menghitung sisi bersesuaian.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesamaan sudut yang terbentuk oleh garis sejajar.</li>
+<li>Kriteria kesebangunan sudut-sudut (AA).</li>
+<li>Urutan korespondensi titik pada notasi segitiga sebangun.</li>
+<li>Faktor skala panjang dan pengaruhnya terhadap sisi bersesuaian.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $DE\parallel BC$ pada $\triangle ABC$, maka sudut-sudut bersesuaian sama besar dan $\triangle ADE\sim\triangle ABC$. Faktor skala dari $\triangle ADE$ ke $\triangle ABC$ adalah rasio panjang sisi bersesuaian, misalnya $k=\frac{AB}{AD}=\frac{AC}{AE}=\frac{BC}{DE}$. Urutan huruf dalam notasi kesebangunan menyatakan korespondensi titik (Sumber: Euclid, 1956, Prop. VI.4).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan pasangan titik yang bersesuaian dari konfigurasi dan sudut-sudut yang sama.</li>
+<li>Tulis notasi kesebangunan dengan urutan korespondensi yang konsisten.</li>
+<li>Tentukan faktor skala dari segitiga asal ke segitiga tujuan menggunakan sepasang sisi bersesuaian yang diketahui.</li>
+<li>Kalikan atau bagi panjang sisi bersesuaian dengan faktor skala sesuai arah perubahan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Diketahui $\triangle ADE\sim\triangle ABC$, $AD=18$, $AB=30$, dan $DE=24$. Faktor skala dari segitiga kecil ke segitiga besar adalah $k=\frac{30}{18}=\frac{5}{3}$. Maka $BC=24\cdot\frac{5}{3}=40$.</p>
+<p><strong>Latihan:</strong> Diketahui $\triangle ADE\sim\triangle ABC$, $AD=22$, $AB=44$, dan $AE=19$. Tentukan $AC$.</p>
+<p><strong>Kunci:</strong> Faktor skala dari segitiga kecil ke segitiga besar ialah $k=\frac{44}{22}=2$. Jadi $AC=19\cdot2=38$.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala di sini berlaku untuk panjang sisi bangun datar yang sebangun. Rasio luas, volume, dan penerapannya pada bangun ruang tidak dibahas; sifat umum segitiga juga tidak diulang.</p>
+<h4>Keterkaitan</h4>
+<p>Kesebangunan memberi alasan geometris bagi proporsi pada subbab B dan menjadi dasar untuk menyelesaikan konfigurasi gabungan pada subbab E.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah membalik faktor skala, misalnya memakai faktor dari segitiga besar ke segitiga kecil untuk memperbesar panjang, atau menulis urutan titik segitiga sebangun secara tidak bersesuaian.</p>
+</details>
+
+<details>
+<summary><h3>E. Penerapan Terpadu Perbandingan pada Garis Sejajar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum penggunaan rasio, teorema garis sejajar, kebalikannya, dan kesebangunan dalam soal bertahap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih hubungan yang sesuai dengan informasi soal, menyelesaikan panjang yang belum diketahui, dan menyatakan alasan geometri di balik setiap persamaan yang digunakan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengenali informasi berupa kesejajaran, proporsi, atau kesebangunan.</li>
+<li>Mengubah informasi geometri menjadi persamaan rasio yang tepat.</li>
+<li>Menghitung ruas bagian dan sisi utuh secara konsisten.</li>
+<li>Memeriksa jawaban terhadap kondisi panjang dan hubungan awal.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada konfigurasi $DE\parallel BC$, segitiga kecil $\triangle ADE$ sebangun dengan $\triangle ABC$, sehingga ruas-ruas bersesuaian berbanding sama. Untuk mencari ruas yang belum diketahui, gunakan rasio bagian terhadap bagian atau bagian terhadap sisi utuh sesuai data yang tersedia; jangan mencampur dua bentuk rasio tanpa menyesuaikan persamaannya (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambar atau baca konfigurasi, lalu tandai ruas bagian dan sisi utuh secara terpisah.</li>
+<li>Tentukan apakah informasi utama menyatakan garis sejajar, rasio sama, atau kesebangunan.</li>
+<li>Pilih teorema yang sesuai dan tulis persamaan rasio dengan sisi-sisi bersesuaian.</li>
+<li>Selesaikan persamaan dan uji hasil: panjang harus positif, ruas bagian harus lebih pendek daripada sisi utuh yang memuatnya, dan rasio awal harus terpenuhi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Pada $\triangle ABC$, $DE\parallel BC$, $AD=25$, $DB=35$, dan $EC=42$. Tentukan $AE$. Dengan $\frac{AD}{DB}=\frac{AE}{EC}$ diperoleh $\frac{25}{35}=\frac{AE}{42}$, sehingga $AE=30$.</p>
+<p><strong>Latihan:</strong> Pada $\triangle ABC$, $DE\parallel BC$, $AD=27$, $DB=45$, dan $EC=50$. Tentukan $AE$.</p>
+<p><strong>Kunci:</strong> $\frac{AD}{DB}=\frac{AE}{EC}$, sehingga $\frac{27}{45}=\frac{AE}{50}$. Karena $\frac{27}{45}=\frac{3}{5}$, diperoleh $AE=50\cdot\frac{3}{5}=30$.</p>
+<h4>Batas Cakupan</h4>
+<p>Penerapan dibatasi pada soal proporsi dan kesebangunan yang berasal dari garis sejajar dalam segitiga. Pengukuran bayangan, konstruksi skala di luar konfigurasi tersebut, teorema lingkaran, sifat segi empat, serta geometri ruang berada di luar pembahasan ini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini mengintegrasikan rasio pada subbab A, teorema langsung pada subbab B, kebalikannya pada subbab C, serta kesebangunan dan faktor skala pada subbab D.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama dalam soal terpadu ialah memilih rasio sebelum memastikan ruas yang bersesuaian, lalu menerima hasil hitung tanpa memeriksa apakah panjang ruas bagian lebih kecil daripada sisi utuhnya.</p>
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Mengukur Tinggi Benda dengan Bayangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan kesebangunan segitiga untuk menentukan tinggi benda melalui perbandingan panjang bayangan, dengan asumsi sinar matahari sejajar dan permukaan tanah datar. Pembahasan dibatasi pada geometri datar dan pengukuran tidak langsung; sifat segitiga dan segi empat yang menjadi prasyarat dirujuk ke Buku 04 Segitiga dan Buku 05 Segi Empat, sedangkan lingkaran tidak menjadi pokok bahasan Buku 06 Lingkaran dan bangun ruang di luar cakupan Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Prinsip Kesebangunan pada Pengukuran Bayangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan alasan geometris bahwa benda dan bayangannya dapat membentuk segitiga-segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengenali dua segitiga yang terbentuk oleh benda tegak dan bayangannya serta menjelaskan syarat kesebangunannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Benda tegak, permukaan tanah, dan arah sinar membentuk segitiga siku-siku.</li>
+<li>Sinar matahari dianggap sejajar sehingga sudut antara sinar dan tanah sama pada kedua segitiga.</li>
+<li>Kesamaan dua sudut menjamin kesebangunan segitiga.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan $h$ adalah tinggi benda dan $s$ panjang bayangannya. Jika sebuah tongkat tegak setinggi $a$ memiliki bayangan sepanjang $b$, segitiga yang terbentuk sebangun apabila kedua permukaan tanah segaris dan sinar datang sejajar. Dengan korespondensi sudut yang tepat, $\triangle ABC \sim \triangle DEF$. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan kedua benda dan bayangannya sebagai segitiga siku-siku.</li>
+<li>Tandai sudut siku-siku serta sudut yang dibentuk sinar dengan tanah.</li>
+<li>Pastikan kedua segitiga memiliki dua pasang sudut bersesuaian yang sama.</li>
+<li>Tetapkan korespondensi titik sebelum membandingkan sisi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah tongkat setinggi 2 m memiliki bayangan 3 m. Pada saat yang sama, sebuah pohon memiliki bayangan 12 m. Tentukan tinggi pohon.</p>
+<p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga perbandingan tinggi dan bayangan sama: $h/12=2/3$. Maka $h=8$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menetapkan model dan syarat kesebangunan; perhitungan beragam bentuk perbandingan dibahas pada subbab berikutnya. Pengaruh medan miring, bayangan yang terhalang, dan perubahan arah sinar tidak dimodelkan.</p>
+<h4>Keterkaitan</h4>
+<p>Prinsip sudut bersesuaian menjadi dasar penyusunan proporsi pada Subbab B dan pengukuran benda yang sulit dijangkau pada Subbab F.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan kesebangunan hanya karena dua segitiga tampak serupa. Pastikan kesamaan sudut dan urutan korespondensi titik; sisi yang dibandingkan harus bersesuaian.</p>
+</details>
+
+<details>
+<summary><h3>B. Menyusun Perbandingan Sisi Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penyusunan proporsi sisi yang bersesuaian untuk menghitung panjang yang belum diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membentuk dan menyelesaikan proporsi dari dua segitiga sebangun tanpa mencampur sisi yang tidak bersesuaian.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbandingan sisi bersesuaian pada segitiga sebangun bernilai sama.</li>
+<li>Urutan huruf pada notasi kesebangunan menunjukkan korespondensi titik.</li>
+<li>Satuan panjang harus disamakan sebelum perhitungan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC \sim \triangle DEF$, maka $AB$ bersesuaian dengan $DE$, $BC$ dengan $EF$, dan $AC$ dengan $DF$. Karena itu, $AB/DE=BC/EF=AC/DF$. Faktor skala dari segitiga pertama ke kedua adalah rasio panjang sisi kedua terhadap sisi pertama. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis notasi kesebangunan dengan urutan titik yang bersesuaian.</li>
+<li>Pilih pasangan sisi bersesuaian yang memuat besaran diketahui dan yang dicari.</li>
+<li>Susun proporsi dengan urutan pembilang dan penyebut yang konsisten.</li>
+<li>Selesaikan persamaan, lalu periksa satuan dan kewajaran hasil.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Segitiga kecil memiliki tinggi 5 m dan bayangan 7 m. Bayangan gedung pada waktu yang sama 21 m. Berapakah tinggi gedung?</p>
+<p><strong>Kunci:</strong> $h/21=5/7$, sehingga $7h=105$ dan $h=15$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas proporsi pada segitiga sebangun, bukan pembuktian kongruensi atau perbandingan luas. Data panjang dianggap telah diukur dalam satuan yang sama.</p>
+<h4>Keterkaitan</h4>
+<p>Penyusunan proporsi menjadi teknik hitung utama untuk menentukan tinggi dan jarak pada subbab-subab penerapan berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah membandingkan tinggi segitiga pertama dengan bayangan segitiga kedua. Cocokkan dahulu sisi berdasarkan korespondensi, baru tulis proporsi.</p>
+</details>
+
+<details>
+<summary><h3>C. Menentukan Tinggi Benda dengan Tongkat Pembanding</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan perbandingan tinggi dan bayangan menggunakan tongkat yang tingginya diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung tinggi benda dari panjang bayangan benda dan tongkat, serta menyatakan hasil dengan satuan yang sesuai.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengukuran dilakukan pada waktu yang sama agar arah sinar tidak berubah secara berarti.</li>
+<li>Tongkat dan benda harus tegak terhadap tanah yang sama-sama datar.</li>
+<li>Hasil hitungan ditafsirkan sebagai tinggi dari alas benda sampai puncaknya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Gunakan $H$ untuk tinggi benda, $S$ untuk panjang bayangannya, $t$ untuk tinggi tongkat, dan $u$ untuk panjang bayangan tongkat. Dalam kondisi yang memenuhi model, $H/S=t/u$. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Ukur tinggi tongkat dan kedua panjang bayangan.</li>
+<li>Pastikan semua ukuran panjang memakai satuan yang sama.</li>
+<li>Susun persamaan $H/S=t/u$.</li>
+<li>Hitung $H=S(t/u)$ dan tuliskan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Tongkat setinggi 4 m memiliki bayangan 6 m. Pada waktu yang sama, bayangan menara sepanjang 27 m. Tentukan tinggi menara.</p>
+<p><strong>Kunci:</strong> $H/27=4/6$, sehingga $H=27(4/6)=18$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Pengukuran menggunakan satu tongkat pembanding dan satu waktu pengamatan. Subbab ini tidak membahas alat ukur sudut atau koreksi terhadap permukaan tanah yang tidak rata.</p>
+<h4>Keterkaitan</h4>
+<p>Metode tongkat adalah penerapan langsung proporsi pada Subbab B dan menjadi model dasar pengukuran tidak langsung di Subbab F.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memasangkan panjang bayangan menara dengan tinggi tongkat tanpa mempertahankan urutan rasio. Pastikan pula bayangan yang diukur berawal dari kaki benda.</p>
+</details>
+
+<details>
+<summary><h3>D. Memeriksa Kewajaran dan Ketepatan Hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberikan cara memeriksa proporsi, satuan, dan kewajaran hasil pengukuran tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menemukan kesalahan pada perbandingan dan mengevaluasi apakah hasil sesuai dengan data serta kondisi pengukuran.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Uji silang melalui substitusi hasil ke proporsi awal.</li>
+<li>Pemeriksaan satuan dan hubungan skala antara bayangan dan tinggi.</li>
+<li>Perbedaan kesalahan hitung dan keterbatasan model pengukuran.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk benda dan tongkat yang terkena sinar sejajar, rasio tinggi terhadap panjang bayangan harus sama. Jika rasio tidak sama, periksa kembali korespondensi sisi, satuan, dan ketepatan pengukuran. Kesebangunan tidak membenarkan data yang diukur dalam kondisi berbeda. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung rasio tinggi terhadap bayangan untuk setiap segitiga.</li>
+<li>Bandingkan rasio dengan memperhatikan pembulatan yang wajar.</li>
+<li>Substitusikan nilai hasil ke persamaan proporsi awal.</li>
+<li>Periksa apakah hasil masuk akal terhadap panjang bayangan dan tinggi pembanding.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Tongkat setinggi 3 m memiliki bayangan 8 m. Bayangan tiang 40 m. Seorang siswa memperoleh tinggi tiang 12 m. Periksa hasilnya dan tentukan tinggi yang benar.</p>
+<p><strong>Kunci:</strong> Rasio tongkat adalah $3/8$. Tinggi tiang yang benar memenuhi $H/40=3/8$, sehingga $H=15$ m. Nilai 12 m tidak memenuhi proporsi karena $12/40\ne3/8$.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan ini menilai konsistensi matematis dan kewajaran dasar, bukan ketidakpastian alat ukur secara statistik atau efek atmosfer.</p>
+<h4>Keterkaitan</h4>
+<p>Pemeriksaan sistematis melengkapi semua prosedur pada bab ini dan berguna sebelum menafsirkan hasil pengukuran tidak langsung.</p>
+<h4>Kesalahan umum</h4>
+<p>Hasil yang memenuhi persamaan belum tentu mencerminkan kondisi nyata apabila pengukuran dilakukan pada waktu berbeda atau tanah tidak datar. Periksa asumsi model selain hitungannya.</p>
+</details>
+
+<details>
+<summary><h3>E. Faktor Skala dan Perubahan Panjang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan faktor skala dengan perubahan seluruh panjang bersesuaian pada segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan faktor skala dari pasangan sisi bersesuaian dan menggunakannya untuk menghitung panjang sisi lain.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala adalah rasio dua panjang sisi bersesuaian.</li>
+<li>Faktor skala lebih dari satu menunjukkan pembesaran; antara nol dan satu menunjukkan pengecilan.</li>
+<li>Semua sisi bersesuaian berubah dengan faktor yang sama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika panjang sisi pada bangun asal adalah $x$ dan sisi bersesuaian pada bangun hasil adalah $x'$, faktor skala dari asal ke hasil ialah $k=x'/x$. Untuk segitiga sebangun, rasio ini sama bagi setiap pasangan sisi bersesuaian. (Sumber: Euclid, 1956, Def. VI.1)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun yang menjadi asal dan bangun yang menjadi hasil.</li>
+<li>Pilih sepasang sisi bersesuaian yang panjangnya diketahui.</li>
+<li>Hitung $k=x'/x$ dengan urutan hasil dibagi asal.</li>
+<li>Kalikan panjang sisi asal lainnya dengan $k$ untuk memperoleh sisi pada hasil.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah segitiga memiliki sisi bersesuaian 9 cm dan 15 cm pada segitiga sebangun yang lebih besar. Jika sisi lain pada segitiga kecil 12 cm, tentukan sisi bersesuaiannya pada segitiga besar.</p>
+<p><strong>Kunci:</strong> Faktor skala $k=15/9=5/3$. Panjang yang dicari $=12(5/3)=20$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala pada subbab ini diterapkan pada panjang sisi segitiga sebangun. Rasio luas dan volume tidak dibahas karena bukan fokus geometri datar bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala merangkum perbandingan sisi yang digunakan dalam pengukuran bayangan dan memberi cara ringkas untuk menghitung panjang yang belum diketahui.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membalik faktor skala di tengah pengerjaan. Nyatakan secara jelas arah perubahan, misalnya dari bangun kecil ke bangun besar, sebelum melakukan perkalian atau pembagian.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan Pengukuran Tinggi pada Situasi Sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyatukan pemodelan, perhitungan, dan pemeriksaan untuk mengukur benda yang tidak mudah dijangkau.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih data yang relevan, membuat model segitiga sebangun, menghitung tinggi benda, serta menjelaskan asumsi yang digunakan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengidentifikasi tinggi dan panjang bayangan yang diperlukan.</li>
+<li>Memastikan kondisi pengamatan mendukung penggunaan kesebangunan.</li>
+<li>Menyajikan hasil beserta satuan dan batas keandalan model.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengukuran tinggi tidak langsung adalah penentuan tinggi tanpa mengukur benda secara langsung, dengan menggunakan panjang yang dapat diukur dan hubungan kesebangunan. Untuk bayangan, rasio tinggi terhadap panjang bayangan tetap apabila sinar sejajar dan permukaan tanah memenuhi asumsi model. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan situasi dan tandai ukuran yang diketahui serta tinggi yang dicari.</li>
+<li>Tentukan segitiga-segitiga yang terbentuk dan pastikan kesebangunannya.</li>
+<li>Susun proporsi sisi bersesuaian dan hitung besaran yang dicari.</li>
+<li>Periksa satuan, substitusi hasil, dan kesesuaian asumsi dengan keadaan lapangan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah penanda setinggi 7 m memiliki bayangan 10 m. Pada saat yang sama, sebuah pohon memiliki bayangan 30 m. Tentukan tinggi pohon dan sebutkan asumsi utama metode ini.</p>
+<p><strong>Kunci:</strong> $H/30=7/10$, sehingga $H=21$ m. Asumsi utama: sinar matahari sejajar, kedua benda tegak, dan bayangan terbentuk pada permukaan tanah yang sama-sama datar.</p>
+<h4>Batas Cakupan</h4>
+<p>Penerapan dibatasi pada situasi yang dapat dimodelkan dengan segitiga sebangun. Metode ini tidak langsung berlaku pada bayangan yang terhalang, permukaan sangat miring, atau sumber cahaya titik yang dekat.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggabungkan prinsip kesebangunan, proporsi, faktor skala, dan pemeriksaan hasil yang telah dipelajari sebelumnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah memakai rumus proporsi tanpa memeriksa situasi fisik. Nyatakan asumsi dan ukur bayangan pada waktu yang sama agar model matematis relevan.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Foto dan peta</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan kesebangunan untuk menafsirkan skala foto dan peta, menentukan panjang sebenarnya atau pada gambar, serta membandingkan sisi-sisi yang bersesuaian. Pembahasannya memakai sifat segitiga sebangun dan perbandingan panjang, bukan mengulang klasifikasi atau sifat umum segitiga dari Buku 04, sifat segi empat dari Buku 05, maupun teorema khusus lingkaran dari Buku 06; bangun ruang dan perbandingan volumenya berada di luar cakupan karena termasuk Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Skala foto dan peta</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan skala sebagai perbandingan panjang pada gambar terhadap panjang sebenarnya dengan satuan yang telah disamakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membaca skala numerik dan menggunakan perbandingan tersebut untuk menentukan panjang pada foto atau peta maupun panjang sebenarnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Skala numerik, misalnya $1:n$, menyatakan satu satuan panjang pada gambar mewakili $n$ satuan panjang sebenarnya.</li>
+<li>Perbandingan harus membandingkan besaran sejenis dan memakai satuan yang sama.</li>
+<li>Skala peta atau foto tidak dengan sendirinya menjamin kesebangunan jika gambar mengalami peregangan atau distorsi.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika panjang pada gambar adalah $d_g$ dan panjang sebenarnya adalah $d_s$, skala linear didefinisikan sebagai $k=\frac{d_g}{d_s}$. Untuk skala $1:n$, berlaku $k=\frac{1}{n}$, dengan kedua panjang dinyatakan dalam satuan yang sama. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Samakan satuan panjang gambar dan panjang sebenarnya sebelum membentuk perbandingan.</li>
+<li>Tulis hubungan $k=\frac{d_g}{d_s}$; untuk skala $1:n$, gunakan $d_s=n\,d_g$ atau $d_g=\frac{d_s}{n}$.</li>
+<li>Substitusikan nilai yang diketahui, hitung, lalu nyatakan hasil dengan satuan yang sesuai.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah peta berskala $1:25\,000$. Jarak dua tempat pada peta adalah $4$ cm. Jarak sebenarnya ialah $4\times25\,000=100\,000$ cm, yaitu $1$ km.</p>
+<p><strong>Kunci:</strong> Jarak sebenarnya adalah $1$ km. Langkah kuncinya ialah mengalikan jarak pada peta dengan $25\,000$ setelah memastikan keduanya memakai satuan panjang yang sama.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi diri pada skala panjang satu dimensi pada foto dan peta. Pembahasan tidak mencakup pengukuran luas, bangun ruang, distorsi proyeksi peta, atau sifat khusus segitiga, segi empat, dan lingkaran yang dibahas dalam buku-buku terkait.</p>
+<h4>Keterkaitan</h4>
+<p>Skala menjadi dasar untuk mencari panjang sisi yang belum diketahui dan menguji apakah pasangan ukuran pada gambar konsisten dengan satu faktor skala.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah membandingkan sentimeter dengan kilometer secara langsung, membalik rasio gambar terhadap sebenarnya, atau menafsirkan $1:n$ sebagai panjang sebenarnya dibagi panjang gambar.</p>
+</details>
+
+<details>
+<summary><h3>B. Menentukan panjang sisi yang bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan kesebangunan untuk menentukan panjang sisi yang belum diketahui dari pasangan sisi bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mencocokkan sisi bersesuaian, menyusun proporsi yang benar, dan menghitung panjang yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan huruf pada notasi segitiga sebangun menunjukkan korespondensi titik.</li>
+<li>Perbandingan panjang sisi bersesuaian pada bangun sebangun adalah sama.</li>
+<li>Proporsi hanya dapat disusun setelah korespondensi sisi dipastikan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC\sim\triangle DEF$, korespondensinya ialah $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Karena itu, $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan pasangan titik dan sisi yang bersesuaian berdasarkan urutan notasi atau informasi pada gambar.</li>
+<li>Tulis proporsi dengan urutan yang konsisten, misalnya semua panjang pada segitiga pertama di pembilang.</li>
+<li>Kalikan silang untuk mencari panjang yang belum diketahui dan sertakan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $\triangle ABC\sim\triangle DEF$, dengan $AB=6$ cm, $BC=9$ cm, $DE=10$ cm, dan $EF=x$. Dari $\frac{AB}{DE}=\frac{BC}{EF}$ diperoleh $\frac{6}{10}=\frac{9}{x}$, sehingga $6x=90$ dan $x=15$ cm.</p>
+<p><strong>Kunci:</strong> $EF=15$ cm. Latihan: dua segitiga sebangun mempunyai sisi bersesuaian $AC=14$ cm dan $DF=21$ cm; jika $AB=8$ cm bersesuaian dengan $DE=y$, tentukan $y$. Jawaban: $\frac{8}{y}=\frac{14}{21}$, sehingga $14y=168$ dan $y=12$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas proporsi sisi pada bangun yang kesebangunannya telah diketahui atau dapat dibuktikan. Pembuktian kongruensi dan rincian sifat segitiga tidak menjadi fokus; bangun selain bangun datar dan perbandingan ukuran ruang juga tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Proporsi sisi menerapkan faktor skala dari subbab sebelumnya pada pasangan ukuran tertentu, dan menjadi dasar pemeriksaan rasio pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah memasangkan sisi yang tidak bersesuaian atau membalik hanya satu rasio dalam proporsi. Urutan pembilang dan penyebut harus konsisten pada seluruh perbandingan.</p>
+</details>
+
+<details>
+<summary><h3>C. Memeriksa kesebangunan melalui perbandingan sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memeriksa apakah data panjang sisi mendukung kesebangunan dengan membandingkan rasio sisi yang bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menguji kesamaan faktor skala dari beberapa pasangan sisi dan membedakan kesimpulan yang sah dari kesimpulan yang belum didukung data.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rasio sisi bersesuaian harus mempunyai nilai yang sama agar memenuhi kriteria kesebangunan SSS.</li>
+<li>Semua panjang harus positif dan pasangan sisi harus dicocokkan dengan benar.</li>
+<li>Kesamaan satu atau dua rasio saja belum cukup untuk menyimpulkan kesebangunan dengan kriteria SSS.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga memenuhi kriteria kesebangunan SSS apabila ketiga pasang sisi bersesuaiannya sebanding dengan faktor skala yang sama. Untuk $\triangle ABC$ dan $\triangle DEF$, syaratnya $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. (Sumber: Euclid, 1956, Prop. VI.5)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tetapkan korespondensi titik dan tulis tiga pasangan sisi bersesuaian.</li>
+<li>Hitung rasio setiap pasangan dengan urutan yang sama.</li>
+<li>Nyatakan segitiga sebangun menurut SSS jika dan hanya jika ketiga rasio sama; jika tidak, simpulkan bahwa data tersebut tidak memenuhi kriteria itu.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Segitiga pertama memiliki sisi $5$ cm, $7$ cm, dan $9$ cm; segitiga kedua memiliki sisi bersesuaian $15$ cm, $21$ cm, dan $27$ cm. Rasio sisi pertama terhadap kedua berturut-turut adalah $\frac{5}{15}=\frac{7}{21}=\frac{9}{27}=\frac{1}{3}$, sehingga kedua segitiga sebangun menurut SSS.</p>
+<p><strong>Kunci:</strong> Keduanya sebangun dengan faktor skala dari segitiga pertama ke segitiga kedua sebesar $3$. Latihan: sisi-sisi segitiga pertama adalah $11$ cm, $13$ cm, dan $17$ cm, sedangkan sisi-sisi bersesuaian segitiga kedua adalah $22$ cm, $26$ cm, dan $35$ cm. Apakah keduanya sebangun menurut SSS? Jawaban: rasio pertama dan kedua adalah $\frac{1}{2}$, tetapi rasio ketiga $\frac{17}{35}$ tidak sama dengan $\frac{1}{2}$; jadi keduanya tidak memenuhi kriteria SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan dalam subbab ini menggunakan tiga pasang sisi segitiga dan kriteria SSS. Kriteria sudut, kongruensi, bangun ruang, serta sifat khusus bangun datar lain berada di luar fokusnya.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menguji konsistensi faktor skala yang diperkenalkan sebelumnya dan menyiapkan pembaca untuk menafsirkan faktor skala pada foto atau peta.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menyimpulkan kesebangunan hanya karena dua rasio sama, mengabaikan sisi ketiga, atau mencocokkan sisi berdasarkan posisi gambar semata.</p>
+</details>
+
+<details>
+<summary><h3>D. Faktor skala dan perubahan panjang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menafsirkan faktor skala sebagai pengali panjang dan membedakan pembesaran dari pengecilan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan faktor skala dari pasangan panjang bersesuaian, lalu menggunakannya untuk menghitung panjang lain pada gambar atau objek.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala bergantung pada arah perbandingan yang dipilih.</li>
+<li>Jika $k&gt;1$, ukuran panjang membesar dari objek awal ke hasil; jika $0&lt;k&lt;1$, ukuran panjang mengecil.</li>
+<li>Semua panjang bersesuaian dikalikan faktor yang sama pada bangun sebangun.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor skala dari bangun awal ke bangun hasil didefinisikan sebagai $k=\frac{\text{panjang pada bangun hasil}}{\text{panjang bersesuaian pada bangun awal}}$. Dengan arah perbandingan tersebut, panjang hasil sama dengan $k$ kali panjang awal. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan dengan jelas bangun awal dan bangun hasil agar arah faktor skala tidak tertukar.</li>
+<li>Hitung $k$ menggunakan satu pasangan panjang bersesuaian.</li>
+<li>Kalikan panjang awal dengan $k$ untuk memperoleh panjang hasil, atau bagi panjang hasil dengan $k$ untuk memperoleh panjang awal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah sisi pada foto lama panjangnya $18$ cm dan pada foto baru panjangnya $27$ cm. Faktor skala dari foto lama ke foto baru adalah $k=\frac{27}{18}=\frac{3}{2}$. Jika sisi lain pada foto lama panjangnya $22$ cm, panjangnya pada foto baru adalah $22\times\frac{3}{2}=33$ cm.</p>
+<p><strong>Kunci:</strong> Faktor skalanya $\frac{3}{2}$ dan panjang sisi pada foto baru adalah $33$ cm. Latihan: suatu gambar diperkecil sehingga panjang sisi $32$ cm menjadi $20$ cm. Tentukan faktor skala dari gambar awal ke gambar hasil dan panjang hasil untuk sisi lain yang semula $14$ cm. Jawaban: $k=\frac{20}{32}=\frac{5}{8}$ dan panjang hasil $14\times\frac{5}{8}=\frac{35}{4}$ cm atau $8{,}75$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala dalam subbab ini hanya diterapkan pada panjang dalam bangun datar sebangun. Perubahan luas dan volume tidak dihitung di sini; volume termasuk Geometri Ruang.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala merangkum rasio sisi yang diperiksa pada subbab sebelumnya dan digunakan kembali saat membandingkan ukuran pada foto dan peta.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah memakai faktor skala dengan arah terbalik atau menggunakan nilai faktor panjang untuk langsung membandingkan luas. Sebelum menghitung, tetapkan bangun awal dan bangun hasil.</p>
+</details>
+
+<details>
+<summary><h3>E. Membandingkan sisi pada foto dan peta</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggabungkan pembacaan skala, korespondensi sisi, dan faktor skala untuk menyelesaikan masalah ukuran pada foto atau peta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih perbandingan yang sesuai, menghitung ukuran yang belum diketahui, dan memeriksa kewajaran hasil dalam konteks soal.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Skala peta menghubungkan panjang pada peta dengan panjang sebenarnya.</li>
+<li>Kesebangunan menghubungkan sisi-sisi bersesuaian pada dua gambar atau bangun.</li>
+<li>Hasil perlu ditafsirkan kembali sesuai konteks dan satuan yang diminta.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk peta berskala $1:n$, jarak sebenarnya adalah $n$ kali jarak pada peta setelah satuannya disamakan. Untuk dua segitiga sebangun, rasio sisi bersesuaian tetap. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Kenali apakah soal meminta jarak sebenarnya dari skala peta atau panjang sisi dari kesebangunan.</li>
+<li>Samakan satuan dan tetapkan pasangan sisi bersesuaian sebelum menyusun perbandingan.</li>
+<li>Hitung nilai yang dicari, tuliskan satuannya, lalu periksa apakah arah dan besar hasil masuk akal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada sebuah peta berskala $1:40\,000$, sebuah jalan digambarkan sepanjang $3$ cm. Panjang sebenarnya adalah $3\times40\,000=120\,000$ cm, yaitu $1{,}2$ km.</p>
+<p><strong>Kunci:</strong> Panjang sebenarnya jalan adalah $1{,}2$ km. Latihan: pada denah berskala $1:12\,000$, jarak dua titik tergambar $5$ cm. Tentukan jarak sebenarnya dalam meter. Jawaban: $5\times12\,000=60\,000$ cm; karena $100$ cm sama dengan $1$ m, jarak sebenarnya adalah $600$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi penerapan pada jarak linear di peta atau foto yang menggunakan skala seragam. Perhitungan luas, distorsi peta, pengukuran dengan bayangan, dan perbandingan bangun ruang tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab penutup ini menyatukan skala, proporsi sisi, pemeriksaan rasio, dan faktor skala menjadi prosedur penyelesaian masalah kontekstual.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah mengubah satuan secara keliru, memakai skala dengan arah terbalik, atau menganggap ukuran pada gambar tetap mewakili kenyataan ketika gambar telah diregangkan secara tidak seragam.</p>
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Perbandingan Luas Bangun Sebangun</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan faktor skala dengan perbandingan luas bangun datar sebangun, termasuk cara menentukan faktor skala dari panjang sisi dan menerapkannya pada peta, gambar, atau pengukuran tidak langsung. Pembahasan dibatasi pada kesebangunan dan luas bangun datar: sifat serta rumus bangun tertentu yang menjadi pokok Buku 04 Segitiga, Buku 05 Segi Empat, dan Buku 06 Lingkaran hanya digunakan seperlunya, bukan dibahas ulang; perbandingan volume dan luas permukaan bangun ruang dalam Rumpun 04 Geometri Ruang juga tidak dibahas.</p>
+
+<details>
+<summary><h3>A. Hubungan faktor skala dan luas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menurunkan hubungan antara faktor skala panjang dan perbandingan luas dua bangun datar sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan mengapa luas bangun sebangun berubah menurut kuadrat faktor skala dan menggunakan hubungan tersebut dengan urutan pasangan bangun yang konsisten.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala sebagai perbandingan panjang sisi-sisi bersesuaian.</li>
+<li>Perbandingan luas bangun sebangun sama dengan kuadrat faktor skala panjang.</li>
+<li>Perbedaan antara faktor skala panjang dan faktor skala luas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua bangun sebangun memiliki sudut-sudut bersesuaian yang sama besar dan panjang sisi-sisi bersesuaian yang sebanding. Jika faktor skala dari bangun pertama ke bangun kedua adalah $k$, maka perbandingan panjangnya $k$ dan perbandingan luasnya $k^2$. Urutan bangun pada kedua perbandingan harus sama. Prinsip ini berlaku bagi bangun datar sebangun, termasuk segitiga (Sumber: Euclid, 1956, Prop. VI.19-20).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan pasangan bangun sebangun dan cocokkan sisi-sisi bersesuaiannya.</li>
+<li>Nyatakan faktor skala panjang dari bangun pertama ke bangun kedua sebagai $k$.</li>
+<li>Gunakan $\dfrac{L_2}{L_1}=k^2$, dengan $L_1$ dan $L_2$ luas bangun pertama dan kedua.</li>
+<li>Periksa arah perbandingan: jika panjang membesar dengan faktor $k$, luas membesar dengan faktor $k^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah bangun diperbesar dengan faktor skala $3$. Jika luas awalnya $14\text{ cm}^2$, luas hasil perbesaran adalah $3^2\times14=126\text{ cm}^2$.</p>
+<p><strong>Kunci:</strong> Luas bangun hasil perbesaran adalah $126\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas hubungan umum antara kesebangunan, faktor skala panjang, dan luas; pembuktian kesebangunan setiap jenis bangun tidak menjadi fokus.</p>
+<h4>Keterkaitan</h4>
+<p>Hubungan $L_2/L_1=k^2$ menjadi dasar untuk menentukan luas yang belum diketahui dan untuk memeriksa perbandingan luas pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah menggunakan $k$ langsung sebagai faktor luas. Luas berubah menurut $k^2$, bukan $k$.</p>
+</details>
+
+<details>
+<summary><h3>B. Menentukan faktor skala dari sisi bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penentuan faktor skala panjang dari pasangan sisi yang bersesuaian sebelum menghitung perbandingan luas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih sisi-sisi bersesuaian, menentukan faktor skala dengan arah yang jelas, dan menggunakan hasilnya untuk memperoleh perbandingan luas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Korespondensi sisi pada bangun sebangun.</li>
+<li>Faktor skala sebagai rasio panjang bersesuaian dengan urutan yang konsisten.</li>
+<li>Penggunaan faktor skala untuk mendapatkan rasio luas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk bangun pertama dan kedua yang sebangun, jika sisi bersesuaian masing-masing panjangnya $a$ dan $b$, faktor skala dari pertama ke kedua adalah $k=b/a$. Karena sisi bersesuaian sebanding, rasio ini sama untuk setiap pasangan sisi bersesuaian. Rasio luasnya kemudian $k^2$ (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan bangun yang dibandingkan sebangun dan identifikasi sisi bersesuaian.</li>
+<li>Tetapkan arah perbandingan, misalnya dari bangun pertama ke bangun kedua.</li>
+<li>Hitung $k=\dfrac{\text{sisi kedua}}{\text{sisi pertama}}$.</li>
+<li>Untuk luas, gunakan $\dfrac{L_2}{L_1}=k^2$; jangan membalik salah satu rasio di tengah pengerjaan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua bangun sebangun memiliki sisi bersesuaian $7\text{ cm}$ dan $21\text{ cm}$. Dari bangun pertama ke bangun kedua, $k=21/7=3$, sehingga perbandingan luasnya $1:9$.</p>
+<p><strong>Kunci:</strong> Faktor skala panjang dari pertama ke kedua adalah $3$; perbandingan luas pertama terhadap kedua adalah $1:9$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini mengasumsikan kesebangunan telah diketahui atau dibuktikan; penentuan kesebangunan dari sudut dan sisi dibahas pada materi kesebangunan.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala yang ditemukan di sini menjadi masukan langsung bagi rumus perbandingan luas pada Subbab A dan pemeriksaan pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membandingkan sisi yang tidak bersesuaian atau mencampur rasio dari arah pertama-ke-kedua dengan rasio dari arah sebaliknya.</p>
+</details>
+
+<details>
+<summary><h3>C. Memeriksa perbandingan luas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan cara menguji apakah data luas dan sisi bersesuaian konsisten dengan syarat kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memeriksa konsistensi perbandingan luas terhadap kuadrat perbandingan sisi dan menemukan kesalahan rasio atau perhitungan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Membandingkan rasio luas dengan kuadrat rasio sisi.</li>
+<li>Membedakan rasio berarah dari nilai faktor skala.</li>
+<li>Menggunakan pemeriksaan sebagai alat untuk menemukan data yang tidak konsisten.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika dua bangun sebangun dan rasio sisi bangun kedua terhadap pertama adalah $k$, maka rasio luas bangun kedua terhadap pertama harus $k^2$. Jika kedua rasio tersebut tidak cocok, setidaknya ada kesalahan pemasangan sisi, perhitungan, atau asumsi bahwa bangun-bangun itu sebangun (Sumber: Euclid, 1956, Prop. VI.5).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Susun rasio sisi bersesuaian dalam urutan bangun yang sama.</li>
+<li>Kuadratkan rasio sisi tersebut untuk memperoleh rasio luas yang diharapkan.</li>
+<li>Bandingkan hasilnya dengan rasio luas yang diberikan.</li>
+<li>Jika tidak sama, periksa kembali korespondensi sisi, arah rasio, dan data luas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua bangun diklaim sebangun. Rasio sisi bangun kedua terhadap pertama adalah $5:2$, sedangkan rasio luasnya diklaim $20:4$. Perbandingan sisi mengharuskan rasio luas $25:4$, sehingga klaim rasio luas tersebut tidak konsisten.</p>
+<p><strong>Kunci:</strong> Rasio luas yang sesuai seharusnya $25:4$, bukan $20:4$; data yang diberikan tidak memenuhi hubungan luas bangun sebangun.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan ini tidak menggantikan pembuktian kesebangunan; kesamaan rasio luas saja tidak membuktikan bahwa dua bangun sebangun.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan rasio sisi dari Subbab B dan menerapkan kuadrat skala dari Subbab A sebagai uji konsistensi.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bangun pasti sebangun hanya karena rasio luasnya cocok dengan kuadrat suatu rasio sisi; kesebangunan memerlukan korespondensi bentuk yang tepat.</p>
+</details>
+
+<details>
+<summary><h3>D. Menentukan faktor skala dari perbandingan luas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membalik hubungan kuadrat skala untuk memperoleh faktor skala panjang dari perbandingan luas yang diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan faktor skala panjang dari rasio luas, memilih akar yang sesuai dengan konteks panjang, dan menggunakan hasilnya untuk mencari ukuran yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengambil akar kuadrat dari rasio luas untuk memperoleh rasio panjang.</li>
+<li>Menafsirkan faktor skala positif sebagai perbandingan ukuran panjang.</li>
+<li>Menghitung panjang sisi atau luas yang belum diketahui.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika rasio luas bangun kedua terhadap pertama adalah $r$, maka faktor skala panjang dari pertama ke kedua adalah $k=\sqrt{r}$, dengan $k&gt;0$. Akar positif dipakai karena panjang dan faktor skala ukuran tidak negatif (Sumber: Marecek dkk., 2020, Bab 9.3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis rasio luas dengan urutan bangun yang ditetapkan.</li>
+<li>Sederhanakan rasio tersebut dan ambil akar kuadrat untuk memperoleh rasio panjang.</li>
+<li>Kalikan panjang sisi bersesuaian dengan faktor skala jika ukuran yang dicari adalah panjang.</li>
+<li>Periksa dengan menguadratkan kembali faktor skala dan membandingkannya dengan rasio luas awal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Rasio luas bangun besar terhadap bangun kecil adalah $49:16$. Jika sisi bersesuaian bangun kecil panjangnya $12\text{ cm}$, faktor skala panjangnya $\sqrt{49/16}=7/4$, sehingga sisi bangun besar panjangnya $(7/4)\times12=21\text{ cm}$.</p>
+<p><strong>Kunci:</strong> Faktor skala panjang adalah $7/4$; panjang sisi bersesuaian pada bangun besar adalah $21\text{ cm}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas rasio luas yang diketahui pada bangun yang sebangun; luas atau panjang bangun yang tidak sebangun tidak dapat dihubungkan dengan prosedur ini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merupakan kebalikan dari Subbab A: kuadrat faktor skala menghasilkan rasio luas, sedangkan akar rasio luas menghasilkan faktor skala panjang.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menggunakan rasio luas secara langsung sebagai faktor skala panjang; ambil akar kuadratnya dan pertahankan urutan bangun.</p>
+</details>
+
+<details>
+<summary><h3>E. Penerapan pada peta, gambar, dan pengukuran tidak langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan faktor skala dan kuadratnya pada peta, gambar berskala, serta pengukuran tidak langsung melalui bayangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengubah ukuran panjang berdasarkan skala gambar atau peta dan menentukan rasio luas daerah sebenarnya terhadap daerah pada gambar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Skala panjang pada peta atau gambar dan keseragaman satuan.</li>
+<li>Perbandingan luas pada gambar berskala.</li>
+<li>Pengukuran tidak langsung dengan bayangan apabila sudut yang bersesuaian sama dan terbentuk segitiga sebangun.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Skala peta $1:n$ berarti satu satuan panjang pada peta mewakili $n$ satuan panjang sebenarnya, setelah satuannya disamakan. Jika bentuk pada gambar dan objek sebenarnya sebangun, faktor skala panjang dari gambar ke objek adalah $n$ dan faktor skala luasnya $n^2$. Metode bayangan menggunakan kesebangunan segitiga, bukan pengukuran luas secara langsung (Sumber: Heinold, 2018).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Samakan satuan jarak pada peta atau gambar dengan satuan yang diminta.</li>
+<li>Gunakan skala panjang untuk mengubah jarak: jarak sebenarnya sama dengan jarak gambar dikalikan faktor skala.</li>
+<li>Untuk daerah yang sebangun, kalikan luas gambar dengan kuadrat faktor skala panjang.</li>
+<li>Pada metode bayangan, nyatakan rasio tinggi terhadap panjang bayangan untuk kedua objek, lalu selesaikan proporsi dengan korespondensi yang benar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah taman berbentuk sebangun dengan gambar berskala $1:200$. Luas taman pada gambar adalah $18\text{ cm}^2$. Luas sebenarnya adalah $18\times200^2=720\,000\text{ cm}^2=72\text{ m}^2$.</p>
+<p><strong>Kunci:</strong> Luas taman sebenarnya adalah $72\text{ m}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Penerapan dibatasi pada situasi yang mempertahankan bentuk sebangun dan skala seragam; distorsi peta atau gambar yang tidak seragam tidak ditangani dengan rumus ini.</p>
+<h4>Keterkaitan</h4>
+<p>Contoh peta dan pengukuran bayangan menggunakan faktor skala panjang dari Subbab B serta hubungan luas kuadrat skala dari Subbab A.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah mengalikan luas dengan faktor skala panjang, bukan kuadratnya, atau mengonversi satuan panjang dan luas dengan cara yang sama.</p>
+</details>
+
+<details>
+<summary><h3>F. Latihan terpadu perbandingan luas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengonsolidasikan penentuan faktor skala, perbandingan luas, dan pemeriksaan kewajaran hasil dalam soal terpadu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih hubungan yang tepat—mengkuadratkan faktor skala atau mengambil akar rasio luas—serta menyajikan penyelesaian lengkap dengan satuan dan pemeriksaan hasil.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menghubungkan rasio panjang dan rasio luas secara dua arah.</li>
+<li>Menentukan luas yang belum diketahui pada bangun sebangun.</li>
+<li>Memeriksa urutan rasio, satuan, dan kewajaran hasil.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk dua bangun sebangun dengan faktor skala panjang $k$ dari bangun pertama ke kedua, hubungan yang digunakan adalah $L_2/L_1=k^2$. Jika luas kedua bangun diketahui, faktor skala panjang positif diperoleh dari $k=\sqrt{L_2/L_1}$. Hubungan ini berlaku untuk luas bangun datar sebangun (Sumber: Euclid, 1956, Prop. VI.19-20).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun acuan dan bangun yang dicari.</li>
+<li>Tetapkan apakah data yang diketahui berupa rasio sisi atau rasio luas.</li>
+<li>Gunakan $L_2/L_1=k^2$ untuk mengubah rasio sisi menjadi rasio luas, atau $k=\sqrt{L_2/L_1}$ untuk arah sebaliknya.</li>
+<li>Hitung ukuran yang diminta, tuliskan satuan, lalu uji apakah hasil sesuai dengan arah pembesaran atau pengecilan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua bangun sebangun memiliki rasio sisi bangun kedua terhadap pertama sebesar $4:7$. Jika luas bangun pertama $392\text{ cm}^2$, luas bangun kedua adalah $392(4/7)^2=128\text{ cm}^2$.</p>
+<p><strong>Kunci:</strong> Perbandingan luas kedua terhadap pertama adalah $16:49$, sehingga luas bangun kedua adalah $128\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Latihan terpadu ini hanya mencakup luas bangun datar sebangun; perbandingan volume dan luas permukaan bangun ruang tidak termasuk di dalamnya.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merangkum hubungan yang dibangun pada Subbab A–E dan menjadi bekal untuk mempelajari perbandingan skala pada topik geometri berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap luas bangun kedua harus lebih besar: pada contoh ini faktor skala kurang dari satu, sehingga luas bangun kedua lebih kecil daripada luas bangun pertama.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Perbandingan Volume Bangun Ruang Sebangun</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan antara faktor skala panjang dan perbandingan volume bangun ruang sebangun, termasuk cara menentukan volume yang belum diketahui. Fokusnya bukan pembuktian kesebangunan segitiga atau segi empat yang menjadi pokok Buku 04 dan Buku 05, maupun sifat lingkaran yang menjadi pokok Buku 06; bangun datar hanya dapat digunakan sebagai konteks penentuan ukuran sisi. Karena volume merupakan besaran tiga dimensi, pembahasan ini menjadi pengantar terbatas menuju Rumpun 04 Geometri Ruang, bukan pengganti kajian bangun ruang dan pengukuran volume secara menyeluruh.</p>
+
+<details>
+<summary><h3>A. Hubungan Faktor Skala Panjang dan Perbandingan Volume</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa volume bangun ruang sebangun berubah menurut pangkat tiga faktor skala panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menyatakan hubungan antara faktor skala panjang dan rasio volume serta menjelaskan bahwa hubungan tersebut berlaku untuk bangun ruang yang sebangun.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pasangan bangun ruang sebangun memiliki bentuk sama dan ukuran yang berkorespondensi dengan satu faktor skala panjang yang sama.</li>
+<li>Jika setiap ukuran panjang dikalikan faktor skala $k$, maka luas penampang terkait berubah dengan faktor $k^2$ dan volume berubah dengan faktor $k^3$.</li>
+<li>Rasio volume bergantung pada urutan bangun yang dibandingkan; rasio volume bangun kedua terhadap bangun pertama adalah $k^3$ jika faktor skala panjangnya dari pertama ke kedua adalah $k$.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua bangun ruang disebut sebangun apabila ukuran panjang yang bersesuaian memiliki rasio tetap dan sudut atau bentuk bersesuaian sama. Faktor skala panjang dari bangun pertama ke bangun kedua dinyatakan dengan $k$. Volume kedua bangun dinyatakan dengan $V_1$ dan $V_2$. Dengan korespondensi tersebut, berlaku $\frac{V_2}{V_1}=k^3$. Faktor skala tidak memiliki satuan; volume dinyatakan dalam satuan kubik. (Sumber: OpenStax, 2023, Bab 10.7)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun mana yang menjadi bangun pertama dan bangun kedua.</li>
+<li>Tentukan faktor skala panjang $k$ dari ukuran-ukuran yang bersesuaian, dengan arah perbandingan yang konsisten.</li>
+<li>Hitung rasio volume menggunakan $\frac{V_2}{V_1}=k^3$.</li>
+<li>Jika diketahui volume pertama, hitung volume kedua dengan $V_2=k^3V_1$; jika diketahui volume kedua, gunakan $V_1=\frac{V_2}{k^3}$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: dua bangun ruang sebangun memiliki faktor skala panjang dari bangun kecil ke bangun besar sebesar $3$. Jika volume bangun kecil $8\ \text{cm}^3$, maka volume bangun besar adalah $3^3\times8=27\times8=216\ \text{cm}^3$.</p>
+<p>Latihan: faktor skala panjang dari bangun pertama ke bangun kedua adalah $4$, sedangkan volume bangun pertama $5\ \text{cm}^3$. Tentukan volume bangun kedua.</p>
+<p><strong>Kunci:</strong> Rasio volume adalah $4^3=64$. Jadi, volume bangun kedua adalah $64\times5=320\ \text{cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menjelaskan rasio volume berdasarkan kesebangunan dan tidak membahas rumus volume khusus untuk prisma, limas, tabung, kerucut, atau bola.</p>
+<h4>Keterkaitan</h4>
+<p>Hubungan $k^3$ menjadi dasar untuk menentukan faktor skala dari volume yang diketahui pada Subbab B dan untuk menghitung volume yang belum diketahui pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan $k^2$ untuk volume, membalik urutan rasio tanpa membalik faktor skalanya, atau menerapkan hubungan tersebut pada dua bangun yang tidak sebangun.</p>
+</details>
+
+<details>
+<summary><h3>B. Menentukan Faktor Skala dari Perbandingan Volume</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan akar pangkat tiga untuk memperoleh faktor skala panjang dari rasio volume dua bangun sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan faktor skala panjang dari dua volume yang diketahui serta menafsirkan hasil sesuai arah perbandingan bangun.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rasio volume bangun kedua terhadap bangun pertama adalah pangkat tiga faktor skala panjang dari pertama ke kedua.</li>
+<li>Faktor skala panjang diperoleh dengan mengambil akar pangkat tiga dari rasio volume.</li>
+<li>Rasio volume dan faktor skala harus ditulis dengan urutan bangun yang sama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika volume bangun pertama $V_1$ dan volume bangun kedua $V_2$, faktor skala panjang dari pertama ke kedua adalah $k=\sqrt[3]{\frac{V_2}{V_1}}$, dengan syarat kedua bangun sebangun. Karena volume positif, faktor skala panjang yang digunakan adalah bilangan positif. (Sumber: OpenStax, 2023, Bab 10.7)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis rasio volume sebagai $\frac{V_2}{V_1}$ sesuai urutan bangun.</li>
+<li>Sederhanakan rasio tersebut.</li>
+<li>Ambil akar pangkat tiga untuk memperoleh $k$.</li>
+<li>Periksa hasil dengan memastikan bahwa $k^3=\frac{V_2}{V_1}$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: volume bangun pertama $16\ \text{cm}^3$ dan volume bangun kedua $128\ \text{cm}^3$. Maka $\frac{V_2}{V_1}=\frac{128}{16}=8$, sehingga faktor skala panjang dari bangun pertama ke bangun kedua adalah $\sqrt[3]{8}=2$.</p>
+<p>Latihan: volume bangun pertama $54\ \text{cm}^3$ dan volume bangun kedua $2\ \text{cm}^3$. Tentukan faktor skala panjang dari bangun pertama ke bangun kedua.</p>
+<p><strong>Kunci:</strong> $\frac{V_2}{V_1}=\frac{2}{54}=\frac{1}{27}$. Jadi, faktor skalanya $k=\sqrt[3]{\frac{1}{27}}=\frac{1}{3}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Penentuan faktor skala ini hanya sah jika kedua bangun sebangun; subbab ini tidak menyediakan uji kesebangunan untuk sembarang bangun ruang.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini membalik hubungan pada Subbab A dan menyiapkan penggunaan faktor skala untuk mencari volume yang belum diketahui pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan mengambil akar kuadrat dari rasio volume atau menukar pembilang dan penyebut ketika menentukan arah faktor skala.</p>
+</details>
+
+<details>
+<summary><h3>C. Menentukan Volume yang Belum Diketahui</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan pangkat tiga faktor skala untuk menghitung volume bangun sebangun yang belum diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menggunakan satu volume dan faktor skala panjang untuk menghitung volume bangun sebangun lainnya, baik pada pembesaran maupun pengecilan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Volume berubah searah dengan pangkat tiga faktor skala panjang.</li>
+<li>Pembesaran dengan faktor panjang lebih dari satu menghasilkan volume lebih besar.</li>
+<li>Pengecilan dengan faktor panjang antara nol dan satu menghasilkan volume lebih kecil.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika faktor skala panjang dari bangun yang volumenya diketahui ke bangun yang dicari adalah $k$, maka volume yang dicari memenuhi $V_2=k^3V_1$. Volume harus menggunakan satuan kubik yang konsisten. (Sumber: OpenStax, 2023, Bab 10.7)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi volume yang diketahui dan bangun yang volumenya dicari.</li>
+<li>Tentukan faktor skala panjang dengan arah dari bangun yang diketahui menuju bangun yang dicari.</li>
+<li>Hitung $k^3$.</li>
+<li>Kalikan volume yang diketahui dengan $k^3$ dan tulis satuan kubiknya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: sebuah bangun ruang memiliki volume $24\ \text{cm}^3$. Bangun sebangun lain memiliki ukuran panjang bersesuaian sebesar $5$ kali ukuran bangun pertama. Volumenya adalah $5^3\times24=125\times24=3000\ \text{cm}^3$.</p>
+<p>Latihan: volume sebuah bangun adalah $432\ \text{cm}^3$. Bangun sebangun yang lebih kecil memiliki faktor skala panjang $\frac{1}{6}$ terhadap bangun tersebut. Tentukan volume bangun kecil.</p>
+<p><strong>Kunci:</strong> Rasio volume bangun kecil terhadap bangun besar adalah $\left(\frac{1}{6}\right)^3=\frac{1}{216}$. Volume bangun kecil adalah $432\times\frac{1}{216}=2\ \text{cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan mengasumsikan faktor skala panjang sudah diketahui dan kesebangunan telah dipastikan; rumus volume bangun tertentu tidak diturunkan di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memakai hubungan umum dari Subbab A dan dapat menggunakan faktor skala yang ditentukan dengan metode Subbab B.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah mengalikan volume dengan $k$ saja, bukan $k^3$, atau menerapkan faktor pengecilan sebagai pembesaran karena arah perbandingan terbalik.</p>
+</details>
+
+<details>
+<summary><h3>D. Memeriksa Kesesuaian Data dan Rasio Volume</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pemeriksaan apakah data panjang dan volume konsisten dengan kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menguji konsistensi data panjang dan volume dengan membandingkan rasio volume terhadap pangkat tiga rasio panjang yang bersesuaian.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rasio panjang yang bersesuaian harus sama untuk pasangan bangun sebangun.</li>
+<li>Rasio volume harus sama dengan pangkat tiga rasio panjang tersebut.</li>
+<li>Kesesuaian satu pasang rasio bukan pengganti pemeriksaan bahwa bangun memang sebangun.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan rasio panjang bangun kedua terhadap pertama adalah $k$ dan rasio volumenya adalah $r=\frac{V_2}{V_1}$. Data konsisten dengan hubungan volume bangun sebangun apabila $r=k^3$, dengan tetap mensyaratkan kedua bangun sebangun. (Sumber: OpenStax, 2023, Bab 10.7)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung rasio ukuran panjang yang bersesuaian, dengan urutan bangun yang tetap.</li>
+<li>Pangkatkan rasio panjang tersebut dengan tiga.</li>
+<li>Hitung rasio kedua volume dengan urutan yang sama.</li>
+<li>Bandingkan kedua hasil; jika berbeda, data tidak konsisten dengan hubungan volume bangun sebangun.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: rasio panjang bangun kedua terhadap pertama adalah $\frac{7}{2}$, sedangkan rasio volumenya adalah $\frac{343}{8}$. Karena $\left(\frac{7}{2}\right)^3=\frac{343}{8}$, rasio tersebut konsisten dengan hubungan volume bangun sebangun.</p>
+<p>Latihan: rasio panjang dua bangun sebangun adalah $5:3$, sedangkan rasio volumenya diklaim $125:9$. Tentukan apakah klaim tersebut konsisten.</p>
+<p><strong>Kunci:</strong> Pangkat tiga rasio panjang adalah $\left(\frac{5}{3}\right)^3=\frac{125}{27}$. Rasio volume yang diklaim adalah $\frac{125}{9}$, tidak sama dengan $\frac{125}{27}$. Jadi, klaim tersebut tidak konsisten.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan rasio ini hanya menilai konsistensi data terhadap hubungan volume dan panjang; pemeriksaan itu sendiri tidak membuktikan bahwa dua bangun memiliki bentuk yang sama.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggabungkan rasio panjang dan aturan pangkat tiga dari Subbab A, serta menjadi pemeriksaan balik bagi perhitungan pada Subbab B dan C.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bangun pasti sebangun hanya karena satu rasio volume cocok; semua ukuran panjang bersesuaian dan bentuk bangun tetap harus mendukung kesebangunan.</p>
+</details>
+
+<details>
+<summary><h3>E. Soal Campuran Perbandingan Volume</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengintegrasikan penentuan faktor skala, perhitungan volume, dan pemeriksaan kewajaran hasil dalam satu rangkaian soal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memilih dan menggabungkan hubungan rasio panjang-volume secara tepat untuk menyelesaikan soal bertahap.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Identifikasi informasi yang diberikan: panjang bersesuaian, rasio volume, atau salah satu volume.</li>
+<li>Pilih hubungan yang sesuai: $V_2/V_1=k^3$ atau $V_2=k^3V_1$.</li>
+<li>Periksa arah pembesaran atau pengecilan serta kewajaran hasil akhir.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam soal campuran, $k$ menyatakan faktor skala panjang dari bangun yang datanya diketahui ke bangun yang sedang dicari. Volume mengikuti hubungan $\frac{V_2}{V_1}=k^3$ hanya untuk bangun ruang sebangun. (Sumber: OpenStax, 2023, Bab 10.7)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun acuan dan bangun sasaran.</li>
+<li>Jika rasio volume diketahui, gunakan akar pangkat tiga untuk memperoleh rasio panjang.</li>
+<li>Jika rasio panjang diketahui, pangkatkan rasio tersebut dengan tiga untuk memperoleh rasio volume.</li>
+<li>Gunakan rasio yang diperoleh untuk menghitung besaran yang diminta, lalu periksa arah dan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: dua bangun sebangun memiliki perbandingan volume bangun besar terhadap bangun kecil sebesar $512:1$. Jika salah satu panjang bersesuaian pada bangun kecil adalah $4\ \text{cm}$, maka faktor skala panjangnya $\sqrt[3]{512}=8$. Panjang bersesuaian pada bangun besar adalah $8\times4=32\ \text{cm}$.</p>
+<p>Latihan: volume bangun pertama $189\ \text{cm}^3$ dan volume bangun kedua $5103\ \text{cm}^3$. Kedua bangun sebangun. Tentukan faktor skala panjang dari bangun pertama ke bangun kedua.</p>
+<p><strong>Kunci:</strong> Rasio volume adalah $\frac{5103}{189}=27$. Faktor skala panjangnya $k=\sqrt[3]{27}=3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Soal campuran tetap berfokus pada rasio volume bangun ruang sebangun; penentuan bentuk bangun, rumus volume khusus, dan perhitungan luas permukaan berada di luar cakupan subbab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merangkum hubungan faktor skala dan volume dari Subbab A–D tanpa memperluasnya menjadi kajian lengkap geometri ruang.</p>
+<h4>Kesalahan umum</h4>
+<p>Hindari mencampur rasio besar terhadap kecil dengan rasio kecil terhadap besar, menggunakan faktor skala panjang langsung sebagai rasio volume, atau mengabaikan satuan pada jawaban volume.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Mengenali dan Memperbaiki Kesalahan pada Kesebangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan dalam memasangkan sisi, menentukan faktor skala, menyusun perbandingan, dan memeriksa hasil kesebangunan segitiga. Pembahasan dibatasi pada geometri datar: bab ini menggunakan konsep segitiga dari Buku 04, tetapi tidak mengulang teori segitiga; tidak membahas klasifikasi dan sifat segi empat dari Buku 05 atau sifat lingkaran dari Buku 06; serta tidak memperluas faktor skala menjadi perbandingan volume atau luas permukaan bangun ruang dalam Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Memasangkan Sisi yang Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca menentukan pasangan sisi bersesuaian sebelum menyusun perbandingan pada segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membaca urutan kesebangunan dan mengidentifikasi sisi bersesuaian secara konsisten.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan nama titik dalam pernyataan kesebangunan menentukan korespondensi titik.</li>
+<li>Sisi bersesuaian menghubungkan pasangan titik yang bersesuaian.</li>
+<li>Kecocokan sudut dapat dipakai untuk memeriksa pasangan sisi yang dipilih.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC \sim \triangle DEF$, korespondensinya ialah $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Dengan demikian, $AB\leftrightarrow DE$, $BC\leftrightarrow EF$, dan $AC\leftrightarrow DF$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis korespondensi titik berdasarkan urutan nama segitiga.</li>
+<li>Pasangkan sisi dengan mencocokkan kedua ujungnya.</li>
+<li>Periksa apakah pasangan sudut yang bersesuaian sama besar.</li>
+<li>Baru setelah pasangan sisi dipastikan, susun perbandingan panjangnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Diketahui $\triangle PQR\sim\triangle XYZ$, dengan $PQ=12$, $QR=15$, dan $PR=18$. Tentukan sisi yang bersesuaian dengan $QR$ dan $PR$.</p>
+<p><strong>Kunci:</strong> Dari urutan kesebangunan, $Q\leftrightarrow Y$ dan $R\leftrightarrow Z$. Jadi, $QR\leftrightarrow YZ$ dan $PR\leftrightarrow XZ$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas korespondensi sisi pada segitiga sebangun, bukan pembuktian seluruh kriteria kesebangunan atau klasifikasi segitiga.</p>
+<h4>Keterkaitan</h4>
+<p>Pasangan sisi yang benar menjadi dasar penentuan faktor skala dan penyusunan proporsi pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memasangkan sisi hanya karena panjangnya tampak dekat atau karena posisinya tampak serupa pada gambar; gunakan urutan korespondensi titik dan kecocokan sudut. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+</details>
+
+<details>
+<summary><h3>B. Menentukan Faktor Skala dan Arah Perbandingan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan faktor skala dari rasionya yang terbalik ketika arah perbandingan bangun berubah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan faktor skala dari pasangan sisi bersesuaian dan menyatakan bangun acuan dengan jelas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala membandingkan panjang sisi pada dua bangun sebangun.</li>
+<li>Nilai faktor bergantung pada arah perbandingan.</li>
+<li>Perbandingan sisi harus menggunakan satu urutan yang konsisten.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika panjang sisi bangun hasil dibandingkan dengan sisi bangun acuan, faktor skalanya ditulis $k=\frac{\text{panjang pada bangun hasil}}{\text{panjang pada bangun acuan}}$. Faktor ini positif untuk panjang sisi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tetapkan bangun acuan dan bangun hasil.</li>
+<li>Pilih satu pasangan sisi yang bersesuaian dan diketahui panjangnya.</li>
+<li>Hitung $k$ dengan arah pembagian yang telah ditetapkan.</li>
+<li>Periksa bahwa pasangan sisi lain menghasilkan nilai $k$ yang sama.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah segitiga memiliki sisi bersesuaian sepanjang $14$ cm dan segitiga sebangunnya memiliki sisi bersesuaian sepanjang $35$ cm. Jika segitiga pertama menjadi acuan, tentukan faktor skalanya.</p>
+<p><strong>Kunci:</strong> $k=\frac{35}{14}=\frac{5}{2}=2{,}5$. Faktor skala dari segitiga pertama ke segitiga kedua adalah $2{,}5$.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala di sini diterapkan pada panjang sisi bangun datar; pembahasan rasio luas dan volume berada di luar fokus subbab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala yang benar memungkinkan panjang sisi yang belum diketahui dihitung melalui perbandingan pada segitiga sebangun.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan $\frac{14}{35}$ ketika yang diminta adalah skala dari segitiga pertama ke segitiga kedua; nilai itu adalah faktor untuk arah sebaliknya. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+</details>
+
+<details>
+<summary><h3>C. Memeriksa Kesebangunan Sebelum Menghitung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menekankan bahwa perbandingan panjang sisi hanya sah digunakan setelah kesebangunan dibuktikan atau dinyatakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memilih kriteria kesebangunan yang sesuai dan menolak penggunaan proporsi sisi tanpa dasar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kriteria AA: dua pasang sudut bersesuaian sama besar.</li>
+<li>Kriteria SSS: ketiga pasang sisi bersesuaian sebanding.</li>
+<li>Kriteria SAS: dua pasang sisi bersesuaian sebanding dan sudut apitnya sama besar.</li>
+<li>Gambar yang tampak sebangun belum menjadi bukti.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga sebangun jika sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian sebanding. Notasi $\triangle ABC\sim\triangle DEF$ juga menyatakan korespondensi titik sesuai urutan penulisan. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat informasi yang diberikan tentang sudut dan sisi.</li>
+<li>Pilih kriteria AA, SSS, atau SAS yang seluruh syaratnya terpenuhi.</li>
+<li>Tuliskan korespondensi titik dan nyatakan kesebangunan.</li>
+<li>Gunakan proporsi sisi hanya setelah langkah pembuktian tersebut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada dua segitiga, dua pasang sudut bersesuaian masing-masing berukuran $31^\circ$ dan $68^\circ$. Apakah kedua segitiga sebangun?</p>
+<p><strong>Kunci:</strong> Ya. Dua pasang sudut bersesuaian sama besar, sehingga kriteria AA berlaku. Sudut ketiga masing-masing $180^\circ-31^\circ-68^\circ=81^\circ$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini memeriksa kesebangunan segitiga, bukan kekongruenan atau pembuktian sifat bangun datar lain.</p>
+<h4>Keterkaitan</h4>
+<p>Keputusan bahwa dua segitiga sebangun menjadi alasan matematis untuk memakai perbandingan sisi pada Subbab D.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesamaan satu sudut saja tidak cukup untuk menyimpulkan dua segitiga sebangun; jangan menyimpulkan kesebangunan hanya dari tampilan gambar.</p>
+</details>
+
+<details>
+<summary><h3>D. Menyusun Proporsi Sisi dengan Konsisten</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara membangun proporsi dari sisi yang bersesuaian tanpa mencampur urutan atau arah perbandingan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menyusun dan menyelesaikan proporsi sisi pada dua segitiga sebangun.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Setiap pembilang dan penyebut harus berasal dari urutan bangun yang sama.</li>
+<li>Perbandingan sisi bersesuaian memiliki nilai yang sama.</li>
+<li>Hasil aljabar perlu diperiksa terhadap data dan konteks panjang.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC\sim\triangle DEF$, maka $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. Perbandingan dapat dibalik seluruhnya, tetapi tidak boleh dibalik hanya pada satu pecahan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan korespondensi titik telah ditetapkan.</li>
+<li>Tuliskan sisi-sisi bersesuaian dalam urutan yang sama pada setiap pecahan.</li>
+<li>Substitusikan panjang yang diketahui dan variabel yang dicari.</li>
+<li>Selesaikan persamaan, lalu uji bahwa panjang yang diperoleh positif dan sesuai satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi bersesuaian $16$ cm dan $24$ cm. Sisi lain pada segitiga pertama panjangnya $20$ cm. Tentukan sisi yang bersesuaian pada segitiga kedua.</p>
+<p><strong>Kunci:</strong> Faktor dari pertama ke kedua ialah $\frac{24}{16}=\frac{3}{2}$. Maka panjang yang dicari $20\times\frac{3}{2}=30$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Perhitungan dibatasi pada proporsi sisi segitiga sebangun; metode persamaan yang lebih lanjut tidak diperlukan.</p>
+<h4>Keterkaitan</h4>
+<p>Proporsi yang konsisten menghubungkan penentuan faktor skala dengan pemeriksaan kewajaran hasil.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menulis $\frac{16}{24}=\frac{20}{x}$ jika $x$ menyatakan sisi pada segitiga kedua, sebab arah perbandingan pada kedua pecahan tidak konsisten. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+</details>
+
+<details>
+<summary><h3>E. Membedakan Kesebangunan dan Kekongruenan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini meluruskan kekeliruan menganggap setiap pasangan segitiga sebangun sebagai pasangan segitiga kongruen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membedakan kesamaan bentuk dari kesamaan bentuk sekaligus ukuran, serta menguji kesimpulan tersebut dengan faktor skala.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Segitiga kongruen memiliki sisi dan sudut bersesuaian yang sama.</li>
+<li>Segitiga sebangun memiliki sudut bersesuaian sama dan sisi sebanding.</li>
+<li>Segitiga kongruen merupakan kasus khusus kesebangunan dengan faktor skala $1$.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>$\triangle ABC\cong\triangle DEF$ menyatakan kesamaan ukuran dan bentuk. Kesebangunan mengizinkan ukuran berbeda; faktor skalanya dapat bernilai selain $1$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Bandingkan sisi-sisi bersesuaian.</li>
+<li>Jika ketiganya sama, segitiga kongruen.</li>
+<li>Jika ketiganya sebanding dengan faktor yang sama, segitiga sebangun.</li>
+<li>Jangan menyimpulkan kongruen hanya karena sudut-sudut bersesuaian sama.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi bersesuaian sepanjang $27$ cm dan $45$ cm. Tentukan apakah informasi ini menunjukkan kongruensi.</p>
+<p><strong>Kunci:</strong> Faktor skalanya $\frac{45}{27}=\frac{5}{3}$, bukan $1$. Jadi, segitiga tersebut tidak kongruen berdasarkan ukuran sisi bersesuaian itu.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membandingkan konsep kesebangunan dan kekongruenan pada segitiga, tanpa mengulas seluruh kriteria kekongruenan.</p>
+<h4>Keterkaitan</h4>
+<p>Pembedaan ini membantu pembaca menafsirkan faktor skala sebelum menggunakannya dalam masalah pengukuran tidak langsung.</p>
+<h4>Kesalahan umum</h4>
+<p>Sudut-sudut yang sama besar menjamin kesebangunan segitiga, bukan kekongruenan, sebab ukuran sisi masih dapat berbeda. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+</details>
+
+<details>
+<summary><h3>F. Menerapkan Kesebangunan pada Pengukuran Tidak Langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kesebangunan segitiga untuk menentukan panjang yang sulit diukur langsung melalui situasi bayangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memodelkan situasi pengukuran sebagai segitiga sebangun dan menghitung panjang yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sinar datang yang sejajar membentuk sudut-sudut bersesuaian yang sama.</li>
+<li>Tinggi benda dan panjang bayangan membentuk sisi-sisi pada segitiga yang sebangun.</li>
+<li>Kesebangunan berlaku jika model geometri dan kondisi pengukuran sesuai.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan tinggi benda dan panjang bayangannya berturut-turut $h_1$ dan $s_1$, sedangkan tinggi benda kedua dan panjang bayangannya $h_2$ dan $s_2$. Dalam kondisi sinar sejajar, $\frac{h_1}{s_1}=\frac{h_2}{s_2}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan benda tegak dan bayangannya sebagai sisi-sisi segitiga siku-siku.</li>
+<li>Pastikan kedua benda dan bayangannya diukur pada waktu serta kondisi sinar yang sebanding.</li>
+<li>Susun proporsi tinggi terhadap panjang bayangan dalam urutan yang sama.</li>
+<li>Hitung besaran yang dicari dan nyatakan satuannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah tongkat setinggi $2{,}4$ m memiliki bayangan sepanjang $3$ m. Pada saat yang sama, bayangan sebuah pohon panjangnya $18$ m. Tentukan tinggi pohon.</p>
+<p><strong>Kunci:</strong> $\frac{2{,}4}{3}=\frac{h}{18}$, sehingga $h=\frac{2{,}4\times18}{3}=14{,}4$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Penerapan dibatasi pada pengukuran melalui segitiga sebangun dan tidak membahas teknik survei atau pengukuran instrumen.</p>
+<h4>Keterkaitan</h4>
+<p>Masalah ini menggabungkan korespondensi sisi, faktor skala, dan proporsi yang telah dibahas sebelumnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membandingkan tinggi pada satu segitiga dengan panjang bayangan pada segitiga lain secara silang; pasangkan besaran yang bersesuaian. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+</details>
+
+<details>
+<summary><h3>G. Memeriksa dan Mengoreksi Penyelesaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberi prosedur audit untuk menemukan kesalahan korespondensi, proporsi, hitungan, dan penafsiran satuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memeriksa penyelesaian kesebangunan secara berurutan dan membetulkan langkah pertama yang tidak sah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Periksa dasar kesebangunan sebelum memeriksa perhitungan.</li>
+<li>Audit pasangan sisi dan arah faktor skala.</li>
+<li>Substitusi balik dan taksiran dapat mengungkap jawaban yang tidak wajar.</li>
+<li>Satuan harus sesuai dengan besaran yang dicari.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemeriksaan penyelesaian berarti menguji keabsahan setiap langkah, bukan sekadar memastikan angka akhir dapat diperoleh. Perbandingan yang benar harus menggunakan sisi bersesuaian dalam urutan konsisten. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah kesebangunan dinyatakan atau dibuktikan dengan kriteria yang sah.</li>
+<li>Cocokkan setiap pasangan titik dan sisi dengan urutan korespondensi.</li>
+<li>Uji apakah semua rasio sisi bersesuaian sama.</li>
+<li>Hitung ulang persamaan dan pastikan jawaban memiliki nilai serta satuan yang masuk akal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi bersesuaian $33$ cm dan $55$ cm. Seorang siswa menggunakan faktor skala dari segitiga pertama ke kedua, tetapi menyatakan sisi lain yang semula $21$ cm menjadi $12{,}6$ cm. Periksa jawabannya.</p>
+<p><strong>Kunci:</strong> Faktor skala yang benar ialah $\frac{55}{33}=\frac{5}{3}$. Sisi hasil seharusnya $21\times\frac{5}{3}=35$ cm. Nilai $12{,}6$ cm memakai arah faktor yang keliru karena $21\times\frac{3}{5}=12{,}6$.</p>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan berfokus pada penyelesaian soal kesebangunan segitiga, bukan penilaian strategi pembuktian geometri secara umum.</p>
+<h4>Keterkaitan</h4>
+<p>Audit ini merangkum langkah dari penentuan korespondensi hingga penerapan kesebangunan pada pengukuran.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menerima jawaban hanya karena operasi hitungnya benar; faktor skala yang diterapkan pada pasangan sisi yang salah tetap menghasilkan penyelesaian yang tidak sah.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Soal Cerita tentang Kesebangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara memodelkan dan menyelesaikan soal cerita dengan kesebangunan: menetapkan pasangan sisi yang bersesuaian, memeriksa perbandingan, menentukan faktor skala, serta menafsirkan hasil dalam konteks. Bab ini memakai sifat segitiga dan bangun datar yang diperlukan tanpa mengulang pembahasan dasar Buku 04 Segitiga, Buku 05 Segi Empat, atau Buku 06 Lingkaran; pembahasan dibatasi pada geometri datar dan tidak mencakup kesebangunan maupun pengukuran dalam Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Memodelkan Soal Cerita dengan Kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca menerjemahkan informasi dalam soal cerita menjadi gambar, pasangan sisi bersesuaian, dan hubungan proporsional.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilah informasi yang diketahui dan ditanyakan, membuat sketsa yang sesuai, serta menjelaskan alasan dua bangun dapat dimodelkan sebagai bangun sebangun.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengidentifikasi bentuk-bentuk yang mewakili objek dalam situasi nyata.</li>
+<li>Menandai sudut dan sisi yang bersesuaian pada sketsa.</li>
+<li>Membedakan informasi panjang, sudut, dan satuan.</li>
+<li>Menyatakan asumsi pemodelan, misalnya permukaan datar dan pengukuran dilakukan pada waktu yang sama.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga sebangun jika sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian sebanding. Notasi $\triangle ABC \sim \triangle DEF$ menetapkan korespondensi $A \leftrightarrow D$, $B \leftrightarrow E$, dan $C \leftrightarrow F$. Urutan huruf penting karena menunjukkan pasangan titik yang bersesuaian. Kriteria sudut-sudut yang bersesuaian sama besar dapat digunakan untuk memastikan kesebangunan (Sumber: Euclid, 1956, Prop. VI.4).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Baca soal dan catat besaran diketahui serta besaran yang dicari, berikut satuannya.</li>
+<li>Buat sketsa, lalu beri nama titik dan tandai sudut atau sisi yang diketahui.</li>
+<li>Tentukan pasangan bangun dan titik bersesuaian berdasarkan posisi atau informasi sudut.</li>
+<li>Pastikan ada dasar kesebangunan yang sah sebelum membentuk perbandingan sisi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah tongkat setinggi $1{,}2$ m memiliki bayangan sepanjang $0{,}8$ m. Pada saat yang sama, sebuah tiang memiliki bayangan sepanjang $6$ m. Dengan asumsi sinar matahari sejajar, tentukan tinggi tiang. Segitiga yang dibentuk tinggi dan bayangan masing-masing sebangun berdasarkan kesamaan sudut.</p>
+<p><strong>Kunci:</strong> Misalkan tinggi tiang $h$ m. Perbandingan tinggi terhadap panjang bayangan sama, sehingga $h/6=1{,}2/0{,}8$. Karena $1{,}2/0{,}8=1{,}5$, diperoleh $h=9$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas pembentukan model kesebangunan pada soal cerita, bukan teori lengkap tentang segitiga atau pembuktian seluruh kriteria kesebangunan. Penggunaan bayangan dibatasi pada permukaan datar dan sinar yang dapat dianggap sejajar.</p>
+<h4>Keterkaitan</h4>
+<p>Model dan korespondensi yang ditentukan di sini menjadi dasar pemeriksaan perbandingan pada Subbab B serta penentuan faktor skala pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah memasangkan sisi berdasarkan kedekatan letaknya pada gambar, bukan berdasarkan titik bersesuaian; menganggap dua bangun sebangun hanya karena bentuknya tampak mirip; dan mengabaikan asumsi yang diperlukan oleh model.</p>
+</details>
+
+<details>
+<summary><h3>B. Memeriksa Perbandingan Sisi Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca menentukan apakah data panjang yang diberikan konsisten dengan kesebangunan dan menyusun proporsi dengan korespondensi yang benar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menguji kesamaan rasio sisi-sisi bersesuaian, membentuk proporsi untuk mencari panjang yang belum diketahui, dan menolak perbandingan yang memasangkan sisi secara keliru.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rasio sisi-sisi bersesuaian pada bangun sebangun.</li>
+<li>Pemeriksaan kesebangunan berdasarkan data panjang dan sudut yang tersedia.</li>
+<li>Penyelesaian proporsi dengan satuan yang konsisten.</li>
+<li>Penafsiran hasil berdasarkan konteks soal.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC \sim \triangle DEF$, maka sisi bersesuaian memenuhi $AB/DE=BC/EF=AC/DF$. Rasio harus disusun dengan urutan yang konsisten: sisi-sisi dari bangun pertama berada pada pembilang dan pasangan sisi dari bangun kedua pada penyebut, atau sebaliknya. Kriteria SSS menyatakan kesebangunan jika ketiga pasang sisi bersesuaian sebanding (Sumber: Euclid, 1956, Prop. VI.5).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan urutan titik dalam notasi kesebangunan menunjukkan korespondensi yang benar.</li>
+<li>Tulis rasio sisi-sisi bersesuaian dalam urutan yang sama.</li>
+<li>Untuk menguji data, bandingkan rasio yang tersedia; untuk mencari sisi, bentuk proporsi menggunakan pasangan yang tepat.</li>
+<li>Selesaikan persamaan dan periksa satuan serta kewajaran hasil.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua penyangga segitiga memiliki sisi-sisi berturut-turut $9$, $12$, dan $15$ cm serta $15$, $20$, dan $25$ cm. Periksa apakah keduanya sebangun menurut kriteria SSS.</p>
+<p><strong>Kunci:</strong> Rasio sisi-sisi yang bersesuaian adalah $9/15=3/5$, $12/20=3/5$, dan $15/25=3/5$. Ketiga rasio sama, sehingga kedua segitiga sebangun menurut kriteria SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berfokus pada pemeriksaan dan penggunaan rasio sisi bersesuaian. Pembahasan tidak mencakup klasifikasi segitiga secara menyeluruh atau teknik aljabar di luar penyelesaian proporsi yang diperlukan.</p>
+<h4>Keterkaitan</h4>
+<p>Penetapan korespondensi dari Subbab A diperlukan sebelum rasio dapat dibandingkan. Setelah kesebangunan dan rasio teruji, faktor skala dapat diringkas dan digunakan pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membandingkan sisi yang tidak bersesuaian, membalik hanya satu rasio dalam proporsi, atau menyimpulkan kesebangunan dari satu pasang sisi yang sebanding saja.</p>
+</details>
+
+<details>
+<summary><h3>C. Menentukan dan Menggunakan Faktor Skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan faktor skala sebagai rasio panjang bersesuaian dan penggunaannya untuk memperoleh ukuran lain pada gambar atau objek sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan faktor skala dari pasangan panjang bersesuaian, menggunakannya untuk memperbesar atau memperkecil ukuran, serta menyatakan arti faktor tersebut sesuai konteks.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala sebagai rasio panjang pada dua bangun sebangun.</li>
+<li>Pembedaan faktor skala dari rasio yang kebalikannya.</li>
+<li>Penggunaan skala pada denah, foto, dan gambar.</li>
+<li>Pemeriksaan kesesuaian satuan sebelum menghitung.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor skala $k$ dari bangun asal ke bangun hasil didefinisikan sebagai panjang sisi pada bangun hasil dibagi panjang sisi bersesuaian pada bangun asal. Dengan korespondensi yang tetap, setiap panjang berubah dengan faktor yang sama: $L_{\text{hasil}}=kL_{\text{asal}}$. Jika $k&gt;1$, ukuran diperbesar; jika $0&lt;k&lt;1$, ukuran diperkecil. Faktor skala panjang pada bangun sebangun digunakan dalam penerapan kesebangunan (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun yang dianggap asal dan bangun yang dianggap hasil.</li>
+<li>Ubah panjang bersesuaian ke satuan yang sama.</li>
+<li>Hitung $k=L_{\text{hasil}}/L_{\text{asal}}$.</li>
+<li>Kalikan panjang lain pada bangun asal dengan $k$, atau bagi panjang pada bangun hasil dengan $k$ untuk memperoleh ukuran asal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada sebuah foto, panjang fasad gedung tercatat $7{,}5$ cm, sedangkan panjang sebenarnya $18$ m. Tentukan faktor skala dari foto ke ukuran sebenarnya, dengan satuan panjang yang sama, lalu cari tinggi sebenarnya jika tinggi pada foto $2{,}5$ cm.</p>
+<p><strong>Kunci:</strong> Ubah $18$ m menjadi $1.800$ cm. Faktor skala foto ke ukuran sebenarnya adalah $1.800/7{,}5=240$. Tinggi sebenarnya $=2{,}5 \times 240=600$ cm, yaitu $6$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Faktor skala di sini diterapkan pada panjang bangun datar. Perubahan luas dan volume tidak dibahas, dan penentuan ukuran dari foto mengandaikan gambar tidak mengalami distorsi yang berbeda pada arah berlainan.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala merangkum rasio yang diperiksa pada Subbab B dan menjadi alat ringkas untuk menyelesaikan berbagai variasi soal pada Subbab D.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum meliputi membalik rasio tanpa mengubah maknanya, mencampur satuan meter dan sentimeter, serta mengalikan panjang ketika konteksnya menuntut pembagian. (Sumber: Heinold, 2018).</p>
+</details>
+
+<details>
+<summary><h3>D. Menyelesaikan Variasi Soal Kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kesebangunan pada situasi dengan informasi yang berbeda-beda, termasuk ukuran yang dicari melalui garis sejajar atau bayangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih hubungan kesebangunan yang sesuai dengan susunan informasi, menyelesaikan ukuran yang belum diketahui, dan menjelaskan mengapa proporsi yang digunakan berlaku.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Soal dengan panjang sisi yang diketahui sebagian.</li>
+<li>Garis sejajar yang menghasilkan segitiga-segitiga sebangun.</li>
+<li>Pengukuran tidak langsung melalui bayangan.</li>
+<li>Pemeriksaan model dan hasil hitung terhadap situasi nyata.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika sebuah garis sejajar dengan salah satu sisi segitiga memotong dua sisi lainnya, segitiga kecil yang terbentuk sebangun dengan segitiga semula. Akibatnya, sisi-sisi bersesuaian sebanding. Notasi panjang tetap merujuk pada ruas yang ditandai pada sketsa; pernyataan kesejajaran harus didukung oleh kondisi soal, bukan diasumsikan dari gambar. Hubungan garis sejajar dan proporsi sisi merupakan dasar penyelesaian ini (Sumber: Euclid, 1956, Prop. VI.2).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambar ulang situasi dan tandai garis yang sejajar atau sudut yang sama.</li>
+<li>Tetapkan dua segitiga yang sebangun serta urutan titik bersesuaian.</li>
+<li>Tulis satu proporsi sisi bersesuaian yang memuat panjang tak diketahui.</li>
+<li>Selesaikan proporsi, kemudian nyatakan hasil dengan satuan dan konteksnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam segitiga $ABC$, titik $D$ terletak pada $AB$ dan titik $E$ terletak pada $AC$, dengan $DE \parallel BC$. Diketahui $AD=8$ cm, $AB=20$ cm, dan $AE=10$ cm. Tentukan $AC$.</p>
+<p><strong>Kunci:</strong> Karena $DE \parallel BC$, $\triangle ADE \sim \triangle ABC$. Maka $AD/AB=AE/AC$, sehingga $8/20=10/AC$. Jadi $AC=20 \times 10/8=25$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menggunakan fakta kesebangunan dan kesejajaran yang diperlukan untuk menyelesaikan soal; pembuktian lengkap teorema garis sejajar dan pembahasan geometri koordinat tidak termasuk cakupan.</p>
+<h4>Keterkaitan</h4>
+<p>Rasio sisi dan faktor skala dari Subbab B dan C dapat digunakan untuk membaca berbagai susunan soal. Kemampuan memilih korespondensi yang tepat juga menjadi dasar menyusun soal serupa pada Subbab E.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap ruas yang tampak sejajar pada sketsa pasti sejajar, memakai panjang seluruh sisi sebagai panjang ruas bagian, atau memilih proporsi tanpa mencocokkan titik bersesuaian.</p>
+</details>
+
+<details>
+<summary><h3>E. Menyusun dan Menilai Soal Serupa</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengembangkan pemahaman dengan menyusun soal baru yang tetap memenuhi syarat kesebangunan serta menilai keabsahan penyelesaiannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengubah data pada soal kesebangunan tanpa merusak hubungan matematisnya, membuat kunci penyelesaian yang lengkap, dan mengidentifikasi langkah pertama yang tidak sah dalam solusi yang keliru.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menentukan pasangan sisi dan sudut sebelum memilih data baru.</li>
+<li>Menyusun data panjang yang konsisten dengan faktor skala tertentu.</li>
+<li>Membedakan variasi konteks dari perubahan struktur matematis.</li>
+<li>Memeriksa solusi melalui substitusi balik dan kesesuaian satuan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Soal serupa memiliki struktur matematis yang sama, meskipun konteks atau nilai datanya berubah. Dalam soal kesebangunan, data panjang baru harus mempertahankan rasio sisi bersesuaian; jika faktor skala dari satu bangun ke bangun lain adalah $k$, setiap sisi bersesuaian harus dikalikan dengan faktor yang sama. Kriteria SAS untuk kesebangunan mensyaratkan dua pasang sisi bersesuaian sebanding dan sudut apitnya sama besar (Sumber: Euclid, 1956, Prop. VI.6).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih konteks dan tentukan dua bangun yang akan dimodelkan.</li>
+<li>Tentukan korespondensi titik serta informasi sudut atau rasio yang menjamin kesebangunan.</li>
+<li>Pilih faktor skala dan tetapkan panjang yang konsisten untuk setiap pasangan sisi.</li>
+<li>Tulis pertanyaan yang dapat dijawab dari data, lalu selesaikan dan uji jawaban dengan memasukkannya kembali ke proporsi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah segitiga pada rancangan memiliki sisi $14$ cm dan $21$ cm yang mengapit sudut $48^\circ$. Segitiga pada model memiliki sisi bersesuaian $10$ cm dan $15$ cm, dengan sudut apit yang sama. Tentukan apakah kedua segitiga sebangun dan hitung faktor skala dari rancangan ke model.</p>
+<p><strong>Kunci:</strong> Perbandingan sisi bersesuaian adalah $10/14=5/7$ dan $15/21=5/7$. Sudut apit sama, sehingga segitiga sebangun menurut SAS. Faktor skala dari rancangan ke model adalah $5/7$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi penyusunan soal pada struktur kesebangunan yang dapat dibenarkan oleh data. Tidak dibahas penyusunan soal dengan data yang tidak cukup untuk memastikan kesebangunan.</p>
+<h4>Keterkaitan</h4>
+<p>Variasi yang disusun harus menggunakan prosedur pemodelan, perbandingan, dan faktor skala dari subbab sebelumnya. Kecermatan menilai solusi menjadi bekal untuk menerapkan langkah penyelesaian secara mandiri pada Subbab F.</p>
+<h4>Kesalahan umum</h4>
+<p>Soal baru tidak otomatis sah hanya karena angkanya tampak masuk akal. Kesalahan yang harus dihindari ialah mengubah satu sisi tanpa mempertahankan rasio, tidak menyebutkan syarat kesebangunan, dan memberikan kunci yang hanya berisi hasil akhir.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan Kesebangunan dalam Pengukuran Sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum penerapan kesebangunan untuk memperoleh ukuran yang sulit diukur langsung, dengan memperhatikan batas asumsi pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih situasi pengukuran tidak langsung yang sesuai, menyusun proporsi berdasarkan kesebangunan, dan melaporkan hasil beserta asumsi serta satuannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengukuran tinggi melalui bayangan atau refleksi pada cermin datar.</li>
+<li>Pencatatan ukuran pembanding dan ukuran objek.</li>
+<li>Pengaruh posisi, kesejajaran, dan kondisi permukaan terhadap model.</li>
+<li>Penafsiran ketelitian hasil pengukuran.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengukuran tidak langsung menggunakan panjang yang dapat diukur untuk menentukan panjang lain melalui bangun-bangun sebangun. Pada metode cermin datar, kesamaan sudut datang dan sudut pantul serta sudut siku-siku terhadap tanah dapat membentuk pasangan segitiga sebangun, jika permukaan tanah datar dan cermin kecil serta tegak. Hubungan proporsi sisi pada segitiga sebangun dapat digunakan dalam soal pengukuran (Sumber: Marecek dkk., 2020, Bab 9.3).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Buat susunan pengukuran yang menghasilkan dua segitiga dengan sudut-sudut bersesuaian sama.</li>
+<li>Tandai tinggi dan jarak mendatar yang bersesuaian pada sketsa.</li>
+<li>Susun perbandingan tinggi terhadap jarak mendatar untuk kedua segitiga.</li>
+<li>Hitung ukuran yang dicari dan laporkan dengan satuan serta asumsi pengukuran.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Seseorang menggunakan cermin datar untuk mengukur menara. Tinggi mata orang tersebut dari tanah adalah $1{,}6$ m. Cermin diletakkan $2{,}4$ m dari orang dan $36$ m dari kaki menara. Dengan asumsi permukaan tanah datar dan susunan pengamatan memenuhi model kesebangunan, tentukan tinggi menara.</p>
+<p><strong>Kunci:</strong> Perbandingan tinggi terhadap jarak mendatar sama, sehingga $1{,}6/2{,}4=H/36$. Maka $H=36 \times 1{,}6/2{,}4=24$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Hasil pengukuran berlaku sesuai asumsi model yang dinyatakan dan bukan pengganti pengukuran profesional. Subbab ini tidak membahas galat instrumen secara mendalam, pembiasan cahaya, atau pengukuran dalam ruang tiga dimensi.</p>
+<h4>Keterkaitan</h4>
+<p>Metode ini menerapkan pemodelan, korespondensi, dan proporsi dari seluruh subbab sebelumnya dalam satu masalah nyata. Kesimpulan yang diperoleh harus tetap ditafsirkan berdasarkan asumsi yang mendukung kesebangunan.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum meliputi memasangkan tinggi dengan jarak yang bukan sisi bersesuaian, mengabaikan perbedaan satuan, dan melaporkan hasil tanpa menyebut asumsi bahwa permukaan serta susunan pengamatan mendukung model segitiga sebangun.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Proyek Mengukur Tinggi Tiang dengan Kesebangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memandu proyek pengukuran tinggi tiang dengan membandingkan tinggi benda dan panjang bayangannya melalui kesebangunan segitiga. Pembahasan dibatasi pada pengukuran lapangan, perhitungan, pencatatan, dan pemeriksaan hasil; sifat segitiga dan segi empat yang menjadi materi utama masing-masing dibahas dalam Buku 04 dan Buku 05, lingkaran dalam Buku 06, sedangkan bangun dan pengukuran ruang termasuk Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Merancang Pengukuran dan Menyiapkan Alat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan alat, besaran, dan kondisi lapangan yang diperlukan agar pengukuran tinggi tiang dapat dimodelkan secara sah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih alat ukur yang sesuai, menentukan besaran yang perlu dicatat, dan memeriksa apakah kondisi lapangan memungkinkan perbandingan bayangan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Alat yang diperlukan: tongkat tegak dengan tinggi diketahui, alat ukur panjang, dan alat bantu untuk memastikan tongkat tegak.</li>
+<li>Besaran yang dicatat: tinggi tongkat, panjang bayangan tongkat, dan panjang bayangan tiang.</li>
+<li>Pengukuran dilakukan pada waktu dan permukaan yang sama agar arah sinar Matahari dan kondisi bidang tanah sebanding.</li>
+<li>Bayangan harus memiliki ujung yang dapat dikenali; panjang diukur dari kaki benda sampai ujung bayangannya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Misalkan $h$ adalah tinggi tiang, $s$ panjang bayangan tiang, $t$ tinggi tongkat, dan $u$ panjang bayangan tongkat. Semua panjang dinyatakan dalam satuan yang sama. Model mengandaikan tiang dan tongkat tegak lurus terhadap tanah yang dianggap datar, sementara sinar Matahari yang membentuk bayangan dapat dianggap sejajar. Dalam kondisi tersebut, segitiga yang terbentuk oleh tinggi benda dan bayangannya sebangun.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah tanah cukup datar dan tongkat dapat dipasang tegak.</li>
+<li>Pastikan bayangan tiang dan tongkat terlihat jelas serta diukur pada waktu yang sama.</li>
+<li>Ukur dan catat $t$, $u$, dan $s$ dengan satuan konsisten; tinggi tiang $h$ menjadi besaran yang dicari.</li>
+<li>Periksa bahwa setiap panjang diukur dari kaki benda ke ujung bayangan, bukan dari titik lain.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah tongkat setinggi $1{,}2$ m memiliki bayangan sepanjang $0{,}8$ m. Pada saat yang sama, bayangan tiang sepanjang $6$ m. Tentukan tinggi tiang dengan model kesebangunan.</p>
+<p><strong>Kunci:</strong> Data memenuhi model kesebangunan. Perbandingan tinggi terhadap bayangan sama, sehingga $h/6=1{,}2/0{,}8$. Maka $h=6(1{,}2/0{,}8)=9$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas persiapan, pemilihan alat, dan asumsi pengukuran; pembuktian kesebangunan serta pengolahan hasil dibahas pada subbab berikutnya. Pembahasan tidak mencakup survei geodetik atau pengukuran dengan instrumen profesional.</p>
+<h4>Keterkaitan</h4>
+<p>Data yang disiapkan di sini menjadi masukan untuk membentuk perbandingan pada Subbab B. Kesebangunan segitiga sebagai dasar perbandingan sejalan dengan kriteria sudut-sudut yang bersesuaian sama besar (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah mengukur pada waktu berbeda, membiarkan tongkat miring, memakai satuan yang tidak konsisten, atau mengukur bayangan dari titik yang bukan kaki benda. Kondisi tersebut merusak kesesuaian model, sekalipun operasi hitungnya benar.</p>
+</details>
+
+<details>
+<summary><h3>B. Mengukur Bayangan dan Menentukan Perbandingan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara memperoleh panjang bayangan dan menyusun perbandingan sisi bersesuaian dari dua segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengukur panjang bayangan dengan titik acuan yang tepat dan menjelaskan mengapa rasio tinggi terhadap panjang bayangan dapat disamakan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bayangan membentuk segitiga siku-siku bersama tinggi benda dan garis sinar yang menuju ujung bayangan.</li>
+<li>Segitiga tongkat dan segitiga tiang memiliki sudut tegak yang sama serta sudut yang dibentuk sinar sejajar yang sama.</li>
+<li>Sisi bersesuaian harus dipasangkan menurut kedudukannya, bukan menurut urutan panjangnya.</li>
+<li>Pengukuran perlu diulang jika batas bayangan tidak jelas atau permukaan tanah berubah kemiringan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika tinggi dan bayangan tongkat berturut-turut adalah $t$ dan $u$, sedangkan tinggi dan bayangan tiang adalah $h$ dan $s$, kesebangunan memberi $\triangle$ tongkat $\sim \triangle$ tiang dengan korespondensi tinggi-ke-tinggi dan bayangan-ke-bayangan. Karena itu, $t/u=h/s$. Notasi $\sim$ menyatakan kesebangunan, bukan kekongruenan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan kaki dan ujung bayangan setiap benda.</li>
+<li>Ukur panjang bayangan pada garis tanah dari kaki ke ujung bayangan.</li>
+<li>Tuliskan pasangan sisi yang bersesuaian: tinggi dengan tinggi dan bayangan dengan bayangan.</li>
+<li>Susun proporsi $t/u=h/s$; jangan menukar hanya satu sisi pada salah satu rasio.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Tongkat setinggi $1{,}4$ m memiliki bayangan $2{,}1$ m. Bayangan tiang pada saat yang sama panjangnya $8{,}4$ m. Berapa tinggi tiang?</p>
+<p><strong>Kunci:</strong> Dari kesebangunan, $h/8{,}4=1{,}4/2{,}1$. Jadi $h=8{,}4(1{,}4/2{,}1)=5{,}6$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berfokus pada pengukuran bayangan dan penetapan korespondensi sisi. Penggunaan proporsi untuk memperoleh tinggi dibahas secara terperinci pada Subbab C.</p>
+<h4>Keterkaitan</h4>
+<p>Perbandingan yang disusun di sini menjadi persamaan untuk menghitung tinggi pada subbab berikutnya. Dasar kesebangunan melalui kesamaan sudut dan hubungan sisi bersesuaian telah dibahas dalam geometri klasik (Sumber: Euclid, 1956, Prop. VI.4).</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah memasangkan tinggi tongkat dengan bayangan tiang, atau membentuk proporsi dengan urutan sisi yang tidak konsisten. Pemeriksaan korespondensi sebelum substitusi dapat mencegah kesalahan tersebut.</p>
+</details>
+
+<details>
+<summary><h3>C. Menghitung Tinggi Tiang dengan Proporsi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan proporsi sisi-sisi bersesuaian untuk memperoleh tinggi tiang dan menafsirkan hasilnya sesuai satuan pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyelesaikan perhitungan tinggi tiang dari data tinggi benda pembanding dan panjang kedua bayangan, dengan langkah aljabar yang dapat diperiksa.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesebangunan menghasilkan kesamaan rasio sisi-sisi bersesuaian.</li>
+<li>Perkalian silang digunakan untuk mengisolasi tinggi yang belum diketahui.</li>
+<li>Semua panjang harus menggunakan satuan yang sama sebelum perhitungan.</li>
+<li>Hasil akhir ditulis dengan satuan panjang dan diperiksa kewajarannya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Gunakan $t$ untuk tinggi benda pembanding, $u$ untuk panjang bayangannya, $s$ untuk panjang bayangan tiang, dan $h$ untuk tinggi tiang. Dengan segitiga sebangun, $\frac{h}{s}=\frac{t}{u}$, sehingga $h=\frac{st}{u}$ untuk $u\ne0$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan satuan $t$, $u$, dan $s$ seragam.</li>
+<li>Tulis proporsi sisi bersesuaian $\frac{h}{s}=\frac{t}{u}$.</li>
+<li>Kalikan kedua sisi dengan $s$ untuk memperoleh $h=\frac{st}{u}$.</li>
+<li>Substitusikan data, hitung, lalu tuliskan satuan dan makna hasil.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah benda pembanding setinggi $1{,}6$ m memiliki bayangan sepanjang $2{,}4$ m. Bayangan tiang panjangnya $9{,}6$ m. Hitung tinggi tiang.</p>
+<p><strong>Kunci:</strong> $h=(9{,}6)(1{,}6)/2{,}4=15{,}36/2{,}4=6{,}4$ m. Tinggi tiang adalah $6{,}4$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini mencakup penyelesaian proporsi pada model bayangan. Tidak dibahas pengaruh ketidakpastian alat secara statistik atau metode pengukuran tidak langsung selain kesebangunan.</p>
+<h4>Keterkaitan</h4>
+<p>Perhitungan menggunakan data yang diperoleh melalui prosedur Subbab A dan B, lalu hasil numeriknya disajikan dan diberi konteks pada Subbab D. Rasio luas bangun sebangun tidak diperlukan untuk menentukan tinggi dalam proyek ini (Sumber: Euclid, 1956, Prop. VI.6).</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah membalik salah satu rasio tanpa membalik rasio lainnya, melakukan perkalian silang secara keliru, atau menghilangkan satuan pada jawaban. Persamaan awal perlu diperiksa kembali sebelum hasil diterima.</p>
+</details>
+
+<details>
+<summary><h3>D. Menyajikan Hasil Pengukuran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca menyajikan data, model, langkah hitung, dan kesimpulan pengukuran secara ringkas serta dapat ditelusuri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyusun laporan singkat yang membedakan data hasil ukur, perbandingan matematis, hasil hitung, dan kesimpulan tentang tinggi tiang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Catat waktu dan kondisi pengukuran serta alat yang digunakan.</li>
+<li>Tampilkan data dalam tabel dengan nama besaran dan satuan.</li>
+<li>Tuliskan alasan penggunaan kesebangunan sebelum memasukkan angka.</li>
+<li>Nyatakan hasil sebagai perkiraan tinggi berdasarkan model, bukan sebagai nilai mutlak tanpa ketidakpastian.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Laporan pengukuran adalah catatan yang memuat prosedur, data, hubungan matematis, hasil, dan batas keandalan. Simbol $h$, $s$, $t$, dan $u$ tetap menyatakan tinggi tiang, bayangan tiang, tinggi benda pembanding, dan bayangan benda pembanding.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Buat tabel yang memisahkan besaran terukur dari besaran yang dihitung.</li>
+<li>Nyatakan asumsi bahwa benda tegak, tanah cukup datar, dan sinar yang membentuk bayangan sejajar.</li>
+<li>Tampilkan proporsi dan substitusi angka secara berurutan.</li>
+<li>Tulis kesimpulan dengan nilai, satuan, dan keterangan bahwa hasil merupakan estimasi berdasarkan model.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Untuk laporan proyek, benda pembanding setinggi $1{,}8$ m memiliki bayangan $2{,}7$ m, sedangkan bayangan tiang panjangnya $10{,}8$ m. Tuliskan hasil perhitungan dan kesimpulan satu kalimat.</p>
+<p><strong>Kunci:</strong> $\frac{h}{10{,}8}=\frac{1{,}8}{2{,}7}$, sehingga $h=10{,}8(1{,}8/2{,}7)=7{,}2$ m. Kesimpulan: berdasarkan kesebangunan segitiga dan kondisi pengukuran yang diasumsikan, tinggi tiang diperkirakan $7{,}2$ m.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas penyajian laporan hasil proyek, bukan format karya ilmiah lengkap atau analisis statistik pengukuran berulang.</p>
+<h4>Keterkaitan</h4>
+<p>Hasil hitung dari Subbab C dirangkum di sini agar pembaca lain dapat menelusuri dasar kesimpulan. Pemeriksaan kewajaran laporan dan perhitungan dilanjutkan pada Subbab E (Sumber: Marecek dkk., 2020, Bab 9.3).</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menyajikan angka akhir tanpa satuan, menghilangkan asumsi yang mendasari model, atau menyebut hasil sebagai ukuran pasti. Data mentah dan nilai hasil perhitungan juga perlu dibedakan dengan jelas.</p>
+</details>
+
+<details>
+<summary><h3>E. Memeriksa dan Menilai Hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memeriksa konsistensi proporsi, satuan, dan kewajaran hasil serta menjelaskan keterbatasan estimasi tinggi tiang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menemukan kesalahan proporsi atau satuan dan menilai apakah hasil pengukuran masuk akal berdasarkan data serta kondisi lapangan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Substitusikan hasil ke proporsi awal untuk memeriksa kesetaraan rasio.</li>
+<li>Bandingkan tinggi yang diperoleh dengan skala panjang bayangan terhadap benda pembanding.</li>
+<li>Tinjau dampak permukaan tidak datar, benda yang tidak tegak, dan batas bayangan yang kabur.</li>
+<li>Bedakan kesalahan hitung dari keterbatasan model dan ketidakpastian pengukuran.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemeriksaan hasil adalah pengujian ulang terhadap persamaan dan interpretasi pengukuran, bukan pengukuran baru. Faktor skala dari benda pembanding ke tiang dapat ditulis $k=s/u$; jika kedua segitiga sebangun, tinggi tiang memenuhi $h=kt$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung faktor skala $k=s/u$ dari panjang bayangan yang terukur.</li>
+<li>Periksa apakah tinggi tiang memenuhi $h=kt$.</li>
+<li>Bandingkan rasio $h/s$ dengan $t/u$ menggunakan data yang sama.</li>
+<li>Nyatakan apakah hasil konsisten secara hitung, lalu jelaskan keterbatasan kondisi pengukuran.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Benda pembanding setinggi $2{,}2$ m memiliki bayangan $3{,}3$ m. Bayangan tiang sepanjang $13{,}2$ m. Hitung tinggi tiang dan tunjukkan pemeriksaan rasionya.</p>
+<p><strong>Kunci:</strong> $k=13{,}2/3{,}3=4$, sehingga $h=4(2{,}2)=8{,}8$ m. Pemeriksaan: $h/s=8{,}8/13{,}2=2/3$ dan $t/u=2{,}2/3{,}3=2/3$. Kedua rasio sama, sehingga hasil konsisten dengan model.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menilai konsistensi matematis dan kewajaran model sederhana. Pembahasan tidak mencakup propagasi galat secara kuantitatif atau teknik survei lanjutan.</p>
+<h4>Keterkaitan</h4>
+<p>Pemeriksaan ini menutup proyek dengan menghubungkan hasil hitung dan laporan pada kondisi nyata pengukuran. Faktor skala juga digunakan dalam pembahasan kesebangunan pada sumber geometri yang ditetapkan (Sumber: Heinold, 2018).</p>
+<h4>Kesalahan umum</h4>
+<p>Kesamaan rasio tidak membuktikan bahwa pengukuran lapangan bebas kesalahan; hasil tetap bergantung pada asumsi model. Kesalahan lain ialah memeriksa dengan persamaan yang sama tetapi memasangkan sisi yang tidak bersesuaian, atau mencampur satuan saat menghitung faktor skala.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Menaksir Panjang dengan Kesebangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan kesebangunan untuk menaksir panjang yang sulit diukur langsung, memeriksa perbandingan sisi, menentukan faktor skala, dan menyelesaikan masalah pengukuran tidak langsung. Bab ini memakai sifat segitiga dan bangun datar sebagai prasyarat, bukan mengulang pembahasan dasar pada Buku 04 Segitiga, Buku 05 Segi Empat, atau Buku 06 Lingkaran; pembahasan dibatasi pada geometri datar dan tidak meluas ke kesebangunan bangun ruang dalam Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Memperkirakan Panjang dengan Segitiga Sebangun</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan penaksiran panjang melalui kesebangunan segitiga dan pemeriksaan kewajaran hasilnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memodelkan situasi pengukuran dengan dua segitiga sebangun, menentukan panjang yang belum diketahui, serta menilai apakah hasil hitung sesuai dengan konteks dan ketelitian data.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemodelan ukuran yang tidak dapat diukur langsung dengan segitiga sebangun.</li>
+<li>Korespondensi sudut dan sisi yang bersesuaian.</li>
+<li>Pemeriksaan kewajaran hasil berdasarkan ukuran pembanding dan satuan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga sebangun memiliki sudut-sudut bersesuaian yang sama besar dan perbandingan sisi-sisi bersesuaian yang sama. Notasi $\triangle ABC \sim \triangle DEF$ menyatakan korespondensi berurutan $A \leftrightarrow D$, $B \leftrightarrow E$, dan $C \leftrightarrow F$. Penaksiran di sini berarti memperoleh ukuran yang belum diketahui melalui model geometri dan data pembanding, bukan menebak tanpa dasar. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan objek dan ukuran yang hendak ditaksir, lalu gambarkan segitiga yang mewakili situasi.</li>
+<li>Tunjukkan kesamaan dua sudut bersesuaian sebagai dasar kesebangunan.</li>
+<li>Pasangkan sisi-sisi bersesuaian sesuai urutan titik pada notasi segitiga.</li>
+<li>Bentuk proporsi, hitung panjang yang dicari, lalu periksa satuan dan kewajaran hasil.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah tongkat setinggi $1{,}5$ m memiliki bayangan sepanjang $2$ m. Pada saat yang sama, sebuah pohon memiliki bayangan sepanjang $8$ m. Dengan menganggap sinar matahari sejajar, taksir tinggi pohon.</p>
+<p><strong>Kunci:</strong> Segitiga yang dibentuk tongkat dan bayangannya sebangun dengan segitiga yang dibentuk pohon dan bayangannya. Jika tinggi pohon $h$, maka $\frac{h}{8}=\frac{1{,}5}{2}$, sehingga $h=8 \times \frac{1{,}5}{2}=6$ m. Hasil ini masuk akal karena bayangan pohon empat kali panjang bayangan tongkat, sehingga tingginya juga empat kali tinggi tongkat.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas penaksiran panjang melalui kesebangunan segitiga dan tidak mengembangkan teori pengukuran bayangan, trigonometri, atau ketidakpastian pengukuran secara mendalam.</p>
+<h4>Keterkaitan</h4>
+<p>Penentuan segitiga yang bersesuaian menjadi dasar untuk memeriksa rasio sisi secara sistematis pada Subbab B dan untuk menerapkan faktor skala pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah membandingkan sisi yang tidak bersesuaian, mengabaikan kesamaan sudut sebagai dasar kesebangunan, atau menuliskan hasil tanpa satuan dan pemeriksaan kewajaran.</p>
+</details>
+
+<details>
+<summary><h3>B. Memeriksa Perbandingan Sisi Bersesuaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca menyusun dan menguji perbandingan sisi setelah pasangan bangun sebangun ditetapkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan sisi-sisi bersesuaian, menuliskan perbandingannya dalam urutan yang konsisten, dan memeriksa apakah data memenuhi rasio kesebangunan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Korespondensi titik dan sisi pada bangun sebangun.</li>
+<li>Rasio sisi bersesuaian dan penggunaannya untuk mencari panjang yang belum diketahui.</li>
+<li>Pemeriksaan konsistensi beberapa pasangan sisi.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\triangle ABC \sim \triangle DEF$, maka urutan notasi menetapkan pasangan sisi $AB \leftrightarrow DE$, $BC \leftrightarrow EF$, dan $AC \leftrightarrow DF$. Rasio yang dibandingkan harus memakai urutan pasangan yang sama; misalnya $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tuliskan korespondensi titik berdasarkan informasi kesebangunan atau diagram.</li>
+<li>Susun rasio sisi-sisi bersesuaian dengan urutan yang konsisten.</li>
+<li>Substitusikan panjang yang diketahui dan selesaikan persamaan untuk panjang yang dicari.</li>
+<li>Uji rasio lain yang tersedia untuk memastikan data tidak bertentangan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki sisi-sisi bersesuaian masing-masing sepanjang $9$ cm dan $15$ cm pada satu pasangan, serta $12$ cm dan $x$ cm pada pasangan lain. Tentukan $x$.</p>
+<p><strong>Kunci:</strong> Dengan urutan pasangan yang sama, $\frac{9}{15}=\frac{12}{x}$. Perkalian silang memberi $9x=180$, sehingga $x=20$ cm. Rasio sisi pertama adalah $\frac{9}{15}=\frac{3}{5}$; rasio sisi kedua, $\frac{12}{20}=\frac{3}{5}$, sehingga hasilnya konsisten.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berfokus pada rasio sisi bangun yang kesebangunannya telah diketahui; pembuktian kesebangunan dan pembahasan bangun selain geometri datar tidak menjadi fokus.</p>
+<h4>Keterkaitan</h4>
+<p>Rasio sisi yang konsisten menghasilkan dasar untuk memahami faktor skala, yang merangkum perbandingan sisi bersesuaian dalam satu nilai.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan lazim adalah membalik hanya satu rasio, memasangkan sisi berdasarkan tampilan gambar alih-alih korespondensi titik, atau menganggap satu pasangan rasio cukup untuk mengabaikan data lain yang bertentangan.</p>
+</details>
+
+<details>
+<summary><h3>C. Menentukan dan Menggunakan Faktor Skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan faktor skala sebagai rasio tetap antara panjang-panjang bersesuaian pada bangun sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan faktor skala dari pasangan sisi bersesuaian dan menggunakannya untuk menghitung panjang pada bangun hasil pembesaran atau pengecilan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor skala sebagai rasio panjang sisi bersesuaian.</li>
+<li>Pembedaan faktor skala dari rasio luas.</li>
+<li>Penggunaan skala pada gambar, model, dan pengukuran langsung yang sederhana.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor skala $k$ adalah rasio panjang pada bangun hasil terhadap panjang sisi bersesuaian pada bangun asal, dengan urutan rasio dinyatakan secara eksplisit. Jika $\frac{\text{panjang hasil}}{\text{panjang asal}}=k$, maka panjang hasil sama dengan $k$ kali panjang asal. Untuk bangun datar sebangun, rasio luasnya adalah $k^2$, bukan $k$. (Sumber: Euclid, 1956, Prop. VI.19)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bangun asal dan bangun hasil serta pasangan sisi bersesuaian.</li>
+<li>Hitung $k=\frac{\text{panjang sisi pada bangun hasil}}{\text{panjang sisi bersesuaian pada bangun asal}}$.</li>
+<li>Kalikan panjang sisi lain pada bangun asal dengan $k$ untuk memperoleh panjang bersesuaian pada bangun hasil.</li>
+<li>Pastikan semua panjang menggunakan satuan yang sama dan periksa apakah $k$ menunjukkan pembesaran atau pengecilan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah model memiliki panjang $7$ cm. Panjang sisi bersesuaian pada benda sebenarnya adalah $28$ cm. Jika lebar model $4{,}5$ cm, tentukan lebar benda sebenarnya.</p>
+<p><strong>Kunci:</strong> Faktor skala dari model ke benda sebenarnya ialah $k=\frac{28}{7}=4$. Lebar benda sebenarnya adalah $4 \times 4{,}5=18$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas faktor skala untuk panjang dan rasio luas pada bangun datar; rasio volume bangun ruang tidak dibahas di sini.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala menyederhanakan perbandingan sisi yang dibahas pada Subbab B dan digunakan untuk menafsirkan hasil pengukuran pada konteks nyata di Subbab F.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan membalik rasio tanpa mengubah makna faktor skala, mencampur satuan, atau menggunakan $k$ sebagai rasio luas; untuk luas bangun datar sebangun, faktor yang berlaku adalah $k^2$.</p>
+</details>
+
+<details>
+<summary><h3>D. Menghitung Panjang Sisi yang Belum Diketahui</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan proporsi sisi-sisi bersesuaian untuk menentukan panjang yang belum diketahui pada bangun sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membentuk persamaan proporsi dari sisi-sisi bersesuaian, menyelesaikannya, dan memeriksa hasil terhadap rasio yang sama.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menentukan sisi yang bersesuaian sebelum menyusun persamaan.</li>
+<li>Menyelesaikan proporsi dengan perkalian silang.</li>
+<li>Memeriksa jawaban melalui substitusi kembali dan keseragaman satuan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Proporsi adalah kesamaan dua rasio. Pada bangun sebangun, rasio panjang sisi-sisi bersesuaian tetap sama. Jika sisi $a$ bersesuaian dengan $d$ dan sisi $b$ bersesuaian dengan $e$, maka $\frac{a}{d}=\frac{b}{e}$. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat pasangan sisi bersesuaian dengan merujuk pada urutan titik atau tanda pada gambar.</li>
+<li>Tulis kesamaan rasio dengan urutan yang konsisten.</li>
+<li>Gunakan perkalian silang untuk membentuk persamaan linear dan selesaikan variabelnya.</li>
+<li>Substitusikan hasil ke rasio awal untuk memeriksa kesesuaian.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua bangun sebangun memiliki pasangan sisi bersesuaian sepanjang $14$ cm dan $21$ cm. Sisi lain pada bangun pertama sepanjang $16$ cm bersesuaian dengan sisi sepanjang $x$ cm pada bangun kedua. Tentukan $x$.</p>
+<p><strong>Kunci:</strong> Rasio bangun kedua terhadap bangun pertama adalah $\frac{21}{14}=\frac{3}{2}$. Maka $\frac{x}{16}=\frac{21}{14}$, sehingga $14x=336$ dan $x=24$ cm. Pemeriksaan memberi $\frac{24}{16}=\frac{3}{2}$, sesuai dengan rasio faktor skala.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini mengasumsikan kesebangunan telah ditetapkan dan berfokus pada penentuan panjang sisi, bukan pembuktian kesebangunan atau penyelesaian sistem persamaan yang lebih kompleks.</p>
+<h4>Keterkaitan</h4>
+<p>Prosedur proporsi ini menggabungkan pemeriksaan rasio sisi pada Subbab B dengan penggunaan faktor skala pada Subbab C.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menyusun proporsi dengan urutan sisi yang tidak konsisten, melakukan perkalian silang secara keliru, atau berhenti setelah memperoleh nilai tanpa menguji rasio kembali.</p>
+</details>
+
+<details>
+<summary><h3>E. Menaksir Panjang pada Segitiga Siku-Siku Sebangun</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan kesebangunan pada segitiga siku-siku untuk menemukan panjang yang belum diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat mengenali segitiga-segitiga siku-siku sebangun dalam konfigurasi sederhana, memasangkan sisi-sisinya, dan menghitung panjang yang dicari dengan proporsi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesamaan sudut sebagai dasar kesebangunan segitiga siku-siku.</li>
+<li>Korespondensi sisi pada segitiga besar dan segitiga kecil.</li>
+<li>Penerapan proporsi untuk menaksir panjang tanpa mengulang pembuktian teorema Pythagoras.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Segitiga siku-siku yang memiliki satu sudut lancip bersesuaian sama besar akan sebangun karena keduanya juga memiliki sudut siku-siku yang sama. Dalam konfigurasi garis tinggi pada hipotenusa, segitiga-segitiga yang terbentuk dapat memiliki sudut-sudut bersesuaian yang sama. (Sumber: Euclid, 1956, Prop. VI.8)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi sudut siku-siku dan sudut lancip yang sama pada segitiga-segitiga yang dibandingkan.</li>
+<li>Tetapkan urutan titik dan pasangan sisi bersesuaian.</li>
+<li>Susun proporsi sisi yang sesuai dengan konfigurasi, lalu selesaikan panjang yang dicari.</li>
+<li>Periksa apakah panjang hasil positif, bersatuan tepat, dan sesuai dengan posisi sisi pada gambar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada segitiga siku-siku, sebuah garis tinggi dari sudut siku-siku membagi hipotenusa menjadi dua ruas sepanjang $10$ cm dan $40$ cm. Tentukan panjang garis tinggi tersebut.</p>
+<p><strong>Kunci:</strong> Segitiga kecil di kiri, segitiga kecil di kanan, dan segitiga semula sebangun. Untuk garis tinggi $h$, berlaku $h^2=10 \times 40$. Jadi $h^2=400$ dan karena panjang bernilai positif, $h=20$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menggunakan hubungan kesebangunan pada konfigurasi segitiga siku-siku yang dinyatakan; pembuktian lengkap teorema Pythagoras dan pembahasan seluruh sifat segitiga tetap berada di luar cakupan.</p>
+<h4>Keterkaitan</h4>
+<p>Kesebangunan segitiga siku-siku merupakan penerapan khusus prinsip sudut dan proporsi yang dipakai pada subbab sebelumnya, serta dapat menjadi model pengukuran tidak langsung.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan menganggap setiap segitiga pada gambar otomatis sebangun. Periksa sudut bersesuaian terlebih dahulu, dan bedakan panjang garis tinggi dari panjang ruas-ruas hipotenusa.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan Kesebangunan dalam Pengukuran Tidak Langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum penggunaan kesebangunan untuk memperkirakan ukuran objek melalui objek pembanding yang dapat diukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menerjemahkan situasi pengukuran tidak langsung menjadi model segitiga sebangun, menghitung ukuran yang dicari, dan menyatakan asumsi yang membuat model tersebut berlaku.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengukuran tinggi atau panjang melalui bayangan dan pembanding berukuran diketahui.</li>
+<li>Pemilihan data yang dapat dibandingkan dan penyamaan satuan.</li>
+<li>Asumsi model serta batas ketelitian hasil taksiran.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengukuran tidak langsung adalah penentuan ukuran melalui hubungan geometri dengan besaran yang dapat diukur langsung. Pada metode bayangan, objek dan bayangannya membentuk segitiga yang sebangun dengan segitiga pembanding apabila permukaan tanah setara dan sinar matahari dianggap sejajar. (Sumber: Heinold, 2018)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan objek yang dicari ukurannya dan objek pembanding, termasuk panjang bayangan masing-masing.</li>
+<li>Nyatakan asumsi yang diperlukan, seperti sinar matahari sejajar dan permukaan datar.</li>
+<li>Susun proporsi tinggi terhadap panjang bayangan untuk kedua segitiga.</li>
+<li>Hitung ukuran yang dicari, lalu laporkan hasil dengan satuan dan tingkat ketelitian yang sesuai dengan data.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah tongkat sepanjang $1{,}2$ m menghasilkan bayangan sepanjang $1{,}8$ m. Pada waktu yang sama, sebuah menara menghasilkan bayangan sepanjang $13{,}5$ m. Dengan asumsi permukaan datar dan sinar matahari sejajar, taksir tinggi menara.</p>
+<p><strong>Kunci:</strong> Jika tinggi menara $H$, kesebangunan memberi $\frac{H}{13{,}5}=\frac{1{,}2}{1{,}8}=\frac{2}{3}$. Maka $H=13{,}5 \times \frac{2}{3}=9$ m. Nilai ini merupakan taksiran berdasarkan asumsi yang disebutkan.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas model pengukuran tidak langsung dengan kesebangunan pada bidang datar; pengaruh perspektif kamera, kemiringan permukaan, refraksi, dan analisis galat terperinci tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menyatukan penaksiran, pemeriksaan rasio, faktor skala, dan perhitungan sisi yang telah dipelajari dalam konteks pengukuran nyata.</p>
+<h4>Kesalahan umum</h4>
+<p>Hasil dapat menyimpang jika pengukuran tidak dilakukan pada waktu yang sama, permukaan tidak setara, satuan tidak disamakan, atau bayangan yang dibandingkan bukan milik objek yang dimodelkan.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji Kesebangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara menentukan dan membuktikan kesebangunan, menghitung faktor skala, serta memeriksa hasil pada segitiga dan bangun datar. Sifat dasar segitiga dan segi empat hanya digunakan sebagai prasyarat, bukan dibahas ulang seperti dalam Buku 04 Segitiga dan Buku 05 Segi Empat; lingkaran dibatasi pada konteks yang diperlukan dan bukan pengembangan materi Buku 06 Lingkaran. Bangun ruang, termasuk perbandingan luas permukaan dan volume, berada di luar cakupan bab ini dan Rumpun 04 Geometri Ruang.</p>
+
+<details>
+<summary><h3>A. Menguji kesebangunan dengan kriteria sudut-sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan kesebangunan segitiga melalui kesamaan dua pasang sudut bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan apakah dua segitiga sebangun dengan menunjukkan pasangan sudut bersesuaian dan alasan bahwa pasangan sudut ketiga juga sama.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kriteria sudut-sudut (AA) untuk kesebangunan segitiga.</li>
+<li>Penentuan korespondensi titik sebelum membandingkan sudut.</li>
+<li>Pembedaan antara kesamaan bentuk dan kesamaan ukuran.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga sebangun jika sudut-sudut bersesuaian sama besar dan sisi-sisi bersesuaian memiliki perbandingan yang sama. Notasi $\triangle ABC \sim \triangle DEF$ menyatakan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, dan $C\leftrightarrow F$. Jika dua pasang sudut bersesuaian sama, pasangan ketiga sama karena jumlah sudut dalam setiap segitiga $180^\circ$. (Sumber: Euclid, 1956, Prop. VI.4)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tandai sudut-sudut yang diketahui sama besar.</li>
+<li>Pastikan sudut yang dibandingkan berada pada korespondensi yang sama.</li>
+<li>Gunakan jumlah sudut segitiga untuk memperoleh kesamaan sudut ketiga bila diperlukan.</li>
+<li>Simpulkan kesebangunan dengan urutan titik yang benar; jangan menyimpulkan kesamaan panjang sisi hanya dari satu pasang sudut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam $\triangle ABC$, sudut $A=38^\circ$ dan $B=67^\circ$. Dalam $\triangle DEF$, sudut $D=38^\circ$ dan $E=67^\circ$. Tentukan apakah kedua segitiga sebangun dan tentukan sudut sisanya.</p>
+<p><strong>Kunci:</strong> $C=180^\circ-38^\circ-67^\circ=75^\circ$ dan $F=75^\circ$. Karena $A=D$ dan $B=E$, $\triangle ABC\sim\triangle DEF$ dengan korespondensi $A\leftrightarrow D$, $B\leftrightarrow E$, $C\leftrightarrow F$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya menguji kesebangunan segitiga berdasarkan sudut; pembuktian dengan perbandingan sisi dan pembahasan sifat khusus segitiga tidak dikembangkan.</p>
+<h4>Keterkaitan</h4>
+<p>Kriteria sudut-sudut menjadi cara awal mengenali kesebangunan dan dapat digunakan untuk membenarkan perbandingan sisi pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesamaan satu pasang sudut saja tidak cukup; selain itu, urutan huruf dalam notasi kesebangunan harus menunjukkan korespondensi yang tepat.</p>
+</details>
+
+<details>
+<summary><h3>B. Menguji kesebangunan dengan sisi-sudut-sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan dua perbandingan sisi dan kesamaan sudut apit untuk membuktikan kesebangunan segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat memeriksa syarat SAS secara terurut dan menyimpulkan kesebangunan hanya apabila sudut yang sama merupakan sudut apit dari sisi-sisi yang dibandingkan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesamaan rasio dua pasang sisi bersesuaian.</li>
+<li>Kesamaan sudut apit kedua pasang sisi tersebut.</li>
+<li>Kesesuaian antara urutan sisi, sudut, dan titik.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria SAS menyatakan bahwa dua segitiga sebangun jika dua pasang sisi bersesuaian memiliki rasio sama dan sudut apitnya sama besar. Rasio harus ditulis dengan urutan korespondensi yang konsisten. (Sumber: Euclid, 1956, Prop. VI.6)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih dua pasang sisi yang bersesuaian.</li>
+<li>Hitung atau sederhanakan rasio kedua pasang sisi dan pastikan nilainya sama.</li>
+<li>Periksa bahwa sudut yang diketahui sama adalah sudut di antara sisi-sisi tersebut.</li>
+<li>Tuliskan kesimpulan kesebangunan dengan urutan titik yang sesuai.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga memiliki sisi-sisi yang mengapit sudut masing-masing sepanjang $8$ cm dan $12$ cm, serta $10$ cm dan $15$ cm. Sudut apit keduanya sama besar, yaitu $52^\circ$. Apakah kedua segitiga sebangun?</p>
+<p><strong>Kunci:</strong> $\frac{8}{10}=\frac{12}{15}=\frac45$, dan sudut apit sama-sama $52^\circ$. Jadi, kedua segitiga sebangun berdasarkan SAS. Korespondensinya memasangkan sisi $8$ dengan $10$ dan sisi $12$ dengan $15$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi pengujian pada kriteria SAS; kesamaan sudut yang bukan sudut apit tidak memenuhi syarat yang sedang digunakan.</p>
+<h4>Keterkaitan</h4>
+<p>Kriteria SAS melengkapi kriteria AA dengan memanfaatkan informasi panjang sisi dan sudut apit.</p>
+<h4>Kesalahan umum</h4>
+<p>Kesalahan utama ialah membandingkan dua pasang sisi tetapi menggunakan sudut yang bukan sudut apit, atau membalik urutan rasio hanya pada salah satu pasangan.</p>
+</details>
+
+<details>
+<summary><h3>C. Menguji kesebangunan dengan sisi-sisi-sisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguji kesebangunan segitiga melalui kesamaan rasio ketiga pasang sisi bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menyusun korespondensi sisi, membandingkan ketiga rasio, dan menyatakan kesimpulan berdasarkan kriteria SSS.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbandingan tiga pasang sisi bersesuaian.</li>
+<li>Faktor skala yang sama untuk seluruh sisi.</li>
+<li>Pemeriksaan bahwa pasangan sisi mengikuti urutan titik yang ditetapkan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kriteria SSS menyatakan dua segitiga sebangun jika ketiga pasang sisi bersesuaian sebanding dengan faktor yang sama. Jika $\triangle ABC\sim\triangle DEF$, maka $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}$. (Sumber: Euclid, 1956, Prop. VI.5)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan korespondensi titik dan sisi dari informasi atau urutan notasi.</li>
+<li>Tulis tiga rasio sisi bersesuaian dalam arah yang sama.</li>
+<li>Sederhanakan rasio dan periksa bahwa ketiganya sama.</li>
+<li>Jika ketiganya sama, simpulkan kedua segitiga sebangun; jika tidak, kriteria SSS tidak terpenuhi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Panjang sisi sebuah segitiga adalah $9$, $12$, dan $15$ cm. Panjang sisi segitiga lain yang bersesuaian adalah $15$, $20$, dan $25$ cm. Uji kesebangunannya.</p>
+<p><strong>Kunci:</strong> $\frac{9}{15}=\frac{12}{20}=\frac{15}{25}=\frac35$. Ketiga rasio sama, sehingga kedua segitiga sebangun berdasarkan SSS.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berfokus pada SSS untuk segitiga dan tidak membahas pembuktian kongruensi atau klasifikasi segitiga.</p>
+<h4>Keterkaitan</h4>
+<p>Kriteria SSS berguna ketika seluruh panjang sisi diketahui, sedangkan subbab A dan B memerlukan informasi sudut.</p>
+<h4>Kesalahan umum</h4>
+<p>Jangan memasangkan sisi berdasarkan panjang terkecil atau terbesar saja tanpa memeriksa korespondensi titik; rasio yang tercampur tidak dapat digunakan sebagai bukti.</p>
+</details>
+
+<details>
+<summary><h3>D. Menentukan korespondensi dan faktor skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan urutan titik pada notasi kesebangunan dengan rasio panjang sisi bersesuaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membaca korespondensi bangun, menentukan faktor skala, dan memperoleh panjang sisi yang belum diketahui dengan satuan yang konsisten.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Korespondensi titik dan sisi pada dua bangun sebangun.</li>
+<li>Faktor skala sebagai rasio panjang sisi bersesuaian.</li>
+<li>Pembedaan faktor pembesaran dan faktor pengecilan berdasarkan arah perbandingan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk bangun sebangun, faktor skala $k$ dari bangun pertama ke bangun kedua didefinisikan sebagai panjang pada bangun kedua dibagi panjang sisi bersesuaian pada bangun pertama. Dengan demikian, jika $k&gt;1$ terjadi pembesaran dan jika $0&lt;k&lt;1$ terjadi pengecilan. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Baca urutan titik untuk memastikan sisi yang bersesuaian.</li>
+<li>Tentukan arah faktor skala, misalnya dari bangun pertama ke bangun kedua.</li>
+<li>Gunakan $k=\frac{\text{panjang sisi pada bangun kedua}}{\text{panjang sisi bersesuaian pada bangun pertama}}$.</li>
+<li>Kalikan panjang awal dengan $k$ untuk memperoleh panjang pada bangun tujuan; samakan satuan sebelum menghitung.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua segitiga sebangun memiliki korespondensi sisi $AB\leftrightarrow DE$. Jika $AB=14$ cm dan $DE=21$ cm, tentukan faktor skala dari $\triangle ABC$ ke $\triangle DEF$. Jika $BC=18$ cm, tentukan panjang sisi yang bersesuaian dengannya.</p>
+<p><strong>Kunci:</strong> $k=\frac{21}{14}=\frac32$. Panjang sisi yang bersesuaian dengan $BC$ pada segitiga kedua adalah $18\times\frac32=27$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Penghitungan dibatasi pada panjang sisi bangun datar sebangun; perubahan luas dibahas pada subbab F.</p>
+<h4>Keterkaitan</h4>
+<p>Faktor skala merangkum rasio sisi dari kriteria kesebangunan dan menjadi dasar menghitung besaran lain yang berubah akibat skala.</p>
+<h4>Kesalahan umum</h4>
+<p>Faktor skala dapat terbalik jika arah perbandingan tidak dinyatakan. Sisi yang dibandingkan juga harus benar-benar bersesuaian. (Sumber: OpenStax, 2023, Bab 10.3).</p>
+</details>
+
+<details>
+<summary><h3>E. Menggunakan kesebangunan pada garis sejajar dan pengukuran tidak langsung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kesebangunan segitiga untuk menentukan panjang yang sulit diukur langsung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membentuk pasangan segitiga sebangun dari situasi garis sejajar atau pengukuran tidak langsung, lalu menyelesaikan proporsi dengan interpretasi yang sesuai.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sudut-sudut bersesuaian yang terbentuk oleh garis sejajar.</li>
+<li>Penyusunan proporsi sisi pada segitiga sebangun.</li>
+<li>Penggunaan model segitiga untuk bayangan atau skala gambar sederhana.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika sebuah garis sejajar dengan salah satu sisi segitiga memotong dua sisi lainnya, segitiga kecil yang terbentuk sebangun dengan segitiga semula. Perbandingan panjang sisi harus mengikuti korespondensi yang ditetapkan dari sudut-sudutnya. (Sumber: Euclid, 1956, Prop. VI.2)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarkan situasi dan tandai garis-garis sejajar serta sudut-sudut yang sama.</li>
+<li>Identifikasi segitiga yang sebangun dan tulis urutan korespondensi titik.</li>
+<li>Susun satu proporsi sisi bersesuaian dengan satuan yang sama.</li>
+<li>Selesaikan persamaan dan periksa apakah hasilnya masuk akal terhadap ukuran pada gambar atau situasi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam $\triangle ABC$, garis $DE$ sejajar $BC$, dengan $D$ pada $AB$ dan $E$ pada $AC$. Diketahui $AD=6$ cm, $AB=15$ cm, dan $AE=8$ cm. Tentukan $AC$.</p>
+<p><strong>Kunci:</strong> Karena $DE\parallel BC$, $\triangle ADE\sim\triangle ABC$. Maka $\frac{AD}{AB}=\frac{AE}{AC}$, sehingga $\frac6{15}=\frac8{AC}$. Jadi $AC=\frac{8\times15}{6}=20$ cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menggunakan kesebangunan segitiga pada situasi garis sejajar dan pengukuran sederhana; pengembangan teorema garis sejajar di luar kebutuhan proporsi tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Penerapan ini menunjukkan bagaimana kriteria kesebangunan menghasilkan alat hitung untuk menentukan panjang yang tidak diketahui.</p>
+<h4>Kesalahan umum</h4>
+<p>Proporsi menjadi keliru jika sisi yang berhadapan atau sisi yang bersesuaian tertukar. Diagram yang tidak berskala juga tidak boleh dipakai sebagai sumber ukuran.</p>
+</details>
+
+<details>
+<summary><h3>F. Membandingkan luas bangun sebangun</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan antara faktor skala panjang dan rasio luas bangun datar sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menentukan rasio luas dari faktor skala, atau memperoleh faktor skala panjang dari rasio luas yang diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perubahan dua dimensi panjang pada luas.</li>
+<li>Rasio luas bangun sebangun sebagai kuadrat rasio sisi bersesuaian.</li>
+<li>Pembedaan rasio panjang dari rasio luas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika dua bangun datar sebangun memiliki faktor skala panjang $k$, maka rasio luas bangun kedua terhadap bangun pertama adalah $k^2$. Hubungan ini berlaku karena kedua dimensi panjang pada luas masing-masing berubah dengan faktor $k$. (Sumber: Euclid, 1956, Prop. VI.19-20)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan faktor skala panjang dalam arah perbandingan yang diminta.</li>
+<li>Gunakan $\frac{L_2}{L_1}=k^2$ untuk memperoleh rasio luas.</li>
+<li>Jika rasio luas diketahui, ambil akar kuadrat positif untuk mendapatkan faktor skala panjang.</li>
+<li>Periksa kembali arah rasio dan satuan luas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua persegi sebangun memiliki perbandingan sisi bangun kedua terhadap bangun pertama sebesar $5:3$. Jika luas persegi pertama $81$ cm$^2$, tentukan luas persegi kedua.</p>
+<p><strong>Kunci:</strong> Faktor skala panjang $k=\frac53$. Rasio luas adalah $k^2=\frac{25}{9}$. Maka luas persegi kedua $81\times\frac{25}{9}=225$ cm$^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini hanya membahas luas bangun datar sebangun; rasio volume bangun ruang berada di luar cakupan bab.</p>
+<h4>Keterkaitan</h4>
+<p>Hubungan luas memperluas penggunaan faktor skala dari sisi ke besaran dua dimensi tanpa mengubah syarat kesebangunan.</p>
+<h4>Kesalahan umum</h4>
+<p>Rasio luas bukan sama dengan rasio sisi, melainkan kuadratnya. Pastikan pula rasio luas dan faktor skala menggunakan urutan bangun yang sama.</p>
+</details>
+
+<details>
+<summary><h3>G. Memeriksa pembuktian dan hasil kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum pemeriksaan syarat, korespondensi, proporsi, dan kewajaran jawaban dalam soal kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menemukan langkah pertama yang tidak sah dalam suatu penyelesaian dan memperbaiki kesimpulan atau perhitungan berdasarkan kriteria kesebangunan yang tepat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemeriksaan kriteria AA, SAS, atau SSS yang digunakan.</li>
+<li>Pemeriksaan urutan titik dan rasio sisi bersesuaian.</li>
+<li>Pemeriksaan satuan, faktor skala, dan hubungan rasio luas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemeriksaan jawaban berarti menguji setiap klaim terhadap definisi dan syarat kriteria yang dipakai, bukan sekadar mengulang hitungan. Dua segitiga tidak dapat dinyatakan sebangun hanya karena satu pasang sisi sebanding; bukti harus memenuhi salah satu kriteria yang sah. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis data dan klaim kesebangunan dengan notasi yang menunjukkan korespondensi.</li>
+<li>Periksa apakah bukti memenuhi AA, SAS, atau SSS, termasuk syarat sudut apit pada SAS.</li>
+<li>Uji proporsi dengan memasangkan sisi bersesuaian dalam arah yang sama.</li>
+<li>Periksa hasil akhir melalui substitusi balik, satuan, serta kewajaran ukuran dan luas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Seorang siswa menyatakan dua segitiga sebangun karena satu pasang sisi masing-masing berukuran $11$ cm dan $22$ cm. Ia menyimpulkan faktor skala $2$. Apakah bukti itu cukup untuk memastikan kedua segitiga sebangun?</p>
+<p><strong>Kunci:</strong> Tidak cukup. Satu pasang sisi hanya memberi rasio $2$, tetapi tidak membuktikan kesamaan dua pasang sudut (AA), dua rasio sisi beserta sudut apit (SAS), atau tiga rasio sisi (SSS). Faktor skala seluruh bangun belum dapat dipastikan.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini memeriksa penalaran dan hitungan yang menggunakan kesebangunan pada bangun datar; metode pembuktian di luar kriteria yang dibahas tidak dikembangkan.</p>
+<h4>Keterkaitan</h4>
+<p>Pemeriksaan menyatukan kriteria kesebangunan, faktor skala, penerapan proporsi, dan hubungan luas yang telah dibahas sebelumnya.</p>
+<h4>Kesalahan umum</h4>
+<p>Jawaban numerik yang benar belum tentu didukung alasan yang sah. Kekeliruan paling mendasar ialah menyimpulkan kesebangunan dari informasi yang belum memenuhi satu pun kriteria.</p>
+</details>
+</details>
+
+<h2>Daftar Pustaka</h2>
+
+<ul>
+<li>Euclid. (1956). <em>The Thirteen Books of Euclid's Elements, Vol. 1 &amp; Vol. 2</em> (terj. T. L. Heath, Ed. ke-2). Dover Publications. (Lihat pula edisi digital D. E. Joyce, Clark University, <a href="http://aleph0.clarku.edu/~djoyce/elements/bookVI/defVI1.html">Book VI Definition 1</a>, <a href="http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI2.html">Prop. VI.2</a>, dan <a href="http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI5.html">Prop. VI.5</a>).</li>
+<li>Heinold, B. (2018). <em>Notes for Geometry</em>. Department of Mathematics and Computer Science, Mount St. Mary's University. <a href="https://www.brianheinold.net/geometry/geometry_book.html">https://www.brianheinold.net/geometry/geometry_book.html</a></li>
+<li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em> (Bab 9.3: Use Properties of Angles, Triangles, and the Pythagorean Theorem). OpenStax, Rice University. <a href="https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem">https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem</a></li>
+<li>OpenStax. (2023). <em>Contemporary Mathematics</em> (Bab 10.3: Triangles; Bab 10.7: Volume and Surface Area). OpenStax, Rice University. <a href="https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles">https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles</a></li>
+</ul>
