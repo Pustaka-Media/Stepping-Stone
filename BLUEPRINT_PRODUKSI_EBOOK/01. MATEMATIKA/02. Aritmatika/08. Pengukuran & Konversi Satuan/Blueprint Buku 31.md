@@ -481,7 +481,7 @@
 <h4>Poin bahasan</h4><ul><li>Pilih tali atau benang yang tidak mudah melar.</li><li>Tempelkan tali tepat mengikuti jalur lengkungan benda.</li><li>Jangan menarik tali terlalu kencang atau terlalu kendur.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Panjang garis lengkung $L_{\text{lengkung}}$ diukur secara tidak langsung dengan menyamakan panjang tali lentur yang ditempelkan di sepanjang lengkungan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tempelkan tali mengikuti lintasan, lalu ukur panjang bentangan tali lurus: $L_{\text{lengkung}}\approx L_{\text{tali}}$.</p><ol><li>Siapkan tali tak mulur yang lebih panjang dari lengkungan.</li><li>Letakkan ujung tali di titik awal lengkungan.</li><li>Susuri seluruh lengkungan dengan tali menempel rapat.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengukur keliling gelas bundar, lilitkan benang katun rapat mengelilingi bibir gelas tanpa celah. Latihan: mengapa karet gelang tidak cocok dipakai sebagai tali ukur? Jawaban: karena karet gelang dapat melar sehingga panjangnya berubah saat diluruskan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: benang katun yang dililitkan sekali mengelilingi gelas sepanjang $22{,}5\text{ cm}$, sedangkan jika karet ditarik melar panjangnya terbaca $26{,}0\text{ cm}$ (selisih semu $3{,}5\text{ cm}$). Latihan: sebuah pipa melengkung diukur menggunakan tali tak mulur dari tanda $0\text{ cm}$ sampai $48{,}4\text{ cm}$; jika benang melar memberi bacaan $51{,}0\text{ cm}$, berapa selisih galatnya? Jawaban: $51{,}0 - 48{,}4 = 2{,}6\text{ cm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pemilihan dan penempelan tali; penandaan titik ujung dibahas pada subbab B.</p>
 <h4>Keterkaitan</h4><p>Penempelan tali ini dilanjutkan dengan penandaan titik batas pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Memakai benang wol yang melar membuat panjang saat diluruskan tidak lagi sama dengan panjang lengkungan.</p>
@@ -494,7 +494,7 @@
 <h4>Poin bahasan</h4><ul><li>Tandai titik awal jika tidak memakai ujung tali.</li><li>Beri tanda spidol halus atau jepitan tepat di titik akhir.</li><li>Pada benda tertutup seperti lingkaran, tandai titik temu lilitan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika titik awal tali di $T_1$ dan titik akhir di $T_2$, panjang yang diukur ialah jarak sepanjang tali di antara $T_1$ dan $T_2$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Beri tanda tipis pada tali tepat sejajar batas akhir lengkungan.</p><ol><li>Tahan posisi tali agar tidak bergeser.</li><li>Tandai titik temu atau ujung akhir dengan spidol halus.</li><li>Angkat tali dengan hati-hati.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: saat melilitkan pita kertas di sekeliling botol, beri garis pensil tepat di tempat ujung awal bertemu bagian pita. Latihan: apa akibatnya jika tanda spidol terlalu tebal $4\text{mm}$ pada benda kecil? Jawaban: pembacaan menjadi kurang teliti hingga $\pm2\text{mm}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pita kertas dililitkan pada botol mulai tanda $5{,}0\text{ cm}$ hingga titik temu di tanda $28{,}4\text{ cm}$, sehingga panjang lilitan $28{,}4 - 5{,}0 = 23{,}4\text{ cm}$. Latihan: apa akibatnya jika tanda spidol terlalu tebal $4\text{mm}$ pada benda kecil? Jawaban: pembacaan menjadi kurang teliti hingga $\pm2\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penandaan titik pada tali; pengukuran panjang tali lurus dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4><p>Tanda pada tali dari subbab B menjadi batas ukur saat tali diluruskan pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Memegang titik batas hanya dengan jari tanpa menandainya sering bergeser ketika tali dilepas dari benda.</p>
@@ -1287,24 +1287,24 @@
 <h4>Tujuan</h4><p>Menyusun tabel data pengukuran panjang dengan judul kolom, objek, dan hasil ulang yang rapi.</p>
 <h4>Poin bahasan</h4><ul><li>Beri judul tabel yang menjelaskan isi data.</li><li>Buat kolom: No, Objek, Ukur 1, Ukur 2, dan Rata-rata.</li><li>Cantumkan satuan pada kepala kolom atau setiap nilai.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tabel pengukuran baku mengelompokkan objek pada baris dan variabel pengukuran pada kolom dengan satuan seragam.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis satuan utama di kepala kolom (misalnya `Panjang (cm)`) agar isi sel ringkas dan seragam.</p><ol><li>Tentukan kolom yang diperlukan (Objek, Pengukuran, Rata-rata).</li><li>Tetapkan satu satuan pada kepala kolom.</li><li>Isi data secara teratur baris demi baris.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Tabel Ukuran Meja (`cm`): Meja A | $120{,}0$ | $120{,}2$ | $120{,}1$; Meja B | $119{,}8$ | $120{,}0$ | $119{,}9$. Latihan: buatlah header kolom untuk tabel pengukuran lebar $4$ jendela dalam satuan meter. Jawaban: `No | Jendela | Ukur 1 (m) | Ukur 2 (m) | Rata-rata (m)`.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis satuan utama di kepala kolom (misalnya <code>Panjang (cm)</code>) agar isi sel ringkas dan seragam.</p><ol><li>Tentukan kolom yang diperlukan (Objek, Pengukuran, Rata-rata).</li><li>Tetapkan satu satuan pada kepala kolom.</li><li>Isi data secara teratur baris demi baris.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Tabel Ukuran Meja (<code>cm</code>): Meja A | $120{,}0$ | $120{,}2$ | $120{,}1$; Meja B | $119{,}8$ | $120{,}0$ | $119{,}9$. Latihan: buatlah header kolom untuk tabel pengukuran lebar $4$ jendela dalam satuan meter. Jawaban: <code>No | Jendela | Ukur 1 (m) | Ukur 2 (m) | Rata-rata (m)</code>.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada struktur tabel panjang; penulisan satuan di dalam tabel dibahas pada subbab B.</p>
 <h4>Keterkaitan</h4><p>Struktur tabel pada subbab A dilengkapi aturan penulisan satuan pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Mencampur satuan $\text{cm}$ dan $\text{m}$ di dalam satu kolom yang berkepala `(cm)` merusak keterbacaan dan perhitungan tabel.</p>
+<h4>Kesalahan umum</h4><p>Mencampur satuan $\text{cm}$ dan $\text{m}$ di dalam satu kolom yang berkepala <code>(cm)</code> merusak keterbacaan dan perhitungan tabel.</p>
 </details>
 <details>
 <summary><h3>B. Menulis satuan</h3></summary>
 <p><strong>Catatan:</strong> Penulisan satuan baku di tabel dan narasi harus taat asas memakai simbol resmi tanpa titik dan huruf kecil ($\text{mm}, \text{cm}, \text{m}, \text{km}$).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menulis simbol satuan panjang SI secara baku dan konsisten di seluruh laporan.</p>
-<h4>Poin bahasan</h4><ul><li>Simbol satuan metrik ditulis huruf kecil: $\text{mm}, \text{cm}, \text{m}, \text{km}$.</li><li>Jangan menambahkan tanda titik atau huruf 's' jamak (bukan `cms` atau `cm.`).</li><li>Beri spasi antara angka dan satuan ($25\text{ cm}$).</li></ul>
+<h4>Poin bahasan</h4><ul><li>Simbol satuan metrik ditulis huruf kecil: $\text{mm}, \text{cm}, \text{m}, \text{km}$.</li><li>Jangan menambahkan tanda titik atau huruf 's' jamak (bukan <code>cms</code> atau <code>cm.</code>).</li><li>Beri spasi antara angka dan satuan ($25\text{ cm}$).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Simbol satuan SI panjang bersifat tetap dan tidak berubah untuk tunggal maupun jamak, misalnya $1\text{ m}$ dan $15\text{ m}$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Terapkan aturan penulisan `angka + spasi + simbol satuan` di seluruh teks laporan.</p><ol><li>Periksa seluruh simbol satuan agar berhuruf kecil.</li><li>Hapus titik atau huruf tambahan di belakang simbol.</li><li>Pastikan satuan pada tabel dan paragraf selaras.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: penulisan benar ialah $45\text{ cm}$ dan $2{,}5\text{ km}$, bukan `45 Cm.` atau `2,5 Kms`. Latihan: perbaiki penulisan `panjang tali 3,2 Mtr. dan lebar 15 Cms`. Jawaban: `panjang tali 3,2 m dan lebar 15 cm`.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terapkan aturan penulisan <code>angka + spasi + simbol satuan</code> di seluruh teks laporan.</p><ol><li>Periksa seluruh simbol satuan agar berhuruf kecil.</li><li>Hapus titik atau huruf tambahan di belakang simbol.</li><li>Pastikan satuan pada tabel dan paragraf selaras.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: penulisan benar ialah $45\text{ cm}$ dan $2{,}5\text{ km}$, bukan <code>45 Cm.</code> atau <code>2,5 Kms</code>. Latihan: perbaiki penulisan <code>panjang tali 3,2 Mtr. dan lebar 15 Cms</code>. Jawaban: <code>panjang tali 3,2 m dan lebar 15 cm</code>.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penulisan simbol satuan panjang.</p>
 <h4>Keterkaitan</h4><p>Penulisan satuan yang seragam ini memudahkan perhitungan rata-rata pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
-<h4>Kesalahan umum</h4><p>Menulis `M` (kapital) atau `cm.` (bertitik) menyalahi aturan penulisan simbol SI baku.</p>
+<h4>Kesalahan umum</h4><p>Menulis <code>M</code> (kapital) atau <code>cm.</code> (bertitik) menyalahi aturan penulisan simbol SI baku.</p>
 </details>
 <details>
 <summary><h3>C. Menghitung rata-rata</h3></summary>
@@ -1340,7 +1340,7 @@
 <h4>Poin bahasan</h4><ul><li>Cek kelengkapan judul, tabel, satuan, dan kesimpulan.</li><li>Pastikan angka rata-rata sesuai ketelitian alat.</li><li>Nilai kesesuaian antara data tabel dan narasi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Laporan pengukuran panjang dinilai baik bila data konsisten, simbol SI tepat, dan kesimpulan merujuk angka terverifikasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa: struktur tabel, simbol SI, akurasi rata-rata, dan kesimpulan.</p><ol><li>Cocokkan angka di narasi kesimpulan dengan angka di tabel.</li><li>Periksa penulisan simbol satuan SI.</li><li>Berikan catatan perbaikan bila ada kekurangan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: laporan memuat tabel bersatuan `cm`, rata-rata terhitung tepat $75{,}0\text{ cm}$, dan kesimpulan sesuai; laporan dinyatakan memenuhi standar. Latihan: jika narasi laporan menyebut 'lebar meja $75\text{ m}$' padahal tabel menulis $75{,}0\text{ cm}$, apa perbaikannya? Jawaban: samakan narasi menjadi $75{,}0\text{ cm}$ ($0{,}75\text{ m}$).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: laporan memuat tabel bersatuan <code>cm</code>, rata-rata terhitung tepat $75{,}0\text{ cm}$, dan kesimpulan sesuai; laporan dinyatakan memenuhi standar. Latihan: jika narasi laporan menyebut 'lebar meja $75\text{ m}$' padahal tabel menulis $75{,}0\text{ cm}$, apa perbaikannya? Jawaban: samakan narasi menjadi $75{,}0\text{ cm}$ ($0{,}75\text{ m}$).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada evaluasi laporan pengukuran panjang.</p>
 <h4>Keterkaitan</h4><p>Prinsip penyusunan tabel laporan diterapkan pada situasi nyata di subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Membiarkan perbedaan angka atau satuan antara tabel dan paragraf kesimpulan menurunkan keandalan laporan.</p>
