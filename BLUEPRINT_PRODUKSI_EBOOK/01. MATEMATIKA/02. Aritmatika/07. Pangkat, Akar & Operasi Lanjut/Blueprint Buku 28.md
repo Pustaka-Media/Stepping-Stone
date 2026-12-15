@@ -577,30 +577,30 @@
   </details>
 
   <details>
-  <summary><h3>F. Menghindari jebakan nol penahan tempat pada konversi bilangan besar</h3></summary>
+  <summary><h3>F. Mengubah bilangan besar dari satuan kata dan skala majemuk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa mampu membedakan nol di antara angka bukan nol yang wajib dipertahankan dengan nol penutup di sebelah kanan yang diringkas menjadi eksponen.</p>
+  <p>Siswa mampu mengonversi ungkapan bilangan besar berbahasa sehari-hari (seperti ribuan, jutaan, miliaran, atau triliunan) yang memuat koma desimal langsung menjadi notasi ilmiah baku.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Identifikasi nol di tengah (seperti pada 608.000.000) yang tetap ditulis dalam koefisien 6,08</li>
-    <li>Identifikasi nol di akhir bilangan bulat yang diserap ke pangkat sepuluh</li>
-    <li>Pengecekan ulang jumlah digit koefisien sebelum menyatakan bentuk baku selesai</li>
+    <li>Penerjemahan kata skala Indonesia (ribu = 10³, juta = 10⁶, miliar = 10⁹, triliun = 10¹²) menjadi faktor pangkat sepuluh</li>
+    <li>Penyesuaian koefisien desimal agar berada pada rentang 1 ≤ a < 10 saat koefisien awal ≥ 10</li>
+    <li>Penerapan langsung pada data anggaran, populasi, dan statistik publik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada bilangan besar berbentuk a × 10ⁿ, nol yang diapit oleh dua angka bukan nol bersifat signifikan dan tidak boleh dihapus saat membentuk koefisien a; hanya nol di ujung kanan tanpa angka bukan nol sesudahnya yang dapat diringkas ke faktor 10ⁿ.</p>
+  <p>Bilangan besar berbentuk k × (kata skala) diterjemahkan sebagai k × 10ˢ dengan s adalah eksponen skala kata tersebut, lalu dinormalkan menjadi a × 10ⁿ (1 ≤ a < 10) jika k ≥ 10 atau k < 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tandai digit pertama dan digit bukan nol terakhir dari kiri ke kanan. 2. Salin seluruh digit dari awal hingga digit bukan nol terakhir sebagai mantisa dengan koma tepat sesudah digit pertama. 3. Hitung total posisi di kanan digit pertama hingga ujung bilangan bulat sebagai eksponen n.</p>
+  <p>1. Ganti kata skala menjadi pangkat sepuluh yang sesuai (juta = 10⁶, miliar = 10⁹, triliun = 10¹²). 2. Jika koefisien k sudah berada di antara 1 dan 10, hasil sudah baku. 3. Jika k ≥ 10, geser koma ke kiri dan tambahkan jumlah geseran ke eksponen s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bilangan 4.070.500.000 diubah menjadi 4,0705 × 10⁹ karena dua nol di antara 4, 7, dan 5 harus dipertahankan. Latihan: Ubah 9.003.000.000.000 ke notasi ilmiah baku. Kunci: 9,003 × 10¹².</p>
+  <p>Contoh: Anggaran sebesar 24,5 triliun rupiah ditulis 24,5 × 10¹² = 2,45 × 10¹³ rupiah. Latihan: Populasi suatu wilayah tercatat 18,4 juta jiwa; nyatakan dalam notasi ilmiah baku. Kunci: 1,84 × 10⁷ jiwa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada penghilangan nol penutup bilangan bulat besar tanpa membahas aturan ketelitian pengukuran yang dibahas pada Bab 12.</p>
+  <p>Terbatas pada konversi bilangan skala besar positif berbentuk kata skala umum; konversi bentuk campuran nol dan bilangan negatif dibahas pada Subbab 4D dan 4E.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 sebelum beralih ke konversi bilangan sangat kecil pada Bab 5. Ref.: Marecek dkk. (2020) §10.5; Van de Walle dkk. (2020) Bab 10.</p>
+  <p>Menutup Bab 4 sebelum beralih ke konversi bilangan sangat kecil pada Bab 5. Ref.: Marecek dkk. (2020) §10.5; Tohir dkk. (2022) Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghapus nol di tengah bilangan seperti menulis 4.070.500.000 menjadi 4,75 × 10⁹ sehingga mengubah nilai tempat digit 7 dan 5.</p>
+  <p>Menganggap 24,5 triliun langsung sebagai 2,45 × 10¹² tanpa menambahkan +1 pada eksponen ketika menggeser koma satu tempat ke kiri.</p>
 
   </details>
 
@@ -1182,25 +1182,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa mampu menyelaraskan awalan atau eksponen ketika dua besaran notasi ilmiah dikalikan dalam satuan yang sejenis.</p>
+  <p>Siswa mampu menyelaraskan awalan satuan SI yang berbeda ke satuan dasar sebelum mengalikan dua besaran dalam notasi ilmiah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konversi besaran berawalan ke bentuk pangkat sepuluh sebelum perkalian</li>
+    <li>Konversi setiap besaran berawalan satuan berbeda (seperti km dan cm, atau kW dan ms) ke satuan dasar SI</li>
     <li>Penggabungan koefisien dan penjumlahan eksponen pada perkalian dua besaran</li>
     <li>Normalisasi hasil akhir agar koefisien kembali berada pada interval 1 ≤ a < 10</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian dua besaran fisis yang telah dinyatakan dalam satuan dasar yang sama memenuhi (a × 10ᵐ) × (b × 10ⁿ) = (a × b) × 10ᵐ⁺ⁿ, dengan satuan hasil mengikuti hasil kali satuan kedua faktor.</p>
+  <p>Perkalian dua besaran fisis berawalan berbeda dilakukan dengan mengubah setiap awalan ke pangkat sepuluh pada satuan dasar yang sama terlebih dahulu, lalu menerapkan (a × 10ᵐ) × (b × 10ⁿ) = (a × b) × 10ᵐ⁺ⁿ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ubah setiap awalan ke pangkat sepuluh pada satuan dasar yang seragam. 2. Kalikan kedua koefisien desimal. 3. Jumlahkan eksponen pangkat sepuluh. 4. Sesuaikan koefisien dan eksponen bila hasil kali koefisien mencapai 10 atau lebih.</p>
+  <p>1. Ubah masing-masing awalan satuan ke pangkat sepuluh terhadap satuan dasar SI (misal 1 km = 10³ m, 1 cm = 10⁻² m, 1 kW = 10³ W, 1 ms = 10⁻³ s). 2. Kalikan kedua koefisien desimal. 3. Jumlahkan eksponen pangkat sepuluh. 4. Normalkan koefisien ke 1 ≤ a < 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung (2,4 × 10⁴ m) × (5,5 × 10⁻² m). Hasil sementara 13,2 × 10² m² dinormalkan menjadi 1,32 × 10³ m². Latihan: Hitung (3,5 × 10⁶ detik) × (4,0 × 10⁻³ unit/detik). Kunci: 1,4 × 10⁴ unit.</p>
+  <p>Contoh: Hitung luas bidang persegi panjang berukuran 2,4 km × 5,5 cm dalam m². Konversi ke satuan dasar: (2,4 × 10³ m) × (5,5 × 10⁻² m) = 13,2 × 10¹ m² = 1,32 × 10² m². Latihan: Hitung energi pemanas berdaya 3,5 kW selama 4,0 ms dalam satuan joule (J = W·s). Kunci: (3,5 × 10³ W) × (4,0 × 10⁻³ s) = 1,4 × 10¹ J.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada perkalian besaran dua faktor yang satuannya kompatibel; pembagian dan konversi awalan SI mendalam dibahas pada Bab 9 dan Bab 14.</p>
+  <p>Terbatas pada pengantar konversi dua awalan sederhana saat perkalian; sistem awalan SI lengkap dan konversi berantai dibahas pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 8 sebelum memasuki pembagian notasi ilmiah pada Bab 9. Ref.: Thompson & Taylor (2008) Bab 6; Marecek dkk. (2020) §10.5.</p>
+  <p>Melengkapi Bab 8 sebelum memasuki pembagian notasi ilmiah pada Bab 9. Ref.: Thompson & Taylor (2008) NIST SP 811 Bab 7; Marecek dkk. (2020) §10.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengalikan eksponen (misalnya 10⁴ × 10⁻² dianggap 10⁻⁸) alih-alih menjumlahkannya menjadi 10².</p>
+  <p>Langsung mengalikan 2,4 × 5,5 menjadi 13,2 tanpa menyamakan awalan km dan cm ke meter terlebih dahulu.</p>
 
   </details>
 
@@ -1768,11 +1768,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Catat jumlah angka penting atau tempat desimal terkecil dari data masukan. 2. Hitung lengkap dengan kalkulator atau manual. 3. Nyatakan jawaban akhir dalam notasi ilmiah dengan jumlah angka penting yang sah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika luas persegi panjang diukur 3,4 × 10² m × 1,25 × 10² m, layar kalkulator memberi 42.500 m², namun laporan jujurnya adalah 4,3 × 10⁴ m² (2 angka penting; memakai aturan pembulatan genap pada 4,25). Latihan: Hitung massa jenis balok bermassa 4,62 × 10² g dan bervolume 2,1 × 10² cm³, lalu laporkan dalam notasi ilmiah yang sah. Kunci: 4,62 ÷ 2,1 = 2,2 × 10⁰ g/cm³ (2 AP).</p>
+  <p>Contoh: Jika luas persegi panjang diukur 3,4 × 10² m × 1,25 × 10² m, layar kalkulator memberi 42.500 m², namun laporan jujurnya adalah 4,2 × 10⁴ m² (2 angka penting; memakai aturan pembulatan genap pada 4,25). Latihan: Hitung massa jenis balok bermassa 4,62 × 10² g dan bervolume 2,1 × 10² cm³, lalu laporkan dalam notasi ilmiah yang sah. Kunci: 4,62 ÷ 2,1 = 2,2 × 10⁰ g/cm³ (2 AP).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penulisan ketidakpastian eksplisit tipe ± (misal 2,20 ± 0,05).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 dan menjadi bekal ketelitian untuk Bab 13 dan Bab 14. Ref.: Flowers dkk. (2019) §1.5; Thompson &amp; Taylor (2008) NIST SP 811 Bab 7.</p>
+  <p>Menyiapkan pelaporan ketidakpastian pada Subbab 12F serta menjadi bekal ketelitian untuk Bab 13 dan Bab 14. Ref.: Flowers dkk. (2019) §1.5; Thompson &amp; Taylor (2008) NIST SP 811 Bab 7.</p>
 
   </details>
 
@@ -1798,7 +1798,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada penyelarasan jumlah digit dan pangkat sepuluh untuk pelaporan dasar; analisis rambat ralat statistik tingkat lanjut berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 dan mengantar ke teknik penaksiran orde besar pada Bab 13. Ref.: Flowers dkk. (2019) §1.5; Thompson & Taylor (2008) Lampiran B.7.</p>
+  <p>Menutup Bab 12 dan mengantar ke penulisan awalan satuan ilmiah pada Bab 13. Ref.: Flowers dkk. (2019) §1.5; Thompson & Taylor (2008) NIST SP 811 Bab 7 (§7.2).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan (2,486 ± 0,04) × 10³ m di mana nilai utama memiliki tiga angka di belakang koma sementara ketidakpastiannya hanya dua angka di belakang koma.</p>
 
@@ -2385,7 +2385,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada verifikasi aritmetika berbasis notasi ilmiah untuk literasi data; evaluasi metodologi survei berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 sebelum penggunaan teknologi hitung pada Bab 17. Ref.: Tohir dkk. (2022) Bab 1; Van de Walle dkk. (2020) Bab 5.</p>
+  <p>Menutup Bab 16 sebelum pengerjaan proyek Kartu Data Astronomi berbasis data faktual pada Bab 17. Ref.: Tohir dkk. (2022) Bab 1; Van de Walle dkk. (2020) Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung membandingkan koefisien 8,4 dan 4,2 tanpa memperhitungkan selisih eksponen 10⁷ dan 10⁶.</p>
 
@@ -2677,7 +2677,7 @@
   <li>Marecek, L., Anthony-Smith, M., &amp; Honeycutt Mathis, A. (2020). <em>Prealgebra 2e</em>. OpenStax (ISBN 978-1-951693-19-0). Bab 10 (§10.2, §10.4, §10.5). <a href="https://openstax.org/books/prealgebra-2e/pages/10-5-integer-exponents-and-scientific-notation">https://openstax.org/books/prealgebra-2e/pages/10-5-integer-exponents-and-scientific-notation</a></li>
   <li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2020). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (10th ed.). Pearson (ISBN 978-0-13-480208-4). Bab 5, Bab 10, Bab 16, dan Bab 22.</li>
   <li>Tohir, M., As'ari, A. R., Anam, A. C., &amp; Taufiq, I. (2022). <em>Matematika untuk SMP/MTs Kelas VIII</em>. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia. Bab 1 (Bilangan Berpangkat dan Notasi Ilmiah).</li>
-  <li>Thompson, A., &amp; Taylor, B. N. (2008). <em>Guide for the Use of the International System of Units (SI)</em> (NIST Special Publication 811). National Institute of Standards and Technology. Bab 4, Bab 6, Bab 7, Bab 10, dan Lampiran B.7. <a href="https://www.nist.gov/pml/special-publication-811">https://www.nist.gov/pml/special-publication-811</a></li>
+  <li>Thompson, A., &amp; Taylor, B. N. (2008). <em>Guide for the Use of the International System of Units (SI)</em> (NIST Special Publication 811). National Institute of Standards and Technology. Bab 4, Bab 6, Bab 7 (§7.2), dan Bab 10. <a href="https://www.nist.gov/pml/special-publication-811">https://www.nist.gov/pml/special-publication-811</a></li>
   <li>Newell, D. B., &amp; Tiesinga, E. (2019). <em>The International System of Units (SI)</em> (NIST Special Publication 330). National Institute of Standards and Technology.</li>
   <li>Flowers, P., Theopold, K., Langley, R., &amp; Robinson, W. R. (2019). <em>Chemistry 2e</em>. OpenStax (ISBN 978-1-947172-62-3). Bab 1 (§1.5 Measurement Uncertainty, Accuracy, and Precision). <a href="https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision">https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision</a></li>
 </ul>
