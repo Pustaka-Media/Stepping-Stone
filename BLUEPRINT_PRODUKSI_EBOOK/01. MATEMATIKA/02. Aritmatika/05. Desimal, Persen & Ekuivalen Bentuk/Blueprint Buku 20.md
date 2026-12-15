@@ -59,7 +59,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada pecahan kelipatan 1/4 (1/4, 2/4, 3/4, 4/4) dan bentuk senilainya; pecahan perdelapan dibahas pada Bab 3 dan Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan tolok ukur 1/2 dari Subbab 1A dan menjadi acuan taksiran pada Bab 18. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Melanjutkan tolok ukur 1/2 dari Subbab 1A dan menjadi acuan taksiran pada Bab 18. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 1/4 sebagai 0,4 atau 1,4 karena mengambil angka penyebut secara langsung; pencegahannya adalah mengingat 4 x 25 = 100.</p>
 
@@ -143,7 +143,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya menggunakan garis bilangan tertutup [0, 1] dengan label positif; bilangan negatif pada garis bilangan dibahas pada Bab 13F.</p>
   <h4>Keterkaitan</h4>
-  <p>Memvisualisasikan seluruh tolok ukur Subbab 1A-1D dan menjadi dasar pengurutan di Bab 13E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 16.</p>
+  <p>Memvisualisasikan seluruh tolok ukur Subbab 1A-1D dan menjadi dasar pengurutan di Bab 13E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 14 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat jarak ruas tidak seragam saat menggambar garis bilangan sehingga 0,5 tampak tidak tepat di tengah antara 0 dan 1.</p>
 
@@ -346,7 +346,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada verifikasi konversi dua arah untuk penyebut pangkat 10 saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 dengan kebiasaan verifikasi diri sebelum beralih ke penyebut non-sepuluh di Bab 3. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 2 dengan kebiasaan verifikasi diri sebelum beralih ke penyebut non-sepuluh di Bab 3. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya mencocokkan angka pembilang tanpa menghitung jumlah tempat desimal di belakang koma.</p>
 
@@ -437,7 +437,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada faktor 1000 yang tidak membagi habis 100; untuk penyebut 16 (target 10.000) digunakan pembagian bersusun di Bab 4B.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 3B dan menjadi bekal penting untuk Bab 11B (kelompok perdelapan). Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Melanjutkan Subbab 3B dan menjadi bekal penting untuk Bab 11B (kelompok perdelapan). Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 3/125 = 24/1000 menjadi 0,24 karena lupa menyisipkan nol pengisi pada posisi persepuluhan.</p>
 
@@ -493,7 +493,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya menguji status berhenti/berulang melalui faktorisasi prima; penentuan digit desimal berulang dibahas di Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan teoretis antara Bab 3 (desimal berhenti) dan Bab 5 (desimal berulang). Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menjadi jembatan teoretis antara Bab 3 (desimal berhenti) dan Bab 5 (desimal berulang). Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji faktor prima sebelum pecahan disederhanakan sehingga 21/35 = (3x7)/(5x7) keliru dianggap berulang karena penyebut awalnya memuat faktor 7.</p>
 
@@ -668,7 +668,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk verifikasi hasil pembagian bersusun pecahan ke desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi keterampilan audit mandiri pada Bab 2F dan Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Melengkapi keterampilan audit mandiri pada Bab 2F dan Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Salah meletakkan koma saat mengalikan balik sehingga mengira jawaban yang salah sebagai benar.</p>
 
@@ -723,7 +723,7 @@
     <li>Aturan bahwa garis atas hanya diletakkan di atas digit yang benar-benar berulang.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Garis horizontal di atas digit desimal (vinculum atau bar notation, misalnya 0,3̅) menandakan bahwa digit di bawah garis tersebut diulang tak terbatas.</p>
+  <p>Garis horizontal di atas digit desimal (vinculum atau bar notation) diletakkan tepat di atas seluruh digit dalam blok yang berulang tak terbatas (misalnya 0,3̅ untuk satu digit berulang, atau 0,0̅9̅ untuk blok dua digit berulang).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk n = 1..8: n/9 = 0,n̅ (misal 4/9 = 0,4̅, 8/9 = 0,8̅).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -746,20 +746,20 @@
   <p>Menemukan dan menuliskan blok angka berulang dengan panjang periode 2 hingga 6 digit seperti pada penyebut 11 dan 7.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pola dua angka pada penyebut 11: 1/11 = 0,09̅ (0,0909...), 3/11 = 0,27̅ (0,2727...).</li>
-    <li>Pola tiga angka pada penyebut 37 atau 27: 1/27 = 0,037̅ (0,037037...).</li>
-    <li>Pola enam angka siklik pada penyebut 7: 1/7 = 0,142857̅.</li>
+    <li>Pola dua angka pada penyebut 11: 1/11 = 0,0̅9̅ (0,0909...), 3/11 = 0,2̅7̅ (0,2727...).</li>
+    <li>Pola tiga angka pada penyebut 37 atau 27: 1/27 = 0,0̅3̅7̅ (0,037037...).</li>
+    <li>Pola enam angka siklik pada penyebut 7: 1/7 = 0,1̅4̅2̅8̅5̅7̅.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Periode pengulangan adalah banyaknya digit dalam satu blok terkecil yang berulang terus. Seluruh digit dalam blok tersebut diberi satu garis atas utuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk k/11 (1 kurang dari atau sama dengan k kurang dari atau sama dengan 10): pembilang dan penyebut dikali 9 menghasilkan (9k)/99 sehingga polanya 0,(9k)̅, misalnya 4/11 = 36/99 = 0,36̅.</p>
+  <p>Untuk k/11 (1 kurang dari atau sama dengan k kurang dari atau sama dengan 10): pembilang dan penyebut dikali 9 menghasilkan (9k)/99 sehingga polanya 0,a̅b̅ (dengan ab = 9k), misalnya 4/11 = 36/99 = 0,3̅6̅.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tentukan bentuk desimal berulang dari 5/11 dan 2/7. Penyelesaian: 5/11 = 45/99 = 0,45̅; 2 : 7 menghasilkan sisa 2, 6, 4, 5, 1, 3 lalu kembali ke 2 sehingga 2/7 = 0,285714̅. Latihan: Tuliskan bentuk desimal berulang dari 7/11 dan 1/33. Kunci: 0,63̅ dan 0,03̅.</p>
+  <p>Contoh: Tentukan bentuk desimal berulang dari 5/11 dan 2/7. Penyelesaian: 5/11 = 45/99 = 0,4̅5̅; 2 : 7 menghasilkan sisa 2, 6, 4, 5, 1, 3 lalu kembali ke 2 sehingga 2/7 = 0,2̅8̅5̅7̅1̅4̅. Latihan: Tuliskan bentuk desimal berulang dari 7/11 dan 1/33. Kunci: 0,6̅3̅ dan 0,0̅3̅.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup desimal berulang murni (semua angka di belakang koma ikut berulang).</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas Subbab 5B dan menyiapkan konversi balik periode dua angka di Bab 7B. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Memperluas Subbab 5B dan menyiapkan konversi balik periode dua angka di Bab 7B. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira 1/11 = 0,9̅ (lupa angka nol pada persepuluhan) padahal 10 : 11 = 0, baru 100 : 11 = 9 sisa 1, sehingga bloknya 09.</p>
 
@@ -815,7 +815,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk semua bilangan rasional (pecahan a/b dengan a, b bulat, b tidak sama dengan 0); bilangan irasional seperti pi di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyintesis aturan Bab 3E dan Subbab 5A-5D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menyintesis aturan Bab 3E dan Subbab 5A-5D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa menyederhanakan 9/24 menjadi 3/8 terlebih dahulu sehingga keliru menggolongkannya ke berulang campuran karena faktor 3 pada 24.</p>
 
@@ -832,20 +832,20 @@
   <ul>
     <li>Menguraikan notasi garis atas minimal satu digit melampaui batas pembulatan.</li>
     <li>Membulatkan 0,6̅ menjadi 0,67 (dua desimal) atau 0,667 (tiga desimal).</li>
-    <li>Membulatkan 0,16̅ menjadi 0,17 (dua desimal) dan 0,27̅ menjadi 0,27 (dua desimal, digit ketiga 2).</li>
+    <li>Membulatkan 0,16̅ menjadi 0,17 (dua desimal) dan 0,2̅7̅ menjadi 0,27 (dua desimal, digit ketiga 2).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pembulatan desimal berulang adalah menguraikan blok berulang secukupnya lalu menerapkan aturan pembulatan standar dengan menggunakan tanda ≈.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membulatkan ke k tempat desimal, tulis blok berulang hingga digit ke-(k+1), lalu cek apakah digit ke-(k+1) lebih dari atau sama dengan 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bulatkan 0,27̅ dan 0,46̅ hingga dua angka di belakang koma. Penyelesaian: 0,27̅ = 0,2727... memiliki digit ke-3 = 2 (&lt; 5) maka ≈ 0,27; 0,46̅ = 0,4666... memiliki digit ke-3 = 6 (&gt;= 5) maka ≈ 0,47. Latihan: Bulatkan 0,81̅ dan 0,38̅ hingga dua angka di belakang koma. Kunci: 0,82 dan 0,39.</p>
+  <p>Contoh: Bulatkan 0,2̅7̅ dan 0,46̅ hingga dua angka di belakang koma. Penyelesaian: 0,2̅7̅ = 0,2727... memiliki digit ke-3 = 2 (&lt; 5) maka ≈ 0,27; 0,46̅ = 0,4666... memiliki digit ke-3 = 6 (&gt;= 5) maka ≈ 0,47. Latihan: Bulatkan 0,8̅1̅ dan 0,38̅ hingga dua angka di belakang koma. Kunci: 0,82 dan 0,39.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas pembulatan hasil akhir untuk pelaporan; tidak menggantikan pecahan dalam operasi lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 4D dengan Bab 5B-5D serta menyiapkan pembahasan galat pembulatan di Bab 18F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung memotong 0,27̅ menjadi 0,27 tanpa memeriksa digit ketiga (untung kebetulan sama), tetapi gagal pada 0,81̅ karena menulis 0,81 padahal digit ketiganya 8 sehingga harus dibulatkan menjadi 0,82.</p>
+  <p>Langsung memotong 0,2̅7̅ menjadi 0,27 tanpa memeriksa digit ketiga (untung kebetulan sama), tetapi gagal pada 0,8̅1̅ karena menulis 0,81 padahal digit ketiganya 8 sehingga harus dibulatkan menjadi 0,82.</p>
 
   </details>
 
@@ -1018,7 +1018,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk seluruh desimal berhenti positif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 sebelum masuk ke konversi desimal berulang ke pecahan di Bab 7. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 6 sebelum masuk ke konversi desimal berulang ke pecahan di Bab 7. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengecek apakah pecahan sudah paling sederhana sehingga menjawab 0,45 = 15/100 atau 9/200 padahal seharusnya 9/20.</p>
 
@@ -1065,25 +1065,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengonversi desimal berulang berperiode dua digit (seperti 0,36̅) menjadi pecahan berpenyebut 99 lalu menyederhanakannya.</p>
+  <p>Mengonversi desimal berulang berperiode dua digit (seperti 0,3̅6̅) menjadi pecahan berpenyebut 99 lalu menyederhanakannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengalikan dengan 100 karena blok pengulangannya terdiri dari 2 angka.</li>
     <li>Menghitung 100x - x = 99x untuk menghilangkan ekor berulang.</li>
-    <li>Menyederhanakan pecahan berpenyebut 99 dengan faktor 3, 9, atau 11 (0,36̅ = 36/99 = 4/11).</li>
+    <li>Menyederhanakan pecahan berpenyebut 99 dengan faktor 3, 9, atau 11 (0,3̅6̅ = 36/99 = 4/11).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk desimal berulang murni dengan p digit berulang, faktor pengali yang dipakai adalah 10^p (untuk p = 2 dipakai 100), menghasilkan penyebut 99 sebelum disederhanakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>x = 0,ab̅ menjadi 100x = ab,ab̅ menjadi 99x = ab menjadi x = ab/99 (sederhanakan dengan FPB(ab, 99)).</p>
+  <p>x = 0,a̅b̅ menjadi 100x = ab,a̅b̅ menjadi 99x = ab menjadi x = ab/99 (sederhanakan dengan FPB(ab, 99)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ubahlah 0,36̅ dan 0,27̅ menjadi pecahan paling sederhana. Penyelesaian: 0,36̅ = 36/99 = (36:9)/(99:9) = 4/11; 0,27̅ = 27/99 = 3/11. Latihan: Ubahlah 0,45̅ dan 0,15̅ menjadi pecahan paling sederhana. Kunci: 5/11 dan 5/33.</p>
+  <p>Contoh: Ubahlah 0,3̅6̅ dan 0,2̅7̅ menjadi pecahan paling sederhana. Penyelesaian: 0,3̅6̅ = 36/99 = (36:9)/(99:9) = 4/11; 0,2̅7̅ = 27/99 = 3/11. Latihan: Ubahlah 0,4̅5̅ dan 0,1̅5̅ menjadi pecahan paling sederhana. Kunci: 5/11 dan 5/33.</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada desimal berulang murni berperiode 2 digit (dan pola serupa berperiode 3 digit per 999 secara ringkas).</p>
   <h4>Keterkaitan</h4>
-  <p>Membalikkan Bab 5C dan menyiapkan teknik dua pengali di Subbab 7C. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Membalikkan Bab 5C dan menyiapkan teknik dua pengali di Subbab 7C. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengalikan 0,36̅ dengan 10 (bukan 100) sehingga ekor desimalnya menjadi 0,6363... dan tidak sejajar dengan 0,3636... saat dikurangkan.</p>
+  <p>Mengalikan 0,3̅6̅ dengan 10 (bukan 100) sehingga ekor desimalnya menjadi 0,6363... dan tidak sejajar dengan 0,3636... saat dikurangkan.</p>
 
   </details>
 
@@ -1125,7 +1125,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memisahkan bagian bulat sebelum menjalankan metode pengurangan untuk bagian berulangnya.</li>
-    <li>Mengubah 2,45̅ = 2 + 45/99 = 2 5/11 = 27/11.</li>
+    <li>Mengubah 2,4̅5̅ = 2 + 45/99 = 2 5/11 = 27/11.</li>
     <li>Menguji hasil dengan pembagian balik (27 : 11 = 2,4545...).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1133,13 +1133,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>A,d̅ = A + (0,d̅ sebagai pecahan sederhana). Lalu bentuk tak murninya adalah (A x penyebut + pembilang)/penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ubahlah 2,45̅ menjadi pecahan campuran dan pecahan biasa. Penyelesaian: 0,45̅ = 45/99 = 5/11, sehingga 2,45̅ = 2 5/11 = 27/11. Latihan: Ubahlah 3,6̅ dan 1,18̅ menjadi pecahan campuran paling sederhana. Kunci: 3 2/3 dan 1 2/11.</p>
+  <p>Contoh: Ubahlah 2,4̅5̅ menjadi pecahan campuran dan pecahan biasa. Penyelesaian: 0,4̅5̅ = 45/99 = 5/11, sehingga 2,4̅5̅ = 2 5/11 = 27/11. Latihan: Ubahlah 3,6̅ dan 1,1̅8̅ menjadi pecahan campuran paling sederhana. Kunci: 3 2/3 dan 1 2/11.</p>
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk desimal berulang positif yang bernilai lebih dari 1.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan strategi pemisahan bagian bulat dari Bab 6D dengan teknik Bab 7A-7C. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan angka bulat 2 ke dalam pembilang per 99 (menulis 2,45̅ = 245/99) tanpa mengurangkan 2 dari 245 (yang benar 243/99 = 27/11).</p>
+  <p>Memasukkan angka bulat 2 ke dalam pembilang per 99 (menulis 2,4̅5̅ = 245/99) tanpa mengurangkan 2 dari 245 (yang benar 243/99 = 27/11).</p>
 
   </details>
 
@@ -1165,7 +1165,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada argumen aritmetika dan aljabar dasar; pembuktian limit deret geometri tak hingga berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 dengan meluruskan salah satu miskonsepsi paling terkenal tentang desimal berulang. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 7 dengan meluruskan salah satu miskonsepsi paling terkenal tentang desimal berulang. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira 0,999... sedikit lebih kecil dari 1 karena membayangkan angka 9 tersebut berhenti pada posisi tertentu.</p>
 
@@ -1340,7 +1340,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas persen desimal; persen berbentuk pecahan campuran seperti 33 1/3% dibahas di Bab 10D dan 11A.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dengan kasus persen paling rawan keliru sebelum masuk ke konversi pecahan-persen di Bab 9 dan 10. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 8 dengan kasus persen paling rawan keliru sebelum masuk ke konversi pecahan-persen di Bab 9 dan 10. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira 0,25% sudah berbentuk desimal sehingga langsung menghilangkan tanda % dan menulis 0,25 (salah 100 kali lipat).</p>
 
@@ -1487,7 +1487,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus pecahan bernilai lebih dari atau sama dengan 1; persen lebih dari 100% ke pecahan dibahas pada Bab 10E.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan menghubungkan Bab 8C dengan Bab 10E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 9 dan menghubungkan Bab 8C dengan Bab 10E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya mengonversi bagian pecahan dari 2 3/5 dan mengabaikan angka 2, sehingga menjawab 60%.</p>
 
@@ -1662,7 +1662,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk persen positif bernilai antara 0% dan 1%.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 sekaligus membalikkan Bab 8D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 10 sekaligus membalikkan Bab 8D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 0,5% = 1/20 (salah 10 kali lebih besar) karena menyamakan 0,5% dengan 5%.</p>
 
@@ -1725,7 +1725,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk kelipatan 1/8 pada rentang 0 sampai 1; kelipatan lebih dari 1 seperti 9/8 dapat dipecah menjadi 1 + 1/8 = 112,5%.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperdalam Bab 3C dan Bab 9C untuk keluarga perdelapan yang sangat sering muncul pada soal ujian. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Memperdalam Bab 3C dan Bab 9C untuk keluarga perdelapan yang sangat sering muncul pada soal ujian. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 3/8 = 375% karena lupa bahwa 0,375 hanya dikali 100 (bukan 1000) saat diubah menjadi persen.</p>
 
@@ -1741,7 +1741,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pola persembilan: k/9 = 0,k̅ = (11k + k/9)% = 11 1/9% x k (misal 2/9 = 22 2/9%).</li>
-    <li>Pola persebelas: k/11 = 0,(9k)̅ = (9k + k/11)% = 9 1/11% x k (misal 3/11 = 27 3/11%).</li>
+    <li>Pola persebelas: k/11 = 0,a̅b̅ (dengan ab = 9k) = (9k + k/11)% = 9 1/11% x k (misal 3/11 = 27 3/11%).</li>
     <li>Membedakan 1/9 (11 1/9%) dan 1/11 (9 1/11%) yang saling berpasangan angka 9 dan 11.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1749,13 +1749,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>k/9 = (11k + k/9)% untuk 1 kurang dari atau sama dengan k kurang dari atau sama dengan 8; k/11 = (9k + k/11)% untuk 1 kurang dari atau sama dengan k kurang dari atau sama dengan 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nyatakan 4/9 dan 5/11 dalam persen eksak. Penyelesaian: 4/9 = 4 x 11 1/9% = 44 4/9% (atau 44,4̅%); 5/11 = 5 x 9 1/11% = 45 5/11% (atau 45,45̅%). Latihan: Nyatakan 7/9 dan 2/11 dalam persen eksak. Kunci: 77 7/9% dan 18 2/11%.</p>
+  <p>Contoh: Nyatakan 4/9 dan 5/11 dalam persen eksak. Penyelesaian: 4/9 = 4 x 11 1/9% = 44 4/9% (atau 44,4̅%); 5/11 = 5 x 9 1/11% = 45 5/11% (atau 45,4̅5̅%). Latihan: Nyatakan 7/9 dan 2/11 dalam persen eksak. Kunci: 77 7/9% dan 18 2/11%.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk pecahan murni berpenyebut 9 dan 11.</p>
   <h4>Keterkaitan</h4>
   <p>Menjelaskan pola desimal berulang Bab 5B-5C dalam notasi persen. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar antara nilai 1/9 (11,1̅%) dan 1/11 (9,09̅%) karena keduanya melibatkan angka 9 dan 11.</p>
+  <p>Tertukar antara nilai 1/9 (11,1̅%) dan 1/11 (9,0̅9̅%) karena keduanya melibatkan angka 9 dan 11.</p>
 
   </details>
 
@@ -1781,7 +1781,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada pembandingan kedua gaya penulisan persen untuk pecahan berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengembangkan Subbab 1F dan Bab 5F khusus untuk representasi persen. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Mengembangkan Subbab 1F dan Bab 5F khusus untuk representasi persen. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tanda sama dengan (=) pada hasil pembulatan, misalnya menulis 2/3 = 66,7%.</p>
 
@@ -1805,7 +1805,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>P% = P/100. Misal 83,3̅% menjadi 0,83̅ menjadi 90x = 83 - 8 = 75 menjadi x = 75/90 = 5/6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ubahlah 27,27̅% ke pecahan paling sederhana. Penyelesaian: 27,27̅% = 0,2727̅; 100x - x = 27 menjadi 99x = 27 menjadi x = 27/99 = 3/11. Latihan: Ubahlah 16,6̅% dan 44,4̅% ke pecahan paling sederhana. Kunci: 1/6 dan 4/9.</p>
+  <p>Contoh: Ubahlah 27,2̅7̅% ke pecahan paling sederhana. Penyelesaian: 27,2̅7̅% = 0,2̅7̅; 100x - x = 27 menjadi 99x = 27 menjadi x = 27/99 = 3/11. Latihan: Ubahlah 16,6̅% dan 44,4̅% ke pecahan paling sederhana. Kunci: 1/6 dan 4/9.</p>
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk persen dengan pola desimal berulang berperiode 1 atau 2 digit.</p>
   <h4>Keterkaitan</h4>
@@ -1837,7 +1837,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada kesadaran menjaga bentuk eksak selama konversi dan kalkulasi sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 sekaligus menyiapkan evaluasi ketelitian pada Bab 18F. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 11 sekaligus menyiapkan evaluasi ketelitian pada Bab 18F. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira selisih 0,1% tidak berarti saat dikalikan dengan bilangan ribuan atau jutaan.</p>
 
@@ -1928,7 +1928,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk kasus dua bilangan yang nilainya sangat berdekatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Membalikkan kebiasaan selalu mengubah ke desimal dan terhubung ke Bab 13D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Membalikkan kebiasaan selalu mengubah ke desimal dan terhubung ke Bab 13D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 0,33 = 1/3 atau 66,7% = 2/3 karena terbiasa memakai pembulatan dua angka.</p>
 
@@ -1956,7 +1956,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku cepat bila kedua bilangan terpisah oleh tolok ukur 0,5 atau 1 (atau 0,25 / 0,75).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan tolok ukur Bab 1 untuk pengambilan keputusan cepat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 16.</p>
+  <p>Mengaplikasikan tolok ukur Bab 1 untuk pengambilan keputusan cepat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 14 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan metode tolok ukur saat kedua bilangan berada di sisi yang sama (misal 5/9 dan 55% sama-sama lebih dari 50%), di mana konversi tetap diperlukan.</p>
 
@@ -2103,7 +2103,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk deret bilangan positif yang sangat rapat di sekitar satu titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 12C untuk kasus banyak bilangan yang rapat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Melanjutkan Bab 12C untuk kasus banyak bilangan yang rapat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Memotong 2/3 menjadi 0,67 lalu mengira 2/3 lebih besar dari 66,7% (0,667).</p>
 
@@ -2187,7 +2187,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada teknik verifikasi akhir setelah pengurutan selesai.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dengan prosedur kendali mutu yang digunakan juga di Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 13 dengan prosedur kendali mutu yang digunakan juga di Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya mengecek suku pertama dan suku terakhir lalu melewatkan dua suku tengah yang tertukar.</p>
 
@@ -2362,7 +2362,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 14 dengan pedoman penyajian jawaban operasi hitung campuran.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengikat kembali konsep pemilihan bentuk dari Bab 1F setelah pembaca menguasai keempat operasi. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Mengikat kembali konsep pemilihan bentuk dari Bab 1F setelah pembaca menguasai keempat operasi. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa mengubah jawaban akhir 7/12 menjadi 0,58 tanpa diminta sehingga kehilangan ketepatan.</p>
 
@@ -2397,7 +2397,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada keluarga penyebut 2, 4, 8, dan pengenalan singkat 1/16.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyusun ulang hasil Bab 1B, Bab 3C, dan Bab 11B ke dalam satu peta hafalan. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menyusun ulang hasil Bab 1B, Bab 3C, dan Bab 11B ke dalam satu peta hafalan. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira setengah dari 0,125 adalah 0,625 karena lupa menyisipkan nol setelah koma (0,125 : 2 = 0,0625).</p>
 
@@ -2481,7 +2481,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk semua kelipatan pecahan satuan; jika hasilnya lebih dari 100%, ubah ke pecahan campuran bila perlu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan metode hitung mental yang jauh lebih cepat daripada pembagian bersusun Bab 4. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menyediakan metode hitung mental yang jauh lebih cepat daripada pembagian bersusun Bab 4. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Salah mengalikan pecahan campuran saat menurunkan kelipatan, misalnya pada 5 x 8 1/3% hanya mengalikan 5 x 8 = 40 lalu menulis 40 1/3% (seharusnya 40 + 5/3 = 41 2/3%).</p>
 
@@ -2509,7 +2509,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk pecahan murni (0 kurang dari a/b kurang dari 1) yang dekat ke 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi metode perkalian Subbab 15D dengan pengurangan komplemen yang minim kesalahan hitung. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Melengkapi metode perkalian Subbab 15D dengan pengurangan komplemen yang minim kesalahan hitung. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Pada pengurangan 100% - 16 2/3%, menjawab 84 2/3% karena lupa meminjam 1 dari 100 untuk dikurangi 2/3 (99 3/3 - 16 2/3 = 83 1/3).</p>
 
@@ -2656,7 +2656,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya satu tahap perubahan harga terhadap harga dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 8C dan Bab 9E dengan analisis perubahan nilai. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menghubungkan Bab 8C dan Bab 9E dengan analisis perubahan nilai. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi selisih harga oleh harga baru bukannya harga awal, atau tertukar antara 25% kenaikan dan faktor pengali 125%.</p>
 
@@ -2684,7 +2684,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada teknik memilih bentuk sebelum menghitung, bukan membahas mata uang secara luas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 dengan penerapan langsung tabel keluarga Bab 15. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 16 dengan penerapan langsung tabel keluarga Bab 15. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa mengalikan 0,375 x 160.000 secara bersusun panjang padahal konversi ke 3/8 langsung menghasilkan pembagian bulat.</p>
 
@@ -2831,7 +2831,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konversi persen ke sudut derajat 360 atau pembuatan grafik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan penjumlahan bentuk campuran dari Bab 14A-14C dalam membaca visual data. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menerapkan penjumlahan bentuk campuran dari Bab 14A-14C dalam membaca visual data. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung menjumlahkan angka 1/4 + 0,35 + 15 tanpa menyamakan satuannya ke persen atau desimal.</p>
 
@@ -2859,7 +2859,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk audit konsistensi data partisi satu himpunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 dan menghubungkan konsep galat pembulatan ke Bab 18F. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menutup Bab 17 dan menghubungkan konsep galat pembulatan ke Bab 18F. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira total 99,9% akibat pembulatan 33,3% x 3 pasti salah hitung, padahal itu efek pembulatan ke bawah yang wajar (berbeda dengan selisih 5% yang merupakan salah konversi).</p>
 
@@ -2894,7 +2894,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk penaksiran cepat; bukan pengganti nilai eksak bila ketelitian penuh diminta.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggunakan tolok ukur Bab 1 dan Bab 15 untuk penaksiran cepat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 16.</p>
+  <p>Menggunakan tolok ukur Bab 1 dan Bab 15 untuk penaksiran cepat. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 14 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah pembilang dan penyebut ke arah yang saling menjauh secara ekstrem sehingga hasil taksiran meleset lebih dari 15%.</p>
 
@@ -2922,7 +2922,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada pecahan penaksir berpenyebut kecil (2, 3, 4, 5, 6, 8, 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Kebalikan dari Subbab 18A dan memanfaatkan tabel keluarga Bab 15. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Kebalikan dari Subbab 18A dan memanfaatkan tabel keluarga Bab 15. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Selalu membulatkan ke persepuluhan terdekat (0,32 menjadi 3/10) dan mengabaikan 1/3 yang sebenarnya lebih dekat.</p>
 
@@ -2978,7 +2978,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menguji kewajaran magnitudo (orde besar), bukan ketelitian digit terakhir.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat diagnostik cepat yang dipakai juga pada Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menjadi alat diagnostik cepat yang dipakai juga pada Bab 19E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima mentah-mentah angka hasil pembagian tanpa mengecek apakah nilainya lebih besar dari 1/2 atau kurang dari 1/2.</p>
 
@@ -3002,7 +3002,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan '=' jika selisih kedua ruas = 0; gunakan '≈' jika selisih kedua ruas tidak sama dengan 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perbaiki penulisan berikut: 2/7 = 0,286 = 28,6%. Penyelesaian: 2/7 = 0,285714̅ tidak sama persis dengan 0,286, sehingga harus ditulis 2/7 ≈ 0,286 = 28,6%. Latihan: Beri tanda '=' atau '≈' yang tepat di antara pasangan ini: (a) 5/8 ... 62,5%; (b) 5/6 ... 83,3%; (c) 0,6̅ ... 2/3. Kunci: (a) =; (b) ≈; (c) =.</p>
+  <p>Contoh: Perbaiki penulisan berikut: 2/7 = 0,286 = 28,6%. Penyelesaian: 2/7 = 0,2̅8̅5̅7̅1̅4̅ tidak sama persis dengan 0,286, sehingga harus ditulis 2/7 ≈ 0,286 = 28,6%. Latihan: Beri tanda '=' atau '≈' yang tepat di antara pasangan ini: (a) 5/8 ... 62,5%; (b) 5/6 ... 83,3%; (c) 0,6̅ ... 2/3. Kunci: (a) =; (b) ≈; (c) =.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada ketepatan notasi matematika dalam penulisan konversi.</p>
   <h4>Keterkaitan</h4>
@@ -3069,7 +3069,7 @@
   <h4>Batas Cakupan</h4>
   <p>Khusus kesalahan arah konversi desimal ke persen.</p>
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti peringatan pada Bab 8A-8D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menindaklanjuti peringatan pada Bab 8A-8D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan hafalan visual angka tanpa mengecek apakah 0,5 lebih besar atau lebih kecil daripada 10% (0,1).</p>
 
@@ -3153,7 +3153,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada perbedaan nilai eksak vs terpotong pada pola berulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum temuan Bab 7A, 11D, 12C, dan 18E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Merangkum temuan Bab 7A, 11D, 12C, dan 18E. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai 0,33 atau 0,67 dari soal pilihan ganda lalu menyimpannya sebagai nilai eksak saat mengubah kembali ke pecahan.</p>
 
@@ -3181,7 +3181,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 19 dengan satu kerangka kerja pemeriksaan untuk seluruh jenis soal konversi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan verifikasi dari Bab 2F, 4E, 6F, 13G, dan 18D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Menyatukan verifikasi dari Bab 2F, 4E, 6F, 13G, dan 18D. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan Cek 1 (kewajaran) sehingga kesalahan koma 10x atau 100x lolos tanpa disadari.</p>
 
@@ -3216,7 +3216,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya merancang isi matematis set kartu yang valid dan bebas duplikasi nilai.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengorganisasi seluruh tabel keluarga Bab 15 menjadi alat latihan aktif. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Mengorganisasi seluruh tabel keluarga Bab 15 menjadi alat latihan aktif. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat dua triad berbeda yang ternyata bernilai sama (misal membuat triad 2/4 dan triad 1/2 dalam satu set) sehingga menimbulkan ambiguitas saat bermain.</p>
 
@@ -3287,7 +3287,7 @@
   <p>Melatih kecepatan dan ketepatan konversi melalui paket simulasi 10 soal acak yang menuntut akurasi 100% dalam waktu singkat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengombinasikan soal arah pecahanmenjadidesimal, desimalmenjadipersen, persenmenjadipecahan, dan kasus kurang dari 1% serta lebih dari 100%.</li>
+    <li>Mengombinasikan soal arah pecahan menjadi desimal, desimal menjadi persen, persen menjadi pecahan, dan kasus kurang dari 1% serta lebih dari 100%.</li>
     <li>Menggunakan trik tolok ukur dan komplemen (Bab 15) sebelum memakai pembagian panjang.</li>
     <li>Mencatat jenis soal yang paling lama dikerjakan untuk latihan ulang.</li>
   </ul>
@@ -3356,7 +3356,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup seluruh rangkaian Buku 20 tanpa menambah konsep baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengakhiri Buku 20 dengan jembatan logis menuju Buku 21 ('Desimal pada Uang dan Pengukuran') dalam kelompok 05. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (2019), Bab 17.</p>
+  <p>Mengakhiri Buku 20 dengan jembatan logis menuju Buku 21 ('Desimal pada Uang dan Pengukuran') dalam kelompok 05. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap nilai 70% sudah cukup tuntas padahal kesalahan tersisa masih berupa kesalahan fatal pergeseran koma 10x atau 100x.</p>
 
