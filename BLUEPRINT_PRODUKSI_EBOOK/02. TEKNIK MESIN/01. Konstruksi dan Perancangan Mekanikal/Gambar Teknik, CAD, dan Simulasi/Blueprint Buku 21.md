@@ -34,7 +34,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Flens silinder berdiameter 100 mm dan tebal 15 mm (Extrude1, induk) memiliki 6 lubang baut (Hole1, anak) pada wajah atas Extrude1. Jika Extrude1 dihapus, Hole1 gagal karena kehilangan bidang penempatan. Latihan: Identifikasi induk antara Sketsa1, Boss-Extrude1, dan Fillet1 pada tepi Boss-Extrude1 (jawab: Sketsa1 induk Boss-Extrude1, dan Boss-Extrude1 induk Fillet1).</p>
 <h4>Batas Cakupan</h4><p>Terbatas pada feature tree satu berkas part; pohon rakitan multi-komponen dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Relasi induk-anak menjadi prasyarat teknik pengurutan fitur dan teknik BORN pada Bab 10.</p>
-<h4>Kesalahan umum</h4><p>Langsung menghapus fitur induk tanpa memeriksa fitur anak,, sehingga memicu puluhan galat berantai. Cegah dengan fitur Rollback atau pemeriksaan Parent/Child.</p>
+<h4>Kesalahan umum</h4><p>Langsung menghapus fitur induk tanpa memeriksa fitur anak, sehingga memicu puluhan galat berantai. Cegah dengan fitur Rollback atau pemeriksaan Parent/Child.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023), About Part Modeling in Autodesk Inventor</p>
 </details>
 
@@ -46,7 +46,7 @@
 <h4>Poin bahasan</h4><p>Komponen topologi B-rep (vertex, edge, face, shell, solid); operasi himpunan CSG (union, difference, intersection); hubungan riwayat fitur (mirip CSG) dengan evaluasi batas permukaan (B-rep) pada kernel modern.</p>
 <h4>Definisi &amp; notasi</h4><p>B-rep (Boundary Representation) mendeskripsikan benda padat melalui batas permukaan tertutup berupa simpul (V), tepi (E), dan wajah (F). CSG membangun benda padat dari primitif sederhana dengan operasi Boolean. Rumus Euler-Poincare untuk polihedron sederhana tanpa lubang tembus: V - E + F = 2.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) pastikan permukaan membentuk cangkang tertutup (watertight shell); 2) periksa persamaan Euler-Poincare pada benda tanpa rongga; 3) hindari tepi nol atau wajah berpotongan diri saat menggabungkan fitur.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Balok padat sederhana memiliki 8 simpul (V=8), 12 tepi (E=12), dan 6 wajah (F=6),, sehingga V - E + F = 8 - 12 + 6 = 2 (memenuhi syarat benda padat tertutup). Latihan: Hitung V - E + F untuk prisma segilima padat tanpa lubang (jawab: V=10, E=15, F=7,, sehingga 10 - 15 + 7 = 2).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Balok padat sederhana memiliki 8 simpul (V=8), 12 tepi (E=12), dan 6 wajah (F=6), sehingga V - E + F = 8 - 12 + 6 = 2 (memenuhi syarat benda padat tertutup). Latihan: Hitung V - E + F untuk prisma segilima padat tanpa lubang (jawab: V=10, E=15, F=7, sehingga 10 - 15 + 7 = 2).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman kernel matematika NURBS tingkat lanjut atau algoritma meshing untuk pencetakan 3D, yang dibahas pada Bab 16.</p>
 <h4>Keterkaitan</h4><p>Pemahaman B-rep menjadi dasar memahami masalah penamaan topologi (Bab 10) dan ekspor STEP AP242 (Bab 16).</p>
 <h4>Kesalahan umum</h4><p>Menganggap model permukaan terbuka (surface body) memiliki massa dan volume seperti B-rep padat tertutup. Cegah dengan memeriksa indikator Solid Bodies pada feature tree.</p>
@@ -61,10 +61,10 @@
 <h4>Poin bahasan</h4><p>Titik asal (0, 0, 0) part; bidang utama Front (XY), Top (XZ), dan Right (YZ); tiga sumbu koordinat utama; manfaat menempatkan sumbu putar atau bidang simetri part pada origin.</p>
 <h4>Definisi &amp; notasi</h4><p>Origin adalah titik acuan (0, 0, 0) mm pada sistem koordinat lokal part. Bidang kerja asal (default planes) ialah tiga bidang ortogonal tetap yang berpotongan di origin dan tidak berubah akibat modifikasi fitur.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) tentukan orientasi pemasangan komponen di mesin nyata; 2) pilih bidang sesuai tampak depan gambar teknik; 3) ikat pusat simetri atau sumbu poros komponen tepat ke origin (0, 0, 0) mm; 4) gunakan bidang asal untuk pencerminan sebelum membuat bidang tambahan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada puli berdiameter luar 160 mm dan lebar 40 mm, menempatkan pusat lingkaran di origin dan mengekstrusi simetris (Mid Plane 40 mm) membuat bidang tengah tepat di z = 0 mm,, sehingga alur mudah dicerminkan dan komponen mudah dipasang di rakitan. Latihan: Tentukan origin terbaik untuk pelat siku simetris berukuran 80 mm x 60 mm dengan satu lubang pusat (jawab: letakkan origin pada pusat lubang atau persimpangan sumbu simetri pelat).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada puli berdiameter luar 160 mm dan lebar 40 mm, menempatkan pusat lingkaran di origin dan mengekstrusi simetris (Mid Plane 40 mm) membuat bidang tengah tepat di z = 0 mm, sehingga alur mudah dicerminkan dan komponen mudah dipasang di rakitan. Latihan: Tentukan origin terbaik untuk pelat siku simetris berukuran 80 mm x 60 mm dengan satu lubang pusat (jawab: letakkan origin pada pusat lubang atau persimpangan sumbu simetri pelat).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas sistem koordinat lokal satu part; sistem koordinat global rakitan dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Jangkar asal mendukung pemilihan bidang sketsa pada Bab 2 dan teknik BORN pada Bab 10.</p>
-<h4>Kesalahan umum</h4><p>Membuat sketsa pertama jauh dari origin tanpa kendala posisi,, sehingga model sulit disejajarkan saat perakitan. Cegah dengan mengunci titik acuan sketsa pertama pada origin.</p>
+<h4>Kesalahan umum</h4><p>Membuat sketsa pertama jauh dari origin tanpa kendala posisi, sehingga model sulit disejajarkan saat perakitan. Cegah dengan mengunci titik acuan sketsa pertama pada origin.</p>
 <p><strong>Sumber:</strong> FreeCAD Documentation (2025), Basic Part Design Tutorial; Autodesk (2023)</p>
 </details>
 
@@ -143,7 +143,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Batang penghubung (connecting link) memiliki dua busur ujung R15 mm yang dihubungkan dua garis miring bersinggungan. Kendala Equal pada busur dan Tangent pada empat sambungan membuat pengguna cukup memberi 1 dimensi radius (15 mm) dan 1 jarak pusat (100 mm). Latihan: Untuk 8 lubang baut identik berdiameter 12 mm dalam satu sketsa, berapa dimensi diameter yang perlu ditulis jika Equal diterapkan? (jawab: cukup 1 dimensi diameter 12 mm).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas kontinuitas kelengkungan tingkat lanjut (G2/G3 curvature continuity) untuk bodi otomotif.</p>
 <h4>Keterkaitan</h4><p>Tangent dan Equal mengurangi jumlah parameter dimensi yang dibahas pada Bab 3.</p>
-<h4>Kesalahan umum</h4><p>Ujung garis yang tampak menyentuh lingkaran belum tentu memiliki Tangent,, sehingga dapat menimbulkan sudut patah mikro saat Extrude; pastikan simbol Tangent muncul.</p>
+<h4>Kesalahan umum</h4><p>Ujung garis yang tampak menyentuh lingkaran belum tentu memiliki Tangent, sehingga dapat menimbulkan sudut patah mikro saat Extrude; pastikan simbol Tangent muncul.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); FreeCAD Documentation (2025)</p>
 </details>
 
@@ -174,7 +174,7 @@
 <h4>Poin bahasan</h4><p>DOF titik (2), garis (4), lingkaran (3), dan busur (5); pengurangan DOF oleh kendala geometris dan dimensi; indikator DOF solver.</p>
 <h4>Definisi &amp; notasi</h4><p>Derajat Kebebasan (DOF) adalah jumlah minimum parameter independen untuk menentukan unik posisi, orientasi, dan ukuran entitas sketsa 2D. Rumus: DOF_sisa = Total_DOF_entitas - Jumlah_kendala_independen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) hitung total DOF entitas bebas (titik=2, garis=4, lingkaran=3, busur=5); 2) kurangi kendala geometris (Coincident titik-titik=-2, Horizontal/Vertical=-1, Parallel=-1, Perpendicular=-1, Tangent=-1, Concentric=-2, Equal radius=-1); 3) kurangi 1 untuk tiap dimensi jarak atau sudut; 4) targetkan DOF_sisa = 0.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran bebas memiliki 3 DOF (x_pusat, y_pusat, diameter). Pusat diikat Coincident ke origin (-2 DOF) dan diberi dimensi diameter 40 mm (-1 DOF),, sehingga DOF_sisa = 3 - 2 - 1 = 0 (terkunci penuh). Latihan: Hitung DOF sisa garis bebas (4 DOF) dengan satu ujung Coincident ke origin (-2 DOF) dan kendala Horizontal (-1 DOF) (jawab: 4 - 2 - 1 = 1 DOF sisa, yaitu panjang garis).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran bebas memiliki 3 DOF (x_pusat, y_pusat, diameter). Pusat diikat Coincident ke origin (-2 DOF) dan diberi dimensi diameter 40 mm (-1 DOF), sehingga DOF_sisa = 3 - 2 - 1 = 0 (terkunci penuh). Latihan: Hitung DOF sisa garis bebas (4 DOF) dengan satu ujung Coincident ke origin (-2 DOF) dan kendala Horizontal (-1 DOF) (jawab: 4 - 2 - 1 = 1 DOF sisa, yaitu panjang garis).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan dibatasi pada sketsa 2D bidang datar; DOF komponen 3D dalam perakitan dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>DOF membantu menjelaskan perubahan status solver pada Subbab B.</p>
 <h4>Kesalahan umum</h4><p>Menambah dimensi saat DOF sudah 0 dapat terjadi karena kendala geometris telah mengunci arah tersebut. Cegah dengan memantau penghitung DOF pada panel solver.</p>
@@ -189,7 +189,7 @@
 <h4>Poin bahasan</h4><p>Under-Constrained (masih bisa digeser), Fully Constrained (terkunci unik, DOF=0), dan Over-Constrained / Conflicting (kendala berlebih atau bertentangan); uji seret (drag test) untuk menemukan DOF tersisa.</p>
 <h4>Definisi &amp; notasi</h4><p>Under-constrained berarti DOF_sisa > 0; Fully constrained berarti DOF_sisa = 0 tanpa konflik; Over-constrained berarti kendala melebihi DOF tersedia atau bertentangan secara matematis.</p>
 <h4>Rumus &amp; prosedur</h4><p>Penanganan status: 1) jika under-constrained, seret titik atau garis biru untuk melihat arah gerak bebas; 2) tambahkan kendala geometris atau dimensi pada arah itu; 3) jika over-constrained (merah/oranye), hapus kendala redundan yang ditunjuk solver atau ubah dimensi berlebih menjadi dimensi acuan (driven).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Persegi panjang dengan sudut terkunci ke origin memiliki 4 garis (total 16 DOF), 4 Coincident sudut (-8), 2 Horizontal (-2), 2 Vertical (-2), dan Coincident ke origin (-2),, sehingga tersisa 2 DOF (lebar dan tinggi). Dimensi lebar 80 mm, tinggi 50 mm, dan diagonal 94,34 mm membuat sketsa over-constrained karena diagonal sudah ditentukan oleh Pythagoras. Latihan: Bagaimana menyimpan panjang diagonal 94,34 mm sebagai informasi tanpa over-constrained? (jawab: ubah dimensi diagonal menjadi Driven/Reference Dimension).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Persegi panjang dengan sudut terkunci ke origin memiliki 4 garis (total 16 DOF), 4 Coincident sudut (-8), 2 Horizontal (-2), 2 Vertical (-2), dan Coincident ke origin (-2), sehingga tersisa 2 DOF (lebar dan tinggi). Dimensi lebar 80 mm, tinggi 50 mm, dan diagonal 94,34 mm membuat sketsa over-constrained karena diagonal sudah ditentukan oleh Pythagoras. Latihan: Bagaimana menyimpan panjang diagonal 94,34 mm sebagai informasi tanpa over-constrained? (jawab: ubah dimensi diagonal menjadi Driven/Reference Dimension).</p>
 <h4>Batas Cakupan</h4><p>Konflik mate perakitan 3D dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Status Fully Constrained wajib dicapai sebelum menamai parameter dan menulis persamaan pada Subbab C dan D.</p>
 <h4>Kesalahan umum</h4><p>Sketsa kerap dibiarkan under-constrained karena bentuknya tampak pas. Cegah dengan mewajibkan DOF = 0 sebelum menutup setiap sketsa.</p>
@@ -268,7 +268,7 @@
 <h4>Poin bahasan</h4><p>Opsi Mid Plane / Symmetric Extent; Direction 1 + Direction 2 dengan jarak berbeda; manfaat mempertahankan bidang simetri asal di tengah part.</p>
 <h4>Definisi &amp; notasi</h4><p>Mid Plane (Symmetric) mengekstrusi L/2 ke arah normal positif dan L/2 ke arah negatif, total L; Two Directions mengekstrusi L₁ ke depan dan L₂ ke belakang, total L₁ + L₂.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ekstrusi simetris: 1) gambar profil pada bidang utama, misalnya Front Plane; 2) pilih Symmetric/Mid Plane; 3) masukkan panjang total L, misalnya 60 mm yang terbagi menjadi 30 mm ke depan dan 30 mm ke belakang; 4) gunakan bidang asal yang tetap di tengah untuk fitur Mirror.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Blok penyangga selebar 80 mm diekstrusi Mid Plane dari bidang Right. Bidang Right membelah blok tepat di x = 40 mm dari kedua sisi,, sehingga sepasang lubang kiri dan kanan dapat dicerminkan tanpa bidang kerja baru. Latihan: Jika ekstrusi dua arah memakai L₁ = 25 mm dan L₂ = 15 mm, berapa panjang total dan jarak bidang sketsa dari tepi belakang? (jawab: panjang total 40 mm, bidang sketsa berjarak 15 mm dari tepi belakang).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Blok penyangga selebar 80 mm diekstrusi Mid Plane dari bidang Right. Bidang Right membelah blok tepat di x = 40 mm dari kedua sisi, sehingga sepasang lubang kiri dan kanan dapat dicerminkan tanpa bidang kerja baru. Latihan: Jika ekstrusi dua arah memakai L₁ = 25 mm dan L₂ = 15 mm, berapa panjang total dan jarak bidang sketsa dari tepi belakang? (jawab: panjang total 40 mm, bidang sketsa berjarak 15 mm dari tepi belakang).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas Thin Extrude untuk pelat tekuk sheet metal.</p>
 <h4>Keterkaitan</h4><p>Ekstrusi simetris memudahkan pencerminan fitur pada Bab 9 dan perakitan berpusat simetri pada Buku 22.</p>
 <h4>Kesalahan umum</h4><p>Ekstrusi satu arah pada base feature simetris mengharuskan bidang tengah tambahan; gunakan Mid Plane pada base feature simetris.</p>
@@ -332,7 +332,7 @@
 <h4>Poin bahasan</h4><p>Dua sketsa terpisah: Profile (penampang tertutup) dan Path (jalur terbuka/tertutup); kendala Pierce antara profil dan titik awal jalur; penerapan pada pipa, pegangan, dan o-ring.</p>
 <h4>Definisi &amp; notasi</h4><p>Sweep membentuk benda padat dengan menggerakkan profil 2D (Profile) sepanjang lintasan kurva 2D atau 3D (Path). Kendala Pierce mengikat titik pada sketsa profil agar tepat menembus kurva jalur.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) gambar sketsa Path pada bidang pertama, misalnya garis lurus dan busur bersinggungan; 2) buat bidang kerja tegak lurus ujung Path (Normal to Curve at Point) jika ujung jalur tidak pada bidang asal; 3) gambar Profile tertutup dan ikat pusatnya dengan Pierce ke ujung Path; 4) jalankan Sweep.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pipa hidrolik berdiameter luar 20 mm disapu sepanjang jalur berbentuk U dengan panjang total L_path = 250 mm. Luas penampang padat A = π × 10² = 314,16 mm²,, sehingga volume sebelum shell atau lubang dalam adalah V = 314,16 × 250 = 78.539,82 mm³. Latihan: Mengapa sketsa Profile dan Path tidak boleh digambar dalam satu sketsa? (jawab: karena solver memerlukan profil tertutup terpisah pada bidang yang memotong jalur agar orientasi sapuan terdefinisi).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pipa hidrolik berdiameter luar 20 mm disapu sepanjang jalur berbentuk U dengan panjang total L_path = 250 mm. Luas penampang padat A = π × 10² = 314,16 mm², sehingga volume sebelum shell atau lubang dalam adalah V = 314,16 × 250 = 78.539,82 mm³. Latihan: Mengapa sketsa Profile dan Path tidak boleh digambar dalam satu sketsa? (jawab: karena solver memerlukan profil tertutup terpisah pada bidang yang memotong jalur agar orientasi sapuan terdefinisi).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas Solid Sweep untuk simulasi lintasan pahat potong CNC.</p>
 <h4>Keterkaitan</h4><p>Pembuatan bidang kerja tegak lurus jalur pada Subbab A memakai teknik geometri referensi Bab 6.</p>
 <h4>Kesalahan umum</h4><p>Profile yang terpisah dari Path tanpa kendala Pierce dapat membuat sapuan melenceng atau gagal. Cegah dengan mengikat titik acuan profil ke kurva jalur.</p>
@@ -390,7 +390,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menyelaraskan titik penghubung antarprofil Loft, termasuk menambahkan titik belah pada lingkaran, dan memakai Guide Rails untuk mengontrol kelengkungan transisi.</p>
 <h4>Poin bahasan</h4><p>Perbedaan jumlah titik sudut, misalnya lingkaran 1 titik vs persegi 4 sudut; penyelarasan garis konektor (connectors); split entities pada lingkaran; fungsi Guide Rails dan Centerline pada Loft.</p>
-<h4>Definisi &amp; notasi</h4><p>Loft twist (puntiran) terjadi saat garis konektor antarprofil menghubungkan titik awal pada sudut yang berputar,, sehingga permukaan menyilang atau menyempit di tengah.</p>
+<h4>Definisi &amp; notasi</h4><p>Loft twist (puntiran) terjadi saat garis konektor antarprofil menghubungkan titik awal pada sudut yang berputar, sehingga permukaan menyilang atau menyempit di tengah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pencegahan puntiran Loft: 1) pecah lingkaran dengan Split Entities menjadi 4 segmen busur jika dihubungkan ke persegi 4 sudut agar simetris; 2) periksa dan seret titik konektor (lingkaran hijau) pada pratinjau agar garis penghubung sejajar dan tidak menyilang; 3) tambahkan Guide Curve/Rail pada sketsa melintang, dengan kendala Pierce ke setiap profil, jika profil tengah mengembung atau menyempit tanpa diinginkan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Menghubungkan lingkaran (1 titik sambung bawaan) ke persegi (4 sudut) sering membuat 3 sisi berkumpul ke 1 titik dan menimbulkan lipatan miring. Memecah lingkaran menjadi 4 kuadran busur (masing-masing 90°) menghasilkan 4 titik sambung yang sejajar dengan 4 sudut persegi. Latihan: Apa fungsi utama Guide Rail pada Loft antara dua penampang berjarak 120 mm? (jawab: mengarahkan jalur permukaan transisi di antara kedua penampang agar tidak melengkung bebas secara default).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan badan kapal atau sayap pesawat dengan permukaan kelas A.</p>
@@ -505,7 +505,7 @@
 <h4>Poin bahasan</h4><p>Pull Direction dan Parting Line; Neutral Plane Draft versus Parting Line Draft; sudut draft standar (1° hingga 3° untuk plastik/aluminium); pengurangan tebal dinding akibat draft.</p>
 <h4>Definisi &amp; notasi</h4><p>Draft adalah sudut θ pada wajah sejajar arah tarikan cetakan agar komponen tidak bergesekan atau tersangkut saat dikeluarkan. Pergeseran sisi pada tinggi h: Δx = h × tan(θ).</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) tentukan arah bukaan cetakan (Pull Direction, misalnya +Z); 2) pilih Neutral Plane, bidang acuan yang ukurannya tetap; 3) pilih dinding vertikal; 4) masukkan sudut (misalnya 2°) dan periksa pratinjau agar dinding mengecil ke arah ujung tarikan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Rusuk setinggi h = 40 mm, tebal pangkal pada Neutral Plane 6 mm, dan draft θ = 2° di kedua sisi. Pergeseran tiap sisi di puncak: Δx = 40 × tan(2°) = 40 × 0,03492 = 1,40 mm,, sehingga tebal puncak 6 - 2 × 1,40 = 3,20 mm. Latihan: Pengurangan lebar satu sisi pada dinding setinggi 50 mm dengan draft 1,5°? (jawab: 50 × tan(1,5°) = 1,31 mm).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Rusuk setinggi h = 40 mm, tebal pangkal pada Neutral Plane 6 mm, dan draft θ = 2° di kedua sisi. Pergeseran tiap sisi di puncak: Δx = 40 × tan(2°) = 40 × 0,03492 = 1,40 mm, sehingga tebal puncak 6 - 2 × 1,40 = 3,20 mm. Latihan: Pengurangan lebar satu sisi pada dinding setinggi 50 mm dengan draft 1,5°? (jawab: 50 × tan(1,5°) = 1,31 mm).</p>
 <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada fitur Draft part tunggal; rancangan belahan inti-rongga cetakan (core &amp; cavity mold) di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>Draft sering dikombinasikan dengan Shell dan Rib pada Subbab D dan E.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan praktis: membuat Fillet sebelum Draft pada tepi vertikal, sehingga wajah fillet mengganggu sudut tarik seragam. Terapkan Draft sebelum Fillet.</p>
@@ -520,10 +520,10 @@
 <h4>Poin bahasan</h4><p>Pemilihan Faces to Remove untuk membuka rongga; Shell arah dalam (Inward) atau luar (Outward); Multi-thickness Shell; batas radius fillet dalam terhadap ketebalan dinding.</p>
 <h4>Definisi &amp; notasi</h4><p>Shell melubangi bagian dalam benda padat dan menyisakan dinding setebal t. Kotak berukuran luar P × L × T yang di-Shell ke dalam dengan wajah atas dibuka memiliki rongga (P - 2t) × (L - 2t) × (T - t).</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) selesaikan bentuk luar padat, termasuk radius sudut; 2) aktifkan Shell dan masukkan ketebalan utama t (misalnya 3 mm); 3) pilih wajah bukaan pada daftar wajah yang dihapus; 4) untuk dasar lebih tebal (misalnya 5 mm), tambahkan wajah dasar ke Multi-thickness Faces.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Kotak penutup berukuran luar 120 mm × 80 mm × 50 mm di-Shell ke dalam dengan t = 4 mm dan wajah atas dibuka. Rongga: panjang 120 - 8 = 112 mm, lebar 80 - 8 = 72 mm, kedalaman 50 - 4 = 46 mm,, sehingga volumenya 112 × 72 × 46 = 370.944 mm³. Latihan: Kotak dengan radius luar R_luar = 2 mm akan di-Shell ke dalam setebal t = 3 mm. Apa yang terjadi pada sudut dalam? (jawab: karena R_luar < t, sudut dalam tidak dapat membentuk busur mulus dan berisiko tajam atau gagal regenerasi; perbesar R_luar menjadi minimal R_dalam + t).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kotak penutup berukuran luar 120 mm × 80 mm × 50 mm di-Shell ke dalam dengan t = 4 mm dan wajah atas dibuka. Rongga: panjang 120 - 8 = 112 mm, lebar 80 - 8 = 72 mm, kedalaman 50 - 4 = 46 mm, sehingga volumenya 112 × 72 × 46 = 370.944 mm³. Latihan: Kotak dengan radius luar R_luar = 2 mm akan di-Shell ke dalam setebal t = 3 mm. Apa yang terjadi pada sudut dalam? (jawab: karena R_luar < t, sudut dalam tidak dapat membentuk busur mulus dan berisiko tajam atau gagal regenerasi; perbesar R_luar menjadi minimal R_dalam + t).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas tekukan pelat logam lembaran (Sheet Metal Bend Allowance / K-factor).</p>
 <h4>Keterkaitan</h4><p>Shell berpasangan dengan penambahan pengaku Rib pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan praktis: melakukan Shell setelah membuat lubang baut kecil atau boss dalam,, sehingga fitur itu terbungkus menjadi tiang berongga. Lakukan Shell sebelum menambah lubang baut dan boss internal.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan praktis: melakukan Shell setelah membuat lubang baut kecil atau boss dalam, sehingga fitur itu terbungkus menjadi tiang berongga. Lakukan Shell sebelum menambah lubang baut dan boss internal.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); FreeCAD Documentation (2025), PartDesign Thickness</p>
 </details>
 
@@ -537,7 +537,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) buat bidang kerja di tengah lokasi pengaku; 2) gambar satu garis lurus atau busur terbuka dengan ujung dekat atau tepat pada dinding sambungan; 3) aktifkan Rib dan arahkan dorongan ke bodi padat (Flip Material Side jika mengarah ke ruang kosong); 4) masukkan tebal t (umumnya 0,5–0,6 kali tebal dinding utama pada plastik).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada siku berdinding D = 6 mm, rusuk pengaku segitiga dibuat dari 1 garis miring yang menghubungkan kedua dinding pada bidang tengah, dengan tebal t = 4 mm. Sketsa cukup 1 garis dan 2 dimensi jarak ujung dari sudut (misalnya 30 mm dan 30 mm). Latihan: Mengapa Rib lebih unggul daripada Extrude Boss segitiga pada dinding silinder? (jawab: Rib otomatis memanjangkan pangkal mengikuti permukaan lengkung silinder tanpa menyisakan celah).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas analisis kekuatan tekuk atau defleksi elemen hingga pada rusuk pengaku (Buku 23).</p>
-<h4>Keterkaitan</h4><p>Rib melengkapi Shell pada Subbab D dan diuji melalui pemeriksaan ketebalan dinding pada Subbab F.</p>
+<h4>Keterkaitan</h4><p>Rib melengkapi Shell pada Subbab D dan diuji melalui pemeriksaan ketebalan dinding pada Subbab E.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan praktis: membuat kontur segitiga tertutup, sehingga perintah Rib gagal karena hanya menerima garis terbuka. Gambar satu garis batas atas rusuk saja.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
@@ -550,7 +550,7 @@
 <h4>Poin bahasan</h4><p>Batas ketebalan minimum untuk pencetakan 3D, cor logam, dan plastik injeksi; Thickness Analysis pada CAD; ketebalan berlebih di persimpangan Rib dan dinding utama.</p>
 <h4>Definisi &amp; notasi</h4><p>Wall thickness analysis memetakan jarak permukaan dalam terhadap luar pada model padat 3D untuk memeriksa rentang [t_min, t_maks].</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) aktifkan Thickness Analysis setelah fitur detail selesai; 2) masukkan target minimum (misalnya 2,0 mm untuk plastik injeksi atau 3,0 mm untuk cor aluminium); 3) periksa area merah/kuning di pangkal rusuk atau dasar lubang buta; 4) sesuaikan kedalaman lubang atau kurangi tebal rusuk jika melebihi 60% tebal dinding induk.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dinding kotak setebal 4 mm memiliki lubang baut buta sedalam 3,2 mm dari luar,, sehingga sisa tebal dasar 4 - 3,2 = 0,8 mm, di bawah batas aman 1,5 mm. Analisis menandai dasar lubang merah; tambahkan boss penebal di sisi dalam atau pendekkan lubang. Latihan: Jika dinding utama plastik setebal 3,0 mm, berapa rentang tebal Rib yang disarankan untuk mencegah sink mark di sisi luar? (jawab: sekitar 1,5 mm hingga 1,8 mm atau 50%–60% tebal dinding utama).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dinding kotak setebal 4 mm memiliki lubang baut buta sedalam 3,2 mm dari luar, sehingga sisa tebal dasar 4 - 3,2 = 0,8 mm, di bawah batas aman 1,5 mm. Analisis menandai dasar lubang merah; tambahkan boss penebal di sisi dalam atau pendekkan lubang. Latihan: Jika dinding utama plastik setebal 3,0 mm, berapa rentang tebal Rib yang disarankan untuk mencegah sink mark di sisi luar? (jawab: sekitar 1,5 mm hingga 1,8 mm atau 50%–60% tebal dinding utama).</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan terbatas pada geometri ketebalan dinding part; simulasi aliran lelehan cetakan (Moldflow) di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan ketebalan menjadi jembatan menuju standar lubang pada Bab 8 dan validasi geometri pada Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan praktis: fillet dalam besar di belakang lubang membuat dinding setipis kertas. Jalankan Thickness Analysis dan Section View pada part.</p>
@@ -572,7 +572,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Counterbore untuk baut M8 standar ISO (Normal Fit) otomatis menghasilkan diameter lubang tembus d₁ = 9,0 mm, diameter rumah kepala d₂ = 15,0 mm, dan kedalaman kepala h = 8,6 mm, tanpa dua lingkaran Extrude terpisah. Latihan: Mengapa lubang baut standar sebaiknya dibuat dengan Hole Wizard, bukan Extrude Cut lingkaran? (jawab: Hole Wizard menyematkan metadata standar ukuran baut dan sudut bor, yang otomatis dapat dipanggil sebagai Hole Callout di gambar 2D).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas lubang pada satu part; pemilihan panjang baut aktual dan pasangan mur dalam rakitan dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Hole Wizard untuk lubang berulir dibahas pada Subbab B, sedangkan pemanggilan otomatis pada gambar 2D dibahas di Bab 15.</p>
-<h4>Kesalahan umum</h4><p>Ialah membuat lubang baut M8 berdiameter tepat 8,0 mm, bukan diameter bebas (clearance 9,0 mm),, sehingga baut tidak masuk saat fabrikasi akibat variasi posisi. Cegah dengan memilih mode Clearance pada Hole Wizard.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membuat lubang baut M8 berdiameter tepat 8,0 mm, bukan diameter bebas (clearance 9,0 mm), sehingga baut tidak masuk saat fabrikasi akibat variasi posisi. Cegah dengan memilih mode Clearance pada Hole Wizard.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); ISO 273 (1979) / ISO standar lubang baut</p>
 </details>
 
@@ -587,7 +587,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk baut M10 × 1,5 (ulir kasar metrik), diameter lubang bor tap pendekatan D_tap ≈ 10 - 1,5 = 8,5 mm. Jika L_thread = 20 mm, tetapkan kedalaman bor silindris minimal L_drill = 25 mm (ditambah kerucut ujung bor 118°). Latihan: Hitung perkiraan diameter mata bor tap untuk lubang M12 × 1,75 dan kedalaman bor minimum jika panjang ulir efektif 24 mm (jawab: D_tap ≈ 12 - 1,75 = 10,25 mm atau standar 10,2 mm; L_drill minimal 30 mm).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan gaya geser ulir akibat beban tarik statis atau dinamis (elemen mesin dan CAE Buku 23).</p>
 <h4>Keterkaitan</h4><p>Lubang berulir berkaitan erat dengan representasi ulir kosmetik pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Ialah menyamakan panjang ulir dan kedalaman bor, misalnya 20 mm,, sehingga mata tap menabrak dasar dan patah. Cegah dengan menyisakan jarak aman di dasar lubang.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyamakan panjang ulir dan kedalaman bor, misalnya 20 mm, sehingga mata tap menabrak dasar dan patah. Cegah dengan menyisakan jarak aman di dasar lubang.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); FreeCAD Documentation (2025), PartDesign Hole</p>
 </details>
 
@@ -602,7 +602,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Poros berdiameter D = 30 mm memerlukan alur pasak standar b = 8 mm dan kedalaman pada poros t₁ = 4,0 mm dari puncak silinder. Di ujung poros, alur circlip lebarnya m = 1,60 mm dan diameter dasar alur d₂ = 28,6 mm (kedalaman radial = (30 - 28,6)/2 = 0,70 mm). Latihan: Fitur CAD apa yang paling efisien untuk memotong alur circlip melingkar di poros? (jawab: Revolve Cut 360° pada bidang tengah poros).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas pemodelan geometri alur; pemilihan ukuran pasak berdasarkan beban torsi dibahas pada buku elemen mesin.</p>
 <h4>Keterkaitan</h4><p>Alur pasak dan cincin menjadi bagian studi kasus poros bertingkat pada Bab 18.</p>
-<h4>Kesalahan umum</h4><p>Ialah mengukur kedalaman alur pasak dari sumbu pusat atau memotong dari tepi yang tidak sejajar sumbu,, sehingga kedalaman meleset. Cegah dengan mengacu pada bidang tangensial di puncak diameter poros.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengukur kedalaman alur pasak dari sumbu pusat atau memotong dari tepi yang tidak sejajar sumbu, sehingga kedalaman meleset. Cegah dengan mengacu pada bidang tangensial di puncak diameter poros.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -617,7 +617,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Satu ulir heliks 3D sepanjang 40 mm dapat menaikkan berkas part dari 150 KB menjadi lebih dari 3 MB dan waktu regenerasi dari 0,1 detik menjadi 2,5 detik. Pada rakitan berisi 50 baut, hal ini melumpuhkan tampilan. Latihan: Kapan ulir heliks 3D nyata wajib dibuat pada model part? (jawab: saat part berulir akan diekspor ke STL untuk dicetak langsung dengan mesin 3D printer).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas toleransi ulir 6g/6H secara rinci; simbol ulir pada gambar kerja dibahas di Bab 15 dan Buku 20.</p>
 <h4>Keterkaitan</h4><p>Dampak kinerja ini berkaitan dengan penyederhanaan fitur kosmetik sebelum ekspor CAE pada Bab 18.</p>
-<h4>Kesalahan umum</h4><p>Ialah memodelkan puluhan ulir heliks 3D pada lubang baut rangka mesin hingga komputer macet saat perakitan. Cegah dengan memakai Cosmetic Thread sebagai pengaturan bawaan.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memodelkan puluhan ulir heliks 3D pada lubang baut rangka mesin hingga komputer macet saat perakitan. Cegah dengan memakai Cosmetic Thread sebagai pengaturan bawaan.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); FreeCAD Documentation (2025)</p>
 </details>
 
@@ -632,7 +632,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Lubang rumah bantalan berukuran nominal 40 mm dengan toleransi H7 (+0,025 / 0 mm) memiliki batas [40,000 mm, 40,025 mm]. Model CAD tetap digambar pada 40,000 mm agar mudah diperiksa di rakitan, atau disetel ke nilai tengah 40,0125 mm untuk jalur pemesinan CNC. Latihan: Hitung nilai tengah (mean size) poros berdiameter 25 mm dengan toleransi g6 (-0,007 / -0,020 mm) (jawab: D_maks = 24,993 mm, D_min = 24,980 mm, D_mean = 24,9865 mm).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas toleransi dimensi linier satu fitur part; analisis tumpukan toleransi perakitan (tolerance stack-up) dan GD&amp;T lengkap dibahas pada Buku 20 dan Buku 22.</p>
 <h4>Keterkaitan</h4><p>Toleransi pada fitur part akan otomatis tampil saat Model Items dipanggil pada gambar 2D di Bab 15.</p>
-<h4>Kesalahan umum</h4><p>Ialah memberi selisih kelonggaran paksa pada diameter lubang dan poros di sketsa, lalu lupa ukuran nominal berbeda saat dipanggil ke gambar kerja. Cegah dengan memodelkan ukuran nominal dan menyematkan atribut toleransi.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memberi selisih kelonggaran paksa pada diameter lubang dan poros di sketsa, lalu lupa ukuran nominal berbeda saat dipanggil ke gambar kerja. Cegah dengan memodelkan ukuran nominal dan menyematkan atribut toleransi.</p>
 <p><strong>Sumber:</strong> ISO 286-1 (2010); Autodesk (2023)</p>
 </details>
 
@@ -648,7 +648,7 @@
 <h4>Poin bahasan</h4><p>Memilih fitur induk (Feature to Pattern) dan arah (Direction 1 &amp; 2); membandingkan mode Jarak-dan-Jumlah (Spacing &amp; Instances) dan Batas-Referensi (Up To Reference); memakai Geometry Pattern untuk mempercepat proses.</p>
 <h4>Definisi &amp; notasi</h4><p>Linear Pattern mengulang fitur sepanjang vektor lurus dengan jarak antar-pusat p (pitch) dan jumlah n (instances). Panjang bentang: L_pola = (n - 1) × p.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) pilih fitur induk, misalnya lubang atau slot; 2) pilih tepi lurus atau sumbu sebagai Direction 1, lalu masukkan jarak p₁ dan jumlah n₁; 3) aktifkan Direction 2 untuk pola kisi persegi (grid), lalu masukkan p₂ dan n₂; 4) gunakan Up To Reference agar jumlah lubang menyesuaikan otomatis saat panjang pelat berubah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pelat penutup sepanjang 300 mm memiliki pola lubang 1 arah, jarak tepi awal dan akhir masing-masing 25 mm, serta 6 lubang (n = 6). L_pola = 300 - 25 - 25 = 250 mm,, sehingga jarak antar-lubang p = 250 / (6 - 1) = 50 mm. Latihan: Kisi pendingin memiliki 4 baris berjarak 18 mm dan 5 kolom berjarak 22 mm. Berapa total lubang dan luas bentang pusat-ke-pusatnya? (jawab: 4 × 5 = 20 buah lubang, bentang pusat-ke-pusat 54 mm × 88 mm).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pelat penutup sepanjang 300 mm memiliki pola lubang 1 arah, jarak tepi awal dan akhir masing-masing 25 mm, serta 6 lubang (n = 6). L_pola = 300 - 25 - 25 = 250 mm, sehingga jarak antar-lubang p = 250 / (6 - 1) = 50 mm. Latihan: Kisi pendingin memiliki 4 baris berjarak 18 mm dan 5 kolom berjarak 22 mm. Berapa total lubang dan luas bentang pusat-ke-pusatnya? (jawab: 4 × 5 = 20 buah lubang, bentang pusat-ke-pusat 54 mm × 88 mm).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas pola fitur dalam satu part; Component Pattern dalam perakitan dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Linear Pattern menjadi dasar penyesuaian pola kompleks pada Subbab C dan E.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan praktis: memilih seluruh wajah atau lupa memasukkan fillet yang menempel pada lubang ke Features to Pattern. Cegah dengan memilih fitur langsung dari feature tree.</p>
@@ -681,7 +681,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat penutup bertepi elips memerlukan 14 lubang paku keling berjarak seragam 25 mm, mengikuti lengkungan tepi elips sejauh 10 mm dari bibir luar. Curve-Driven Pattern menempatkannya dalam satu fitur tanpa menghitung sudut tiap titik. Latihan: Pola apa yang cocok untuk menempatkan 18 lubang sensor pada papan rangkaian, dengan posisi (X, Y) acak dari data koordinat insinyur listrik? (jawab: Table-Driven Pattern atau Sketch-Driven Pattern).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas skrip API untuk penempatan pola otomatis.</p>
 <h4>Keterkaitan</h4><p>Table-Driven Pattern memanfaatkan Coordinate System tambahan dari Bab 6 Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan praktis: membiarkan mode Transform Curve, bukan Offset Curve,, sehingga fitur bergeser dari kontur tepi. Cegah dengan memeriksa pratinjau jarak lubang ke tepi kurva.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan praktis: membiarkan mode Transform Curve, bukan Offset Curve, sehingga fitur bergeser dari kontur tepi. Cegah dengan memeriksa pratinjau jarak lubang ke tepi kurva.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -696,7 +696,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Garpu penyambung simetris kanan-kiri dimodelkan separuh kanan dengan 6 fitur, lalu di-Mirror Body terhadap Right Plane dengan Merge Solids aktif. Total fitur hanya 7, bukan 13, dan sisi kiri 100% identik dengan sisi kanan. Latihan: Separuh bodi bervolume 145,2 cm³. Berapa volume total setelah Mirror Body dengan Merge Solids aktif? (jawab: 290,4 cm³).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas Mirror Components in Assembly, yang dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Mirror Body berkaitan erat dengan pemodelan multi-bodi pada Bab 11 dan strategi Extrude Mid Plane pada Bab 4.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan praktis: lupa mencentang Merge Solids saat mencerminkan setengah bodi,, sehingga part memiliki dua bodi terpisah dan tidak menyatu saat diberi Fillet di garis tengah. Cegah dengan memeriksa folder Solid Bodies.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan praktis: lupa mencentang Merge Solids saat mencerminkan setengah bodi, sehingga part memiliki dua bodi terpisah dan tidak menyatu saat diberi Fillet di garis tengah. Cegah dengan memeriksa folder Solid Bodies.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); FreeCAD Documentation (2025), PartDesign Mirrored</p>
 </details>
 
@@ -710,7 +710,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) hindari Sketch Pattern untuk lebih dari 10 elemen; 2) buat 1 fitur induk sederhana, lalu gandakan dengan Feature Pattern 3D; 3) untuk jumlah besar, misalnya &gt; 50 lubang identik pada pelat datar, aktifkan Geometry Pattern agar kondisi batas Through All tidak dihitung ulang pada tiap lubang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat saringan berukuran 400 mm × 400 mm memiliki pola 20 × 20 = 400 lubang. Sketch Pattern menghasilkan ribuan entitas dan kendala 2D, dengan regenerasi &gt; 15 detik tiap edit; Feature Pattern dengan Geometry Pattern selesai dalam &lt; 1 detik. Latihan: Kapan Geometry Pattern gagal diterapkan? (jawab: ketika fitur induk memakai kondisi batas Up To Surface pada permukaan melengkung yang bentuknya berubah di setiap lokasi instansi).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas penyederhanaan pola komponen di rakitan besar, yang dibahas pada Buku 22.</p>
-<h4>Keterkaitan</h4><p>Optimasi pola ini melengkapi teknik konfigurasi ringan pada Bab 12 Subbab F.</p>
+<h4>Keterkaitan</h4><p>Optimasi pola ini melengkapi teknik konfigurasi ringan pada Bab 12 Subbab E.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan praktis: membuat kisi 100 lubang dalam satu sketsa 2D hingga perangkat lunak hang saat diberi dimensi. Cegah dengan memodelkan satu lubang lalu menggandakannya pada level fitur 3D.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2026)</p>
 </details>
@@ -727,7 +727,7 @@
 <h4>Poin bahasan</h4><p>Definisi design intent (perilaku model saat dimensi diubah); dua model bergeometri identik tetapi berbeda design intent; lubang selalu di tengah pelat vs berjarak tetap dari tepi.</p>
 <h4>Definisi &amp; notasi</h4><p>Design intent adalah aturan perilaku geometris pada sketsa dan fitur agar model merespons perubahan dimensi sesuai fungsi tekniknya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Penanaman design intent: 1) identifikasi dimensi fungsional tetap (misalnya jarak pusat bantalan) dan proporsional (misalnya simetri); 2) pilih kendala simetri/midpoint untuk fitur yang harus tetap di tengah; 3) pilih kondisi batas Through All atau Up To Next untuk fitur yang mengikuti ketebalan dinding.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dua pelat berukuran 100 mm × 60 mm, masing-masing dengan lubang D = 12 mm di koordinat (50, 30) mm. Model A mengikat lubang ke origin pusat (Midpoint),, sehingga saat pelat melebar menjadi 140 mm, lubang tetap di tengah (70, 30) mm. Model B memberi dimensi 50 mm dari tepi kiri,, sehingga saat pelat melebar lubang bergeser dari pusat. Latihan: Design intent apa yang tepat untuk lubang baut pengikat flens agar selalu 15 mm dari tepi luar meski diameter flens diperbesar? (jawab: ikat jarak lubang ke lingkaran terluar flens dengan selisih 15 mm atau rumus R_pcd = R_luar - 15 mm).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dua pelat berukuran 100 mm × 60 mm, masing-masing dengan lubang D = 12 mm di koordinat (50, 30) mm. Model A mengikat lubang ke origin pusat (Midpoint), sehingga saat pelat melebar menjadi 140 mm, lubang tetap di tengah (70, 30) mm. Model B memberi dimensi 50 mm dari tepi kiri, sehingga saat pelat melebar lubang bergeser dari pusat. Latihan: Design intent apa yang tepat untuk lubang baut pengikat flens agar selalu 15 mm dari tepi luar meski diameter flens diperbesar? (jawab: ikat jarak lubang ke lingkaran terluar flens dengan selisih 15 mm atau rumus R_pcd = R_luar - 15 mm).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas design intent satu komponen; maksud perakitan top-down antar-part dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Design intent menjadi landasan penerapan teknik BORN pada Subbab B.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan praktis: memodelkan hanya demi tampilan akhir tanpa memikirkan respons model saat parameter berubah. Cegah dengan menguji perubahan dimensi kunci setelah fitur selesai.</p>
@@ -866,7 +866,7 @@
 <h4>Poin bahasan</h4><p>Kekekalan volume pada Add (V_total = V_A + V_B - V_irisan) dan Split (ΣV_i = V_awal); deteksi sliver faces akibat toleransi; pembersihan bodi sisa (Delete Body).</p>
 <h4>Definisi &amp; notasi</h4><p>Sliver face adalah wajah sangat sempit atau berluas mendekati nol akibat batas dua bodi pada operasi Boolean hampir berimpit, tetapi meleset sebesar toleransi mikro (misalnya 0,001 mm).</p>
 <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi Boolean: 1) catat volume tiap bodi sebelum digabung; 2) jalankan Combine/Split; 3) periksa Solid Bodies untuk bodi pecahan tak disengaja; 4) bandingkan volume hasil dengan hitungan kekekalan volume dan jalankan Check Geometry untuk mendeteksi sliver face.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Bodi A (100 cm³) dan B (60 cm³) bertumpang tindih sebesar 12 cm³. Volume Combine Add harus 100 + 60 - 12 = 148 cm³. Jika terukur 160 cm³, kedua bodi hanya bersentuhan tanpa tumpang tindih atau masih terpisah; jika tersisa bodi pecahan 0,002 cm³, bersihkan batas sketsa alat potong. Latihan: Dua balok identik berukuran 50 mm × 40 mm × 20 mm digabung dengan Combine Add dan tumpang tindih sepanjang 10 mm pada arah panjang. Berapa volume gabungannya? (jawab: V_A = 40.000 mm³, V_B = 40.000 mm³, V_irisan = 10 × 40 × 20 = 8.000 mm³,, sehingga V_total = 72.000 mm³ = 72 cm³).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Bodi A (100 cm³) dan B (60 cm³) bertumpang tindih sebesar 12 cm³. Volume Combine Add harus 100 + 60 - 12 = 148 cm³. Jika terukur 160 cm³, kedua bodi hanya bersentuhan tanpa tumpang tindih atau masih terpisah; jika tersisa bodi pecahan 0,002 cm³, bersihkan batas sketsa alat potong. Latihan: Dua balok identik berukuran 50 mm × 40 mm × 20 mm digabung dengan Combine Add dan tumpang tindih sepanjang 10 mm pada arah panjang. Berapa volume gabungannya? (jawab: V_A = 40.000 mm³, V_B = 40.000 mm³, V_irisan = 10 × 40 × 20 = 8.000 mm³, sehingga V_total = 72.000 mm³ = 72 cm³).</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan terbatas pada volume dan topologi part; tabrakan antar-part dalam rakitan dibahas di Buku 22.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan batas bodi berkaitan langsung dengan pemeriksaan geometri menyeluruh pada Bab 14 Subbab D.</p>
 <h4>Kesalahan umum</h4><p>Bodi pecahan berukuran milimeter yang tertinggal setelah Split ikut dihitung dalam massa total komponen. Periksa daftar Solid Bodies dan jalankan Delete/Keep Bodies.</p>
@@ -888,7 +888,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Braket Tipe A (panjang 100 mm, tanpa lubang tengah) dan Tipe B (panjang 140 mm, dengan lubang tengah D = 20 mm) disimpan dalam satu berkas. Pada Tipe A, fitur lubang tengah di-Suppress dan panjang disetel 100 mm hanya untuk konfigurasi itu. Latihan: Apa akibat mengubah panjang pelat pada Tipe B saat 'All Configurations' terpilih? (jawab: panjang Tipe A ikut berubah menjadi 140 mm, sehingga variannya rusak).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas konfigurasi satu part; konfigurasi rakitan (Assembly Configurations) dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Konfigurasi manual menjadi dasar pengendalian massal melalui tabel desain pada Subbab B dan C.</p>
-<h4>Kesalahan umum</h4><p>Ialah lupa mengganti cakupan dimensi dari All Configurations ke This Configuration, sehingga semua varian berubah. Cegah dengan memeriksa cakupan konfigurasi di kotak dialog dimensi.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah lupa mengganti cakupan dimensi dari All Configurations ke This Configuration, sehingga semua varian berubah. Cegah dengan memeriksa cakupan konfigurasi di kotak dialog dimensi.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2026)</p>
 </details>
 
@@ -903,7 +903,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Tabel desain baut berkepala segi enam mengatur 4 varian (M8×30, M8×40, M10×35, M10×50) dengan 4 kolom parameter: diameter_batang (8, 8, 10, 10), panjang_batang (30, 40, 35, 50), lebar_kunci (13, 13, 17, 17), dan status Chamfer_Ujung (U, U, U, U). Latihan: Tabel dengan 6 kolom parameter dan 12 baris varian mengelola berapa sel data? (jawab: 6 × 12 = 72 sel data).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas makro Excel VBA kompleks di luar sintaks standar tabel desain CAD.</p>
 <h4>Keterkaitan</h4><p>Struktur Design Table sejalan dengan keluarga komponen standar (iPart) pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Ialah memasukkan satuan teks (misalnya '30 mm') ke sel angka Design Table yang mengharapkan angka murni (30),, sehingga tabel gagal diproses. Masukkan hanya nilai numerik sesuai satuan dokumen.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memasukkan satuan teks (misalnya '30 mm') ke sel angka Design Table yang mengharapkan angka murni (30), sehingga tabel gagal diproses. Masukkan hanya nilai numerik sesuai satuan dokumen.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); FreeCAD Documentation (2025), Macros &amp; Spreadsheet</p>
 </details>
 
@@ -918,7 +918,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Master cincin penahan (spacer) dijadikan iPart Factory berisi 10 ukuran standar, dari ID 10 mm hingga ID 50 mm, dengan Kode_Spacer sebagai kolom Kunci (SP-10 hingga SP-50). Di rakitan, pengguna cukup memilih SP-25 tanpa mengetik ulang dimensi. Latihan: Apa fungsi kolom Key pada iPart/Family Table? (jawab: memudahkan pemilihan varian berdasarkan atribut utama saat memasukkan komponen ke rakitan).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas keluarga part tunggal; keluarga rakitan (iAssembly) dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Anggota keluarga komponen ini dimanfaatkan sebagai isi pustaka part pada Bab 13.</p>
-<h4>Kesalahan umum</h4><p>Ialah mengubah geometri master setelah puluhan file anggota dirilis ke proyek lain tanpa regenerasi. Setelah revisi master, regenerasi seluruh baris anggota.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengubah geometri master setelah puluhan file anggota dirilis ke proyek lain tanpa regenerasi. Setelah revisi master, regenerasi seluruh baris anggota.</p>
 <p><strong>Sumber:</strong> Autodesk (2026), How Inventor Supports Parametric Parts and Assemblies; Schilling &amp; Shih (2026)</p>
 </details>
 
@@ -933,7 +933,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Master pipa lurus memiliki 5 varian panjang (100 mm, 200 mm, 300 mm, 400 mm, 500 mm), masing-masing dengan Part Number unik PIPA-25-L100 hingga PIPA-25-L500 dan Description 'Pipa Baja Ø25 × 2 mm, L=100 mm'. Ini mencegah lima ukuran pipa dihitung sebagai item yang sama di daftar material. Latihan: Mengapa Part Number sama pada dua baris konfigurasi berbahaya bagi produksi? (jawab: BOM akan menggabungkannya menjadi satu baris pesanan, sehingga komponen berbeda panjang dianggap sama).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas skema penomoran dokumen perusahaan pada server PDM/PLM (milik Buku 24).</p>
 <h4>Keterkaitan</h4><p>Atribut yang rapi mempermudah penarikan etiket gambar 2D pada Bab 15 dan BOM pada Buku 22.</p>
-<h4>Kesalahan umum</h4><p>Ialah membiarkan Part Number memakai nama file induk secara default untuk seluruh 20 konfigurasi. Tautkan Part Number ke nama konfigurasi atau kolom tabel tersendiri.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membiarkan Part Number memakai nama file induk secara default untuk seluruh 20 konfigurasi. Tautkan Part Number ke nama konfigurasi atau kolom tabel tersendiri.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -947,8 +947,8 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) jalankan Rebuild All Configurations setelah menyimpan tabel desain; 2) pastikan daftar konfigurasi tidak memiliki tanda silang merah atau tanda seru kuning; 3) jika ada baris gagal (sering pada varian terkecil karena radius fillet melebihi lebar bahu), aktifkan baris itu dan periksa galat; 4) kendalikan radius fillet melalui tabel desain atau persamaan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Braket memiliki 8 konfigurasi dengan lebar 30 mm hingga 100 mm dan Fillet R12 mm tetap pada sudut bahu. Rebuild All meloloskan 7 konfigurasi, tetapi yang terkecil (lebar 30 mm, lubang pusat 16 mm, sisa bahu 7 mm) gagal karena Fillet R12 mm melebihi 7 mm. Solusi: tambahkan kolom Fillet_R dan atur menjadi R4 mm untuk varian 30 mm. Latihan: Mengapa kegagalan satu baris sering baru terlihat saat varian dipilih di rakitan? (jawab: saat disimpan, CAD hanya mengevaluasi konfigurasi aktif terakhir kecuali pengguna menjalankan Rebuild All Configurations).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menguji integritas geometri part; kompatibilitas antar-part dalam rakitan dibahas pada Buku 22.</p>
-<h4>Keterkaitan</h4><p>Pengujian semua baris konfigurasi memperluas uji rentang parameter pada Bab 10 Subbab F.</p>
-<h4>Kesalahan umum</h4><p>Ialah hanya menguji konfigurasi aktif dan menganggap 15 baris lain pasti berhasil. Jalankan Rebuild All Configurations sebelum menyimpan berkas final.</p>
+<h4>Keterkaitan</h4><p>Pengujian semua baris konfigurasi memperluas uji rentang parameter pada Bab 10 Subbab E.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah hanya menguji konfigurasi aktif dan menganggap 15 baris lain pasti berhasil. Jalankan Rebuild All Configurations sebelum menyimpan berkas final.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2026)</p>
 </details>
 
@@ -1046,7 +1046,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Komponen bervolume V = 250 cm³ tanpa material memakai densitas default (sering 1,00 g/cm³ atau air = 250 g). Setelah ditetapkan sebagai Baja Karbon AISI 1045 (ρ = 7,85 g/cm³), massanya M = 7,85 × 250 = 1.962,5 g = 1,96 kg. Latihan: Berapa selisih massa komponen bervolume 400 cm³ dari Aluminium 6061 (ρ = 2,70 g/cm³) dan Baja AISI 1045 (ρ = 7,85 g/cm³)? (jawab: M_Al = 1.080 g = 1,08 kg; M_Baja = 3.140 g = 3,14 kg; selisih = 2,06 kg).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas densitas untuk properti massa part; tegangan dan regangan material (modulus Young, yield strength) dibahas pada CAE di Buku 23.</p>
 <h4>Keterkaitan</h4><p>Material harus ditetapkan sebelum menghitung massa, pusat massa, dan inersia pada Subbab B dan C.</p>
-<h4>Kesalahan umum</h4><p>Mengubah warna (Appearance) menjadi abu-abu logam tidak mengaktifkan material baja,, sehingga massa pada gambar tetap salah. Tetapkan Physical Material.</p>
+<h4>Kesalahan umum</h4><p>Mengubah warna (Appearance) menjadi abu-abu logam tidak mengaktifkan material baja, sehingga massa pada gambar tetap salah. Tetapkan Physical Material.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -1120,12 +1120,12 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memilih standar proyeksi (First Angle / Proyeksi Eropa atau Third Angle / Proyeksi Amerika) pada properti lembar, lalu menempatkan tampak utama dan proyeksi ortogonal dari model 3D.</p>
 <h4>Poin bahasan</h4><p>Pemilihan proyeksi (First Angle ISO atau Third Angle ANSI) pada Sheet Properties; penempatan Tampak Depan (Front View) dan tampak proyeksi otomatis (Projected Views); garis tersembunyi (Hidden Lines Visible atau Removed) dan Isometrik (Shaded).</p>
-<h4>Definisi &amp; notasi</h4><p>Tampak asosiatif ialah proyeksi 2D yang terhubung langsung ke model 3D,, sehingga perubahan geometri otomatis memperbarui garis tampak 2D.</p>
+<h4>Definisi &amp; notasi</h4><p>Tampak asosiatif ialah proyeksi 2D yang terhubung langsung ke model 3D, sehingga perubahan geometri otomatis memperbarui garis tampak 2D.</p>
 <h4>Rumus &amp; prosedur</h4><p>Penempatan tampak: 1) buat Drawing baru dari template standar, misalnya A4/A3 lanskap; 2) periksa Sheet Properties dan pastikan metode proyeksi sesuai standar proyek, misalnya First Angle untuk ISO/Indonesia; 3) tempatkan Tampak Depan (Base View) dengan orientasi informatif dan skala tepat; 4) tarik kursor ke kanan/bawah untuk tampak proyeksi, atau diagonal untuk isometrik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Braket berukuran 120 mm × 80 mm × 60 mm ditempatkan pada lembar A3 lanskap (420 mm × 297 mm), dengan 3 tampak ortogonal berskala 1:1 dan 1 tampak isometrik berbayang berskala 1:2 di pojok kanan atas. Hidden Lines Removed menjaga isometrik tetap bersih. Latihan: Pada First Angle (Eropa), di sisi mana Tampak Samping Kiri berada dari Tampak Depan? (jawab: di sebelah kanan Tampak Depan).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas tampak part tunggal dari model 3D. Drafting 2D manual tanpa model 3D dibahas di Buku 20, sedangkan gambar rakitan dan balon item BOM dibahas di Buku 22.</p>
 <h4>Keterkaitan</h4><p>Tampak ortogonal menjadi dasar penambahan potongan dan detail pada Subbab B dan C.</p>
-<h4>Kesalahan umum</h4><p>Ialah membuat proyeksi tanpa memeriksa First Angle atau Third Angle pada properti lembar,, sehingga posisi tampak atas dan samping terbalik terhadap simbol di kop gambar. Selalu verifikasi Sheet Properties.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membuat proyeksi tanpa memeriksa First Angle atau Third Angle pada properti lembar, sehingga posisi tampak atas dan samping terbalik terhadap simbol di kop gambar. Selalu verifikasi Sheet Properties.</p>
 <p><strong>Sumber:</strong> ISO 128-20 (1996); ISO 5457 (1999); Schilling &amp; Shih (2026)</p>
 </details>
 
@@ -1140,7 +1140,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rumah bantalan berflens memiliki 1 lubang pusat bertingkat, 1 alur circlip di dalam, dan lubang pelumasan miring yang tidak segaris dengan lubang baut flens. Offset Section melalui pusat lubang baut, poros, dan lubang pelumasan menampilkan seluruh kedalaman fitur internal dalam satu tampak. Latihan: Potongan apa yang paling ringkas untuk memperlihatkan kedalaman lubang baut buta di sudut pelat panjang tanpa tampak potongan penuh baru? (jawab: Broken-out Section / potongan lokal).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas potongan part tunggal. Aturan arsiran multi-komponen pada potongan rakitan dibahas di Buku 22.</p>
 <h4>Keterkaitan</h4><p>Tampak potongan berpadu dengan tampak detail pada Subbab C untuk memperjelas fitur presisi.</p>
-<h4>Kesalahan umum</h4><p>Ialah membuat garis potong Offset Section sejajar atau berbelok tanpa melewati pusat fitur simetris,, sehingga diameter lubang tampak mengecil. Ikat garis potong tepat ke titik pusat atau garis sumbu.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membuat garis potong Offset Section sejajar atau berbelok tanpa melewati pusat fitur simetris, sehingga diameter lubang tampak mengecil. Ikat garis potong tepat ke titik pusat atau garis sumbu.</p>
 <p><strong>Sumber:</strong> ISO 128-50 (2001); Schilling &amp; Shih (2026)</p>
 </details>
 
@@ -1152,10 +1152,10 @@
 <h4>Poin bahasan</h4><p>Lingkaran atau profil batas detail (Detail Circle) pada tampak induk; skala pembesaran, misalnya 2:1 atau 5:1; label otomatis (DETAIL A, SKALA 5:1); dimensi presisi pada tampak detail.</p>
 <h4>Definisi &amp; notasi</h4><p>Detail View ialah pembesaran lokal area terbatas pada tampak induk dengan skala m:1 (m &gt; 1), agar fitur berukuran milimeter terbaca saat diberi dimensi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pembuatan Detail View: 1) aktifkan perintah dan gambar lingkaran di sekitar fitur kecil, misalnya alur cincin pengunci selebar 1,6 mm pada poros Ø30 mm; 2) tempatkan hasil pembesaran di area kosong lembar; 3) tetapkan skala standar (2:1, 5:1, atau 10:1); 4) beri dimensi lebar, kedalaman, dan radius pojok alur.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada tampak induk berskala 1:1, alur circlip selebar 1,6 mm dan sedalam 0,7 mm terlalu sempit untuk angka dimensi dan panah. Detail View A berskala 5:1 memperbesarnya di kertas menjadi lebar 8,0 mm dan dalam 3,5 mm,, sehingga toleransi dan radius pojok R0,2 mm terbaca jelas. Latihan: Fitur sepanjang 4 mm pada model 3D memiliki tampak induk berskala 1:2. Berapa panjangnya di kertas pada Detail View berskala 5:1? (jawab: 4 mm × 5 = 20 mm di kertas, karena skala Detail View selalu mengacu ke ukuran model 1:1).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada tampak induk berskala 1:1, alur circlip selebar 1,6 mm dan sedalam 0,7 mm terlalu sempit untuk angka dimensi dan panah. Detail View A berskala 5:1 memperbesarnya di kertas menjadi lebar 8,0 mm dan dalam 3,5 mm, sehingga toleransi dan radius pojok R0,2 mm terbaca jelas. Latihan: Fitur sepanjang 4 mm pada model 3D memiliki tampak induk berskala 1:2. Berapa panjangnya di kertas pada Detail View berskala 5:1? (jawab: 4 mm × 5 = 20 mm di kertas, karena skala Detail View selalu mengacu ke ukuran model 1:1).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas detail part. Standar simbol huruf detail dan aturan garis gambar 2D selengkapnya mengacu pada Buku 20.</p>
 <h4>Keterkaitan</h4><p>Detail View menjadi tempat ideal untuk dimensi presisi pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Ialah memakai skala non-standar seperti 3,7:1 agar pas di sisa ruang kertas. Pilih skala standar: 2:1, 5:1, atau 10:1.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memakai skala non-standar seperti 3,7:1 agar pas di sisa ruang kertas. Pilih skala standar: 2:1, 5:1, atau 10:1.</p>
 <p><strong>Sumber:</strong> ISO 5457 (1999); Schilling &amp; Shih (2026)</p>
 </details>
 
@@ -1165,12 +1165,12 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memanggil dimensi model dan Hole Callout secara selektif serta mengetahui kapan dimensi referensi gambar lebih rapi digunakan.</p>
 <h4>Poin bahasan</h4><p>Model Items mengambil driving dimensions dan toleransi dari sketsa/fitur 3D; Hole Callout otomatis untuk lubang Hole Wizard; Reference/Annotation Dimensions pada gambar untuk dimensi gabungan atau jarak antarfitur yang tidak ada di sketsa.</p>
-<h4>Definisi &amp; notasi</h4><p>Model Items ialah dimensi penggerak dari fitur 3D secara dua arah,, sehingga perubahan nilai di gambar 2D mengubah model 3D. Annotation Dimension ialah dimensi satu arah (driven) yang hanya membaca ukuran proyeksi pada lembar 2D.</p>
+<h4>Definisi &amp; notasi</h4><p>Model Items ialah dimensi penggerak dari fitur 3D secara dua arah, sehingga perubahan nilai di gambar 2D mengubah model 3D. Annotation Dimension ialah dimensi satu arah (driven) yang hanya membaca ukuran proyeksi pada lembar 2D.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pemberian dimensi dari model 3D: 1) untuk lubang Hole Wizard, gunakan Hole Callout agar deskripsi diameter, counterbore, dan kedalaman tampil lengkap sesuai standar; 2) panggil Model Items untuk fitur utama yang perlu dikendalikan dua arah, atau tambahkan Reference Dimensions secara rapi pada tampak proyeksi; 3) atur jarak antargaris dimensi agar tidak bertumpuk.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Lubang Counterbore M8 dari Hole Wizard menghasilkan teks otomatis 'Ø9,0 THRU ALL / ⌴ Ø15,0 ↧ 8,6' saat diklik dengan Hole Callout, termasuk jumlah instansi '4×' jika berasal dari Circular Pattern. Latihan: Apa bahaya memanggil seluruh dimensi sketsa 3D sekaligus melalui Model Items tanpa seleksi? (jawab: puluhan dimensi konstruksi dan dimensi tumpang tindih membanjiri satu tampak, membuat gambar berantakan dan sulit dibaca).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas mekanisme pemanggilan dimensi dari model 3D. Kaidah penempatan dimensi, simbol GD&amp;T, dan kekasaran permukaan 2D dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4><p>Ketahanan dimensi asosiatif saat model 3D direvisi dibahas pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Ialah mengetik ulang angka sebagai teks statis (override text), bukan memperbarui dimensi model 3D. Hindari menimpa teks angka dimensi.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengetik ulang angka sebagai teks statis (override text), bukan memperbarui dimensi model 3D. Hindari menimpa teks angka dimensi.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); ISO 128-20 (1996)</p>
 </details>
 
@@ -1185,7 +1185,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Diameter flens diubah dari 120 mm menjadi 150 mm. Saat Drawing dibuka, lingkaran tampak depan otomatis membesar ke 150 mm, dimensi menjadi Ø150, dan garis potongan menyesuaikan. Geser sedikit teks dimensi Ø150 agar tidak menyentuh garis benda. Latihan: Mengapa memindahkan atau mengganti nama berkas Part lewat Windows Explorer merusak pembaruan otomatis Drawing? (jawab: Drawing menyimpan jalur tautan ke nama dan lokasi berkas Part).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas manajemen revisi di sistem PDM atau skema penomoran revisi dokumen, yang dibahas di Buku 24.</p>
 <h4>Keterkaitan</h4><p>Pembaruan asosiatif gambar 2D dipraktikkan pada studi kasus Bab 18 Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Ialah mengekspor PDF produksi tanpa memeriksa tata letak dimensi setelah revisi model 3D. Periksa setiap lembar Drawing setelah revisi.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengekspor PDF produksi tanpa memeriksa tata letak dimensi setelah revisi model 3D. Periksa setiap lembar Drawing setelah revisi.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -1197,10 +1197,10 @@
 <h4>Poin bahasan</h4><p>Penautan otomatis field Title Block ke properti model 3D ($PRPSHEET); pengaturan Sheet Scale terhadap skala tampak utama; ekspor PDF vektor beresolusi tinggi dan pemeriksaan bobot garis.</p>
 <h4>Definisi &amp; notasi</h4><p>Title Block Linking mengisi otomatis kolom kop gambar, seperti nama part, nomor gambar, material, massa, dan skala lembar, dari properti kustom model 3D tertaut.</p>
 <h4>Rumus &amp; prosedur</h4><p>Finalisasi dan ekspor PDF: 1) periksa Title Block, pastikan PartNo, Material, Massa, Proyeksi, dan Skala Lembar terisi akurat; 2) periksa margin kertas dan ketebalan garis benda dibanding garis dimensi; 3) ekspor ke PDF pada skala 100% (tanpa Shrink to Fit) dan resolusi vektor minimal 600 dpi; 4) buka PDF untuk verifikasi akhir.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Lembar A4 (297 mm × 210 mm) memuat part berbahan AISI 1045 bermassa 1,96 kg. Title Block menampilkan otomatis 'Material: AISI 1045', 'Massa: 1,96 kg', dan 'Skala: 1:2'. PDF diekspor dengan Vector Output 600 dpi,, sehingga garis benda 0,5 mm dan garis dimensi 0,25 mm tetap tajam saat diperbesar 400%. Latihan: Mengapa 'Fit to Page' harus dimatikan saat gambar teknik perlu diukur skalanya di kertas? (jawab: Fit to Page mengecilkan gambar sekitar 3%–5% mengikuti margin printer,, sehingga skala 1:1 atau 1:2 meleset).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Lembar A4 (297 mm × 210 mm) memuat part berbahan AISI 1045 bermassa 1,96 kg. Title Block menampilkan otomatis 'Material: AISI 1045', 'Massa: 1,96 kg', dan 'Skala: 1:2'. PDF diekspor dengan Vector Output 600 dpi, sehingga garis benda 0,5 mm dan garis dimensi 0,25 mm tetap tajam saat diperbesar 400%. Latihan: Mengapa 'Fit to Page' harus dimatikan saat gambar teknik perlu diukur skalanya di kertas? (jawab: Fit to Page mengecilkan gambar sekitar 3%–5% mengikuti margin printer, sehingga skala 1:1 atau 1:2 meleset).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas ekspor PDF gambar part 3D. Pengaturan plot style CTB/STB lanjutan dan batch publish 2D dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4><p>Ekspor PDF menutup dokumentasi desain komponen sebelum ekspor data 3D ke perangkat lunak lain pada Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Ialah mengetik berat dan material secara manual di kop gambar,, sehingga material tetap tertulis baja setelah model 3D diubah menjadi aluminium. Tautkan field kop gambar ke properti model.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengetik berat dan material secara manual di kop gambar, sehingga material tetap tertulis baja setelah model 3D diubah menjadi aluminium. Tautkan field kop gambar ke properti model.</p>
 <p><strong>Sumber:</strong> ISO 7200 (2004); ISO 5457 (1999); Schilling &amp; Shih (2026)</p>
 </details>
 
@@ -1214,12 +1214,12 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memilih format ekspor 3D sesuai kebutuhan hilir, seperti CAD/CAM, perakitan lintas vendor, atau pencetakan 3D.</p>
 <h4>Poin bahasan</h4><p>Format B-rep presisi: STEP AP203/AP214/AP242 (.stp/.step), Parasolid (.x_t/.x_b), IGES (.igs/.iges); mesh faset segitiga: STL (.stl) dan 3MF (.3mf); keterbatasan STL untuk pemesinan presisi CAD/CAM dan penyuntingan fitur.</p>
-<h4>Definisi &amp; notasi</h4><p>B-rep menyimpan persamaan matematis eksak permukaan, seperti silinder, NURBS, dan bidang datar,, sehingga kelengkungan sejati terjaga. Mesh STL mengaproksimasi permukaan dengan ribuan segitiga datar (facets), tanpa informasi jari-jari lingkaran sejati.</p>
+<h4>Definisi &amp; notasi</h4><p>B-rep menyimpan persamaan matematis eksak permukaan, seperti silinder, NURBS, dan bidang datar, sehingga kelengkungan sejati terjaga. Mesh STL mengaproksimasi permukaan dengan ribuan segitiga datar (facets), tanpa informasi jari-jari lingkaran sejati.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pemilihan format: 1) untuk CAD lain, pemasok CNC, atau simulasi CAE, pilih STEP AP242, atau Parasolid jika kedua sistem memakai kernel Parasolid; 2) hindari IGES untuk bodi padat karena hanya menjamin permukaan terpisah yang sering terbuka saat diimpor; 3) untuk pencetakan 3D (FDM/SLA/SLS), pilih 3MF atau STL.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Lubang bor presisi berdiameter 20,00 mm yang diekspor ke STEP tetap berupa silinder eksak berjari-jari 10,00 mm. Pada STL kasar, lubang menjadi poligon 32 sisi dengan diameter efektif sedikit mengecil di tengah sisi datar. Latihan: Format netral apa yang direkomendasikan untuk mengirim part ke bengkel CNC dengan CAD berbeda? (jawab: STEP AP242 atau STEP AP214).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas ekspor geometri part; struktur paket berkas rakitan dan BOM antar-perusahaan dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Pemilihan format menjadi dasar pengaturan ekspor STEP AP242 dan STL pada Subbab B dan C.</p>
-<h4>Kesalahan umum</h4><p>Mengirim STL kepada vendor cetakan injeksi atau mesin bubut CNC,, sehingga radius dan sumbu lubang tak dapat diukur presisi. Untuk manufaktur subtraktif/CAD, selalu kirim STEP.</p>
+<h4>Kesalahan umum</h4><p>Mengirim STL kepada vendor cetakan injeksi atau mesin bubut CNC, sehingga radius dan sumbu lubang tak dapat diukur presisi. Untuk manufaktur subtraktif/CAD, selalu kirim STEP.</p>
 <p><strong>Sumber:</strong> ISO 10303-242 (2022); Schilling &amp; Shih (2026)</p>
 </details>
 
@@ -1234,7 +1234,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rumah katup diekspor dalam STEP AP242 dengan wajah biru untuk permukaan suaian H7 dan PMI dasar. Pada perangkat lunak penerima yang mendukung AP242, bodi padat, warna, dan anotasi tetap terbaca. Latihan: Apa verifikasi wajib setelah ekspor STEP sebelum berkas dikirim? (jawab: buka kembali berkas STEP di sesi CAD agar jumlah Solid Bodies sama dan tidak berubah menjadi Surface Bodies).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas implementasi penuh infrastruktur Model-Based Enterprise (MBE) pada sistem PLM.</p>
 <h4>Keterkaitan</h4><p>Ekspor STEP AP242 memakai CSYS tambahan yang dipelajari pada Bab 6 Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Memilih versi STEP tanpa memastikan opsi Solid, bukan hanya Surface atau Wireframe, tercentang,, sehingga penerima memperoleh model berongga tanpa massa. Selalu uji buka berkas hasil ekspor.</p>
+<h4>Kesalahan umum</h4><p>Memilih versi STEP tanpa memastikan opsi Solid, bukan hanya Surface atau Wireframe, tercentang, sehingga penerima memperoleh model berongga tanpa massa. Selalu uji buka berkas hasil ekspor.</p>
 <p><strong>Sumber:</strong> ISO 10303-242 (2022); ISO 10303-242 (2025)</p>
 </details>
 
@@ -1246,10 +1246,10 @@
 <h4>Poin bahasan</h4><p>Chord Height / Chordal Deviation, yaitu jarak maksimum antara permukaan asli dan sisi datar segitiga; Angle Tolerance, yaitu sudut maksimum dua segitiga bersebelahan; keseimbangan kehalusan dan ukuran berkas; satuan mm pada ekspor STL.</p>
 <h4>Definisi &amp; notasi</h4><p>Chord Height (deviasi tali busur) adalah penyimpangan maksimum δ antara busur berjari-jari R dan segmen garis poligon dengan sudut pusat α: δ = R × (1 - cos(α/2)).</p>
 <h4>Rumus &amp; prosedur</h4><p>Pengaturan ekspor STL: 1) pilih Binary, bukan ASCII, agar berkas 5× lebih kecil; 2) setel unit ke Millimeters; 3) sesuaikan Chord Height/Deviation dengan resolusi printer, umumnya 0,01 mm hingga 0,05 mm untuk komponen mekanikal presisi; 4) atur Angle Tolerance 5° hingga 10°; 5) periksa kerapatan mesh di lubang dan fillet kecil.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Lubang berdiameter 20 mm (R = 10 mm) diekspor dengan Angle Tolerance 10° (sekitar 36 sisi). Penyimpangan tali busur δ = 10 × (1 - cos(5°)) = 10 × (1 - 0,99619) = 0,038 mm. Pada printer SLA beresolusi 0,025 mm, penyimpangan 0,038 mm tampak berfaset. Angle Tolerance 5° dan Chord Height 0,01 mm menurunkan δ menjadi 0,0095 mm, sehingga lingkaran tercetak mulus. Latihan: Mengapa STL Binary hampir selalu dipilih daripada ASCII? (jawab: Binary menyimpan koordinat dalam format biner padat,, sehingga berkas lebih kecil dan lebih cepat dibaca slicer 3D).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Lubang berdiameter 20 mm (R = 10 mm) diekspor dengan Angle Tolerance 10° (sekitar 36 sisi). Penyimpangan tali busur δ = 10 × (1 - cos(5°)) = 10 × (1 - 0,99619) = 0,038 mm. Pada printer SLA beresolusi 0,025 mm, penyimpangan 0,038 mm tampak berfaset. Angle Tolerance 5° dan Chord Height 0,01 mm menurunkan δ menjadi 0,0095 mm, sehingga lingkaran tercetak mulus. Latihan: Mengapa STL Binary hampir selalu dipilih daripada ASCII? (jawab: Binary menyimpan koordinat dalam format biner padat, sehingga berkas lebih kecil dan lebih cepat dibaca slicer 3D).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas parameter slicer, seperti infill, support, suhu nozzle, atau layer height.</p>
 <h4>Keterkaitan</h4><p>Pemahaman parameter mesh STL juga berguna untuk membandingkan tampilan model padat pada Bab 14.</p>
-<h4>Kesalahan umum</h4><p>Mengekspor STL dalam satuan bawaan sentimeter atau inci, sementara slicer membacanya sebagai milimeter,, sehingga model 10 kali lebih kecil atau 25,4 kali lebih besar. Periksa satuan pada opsi ekspor.</p>
+<h4>Kesalahan umum</h4><p>Mengekspor STL dalam satuan bawaan sentimeter atau inci, sementara slicer membacanya sebagai milimeter, sehingga model 10 kali lebih kecil atau 25,4 kali lebih besar. Periksa satuan pada opsi ekspor.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -1264,7 +1264,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Berkas IGES katup pemasok terimpor sebagai 48 permukaan terpisah dengan 3 celah tepi selebar 0,04 mm. Stitch/Import Diagnostics dengan toleransi jahit 0,05 mm menggabungkan semuanya menjadi 1 Solid Body utuh bervolume 312,5 cm³, siap diukur massanya atau dipotong lubang tambahan. Latihan: Apa akibat komponen impor berstatus Surface Body terbuka langsung dimasukkan ke rakitan atau simulasi? (jawab: komponen tidak memiliki volume/massa sah, tampak tembus pandang pada Section View, dan gagal diproses sebagian besar alat simulasi padat).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas penyederhanaan ribuan komponen rakitan pemasok, yang dibahas di Buku 22.</p>
 <h4>Keterkaitan</h4><p>Bodi yang disembuhkan dapat dikenali fiturnya melalui Feature Recognition pada Subbab E.</p>
-<h4>Kesalahan umum</h4><p>Langsung menambahkan fitur potong pada berkas impor yang masih memiliki wajah rusak,, sehingga error bertambah. Jalankan Import Diagnostics segera setelah impor.</p>
+<h4>Kesalahan umum</h4><p>Langsung menambahkan fitur potong pada berkas impor yang masih memiliki wajah rusak, sehingga error bertambah. Jalankan Import Diagnostics segera setelah impor.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); ISO 10303-242 (2022)</p>
 </details>
 
@@ -1279,7 +1279,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Diameter lubang baut pada flens STEP impor perlu diubah dari Ø11 mm menjadi Ø13,5 mm, dan fillet leher dari R3 mm menjadi R5 mm. Mengenali Fillet R3 dan Circular Pattern lubang lebih dulu memungkinkan penyuntingan parameter langsung di feature tree hasil rekonstruksi. Latihan: Mengapa Fillet dan lubang dikenali serta dilepas sebelum blok dasar Extrude? (jawab: pengenalan bekerja mundur secara kronologis; tepi blok dasar yang mulus hanya dapat direkonstruksi setelah pembulatan dan lubang di atasnya dilepas).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas rekonstruksi fitur part mekanikal dasar; pemindaian awan titik 3D (reverse engineering mesh scan) di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>Feature Recognition dan Direct Editing melengkapi diagnosis dan perbaikan model pada Bab 17.</p>
-<h4>Kesalahan umum</h4><p>Memaksakan Automatic Feature Recognition pada model cor kompleks dengan ratusan wajah organik,, sehingga pohon fitur sulit disunting. Gunakan Direct Editing untuk revisi lokal pada model kompleks.</p>
+<h4>Kesalahan umum</h4><p>Memaksakan Automatic Feature Recognition pada model cor kompleks dengan ratusan wajah organik, sehingga pohon fitur sulit disunting. Gunakan Direct Editing untuk revisi lokal pada model kompleks.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
 </details>
 
@@ -1295,9 +1295,9 @@
 <h4>Poin bahasan</h4><p>Celah ujung garis (Open Contour); garis bertumpuk berpanjang nol (Overlapping/Degenerate Geometry); cabang T (lebih dari 2 segmen aktif bertemu di satu titik); Magnifying Glass / Validate Sketch.</p>
 <h4>Definisi &amp; notasi</h4><p>Degenerate geometry ialah entitas sketsa dengan panjang atau radius mendekati nol, misalnya akibat solver memendekkan garis, yang merusak loop tertutup.</p>
 <h4>Rumus &amp; prosedur</h4><p>Perbaikan sketsa gagal: 1) jalankan Check Sketch for Feature / Validate Sketch; 2) periksa Open Endpoints, lalu sambungkan dengan Coincident atau Extend/Trim; 3) hapus garis ganda dengan memilihnya satu per satu atau memakai Delete Overlap; 4) jadikan garis pembagi Construction Geometry jika tidak membentuk dua wilayah terpisah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Sketsa pelat 100 mm × 50 mm gagal diekstrusi dengan pesan 'Unable to create extruded feature from open or self-intersecting sketch'. Validate Sketch menemukan 1 titik sudut terbuka sebesar 0,02 mm dan 1 garis ganda sepanjang 5 mm tersembunyi di bawah tepi atas. Menghapus garis ganda dan menutup titik sudut membuat sketsa siap di-Extrude. Latihan: Mengapa garis sumbu simetri di tengah kontur persegi panjang yang tidak dijadikan garis konstruksi sering menyebabkan galat saat Revolve atau Extrude? (jawab: garis aktif di tengah menciptakan dua loop berdampingan dengan cabang T di ujungnya,, sehingga solver kesulitan menentukan satu batas luar).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sketsa pelat 100 mm × 50 mm gagal diekstrusi dengan pesan 'Unable to create extruded feature from open or self-intersecting sketch'. Validate Sketch menemukan 1 titik sudut terbuka sebesar 0,02 mm dan 1 garis ganda sepanjang 5 mm tersembunyi di bawah tepi atas. Menghapus garis ganda dan menutup titik sudut membuat sketsa siap di-Extrude. Latihan: Mengapa garis sumbu simetri di tengah kontur persegi panjang yang tidak dijadikan garis konstruksi sering menyebabkan galat saat Revolve atau Extrude? (jawab: garis aktif di tengah menciptakan dua loop berdampingan dengan cabang T di ujungnya, sehingga solver kesulitan menentukan satu batas luar).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas perbaikan sketsa 2D sebelum fitur dijalankan; pemulihan fitur 3D dibahas pada Subbab B hingga E.</p>
-<h4>Keterkaitan</h4><p>Pengecekan sketsa melengkapi gerbang pemeriksaan awal di Bab 2 Subbab F.</p>
+<h4>Keterkaitan</h4><p>Pengecekan sketsa melengkapi gerbang pemeriksaan awal di Bab 2 Subbab E.</p>
 <h4>Kesalahan umum</h4><p>Jangan menghapus dan menggambar ulang seluruh sketsa setiap kali muncul pesan open contour jika celahnya hanya satu titik belum Coincident; gunakan Validate Sketch / Check Sketch.</p>
 <p><strong>Sumber:</strong> FreeCAD Documentation (2025), Sketcher ValidateSketch; Schilling &amp; Shih (2026)</p>
 </details>
@@ -1326,7 +1326,7 @@
 <h4>Definisi &amp; notasi</h4><p>Pada Shell ke dalam (inward) setebal t, permukaan cembung luar berjari-jari R_luar menghasilkan permukaan dalam R_dalam = R_luar - t. Agar R_dalam > 0 dan tidak melipat, wajib R_luar > t.</p>
 <h4>Rumus &amp; prosedur</h4><p>Perbaikan Fillet dan Shell: 1) jika Fillet gagal, turunkan radius bertahap, misalnya dari R10 mm ke R5 mm lalu R2 mm, untuk menemukan tepi pembatas; 2) pecah Fillet besar menjadi dua fitur dengan urutan berbeda; 3) jika Shell gagal, periksa radius luar yang lebih kecil dari atau sama dengan t (R_luar ≤ t), hapus atau tunda Fillet kecil hingga setelah Shell, atau perbesar R_luar hingga R_luar > t.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Tutup kotak dengan Fillet sudut luar R4 mm akan di-Shell ke dalam setebal t = 5 mm. Karena R_luar (4 mm) < t (5 mm), radius dalam teoritis negatif (-1 mm) dan Shell gagal. Geser Rollback Bar ke atas Fillet R4, terapkan Shell t = 5 mm lebih dulu, atau perbesar Fillet luar menjadi R8 mm (R_dalam = 8 - 5 = 3 mm). Latihan: Jika ketebalan Shell 3,5 mm dan radius sudut dalam minimal 1,5 mm diperlukan agar cetakan plastik tidak retak, berapa radius sudut luar minimum sebelum Shell? (jawab: R_luar = 1,5 + 3,5 = 5,0 mm).</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas Fillet dan Shell pada part padat; ketebalan minimum cetak injeksi dibahas di Bab 7 Subbab F.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas Fillet dan Shell pada part padat; ketebalan minimum cetak injeksi dibahas di Bab 7 Subbab E.</p>
 <h4>Keterkaitan</h4><p>Perbaikan Fillet dan Shell sering digunakan bersama Rollback Bar dari Bab 10 Subbab D.</p>
 <h4>Kesalahan umum</h4><p>Jangan menambahkan puluhan tepi ke satu Fillet sampai gagal lalu menghapus semuanya tanpa mengetahui tepi bermasalah; uji kelompok tepi bertahap, mulai dari radius terbesar.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); Autodesk (2023)</p>
@@ -1338,9 +1338,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengenali kondisi yang menghasilkan geometri ketebalan nol dan memodifikasi sketsa atau fitur agar sambungan memiliki volume penampang nyata.</p>
 <h4>Poin bahasan</h4><p>Zero-Thickness terjadi saat dua volume padat hanya bertemu pada satu garis tepi atau titik simpul; lubang bersinggungan dengan tepi dinding; dua silinder bersinggungan; penyesuaian ukuran 0,1 mm atau penambahan fitur penggabung.</p>
-<h4>Definisi &amp; notasi</h4><p>Zero-Thickness Geometry ialah kondisi topologi non-manifold saat dua permukaan padat bersentuhan pada satu tepi atau titik tanpa ketebalan material di antaranya (tebal = 0 mm),, sehingga ditolak kernel B-rep.</p>
+<h4>Definisi &amp; notasi</h4><p>Zero-Thickness Geometry ialah kondisi topologi non-manifold saat dua permukaan padat bersentuhan pada satu tepi atau titik tanpa ketebalan material di antaranya (tebal = 0 mm), sehingga ditolak kernel B-rep.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hindari Zero-Thickness: 1) saat memotong lubang atau alur dekat tepi bodi, jangan buat jarak ke tepi dinding tepat 0,00 mm; sisakan dinding ≥ 1 mm atau lebihkan potongan hingga menembus tepi; 2) jika dua bos silinder hanya bersentuhan garis, gabungkan dengan jembatan pengisi (web) atau geser pusat agar beririsan; 3) aktifkan Merge Result setelah celah diatasi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Lubang berdiameter 20 mm (R = 10 mm) dibuat tepat di tengah pelat selebar 20 mm (jarak sumbu ke tepi kiri = 10 mm dan ke tepi kanan = 10 mm). Bibir lubang menyentuh kedua tepi, menyisakan tebal = 0 mm,, sehingga Extrude Cut gagal dengan pesan Zero-Thickness Geometry. Lebarkan pelat menjadi 24 mm (sisa dinding 2 mm tiap sisi) atau perbesar lubang menjadi 22 mm hingga menembus tepi. Latihan: Rusuk segitiga menyentuh ujung silinder pada satu garis tepi tanpa tumpang tindih; bagaimana mencegah Zero-Thickness? (jawab: perpanjang ujung sketsa rusuk 1–2 mm ke dalam tubuh silinder atau gunakan kondisi batas Up To Next).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Lubang berdiameter 20 mm (R = 10 mm) dibuat tepat di tengah pelat selebar 20 mm (jarak sumbu ke tepi kiri = 10 mm dan ke tepi kanan = 10 mm). Bibir lubang menyentuh kedua tepi, menyisakan tebal = 0 mm, sehingga Extrude Cut gagal dengan pesan Zero-Thickness Geometry. Lebarkan pelat menjadi 24 mm (sisa dinding 2 mm tiap sisi) atau perbesar lubang menjadi 22 mm hingga menembus tepi. Latihan: Rusuk segitiga menyentuh ujung silinder pada satu garis tepi tanpa tumpang tindih; bagaimana mencegah Zero-Thickness? (jawab: perpanjang ujung sketsa rusuk 1–2 mm ke dalam tubuh silinder atau gunakan kondisi batas Up To Next).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas validitas topologi B-rep satu part; celah antar-komponen dalam rakitan dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4><p>Penghindaran Zero-Thickness melengkapi Check Geometry di Bab 14 Subbab D.</p>
 <h4>Kesalahan umum</h4><p>Ukuran yang tepat menyentuh tepi luar tampak rapi, tetapi ditolak kernel CAD karena ketebalan nol; beri kelonggaran potong (overcut) atau jarak aman pada sisa dinding.</p>
@@ -1355,7 +1355,7 @@
 <h4>Poin bahasan</h4><p>Baca dialog 'What's Wrong' untuk membedakan Error merah yang menghentikan regenerasi dari Warning kuning yang hanya kehilangan referensi opsional; perbaiki Top-Down; gunakan Suppress sementara untuk mengisolasi fitur bermasalah.</p>
 <h4>Definisi &amp; notasi</h4><p>Top-Down Feature Recovery ialah metode perbaikan feature tree dengan menelusuri fitur paling atas berstatus Error/Warning sebelum fitur anak di bawahnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pemulihan 5 langkah: 1) baca dialog 'What's Wrong' pada fitur gagal paling atas; 2) gulung Rollback Bar tepat di bawah fitur gagal pertama; 3) periksa penyebabnya, seperti bidang sketsa hilang, sketsa dangling, atau batas Extrude tidak menyentuh wajah; 4) perbaiki fitur hingga tanda galat hilang; 5) turunkan Rollback Bar fitur demi fitur sambil membereskan peringatan tersisa.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Tinggi dasar braket diubah dari 40 mm menjadi 15 mm. Plane2 offset 35 mm untuk fitur ke-7 berada di ruang kosong,, sehingga fitur ke-7 hingga ke-12 merah; Cut_Slot fitur ke-4 dengan Blind 20 mm tidak bermasalah. Gulung Rollback Bar ke Plane2 dan ubah offset menjadi parameter tinggi_dasar - 5 mm untuk memulihkan fitur ke-7 hingga ke-12 sekaligus. Latihan: Apa perbedaan ikon Error (silang merah) dan Warning (tanda seru kuning) pada feature tree? (jawab: Error berarti fitur gagal dibangun atau tidak menghasilkan geometri, sedangkan Warning berarti fitur masih dapat dibangun tetapi referensi atau kendala kecil rusak/terlepas).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Tinggi dasar braket diubah dari 40 mm menjadi 15 mm. Plane2 offset 35 mm untuk fitur ke-7 berada di ruang kosong, sehingga fitur ke-7 hingga ke-12 merah; Cut_Slot fitur ke-4 dengan Blind 20 mm tidak bermasalah. Gulung Rollback Bar ke Plane2 dan ubah offset menjadi parameter tinggi_dasar - 5 mm untuk memulihkan fitur ke-7 hingga ke-12 sekaligus. Latihan: Apa perbedaan ikon Error (silang merah) dan Warning (tanda seru kuning) pada feature tree? (jawab: Error berarti fitur gagal dibangun atau tidak menghasilkan geometri, sedangkan Warning berarti fitur masih dapat dibangun tetapi referensi atau kendala kecil rusak/terlepas).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pemulihan berkas rusak akibat kegagalan perangkat keras atau korupsi media penyimpanan.</p>
 <h4>Keterkaitan</h4><p>Prosedur ini menutup keterampilan teknis pemodelan sebelum proyek studi kasus terpadu di Bab 18.</p>
 <h4>Kesalahan umum</h4><p>Jangan abaikan Warning karena model masih tampak utuh; masalah dapat muncul saat dipakai pada gambar kerja atau rakitan. Bersihkan setiap Warning sebelum menyimpan versi final.</p>
@@ -1392,7 +1392,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rumah bantalan memiliki lubang bantalan Ø52 mm (+0,030 / 0 mm), diameter luar flens Ø160 mm, tebal flens 16 mm, tinggi total 55 mm, dan 6 lubang baut Ø11 mm pada PCD 130 mm (sudut antar-lubang 60°). Circular Pattern pada 1 lubang induk dan 1 rusuk induk menjaga feature tree ringkas, hanya 7 fitur utama. Latihan: Jika lubang bantalan Ø52 mm H7 (+0,030 / 0 mm), berapa diameter batas atas dan nilai tengahnya? (jawab: D_maks = 52,030 mm, D_min = 52,000 mm, D_mean = 52,015 mm).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pemasangan fisik bantalan gelinding ke rumah bantalan, yang dibahas pada perakitan Buku 22.</p>
 <h4>Keterkaitan</h4><p>Konsistensi parameter rumah bantalan diuji pada Subbab C dan modelnya diekspor ke gambar kerja 2D pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menerapkan Fillet leher flens sebelum Rib,, sehingga rusuk menumpuk di kurva fillet dan memicu tepi mikro. Letakkan seluruh Fillet pada langkah akhir setelah Rib selesai.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan Fillet leher flens sebelum Rib, sehingga rusuk menumpuk di kurva fillet dan memicu tepi mikro. Letakkan seluruh Fillet pada langkah akhir setelah Rib selesai.</p>
 <p><strong>Sumber:</strong> Schilling &amp; Shih (2026); ISO 286-1 (2010)</p>
 </details>
 
@@ -1436,7 +1436,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: 1) pastikan dimensi antarmuka (diameter poros dan diameter dalam bantalan) memakai ukuran nominal yang cocok (misalnya sama-sama Ø25 mm atau Ø52 mm); 2) sembunyikan (Hide) semua sketsa, bidang kerja, dan sumbu tambahan; 3) verifikasi part hanya memiliki 1 Solid Body aktif, kecuali memang diniatkan multi-bodi; 4) simpan dengan konfigurasi standar aktif.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Poros bertingkat dan rumah bantalan disiapkan dengan sumbu putar berimpit dengan sumbu koordinat Z dan semua bidang kerja tambahan dalam keadaan Hide. Di rakitan Buku 22, kedua komponen langsung diikat dengan Mate Concentric pada sumbu utama dalam dua klik tanpa terganggu garis sketsa atau bidang bantu. Latihan: Mengapa part dianjurkan memakai ukuran nominal (misalnya lubang Ø52,00 mm untuk bantalan Ø52,00 mm), bukan batas maksimum toleransi (+0,03 mm)? (jawab: ukuran nominal memudahkan pemeriksaan kecocokan antarmuka dan analisis interferensi tanpa memicu celah semu atau tabrakan palsu).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini hanya menyiapkan berkas part; prosedur perakitan, mates, collision detection, dan BOM dibahas pada Buku 22.</p>
-<h4>Keterkaitan</h4><p>Persiapan ini menjadi serah terima dari Buku 21 ke Buku 22, sejalan dengan persiapan simulasi CAE pada Subbab F.</p>
+<h4>Keterkaitan</h4><p>Persiapan ini menjadi serah terima dari Buku 21 ke Buku 22, sejalan dengan persiapan simulasi CAE pada Subbab E.</p>
 <h4>Kesalahan umum</h4><p>Membiarkan banyak sketsa dan bidang bantu Visible, sehingga layar penuh garis konstruksi saat 30 part digabungkan. Sembunyikan elemen bantu sebelum menyimpan part final.</p>
 <p><strong>Sumber:</strong> Autodesk (2026); Schilling &amp; Shih (2026)</p>
 </details>
