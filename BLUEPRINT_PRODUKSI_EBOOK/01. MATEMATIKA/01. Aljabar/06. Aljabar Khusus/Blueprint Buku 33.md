@@ -521,20 +521,28 @@ Kunci: Ya. FPB dan KPK setiap pasangan unsur tetap berada di dalam himpunan ters
 <h4>Keterkaitan</h4>
 <p>Dasar awal bab ini. Dipakai pada B33-06B, B33-06C, B33-06D. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
-<details>
-<summary><h3>B. Kisi internal yang bukan subkisi</h3></summary>
-<p><strong>Catatan:</strong> Ketika memeriksa apakah sebuah kisi internal juga merupakan subkisi, bandingkan operasi internalnya dengan operasi yang dihitung dalam kisi induk.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mampu menunjukkan bahwa S={∅,{1},{2},{1,2,3}} merupakan kisi dengan operasi internal, tetapi bukan subkisi dari P({1,2,3}) karena operasi gabung warisannya dapat menghasilkan {1,2} yang tidak berada di S.</p>
-<h4>Poin bahasan</h4>
-<p>Mengambil himpunan bagian {⊥,a,b,⊤} dalam P({1,2,3}), dengan ⊥=∅, a={1}, b={2}, dan ⊤={1,2,3}. • Membedakan gabung internal ⊤ dari gabung warisan {1,2}. • Menjelaskan mengapa S bukan subkisi.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Kisi internal pada suatu himpunan bagian menggunakan temu dan gabung yang dihitung di dalam himpunan bagian itu sendiri.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1. Gunakan urutan inklusi pada S. Temu internal {1} dan {2} adalah ∅, sedangkan gabung internal keduanya adalah unsur terbesar S, yaitu {1,2,3}. Karena S berbentuk kisi berlian dengan empat unsur, S merupakan kisi internal. 2. Hitung gabung warisan {1} dan {2} dalam P({1,2,3}), yaitu {1}∪{2}={1,2} ∉ S. Karena operasi gabung warisan tidak tertutup di S, S bukan subkisi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam P({1,2,3}), ambil S={∅,{1},{2},{1,2,3}}. Dengan urutan inklusi, S adalah kisi berlian: temu internal {1} dan {2} ialah ∅, sedangkan gabung internalnya ialah {1,2,3}. Namun, gabung warisan di kisi induk adalah {1,2}, yang tidak berada di S. Karena operasi gabung tidak diwarisi, S bukan subkisi.
+  <details>
+  <summary><h3>B. Kisi Internal yang Bukan Subkisi</h3></summary>
+  <p><strong>Catatan:</strong> Ketika memeriksa apakah sebuah kisi internal juga merupakan subkisi, bandingkan operasi internalnya dengan operasi yang dihitung dalam kisi induk. Pada contoh ini, pasangan {1},{2} menjadi saksi karena gabung internalnya {1,2,3}, sedangkan gabung warisannya {1,2}; perbedaan tersebut cukup untuk menolak status subkisi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa S={∅,{1},{2},{1,2,3}} merupakan kisi dengan operasi internal, tetapi bukan subkisi dari P({1,2,3}) karena operasi gabung warisannya dapat menghasilkan {1,2} yang tidak berada di S.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengambil himpunan bagian {0,a,b,1} dalam P({1,2,3}), dengan a={1} dan b={2}. • Membedakan gabung internal 1 dari gabung warisan {1,2}. • Menjelaskan mengapa S bukan subkisi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kisi internal pada suatu himpunan bagian menggunakan temu dan gabung yang dihitung di dalam himpunan bagian itu sendiri. Subkisi, sebaliknya, harus mewarisi operasi temu dan gabung dari kisi induk. Notasi lokal: S={∅,{1},{2},{1,2,3}}⊆P({1,2,3}); dalam bentuk {0,a,b,1}, unsur-unsurnya adalah 0=∅, a={1}, b={2}, dan 1={1,2,3}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan urutan inklusi pada S. Temu internal {1} dan {2} adalah ∅, sedangkan gabung internal keduanya adalah unsur terbesar S, yaitu {1,2,3}. Karena S berbentuk kisi Boolean empat unsur B₂ (kisi persegi, isomorfik dengan C₂ × C₂), S merupakan kisi internal.
+2. Hitung gabung warisan {1} dan {2} dalam P({1,2,3}). Gabung tersebut adalah {1,2}, yang tidak berada di S.
+3. Karena operasi gabung warisan tidak sama dengan operasi gabung internal untuk pasangan tersebut, S bukan subkisi dari P({1,2,3}).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam P({1,2,3}), ambil S={∅,{1},{2},{1,2,3}}. Dengan urutan inklusi, S adalah kisi Boolean empat unsur B₂ berbentuk persegi: temu internal {1} dan {2} ialah ∅, sedangkan gabung internalnya ialah {1,2,3}. Namun, gabung warisan di kisi induk adalah {1,2}, yang tidak berada di S. Karena operasi gabung tidak diwarisi, S bukan subkisi.
 Latihan: Sebutkan temu warisan {1} dan {2}.
 Kunci: ∅.</p>
 <h4>Batas Cakupan</h4>
@@ -649,24 +657,33 @@ Kunci: (0,a).</p>
 <h4>Keterkaitan</h4>
 <p>Lanjutan B33-07A. Dipakai pada B33-07C, B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
-<details>
-<summary><h3>C. Penanaman diagonal</h3></summary>
-<p><strong>Catatan:</strong> Contoh pada C₃×C₃ menunjukkan sifat pemetaan diagonal untuk kisi tersebut.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Dapat menggunakan pemetaan diagonal Δ(x)=(x,x), membuktikan bahwa pemetaan tersebut mempertahankan temu dan gabung serta merefleksikan urutan, dan mengidentifikasi citranya sebagai subkisi.</p>
-<h4>Poin bahasan</h4>
-<p>Menetapkan pemetaan Δ(x)=(x,x). • Membuktikan bahwa Δ mempertahankan temu dan gabung serta merefleksikan urutan. • Mengidentifikasi citra Δ sebagai subkisi diagonal.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Pemetaan diagonal pada kisi L adalah pemetaan Δ:L→L×L yang ditetapkan oleh Δ(x)=(x,x).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1. Periksa pelestarian operasi: Δ(a∧b)=Δ(a)∧Δ(b), dan demikian pula Δ(a∨b)=Δ(a)∨Δ(b). 2. Periksa urutan koordinat demi koordinat. Berlaku Δ(a)≤Δ(b) jika dan hanya jika a≤b. 3. Simpulkan bahwa Δ injektif dan merefleksikan urutan.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk C₃={0&lt;a&lt;1}, definisikan Δ(x)=(x,x) pada C₃×C₃. Maka Δ(a∨1)=Δ(1)=(1,1)=Δ(a)∨Δ(1), dan Δ(a∧1)=Δ(a)=(a,a)=Δ(a)∧Δ(1). Jika Δ(x)≤Δ(y), maka x≤y pada setiap koordinat. Jadi, Δ injektif, mempertahankan operasi, dan citranya, yaitu diagonal {(0,0),(a,a),(1,1)}, merupakan subkisi. Latihan: hitung Δ(0). Kunci: (0,0).</p>
-<h4>Batas Cakupan</h4>
-<p>Membahas pemetaan x↦(x,x), pelestarian temu dan gabung, refleksi urutan, serta identifikasi subkisi diagonal.</p>
-<h4>Keterkaitan</h4>
-<p>Lanjutan B33-07A, B33-07B. Dipakai pada B33-07E. Sumber: Grätzer (2011) Bab 1; Davey &amp; Priestley (2002) Bab 2.</p>
+  <details>
+  <summary><h3>C. Penyisipan Diagonal</h3></summary>
+  <p><strong>Catatan:</strong> Contoh pada C₃×C₃ menunjukkan sifat pemetaan diagonal untuk kisi tersebut. Jangan menyimpulkan bahwa setiap pasangan dalam L×L berada pada diagonal; pasangan pada citra harus berbentuk (x,x).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menggunakan pemetaan diagonal Δ(x)=(x,x), membuktikan bahwa pemetaan tersebut mempertahankan temu dan gabung serta merefleksikan urutan, dan mengidentifikasi citranya sebagai subkisi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menetapkan pemetaan Δ(x)=(x,x). • Membuktikan bahwa Δ mempertahankan temu dan gabung serta merefleksikan urutan. • Mengidentifikasi citra Δ sebagai subkisi diagonal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan diagonal pada kisi L adalah pemetaan Δ:L→L×L yang ditetapkan oleh Δ(x)=(x,x).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa pelestarian operasi: Δ(a∧b)=Δ(a)∧Δ(b), dan demikian pula Δ(a∨b)=Δ(a)∨Δ(b). 2. Periksa urutan koordinat demi koordinat. Berlaku Δ(a)≤Δ(b) jika dan hanya jika a≤b. 3. Simpulkan bahwa Δ injektif dan merefleksikan urutan. Karena citranya tertutup terhadap temu dan gabung, citra tersebut merupakan subkisi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk C₃={0&lt;a&lt;1}, gunakan Δ(x)=(x,x) pada C₃×C₃. Maka Δ(a∨1)=Δ(1)=(1,1)=Δ(a)∨Δ(1), dan Δ(a∧1)=Δ(a)=(a,a)=Δ(a)∧Δ(1). Jika Δ(x)≤Δ(y), maka x≤y pada setiap koordinat. Jadi, Δ injektif, mempertahankan operasi, dan citranya, yaitu diagonal {(0,0),(a,a),(1,1)}, merupakan subkisi. Latihan: hitung Δ(0). Kunci: (0,0).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mencakup pemetaan x↦(x,x), pelestarian temu dan gabung, refleksi urutan, serta identifikasi subkisi diagonal. Generalisasi ke struktur tak berhingga memerlukan argumen tersendiri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alat: B33-07A, B33-07B; Pemakai: B33-07E; Keterkaitan: Pada B33-07E (Penyisipan Kisi), pembaca perlu homomorfisme injektif merefleksikan urutan dari kesamaan temu; bekal dari B33-07C ialah mengirim x↦(x, x). Sumber: George Grätzer, Lattice Theory: Foundation (Birkhäuser, 2011), Bab 1: First Concepts; B. A. Davey dan H. A. Priestley (2002), Bab 2: Lattices and Complete Lattices.</p>
+
 </details>
 <details>
 <summary><h3>D. Pemetaan monoton yang bukan homomorfisme</h3></summary>
@@ -1061,24 +1078,33 @@ Kunci: Dua.</p>
 <h4>Keterkaitan</h4>
 <p>Lanjutan B33-11A. Dipakai pada B33-11D, B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
 </details>
-<details>
-<summary><h3>C. Komplemen pada titik ujung</h3></summary>
-<p><strong>Catatan:</strong> Persamaan 0∨b=1 dan 1∧b=0 langsung menentukan b untuk komplemen unsur-unsur batas, tetapi cara ini tidak membuktikan ketunggalan komplemen unsur lain.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Dapat menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0, serta menggunakan persamaan definisi tanpa menganggap bahwa komplemen unsur lain selalu tunggal.</p>
-<h4>Poin bahasan</h4>
-<p>Menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0. • Menggunakan persamaan a∧b=0 dan a∨b=1 untuk memeriksa komplemen. • Tidak menggeneralisasi ketunggalan komplemen dari unsur-unsur batas ke semua unsur.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Unsur b merupakan komplemen dari a jika a∧b=0 dan a∨b=1. Untuk a=0, persamaan gabung memaksa b=1; untuk a=1, persamaan temu memaksa b=0.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>1. Jika b adalah komplemen 0, gunakan 0∨b=1. Karena 0∨b=b, diperoleh b=1. 2. Jika b adalah komplemen 1, gunakan 1∧b=0. Karena 1∧b=b, diperoleh b=0. 3. Jangan menyimpulkan bahwa komplemen setiap unsur lain tunggal. Pada M₃, atom a memiliki dua komplemen, yaitu b dan c.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada M₃, atom a memiliki dua komplemen, yaitu b dan c, karena a∧b=a∧c=0 dan a∨b=a∨c=1. Pada rantai dua unsur, komplemen 0 adalah 1 dan komplemen 1 adalah 0 secara tunggal. Latihan: Tentukan komplemen {1} dalam P({1,2}). Kunci: {2}, dan komplemen itu tunggal.</p>
-<h4>Batas Cakupan</h4>
-<p>Pembahasan hanya menetapkan ketunggalan komplemen untuk unsur batas 0 dan 1 serta memberikan contoh ketaktunggalan komplemen unsur lain.</p>
-<h4>Keterkaitan</h4>
-<p>Lanjutan B33-11A, B33-11B. Dipakai pada B33-11D, B33-11E. Sumber: Davey &amp; Priestley (2002) Bab 4.</p>
+  <details>
+  <summary><h3>C. Komplemen Unsur Batas</h3></summary>
+  <p><strong>Catatan:</strong> Persamaan 0∨b=1 dan 1∧b=0 langsung menentukan b untuk komplemen unsur-unsur batas, tetapi cara ini tidak membuktikan ketunggalan komplemen unsur lain. Contoh M₃ menunjukkan bahwa satu unsur dapat memiliki dua komplemen, sehingga ketunggalan umum memerlukan syarat tambahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0, serta menggunakan persamaan definisi tanpa menganggap bahwa komplemen unsur lain selalu tunggal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa komplemen 0 hanya 1 dan komplemen 1 hanya 0. • Menggunakan persamaan a∧b=0 dan a∨b=1 untuk memeriksa komplemen. • Tidak menggeneralisasi ketunggalan komplemen dari unsur-unsur batas ke semua unsur.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Unsur b merupakan komplemen dari a jika a∧b=0 dan a∨b=1. Untuk a=0, persamaan gabung memaksa b=1; untuk a=1, persamaan temu memaksa b=0. Karena itu, komplemen unsur-unsur batas tersebut tunggal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jika b adalah komplemen 0, gunakan 0∨b=1. Karena 0∨b=b, diperoleh b=1. 2. Jika b adalah komplemen 1, gunakan 1∧b=0. Karena 1∧b=b, diperoleh b=0. 3. Jangan menyimpulkan bahwa komplemen setiap unsur lain tunggal. Pada M₃, atom a memiliki dua komplemen, yaitu b dan c.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada M₃, atom a memiliki dua komplemen, yaitu b dan c, karena a∧b=a∧c=0 dan a∨b=a∨c=1. Pada rantai dua unsur, komplemen 0 adalah 1 dan komplemen 1 adalah 0 secara tunggal. Latihan: Tentukan komplemen {1} dalam P({1,2}). Kunci: {2}, dan komplemen itu tunggal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menetapkan ketunggalan komplemen untuk unsur batas 0 dan 1 serta memberikan contoh ketaktunggalan komplemen unsur lain. Tidak digunakan asumsi distributivitas, modularitas, keberbatasan, atau kelengkapan kecuali jika dinyatakan sebagai hipotesis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alat: B33-11A; Pemakai: B33-11D, B33-11E; Keterkaitan: Pada B33-11D (Rantai C₃ Tidak Berkomplemen), pembaca memeriksa apakah unsur tengah a memiliki komplemen; bekal dari B33-11C ialah bahwa komplemen unsur batas 0 dan 1 tunggal, sedangkan keberadaan maupun ketunggalan komplemen unsur interior tidak dijamin secara umum. Pada B33-11E (Saksi Ketaktunggalan di M₃), hasil ini menjadi pembanding untuk contoh atom yang memiliki lebih dari satu komplemen. Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 4: Modular, Distributive and Boolean Lattices.</p>
+
 </details>
 <details>
 <summary><h3>D. Rantai tiga unsur tidak berkomplemen</h3></summary>
@@ -2188,42 +2214,64 @@ Kunci: Dua.</p>
 <h4>Keterkaitan</h4>
 <p>Lanjutan B33-09D, B33-22A. Dipakai pada B33-22E. Sumber: Grätzer (2011) Bab 3; Davey &amp; Priestley (2002) Bab 2.</p>
 </details>
-<details>
-<summary><h3>D. Berkas representasi berhingga</h3></summary>
-<p><strong>Catatan:</strong> Dalam enumerasi pada J(D₁₂), hubungan 2 &lt; 4 membuat {4} bukan himpunan bawah karena tidak memuat 2.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Dapat mengenumerasi semua himpunan bawah dari J(D₁₂) = {2, 3, 4}, dengan 2 &lt; 4, dan menjelaskan representasi kisi D₁₂ melalui himpunan-himpunan tersebut.</p>
-<h4>Poin bahasan</h4>
-<p>Tentukan J(D₁₂) = {2, 3, 4}, dengan 2 &lt; 4. • Tuliskan enam himpunan bawah dan pemetaan invers gabungnya. • Bedakan jumlah enam himpunan bawah itu dari delapan anggota himpunan kuasa P(J(D₁₂)).</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk D₁₂ = {1, 2, 3, 4, 6, 12}, unsur gabung-tak-teruraikan-nya adalah J(D₁₂) = {2, 3, 4} dengan 2 &lt; 4 dan 3 tak sebanding.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Tentukan J(D₁₂) = {2, 3, 4} dengan urutan terinduksi 2 &lt; 4. Langkah 2: Daftarkan keenam himpunan bawah J(D₁₂), yaitu ∅, {2}, {3}, {2, 4}, {2, 3}, dan {2, 3, 4}.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada D₁₂, η mengirim 1↦∅, 2↦{2}, 3↦{3}, 4↦{2,4}, 6↦{2,3}, dan 12↦{2,3,4}; terdapat 6 himpunan bawah, berbeda dari 2³=8 anggota P({2,3,4}). Latihan: Pada D₁₂, ke mana unsur 6 dipetakan oleh η dan apa invers {2,4}? (Kunci: η(6)={2,3}; invers {2,4} adalah 2∨4=4.)</p>
-<h4>Batas Cakupan</h4>
-<p>Membahas penentuan J(D₁₂) = {2, 3, 4} dengan 2 &lt; 4, enumerasi enam himpunan bawah, pemetaan melalui unsur yang berada di bawah x, dan pemetaan invers berupa gabung.</p>
-<h4>Keterkaitan</h4>
-<p>Lanjutan B33-22A. Dipakai pada B33-22E. Sumber: Davey &amp; Priestley (2002) Bab 5; Grätzer (2011) Bab 2.</p>
+  <details>
+  <summary><h3>D. Dossier Representasi Berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Dossier ini menggunakan dua kisi pembagi untuk memverifikasi representasi Birkhoff secara konkret tanpa mengulang contoh rantai C₃ dari Bab 17. Pada D₁₂, unsur gabung-tak-teruraikan membentuk poset 2&lt;4 dan 3 yang tak sebanding; pada D₆, unsur 2 dan 3 membentuk antirantai.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat mengenumerasi himpunan bawah dari J(D₁₂) dan J(D₆), memeriksa pemetaan representasi Birkhoff pada kedua kisi pembagi, serta membedakan jumlah himpunan bawah dari banyaknya seluruh himpunan bagian.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menentukan J(D₁₂)={2,3,4} dengan 2&lt;4 dan 3 tak sebanding dengan keduanya. • Menghitung enam himpunan bawah J(D₁₂). • Membandingkan dengan J(D₆)={2,3} yang merupakan antirantai dan memiliki empat himpunan bawah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>D₁₂={1,2,3,4,6,12} diurutkan dengan relasi habis-bagi. Unsur gabung-tak-teruraikan D₁₂ adalah J(D₁₂)={2,3,4}, dengan 2&lt;4 sedangkan 3 tak sebanding dengan 2 maupun 4. Untuk D₆={1,2,3,6}, J(D₆)={2,3} adalah antirantai. Untuk kisi distributif hingga L, gunakan Φ(x)={j∈J(L):j≤x} dan invers D↦∨D pada himpunan bawah D.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Enumerasikan himpunan bawah J(D₁₂): ∅, {2}, {3}, {2,3}, {2,4}, dan {2,3,4}; himpunan {4} tidak diperbolehkan karena 2&lt;4. 2. Hitung Φ(x)={j∈{2,3,4}:j membagi x}; pemetaan ini menghasilkan keenam himpunan bawah tersebut untuk x∈D₁₂, dan inversnya mengambil KPK dari setiap himpunan bawah dengan KPK himpunan kosong didefinisikan 1. 3. Pada D₆, karena J(D₆)={2,3} antirantai, semua empat himpunan bagian ∅, {2}, {3}, dan {2,3} adalah himpunan bawah. 4. Verifikasi bijektivitas dengan mencocokkan Φ(1), Φ(2), Φ(3), Φ(4), Φ(6), dan Φ(12) dengan enam himpunan bawah D₁₂; uji pula bahwa Φ(x∧y)=Φ(x)∩Φ(y) dan Φ(x∨y)=Φ(x)∪Φ(y) untuk pasangan yang dipilih. Teorema yang dipakai berlaku untuk kisi distributif hingga, bukan untuk semua kisi tanpa hipotesis.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada D₁₂, Φ(1)=∅, Φ(2)={2}, Φ(3)={3}, Φ(4)={2,4}, Φ(6)={2,3}, dan Φ(12)={2,3,4}. Keenam citra itu tepat merupakan seluruh himpunan bawah J(D₁₂), sehingga D₁₂≅O(J(D₁₂)); jumlahnya 6, bukan 2³=8, karena hubungan 2&lt;4 melarang {4} tanpa {2}. Pada D₆, keempat himpunan bagian J(D₆) semuanya merupakan himpunan bawah, sehingga D₆≅O(J(D₆)). Latihan: Apa citra balik dari {2,4} pada D₁₂? Kunci: 4, karena 2∨4=KPK(2,4)=4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mencakup enumerasi J(D₁₂) dan J(D₆), pemetaan Φ, invers melalui gabung, serta uji operasi pada contoh kisi distributif hingga. Hasil ini tidak memperluas Teorema Representasi Birkhoff ke kisi tak hingga atau menyamakan semua kisi distributif dengan aljabar Boolean.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alat: B33-17A, B33-17B, B33-17C; Pemakai: B33-22E; Keterkaitan: Pada B33-22E (Peta Batas Wilayah Teori Kisi), pembaca merangkum batas penerapan Teorema Representasi Birkhoff; bekal dari B33-22D ialah sertifikat konkret berupa domain, relasi urutan, daftar J(L), daftar himpunan bawah, bijektivitas Φ, dan pemeriksaan dua operasi. Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 5: Representation: The Finite Case; G. Birkhoff, Rings of Sets, Duke Mathematical Journal 3(3) (1937), DOI https://doi.org/10.1215/S0012-7094-37-00334-X; M. Doty, Birkhoff's Representation Theorem For Finite Distributive Lattices, Archive of Formal Proofs (2022), https://isa-afp.org/entries/Birkhoff_Finite_Distributive_Lattices.html.</p>
+
 </details>
-<details>
-<summary><h3>E. Peta wilayah dan batas teori kisi</h3></summary>
-<p><strong>Catatan:</strong> Subbab penutup ini memetakan batas wilayah Buku 33 terhadap buku dan cabang lain agar materi kisi tidak tumpang tindih dengan aljabar Boolean, logika formal, teori grup, atau kriptografi kisi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Dapat mengklasifikasikan topik yang menjadi cakupan Buku 33 versus topik yang diserahkan kepada Buku 32, Logika Matematika, Teori Grup, dan Buku 37.</p>
-<h4>Poin bahasan</h4>
-<p>• Batas materi inti Buku 33 dari poset hingga titik tetap Tarski; • Pemisahan kesetaraan aljabar dan gelanggang Boolean ke Buku 32; • Pemisahan bentuk normal logika, teori himpunan transfinit, struktur grup, dan kisi geometri kriptografi Buku 37.</p>
-<h4>Definisi &amp; notasi</h4>
-<p>Wilayah Buku 33 mencakup poset, kisi umum, kongruensi dan hasil bagi, kisi modular dan distributif, sertifikat M₃ dan N₅, representasi Birkhoff berhingga, kisi lengkap, operator penutupan, koneksi Galois monoton, dan titik tetap Tarski.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Identifikasi apakah suatu masalah menuntut sifat urutan, temu-gabung, atau struktur kisi lengkap Buku 33. Langkah 2: Jika masalah menuntut gelanggang Boolean, gerbang logika, atau bentuk normal, arahkan ke Buku 32 atau Logika Matematika.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Klasifikasi empat topik: (1) pembuktian M₃ bukan distributif termasuk Buku 33; (2) pengubahan kisi Boolean menjadi gelanggang berkarakteristik dua termasuk Buku 32; (3) pembuktian subgrup normal membentuk kisi modular hanya memakai grup sebagai contoh di Buku 33 tanpa mengklaim teori grup; (4) reduksi basis kisi untuk kriptografi termasuk Buku 37. Latihan: Ke buku mana topik hukum De Morgan pada rangkaian gerbang NAND diarahkan? (Kunci: Buku 32, bukan Buku 33.)</p>
-<h4>Batas Cakupan</h4>
-<p>Pembahasan ini menetapkan peta kepemilikan topik di akhir Buku 33 tanpa membuka teori aljabar Boolean Buku 32, semantik logika formal, teori grup lanjutan, maupun kisi geometri kriptografi Buku 37.</p>
-<h4>Keterkaitan</h4>
-<p>Merangkum seluruh rangkaian Bab 1 hingga Bab 22D dan menegaskan batas antara teori kisi Buku 33 dengan Buku 32 dan Buku 37. Sumber: Davey &amp; Priestley (2002) Bab 4, Bab 7; Tarski (1955).</p>
+  <details>
+  <summary><h3>E. Peta Batas Wilayah Teori Kisi</h3></summary>
+  <p><strong>Catatan:</strong> Peta batas wilayah menetapkan topik mana yang menjadi bagian inti Buku 33 dan topik mana yang diserahkan ke buku lain agar tidak terjadi tumpang tindih atau klaim berlebihan. Pemakaian subgrup normal sebagai contoh kisi modular di Buku 33 hanya menguji sifat urutan dan hukum modular, bukan menggantikan teori grup penuh.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memetakan batas cakupan teori kisi dalam Buku 33 terhadap buku dan cabang lain—termasuk Buku 32 (Aljabar Boolean), Buku 28–31 (Teori Grup), Logika Matematika, dan Buku 37 (Kisi Geometri &amp; Kriptografi)—serta mengklasifikasikan topik konkret ke pemilik yang tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menginventarisasi cakupan inti Buku 33 mulai dari poset hingga Teorema Titik Tetap Tarski. • Menetapkan batas luar Buku 33 terhadap Buku 32, seri teori grup, Logika Matematika, dan Buku 37. • Mengklasifikasikan soal dan topik konkret ke buku pemiliknya tanpa memperluasnya ke rumpun lain.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta pemilik wilayah membedakan topik inti (yang dibuktikan definisi dan teoremanya di Buku 33), contoh lintas-bidang (objek dari aljabar lain yang hanya dipakai sebagai ilustrasi sifat kisi), dan topik luar (materi yang secara resmi dimiliki dan dibahas tuntas pada buku atau cabang lain).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan cakupan inti Buku 33: poset, diagram Hasse, batas atas/bawah, kisi umum dan dualitas, subkisi, hasil kali, homomorfisme, kongruensi dan hasil bagi, keterbatasan dan komplemen, kisi distributif dan modular (termasuk sertifikat M₃ dan N₅), ideal, unsur gabung-tak-teruraikan dan gabung-prima, Teorema Representasi Birkhoff berhingga, kisi lengkap, operator penutupan, koneksi Galois monoton, dan Teorema Titik Tetap Tarski.
+2. Pisahkan topik luar: (a) kesetaraan aljabar Boolean dan gelanggang Boolean serta hukum De Morgan lanjutan diserahkan ke Buku 32; (b) teori grup penuh dan klasifikasi grup diserahkan ke Buku 28–31, sedangkan kisi subgrup normal hanya diambil sebagai contoh kisi modular; (c) bentuk normal logika, kalkulus predikat, serta bilangan ordinal dan kardinal diserahkan ke Logika Matematika; (d) kisi geometri dalam ℝⁿ dan masalah kriptografi berbasis kisi (seperti vektor terpendek) diserahkan ke Buku 37.
+3. Untuk setiap topik baru, uji apakah pertanyaannya menyangkut struktur urutan/kisi abstrak (Buku 33) atau sifat khusus aljabar Boolean, teori grup, logika formal, maupun geometri ℝⁿ.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klasifikasikan empat tugas berikut ke pemilik yang tepat: (1) membuktikan D₁₂ distributif karena tidak memuat salinan M₃ maupun N₅ → milik Buku 33 (Bab 14 dan 22A); (2) membuktikan kesetaraan setiap aljabar Boolean dengan gelanggang Boolean berkarakteristik 2 → milik Buku 32 (bukan Buku 33); (3) memeriksa bahwa himpunan subgrup normal suatu grup berhingga memenuhi hukum modular → dibahas di Buku 33 hanya sebagai contoh konkret kisi modular, tanpa membangun teori grup; (4) mereduksi basis kisi vektor di ℝⁿ untuk analisis skema kriptografi → milik Buku 37.
+Latihan: Termasuk cakupan buku manakah penentuan titik tetap terkecil dari pemetaan monoton pada kisi lengkap P(X) menggunakan batas bawah dari {Y : f(Y) ⊆ Y}?
+Kunci: Milik Buku 33 (Bab 21, Teorema Titik Tetap Tarski).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Unit penutup ini memetakan batas kepemilikan materi antara Buku 33 dan buku-buku tetangga (Buku 32, seri teori grup, Logika Matematika, dan Buku 37). Contoh lintas-bidang seperti subgrup normal hanya dipakai sebagai ilustrasi kisi dan tidak diperluas menjadi pembahasan teori grup, aljabar Boolean penuh, logika formal, maupun kriptografi kisi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alat: B33-22A, B33-22B, B33-22C, B33-22D; Pemakai: tidak ada penerapan lanjutan langsung; Keterkaitan: Penutup Buku 33: unit B33-22E merangkum seluruh Dossier Kisi, Sertifikat, dan Batas Wilayah dengan membedakan cakupan Buku 33 dari Buku 32 (Aljabar Boolean), contoh subgrup normal, Logika Matematika, dan Buku 37 (Kisi Geometri), tanpa memperluasnya ke rumpun lain. Sumber: B. A. Davey dan H. A. Priestley, Introduction to Lattices and Order, edisi ke-2 (2002), Bab 2: Lattices and Complete Lattices dan Bab 4: Modular, Distributive and Boolean Lattices; George Grätzer, Lattice Theory: Foundation (Birkhäuser, 2011), Bab 1: First Concepts dan Bab 5: Modular and Semimodular Lattices. G. Birkhoff, Rings of Sets, Duke Mathematical Journal 3(3) (1937), DOI https://doi.org/10.1215/S0012-7094-37-00334-X; M. Doty, Birkhoff's Representation Theorem For Finite Distributive Lattices, Archive of Formal Proofs (2022), https://isa-afp.org/entries/Birkhoff_Finite_Distributive_Lattices.html; A. Lin, Fundamental Theorem for Finite Distributive Lattices, MIT OpenCourseWare 18.212 (2019), https://ocw.mit.edu/courses/18-212-algebraic-combinatorics-spring-2019/6a5b3667bc3139abefe8adabc0ada96d_MIT18_212S19_lec16.pdf.</p>
+
 </details>
 </details>
