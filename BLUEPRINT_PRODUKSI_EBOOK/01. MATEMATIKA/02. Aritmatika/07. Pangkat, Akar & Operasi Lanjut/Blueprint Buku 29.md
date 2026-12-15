@@ -173,7 +173,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Identifikasi besaran awal dan operasi berurutan dari narasi. 2. Pasang tanda kurung pada pengelompokan yang harus selesai lebih dahulu. 3. Hitung sesuai urutan empat tingkat dan tafsirkan satuannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah taman persegi bersisi 6 m diperluas masing-masing sisinya 2 m, lalu dipasangi pagar seharga Rp50.000/m^2 untuk rumputnya dikurangi potongan Rp200.000. Ekspresi biaya: (6 + 2)^2 × 50.000 − 200.000 = 8^2 × 50.000 − 200.000 = 64 × 50.000 − 200.000 = Rp3.000.000. Latihan: Sebuah bak persegi bersisi (4 + 1) m dilapisi keramik seharga Rp80.000/m^2 dengan tambahan ongkos pasang Rp150.000. Hitung total biaya. Kunci: (4 + 1)^2 × 80.000 + 150.000 = 25 × 80.000 + 150.000 = Rp2.150.000.</p>
+  <p>Contoh: Sebuah taman persegi bersisi 6 m diperluas masing-masing sisinya 2 m, lalu ditanami rumput seharga Rp50.000/m^2 dikurangi potongan Rp200.000. Ekspresi biaya: (6 + 2)^2 × 50.000 − 200.000 = 8^2 × 50.000 − 200.000 = 64 × 50.000 − 200.000 = Rp3.000.000. Latihan: Sebuah bak persegi bersisi (4 + 1) m dilapisi keramik seharga Rp80.000/m^2 dengan tambahan ongkos pasang Rp150.000. Hitung total biaya. Kunci: (4 + 1)^2 × 80.000 + 150.000 = 25 × 80.000 + 150.000 = Rp2.150.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menggunakan bilangan bulat dan hasil eksak; masalah cerita multi-kendala yang melibatkan rasio atau pecahan kompleks dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -687,7 +687,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ubah semua bilangan penyusun menjadi faktor prima. 2. Terapkan penyederhanaan eksponen sesuai operasinya. 3. Verifikasi hasil dengan uji balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sederhanakan ∛(216 × 125) dan (84 × 75) / (105 × 30). Langkah: 216 × 125 = 2^3 × 3^3 × 5^3, maka akar pangkat tiganya 2 × 3 × 5 = 30. Pecahan: (2^2×3×7 × 3×5^2) / (3×5×7 × 2×3×5) = (2^2×3^2×5^2×7) / (2×3^2×5^2×7) = 2. Latihan: Sederhanakan ∛(343 × 64) dan (63 × 40) / (72 × 35). Kunci: ∛(7^3 × 4^3) = 28; (3^2×7 × 2^3×5) / (2^3×3^2 × 5×7) = 1.</p>
+  <p>Contoh: Sederhanakan ∛(216 × 125) dan (84 × 75) / (105 × 30). Langkah: 216 × 125 = 2^3 × 3^3 × 5^3, maka akar pangkat tiganya 2 × 3 × 5 = 30. Pecahan: (2^2×3×7 × 3×5^2) / (3×5×7 × 2×3×5) = (2^2×3^2×5^2×7) / (2×3^2×5^2×7) = 2. Latihan: Sederhanakan ∛(343 × 64) dan (63 × 40) / (72 × 35). Kunci: ∛(7^3 × 2^6) = 7 × 2^2 = 28; (3^2×7 × 2^3×5) / (2^3×3^2 × 5×7) = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjadi penutup Bab 4 sebelum menggunakan faktorisasi prima untuk FPB dan KPK pangkat pada Bab 5.</p>
   <h4>Keterkaitan</h4>
@@ -2025,7 +2025,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjembatani 12A–12B dengan kajian paritas/keterbagian pada Bab 13 dan pemilihan cara uji pada Subbab 12D. Rujukan: Burton, Elementary Number Theory (2010), §4.2–4.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa 0^0 atau bilangan berpangkat 0 (a^0 = 1) selalu ganjil meskipun basisnya genap.</p>
+  <p>Lupa bahwa bilangan tak nol berpangkat 0 (a^0 = 1, untuk a != 0) selalu bernilai 1 (ganjil), meskipun basisnya bilangan genap seperti 2^0.</p>
 
   </details>
 
@@ -2953,7 +2953,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tinjau ulang bagian yang memakan waktu paling lama. 2. Catat apakah ada sifat distributif/faktorisasi yang terlewat. 3. Tetapkan batas ketelitian desimal yang realistis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menghitung 144 × 4.500 secara bersusun memerlukan 2 baris perkalian + penjumlahan; dengan pengelompokan (72 × 9.000) cukup 1 perkalian satu digit (72 × 9 = 648) lalu tambah tiga nol -&gt; jauh lebih cepat dan minim salah simpan. Latihan: Bandingkan jumlah langkah menghitung 25 × 48 × 125 secara langsung vs pengelompokan asosiatif. Kunci: langsung perlu dua kali perkalian 2–3 digit; asosiatif (25×4)×(125×8)×(48/32)? Lebih tepat: 48 = 4 × 8 × 1,5 -&gt; (25×4) × (125×8) × 1,5 = 100 × 1.000 × 1,5 = 150.000 (atau 25×125×48 = 25×(4×12)×125 = 100 × (125×4×3)? 12 = 4×3, 4×125=500 -&gt; 100×500×3 = 150.000).</p>
+  <p>Contoh: Menghitung 144 × 4.500 secara bersusun memerlukan 2 baris perkalian + penjumlahan; dengan pengelompokan (72 × 9.000) cukup 1 perkalian satu digit (72 × 9 = 648) lalu tambah tiga nol -&gt; jauh lebih cepat dan minim salah simpan. Latihan: Bandingkan jumlah langkah menghitung 25 × 48 × 125 secara langsung vs pengelompokan asosiatif. Kunci: Hitung langsung memerlukan dua kali perkalian multi-digit; dengan sifat asosiatif/komutatif cukup pecah 48 = 4 × 4 × 3 sehingga (25 × 4) × (125 × 4) × 3 = 100 × 500 × 3 = 150.000 (atau pecah 48 = 4 × 8 × 1,5 sehingga 100 × 1.000 × 1,5 = 150.000).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mendorong penghindaran kalkulator secara ekstrem pada komputasi saintifik 10 digit.</p>
   <h4>Keterkaitan</h4>
@@ -3018,7 +3018,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pindai struktur ekspresi (kurung, pangkat, kali/bagi, sifat cepat). 2. Eksekusi langsung. 3. Cek kilat digit satuan atau paritas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hitung cepat: (a) 36 : 4 × 3 − 2^3; (b) 45^2 − 35^2; (c) (−3)^2 − 3^2. Jawab: (a) 9 × 3 − 8 = 19; (b) (45+35)(45−35) = 80 × 10 = 800; (c) 9 − 9 = 0. Latihan: Hitung cepat: (a) 48 : 6 × 2 + 3^2; (b) 63^2 − 37^2; (c) (−2)^3 + 2^3. Kunci: (a) 16 + 9 = 25; (b) 100 × 26 = 2.600; (c) −8 + 8 = 0.</p>
+  <p>Contoh: Hitung cepat: (a) 36 : 4 × 3 − 2^3; (b) 45^2 − 35^2; (c) (−3)^2 − 3^2. Jawab: (a) 9 × 3 − 8 = 19; (b) (45+35)(45−35) = 80 × 10 = 800; (c) 9 − 9 = 0. Latihan: Hitung cepat: (a) 54 : 9 × 3 − 2^4; (b) 63^2 − 37^2; (c) (−2)^3 + 2^3. Kunci: (a) 6 × 3 − 16 = 2; (b) 100 × 26 = 2.600; (c) −8 + 8 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup soal singkat 1–2 langkah; soal campuran panjang diuji pada Subbab 18B.</p>
   <h4>Keterkaitan</h4>
@@ -3192,7 +3192,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Selesaikan uji penutup komprehensif. 2. Petakan tiap kesalahan ke bab terkait (Bab 1–16) untuk perbaikan. 3. Pastikan seluruh hasil akhir terverifikasi dengan cara kedua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji penutup: Sederhanakan [(2^4 − √36) / (1/2 + 1/3)] + (45^2 − 35^2) : 100. Langkah: (16 − 6) : (5/6) + (80 × 10) : 100 = 10 × (6/5) + 800 : 100 = 12 + 8 = 20. Cek: taksiran 10 / 0,83 + 8 ≈ 12 + 8 = 20. Latihan: Selesaikan uji penutup: [(3^3 − √49) / (3/4 − 1/4)] + (55^2 − 45^2) : 200. Kunci: (27 − 7) : (1/2) + (100 × 10) : 200 = 40 + 5 = 45.</p>
+  <p>Contoh: Uji penutup: Sederhanakan [(2^4 − √36) / (1/2 + 1/3)] + (65^2 − 35^2) : 100. Langkah: (16 − 6) : (5/6) + (100 × 30) : 100 = 10 × (6/5) + 3.000 : 100 = 12 + 30 = 42. Cek: taksiran 10 / 0,83 + 30 ≈ 12 + 30 = 42. Latihan: Selesaikan uji penutup: [(3^3 − √49) / (3/4 − 1/4)] + (55^2 − 45^2) : 200. Kunci: (27 − 7) : (1/2) + (100 × 10) : 200 = 40 + 5 = 45.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup seluruh rangkaian Buku 29; penerapan luas/volume, Teorema Pythagoras, pertumbuhan, dan peluruhan dibahas pada Buku 30.</p>
   <h4>Keterkaitan</h4>
