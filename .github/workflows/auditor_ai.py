@@ -1,5 +1,6 @@
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -121,10 +122,12 @@ def collect_api_keys() -> list[tuple[str, str]]:
     if not keys:
         return []
 
+    run_id = os.environ.get("GITHUB_RUN_ID", "")
     run_num = int(os.environ.get("GITHUB_RUN_NUMBER", "1") or 1)
     run_attempt = int(os.environ.get("GITHUB_RUN_ATTEMPT", "1") or 1)
-    offset = ((run_num - 1) + (run_attempt - 1)) % len(keys)
-    return keys[offset:] + keys[:offset]
+    shuffled = list(keys)
+    random.Random(f"{run_id}-{run_num}-{run_attempt}-{time.time_ns()}").shuffle(shuffled)
+    return shuffled
 
 
 def model_capability_score(model_id: str) -> tuple[int, int, int, int]:
@@ -249,7 +252,7 @@ def build_generation_config(model_id: str, use_thinking: bool) -> dict:
     if model_id not in NO_TEMPERATURE_MODELS:
         cfg["temperature"] = 0.2
     if use_thinking and model_id not in NO_THINKING_LEVEL_MODELS:
-        cfg["thinkingConfig"] = {"thinkingLevel": "high"}
+        cfg["thinkingConfig"] = {"thinkingLevel": "medium"}
     return cfg
 
 
@@ -265,8 +268,8 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
 
     for pass_idx, pass_models in enumerate((models, MODEL_PRIORITY)):
         if pass_idx == 1:
-            print("[INFO] Menunggu 25 detik agar kuota TPM/RPM per-menit pulih sebelum percobaan ulang...", file=sys.stderr)
-            time.sleep(25.0)
+            print("[INFO] Menunggu 10 detik agar kuota TPM/RPM per-menit pulih sebelum percobaan ulang...", file=sys.stderr)
+            time.sleep(10.0)
             key_cooldown_until.clear()
 
         for model_id in pass_models:
@@ -294,7 +297,7 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
                         method="POST",
                     )
                     try:
-                        with urllib.request.urlopen(req, timeout=180) as resp:
+                        with urllib.request.urlopen(req, timeout=110) as resp:
                             body = json.loads(resp.read().decode("utf-8"))
                         candidates = body.get("candidates") or []
                         if not candidates:
@@ -314,12 +317,16 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
                             if "limit: 0" in err_body or '"quotaValue": "0"' in err_body:
                                 model_zero_quota_count += 1
                             else:
-                                m_delay = re.search(r'"retryDelay"\s*:\s*"(\d+)s"', err_body)
-                                delay_sec = min(float(m_delay.group(1)) if m_delay else 15.0, 25.0)
-                                key_cooldown_until[key_name] = time.time() + delay_sec
-                            time.sleep(0.5)
+                                low_err = err_body.lower()
+                                if "perday" in low_err or "requestsperday" in low_err:
+                                    key_cooldown_until[key_name] = time.time() + 3600.0
+                                else:
+                                    m_delay = re.search(r'"retryDelay"\s*:\s*"(\d+)s"', err_body)
+                                    delay_sec = min(float(m_delay.group(1)) if m_delay else 15.0, 25.0)
+                                    key_cooldown_until[key_name] = time.time() + delay_sec
+                            time.sleep(0.15)
                         elif exc.code == 503:
-                            time.sleep(1.0)
+                            time.sleep(0.3)
                         break
                     except Exception as exc:
                         last_err = f"{model_id}/{key_name}: {exc}"
