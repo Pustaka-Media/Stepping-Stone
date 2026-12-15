@@ -2,262 +2,140 @@
 
 <h2>Daftar Bab Buku 42</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Pembuktian dan Penalaran" menguraikan 18 bab berikut: Bab 1 Pernyataan dan nilai kebenaran; Bab 2 Contoh dan contoh penyangkal; Bab 3 Penalaran deduktif; Bab 4 Penalaran induktif; Bab 5 Bukti langsung; Bab 6 Bukti dengan kontradiksi; Bab 7 Bukti dengan kontraposisi; Bab 8 Bukti dengan membagi kasus; Bab 9 Paritas dalam pembuktian; Bab 10 Keterbagian dalam pembuktian; Bab 11 Ketaksamaan sederhana; Bab 12 Invarian dan kemonotonan; Bab 13 Menulis argumen runtut; Bab 14 Memeriksa celah argumen; Bab 15 Kesalahan lazim penalaran; Bab 16 Soal cerita penalaran; Bab 17 Proyek poster pembuktian; Bab 18 Menguji penalaran — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 39 ("Teka-teki Aritmatika") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Pembuktian dan Penalaran" menguraikan 18 bab berikut: Bab 1 Pernyataan dan nilai kebenaran; Bab 2 Contoh dan contoh penyangkal; Bab 3 Penalaran deduktif; Bab 4 Penalaran induktif; Bab 5 Bukti langsung; Bab 6 Bukti dengan kontradiksi; Bab 7 Bukti dengan kontraposisi; Bab 8 Bukti dengan membagi kasus; Bab 9 Paritas dalam pembuktian; Bab 10 Keterbagian dalam pembuktian; Bab 11 Ketaksamaan sederhana; Bab 12 Invarian dan kemonotonan; Bab 13 Menulis argumen runtut; Bab 14 Memeriksa celah argumen; Bab 15 Kesalahan lazim penalaran; Bab 16 Soal cerita penalaran; Bab 17 Proyek poster pembuktian; Bab 18 Menguji penalaran. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika — Buku 38 ("Pola Bilangan dan Barisan"), Buku 39 ("Teka-teki Aritmatika"), Buku 40 ("Strategi Pemecahan Masalah"), dan Buku 41 ("Soal Olimpiade Tingkat Dasar") — membahas pokoknya masing-masing dan tidak diulang di sini.</p>
 
-
+<details>
 <summary><h2>Bab 1: Pernyataan dan nilai kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menentukan benar atau salah; Pernyataan terbuka dan kuantor; Menguji dengan contoh pada pernyataan dan nilai kebenaran; Memeriksa celah bukti pada pernyataan dan nilai kebenaran; Menyusun argumen pada pernyataan dan nilai kebenaran; penerapan Menentukan benar atau salah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun fondasi bahasa logika formal untuk aritmatika: membedakan proposisi tertutup dari kalimat terbuka, mengoperasikan perangkai logika, menafsirkan kuantor universal dan eksistensial beserta negasinya, serta menerapkan hukum De Morgan pada himpunan bilangan.</p>
 
   <details>
-  <summary><h3>A. Menentukan benar atau salah</h3></summary>
+  <summary><h3>A. Proposisi tertutup, kalimat terbuka, dan himpunan semesta</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memisahkan kalimat deklaratif yang bernilai benar atau salah secara pasti dari kalimat terbuka yang bergantung pada nilai peubah dalam himpunan semesta.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menentukan benar atau salah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu mengklasifikasikan kalimat matematika sebagai proposisi tertutup atau kalimat terbuka, serta menentukan himpunan penyelesaian kalimat terbuka pada semesta bilangan bulat atau asli.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pernyataan dan nilai kebenaran ditinjau khusus lewat menentukan benar atau salah</li>
-    <li>Keterampilan menyelesaikan soal "Apakah “15 adalah kelipatan 3” benar?" sampai memperoleh kunci benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Ciri kalimat deklaratif bernilai kebenaran tunggal ($B$ atau $S$); definisi kalimat terbuka $P(x)$ dengan peubah bebas $x$; pengaruh pemilihan himpunan semesta ($\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$) terhadap himpunan kebenaran; kalimat paradoks atau perintah yang bukan proposisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menentukan benar atau salah: Ilustrasinya, kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar.</p>
+  <p>Proposisi $p, q$ bernilai $B$ (benar) atau $S$ (salah); kalimat terbuka $P(x)$ pada semesta $U$; himpunan kebenaran $T_P = \{x \in U \mid P(x)\}$; simbol $\mathbb{N} = \{1, 2, 3, \dots\}$ dan $\mathbb{Z} = \{\dots, -1, 0, 1, \dots\}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: Contoh: Pernyataan “8 adalah kelipatan 3” salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Latihan: Apakah “15 adalah kelipatan 3” benar? Kunci: benar Sesudah langkah itu dikuasai, terapkan pada latihan "Apakah “15 adalah kelipatan 3” benar?" dan cocokkan hasilnya dengan kunci benar.</p>
+  <p>1) Periksa apakah kalimat berbentuk deklaratif tanpa peubah bebas; jika ya, tentukan nilai kebenarannya. 2) Jika memuat peubah $x$, nyatakan semesta $U$. 3) Substitusikan anggota $U$ untuk membentuk himpunan kebenaran $T_P$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pernyataan “8 adalah kelipatan 3” salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Latihan: Apakah “15 adalah kelipatan 3” benar? Kunci: benar, 15=3×5.</p>
+  <p>Contoh: "17 adalah bilangan prima" adalah proposisi bernilai $B$; "$x^2 - 9 = 0$" adalah kalimat terbuka dengan $T_P = \{3\}$ pada $\mathbb{N}$, tetapi $T_P = \{-3, 3\}$ pada $\mathbb{Z}$. Latihan: Tentukan himpunan kebenaran $P(n): 2n - 7 < 3$ pada $\mathbb{N}$ dan pada bilangan bulat negatif. Kunci: Pada $\mathbb{N}$ adalah $\{1, 2, 3, 4\}$; pada $\mathbb{Z}^-$ adalah seluruh $\mathbb{Z}^-$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menentukan benar atau salah; pokok "Pernyataan terbuka dan kuantor" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya membahas proposisi tunggal dan kalimat terbuka satu atau dua peubah pada himpunan bilangan elementer; kalkulus predikat orde tinggi dan logika modal tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Pernyataan terbuka dan kuantor". Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab menentukan benar atau salah: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menjadi prasyarat langsung untuk operasi perangkai di Subbab 1.B dan pengikatan peubah dengan kuantor di Subbab 1.D. Rujukan: Richard Hammack, *Book of Proof* (ed. ke-3, VCU, 2018), Bab 2 §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan benar atau salah ialah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menganggap kalimat terbuka seperti "$x + 2 = 5$" sebagai proposisi yang bernilai salah atau benar tanpa menyebutkan nilai $x$ atau kuantor yang mengikatnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pernyataan terbuka dan kuantor</h3></summary>
+  <summary><h3>B. Operasi negasi, konjungsi, dan disjungsi pada bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas pembentukan proposisi majemuk melalui negasi, konjungsi, dan disjungsi beserta tabel kebenarannya pada pertidaksamaan dan sifat bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membedakan pernyataan terbuka dari pernyataan tertutup dan menilai pernyataan terbuka untuk nilai peubah yang diberikan.</p>
+  <p>Pembaca mampu menentukan nilai kebenaran proposisi majemuk yang dibentuk dengan operator $\neg$, $\land$, dan $\lor$ serta menuliskan negasi pertidaksamaan aritmatika secara tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pernyataan terbuka memuat peubah dan belum mempunyai nilai kebenaran sebelum peubahnya ditentukan.</li>
-    <li>Menilai pernyataan terbuka dilakukan dengan menggantikan peubah oleh nilai yang diberikan. Keterampilan itu diuji pada latihan "nilai x+2 = 5 untuk x = 3 dan x = 1." berkunci benar untuk x = 3.</li>
-    <li>Kuantor seperti "semua" dan "ada" menyatakan lingkup berlakunya suatu pernyataan.</li>
-  </ul>
+  <p>Tabel kebenaran negasi ($\neg p$), konjungsi ($p \land q$), dan disjungsi inklusif ($p \lor q$); perbedaan "atau" inklusif dalam matematika dengan "atau" eksklusif dalam bahasa sehari-hari; negasi pertidaksamaan ganda seperti $a < x \le b$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pernyataan terbuka ialah kalimat yang nilai kebenarannya bergantung pada nilai peubahnya, misalnya x+1 &gt; 3; kalimat itu belum benar dan belum salah sebelum x ditentukan. Kuantor ialah kata yang menyatakan lingkup berlakunya pernyataan, seperti "semua" dan "ada".</p>
+  <p>$\neg p$ bernilai berlawanan dengan $p$; $p \land q$ benar tepat jika kedua komponen benar; $p \lor q$ salah tepat jika kedua komponen salah; simbol disjungsi eksklusif $\oplus$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai pernyataan terbuka, gantikan peubah dengan nilai yang diberikan, hitung, lalu putuskan benar atau salah untuk nilai itu saja. Pernyataan tertutup pada subbab sebelumnya dinilai tanpa penggantian.</p>
+  <p>1) Pecah pernyataan majemuk menjadi proposisi atomik $p$ dan $q$. 2) Evaluasi nilai kebenaran masing-masing komponen. 3) Terapkan tabel kebenaran $\neg, \land, \lor$ dari operator terdalam ke terluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x+1 &gt; 3 belum memiliki nilai kebenaran sebelum x ditentukan; untuk x = 3 menjadi 4 &gt; 3 yang benar, sedangkan untuk x = 1 menjadi 2 &gt; 3 yang salah. Latihan: nilai x+2 = 5 untuk x = 3 dan x = 1. Kunci: benar untuk x = 3, salah untuk x = 1.</p>
+  <p>Contoh: Untuk $x = 5$, pernyataan "$(x > 3) \land (x \text{ genap})$" bernilai $B \land S = S$, sedangkan "$(x > 3) \lor (x \text{ genap})$" bernilai $B \lor S = B$. Latihan: Tuliskan negasi dari $2 \le n < 7$ untuk $n \in \mathbb{Z}$ dan cek kebenarannya saat $n = 2$. Kunci: $(n < 2) \lor (n \ge 7)$; bernilai $S$ saat $n = 2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pernyataan terbuka satu peubah dan penilaiannya pada nilai tertentu; menguji pernyataan berkuantor "semua" dengan contoh penyangkal dibahas pada subbab Menguji dengan contoh.</p>
+  <p>Terbatas pada tiga perangkai dasar ($\neg, \land, \lor$) dan aplikasinya pada pertidaksamaan atau sifat paritas dasar; implikasi dibahas di Subbab 1.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah Menentukan benar atau salah untuk pernyataan tertutup, pembahasan berlanjut ke Pernyataan terbuka dan kuantor; bekal ini dipakai ketika Menguji dengan contoh. Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab pernyataan terbuka dan kuantor: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menguji dengan contoh pada pernyataan dan nilai kebenaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji dengan contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara Pernyataan terbuka dan kuantor dan memeriksa celah bukti, hanya subbab inilah yang menuntaskan menguji dengan contoh dalam rangkaian pernyataan dan nilai kebenaran.</li>
-    <li>Keterampilan menuntaskan "uji pernyataan "semua kelipatan 5 berakhir dengan 5" dengan satu contoh"15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci salah, 15=3×5</li>
-    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada menguji dengan contoh wajib dihindari — sebagai pernyataan yang bernilai benar</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menalar adalah berpindah dari yang diketahui menuju yang belum diketahui dengan langkah yang dapat dipertanggungjawabkan. Tiap langkah penalaran harus bisa ditunjuk alasannya; dugaan tanpa alasan bukan penalaran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji pernyataan umum dengan satu contoh yang memenuhi syarat awalnya; bila contoh itu melanggar kesimpulan, pernyataan gugur, seperti 6 menggugurkan klaim tentang bilangan genap.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pernyataan "semua bilangan genap habis dibagi 4" diuji dengan contoh 6 — genap tetapi tidak habis dibagi 4 — sehingga pernyataan itu salah. Latihan: uji pernyataan "semua kelipatan 5 berakhir dengan 5" dengan satu contoh. Kunci: salah; 20 kelipatan 5 tetapi berakhir dengan 0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menguji dengan contoh pada pernyataan dan nilai kebenaran pada pernyataan dan nilai kebenaran dibatasi sampai pembaca menuntaskan latihan "uji pernyataan "semua kelipatan 5 berakhir dengan 5" dengan satu contoh" berkunci salah; bahasan memeriksa celah bukti pada pernyataan dan nilai kebenaran dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah Pernyataan terbuka dan kuantor, urutan pernyataan dan nilai kebenaran berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggunakan proposisi atomik dari Subbab 1.A dan mempersiapkan penyusunan aturan ekuivalensi di Subbab 1.E. Rujukan: Daniel J. Velleman, *How to Prove It* (ed. ke-3, Cambridge University Press, 2019), Bab 1 §1.1–1.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas menguji dengan contoh ialah memilih contoh yang tidak memenuhi syarat awal pernyataan; obatnya, contoh penguji harus memenuhi syarat awal persis.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada pernyataan dan nilai kebenaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa memeriksa celah bukti ditempatkan pada rangkaian pernyataan dan nilai kebenaran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "uji klaim "semua kelipatan 3 adalah ganjil""15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci salah; 6 = 3×2 adalah kelipatan 3 yang genap, 15=3×5</li>
-    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada memeriksa celah bukti wajib dihindari — sebagai pernyataan yang bernilai benar</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud memeriksa celah bukti pada pernyataan dan nilai kebenaran? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar, dan dari keadaan itulah pembaca melihat beda memeriksa celah bukti dari subbab tetangganya. Di antara menguji dengan contoh dan menyusun argumen, hanya subbab inilah yang menuntaskan memeriksa celah bukti dalam rangkaian pernyataan dan nilai kebenaran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja memeriksa celah bukti pada pernyataan dan nilai kebenaran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan pernyataan dan nilai kebenaran dengan tuntutan soalnya satu per satu dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: klaim "semua bilangan prima adalah ganjil" dicoba dibenarkan dengan contoh 3, 5, 7 yang semuanya prima ganjil. Celahnya: contoh-contoh itu tidak mencakup bilangan prima 2, dan 2 adalah prima yang genap, jadi klaim runtuh oleh satu contoh penyangkal. Latihan: uji klaim "semua kelipatan 3 adalah ganjil". Kunci: salah; 6 = 3×2 adalah kelipatan 3 yang genap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada pernyataan dan nilai kebenaran dalam pernyataan dan nilai kebenaran; batasnya tegas pada latihan "uji klaim "semua kelipatan 3 adalah ganjil"" berkunci salah. Pokok menyusun argumen pada pernyataan dan nilai kebenaran tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menguji dengan contoh, urutan pernyataan dan nilai kebenaran berlanjut ke memeriksa celah bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menegasikan $2 \le n < 7$ menjadi $2 > n \ge 7$ (konjungsi yang mustahil dipenuhi) alih-alih disjungsi $(n < 2) \lor (n \ge 7)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada pernyataan dan nilai kebenaran</h3></summary>
+  <summary><h3>C. Implikasi, biimplikasi, konvers, dan invers</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membedah struktur pernyataan bersyarat "jika $P$, maka $Q$" yang menjadi bentuk baku hampir seluruh teorema matematika.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun argumen sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu membedakan nilai kebenaran implikasi, biimplikasi, konvers, invers, dan kontraposisi pada pernyataan aritmatika, termasuk memahami kebenaran hampa (*vacuous truth*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Menentukan benar atau salah pada soal sehari-hari, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "buktikan jika n ganjil maka n+2 ganjil"15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci n = 2k+1, 15=3×5</li>
-    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada menyusun argumen wajib dihindari — sebagai pernyataan yang bernilai benar</li>
-  </ul>
+  <p>Anteseden ($P$) dan konsekuen ($Q$) dalam $P \implies Q$; mengapa $P \implies Q$ bernilai benar ketika $P$ salah; definisi biimplikasi $P \iff Q$; pembentukan konvers ($Q \implies P$), invers ($\neg P \implies \neg Q$), dan kontraposisi ($\neg Q \implies \neg P$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menyusun argumen dibedakan oleh tekanannya sendiri di dalam pernyataan dan nilai kebenaran. Pernyataan adalah kalimat yang dapat ditentukan benar atau salahnya, yang di dalam subbab menyusun argumen ditekankan secara khusus, tidak keduanya sekaligus; kalimat perintah dan pertanyaan bukan pernyataan. Keadaan penandanya: kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Menentukan benar atau salah pada soal sehari-hari, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</p>
+  <p>$P \implies Q \equiv \neg P \lor Q$; $P \iff Q \equiv (P \implies Q) \land (Q \implies P)$; istilah syarat cukup ($P$ bagi $Q$) dan syarat perlu ($Q$ bagi $P$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susunan argumennya: tulis premis, turunkan satu langkah beralasan, dan tutup dengan kesimpulan. Contoh langkahnya: premis n genap berarti n = 2k untuk suatu bilangan bulat k; maka n+2 = 2k+2 = 2(k+1), jadi n+2 genap.</p>
+  <p>1) Identifikasi hipotesis $P$ dan kesimpulan $Q$. 2) Uji kebenaran $P \implies Q$: hanya bernilai $S$ bila $P$ benar dan $Q$ salah. 3) Bentuk konvers dengan menukar $P$ dan $Q$, serta kontraposisi dengan menukar dan menegasikan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan n+2 genap bila n genap. Premis: n genap, jadi n = 2k untuk suatu k bilangan bulat. Langkah: n+2 = 2(k+1). Kesimpulan: n+2 adalah dua kali bilangan bulat k+1, jadi n+2 genap. Latihan: buktikan jika n ganjil maka n+2 ganjil. Kunci: n = 2k+1, sehingga n+2 = 2(k+1)+1, berbentuk ganjil.</p>
+  <p>Contoh: Implikasi "Jika $n = 1$ maka $n^2 = 1$" bernilai $B$, konversnya "Jika $n^2 = 1$ maka $n = 1$" bernilai $S$ (penyangkal $n = -1$). Latihan: Tentukan nilai kebenaran "Jika $6$ adalah bilangan prima, maka $2 + 2 = 5$" dan konversnya. Kunci: Implikasi asli bernilai $B$ (anteseden salah); konversnya juga bernilai $B$ (anteseden $2+2=5$ salah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menyusun argumen pada pernyataan dan nilai kebenaran; begitu pembahasan menyentuh penerapan menentukan benar atau salah pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam pernyataan dan nilai kebenaran.</p>
+  <p>Membahas struktur kebenaran implikasi dan variannya; teknik pembuktian langsung dan kontraposisi dibahas mendalam pada Bab 5 dan Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa celah bukti, urutan pernyataan dan nilai kebenaran berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Melanjutkan perangkai dasar Subbab 1.B dan menjadi dasar langsung bagi Bab 5 (Bukti langsung) dan Bab 7 (Bukti dengan kontraposisi). Rujukan: Kenneth H. Rosen, *Discrete Mathematics and Its Applications* (ed. ke-8, McGraw-Hill, 2019), Bab 1 §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun argumen karena menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci benar, 15=3×5 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap pernyataan "Jika $P$ maka $Q$" otomatis setara dengan konversnya "Jika $Q$ maka $P$", atau mengira implikasi beranteseden salah bernilai salah.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menentukan benar atau salah pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Kuantor universal, kuantor eksistensial, dan negasinya</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas cara membaca, menuliskan, dan menegasikan pernyataan yang memuat kata "untuk setiap" dan "terdapat" pada domain bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menentukan benar atau salah pada soal sehari-hari sebagai bekal menguasai pernyataan dan nilai kebenaran.</p>
+  <p>Pembaca mampu menerjemahkan pernyataan aritmatika ke notasi kuantor $\forall$ dan $\exists$, menilai kebenaran kuantor bersarang, serta membentuk negasinya dengan membalik jenis kuantor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan penerapan Menentukan benar atau salah pada soal sehari-hari dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "apakah "9 ganjil" menopang "27 habis dibagi 9"?"15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci tidak secara langsung; yang menopang ialah 27 = 9×3, 15=3×5</li>
-    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada penerapan Menentukan benar atau salah pada soal sehari-hari wajib dihindari — sebagai pernyataan yang bernilai benar</li>
-  </ul>
+  <p>Kuantor universal $\forall x \in U, P(x)$ dan eksistensial $\exists x \in U, P(x)$; pentingnya urutan pada kuantor bersarang ($\forall x \exists y$ vs $\exists y \forall x$); aturan negasi kuantor tunggal dan bersarang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen adalah rangkaian pernyataan yang disusun untuk menopang satu kesimpulan. Argumen dinilai dari kaitan antar pernyataannya, bukan dari benarnya kesimpulan saja; kesimpulan benar dapat lahir dari argumen yang rusak.</p>
+  <p>$\neg(\forall x \in U, P(x)) \equiv \exists x \in U, \neg P(x)$; $\neg(\exists x \in U, P(x)) \equiv \forall x \in U, \neg P(x)$; kuantor ketunggalan $\exists! x$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan pernyataan-pernyataan argumen, periksa kaitan tiap pernyataan dengan kesimpulan, dan tandai pernyataan yang tidak menopang kesimpulan sama sekali.</p>
+  <p>1) Tentukan urutan kuantor dari kiri ke kanan (peubah kanan boleh bergantung pada peubah kiri). 2) Untuk menegasikan, ubah setiap $\forall$ menjadi $\exists$ dan sebaliknya, lalu pindahkan $\neg$ ke dalam predikat inti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh sah: 48 habis dibagi 8, sehingga 48 = 8k untuk suatu bilangan bulat k. Karena 8 = 2×4, maka 48 = 2(4k), jadi 48 genap; argumen ini sah. Contoh yang tidak sah: "6 genap, maka 6 kelipatan 3 karena semua bilangan genap kelipatan 3" — kesimpulan 6 kelipatan 3 memang benar, tetapi aturan yang dipakai salah: 2 genap dan bukan kelipatan 3. Latihan: apakah "9 ganjil" menopang "27 habis dibagi 9"? Kunci: tidak secara langsung; yang menopang ialah 27 = 9×3.</p>
+  <p>Contoh: $\forall x \in \mathbb{Z}, \exists y \in \mathbb{Z}, x + y = 0$ benar (pilih $y = -x$), tetapi $\exists y \in \mathbb{Z}, \forall x \in \mathbb{Z}, x + y = 0$ salah. Latihan: Tuliskan negasi dari $\forall n \in \mathbb{N}, \exists p \text{ prima}, p > n$ dan nyatakan nilainya. Kunci: $\exists n \in \mathbb{N}, \forall p \text{ prima}, p \le n$; bernilai $S$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup penerapan menentukan benar atau salah pada soal sehari-hari pada pernyataan dan nilai kebenaran dibatasi sampai pembaca menuntaskan latihan "apakah "9 ganjil" menopang "27 habis dibagi 9"?" berkunci tidak secara langsung; bahasan contoh pendukung dibiarkan untuk subbab sesudahnya.</p>
+  <p>Dibatasi pada maksimal dua kuantor bersarang atas domain bilangan ($\mathbb{N}, \mathbb{Z}, \mathbb{Q}, \mathbb{R}$); definisi limit $\varepsilon$-$\delta$ kalkulus diserahkan ke cabang Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Menentukan benar atau salah pada soal sehari-hari dalam rangkaian pernyataan dan nilai kebenaran. Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab penerapan menentukan benar atau salah pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Mengikat peubah bebas dari kalimat terbuka Subbab 1.A dan mendasari metode penyangkalan di Bab 2. Rujukan: Hammack (2018), Bab 2 §2.7 & §2.10; Velleman (2019), Bab 2 §2.1–2.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan Menentukan benar atau salah pada soal sehari-hari adalah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Karena itu latihan "apakah "9 ganjil" menopang "27 habis dibagi 9"?"15 adalah kelipatan 3" benar?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci benar, 15=3×5 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menukar urutan $\forall x \exists y$ menjadi $\exists y \forall x$ tanpa menyadari bahwa pilihan $y$ kehilangan ketergantungannya pada $x$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ekuivalensi logis dan hukum De Morgan dalam aritmatika</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menyusun manipulasi ekuivalensi logis agar pernyataan bersyarat atau bernegasi rumit dapat diubah menjadi bentuk yang siap dibuktikan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan ekspresi logika dan menegasikan pernyataan majemuk bersyarat menggunakan hukum De Morgan serta ekuivalensi implikasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hukum De Morgan untuk konjungsi dan disjungsi; ekuivalensi $\neg(P \implies Q) \equiv P \land \neg Q$; sifat distributif $\land$ terhadap $\lor$ dan sebaliknya; mengubah pernyataan berkuantor dengan implikasi $\forall x (P(x) \implies Q(x))$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$P \equiv Q$ berarti $P \iff Q$ merupakan tautologi; $\neg(p \land q) \equiv \neg p \lor \neg q$; $\neg(p \lor q) \equiv \neg p \land \neg q$; $\neg(p \implies q) \equiv p \land \neg q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Ubah setiap implikasi $A \implies B$ menjadi $\neg A \lor B$. 2) Terapkan hukum De Morgan untuk mendorong $\neg$ ke proposisi atomik. 3) Sederhanakan negasi ganda $\neg(\neg A) \equiv A$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Negasi dari "Jika $n$ habis dibagi $6$, maka $n$ habis dibagi $2$ dan $3$" adalah "$n$ habis dibagi $6$, tetapi $n$ tidak habis dibagi $2$ atau tidak habis dibagi $3$". Latihan: Buktikan dengan tabel kebenaran atau hukum aljabar bahwa $\neg(p \implies (q \land r)) \equiv p \land (\neg q \lor \neg r)$. Kunci: Ganti $p \implies (q \land r)$ dengan $\neg p \lor (q \land r)$ lalu terapkan De Morgan dua kali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup aljabar proposisi elementer untuk keperluan penyusunan dan penyangkalan bukti; penyederhanaan sirkuit gerbang logika digital berada di Bidang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Subbab 1.B–1.D dan menjadi alat utama untuk merumuskan pengandaian $\neg Q$ pada Bab 6 (Bukti dengan kontradiksi). Rujukan: Rosen (2019), Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menegasikan $P \implies Q$ menjadi $P \implies \neg Q$ atau $\neg P \implies \neg Q$, padahal negasi sebuah implikasi adalah konjungsi $P \land \neg Q$.</p>
 
   </details>
 
@@ -266,233 +144,135 @@
 <details>
 <summary><h2>Bab 2: Contoh dan contoh penyangkal</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Contoh pendukung; Contoh penyangkal; Menguji dengan contoh pada contoh dan contoh penyangkal; Memeriksa celah bukti pada contoh dan contoh penyangkal; Menyusun argumen pada contoh dan contoh penyangkal — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh dan contoh penyangkal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan fungsi contoh pendukung sebagai alat bantu intuisi dari contoh penyangkal sebagai instrumen penolakan sah terhadap klaim universal.</p>
 
   <details>
-  <summary><h3>A. Contoh pendukung</h3></summary>
+  <summary><h3>A. Peran contoh pendukung dalam eksplorasi konjektur aritmatika</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan fungsi contoh numerik konkret untuk memahami definisi, menguji kewajaran klaim, dan meraba pola sebelum pembuktian dimulai.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh pendukung sebagai bekal menguasai contoh dan contoh penyangkal.</p>
+  <p>Pembaca mampu memilih contoh pendukung yang representatif untuk menguji makna suatu pernyataan aritmatika tanpa menyamakannya dengan bukti umum.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak contoh pendukung di antara subbab-subbab contoh dan contoh penyangkal beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "dugaan dari 2, 4, 8, 16"semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci dugaan kali dua</li>
-    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada contoh pendukung wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
-  </ul>
+  <p>Mengapa seratus contoh pendukung tidak membuktikan pernyataan $\forall x, P(x)$; fungsi contoh dalam membuktikan pernyataan eksistensial $\exists x, P(x)$; memilih contoh bervariasi (genap, ganjil, nol, negatif, prima, komposit).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Induksi informal adalah penarikan dugaan dari beberapa kasus yang teramati, misalnya menduga selisih kuadrat selalu ganjil dari 3, 5, 7. Dugaan induktif belum menjadi bukti sampai dikunci secara deduktif.</p>
+  <p>Konjektur adalah pernyataan yang diduga benar namun belum terbukti; bukti eksistensial konstruktif cukup menunjukkan satu $x_0 \in U$ sehingga $P(x_0)$ bernilai $B$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung sedikitnya tiga kasus berurutan, tulis dugaan yang muncul dari ketiganya, dan tandai dugaan itu sebagai belum terbukti sampai ada argumen deduktifnya.</p>
+  <p>1) Baca kuantor utama pernyataan. 2) Jika berkuantor $\exists$, satu contoh valid sudah merupakan bukti lengkap. 3) Jika berkuantor $\forall$, gunakan 3–5 contoh beragam hanya untuk mencari pola atau mendeteksi kegagalan awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selisih kuadrat 3, 5, 7, 9 memunculkan dugaan "selalu ganjil berurutan" — dugaan dari empat kasus, belum bukti. Pengerjaan: status dugaan dicatat jujur sebagai induksi. Latihan: dugaan dari 2, 4, 8, 16. Kunci: dugaan kali dua, belum terbukti.</p>
+  <p>Contoh: Untuk membuktikan "Terdapat bilangan asli $n$ sehingga $n^2 + n + 41$ komposit", cukup pilih $n = 41$ karena $41^2 + 41 + 41 = 41 \cdot 43$. Latihan: Tunjukkan secara konstruktif bahwa terdapat dua bilangan irasional yang jumlahnya rasional. Kunci: Pilih $a = \sqrt{2}$ dan $b = 3 - \sqrt{2}$, keduanya irasional dan $a + b = 3 \in \mathbb{Q}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya contoh pendukung; begitu pembahasan menyentuh contoh penyangkal, wilayahnya berpindah ke subbab berikutnya dalam contoh dan contoh penyangkal.</p>
+  <p>Fokus pada penggunaan contoh numerik sebagai eksplorasi dan bukti eksistensial konstruktif; bukti eksistensial non-konstruktif dengan prinsip rumah merpati dibahas di Buku 41 dan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Menentukan benar atau salah pada soal sehari-hari, urutan contoh dan contoh penyangkal berlanjut ke contoh pendukung; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok contoh dan contoh penyangkal pada subbab contoh pendukung: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggunakan konsep kuantor dari Subbab 1.D dan mengarah ke pencarian penyangkal di Subbab 2.B. Rujukan: Hammack (2018), Bab 7 §7.3–7.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh pendukung karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 12 kelipatan 4 tetapi tidak habis dibagi 8 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyimpulkan suatu rumus atau sifat berlaku untuk semua bilangan bulat hanya karena benar untuk $n = 1, 2, 3, 4$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh penyangkal</h3></summary>
+  <summary><h3>B. Konstruksi contoh penyangkal untuk menyanggah pernyataan universal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih pencarian dan penulisan contoh penyangkal (*counterexample*) yang sah untuk menggugurkan pernyataan universal dan implikasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh penyangkal tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu menemukan minimal satu nilai anggota domain yang memenuhi hipotesis namun melanggar kesimpulan guna menyanggah pernyataan berbentuk $\forall x (P(x) \implies Q(x))$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa contoh penyangkal ditempatkan pada rangkaian contoh dan contoh penyangkal dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "sangkal klaim "semua bilangan kuadrat lebih dari 10""semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 9 adalah bilangan kuadrat yang tidak lebih dari 10</li>
-    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada contoh penyangkal wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
-  </ul>
+  <p>Kaitan penyangkalan dengan ekuivalensi $\neg(\forall x (P(x) \implies Q(x))) \equiv \exists x (P(x) \land \neg Q(x))$; kriteria contoh penyangkal yang sah (harus berada di domain dan memenuhi premis); strategi pencarian penyangkal pada kasus batas ($0, 1, 2$, bilangan negatif).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penalaran deduktif menurunkan kesimpulan yang pasti dari premis yang diterima, misalnya dari "semua kelipatan 6 adalah genap" dan "42 kelipatan 6" menuju "42 genap". Kesimpulan deduktif tidak menyisakan kemungkinan lain.</p>
+  <p>Contoh penyangkal bagi $\forall x \in U, P(x)$ adalah $c \in U$ sehingga $P(c)$ bernilai $S$; bagi $\forall x (P(x) \implies Q(x))$ adalah $c$ sehingga $P(c) = B$ dan $Q(c) = S$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sangkal klaim "semua …" dengan satu contoh yang memenuhi syarat awal tetapi melanggar kesimpulan; pada contoh, 2 menyangkal klaim tentang bilangan prima.</p>
+  <p>1) Rumuskan negasi logis dari pernyataan yang ingin disanggah. 2) Identifikasi syarat $P(x)$ yang wajib dipenuhi. 3) Uji nilai ekstrem, bilangan genap prima ($2$), kuadrat sempurna, atau bilangan negatif hingga ditemukan $c$ yang membuat $Q(c)$ salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh penyangkal: klaim "semua bilangan prima adalah ganjil" disangkal oleh 2, bilangan prima yang genap. Latihan: sangkal klaim "semua bilangan kuadrat lebih dari 10". Kunci: 9 adalah bilangan kuadrat yang tidak lebih dari 10.</p>
+  <p>Contoh: Sanggah "Untuk setiap $a, b \in \mathbb{R}$, jika $a < b$ maka $a^2 < b^2$". Pilih $a = -3, b = 1$: premis $-3 < 1$ benar, tetapi $(-3)^2 = 9 \not< 1^2 = 1$. Latihan: Sanggah "Jika $n$ ganjil dan lebih dari $1$, maka $n$ prima". Kunci: $n = 9$ (atau $15$) adalah ganjil $> 1$, tetapi $9 = 3 \times 3$ komposit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh penyangkal pada contoh dan contoh penyangkal dibatasi sampai pembaca menuntaskan latihan "sangkal klaim "semua bilangan kuadrat lebih dari 10"" berkunci 9 adalah bilangan kuadrat yang tidak lebih dari 10; bahasan menguji dengan contoh pada contoh dan contoh penyangkal dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya membahas penyangkalan dengan satu anggota konkret; penyangkalan pernyataan eksistensial dibahas di Subbab 2.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh pendukung, urutan contoh dan contoh penyangkal berlanjut ke contoh penyangkal; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok contoh dan contoh penyangkal pada subbab contoh penyangkal: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menguji dengan contoh pada contoh dan contoh penyangkal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji dengan contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama contoh dan contoh penyangkal dibedah dari sisi menguji dengan contoh</li>
-    <li>Keterampilan menyelesaikan soal "sangkal "semua kelipatan 4 habis dibagi 8"" sampai memperoleh kunci 12 kelipatan 4 tetapi tidak habis dibagi 8</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menguji dengan contoh, pengertian pokok contoh dan contoh penyangkal perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok penyangkal agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, bilangan 2 menyangkal klaim semua bilangan prima ganjil.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutannya: baca persoalan Contoh dan contoh penyangkal, tiru alur contoh yang diberikan, dan tutup dengan latihan "sangkal "semua kelipatan 4 habis dibagi 8""; berhenti hanya bila kunci 12 kelipatan 4 tetapi tidak habis dibagi 8 tercapai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: Contoh: Contoh penyangkal: klaim "semua bilangan prima ganjil" disangkal oleh 2 yang prima tetapi genap. Kerjakan dengan pengertian Menguji dengan contoh langkah demi langkah, lalu lanjutkan ke latihan sangkal "semua kelipatan 4 habis dibagi 8" Kunci: 12 kelipatan 4 tetapi tidak habis dibagi 8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menguji dengan contoh; pokok "Memeriksa celah bukti pada contoh dan contoh penyangkal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh penyangkal" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa celah bukti pada contoh dan contoh penyangkal". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menerapkan langsung negasi kuantor dari Subbab 1.D dan hukum negasi implikasi Subbab 1.E. Rujukan: Hammack (2018), Bab 9 §9.1; Susanna S. Epp, *Discrete Mathematics with Applications* (ed. ke-5, Cengage, 2019), Bab 4 §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Pada pengerjaan 2 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Memilih nilai penyangkal di luar himpunan semesta atau yang tidak memenuhi hipotesis $P(c)$ (misal memakai $a = 2, b = 1$ untuk menyanggah implikasi $a < b \implies a^2 < b^2$).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada contoh dan contoh penyangkal</h3></summary>
+  <summary><h3>C. Menyanggah pernyataan eksistensial melalui bukti ketiadaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas cara menyanggah klaim "terdapat $x$ sehingga $P(x)$" yang secara logis menuntut bukti universal bahwa semua $x$ gagal memenuhi $P(x)$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai contoh dan contoh penyangkal.</p>
+  <p>Pembaca mampu menyanggah pernyataan eksistensial dengan membuktikan negasi universalnya $\forall x \in U, \neg P(x)$ menggunakan sifat aljabar atau keterbagian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian contoh dan contoh penyangkal sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
-    <li>Keterampilan menuntaskan "periksa 21 untuk "semua kelipatan 7 adalah ganjil""semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci bukan penyangkal</li>
-    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
-  </ul>
+  <p>Mengapa daftar gagalnya 100 kasus tidak cukup untuk menyanggah $\exists x, P(x)$; transformasi sanggahan $\exists x, P(x)$ menjadi pembuktian langsung atau kontradiksi atas $\forall x, \neg P(x)$; contoh klasik ketiadaan solusi bulat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa celah pada contoh penyangkal berarti dua hal diperiksa: contoh itu benar-benar memenuhi syarat pernyataan, dan kesimpulannya benar-benar gagal. Penyangkal 9 untuk "semua ganjil adalah prima" lolos keduanya karena 9 ganjil dan 9 = 3×3.</p>
+  <p>Menyanggah $\exists x \in U, P(x)$ berarti membuktikan $\forall x \in U, \neg P(x)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji calon penyangkal pada syarat pernyataan, uji calon yang sama pada kesimpulan pernyataan, dan terima sebagai penyangkal hanya bila syarat lolos dan kesimpulan gagal.</p>
+  <p>1) Ubah pernyataan target menjadi bentuk negasinya $\forall x \in U, \neg P(x)$. 2) Ambil sembarang $x \in U$ dan tunjukkan kondisi $P(x)$ memicu kontradiksi (misal paritas tak cocok atau ruas kiri habis dibagi $4$ sementara ruas kanan bersisa $2$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pemeriksaan: 15 untuk "semua kelipatan 5 adalah genap" memenuhi kelipatan 5 tetapi bukan genap, jadi penyangkal sah. Latihan: periksa 21 untuk "semua kelipatan 7 adalah ganjil". Kunci: bukan penyangkal, 21 memang ganjil.</p>
+  <p>Contoh: Sanggah "Terdapat bilangan bulat $n$ sehingga $n^2 + 3n + 1$ genap". Bukti $\forall n \in \mathbb{Z}$: $n(n+3)$ selalu genap (salah satu faktor genap), sehingga $n^2 + 3n + 1$ selalu ganjil. Latihan: Sanggah "Terdapat bilangan bulat $a, b$ sehingga $4a + 6b = 15$". Kunci: Ruas kiri $2(2a+3b)$ selalu genap, sedangkan $15$ ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya memeriksa celah bukti pada contoh dan contoh penyangkal; begitu pembahasan menyentuh menyusun argumen pada contoh dan contoh penyangkal, wilayahnya berpindah ke subbab berikutnya dalam contoh dan contoh penyangkal.</p>
+  <p>Dibatasi pada pernyataan eksistensial di domain bilangan bulat dan rasional elementer; teknik paritas dan modulo penuh dibahas di Bab 9 dan Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian contoh dan contoh penyangkal. Sumber belajar yang sejalan untuk pokok contoh dan contoh penyangkal pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun argumen pada contoh dan contoh penyangkal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun argumen secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara memeriksa celah bukti dan premis dan kesimpulan, hanya subbab inilah yang menuntaskan menyusun argumen dalam rangkaian contoh dan contoh penyangkal.</li>
-    <li>Keterampilan menuntaskan "contoh penyangkal untuk "semua kelipatan 4 adalah kelipatan 8""semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 12 atau 20</li>
-    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada menyusun argumen wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen tentang penyangkal menuntut pernyataan asal dikutip utuh sebelum contoh diajukan. Argumennya berbunyi: pernyataan mengklaim semua; contoh ini memenuhi syarat namun melanggar kesimpulan; jadi klaim semua itu runtuh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kutip pernyataan asal, ajukan satu contoh yang memenuhi syarat, tunjukkan kesimpulan gagal padanya, dan tutup dengan pernyataan asal dinyatakan salah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: terhadap "semua bilangan prima adalah ganjil", diajukan 2 yang prima tetapi genap; klaim runtuh. Latihan: contoh penyangkal untuk "semua kelipatan 4 adalah kelipatan 8". Kunci: 12 atau 20.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menyusun argumen pada contoh dan contoh penyangkal pada contoh dan contoh penyangkal dibatasi sampai pembaca menuntaskan latihan "contoh penyangkal untuk "semua kelipatan 4 adalah kelipatan 8"" berkunci 12 atau 20; bahasan premis dan kesimpulan dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun argumen dalam rangkaian contoh dan contoh penyangkal. Sumber belajar yang sejalan untuk pokok contoh dan contoh penyangkal pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menjembatani logika negasi eksistensial (Subbab 1.D) menuju bukti langsung (Bab 5) dan kontradiksi (Bab 6). Rujukan: Hammack (2018), Bab 9 §9.2–9.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun argumen karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 12 kelipatan 4 tetapi tidak habis dibagi 8 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira gagal menemukan solusi setelah mencoba $x = 1, 2, \dots, 10$ sudah cukup untuk membuktikan bahwa solusi tidak ada.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menguji konjektur bilangan prima dan keterbagian dengan batas uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menerapkan teknik pengujian contoh penyangkal pada konjektur terkenal terkait bilangan prima, kuadrat, dan keterbagian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji konjektur aritmatika sederhana secara sistematis menggunakan sifat faktorisasi dan menyaring kandidat contoh penyangkal secara efisien.</p>
+  <h4>Poin bahasan</h4>
+  <p>Polinom pembangkit prima Euler $n^2 + n + 41$ dan batas kegagalannya; bilangan Mersenne $2^p - 1$ untuk $p$ prima (gagal di $p = 11$); bilangan Fermat $2^{2^n} + 1$ (gagal di $n = 5$); uji keprimaan hingga $\sqrt{N}$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan prima $p > 1$ hanya memiliki pembagi positif $1$ dan $p$; bilangan komposit $N$ memiliki faktor prima $q \le \sqrt{N}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Untuk memfaktorkan kandidat penyangkal $N$, uji pembagian hanya oleh bilangan prima $q \le \lfloor\sqrt{N}\rfloor$. 2) Manfaatkan sifat aljabar (misal faktorisasi selisih kuadrat atau $a^k - 1$) untuk menghindari pembagian coba-coba yang panjang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji konjektur "Jika $p$ prima, maka $2^p - 1$ prima". Untuk $p = 2, 3, 5, 7$ menghasilkan $3, 7, 31, 127$ (prima), tetapi untuk $p = 11$, $2^{11} - 1 = 2047 = 23 \times 89$ (komposit). Latihan: Cari bilangan asli terkecil $n$ sehingga $n^2 - n + 41$ bukan bilangan prima. Kunci: $n = 41$, menghasilkan $41^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji konjektur dasar untuk melatih intuisi penyangkalan; teorema distribusi bilangan prima atau uji primality Miller-Rabin tidak termasuk.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam keterampilan konstruksi penyangkal dari Subbab 2.B dengan konteks bilangan prima yang akan dipakai di Bab 6 dan Bab 10. Rujukan: John P. D'Angelo & Douglas B. West, *Mathematical Thinking* (ed. ke-2, Prentice Hall, 2000), Bab 2 & Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti menguji konjektur setelah 4–5 bilangan prima pertama cocok, tanpa memeriksa kasus di mana bentuk aljabar memungkinkan pemfaktoran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menentukan syarat batas dan domain agar pernyataan menjadi benar</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca memperbaiki pernyataan yang tersanggah dengan menambahkan syarat batas atau mempersempit domain.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis penyebab kegagalan dari contoh penyangkal dan memodifikasi hipotesis atau domain pernyataan agar klaim menjadi benar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mendiagnosis celah dari contoh penyangkal; mempersempit domain (misal dari $\mathbb{R}$ ke $\mathbb{R}^+$, atau dari $p$ prima ke $p > 2$); menambahkan syarat keterbagian atau ketaksamaan; menguji ulang pernyataan hasil perbaikan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Domain pembatasan $U' \subset U$; hipotesis penguat $P'(x) \equiv P(x) \land R(x)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Catat semua contoh penyangkal yang menggagalkan klaim awal. 2) Identifikasi sifat pembeda penyangkal tersebut (negatif, nol, genap, atau kelipatan tertentu). 3) Tambahkan syarat pengecualian ke hipotesis $P(x)$ dan periksa apakah penyangkal lain masih ada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim "$n^2 > n$ untuk setiap $n \in \mathbb{Z}$" disanggah oleh $n = 0$ dan $n = 1$; setelah diperbaiki menjadi "Untuk setiap $n \in \mathbb{Z}$ dengan $n \le -1$ atau $n \ge 2$, berlaku $n^2 > n$", klaim menjadi benar. Latihan: Perbaiki klaim "Setiap bilangan prima adalah bilangan ganjil" agar bernilai benar. Kunci: "Setiap bilangan prima yang lebih dari $2$ adalah bilangan ganjil."</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada perbaikan pernyataan aljabar dan bilangan bulat dasar; pembuktian formal atas pernyataan yang telah diperbaiki dikerjakan pada Bab 5–8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus eksplorasi-penyangkalan-perbaikan dari Subbab 2.A–2.D dan menyiapkan pernyataan bersih untuk dibuktikan di Bab 5. Rujukan: George Pólya, *How to Solve It* (ed. ke-2, Princeton University Press, 1957), Bagian "Variation of the Problem".</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempersempit domain terlalu berlebihan sehingga pernyataan menjadi sepele (trivial), atau lupa menguji nilai batas seperti $0$ dan $-1$ setelah modifikasi.</p>
 
   </details>
 
@@ -501,266 +281,161 @@
 <details>
 <summary><h2>Bab 3: Penalaran deduktif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Premis dan kesimpulan; Contoh pada penalaran deduktif; Menguji dengan contoh pada penalaran deduktif; Memeriksa celah bukti pada penalaran deduktif; Menyusun argumen pada penalaran deduktif; penerapan Premis dan kesimpulan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran deduktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membakukan aturan penarikan kesimpulan yang sah dari premis yang diterima menuju kesimpulan pasti, serta memisahkan validitas bentuk argumen dari kebenaran faktual premis.</p>
 
   <details>
-  <summary><h3>A. Premis dan kesimpulan</h3></summary>
+  <summary><h3>A. Struktur premis, aksioma bilangan bulat, dan kesimpulan valid</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan konsep argumen deduktif, perbedaan antara argumen valid dan argumen kokoh (*sound*), serta peran aksioma dasar bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat premis dan kesimpulan secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu memisahkan premis dan kesimpulan dalam argumen matematika, serta membedakan validitas bentuk logis dari kebenaran nilai premis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan premis dan kesimpulan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
-    <li>Ketelitian membedakan contoh dan latihan pada premis dan kesimpulan: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>Definisi argumen $P_1, P_2, \dots, P_k \vdash Q$; syarat validitas ($(P_1 \land \dots \land P_k) \implies Q$ adalah tautologi); definisi argumen kokoh (*sound*: valid dan semua premis benar); sifat tertutup, komutatif, asosiatif, dan distributif pada $\mathbb{Z}$ sebagai premis baku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud premis dan kesimpulan ialah pokok pada contoh subbab ini — Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap; 8 genap — kesi — dibedakan dari pokok contoh pada penalaran deduktif yang dibahas sesudahnya.</p>
+  <p>Notasi inferensi $P_1, \dots, P_k \therefore Q$; tautologi adalah proposisi yang selalu bernilai $B$ pada semua penugasan kebenaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semu Sesudah langkah itu dikuasai, terapkan pada latihan "latihan pada subbab ini" dan cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
+  <p>1) Daftar seluruh premis $P_1, \dots, P_k$ dan kesimpulan $Q$. 2) Periksa apakah ada penugasan nilai kebenaran yang membuat semua $P_i$ benar tetapi $Q$ salah. 3) Jika tidak ada, argumen dinyatakan valid.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap
+  <p>Contoh: "Semua bilangan kelipatan $4$ adalah genap; $12$ kelipatan $4$; maka $12$ genap" adalah argumen valid dan kokoh. Jika premis diganti "$9$ kelipatan $4$", bentuk argumen tetap valid namun tidak kokoh. Latihan: Tentukan apakah argumen "$n$ prima $\implies n > 1$; $9 > 1$; maka $9$ prima" valid. Kunci: Tidak valid (penegasan konsekuen).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup premis dan kesimpulan pada penalaran deduktif dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan contoh pada penalaran deduktif dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas struktur dasar argumen logika proposisional dan aksioma aljabar dasar $\mathbb{Z}$; konstruksi aksiomatik Peano tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke premis dan kesimpulan dalam rangkaian penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada penalaran deduktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara premis dan kesimpulan dan menguji dengan contoh, hanya subbab inilah yang menuntaskan contoh dalam rangkaian penalaran deduktif.</li>
-    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
-    <li>Kewaspadaan terhadap kekeliruan khas contoh pada penalaran deduktif — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada penalaran deduktif, contoh pada penalaran deduktif dibahas lewat pengerjaan contohnya sendiri: Contoh: Lala sedang membantu pekerjaan rumah di teras rumah tetangga ketika menjumpai persoalan contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Ia me Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam penalaran deduktif, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 42=6×7 dan 42=3×14, kesimpulan mengikuti premis — kemudian menguji diri pada "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" yang jawabannya 64 genap.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lala sedang membantu pekerjaan rumah di teras rumah tetangga ketika menjumpai persoalan contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Ia menanganinya begini: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari penalaran deduktif sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada contoh pada penalaran deduktif dalam penalaran deduktif; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok menguji dengan contoh pada penalaran deduktif tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari premis dan kesimpulan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menindaklanjuti konsep tautologi dari Subbab 1.E dan menjadi payung bagi aturan inferensi di Subbab 3.B–3.D. Rujukan: Epp (2019), Bab 2 §2.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada contoh pada penalaran deduktif ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syarat soalnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menilai sebuah argumen valid hanya karena kesimpulannya kebetulan bernilai benar, atau menganggap argumen valid pasti memiliki premis yang benar.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Menguji dengan contoh pada penalaran deduktif</h3></summary>
+  <summary><h3>B. Aturan inferensi modus ponens dan modus tollens</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas dua aturan penarikan kesimpulan paling dasar dalam pembuktian matematis sehari-hari.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan penalaran deduktif.</p>
+  <p>Pembaca mampu menerapkan modus ponens dan modus tollens secara tepat dalam langkah pembuktian aritmatika serta mengenal penolakan yang tidak sah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan menguji dengan contoh; sesudahnya barulah memeriksa celah bukti dikerjakan.</li>
-    <li>Keterampilan menuntaskan "uji premis yang sama pada 45" dalam konteks penalaran deduktif sampai memperoleh kunci 45 bukan kelipatan 10</li>
-    <li>Kebiasaan memeriksa kembali jawaban menguji dengan contoh pada penalaran deduktif dengan jalan balik, terutama sesudah mengerjakan "uji premis yang sama pada 45" yang berkunci 45 bukan kelipatan 10.</li>
-  </ul>
+  <p>Pola modus ponens ($P \implies Q, P \therefore Q$); pola modus tollens ($P \implies Q, \neg Q \therefore \neg P$); contoh penerapan pada teorema keterbagian dan ketaksamaan; perbandingan dengan sesat pikir penegasan konsekuen dan pengingkaran anteseden.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menguji penalaran deduktif dengan contoh berarti menjalankan premis pada satu kasus nyata dan memeriksa kesimpulan yang ditarik benar-benar mengikuti. Contoh yang cocok tidak membuktikan premis, tetapi contoh yang gagal membatalkan penarikan itu.</p>
+  <p>Modus Ponens (MP): $[(P \implies Q) \land P] \implies Q$; Modus Tollens (MT): $[(P \implies Q) \land \neg Q] \implies \neg P$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu bilangan yang memenuhi premis, jalankan aturan premis padanya, dan periksa kesimpulan yang diperoleh sesuai dengan yang diramalkan argumen.</p>
+  <p>1) Temukan pernyataan bersyarat $P \implies Q$ yang diketahui benar. 2) Jika fakta $P$ terpenuhi, simpulkan $Q$ (MP). 3) Jika fakta $\neg Q$ terpenuhi, simpulkan $\neg P$ (MT). 4) Jangan menyimpulkan apa pun hanya dari $Q$ atau $\neg P$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: premis "semua kelipatan 10 berakhir nol" diuji pada 70: 70 kelipatan 10 dan berakhir nol, kesimpulan cocok. Pengerjaan: 70 = 10×7 dan angka terakhirnya 0. Latihan: uji premis yang sama pada 45. Kunci: 45 bukan kelipatan 10, premis tidak berlaku.</p>
+  <p>Contoh: Diketahui "Jika $10 \mid n$, maka $5 \mid n$". Karena $5 \nmid 42$, dengan MT disimpulkan $10 \nmid 42$. Latihan: Gunakan MT pada teorema "Jika $n$ adalah bilangan kuadrat sempurna, maka digit satuannya $\in \{0,1,4,5,6,9\}$" untuk bilangan $2027$. Kunci: Karena digit satuan $2027$ adalah $7 \notin \{0,1,4,5,6,9\}$, maka $2027$ bukan kuadrat sempurna.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menguji dengan contoh pada penalaran deduktif; begitu pembahasan menyentuh memeriksa celah bukti pada penalaran deduktif, wilayahnya berpindah ke subbab berikutnya dalam penalaran deduktif.</p>
+  <p>Terbatas pada penarikan satu langkah inferensi bersyarat; rantai banyak langkah dibahas di Subbab 3.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji dengan contoh sebagai tekanan baru pada penalaran deduktif. Sumber belajar yang sejalan untuk pokok penalaran deduktif pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Memperluas aturan implikasi Subbab 1.C dan melandasi teknik kontraposisi pada Bab 7. Rujukan: Rosen (2019), Bab 1 §1.6; Velleman (2019), Bab 3 §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menguji dengan contoh pada penalaran deduktif karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "uji premis yang sama pada 45" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 45 bukan kelipatan 10.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada penalaran deduktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa celah bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara menguji dengan contoh dan menyusun argumen, hanya subbab inilah yang menuntaskan memeriksa celah bukti dalam rangkaian penalaran deduktif.</li>
-    <li>Keterampilan menuntaskan "sangkal "semua kelipatan 3 adalah ganjil"" dalam konteks penalaran deduktif sampai memperoleh kunci 6 genap</li>
-    <li>Ketelitian membedakan contoh dan latihan pada memeriksa celah bukti pada penalaran deduktif: contoh memberi jalan, sedangkan "sangkal "semua kelipatan 3 adalah ganjil"" menuntut pengerjaan baru berkunci 6 genap.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh penyangkal adalah satu contoh yang memenuhi syarat pernyataan tetapi melanggar kesimpulannya, misalnya 9 yang ganjil padahal habis dibagi 3. Satu contoh penyangkal membatalkan pernyataan "semua", tidak peduli berapa contoh yang cocok.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca pernyataan "semua", cari satu objek yang memenuhi syaratnya, dan tunjukkan kesimpulan pernyataan itu gagal pada objek tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh penyangkal: "semua bilangan ganjil adalah prima" disangkal 9 (ganjil, tetapi 9 = 3×3). Pengerjaan: satu objek ini memenuhi syarat dan melanggar kesimpulan. Latihan: sangkal "semua kelipatan 3 adalah ganjil". Kunci: 6 genap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup memeriksa celah bukti pada penalaran deduktif pada penalaran deduktif dibatasi sampai pembaca menuntaskan latihan "sangkal "semua kelipatan 3 adalah ganjil"" berkunci 6 genap; bahasan menyusun argumen pada penalaran deduktif dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji dengan contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada penalaran deduktif. Sumber belajar yang sejalan untuk pokok penalaran deduktif pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan pola keliru $P \implies Q, \neg P \therefore \neg Q$ (mengingkari anteseden), misalnya menyimpulkan $n$ bukan genap hanya karena $n$ tidak habis dibagi $4$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada penalaran deduktif</h3></summary>
+  <summary><h3>C. Silogisme hipotetis dan silogisme disjungtif dalam deduksi bertahap</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas cara merangkai beberapa implikasi dan pilihan kasus untuk menurunkan kesimpulan akhir.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan penalaran deduktif.</p>
+  <p>Pembaca mampu menggabungkan rantai implikasi dengan silogisme hipotetis dan menyaring alternatif dengan silogisme disjungtif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menyusun argumen terhadap subbab sebelum dan sesudahnya dalam penalaran deduktif</li>
-    <li>Keterampilan menuntaskan "susun untuk kelipatan 10 dan bilangan 130" dalam konteks penalaran deduktif sampai memperoleh kunci 130 berakhir 0</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menyusun argumen pada penalaran deduktif — latihan "susun untuk kelipatan 10 dan bilangan 130" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 130 berakhir 0.</li>
-  </ul>
+  <p>Silogisme hipotetis ($P \implies Q, Q \implies R \therefore P \implies R$); silogisme disjungtif ($P \lor Q, \neg P \therefore Q$); aturan eliminasi dan resolusi; penerapannya dalam pembuktian sifat kelipatan dan urutan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen deduktif berarti premis umum diletakkan sebelum premis khusus. Susunan "28 genap; semua kelipatan 4 genap; 28 kelipatan 4" yang teracak harus dirapikan menjadi umum, khusus, lalu kesimpulan supaya arahnya terbaca.</p>
+  <p>Transitivitas implikasi: $[(P \implies Q) \land (Q \implies R)] \implies (P \implies R)$; Eliminasi disjungsi: $[(P \lor Q) \land \neg P] \implies Q$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis premis umum pada baris pertama, premis khusus yang memenuhi syaratnya pada baris kedua, dan kesimpulan pada baris ketiga tanpa menukar urutan itu.</p>
+  <p>1) Susun pernyataan bersyarat sehingga konsekuen satu premis menjadi anteseden premis berikutnya. 2) Rangkai menjadi implikasi langsung awal-ke-akhir. 3) Pada pernyataan berbentuk "atau", eliminasi satu cabang yang terbukti salah untuk menetapkan cabang sisanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh susunan: semua kelipatan 5 berakhir 0 atau 5; 85 kelipatan 5; jadi 85 berakhir 0 atau 5 (yaitu 5). Latihan: susun untuk kelipatan 10 dan bilangan 130. Kunci: 130 berakhir 0.</p>
+  <p>Contoh: Karena $n \equiv 0 \pmod 6 \implies n \equiv 0 \pmod 3$ dan $n \equiv 0 \pmod 3 \implies 3 \mid S(n)$ (jumlah digit), disimpulkan $6 \mid n \implies 3 \mid S(n)$. Pada persamaan $ab = 0$, diketahui $a = 0 \lor b = 0$; jika $a \ne 0$, silogisme disjungtif memaksa $b = 0$. Latihan: Jika $x^2 - 5x + 6 = 0$ dan $x$ bilangan ganjil, tentukan nilai $x$ dengan silogisme disjungtif. Kunci: $(x=2 \lor x=3) \land (x \ne 2) \therefore x = 3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menyusun argumen pada penalaran deduktif dalam penalaran deduktif; batasnya tegas pada latihan "susun untuk kelipatan 10 dan bilangan 130" berkunci 130 berakhir 0. Pokok penerapan premis dan kesimpulan pada soal sehari-hari tidak dibahas di sini.</p>
+  <p>Mencakup rantai inferensi proposisional linear; cabang pembuktian kompleks yang memerlukan pembagian banyak kasus dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa celah bukti, urutan penalaran deduktif berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok penalaran deduktif pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Melengkapi MP dan MT dari Subbab 3.B dan menjadi kerangka dasar Bab 5 (Bukti langsung). Rujukan: Epp (2019), Bab 2 §2.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menyusun argumen pada penalaran deduktif ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "susun untuk kelipatan 10 dan bilangan 130" dari syarat soalnya, lalu cocokkan dengan kunci 130 berakhir 0.</p>
+  <p>Menerapkan silogisme disjungtif secara keliru dengan mengasumsikan bahwa jika $P \lor Q$ dan $P$ benar, maka $Q$ pasti salah (menganggap disjungsi bersifat eksklusif).</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Premis dan kesimpulan pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Instansiasi universal dan generalisasi universal yang sah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan jembatan antara pernyataan berkuantor $\forall$ dengan langkah aljabar pada simbol peubah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Premis dan kesimpulan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menerapkan instansiasi universal dari teorema umum ke kasus khusus serta memahami syarat sah generalisasi universal dalam bukti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menyusun argumen dan sebelum pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan, dan tekanan penerapan Premis dan kesimpulan pada soal sehari-hari tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "siapa yang berhak bila aturan mensyaratkan kartu anggota?" dalam konteks penalaran deduktif sampai memperoleh kunci hanya pembawa kartu anggota</li>
-    <li>Kebiasaan memeriksa kembali jawaban penerapan premis dan kesimpulan pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "siapa yang berhak bila aturan mensyaratkan kartu anggota?" yang berkunci hanya pembawa kartu anggota.</li>
-  </ul>
+  <p>Instansiasi universal: dari $\forall x \in U, P(x)$ dan $c \in U$, simpulkan $P(c)$; generalisasi universal: mengapa mengambil "sebarang $x \in U$" (tanpa asumsi tambahan) memungkinkan penyimpulan $\forall x \in U, P(x)$; perbedaan "sebarang $x$" dengan "suatu $x$ tertentu".</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Premis dan kesimpulan di pasar tampak pada aturan "semua pembeli yang membawa kantong sendiri mendapat potongan". Pembeli dengan kantong sendiri memenuhi premis, jadi kesimpulannya potongan berlaku untuk pembeli itu, bukan untuk semua pembeli.</p>
+  <p>Instansiasi Universal (UI): $\forall x \in U, P(x) \therefore P(c)$ untuk $c \in U$; Generalisasi Universal (UG): jika $P(c)$ terbukti untuk $c \in U$ yang diambil sebarang (*arbitrary*), maka $\forall x \in U, P(x)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis aturan umum tempat itu sebagai premis, tunjuk orang atau keadaan yang memenuhi syaratnya, dan batasi kesimpulan hanya pada yang memenuhi syarat.</p>
+  <p>1) Saat memakai teorema umum dalam bukti, lakukan UI pada objek spesifik yang sedang ditangani (pastikan syarat domain terpenuhi). 2) Saat membuktikan klaim $\forall x \in U, P(x)$, mulai dengan kalimat "Ambil sebarang $x \in U$" dan hindari memberi nilai angka khusus pada $x$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aturan kantong berlaku pada Dedi yang membawa kantong, tidak pada pembeli tanpa kantong. Latihan: siapa yang berhak bila aturan mensyaratkan kartu anggota? Kunci: hanya pembawa kartu anggota.</p>
+  <p>Contoh: Dari $\forall a, b \in \mathbb{R}, a^2 + b^2 \ge 2ab$, dengan UI untuk $a = x, b = 1/x$ ($x > 0$) diperoleh $x^2 + 1/x^2 \ge 2$. Latihan: Jelaskan mengapa bukti "Ambil $n = 4$, maka $n(n+1) = 20$ genap, jadi $\forall n \in \mathbb{N}, n(n+1)$ genap" melanggar UG. Kunci: $n = 4$ adalah konstanta khusus, bukan elemen sebarang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya penerapan premis dan kesimpulan pada soal sehari-hari; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang premis dan kesimpulan, wilayahnya berpindah ke subbab berikutnya dalam penalaran deduktif.</p>
+  <p>Hanya membahas aturan inferensi kuantor universal dan eksistensial dasar; sistem deduksi alami penuh tidak diajarkan sebagai notasi terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyusun argumen, urutan penalaran deduktif berlanjut ke penerapan Premis dan kesimpulan pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok penalaran deduktif pada subbab penerapan premis dan kesimpulan pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menghubungkan notasi kuantor Subbab 1.D dengan struktur formal bukti langsung di Bab 5. Rujukan: Rosen (2019), Bab 1 §1.6; Velleman (2019), Bab 3 §3.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada penerapan premis dan kesimpulan pada soal sehari-hari karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "siapa yang berhak bila aturan mensyaratkan kartu anggota?" dikerjakan langkah demi langkah dan dicocokkan dengan kunci hanya pembawa kartu anggota.</p>
+  <p>Melakukan generalisasi universal setelah diam-diam menambahkan asumsi khusus pada peubah (misalnya menganggap $x > 0$ saat membuktikan untuk semua $x \in \mathbb{R}$).</p>
+
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan</h3></summary>
+  <summary><h3>E. Deduksi pada relasi urutan dan sifat aljabar dasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih penarikan kesimpulan berantai menggunakan aksioma urutan ($<, \le$), sifat transitif, dan sifat ketertutupan operasi bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab pemeriksaan hasil pekerjaan tentang premis dan kesimpulan pada penalaran deduktif, pembaca mampu menangani pokok pemeriksaan hasil pekerjaan tentang premis dan kesimpulan secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>
+  <p>Pembaca mampu menurunkan kesimpulan tentang perbandingan dua bilangan dan tanda suatu ekspresi aljabar melalui langkah deduktif berdasar aksioma urutan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Pokok yang dibahas di sini ialah pemeriksaan hasil pekerjaan tentang premis dan kesimpulan sebagaimana dipakai dalam penalaran deduktif, bukan kedudukan subbab ini di antara tetangganya.</li>
-    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
-    <li>Kewaspadaan terhadap meniru hasil contoh pada pemeriksaan hasil pekerjaan tentang premis dan kesimpulan — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  </ul>
+  <p>Hukum trikotomi bilangan real; sifat transitif ($a < b \land b < c \implies a < c$); aturan perkalian pertidaksamaan dengan bilangan positif vs negatif; menurunkan tanda hasil kali dan kuadrat dari informasi tanda komponen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada penalaran deduktif, pemeriksaan hasil pekerjaan tentang premis dan kesimpulan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh dalam percakapan: guru bertanya kepada Tuti di pasar pagi tentang contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Tuti menjawab sambil menulis</p>
+  <p>Aksioma urutan: untuk $a, b \in \mathbb{R}$, berlaku tepat satu dari $a < b$, $a = b$, atau $a > b$; jika $a < b$ dan $c > 0$ maka $ac < bc$; jika $c < 0$ maka $ac > bc$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan pemeriksaan hasil pekerjaan tentang premis dan kesimpulan mengikuti alur contoh subbab ini: Contoh dalam percakapan: guru bertanya kepada Tuti di pasar pagi tentang contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Tuti menjawab sambil menulis: 42=6×7 dan 42=3×14 Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>
+  <p>1) Nyatakan relasi urutan yang diketahui pada setiap peubah. 2) Periksa tanda pengali sebelum mengalikan atau membagi kedua ruas. 3) Gunakan transitivitas atau penjumlahan dua pertidaksamaan searah untuk mencapai batas yang diinginkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di pasar pagi tentang contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Tuti menjawab sambil menulis: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Pemeriksaan pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dilakukan dengan mengerjakan balik soal penalaran deduktif dari kunci menuju soal, bukan sekadar membaca ulang jawaban. Guru menutup dengan latihan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap.</p>
+  <p>Contoh: Diketahui $a > b > 0$ dan $c < d < 0$. Karena $a > b$ dan $c < 0$, maka $ac < bc$; karena $c < d$ dan $b > 0$, maka $bc < bd$; lewat transitivitas disimpulkan $ac < bd$. Latihan: Jika $0 < x < 1$, deduksikan hubungan urutan antara $x^2$, $x$, dan $\sqrt{x}$. Kunci: $0 < x^2 < x < \sqrt{x} < 1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada pemeriksaan hasil pekerjaan tentang premis dan kesimpulan dalam penalaran deduktif; pokok pola menuju generalisasi sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <p>Hanya menggunakan deduksi linear atas aksioma urutan dasar; teknik pembuktian ketaksamaan kuadratik dan AM-GM dibahas khusus di Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Premis dan kesimpulan pada soal sehari-hari, urutan penalaran deduktif berlanjut ke pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mempraktikkan silogisme dan instansiasi dari Subbab 3.C–3.D pada konteks aljabar urutan dan menjadi fondasi Bab 11. Rujukan: D'Angelo & West (2000), Bab 1 §1.2 & Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan pertidaksamaan dengan peubah $c$ tanpa memeriksa apakah $c > 0$, $c = 0$, atau $c < 0$, serta mengurangkan dua pertidaksamaan searah secara langsung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menyusun rantai inferensi deduktif untuk teka-teki logika-numerik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menerapkan aturan inferensi deduktif pada soal penalaran yang memadukan kendala logika dan syarat bilangan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi sekumpulan petunjuk verbal menjadi proposisi logis dan menyusun rantai deduksi hingga diperoleh solusi unik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Representasi kendala ke dalam implikasi dan disjungsi; menyatukan petunjuk keterbagian, paritas, dan urutan; mendeteksi informasi berlebihan vs informasi penentu; menulis justifikasi setiap langkah eliminasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Himpunan kandidat $S_0 \supseteq S_1 \supseteq \dots \supseteq S_k$ sebagai penyusutan ruang solusi melalui deduksi berurutan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Daftarkan semua kandidat awal yang mungkin. 2) Ubah setiap petunjuk menjadi proposisi syarat. 3) Terapkan MP, MT, dan silogisme disjungtif untuk mencoret kandidat yang kontradiktif hingga tersisa solusi tunggal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah bilangan dua digit $N$ memenuhi: (1) $N$ ganjil, (2) jika $N$ kelipatan $3$ maka $N < 20$, (3) $N$ kelipatan $5$ dan $N > 20$. Dari (3) $N \in \{25, 30, \dots\}$; dari (1) $N$ ganjil sehingga berakhiran $5$; jika $N=45$ atau $75$, (2) dengan MT menolak $N$ kelipatan $3$, sehingga tersisa $\{25, 35, 55, 65, 85, 95\}$. Tambah syarat jumlah digit $= 7 \implies N = 25$. Latihan: Tentukan bilangan prima $p < 30$ jika diketahui $(p+2)$ prima dan $p$ bukan penjumlahan dua kuadrat prima ganjil, dengan syarat $p \equiv 1 \pmod 4$ salah. Kunci: Uji $p \in \{3, 7, 11, 19, 23\}$ yang memenuhi $p+2$ prima $\implies p \in \{3, 11\}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menekankan keterlacakan aturan inferensi pada setiap langkah; teka-teki aritmatika rekreasi murni dibahas di Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis seluruh aturan inferensi Bab 3 dan mempersiapkan strategi pemodelan soal cerita pada Bab 16. Rujukan: Rosen (2019), Bab 1 §1.2 & §1.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menebak jawaban lalu hanya memeriksa kecocokannya tanpa membuktikan bahwa tidak ada kandidat lain yang memenuhi seluruh kendala.</p>
 
   </details>
 
@@ -769,217 +444,136 @@
 <details>
 <summary><h2>Bab 4: Penalaran induktif</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pola menuju generalisasi; Contoh pada penalaran induktif; Menguji dengan contoh pada penalaran induktif; Memeriksa celah bukti pada penalaran induktif; Menyusun argumen pada penalaran induktif — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran induktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah peran penalaran induktif sebagai mesin pembentuk konjektur dari pola, menegaskan batas validitasnya dibandingkan bukti deduktif, lalu menjembatani ke induksi matematika sebagai metode bukti yang sah.</p>
 
   <details>
-  <summary><h3>A. Pola menuju generalisasi</h3></summary>
+  <summary><h3>A. Mengamati pola numerik dan merumuskan konjektur awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas cara mengekstrak hipotesis matematis yang terstruktur dari pengamatan nilai-nilai awal barisan, jumlah berpola, dan sifat bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pola menuju generalisasi dengan tepat, sebagai bagian dari penguasaan penalaran induktif.</p>
+  <p>Pembaca mampu menyusun tabel pengamatan kasus kecil ($n=1,2,3,4,5$) dan merumuskan konjektur eksplisit dalam notasi aljabar yang siap diuji.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dan sebelum contoh, dan tekanan pola menuju generalisasi tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "luas persegi bersisi 11 menurut generalisasi itu" dalam konteks penalaran induktif sampai memperoleh kunci 121, bukan bukti</li>
-    <li>Kewaspadaan terhadap kekeliruan khas pola menuju generalisasi — latihan "luas persegi bersisi 11 menurut generalisasi itu" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 121.</li>
-  </ul>
+  <p>Menghitung nilai awal dengan rapi; mencari selisih bertingkat atau faktor persekutuan; memformalkan pola lisan menjadi rumus $P(n)$; membedakan konjektur dari fakta terbukti.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola luas persegi 1, 4, 9, 16 menuju generalisasi "persegi bersisi n luasnya n x n". Generalisasi bukanlah suku berikutnya saja; ia adalah kalimat yang berlaku untuk sisi sembarang yang belum digambar.</p>
+  <p>Penalaran induktif (heuristik) menarik dugaan umum dari pengamatan berulang kasus khusus; konjektur $P(n)$ untuk $n \in \mathbb{N}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung luas untuk sisi 1 sampai 4, nyatakan hubungan sisi dan luas dalam satu kalimat bersisi n, dan bedakan kalimat itu dari sekadar menebak luas berikutnya.</p>
+  <p>1) Hitung hasil untuk $n = 1, 2, 3, 4, 5$. 2) Amati perubahan dari suku ke-$n$ ke suku ke-$(n+1)$. 3) Nyatakan dugaan rumus $P(n)$ dan uji kebenarannya minimal pada $n = 6$ dan $n = 7$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari 1, 4, 9, 16 digeneralisasikan persegi bersisi n luasnya n kuadrat; luas bersisi 7 adalah 49. Latihan: luas persegi bersisi 11 menurut generalisasi itu. Kunci: 121.</p>
+  <p>Contoh: Amati jumlah bilangan ganjil berurutan: $1 = 1$, $1+3 = 4$, $1+3+5 = 9$, $1+3+5+7 = 16$. Konjektur: $\sum_{k=1}^n (2k-1) = n^2$. Latihan: Amati nilai $1 \cdot 2 + 2 \cdot 3 + \dots + n(n+1)$ untuk $n=1,2,3,4$ dan rumuskan konjekturnya. Kunci: $2, 8, 20, 40$, mengarah ke konjektur $\frac{n(n+1)(n+2)}{3}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada pola menuju generalisasi dalam penalaran induktif; batasnya tegas pada latihan "luas persegi bersisi 11 menurut generalisasi itu" berkunci 121. Pokok contoh pada penalaran induktif tidak dibahas di sini.</p>
+  <p>Fokus pada perumusan konjektur pembuktian, bukan sekadar menebak suku berikutnya dalam barisan aritmatika/geometri yang sudah menjadi pokok Buku 38.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pola menuju generalisasi sebagai tekanan baru pada penalaran induktif. Sumber belajar yang sejalan untuk pokok penalaran induktif pada subbab pola menuju generalisasi: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada penalaran induktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sesudah mempelajari Contoh pada Penalaran induktif, pembaca sanggup menyelesaikan latihan "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dan membuktikan sendiri bahwa kunci 20 sebagai dugaan, bukan bukti. memang tercapai.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti subbab ini dirumuskan begini: Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi pokok induktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
-    <li>Latihan pengujinya berbunyi "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dengan kunci 20 sebagai dugaan, bukan bukti.</li>
-    <li>Kedudukannya menjembatani Pola menuju generalisasi menuju Menguji dengan contoh di dalam Penalaran induktif.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh pada penalaran induktif berarti pokok yang dikerjakan pada contoh berikut dalam penalaran induktif: Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti un</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal penalaran induktif, meniru alur contoh dari langkah pola dari contoh menimbulkan dugaan yang perlu diuji, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai berikut: pola dari contoh menimbulkan dugaan yang perlu diuji. Kedudukan contoh di sini ialah jembatan: sesudah contoh penalaran induktif ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkupnya berhenti pada Contoh dalam Penalaran induktif. Pokok Menguji dengan contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Pola menuju generalisasi tidak dibuka kembali di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari Pola menuju generalisasi dibawa masuk, lalu diarahkan khusus menuju Contoh; dari sini jalan belajar berlanjut ke Menguji dengan contoh dalam Penalaran induktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menguji dengan contoh pada penalaran induktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguji dengan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menguji dengan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "uji sisi 9" dalam konteks penalaran induktif sampai memperoleh kunci 81 dan 81, bukan bukti</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menguji dengan contoh pada penalaran induktif: contoh memberi jalan, sedangkan "uji sisi 9" menuntut pengerjaan baru berkunci 81 dan 81.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menguji generalisasi luas persegi dengan contoh berarti mengambil sisi yang belum dipakai, misalnya 6, dan membandingkan 36 dari generalisasi dengan 36 dari menghitung petak. Contoh menguji, tetapi tidak menggantikan alasan generalisasi itu sendiri.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih sisi baru di luar daftar penemuan, hitung dengan aturan umum, hitung dengan cara langsung berupa petak atau perkalian sisi, dan nyatakan keduanya cocok atau tidak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh uji: sisi 6 memberi 6×6 = 36 menurut aturan dan 36 petak menurut hitungan langsung. Latihan: uji sisi 9. Kunci: 81 dan 81.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menguji dengan contoh pada penalaran induktif pada penalaran induktif dibatasi sampai pembaca menuntaskan latihan "uji sisi 9" berkunci 81 dan 81; bahasan memeriksa celah bukti pada penalaran induktif dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan penalaran induktif berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok penalaran induktif pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menindaklanjuti eksplorasi contoh di Bab 2 dan menjadi input bagi pengujian kasus kecil di Subbab 4.B serta induksi matematika di Subbab 4.C. Rujukan: George Pólya, *Mathematics and Plausible Reasoning*, Vol. 1 (Princeton University Press, 1954), Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh pada penalaran induktif adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uji sisi 9" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci 81 dan 81.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada penalaran induktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Memeriksa celah bukti dalam lingkungan Penalaran induktif: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "dugaan suku berikutnya 5, 10, 15." sampai cocok dengan kunci 20 sebagai dugaan, bukan bukti.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari Menguji dengan contoh, tekanan di sini terletak sepenuhnya pada Memeriksa celah bukti.</li>
-    <li>Pengertian yang dipakai: Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal. Keterampilan itu diuji pada latihan "dugaan suku berikutnya 5, 10, 15." berkunci 20 sebagai dugaan.</li>
-    <li>Ukurannya ialah latihan "dugaan suku berikutnya 5, 10, 15" yang berkunci 20 sebagai dugaan, bukan bukti.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada penalaran induktif, memeriksa celah bukti pada penalaran induktif dibahas lewat pengerjaan contohnya sendiri: Contoh berbentuk cerita: Maya beraktivitas membantu pekerjaan rumah di teras rumah tetangga dan memperoleh soal contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15;  Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja memeriksa celah bukti pada penalaran induktif dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pola dari contoh menimbulkan dugaan yang perlu diuji dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Maya beraktivitas membantu pekerjaan rumah di teras rumah tetangga dan memperoleh soal contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Ia menulis langkahnya dengan teliti: pola dari contoh menimbulkan dugaan yang perlu diuji. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan penalaran induktif dengan tuntutan soalnya satu per satu. Latihan penutup untuknya: dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hanya Memeriksa celah bukti yang diuraikan. Begitu pembahasan menyentuh Menyusun argumen, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah Menguji dengan contoh dikuasai, Memeriksa celah bukti menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Menyusun argumen. Sumber belajar yang sejalan untuk pokok penalaran induktif pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pada Memeriksa celah bukti, pembaca kerap melompat dari pengertian menuju jawaban. Obatnya ialah kembali ke rumusan "Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal." lalu mengerjakan latihan "dugaan suku berikutnya 5, 10, 15" langkah demi langkah.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Langsung menganggap konjektur yang ditemukan dari 4 suku awal sebagai teorema tanpa mencantumkan bahwa itu masih dugaan yang memerlukan bukti.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada penalaran induktif</h3></summary>
+  <summary><h3>B. Pengujian sistematis kasus kecil dan bahaya generalisasi empiris</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa pola yang bertahan hingga puluhan atau ribuan kasus tetap bisa runtuh, sehingga penalaran induktif tidak pernah menggantikan pembuktian deduktif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun argumen sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu mendemonstrasikan keterbatasan penalaran induktif empiris melalui kasus-kasus klasik yang menipu serta menjelaskan mengapa konjektur tetap harus dibuktikan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian penalaran induktif sebagaimana dipakai khusus oleh menyusun argumen</li>
-    <li>Keterampilan menuntaskan "dugaan suku berikutnya 5, 10, 15." dalam konteks penalaran induktif sampai memperoleh kunci 20 sebagai dugaan, bukan bukti</li>
-    <li>Kebiasaan memeriksa kembali jawaban menyusun argumen pada penalaran induktif dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>Fenomena kebetulan pola awal (*Law of Small Numbers*); contoh klasik pembagian lingkaran oleh tali busur ($1, 2, 4, 8, 16, 31$); pertidaksamaan yang berbalik di $n$ besar; perbedaan induksi empiris dengan induksi matematika.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen pada penalaran induktif berarti pokok yang dikerjakan pada contoh berikut dalam penalaran induktif: Contoh: Perhatikan persoalan berikut: contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai </p>
+  <p>Generalisasi empiris menyimpulkan $\forall n, P(n)$ hanya dari $P(1), \dots, P(k)$ hingga $k$ tertentu, yang secara deduktif tidak valid.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutannya: baca persoalan Penalaran induktif, tiru alur contoh yang diberikan, dan tutup dengan latihan "ialah dugaan suku berikutnya 5, 10, 15"; berhenti hanya bila kunci 20 sebagai dugaan, bukan bukti tercapai.</p>
+  <p>1) Jika menemukan pola $2^{n-1}$ atau polinom sederhana dari $4$ suku awal, uji minimal sampai suku ke-$6$ atau ke-$7$. 2) Cari alasan struktural mengapa pola itu muncul, bukan sekadar mencocokkan angka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai berikut: pola dari contoh menimbulkan dugaan yang perlu diuji. Kerjakan dengan pengertian Menyusun argumen langkah demi langkah, lalu lanjutkan ke latihan ialah dugaan suku berikutnya 5, 10, 15 Kunci: 20 sebagai dugaan, bukan bukti.</p>
+  <p>Contoh: Banyak daerah maksimum lingkaran yang dibagi oleh garis hubung $n$ titik pada keliling adalah $1, 2, 4, 8, 16$ untuk $n=1,2,3,4,5$, namun untuk $n=6$ hasilnya $31$, bukan $32$ (rumus sebenarnya $\binom{n}{4}+\binom{n}{2}+1$). Latihan: Cek apakah $n^2 + n + 17$ selalu prima untuk $n = 0, 1, 2, \dots, 16$. Kunci: Benar untuk $n=0\dots 15$, tetapi gagal pada $n=16$ ($16^2+16+17 = 17^2$) dan $n=17$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menyusun argumen pada penalaran induktif; begitu pembahasan menyentuh menyusun langkah, wilayahnya berpindah ke subbab berikutnya dalam penalaran induktif.</p>
+  <p>Membahas kegagalan pola dalam konteks pembuktian dan penalaran; pembuktian kombinatorial rumus daerah lingkaran bukan target utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa celah bukti, urutan penalaran induktif berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Memperkuat Subbab 2.B (Contoh penyangkal) dan menjelaskan motivasi lahirnya induksi matematika di Subbab 4.C. Rujukan: D'Angelo & West (2000), Bab 3; Richard Guy, *The Strong Law of Small Numbers*, Amer. Math. Monthly 95 (1988), 697–712.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menyusun argumen pada penalaran induktif karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menganggap bahwa jika sebuah pola cocok sampai $n = 10$, maka kebenarannya sudah "hampir pasti" secara matematis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Prinsip induksi matematika lemah untuk deret dan keterbagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini beralih dari induksi empiris menuju induksi matematika yang merupakan metode pembuktian deduktif sah untuk pernyataan berkuantor $\forall n \in \mathbb{N}$.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun bukti induksi matematika dua langkah (basis induksi dan langkah induktif) untuk identitas penjumlahan serta sifat keterbagian bilangan asli.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dua komponen wajib: basis $P(n_0)$ dan implikasi langkah induktif $\forall k \ge n_0, (P(k) \implies P(k+1))$; analogi efek domino; aplikasi pada penjumlahan berpola dan keterbagian $a^n - b^n$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip Induksi Matematika: $[P(n_0) \land \forall k \ge n_0 (P(k) \implies P(k+1))] \implies \forall n \ge n_0, P(n)$. Hipotesis induksi adalah pengandaian $P(k)$ benar untuk suatu $k \ge n_0$ tetap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Nyatakan $P(n)$ secara eksplisit. 2) Buktikan basis $P(n_0)$ dengan perhitungan langsung. 3) Asumsikan $P(k)$ benar untuk suatu $k \ge n_0$ tetap. 4) Buktikan $P(k+1)$ dengan memunculkan bentuk $P(k)$ di dalamnya, lalu simpulkan berlaku untuk semua $n \ge n_0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $3 \mid (4^n - 1)$ untuk semua $n \ge 1$. Basis $n=1$: $4^1 - 1 = 3$ habis dibagi $3$. Asumsikan $4^k - 1 = 3m$. Untuk $k+1$: $4^{k+1} - 1 = 4(4^k) - 1 = 4(3m+1) - 1 = 12m + 3 = 3(4m+1)$. Latihan: Buktikan $\sum_{i=1}^n i \cdot 2^i = (n-1)2^{n+1} + 2$ untuk $n \ge 1$. Kunci: Basis $n=1$ menghasilkan $2=2$; pada langkah $k+1$ tambahkan $(k+1)2^{k+1}$ ke $(k-1)2^{k+1}+2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada induksi satu langkah ($P(k) \implies P(k+1)$) untuk deret dan keterbagian elementer; induksi kuat dibahas di Subbab 4.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab keterbatasan induksi empiris pada Subbab 4.B dan menyiapkan induksi kuat di Subbab 4.D. Rujukan: Hammack (2018), Bab 10 §10.1; Velleman (2019), Bab 6 §6.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan $P(n)$ benar untuk semua $n$ pada hipotesis induksi alih-alih untuk satu $k$ tetap, atau lupa membuktikan basis induksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Induksi kuat pada barisan rekursif dan representasi bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas induksi kuat di mana pembuktian $P(k+1)$ memerlukan lebih dari satu kasus sebelumnya ($P(n_0), \dots, P(k)$).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan prinsip induksi kuat untuk membuktikan sifat barisan rekursif berorde dua dan eksistensi faktorisasi prima bilangan bulat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengapa induksi lemah tidak cukup untuk relasi rekurens $a_{k+1} = f(a_k, a_{k-1})$ atau pembagian faktor $n = ab$; syarat perluasan basis induksi (dua basis untuk rekurens orde dua); bukti eksistensi faktorisasi prima.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Induksi Kuat: $[P(n_0) \land \forall k \ge n_0 ((\forall j, n_0 \le j \le k \implies P(j)) \implies P(k+1))] \implies \forall n \ge n_0, P(n)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Tentukan jumlah kasus basis yang dibutuhkan oleh indeks terkecil dalam rekurens atau dekomposisi. 2) Asumsikan $P(j)$ benar untuk seluruh $n_0 \le j \le k$. 3) Turunkan $P(k+1)$ dengan memecah $k+1$ menjadi kasus prima/komposit atau suku sebelumnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan setiap bilangan bulat $n \ge 2$ dapat ditulis sebagai hasil kali satu atau lebih bilangan prima. Basis $n=2$ (prima). Asumsikan benar untuk $2 \le j \le k$. Jika $k+1$ prima, selesai; jika komposit, $k+1 = ab$ dengan $2 \le a, b \le k$, keduanya hasil kali prima menurut hipotesis induksi kuat. Latihan: Barisan $a_1 = 1, a_2 = 3, a_{n} = 2a_{n-1} - a_{n-2}$ ($n \ge 3$); buktikan $a_n = 2n - 1$. Kunci: Verifikasi basis $n=1,2$, lalu $a_{k+1} = 2(2k-1) - (2(k-1)-1) = 2k+1$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup eksistensi faktorisasi prima dan rekurens linear sederhana; ketunggalan faktorisasi prima (Teorema Dasar Aritmatika) dibuktikan di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas induksi lemah Subbab 4.C dan berhubungan dengan sifat well-ordering di Subbab 4.E. Rujukan: Hammack (2018), Bab 10 §10.2; Velleman (2019), Bab 6 §6.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa satu kasus basis ($n=1$) padahal langkah induktif merujuk ke $k$ dan $k-1$ sekaligus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Hubungan induksi matematika dengan prinsip urutan rapi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan fondasi aksiomatik di balik induksi dan memperkenalkan teknik pembuktian melalui contoh penyangkal terkecil.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami Prinsip Urutan Rapi (*Well-Ordering Principle*) pada $\mathbb{N}$ dan menerapkannya dalam bentuk bukti contoh penyangkal terkecil (*smallest counterexample*).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pernyataan Prinsip Urutan Rapi: setiap subhimpunan tak kosong dari $\mathbb{N}$ memiliki elemen terkecil; mengapa prinsip ini tidak berlaku pada $\mathbb{Z}$ atau $\mathbb{R}^+$; teknik bukti *minimal counterexample* sebagai jembatan antara induksi kuat dan kontradiksi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap $S \subseteq \mathbb{N}$ dengan $S \ne \emptyset$, $\exists m \in S$ sehingga $\forall s \in S, m \le s$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Andaikan pernyataan $\forall n \in \mathbb{N}, P(n)$ salah, sehingga himpunan penyangkal $C = \{n \in \mathbb{N} \mid \neg P(n)\}$ tak kosong. 2) Berdasarkan Prinsip Urutan Rapi, pilih elemen terkecil $m \in C$. 3) Tunjukkan $m$ bukan kasus dasar, lalu gunakan kebenaran $P(j)$ untuk $j < m$ untuk memicu kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $\sqrt{2}$ irasional dengan urutan rapi (alternatif kontradiksi): jika himpunan $S = \{q \in \mathbb{N} \mid \exists p \in \mathbb{N}, p^2 = 2q^2\}$ tak kosong, pilih $q_0$ terkecil, tunjukkan $p_0$ genap sehingga $q_0/2$ juga anggota $S$, kontradiksi dengan minimalitas $q_0$. Latihan: Jelaskan mengapa himpunan $A = \{1/n \mid n \in \mathbb{N}\} \subset \mathbb{R}^+$ tidak memiliki elemen terkecil. Kunci: Untuk setiap $1/n \in A$, selalu ada $1/(n+1) < 1/n$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada aplikasi bilangan asli $\mathbb{N}$ dan bilangan cacah; teori himpunan terurut baik (*well-ordered sets*) untuk himpunan tak terhitung tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 dengan mengaitkan induksi (Subbab 4.C–4.D) langsung ke metode kontradiksi di Bab 6 dan prinsip ekstremal di Bab 12. Rujukan: Hammack (2018), Bab 10 §10.3; Paul Zeitz, *The Art and Craft of Problem Solving* (ed. ke-3, Wiley, 2017), §2.3 & §3.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan Prinsip Urutan Rapi pada seluruh himpunan $\mathbb{Z}$ atau himpunan bilangan rasional positif tanpa membatasinya terlebih dahulu ke bawah.</p>
+
   </details>
 
 </details>
@@ -987,264 +581,135 @@
 <details>
 <summary><h2>Bab 5: Bukti langsung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun langkah; Contoh pada bukti langsung; Menulis bukti pada bukti langsung; Memeriksa celah bukti pada bukti langsung; Menguji dengan contoh pada bukti langsung; penerapan Menyusun langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti langsung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih teknik pembuktian langsung untuk implikasi $P \implies Q$ melalui penjabaran definisi formal, manipulasi aljabar yang sah, serta pembuktian pernyataan bikondisional.</p>
 
   <details>
-  <summary><h3>A. Menyusun langkah</h3></summary>
+  <summary><h3>A. Kerangka 'Misalkan P, akan dibuktikan Q' dan pemilihan definisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membakukan struktur penulisan bukti langsung dari pembukaan hipotesis hingga penarikan definisi yang tepat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan bukti langsung.</p>
+  <p>Pembaca mampu menyusun kerangka awal bukti langsung untuk pernyataan implikasi universal dan membuka definisi istilah matematika dengan variabel baru yang terpisah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah pertama bukti langsung selalu menulis bentuk bilangan dari hipotesisnya.</li>
-    <li>n genap ditulis n = 2m sebelum operasi apa pun dilakukan. Keterampilan itu diuji pada latihan "n genap, tunjukkan n + 6 genap." berkunci 2(m + 3).</li>
-    <li>Setiap baris berikutnya hanya memakai bentuk yang sudah ditulis sebelumnya.</li>
-  </ul>
+  <p>Struktur luar-dalam bukti untuk $\forall x (P(x) \implies Q(x))$; aturan pemilihan variabel bebas tanpa konflik nama; membuka definisi di awal dan merakit definisi target di akhir (*working forward & backward*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun langkah bukti langsung dimulai dengan menulis bentuk yang diketahui paling awal: n genap berarti n = 2m. Langkah pertama ini menentukan seluruh jalan bukti; memilih bentuk yang salah membuat langkah berikutnya tidak bergerak.</p>
+  <p>Kerangka baku: "Ambil sebarang $x \in U$. Misalkan $P(x)$ benar. ... Jadi $Q(x)$ benar."</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis definisi bilangan pada hipotesis sebagai persamaan lambang, kerjakan operasi yang diminta soal pada lambang itu, dan susun hasilnya menuju bentuk kesimpulan.</p>
+  <p>1) Identifikasi domain $U$, hipotesis $P(x)$, dan target $Q(x)$. 2) Tulis definisi formal dari $P(x)$ di awal bukti. 3) Tulis di kertas buram bentuk definisi yang harus dicapai untuk $Q(x)$, lalu hubungkan keduanya lewat aljabar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: n genap ditulis n = 2m; n + 4 = 2m + 4 = 2(m + 2), jadi genap. Latihan: n genap, tunjukkan n + 6 genap. Kunci: 2(m + 3).</p>
+  <p>Contoh: Untuk membuktikan "Jika $n$ ganjil maka $3n + 5$ genap", tulis $n = 2k + 1$ ($k \in \mathbb{Z}$), target akhir berbentuk $2(\text{bilangan bulat})$. Substitusi menghasilkan $3(2k+1)+5 = 6k+8 = 2(3k+4)$. Latihan: Tuliskan langkah pembuka dan bentuk target untuk membuktikan "Jika $a$ kelipatan $6$, maka $a^2 + 3a$ kelipatan $9$". Kunci: Buka $a = 6k$ ($k \in \mathbb{Z}$); target berbentuk $9m$ ($m \in \mathbb{Z}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasnya menyusun langkah maju dari hipotesis menuju kesimpulan. Mengandaikan kesimpulan salah adalah jalan bukti tak langsung pada bab sesudahnya.</p>
+  <p>Berfokus pada kerangka bukti langsung untuk implikasi tunggal; bukti yang memerlukan pengandaian negasi dibahas di Bab 6 dan 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Argumen runtut memperoleh isi pertamanya di sini: bentuk 2m adalah mata rantai pertama yang menghubungkan hipotesis dengan semua langkah berikutnya. Sumber belajar yang sejalan untuk pokok bukti langsung pada subbab menyusun langkah: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan instansiasi dan generalisasi universal dari Subbab 3.D sebagai dasar seluruh subbab di Bab 5. Rujukan: Hammack (2018), Bab 4 §4.1–4.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khasnya ialah mulai dari contoh n = 6 lalu mengaku membuktikan semua bilangan genap. Bukti harus tetap pada n = 2m sampai kesimpulan 2(m+2) tercapai.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan huruf variabel yang sama untuk dua bilangan bulat berbeda yang didefinisikan secara independen (misal menulis $a = 2k$ dan $b = 2k+1$ sekaligus).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh pada bukti langsung</h3></summary>
+  <summary><h3>B. Bukti langsung sifat bilangan genap, ganjil, dan kombinasi linear</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih manipulasi aljabar elementer untuk membuktikan sifat paritas hasil penjumlahan, perkalian, dan bentuk kuadrat bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu membuktikan pernyataan tentang hasil operasi bilangan genap dan ganjil dengan menuliskan faktor $2$ dan membuktikan ketertutupan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam bukti langsung</li>
-    <li>Keterampilan menuntaskan "buktikan 6+10 genap dengan bentuk 2m" dalam konteks bukti langsung sampai memperoleh kunci 16=2×8</li>
-    <li>Ketelitian membedakan contoh dan latihan pada contoh pada bukti langsung: contoh memberi jalan, sedangkan "buktikan 6+10 genap dengan bentuk 2m" menuntut pengerjaan baru berkunci 16=2×8.</li>
-  </ul>
+  <p>Definisi formal bilangan genap ($2k$) dan ganjil ($2k+1$); bukti sifat kombinasi linear $ax + by$; bukti sifat kuadrat dan kubik bilangan ganjil/genap; menyatakan secara eksplisit bahwa hasil ekspresi di dalam kurung adalah bilangan bulat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud contoh pada bukti langsung ialah pokok pada contoh subbab ini — Contoh berbentuk cerita: Sinta beraktivitas merapikan catatan pelajaran di pos ronda dan memperoleh soal contoh bukti langsung: 12 genap ditambah 12 genap sama dengan 24 = 2×12, jadi jumlahn — dibedakan dari pokok menulis bukti pada bukti langsung yang dibahas sesudahnya.</p>
+  <p>$n \in \mathbb{Z}$ genap $\iff \exists k \in \mathbb{Z}, n = 2k$; $n \in \mathbb{Z}$ ganjil $\iff \exists k \in \mathbb{Z}, n = 2k + 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan bukti langsung dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat; (3) uji pada latihan "buktikan 6+10 genap dengan bentuk 2m"; (4) cocokkan dengan kunci 16=2×8.</p>
+  <p>1) Substitusikan bentuk $2k$ atau $2k+1$ untuk setiap bilangan yang diketahui paritasnya. 2) Ekspansi dan kelompokkan suku-suku yang memiliki faktor $2$. 3) Nyatakan faktor di dalam kurung sebagai suatu $m \in \mathbb{Z}$ berdasarkan sifat tertutup penjumlahan dan perkalian pada $\mathbb{Z}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sinta beraktivitas merapikan catatan pelajaran di pos ronda dan memperoleh soal contoh bukti langsung: 12 genap ditambah 12 genap sama dengan 24 = 2×12, jadi jumlahnya genap. Ia menulis langkahnya dengan teliti: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti langsung ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8.</p>
+  <p>Contoh: Buktikan jika $a$ dan $b$ ganjil, maka $ab$ ganjil. Bukti: Misalkan $a = 2k+1$ dan $b = 2j+1$ ($k, j \in \mathbb{Z}$). Maka $ab = (2k+1)(2j+1) = 4kj + 2k + 2j + 1 = 2(2kj + k + j) + 1$. Karena $m = 2kj + k + j \in \mathbb{Z}$, maka $ab = 2m + 1$ adalah bilangan ganjil. Latihan: Buktikan jika $n$ ganjil, maka $n^2 - 1$ kelipatan $8$ (petunjuk: $k(k+1)$ selalu genap). Kunci: $n^2 - 1 = (2k+1)^2 - 1 = 4k(k+1)$; karena $k(k+1) = 2t$, hasilnya $8t$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada bukti langsung pada bukti langsung dibatasi sampai pembaca menuntaskan latihan "buktikan 6+10 genap dengan bentuk 2m" berkunci 16=2×8; bahasan menulis bukti pada bukti langsung dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya membahas pembuktian sifat paritas dengan substitusi langsung $2k$ dan $2k+1$; pemanfaatan paritas sebagai invarian atau pewarnaan dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyusun langkah, urutan bukti langsung berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok bukti langsung pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan kerangka Subbab 5.A pada definisi bilangan bulat dan mendasari pembuktian keterbagian umum di Subbab 5.C. Rujukan: Epp (2019), Bab 4 §4.1–4.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas contoh pada bukti langsung adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "buktikan 6+10 genap dengan bentuk 2m" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci 16=2×8.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada bukti langsung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menulis bukti ditempatkan pada rangkaian bukti langsung dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "buktikan 8 + 5 ganjil dengan cara itu" dalam konteks bukti langsung sampai memperoleh kunci 13 = 2×6+1</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menulis bukti pada bukti langsung — latihan "buktikan 8 + 5 ganjil dengan cara itu" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 13 = 2×6+1.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bukti langsung berarti berangkat dari bentuk yang diketahui dan melangkah maju: genap ditulis 2m, ganjil ditulis 2n+1, lalu jumlahnya disusun menjadi bentuk kesimpulan. Setiap baris hanya memakai baris sebelumnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis kedua bilangan dalam bentuk 2m dan 2n+1, jumlahkan, kelompokkan menjadi dua kali bilangan bulat ditambah satu, dan simpulkan paritasnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 6 + 7 ditulis 2×3 + (2×3+1) = 2×6+1 = 13, jadi jumlah genap dan ganjil adalah ganjil. Pengerjaan: bentuk 2(m+n)+1 menunjukkan ganjil. Latihan: buktikan 8 + 5 ganjil dengan cara itu. Kunci: 13 = 2×6+1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menulis bukti pada bukti langsung dalam bukti langsung; batasnya tegas pada latihan "buktikan 8 + 5 ganjil dengan cara itu" berkunci 13 = 2×6+1. Pokok memeriksa celah bukti pada bukti langsung tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis bukti sebagai tekanan baru pada bukti langsung. Sumber belajar yang sejalan untuk pokok bukti langsung pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menulis $n^2 = (2k+1)^2 = 4k^2 + 4k + 1$ lalu berhenti tanpa memfaktorkan keluar angka $2$ dan menyatakan bahwa $2k^2 + 2k \in \mathbb{Z}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada bukti langsung</h3></summary>
+  <summary><h3>C. Bukti langsung keterbagian dan kelipatan bilangan bulat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperluas definisi genap-ganjil menjadi relasi keterbagian $a \mid b$ dan membuktikan sifat transitivitas serta kombinasi linearnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu membuktikan sifat-sifat dasar relasi keterbagian ($a \mid b$) secara langsung dari definisi eksistensi pengali bulat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis bukti dan sebelum menguji dengan contoh, dan tekanan memeriksa celah bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "apa celah "6+10 = 16, jadi semua jumlah genap adalah 16"?" dalam konteks bukti langsung sampai memperoleh kunci kesimpulan melampaui contohnya</li>
-    <li>Kebiasaan memeriksa kembali jawaban memeriksa celah bukti pada bukti langsung dengan jalan balik, terutama sesudah mengerjakan "apa celah "6+10 = 16, jadi semua jumlah genap adalah 16"?" yang berkunci kesimpulan melampaui contohnya.</li>
-  </ul>
+  <p>Definisi $a \mid b$ beserta syarat $a \ne 0$ (atau konvensi pada $\mathbb{Z}$); bukti transitivitas keterbagian ($a \mid b \land b \mid c \implies a \mid c$); bukti kombinasi linear ($d \mid a \land d \mid b \implies d \mid (ax + by)$); perbedaan $a \mid b$ (pernyataan) dengan $b/a$ (bilangan).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Celah pada bukti langsung yang hanya memberi satu contoh ialah lompatan dari "berlaku pada contoh ini" menuju "berlaku untuk semua". Bukti langsung yang sah bekerja pada bentuk umum 2m, bukan pada satu pasang bilangan.</p>
+  <p>Untuk $a, b \in \mathbb{Z}$ ($a \ne 0$), $a \mid b \iff \exists k \in \mathbb{Z}, b = ak$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bukti langkah demi langkah, tandai langkah yang mengganti bilangan umum dengan contoh tertentu, dan nyatakan perbaikan berupa bentuk umum yang seharusnya dipakai.</p>
+  <p>1) Terjemahkan setiap premis $a \mid b$ menjadi persamaan $b = ak$ dengan $k \in \mathbb{Z}$. 2) Lakukan substitusi atau kombinasi aljabar tanpa melakukan pembagian pecahan. 3) Faktorkan pembagi target keluar dan nyatakan sisanya sebagai bilangan bulat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh celah: "4 + 6 = 10 genap, jadi jumlah dua bilangan genap selalu genap" — celahnya ialah satu contoh dijadikan bukti untuk semua; perbaikan: (2m) + (2n) = 2(m+n). Latihan: apa celah "6+10 = 16, jadi semua jumlah genap adalah 16"? Kunci: kesimpulan melampaui contohnya.</p>
+  <p>Contoh: Buktikan jika $d \mid a$ dan $d \mid b$, maka $d \mid (3a - 5b)$. Bukti: $a = dk$ dan $b = dm$ untuk $k, m \in \mathbb{Z}$. Maka $3a - 5b = 3(dk) - 5(dm) = d(3k - 5m)$. Karena $3k - 5m \in \mathbb{Z}$, maka $d \mid (3a - 5b)$. Latihan: Buktikan jika $a \mid b$ dan $c \mid d$, maka $ac \mid bd$. Kunci: Tulis $b = ak$ dan $d = cm$, sehingga $bd = (ac)(km)$ dengan $km \in \mathbb{Z}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya memeriksa celah bukti pada bukti langsung; begitu pembahasan menyentuh menguji dengan contoh pada bukti langsung, wilayahnya berpindah ke subbab berikutnya dalam bukti langsung.</p>
+  <p>Hanya membuktikan sifat relasi keterbagian elementer tanpa sisa; algoritma pembagian bersisa dan kongruensi modulo dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menulis bukti, urutan bukti langsung berlanjut ke memeriksa celah bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok bukti langsung pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menguji dengan contoh pada bukti langsung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menguji dengan contoh sebagai bekal menguasai bukti langsung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari memeriksa celah bukti yang mendahuluinya, subbab ini menekankan menguji dengan contoh; sesudahnya barulah penerapan Menyusun langkah pada soal sehari-hari dikerjakan.</li>
-    <li>Keterampilan menuntaskan "buktikan 6+10 genap dengan bentuk 2m." dalam konteks bukti langsung sampai memperoleh kunci 16=2×8</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menguji dengan contoh pada bukti langsung: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud menguji dengan contoh pada bukti langsung ialah pokok pada contoh subbab ini — Contoh: Rina sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan contoh bukti langsung: 10 genap ditambah 8 genap sama dengan 18 = 2×9, jadi jumlahnya genap. — dibedakan dari pokok penerapan menyusun langkah pada soal sehari-hari yang dibahas sesudahnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menguji dengan contoh dikerjakan dengan membaca soal bukti langsung, meniru alur contoh dari langkah bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan contoh bukti langsung: 10 genap ditambah 8 genap sama dengan 18 = 2×9, jadi jumlahnya genap. Ia menanganinya begini: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Sesudah itu ia berlatih dengan buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menguji dengan contoh pada bukti langsung pada bukti langsung dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan penerapan menyusun langkah pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian bukti langsung. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Memperumum teknik faktorisasi bulat dari Subbab 5.B dan menjadi lema pendukung untuk Bab 10. Rujukan: Hammack (2018), Bab 4 §4.3; Epp (2019), Bab 4 §4.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh pada bukti langsung adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
+  <p>Menulis $a \mid b$ sebagai pecahan $b/a$ lalu melakukan manipulasi pecahan tanpa memastikan penyebut tidak nol dan hasil bagi tetap bulat.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menyusun langkah pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Bukti langsung pada bilangan rasional dan operasi aljabar sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih bukti langsung pada himpunan bilangan rasional $\mathbb{Q}$ beserta penekanan pada syarat penyebut tak nol.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Menyusun langkah pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu membuktikan ketertutupan bilangan rasional terhadap operasi penjumlahan, perkalian, serta pembagian dengan pembagi tak nol menggunakan definisi rasional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Harga jajan dalam ribu dinyatakan sebagai bilangan genap 2a dan 2b.</li>
-    <li>Faktor dua dikeluarkan sesudah kedua harga dijumlahkan. Keterampilan itu diuji pada latihan "jumlah 6 ribu dan 14 ribu dalam bentuk itu." berkunci 2×10 = 20 ribu.</li>
-    <li>Kesimpulan harian berbunyi jumlah dua harga genap ribu tetap genap ribu.</li>
-  </ul>
+  <p>Definisi formal bilangan rasional $r = p/q$ dengan $p, q \in \mathbb{Z}$ dan $q \ne 0$; membuktikan penjumlahan dua bilangan rasional adalah rasional; pentingnya verifikasi penyebut baru $\ne 0$; menyederhanakan klaim aljabar identitas seperti $(a+b)^2 \ge 4ab$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Di kantin, bukti langsung sederhana tampak ketika dua harga genap ribu dijumlahkan: 4 ribu + 6 ribu selalu berjumlah ribuan genap. Bentuk umumnya 2a + 2b = 2(a + b) menjelaskan mengapa hasil jajan berapa pun tetap genap ribu.</p>
+  <p>$\mathbb{Q} = \{p/q \mid p, q \in \mathbb{Z}, q \ne 0\}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan harga dalam ribu sebagai bilangan genap 2a dan 2b, jumlahkan, faktorkan dua yang sama, dan simpulkan jumlahnya tetap kelipatan dua ribu.</p>
+  <p>1) Nyatakan setiap bilangan rasional sebagai $p_1/q_1$ dan $p_2/q_2$ dengan $q_1, q_2 \in \mathbb{Z}$ dan $q_1 \ne 0, q_2 \ne 0$. 2) Gabungkan menjadi satu pecahan tunggal $P/Q$. 3) Buktikan $P, Q \in \mathbb{Z}$ serta jelaskan secara eksplisit mengapa $Q \ne 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 8 ribu + 10 ribu ditulis 2×4 + 2×5 = 2×9 = 18 ribu. Latihan: jumlah 6 ribu dan 14 ribu dalam bentuk itu. Kunci: 2×10 = 20 ribu.</p>
+  <p>Contoh: Buktikan jika $r, s \in \mathbb{Q}$, maka $r + s \in \mathbb{Q}$. Misalkan $r = a/b$ dan $s = c/d$ ($a,b,c,d \in \mathbb{Z}, b \ne 0, d \ne 0$). Maka $r + s = \frac{ad+bc}{bd}$. Pembilang $ad+bc \in \mathbb{Z}$ dan penyebut $bd \in \mathbb{Z}$; karena $b \ne 0$ dan $d \ne 0$, maka $bd \ne 0$. Jadi $r+s \in \mathbb{Q}$. Latihan: Buktikan jika $r \in \mathbb{Q}$ dan $r \ne 0$, maka $1/r \in \mathbb{Q}$. Kunci: Karena $r = a/b \ne 0$, maka $a \ne 0$, sehingga $1/r = b/a$ dengan $b, a \in \mathbb{Z}$ dan $a \ne 0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penerapannya terbatas pada harga kelipatan dua ribu di kantin. Harga ganjil ribu dan kembalian campuran tidak dipaksakan ke bentuk 2a + 2b ini.</p>
+  <p>Membatasi bahasan pada ketertutupan operasi aritmatika $\mathbb{Q}$; bukti ketidaksamaan atau sifat bilangan irasional menggunakan kontradiksi di Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji dengan contoh memberi angka 8 ribu dan 10 ribu; penerapan ini menaikkan angka itu menjadi bentuk umum yang berlaku untuk harga genap ribu mana pun. Sumber belajar yang sejalan untuk pokok bukti langsung pada subbab penerapan menyusun langkah pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggunakan ketertutupan $\mathbb{Z}$ dari Subbab 5.B dan melengkapi dasar himpunan bilangan sebelum kontradiksi $\mathbb{Q}$ vs $\mathbb{R}\setminus\mathbb{Q}$ di Bab 6. Rujukan: Epp (2019), Bab 4 §4.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khasnya ialah menyimpulkan dari satu kali jajan saja. Dua harga 8 dan 10 ribu berjumlah 18 ribu adalah contoh; buktinya adalah 2×4 + 2×5 = 2×9 untuk sembarang harga genap.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Lupa membuktikan atau menuliskan alasan mengapa penyebut hasil operasi ($bd$ atau $a$) tidak sama dengan nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pembuktian pernyataan bikondisional dua arah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan cara membuktikan pernyataan "jika dan hanya jika" ($P \iff Q$) dengan memecahnya menjadi dua bukti terpisah atau rantai ekuivalensi yang sah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun bukti lengkap dua arah ($P \implies Q$ dan $Q \implies P$) untuk pernyataan bikondisional aritmatika serta memeriksa kesahihan rantai $\iff$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Struktur dua bagian: arah maju ($\Rightarrow$) dan arah balik ($\Leftarrow$); kapan rantai ekuivalensi satu blok boleh dipakai (hanya jika setiap langkah benar-benar bolak-balik); contoh bikondisional paritas dan keterbagian.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$P \iff Q \equiv (P \implies Q) \land (Q \implies P)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Tandai bagian pertama "($\Rightarrow$) Misalkan $P$, akan dibuktikan $Q$" dan selesaikan dengan bukti langsung (atau kontraposisi). 2) Tandai bagian kedua "($\Leftarrow$) Misalkan $Q$, akan dibuktikan $P$" secara independen. 3) Gabungkan kedua hasil menjadi kesimpulan $P \iff Q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan "$n$ ganjil $\iff n^2$ ganjil" untuk $n \in \mathbb{Z}$. Arah ($\Rightarrow$): $n = 2k+1 \implies n^2 = 2(2k^2+2k)+1$ (ganjil). Arah ($\Leftarrow$): lewat kontraposisi, jika $n$ genap ($2k$) maka $n^2 = 2(2k^2)$ genap. Latihan: Buktikan $a \equiv b \pmod 2 \iff a + b$ genap untuk $a, b \in \mathbb{Z}$. Kunci: ($\Rightarrow$) $a - b = 2k \implies a + b = 2(k + b)$; ($\Leftarrow$) $a + b = 2m \implies a - b = 2(m - b)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas struktur dua arah untuk ekuivalensi dua pernyataan; ekuivalensi tiga atau lebih pernyataan secara siklik ($P \implies Q \implies R \implies P$) menjadi pengayaan tingkat lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis bukti langsung Bab 5 dan menyiapkan jembatan ke bukti kontraposisi pada Bab 7 (sering dipakai untuk arah balik). Rujukan: Hammack (2018), Bab 7 §7.1–7.2; Velleman (2019), Bab 3 §3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan satu arah ($P \implies Q$) atau menuliskan tanda $\iff$ di antara dua persamaan aljabar yang sebenarnya hanya berlaku satu arah (seperti pengkuadratan kedua ruas).</p>
 
   </details>
 
@@ -1253,612 +718,272 @@
 <details>
 <summary><h2>Bab 6: Bukti dengan kontradiksi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Mengandaikan ingkaran; Contoh pada bukti dengan kontradiksi; Menulis bukti pada bukti dengan kontradiksi; Memeriksa celah bukti pada bukti dengan kontradiksi; Menguji dengan contoh pada bukti dengan kontradiksi — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontradiksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membakukan metode pembuktian tak langsung melalui pengandaian negasi kesimpulan hingga muncul pertentangan logis, termasuk aplikasinya pada bilangan irasional, ketakberhinggaan prima, dan ketiadaan solusi bulat.</p>
 
   <details>
-  <summary><h3>A. Mengandaikan ingkaran</h3></summary>
+  <summary><h3>A. Logika pengandaian negQ dan penurunan kontradiksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mekanisme logika reductio ad absurdum: mengapa menurunkan $(R \land \neg R)$ dari pengandaian $\neg Q$ menjamin kebenaran $Q$.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengandaikan ingkaran secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu merumuskan kalimat pengandaian yang tepat untuk pernyataan tunggal maupun implikasi ($P \land \neg Q$) serta mengidentifikasi bentuk kontradiksi yang sah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Menyusun langkah pada soal sehari-hari dan sebelum contoh, dan tekanan mengandaikan ingkaran tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "tuliskan pengandaian ingkaran untuk membuktikan hasil kali dua bilangan ganjil adalah ganjil" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci andaikan hasil kali dua bilangan ganjil itu genap</li>
-    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada mengandaikan ingkaran wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
-  </ul>
+  <p>Ekuivalensi $(\neg Q \implies (R \land \neg R)) \equiv Q$; perbedaan pengandaian untuk pernyataan universal vs implikasi ($P \implies Q$); memilih kontradiksi terhadap premis awal, definisi, atau fakta aritmatika mapan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penalaran modular mencocokkan sisa pembagian: dua bilangan setara bila bersisa sama pada pembagi yang sama. 17 dan 23 setara modulo 6 sebab keduanya bersisa 5.</p>
+  <p>Kontradiksi adalah proposisi berbentuk $R \land \neg R$ (selalu bernilai $S$); frasa penanda "Andaikan sebaliknya bahwa..." dan "...kontradiksi!".</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mengandaikan ingkaran berarti menulis lawan kesimpulan yang akan dibuktikan sebagai titik tolak; pada contoh, "andaikan jumlah dua bilangan ganjil itu ganjil" membuka jalan menuju pertentangan.</p>
+  <p>1) Nyatakan negasi kesimpulan: jika target berbentuk $Q$, andaikan $\neg Q$; jika berbentuk $P \implies Q$, tetap asumsikan $P$ benar dan andaikan $\neg Q$ benar. 2) Turunkan konsekuensi logis dan aljabar hingga bertemu $R$ dan $\neg R$. 3) Tolak pengandaian dan simpulkan target terbukti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk membuktikan jumlah dua bilangan ganjil selalu genap, ingkarannya diandaikan lebih dahulu: andaikan jumlah itu ganjil. Latihan: tuliskan pengandaian ingkaran untuk membuktikan hasil kali dua bilangan ganjil adalah ganjil. Kunci: andaikan hasil kali dua bilangan ganjil itu genap.</p>
+  <p>Contoh: Buktikan "Jika $r \in \mathbb{Q}$ dan $x \notin \mathbb{Q}$, maka $r + x \notin \mathbb{Q}$". Andaikan $r + x = q \in \mathbb{Q}$, maka $x = q - r \in \mathbb{Q}$ (selisih dua rasional), kontradiksi dengan $x \notin \mathbb{Q}$. Latihan: Buktikan tidak ada bilangan rasional positif terkecil. Kunci: Andaikan $r_0 > 0$ terkecil di $\mathbb{Q}^+$, maka $0 < r_0/2 < r_0$ dan $r_0/2 \in \mathbb{Q}^+$, kontradiksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengandaikan ingkaran pada bukti dengan kontradiksi dibatasi sampai pembaca menuntaskan latihan "tuliskan pengandaian ingkaran untuk membuktikan hasil kali dua bilangan ganjil adalah ganjil" berkunci andaikan hasil kali dua bilangan ganjil itu genap; bahasan contoh pada bukti dengan kontradiksi dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas struktur logika umum bukti kontradiksi; perbandingan kapan memilih kontraposisi daripada kontradiksi dibahas di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Menyusun langkah pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengandaikan ingkaran dalam rangkaian bukti dengan kontradiksi. Sumber belajar yang sejalan untuk pokok bukti dengan kontradiksi pada subbab mengandaikan ingkaran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada bukti dengan kontradiksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Bukti dengan kontradiksi, diuji oleh latihan "Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk ", dan dinyatakan tuntas bila kunci tidak ada k bulat dengan 2k = 9. terjangkau tanpa bantuan contoh.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Yang pertama ditangkap pembaca ialah pengertian Contoh: Pokok contoh dalam bukti dengan kontradiksi berdiri di atas pengertian berikut.</li>
-    <li>Sesudah pengertian itu, latihan "lanjutannya berbunyi andaikan 9 genap, apa yang terjadi?" dikerjakan sampai kunci tidak ada k bulat dengan 2k = 9.</li>
-    <li>Bagian ini tidak mengulang Mengandaikan ingkaran; ia melangkah khusus ke pekerjaan Contoh.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok contoh dalam bukti dengan kontradiksi berdiri di atas pengertian berikut. Bukti dengan kontradiksi mengandaikan lawan kesimpulan benar, lalu menunjukkan pengandaian itu menimbulkan kemustahilan, sehingga kesimpulan semula pasti benar Pada bukti dengan kontradiksi, pengertian itu dipakai khusus untuk contoh dan tidak ditukar dengan subbab tetangganya. Karena itu mengandaikan kesimpulan benar, bukan lawannya, pada bukti kontradiksi diperlakukan sebagai kekeliruan khas subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci tidak ada k bulat dengan 2k = 9.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk mading diminta menuntaskan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah: Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti dengan kontradiksi ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: lanjutannya berbunyi andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Menulis bukti dan pengulangan Mengandaikan ingkaran berada di luar uraian subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Hubungannya dua arah: ia menerima bekal Mengandaikan ingkaran dan menyiapkan pembaca menghadapi Menulis bukti, dengan Contoh sebagai mata rantai tengahnya. Sumber belajar yang sejalan untuk pokok bukti dengan kontradiksi pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan aturan negasi implikasi dari Subbab 1.E dan menjadi teknik inti bagi Subbab 6.B–6.E. Rujukan: Hammack (2018), Bab 6 §6.1–6.2; Velleman (2019), Bab 3 §3.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas subbab ini ialah mencampur pekerjaan Contoh dengan Mengandaikan ingkaran. Keduanya berdekatan dalam Bukti dengan kontradiksi, tetapi latihan "lanjutannya berbunyi andaikan 9 genap, apa yang terjadi?" hanya menuntut pekerjaan subbab ini.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengandaikan $\neg P$ alih-alih $\neg Q$, atau berhenti setelah menemukan pernyataan yang tampak aneh namun belum secara eksplisit bertentangan dengan fakta atau premis.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti pada bukti dengan kontradiksi</h3></summary>
+  <summary><h3>B. Pembuktian irasionalitas akar dua dan akar bilangan non-kuadrat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas bukti klasik Pythagoras bahwa $\sqrt{2} \notin \mathbb{Q}$ beserta perluasannya untuk $\sqrt{p}$ ($p$ prima) dan akar non-kuadrat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menyusun bukti lengkap irasionalitas $\sqrt{2}$, $\sqrt{3}$, dan $\sqrt{p}$ menggunakan representasi pecahan paling sederhana ($\gcd(a,b)=1$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menulis bukti di antara subbab-subbab bukti dengan kontradiksi beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "garis besar bukti bahwa bilangan genap tidak mungkin ganjil sekaligus" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci andaikan 2n ganjil</li>
-    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada menulis bukti wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
-  </ul>
+  <p>Syarat pecahan tereduksi $a/b$ dengan $\gcd(a,b)=1$; lema bahwa $p \mid a^2 \implies p \mid a$ untuk prima $p$; mengekstrak faktor persekutuan yang menyalahi syarat $\gcd(a,b)=1$; perluasan ke $\log_2 3$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kasus kecil modular memulai dari jam dinding: sesudah 12 kembali ke 1. Dari jam itulah sisa pembagian oleh 12 menjadi gambaran pertama penalaran modular setiap orang.</p>
+  <p>$\gcd(a, b) = 1$ berarti $a$ dan $b$ koprima (tidak memiliki pembagi persekutuan lebih dari $1$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis bukti kontradiksi dalam tiga langkah: andaikan ingkaran, turunkan akibatnya sampai bertentangan, lalu nyatakan kesimpulan terbukti; pada contoh, M+1 menghancurkan pengandaian adanya bilangan terbesar.</p>
+  <p>1) Andaikan $\sqrt{p} = a/b$ dengan $a, b \in \mathbb{N}$ dan $\gcd(a, b) = 1$. 2) Kuadratkan menjadi $a^2 = pb^2$. 3) Simpulkan $p \mid a$, tulis $a = pk$, lalu substitusi balik untuk menyimpulkan $p \mid b$, memicu kontradiksi $\gcd(a, b) \ge p > 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh bukti kontradiksi: tidak ada bilangan bulat terbesar — andaikan ada bilangan bulat terbesar M, maka M+1 lebih besar daripada M, bertentangan dengan pengandaian, jadi terbukti. Latihan: garis besar bukti bahwa bilangan genap tidak mungkin ganjil sekaligus. Kunci: andaikan 2n ganjil, maka 2n = 2k+1, sehingga 1 = 2(n−k), mustahil untuk bilangan bulat.</p>
+  <p>Contoh: Untuk $\sqrt{3} = a/b$ ($\gcd(a,b)=1$), diperoleh $a^2 = 3b^2$. Karena $3$ prima dan $3 \mid a^2$, maka $3 \mid a$, sehingga $a = 3k$ dan $9k^2 = 3b^2 \implies b^2 = 3k^2 \implies 3 \mid b$, kontradiksi. Latihan: Buktikan $\sqrt{6}$ irasional (atau tunjukkan mengapa langkah $\sqrt{4}$ gagal). Kunci: $a^2 = 6b^2 \implies 2 \mid a \implies a = 2k \implies 2k^2 = 3b^2 \implies 2 \mid b$; pada $\sqrt{4}$, $a^2 = 4b^2$ tidak memaksa $4 \mid a$, hanya $2 \mid a$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menulis bukti pada bukti dengan kontradiksi; begitu pembahasan menyentuh memeriksa celah bukti pada bukti dengan kontradiksi, wilayahnya berpindah ke subbab berikutnya dalam bukti dengan kontradiksi.</p>
+  <p>Terbatas pada irasionalitas akar kuadrat bilangan non-kuadrat dan logaritma bilangan bulat sederhana; irasionalitas $\pi$ dan $e$ berada di tingkat Kalkulus/Analisis Real.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan bukti dengan kontradiksi berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok bukti dengan kontradiksi pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada bukti dengan kontradiksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa celah bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian bukti dengan kontradiksi sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
-    <li>Keterampilan menuntaskan "4×4" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci 16</li>
-    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada memeriksa celah bukti wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud memeriksa celah bukti pada bukti dengan kontradiksi ialah pokok pada contoh subbab ini — Contoh: 2×4 = 8 diuraikan sebagai 2×3 + 2 = 6 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×4. Kunci: 16. — dibedakan dari pokok menguji dengan contoh pada bukti dengan kontradiksi yang dibahas sesudahnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa celah bukti pada rangkaian bukti dengan kontradiksi bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "4×4", dan diakhiri pencocokan dengan kunci tidak ada k bulat dengan 2k = 9 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2×4 = 8 diuraikan sebagai 2×3 + 2 = 6 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×4. Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup memeriksa celah bukti pada bukti dengan kontradiksi pada bukti dengan kontradiksi dibatasi sampai pembaca menuntaskan latihan "4×4" berkunci 16; bahasan menguji dengan contoh pada bukti dengan kontradiksi dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menulis bukti, urutan bukti dengan kontradiksi berlanjut ke memeriksa celah bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menguji dengan contoh pada bukti dengan kontradiksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji dengan contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menguji dengan contoh ditempatkan pada rangkaian bukti dengan kontradiksi dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "4×4" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci 16</li>
-    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada menguji dengan contoh wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada bukti dengan kontradiksi, menguji dengan contoh pada bukti dengan kontradiksi dibahas lewat pengerjaan contohnya sendiri: Contoh: 2×4 = 8 diuraikan sebagai 2×3 + 2 = 6 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×4. Kunci: 16. Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji dengan contoh dalam bukti dengan kontradiksi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari langkah pertama contoh kemudian menguji diri pada "andaikan 9 genap, apa yang terjadi?" yang jawabannya tidak ada k bulat dengan 2k = 9.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2×4 = 8 diuraikan sebagai 2×3 + 2 = 6 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×4. Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menguji dengan contoh pada bukti dengan kontradiksi dalam bukti dengan kontradiksi; batasnya tegas pada latihan "4×4" berkunci 16. Pokok membalik pernyataan tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari memeriksa celah bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji dengan contoh sebagai tekanan baru pada bukti dengan kontradiksi. Sumber belajar yang sejalan untuk pokok bukti dengan kontradiksi pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggunakan definisi rasional dari Subbab 5.D dan menguatkan kebutuhan lema faktorisasi prima di Bab 10. Rujukan: Hammack (2018), Bab 6 §6.1; David M. Burton, *Elementary Number Theory* (ed. ke-7, McGraw-Hill, 2011), Bab 12 §12.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh adalah mengandaikan kesimpulan benar, bukan lawannya, pada bukti kontradiksi. Karena itu latihan "4×4" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci tidak ada k bulat dengan 2k = 9 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Lupa mensyaratkan $\gcd(a,b)=1$ di awal pengandaian, atau mengklaim tanpa alasan bahwa $4 \mid a^2 \implies 4 \mid a$ (yang salah untuk $a=2$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti ketakberhinggaan bilangan prima versi Euklides</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menyajikan bukti Euklides tentang banyaknya bilangan prima yang tak hingga beserta variasi modifikasinya untuk bentuk $4k+3$.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merekonstruksi bukti Euklides tentang ketakberhinggaan bilangan prima dan mengadaptasi konstruksi $N = 4(p_1 \cdots p_k) - 1$ untuk prima berbentuk $4k+3$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengandaian himpunan berhingga semua prima $\{p_1, \dots, p_n\}$; konstruksi $N = p_1 p_2 \cdots p_n + 1$; mengapa $N$ tidak selalu prima melainkan memiliki faktor prima baru $q \notin \{p_1, \dots, p_n\}$; variasi untuk prima $4k+3$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap bilangan bulat $N > 1$ memiliki setidaknya satu pembagi prima $q$; notasi produk $\prod_{i=1}^n p_i$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Andaikan hanya ada tepat $n$ bilangan prima $p_1, \dots, p_n$. 2) Bentuk $N = (\prod_{i=1}^n p_i) + 1 > 1$. 3) Ambil pembagi prima $q \mid N$. 4) Karena $q$ harus salah satu $p_i$, maka $q \mid (N - \prod p_i) = 1$, kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika daftar prima dianggap hanya $\{2, 3, 5, 7, 11, 13\}$, maka $N = 30030 + 1 = 30031 = 59 \times 509$, memunculkan faktor prima di luar daftar. Latihan: Buktikan terdapat tak hingga banyak prima berbentuk $4k+3$ (petunjuk: tinjau $N = 4(p_1 \cdots p_m) - 1$ dengan $p_i > 2$ bertipe $4k+3$). Kunci: Tidak semua faktor prima $N$ bertipe $4k+1$ karena hasil kali $4k+1$ tetap $4k+1$, sedangkan $N \equiv 3 \pmod 4$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas bukti Euklides dan varian kongruensi $4k+3$ atau $6k+5$; Teorema Dirichlet umum tentang barisan aritmatika berada di teori bilangan analitik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan eksistensi faktorisasi prima dari Subbab 4.D dan sifat keterbagian kombinasi linear Subbab 5.C. Rujukan: Burton (2011), Bab 3 §3.2; Velleman (2019), Pendahuluan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim bahwa $N = p_1 p_2 \cdots p_n + 1$ pasti merupakan bilangan prima itu sendiri (padahal $2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 + 1 = 30031 = 59 	imes 509$ adalah komposit).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membuktikan ketiadaan solusi bulat pada persamaan aritmatika sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih bukti kontradiksi untuk menunjukkan bahwa persamaan Diophantus tertentu tidak memiliki penyelesaian bilangan bulat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan ketiadaan solusi bulat pada persamaan linear dan kuadratik sederhana dengan membandingkan paritas, keterbagian, atau sisa pembagian.</p>
+  <h4>Poin bahasan</h4>
+  <p>Strategi menguji persamaan $f(x, y) = c$ dengan mengandaikan ada $(x_0, y_0) \in \mathbb{Z}^2$; pemanfaatan FPB ruas kiri; penghalangan sisa modulo $4$ atau $8$ untuk jumlah kuadrat; ketiadaan solusi rasional.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan Diophantus menuntut solusi dalam $\mathbb{Z}$; fakta $n^2 \equiv 0$ atau $1 \pmod 4$ untuk semua $n \in \mathbb{Z}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Andaikan terdapat $(x, y) \in \mathbb{Z}^2$ yang memenuhi persamaan. 2) Reduksi kedua ruas terhadap pembagi persekutuan atau modulo kecil ($2, 3, 4, 8$). 3) Tunjukkan himpunan nilai sisa ruas kiri dan ruas kanan saling lepas (kontradiksi).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $x^2 + y^2 = 4z + 3$ tidak punya solusi $(x, y, z) \in \mathbb{Z}^3$. Andaikan ada solusi: karena kuadrat bulat bersisa $0$ atau $1 \pmod 4$, maka $x^2 + y^2$ hanya bisa bersisa $0, 1, 2 \pmod 4$, sedangkan ruas kanan bersisa $3 \pmod 4$, kontradiksi. Latihan: Buktikan $a^2 - 4b = 2$ tidak memiliki solusi bulat. Kunci: Ruas kiri $a^2 \equiv 2 \pmod 4$ mustahil karena kuadrat bulat hanya kongruen $0$ atau $1 \pmod 4$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada persamaan Diophantus dua-tiga peubah dengan uji sisa kecil; persamaan Pell dan kurva eliptik tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam Subbab 2.C (Menyanggah pernyataan eksistensial) dan mempersiapkan studi paritas serta kongruensi penuh di Bab 9–10. Rujukan: Hammack (2018), Bab 6 §6.2; Zeitz (2017), Bab 7 §7.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ketiadaan solusi bilangan bulat otomatis berarti tidak ada solusi bilangan real, atau lupa memeriksa kasus bilangan bulat negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik infinite descent (penurunan takhingga) versi dasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan teknik Fermat (*infinite descent*) yang menggabungkan kontradiksi dengan Prinsip Urutan Rapi pada bilangan asli.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan metode penurunan takhingga untuk membuktikan ketiadaan solusi bilangan asli pada persamaan kuadratik homogen sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <p>Gagasan Fermat: jika ada solusi bilangan asli, maka ada solusi bilangan asli lain yang lebih kecil secara ketat; kontradiksi karena barisan turun ketat bilangan asli tidak bisa takhingga; contoh klasik $x^2 + y^2 = 3z^2$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada barisan bilangan asli $z_1 > z_2 > z_3 > \dots \ge 1$ yang berlangsung tanpa henti (ekuivalen dengan Prinsip Urutan Rapi).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Andaikan ada solusi $(x_0, y_0, z_0) \in \mathbb{N}^3$ dan pilih yang memiliki $z_0$ terkecil (atau tunjukkan prosedur penurunan). 2) Gunakan keterbagian prima (misal $3 \mid x^2+y^2 \implies 3 \mid x \land 3 \mid y$) untuk memfaktorkan kelipatan ke luar. 3) Turunkan solusi baru $(x_1, y_1, z_1) \in \mathbb{N}^3$ dengan $z_1 < z_0$, sehingga kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $x^2 + y^2 = 3z^2$ tidak punya solusi $(x, y, z) \in \mathbb{N}^3$. Pilih solusi dengan $z$ terkecil. Modulo $3$: kuadrat hanya $0$ atau $1$, maka $x^2 + y^2 \equiv 0 \pmod 3$ memaksa $3 \mid x$ dan $3 \mid y$. Tulis $x = 3x_1, y = 3y_1$, sehingga $9(x_1^2 + y_1^2) = 3z^2 \implies z^2 = 3(x_1^2 + y_1^2) \implies 3 \mid z$. Tulis $z = 3z_1$, didapat $x_1^2 + y_1^2 = 3z_1^2$ dengan $0 < z_1 = z/3 < z$, kontradiksi! Latihan: Buktikan $x^3 + 2y^3 + 4z^3 = 0$ tidak punya solusi bulat selain $(0,0,0)$. Kunci: Tunjukkan $2 \mid x$, tulis $x=2x_1$, bagi $2$ berulang hingga ketiganya genap, lalu gunakan penurunan pada $|x|+|y|+|z| > 0$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menyajikan *infinite descent* pada persamaan homogen kuadratik dan kubik sederhana; teorema terakhir Fermat ($n=4$) adalah bacaan pengayaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Prinsip Urutan Rapi (Subbab 4.E) dengan bukti kontradiksi (Bab 6) dan menjadi jembatan ke Prinsip Ekstremal di Bab 12. Rujukan: Burton (2011), Bab 12 §12.1; Zeitz (2017), §2.3 & §3.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa solusi baru $(x_1, y_1, z_1)$ masih tetap berada di $\mathbb{N}^3$ (positif/tak nol) dan benar-benar lebih kecil secara ketat.</p>
 
   </details>
 
 </details>
-
-<details>
-</details>
-
-
 
 <details>
 <summary><h2>Bab 7: Bukti dengan kontraposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membalik pernyataan; Contoh pada bukti dengan kontraposisi; Menulis bukti pada bukti dengan kontraposisi; Memeriksa celah bukti pada bukti dengan kontraposisi; Menguji dengan contoh pada bukti dengan kontraposisi; penerapan Membalik pernyataan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Membalik pernyataan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontraposisi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih teknik membuktikan implikasi $P \implies Q$ secara tak langsung melalui bentuk ekuivalen $\neg Q \implies \neg P$, termasuk kriteria pemilihan metode dan pencegahan salah tafsir konvers.</p>
 
   <details>
-  <summary><h3>A. Membalik pernyataan</h3></summary>
+  <summary><h3>A. Ekuivalensi implikasi (P => Q) dengan (not Q => not P)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membuktikan kesetaraan logis antara suatu implikasi dan kontraposisinya serta menetapkan kerangka penulisan bukti kontraposisi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membalik pernyataan secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu menuliskan kontraposisi dari sembarang implikasi aritmatika dan membuktikan kesetaraan nilainya melalui tabel kebenaran maupun aljabar proposisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara menguji dengan contoh dan contoh, hanya subbab inilah yang menuntaskan membalik pernyataan dalam rangkaian bukti dengan kontraposisi.</li>
-    <li>Keterampilan menuntaskan "bentuk kontraposisi "jika n kuadrat genap maka n genap""jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n ganjil maka n kuadrat ganjil</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada membalik pernyataan wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
+  <p>Tabel kebenaran $P \implies Q$ vs $\neg Q \implies \neg P$; bukti aljabar $\neg(\neg Q) \lor \neg P \equiv \neg P \lor Q$; templat pembuka baku "Kita buktikan kontraposisinya: misalkan $\neg Q$, akan dibuktikan $\neg P$".</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membalik pernyataan pada kontraposisi berarti menukar tempat syarat dan kesimpulan sekaligus menegasikan keduanya: "jika P maka Q" menjadi "jika bukan Q maka bukan P". Kedua bentuk itu setara, sehingga membuktikan kontraposisinya berarti membuktikan pernyataan awal.</p>
+  <p>Kontraposisi dari $P \implies Q$ adalah $\neg Q \implies \neg P$; keduanya selalu memiliki nilai kebenaran identik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis implikasi awal, bentuk kontraposisinya dengan membalik dan menegasikan syarat serta kesimpulan, buktikan bentuk baru itu, dan nyatakan pernyataan awal terbukti karena keduanya setara.</p>
+  <p>1) Pisahkan hipotesis $P$ dan kesimpulan $Q$. 2) Negasikan keduanya menjadi $\neg Q$ dan $\neg P$. 3) Susun bukti langsung dengan asumsi awal $\neg Q$ untuk menurunkan $\neg P$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pernyataan "jika n kelipatan 4 maka n genap" kontraposisinya adalah "jika n tidak genap (ganjil) maka n bukan kelipatan 4". Pengerjaan: syarat dan kesimpulan ditukar tempatnya, lalu keduanya dinegasikan. Latihan: bentuk kontraposisi "jika n kuadrat genap maka n genap". Kunci: jika n ganjil maka n kuadrat ganjil.</p>
+  <p>Contoh: Implikasi "Jika $7n + 9$ genap, maka $n$ ganjil" memiliki kontraposisi "Jika $n$ genap, maka $7n + 9$ ganjil". Bukti kontraposisi: $n = 2k \implies 7(2k)+9 = 2(7k+4)+1$ (ganjil). Latihan: Tuliskan dan buktikan kontraposisi dari "Jika $3x - 5$ ganjil, maka $x$ genap" ($x \in \mathbb{Z}$). Kunci: Kontraposisi: "Jika $x$ ganjil, maka $3x - 5$ genap"; substitusi $x = 2k+1$ menghasilkan $6k - 2 = 2(3k-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada membalik pernyataan dalam bukti dengan kontraposisi; batasnya tegas pada latihan "bentuk kontraposisi "jika n kuadrat genap maka n genap"" berkunci jika n ganjil maka n kuadrat ganjil. Pokok contoh pada bukti dengan kontraposisi tidak dibahas di sini.</p>
+  <p>Fokus pada implikasi tunggal $\forall x (P(x) \implies Q(x))$; negasi konjungsi/disjungsi pada hipotesis dibahas di Subbab 7.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji dengan contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membalik pernyataan sebagai tekanan baru pada bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab membalik pernyataan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan ekuivalensi implikasi Subbab 1.C dan aturan modus tollens Subbab 3.B ke dalam format bukti lengkap. Rujukan: Hammack (2018), Bab 5 §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membalik pernyataan ialah membalik implikasi tanpa menegasikan kedua bagiannya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil jika n tidak genap (ganjil) maka n bukan kelipatan 4 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menulis bukti untuk konvers ($Q \implies P$) atau invers ($\neg P \implies \neg Q$) sambil mengira sedang membuktikan kontraposisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh pada bukti dengan kontraposisi</h3></summary>
+  <summary><h3>B. Memilih kontraposisi saat negasi kesimpulan lebih informatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan heuristik untuk mengenali kapan bukti langsung buntu dan mengapa membalik menjadi $\neg Q \implies \neg P$ langsung membuka jalan aljabar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai bukti dengan kontraposisi.</p>
+  <p>Pembaca mampu memutuskan apakah sebuah implikasi lebih efisien dibuktikan secara langsung atau dengan kontraposisi berdasarkan kepadatan informasi pada $\neg Q$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa contoh ditempatkan pada rangkaian bukti dengan kontraposisi dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"."jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada contoh wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
+  <p>Indikator memilih kontraposisi: kesimpulan $Q$ berbentuk disjungsi ($A \lor B$), negasi ($x \ne 0$), atau pernyataan komposit/tidak habis dibagi; bagaimana $\neg(A \lor B) \equiv \neg A \land \neg B$ memberi dua premis sekaligus; perbandingan dengan bukti langsung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh pada bukti dengan kontraposisi berarti pokok yang dikerjakan pada contoh berikut dalam bukti dengan kontraposisi: Contoh: Sewaktu menimbang bahan prakarya di pasar pagi, Rina menerima tantangan contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilang</p>
+  <p>Jika $Q \equiv A \lor B$, maka $\neg Q \equiv \neg A \land \neg B$ (hipotesis baru menjadi lebih kaya informasi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal bukti dengan kontraposisi, meniru alur contoh dari langkah contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1) Cek apakah $P$ mudah disubstitusikan (misal $P$: "$n^2$ genap" sulit disubstitusikan sebagai $2k$, sedangkan $\neg Q$: "$n$ ganjil" mudah disubstitusikan sebagai $2k+1$). 2) Cek apakah $Q$ berbentuk "atau" / "tidak sama dengan". 3) Jika ya, beralihlah ke kontraposisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menimbang bahan prakarya di pasar pagi, Rina menerima tantangan contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Ia menjawab tantangan itu langkah demi langkah:  Contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan. Tantangan penutupnya: kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
+  <p>Contoh: Buktikan "Untuk $x, y \in \mathbb{Z}$, jika $x + y$ ganjil, maka $x$ ganjil atau $y$ ganjil". Dengan kontraposisi, $\neg Q$ menjadi "$x$ genap DAN $y$ genap" ($x=2a, y=2b$), langsung memberi $x + y = 2(a+b)$ genap. Latihan: Buktikan "Jika $ab \ne 0$, maka $a \ne 0$ dan $b \ne 0$" menggunakan kontraposisi. Kunci: Kontraposisi: "Jika $a = 0$ atau $b = 0$, maka $ab = 0$", terbukti langsung lewat perkalian dengan nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya contoh pada bukti dengan kontraposisi; begitu pembahasan menyentuh menulis bukti pada bukti dengan kontraposisi, wilayahnya berpindah ke subbab berikutnya dalam bukti dengan kontraposisi.</p>
+  <p>Membandingkan efisiensi bukti langsung vs kontraposisi pada kalimat implikasi aritmatika; perbedaan kontraposisi dan kontradiksi dibahas di Subbab 7.E dan Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung membalik pernyataan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada bukti dengan kontraposisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menulis bukti ditempatkan pada rangkaian bukti dengan kontraposisi dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "kuadrat 7 menurut bentuk itu"jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci 49</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada menulis bukti wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bukti kontraposisi berarti membuktikan bentuk yang dibalik dan dinegasikan, bukan implikasi aslinya secara langsung. Untuk "jika n kuadrat genap maka n genap", yang dibuktikan adalah "jika n ganjil maka n kuadrat ganjil".</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis kontraposisi implikasi, ambil bentuk bilangan pada syaratnya (ganjil = 2m+1), kuadratkan, dan tunjukkan hasilnya memenuhi kesimpulan kontraposisi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: n ganjil ditulis 2m+1; kuadratnya 4m²+4m+1 = 2(2m²+2m)+1, berbentuk ganjil; untuk m = 2 diperoleh 25 yang ganjil. Latihan: kuadrat 7 menurut bentuk itu. Kunci: 49, ganjil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis bukti pada bukti dengan kontraposisi pada bukti dengan kontraposisi dibatasi sampai pembaca menuntaskan latihan "kuadrat 7 menurut bentuk itu" berkunci 49; bahasan memeriksa celah bukti pada bukti dengan kontraposisi dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis bukti dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggunakan hukum De Morgan dari Subbab 1.E untuk mengubah disjungsi kesimpulan menjadi konjungsi hipotesis. Rujukan: Velleman (2019), Bab 3 §3.2 & §3.5; Epp (2019), Bab 4 §4.6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menulis bukti adalah membalik implikasi tanpa menegasikan kedua bagiannya. Karena itu latihan "kuadrat 7 menurut bentuk itu"jika n kelipatan 4 maka n genap"." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memaksakan bukti langsung dengan mengambil akar $\sqrt{2k}$ pada persamaan kuadrat sehingga keluar dari domain bilangan bulat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada bukti dengan kontraposisi</h3></summary>
+  <summary><h3>C. Aplikasi kontraposisi pada paritas kuadrat dan pangkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkhususkan diri pada pembuktian sifat balik paritas kuadrat ($n^2$ genap $\implies n$ genap) dan pangkat yang lebih tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa celah bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu membuktikan implikasi balik tentang paritas dan sisa modulo pada $n^2$, $n^3$, dan polinomial bilangan bulat menggunakan kontraposisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menguji dengan contoh dikerjakan.</li>
-    <li>Keterampilan menuntaskan "penabrak untuk pengandaian "10 ganjil""jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci 10 = 2×5 berbentuk genap</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada memeriksa celah bukti wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
+  <p>Bukti lengkap $n^2$ genap $\implies n$ genap dan $n^2$ ganjil $\implies n$ ganjil; perluasan ke $n^3$ dan $n^2 + 3n$; aplikasi pada penentuan paritas dua bilangan dari hasil kali atau jumlah kuadratnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kontradiksi diturunkan dengan mengambil lawan kesimpulan sebagai premis sementara dan menghitung akibatnya sampai menabrak fakta soal. Tabrakan itu harus berupa pernyataan yang jelas-jelas berlawanan, misalnya 5 yang sekaligus genap dan ganjil.</p>
+  <p>Pada $\mathbb{Z}$, setiap bilangan tepat genap ($2k$) atau ganjil ($2k+1$), sehingga negasi genap tepatlah ganjil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis lawan kesimpulan, hitung akibatnya dengan aturan yang diketahui, dan nyatakan kalimat penabraknya secara eksplisit sebelum bukti ditutup.</p>
+  <p>1) Ubah pernyataan $f(n)$ genap $\implies n$ genap menjadi $n$ ganjil $\implies f(n)$ ganjil. 2) Substitusi $n = 2k+1$ ke polinomial $f(n)$. 3) Faktorkan keluar angka $2$ dan sisa $+1$ untuk menyimpulkan $f(n)$ ganjil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: andaikan 7 genap, yaitu 7 = 2k; maka 7 ganjil menurut bentuknya dan genap menurut pengandaian — penabrak eksplisit ini menutup bukti. Latihan: penabrak untuk pengandaian "10 ganjil". Kunci: 10 = 2×5 berbentuk genap.</p>
+  <p>Contoh: Buktikan jika $n^2 - 6n + 5$ genap, maka $n$ ganjil. Kontraposisi: misalkan $n = 2k$ genap, maka $n^2 - 6n + 5 = 4k^2 - 12k + 5 = 2(2k^2 - 6k + 2) + 1$ yang ganjil. Latihan: Buktikan jika $5n^3 + 3$ ganjil, maka $n$ genap. Kunci: Kontraposisi: jika $n = 2k+1$ ganjil, $5(2k+1)^3 + 3$ merupakan penjumlahan dua bilangan ganjil ($5n^3$ ganjil dan $3$ ganjil), sehingga hasilnya genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada bukti dengan kontraposisi dalam bukti dengan kontraposisi; batasnya tegas pada latihan "penabrak untuk pengandaian "10 ganjil"" berkunci 10 = 2×5 berbentuk genap. Pokok menguji dengan contoh pada bukti dengan kontraposisi tidak dibahas di sini.</p>
+  <p>Terbatas pada paritas (modulo $2$) dan polinomial berderajat rendah; generalisasi ke pembagi prima $p$ dibahas di Subbab 7.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menguji dengan contoh pada bukti dengan kontraposisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji dengan contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Membalik pernyataan pada soal sehari-hari, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "uji pernyataan "jika n kelipatan 4, maka n genap" dan kontraposisinya dengan satu contoh"jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci n = 8 kelipatan 4 dan genap</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada menguji dengan contoh wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa bukti tak langsung berarti setiap langkah dari pengandaian menuju kontradiksi ditelusuri keabsahannya. Bukti yang kontradiksinya datang dari kesalahan hitung, bukan dari pengandaiannya, adalah bukti yang gugur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji pernyataan dan kontraposisinya dengan contoh yang memenuhi syarat masing-masing; contoh mendukung tidak membuktikan, tetapi contoh yang gagal menggugurkan, seperti pengujian n = 3 dan n = 4 pada contoh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pernyataan "jika n² ganjil, maka n ganjil" diuji dengan contoh n = 3 (9 ganjil dan 3 ganjil), dan kontraposisinya "jika n genap, maka n² genap" diuji dengan n = 4 (16 genap). Latihan: uji pernyataan "jika n kelipatan 4, maka n genap" dan kontraposisinya dengan satu contoh. Kunci: n = 8 kelipatan 4 dan genap; kontraposisi "n ganjil maka n bukan kelipatan 4" didukung n = 9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menguji dengan contoh pada bukti dengan kontraposisi; begitu pembahasan menyentuh penerapan membalik pernyataan pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam bukti dengan kontraposisi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menyediakan lema wajib bagi bukti irasionalitas $\sqrt{2}$ (Subbab 6.B) dan bukti dua arah paritas (Subbab 5.E). Rujukan: Hammack (2018), Bab 5 §5.1–5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khasnya ialah menguji kebalikan pernyataan dan menyebutnya kontraposisi; obatnya, kontraposisi membalik sekaligus menegasikan kedua bagian.</p>
+  <p>Mengira pernyataan "$n$ tidak genap" berarti "$n$ tidak bulat", padahal pada domain $\mathbb{Z}$ negasi genap adalah ganjil.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Membalik pernyataan pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Aplikasi kontraposisi pada sifat keterbagian dan faktor prima</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperluas kontraposisi ke keterbagian oleh $3$, $4$, dan bilangan prima serta syarat ketidakhabisan pembagian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Membalik pernyataan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menggunakan kontraposisi untuk membuktikan pernyataan keterbagian dengan memanfaatkan sisa pembagian pada himpunan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan penerapan Membalik pernyataan pada soal sehari-hari terhadap subbab sebelum dan sesudahnya dalam bukti dengan kontraposisi</li>
-    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada penerapan Membalik pernyataan pada soal sehari-hari wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
+  <p>Membuktikan $a \nmid bc \implies (a \nmid b \land a \nmid c)$ lewat kontraposisinya; sifat sisa pembagian kuadrat oleh $3$ ($3 \mid n^2 \implies 3 \mid n$); hubungan $\gcd$ dan ketidakhabisan pembagian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud penerapan membalik pernyataan pada soal sehari-hari ialah pokok pada contoh subbab ini — Contoh: Bayangkan Sinta di kelas seusai pelajaran selagi mengukur keperluan lomba kelas menghadapi contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika  — dibedakan dari pokok pemeriksaan hasil pekerjaan tentang membalik pernyataan yang dibahas sesudahnya.</p>
+  <p>Notasi $a \nmid b$ berarti $\forall k \in \mathbb{Z}, b \ne ak$ (atau terdapat sisa $r$ dengan $0 < r < |a|$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Membalik pernyataan pada soal sehari-hari dalam bukti dengan kontraposisi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari pada penerapan membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu — kemudian menguji diri pada "kontraposisi "jika n kelipatan 4 maka n genap"." yang jawabannya jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
+  <p>1) Karena $a \nmid b$ sulit dimanipulasi langsung, balikkan pernyataan agar bagian yang "habis dibagi" ($a \mid b$) menjadi hipotesis baru $\neg Q$. 2) Jika diperlukan, bagi $\neg Q$ menjadi kasus-kasus sisa ($3k+1, 3k+2$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di kelas seusai pelajaran selagi mengukur keperluan lomba kelas menghadapi contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Pada penerapan Membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Soal sejajar untuk latihan ialah kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
+  <p>Contoh: Buktikan "Jika $x$ dan $y$ bilangan bulat dan $4 \nmid (x^2 - y^2)$, maka $x$ dan $y$ berparitas berbeda". Kontraposisi: jika $x$ dan $y$ berparitas sama (keduanya genap atau keduanya ganjil), maka $x - y$ dan $x + y$ keduanya genap, sehingga $4 \mid (x-y)(x+y) = x^2 - y^2$. Latihan: Buktikan "Jika $n^2$ habis dibagi $3$, maka $n$ habis dibagi $3$" dengan kontraposisi dan kasus sisa $3k+1, 3k+2$. Kunci: $(3k+1)^2 = 3(3k^2+2k)+1$ dan $(3k+2)^2 = 3(3k^2+4k+1)+1$, keduanya tidak habis dibagi $3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup penerapan membalik pernyataan pada soal sehari-hari pada bukti dengan kontraposisi dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan pemeriksaan hasil pekerjaan tentang membalik pernyataan dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya menggunakan pembagian kasus sisa kecil ($2, 3, 4$) dalam kerangka kontraposisi; teori kongruensi umum dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Membalik pernyataan pada soal sehari-hari dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menghubungkan kontraposisi dengan pembagian kasus yang akan diformalkan di Bab 8 dan sifat keterbagian di Bab 10. Rujukan: Hammack (2018), Bab 5 §5.2; Kenneth H. Rosen (2019), Bab 1 §1.7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan Membalik pernyataan pada soal sehari-hari adalah membalik implikasi tanpa menegasikan kedua bagiannya. Karena itu latihan "kontraposisi "jika n kelipatan 4 maka n genap"." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira negasi dari "$3 \mid n$" adalah "$n = 3k + 1$" saja, melupakan kasus sisa $n = 3k + 2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Membalik pernyataan</h3></summary>
+  <summary><h3>E. Membedakan kontraposisi yang sah dari konvers dan invers yang keliru</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih kewaspadaan pembaca agar tidak tertukar antara kontraposisi (yang setara) dengan konvers/invers (yang tidak setara) dalam pembuktian maupun pembacaan soal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Membalik pernyataan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menguji empat bentuk turunan suatu teorema aritmatika (asli, konvers, invers, kontraposisi), menentukan mana yang ekuivalen, dan menyanggah konvers yang salah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak pemeriksaan hasil pekerjaan tentang Membalik pernyataan di antara subbab-subbab bukti dengan kontraposisi beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap""jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
-    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan wajib dihindari — menegasikan kedua bagiannya</li>
-  </ul>
+  <p>Pasangan ekuivalen: (Asli $\equiv$ Kontraposisi) dan (Konvers $\equiv$ Invers); kapan konvers kebetulan benar (bikondisional) dan kapan salah; membedakan struktur bukti kontraposisi dari bukti kontradiksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perhatikan pengertian ini sebelum mengerjakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan. Membalik pernyataan pada kontraposisi berarti menukar tempat syarat dan kesimpulan sekaligus menegasikan keduanya. Dalam bukti dengan kontraposisi hal itu bertumpu pada pengertian: kontraposisi suatu implikasi membalik dan menegasikan kedua bagiannya; implikasi dan kontraposisinya selalu mempunyai nilai kebenaran yang sama. Bila pengertian itu kabur, pekerjaan mudah tergelincir menjadi membalik implikasi tanpa menegasikan kedua bagiannya.</p>
+  <p>Asli: $P \implies Q$; Kontraposisi: $\neg Q \implies \neg P$; Konvers: $Q \implies P$; Invers: $\neg P \implies \neg Q$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap"" berkunci jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
+  <p>1) Tulis keempat varian pernyataan bersyarat secara eksplisit. 2) Kelompokkan pasangan ekuivalennya. 3) Untuk varian yang berbeda nilai kebenaran dari aslinya, cari contoh penyangkal atau buktikan secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengerjaan: kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan ialah kesesuaian satuan dan kewajaran hasil bukti dengan kontraposisi; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Latihan penutupnya: lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap" Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
+  <p>Contoh: Asli: "Jika $12 \mid n$, maka $6 \mid n$" (Benar). Kontraposisi: "Jika $6 \nmid n$, maka $12 \nmid n$" (Benar). Konvers: "Jika $6 \mid n$, maka $12 \mid n$" (Salah, penyangkal $n = 6$). Invers: "Jika $12 \nmid n$, maka $6 \nmid n$" (Salah, penyangkal $n = 6$). Latihan: Untuk pernyataan "Jika $a > b$, maka $a^3 > b^3$" ($a, b \in \mathbb{R}$), tentukan apakah konversnya benar dan jelaskan hubungannya dengan invers. Kunci: Konversnya "Jika $a^3 > b^3$, maka $a > b$" bernilai benar (fungsi $x^3$ monoton naik), sehingga inversnya juga benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada pemeriksaan hasil pekerjaan tentang membalik pernyataan dalam bukti dengan kontraposisi; batasnya tegas pada latihan "lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap"" berkunci jika n tidak genap (ganjil) maka n bukan kelipatan 4. Pokok membagi menjadi kasus tidak dibahas di sini.</p>
+  <p>Berfokus pada pembedaan empat bentuk implikasi dalam pembuktian; daftar lengkap sesat pikir penalaran dibahas khusus di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Membalik pernyataan pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Membalik pernyataan dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab pemeriksaan hasil pekerjaan tentang membalik pernyataan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menutup Bab 7 dengan mengonsolidasikan Subbab 1.C dan menyiapkan pembaca menghadapi pembuktian bercabang di Bab 8. Rujukan: Epp (2019), Bab 2 §2.2 & Bab 4 §4.6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuktikan konvers $Q \implies P$ padahal soal meminta bukti $P \implies Q$, atau menganggap jika $P \implies Q$ benar maka $\neg P \implies \neg Q$ pasti benar.</p>
 
   </details>
 
@@ -1867,322 +992,135 @@
 <details>
 <summary><h2>Bab 8: Bukti dengan membagi kasus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membagi menjadi kasus; Contoh pada bukti dengan membagi kasus; Menulis bukti pada bukti dengan membagi kasus; Memeriksa celah bukti pada bukti dengan membagi kasus; Menyusun argumen pada bukti dengan membagi kasus; penerapan Membagi menjadi kasus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan membagi kasus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membakukan teknik pemecahan bukti menjadi beberapa sub-kasus yang saling lepas dan mencakup seluruh domain, termasuk pemanfaatan simetri untuk menghindari duplikasi kerja.</p>
 
   <details>
-  <summary><h3>A. Membagi menjadi kasus</h3></summary>
+  <summary><h3>A. Syarat partisi kasus: saling lepas dan menyeluruh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menetapkan syarat logis agar pembagian kasus (*proof by cases*) benar-benar sah dan tidak menyisakan celah domain.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di penghujung Membagi menjadi kasus, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi warung i" berkunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8.</p>
+  <p>Pembaca mampu memverifikasi bahwa himpunan kasus yang dipilih bersifat menyeluruh (*exhaustive*) terhadap semesta dan menyusun bukti untuk masing-masing cabang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Membagi menjadi kasus dipelajari sebagai pekerjaan khas Bukti dengan membagi kasus, dengan pengertian: Pokok membagi menjadi kasus dalam bukti dengan membagi kasus berdiri di atas pengertian berikut.</li>
-    <li>Keterampilan menuntaskan "paritas hasil kali 7×8" dalam konteks bukti dengan membagi kasus sampai memperoleh kunci genap sebab ada faktor 8</li>
-    <li>Sesudah subbab ini pembaca bergerak menuju Contoh.</li>
-  </ul>
+  <p>Aturan inferensi $[(P_1 \lor P_2 \lor \dots \lor P_k) \land (P_1 \implies Q) \land \dots \land (P_k \implies Q)] \implies Q$; arti menyeluruh (*exhaustive*: $P_1 \lor \dots \lor P_k$ tautologi pada domain) dan saling lepas (*mutually exclusive*); contoh partisi gagal yang meninggalkan satu nilai tepi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membagi menjadi kasus berarti pokok yang dikerjakan pada contoh berikut dalam bukti dengan membagi kasus: Contoh: Perhatikan persoalan berikut: Contoh dalam percakapan: guru bertanya kepada Rudi warung ibu tentang contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali k</p>
+  <p>Partisi himpunan semesta $U = U_1 \cup U_2 \cup \dots \cup U_k$ dengan $U_i \cap U_j = \emptyset$ untuk $i \ne j$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutannya: baca persoalan Bukti dengan membagi kasus, tiru alur contoh yang diberikan, dan tutup dengan latihan "paritas hasil kali 7×8"; berhenti hanya bila kunci genap sebab ada faktor 8 tercapai.</p>
+  <p>1) Tentukan kriteria pemecah domain (misal paritas, tanda, atau sisa pembagian). 2) Buktikan bahwa setiap elemen domain masuk ke dalam salah satu kasus. 3) Buktikan target $Q$ secara terpisah pada setiap kasus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: Contoh dalam percakapan: guru bertanya kepada Rudi warung ibu tentang contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Kerjakan dengan pengertian Membagi menjadi kasus langkah demi langkah, lalu lanjutkan ke latihan paritas hasil kali 7×8 Kunci: genap sebab ada faktor 8.</p>
+  <p>Contoh: Untuk membuktikan $n^2 + n$ selalu genap bagi semua $n \in \mathbb{Z}$, partisi $\mathbb{Z}$ menjadi Kasus 1 ($n = 2k$ genap) dan Kasus 2 ($n = 2k+1$ ganjil). Keduanya menyeluruh dan saling lepas. Latihan: Periksa apakah pembagian kasus "$x > 0$" dan "$x < 0$" sah untuk membuktikan sifat seluruh $x \in \mathbb{R}$. Kunci: Tidak sah karena tidak menyeluruh; kasus $x = 0$ tertinggal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Membagi menjadi kasus tuntas dan kunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diperiksa.</p>
+  <p>Hanya membahas pembagian kasus berhingga (2–5 kasus); kasus tak hingga memerlukan induksi matematika (Bab 4).</p>
   <h4>Keterkaitan</h4>
-  <p>Urutan belajar pada Bukti dengan membagi kasus menempatkan Membagi menjadi kasus sesudah pemeriksaan hasil pekerjaan tentang Membalik pernyataan; kedudukan itu menentukan bekal yang boleh dianggap sudah dikuasai pembaca. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Memperluas aturan eliminasi disjungsi Subbab 3.C ke dalam pembuktian sistematis pada Subbab 8.B–8.E. Rujukan: Epp (2019), Bab 4 §4.4–4.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang dijaga ialah kunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diterima tanpa pengerjaan. Setiap klaim selesai pada Membagi menjadi kasus harus dapat menunjukkan jalan menuju kunci latihan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi warung i".</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Melupakan kasus batas seperti $x = 0$ atau $n = 1$, sehingga pembuktian tampak selesai padahal tidak mencakup seluruh domain.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh pada bukti dengan membagi kasus</h3></summary>
+  <summary><h3>B. Pembagian kasus berdasarkan tanda bilangan dan nilai mutlak</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih pembuktian persamaan dan pertidaksamaan yang melibatkan nilai mutlak $|x|$ serta tanda bilangan ($+, 0, -$).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Contoh dalam lingkungan Bukti dengan membagi kasus: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "penutup untuknya: paritas hasil kali 7×8" sampai cocok dengan kunci genap sebab ada faktor 8.</p>
+  <p>Pembaca mampu membuktikan sifat-sifat dasar nilai mutlak dan ekspresi bertanda dengan memecah domain berdasarkan definisi sepotong-sepotong (*piecewise*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari Membagi menjadi kasus, tekanan di sini terletak sepenuhnya pada Contoh.</li>
-    <li>Pengertian yang dipakai: Yang dimaksud contoh ialah sebagai berikut. Keterampilan itu diuji pada latihan "penutup untuknya: paritas hasil kali 7×8" berkunci genap sebab ada faktor 8.</li>
-    <li>Ukurannya ialah latihan "penutup untuknya: paritas hasil kali 7×8" yang berkunci genap sebab ada faktor 8.</li>
-  </ul>
+  <p>Definisi nilai mutlak $|x| = x$ jika $x \ge 0$ dan $-x$ jika $x < 0$; bukti identitas $|xy| = |x||y|$ dengan empat kasus tanda; bukti $-|x| \le x \le |x|$; kasus nilai nol yang sering menyederhanakan bukti.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud contoh pada bukti dengan membagi kasus ialah pokok pada contoh subbab ini — Contoh pengerjaan: contoh membagi kasus: untuk 2 dan 3 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 6 genap. Ia menulis langkahnya dengan teliti: kasus bilangan pertama ge — dibedakan dari pokok menulis bukti pada bukti dengan membagi kasus yang dibahas sesudahnya.</p>
+  <p>$|x| = \begin{cases} x, & x \ge 0 \\ -x, & x < 0 \end{cases}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan Contoh dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "penutup untuknya: paritas hasil kali 7×8" berkunci genap sebab ada faktor 8.</p>
+  <p>1) Identifikasi titik pemisah di dalam setiap tanda mutlak ($f(x) = 0$). 2) Bagi garis bilangan atau pasangan variabel menjadi kasus tanda yang menyeluruh. 3) Hilangkan tanda $|\cdot|$ di setiap kasus dan verifikasi kesamaan/pertidaksamaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengerjaan: contoh membagi kasus: untuk 2 dan 3 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 6 genap. Ia menulis langkahnya dengan teliti: kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap. Latihan penutupnya: penutup untuknya: paritas hasil kali 7×8 Kunci: genap sebab ada faktor 8.</p>
+  <p>Contoh: Buktikan $|xy| = |x||y|$ untuk $x, y \in \mathbb{R}$. Kasus 1: $x=0$ atau $y=0$ (kedua ruas $0$). Kasus 2: $x>0, y>0$. Kasus 3: $x<0, y<0$. Kasus 4: $x>0, y<0$. Kasus 5: $x<0, y>0$. Pada tiap kasus, tanda $xy$ menentukan $|xy| = |x||y|$. Latihan: Buktikan $|x - y| \ge |x| - |y|$ dengan memanfaatkan $x = (x-y)+y$ atau pembagian kasus tanda $x, y, x-y$. Kunci: Pecah kasus tanda atau turunkan dari ketaksamaan segitiga $|x| = |(x-y)+y| \le |x-y| + |y|$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hanya Contoh yang diuraikan. Begitu pembahasan menyentuh Menulis bukti, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
+  <p>Membatasi bahasan pada bukti sifat nilai mutlak satu dan dua variabel; teknik lanjutan ketaksamaan segitiga dibahas di Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah Membagi menjadi kasus dikuasai, Contoh menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Menulis bukti. Sumber belajar yang sejalan untuk pokok bukti dengan membagi kasus pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan syarat partisi Subbab 8.A pada definisi *piecewise* nilai mutlak dan menyiapkan Bab 11. Rujukan: Rosen (2019), Bab 1 §1.8; Hammack (2018), Bab 4 §4.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada Contoh, pembaca kerap melompat dari pengertian menuju jawaban. Obatnya ialah kembali ke rumusan "Yang dimaksud contoh ialah sebagai berikut." lalu mengerjakan latihan "penutup untuknya: paritas hasil kali 7×8" langkah demi langkah.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menulis $|x| = \pm x$ tanpa menjelaskan kondisi kapan tanda $+$ dan $-$ berlaku.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti pada bukti dengan membagi kasus</h3></summary>
+  <summary><h3>C. Pembagian kasus menurut sisa pembagian modulo 3 dan 4</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih penggunaan partisi kelas sisa ($3k, 3k+1, 3k+2$ atau $4k, 4k+1, 4k+2, 4k+3$) untuk membuktikan sifat polinomial bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu mempartisi himpunan bilangan bulat menurut sisa pembagian oleh $3$ atau $4$ untuk membuktikan keterbagian dan bentuk kuadrat sempurna.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "paritas hasil kali 7×8." dalam konteks bukti dengan membagi kasus sampai memperoleh kunci genap sebab ada faktor 8</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menulis bukti pada bukti dengan membagi kasus — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
+  <p>Partisi tiga kasus ($3k, 3k+1, 3k+2$) dan empat kasus ($4k, 4k+1, 4k+2, 4k+3$); bukti bahwa kuadrat bilangan bulat hanya bersisa $0$ atau $1$ jika dibagi $3$ atau $4$; bukti bahwa $n(n^2+2)$ selalu kelipatan $3$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada bukti dengan membagi kasus, menulis bukti pada bukti dengan membagi kasus dibahas lewat pengerjaan contohnya sendiri: Contoh: Joko sedang merapikan catatan pelajaran di gudang kecil sekolah ketika menjumpai persoalan contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 3 Pengertian itu yang dipakai pada latihan subbab ini.</p>
+  <p>Setiap $n \in \mathbb{Z}$ dapat ditulis dalam tepat satu bentuk $mq + r$ dengan $0 \le r < m$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis bukti dalam bukti dengan membagi kasus, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap — kemudian menguji diri pada "paritas hasil kali 7×8." yang jawabannya genap sebab ada faktor 8.</p>
+  <p>1) Pilih pembagi $m$ yang sesuai dengan target soal ($m=3$ atau $m=4$). 2) Untuk setiap sisa $r \in \{0, \dots, m-1\}$, substitusi $n = mk + r$ ke ekspresi target. 3) Faktorkan keluar $m$ dan periksa apakah sisanya bernilai konstan atau $0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang merapikan catatan pelajaran di gudang kecil sekolah ketika menjumpai persoalan contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Ia menanganinya begini: kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap. Sesudah itu ia berlatih dengan paritas hasil kali 7×8. Kunci: genap sebab ada faktor 8.</p>
+  <p>Contoh: Buktikan untuk setiap $n \in \mathbb{Z}$, $3 \mid n(n^2 + 2)$. Kasus 1: $n=3k \implies 3 \mid n$. Kasus 2: $n=3k+1 \implies n^2+2 = 9k^2+6k+3 = 3(3k^2+2k+1)$. Kasus 3: $n=3k+2 \implies n^2+2 = 9k^2+12k+6 = 3(3k^2+4k+2)$. Latihan: Buktikan bilangan kuadrat ganjil selalu berbentuk $8t + 1$ (gunakan partisi $n = 4k+1$ dan $n = 4k+3$). Kunci: $(4k+1)^2 = 8(2k^2+k)+1$ dan $(4k+3)^2 = 8(2k^2+3k+1)+1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menulis bukti pada bukti dengan membagi kasus dalam bukti dengan membagi kasus; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok memeriksa celah bukti pada bukti dengan membagi kasus tidak dibahas di sini.</p>
+  <p>Hanya menggunakan substitusi aljabar eksplisit pada $m=3, 4$; notasi aritmatika modular $\equiv$ secara penuh dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan bukti dengan membagi kasus berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada bukti dengan membagi kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai bukti dengan membagi kasus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian bukti dengan membagi kasus sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
-    <li>Keterampilan menuntaskan "periksa celah pembagian kasus "kelipatan 3" dan "bukan kelipatan 3""m bulat" dipakai?" dalam konteks bukti dengan membagi kasus sampai memperoleh kunci lengkap</li>
-    <li>Kebiasaan memeriksa kembali jawaban memeriksa celah bukti pada bukti dengan membagi kasus dengan jalan balik, terutama sesudah mengerjakan "periksa celah pembagian kasus "kelipatan 3" dan "bukan kelipatan 3"" yang berkunci lengkap.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membaca bukti berarti mengikuti argumen dari hipotesisnya, bukan dari kesimpulannya pulang pergi. Pembaca yang bolak-balik kehilangan tempat asumsi dipakai dalam rangkaian langkah itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pembagian kasus dengan menanyakan apakah gabungan kasusnya menutupi semua kemungkinan tanpa kecuali; pada contoh, n = 0 adalah celah yang membuat bukti gugur.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bukti paritas yang membagi kasus "n positif" dan "n negatif" diperiksa celahnya: kasus n = 0 terlewat, sehingga bukti belum lengkap. Latihan: periksa celah pembagian kasus "kelipatan 3" dan "bukan kelipatan 3". Kunci: lengkap; kedua kasus menutupi semua bilangan bulat tanpa sela.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya memeriksa celah bukti pada bukti dengan membagi kasus; begitu pembahasan menyentuh menyusun argumen pada bukti dengan membagi kasus, wilayahnya berpindah ke subbab berikutnya dalam bukti dengan membagi kasus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian bukti dengan membagi kasus. Sumber belajar yang sejalan untuk pokok bukti dengan membagi kasus pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun argumen pada bukti dengan membagi kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan bukti dengan membagi kasus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesimpulan tiap kasus ditulis terpisah sebelum keduanya digabungkan.</li>
-    <li>Kalimat penutup menyebut semua kasus yang mungkin sudah habis dibahas. Keterampilan itu diuji pada latihan "dua kasus paritas n untuk n kuadrat." berkunci genap menghasilkan genap.</li>
-    <li>Alasan pada kasus genap tidak dicampur dengan alasan pada kasus ganjil.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen bagi kasus berarti kesimpulan tiap kasus ditulis terpisah sebelum digabungkan. Argumen berbunyi: pada kasus genap begini, pada kasus ganjil begitu, dan karena hanya dua kasus itu yang ada, kesimpulan berlaku untuk semua.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis kesimpulan untuk kasus pertama, tulis kesimpulan untuk kasus kedua dengan alasan masing-masing, lalu gabungkan dengan kalimat penutup yang menyebut kedua kasus sudah habis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kelipatan 3 dibuktikan bersisa 0 pada kasus 3k, sedangkan bukan kelipatan ditangani kasus 3k+1 dan 3k+2 secara terpisah. Latihan: dua kasus paritas n untuk n kuadrat. Kunci: genap menghasilkan genap, ganjil menghasilkan ganjil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lingkupnya menyusun argumen dari kasus-kasus yang sudah dibagi. Menemukan cara membagi kasus yang tepat menjadi pokok subbab sebelumnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bukti langsung berjalan satu jalan lurus; argumen kasus bercabang dua lalu bertemu lagi pada kesimpulan yang digabungkan di akhir. Sumber belajar yang sejalan untuk pokok bukti dengan membagi kasus pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menjembatani bukti langsung Subbab 5.C menuju teori kongruensi modulo pada Bab 10. Rujukan: Epp (2019), Bab 4 §4.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khasnya ialah menggabungkan kesimpulan sebelum kasus kedua selesai dibuktikan. Paritas n kuadrat belum terbukti bila kasus ganjil belum menunjukkan bentuk 2k+1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan partisi $n = 3k, 3k+1, 3k-1$ tidak salah, namun sering keliru menyimpulkan sisa negatif $-1$ sebagai sisa yang berbeda dari $+2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Membagi menjadi kasus pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Bukti kasus pada nilai maksimum, minimum, dan fungsi lantai</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menerapkan pembagian kasus pada operator $\max(a,b)$, $\min(a,b)$, dan fungsi lantai $\lfloor x \rfloor$ dalam pembuktian aritmatika.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membagi menjadi kasus pada soal sehari-hari sebagai bekal menguasai bukti dengan membagi kasus.</p>
+  <p>Pembaca mampu membuktikan identitas terkait $\max(a,b)$, $\min(a,b)$, dan $\lfloor x + 1/2 \rfloor$ menggunakan pembagian kasus perbandingan atau bagian pecahan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Setiap keadaan cuaca pada rencana perjalanan harus mempunyai tindakan sendiri.</li>
-    <li>Keadaan tanpa tindakan menandakan rencana kasus yang belum lengkap. Keterampilan itu diuji pada latihan "keadaan ketiga yang harus ditambah pada rencana bersepeda." berkunci misalnya ban kempis membawa pompa.</li>
-    <li>Daftar keadaan diperiksa satu per satu sama seperti daftar kasus dalam bukti.</li>
-  </ul>
+  <p>Definisi kasus $\max(a,b)$ ($a \ge b$ vs $a < b$); bukti identitas $\max(a,b) + \min(a,b) = a + b$ dan $\max(a,b) = \frac{a+b+|a-b|}{2}$; definisi fungsi lantai $\lfloor x \rfloor = n \iff n \le x < n+1$; pembuktian identitas Hermite dua kasus $\lfloor x \rfloor + \lfloor x + 1/2 \rfloor = \lfloor 2x \rfloor$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membagi kasus di jalan pulang sekolah berarti memilih rute menurut cuaca: hujan memilih rute beratap, cerah memilih rute taman. Seperti bukti kasus, setiap keadaan cuaca harus mempunyai rute; keadaan tanpa rute membuat rencana tidak lengkap.</p>
+  <p>$\lfloor x \rfloor$ adalah bilangan bulat terbesar $\le x$; bagian pecahan $\{x\} = x - \lfloor x \rfloor$ dengan $0 \le \{x\} < 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan keadaan yang mungkin terjadi, tentukan tindakan untuk tiap keadaan, dan periksa tidak ada keadaan yang tertinggal tanpa tindakan.</p>
+  <p>1) Untuk $\max/\min$, pecah menjadi dua kasus: $a \ge b$ dan $a < b$. 2) Untuk fungsi lantai $\lfloor x \rfloor$, tulis $x = n + f$ dengan $n = \lfloor x \rfloor \in \mathbb{Z}$ dan $0 \le f < 1$, lalu pecah selang $f$ sesuai pembagi (misal $0 \le f < 1/2$ dan $1/2 \le f < 1$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cuaca hujan memakai payung dan cuaca cerah memakai topi; dua keadaan utama tertangani. Latihan: keadaan ketiga yang harus ditambah pada rencana bersepeda. Kunci: misalnya ban kempis membawa pompa.</p>
+  <p>Contoh: Buktikan $\lfloor x \rfloor + \lfloor x + 1/2 \rfloor = \lfloor 2x \rfloor$. Tulis $x = n + f$ ($n \in \mathbb{Z}, 0 \le f < 1$). Kasus 1 ($0 \le f < 1/2$): ruas kiri $n + n = 2n$; ruas kanan $\lfloor 2n + 2f \rfloor = 2n$ karena $0 \le 2f < 1$. Kasus 2 ($1/2 \le f < 1$): ruas kiri $n + (n+1) = 2n+1$; ruas kanan $\lfloor 2n + 2f \rfloor = 2n+1$ karena $1 \le 2f < 2$. Latihan: Buktikan $\min(a, b) = \frac{a + b - |a - b|}{2}$ dengan dua kasus. Kunci: Jika $a \ge b$, ruas kanan $\frac{a+b-(a-b)}{2} = b = \min(a,b)$; jika $a < b$, hasilnya $a$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penerapan berhenti pada rencana harian dengan keadaan yang dapat didaftarkan, seperti hujan dan cerah. Membuktikan pernyataan bilangan tetap memakai pembagian kasus pada subbab argumen.</p>
+  <p>Hanya mencakup fungsi $\max, \min$, dan $\lfloor x \rfloor$ pada dua kasus bagian pecahan; penjumlahan lantai umum dalam teori bilangan dibahas terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Soal cerita penalaran meminjam struktur bukti kasus: kelengkapan keadaan pada rencana pulang sekolah sama pentingnya dengan kelengkapan kasus pada bukti. Sumber belajar yang sejalan untuk pokok bukti dengan membagi kasus pada subbab penerapan membagi menjadi kasus pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Melanjutkan teknik definisi sepotong-sepotong dari Subbab 8.B ke fungsi tangga bilangan real. Rujukan: Rosen (2019), Bab 1 §1.8 & Bab 2 §2.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khasnya ialah menyiapkan payung untuk hujan tetapi tidak menyiapkan tindakan untuk cerah atau ban kempis. Rencana itu gugur pada keadaan pertama yang tidak tertangani.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap $\lfloor -2.3 \rfloor = -2$ alih-alih $-3$, atau menulis $\lfloor x + y \rfloor = \lfloor x \rfloor + \lfloor y \rfloor$ tanpa memeriksa bagian pecahannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penyederhanaan kasus menggunakan argumen simetri</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan penggunaan frasa "Tanpa mengurangi keumuman" (*Without Loss of Generality* / WLOG) untuk memangkas jumlah kasus yang identik secara struktural.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali simetri antar-variabel dalam pernyataan pembuktian dan menerapkan WLOG secara sah untuk mengurangi cabang kasus.</p>
+  <h4>Poin bahasan</h4>
+  <p>Makna logis "Tanpa mengurangi keumuman" (TMK/WLOG); mengapa penukaran peran $a$ dan $b$ sah pada ekspresi simetris ($a+b$, $ab$, $|a-b|$); contoh pengurangan dari $4$ kasus menjadi $2$ kasus; kapan WLOG tidak sah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekspresi $E(a, b)$ simetris jika $E(a, b) = E(b, a)$ untuk semua $a, b$; penanda "Tanpa mengurangi keumuman, misalkan $a \le b$...".</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Periksa apakah hipotesis dan kesimpulan tetap identik jika variabel dipertukarkan. 2) Jika ya, tetapkan pengurutan atau penetapan nilai pada satu kasus perwakilan (misal "TMK misalkan $x$ genap dan $y$ ganjil"). 3) Pastikan argumen yang dipakai pada kasus perwakilan dapat disalin persis dengan menukar nama variabel untuk kasus cerminannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan jika $a, b \in \mathbb{Z}$ berparitas berbeda, maka $a^2 + b^2$ ganjil. Alih-alih membahas dua kasus terpisah ($a$ genap/$b$ ganjil dan $a$ ganjil/$b$ genap), karena $a^2 + b^2$ simetris, cukup tulis "Tanpa mengurangi keumuman, misalkan $a = 2k$ dan $b = 2m+1$", lalu hitung $a^2+b^2 = 2(2k^2+2m^2+2m)+1$. Latihan: Jelaskan mengapa "TMK misalkan $a > b$" TIDAK sah saat membuktikan $a^2 - b > 0$. Kunci: Ekspresi $a^2 - b$ tidak simetris terhadap penukaran $a$ dan $b$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas simetri penukaran 2 atau 3 variabel dalam pembuktian aljabar dan aritmatika; teori grup simetri berada di cabang Aljabar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dengan menyempurnakan efisiensi pembagian kasus (Subbab 8.A–8.D) dan sering dipakai pada Bab 9 dan 11. Rujukan: Hammack (2018), Bab 4 §4.4; Zeitz (2017), Bab 3 §3.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan WLOG pada pernyataan yang tidak simetris, atau memaksakan dua asumsi WLOG sekaligus yang saling membatasi (misal "TMK $a \le b$ dan $a \le c$ dan $b \le c$" secara terpisah tanpa memverifikasi urutan totalnya).</p>
 
   </details>
 
@@ -2191,171 +1129,136 @@
 <details>
 <summary><h2>Bab 9: Paritas dalam pembuktian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Genap dan ganjil; Contoh pada paritas dalam pembuktian; Menulis bukti pada paritas dalam pembuktian; Memeriksa celah bukti pada paritas dalam pembuktian; Menguji dengan contoh pada paritas dalam pembuktian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas dalam pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengangkat paritas (sifat genap-ganjil) dari sekadar definisi aljabar menjadi instrumen pembuktian strategis untuk ketidakmungkinan, pewarnaan kisi, dan permainan dua pemain.</p>
 
   <details>
-  <summary><h3>A. Genap dan ganjil</h3></summary>
+  <summary><h3>A. Aljabar paritas untuk penjumlahan, pengurangan, dan perkalian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini merumuskan aturan hitung cepat paritas (isomorfisme ke $\mathbb{Z}_2$) serta pemanfaatannya dalam membuktikan sifat ekspresi bilangan bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu genap dan ganjil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menentukan paritas hasil kombinasi penjumlahan, selisih, perkalian, dan perpangkatan bilangan bulat serta membuktikan paritas ekspresi tak bersyarat seperti $n(n+1)$ dan $a \pm b$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Membagi menjadi kasus pada soal sehari-hari dan sebelum contoh, dan tekanan genap dan ganjil tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
-    <li>Ketelitian membedakan contoh dan latihan pada genap dan ganjil: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>Tabel penjumlahan dan perkalian paritas; fakta kunci bahwa $a + b$ dan $a - b$ selalu memiliki paritas sama; paritas hasil kali hanya ganjil jika semua faktor ganjil; paritas jumlah $k$ bilangan ganjil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud genap dan ganjil ialah pokok pada contoh subbab ini — Contoh: Sewaktu menimbang bahan prakarya di taman dekat rumah, Rudi menerima tantangan contoh paritas: bilangan genap 4 dikali 3 menghasilkan 12 = 2×6, tetap genap untuk bilangan bulat apa p — dibedakan dari pokok contoh pada paritas dalam pembuktian yang dibahas sesudahnya.</p>
+  <p>Paritas $p(n) = n \bmod 2 \in \{0, 1\}$; sifat $a + b \equiv a - b \pmod 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa genap dan ganjil: mulai dari kunci genap, telusuri kembali langkah contoh pada paritas dalam pembuktian, dan pastikan latihan "paritas 14×7." memang menuntut langkah yang sama.</p>
+  <p>1) Ganti setiap suku dengan label Genap ($0$) atau Ganjil ($1$). 2) Gunakan sifat $a \pm b$ berparitas sama untuk mengubah pengurangan menjadi penjumlahan atau sebaliknya. 3) Hitung jumlah suku ganjil: ganjil jika banyaknya suku ganjil adalah ganjil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menimbang bahan prakarya di taman dekat rumah, Rudi menerima tantangan contoh paritas: bilangan genap 4 dikali 3 menghasilkan 12 = 2×6, tetap genap untuk bilangan bulat apa pun pasangannya. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: paritas 14×7. Kunci: genap.</p>
+  <p>Contoh: Jika $a_1, a_2, \dots, a_n$ adalah permutasi dari $1, 2, \dots, n$, buktikan untuk $n$ ganjil bahwa hasil kali $(a_1 - 1)(a_2 - 2)\cdots(a_n - n)$ selalu genap. Karena jumlah semua faktor $\sum (a_i - i) = 0$ (genap) dan banyaknya faktor $n$ ganjil, tidak mungkin semua faktor ganjil (jumlah ganjil buah bilangan ganjil adalah ganjil). Maka minimal satu faktor genap, sehingga hasil kalinya genap. Latihan: Buktikan jumlah $2025$ bilangan ganjil tidak mungkin sama dengan $2026$ (genap). Kunci: $2025$ (ganjil) buah bilangan ganjil berjumlah ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup genap dan ganjil pada paritas dalam pembuktian dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan contoh pada paritas dalam pembuktian dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya membahas paritas dasar dan kombinasinya pada penjumlahan/perkalian bilangan bulat; generalisasi ke modulo $m > 2$ dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Membagi menjadi kasus pada soal sehari-hari, urutan paritas dalam pembuktian berlanjut ke genap dan ganjil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab genap dan ganjil: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada paritas dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai paritas dalam pembuktian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara genap dan ganjil dan menulis bukti, hanya subbab inilah yang menuntaskan contoh dalam rangkaian paritas dalam pembuktian.</li>
-    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
-    <li>Kewaspadaan terhadap kekeliruan khas contoh pada paritas dalam pembuktian — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada paritas dalam pembuktian, contoh pada paritas dalam pembuktian dibahas lewat pengerjaan contohnya sendiri: Contoh dalam kisah: di pos ronda, Bima yang tengah memeriksa ukuran peralatan diminta menuntaskan contoh paritas: bilangan genap 4 dikali 2 menghasilkan 8 = 2×4, tetap genap untuk bilangan bulat apa p Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal paritas dalam pembuktian, meniru alur contoh dari langkah kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di pos ronda, Bima yang tengah memeriksa ukuran peralatan diminta menuntaskan contoh paritas: bilangan genap 4 dikali 2 menghasilkan 8 = 2×4, tetap genap untuk bilangan bulat apa pun pasangannya. Kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan lanjutannya berbunyi paritas 14×7. Kunci: genap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada contoh pada paritas dalam pembuktian dalam paritas dalam pembuktian; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok menulis bukti pada paritas dalam pembuktian tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung genap dan ganjil yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian paritas dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada paritas dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian paritas dalam pembuktian sebagaimana dipakai khusus oleh menulis bukti</li>
-    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
-    <li>Kebiasaan memeriksa kembali jawaban menulis bukti pada paritas dalam pembuktian dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bukti pada paritas dalam pembuktian berarti pokok yang dikerjakan pada contoh berikut dalam paritas dalam pembuktian: Contoh terhitung: contoh paritas: bilangan genap 8 dikali 4 menghasilkan 32 = 2×16, tetap genap untuk bilangan bulat apa pun pasangannya. Sesudah contoh itu, kerjakan paritas 14×7 Kunci: genap.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk Menulis bukti, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "paritas 14×7" sampai hasilnya cocok dengan kunci genap.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: contoh paritas: bilangan genap 8 dikali 4 menghasilkan 32 = 2×16, tetap genap untuk bilangan bulat apa pun pasangannya. Sesudah contoh itu, kerjakan paritas 14×7 Kunci: genap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menulis bukti pada paritas dalam pembuktian; begitu pembahasan menyentuh memeriksa celah bukti pada paritas dalam pembuktian, wilayahnya berpindah ke subbab berikutnya dalam paritas dalam pembuktian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan paritas dalam pembuktian berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Memperluas bukti langsung paritas Subbab 5.B menjadi strategi deduktif dan mendasari Subbab 9.B–9.E. Rujukan: Arthur Engel, *Problem-Solving Strategies* (Springer, 1998), Bab 1; Titu Andreescu & Dorin Andrica, *Number Theory: Structures, Examples, and Problems* (Birkhäuser, 2009), Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menulis bukti pada paritas dalam pembuktian karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Mengira bahwa karena $a + b$ genap, maka $a$ dan $b$ harus sama-sama genap (melupakan kasus keduanya ganjil).</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada paritas dalam pembuktian</h3></summary>
+  <summary><h3>B. Paritas jumlah berurutan dan perubahan tanda pada himpunan bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih analisis paritas ketika tanda $+$ dan $-$ disisipkan di antara barisan bilangan bulat atau elemen himpunan diubah tandanya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab memeriksa celah bukti pada paritas dalam pembuktian pada paritas dalam pembuktian, pembaca mampu menangani pokok memeriksa celah bukti pada paritas dalam pembuktian secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>
+  <p>Pembaca mampu membuktikan ketercapaian atau ketidakmungkinan nilai target ketika tanda operasi $+$ dan $-$ divariasikan pada himpunan bilangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Pokok yang dibahas di sini ialah memeriksa celah bukti pada paritas dalam pembuktian sebagaimana dipakai dalam paritas dalam pembuktian, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
-    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa celah bukti pada paritas dalam pembuktian — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  </ul>
+  <p>Mengubah tanda $+x$ menjadi $-x$ menggeser jumlah total sebesar $-2x$ (bilangan genap); invarian paritas dari $\sum \pm a_i$ terhadap $\sum a_i$; aplikasi pada bilangan $1, 2, \dots, n$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada paritas dalam pembuktian, memeriksa celah bukti pada paritas dalam pembuktian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pas</p>
+  <p>Jika $S = \sum_{i=1}^n a_i$ dan $S' = \sum_{i=1}^n \epsilon_i a_i$ dengan $\epsilon_i \in \{+1, -1\}$, maka $S - S' = 2 \sum_{\epsilon_i = -1} a_i$, sehingga $S' \equiv S \pmod 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan memeriksa celah bukti pada paritas dalam pembuktian mengikuti alur contoh subbab ini: Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Tulisannya Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>
+  <p>1) Hitung jumlah total $S$ ketika semua suku bertanda positif. 2) Tentukan paritas $S$. 3) Karena membalik tanda suku mana pun mengubah jumlah sebesar $2a_i$ (genap), simpulkan seluruh hasil variasi tanda harus berparitas sama dengan $S$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Pada memeriksa celah bukti, pekerjaan paritas dalam pembuktian diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Di bawah catatan itu ia menambahkan latihan paritas 14×7. Kunci: genap.</p>
+  <p>Contoh: Dapatkah disisipkan tanda $+$ atau $-$ di antara $1, 2, 3, \dots, 10$ sehingga hasilnya $0$? Jumlah semua positif adalah $S = \frac{10 \cdot 11}{2} = 55$ (ganjil). Setiap perubahan tanda mengubah jumlah sebesar bilangan genap, sehingga hasil akhir harus selalu ganjil dan tidak mungkin $0$. Latihan: Untuk nilai $n$ berapa sajakah $\pm 1 \pm 2 \pm \dots \pm n$ dapat bernilai $0$? (Buktikan syarat perlunya dengan paritas). Kunci: $S = \frac{n(n+1)}{2}$ harus genap, sehingga $n \equiv 0$ atau $3 \pmod 4$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada paritas dalam pembuktian dalam paritas dalam pembuktian; pokok menguji dengan contoh pada paritas dalam pembuktian sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <p>Membuktikan syarat perlu paritas untuk ketercapaian target; konstruksi eksplisit penyusunan tanda untuk semua $n \equiv 0, 3 \pmod 4$ merupakan latihan pelengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis bukti pada paritas dalam pembuktian yang sudah dikuasai pembaca, lalu mengarah pada menguji dengan contoh pada paritas dalam pembuktian. Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab memeriksa celah bukti pada paritas dalam pembuktian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Menguji dengan contoh pada paritas dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan paritas dalam pembuktian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti paritas dalam pembuktian yang menjadi perhatian di sini ialah menguji dengan contoh</li>
-    <li>Keterampilan menyelesaikan soal "paritas 14×7" sampai memperoleh kunci genap</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi sifat genap dan ganjil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menguji dengan contoh: Ilustrasinya, pada pokok penalaran dan pembuktian aturan utamanya diterapkan pada satu contoh kecil yang dapat diperiksa langsung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menguji dengan contoh berjalan runtut: diawali aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Contoh paritas: bilangan genap 6 dikali 3 menghasilkan 18 = 2×9, tetap genap untuk bilangan bulat apa pun pasangannya. Pengerjaan: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku;  Latihan: paritas 14×7. Kunci: genap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menguji dengan contoh; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian dalam pembuktian".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa celah bukti pada paritas dalam pembuktian" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian dalam pembuktian". Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan sifat $a + b \equiv a - b \pmod 2$ dari Subbab 9.A dan menjadi contoh awal invarian sebelum Bab 12. Rujukan: Zeitz (2017), Bab 3 §3.4; Engel (1998), Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menguji dengan contoh pada paritas dalam pembuktian ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "paritas 14×7" dari syarat soalnya, lalu cocokkan dengan kunci genap.</p>
+  <p>Mengira paritas genap saja sudah cukup membuktikan target tercapai tanpa memeriksa batas nilai maksimum/minimum atau konstruksi nyata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Argumen paritas pada persamaan Diophantus linear dan kuadrat sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkhususkan argumen paritas untuk menyaring solusi bulat pada persamaan polinomial dan sistem persamaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan analisis paritas untuk membuktikan ketiadaan solusi atau menemukan seluruh solusi bulat pada persamaan Diophantus berderajat rendah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Membatasi paritas variabel pada persamaan $ax + by = c$ dan $x^2 - y^2 = 2k$; kasus bilangan prima genap tunggal ($p = 2$) dalam persamaan $p + q = r$ atau $p^2 + q^2 = r^2$; penyaringan kasus genap-ganjil pada tripel Pythagoras.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu-satunya bilangan prima genap adalah $2$; selisih dua kuadrat $x^2 - y^2 = (x-y)(x+y)$ memiliki dua faktor berparitas sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Periksa paritas kedua ruas persamaan. 2) Jika persamaan memuat bilangan prima, pisahkan kasus apakah ada prima yang bernilai $2$. 3) Pada $x^2 - y^2 = N$, gunakan fakta bahwa $x-y$ dan $x+y$ berparitas sama sehingga $N$ tidak boleh bersisa $2 \pmod 4$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan persamaan $x^2 - y^2 = 2026$ tidak punya solusi $(x, y) \in \mathbb{Z}^2$. Karena $x+y$ dan $x-y$ berparitas sama, jika keduanya genap maka $(x-y)(x+y)$ habis dibagi $4$; jika keduanya ganjil maka hasil kalinya ganjil. Sementara $2026 = 2 \times 1013$ genap namun tidak habis dibagi $4$, kontradiksi. Latihan: Tentukan semua pasangan bilangan prima $(p, q)$ sehingga $p^2 - 2q^2 = 1$. Kunci: $p^2 = 2q^2 + 1$ ganjil; jika $q$ ganjil maka $p^2 \equiv 2(1)+1 = 3 \pmod 4$ (mustahil), jadi $q=2 \implies p=3$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada persamaan Diophantus yang terselesaikan oleh paritas (modulo $2$ dan $4$); persamaan kuadratik modulo $p$ umum dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam teknik kontradiksi Subbab 6.D dengan fokus khusus pada struktur paritas. Rujukan: Andreescu & Andrica (2009), Bab 1 & Bab 6; Burton (2011), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa kemungkinan $p = 2$ saat mengerjakan persamaan yang melibatkan bilangan prima.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pewarnaan papan catur dan pasangan domino menggunakan paritas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menerapkan paritas dua dimensi (pewarnaan hitam-putih pada kisi) untuk membuktikan ketidakmungkinan pengubinan (*tiling*) dan lintasan tertutup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan ketidakmungkinan pengubinan papan kisi oleh domino $1 \times 2$ maupun lintasan kuda catur melalui perhitungan selisih petak hitam dan putih.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pewarnaan papan catur standar $(i+j) \bmod 2$; sifat bahwa setiap domino $1 \times 2$ selalu menutupi tepat $1$ petak hitam dan $1$ petak putih; masalah klasik papan $8 \times 8$ tanpa dua sudut berlawanan; perpindahan kuda catur yang selalu membalik warna petak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koordinat petak $(i, j)$ diberi warna $(i+j) \bmod 2 \in \{0, 1\}$; keseimbangan warna $\Delta = |H - P|$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Beri koordinat atau warna bergantian (hitam-putih) pada kisi. 2) Hitung jumlah petak hitam $H$ dan putih $P$ pada daerah target. 3) Tunjukkan setiap ubin atau langkah mengubah jumlah hitam dan putih secara tetap (misal $1:1$ atau selang-seling), lalu bandingkan dengan syarat penutupan total.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Papan $8 \times 8$ dibuang dua sudut berlawanan secara diagonal. Karena dua sudut berlawanan berwarna sama (misal keduanya putih), tersisa $32$ hitam dan $30$ putih. Setiap domino $1 \times 2$ menutup $1$ hitam dan $1$ putih, sehingga $31$ domino harus menutup $31$ hitam dan $31$ putih — mustahil! Latihan: Seekor kuda catur di papan $5 \times 5$ mulai dari sudut $(1,1)$; buktikan ia tidak dapat mengunjungi seluruh $25$ petak tepat satu kali dan kembali ke $(1,1)$. Kunci: Pada siklus tertutup panjang $25$, langkah ganjil harus kembali ke warna awal, padahal setiap langkah kuda membalik warna sehingga panjang siklus wajib genap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup pewarnaan dua warna (paritas hitam-putih); pewarnaan tiga warna atau lebih (modulo $3$ atau $4$ untuk tromino) dibahas di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani paritas aljabar (Subbab 9.A–9.C) dengan teknik pewarnaan dan invarian pada Bab 12. Rujukan: Engel (1998), Bab 2 (*Coloring Proofs*); Zeitz (2017), Bab 3 §3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jika jumlah petak hitam dan putih sama ($H = P$), maka pengubinan oleh domino otomatis selalu mungkin tanpa memeriksa keterhubungan atau botol leher papan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Paritas pada konfigurasi titik, grafik derajat genap, dan permainan giliran</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas lema jabat tangan (*handshaking lemma*) dan strategi paritas pada permainan bergantian serta konfigurasi lingkaran.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan paritas jumlah derajat simpul dan paritas jumlah langkah untuk membuktikan ketidakmungkinan konfigurasi jaringan maupun menentukan pemenang permainan sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lema jabat tangan: jumlah simpul berderajat ganjil dalam graf selalu genap; paritas langkah kembali ke posisi awal pada permainan atau pembalikan koin; strategi pemasangan (*pairing strategy*) berbasis paritas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Derajat simpul $\deg(v)$ adalah banyak sisi yang terhubung ke $v$; identitas $\sum_{v} \deg(v) = 2|E|$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Jumlahkan derajat seluruh objek atau hitung total perubahan keadaan. 2) Tunjukkan jumlah tersebut bernilai genap ($2|E|$). 3) Jika suatu konfigurasi menuntut jumlah ganjil buah objek berderajat ganjil, nyatakan mustahil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dapatkah $9$ orang saling berjabat tangan sedemikian sehingga masing-masing berjabat tangan tepat dengan $3$ orang lain? Tidak mungkin, sebab jumlah seluruh jabat tangan adalah $\frac{9 \times 3}{2} = 13{,}5$ yang bukan bilangan bulat (jumlah derajat ganjil ada $9$, ganjil). Latihan: Ada $15$ koin menghadap angka di meja; setiap langkah wajib membalik tepat $4$ koin. Buktikan tidak mungkin semua koin menjadi menghadap gambar. Kunci: Membalik $4$ koin mengubah banyak koin angka sebesar $-4, -2, 0, +2,$ atau $+4$ (selalu genap); karena awalnya $15$ (ganjil), banyaknya koin angka selalu ganjil dan tak pernah $0$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan lema jabat tangan dan paritas giliran sebagai aplikasi penalaran; teori graf lanjutan dibahas di cabang Matematika Diskrit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan mengantar langsung ke konsep keadaan dan invarian umum di Bab 12. Rujukan: Rosen (2019), Bab 10 §10.2; Engel (1998), Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan paritas jumlah langkah tanpa memperhatikan apakah operasi yang diizinkan benar-benar menjaga paritas tetap atau membaliknya secara konsisten.</p>
+
   </details>
 
 </details>
@@ -2363,308 +1266,161 @@
 <details>
 <summary><h2>Bab 10: Keterbagian dalam pembuktian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan keterbagian; Contoh pada keterbagian dalam pembuktian; Menulis bukti pada keterbagian dalam pembuktian; Memeriksa celah bukti pada keterbagian dalam pembuktian; Menyusun argumen pada keterbagian dalam pembuktian; penerapan Aturan keterbagian pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Aturan keterbagian — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian dalam pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membakukan perangkat teori bilangan untuk pembuktian: algoritma pembagian Euklides, uji keterbagian basis sepuluh, hasil kali bilangan berurutan, FPB dan identitas Bézout, kongruensi modulo, serta teorema kecil Fermat.</p>
 
   <details>
-  <summary><h3>A. Aturan keterbagian</h3></summary>
+  <summary><h3>A. Algoritma pembagian Euklides dan sifat dasar keterbagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini meletakkan teorema algoritma pembagian sebagai landasan formal bagi semua bukti berbasis sisa.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup aturan keterbagian sebagai bekal menguasai keterbagian dalam pembuktian.</p>
+  <p>Pembaca mampu menyatakan dan membuktikan eksistensi serta ketunggalan hasil bagi $q$ dan sisa $r$ dalam $a = bq + r$, termasuk untuk bilangan negatif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara menguji dengan contoh dan contoh, hanya subbab inilah yang menuntaskan aturan keterbagian dalam rangkaian keterbagian dalam pembuktian.</li>
-    <li>Keterampilan menuntaskan "periksa 5.229 terhadap 9" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci jumlah digit 18</li>
-    <li>Kewaspadaan terhadap kekeliruan khas aturan keterbagian — latihan "periksa 5.229 terhadap 9" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci jumlah digit 18.</li>
-  </ul>
+  <p>Teorema Algoritma Pembagian: $\forall a \in \mathbb{Z}, b \in \mathbb{N}, \exists! (q, r) \in \mathbb{Z}^2$ sehingga $a = bq + r$ dan $0 \le r < b$; bukti eksistensi lewat Prinsip Urutan Rapi; bukti ketunggalan lewat pertidaksamaan $|r_1 - r_2| < b$; sisa pembagian pada $a < 0$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan keterbagian oleh 3 membaca jumlah digit: 4.215 habis dibagi 3 karena 4 + 2 + 1 + 5 = 12 yang habis dibagi 3. Aturan oleh 9 memakai jumlah digit yang sama tetapi menuntut kelipatan 9.</p>
+  <p>$a = bq + r$ dengan $0 \le r < b$; $q$ adalah hasil bagi (*quotient*) dan $r$ adalah sisa (*remainder*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlahkan digit bilangan, periksa jumlah itu terhadap pembagi 3 atau 9, dan nyatakan bilangan awal mengikuti hasil pemeriksaan jumlah digitnya.</p>
+  <p>1) Untuk eksistensi, tinjau himpunan $S = \{a - bx \ge 0 \mid x \in \mathbb{Z}\}$ dan pilih elemen terkecil $r$. 2) Buktikan $r < b$ dengan kontradiksi (jika $r \ge b$, $r - b \in S$ lebih kecil). 3) Untuk ketunggalan, kurangkan $bq_1 + r_1 = bq_2 + r_2$ sehingga $b \mid (r_1 - r_2)$ dan $|r_1 - r_2| < b$ memaksa $r_1 = r_2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 7.314 berjumlah digit 15, jadi habis dibagi 3 tetapi tidak habis dibagi 9. Latihan: periksa 5.229 terhadap 9. Kunci: jumlah digit 18, habis dibagi 9.</p>
+  <p>Contoh: Untuk $a = -23$ dan $b = 5$, karena $-23 = 5(-5) + 2$ dan $0 \le 2 < 5$, maka $q = -5$ dan $r = 2$ (bukan $q = -4, r = -3$). Latihan: Tentukan $(q, r)$ saat $a = -47$ dibagi $b = 7$, lalu buktikan bahwa jika $a = bq + r$ maka $\gcd(a, b) = \gcd(b, r)$. Kunci: $-47 = 7(-7) + 2$, sehingga $q = -7, r = 2$; pembagi persekutuan $a, b$ sama dengan pembagi persekutuan $b, r$ karena $r = a - bq$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada aturan keterbagian dalam keterbagian dalam pembuktian; batasnya tegas pada latihan "periksa 5.229 terhadap 9" berkunci jumlah digit 18. Pokok contoh pada keterbagian dalam pembuktian tidak dibahas di sini.</p>
+  <p>Terbatas pada himpunan bilangan bulat $\mathbb{Z}$; algoritma pembagian polinomial dibahas di cabang Aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji dengan contoh, urutan keterbagian dalam pembuktian berlanjut ke aturan keterbagian; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab aturan keterbagian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada keterbagian dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Kemampuan yang dibentuk ialah Contoh sebagai bagian dari Keterbagian dalam pembuktian. Ukuran keberhasilannya sederhana: latihan "tunjukkan 132 habis dibagi 11." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 132 = 11×12.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tiga hal dibedakan sejak awal: pengertian Contoh, cara mengerjakannya pada Keterbagian dalam pembuktian, dan latihan penutup "tunjukkan 132 habis dibagi 11.".</li>
-    <li>Pengertiannya: Bilangan 144 habis dibagi 12 karena 144 = 12×12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal. Keterampilan itu diuji pada latihan "tunjukkan 132 habis dibagi 11." berkunci 132 = 11×12.</li>
-    <li>Kunci 132 = 11×12. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan 144 habis dibagi 12 karena 144 = 12×12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal. Contoh berantai: habis dibagi 12 berarti habis dibagi 3 dan 4 sekaligus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis bilangan sebagai pembagi dikali bilangan bulat lain, atau periksa dua pembagi kecilnya yang saling bebas, dan simpulkan dari bentuk perkalian itu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 96 = 8×12 memperlihatkan 96 habis dibagi 8; juga 96 habis dibagi 3 (32) dan 4 (24). Latihan: tunjukkan 132 habis dibagi 11. Kunci: 132 = 11×12.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya pekerjaan Contoh yang menjadi isi. Soal yang menuntut Menulis bukti dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Tanpa Aturan keterbagian, pekerjaan Contoh kehilangan pijakan; tanpa Contoh, langkah menuju Menulis bukti kehilangan penghubungnya pada Keterbagian dalam pembuktian. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada keterbagian dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis bukti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "buktikan selisih dua kelipatan 9 adalah kelipatan 9" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci 9a − 9b = 9(a − b)</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menulis bukti pada keterbagian dalam pembuktian: contoh memberi jalan, sedangkan "buktikan selisih dua kelipatan 9 adalah kelipatan 9" menuntut pengerjaan baru berkunci 9a − 9b = 9(a − b).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menguji bilangan misteri pada penalaran berarti kandidat dimasukkan kembali ke semua syarat teka-tekinya. Syarat yang mudah dilupakan, seperti "bilangan itu prima", adalah yang paling sering mengugurkan kandidat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis tiap bilangan habis dibagi dengan faktor pembaginya (6a, 6b), gabungkan, lalu faktorkan pembagi itu keluar; pada contoh, 6(a + b) adalah bukti tuntasnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jumlah dua kelipatan 6 dibuktikan habis dibagi 6 dengan menulis 6a + 6b = 6(a + b); bentuk terakhir memperlihatkan faktor 6 secara eksplisit. Latihan: buktikan selisih dua kelipatan 9 adalah kelipatan 9. Kunci: 9a − 9b = 9(a − b), jadi habis dibagi 9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis bukti pada keterbagian dalam pembuktian pada keterbagian dalam pembuktian dibatasi sampai pembaca menuntaskan latihan "buktikan selisih dua kelipatan 9 adalah kelipatan 9" berkunci 9a − 9b = 9(a − b); bahasan memeriksa celah bukti pada keterbagian dalam pembuktian dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan keterbagian dalam pembuktian berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada keterbagian dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa celah bukti dengan tepat, sebagai bagian dari penguasaan keterbagian dalam pembuktian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menyusun argumen dikerjakan.</li>
-    <li>Keterampilan menuntaskan "periksa celah bukti "jika 4 membagi a, maka 4 membagi 3a" yang menulis a = 4k lalu langsung menyimpulkan selesai" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci celahnya ialah tidak menurunkan 3a = 12k = 4(3k)</li>
-    <li>Kewaspadaan terhadap kekeliruan khas memeriksa celah bukti pada keterbagian dalam pembuktian — latihan "periksa celah bukti "jika 4 membagi a, maka 4 membagi 3a" yang menulis a = 4k lalu langsung menyimpulkan selesai" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci celahnya ialah tidak menurunkan 3a = 12k = 4(3k).</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan jawaban teka logika berarti dua kandidat yang tersisa diperhadapkan pada petunjuk yang paling tajam. Petunjuk tajam adalah yang hanya dipenuhi satu dari kedua kandidat itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bukti keterbagian dengan menelusuri tiap baris: setiap lambang baru (seperti m) harus diturunkan dari baris sebelumnya; baris pertama yang tidak diturunkan adalah celahnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bukti "jika 3 membagi a dan b, maka 3 membagi a + b" diperiksa celahnya dan ditemukan melompat: sesudah a = 3k langsung ditulis a + b = 3m tanpa menurunkan b = 3l, perbaikan lengkapnya a + b = 3k + 3l = 3(k + l). Latihan: periksa celah bukti "jika 4 membagi a, maka 4 membagi 3a" yang menulis a = 4k lalu langsung menyimpulkan selesai. Kunci: celahnya ialah tidak menurunkan 3a = 12k = 4(3k); sesudah langkah itu bukti lengkap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada keterbagian dalam pembuktian dalam keterbagian dalam pembuktian; batasnya tegas pada latihan "periksa celah bukti "jika 4 membagi a, maka 4 membagi 3a" yang menulis a = 4k lalu langsung menyimpulkan selesai" berkunci celahnya ialah tidak menurunkan 3a = 12k = 4(3k). Pokok menyusun argumen pada keterbagian dalam pembuktian tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian keterbagian dalam pembuktian. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun argumen pada keterbagian dalam pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan keterbagian dalam pembuktian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari memeriksa celah bukti yang mendahuluinya, subbab ini menekankan menyusun argumen; sesudahnya barulah penerapan Aturan keterbagian pada soal sehari-hari dikerjakan.</li>
-    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
-    <li>Kebiasaan memeriksa kembali jawaban menyusun argumen pada keterbagian dalam pembuktian dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen pada keterbagian dalam pembuktian berarti pokok yang dikerjakan pada contoh berikut dalam keterbagian dalam pembuktian: Contoh: Sewaktu berlatih Menyusun argumen, seorang siswa menghadapi persoalan ini: contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menulis langkahnya</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: Contoh: Sewaktu berlatih Menyusun argumen, seorang siswa menghadapi persoalan ini: contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena it — lalu mengulangi langkah yang sama pada latihan "latihan pada subbab ini" dan memeriksa jawaban akhir terhadap kunci kunci yang tertulis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Menyusun argumen, seorang siswa menghadapi persoalan ini: contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menulis langkahnya dengan teliti: 42 = 2×21 = 3×14. Ia menutup latihan dengan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menyusun argumen pada keterbagian dalam pembuktian; begitu pembahasan menyentuh penerapan aturan keterbagian pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam keterbagian dalam pembuktian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa celah bukti, urutan keterbagian dalam pembuktian berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menerapkan Prinsip Urutan Rapi (Subbab 4.E) dan menjadi fondasi bagi uji keterbagian (Subbab 10.B) serta FPB (Subbab 10.D). Rujukan: Burton (2011), Bab 2 §2.1; D'Angelo & West (2000), Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menyusun argumen pada keterbagian dalam pembuktian karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menuliskan sisa pembagian bilangan negatif sebagai bilangan negatif (misal $-23 = 5(-4) - 3$ dengan $r = -3$), melanggar syarat $0 \le r < b$.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Aturan keterbagian pada soal sehari-hari</h3></summary>
+  <summary><h3>B. Pembuktian aturan keterbagian berbasis basis sepuluh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membuktikan mengapa aturan keterbagian digit oleh $2, 3, 4, 5, 8, 9,$ dan $11$ berlaku untuk semua bilangan asli dalam representasi desimal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Aturan keterbagian pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu membuktikan aturan keterbagian oleh $3, 4, 9,$ dan $11$ dengan menguraikan representasi basis $10$ suatu bilangan bulat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menyusun argumen dan sebelum pemeriksaan hasil pekerjaan tentang Aturan keterbagian, dan tekanan penerapan Aturan keterbagian pada soal sehari-hari tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "4×22" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci 88</li>
-    <li>Ketelitian membedakan contoh dan latihan pada penerapan aturan keterbagian pada soal sehari-hari: contoh memberi jalan, sedangkan "4×22" menuntut pengerjaan baru berkunci 88.</li>
-  </ul>
+  <p>Representasi $N = \sum_{i=0}^k d_i 10^i$; mengapa $10^i - 1$ selalu habis dibagi $9$ (dan $3$); mengapa $10^i \equiv (-1)^i \pmod{11}$ menghasilkan jumlah selang-seling digit; syarat dua dan tiga digit terakhir untuk $4$ dan $8$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud penerapan aturan keterbagian pada soal sehari-hari ialah pokok pada contoh subbab ini — Contoh: 2×22 = 44 diuraikan sebagai 2×21 + 2 = 42 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×22. Kunci: 88. — dibedakan dari pokok pemeriksaan hasil pekerjaan tentang aturan keterbagian yang dibahas sesudahnya.</p>
+  <p>Representasi desimal $N = d_k 10^k + \dots + d_1 10 + d_0$ dengan $0 \le d_i \le 9$ dan $d_k \ne 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja penerapan Aturan keterbagian pada soal sehari-hari pada keterbagian dalam pembuktian dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 42 = 2×21 = 3×14 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1) Uraikan $N$ dalam pangkat $10$. 2) Pisahkan $10^i$ menjadi kelipatan pembagi ditambah sisa (misal $10^i = (10^i - 1) + 1$ untuk $9$, atau $10^i = 100 \cdot 10^{i-2}$ untuk $4$). 3) Tarik kesimpulan bikondisional bahwa $d \mid N \iff d \mid (\text{ekspresi digit})$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2×22 = 44 diuraikan sebagai 2×21 + 2 = 42 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×22. Kunci: 88.</p>
+  <p>Contoh: Buktikan $9 \mid N \iff 9 \mid \sum_{i=0}^k d_i$. Tulis $N - \sum d_i = \sum_{i=1}^k d_i (10^i - 1)$. Karena $10^i - 1 = 99\dots9 = 9(\dots)$ selalu habis dibagi $9$, maka $9 \mid (N - \sum d_i)$, sehingga $9 \mid N \iff 9 \mid \sum d_i$. Latihan: Buktikan aturan keterbagian oleh $11$ untuk bilangan 4 digit $\overline{abcd}$. Kunci: $\overline{abcd} = 1000a + 100b + 10c + d = (1001a + 99b + 11c) + (-a + b - c + d)$; karena $11$ membagi $1001, 99, 11$, maka $11 \mid \overline{abcd} \iff 11 \mid (d - c + b - a)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup penerapan aturan keterbagian pada soal sehari-hari pada keterbagian dalam pembuktian dibatasi sampai pembaca menuntaskan latihan "4×22" berkunci 88; bahasan pemeriksaan hasil pekerjaan tentang aturan keterbagian dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas pembuktian aturan keterbagian desimal; soal hitung digit praktis tanpa pembuktian sudah dibahas di Buku 41.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menyusun argumen dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Aturan keterbagian pada soal sehari-hari sebagai tekanan baru pada keterbagian dalam pembuktian. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab penerapan aturan keterbagian pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Memanfaatkan sifat kombinasi linear Subbab 5.C dan menjadi pengantar konkret menuju kongruensi modulo Subbab 10.E. Rujukan: Rosen (2019), Bab 4 §4.1; Burton (2011), Bab 4 §4.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan aturan keterbagian pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "4×22" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci 88.</p>
+  <p>Mengira aturan "jumlah digit habis dibagi $d$" berlaku juga untuk pembagi lain seperti $7$ atau $6$ tanpa pembuktian.</p>
+
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Aturan keterbagian</h3></summary>
+  <summary><h3>C. Keterbagian hasil kali k bilangan bulat berurutan oleh k!</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membuktikan sifat fundamental bahwa hasil kali $k$ bilangan bulat berurutan selalu habis dibagi $k!$, beserta aplikasinya pada faktorisasi polinomial bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Aturan keterbagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu membuktikan keterbagian $n(n+1)\cdots(n+k-1)$ oleh $k!$ serta memfaktorkan polinomial bilangan bulat menjadi jumlah hasil kali bilangan berurutan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Aturan keterbagian terhadap subbab sebelum dan sesudahnya dalam keterbagian dalam pembuktian</li>
-    <li>Keterampilan menuntaskan "4×22" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci 88</li>
-    <li>Kewaspadaan terhadap kekeliruan khas pemeriksaan hasil pekerjaan tentang aturan keterbagian — latihan "4×22" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 88.</li>
-  </ul>
+  <p>Bukti kombinatorial melalui koefisien binomial $\binom{n+k-1}{k} \in \mathbb{Z}$; bukti teori bilangan melalui perbandingan pangkat prima $p$ pada pembilang dan $k!$; dekomposisi $n^5 - n$ dan $n^3 - n$ menjadi hasil kali bilangan berurutan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada keterbagian dalam pembuktian, pemeriksaan hasil pekerjaan tentang aturan keterbagian dibahas lewat pengerjaan contohnya sendiri: Contoh: 2×22 = 44 diuraikan sebagai 2×21 + 2 = 42 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×22. Kunci: 88. Pengertian itu yang dipakai pada latihan subbab ini.</p>
+  <p>$k! = 1 \cdot 2 \cdots k$; koefisien binomial $\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{k!}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Aturan keterbagian: mulai dari kunci ya semua, telusuri kembali langkah contoh pada keterbagian dalam pembuktian, dan pastikan latihan "4×22" memang menuntut langkah yang sama.</p>
+  <p>1) Untuk membuktikan $m \mid P(n)$, faktorkan polinomial $P(n)$ secara penuh. 2) Jika ada suku seperti $n^2 + 1$ atau $n^2 - 4$, pecah atau geser menjadi $k$ bilangan berurutan (misal $n(n^2-1) = (n-1)n(n+1)$). 3) Terapkan fakta bahwa $k!$ membagi hasil kali $k$ bilangan bulat berurutan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2×22 = 44 diuraikan sebagai 2×21 + 2 = 42 + 2. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 4×22. Kunci: 88.</p>
+  <p>Contoh: Buktikan $6 \mid (n^3 - n)$ untuk semua $n \in \mathbb{Z}$. Faktorisasi menghasilkan $n^3 - n = (n-1)n(n+1)$, yaitu hasil kali $3$ bilangan bulat berurutan, sehingga habis dibagi $3! = 6$. Latihan: Buktikan $24 \mid n(n^2 - 1)(n + 2)$ dan $30 \mid (n^5 - n)$ untuk setiap $n \in \mathbb{Z}$. Kunci: $n(n^2-1)(n+2) = (n-1)n(n+1)(n+2)$ adalah $4$ bilangan berurutan ($4! = 24$); untuk $n^5 - n = n(n^2-1)(n^2+1) = n(n^2-1)((n^2-4)+5)$, terpecah menjadi hasil kali $5$ bilangan berurutan ($120$) ditambah $5(n-1)n(n+1)$ (kelipatan $30$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada pemeriksaan hasil pekerjaan tentang aturan keterbagian dalam keterbagian dalam pembuktian; batasnya tegas pada latihan "4×22" berkunci 88. Pokok membandingkan ruas tidak dibahas di sini.</p>
+  <p>Terbatas pada hasil kali bilangan berurutan dan faktorisasi polinomial berderajat $\le 5$; rumus Legendre lengkap untuk $v_p(n!)$ berada di Teori Bilangan lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Aturan keterbagian pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Aturan keterbagian dalam rangkaian keterbagian dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyempurnakan pembagian kasus sisa Subbab 8.C dengan teknik faktorisasi yang jauh lebih ringkas. Rujukan: D'Angelo & West (2000), Bab 5 & Bab 6; Burton (2011), Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hasil kali $k$ bilangan berurutan hanya berlaku untuk bilangan positif, padahal tetap berlaku jika memuat nol atau bilangan negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sifat FPB, identitas Bezout, dan lema Euklides</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membuktikan identitas Bézout dan lema Euklides ($p \mid ab \implies p \mid a \lor p \mid b$) sebagai pilar Teorema Dasar Aritmatika.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan eksistensi kombinasi linear $\gcd(a, b) = ax + by$ dan menggunakannya untuk membuktikan lema Euklides serta ketunggalan faktorisasi prima.</p>
+  <h4>Poin bahasan</h4>
+  <p>Algoritma Euklides mundur; bukti identitas Bézout lewat Prinsip Urutan Rapi pada himpunan $\{ax + by > 0\}$; pembuktian lema Euklides: jika $\gcd(a, b) = 1$ dan $a \mid bc$, maka $a \mid c$; konsekuensi untuk bilangan prima $p \mid ab$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$d = \gcd(a, b)$ adalah pembagi persekutuan positif terbesar dari $a$ dan $b$ (tidak keduanya nol); identitas Bézout: $\exists x, y \in \mathbb{Z}, ax + by = \gcd(a, b)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Untuk membuktikan $\gcd(a, b) = 1 \land a \mid bc \implies a \mid c$, tulis $1 = ax + by$. 2) Kalikan kedua ruas dengan $c$: $c = acx + bcy$. 3) Karena $a \mid acx$ dan $a \mid bc$, simpulkan $a \mid c$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan jika $p$ prima dan $p \mid ab$, maka $p \mid a$ atau $p \mid b$. Jika $p \mid a$, selesai. Jika $p \nmid a$, karena $p$ prima maka $\gcd(p, a) = 1$. Menurut Bézout, $px + ay = 1$, kalikan $b$ menjadi $pbx + aby = b$. Karena $p \mid pbx$ dan $p \mid aby$, maka $p \mid b$. Latihan: Jika $\gcd(a, b) = 1$, buktikan $\gcd(a + b, ab) = 1$. Kunci: Andaikan prima $p$ membagi $a+b$ dan $ab$; menurut lema Euklides $p \mid a$ atau $p \mid b$, dan karena $p \mid (a+b)$, maka $p$ membagi keduanya, kontradiksi dengan $\gcd(a,b)=1$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas struktur pembuktian Bézout dan lema Euklides; soal hitungan FPB/KPK rutin sudah dicakup di Buku 41.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti algoritma pembagian Subbab 10.A dan melengkapi bukti irasionalitas di Subbab 6.B. Rujukan: Burton (2011), Bab 2 §2.2–2.3; Velleman (2019), Bab 7 §7.1–7.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim $d \mid ab \implies d \mid a \lor d \mid b$ berlaku untuk sembarang $d$ komposit (padahal gagal untuk $6 \mid 2 \times 3$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kongruensi modulo dalam pembuktian sisa pangkat dan kuadrat sempurna</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan notasi kongruensi Gauss $a \equiv b \pmod m$ dan sifat kompatibilitasnya terhadap penjumlahan, perkalian, serta perpangkatan dalam bukti.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan aritmatika modulo untuk menyederhanakan pangkat besar, membuktikan keterbagian, dan menyaring residu kuadratik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Definisi $a \equiv b \pmod m \iff m \mid (a - b)$; bukti bahwa kongruensi adalah relasi ekuivalensi; sifat penjumlahan dan perkalian modulo; aturan pembatalan yang memerlukan syarat $\gcd(c, m) = 1$; tabel residu kuadrat modulo $3, 4, 5, 8$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$a \equiv b \pmod m \iff \exists k \in \mathbb{Z}, a - b = km$; jika $a \equiv b \pmod m$, maka $a^n \equiv b^n \pmod m$ untuk $n \in \mathbb{N}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Ganti bilangan besar dengan wakil terkecilnya (termasuk wakil negatif seperti $-1$) modulo $m$. 2) Gunakan perpangkatan berulang atau pola siklus sisa. 3) Untuk membuktikan $m \mid E$, tunjukkan $E \equiv 0 \pmod m$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $7 \mid (2^{3n} - 1)$ untuk setiap $n \in \mathbb{N}$. Karena $2^3 = 8 \equiv 1 \pmod 7$, maka $2^{3n} = (2^3)^n \equiv 1^n = 1 \pmod 7$, sehingga $2^{3n} - 1 \equiv 0 \pmod 7$. Latihan: Buktikan tidak ada bilangan kuadrat sempurna yang memiliki dua digit terakhir $75$ atau bersisa $3$ saat dibagi $4$, serta uji apakah $x^2 + y^2 + z^2 = 8k + 7$ punya solusi bulat. Kunci: Modulo $8$, kuadrat hanya bersisa $0, 1, 4$; jumlah tiga elemen $\{0,1,4\}$ tidak pernah kongruen $7 \pmod 8$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada sifat kongruensi dasar dan residu kuadratik kecil; Teorema Sisa Cina penuh dan invers modulo tingkat lanjut dibahas di Teori Bilangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyederhanakan partisi sisa Subbab 8.C dan menjadi dasar Teorema Kecil Fermat di Subbab 10.F. Rujukan: Velleman (2019), Bab 7 §7.3; Burton (2011), Bab 4 §4.1–4.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret faktor bersama pada kongruensi ($ca \equiv cb \pmod m \implies a \equiv b \pmod m$) tanpa membagi modulusnya dengan $\gcd(c, m)$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Aplikasi teorema kecil Fermat (bentuk dasar) pada bukti keterbagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas Teorema Kecil Fermat untuk bilangan prima $p$ beserta penggunaannya dalam membuktikan keterbagian pangkat tinggi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan Teorema Kecil Fermat ($a^p \equiv a \pmod p$ dan $a^{p-1} \equiv 1 \pmod p$ bila $p \nmid a$) dalam pembuktian keterbagian.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dua bentuk pernyataan Teorema Kecil Fermat; garis besar pembuktiannya melalui himpunan residu $\{a, 2a, \dots, (p-1)a\} \pmod p$; pentingnya memeriksa syarat $\gcd(a, p) = 1$; contoh pada prima $5, 7, 11, 13$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $p$ prima: $\forall a \in \mathbb{Z}, a^p \equiv a \pmod p$; jika $p \nmid a$, maka $a^{p-1} \equiv 1 \pmod p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pastikan modulus $p$ adalah bilangan prima. 2) Periksa apakah $p \mid a$; jika ya, $a^k \equiv 0 \pmod p$. 3) Jika $p \nmid a$, reduksi eksponen $k$ modulo $(p-1)$ dengan menulis $k = (p-1)q + r$, sehingga $a^k \equiv a^r \pmod p$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $7 \mid (3^{100} - 4)$ atau tentukan sisa $3^{100}$ dibagi $7$. Karena $7$ prima dan $7 \nmid 3$, Fermat memberi $3^6 \equiv 1 \pmod 7$. Karena $100 = 6(16) + 4$, maka $3^{100} \equiv (3^6)^{16} \cdot 3^4 \equiv 1 \cdot 81 \equiv 4 \pmod 7$, jadi $7 \mid (3^{100} - 4)$. Latihan: Buktikan $13 \mid (2^{70} + 3^{70})$. Kunci: $2^{12} \equiv 1$ dan $3^{12} \equiv 1 \pmod{13}$; $70 = 12(5)+10$, dan $2^{10} = 1024 \equiv 10 \equiv -3$, serta $3^3 = 27 \equiv 1 \implies 3^{10} \equiv 3 \pmod{13}$, jumlahnya $-3 + 3 \equiv 0 \pmod{13}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas bentuk dasar Teorema Kecil Fermat untuk modulus prima; Teorema Euler $\varphi(m)$ untuk modulus komposit adalah perluasan lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 dengan memadukan lema pembatalan Subbab 10.D–10.E ke dalam teorema eksponensial prima. Rujukan: Burton (2011), Bab 5 §5.2; Velleman (2019), Bab 7 §7.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan $a^{p-1} \equiv 1 \pmod p$ saat $p$ bukan bilangan prima (misal memakai $p=4$ atau $p=9$) atau saat $p$ membagi $a$.</p>
 
   </details>
 
@@ -2673,199 +1429,136 @@
 <details>
 <summary><h2>Bab 11: Ketaksamaan sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membandingkan ruas; Contoh pada ketaksamaan sederhana; Menulis bukti pada ketaksamaan sederhana; Memeriksa celah bukti pada ketaksamaan sederhana; Menguji dengan contoh pada ketaksamaan sederhana — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketaksamaan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membekali pembaca dengan teknik pembuktian ketaksamaan aljabar dan aritmatika elementer: aksioma urutan, melengkapkan kuadrat, AM-GM dua-tiga suku, ketaksamaan segitiga, serta Cauchy-Schwarz sederhana dan teleskopik.</p>
 
   <details>
-  <summary><h3>A. Membandingkan ruas</h3></summary>
+  <summary><h3>A. Aksioma urutan bilangan real dan sifat dasar pertidaksamaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini merapikan sifat-sifat dasar pertidaksamaan ($<, \le, >, \ge$) pada $\mathbb{R}$ dan syarat pemeliharaan arah tanda saat melakukan manipulasi aljabar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membandingkan ruas dengan tepat, sebagai bagian dari penguasaan ketaksamaan sederhana.</p>
+  <p>Pembaca mampu membuktikan pertidaksamaan linear dan pecahan sederhana menggunakan sifat penjumlahan, perkalian bertanda, dan pembalikan invers bilangan positif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah pemeriksaan hasil pekerjaan tentang Aturan keterbagian dan sebelum contoh, dan tekanan membandingkan ruas tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "9 &gt; 5 dan 5 &gt; 2, simpulkan" dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 &gt; 2</li>
-    <li>Kebiasaan memeriksa kembali jawaban membandingkan ruas dengan jalan balik, terutama sesudah mengerjakan "9 &gt; 5 dan 5 &gt; 2, simpulkan" yang berkunci 9 &gt.</li>
-  </ul>
+  <p>Sifat monoton penjumlahan ($a < b \implies a+c < b+c$); syarat perkalian dan pembalikan pecahan ($0 < a < b \implies 1/a > 1/b > 0$); kapan pengkuadratan kedua ruas sah ($a, b \ge 0$); metode selisih ($A \ge B \iff A - B \ge 0$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan ruas berarti pokok yang dikerjakan pada contoh berikut dalam ketaksamaan sederhana: Contoh: perhatikan contoh ketaksamaan: 9 &gt; 6 dan 6 &gt; 4, maka 9 &gt; 4 karena urutan membesar bersifat menular (transitif). Pengerjaan: 9 lebih besar daripada 6, dan 6 lebih besar daripada 4, seh</p>
+  <p>$a < b \iff b - a \in \mathbb{R}^+$; untuk $a, b > 0$, $a < b \iff a^2 < b^2 \iff \frac{1}{a} > \frac{1}{b}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa membandingkan ruas: mulai dari kunci 9 &gt; 2, telusuri kembali langkah contoh pada ketaksamaan sederhana, dan pastikan latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan" memang menuntut langkah yang sama.</p>
+  <p>1) Pindahkan seluruh suku ke satu ruas untuk membentuk $A - B \ge 0$. 2) Jika melibatkan pecahan, samakan penyebut tanpa mengalikan silang penyebut yang tandanya belum pasti. 3) Verifikasi tanda faktor pembentuk sebelum menarik kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perhatikan contoh ketaksamaan: 9 &gt; 6 dan 6 &gt; 4, maka 9 &gt; 4 karena urutan membesar bersifat menular (transitif). Pengerjaan: 9 lebih besar daripada 6, dan 6 lebih besar daripada 4, sehingga 9 pasti lebih besar daripada 4. Latihan: 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2.</p>
+  <p>Contoh: Buktikan untuk $a, b > 0$, jika $a < b$ maka $\frac{a}{b} < \frac{a+1}{b+1}$. Hitung selisihnya: $\frac{a+1}{b+1} - \frac{a}{b} = \frac{b(a+1) - a(b+1)}{b(b+1)} = \frac{b - a}{b(b+1)}$. Karena $b - a > 0$ dan $b(b+1) > 0$, selisih bernilai positif. Latihan: Buktikan jika $0 < x < 1$, maka $\frac{x}{1+x} < x$. Kunci: Karena $1+x > 1 > 0$ dan $x > 0$, membagi $x$ dengan $1+x$ memperkecil nilainya, atau hitung $x - \frac{x}{1+x} = \frac{x^2}{1+x} > 0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya membandingkan ruas; begitu pembahasan menyentuh contoh pada ketaksamaan sederhana, wilayahnya berpindah ke subbab berikutnya dalam ketaksamaan sederhana.</p>
+  <p>Hanya membahas teknik selisih dan manipulasi urutan aljabar dasar; ketaksamaan yang memerlukan kuadrat atau AM-GM dibahas pada Subbab 11.B–11.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah pemeriksaan hasil pekerjaan tentang Aturan keterbagian, urutan ketaksamaan sederhana berlanjut ke membandingkan ruas; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok ketaksamaan sederhana pada subbab membandingkan ruas: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Mengembangkan deduksi urutan dari Subbab 3.E menjadi teknik bukti lengkap untuk Subbab 11.B–11.E. Rujukan: D'Angelo & West (2000), Bab 1 §1.2; G. H. Hardy, J. E. Littlewood, & G. Pólya, *Inequalities* (ed. ke-2, Cambridge University Press, 1952), Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada membandingkan ruas karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 9 &gt.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada ketaksamaan sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari membandingkan ruas yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menulis bukti dikerjakan.</li>
-    <li>Keterampilan menuntaskan "kesalahan menyimpulkan x &gt; −4 dari −x &gt; 4?" dalam konteks ketaksamaan sederhana sampai memperoleh kunci arah harus dibalik menjadi x &lt; −4</li>
-    <li>Ketelitian membedakan contoh dan latihan pada contoh pada ketaksamaan sederhana: contoh memberi jalan, sedangkan "kesalahan menyimpulkan x &gt; −4 dari −x &gt; 4?" menuntut pengerjaan baru berkunci arah harus dibalik menjadi x &lt.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketaksamaan a &gt; b berarti selisih a − b positif; a ≥ b berarti a − b tidak negatif (positif atau nol). Arah ketaksamaan berbalik bila kedua ruas dikali atau dibagi bilangan negatif; pada ketaksamaan sederhana setiap langkah wajib menjaga arah tanda kecuali pada perkalian atau pembagian negatif itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ketaksamaannya, lakukan operasi yang sama pada kedua ruas, balik arah tanda bila mengalikan atau membagi dengan bilangan negatif, lalu periksa hasil akhir dengan mengganti satu bilangan uji ke soal semula.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kesalahan: dari −2x &gt; 6 disimpulkan x &gt; −3; arah tanda tidak dibalik padahal kedua ruas dibagi bilangan negatif, perbaikan yang benar ialah x &lt; −3. Latihan: kesalahan menyimpulkan x &gt; −4 dari −x &gt; 4? Kunci: arah harus dibalik menjadi x &lt; −4.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada ketaksamaan sederhana pada ketaksamaan sederhana dibatasi sampai pembaca menuntaskan latihan "kesalahan menyimpulkan x &gt; −4 dari −x &gt; 4?" berkunci arah harus dibalik menjadi x &lt; bahasan menulis bukti pada ketaksamaan sederhana dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah membandingkan ruas, urutan ketaksamaan sederhana berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok ketaksamaan sederhana pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengalikan silang pertidaksamaan $\frac{1}{x} < 2$ menjadi $1 < 2x$ tanpa memisahkan kasus $x > 0$ dan $x < 0$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti pada ketaksamaan sederhana</h3></summary>
+  <summary><h3>B. Pembuktian ketaksamaan dengan teknik melengkapkan kuadrat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memanfaatkan sifat trivial bahwa kuadrat setiap bilangan real selalu tak negatif ($u^2 \ge 0$) untuk membuktikan berbagai ketaksamaan simetris.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis bukti secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu memfaktorkan selisih dua ruas menjadi jumlah kuadrat untuk membuktikan ketaksamaan aljabar dua dan tiga variabel beserta syarat kesamaannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menulis bukti pada ketaksamaan sederhana — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
+  <p>Prinsip $u^2 \ge 0$ dengan kesamaan tepat saat $u = 0$; identitas $a^2 + b^2 \ge 2ab$; identitas tiga suku $a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}[(a-b)^2 + (b-c)^2 + (c-a)^2] \ge 0$; menentukan kapan tanda $=$ terjadi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada ketaksamaan sederhana, menulis bukti pada ketaksamaan sederhana dibahas lewat pengerjaan contohnya sendiri: Contoh dalam percakapan: guru bertanya kepada Putri di perpustakaan kecil tentang contoh ketaksamaan: 11 &gt; 8 dan 8 &gt; 5 maka 11 &gt; 5 karena urutan membesar bersifat menular (transitif). Putri m Pengertian itu yang dipakai pada latihan subbab ini.</p>
+  <p>Untuk semua $u_1, \dots, u_k \in \mathbb{R}$, $\sum_{i=1}^k u_i^2 \ge 0$, dan $\sum_{i=1}^k u_i^2 = 0 \iff u_1 = \dots = u_k = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menulis bukti dapat ditulis bernomor: (1) baca persoalan ketaksamaan sederhana dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kedua perbandingan dirantai pada bilangan tengah yang sama; (3) uji pada latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan."; (4) cocokkan dengan kunci 9 &gt; 2.</p>
+  <p>1) Kurangkan ruas kanan dari ruas kiri dan hilangkan pecahan bila penyebutnya pasti positif. 2) Kelompokkan suku kuadrat dan silang menjadi bentuk $(x - y)^2$ atau $(ax + by)^2$. 3) Simpulkan ketaksamaan dari jumlah kuadrat tak negatif dan selesaikan $u_i = 0$ untuk syarat kesamaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Putri di perpustakaan kecil tentang contoh ketaksamaan: 11 &gt; 8 dan 8 &gt; 5 maka 11 &gt; 5 karena urutan membesar bersifat menular (transitif). Putri menjawab sambil menulis: kedua perbandingan dirantai pada bilangan tengah yang sama. Guru menutup dengan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2.</p>
+  <p>Contoh: Buktikan $\forall a, b, c \in \mathbb{R}, a^2 + b^2 + c^2 \ge ab + bc + ca$. Kalikan $2$ pada selisihnya: $2(a^2+b^2+c^2 - ab - bc - ca) = (a-b)^2 + (b-c)^2 + (c-a)^2 \ge 0$. Kesamaan terjadi tepat saat $a = b = c$. Latihan: Buktikan $\forall x, y \in \mathbb{R}, x^2 + y^2 + 1 \ge xy + x + y$. Kunci: Kalikan $2$ menjadi $(x-y)^2 + (x-1)^2 + (y-1)^2 \ge 0$; kesamaan saat $x = y = 1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menulis bukti pada ketaksamaan sederhana dalam ketaksamaan sederhana; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok memeriksa celah bukti pada ketaksamaan sederhana tidak dibahas di sini.</p>
+  <p>Terbatas pada ketaksamaan polinomial berderajat dua dan empat yang dapat dinyatakan sebagai jumlah kuadrat; ketaksamaan derajat tinggi dan Schur tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan ketaksamaan sederhana berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada ketaksamaan sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa celah bukti dengan tepat, sebagai bagian dari penguasaan ketaksamaan sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa memeriksa celah bukti ditempatkan pada rangkaian ketaksamaan sederhana dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
-    <li>Kebiasaan memeriksa kembali jawaban memeriksa celah bukti pada ketaksamaan sederhana dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa celah bukti pada ketaksamaan sederhana berarti pokok yang dikerjakan pada contoh berikut dalam ketaksamaan sederhana: Catatan kerja Sinta di serambi masjid selagi mengukur keperluan lomba kelas: persoalannya ialah contoh ketaksamaan: 5 &gt; 4 dan 4 &gt; 3 maka 5 &gt; 3 karena urutan membesar bersifat menular (transit</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa celah bukti dalam ketaksamaan sederhana, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kedua perbandingan dirantai pada bilangan tengah yang sama — kemudian menguji diri pada "9 &gt; 5 dan 5 &gt; 2, simpulkan." yang jawabannya 9 &gt; 2.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Sinta di serambi masjid selagi mengukur keperluan lomba kelas: persoalannya ialah contoh ketaksamaan: 5 &gt; 4 dan 4 &gt; 3 maka 5 &gt; 3 karena urutan membesar bersifat menular (transitif). Tulisannya berbunyi: kedua perbandingan dirantai pada bilangan tengah yang sama. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan ketaksamaan sederhana dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya memeriksa celah bukti pada ketaksamaan sederhana; begitu pembahasan menyentuh menguji dengan contoh pada ketaksamaan sederhana, wilayahnya berpindah ke subbab berikutnya dalam ketaksamaan sederhana.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian ketaksamaan sederhana. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menguji dengan contoh pada ketaksamaan sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji dengan contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum arti invarian, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "periksa 2(3k+1) = 6k+1" dalam konteks ketaksamaan sederhana sampai memperoleh kunci keliru</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menguji dengan contoh pada ketaksamaan sederhana: contoh memberi jalan, sedangkan "periksa 2(3k+1) = 6k+1" menuntut pengerjaan baru berkunci keliru.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa kesalahan bukti berarti mencari baris tempat kesalahan itu pertama kali masuk, bukan menunjuk kesimpulan akhirnya. Kesalahan yang masuk awal menyebar ke semua baris sesudahnya; memperbaikinya harus pada baris masuknya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bukti dari atas, periksa tiap baris dengan baris sebelumnya, dan berhenti pada baris pertama yang hasilnya tidak mengikuti.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baris "2m + 2(2n+1) = 2m + 4n + 2" benar; baris berikutnya "= 2(m + 2n + 2)" keliru sebab seharusnya +1 di dalam kurung — di situlah letak masuknya kesalahan. Latihan: periksa 2(3k+1) = 6k+1. Kunci: keliru, seharusnya 6k+2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menguji dengan contoh pada ketaksamaan sederhana pada ketaksamaan sederhana dibatasi sampai pembaca menuntaskan latihan "periksa 2(3k+1) = 6k+1" berkunci keliru; bahasan arti invarian dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa celah bukti, urutan ketaksamaan sederhana berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok ketaksamaan sederhana pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan metode selisih Subbab 11.A dan menjadi fondasi bukti AM-GM dua variabel di Subbab 11.C. Rujukan: Zeitz (2017), Bab 5 §5.5; Hardy, Littlewood, & Pólya (1952), Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh pada ketaksamaan sederhana adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 2(3k+1) = 6k+1" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci keliru.</p>
+  <p>Menulis langkah mundur (mengasumsikan ketaksamaan yang ingin dibuktikan lalu menurunkan $0 \le (a-b)^2$) tanpa menegaskan bahwa langkahnya dibaca dari bawah ke atas atau bersifat ekuivalen.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ketaksamaan AM-GM dua dan tiga variabel beserta syarat kesamaannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membuktikan dan menerapkan Ketaksamaan Rata-Rata Aritmatika dan Geometrik (AM-GM) untuk dua dan tiga bilangan tak negatif.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan AM-GM untuk $n=2$ dan $n=3$ serta menerapkannya untuk menaksir nilai minimum atau maksimum ekspresi aritmatika positif.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bukti AM-GM $2$ variabel lewat $(\sqrt{a}-\sqrt{b})^2 \ge 0$; bukti AM-GM $3$ variabel lewat identitas $x^3+y^3+z^3 - 3xyz = \frac{1}{2}(x+y+z)[(x-y)^2+(y-z)^2+(z-x)^2]$; strategi memecah suku agar hasil kali konstan; wajibnya memeriksa syarat kesamaan dapat dicapai.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $a, b \ge 0$: $\frac{a+b}{2} \ge \sqrt{ab}$ (sama saat $a=b$); untuk $a, b, c \ge 0$: $\frac{a+b+c}{3} \ge \sqrt[3]{abc}$ (sama saat $a=b=c$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pastikan seluruh suku bernilai tak negatif. 2) Jika menaksir jumlah, pecah suku sedemikian rupa sehingga hasil kali semua suku menghasilkan konstanta bebas variabel. 3) Verifikasi apakah ada nilai variabel dalam domain yang membuat seluruh suku AM-GM sama besar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan nilai minimum $f(x) = x + \frac{4}{x}$ untuk $x > 0$ beserta pembuktiannya. Dengan AM-GM: $x + \frac{4}{x} \ge 2\sqrt{x \cdot \frac{4}{x}} = 4$. Kesamaan terjadi saat $x = 4/x \implies x = 2 > 0$ (tercapai). Jadi nilai minimumnya $4$. Latihan: Buktikan $(a + b)(b + c)(c + a) \ge 8abc$ untuk $a, b, c \ge 0$. Kunci: Terapkan AM-GM pada tiap faktor: $a+b \ge 2\sqrt{ab}$, $b+c \ge 2\sqrt{bc}$, $c+a \ge 2\sqrt{ca}$, lalu kalikan ketiganya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas AM-GM untuk $2$ dan $3$ variabel (serta perkalian faktornya); bukti AM-GM umum untuk $n$ variabel dengan induksi maju-mundur Cauchy dapat dijadikan pengayaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan teknik kuadrat Subbab 11.B dan berpasangan dengan Cauchy-Schwarz di Subbab 11.E. Rujukan: Zeitz (2017), Bab 5 §5.5; J. Michael Steele, *The Cauchy-Schwarz Master Class* (Cambridge University Press, 2004), Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan AM-GM secara terpisah pada beberapa suku lalu menyimpulkan batas minimumnya tercapai tanpa memeriksa apakah syarat kesamaannya konsisten secara bersamaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ketaksamaan segitiga dan taksiran batas nilai</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membuktikan ketaksamaan segitiga $|a+b| \le |a| + |b|$ beserta variasinya untuk menaksir selisih dan batas atas/bawah ekspresi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan ketaksamaan segitiga dan versi selisihnya ($||a|-|b|| \le |a-b|$) serta menggunakannya untuk menaksir batas nilai fungsi aritmatika.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bukti $|a+b| \le |a|+|b|$ menggunakan $-|x| \le x \le |x|$ atau pengkuadratan $|a+b|^2 \le (|a|+|b|)^2$; syarat kesamaan ($ab \ge 0$); penurunan ketaksamaan segitiga terbalik $||a|-|b|| \le |a-b|$; perumuman ke $n$ suku lewat induksi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\forall a, b \in \mathbb{R}, |a + b| \le |a| + |b|$ dan $||a| - |b|| \le |a - b|$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Untuk menaksir batas atas $|E|$, pecah $E$ menjadi jumlah beberapa suku lalu terapkan $|A + B| \le |A| + |B|$. 2) Untuk menaksir batas bawah $|A - B|$, gunakan $|A - B| \ge ||A| - |B||$. 3) Untuk syarat kesamaan, periksa apakah tanda seluruh suku yang dijumlahkan searah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan jika $|x - 3| < 0{,}1$ dan $|y - 5| < 0{,}2$, maka $|(x + y) - 8| < 0{,}3$. Bukti: $|(x+y) - 8| = |(x-3) + (y-5)| \le |x-3| + |y-5| < 0{,}1 + 0{,}2 = 0{,}3$. Latihan: Buktikan $|a + b| = |a| + |b| \iff ab \ge 0$ untuk $a, b \in \mathbb{R}$. Kunci: Kuadratkan kedua ruas menjadi $a^2 + 2ab + b^2 = a^2 + 2|ab| + b^2 \iff ab = |ab| \iff ab \ge 0$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada garis bilangan real $\mathbb{R}$; ketaksamaan segitiga di ruang vektor $\mathbb{R}^n$ dan bilangan kompleks dibahas di Aljabar Linear atau Analisis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan sifat nilai mutlak dari Subbab 8.B dan melengkapi alat taksiran batas sebelum Cauchy-Schwarz di Subbab 11.E. Rujukan: Hammack (2018), Bab 13 §13.1; D'Angelo & West (2000), Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $|a - b| \le |a| - |b|$ (tanda kurang di ruas kanan keliru arah; yang benar $|a - b| \le |a| + |b|$ atau $|a - b| \ge ||a| - |b||$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ketaksamaan Cauchy-Schwarz dua-tiga suku dan teknik teleskopik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan bentuk aljabar ketaksamaan Cauchy-Schwarz untuk $2$–$3$ suku serta pembuktian ketaksamaan deret melalui penjumlahan teleskopik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan ketaksamaan Cauchy-Schwarz untuk $2$ dan $3$ variabel serta menaksir jumlah pecahan atau akar menggunakan perbandingan deret teleskopik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bukti $(a_1^2 + a_2^2)(b_1^2 + b_2^2) - (a_1b_1 + a_2b_2)^2 = (a_1b_2 - a_2b_1)^2 \ge 0$; bentuk Titu (Engel) $\frac{x_1^2}{y_1} + \frac{x_2^2}{y_2} \ge \frac{(x_1+x_2)^2}{y_1+y_2}$ ($y_i > 0$); menaksir $\sum_{k=2}^n \frac{1}{k^2} < 1$ dengan $\frac{1}{k^2} < \frac{1}{k(k-1)} = \frac{1}{k-1} - \frac{1}{k}$.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cauchy-Schwarz ($n=2,3$): $(\sum_{i=1}^n a_i^2)(\sum_{i=1}^n b_i^2) \ge (\sum_{i=1}^n a_i b_i)^2$, dengan kesamaan bila $(a_i)$ dan $(b_i)$ sebanding.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pada Cauchy-Schwarz, identifikasi pasangan $(a_i, b_i)$ sehingga hasil kali $a_i b_i$ sesuai dengan suku target. 2) Pada teleskopik, ganti suku umum $t_k$ dengan batas atas/bawah $g(k) - g(k+1)$ agar suku tengah saling meniadakan saat dijumlahkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buktikan $\sum_{k=1}^n \frac{1}{k^2} < 2$ untuk semua $n \ge 1$. Untuk $k \ge 2$, $\frac{1}{k^2} < \frac{1}{(k-1)k} = \frac{1}{k-1} - \frac{1}{k}$. Jumlahkan dari $k=2$ hingga $n$: $1 + \sum_{k=2}^n \left(\frac{1}{k-1} - \frac{1}{k}\right) = 1 + \left(1 - \frac{1}{n}\right) = 2 - \frac{1}{n} < 2$. Latihan: Jika $a, b, c > 0$ dan $a + b + c = 1$, buktikan $a^2 + b^2 + c^2 \ge \frac{1}{3}$ menggunakan Cauchy-Schwarz. Kunci: $(a^2+b^2+c^2)(1^2+1^2+1^2) \ge (a+b+c)^2 = 1 \implies a^2+b^2+c^2 \ge 1/3$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup Cauchy-Schwarz berdimensi $2$–$3$ dan penaksiran teleskopik berhingga; deret tak hingga dan ruang hasil kali dalam berada di Kalkulus/Aljabar Linear.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 dengan memadukan teknik kuadrat (Subbab 11.B) dan strategi pemecahan masalah olimpiade (Zeitz). Rujukan: Steele (2004), Bab 1; Zeitz (2017), Bab 5 §5.3 & §5.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan bentuk Titu $\sum \frac{x_i^2}{y_i} \ge \frac{(\sum x_i)^2}{\sum y_i}$ ketika penyebut $y_i$ bisa bernilai negatif atau nol.</p>
+
   </details>
 
 </details>
@@ -2873,232 +1566,136 @@
 <details>
 <summary><h2>Bab 12: Invarian dan kemonotonan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Arti invarian; Contoh pada invarian dan kemonotonan; Menulis bukti pada invarian dan kemonotonan; Memeriksa celah bukti pada invarian dan kemonotonan; Menyusun argumen pada invarian dan kemonotonan; penerapan Arti invarian pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan invarian dan kemonotonan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan salah satu strategi pembuktian proses paling kuat dalam matematika: menemukan kuantitas yang tetap (invarian), kuantitas yang berubah satu arah (monovarian), pewarnaan periodik, serta prinsip ekstremal.</p>
 
   <details>
-  <summary><h3>A. Arti invarian</h3></summary>
+  <summary><h3>A. Konsep keadaan, operasi transisi, dan kuantitas invarian I(S)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memformalkan model sistem diskret yang terdiri dari keadaan awal, aturan transisi, dan fungsi invarian untuk membuktikan ketercapaian atau ketidakcapaian keadaan akhir.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil arti invarian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu memodelkan masalah proses berulang ke dalam keadaan $S_t$ dan operasi transisi $T$, serta mendefinisikan kuantitas invarian $I(S)$ yang bernilai tetap di setiap langkah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari menguji dengan contoh yang mendahuluinya, subbab ini menekankan arti invarian; sesudahnya barulah contoh dikerjakan.</li>
-    <li>Keterampilan menuntaskan "9 + 11 sesudah +2 dan −2" dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 20 (11 + 9)</li>
-    <li>Ketelitian membedakan contoh dan latihan pada arti invarian: contoh memberi jalan, sedangkan "9 + 11 sesudah +2 dan −2" menuntut pengerjaan baru berkunci tetap 20 (11 + 9).</li>
-  </ul>
+  <p>Definisi sistem transisi $S_0 \to S_1 \to S_2 \to \dots$; syarat invarian: $I(T(S)) = I(S)$ untuk setiap operasi yang sah; logika kontraposisi: jika $I(S_{\text{target}}) \ne I(S_0)$, maka $S_{\text{target}}$ mustahil dicapai; perbedaan invarian dengan syarat cukup.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Invarian adalah besaran yang tidak berubah selama operasi dilakukan, misalnya jumlah dua bilangan yang tetap ketika satu ditambah dan yang lain dikurangi dengan besar yang sama. Menemukan invarian sering menjadi kunci bukti keadaan akhir.</p>
+  <p>Fungsi $I$ adalah invarian terhadap transisi $T$ jika $\forall S, I(T(S)) = I(S)$ (atau kongruen terhadap suatu modulus $m$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung besaran sebelum operasi, lakukan operasi satu kali, hitung lagi, dan nyatakan besaran yang sama pada kedua hitungan itu sebagai invarian.</p>
+  <p>1) Nyatakan keadaan $S$ sebagai tupel atau himpunan angka. 2) Catat perubahan tepat yang ditimbulkan oleh operasi $T$ pada jumlah, hasil kali, atau selisih elemen. 3) Bentuk fungsi $I(S)$ yang perubahannya saling meniadakan (bernilai $0$) dan bandingkan $I(S_0)$ dengan $I(S_{\text{target}})$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 12 + 8 = 20; sesudah yang pertama ditambah 3 dan kedua dikurangi 3 menjadi 15 + 5 = 20 — jumlahnya invarian, tetap 20. Latihan: 9 + 11 sesudah +2 dan −2. Kunci: tetap 20 (11 + 9).</p>
+  <p>Contoh: Di papan tulis tertulis angka $1, 2, \dots, 10$. Setiap langkah hapus dua angka $a, b$ dan tulis $a + b - 1$. Tentukan angka terakhir yang tersisa. Misalkan $I(S) = \sum (x - 1)$. Menghapus $a, b$ dan menulis $a+b-1$ mengubah $\sum (x-1)$ sebesar $(a+b-1-1) - (a-1) - (b-1) = 0$. Awalnya $\sum_{x=1}^{10} (x-1) = 45$, sehingga saat tersisa 1 angka $z$, $z - 1 = 45 \implies z = 46$. Latihan: Jika operasi diganti menulis $a + b + ab$, cari invarian dan angka akhirnya untuk daftar $1, 2, 3, 4$. Kunci: Gunakan $I(S) = \prod (x + 1)$ karena $(a+b+ab)+1 = (a+1)(b+1)$; awalnya $2 \cdot 3 \cdot 4 \cdot 5 = 120$, jadi angka akhir $119$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup arti invarian pada invarian dan kemonotonan dibatasi sampai pembaca menuntaskan latihan "9 + 11 sesudah +2 dan −2" berkunci tetap 20 (11 + 9); bahasan contoh pada invarian dan kemonotonan dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas invarian aljabar dan aritmatika diskret dasar; invarian topologi atau teori simpul tidak termasuk.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji dengan contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju arti invarian sebagai tekanan baru pada invarian dan kemonotonan. Sumber belajar yang sejalan untuk pokok invarian dan kemonotonan pada subbab arti invarian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pada invarian dan kemonotonan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari arti invarian yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menulis bukti dikerjakan.</li>
-    <li>Keterampilan menuntaskan "jumlah 4+9+3 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 16</li>
-    <li>Kewaspadaan terhadap kekeliruan khas contoh pada invarian dan kemonotonan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada invarian dan kemonotonan, contoh pada invarian dan kemonotonan dibahas lewat pengerjaan contohnya sendiri: Contoh: Bagas sedang memeriksa ukuran peralatan di pos ronda ketika menjumpai persoalan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah  Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam invarian dan kemonotonan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh — kemudian menguji diri pada "jumlah 4+9+3 sesudah ditukar urutan." yang jawabannya tetap 16.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang memeriksa ukuran peralatan di pos ronda ketika menjumpai persoalan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan jumlah 4+9+3 sesudah ditukar urutan. Kunci: tetap 16.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada contoh pada invarian dan kemonotonan dalam invarian dan kemonotonan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok menulis bukti pada invarian dan kemonotonan tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah arti invarian, urutan invarian dan kemonotonan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada invarian dan kemonotonan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai invarian dan kemonotonan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada menulis bukti: pengertian pokoknya dalam invarian dan kemonotonan</li>
-    <li>Keterampilan menuntaskan "selisih 15 dan 5 sesudah keduanya ditambah 3" dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 10</li>
-    <li>Kebiasaan memeriksa kembali jawaban menulis bukti pada invarian dan kemonotonan dengan jalan balik, terutama sesudah mengerjakan "selisih 15 dan 5 sesudah keduanya ditambah 3" yang berkunci tetap 10.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bukti invarian menuntut besaran yang tetap disebut pada kalimat pertama, ditunjukkan tidak berubah oleh satu langkah operasi, dan dipakai menyimpulkan keadaan akhir. Bukti tanpa menyebut besarannya sejak awal tidak dapat diikuti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebutkan besaran invarian, hitung sebelum operasi, hitung sesudah satu operasi, nyatakan keduanya sama, dan gunakan kesamaan itu untuk menyimpulkan keadaan akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jumlah dua bilangan 15 + 5 = 20 tetap 20 sesudah ditukar menjadi 5 + 15; invarian jumlah dipakai menyimpulkan total akhir tetap 20. Latihan: selisih 15 dan 5 sesudah keduanya ditambah 3. Kunci: tetap 10.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menulis bukti pada invarian dan kemonotonan; begitu pembahasan menyentuh memeriksa celah bukti pada invarian dan kemonotonan, wilayahnya berpindah ke subbab berikutnya dalam invarian dan kemonotonan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis bukti dalam rangkaian invarian dan kemonotonan. Sumber belajar yang sejalan untuk pokok invarian dan kemonotonan pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Memperumum gagasan paritas tetap dari Subbab 9.B dan 9.E menjadi konsep invarian umum yang dipakai di Subbab 12.B–12.D. Rujukan: Engel (1998), Bab 1 (*The Invariance Principle*); Zeitz (2017), Bab 3 §3.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menulis bukti pada invarian dan kemonotonan karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "selisih 15 dan 5 sesudah keduanya ditambah 3" dikerjakan langkah demi langkah dan dicocokkan dengan kunci tetap 10.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada invarian dan kemonotonan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Memeriksa celah bukti; ia mengerjakan latihan "jumlah 4+9+4 sesudah ditukar urutan." secara runtut dan berhenti hanya sesudah kunci tetap 17. terkonfirmasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembaca memasuki Memeriksa celah bukti dari arah Menulis bukti: bekal sebelumnya dipakai, tekanannya berganti.</li>
-    <li>Pengertian pegangannya ialah: Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan. Keterampilan itu diuji pada latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17.</li>
-    <li>Latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17. menutup pembahasan subbab ini.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud memeriksa celah bukti pada invarian dan kemonotonan ialah pokok pada contoh subbab ini — Contoh berbentuk cerita: Dedi beraktivitas mengukur keperluan lomba kelas di perpustakaan kecil dan memperoleh soal contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar — dibedakan dari pokok menyusun argumen pada invarian dan kemonotonan yang dibahas sesudahnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada invarian dan kemonotonan, pengerjaan memeriksa celah bukti mengikuti alur contohnya sendiri: Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya; sesudah itu latihan "jumlah 4+9+4 sesudah ditukar urutan" dikerjakan dan dicocokkan dengan kunci tetap 17.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Dedi beraktivitas mengukur keperluan lomba kelas di perpustakaan kecil dan memperoleh soal contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Latihan penutup untuknya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas: Memeriksa celah bukti beserta latihan "jumlah 4+9+4 sesudah ditukar urutan.". Yang ditunda: seluruh pokok Menyusun argumen dan pendalaman Menulis bukti.</p>
-  <h4>Keterkaitan</h4>
-  <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Menulis bukti, berfokus pada Memeriksa celah bukti, dan menyerahkan pembaca kepada Menyusun argumen. Sumber belajar yang sejalan untuk pokok invarian dan kemonotonan pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pada Memeriksa celah bukti kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci tetap 17. menuju langkah pertamanya.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira invarian $I(S_{\text{target}}) = I(S_0)$ otomatis membuktikan $S_{\text{target}}$ pasti bisa dicapai (invarian hanya memberi syarat perlu ketidakmungkinan jika tidak sama).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada invarian dan kemonotonan</h3></summary>
+  <summary><h3>B. Invarian sisa modulo dan paritas pada proses penghapusan/penggantian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih pencarian invarian berbasis sisa pembagian ($\bmod m$) ketika jumlah atau nilai eksak berubah namun kelas sisanya tetap.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan invarian dan kemonotonan.</p>
+  <p>Pembaca mampu mengonstruksi invarian modulo $2, 3,$ atau $4$ pada permainan penghapusan dua objek atau transformasi angka di papan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menyusun argumen terhadap subbab sebelum dan sesudahnya dalam invarian dan kemonotonan</li>
-    <li>Keterampilan menuntaskan "akhir dari 9 + 11 sesudah memindah 2" dalam konteks invarian dan kemonotonan sampai memperoleh kunci 11 + 9</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menyusun argumen pada invarian dan kemonotonan — latihan "akhir dari 9 + 11 sesudah memindah 2" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 11 + 9.</li>
-  </ul>
+  <p>Invarian jumlah modulo $m$; invarian pada penggantian $(a, b) \to |a - b|$ (menjaga paritas jumlah total); masalah tiga warna bunglon ($13$ merah, $15$ hijau, $17$ biru) dengan invarian selisih modulo $3$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen invarian berarti urutannya: keadaan awal, operasi, keadaan akhir, dan besaran yang sama pada ketiganya. Argumen yang melompat keadaan akhir tanpa memperlihatkan operasi di tengah kehilangan alasan tetapnya besaran itu.</p>
+  <p>Semi-kongruensi invarian: $I(T(S)) \equiv I(S) \pmod m$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis keadaan awal beserta besarannya, tuliskan operasi yang dilakukan, tulis keadaan akhir beserta besarannya, dan tutup dengan kalimat bahwa besaran itu tidak berubah.</p>
+  <p>1) Hitung vektor perubahan $(\Delta x, \Delta y, \Delta z)$ pada satu langkah transisi. 2) Cari kombinasi linear atau selisih antar-komponen yang kelipatan $m$ (sering kali $m=2$ atau $m=3$). 3) Bandingkan nilai modulo tersebut pada keadaan awal dan keadaan target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh argumen: awal 12 + 8 = 20; operasi memindah 3 dari bilangan kedua ke pertama; akhir 15 + 5 = 20; jumlah tetap. Latihan: akhir dari 9 + 11 sesudah memindah 2. Kunci: 11 + 9, tetap 20.</p>
+  <p>Contoh: Ada $13$ bunglon merah, $15$ hijau, $17$ biru. Jika dua berbeda warna bertemu, keduanya berubah ke warna ketiga. Dapatkah semua menjadi satu warna? Perubahan selisih dua warna mana pun adalah $(+2) - (-1) = +3$ atau $(-1) - (-1) = 0 \pmod 3$. Jadi $(M - H, H - B, M - B) \pmod 3$ invarian. Awalnya $(13-15, 15-17, 13-17) \equiv (1, 1, 2) \pmod 3$; karena tidak ada dua yang kongruen $0 \pmod 3$, tak pernah bisa tersisa satu warna (yang menuntut dua komponen bernilai $0$). Latihan: Pada papan tertulis $1, 2, \dots, 2025$; tiap langkah hapus dua angka $a, b$ dan tulis $|a - b|$. Tentukan apakah angka terakhir mungkin $0$. Kunci: Karena $|a-b| \equiv a+b \pmod 2$, paritas jumlah semua angka invarian; awalnya $\frac{2025 \cdot 2026}{2} = 2025 \cdot 1013$ (ganjil), sehingga angka terakhir pasti ganjil, tak mungkin $0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menyusun argumen pada invarian dan kemonotonan dalam invarian dan kemonotonan; batasnya tegas pada latihan "akhir dari 9 + 11 sesudah memindah 2" berkunci 11 + 9. Pokok penerapan arti invarian pada soal sehari-hari tidak dibahas di sini.</p>
+  <p>Terbatas pada proses diskret dengan modulus kecil ($2, 3, 4, 9$); rantai Markov probabilistik tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari memeriksa celah bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyusun argumen sebagai tekanan baru pada invarian dan kemonotonan. Sumber belajar yang sejalan untuk pokok invarian dan kemonotonan pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menghubungkan kongruensi modulo (Subbab 10.E) dengan teori invarian (Subbab 12.A). Rujukan: Engel (1998), Bab 1; Zeitz (2017), Bab 3 §3.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menyusun argumen pada invarian dan kemonotonan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "akhir dari 9 + 11 sesudah memindah 2" dari syarat soalnya, lalu cocokkan dengan kunci 11 + 9.</p>
+  <p>Hanya menguji modulo $2$ lalu menyerah, padahal banyak proses tiga-objek memerlukan modulo $3$ pada selisih dua komponen.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Arti invarian pada soal sehari-hari</h3></summary>
+  <summary><h3>C. Pewarnaan periodik dan invarian aljabar pada kisi persegi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperluas pewarnaan catur 2-warna menjadi pewarnaan garis, kolom, atau siklus 3-warna dan 4-warna untuk membuktikan masalah pengubinan polimino.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Arti invarian pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu merancang skema pewarnaan modulo $k$ atau penomoran bobot pada papan kisi untuk membuktikan ketidakmungkinan pengubinan tromino $1 \times 3$ dan tetromino.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak penerapan Arti invarian pada soal sehari-hari di antara subbab-subbab invarian dan kemonotonan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "jumlah 4+9+4 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 17</li>
-    <li>Kebiasaan memeriksa kembali jawaban penerapan arti invarian pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>Pewarnaan diagonal $(i + j) \bmod 3$ dan $(i - j) \bmod 3$; mengapa pengubinan $1 \times 3$ selalu menutup tepat satu petak dari tiap warna $0, 1, 2$; pewarnaan garis/kolom untuk T-tetromino; pemberian bobot aljabar $a_{i,j}$ pada petak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>penerapan Arti invarian pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam invarian dan kemonotonan: Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Maya menerima tantangan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jum</p>
+  <p>Pewarnaan periodik $c(i, j) = (\alpha i + \beta j) \bmod k$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja penerapan Arti invarian pada soal sehari-hari pada invarian dan kemonotonan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pada penerapan arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1) Uji apakah setiap posisi ubin (horizontal dan vertikal) menutup himpunan warna yang sama pada pewarnaan $(i+j) \bmod k$. 2) Jika tidak sama, coba pewarnaan garis $(i \bmod k)$ atau kombinasi dua pewarnaan. 3) Hitung selisih distribusi warna papan target dan bandingkan dengan syarat kelipatan ubin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Maya menerima tantangan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menjawab tantangan itu langkah demi langkah:  Pada penerapan Arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17.</p>
+  <p>Contoh: Buktikan papan $8 \times 8$ tanpa petak $(2,2)$ tidak dapat diubin oleh $21$ tromino $1 \times 3$. Beri warna $c(i,j) = (i+j) \bmod 3$ (dengan $1 \le i,j \le 8$). Setiap tromino $1 \times 3$ menutup tepat satu petak warna $0, 1, 2$, sehingga $21$ tromino butuh $21$ dari tiap warna. Pada papan $8 \times 8$ penuh, warna $(0, 1, 2)$ berjumlah $(21, 22, 21)$ (karena $16 \equiv 1 \pmod 3$, sel $(1,1)$ berwarna $2$, $(2,2)$ berwarna $1$). Jika $(2,2)$ dibuang, tersisa $(21, 21, 21)$ — belum kontradiksi! Gunakan pewarnaan $c'(i,j) = (i-j) \bmod 3$: pada papan penuh warna $(0,1,2)$ berjumlah $(22, 21, 21)$, sedangkan $(2,2)$ berwarna $0$; jika diganti membuang $(1,2)$ pada $c$, $(1,2)$ berwarna $0$, tersisa $(20, 22, 21) \ne (21,21,21)$ sehingga mustahil! Latihan: Buktikan papan $6 \times 6$ tidak dapat diubin oleh $9$ T-tetromino (tidak — T-tetromino menutup $3$ warna satu jenis dan $1$ warna lain pada catur, sehingga jumlah putih harus genap dan $9$ buah T-tetromino memiliki selisih warna $\pm 2$ berjumlah ganjil!). Kunci: Pada pewarnaan catur, tiap T-tetromino menutup $3$ petak satu warna dan $1$ petak warna lain (selisih $\pm 2$); jumlah $9$ bilangan $\pm 2$ tidak mungkin $0$ padahal papan $6 \times 6$ punya $18$ hitam dan $18$ putih.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya penerapan arti invarian pada soal sehari-hari; begitu pembahasan menyentuh struktur argumen, wilayahnya berpindah ke subbab berikutnya dalam invarian dan kemonotonan.</p>
+  <p>Membahas pewarnaan periodik $2$–$4$ warna dan bobot linear pada kisi persegi; teorema pengubinan umum Conway-Lagarias tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyusun argumen, urutan invarian dan kemonotonan berlanjut ke penerapan Arti invarian pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok invarian dan kemonotonan pada subbab penerapan arti invarian pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Memperluas pewarnaan paritas Subbab 9.D ke modulus $3$ dan $4$. Rujukan: Engel (1998), Bab 2 (*Coloring Proofs*); Golomb, *Polyominoes* (ed. ke-2, Princeton University Press, 1994).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada penerapan arti invarian pada soal sehari-hari karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menggunakan pewarnaan $(i+j) \bmod 3$ tanpa mengecek bahwa satu posisi ubin (misal L-tromino) ternyata tidak menutup ketiga warna secara merata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Prinsip monovarian (semi-invarian) untuk membuktikan proses pasti berhenti</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas kuantitas yang tidak tetap melainkan selalu turun (atau naik) secara ketat pada himpunan terbatas, sehingga menjamin terminasi proses.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendefinisikan fungsi monovarian $M(S) \in \mathbb{N} \cup \{0\}$ yang menurun secara ketat di setiap langkah untuk membuktikan suatu proses pasti berakhir.</p>
+  <h4>Poin bahasan</h4>
+  <p>Definisi monovarian (semi-invarian); syarat terminasi: $M(S) \in \mathbb{Z}_{\ge 0}$ (atau himpunan keadaan berhingga) dan $M(T(S)) < M(S)$; contoh klasik kursi melingkar, penyebaran beban, dan pengurutan pasangan terbalik (*inversions*).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi $M: \mathcal{S} \to \mathbb{Z}_{\ge 0}$ adalah monovarian turun ketat jika $\forall S, M(T(S)) \le M(S) - 1$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Identifikasi kuantitas ukuran keteraturan atau energi sistem (misal jumlah bilangan, jumlah pasangan terbalik, atau $\sum x_i^2$). 2) Buktikan bahwa setiap langkah sah mengubah $M(S)$ secara ketat ke satu arah. 3) Gunakan batas bawah/atas pada himpunan nilai diskret untuk menyimpulkan proses wajib berhenti dalam langkah berhingga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada barisan biner, setiap langkah diperbolehkan mengganti sub-barisan $10$ menjadi $01$. Buktikan proses pasti berhenti. Definisikan $M(S)$ sebagai banyaknya pasangan indeks $(i < j)$ dengan $s_i = 1, s_j = 0$ (inversi). Setiap penggantian $10 \to 01$ mengurangi inversi tepat $1$. Karena $M(S) \ge 0$ bulat, proses pasti berhenti! Latihan: Beberapa siswa berdiri dalam baris; tiap langkah dua siswa bersebelahan yang tingginya tidak urut bertukar tempat. Buktikan pertukaran pasti berakhir. Kunci: Banyaknya pasangan $(i < j)$ dengan $h_i > h_j$ berkurang tepat $1$ setiap pertukaran dan tak pernah negatif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada bukti terminasi proses diskret berhingga; bukti konvergensi barisan bilangan real kontinu berada di Kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi invarian (Subbab 12.A) dengan konsep penurunan berbatas seperti *infinite descent* (Subbab 6.E). Rujukan: Engel (1998), Bab 1; Zeitz (2017), Bab 3 §3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih fungsi $M(S)$ bernilai real yang turun tanpa batas bawah positif (misal $M$ bisa berkurang $1/2, 1/4, 1/8, \dots$ tanpa pernah berhenti).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Prinsip ekstremal: memilih elemen terbesar atau terkecil untuk memicu kontradiksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan Prinsip Ekstremal: teknik memilih objek dengan nilai maksimum atau minimum dalam konfigurasi berhingga untuk membuktikan eksistensi atau kontradiksi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan Prinsip Ekstremal dengan memilih elemen terbesar, terkecil, atau terdekat dalam himpunan berhingga untuk menurunkan bukti langsung atau kontradiksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengapa himpunan tak kosong berhingga dalam $\mathbb{R}$ selalu memiliki elemen maksimum dan minimum; strategi "ambil pasangan berjarak terdekat" atau "ambil bilangan terbesar"; contoh klasik titik-titik di bidang atau papan bilangan rata-rata tetangga.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk himpunan berhingga $A \subset \mathbb{R}$ tak kosong, $\max A \in A$ dan $\min A \in A$ selalu ada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pastikan objek yang dipertimbangkan berjumlah berhingga (atau dapat dibatasi ke himpunan berhingga). 2) Pilih elemen ekstrem $x^*$ (misal nilai terbesar $M = \max_i x_i$). 3) Terapkan syarat soal pada $x^*$ dan tetangganya untuk memaksa kesamaan atau kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada sebuah tabel $m \times n$ berisi bilangan real sehingga setiap bilangan sama dengan rata-rata tetangga ortogonalnya, buktikan semua bilangan sama. Ambil bilangan terbesar $M$ di tabel. Karena $M$ adalah rata-rata tetangganya dan tidak ada tetangga yang $> M$, semua tetangganya wajib bernilai $M$. Dengan merambat ke seluruh tabel yang terhubung, semua sel bernilai $M$. Latihan: Ada $n$ bilangan di lingkaran dan setiap bilangan adalah rata-rata dua tetangganya; buktikan semua bilangan sama. Kunci: Pilih elemen maksimum $M = x_k = \frac{x_{k-1}+x_{k+1}}{2}$; karena $x_{k-1} \le M$ dan $x_{k+1} \le M$, memaksa $x_{k-1} = x_{k+1} = M$, dan seterusnya mengelilingi lingkaran.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi penggunaan Prinsip Ekstremal pada konfigurasi bilangan dan graf berhingga; teorema Sylvester-Gallai geometri penuh adalah bacaan lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan menggeneralisasi Prinsip Urutan Rapi (Subbab 4.E) ke konfigurasi berhingga umum. Rujukan: Engel (1998), Bab 3 (*The Extremal Principle*); Zeitz (2017), Bab 3 §3.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan Prinsip Ekstremal pada himpunan tak berhingga tanpa membuktikan terlebih dahulu bahwa elemen maksimum/minimumnya benar-benar ada.</p>
+
   </details>
 
 </details>
@@ -3106,216 +1703,136 @@
 <details>
 <summary><h2>Bab 13: Menulis argumen runtut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Struktur argumen; Kata penghubung; Menulis bukti pada menulis argumen runtut; Memeriksa celah bukti pada menulis argumen runtut; Menyusun argumen pada menulis argumen runtut — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis argumen runtut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengalihkan fokus dari menemukan ide bukti menjadi menyusun eksposisi bukti tertulis yang memenuhi standar komunikasi matematis: anatomi lengkap, kata hubung logis, manajemen variabel, dan penyuntingan.</p>
 
   <details>
-  <summary><h3>A. Struktur argumen</h3></summary>
+  <summary><h3>A. Anatomi bukti formal: klaim, asumsi awal, badan bukti, dan penutup</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menetapkan struktur standar penulisan bukti paragraf agar pembaca dapat mengikuti alur logika tanpa menebak tujuan tiap kalimat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus belajar tertuju pada Struktur argumen di dalam Menulis argumen runtut. Pembaca berlatih lewat "susun argumen 63 habis dibagi 9.", membandingkan hasilnya dengan kunci karena 63 = 9×7., dan mengulang hanya pada langkah yang menyimpang.</p>
+  <p>Pembaca mampu menulis bukti formal dalam bentuk paragraf lengkap yang memuat pernyataan ulang metode, deklarasi variabel, badan deduksi, dan kalimat penutup.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Struktur argumen pada Menulis argumen runtut.</li>
-    <li>Dasarnya dirumuskan: Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit. Keterampilan itu diuji pada latihan "susun argumen 63 habis dibagi 9." berkunci karena 63 = 9×7.</li>
-    <li>Pembuktian penguasaan diserahkan kepada latihan "susun argumen 63 habis dibagi 9" dengan kunci karena 63 = 9×7.</li>
-  </ul>
+  <p>Empat bagian anatomi bukti: (1) Pengumuman metode (bila bukan bukti langsung), (2) Deklarasi asumsi dan jenis variabel, (3) Rantai langkah deduktif, (4) Kalimat kesimpulan dan tanda akhir bukti ($\blacksquare$ atau Q.E.D.); mengapa coretan buram bukan bukti.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit. Argumen tanpa alasan di tengahnya hanyalah dua pernyataan yang berdampingan, bukan pembuktian.</p>
+  <p>Penanda akhir bukti: $\blacksquare$ atau $\square$; frasa "Akan dibuktikan bahwa...".</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis klaim, beri alasan yang mendukungnya dengan kata karena, dan tarik kesimpulan dengan kata jadi yang merujuk kembali ke alasan itu.</p>
+  <p>1) Mulai bukti langsung dengan "Misalkan $x \in \dots$ memenuhi $P(x)$." 2) Jika memakai kontradiksi atau kontraposisi, nyatakan secara eksplisit di kalimat pertama. 3) Akhiri bukti dengan mengulang kesimpulan utama secara ringkas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 48 habis dibagi 8 karena 48 = 8×6, jadi ada bilangan bulat 6 yang mengalikan 8 menjadi 48. Pengerjaan: alasan 8×6 = 48 menopang klaim secara langsung. Latihan: susun argumen 63 habis dibagi 9. Kunci: karena 63 = 9×7.</p>
+  <p>Contoh: Bandingkan coretan "$n=2k+1 \to (2k+1)^2 = 4k^2+4k+1 \to \text{ganjil}$" dengan bukti formal: "Misalkan $n$ bilangan bulat ganjil. Berdasarkan definisi, terdapat $k \in \mathbb{Z}$ sehingga $n = 2k+1$. Akibatnya, $n^2 = (2k+1)^2 = 2(2k^2+2k)+1$. Karena $2k^2+2k \in \mathbb{Z}$, maka $n^2$ ganjil. $\blacksquare$". Latihan: Ubah coretan aljabar "$a=3m, b=3n \implies a+b=3(m+n)$" menjadi paragraf bukti formal lengkap. Kunci: Sertakan deklarasi "$a, b \in \mathbb{Z}$ kelipatan $3$", eksistensi $m, n \in \mathbb{Z}$, penarikan faktor $3$, dan pernyataan $m+n \in \mathbb{Z}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menutup diri pada Struktur argumen. Ia tidak merangkum seluruh Menulis argumen runtut dan tidak memulai Kata penghubung walaupun keduanya berdekatan.</p>
+  <p>Berfokus pada penulisan bukti tingkat dasar-menengah dalam bahasa Indonesia baku; format artikel riset LaTeX lanjut tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Pada peta Menulis argumen runtut, Struktur argumen bukan pokok lepas; ia menyambung penerapan Arti invarian pada soal sehari-hari dengan pokok berikutnya melalui pengertian yang sama-sama dipakai. Sumber belajar yang sejalan untuk pokok menulis argumen runtut pada subbab struktur argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menyusun ulang semua teknik bukti Bab 5–12 ke dalam standar penulisan yang akan diaudit pada Bab 14. Rujukan: Kevin Houston, *How to Think Like a Mathematician* (Cambridge University Press, 2009), Bab 18–19; Hammack (2018), Bab 4 §4.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Yang membuat Struktur argumen gagal biasanya bukan hitungan besar, melainkan satu langkah kecil yang dilompati. Latihan "susun argumen 63 habis dibagi 9." diperiksa ulang pada langkah pertamanya sebelum hasilnya diterima.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menulis bukti hanya berupa deretan rumus tanpa kata penghubung atau penjelasan status variabel yang diperkenalkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kata penghubung</h3></summary>
+  <summary><h3>B. Pemilihan kata hubung logis yang tepat dalam paragraf bukti</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih ketepatan penggunaan penanda hubungan kausal, kontras, pengandaian, dan kesimpulan agar tidak terjadi ambiguitas logis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa kata penghubung dengan tepat, sebagai bagian dari penguasaan menulis argumen runtut.</p>
+  <p>Pembaca mampu memilih kata hubung yang akurat untuk membedakan sebab-akibat, pengandaian sementara, ekuivalensi, dan pertentangan dalam teks pembuktian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara struktur argumen dan menulis bukti, hanya subbab inilah yang menuntaskan kata penghubung dalam rangkaian menulis argumen runtut.</li>
-    <li>Keterampilan menuntaskan "lengkapi "... 55 = 5×11... 55 habis dibagi 5"" dalam konteks menulis argumen runtut sampai memperoleh kunci karena; jadi</li>
-    <li>Kebiasaan memeriksa kembali jawaban kata penghubung dengan jalan balik, terutama sesudah mengerjakan "lengkapi "... 55 = 5×11... 55 habis dibagi 5"" yang berkunci karena.</li>
-  </ul>
+  <p>Penanda asumsi ("Misalkan", "Andaikan"); penanda akibat deduktif ("Oleh karena itu", "Akibatnya", "Maka"); penanda alasan ("Karena", "Berdasarkan definisi"); bahaya mencampur simbol $\implies$ dengan kata "maka" atau "jadi" secara berlebihan di dalam kalimat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kata penghubung argumen — karena, sebab, sehingga, jadi, dengan demikian — menandai hubungan alasan dan kesimpulan. Penghubung yang salah tempat dapat membalik arah alasan dalam sebuah bukti.</p>
+  <p>Simbol $\implies$ dan $\therefore$ sebaiknya digunakan dalam ekspresi simbolik murni, bukan sebagai pengganti kata sambung di tengah kalimat prosa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Letakkan karena sebelum alasan, jadi atau sehingga sebelum kesimpulan, dan periksa arah bacanya dari alasan menuju kesimpulan tanpa terbalik.</p>
+  <p>1) Ganti simbol panah $\to$ atau $\implies$ di dalam paragraf narasi dengan kata "sehingga" atau "akibatnya". 2) Pastikan kata "misalkan" hanya dipakai untuk asumsi yang sah, dan "andaikan" untuk kontradiksi. 3) Gunakan "selanjutnya" atau "di sisi lain" saat berpindah kasus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 36 habis dibagi 4 karena 36 = 4×9; dengan demikian setiap kelipatan 36 yang berbentuk 4 kali bilangan bulat terbukti habis dibagi 4. Pengerjaan: penghubung karena mendahului alasan 4×9. Latihan: lengkapi "... 55 = 5×11... 55 habis dibagi 5". Kunci: karena; jadi.</p>
+  <p>Contoh: Kalimat buruk: "Karena $x = 2k$, $\implies x^2 = 4k^2$ = genap". Perbaikan: "Karena $x = 2k$ untuk suatu $k \in \mathbb{Z}$, diperoleh $x^2 = 4k^2 = 2(2k^2)$, sehingga $x^2$ adalah bilangan genap." Latihan: Perbaiki paragraf bukti yang seluruh kalimatnya dimulai dengan "Maka..." dan memakai simbol $\implies$ sebagai pengganti kata kerja. Kunci: Variasikan penanda sebab ("Karena...", "Mengingat...") dan penanda hasil ("diperoleh...", "akibatnya...").</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya kata penghubung; begitu pembahasan menyentuh menulis bukti pada menulis argumen runtut, wilayahnya berpindah ke subbab berikutnya dalam menulis argumen runtut.</p>
+  <p>Hanya membahas tata bahasa logis dalam penulisan bukti matematika; kaidah penulisan esai sastra tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah struktur argumen, urutan menulis argumen runtut berlanjut ke kata penghubung; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok menulis argumen runtut pada subbab kata penghubung: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Melengkapi kerangka anatomi Subbab 13.A dan meningkatkan keterbacaan proyek poster di Bab 17. Rujukan: Houston (2009), Bab 19–20; Hammack (2018), Bab 4 §4.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada kata penghubung karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "lengkapi "... 55 = 5×11... 55 habis dibagi 5"" dikerjakan langkah demi langkah dan dicocokkan dengan kunci karena.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada menulis argumen runtut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai menulis argumen runtut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah kata penghubung dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "bukti 72 habis dibagi 8" dalam konteks menulis argumen runtut sampai memperoleh kunci 72 = 8×9</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menulis bukti pada menulis argumen runtut: contoh memberi jalan, sedangkan "bukti 72 habis dibagi 8" menuntut pengerjaan baru berkunci 72 = 8×9.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bukti pada argumen runtut diawali kalimat yang menunjukkan yang diketahui, dilanjutkan alasan tiap langkah, dan ditutup kata jadi. Bentuknya bukan daftar hitungan lepas; antarbaris dihubungkan kata karena dan sehingga.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis baris diketahui, tulis baris alasan yang menghubungkan ke langkah berikut, dan akhiri dengan kesimpulan yang memakai kata jadi sebelum bukti ditutup.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: diketahui 54 = 9×6; karena 54 adalah 9 kali bilangan bulat, jadi 54 habis dibagi 9. Latihan: bukti 72 habis dibagi 8. Kunci: 72 = 8×9, jadi habis.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis bukti pada menulis argumen runtut pada menulis argumen runtut dibatasi sampai pembaca menuntaskan latihan "bukti 72 habis dibagi 8" berkunci 72 = 8×9; bahasan memeriksa celah bukti pada menulis argumen runtut dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung kata penghubung yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis bukti dalam rangkaian menulis argumen runtut. Sumber belajar yang sejalan untuk pokok menulis argumen runtut pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan tanda sama dengan ($=$) atau panah ($\implies$) untuk menghubungkan dua hal yang berbeda tipe (misal menyamakan pernyataan dengan bilangan).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada menulis argumen runtut</h3></summary>
+  <summary><h3>C. Aturan pengenalan variabel baru dan pelepasan cakupan kuantor</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengatur disiplin deklarasi variabel: setiap simbol yang muncul wajib diperkenalkan beserta himpunan asalnya sebelum dipakai dalam perhitungan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu mendeklarasikan variabel bebas, variabel terikat kuantor, dan indeks secara tertib tanpa tabrakan nama maupun kebocoran cakupan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan memeriksa celah bukti terhadap subbab sebelum dan sesudahnya dalam menulis argumen runtut</li>
-    <li>Keterampilan menuntaskan "perbaiki "3 ganjil, jelas 3×5 ganjil"" dalam konteks menulis argumen runtut sampai memperoleh kunci 3×5 = 15 = 2×7 + 1</li>
-    <li>Kewaspadaan terhadap kekeliruan khas memeriksa celah bukti pada menulis argumen runtut — latihan "perbaiki "3 ganjil, jelas 3×5 ganjil"" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 3×5 = 15 = 2×7 + 1.</li>
-  </ul>
+  <p>Wajibnya menyebut himpunan asal ("untuk suatu $k \in \mathbb{Z}$"); larangan memakai ulang huruf yang sudah terikat pada cakupan aktif; cara melepas variabel lokal setelah satu kasus selesai; penamaan indeks untuk barisan dan kasus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Celah bukti yang sering lolos adalah kata "jelas" yang menggantikan alasan. Bukti yang menulis "jelas genap" tanpa menunjukkan bentuk 2 kali sesuatu menyimpan celah tepat pada kata itu.</p>
+  <p>Cakupan (*scope*) variabel adalah bagian bukti tempat variabel tersebut terdefinisi secara sah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lingkari setiap kata jelas, tentunya, atau pasti tanpa alasan, minta bentuk atau perhitungan yang menopangnya, dan tandai bukti belum runtut sampai alasan itu ditulis.</p>
+  <p>1) Sebelum menulis rumus yang memuat simbol baru, tuliskan kalimat pengenalan jenis dan asal simbol tersebut. 2) Jangan pernah memakai huruf yang sama untuk dua objek independen dalam satu bukti. 3) Saat menutup satu kasus, anggap variabel lokal kasus tersebut sudah dilepas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh celah: "2m + 2n jelas genap" diperbaiki menjadi "2m + 2n = 2(m + n), jadi genap". Latihan: perbaiki "3 ganjil, jelas 3×5 ganjil". Kunci: 3×5 = 15 = 2×7 + 1.</p>
+  <p>Contoh: Jika membuktikan jumlah dua bilangan ganjil adalah genap, jangan tulis $a = 2k+1$ dan $b = 2k+1$ (itu memaksa $a = b$); tuliskan "terdapat $k, m \in \mathbb{Z}$ sehingga $a = 2k+1$ dan $b = 2m+1$". Latihan: Temukan kesalahan variabel pada bukti: "Ambil $n$ habis dibagi $3$, maka $n = 3k$. Karena $n$ juga genap, maka $n = 2k$, jadi $3k = 2k \implies k = 0$." Kunci: Memakai huruf $k$ yang sama untuk hasil bagi oleh $3$ dan oleh $2$, padahal keduanya berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada menulis argumen runtut dalam menulis argumen runtut; batasnya tegas pada latihan "perbaiki "3 ganjil, jelas 3×5 ganjil"" berkunci 3×5 = 15 = 2×7 + 1. Pokok menyusun argumen pada menulis argumen runtut tidak dibahas di sini.</p>
+  <p>Membahas manajemen variabel dalam bukti tulis manual; aturan *variable shadowing* dalam bahasa pemrograman berada di Ilmu Komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian menulis argumen runtut. Sumber belajar yang sejalan untuk pokok menulis argumen runtut pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun argumen pada menulis argumen runtut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun argumen sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum contoh argumen cacat, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "susun argumen 45 habis dibagi 5." dalam konteks menulis argumen runtut sampai memperoleh kunci 45 = 5×9</li>
-    <li>Kebiasaan memeriksa kembali jawaban menyusun argumen pada menulis argumen runtut dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen pada menulis argumen runtut berarti pokok yang dikerjakan pada contoh berikut dalam menulis argumen runtut: Contoh: Joko sedang mengatur jadwal piket di lapangan kampung ketika menjumpai persoalan contoh argumen: 36 habis dibagi 4 sebab 36 = 4×9; karena ada bilangan bulat 9 yang mengali 4 menjadi 36, kesimp</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menyusun argumen dikerjakan dengan membaca soal menulis argumen runtut, meniru alur contoh dari langkah contoh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang mengatur jadwal piket di lapangan kampung ketika menjumpai persoalan contoh argumen: 36 habis dibagi 4 sebab 36 = 4×9; karena ada bilangan bulat 9 yang mengali 4 menjadi 36, kesimpulan mengikuti definisi keterbagian. Sesudah itu ia berlatih dengan susun argumen 45 habis dibagi 5. Kunci: 45 = 5×9.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya menyusun argumen pada menulis argumen runtut; begitu pembahasan menyentuh contoh argumen cacat, wilayahnya berpindah ke subbab berikutnya dalam menulis argumen runtut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa celah bukti, urutan menulis argumen runtut berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Mengimplementasikan aturan instansiasi universal (Subbab 3.D) ke dalam tata tertib penulisan paragraf. Rujukan: Velleman (2019), Bab 3 §3.3; Houston (2009), Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menyusun argumen pada menulis argumen runtut karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Memunculkan variabel $k$ tiba-tiba di tengah persamaan tanpa pernah menjelaskan bahwa $k$ adalah bilangan bulat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menjaga konsistensi notasi, definisi, dan rujukan antar-langkah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih ketertiban merujuk kembali hasil antara (*lema* atau persamaan bernomor) serta menjaga agar notasi tidak berubah di tengah jalan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memberi label persamaan kunci dengan nomor $(1), (2)$ dan merujuk definisi atau teorema sebelumnya secara akurat dalam bukti panjang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapan memberi nomor persamaan $(1), (2)$ agar tidak menyalin ulang ekspresi panjang; merujuk teorema dengan nama yang konsisten (misal "berdasarkan Teorema Kecil Fermat"); menghindari pergeseran makna simbol (misal $n$ berubah dari indeks ke nilai batas).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penomoran persamaan rata kanan atau dalam kurung $(1), (2)$ untuk rujukan balik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Beri nomor pada persamaan penting yang akan disubstitusikan beberapa baris kemudian. 2) Rujuk langkah sebelumnya dengan frasa eksplisit ("Substitusikan (1) ke dalam (2)..."). 3) Pastikan huruf kapital/kecil dan jenis himpunan ($\mathbb{N}$ vs $\mathbb{Z}$) tetap konsisten dari awal hingga akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam bukti $n^2$ ganjil $\implies n$ ganjil atau bukti Bézout, beri label $(1)$ pada $1 = ax + by$ sebelum mengalikannya dengan $c$, lalu tulis "Dari Persamaan (1), kalikan kedua ruas dengan $c$...". Latihan: Susun ulang bukti transitivitas keterbagian ($a \mid b \land b \mid c \implies a \mid c$) dengan menomori dua persamaan definisi dan merujuknya secara eksplisit. Kunci: (1) $b = ak$, (2) $c = bm$, substitusikan (1) ke (2) menghasilkan $c = a(km)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada keterlacakan rujukan dalam satu bukti berdurasi 1–2 halaman; manajemen bibliografi karya ilmiah panjang tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan paragraf bukti dari Subbab 13.A–13.C dan memudahkan audit baris demi baris di Bab 14. Rujukan: Houston (2009), Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis "dari persamaan di atas" ketika ada lima persamaan di atasnya tanpa menyebut nomor atau bentuk persamaannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyunting draf bukti kasar menjadi eksposisi matematis yang ringkas dan jelas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan proses revisi: membuang langkah aljabar sepele yang tidak perlu, memperjelas lompatan yang terlalu jauh, dan menyusun alur maju yang bersih.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyunting draf bukti hasil eksplorasi mundur (*working backward*) menjadi bukti tulis maju yang ringkas, lengkap, dan bebas langkah berputar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan urutan penemuan ide (sering mundur dari target) vs urutan penulisan bukti (maju dari premis ke target); memotong perhitungan aritmatika yang terlalu sepele vs menjabarkan langkah transisi krusial; membaca ulang bukti dengan mata pembaca kritis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Eksposisi maju menyusun rantai deduksi $P \implies R_1 \implies R_2 \implies Q$ tanpa mengasumsikan $Q$ di awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pisahkan kertas buram (*scratchwork*) dari naskah akhir. 2) Balikkan urutan langkah jika di kertas buram Anda mulai dari kesimpulan $Q$. 3) Hilangkan kalimat pengulangan yang tidak menambah informasi, tetapi tambahkan satu kalimat alasan pada setiap transisi non-trivial.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di kertas buram untuk membuktikan $\frac{a+b}{2} \ge \sqrt{ab}$, orang sering mulai dari $\frac{a+b}{2} \ge \sqrt{ab} \to a+b \ge 2\sqrt{ab} \to (\sqrt{a}-\sqrt{b})^2 \ge 0$. Saat menyunting menjadi bukti final, balik urutannya: "Untuk semua $a, b \ge 0$, berlaku $(\sqrt{a}-\sqrt{b})^2 \ge 0$. Ekspansi menghasilkan $a - 2\sqrt{ab} + b \ge 0$, sehingga $\frac{a+b}{2} \ge \sqrt{ab}$. $\blacksquare$". Latihan: Sunting draf bukti terbalik dari $x + \frac{1}{x} \ge 2$ ($x > 0$) menjadi eksposisi maju yang sah. Kunci: Mulai dari $(x - 1)^2 \ge 0$, ekspansikan $x^2 - 2x + 1 \ge 0$, lalu bagi dengan $x > 0$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas teknik penyuntingan bukti aritmatika dan aljabar elementer; penyuntingan naskah buku utuh berada di tahap produksi editorial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan mengantar langsung ke keterampilan pemeriksaan celah argumen pada Bab 14. Rujukan: Hammack (2018), Bab 4 §4.5; Velleman (2019), Bab 3 §3.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin mentah-mentah coretan mundur dari kertas buram ke naskah final sehingga terlihat seperti mengasumsikan hal yang hendak dibuktikan.</p>
+
   </details>
 
 </details>
@@ -3323,269 +1840,135 @@
 <details>
 <summary><h2>Bab 14: Memeriksa celah argumen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Contoh argumen cacat; Menemukan celah; Menulis bukti pada memeriksa celah argumen; Memeriksa celah bukti pada memeriksa celah argumen; Menguji dengan contoh pada memeriksa celah argumen; penerapan Contoh argumen cacat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Contoh argumen cacat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa celah argumen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menjadi auditor bukti yang tajam: memeriksa argumen baris demi baris, mendeteksi asumsi tersembunyi, menguji kasus tepi, mengecek arah implikasi, serta memverifikasi hasil numerik.</p>
 
   <details>
-  <summary><h3>A. Contoh argumen cacat</h3></summary>
+  <summary><h3>A. Teknik audit baris demi baris pada bukti tertulis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan protokol membaca bukti secara aktif dengan memverifikasi pembenaran logis di setiap transisi baris.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh argumen cacat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu mengaudit sebuah bukti tertulis baris demi baris dengan mencantumkan aturan, definisi, atau teorema yang membenarkan setiap langkah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa contoh argumen cacat ditempatkan pada rangkaian memeriksa celah argumen dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "temukan cacat argumen "jika n kelipatan 4 maka n genap; 6 genap; jadi 6 kelipatan 4""2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci cacat yang sama</li>
-    <li>Kebiasaan memeriksa kembali jawaban contoh argumen cacat dengan jalan balik, terutama sesudah mengerjakan "temukan cacat argumen "jika n kelipatan 4 maka n genap; 6 genap; jadi 6 kelipatan 4"" yang berkunci cacat yang sama.</li>
-  </ul>
+  <p>Mengapa membaca bukti matematika berbeda dari membaca novel; daftar periksa 4 pertanyaan per baris (Apa yang diasumsikan? Definisi apa yang dipakai? Apakah syarat teorema terpenuhi? Mengapa langkah berikutnya sah?); menandai baris pertama yang cacat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prinsip soal gabungan adalah menggabungkan dua topik dalam satu soal yang solusinya membutuhkan keduanya secara berurutan. Topik kedua tidak dapat dimulai sebelum hasil topik pertama diperoleh.</p>
+  <p>Titik kegagalan pertama (*first flaw*) adalah baris paling awal dalam argumen yang tidak mengikuti premis maupun langkah-langkah sebelumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa argumen dengan mencocokkan bentuknya: premis "jika P maka Q" hanya boleh dipakai dari P ke Q; memakai Q untuk menyimpulkan P adalah cacat menegaskan akibat, seperti pada contoh bilangan 9.</p>
+  <p>1) Beri nomor pada setiap kalimat atau baris persamaan. 2) Pada tiap baris, tulis di sampingnya pembenaran yang sah (Definisi, Hipotesis, Aljabar, atau Teorema X). 3) Jika satu baris tidak memiliki pembenaran sah, hentikan dan tandai sebagai celah argumen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh argumen cacat: "jika n prima maka n ganjil; 9 ganjil; jadi 9 prima" — argumen ini cacat karena menegaskan akibatnya; 9 ganjil tetapi bukan prima. Latihan: temukan cacat argumen "jika n kelipatan 4 maka n genap; 6 genap; jadi 6 kelipatan 4". Kunci: cacat yang sama, menegaskan akibat; 6 genap tetapi bukan kelipatan 4.</p>
+  <p>Contoh: Audit bukti: "(1) Misal $a = b$. (2) $a^2 = ab$. (3) $a^2 - b^2 = ab - b^2$. (4) $(a-b)(a+b) = b(a-b)$. (5) $a + b = b$. (6) $2b = b \implies 2 = 1$." Celah pertama terjadi di transisi (4) $\to$ (5): membagi kedua ruas dengan $(a - b)$, padahal dari (1) diketahui $a - b = 0$. Latihan: Audit argumen "$x^2 = x \implies x = 1$" dan tandai celah pertamanya. Kunci: Membagi kedua ruas dengan $x$ mengasumsikan $x \ne 0$, padahal $x = 0$ adalah solusi sah yang terbuang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya contoh argumen cacat; begitu pembahasan menyentuh menemukan celah, wilayahnya berpindah ke subbab berikutnya dalam memeriksa celah argumen.</p>
+  <p>Fokus pada audit argumen aljabar dan teori bilangan elementer; verifikasi bukti berbantuan komputer (*proof assistants* seperti Lean/Coq) tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh argumen cacat dalam rangkaian memeriksa celah argumen. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab contoh argumen cacat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menemukan celah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menguasai Menemukan celah berarti sanggup berpindah dari contoh menuju latihan "dugaan selisih untuk kubus awal 1, 8 adalah?" tanpa mengganti cara di tengah jalan; kunci 7, pola berselisih tidak tetap. menjadi penanda penguasaan itu.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Dari pengertian menuju penerapan, urutan subbab ini ialah: pahami Menemukan celah lewat rumusan "Soal gabungan pada penalaran meminta induksi untuk dugaan pola dan deduksi untuk memeriksanya."</li>
-    <li>Terapkan rumusan itu pada latihan "temukan celah argumen "x² = 4, jadi x = 2"".</li>
-    <li>Nyatakan selesai hanya bila kunci 7, pola berselisih tidak tetap. diperoleh dan dapat dijelaskan kembali.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal gabungan pada penalaran meminta induksi untuk dugaan pola dan deduksi untuk memeriksanya. Kedua penalaran itu berurutan: pola ditemukan secara induktif, lalu kebenarannya dikunci secara deduktif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cari celah argumen dengan menanyakan bilangan atau keadaan apa lagi yang memenuhi syarat awal tetapi tidak disebut kesimpulan; pada contoh, −1 adalah kemungkinan yang terlewat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: celah pada argumen "n² = 1, jadi n = 1" ditemukan dengan mencari bilangan lain yang memenuhi syarat: n = −1 juga berkuadrat 1, jadi kesimpulan itu belum terbukti. Latihan: temukan celah argumen "x² = 4, jadi x = 2". Kunci: x = −2 juga memenuhi, jadi argumen melewatkan satu kemungkinan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batas akhirnya ialah kunci 7, pola berselisih tidak tetap. pada latihan Menemukan celah; melampaui itu berarti memasuki Menulis bukti yang bukan urusan subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pembaca yang selesai dari Contoh argumen cacat memakai bekal itu di sini, dan hasil Menemukan celah yang tuntas menjadi bekal memasuki Menulis bukti. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab menemukan celah: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada memeriksa celah argumen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai memeriksa celah argumen.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menulis bukti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menulis bukti pada memeriksa celah argumen — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada memeriksa celah argumen, menulis bukti pada memeriksa celah argumen dibahas lewat pengerjaan contohnya sendiri: Contoh dalam percakapan: guru bertanya kepada Joko di kios fotokopi tentang contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menulis bukti pada memeriksa celah argumen dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah celahnya adalah kesimpulan yang tidak mengikuti contohnya dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Joko di kios fotokopi tentang contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Joko menjawab sambil menulis: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Guru menutup dengan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menulis bukti pada memeriksa celah argumen dalam memeriksa celah argumen; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok memeriksa celah bukti pada memeriksa celah argumen tidak dibahas di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menemukan celah, urutan memeriksa celah argumen berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menguji kepatuhan terhadap standar penulisan Bab 13 dan menjadi dasar bagi Subbab 14.B–14.E. Rujukan: Houston (2009), Bab 17 (*Reading Mathematics*).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menulis bukti pada memeriksa celah argumen ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syarat soalnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Hanya memeriksa apakah kesimpulan akhir tampak masuk akal tanpa memverifikasi keabsahan setiap langkah perantara.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada memeriksa celah argumen</h3></summary>
+  <summary><h3>B. Mendeteksi lompatan logika tersembunyi dan pembagian dengan nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menyoroti asumsi diam-diam yang sering menyelip ke dalam bukti, seperti menganggap faktor tak nol, bilangan pasti positif, atau akar kuadrat selalu bulat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa celah bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menemukan asumsi tersembunyi (*hidden assumptions*) dalam bukti aritmatika dan memperbaikinya dengan menambahkan syarat atau cabang kasus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian memeriksa celah argumen sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
-    <li>Keterampilan menuntaskan "periksa celah argumen "setiap kelipatan 3 kuadratnya kelipatan 9, sebab 6 adalah kelipatan 3 dan 36 kelipatan 9""2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci celah yang sama</li>
-    <li>Kebiasaan memeriksa kembali jawaban memeriksa celah bukti pada memeriksa celah argumen dengan jalan balik, terutama sesudah mengerjakan "periksa celah argumen "setiap kelipatan 3 kuadratnya kelipatan 9, sebab 6 adalah kelipatan 3 dan 36 kelipatan 9"" yang berkunci celah yang sama.</li>
-  </ul>
+  <p>Klasifikasi asumsi tersembunyi: pembagian oleh ekspresi yang bisa bernilai $0$; pengakaran $\sqrt{x^2} = x$ tanpa tanda mutlak; pencoretan faktor pada persamaan atau kongruensi; pemakaian sifat $\mathbb{N}$ pada $\mathbb{Z}$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan strategi soal gabungan berarti jalan dua topik itu ditempuh dengan urutan berbeda dan jawabannya diperbandingkan. Urutan yang menukar topik menghasilkan jawaban sama bila kedua topik memang bebas ditukar.</p>
+  <p>Identitas benar $\sqrt{x^2} = |x|$ (bukan $x$); pembatalan $ac = bc \implies a = b$ hanya sah jika $c \ne 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa argumen "untuk semua" dengan menanyakan apakah alasannya contoh tunggal atau lambang umum; contoh tunggal, seperti 6 pada contoh, selalu merupakan celah untuk klaim umum.</p>
+  <p>1) Soroti setiap operasi pembagian, penarikan akar, dan pembalikan pertidaksamaan. 2) Tanyakan apakah pembagi bisa nol atau pengali bisa negatif. 3) Tambahkan penanganan kasus khusus (misal $c = 0$) sebelum melanjutkan deduksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: argumen "setiap bilangan genap kuadratnya genap, sebab 6 genap dan 36 genap" diperiksa celahnya: satu contoh tidak membuktikan pernyataan untuk semua bilangan genap; bukti yang benar memakai n = 2k sehingga n² = 4k² = 2(2k²). Latihan: periksa celah argumen "setiap kelipatan 3 kuadratnya kelipatan 9, sebab 6 adalah kelipatan 3 dan 36 kelipatan 9". Kunci: celah yang sama; satu contoh tidak cukup, buktinya (3k)² = 9k².</p>
+  <p>Contoh: Argumen "Jika $a < b$, maka $a/b < 1$" memiliki asumsi tersembunyi bahwa $b > 0$; jika $b = -2$ dan $a = -4$, maka $a < b$ benar tetapi $a/b = 2 \not< 1$. Latihan: Temukan asumsi tersembunyi dalam langkah "$\sqrt{(x-3)^2} = x - 3$ untuk setiap $x \in \mathbb{R}$". Kunci: Mengasumsikan $x - 3 \ge 0$ ($x \ge 3$); bentuk yang benar untuk semua $x \in \mathbb{R}$ adalah $|x - 3|$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya memeriksa celah bukti pada memeriksa celah argumen; begitu pembahasan menyentuh menguji dengan contoh pada memeriksa celah argumen, wilayahnya berpindah ke subbab berikutnya dalam memeriksa celah argumen.</p>
+  <p>Terbatas pada lompatan logika aljabar dan bilangan elementer; aksioma pilihan (*Axiom of Choice*) tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada memeriksa celah argumen. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Memperdalam teknik audit Subbab 14.A dan terhubung erat dengan daftar kesalahan di Subbab 15.E. Rujukan: Velleman (2019), Bab 3 §3.1–3.2; Epp (2019), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khasnya ialah menganggap beberapa contoh yang cocok sebagai bukti; obatnya, klaim "setiap" hanya terbukti oleh lambang umum, bukan oleh daftar contoh.</p>
+  <p>Menerima langkah $\sqrt{a^2} = a$ begitu saja ketika domain soal adalah seluruh bilangan real $\mathbb{R}$, bukan $\mathbb{R}_{\ge 0}$.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh pada memeriksa celah argumen</h3></summary>
+  <summary><h3>C. Menguji batas domain, kasus tepi, dan syarat non-negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih pemeriksaan keutuhan bukti pada nilai batas ($n=0, n=1, p=2$) dan syarat domain teorema.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguji dengan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu menguji argumen tertulis terhadap kasus tepi (*edge cases*) dan memverifikasi apakah seluruh syarat prasyarat teorema yang dirujuk telah dipenuhi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Contoh argumen cacat pada soal sehari-hari, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "uji 48 pada sisa 3 dibagi 5"2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci bersisa 3</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menguji dengan contoh pada memeriksa celah argumen: contoh memberi jalan, sedangkan "uji 48 pada sisa 3 dibagi 5" menuntut pengerjaan baru berkunci bersisa 3.</li>
-  </ul>
+  <p>Daftar kasus tepi wajib uji: $0, 1, -1, 2$ (prima genap), dan himpunan kosong; memeriksa basis induksi pada $n=1$ vs $n=2$ (seperti paradoks semua kuda berwarna sama); memeriksa syarat $\gcd(a,m)=1$ atau $x > 0$ sebelum memakai teorema.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menguji jawaban gabungan berarti memeriksanya pada syarat kedua topik sekaligus. Jawaban yang memenuhi topik pertama tetapi melanggar syarat topik kedua ditolak sebagai jawaban soal gabungan.</p>
+  <p>Kasus tepi (*boundary/edge case*) adalah nilai pada ujung domain yang sering memiliki perilaku berbeda dari kasus umum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis syarat topik pertama dan kedua, masukkan jawaban keduanya secara berurutan, dan nyatakan jawaban ditolak pada syarat pertama yang dilanggarnya.</p>
+  <p>1) Identifikasi batas bawah/atas domain pada klaim. 2) Substitusikan nilai tepi ($0, 1, 2$) ke setiap baris bukti untuk melihat apakah terjadi pembagian nol, indeks di luar batas, atau langkah induksi yang putus. 3) Perbaiki basis atau tambahkan pengecualian domain bila ditemukan celah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh uji: jawaban 24 untuk "kelipatan 6 dan 8 yang bersisa 1 bila dibagi 5" — 24 kelipatan keduanya tetapi 24 dibagi 5 bersisa 4, jaditolak; yang benar 96, sebab 96 = 4 × 24 dan 96 dibagi 5 bersisa 1. Latihan: uji 48 pada sisa 3 dibagi 5. Kunci: bersisa 3, lolos syarat kedua.</p>
+  <p>Contoh: Pada bukti induksi terkenal "Semua kuda berwarna sama", basis $n=1$ benar, tetapi langkah induktif $n=1 \to n=2$ gagal karena himpunan dua kuda $\{K_1, K_2\}$ ketika masing-masing dibuang satu anggota tidak memiliki irisan! Latihan: Uji apakah bukti "Jika $p$ prima, maka $p^2 - 1$ kelipatan $24$" berlaku untuk semua prima $p$. Kunci: Gagal di kasus tepi $p = 2$ ($2^2 - 1 = 3$) dan $p = 3$ ($3^2 - 1 = 8$); baru berlaku untuk semua prima $p \ge 5$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menguji dengan contoh pada memeriksa celah argumen pada memeriksa celah argumen dibatasi sampai pembaca menuntaskan latihan "uji 48 pada sisa 3 dibagi 5" berkunci bersisa 3; bahasan penerapan contoh argumen cacat pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas kasus tepi pada domain diskret dan bilangan real dasar; analisis batas tak hingga diserahkan ke Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian memeriksa celah argumen. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Melengkapi syarat partisi menyeluruh Subbab 8.A dan kasus basis induksi Subbab 4.C–4.D. Rujukan: Hammack (2018), Bab 10 §10.1; George Pólya (1957).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh pada memeriksa celah argumen adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uji 48 pada sisa 3 dibagi 5" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci bersisa 3.</p>
+  <p>Menguji bukti hanya pada bilangan "nyaman" seperti $n = 5$ atau $n = 10$ sehingga cacat pada $n = 0, 1, 2$ tidak terdeteksi.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Contoh argumen cacat pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Memeriksa keabsahan arah implikasi dan penggunaan hasil yang belum dibuktikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mendeteksi dua cacat struktural fatal: arah panah implikasi yang terbalik dan rujukan ke klaim yang belum terbukti.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan contoh argumen cacat pada soal sehari-hari dalam rangkaian memeriksa celah argumen tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>
+  <p>Pembaca mampu membedakan rantai deduksi yang mengarah ke kesimpulan dari argumen yang justru berangkat dari kesimpulan atau melompat memakai hasil tak berbukti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Inti bahasan subbab ini adalah penerapan contoh argumen cacat pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam memeriksa celah argumen.</li>
-    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
-    <li>Kebiasaan memeriksa kembali jawaban penerapan contoh argumen cacat pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
-  </ul>
+  <p>Mendeteksi bukti yang memulai dari target $Q$ lalu berakhir di identitas $0 = 0$ (hanya membuktikan $Q \implies B$, bukan $B \implies Q$); mendeteksi pemakaian tersembunyi hasil yang setara dengan target; memeriksa apakah langkah $A \iff B$ benar-benar bolak-balik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>penerapan Contoh argumen cacat pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam memeriksa celah argumen: Catatan kerja Dedi teras rumah tetangga selagi merapikan catatan pelajaran: persoalannya ialah contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melomp Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Bukti terbalik (*backward fallacy*): membuktikan $Q \implies \text{Benar}$ tidak membuktikan $Q$ benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan contoh argumen cacat pada soal sehari-hari: tiru pengerjaan contohnya (Catatan kerja Dedi teras rumah tetangga selagi merapikan catatan pelajaran: persoalannya ialah contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melomp), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
+  <p>1) Gambar panah arah implikasi di antara baris-baris persamaan bukti yang diaudit. 2) Periksa apakah setiap panah benar-benar mengarah dari premis menuju target, bukan sebaliknya. 3) Tandai setiap langkah yang mengutip sifat tanpa bukti atau definisi yang jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Dedi teras rumah tetangga selagi merapikan catatan pelajaran: persoalannya ialah contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Tulisannya berbunyi: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Pada penerapan Contoh argumen cacat pada soal sehari-hari, hitungan memeriksa celah argumen dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Di bawah catatan itu ia menambahkan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah.</p>
+  <p>Contoh: Mengapa argumen "Misal $-1 = 1$, kuadratkan kedua ruas menjadi $1 = 1$ (benar), jadi $-1 = 1$" salah? Karena operasi kuadrat hanya berlaku satu arah ($a = b \implies a^2 = b^2$), bukan sebaliknya! Latihan: Audit argumen "Untuk $x > 0$, akan dibuktikan $x + 1/x \ge 2$: kalikan $x$ didapat $x^2 + 1 \ge 2x \implies (x-1)^2 \ge 0$ (benar)." Apakah celahnya jika ditulis tanpa penjelasan ekuivalensi? Kunci: Jika tidak ditulis bahwa setiap langkah ekuivalen ($\iff$) karena $x > 0$, argumen tersebut hanya membuktikan implikasi dari target ke $(x-1)^2 \ge 0$, bukan sebaliknya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan contoh argumen cacat pada soal sehari-hari saja; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang contoh argumen cacat, wilayahnya berpindah ke subbab berikutnya dalam memeriksa celah argumen.</p>
+  <p>Fokus pada pemeriksaan arah implikasi dalam bukti aljabar dan aritmatika; sesat pikir penalaran melingkar dibahas lebih luas di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji dengan contoh, urutan memeriksa celah argumen berlanjut ke penerapan Contoh argumen cacat pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menjembatani teknik penyuntingan Subbab 13.E dengan klasifikasi kesalahan penalaran pada Bab 15. Rujukan: Velleman (2019), Bab 3 §3.1; Houston (2009), Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada penerapan contoh argumen cacat pada soal sehari-hari karena terburu-buru menebak jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menganggap deretan persamaan tanpa kata hubung otomatis bermakna ekuivalensi dua arah ($\iff$).</p>
+
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Contoh argumen cacat</h3></summary>
+  <summary><h3>E. Melakukan pemeriksaan ulang solusi aritmatika dengan substitusi dan taksiran orde besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengadaptasi fase keempat heuristik Pólya (*Looking Back*) untuk menguji kelayakan jawaban maupun rumus hasil pembuktian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Contoh argumen cacat sebagai bekal menguasai memeriksa celah argumen.</p>
+  <p>Pembaca mampu memverifikasi rumus atau solusi numerik dengan substitusi kasus kecil, pengecekan paritas/satuan digit, serta taksiran orde besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Contoh argumen cacat terhadap subbab sebelum dan sesudahnya dalam memeriksa celah argumen</li>
-    <li>Keterampilan menuntaskan "peringkat untuk 45 habis dibagi 9"2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 45 = 9×5</li>
-    <li>Kebiasaan memeriksa kembali jawaban pemeriksaan hasil pekerjaan tentang contoh argumen cacat dengan jalan balik, terutama sesudah mengerjakan "peringkat untuk 45 habis dibagi 9" yang berkunci 45 = 9×5.</li>
-  </ul>
+  <p>Empat uji cepat pasca-bukti: (1) Uji kasus $n=1, 2$; (2) Uji paritas dan digit satuan; (3) Uji simetri variabel; (4) Taksiran orde besar (*order of magnitude*) untuk mendeteksi kesalahan hitung; mengembalikan solusi ke kendala awal soal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan peringkat jawaban adalah: premis, langkah beralasan, kesimpulan. Jawaban yang melompat dari premis langsung kesimpulan tanpa peringkat tengah ditolak pada soal gabungan sebab langkah beralasannya tidak terlihat.</p>
+  <p>Uji kewajaran (*sanity check*) adalah verifikasi independen terhadap hasil akhir dengan metode berbeda dari cara memperolehnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis premis, tuliskan langkah beralasan dengan kata karena, dan tuliskan kesimpulan dengan kata jadi; periksa tak satu peringkat pun terlewat.</p>
+  <p>1) Substitusikan hasil akhir kembali ke persamaan atau syarat soal asli (bukan ke persamaan turunan). 2) Untuk rumus berparameter $n$, cek nilai $n=1$ dan $n=2$. 3) Periksa apakah tanda ($+/-$), paritas, dan besarannya masuk akal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: premis 48 = 8×6; langkah: karena 48 adalah 8 kali bilangan bulat; kesimpulan: jadi 48 habis dibagi 8. Pengerjaan: tiga peringkat itu berurutan tanpa lompatan. Latihan: peringkat untuk 45 habis dibagi 9. Kunci: 45 = 9×5, jadi habis.</p>
+  <p>Contoh: Seseorang menurunkan rumus jumlah $n$ bilangan ganjil pertama sebagai $n^2 + n$. Uji $n = 1$: bilangan ganjil pertama adalah $1$, tetapi rumus memberi $1^2 + 1 = 2 \ne 1$ — langsung terdeteksi keliru! Latihan: Lakukan pemeriksaan ulang untuk kandidat solusi $x = 2$ dan $x = -1$ dari persamaan $\sqrt{x+2} = x$ setelah mengkuadratkan menjadi $x^2 - x - 2 = 0$. Kunci: Substitusi $x = 2$ memberi $\sqrt{4} = 2$ (sah), sedangkan $x = -1$ memberi $\sqrt{1} = 1 \ne -1$ (solusi palsu akibat pengkuadratan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini hanya pemeriksaan hasil pekerjaan tentang contoh argumen cacat; begitu pembahasan menyentuh generalisasi terlalu dini, wilayahnya berpindah ke subbab berikutnya dalam memeriksa celah argumen.</p>
+  <p>Membahas verifikasi hasil aritmatika dan aljabar diskret; analisis galat numerik titik-ambang komputer berada di Metode Numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Contoh argumen cacat pada soal sehari-hari, urutan memeriksa celah argumen berlanjut ke pemeriksaan hasil pekerjaan tentang Contoh argumen cacat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab pemeriksaan hasil pekerjaan tentang contoh argumen cacat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menutup Bab 14 dengan melengkapi audit logika melalui uji numerik dan mengantar ke Bab 15. Rujukan: George Pólya (1957), Bagian "Looking Back".</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan pemeriksaan ulang dengan mengecek hitungan yang sama persis alih-alih menguji dengan cara independen atau substitusi langsung ke soal asli.</p>
 
   </details>
 
@@ -3594,169 +1977,136 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim penalaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Generalisasi terlalu dini; Salah kontraposisi; Menguji dengan contoh pada kesalahan lazim penalaran; Memeriksa celah bukti pada kesalahan lazim penalaran; Menyusun argumen pada kesalahan lazim penalaran; penerapan Generalisasi terlalu dini pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan sesat pikir logika dan kekeliruan aljabar yang paling sering muncul dalam pembuktian aritmatika agar pembaca mampu mengenalinya secara instan dan menghindarinya.</p>
 
   <details>
-  <summary><h3>A. Generalisasi terlalu dini</h3></summary>
+  <summary><h3>A. Kekeliruan konvers dan invers pada pernyataan bersyarat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membedah dua sesat pikir formal paling sering: penegasan konsekuen (menganggap $P \implies Q$ setara konvers) dan pengingkaran anteseden (menganggap setara invers).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa generalisasi terlalu dini dengan tepat, sebagai bagian dari penguasaan kesalahan lazim penalaran.</p>
+  <p>Pembaca mampu mengidentifikasi kekeliruan konvers dan invers dalam argumen aritmatika tertulis serta menyanggahnya dengan contoh penyangkal yang tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan generalisasi terlalu dini terhadap subbab sebelum dan sesudahnya dalam kesalahan lazim penalaran</li>
-    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
-    <li>Ketelitian membedakan contoh dan latihan pada generalisasi terlalu dini: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>Sesat pikir penegasan konsekuen ($P \implies Q, Q \therefore P$); sesat pikir pengingkaran anteseden ($P \implies Q, \neg P \therefore \neg Q$); mengapa bahasa sehari-hari sering memicu salah tafsir "jika" sebagai "jika dan hanya jika".</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud generalisasi terlalu dini ialah pokok pada contoh subbab ini — Contoh: Bayangkan Eko di halaman sekolah selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku te — dibedakan dari pokok salah kontraposisi yang dibahas sesudahnya.</p>
+  <p>Konvers: $Q \implies P$; Invers: $\neg P \implies \neg Q$. Keduanya bukan tautologi turunan dari $P \implies Q$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja generalisasi terlalu dini dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
+  <p>1) Terjemahkan argumen menjadi bentuk simbolik $P \implies Q$ beserta premis kedua. 2) Jika premis kedua adalah $Q$ atau $\neg P$, tandai argumen sebagai tidak valid. 3) Berikan satu bilangan penyangkal yang membuat $P \implies Q$ dan premis kedua benar namun kesimpulannya salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Eko di halaman sekolah selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 11. Soal sejajar untuk latihan ialah barisan 5, 7, … suku ke-4. Kunci: 11.</p>
+  <p>Contoh: "Jika digit terakhir $n$ adalah $0$, maka $5 \mid n$. Diketahui $5 \mid 35$, jadi digit terakhir $35$ adalah $0$." Ini kekeliruan konvers ($Q$ benar tidak memaksa $P$ benar). Latihan: Identifikasi jenis kesalahan pada "Jika $a > 2$ maka $a^2 > 4$. Karena $a = -3$ tidak memenuhi $a > 2$, maka $(-3)^2 > 4$ salah." Kunci: Kekeliruan invers (pengingkaran anteseden); kenyataannya $(-3)^2 = 9 > 4$ bernilai benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah generalisasi terlalu dini dalam bingkai kesalahan lazim penalaran; kelanjutan berupa salah kontraposisi dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas sesat pikir formal pada implikasi tunggal; sesat pikir retorika non-matematis (*ad hominem*, *strawman*) tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Contoh argumen cacat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju generalisasi terlalu dini sebagai tekanan baru pada kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah kontraposisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil salah kontraposisi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim penalaran yang menjadi perhatian di sini ialah salah kontraposisi</li>
-    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 11, 15, … ialah 27" sampai memperoleh kunci klaim salah; suku ke-6 ialah 31; suku ke-6 ialah 31</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim penalaran dan pembuktian mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Pada subbab ini tekanan diberikan pada salah kontraposisi: Ilustrasinya, kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa klaim pada salah kontraposisi dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 11, … ialah 20, bukan 17.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh klaim yang keliru: barisan 8, 11, … disebut bersuku ke-5 sebesar 17; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 3, sehingga suku ke-5 ialah 8 + 4×3 = 20. Latihan: periksa klaim suku ke-6 barisan 11, 15, … ialah 27. Kunci: klaim salah; suku ke-6 ialah 31, sebab 11 + 5×4 = 31.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah kontraposisi. Materi "Menguji dengan contoh pada kesalahan lazim penalaran" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Generalisasi terlalu dini", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji dengan contoh pada kesalahan lazim penalaran". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab salah kontraposisi: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menguji dengan contoh pada kesalahan lazim penalaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguji dengan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada menguji dengan contoh: pengertian pokoknya dalam kesalahan lazim penalaran</li>
-    <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." sampai memperoleh kunci 14</li>
-    <li>Kebiasaan memeriksa kembali jawaban menguji dengan contoh pada kesalahan lazim penalaran dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menguji dengan contoh pada kesalahan lazim penalaran berarti pokok yang dikerjakan pada contoh berikut dalam kesalahan lazim penalaran: Contoh: Fajar sedang menimbang bahan prakarya di kios fotokopi ketika menjumpai persoalan barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetang</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji dengan contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 8, 10, … suku ke-4." yang jawabannya 14. Pemeriksaan balik menutup rangkaian menguji dengan contoh ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fajar sedang menimbang bahan prakarya di kios fotokopi ketika menjumpai persoalan barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 14. Sesudah itu ia berlatih dengan barisan 8, 10, … suku ke-4. Kunci: 14.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menguji dengan contoh saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim penalaran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung salah kontraposisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menerapkan pembedaan konvers/invers/kontraposisi dari Subbab 7.E untuk mendiagnosis argumen cacat. Rujukan: Rosen (2019), Bab 1 §1.6; Epp (2019), Bab 2 §2.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menguji dengan contoh pada kesalahan lazim penalaran karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menganggap bahwa jika sebuah aturan berlaku di satu arah (misal uji keterbagian $4$ melalui dua digit terakhir), maka aturan serupa berlaku terbalik tanpa verifikasi.</p>
+
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti pada kesalahan lazim penalaran</h3></summary>
+  <summary><h3>B. Penalaran melingkar dengan mengasumsikan hal yang dibuktikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas *circular reasoning* (*petitio principii*): bukti yang tampak rapi namun diam-diam memakai kesimpulan (atau teorema yang bergantung pada kesimpulan) sebagai premisnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai kesalahan lazim penalaran.</p>
+  <p>Pembaca mampu mendeteksi penalaran melingkar baik dalam bentuk eksplisit (berangkat dari target) maupun tersembunyi (memakai teorema turunan yang bergantung pada target).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan memeriksa celah bukti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "barisan 8, 11, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Ketelitian membedakan contoh dan latihan pada memeriksa celah bukti pada kesalahan lazim penalaran: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>Penalaran melingkar langsung ($Q \implies \dots \implies Q$); penalaran melingkar tidak langsung lewat dependensi teorema (misal memakai Teorema Dasar Aritmatika untuk membuktikan Lema Euklides); membangun peta dependensi teorema yang bebas siklus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud memeriksa celah bukti pada kesalahan lazim penalaran ialah pokok pada contoh subbab ini — Contoh: Bagas sedang mengatur jadwal piket di gudang kecil sekolah ketika menjumpai persoalan barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pa — dibedakan dari pokok menyusun argumen pada kesalahan lazim penalaran yang dibahas sesudahnya.</p>
+  <p>Penalaran melingkar terjadi bila $Q$ digunakan, secara eksplisit atau implisit melalui rantai teorema, dalam pembuktian $Q$ sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa celah bukti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 11, … suku ke-4.", dan diakhiri pencocokan dengan kunci 17 serta pengerjaan balik khas kesalahan lazim penalaran.</p>
+  <p>1) Periksa asumsi awal: apakah target $Q$ muncul sebelum dibuktikan? 2) Untuk setiap teorema $T$ yang dikutip, telusuri apakah pembuktian $T$ sendiri bergantung pada $Q$. 3) Jika ada siklus dependensi, ganti rujukan dengan definisi atau aksioma yang lebih mendasar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang mengatur jadwal piket di gudang kecil sekolah ketika menjumpai persoalan barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 17. Sesudah itu ia berlatih dengan barisan 8, 11, … suku ke-4. Kunci: 17.</p>
+  <p>Contoh: Membuktikan Lema Euklides $p \mid ab \implies p \mid a \lor p \mid b$ dengan memakai "ketunggalan faktorisasi prima" adalah penalaran melingkar, sebab ketunggalan faktorisasi prima justru dibuktikan menggunakan Lema Euklides! Latihan: Jelaskan mengapa memulai bukti $\sqrt{2} \notin \mathbb{Q}$ dengan kalimat "Misalkan $\sqrt{2}$ irasional, maka $\sqrt{2} \ne a/b$" bersifat melingkar. Kunci: Mengasumsikan secara langsung pernyataan yang hendak dibuktikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai kesalahan lazim penalaran; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas deteksi siklus logika dalam pembuktian aritmatika dan teori bilangan dasar; analisis hierarki aksioma ZFC tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menindaklanjuti audit arah implikasi di Subbab 14.D dan meluruskan urutan dependensi Teorema Bézout–Euklides di Bab 10. Rujukan: Epp (2019), Bab 4 §4.1 (*Begging the Question*); Hammack (2018), Bab 4 §4.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas memeriksa celah bukti pada kesalahan lazim penalaran adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
+  <p>Mengutip sifat yang tampak "sudah jelas" padahal sifat tersebut adalah akibat langsung dari teorema yang sedang diminta untuk dibuktikan.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada kesalahan lazim penalaran</h3></summary>
+  <summary><h3>C. Generalisasi tergesa-gesa dari pola beberapa suku awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas jebakan psikologis dan logis ketika penyusun bukti meloncat ke klaim universal hanya bermodal beberapa kasus uji awal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun argumen sebagai bekal menguasai kesalahan lazim penalaran.</p>
+  <p>Pembaca mampu membedakan bukti induksi sah dari generalisasi tergesa-gesa (*proof by example*) serta menunjukkan kegagalan klaim dengan contoh penyangkal berukuran besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian kesalahan lazim penalaran sebagaimana dipakai khusus oleh menyusun argumen</li>
-    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menyusun argumen pada kesalahan lazim penalaran — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
+  <p>Sesat pikir "bukti lewat contoh" (*proof by example*); kasus terkenal konjektur Fermat $2^{2^n} + 1$ prima ($n=0,1,2,3,4$ benar, $n=5$ salah oleh Euler); konjektur $n^2 + n + 41$; mengapa kecocokan pola bukan bukti.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada kesalahan lazim penalaran, menyusun argumen pada kesalahan lazim penalaran dibahas lewat pengerjaan contohnya sendiri: Contoh dalam kisah: di warung ibu, Rudi yang tengah memeriksa ukuran peralatan diminta menuntaskan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suk Pengertian itu yang dipakai pada latihan subbab ini.</p>
+  <p>Kesalahan mengambil kesimpulan $\forall n \in \mathbb{N}, P(n)$ hanya dari $P(1) \land P(2) \land \dots \land P(k)$ tanpa langkah induktif $\forall k (P(k) \implies P(k+1))$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun argumen, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 9, … suku ke-4." yang jawabannya 17. Pemeriksaan balik menutup rangkaian menyusun argumen ini.</p>
+  <p>1) Jika menemukan klaim berbasis pola "untuk $n=1,2,3$ berlaku, dan seterusnya", periksa apakah kata "dan seterusnya" didukung langkah induktif formal. 2) Jika tidak, cari nilai $n$ di mana komponen ekspresi saling berinteraksi (misal $n$ sama dengan konstanta suku bebas) sebagai kandidat penyangkal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di warung ibu, Rudi yang tengah memeriksa ukuran peralatan diminta menuntaskan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Cara menyelesaikannya: suku berikutnya 17. Latihan lanjutannya berbunyi barisan 5, 9, … suku ke-4. Kunci: 17.</p>
+  <p>Contoh: Pernyataan "Untuk semua $n \in \mathbb{N}$, $991n^2 + 1$ bukan bilangan kuadrat" bertahan benar untuk jutaan nilai awal, tetapi tetap bukan bukti sebelum dibuktikan secara umum (kenyataannya untuk $n$ sangat besar yang merupakan solusi persamaan Pell $x^2 - 991y^2 = 1$, pernyataan ini salah!). Latihan: Jelaskan cacat argumen: "Untuk $n=1,2,3$, ekspresi $n^3 - 6n^2 + 11n - 6$ bernilai $0$, jadi ekspresi ini selalu $0$ untuk semua $n \in \mathbb{N}$." Kunci: Polinom berderajat $3$ maksimal memiliki $3$ akar; pada $n=4$ nilainya $(4-1)(4-2)(4-3) = 6 \ne 0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menyusun argumen saja. Begitu pembahasan menyentuh penerapan Generalisasi terlalu dini pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim penalaran.</p>
+  <p>Berfokus pada jebakan generalisasi dalam pembuktian aritmatika; inferensi statistik berbasis sampel tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun argumen dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menghubungkan bahaya generalisasi empiris Subbab 4.B dengan daftar sesat pikir Bab 15. Rujukan: Epp (2019), Bab 4 §4.1; Hammack (2018), Bab 9 §9.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menyusun argumen pada kesalahan lazim penalaran ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syarat soalnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Menggunakan frasa "dan seterusnya" (*etc.*) di tengah bukti alih-alih menuliskan langkah induktif atau argumen umum.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Generalisasi terlalu dini pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Salah menegasikan pernyataan berkuantor majemuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas kekeliruan yang sering muncul saat membalik pernyataan berkuantor $\forall \exists$ atau $\exists \forall$ ketika menyusun bukti kontradiksi atau penyangkalan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Generalisasi terlalu dini pada soal sehari-hari sebagai bekal menguasai kesalahan lazim penalaran.</p>
+  <p>Pembaca mampu memperbaiki negasi keliru pada pernyataan berkuantor ganda serta mengenali perbedaan makna antara ketergantungan variabel dan kebebasan variabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim penalaran ditinjau khusus lewat penerapan Generalisasi terlalu dini pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "generalisasi dari dua soal mudah menjadi semua soal mudah" sampai memperoleh kunci soal ketiga yang sulit belum diamati</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <p>Kesalahan membalik $\forall x \exists y, P(x,y)$ menjadi $\forall x \exists y, \neg P(x,y)$ (lupa membalik $\forall$ dan $\exists$); kesalahan menganggap negasi dari "semua $x$ memenuhi $P$" adalah "semua $x$ tidak memenuhi $P$"; dampak kesalahan ini dalam bukti kontradiksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Generalisasi terlalu dini di dapur berbunyi "semua masakan ibu memakai cabai" hanya dari dua masakan pedas yang dicicipi. Dua contoh yang sama-sama pedas tidak menutup kemungkinan masakan ketiga yang tidak pedas pada hari lain.</p>
+  <p>$\neg(\forall x \exists y, P(x,y)) \equiv \exists x \forall y, \neg P(x,y)$; $\neg(\exists x \forall y, P(x,y)) \equiv \forall x \exists y, \neg P(x,y)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis banyak contoh yang diamati, sebutkan kesimpulan umum yang ditarik, dan tunjukkan keadaan lain yang belum diamati tetapi dapat membatalkan kesimpulan itu.</p>
+  <p>1) Tulis pernyataan asli dengan kuantor eksplisit. 2) Terapkan penukaran $\forall \leftrightarrow \exists$ pada seluruh rantai kuantor di depan predikat. 3) Cek apakah variabel pada pengandaian kontradiksi sudah berada pada posisi tetap atau masih bebas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua hari hujan berturut-turut tidak membuktikan seluruh bulan akan hujan; hari ketiga yang cerah adalah kemungkinan yang belum tertutup. Latihan: generalisasi dari dua soal mudah menjadi semua soal mudah. Kunci: soal ketiga yang sulit belum diamati.</p>
+  <p>Contoh: Mengandaikan negasi dari "Untuk setiap $n \in \mathbb{N}$, terdapat prima $p > n$" sebagai "Untuk setiap $n \in \mathbb{N}$, tidak ada prima $p > n$" adalah keliru (terlalu kuat). Negasi yang benar adalah "Terdapat suatu $n_0 \in \mathbb{N}$ sehingga untuk setiap prima $p$, $p \le n_0$" (ada bilangan prima terbesar). Latihan: Temukan kesalahan negasi dari "Ada bilangan bulat yang lebih besar dari semua bilangan negatif" menjadi "Ada bilangan bulat yang tidak lebih besar dari semua bilangan negatif". Kunci: Kuantor "Ada" tidak diubah menjadi "Semua"; negasi yang benar adalah "Semua bilangan bulat memiliki setidaknya satu bilangan negatif yang lebih besar atau sama dengannya" (yang bernilai salah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Generalisasi terlalu dini pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita penalaran".</p>
+  <p>Dibatasi pada pernyataan dua kuantor dalam aritmatika dan urutan bilangan; logika predikat orde tinggi tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun argumen pada kesalahan lazim penalaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita penalaran". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab penerapan generalisasi terlalu dini pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menyempurnakan aturan negasi kuantor Subbab 1.D dan mencegah kesalahan pengandaian awal pada Bab 6. Rujukan: Hammack (2018), Bab 2 §2.10; Velleman (2019), Bab 2 §2.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada penerapan generalisasi terlalu dini pada soal sehari-hari karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "generalisasi dari dua soal mudah menjadi semua soal mudah" dikerjakan langkah demi langkah dan dicocokkan dengan kunci soal ketiga yang sulit belum diamati.</p>
+  <p>Menegasikan "semua bilangan prima $> 2$ ganjil" menjadi "semua bilangan prima $> 2$ genap" alih-alih "ada bilangan prima $> 2$ yang genap".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kekeliruan aljabar dalam bukti: pencoretan faktor dan pengkuadratan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini merangkum jebakan manipulasi aljabar yang merusak kesahihan bukti: menghilangkan akar saat mencoret faktor, menambah akar palsu saat mengkuadratkan, dan memperluas sifat linearitas secara sembarangan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperbaiki manipulasi aljabar yang tidak ekuivalen dalam pembuktian persamaan, pertidaksamaan, dan pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hilangnya solusi akibat membagi faktor bervariabel ($x^2 = 3x$); munculnya solusi palsu (*extraneous roots*) akibat mengkuadratkan; sesat pikir linearitas palsu ($(a+b)^2 = a^2+b^2$ atau $\sqrt{a+b} = \sqrt{a}+\sqrt{b}$); kesalahan membatalkan suku penjumlahan pada pecahan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Operasi pemfaktoran $ab = ac \iff a(b - c) = 0 \iff a = 0 \lor b = c$ selalu menjaga himpunan solusi, sedangkan pembagian oleh $a$ membuang cabang $a = 0$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Ganti setiap pencoretan faktor bervariabel di kedua ruas dengan pemindahan ke satu ruas dan pemfaktoran. 2) Jika terpaksa mengkuadratkan persamaan, beri label implikasi satu arah ($\implies$) dan wajib uji balik setiap kandidat solusi ke persamaan awal. 3) Tolak identitas $(a+b)^n = a^n + b^n$ kecuali pada kasus khusus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada $n^2 = 5n$, membagi dengan $n$ hanya memberi $n = 5$; pemfaktoran $n(n - 5) = 0$ memberi $n = 0$ dan $n = 5$. Pada $\sqrt{x + 6} = x$, pengkuadratan memberi $x^2 - x - 6 = 0 \implies x = 3$ atau $x = -2$; uji balik menolak $x = -2$ karena $\sqrt{4} = 2 \ne -2$. Latihan: Selesaikan dan buktikan semua bilangan real $x$ yang memenuhi $x(x - 2) = 3(x - 2)$ tanpa kehilangan solusi. Kunci: Pindahkan ruas menjadi $(x - 2)(x - 3) = 0$, sehingga $x = 2$ atau $x = 3$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas manipulasi aljabar elementer dalam pembuktian; persamaan transenden dan fungsi kompleks tidak dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dengan mengaitkan temuan aljabar Subbab 14.B dan 14.E menjadi daftar pencegahan kesalahan baku. Rujukan: Epp (2019), Bab 4 §4.1–4.2; Houston (2009), Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $a = b \iff a^2 = b^2$ tanpa syarat $a, b \ge 0$.</p>
+
   </details>
 
 </details>
@@ -3764,539 +2114,410 @@
 <details>
 <summary><h2>Bab 16: Soal cerita penalaran</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun langkah; Memberi alasan; Menulis bukti pada soal cerita penalaran; Memeriksa celah bukti pada soal cerita penalaran; Menyusun argumen pada soal cerita penalaran — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penerapan seluruh teknik logika, paritas, ekstremal, dan pemodelan pertidaksamaan ke dalam soal cerita non-rutin yang menuntut justifikasi tertulis lengkap.</p>
 
   <details>
-  <summary><h3>A. Menyusun langkah</h3></summary>
+  <summary><h3>A. Menerjemahkan kalimat kendala sehari-hari ke dalam proposisi dan pertidaksamaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membakukan tahap pertama pemecahan soal cerita penalaran: mengubah bahasa alami yang ambigu menjadi sistem proposisi dan pertidaksamaan eksak.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan soal cerita penalaran.</p>
+  <p>Pembaca mampu memetakan kata kunci verbal ("paling sedikit", "tidak lebih dari", "hanya jika", "kecuali") ke dalam simbol logika dan pertidaksamaan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat menyusun langkah</li>
-    <li>Keterampilan menyelesaikan soal "lembar latihan penalaran mulai 9 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 39</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Kamus terjemahan kendala verbal: "paling sedikit $k$" ($\ge k$), "paling banyak $k$" ($\le k$), "tepat satu" (eksistensi $\land$ ketunggalan), "tidak keduanya" ($\neg(p \land q)$); mendefinisikan variabel dengan satuan dan domain ($\mathbb{Z}_{\ge 0}$); menyaring kendala tersirat (non-negatif, bilangan bulat).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Tekanan subbab ini ada pada menyusun langkah: Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian.</p>
+  <p>Kendala domain diskret $x \in \mathbb{Z}_{\ge 0}$; penerjemahan "$P$ hanya jika $Q$" menjadi $P \implies Q$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan soal cerita pada menyusun langkah dengan membaca pertambahan tetapnya, menghitung banyak langkah dari hari pertama ke hari yang ditanya, lalu mengalikannya dengan pertambahan itu; pada contoh, hari ke-5 ialah 6 + 4×4 = 22.</p>
+  <p>1) Daftar seluruh objek dan beri nama variabel beserta domainnya. 2) Terjemahkan tiap kalimat kendala satu per satu ke dalam persamaan, pertidaksamaan, atau implikasi. 3) Verifikasi tidak ada kendala tersirat (seperti jumlah benda tak boleh negatif atau pecahan) yang terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal cerita: lembar latihan penalaran bertambah 4 setiap hari dari 6 pada hari pertama; hari ke-5 jumlahnya 6 + 4×4 = 22. Pengerjaan: pertambahan tetap 4 per hari dikalikan banyaknya langkah dari hari pertama. Latihan: lembar latihan penalaran mulai 9 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7? Kunci: 39, sebab 9 + 6×5 = 39.</p>
+  <p>Contoh: "Jika tim A menang ($p$), maka tim B kalah ($q$) dan tim C tidak mendapat poin ($r$). Tim C mendapat poin." Terjemahan: $p \implies (q \land r)$ dan $\neg r$. Dengan modus tollens, $\neg r \implies \neg(q \land r) \implies \neg p$, jadi tim A tidak menang. Latihan: Terjemahkan ke pertidaksamaan bulat: "Sebuah kotak memuat bola merah ($m$) dan biru ($b$) paling banyak $20$ butir, dengan bola merah sekurang-kurangnya dua kali bola biru, dan ada minimal $3$ bola biru." Kunci: $m, b \in \mathbb{Z}_{\ge 0}$, $m + b \le 20$, $m \ge 2b$, $b \ge 3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memberi alasan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada pemodelan logika dan kendala diskret untuk penalaran deduktif; optimasi program linear kontinu tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Memberi alasan". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menyusun langkah: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggunakan aturan implikasi Bab 1 dan rantai deduksi Subbab 3.F dalam konteks soal cerita. Rujukan: George Pólya (1957), Bagian "Understanding the Problem"; Rosen (2019), Bab 1 §1.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada menyusun langkah ialah mengalikan pertambahan dengan nomor harinya langsung, misalnya 4×5 untuk hari ke-5; obatnya, langkah dari hari pertama ke hari ke-5 hanya 4, sehingga yang dihitung 6 + 4×4.</p>
+  <p>Menerjemahkan "$P$ hanya jika $Q$" menjadi $Q \implies P$ (konvers) alih-alih $P \implies Q$, atau lupa mencantumkan syarat bilangan bulat.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Memberi alasan</h3></summary>
+  <summary><h3>B. Strategi tabel kebenaran dan eliminasi kemungkinan pada teka-teki jujur-bohong</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih penyelesaian teka-teki logika klasik (*Knights and Knaves* / jujur-bohong) melalui analisis kasus dan kontradiksi terstruktur.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memberi alasan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menyelesaikan teka-teki pernyataan jujur-bohong dan pencocokan identitas menggunakan pembagian kasus atau pengandaian kontradiksi yang ringkas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat memberi alasan</li>
-    <li>Keterampilan menyelesaikan soal "alasan untuk 5 kotak kali 8 pensil" sampai memperoleh kunci karena 5×8 = 40 pensil</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
+  <p>Prinsip dasar: orang jujur hanya mengucapkan pernyataan benar, pembohong hanya mengucapkan pernyataan salah; menganalisis pernyataan berujuk diri ("Saya berbohong" tidak mungkin diucapkan); membuktikan ketunggalan solusi setelah menemukan satu konfigurasi cocok.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memberi alasan pada soal cerita berarti jawaban angka didampingi kalimat yang menyebut operasi dan makna satuannya. "Jadi 24 buku" diberi alasan "karena 4 rak kali 6 buku", dan alasan itu yang dinilai, bukan angkanya semata.</p>
+  <p>Misalkan $J(X)$ berarti $X$ jujur (nilai ucapannya $= B$) dan $\neg J(X)$ berarti $X$ berbohong (nilai ucapannya $= S$); syarat konsistensi: $J(X) \iff \text{isi ucapan } X$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis jawaban dengan satuannya, tambahkan kata karena diikuti operasi yang menghasilkan jawaban itu, dan periksa satuan pada alasan sama dengan satuan jawaban.</p>
+  <p>1) Pilih satu tokoh yang ucapannya paling membatasi (misal memuat "dan" atau "atau"). 2) Bagi dua kasus: tokoh tersebut jujur atau berbohong. 3) Gunakan syarat konsistensi $J(X) \iff \text{ucapan } X$ untuk menurunkan status tokoh lain, dan buang cabang yang memicu kontradiksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 36 permen untuk 6 anak adalah 6 permen per anak karena 36 dibagi 6 sama dengan 6. Latihan: alasan untuk 5 kotak kali 8 pensil. Kunci: karena 5×8 = 40 pensil.</p>
+  <p>Contoh: Di pulau Jujur-Bohong, A berkata: "Kami berdua pembohong." B diam. Tentukan status A dan B. Jika A jujur, maka ucapannya benar sehingga A pembohong — kontradiksi! Maka A pembohong. Karena A berbohong, negasi ucapannya benar: "Tidak benar kami berdua pembohong", jadi minimal satu jujur. Karena A pembohong, B wajib jujur. Latihan: A berkata "Jika saya jujur, maka B pembohong"; B berkata "A dan saya sama-sama jujur atau sama-sama pembohong". Tentukan status A dan B. Kunci: Andaikan A jujur $\implies$ B pembohong $\implies$ ucapan B salah (konsisten karena status berbeda!). Andaikan A pembohong $\implies$ ucapan A (beranteseden salah) bernilai benar, kontradiksi dengan A pembohong. Jadi A jujur dan B pembohong.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memberi alasan; pokok "Menulis bukti pada soal cerita penalaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Membahas teka-teki logika klasik 2–4 pelaku dengan nilai kebenaran biner; logika kabur atau pelaku berubah sikap tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis bukti pada soal cerita penalaran". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab memberi alasan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerapkan pembuktian kasus Bab 8 dan kontradiksi Bab 6 pada konteks teka-teki deduktif. Rujukan: Rosen (2019), Bab 1 §1.2; Epp (2019), Bab 2 §2.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada memberi alasan karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "alasan untuk 5 kotak kali 8 pensil" dikerjakan langkah demi langkah dan dicocokkan dengan kunci karena 5×8 = 40 pensil.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis bukti pada soal cerita penalaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab menulis bukti pada soal cerita penalaran, pembaca mampu menangani pokok menulis bukti secara mandiri, dibuktikan dengan menuntaskan latihan "barisan 5, 9, … suku ke-4" sampai memperoleh kunci 17.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat menulis bukti</li>
-    <li>Keterampilan menyelesaikan soal "lembar latihan penalaran mulai 8 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 38</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada soal cerita penalaran, menulis bukti dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: bukti ditulis sebagai rangkaian langkah yang</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan soal cerita pada menulis bukti pada soal cerita penalaran dengan membaca pertambahan tetapnya, menghitung banyak langkah dari hari pertama ke hari yang ditanya, lalu mengalikannya dengan pertambahan itu; pada contoh, hari ke-5 ialah 5 + 4×4 = 21.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal cerita: lembar latihan penalaran bertambah 4 setiap hari dari 5 pada hari pertama; hari ke-5 jumlahnya 5 + 4×4 = 21. Pengerjaan: pertambahan tetap 4 per hari dikalikan banyaknya langkah dari hari pertama. Latihan: lembar latihan penalaran mulai 8 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7? Kunci: 38, sebab 8 + 6×5 = 38.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menulis bukti dalam soal cerita penalaran; pokok memeriksa celah bukti sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memberi alasan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa celah bukti. Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada soal cerita penalaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak memeriksa celah bukti di antara subbab-subbab soal cerita penalaran beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." sampai memperoleh kunci 14</li>
-    <li>Kewaspadaan terhadap kekeliruan khas memeriksa celah bukti pada soal cerita penalaran — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada soal cerita penalaran, memeriksa celah bukti pada soal cerita penalaran dibahas lewat pengerjaan contohnya sendiri: Contoh: Bayangkan Bagas di gudang kecil sekolah selagi menimbang bahan prakarya menghadapi barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetan Pengertian itu yang dipakai pada latihan subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa celah bukti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 10, … suku ke-4.", dan diakhiri pencocokan dengan kunci 14 serta pengerjaan balik khas soal cerita penalaran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Bagas di gudang kecil sekolah selagi menimbang bahan prakarya menghadapi barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 14. Soal sejajar untuk latihan ialah barisan 8, 10, … suku ke-4. Kunci: 14.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai soal cerita penalaran; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada soal cerita penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
+  <p>Berhenti setelah menemukan satu skenario yang tampak cocok tanpa membuktikan bahwa skenario alternatif lainnya memicu kontradiksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada soal cerita penalaran</h3></summary>
+  <summary><h3>C. Penalaran urutan, jadwal, dan penimbangan minimum</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih penalaran informasi dan argumen pohon keputusan pada masalah penimbangan koin palsu dan pengurutan dengan perbandingan minimum.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab menyusun argumen pada soal cerita penalaran pada soal cerita penalaran, pembaca mampu menangani pokok menyusun argumen pada soal cerita penalaran secara mandiri, dibuktikan dengan menuntaskan latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 29.</p>
+  <p>Pembaca mampu menentukan dan membuktikan jumlah penimbangan atau perbandingan minimum beserta pohon keputusannya untuk mengidentifikasi objek berbeda.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Pokok yang dibahas di sini ialah menyusun argumen pada soal cerita penalaran sebagaimana dipakai dalam soal cerita penalaran, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menyelesaikan soal "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 29</li>
-    <li>Kewaspadaan terhadap meniru hasil contoh pada menyusun argumen pada soal cerita penalaran — latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 29.</li>
-  </ul>
-  </ul>
+  <p>Argumen batas bawah berbasis informasi: satu penimbangan timbangan dua lengan memiliki $3$ keluaran (kiri berat, seimbang, kanan berat), sehingga $k$ penimbangan membedakan maksimal $3^k$ keadaan; strategi membagi tiga kelompok sama besar pada masalah $9$ atau $12$ koin; pembuktian batas bawah vs konstruksi algoritma.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada soal cerita penalaran, menyusun argumen pada soal cerita penalaran dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh soal cerita: lembar latihan penalaran bertambah 2 setiap hari dari 8 pada hari pertama; hari ke-5 jumlahnya 8 + 4×2 = 16. Pengerjaan: pertambahan tetap 2 per hari dikalikan banyaknya langkah da</p>
+  <p>Pohon keputusan berakar dengan $3$ cabang per simpul penimbangan memiliki maksimal $3^k$ daun pada kedalaman $k$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan menyusun argumen pada soal cerita penalaran mengikuti alur contoh subbab ini: Contoh soal cerita: lembar latihan penalaran bertambah 2 setiap hari dari 8 pada hari pertama; hari ke-5 jumlahnya 8 + 4×2 = 16. Pengerjaan: pertambahan tetap 2 per hari dikalikan banyaknya langkah dari hari pertama. Lat Sesudah langkah itu dikuasai, uji diri pada latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" dan berhenti hanya bila kunci 29 tercapai.</p>
+  <p>1) Hitung banyak kemungkinan keadaan akhir $M$ (misal $N$ koin palsu lebih ringan $\implies M = N$). 2) Tentukan batas bawah $k$ dari $3^k \ge M$. 3) Konstruksi strategi penimbangan $k$ langkah dengan membagi kandidat ke dalam tiga bagian seimbang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal cerita: lembar latihan penalaran bertambah 2 setiap hari dari 8 pada hari pertama; hari ke-5 jumlahnya 8 + 4×2 = 16. Pengerjaan: pertambahan tetap 2 per hari dikalikan banyaknya langkah dari hari pertama. Latihan: lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7? Kunci: 29, sebab 11 + 6×3 = 29.</p>
+  <p>Contoh: Ada $9$ koin identik, tepat $1$ palsu lebih ringan. Buktikan $2$ penimbangan cukup dan $1$ penimbangan tidak cukup. Batas bawah: $3^1 = 3 < 9$, jadi $1$ penimbangan tidak cukup; $3^2 = 9 \ge 9$, jadi $2$ penimbangan mungkin. Konstruksi: timbang $3$ vs $3$ (sisa $3$ di luar); hasilnya langsung mengisolasi grup $3$ koin berisi koin ringan, lalu timbang $1$ vs $1$ dari grup tersebut. Latihan: Jika ada $27$ koin dan $1$ palsu lebih berat, tentukan dan buktikan jumlah penimbangan minimumnya. Kunci: $3^2 = 9 < 27 \le 3^3 = 27$, jadi minimum $3$ penimbangan (bagi $9$-$9$-$9$, lalu $3$-$3$-$3$, lalu $1$-$1$-$1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menyusun argumen pada soal cerita penalaran dalam soal cerita penalaran; pokok memilih pernyataan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <p>Terbatas pada penimbangan timbangan dua lengan klasik (maksimal $12$–$27$ koin dengan arah berat diketahui atau $12$ koin tak diketahui arahnya); teori kode pengoreksi galat berada di Ilmu Komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti pada soal cerita penalaran yang sudah dikuasai pembaca, lalu mengarah pada memilih pernyataan. Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menyusun argumen pada soal cerita penalaran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Memadukan pembuktian batas bawah (kontradiksi pencacahan) dengan konstruksi pohon kasus (Bab 8). Rujukan: Zeitz (2017), Bab 2 §2.2 & Bab 6 §6.2; Engel (1998), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menyusun argumen pada soal cerita penalaran ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" dari syaratnya, lalu cocokkan dengan kunci 29.</p>
-  </details>
+  <p>Hanya memberi satu skenario beruntung (misal langsung seimbang di timbangan pertama) tanpa menjelaskan seluruh cabang hasil timbangan yang mungkin terjadi.</p>
+
   </details>
 
   <details>
-  <summary><h2>Bab 17: Proyek poster pembuktian</h2></summary>
+  <summary><h3>D. Pemodelan masalah alokasi dan prinsip rumah merpati dalam konteks cerita</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memilih pernyataan; Menyusun bukti; Menyajikan hasil; Memeriksa celah bukti pada proyek poster pembuktian; Menguji dengan contoh pada proyek poster pembuktian; penerapan Memilih pernyataan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek poster pembuktian sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih pernyataan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembuktian eksistensial pada soal cerita alokasi, jadwal, dan distribusi menggunakan Prinsip Rumah Merpati (*Pigeonhole Principle* / PHP).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memilih pernyataan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu mengidentifikasi "merpati" dan "sarang" dalam soal cerita penalaran dan membuktikan eksistensi pasangan atau himpunan dengan sifat tertentu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada memilih pernyataan: pengertian pokoknya dalam proyek poster pembuktian</li>
-    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
-    <li>Kebiasaan memeriksa kembali jawaban memilih pernyataan dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
-  </ul>
+  <p>PHP dasar ($N+1$ objek ke $N$ wadah $\implies$ ada wadah $\ge 2$ objek) dan PHP diperumum ($\lceil N/k \rceil$); pemodelan sarang berupa sisa pembagian modulo, interval waktu, atau selisih bilangan; membedakan PHP eksistensial dari bukti konstruktif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memilih pernyataan berarti pokok yang dikerjakan pada contoh berikut dalam proyek poster pembuktian: Contoh dalam kisah: di bengkel sepeda, Maya yang tengah menimbang bahan prakarya diminta menuntaskan barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada su</p>
+  <p>Jika $N$ objek didistribusikan ke dalam $k$ wadah, maka setidaknya satu wadah memuat minimal $\lceil N/k \rceil$ objek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja memilih pernyataan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
+  <p>1) Identifikasi sifat kesamaan yang ingin dibuktikan (misal dua bilangan berselisih kelipatan $5$). 2) Jadikan nilai sifat tersebut sebagai "sarang" (misal sisa modulo $5$, ada $5$ sarang) dan objek pilihan sebagai "merpati". 3) Jika jumlah merpati $> k$, terapkan PHP untuk menyimpulkan dua merpati berada di sarang yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di bengkel sepeda, Maya yang tengah menimbang bahan prakarya diminta menuntaskan barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Cara menyelesaikannya: suku berikutnya 11. Latihan lanjutannya berbunyi barisan 5, 7, … suku ke-4. Kunci: 11.</p>
+  <p>Contoh: Dipilih $6$ bilangan bulat sebarang; buktikan ada dua di antaranya yang selisihnya habis dibagi $5$. Sarang: sisa pembagian oleh $5$ ($0, 1, 2, 3, 4$), ada $5$ sarang. Merpati: $6$ bilangan bulat. Menurut PHP, minimal dua bilangan memiliki sisa sama saat dibagi $5$, sehingga selisihnya habis dibagi $5$. Latihan: Dalam suatu kelas berisi $38$ siswa, buktikan ada setidaknya $4$ siswa yang lahir di bulan yang sama. Kunci: $38$ merpati (siswa) ke $12$ sarang (bulan), sehingga minimal $\lceil 38/12 \rceil = 4$ siswa di satu bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup memilih pernyataan pada proyek poster pembuktian berhenti sebelum pokok menyusun bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Menekankan pemodelan sarang dari soal cerita dan pembuktian formal langkah PHP; soal-soal hitungan cepat PHP dasar sudah dibahas di Buku 41.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memilih pernyataan dalam rangkaian proyek poster pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menghubungkan kongruensi modulo (Bab 10) dengan penalaran eksistensial non-konstruktif dalam soal cerita. Rujukan: Hammack (2018), Bab 3 §3.9; Zeitz (2017), Bab 3 §3.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada memilih pernyataan karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
+  <p>Tertukar menentukan mana yang menjadi merpati dan mana yang menjadi sarang, sehingga pertidaksamaan pembagiannya terbalik.</p>
+
   </details>
 
   <details>
-  <summary><h3>B. Menyusun bukti</h3></summary>
+  <summary><h3>E. Menyusun justifikasi tertulis yang lengkap untuk soal cerita non-rutin</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih penyajian solusi soal cerita penalaran bukan sekadar sebagai angka akhir, melainkan sebagai argumen matematis lengkap yang menjelaskan ketercapaian dan optimalitas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyusun bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu menulis jawaban lengkap soal cerita optimasi/penalaran diskret yang memuat dua bagian wajib: bukti batas (optimalitas) dan contoh konstruksi (ketercapaian).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat menyusun bukti</li>
-    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 9 dan bertambah 5 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 66</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <p>Struktur jawaban dua pilar pada soal "tentukan nilai minimum/maksimum": (1) Bukti bahwa nilai lebih baik mustahil (batas bawah/atas), (2) Konstruksi nyata yang mencapai nilai tersebut; menuliskan alasan setiap asumsi dari teks soal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Dalam subbab ini pengertian tersebut difokuskan pada menyusun bukti: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
+  <p>Optimalitas memerlukan dua arah: $\text{Nilai} \ge M$ (batas) dan $\exists \text{ konfigurasi dengan Nilai} = M$ (konstruksi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan proyek pada menyusun bukti dengan mencatat suku pertama dan pertambahan tetapnya, menuliskan catatan tiap pekan, lalu menjumlahkannya; pada contoh, jumlah 4 pekan pertama ialah 48 dari deret 6, 10, 14, 18.</p>
+  <p>1) Temukan kandidat jawaban $M$ lewat eksperimen kasus kecil. 2) Buktikan bahwa tidak ada solusi yang melampaui $M$ (lewat paritas, invarian, ketaksamaan, atau PHP). 3) Sajikan satu contoh konfigurasi lengkap yang tepat mencapai $M$ dan memenuhi semua kendala soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 4 tiap pekan dari 6 pada pekan pertama; sesudah 4 pekan tercatat 6, 10, 14, 18 dengan jumlah 48. Pengerjaan: tiap pekan ditambah 4 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 9 dan bertambah 5 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 66.</p>
+  <p>Contoh: Berapa banyak maksimum raja catur yang dapat ditempatkan di papan $8 \times 8$ tanpa saling menyerang? Bagi papan menjadi $16$ blok $2 \times 2$. Setiap blok $2 \times 2$ maksimal berisi $1$ raja (jika $2$, keduanya bertetangga). Jadi maksimum $\le 16$ (batas atas). Konstruksi: tempatkan raja di semua petak $(2i-1, 2j-1)$ untuk $1 \le i, j \le 4$ (tercapai $16$ raja tak saling serang). Latihan: Tentukan banyak minimum bilangan yang harus dipilih dari $\{1, 2, \dots, 10\}$ untuk menjamin ada dua bilangan yang jumlahnya $11$, lalu buktikan dua arah. Kunci: Pasangkan menjadi $5$ pasang $\{1,10\}, \{2,9\}, \{3,8\}, \{4,7\}, \{5,6\}$; memilih $5$ bilangan bisa gagal (ambil $\{1,2,3,4,5\}$), memilih $6$ bilangan memaksa minimal satu pasang terpilih (PHP).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyusun bukti; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Menutup Bab 16 dengan standar penulisan solusi lomba dan soal cerita penalaran; latihan simulasi waktu dibahas di Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih pernyataan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyajikan hasil". Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab menyusun bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menyintesis standar penulisan Bab 13 dengan teknik pemodelan dan pembuktian Bab 16.A–16.D. Rujukan: Zeitz (2017), Bab 1–2; George Pólya (1957).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada menyusun bukti ialah mencatat pertambahan yang berubah-ubah di tengah proyek; obatnya, tetapkan pertambahan tetap 4 sejak pekan pertama dan periksa tiap catatan sebagai suku sebelumnya ditambah 4.</p>
+  <p>Hanya memberi contoh konfigurasi berisi $16$ raja tanpa membuktikan mengapa $17$ raja tidak mungkin, atau sebaliknya hanya membuktikan $\le 16$ tanpa memberi contoh konstruksi $16$.</p>
+
   </details>
 
+</details>
+
+<details>
+<summary><h2>Bab 17: Proyek poster pembuktian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memandu pembaca merancang proyek komunikasi matematis berupa poster pembuktian: memilih teorema yang visual, menyusun diagram alur bukti, menjaga ketepatan notasi, menyertakan penyangkal, dan melakukan telaah sejawat.</p>
+
   <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
+  <summary><h3>A. Menyeleksi teorema aritmatika yang layak divisualisasikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih kriteria pemilihan pernyataan atau teorema aritmatika yang kaya struktur visual untuk dijadikan materi poster pembuktian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyajikan hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu memilih satu teorema atau identitas aritmatika yang memiliki representasi geometris atau struktural jelas serta merumuskan pernyataan formalnya untuk poster.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menyajikan hasil dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4." sampai memperoleh kunci 13</li>
-    <li>Kewaspadaan terhadap kekeliruan khas menyajikan hasil — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
-  </ul>
+  <p>Contoh kandidat kuat: jumlah bilangan ganjil $1+3+\dots+(2n-1)=n^2$ (blok-L), identitas jumlah kuadrat/kubik, ketaksamaan AM-GM dua variabel lewat setengah lingkaran, bukti Euklides prima tak hingga (pohon faktor), atau pengubinan papan catur cacat; kriteria kelayakan (tidak terlalu sepele dan tidak terlalu panjang).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada proyek poster pembuktian, menyajikan hasil dibahas lewat pengerjaan contohnya sendiri: Contoh: Rudi sedang mengatur jadwal piket di pos ronda ketika menjumpai persoalan barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia Pengertian itu yang dipakai pada latihan subbab ini.</p>
+  <p>Bukti visual (*proof without words* yang disertai narasi formal) memadukan diagram geometris/kisi dengan pernyataan simbolik eksak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menyajikan hasil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 13 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 7, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 13.</p>
+  <p>1) Pilih satu klaim dari Bab 4–12 yang memiliki keterkaitan antar-langkah yang dapat digambar. 2) Tulis pernyataan teorema lengkap dengan kuantor dan domainnya. 3) Pastikan bukti formal pendampingnya muat dalam 5–8 kalimat ringkas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rudi sedang mengatur jadwal piket di pos ronda ketika menjumpai persoalan barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 13. Sesudah itu ia berlatih dengan barisan 7, 9, … suku ke-4. Kunci: 13.</p>
+  <p>Contoh: Memilih identitas $\sum_{k=1}^n (2k-1) = n^2$ dengan visualisasi persegi $n \times n$ yang dibangun lapis demi lapis dari sudut ($1 + 3 + 5 + \dots$). Latihan: Bandingkan kelayakan visualisasi antara "Teorema Ketakberhinggaan Bilangan Prima" dan "AM-GM dua variabel ($\frac{a+b}{2} \ge \sqrt{ab}$)" untuk sebuah poster satu halaman. Kunci: AM-GM dua variabel sangat visual melalui tinggi segitiga siku-siku dalam setengah lingkaran berdiameter $a+b$, di mana jari-jari $= \frac{a+b}{2}$ dan tinggi $= \sqrt{ab}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menyajikan hasil dalam bingkai proyek poster pembuktian; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya.</p>
+  <p>Berfokus pada seleksi konten matematis untuk poster edukatif; prinsip desain grafis komersial atau perangkat lunak tata letak berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyajikan hasil dalam rangkaian proyek poster pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa celah bukti pada proyek poster pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan memeriksa celah bukti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "label panah dari 2(m+n) menuju genap" sampai memperoleh kunci bentuk 2 kali bilangan bulat</li>
-    <li>Kebiasaan memeriksa kembali jawaban memeriksa celah bukti pada proyek poster pembuktian dengan jalan balik, terutama sesudah mengerjakan "label panah dari 2(m+n) menuju genap" yang berkunci bentuk 2 kali bilangan bulat.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa celah pada poster pembuktian berarti membaca poster dari kejauhan: judul klaim, langkah terbesar, dan kesimpulan harus terbaca tanpa mendekat. Poster yang langkah kuncinya tertulis kecil di sudut menyimpan celah penyajian, bukan hanya celah logika.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca poster dari jarak dua langkah, tandai bagian klaim dan kesimpulan yang tidak terbaca, lalu periksa tiap panah antar langkah apakah alasannya tertulis di sampingnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poster bukti paritas yang menulis "2m + 2n" tanpa panah alasan diperbaiki dengan panah berlabel "faktorkan 2". Latihan: label panah dari 2(m+n) menuju genap. Kunci: bentuk 2 kali bilangan bulat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menguji dengan contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek poster pembuktian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menyajikan hasil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada proyek poster pembuktian. Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menguji dengan contoh pada proyek poster pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab menguji dengan contoh pada proyek poster pembuktian pada proyek poster pembuktian, pembaca mampu menangani pokok menguji dengan contoh pada proyek poster pembuktian secara mandiri, dibuktikan dengan menuntaskan latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 68.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Pokok yang dibahas di sini ialah menguji dengan contoh pada proyek poster pembuktian sebagaimana dipakai dalam proyek poster pembuktian, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 68</li>
-    <li>Kewaspadaan terhadap meniru hasil contoh pada menguji dengan contoh pada proyek poster pembuktian — latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 68.</li>
-  </ul>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada proyek poster pembuktian, menguji dengan contoh pada proyek poster pembuktian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 8 pada pekan pertama; sesudah 4 pekan tercatat 8, 11, 14, 17 dengan jumlah 50. Pengerjaan: tiap pekan ditamba</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan menguji dengan contoh pada proyek poster pembuktian mengikuti alur contoh subbab ini: Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 8 pada pekan pertama; sesudah 4 pekan tercatat 8, 11, 14, 17 dengan jumlah 50. Pengerjaan: tiap pekan ditambah 3 dari pekan sebel Sesudah langkah itu dikuasai, uji diri pada latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dan berhenti hanya bila kunci 68 tercapai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 8 pada pekan pertama; sesudah 4 pekan tercatat 8, 11, 14, 17 dengan jumlah 50. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 68.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada menguji dengan contoh pada proyek poster pembuktian dalam proyek poster pembuktian; pokok penerapan memilih pernyataan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa celah bukti pada proyek poster pembuktian yang sudah dikuasai pembaca, lalu mengarah pada penerapan memilih pernyataan pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab menguji dengan contoh pada proyek poster pembuktian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Mengambil materi dari seluruh bab metode bukti (Bab 4–12) untuk dikomunikasikan secara visual. Rujukan: Roger B. Nelsen, *Proofs Without Words: Exercises in Visual Thinking* (MAA, 1993), Pendahuluan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menguji dengan contoh pada proyek poster pembuktian ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dari syaratnya, lalu cocokkan dengan kunci 68.</p>
+  <p>Memilih topik yang hanya berupa daftar rumus hafalan tanpa alur pembuktian deduktif.</p>
+
   </details>
 
   <details>
-  <summary><h3>F. penerapan Memilih pernyataan pada soal sehari-hari</h3></summary>
+  <summary><h3>B. Merancang alur visual pembuktian: diagram kasus, blok paritas, dan pohon inferensi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membahas pemetaan langkah logika bukti menjadi blok visual yang mudah diikuti dari kiri ke kanan atau atas ke bawah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan memilih pernyataan pada soal sehari-hari dalam rangkaian proyek poster pembuktian tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" berkunci 64 sebagai ukurannya.</p>
+  <p>Pembaca mampu mengubah paragraf bukti formal menjadi diagram alur logis (pohon kasus, blok warna paritas, atau skema induksi) tanpa menghilangkan syarat transisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <ul>
-    <li>Inti bahasan subbab ini adalah penerapan memilih pernyataan pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam proyek poster pembuktian.</li>
-    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 64</li>
-    <li>Kebiasaan memeriksa kembali jawaban penerapan memilih pernyataan pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" yang berkunci 64.</li>
-  </ul>
-  </ul>
-  </ul>
+  <p>Tiga pola tata letak alur bukti: (1) Alur linear (Premis $\to$ Definisi $\to$ Aljabar $\to$ Kesimpulan), (2) Pohon bercabang untuk bukti membagi kasus, (3) Skema dua jalur untuk kontradiksi (Cabang Pengandaian vs Fakta Mapan $\to$ Benturan); memberi label alasan pada setiap panah transisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>penerapan Memilih pernyataan pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam proyek poster pembuktian: Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 10, 13, 16 dengan jumlah 46. Pengerjaan: tiap pekan ditamba Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Panah inferensi berlabel $A \xrightarrow{\text{Alasan}} B$ menunjukkan ketergantungan deduktif dalam diagram alur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan memilih pernyataan pada soal sehari-hari: tiru pengerjaan contohnya (Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 10, 13, 16 dengan jumlah 46. Pengerjaan: tiap pekan ditamba), terapkan langkah yang sama pada latihan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?", lalu cocokkan hasilnya dengan kunci 64.</p>
+  <p>1) Pecah bukti tertulis menjadi 4–6 simpul langkah utama. 2) Gambar panah berarah antar-simpul dan tuliskan nama aturan/sifat di samping setiap panah. 3) Untuk bukti visual geometris, sejajarkan gambar dengan ekspresi aljabar yang diwakilinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 10, 13, 16 dengan jumlah 46. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 64.</p>
+  <p>Contoh: Pada poster bukti papan catur $8 \times 8$ tanpa dua sudut berlawanan, susun 3 blok sejajar: Blok 1 (Gambar papan dengan $32$ hitam, $30$ putih), Blok 2 (Gambar 1 domino menutup $1H + 1P$), Blok 3 (Kesimpulan kontradiksi $31H + 31P \ne 32H + 30P$). Latihan: Rancang skema 4 simpul untuk poster bukti $\sqrt{2} \notin \mathbb{Q}$. Kunci: Simpul 1 (Andaikan $a/b$, $\gcd(a,b)=1$) $\to$ Simpul 2 ($a^2=2b^2 \implies 2\mid a$) $\to$ Simpul 3 ($a=2k \implies b^2=2k^2 \implies 2\mid b$) $\to$ Simpul 4 (Kontradiksi $\gcd(a,b)\ge 2$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan memilih pernyataan pada soal sehari-hari saja; begitu pembahasan menyentuh soal cepat, wilayahnya berpindah ke subbab berikutnya dalam proyek poster pembuktian.</p>
+  <p>Terbatas pada perancangan struktur alur visual bukti; pembuatan berkas grafis akhir diserahkan pada kegiatan proyek pembaca.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji dengan contoh pada proyek poster pembuktian, pembahasan bergerak ke penerapan memilih pernyataan pada soal sehari-hari dan hasilnya menjadi modal memasuki soal cepat. Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab penerapan memilih pernyataan pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menerjemahkan anatomi bukti teks Bab 13 ke dalam medium visual-spasial. Rujukan: Kevin Houston (2009), Bab 21 (*How to Read and Present Mathematics*).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada penerapan memilih pernyataan pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dari syarat soalnya, lalu cocokkan dengan kunci 64.</p>
-  </details>
+  <p>Menampilkan gambar geometris saja tanpa panah alur atau keterangan aljabar, sehingga pembaca tidak melihat mengapa gambar tersebut berlaku untuk semua $n$.</p>
+
   </details>
 
   <details>
-  <summary><h2>Bab 18: Menguji penalaran</h2></summary>
+  <summary><h3>C. Menyeimbangkan ketepatan notasi formal dengan keterbacaan audiens sebaya</h3></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Menguji dengan contoh pada menguji penalaran; Menyusun argumen pada menguji penalaran; penerapan Soal cepat pada soal sehari-hari; Memeriksa kembali argumen — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penalaran sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penyuntingan teks poster agar tetap ketat secara matematis (tanpa melonggarkan kuantor/domain) namun ringkas dan ramah dibaca dalam sekali pandang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu meringkas paragraf bukti panjang menjadi poin-poin padat berstandar matematis yang mempertahankan seluruh syarat domain dan definisi kunci.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji penalaran ditinjau khusus lewat soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
-  </ul>
+  <p>Memangkas kata pengisi tanpa membuang deklarasi domain ("untuk $n \in \mathbb{N}$"); menonjolkan definisi inti dalam kotak sorot; memilih contoh numerik pengantar sebelum bukti umum agar pembaca langsung paham maksud teorema.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
+  <p>Hierarki tipografi informasi poster: Judul klaim $\to$ Contoh pembuka $\to$ Bukti formal ringkas $\to$ Catatan batas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hadapi soal campuran pada soal cepat dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 15 sedangkan jumlah 4 suku pertama 32.</p>
+  <p>1) Tempatkan contoh konkret berangka kecil di sebelah pernyataan umum untuk membangun intuisi. 2) Gunakan kotak terpisah untuk definisi istilah teknis (misal $\gcd$, paritas, invarian). 3) Periksa ulang apakah pemangkasan teks membuang syarat $q \ne 0$ atau $a, b \ge 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ujian pada soal cepat: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 11, …. Kunci: 70, sebab 5×8 + 10×3 = 70.</p>
+  <p>Contoh: Alih-alih menulis paragraf 120 kata untuk bukti $n^2$ ganjil $\implies n$ ganjil, sajikan kotak "Metode: Kontraposisi", lalu 3 baris terformat: "Misal $n = 2k$ ($k \in \mathbb{Z}$) $\to n^2 = 2(2k^2) \to n^2$ genap". Latihan: Ringkas bukti AM-GM dua variabel untuk poster berdurasi baca 60 detik tanpa menghilangkan syarat $a, b \ge 0$ dan syarat kesamaan $a = b$. Kunci: Tulis "Untuk $a, b \ge 0$: $(\sqrt{a}-\sqrt{b})^2 \ge 0 \iff a - 2\sqrt{ab} + b \ge 0 \iff \frac{a+b}{2} \ge \sqrt{ab}$; sama tepat saat $a=b$."</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Membahas kejelasan komunikasi matematis pada poster; aturan sitasi jurnal akademik lengkap tidak menjadi fokus.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab soal cepat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat soal campuran secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian menguji penalaran sebagaimana dipakai khusus oleh soal campuran</li>
-    <li>Keterampilan menuntaskan "ganjil terkecil di atas 30 yang habis dibagi 5" sampai memperoleh kunci 35</li>
-    <li>Kewaspadaan terhadap kekeliruan khas soal campuran — latihan "ganjil terkecil di atas 30 yang habis dibagi 5" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 35.</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal campuran penutup memadukan paritas dan keterbagian: tentukan bilangan genap terkecil yang habis dibagi 3 dan lebih besar daripada 20. Dua syarat itu dipakai bergantian: calon genap diperiksa terhadap pembagi 3 sampai cocok, jawabannya 24.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan calon menurut syarat pertama, saring dengan syarat kedua satu per satu, dan berhenti pada calon pertama yang memenuhi kedua syarat soal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: genap di atas 20 adalah 22 (tidak habis dibagi 3) lalu 24 (habis dibagi 3), jadi jawabannya 24. Latihan: ganjil terkecil di atas 30 yang habis dibagi 5. Kunci: 35.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup soal campuran pada menguji penalaran berhenti sebelum pokok soal cerita; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari soal cepat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju soal campuran sebagai tekanan baru pada menguji penalaran. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab soal campuran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Mengaplikasikan teknik penyuntingan Subbab 13.E pada format ringkas poster. Rujukan: Houston (2009), Bab 21; Hammack (2018), Bab 4 §4.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada soal campuran ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "ganjil terkecil di atas 30 yang habis dibagi 5" dari syarat soalnya, lalu cocokkan dengan kunci 35.</p>
+  <p>Membuang syarat domain (seperti $x > 0$ atau $\gcd(a,b)=1$) demi menghemat ruang poster, sehingga pernyataan menjadi salah secara matematis.</p>
+
   </details>
 
   <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <summary><h3>D. Menyertakan contoh penyangkal dan batas berlakunya teorema pada poster</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini membiasakan penyaji bukti untuk menyertakan panel "Kapan Teorema Ini Gagal?" guna menunjukkan pemahaman mendalam atas syarat hipotesis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab soal cerita pada menguji penalaran, pembaca mampu menangani pokok soal cerita secara mandiri, dibuktikan dengan menuntaskan latihan "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80.</p>
+  <p>Pembaca mampu merancang panel batas cakupan dan contoh penyangkal pada poster untuk menunjukkan peran krusial setiap syarat dalam teorema.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Pokok yang dibahas di sini ialah soal cerita sebagaimana dipakai dalam menguji penalaran, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>
-    <li>Kewaspadaan terhadap meniru hasil contoh pada soal cerita — latihan "jumlah 5 suku pertama barisan 10, 13, …" wajib dihitung sendiri sebelum dicocokkan dengan kunci 80.</li>
-  </ul>
-  </ul>
+  <p>Menguji sensitivitas hipotesis dengan menghapus satu syarat dan mencari penyangkalnya; menampilkan panel "Batas Berlaku" (misal mengapa AM-GM gagal untuk bilangan negatif, atau mengapa Lema Euklides gagal untuk pembagi komposit); manfaat pedagogis bagi audiens.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada menguji penalaran, soal cerita dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memaka</p>
+  <p>Uji ketajaman syarat (*necessity of hypotheses*): menunjukkan bahwa jika syarat $H_i$ dihapus dari $(H_1 \land H_2) \implies Q$, kesimpulan $Q$ tidak lagi dijamin benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan soal cerita mengikuti alur contoh subbab ini: Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) seda Sesudah langkah itu dikuasai, uji diri pada latihan "jumlah 5 suku pertama barisan 10, 13, …" dan berhenti hanya bila kunci 80 tercapai.</p>
+  <p>1) Daftar seluruh syarat pada hipotesis teorema poster. 2) Hapus satu syarat secara bergantian dan cari contoh numerik yang memenuhi syarat sisa namun melanggar kesimpulan. 3) Tampilkan satu atau dua contoh penyangkal tersebut dalam kotak peringatan di poster.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
+  <p>Contoh: Pada poster Teorema Kecil Fermat ($p$ prima $\land p \nmid a \implies a^{p-1} \equiv 1 \pmod p$), sertakan kotak batas: "Mengapa $p$ harus prima? Untuk $n = 4$ dan $a = 3$, $3^{4-1} = 27 \equiv 3 \not\equiv 1 \pmod 4$." Latihan: Buat satu contoh penyangkal untuk kotak batas poster sifat "$a \mid bc \implies a \mid b \lor a \mid c$" jika syarat "$a$ prima" dihapus. Kunci: Pilih $a = 6, b = 2, c = 3$: $6 \mid (2 \cdot 3)$, tetapi $6 \nmid 2$ dan $6 \nmid 3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini berhenti pada soal cerita dalam menguji penalaran; pokok menguji dengan contoh pada menguji penalaran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <p>Terbatas pada pembuatan panel batas/penyangkal untuk satu teorema poster; kajian aksioma independen tingkat lanjut tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung soal campuran yang sudah dikuasai pembaca, lalu mengarah pada menguji dengan contoh pada menguji penalaran. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab soal cerita: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menguji dengan contoh pada menguji penalaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca yang menuntaskan menguji dengan contoh pada menguji penalaran diharapkan sanggup bekerja sendiri pada menguji penalaran: ia menyelesaikan "latihan pada subbab ini" dan mencocokkannya dengan kunci kunci yang tertulis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <li>Yang menjadi perhatian utama ialah menguji dengan contoh pada menguji penalaran pada menguji penalaran, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Ketelitian membedakan contoh dan latihan pada menguji dengan contoh pada menguji penalaran: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut hitungan baru berkunci kunci yang tertulis.</li>
-  </ul>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud menguji dengan contoh pada menguji penalaran di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: Lala sedang menyusun data untuk mading di warung ibu ketika menjumpai persoalan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetanggan — dan pengertian itu tidak dicampur dengan pokok menyusun argumen pada menguji penalaran maupun soal cerita.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok menguji dengan contoh pada menguji penalaran ialah membaca contohnya sampai tuntas (Contoh: Lala sedang menyusun data untuk mading di warung ibu ketika menjumpai persoalan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa), mengulangi langkah yang sama pada "latihan pada subbab ini", dan memeriksa jawaban akhir terhadap kunci kunci yang tertulis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lala sedang menyusun data untuk mading di warung ibu ketika menjumpai persoalan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 17. Sesudah itu ia berlatih dengan barisan 5, 9, … suku ke-4. Kunci: 17.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menguji dengan contoh pada menguji penalaran pada menguji penalaran dibatasi sampai latihan berkunci kunci yang tertulis; bahasan menyusun argumen pada menguji penalaran dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung soal cerita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian menguji penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Menghubungkan teknik penyangkalan Subbab 2.B dan perbaikan syarat Subbab 2.E ke dalam presentasi poster. Rujukan: Hammack (2018), Bab 9 §9.1; Houston (2009), Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh pada menguji penalaran adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci kunci yang tertulis.</p>
+  <p>Menampilkan contoh yang memenuhi seluruh hipotesis dan kesimpulan di panel batas, alih-alih contoh yang melanggar satu syarat hipotesis dan menggagalkan kesimpulan.</p>
+
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen pada menguji penalaran</h3></summary>
+  <summary><h3>E. Rubrik evaluasi mandiri dan telaah sejawat untuk poster pembuktian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menyediakan rubrik terukur untuk menilai ketepatan logika, keterlacakan sumber, kelengkapan batas, serta kejelasan visual poster pembuktian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyusun argumen pada menguji penalaran dalam rangkaian menguji penalaran tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "jumlah 5 suku pertama barisan 10, 13, …" berkunci 80 sebagai ukurannya.</p>
+  <p>Pembaca mampu menilai kualitas poster pembuktian milik sendiri maupun rekan sejawat menggunakan rubrik empat kriteria dan memberikan umpan balik korektif yang spesifik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <ul>
-    <li>Inti bahasan subbab ini adalah menyusun argumen pada menguji penalaran: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji penalaran.</li>
-    <li>Keterampilan menyelesaikan soal "7×3" sampai memperoleh kunci 21</li>
-    <li>Kebiasaan memeriksa kembali jawaban menyusun argumen pada menguji penalaran dengan jalan balik, terutama sesudah mengerjakan "jumlah 5 suku pertama barisan 10, 13, …" yang berkunci 80.</li>
-  </ul>
-  </ul>
-  </ul>
+  <p>Empat dimensi rubrik: (1) Kebenaran matematis & bebas celah logika, (2) Kejelasan alur visual & hierarki, (3) Ketepatan notasi, kuantor, & batas domain, (4) Kehadiran contoh penyangkal dan sumber rujukan; protokol umpan balik konstruktif berbasis baris.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen pada menguji penalaran berarti pokok yang dikerjakan pada contoh berikut dalam menguji penalaran: Contoh ujian pada menyusun argumen pada menguji penalaran: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang s Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Skala penilaian analitik (1–4) per dimensi dengan syarat lulus wajib tanpa kesalahan logika fatal pada dimensi kebenaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyusun argumen pada menguji penalaran: tiru pengerjaan contohnya (Contoh ujian pada menyusun argumen pada menguji penalaran: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang s), terapkan langkah yang sama pada latihan "7×3", lalu cocokkan hasilnya dengan kunci 80.</p>
+  <p>1) Lakukan audit baris demi baris pada bukti di poster menggunakan teknik Bab 14. 2) Periksa setiap kriteria rubrik dan beri catatan lokasi spesifik jika ada cacat. 3) Revisi poster sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5×3 = 15 diuraikan sebagai 5×2 + 5 = 10 + 5. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 7×3. Kunci: 21.</p>
+  <p>Contoh: Dalam telaah sejawat poster bukti "jumlah $n$ bilangan asli = $\frac{n(n+1)}{2}$", penelaah menemukan bahwa poster hanya menggambar kasus $n=4$ dan menulis "berlaku seterusnya". Penelaah mencatat skor Dimensi 1 = 2 dan menyarankan penambahan bukti umum (pasangan Gauss $S + S$ atau induksi). Latihan: Susun 3 pertanyaan periksa (*checklist*) paling krusial untuk menilai poster bukti dengan kontradiksi. Kunci: (1) Apakah pengandaian benar-benar negasi kesimpulan? (2) Apakah setiap variabel didefinisikan domainnya? (3) Apakah kontradiksi bertentangan langsung dengan premis atau fakta mapan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menyusun argumen pada menguji penalaran saja; begitu pembahasan menyentuh penerapan soal cepat pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam menguji penalaran.</p>
+  <p>Membatasi rubrik pada evaluasi poster pembuktian aritmatika di kelas atau kelompok belajar; penilaian lomba riset ilmiah tingkat tinggi tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji dengan contoh pada menguji penalaran, pembahasan bergerak ke menyusun argumen pada menguji penalaran dan hasilnya menjadi modal memasuki penerapan soal cepat pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab menyusun argumen pada menguji penalaran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menutup Bab 17 dengan memadukan audit Bab 14 ke dalam kegiatan proyek dan menyiapkan evaluasi akhir di Bab 18. Rujukan: Houston (2009), Bab 17 & Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menyusun argumen pada menguji penalaran ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "7×3" dari syarat soalnya, lalu cocokkan dengan kunci 21.</p>
+  <p>Memberi nilai tinggi pada poster hanya karena tata letaknya rapi dan berwarna menarik, padahal langkah buktinya mengandung lompatan logika atau kekeliruan konvers.</p>
+
   </details>
 
-  <details>
-  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji penalaran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini berfungsi sebagai evaluasi sumatif dan sintesis lintas-bab: menguji kemampuan pembaca memilih strategi bukti secara cepat, memadukan berbagai teknik pada soal bertingkat, mengkritik bukti cacat, dan merefleksikan strategi penyelesaian.</p>
 
   <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <summary><h3>A. Diagnostik cepat: mengenali bentuk pernyataan dan memilih metode bukti yang tepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini melatih refleks strategis untuk memetakan struktur kalimat matematika ke metode bukti yang paling ringkas dan aman.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca yang menuntaskan penerapan soal cepat pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menguji penalaran: ia menyelesaikan "jumlah 5 suku pertama barisan 10, 13, …" dan mencocokkannya dengan kunci 80.</p>
+  <p>Pembaca mampu menentukan metode bukti paling efektif (langsung, kontraposisi, kontradiksi, kasus, induksi, atau penyangkal) dalam waktu singkat berdasarkan bentuk logis pernyataan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <ul>
-    <ul>
-    <ul>
-    <li>Yang menjadi perhatian utama ialah penerapan soal cepat pada soal sehari-hari pada menguji penalaran, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menuntaskan "7×3" sampai memperoleh kunci 21</li>
-    <li>Ketelitian membedakan contoh dan latihan pada penerapan soal cepat pada soal sehari-hari: contoh memberi jalan, sedangkan "jumlah 5 suku pertama barisan 10, 13, …" menuntut hitungan baru berkunci 80.</li>
-  </ul>
-  </ul>
-  </ul>
-  </ul>
+  <p>Pohon keputusan pemilihan metode bukti: cek kuantor ($\forall$ vs $\exists$), cek kebenaran awal lewat 2–3 contoh, cek bentuk implikasi ($P \implies Q$ dengan $Q$ negasi/disjungsi $\to$ kontraposisi; klaim irasionalitas/ketiadaan $\to$ kontradiksi; pernyataan $\forall n \in \mathbb{N}$ rekursif/deret $\to$ induksi; bentuk tetap di tengah proses $\to$ invarian).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud penerapan soal cepat pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yan — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang soal cepat maupun menyusun argumen pada menguji penalaran.</p>
+  <p>Matriks pemetaan: Bentuk Pernyataan $\mapsto$ Metode Utama & Metode Cadangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok penerapan soal cepat pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga s), mengulangi langkah yang sama pada "jumlah 5 suku pertama barisan 10, 13, …", dan memeriksa jawaban akhir terhadap kunci 80.</p>
+  <p>1) Uji klaim dengan 2 contoh kecil; jika gagal, segera beralih ke Contoh Penyangkal. 2) Jika tampak benar, identifikasi bentuk kuantor dan struktur kesimpulan $Q$. 3) Pilih metode primer dan siapkan rencana cadangan bila buntu setelah 3–5 menit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 5×3 = 15 diuraikan sebagai 5×2 + 5 = 10 + 5. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 7×3. Kunci: 21.</p>
+  <p>Contoh: Klasifikasikan metode terbaik untuk tiga klaim: (a) "Jika $n^2$ kelipatan $5$, maka $n$ kelipatan $5$" $\to$ Kontraposisi; (b) "$\sum_{k=1}^n k^3 = \left(\frac{n(n+1)}{2}\right)^2$" $\to$ Induksi Matematika; (c) "Tidak ada solusi bulat $6x + 9y = 20$" $\to$ Kontradiksi / Keterbagian FPB. Latihan: Tentukan metode paling tepat untuk membuktikan "Untuk setiap $x \in \mathbb{R}$, $|x - 2| + |x + 1| \ge 3$" dan jelaskan alasannya. Kunci: Membagi Kasus ($x < -1$, $-1 \le x < 2$, $x \ge 2$) atau Ketaksamaan Segitiga $|x-2| + |x+1| = |2-x| + |x+1| \ge |(2-x)+(x+1)| = 3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup penerapan soal cepat pada soal sehari-hari pada menguji penalaran dibatasi sampai latihan berkunci 80; bahasan pemeriksaan hasil pekerjaan tentang soal cepat dibiarkan untuk subbab sesudahnya.</p>
+  <p>Berfokus pada seleksi strategi dari himpunan metode Bab 2–12; tidak membahas metode analisis lanjut atau topologi.</p>
   <h4>Keterkaitan</h4>
-  <p>Hasil penerapan soal cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang soal cepat dan berdiri di atas bekal menyusun argumen pada menguji penalaran. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab penerapan soal cepat pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menyintesis seluruh peta metode Bab 2 dan Bab 4–12 sebagai gerbang soal campuran Bab 18. Rujukan: Velleman (2019), Bab 3 §3.1 & §3.7; Hammack (2018), Bab 6 §6.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan soal cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "7×3" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 80.</p>
+  <p>Langsung mencoba induksi pada pernyataan bilangan real kontinu $x \in \mathbb{R}$, atau memaksakan bukti langsung saat negasi kesimpulan jauh lebih mudah diolah.</p>
+
   </details>
 
   <details>
-  </details>
+  <summary><h3>B. Soal integrasi logika, paritas, dan keterbagian bertingkat</h3></summary>
 
-  <details>
-  <summary><h3>G. Memeriksa kembali argumen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyajikan soal pembuktian gabungan yang menuntut kolaborasi dua atau lebih teknik dari Bab 5–10 dalam satu argumen terpadu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab ini, pembaca mampu memeriksa kembali hasil pekerjaan penalaran orang lain maupun milik sendiri: menelusuri tiap langkah argumen, menguji langkah yang mencurigakan dengan bilangan pengganti, dan menyatakan dengan tepat di mana letak kesalahannya.</p>
+  <p>Pembaca mampu menyusun bukti multi-tahap yang menggabungkan pembagian kasus, paritas, dan kongruensi modulo atau faktorisasi pada soal aritmatika non-rutin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Memeriksa argumen berarti menelusuri langkah demi langkah dan menunjuk langkah pertama yang keliru, bukan hanya menilai jawaban akhir.</li>
-    <li>Keterampilan menuntaskan "periksa argumen 'setiap kelipatan 6 adalah kelipatan 3, maka setiap kelipatan 3 adalah kelipatan 6'" dalam konteks menguji penalaran sampai memperoleh kunci keliru; 9 kelipatan 3 tetapi bukan kelipatan 6</li>
-    <li>Kewaspadaan terhadap membalik arah implikasi — dari "setiap kelipatan 4 adalah genap" tidak boleh disimpulkan kebalikannya.</li>
-  </ul>
+  <p>Menguraikan masalah bertingkat menjadi lema perantara dan bukti utama; contoh klasik pembuktian $24 \mid (p^2 - 1)$ untuk prima $p \ge 5$; keterbagian pada kombinasi bilangan prima dan kuadrat; menyaring solusi persamaan Diophantus dengan gabungan paritas dan modulo $3$ atau $4$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil pekerjaan penalaran berarti menguji argumen yang sudah tertulis langkah demi langkah: setiap langkah harus mengikuti langkah sebelumnya atau aturan yang sudah terbukti, dan kesimpulan hanya diterima bila tidak ada langkah yang melompat. Pemeriksaan dinyatakan selesai dengan menunjuk langkah pertama yang keliru, bukan sekadar menyatakan jawaban akhirnya salah.</p>
+  <p>Dekomposisi bukti: $P \implies L_1 \land L_2 \implies Q$ dengan $L_1, L_2$ sebagai sub-klaim terpisah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Telusuri argumen dari baris pertama, tandai langkah yang pertama kali tidak mengikuti langkah sebelumnya, uji langkah itu dengan satu bilangan pengganti, lalu nyatakan perbaikannya; pada contoh di bawah, langkah yang keliru ialah menyimpulkan suatu bilangan genap hanya karena bilangan itu kelipatan 4 dibalik arahnya.</p>
+  <p>1) Pecah target $m \mid E$ menjadi faktor-faktor prima koprima (misal $24 = 8 \times 3$ dengan $\gcd(8,3)=1$). 2) Buktikan masing-masing faktor membagi $E$ secara terpisah (misal lewat paritas untuk $8$ dan kasus sisa untuk $3$). 3) Gabungkan dengan lema $\gcd(a,b)=1 \land a\mid E \land b\mid E \implies ab\mid E$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pemeriksaan: argumen "setiap kelipatan 4 adalah genap, maka setiap bilangan genap adalah kelipatan 4" ditolak, sebab 6 genap tetapi bukan kelipatan 4; langkah kelirunya ialah membalik arah implikasi. Latihan: periksa argumen "setiap kelipatan 6 adalah kelipatan 3, maka setiap kelipatan 3 adalah kelipatan 6". Kunci: keliru; 9 kelipatan 3 tetapi bukan kelipatan 6.</p>
+  <p>Contoh: Buktikan bahwa untuk setiap bilangan prima $p \ge 5$, berlaku $24 \mid (p^2 - 1)$. Bukti: Karena $p \ge 5$ prima, $p$ ganjil, sehingga $p-1$ dan $p+1$ adalah dua bilangan genap berurutan; salah satunya pasti kelipatan $4$, sehingga $8 \mid (p-1)(p+1) = p^2-1$. Selain itu, di antara tiga bilangan berurutan $p-1, p, p+1$, tepat satu habis dibagi $3$; karena $p \ge 5$ prima maka $3 \nmid p$, sehingga $3 \mid (p-1)(p+1)$. Karena $\gcd(8, 3) = 1$, disimpulkan $24 \mid (p^2 - 1)$. Latihan: Buktikan bahwa jika $p$ dan $p^2 + 2$ keduanya bilangan prima, maka $p^3 + 2$ juga bilangan prima (petunjuk: uji kasus $p=3$ dan modulo $3$). Kunci: Jika $p \ne 3$ dan $p$ prima, maka $p \equiv \pm 1 \pmod 3 \implies p^2 + 2 \equiv 1 + 2 = 3 \equiv 0 \pmod 3$ dan $p^2+2 > 3$ (komposit). Jadi satu-satunya kemungkinan adalah $p = 3$ ($p^2+2=11$ prima), yang menghasilkan $p^3+2 = 29$ (prima).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah memeriksa argumen yang sudah tertulis sampai ditemukan langkah keliru pertamanya; menyusun argumen baru dari awal bukan bagian subbab ini dalam Menguji penalaran.</p>
+  <p>Terbatas pada integrasi paritas, keterbagian, dan kongruensi elementer; teori fungsi aritmatika multiplikatif tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Menguji penalaran sesudah penerapan Soal cepat pada soal sehari-hari; keterampilan memeriksa argumen menjadi bekal membaca bukti pada bab-bab penalaran sebelumnya dengan lebih kritis. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab memeriksa kembali argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Menggabungkan Bab 8, Bab 9, dan Bab 10 menjadi paket uji penalaran terpadu. Rujukan: Burton (2011), Bab 3–4; Zeitz (2017), Bab 7 §7.1–7.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas saat memeriksa argumen ialah hanya menguji kesimpulan akhir dengan satu contoh yang kebetulan cocok, misalnya membenarkan "setiap bilangan genap adalah kelipatan 4" karena 8 memenuhi; obatnya, cari satu penyangkal — 6 genap tetapi bukan kelipatan 4 — dan tunjuk langkah pembalikan arahnya.</p>
-  </details>
+  <p>Menyimpulkan $a \mid E$ dan $b \mid E \implies ab \mid E$ tanpa memeriksa syarat bahwa $\gcd(a, b) = 1$ (misal $4 \mid 12$ dan $6 \mid 12$ tidak berarti $24 \mid 12$).</p>
+
   </details>
 
   <details>
-  
+  <summary><h3>C. Soal pembuktian ketaksamaan dan invarian pada situasi baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menguji kemampuan transfer strategi ketaksamaan (Bab 11) dan invarian/monovarian (Bab 12) ke konteks soal baru yang belum pernah dilihat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memodelkan situasi permainan atau proses aritmatika baru dengan menemukan invarian atau menerapkan ketaksamaan aljabar yang sesuai.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengenali struktur invarian tersembunyi di balik cerita baru (operasi papan tulis, pergeseran koin, atau pengubahan tanda); menggabungkan AM-GM atau kuadrat dengan syarat batas; menguji kasus kecil untuk menebak invarian.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Transfer strategi berarti memetakan struktur abstrak soal baru ke pola yang sudah dikenal (seperti jumlah tetap, paritas, atau jumlah kuadrat).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Lakukan simulasi 2–3 langkah pada ukuran kecil ($n=3, 4$) untuk melihat besaran apa yang tidak berubah atau selalu turun. 2) Uji fungsi kandidat invarian atau selisih kuadrat. 3) Tuliskan bukti lengkap meliputi kondisi awal, efek transisi, dan kesimpulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada papan tertulis bilangan $1, 1/2, 1/3, \dots, 1/10$. Setiap langkah hapus dua bilangan $a, b$ dan tulis $a + b + ab$. Tentukan bilangan terakhir. Gunakan invarian $I(S) = \prod (x + 1)$: karena $(a+b+ab)+1 = (a+1)(b+1)$, hasil kali $(x+1)$ seluruh bilangan tetap. Awalnya $(1+1)(1+1/2)(1+1/3)\cdots(1+1/10) = 2 \cdot \frac{3}{2} \cdot \frac{4}{3} \cdots \frac{11}{10} = 11$ (teleskopik!). Jadi bilangan terakhir $z$ memenuhi $z + 1 = 11 \implies z = 10$. Latihan: Jika $a, b, c > 0$ memenuhi $abc = 1$, buktikan $(a+1)(b+1)(c+1) \ge 8$. Kunci: Terapkan AM-GM pada tiap faktor: $a+1 \ge 2\sqrt{a}$, $b+1 \ge 2\sqrt{b}$, $c+1 \ge 2\sqrt{c}$, kalikan ketiganya menjadi $\ge 8\sqrt{abc} = 8$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Soal uji berada pada tingkat olimpiade awal hingga transisi mahasiswa tahun pertama; soal kompetisi internasional tingkat lanjut bukan target.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Bab 11 (Ketaksamaan) dan Bab 12 (Invarian/Monovarian). Rujukan: Engel (1998), Bab 1; Zeitz (2017), Bab 3 & Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerah terlalu cepat saat tidak melihat pola pada soal baru, padahal simulasi $n=2$ atau $n=3$ langsung menyingkap invarian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tugas kritik bukti: menemukan dan memperbaiki cacat pada argumen contoh</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini menguji keterampilan evaluatif: pembaca diberi tiga hingga empat "bukti" yang mengandung cacat halus dan diminta mendiagnosis serta memperbaikinya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit argumen tertulis yang tampak meyakinkan, menunjuk lokasi dan jenis kesalahannya (konvers, pembagian nol, kasus tepi, atau arah terbalik), lalu menulis versi perbaikan yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Diagnosis bukti palsu terkenal ($1 = 2$, semua segitiga sama kaki, semua bilangan positif sama); membedakan kesalahan total (pernyataan memang salah) dari bukti cacat untuk pernyataan yang sebenarnya benar; menyusun ulang perbaikan bukti.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Klasifikasi cacat bukti: (1) Pernyataan salah (perlu penyangkal), (2) Pernyataan benar namun bukti cacat (perlu perbaikan langkah).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Uji dulu apakah klaim utama benar dengan 2–3 contoh. 2) Audit baris demi baris sesuai protokol Subbab 14.A untuk menemukan langkah ilegal pertama. 3) Jika klaim salah, tulis contoh penyangkal; jika klaim benar, tulis ulang bukti yang sah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kritik argumen "Klaim: Jika $a \mid bc$, maka $a \mid b$ atau $a \mid c$. Bukti: Karena $a \mid bc$, maka $bc = ak$, sehingga salah satu $b$ atau $c$ harus memuat faktor $a$." Diagnosis: Klaim salah bila $a$ komposit (penyangkal $a=6, b=2, c=3$); faktor-faktor prima dari $a$ bisa terbagi ke $b$ dan $c$. Perbaikan klaim: tambahkan syarat "$a$ bilangan prima". Latihan: Kritik bukti "Untuk membuktikan $n^2 + n$ genap bagi semua $n \in \mathbb{Z}$: untuk $n=1$, $1+1=2$ genap; untuk $n=2$, $4+2=6$ genap; jadi terbukti." Lalu tulis bukti sahnya. Kunci: Cacatnya adalah generalisasi tergesa-gesa; bukti sahnya dengan membagi kasus $n$ genap ($2k$) dan $n$ ganjil ($2k+1$), atau faktorisasi $n(n+1)$ sebagai dua bilangan berurutan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada kritik bukti aritmatika dan aljabar elementer; kritik argumen geometri penuh tidak menjadi bagian utama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan penuh Bab 14 (Memeriksa celah argumen) dan Bab 15 (Kesalahan lazim). Rujukan: Houston (2009), Bab 17; Epp (2019), Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menulis "bukti ini salah" tanpa menyebut nomor baris/langkah yang gagal dan tanpa membedakan apakah klaim utamanya benar atau salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi sumatif menulis dua bukti lengkap dengan refleksi strategi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab penutup ini memberikan tugas puncak menulis dua bukti formal utuh dari nol beserta rubrik pemeriksaan mandiri dan refleksi pemilihan strategi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun dua bukti matematis lengkap yang memenuhi seluruh standar kejelasan, ketepatan notasi, batas cakupan, dan verifikasi mandiri.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tugas 1: Membuktikan pernyataan keterbagian atau paritas/kontraposisi dengan eksposisi maju standar; Tugas 2: Membuktikan ketiadaan solusi atau ketaksamaan/invarian lengkap dengan syarat kesamaan; menulis paragraf refleksi mengapa metode tersebut dipilih dibanding alternatif lain; pemeriksaan akhir dengan daftar periksa Bab 13–15.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Portofolio akhir bukti mencakup: Pernyataan Klaim, Pemilihan Metode, Bukti Formal ($\blacksquare$), Verifikasi Kasus Tepi, dan Refleksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Baca kedua soal evaluasi dan lakukan diagnostik cepat (Subbab 18.A). 2) Kerjakan eksplorasi di kertas buram, lalu sunting menjadi eksposisi maju yang bersih (Bab 13). 3) Lakukan audit mandiri baris demi baris dan cek batas domain (Bab 14) sebelum dinyatakan tuntas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Contoh paket sumatif — Soal A: "Buktikan untuk setiap bilangan bulat $n$, jika $n^3 + 5$ ganjil, maka $n$ genap" (disarankan kontraposisi); Soal B: "Buktikan bahwa tidak ada bilangan asli $x, y$ sehingga $x^2 - y^2 = 10$" (disarankan paritas $x-y$ dan $x+y$ atau sisa $\bmod 4$). Latihan: Kerjakan kedua soal tersebut secara lengkap dengan menuliskan deklarasi variabel, rantai deduksi, tanda $\blacksquare$, serta 2 kalimat refleksi pemilihan metode. Kunci: Soal A (kontraposisi $n=2k \implies (2k)^3+5 = 2(4k^3+2)+1$ ganjil); Soal B ($x-y$ dan $x+y$ berparitas sama sehingga hasil kalinya ganjil atau kelipatan $4$, tidak pernah $10 \equiv 2 \pmod 4$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup seluruh rangkaian Buku 42 (Pembuktian dan Penalaran) pada batas aritmatika dan aljabar elementer; lanjutan ke pembuktian analisis real atau aljabar abstrak berada di buku-buku cabang terkait.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 1–18 sebagai penutup Rumpun 09. Penalaran & Olimpiade Aritmatika dan bekal menuju cabang Aljabar maupun Teori Bilangan. Rujukan: Hammack (2018), Bab 4–6; Velleman (2019), Bab 3; Houston (2009), Bab 18–20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan draf pertama tanpa melakukan pemeriksaan ulang kasus tepi dan deklarasi variabel.</p>
+
+  </details>
+
+</details>
