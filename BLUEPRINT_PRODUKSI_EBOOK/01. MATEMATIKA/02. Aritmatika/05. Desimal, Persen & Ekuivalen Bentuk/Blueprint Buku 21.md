@@ -581,20 +581,20 @@
 <p>Pembaca mampu menghitung nominal PPN yang ditambahkan ke harga jual maupun mengekstrak Dasar Pengenaan Pajak dari harga inklusif pajak.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tarif PPN 11% (pengali 0,11; total bayar x 1,11) dan skema tarif 12% (pengali 0,12; total bayar x 1,12) sesuai UU HPP</li>
+<li>Tarif PPN efektif 11% untuk barang/jasa umum (DPP Nilai Lain 11/12 x 12% = 11%, total bayar x 1,11) dan tarif 12% langsung atas barang mewah sesuai UU HPP &amp; PMK No. 131 Tahun 2024</li>
 <li>Menghitung harga akhir dari harga sebelum pajak (eksklusif PPN)</li>
 <li>Menghitung DPP dari harga yang sudah termasuk PPN (inklusif PPN) dengan membagi 1,11 atau 1,12</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Berdasarkan UU Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan (HPP), PPN dihitung dari Dasar Pengenaan Pajak (DPP) sebesar tarif t (0,11 atau 0,12), sehingga Total Inklusif = DPP x (1 + t).</p>
+<p>Berdasarkan UU Nomor 7 Tahun 2021 (HPP) jo. PMK Nomor 131 Tahun 2024 (berlaku 1 Januari 2025), tarif PPN resmi 12% berlaku langsung pada barang mewah (t = 0,12), sedangkan untuk barang dan jasa selain barang mewah dikenakan atas DPP Nilai Lain sebesar 11/12 x Harga Jual sehingga tarif efektifnya tetap 11% (12% x 11/12 = 0,11), dan Total Inklusif = Harga Dasar x (1 + t).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur dua arah: (1) jika diketahui DPP, maka PPN = DPP x t dan Total = DPP x (1 + t); (2) jika diketahui Total Inklusif, maka DPP = Total / (1 + t) dan PPN = Total - DPP.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Tagihan jasa sebesar Rp450.000,00 belum termasuk PPN 11%. PPN = 450.000 x 0,11 = Rp49.500,00, total bayar = Rp499.500,00. Sebaliknya, bila struk sudah termasuk PPN 11% berjumlah Rp222.000,00, maka DPP = 222.000 / 1,11 = Rp200.000,00 dan PPN = Rp22.000,00. Latihan: Hitung total tagihan untuk barang mewah ber-DPP Rp1.250.000,00 dengan PPN 12%. Kunci: 1.250.000 x 1,12 = Rp1.400.000,00.</p>
 <h4>Batas Cakupan</h4>
-<p>Membahas perhitungan aritmetis PPN 11% dan 12% pada transaksi konsumen; ketentuan teknis DPP nilai lain atau faktur pajak perusahaan tidak dibahas.</p>
+<p>Membahas perhitungan aritmetis PPN efektif 11% (DPP Nilai Lain 11/12) dan 12% (barang mewah) pada transaksi konsumen; tata cara pelaporan e-Faktur atau Coretax perusahaan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Subbab 5A dan menjadi dasar membedah tagihan restoran pada Subbab 5C. Merujuk pada UU RI No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan. Merujuk pada UU RI No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan (2021) dan Marecek dkk., OpenStax Prealgebra 2e (2020).</p>
+<p>Melengkapi Subbab 5A dan menjadi dasar membedah tagihan restoran pada Subbab 5C. Merujuk pada UU RI No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan (Pasal 7), PMK No. 131 Tahun 2024 tentang Perlakuan PPN atas Barang Mewah dan Nilai Lain, serta Marecek dkk., <i>Prealgebra 2e</i> (OpenStax, 2020), §6.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencari PPN dari harga inklusif pajak Rp222.000,00 dengan cara mengalikan langsung 11% (24.420), bukan membagi 1,11 terlebih dahulu.</p>
 </details>
@@ -902,7 +902,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada konsistensi aritmetis kaki struk untuk tarif PPN 11%; aturan faktur pajak perusahaan berada di luar lingkup buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan Subbab 5B dan Bab 6 ke dokumen struk nyata. Merujuk pada UU RI No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan. Merujuk pada Badan Pengembangan dan Pembinaan Bahasa, EYD V (2022) serta Dicky Susanto dkk., Matematika SMP/MTs Kelas VII, Kemendikbudristek (2022), ISBN 978-602-244-883-9.</p>
+<p>Mengaplikasikan Subbab 5B dan Bab 6 ke dokumen struk nyata. Merujuk pada UU RI No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan, Badan Pengembangan dan Pembinaan Bahasa, EYD V (2022), serta Dicky Susanto dkk., <i>Matematika SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), ISBN 978-602-244-883-9.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira konsumen ditagih dua kali ketika melihat baris 'DPP' dan 'PPN' di bagian bawah struk padahal keduanya hanya rincian dari harga inklusif.</p>
 </details>
@@ -1210,7 +1210,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pembacaan skala langsung; analisis ketidakpastian instrumen dibahas di Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Paralel dengan Subbab 8D pada panjang dan mendukung perhitungan tara pada Subbab 9E. Merujuk pada UU No. 2 Tahun 1981 tentang Metrologi Legal. Merujuk pada Newell &amp; Tiesinga, NIST SP 330 (2019) dan Tim Gakko Tosho, Matematika SD Kelas IV Vol. 1, Kemendikbudristek (2021), ISBN 978-602-244-542-5.</p>
+<p>Paralel dengan Subbab 8D pada panjang dan mendukung perhitungan tara pada Subbab 9E. Merujuk pada UU RI No. 2 Tahun 1981 tentang Metrologi Legal, Newell &amp; Tiesinga, <i>NIST SP 330</i> (2019), serta Tim Gakko Tosho, <i>Matematika SD Kelas IV Vol. 1</i>, Kemendikbudristek (2021), ISBN 978-602-244-542-5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap setiap garis kecil pada semua timbangan jarum selalu bernilai 100 g tanpa menghitung jumlah selang di antara angka utama terlebih dahulu.</p>
 </details>
@@ -1622,7 +1622,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup bahasan metrologi dasar pada Bab 12 sebelum masuk ke pembacaan label produk komersial pada Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum seluruh Bab 12 dan mengantar ke konteks kemasan industri pada Bab 13. Merujuk pada UU No. 2 Tahun 1981 tentang Metrologi Legal. Merujuk pada UU RI No. 2 Tahun 1981 tentang Metrologi Legal (1981) dan Thompson &amp; Taylor, NIST SP 811 (2008).</p>
+<p>Merangkum seluruh Bab 12 dan mengantar ke konteks kemasan industri pada Bab 13. Merujuk pada UU RI No. 2 Tahun 1981 tentang Metrologi Legal serta Thompson &amp; Taylor, <i>NIST SP 811</i> (2008).</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan timbangan berkapasitas besar (NST 50 g atau 100 g) untuk menakar bumbu seberat 15 g sehingga jarum tidak bergerak sama sekali.</p>
 </details>
@@ -1651,7 +1651,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada interpretasi berat dan volume pada label kemasan; aspek hukum pelabelan BPOM di luar nilai numerik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan konsep netto dari Bab 9E dan mempersiapkan pembacaan tabel nutrisi pada Subbab 13B. Merujuk pada Peraturan BPOM No. 10 Tahun 2026 tentang Informasi Nilai Gizi. Merujuk pada Peraturan BPOM No. 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan (2026).</p>
+<p>Melanjutkan konsep netto dari Bab 9E dan mempersiapkan pembacaan tabel nutrisi pada Subbab 13B. Merujuk pada Peraturan BPOM No. 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan (2026).</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi harga kaleng dengan berat bersih total (565 g) saat membandingkan dengan produk tanpa kuah, sehingga produk berkuah tampak jauh lebih murah.</p>
 </details>
@@ -1726,7 +1726,7 @@
 <h4>Batas Cakupan</h4>
 <p>Normalisasi berbasis massa atau volume saja; tidak menilai kualitas jenis asam amino atau indeks glikemik.</p>
 <h4>Keterkaitan</h4>
-<p>Paralel dengan prinsip perbandingan harga satuan pada Bab 4C dan menggunakan data Subbab 13B–13C. Merujuk pada Peraturan BPOM No. 10 Tahun 2026. Merujuk pada Peraturan BPOM No. 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan (2026).</p>
+<p>Paralel dengan prinsip perbandingan harga satuan pada Bab 4C dan menggunakan data Subbab 13B–13C. Merujuk pada Peraturan BPOM No. 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan (2026).</p>
 <h4>Kesalahan umum</h4>
 <p>Langsung membandingkan gula 10,5 g vs 15,0 g dan menyimpulkan Merek A lebih sehat tanpa melihat takaran sajinya berbeda jauh.</p>
 </details>
@@ -2088,7 +2088,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menggunakan faktor cadangan tetap yang diberikan; estimasi teknik sipil skala besar tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 8E dan 16A menuju pengendalian anggaran Subbab 16C. Merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.4, ISBN 978-1-951693-19-0.</p>
+<p>Melanjutkan Subbab 8E dan 16A menuju pengendalian anggaran Subbab 16C. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §5.2 &amp; §5.6, ISBN 978-1-951693-19-0.</p>
 <h4>Kesalahan umum</h4>
 <p>Membulatkan ke bawah 4,05 batang menjadi 4 batang (24,0 m), sehingga proyek kekurangan 0,3 m besi di tahap akhir.</p>
 </details>
@@ -2113,7 +2113,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penyesuaian matematis kuantitas desimal dan harga; pertimbangan preferensi subjektif tidak dimodelkan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan Subbab 16A–16B dan mempersiapkan pelaporan realisasi pada Subbab 16D. Merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.4, ISBN 978-1-951693-19-0.</p>
+<p>Meneruskan Subbab 16A–16B dan mempersiapkan pelaporan realisasi pada Subbab 16D. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §5.2 &amp; §5.6, ISBN 978-1-951693-19-0.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengurangi berat dalam satuan gram dengan angka yang sama tanpa membaginya dengan harga per kilogram.</p>
 </details>
@@ -2138,7 +2138,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya mencakup rekap satu periode proyek; proyeksi arus kas multi-tahun dibahas pada buku keuangan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup siklus perencanaan Subbab 16A–16C dan menjadi dasar evaluasi Subbab 16E. Merujuk pada OpenStax Prealgebra 2e (2020), §6.4.</p>
+<p>Menutup siklus perencanaan Subbab 16A–16C dan menjadi dasar evaluasi Subbab 16E. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §5.2 &amp; §5.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Merata-ratakan persentase deviasi antarpos secara langsung (+4,5% dan -7,5% dirata-rata menjadi -1,5%) padahal bobot anggaran tiap pos berbeda.</p>
 </details>
@@ -2163,7 +2163,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 16 dan beralih ke keterampilan taksiran cepat pada Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 4B (harga satuan) dengan laporan realisasi Bab 16D. Merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.4, ISBN 978-1-951693-19-0.</p>
+<p>Menggabungkan Bab 4B (harga satuan) dengan laporan realisasi Bab 16D. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §5.2 &amp; §5.6, ISBN 978-1-951693-19-0.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi total biaya dengan jumlah bahan mentah yang dibeli, bukan dengan output bersih setelah memperhitungkan susut.</p>
 </details>
@@ -2346,7 +2346,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menguji materi transaksi Bab 2, 3, 5, 6, dan 7 secara menyeluruh.</p>
 <h4>Keterkaitan</h4>
-<p>Menyintesis seluruh bagian aritmetika uang. Merujuk pada UU No. 7 Tahun 2021 (HPP) dan UU No. 7 Tahun 2011 (Mata Uang). Merujuk pada EYD V (2022), NIST SP 330 (2019), dan Peraturan BPOM No. 10 Tahun 2026 (2026).</p>
+<p>Menyintesis seluruh bagian aritmetika uang. Merujuk pada UU No. 7 Tahun 2021 (HPP), UU No. 7 Tahun 2011 (Mata Uang), EYD V (2022), NIST SP 330 (2019), dan Peraturan BPOM No. 10 Tahun 2026.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan PPN 11% ke harga sebelum diskon, atau lupa mengecek ulang kembalian.</p>
 </details>
@@ -2426,3 +2426,19 @@
 <p>Merasa cukup setelah melihat kunci jawaban tanpa melacak akar penyebab mengapa kesalahan itu terjadi.</p>
 </details>
 </details>
+
+<p><strong>Daftar Pustaka</strong></p>
+<ul>
+<li>Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek. (2022). <i>Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V</i>. Jakarta: Kemendikbudristek.</li>
+<li>Badan Pengawas Obat dan Makanan RI. (2026). <i>Peraturan BPOM Nomor 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan</i> (mencabut Peraturan BPOM No. 26 Tahun 2021).</li>
+<li>Kementerian Keuangan RI. (2024). <i>Peraturan Menteri Keuangan Nomor 131 Tahun 2024 tentang Perlakuan Pajak Pertambahan Nilai atas Impor Barang Kena Pajak, Penyerahan Barang Kena Pajak, Penyerahan Jasa Kena Pajak, Pemanfaatan Barang Kena Pajak Tidak Berwujud dari Luar Daerah Pabean di Dalam Daerah Pabean, dan Pemanfaatan Jasa Kena Pajak dari Luar Daerah Pabean di Dalam Daerah Pabean</i>.</li>
+<li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <i>Prealgebra 2e</i> (§5.1–5.3, §5.6, §6.2–6.3, §7.5). Houston, TX: OpenStax, ISBN 978-1-951693-19-0.</li>
+<li>Newell, D. B., &amp; Tiesinga, E. (Eds.). (2019). <i>The International System of Units (SI), 2019 Edition (NIST Special Publication 330)</i>. Gaithersburg, MD: National Institute of Standards and Technology, https://doi.org/10.6028/NIST.SP.330-2019.</li>
+<li>Republik Indonesia. (1981). <i>Undang-Undang Nomor 2 Tahun 1981 tentang Metrologi Legal</i>.</li>
+<li>Republik Indonesia. (2011). <i>Undang-Undang Nomor 7 Tahun 2011 tentang Mata Uang</i>.</li>
+<li>Republik Indonesia. (2021). <i>Undang-Undang Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan</i>.</li>
+<li>Susanto, D., dkk. (2022). <i>Matematika untuk SMP/MTs Kelas VII</i>. Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi, ISBN 978-602-244-883-9.</li>
+<li>Thompson, A., &amp; Taylor, B. N. (2008). <i>Guide for the Use of the International System of Units (SI) (NIST Special Publication 811)</i>. Gaithersburg, MD: National Institute of Standards and Technology.</li>
+<li>Tim Gakko Tosho. (2021). <i>Belajar Bersama Temanmu Matematika untuk Sekolah Dasar Kelas IV Volume 1</i>. Jakarta: Kemendikbudristek, ISBN 978-602-244-542-5.</li>
+<li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2019). <i>Elementary and Middle School Mathematics: Teaching Developmentally</i> (Ed. ke-10). Boston: Pearson.</li>
+</ul>
