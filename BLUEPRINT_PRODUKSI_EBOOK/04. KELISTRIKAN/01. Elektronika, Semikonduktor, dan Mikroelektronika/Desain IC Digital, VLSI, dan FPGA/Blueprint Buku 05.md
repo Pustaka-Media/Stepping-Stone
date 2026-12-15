@@ -1648,7 +1648,7 @@
   <p>Aturan dekomposisi dasar: AND2(a, b) = INV(NAND2(a, b)); OR2(a, b) = NAND2(INV(a), INV(b)); untuk gerbang AND4, terdapat dua bentuk pohon biner tak-isomorfik: rantai seimbang ((a&b)&(c&d)) dan rantai miring (((a&b)&c)&d).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sel `AOI21` dengan fungsi `Y = ~((A1 & A2) | B)` diuraikan ke bentuk dasar menjadi `NAND2(INV(NAND2(A1, A2)), INV(B))`? Koreksi aljabar: `~((A1 & A2) | B) = ~(A1 & A2) & ~B = INV(NAND2(NAND2(A1, A2), INV(B)))`. Jika pustaka tidak menyertakan semua dekomposisi pohon yang mungkin untuk sel 4-input, pemeta pohon akan gagal mencocokkan bentuk alternatif di subject graph. Latihan: Uraikan sel `OAI21` (`Y = ~((A1 | A2) & B)`) menjadi graf NAND2 + INV.</p>
+  <p>Contoh: Sel `AOI21` dengan fungsi `Y = ~((A1 & A2) | B)` diuraikan ke bentuk dasar menjadi `INV(NAND2(NAND2(A1, A2), INV(B)))`. Jika pustaka tidak menyertakan semua dekomposisi pohon yang mungkin untuk sel 4-input, pemeta pohon akan gagal mencocokkan bentuk alternatif di subject graph. Latihan: Uraikan sel `OAI21` (`Y = ~((A1 | A2) & B)`) menjadi graf NAND2 + INV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas representasi berbasis AIG/cut yang menggantikan graf NAND2+INV pada Bab 10.</p>
@@ -2162,7 +2162,7 @@
   <p>Tidak membahas perbaikan DRC/short routing aktual pada lapisan metal M1-M10 (Buku 08).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Berkaitan dengan pemilihan sel pustaka pada Bab 8 dan penutupan QoR pada Bab 18.</p>
+  <p>Berkaitan dengan pemilihan sel pustaka pada Bab 8 dan penutupan QoR pada Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan kongesti > 1,10 lolos dari tahap sintesis topografis dengan harapan P&R akan menyelesaikannya secara ajaib tanpa merusak timing.</p>
@@ -2200,7 +2200,7 @@
   <p>Tidak membahas teknik Engineering Change Order (ECO) fisik pasca-signoff tape-out (Buku 08).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi siklus umpan balik fisik menuju optimasi inkremental pada Bab 13 dan Bab 18.</p>
+  <p>Melengkapi siklus umpan balik fisik menuju optimasi inkremental pada Bab 13 dan Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membaca berkas SPEF pasca-routing ke dalam synthesizer lalu melakukan perubahan topologi besar-besaran yang menghapus nama-nama net asli sehingga data parasitik di SPEF tidak lagi cocok.</p>
