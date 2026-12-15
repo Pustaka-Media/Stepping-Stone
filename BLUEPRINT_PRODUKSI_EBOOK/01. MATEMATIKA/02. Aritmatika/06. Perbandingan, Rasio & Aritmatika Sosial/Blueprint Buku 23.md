@@ -1163,7 +1163,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ruang 4 m x 3 m (luas 12 m^2) akan dipasangi keramik 50 cm x 50 cm (0,25 m^2). Banyak keramik = 12 / 0,25 = 48 keping. Pada denah 1 : 50, lemari panjang 150 cm digambar 150 / 50 = 3 cm. Latihan: Kamar tidur 3 cm x 4 cm pada denah 1 : 100 dipasangi ubin 40 cm x 40 cm (0,16 m^2); berapa keping ubin dibutuhkan? Kunci: Luas = 3 m x 4 m = 12 m^2; banyak ubin = 12 / 0,16 = 75 keping.</p>
   <h4>Batas Cakupan</h4>
-  <p>Asumsi lantai tanpa potongan miring ekstrem atau cadangan pecah (waste) khusus.</p>
+  <p>Asumsi lantai tanpa potongan miring ekstrem atau cadangan pecah (waste) khusus. Perhitungan memakai basis pembagian luas bersih tanpa memperhitungkan sisa potongan pemasangan.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan teori denah ke persoalan nyata sebelum audit kesalahan pada Subbab 7G. Merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII, Kemendikbudristek (2022), Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -2974,7 +2974,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ekstrak semua data per domain. 2) Selesaikan berurutan dari skala -&gt; jarak/luas -&gt; rasio/kadar/waktu. 3) Rangkum jawaban seluruh sub-pertanyaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tim survei menempuh rute 8 cm pada peta skala 1 : 150.000 (Js = 12 km) dengan kecepatan 4 km/jam (t = 3 jam). Setiap peserta membawa 1,5 liter minuman elektrolit berasio konsentrat sirup elektrolit : air = 1 : 14 (100 ml konsentrat + 1.400 ml air). Latihan: Jika rute pulang menempuh jarak 12 km pada kecepatan 6 km/jam dan tim terdiri atas 4 orang, berapa ml total bubuk elektrolit yang diperlukan untuk pulang saja dengan takaran sama? Kunci: 4 x 100 ml = 400 ml (dengan durasi pulang 2 jam).</p>
+  <p>Contoh: Tim survei menempuh rute 8 cm pada peta skala 1 : 150.000 (Js = 12 km) dengan kecepatan 4 km/jam (t = 3 jam). Setiap peserta membawa 1,5 liter minuman elektrolit berasio konsentrat sirup elektrolit : air = 1 : 14 (100 ml konsentrat + 1.400 ml air). Latihan: Jika rute pulang menempuh jarak 12 km pada kecepatan 6 km/jam dan tim terdiri atas 4 orang, berapa ml total konsentrat sirup elektrolit yang diperlukan untuk pulang saja dengan takaran sama? Kunci: 4 x 100 ml = 400 ml (dengan durasi pulang 2 jam).</p>
   <h4>Batas Cakupan</h4>
   <p>Semua parameter laju dan rasio dianggap tetap selama skenario berlangsung.</p>
   <h4>Keterkaitan</h4>
