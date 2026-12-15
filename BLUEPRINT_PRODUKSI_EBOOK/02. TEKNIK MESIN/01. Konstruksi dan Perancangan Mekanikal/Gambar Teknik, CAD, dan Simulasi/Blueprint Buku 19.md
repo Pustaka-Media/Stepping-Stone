@@ -30,7 +30,7 @@
 <h4>Tujuan</h4><p>Memilih pandangan utama, tambahan, dan potongan agar fitur terbaca jelas.</p>
 <h4>Poin bahasan</h4><p>Pilih pandangan menurut bentuk dan fungsi; gunakan proyeksi ortogonal, pandangan bantu untuk permukaan miring, serta potongan atau detail pembesaran untuk fitur internal dan kecil.</p>
 <h4>Definisi &amp; notasi</h4><p>Pandangan utama menjelaskan bentuk dominan; pandangan bantu menunjukkan bentuk sebenarnya pada permukaan yang tidak sejajar bidang utama. Tetapkan sistem proyeksi, mm, derajat, dan skala bila bukan skala penuh.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih orientasi informatif, lalu tambahkan pandangan untuk fitur tersembunyi atau beda arah. Gunakan potongan jika garis tersembunyi bertumpuk; pandangan bantu tegak lurus permukaan miring. Tata letak mengikuti ISO 5457 (1999); garis dan arsiran ISO 128-20 (1996) dan ISO 128-50 (2001). Periksa konsistensi proyeksi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih orientasi informatif, lalu tambahkan pandangan untuk fitur tersembunyi atau beda arah. Gunakan potongan jika garis tersembunyi bertumpuk; pandangan bantu tegak lurus permukaan miring. Tata letak mengikuti ISO 5457 (1999); garis dan arsiran ISO 128-20 (1996); ISO 128-50 (2001). Periksa konsistensi proyeksi.</p>
 <h4>Contoh &amp; latihan</h4><p>Braket tebal 8 mm, alas 80 mm x 50 mm, bidang miring 30 derajat, dan dua lubang: pandangan depan, atas, samping, serta bantu tegak lurus bidang menjelaskan lubang tanpa distorsi. Latihan: sketsa tata letak dan tandai fitur untuk potongan atau pembesaran.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas CAD, perspektif ilustratif, akses pahat, geometri ulir, atau simbol khusus.</p>
 <h4>Keterkaitan</h4><p>Pandangan mendasari dimensi (D), garis dan arsiran (C). Assembly dirujuk, bukan pengganti gambar detail.</p>
@@ -44,7 +44,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan garis agar kontur, sumbu, batas tersembunyi, dan potongan tidak rancu.</p>
 <h4>Poin bahasan</h4><p>Kontur tampak: kontinu tebal; tersembunyi: putus-putus; sumbu: garis rantai; dimensi, ekstensi, leader, dan arsiran: tipis. Jaga ketebalan, jarak, dan pertemuan garis pada cetakan.</p>
-<h4>Definisi &amp; notasi</h4><p>Kontur tampak memakai garis kontinu tebal; dimensi dan arsiran kontinu tipis; tepi tersembunyi putus-putus; sumbu atau simetri lazimnya garis rantai tipis. Ikuti ISO 128-20 (1996) dan ISO 128-50 (2001).</p>
+<h4>Definisi &amp; notasi</h4><p>Kontur tampak memakai garis kontinu tebal; dimensi dan arsiran kontinu tipis; tepi tersembunyi putus-putus; sumbu atau simetri lazimnya garis rantai tipis. Ikuti ISO 128-20 (1996); ISO 128-50 (2001).</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan fungsi serta hierarki garis; tampilkan garis tersembunyi bila membantu, letakkan sumbu di pusat, dan arsir bidang potong tipis dengan jarak seragam. Pisahkan dimensi dari kontur. Periksa celah, ujung, dan perpotongan pada skala cetak. Istilah mengikuti ISO 10209 (2022).</p>
 <h4>Contoh &amp; latihan</h4><p>Poros berongga, diameter luar 40 mm dan dalam 20 mm: kontur tebal, sumbu garis rantai tipis, arsiran tipis pada material terpotong. Latihan: lengkapi rumah bantalan dengan garis tampak, tersembunyi, sumbu, dimensi, dan arsiran; temukan dua garis yang mengaburkan gambar.</p>
 <h4>Batas Cakupan</h4><p>Tidak merinci semua variasi garis atau simbol pengelasan. Gunakan standar khusus; warna layar tidak mengganti konvensi cetak.</p>
@@ -61,7 +61,7 @@
 <h4>Poin bahasan</h4><p>Ukuran dan lokasi fitur; datum fungsional atau proses; cegah ukuran berulang dan rantai tertutup; pisahkan ukuran komponen dari jarak antarkomponen.</p>
 <h4>Definisi &amp; notasi</h4><p>Dimensi fungsional menyatakan ukuran atau posisi untuk fungsi dan perakitan. Datum ialah acuan geometris. Gunakan mm, derajat, ⌀, dan R sesuai kebutuhan. Istilah mengacu ISO 10209 (2022).</p>
 <h4>Rumus &amp; prosedur</h4><p>Identifikasi antarmuka dan datum stabil; beri ukuran tiap fitur yang dibuat atau diperiksa. Ukur dari datum atau koordinat, tanpa pengulangan antarpandangan. Jangan mengendalikan ukuran pada detail dan assembly sekaligus; bila perlu tandai salah satunya referensi. Rantai sederhana: L = a + b; toleransi rantai ditinjau terpisah. ASME Y14.24 (2020) membedakan fungsi kedua gambar.</p>
-<h4>Contoh &amp; latihan</h4><p>Plat dudukan: dua lubang ⌀10 mm, berjarak 60 mm dari datum kiri dan 25 mm dari datum bawah. Garis tengah pertama 20 mm dari tepi kiri; kedua 20 + 60 = 80 mm dari datum kiri. Latihan: sketsa dimensi dan tandai ukuran antarkomponen assembly.</p>
+<h4>Contoh &amp; latihan</h4><p>Plat dudukan: dua lubang ⌀10 mm berjarak antar-pusat 60 mm dan berjarak 25 mm dari datum bawah. Garis tengah pertama 20 mm dari tepi kiri; kedua 20 + 60 = 80 mm dari datum kiri. Latihan: sketsa dimensi dan tandai ukuran antarkomponen assembly.</p>
 <h4>Batas Cakupan</h4><p>Tidak menetapkan toleransi geometrik, analisis rantai toleransi sistem, atau strategi inspeksi. Toleransi ukuran pada F; antarmuka assembly dirujuk pada gambar perakitan.</p>
 <h4>Keterkaitan</h4><p>Pandangan (B) menentukan lokasi dimensi, garis (C) memisahkannya dari kontur, dan F melengkapi toleransi ukuran.</p>
 <h4>Kesalahan umum</h4><p>Ukuran antarmuka berbeda antara detail dan assembly; tetapkan dokumen pengendali. Rantai tertutup menimbulkan ketidakpastian; pilih datum dan hapus ukuran terhitung.</p>
@@ -127,7 +127,7 @@
 <h4>Definisi &amp; notasi</h4><p>Margin ialah jarak tepi lembar ke bingkai atau area gambar dalam mm. Bingkai membatasi bidang gambar; margin pengarsipan menyediakan ruang pada sisi jilid atau perforasi, bukan bagian ukuran bidang gambar. Bedakan garis tepi dan garis gambar menurut fungsi serta jenis garis ISO 128-20 (1996).</p>
 <h4>Rumus &amp; prosedur</h4><p>Bidang tersedia: Wg = W - ml - mr dan Hg = H - mt - mb; W, H ialah lebar dan tinggi lembar, m margin kiri, kanan, atas, dan bawah. Terapkan nilai minimum ISO 5457 (1999), termasuk margin pengarsipan 20 mm pada sisi sesuai; tentukan margin lain menurut format dan aturan organisasi. Tetapkan sisi arsip, ukur dari tepi potong, gambar bingkai, sisakan blok judul, lalu pastikan tampilan, dimensi, dan catatan berada di dalam bingkai.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada A3 lanskap, W = 420 mm dan H = 297 mm. Dengan margin kiri pengarsipan 20 mm dan kanan 10 mm, lebar bidang sebelum margin atas-bawah: 420 - 20 - 10 = 390 mm. Margin lain mengikuti tata letak, bukan asumsi hitungan ini. Latihan: sketsakan A4 potret, tandai tepi arsip, bingkai, dan ruang blok judul; hitung luas bidang setelah semua margin ditentukan.</p>
-<h4>Batas Cakupan</h4><p>Tidak membahas pelipatan seluruh format ke ukuran arsip tertentu atau reproduksi digital. Garis, arsiran, dan keterbacaan tampilan dibahas pada materi penyajian gambar, mengacu ISO 128-20 (1996) dan ISO 128-50 (2001).</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas pelipatan seluruh format ke ukuran arsip tertentu atau reproduksi digital. Garis, arsiran, dan keterbacaan tampilan dibahas pada materi penyajian gambar, mengacu ISO 128-20 (1996); ISO 128-50 (2001).</p>
 <h4>Keterkaitan</h4><p>Margin bergantung pada format Subbab A dan membatasi blok judul Subbab C serta kisi Subbab D. Informasi gambar terkait kosakata dokumentasi ISO 10209 (2022).</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: mengukur margin dari bingkai, bukan tepi lembar, atau menaruh dimensi di daerah potong. Gunakan datum tepi kertas, tandai sisi arsip, dan periksa cetakan setelah dilipat.</p>
 <p><strong>Sumber:</strong> ISO 5457 (1999); ISO 128-20 (1996); ISO 128-50 (2001).</p>
@@ -205,7 +205,7 @@
   <h4>Tujuan</h4><p>Membangun hubungan jelas antara identitas komponen dan dokumen pengendalinya, sehingga gambar detail dapat ditemukan dari balon pada gambar perakitan.</p>
 <h4>Poin bahasan</h4><p>Nomor bagian dan nomor gambar; part reference atau nomor balon; kolom BOM untuk jumlah, satuan, nama, data teknis, dan remarks; blok judul dan revisi.</p>
 <h4>Definisi &amp; notasi</h4><p>PN mengidentifikasi bagian; ID gambar mengidentifikasi dokumen definisinya. Satu PN dapat dirujuk gambar detail ber-ID berbeda, tetapi hubungannya harus dicatat. Balon merujuk entri BOM; Q ialah jumlah, U satuan, Rev indeks revisi. Gunakan format konsisten dan satuan SI, misalnya 2 buah atau 1,5 kg sesuai konteks.</p>
-<h4>Rumus &amp; prosedur</h4><p>Catat referensi bagian, jumlah, satuan, nama, PN, data teknis, dan keterangan sesuai ISO 7573 (2008). Alokasikan PN unik; tetapkan ID gambar pengendali; masukkan PN dan jumlah ke BOM; pasang balon; cocokkan revisi blok judul dengan daftar rilis. ISO 7200 (2004) menjadi acuan data blok judul. mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat referensi bagian, jumlah, satuan, nama, PN, data teknis, dan keterangan sesuai ISO 7573 (2008). Alokasikan PN unik; tetapkan ID gambar pengendali; masukkan PN dan jumlah ke BOM; pasang balon; cocokkan revisi blok judul dengan daftar rilis. ISO 7200 (2004) menjadi acuan data blok judul. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Contoh &amp; latihan</h4><p>Kopling memakai satu hub PN-H31, didefinisikan gambar D-H31 revisi B. BOM: referensi 4, Q = 1, U = buah, nama “Hub”, PN-H31, data teknis “Al 6061-T6”; balon 4 merujuk entri itu. Buat tabel silang empat komponen pompa kecil, termasuk satu komponen beli, dengan dokumen pengendali dan revisi.</p>
 <h4>Batas Cakupan</h4><p>Bahasan mengatur identifikasi dan penelusuran, bukan skema penomoran perusahaan, basis data, atau PLM. Terapkan aturan internal secara konsisten.</p>
 <h4>Keterkaitan</h4><p>A memetakan jenis dokumen; C membahas balon; E memeriksa nomor dan revisi paket rilis.</p>
@@ -344,7 +344,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Periksa penampang, arsiran, referensi komponen, dan informasi lembar agar gambar terbaca dan dapat ditelusuri, tanpa menyiratkan toleransi atau konfigurasi yang tidak dimaksudkan.</p>
 <h4>Poin bahasan</h4><p>Periksa garis, bidang potong, arsiran, dan kontur; cocokkan balon, daftar bahan, serta revisi; pastikan ukuran dan tata letak lembar terbaca; bedakan toleransi umum, ukuran nominal, dan batas pas.</p>
-<h4>Definisi &amp; notasi</h4><p>Blok judul memuat identitas dokumen dan medan data; indeks revisi mencatat perubahan terkendali. mengikuti konvensi indeks revisi Bab 14. Toleransi tidak disimpulkan dari arsiran.</p>
+<h4>Definisi &amp; notasi</h4><p>Blok judul memuat identitas dokumen dan medan data; indeks revisi mencatat perubahan terkendali. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14. Toleransi tidak disimpulkan dari arsiran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk ukuran nominal D dengan toleransi simetris ±t, Dmin = D - t dan Dmaks = D + t. Periksa ukuran dan tata letak lembar, arah potong dan arsiran, balon dan daftar bahan, blok judul, nomor dokumen, revisi, toleransi sesuai fungsi, serta cetak pada skala terbit. Gunakan ISO 2768-1 untuk toleransi umum dan ISO 286-1 untuk sistem batas dan suaian bila relevan.</p>
 <h4>Contoh &amp; latihan</h4><p>Poros nominal 20 mm dengan toleransi umum yang dinyatakan ±0,2 mm memiliki batas ilustratif 19,8 mm hingga 20,2 mm; berlaku hanya jika kelas toleransi tercantum. Audit gambar rakitan, catat tiga ketidaksesuaian potensial, dan usulkan koreksi.</p>
 <h4>Batas Cakupan</h4><p>Bukan validasi desain, analisis tegangan, atau penetapan kelas suaian. Exploded, installation, weldment, dan source control ditentukan menurut kebutuhan proyek.</p>
@@ -409,7 +409,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pilih dan dokumentasikan metode penomoran; pastikan nomor pada gambar, daftar bahan, dan revisi dokumen cocok. Periksa nomor unik serta balon yang tertinggal atau ganda.</p>
 <h4>Poin bahasan</h4><p>Nomor dapat diurutkan searah jarum jam atau mengikuti urutan rakit. Konsistensi lebih penting daripada arah pilihan. Sesuaikan penomoran dengan struktur BOM dan telusuri perubahan item melalui revisi dokumen.</p>
-<h4>Definisi &amp; notasi</h4><p>Urutan searah jarum jam adalah metode tata letak visual; urutan rakit mengikuti logika pemasangan. Keduanya pilihan proyek, bukan rumus universal. Indeks revisi mengidentifikasi keadaan dokumen. ISO 7200 mengatur data bidang blok judul dan header, termasuk konvensi indeks revisi. mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan searah jarum jam adalah metode tata letak visual; urutan rakit mengikuti logika pemasangan. Keduanya pilihan proyek, bukan rumus universal. Indeks revisi mengidentifikasi keadaan dokumen. ISO 7200 mengatur data bidang blok judul dan header, termasuk konvensi indeks revisi. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tidak ada persamaan numerik. Pilih metode, susun item, beri tiap entri nomor referensi unik, tempatkan balon tanpa melompati item, lalu bandingkan gambar dengan BOM. Catat perubahan dan indeks revisi pada blok judul. Jika nomor baru disisipkan setelah rilis, ikuti pengendalian konfigurasi organisasi. ISO 7200 mengatur bidang dokumen; ISO 7573 mendukung konsistensi daftar bahan.</p>
 <h4>Contoh &amp; latihan</h4><p>Rakitan pompa berisi 6 item dapat diberi nomor 1 hingga 6 searah jarum jam, mulai dari atas lalu kanan, bawah, dan kiri. Dengan urutan rakit, poros dapat bernomor awal meski tidak berada di atas. Latihan: buat kedua urutan untuk rakitan tiga komponen, pilih yang paling terbaca, lalu catat revisi setelah satu pengikat ditambahkan.</p>
 <h4>Batas Cakupan</h4><p>Tidak menetapkan alur persetujuan revisi, konfigurasi perangkat lunak, atau pelepasan dokumen organisasi. Penomoran PLM dan pengendalian perubahan formal mengikuti prosedur mutu.</p>
@@ -484,7 +484,7 @@
 <p><strong>Catatan:</strong> Memilih penempatan daftar dan menjaga keterkaitannya dengan gambar terkendali.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih penempatan BOM yang terbaca dan memastikan identitas dokumen dapat ditelusuri.</p>
 <h4>Poin bahasan</h4><p>BOM di atas blok judul bila cukup ruang; lembar A4 terpisah bila tidak muat; nomor dokumen dan indeks revisi.</p>
-<h4>Definisi &amp; notasi</h4><p>Blok judul memuat identitas dokumen; indeks revisi menunjukkan perubahan terkendali. mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Definisi &amp; notasi</h4><p>Blok judul memuat identitas dokumen; indeks revisi menunjukkan perubahan terkendali. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Rumus &amp; prosedur</h4><p>Letakkan tabel di atas blok judul bila keterbacaan gambar terjaga. Jika tidak cukup, gunakan lembar A4 terpisah dan rujuk nomor gambar serta revisi. Tata letak lembar: ISO 5457 (1999); blok judul: ISO 7200 (2004).</p>
 <h4>Contoh &amp; latihan</h4><p>BOM 18 baris, ruang 10 baris: pindahkan ke lembar A4 terpisah dan cantumkan referensi gambar yang sama. Latihan: pilih lokasi untuk ruang 12 baris dan daftar 8 baris.</p>
 <h4>Batas Cakupan</h4><p>Tidak merinci manajemen revisi organisasi atau arsip elektronik; ikuti prosedur pengendalian dokumen yang berlaku.</p>
@@ -495,7 +495,7 @@
 <p><strong>Catatan:</strong> Pemeriksaan akhir memastikan BOM terbaca, tertelusur, dan selaras dengan jenis gambar.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memeriksa baris BOM terhadap gambar, satuan, data teknis, dan revisi sebelum pelepasan.</p>
 <h4>Poin bahasan</h4><p>Kecocokan balon dan daftar; konsistensi garis, arsiran, keterbacaan; kesesuaian daftar dengan jenis dan tujuan gambar.</p>
-<h4>Definisi &amp; notasi</h4><p>Gambar detail, rakitan, eksplosi, instalasi, las, dan source control memiliki tujuan berbeda. Konvensi garis dan arsiran mengikuti ISO 128-20 (1996) dan ISO 128-50 (2001), sesuai penerapan.</p>
+<h4>Definisi &amp; notasi</h4><p>Gambar detail, rakitan, eksplosi, instalasi, las, dan source control memiliki tujuan berbeda. Konvensi garis dan arsiran mengikuti ISO 128-20 (1996); ISO 128-50 (2001), sesuai penerapan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa tiap balon terhadap entri; kewajaran quantity dan unit; nomor bagian serta data teknis terhadap sumber; dan konsistensi revisi. Istilah: ISO 10209 (2022); jenis dan aplikasi gambar: ASME Y14.24 (2020).</p>
 <h4>Contoh &amp; latihan</h4><p>Balon 5 menunjuk roda gigi, tetapi baris 5 menyebut poros: jangan lepas BOM sampai referensi atau entri dikoreksi. Latihan: audit tiga entri dan catat satu potensi ketidaksesuaian.</p>
 <h4>Batas Cakupan</h4><p>Tidak menggantikan verifikasi desain, pemeriksaan manufaktur, atau persetujuan mutu. Pelepasan mengikuti otorisasi organisasi.</p>
@@ -519,7 +519,7 @@
 <h4>Batas Cakupan</h4><p>Tidak menetapkan komposisi kimia atau tabel kesetaraan. Pemilihan material dan substitusi mengikuti perancangan, pembelian, dan standar berlaku.</p>
 <h4>Keterkaitan</h4><p>Catatan menghubungkan gambar detail, daftar bahan, dan pengadaan; identitas komponen mengikuti dokumentasi produk dan gambar teknik.</p>
 <h4>Kesalahan umum</h4><p>Menulis “baja tahan karat” tanpa mutu atau standar. Cantumkan identitas standar lengkap dan periksa kesesuaiannya dengan spesifikasi pembelian.</p>
-<p><strong>Sumber:</strong> ISO 10209 (2022); G. Takeshi Sato &amp; N. Sugiarto Hartanto (2003)</p>
+<p><strong>Sumber:</strong> ISO 10209 (2022); Sato &amp; Hartanto (2003)</p>
 </details>
 
 <details>
@@ -534,7 +534,7 @@
 <h4>Batas Cakupan</h4><p>Tidak menetapkan suhu, waktu tahan, media pendingin, atau konversi pasti skala kekerasan. Parameter dan kriteria uji mengikuti spesifikasi proses serta standar pengujian.</p>
 <h4>Keterkaitan</h4><p>Selaraskan perlakuan panas dengan material, geometri, toleransi akhir, dan urutan pemesinan; tautkan informasi pada gambar dan daftar bahan.</p>
 <h4>Kesalahan umum</h4><p>Mencantumkan HRC tanpa lokasi ukur atau kedalaman. Tandai area perlakuan dan nyatakan kriteria inspeksi.</p>
-<p><strong>Sumber:</strong> R. G. Budynas &amp; J. K. Nisbett (2020); G. Takeshi Sato &amp; N. Sugiarto Hartanto (2003)</p>
+<p><strong>Sumber:</strong> Budynas &amp; Nisbett (2020); Sato &amp; Hartanto (2003)</p>
 </details>
 
 <details>
@@ -549,7 +549,7 @@
 <h4>Batas Cakupan</h4><p>Tidak memilih proses atau menetapkan ketahanan korosi bagi lingkungan yang belum ditentukan. Kualifikasi, keselamatan, dan pengujian mengikuti spesifikasi teknis.</p>
 <h4>Keterkaitan</h4><p>Lapisan terkait material dasar, dimensi akhir, toleransi, dan perakitan. Notasi, garis, dan tata letak menyampaikan area tanpa mengaburkan geometri.</p>
 <h4>Kesalahan umum</h4><p>Menetapkan lapisan tanpa mengecualikan permukaan kontak presisi. Tandai area berlapis dan area bebas lapisan.</p>
-<p><strong>Sumber:</strong> ISO 128-20 (1996) / ISO 128-50 (2001); G. Takeshi Sato &amp; N. Sugiarto Hartanto (2003)</p>
+<p><strong>Sumber:</strong> ISO 128-20 (1996); ISO 128-50 (2001); Sato &amp; Hartanto (2003)</p>
 </details>
 
 <details>
@@ -610,7 +610,7 @@
 <h4>Tujuan</h4><p>Menyusun satu gambar sub-rakitan yang menunjukkan komponen, hubungan rakit, dan informasi identifikasi secara konsisten.</p>
 <h4>Poin bahasan</h4><p>Kriteria kemandirian modul; pemilihan gambar rakitan, terurai, instalasi, atau las; balon, garis penunjuk, dan identitas dokumen.</p>
 <h4>Definisi &amp; notasi</h4><p>Sub-rakitan mandiri dapat dirakit dan ditangani sebagai unit sebelum dipasang ke rakitan induk. Referensi komponen ditunjukkan dengan balon bernomor dan garis penunjuk yang berakhir pada komponen terkait.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih jenis gambar sesuai tujuan, lalu cocokkan setiap balon dengan part reference dalam daftar komponen; gunakan ISO 6433 (2012) untuk referensi komponen dan ISO 5457 (1999) untuk ukuran serta tata letak lembar. mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih jenis gambar sesuai tujuan, lalu cocokkan setiap balon dengan part reference dalam daftar komponen; gunakan ISO 6433 (2012) untuk referensi komponen dan ISO 5457 (1999) untuk ukuran serta tata letak lembar. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Contoh &amp; latihan</h4><p>Sub-rakitan dudukan bantalan terdiri atas 1 rumah, 2 bantalan, dan 4 baut; gambar rakitan menampilkan seluruhnya dengan balon 1 sampai 3 dan jumlah yang sesuai pada daftar komponen. Latihan: tentukan jenis gambar yang tepat untuk menjelaskan urutan pemasangan kopling.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini mengatur penyajian dan identifikasi sub-rakitan; detail ukuran manufaktur setiap komponen menjadi isi gambar detail tersendiri.</p>
 <h4>Keterkaitan</h4><p>Menggunakan batas modul dari Subbab A dan menyediakan identitas komponen bagi BOM pada Subbab D.</p>
@@ -735,7 +735,7 @@
 <h4>Tujuan</h4><p>Peserta mampu menambahkan panah pemasangan tanpa konflik dengan balon, lintasan, atau garis ukuran.</p>
 <h4>Poin bahasan</h4><p>Arah gerak menuju posisi duduk; orientasi dan permukaan kontak; pembedaan panah instruksi dari simbol ukuran serta garis penunjuk.</p>
 <h4>Definisi &amp; notasi</h4><p>Panah pemasangan menunjukkan gerak komponen menuju posisi rakit. Panah tidak menyatakan gaya, kecepatan, atau toleransi. Satuan SI dicantumkan hanya pada ukuran yang ditetapkan, seperti panjang atau diameter dalam milimeter.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan permukaan kontak dan arah gerak; arahkan panah menuju posisi akhir dan pastikan sasaran jelas. Bedakan panah instruksi dari ujung panah garis ukuran menurut ISO 128-20 (1996) dan ISO 128-50 (2001). Tata informasi gambar menurut ISO 7200 (2004).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan permukaan kontak dan arah gerak; arahkan panah menuju posisi akhir dan pastikan sasaran jelas. Bedakan panah instruksi dari ujung panah garis ukuran menurut ISO 128-20 (1996); ISO 128-50 (2001). Tata informasi gambar menurut ISO 7200 (2004).</p>
 <h4>Contoh &amp; latihan</h4><p>Poros dimasukkan ke bantalan sepanjang sumbu X; panah mengarah menuju bantalan. Catatan panjang lintasan 40 mm digunakan hanya jika relevan untuk instruksi. Latihan: tandai arah pemasangan gasket dan tutup pompa tanpa melintasi balon.</p>
 <h4>Batas Cakupan</h4><p>Gaya tekan, urutan pengencangan, dan nilai torsi memerlukan spesifikasi proses serta perhitungan rekayasa tersendiri.</p>
 <h4>Keterkaitan</h4><p>Panah memperjelas lintasan Subbab C dan mengikuti urutan balon serta langkah Subbab F.</p>
@@ -749,7 +749,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Peserta mampu menyusun langkah perakitan bernomor yang cocok dengan balon dan revisi dokumen.</p>
 <h4>Poin bahasan</h4><p>Urutan berdasarkan ketergantungan pemasangan; langkah bernomor dan referensi balon; identitas lembar serta revisi.</p>
-<h4>Definisi &amp; notasi</h4><p>Langkah perakitan ialah tindakan berurutan untuk memasang komponen. Nomor balon mengidentifikasi komponen pada gambar dan BOM. Indeks revisi menunjukkan perubahan dokumen, bukan urutan perakitan; mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Definisi &amp; notasi</h4><p>Langkah perakitan ialah tindakan berurutan untuk memasang komponen. Nomor balon mengidentifikasi komponen pada gambar dan BOM. Indeks revisi menunjukkan perubahan dokumen, bukan urutan perakitan. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Rumus &amp; prosedur</h4><p>Susun urutan dari komponen dasar ke penutup. Periksa referensi balon, akses pemasangan, dan arah panah. Lengkapi identitas serta revisi pada blok judul menurut ISO 7200 (2004), ukuran lembar menurut ISO 5457 (1999), dan jenis gambar menurut ASME Y14.24 (2020).</p>
 <h4>Contoh &amp; latihan</h4><p>Urutan pompa: langkah 1 pasang dua bantalan, balon 3; langkah 2 masukkan poros, balon 2; langkah 3 pasang gasket dan tutup, balon 4 dan 5. Latihan: susun ulang langkah jika tutup menghalangi pemasangan poros dan jelaskan perubahan.</p>
 <h4>Batas Cakupan</h4><p>Pengelasan, kendali mutu, toleransi pas, dan kelonggaran dirujuk ke gambar proses serta bab toleransi.</p>
@@ -932,7 +932,7 @@
 <h4>Tujuan</h4><p>Menghasilkan paket gambar yang membedakan komponen pra-las, konfigurasi rakitan pasca-las, dan operasi lanjutan tanpa pengulangan informasi yang membingungkan.</p>
 <h4>Poin bahasan</h4><p>Gambar komponen memuat bentuk dan ukuran sebelum dirakit; gambar rakitan menunjukkan hubungan komponen serta kondisi akhir; jenis gambar mengikuti fungsi dokumen menurut ASME Y14.24 (2020).</p>
 <h4>Definisi &amp; notasi</h4><p>Komponen pra-las ialah bagian individual sebelum penyambungan, sedangkan weldment ialah rakitan yang disatukan dengan pengelasan. Gunakan nomor komponen, nomor gambar, satuan SI seperti mm, dan indeks revisi yang terlacak.</p>
-<h4>Rumus &amp; prosedur</h4><p>Susun referensi silang: nomor gambar komponen → balon pada rakitan → baris daftar bahan. Pisahkan gambar detail, assembly, exploded, installation, weldment, dan source control sesuai fungsi; mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun referensi silang: nomor gambar komponen → balon pada rakitan → baris daftar bahan. Pisahkan gambar detail, assembly, exploded, installation, weldment, dan source control sesuai fungsi. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Contoh &amp; latihan</h4><p>Kasus: rangka terdiri atas 2 pelat ujung dan 2 profil, sehingga paket memuat 3 nomor komponen unik dan satu gambar weldment dengan empat balon. Latihan: tentukan dokumen yang diperlukan untuk rangka yang dibeli sebagai subrakitan lalu dipasang pada mesin.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan WPS, urutan lintasan, atau kualifikasi juru las; hal tersebut diserahkan kepada dokumen proses dan standar pengelasan yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Menjadi prasyarat subbab B untuk simbol sambungan dan subbab C untuk dimensi akhir, serta menghubungkan gambar dengan daftar bahan pada subbab E.</p>
@@ -1142,7 +1142,7 @@
 <h4>Batas Cakupan</h4><p>Penanda membantu menemukan perubahan, tetapi tidak mengganti dimensi, toleransi, atau uraian revisi. Simbol digital dan tinjauan PDM dibahas di Buku 24.</p>
 <h4>Keterkaitan</h4><p>Indeks segitiga harus sama dengan tabel Subbab C. Periksa dampak perubahan rakitan pada rujukan komponen dan daftar bahan.</p>
 <h4>Kesalahan umum</h4><p>Awan lama dapat menyiratkan perubahan masih baru; tinjau dan perbarui setiap revisi.</p>
-<p><strong>Sumber:</strong> ISO 128-20 (1996) dan ISO 128-50 (2001); ISO 7200 (2004)</p>
+<p><strong>Sumber:</strong> ISO 128-20 (1996); ISO 128-50 (2001); ISO 7200 (2004)</p>
 </details>
 
 <details>
@@ -1172,7 +1172,7 @@
 <h4>Batas Cakupan</h4><p>Kendali kertas mencakup penomoran, pencatatan, pemeriksaan, dan distribusi menurut prosedur lokal. Persetujuan elektronik, relasi dokumen, dan versi digital diserahkan ke Buku 24.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan merangkum Subbab A sampai E dan menjadi prasyarat proses digital Buku 24. Pemahaman gambar mesin dan desain komponen membantu menilai dampak teknis.</p>
 <h4>Kesalahan umum</h4><p>Indeks cetak yang tak cocok dengan riwayat dapat menyebabkan versi keliru; cocokkan keduanya dan tarik salinan lama.</p>
-<p><strong>Sumber:</strong> ASME Y14.24 (2020); G. Takeshi Sato &amp; N. Sugiarto Hartanto (2003); R. G. Budynas &amp; J. K. Nisbett (2020)</p>
+<p><strong>Sumber:</strong> ASME Y14.24 (2020); Sato &amp; Hartanto (2003); Budynas &amp; Nisbett (2020)</p>
 </details>
 </details>
 
@@ -1183,7 +1183,7 @@
 <h4>Tujuan</h4><p>Gambar selubung mesin, antarmuka pemasangan, dan ruang bebas untuk pemeriksaan sebelum instalasi.</p>
 <h4>Poin bahasan</h4><p>Dimensi terpasang dan terangkut; datum, orientasi, utilitas; akses pemasangan dan pelepasan komponen.</p>
 <h4>Definisi &amp; notasi</h4><p>Selubung pemasangan ialah ruang yang ditempati atau dibutuhkan. Nyatakan panjang, lebar, tinggi, koordinat x-y-z dalam mm dan sudut dalam derajat; tandai datum (misalnya fondasi z = 0), arah pandang, dan satuan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Ukur dimensi terluar pada konfigurasi instalasi dan tambahkan ruang proyek untuk sambungan, gerak, serta akses. Susun proyeksi dan lembar menurut ISO 5457 (1999), garis dan arsiran menurut ISO 128-20 (1996) dan ISO 128-50 (2001), istilah menurut ISO 10209 (2022), serta toleransi umum sesuai ISO 2768-1 (1989).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur dimensi terluar pada konfigurasi instalasi dan tambahkan ruang proyek untuk sambungan, gerak, serta akses. Susun proyeksi dan lembar menurut ISO 5457 (1999), garis dan arsiran menurut ISO 128-20 (1996); ISO 128-50 (2001), istilah menurut ISO 10209 (2022), serta toleransi umum sesuai ISO 2768-1 (1989).</p>
 <h4>Contoh &amp; latihan</h4><p>Mesin 1.800 × 900 × 1.400 mm dengan ruang servis 500 mm memerlukan bidang minimum 2.300 × 900 mm, di luar lintasan pemindahan. Latihan: gambar tampak atas dan samping mesin 2.000 × 1.000 × 1.500 mm; tandai sisi servis dan datum fondasi.</p>
 <h4>Batas Cakupan</h4><p>Menetapkan ukuran dan antarmuka, bukan desain jalur utilitas, analisis getaran fondasi, atau tata ruang bangunan.</p>
 <h4>Keterkaitan</h4><p>Dimensi dan datum menjadi acuan pola baut Subbab B dan zona servis Subbab E. Jenis serta perincian gambar mengikuti ASME Y14.24 (2020).</p>
@@ -1260,7 +1260,7 @@
 <h4>Tujuan</h4><p>Buat baris BOM untuk komponen tunggal dan paket servis dengan nomor komponen unik, kuantitas, satuan, serta keterangan terverifikasi.</p>
 <h4>Poin bahasan</h4><p>Kelola kolom rujukan, jumlah, satuan, nama, nomor komponen, data teknis, dan keterangan; bedakan nomor komponen, nomor gambar, dan kode paket. Perhatikan penggabungan kuantitas, revisi, serta ketertelusuran ke gambar.</p>
 <h4>Definisi &amp; notasi</h4><p>BOM menyatakan identitas dan kebutuhan komponen produk atau rakitan. Paket pakai habis ialah satu kode pengadaan berisi beberapa komponen pengganti. Gunakan Q untuk jumlah per unit, N untuk unit yang dirawat, dan Q<sub>T</sub> = Q × N untuk kebutuhan total.</p>
-<h4>Rumus &amp; prosedur</h4><p>Susun kolom ISO 7573 (2008): part reference, quantity, unit, part name, part number, technical data, dan remarks. Tetapkan kode paket tersendiri dan uraikan isinya. mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun kolom ISO 7573 (2008): part reference, quantity, unit, part name, part number, technical data, dan remarks. Tetapkan kode paket tersendiri dan uraikan isinya. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Contoh &amp; latihan</h4><p>Satu pompa memakai 2 gasket, 2 O-ring, dan 2 bantalan; untuk 3 pompa, Q<sub>T</sub> = 2 × 3 = 6 tiap jenis. Buat tiga baris BOM dan satu baris kode paket dengan isi, satuan, serta jumlah untuk 3 pompa.</p>
 <h4>Batas Cakupan</h4><p>Subbab membahas struktur informasi dan pengodean, bukan ERP, harga, pemasok, atau stok minimum. Kode resmi mengikuti pengendalian konfigurasi organisasi.</p>
 <h4>Keterkaitan</h4><p>Data dari A menjadi masukan BOM; C dan D memakai BOM untuk merencanakan kebutuhan dan pekerjaan.</p>
@@ -1305,7 +1305,7 @@
 <h4>Tujuan</h4><p>Periksa konsistensi gambar perakitan, indeks revisi, balon, BOM, dan instruksi perawatan sebelum dokumen diterbitkan.</p>
 <h4>Poin bahasan</h4><p>Cocokkan nomor dokumen dan indeks revisi; periksa nomor balon terhadap baris BOM, jenis gambar, tampilan, garis, arsir, dan catatan perubahan.</p>
 <h4>Definisi &amp; notasi</h4><p>Indeks revisi menunjukkan status perubahan dokumen; nomor komponen mengidentifikasi bagian dalam konfigurasi produk. Gunakan simbol dan notasi secara konsisten. Dimensi memakai satuan SI kecuali dokumen menetapkan sistem lain.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa tiap balon terhadap rujukan BOM, jumlah, dan data teknis; pastikan catatan perubahan menjelaskan bagian terdampak. Periksa blok judul dan revisi menurut ISO 7200 (2004), daftar komponen ISO 7573 (2008), serta penyajian gambar ISO 128-20 (1996) dan ISO 128-50 (2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa tiap balon terhadap rujukan BOM, jumlah, dan data teknis; pastikan catatan perubahan menjelaskan bagian terdampak. Periksa blok judul dan revisi menurut ISO 7200 (2004), daftar komponen ISO 7573 (2008), serta penyajian gambar ISO 128-20 (1996); ISO 128-50 (2001).</p>
 <h4>Contoh &amp; latihan</h4><p>Gambar revisi B menunjukkan balon 12 sebagai O-ring, tetapi BOM revisi A mencatat gasket. Tahan dokumen hingga rujukan dan revisi diverifikasi. Temukan dua ketidaksesuaian pada paket gambar dan BOM, lalu usulkan pemeriksaannya.</p>
 <h4>Batas Cakupan</h4><p>Subbab membahas verifikasi dokumen teknis, bukan persetujuan desain, sertifikasi produk, atau seluruh pengendalian perubahan organisasi. Otorisasi mengikuti sistem mutu dan kewenangan perusahaan.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan menutup alur identifikasi A, pengodean dan penghitungan B dan C, serta instruksi pembongkaran D.</p>
@@ -1385,7 +1385,7 @@
 <h4>Tujuan</h4><p>Menghasilkan daftar dimensi yang memiliki toleransi bertumpuk atau rujukan toleransi yang tidak jelas pada gambar perakitan.</p>
 <h4>Poin bahasan</h4><p>Pembedaan toleransi umum dan toleransi individual; pemeriksaan dimensi batas dan suaian; keterlacakan catatan toleransi terhadap revisi dokumen.</p>
 <h4>Definisi &amp; notasi</h4><p>Toleransi ialah rentang variasi ukuran yang diizinkan; untuk ukuran nominal L dengan penyimpangan atas ES dan bawah EI, batasnya Lmaks = L + ES dan Lmin = L + EI. Toleransi umum berlaku pada ukuran yang tidak diberi toleransi individual, sesuai ketentuan gambar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Inventarisasi dimensi, catatan toleransi umum, dan spesifikasi suaian; tandai dimensi yang menerima lebih dari satu ketentuan tanpa prioritas yang dinyatakan. mengikuti konvensi indeks revisi Bab 14.</p>
+<h4>Rumus &amp; prosedur</h4><p>Inventarisasi dimensi, catatan toleransi umum, dan spesifikasi suaian; tandai dimensi yang menerima lebih dari satu ketentuan tanpa prioritas yang dinyatakan. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14.</p>
 <h4>Contoh &amp; latihan</h4><p>Ukuran 20 mm bertoleransi umum ±0,2 mm tetapi diberi toleransi lokal ±0,1 mm; jika gambar tidak menjelaskan penerapannya, tandai sebagai konflik dan minta penegasan, bukan memilih sendiri. Latihan: temukan dimensi yang tumpang tindih pada gambar latihan dan tuliskan acuan yang perlu diklarifikasi.</p>
 <h4>Batas Cakupan</h4><p>Audit ini tidak memilih toleransi yang paling sesuai untuk fungsi atau proses manufaktur. Analisis desain, pemilihan suaian, dan verifikasi kekuatan diserahkan ke materi desain dan rekayasa produk.</p>
 <h4>Keterkaitan</h4><p>Hasil pemeriksaan harus dicatat sebagai temuan revisi dokumen dan ditinjau bersama jenis gambar yang digunakan, seperti gambar detail atau perakitan. Pertimbangan desain elemen mesin menjadi konteks, bukan pengganti aturan toleransi.</p>
@@ -1441,7 +1441,7 @@
 <h4>Batas Cakupan</h4><p>Membahas representasi gambar, bukan rancangan pola, penyusutan cor, proses pengecoran, atau kekuatan rumah. Proses dan validasi struktural dibahas dalam materi manufaktur dan desain komponen.</p>
 <h4>Keterkaitan</h4><p>Rumah melengkapi poros B dan harus cocok dengan perakitan D. Kosakata gambar teknik mengikuti ISO 10209 (2022).</p>
 <h4>Kesalahan umum</h4><p>Arsiran poros dan rumah berdekatan yang identik mengaburkan batas. Bedakan arah atau jarak arsiran dan pertegas garis batas komponen.</p>
-<p><strong>Sumber:</strong> ISO 128-20 (1996) dan ISO 128-50 (2001); ISO 10209 (2022)</p>
+<p><strong>Sumber:</strong> ISO 128-20 (1996); ISO 128-50 (2001); ISO 10209 (2022)</p>
 </details>
 
 <details>
@@ -1531,7 +1531,7 @@
 <h4>Tujuan</h4><p>Membuat gambar sub-rakitan seal yang menunjukkan komponen, orientasi, urutan pemasangan, serta antarmuka poros dan rumah.</p>
 <h4>Poin bahasan</h4><p>Potongan rakitan untuk memperjelas pasangan permukaan; balon dan garis penunjuk; catatan pemasangan dan antarmuka terkontrol.</p>
 <h4>Definisi &amp; notasi</h4><p>Seal mekanis membatasi kebocoran melalui pasangan permukaan yang bergerak relatif. d menyatakan diameter dalam mm, n jumlah komponen; tunjukkan arah pemasangan dengan pandangan atau catatan jelas.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gambarkan posisi kerja, tunjukkan komponen tersembunyi melalui potongan, lalu beri balon unik dengan leader line tepat pada komponen menurut ISO 6433 (2012). Cocokkan antarmuka dengan gambar poros dan rumah; bedakan garis tampak, tersembunyi, sumbu, dan arsiran menurut ISO 128-20 (1996) dan ISO 128-50 (2001).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gambarkan posisi kerja, tunjukkan komponen tersembunyi melalui potongan, lalu beri balon unik dengan leader line tepat pada komponen menurut ISO 6433 (2012). Cocokkan antarmuka dengan gambar poros dan rumah; bedakan garis tampak, tersembunyi, sumbu, dan arsiran menurut ISO 128-20 (1996); ISO 128-50 (2001).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 1 dudukan, 1 pegas, 1 elemen putar, dan 1 elemen diam memerlukan 4 balon unik; kuantitas pegas ditulis 1. Latihan: susun urutan pemasangan dan tandai bidang kontak yang perlu diperiksa.</p>
 <h4>Batas Cakupan</h4><p>Tidak menetapkan elastomer, batas kebocoran, atau uji kinerja seal; tetapkan dalam spesifikasi produk dan prosedur pengujian terpisah.</p>
 <h4>Keterkaitan</h4><p>Gambar menjadi induk BOM level seal dan referensi silang pada gambar rakitan pompa lengkap.</p>
@@ -1561,7 +1561,7 @@
 <h4>Tujuan</h4><p>Membuat drawing list berisi seluruh dokumen rilis, nomor, judul, revisi, ukuran lembar, status, dan keterkaitan produk.</p>
 <h4>Poin bahasan</h4><p>Daftar gambar detail dan rakitan; identitas blok judul serta revisi; pencocokan daftar isi dengan BOM dan berkas aktual.</p>
 <h4>Definisi &amp; notasi</h4><p>Drawing list ialah register lembar gambar dan dokumen paket. Revisi mengidentifikasi perubahan terkendali; gunakan format nomor dan kode status yang disepakati organisasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Buat satu baris per dokumen; cocokkan nomor, judul, revisi, status, dan ukuran dengan lembar terbit. Terapkan bidang blok judul dan header menurut ISO 7200 (2004), termasuk indeks revisi. mengikuti konvensi indeks revisi Bab 14. Pastikan berkas lengkap dan revisinya cocok.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat satu baris per dokumen; cocokkan nomor, judul, revisi, status, dan ukuran dengan lembar terbit. Terapkan bidang blok judul dan header menurut ISO 7200 (2004), termasuk indeks revisi. Penulisan kode revisi mengikuti konvensi indeks revisi pada Bab 14. Pastikan berkas lengkap dan revisinya cocok.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: daftar 5 lembar berisi 3 detail, 1 sub-rakitan seal, dan 1 rakitan utama. Jika daftar menyatakan revisi B tetapi berkas revisi A, tahan paket. Latihan: buat daftar isi berdasarkan struktur subbab A.</p>
 <h4>Batas Cakupan</h4><p>Tidak menetapkan alur persetujuan, tanda tangan elektronik, atau manajemen perubahan; ikuti aturan otorisasi internal.</p>
 <h4>Keterkaitan</h4><p>Drawing list merangkum subbab A sampai D dan mengindeks pengemasan, pencetakan, serta pengarsipan pada F.</p>
