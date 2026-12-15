@@ -302,7 +302,7 @@
 <details>
 <summary><h2>Bab 3: Skala Terkecil Alat dan Digit Taksiran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan cara menentukan Nilai Skala Terkecil (NST), membaca skala utama dan nonius, serta menuliskan digit taksiran yang sah. Penerapan aturan angka penting pada perhitungan dibahas di Bab 5.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara menentukan Nilai Skala Terkecil (NST) termasuk skala ber-NST 2 atau 5, membaca skala utama, nonius, jarum analog bercermin, dan meniskus, serta menuliskan digit taksiran yang sah. Penerapan aturan angka penting pada perhitungan dibahas di Bab 5.</p>
 
   <details>
   <summary><h3>A. Menentukan nilai skala terkecil (NST)</h3></summary>
@@ -380,7 +380,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Skala utama jangka sorong terbaca $2{,}4\text{ cm}$ ($24\text{ mm}$), garis ke-$6$ nonius berimpit dengan $\text{NST} = 0{,}01\text{ cm}$ ($0{,}1\text{ mm}$); hasil $= 2{,}4\text{ cm} + 0{,}06\text{ cm} = 2{,}46\text{ cm}$. Latihan: Mikrometer ($\text{NST } 0{,}01\text{ mm}$) menunjukkan skala utama $5{,}5\text{ mm}$ dan garis ke-$28$ pada selubung putar berimpit dengan sumbu horizontal; berapa hasil ukurnya? Kunci: $5{,}5 + 0{,}28 = 5{,}78\text{ mm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membatasi pada pembacaan skala tanpa kesalahan nol; koreksi kesalahan nol (*zero error*) dibahas pada Bab 7.</p>
+  <p>Membatasi pada pembacaan skala tanpa kesalahan nol; koreksi kesalahan nol (<em>zero error</em>) dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
   <p>Mengembangkan Subbab 2A dan 3A ke instrumen presisi mekanik (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
@@ -441,6 +441,35 @@
   <p>Melengkapi Subbab 3B untuk alat non-analog dan mendasari pemahaman angka penting nol di belakang koma pada Bab 5 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghapus angka nol terakhir pada layar digital saat menyalin ke buku catatan.</p>
+
+  </details>
+<details>
+<summary><h3>F. Membaca skala jarum analog bercermin dan alat ber-NST 2 atau 5</h3></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca jarum penunjuk pada alat ukur analog bercermin (seperti voltmeter, amperemeter, atau timbangan jarum) serta menentukan nilai pasti dan taksiran ketika Nilai Skala Terkecil (NST) bernilai kelipatan $2$ atau $5$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi cermin anti-paralaks pada pelat skala alat ukur jarum analog.</li>
+    <li>Menentukan NST pada skala dengan interval utama $10$ atau $50$ yang dibagi menjadi $5$ atau $10$ bagian.</li>
+    <li>Aturan penulisan digit taksiran yang wajar untuk alat ber-NST $2$ (misalnya $0{,}2\text{ V}$) dan ber-NST $5$ (misalnya $5\text{ g}$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><strong>Cermin anti-paralaks</strong> adalah pita cermin melengkung di belakang jarum penunjuk; pembacaan sah bila jarum dan bayangannya berimpit tepat menjadi satu garis. Pada alat ber-NST $2$ atau $5$, ketidakpastian setengah NST ($\frac{1}{2}\text{NST}$) menghasilkan nilai $\pm 1$ atau $\pm 2{,}5$ satuan skala (JCGM 200:2012).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Sejajarkan mata hingga bayangan jarum di cermin tertutup penuh oleh jarum fisik.</li>
+    <li>Hitung $\text{NST} = \frac{\text{selisih dua angka berurutan}}{\text{jumlah bagian skala di antaranya}}$.</li>
+    <li>Jika $\text{NST} = 0{,}2\text{ V}$, baca garis terdekat atau taksir tengah-tengah ($0{,}1\text{ V}$), lalu catat ketidakpastian $\frac{1}{2}\text{NST} = 0{,}1\text{ V}$.</li>
+    <li>Jika $\text{NST} = 5\text{ g}$, taksir hingga satuan $1\text{ g}$ atau $2{,}5\text{ g}$ dan nyatakan ketidakpastian $\pm 2{,}5\text{ g}$ (dibulatkan wajar menjadi $\pm 3\text{ g}$ atau $\pm 2{,}5\text{ g}$ sesuai konvensi kelas).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah voltmeter analog memiliki batas ukur $15\text{ V}$, angka utama $0, 3, 6, 9, 12, 15$, dan di antara $0$ dan $3$ terdapat $15$ bagian skala. Maka $\text{NST} = \frac{3 - 0}{15} = 0{,}2\text{ V}$, dan $\frac{1}{2}\text{NST} = 0{,}1\text{ V}$. Jika jarum dan bayangannya berimpit tepat di tengah antara garis $6{,}4\text{ V}$ dan $6{,}6\text{ V}$, nilai terbaca adalah $(6{,}5 \pm 0{,}1)\text{ V}$. Latihan: Timbangan jarum memiliki angka utama $0, 50, 100\text{ g}$ dengan $10$ bagian skala di antara $0$ dan $50\text{ g}$; tentukan NST dan cara menuliskan hasil bila jarum berada tepat pada garis ke-$3$ setelah $50\text{ g}$! Kunci: $\text{NST} = 5\text{ g}$, hasil $(65{,}0 \pm 2{,}5)\text{ g}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pembacaan skala jarum linier dengan cermin anti-paralaks dan NST $2$ atau $5$; tidak membahas skala logaritmik (seperti skala desibel atau ohmmeter non-linier).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi teknik penentuan NST pada Subbab 3A, pembacaan meniskus bebas paralaks pada Subbab 3D, serta menjadi dasar pelaporan hasil pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap garis kecil selalu bernilai $0{,}1$ atau $1$ tanpa menghitung selisih angka utama dibagi jumlah bagian skala, serta mengabaikan bayangan jarum di cermin saat membaca dari samping.</p>
 
   </details>
 
@@ -597,7 +626,7 @@
 <details>
 <summary><h2>Bab 5: Angka Penting dalam Pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menguraikan aturan identifikasi angka penting (termasuk perlakuan angka nol), notasi ilmiah untuk menghindari ambiguitas, dan aturan angka penting pada operasi aritmetika.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan identifikasi angka penting (termasuk perlakuan angka nol), notasi ilmiah, serta aturan angka penting pada operasi aritmetika dasar, pangkat, akar kuadrat, dan konstanta eksak.</p>
 
   <details>
   <summary><h3>A. Aturan menentukan jumlah angka penting</h3></summary>
@@ -708,7 +737,7 @@
   <h4>Keterkaitan</h4>
   <p>Melengkapi Subbab 5C untuk operasi hitung pengukuran (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Membulatkan hasil di setiap langkah antara (*intermediate rounding*) yang menyebabkan pergeseran nilai akhir.</p>
+  <p>Membulatkan hasil di setiap langkah antara (<em>intermediate rounding</em>) yang menyebabkan pergeseran nilai akhir.</p>
 
   </details>
 
@@ -721,7 +750,7 @@
   <p>Menerapkan aturan angka penting secara berurutan pada perhitungan bertingkat yang menggabungkan tambah/kurang dan kali/bagi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjaga minimal 1–2 digit cadangan (*guard digits*) selama perhitungan antara</li>
+    <li>Menjaga minimal 1–2 digit cadangan (<em>guard digits</em>) selama perhitungan antara</li>
     <li>Menentukan jumlah AP pada batas langkah tambah/kurang sebelum kali/bagi</li>
     <li>Contoh perhitungan selisih massa dibagi volume</li>
   </ul>
@@ -737,6 +766,34 @@
   <p>Menutup Bab 5 dan menjadi jembatan langsung ke aturan pembulatan Bab 6 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
   <p>Membulatkan hasil pengurangan terlalu dini atau lupa bahwa pengurangan dua angka berdekatan dapat memangkas jumlah angka penting secara drastis.</p>
+
+  </details>
+<details>
+<summary><h3>F. Angka penting pada akar kuadrat, pangkat, dan konstanta eksak</h3></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan angka penting secara tepat ketika menghitung besaran yang melibatkan kuadrat, pangkat, akar kuadrat, serta bilangan eksak seperti $\pi$ atau faktor hitungan $2$ dalam rumus pengukuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan bilangan eksak (bilangan cacah hasil membilang, faktor rumus $2$, $\frac{1}{2}$, dan $\pi$ berpresisi tinggi) dengan hasil pengukuran.</li>
+    <li>Aturan angka penting pada operasi pangkat ($x^2, x^3$) dan akar kuadrat ($\sqrt{x}$).</li>
+    <li>Pemilihan jumlah digit konstanta $\pi$ agar tidak membatasi ketelitian hasil pengukuran.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><strong>Bilangan eksak</strong> memiliki jumlah angka penting tak berhingga ($\infty$ AP) karena tidak berasal dari alat ukur yang memiliki ketidakpastian (Flowers dkk., <em>Chemistry 2e</em>, OpenStax, 2019, §1.5). Sebaliknya, besaran terukur memiliki jumlah AP terbatas yang menentukan jumlah AP hasil akhir pada operasi pangkat maupun akar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Identifikasi bilangan eksak dalam rumus (misalnya angka $4$ pada keliling persegi $4s$ atau $\frac{1}{2}$ pada luas segitiga) dan jangan gunakan bilangan tersebut sebagai pembatas AP.</li>
+    <li>Untuk $y = x^n$ atau $y = \sqrt{x}$, pertahankan jumlah AP hasil akhir sama dengan jumlah AP pada bilangan terukur $x$.</li>
+    <li>Gunakan $\pi$ minimal dua digit lebih banyak daripada AP terpendek besaran terukur (misalnya gunakan $3{,}14159$ jika jari-jari memiliki $4$ AP) sebelum membulatkan hasil akhir.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jari-jari koin logam diukur dengan jangka sorong sebesar $r = 1{,}24\text{ cm}$ ($3$ AP). Luas permukaannya adalah $L = \pi r^2 = 3{,}14159 \times (1{,}24\text{ cm})^2 = 4{,}8305\text{ cm}^2$. Karena $r$ memiliki $3$ AP dan $\pi$ bukan pembatas, hasil dibulatkan menjadi $4{,}83\text{ cm}^2$ ($3$ AP). Jika sebuah persegi memiliki luas terukur $A = 18{,}5\text{ cm}^2$ ($3$ AP), panjang sisinya $s = \sqrt{18{,}5} = 4{,}30116\text{ cm} \approx 4{,}30\text{ cm}$ ($3$ AP). Latihan: Hitung keliling lingkaran dengan diameter terukur $d = 2{,}50\text{ cm}$ ($3$ AP) menggunakan aturan AP yang benar! Kunci: $K = \pi d = 3{,}14159 \times 2{,}50 = 7{,}8539\text{ cm} \approx 7{,}85\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas pangkat bilangan bulat, akar kuadrat, dan konstanta eksak dalam aritmetika pengukuran; tidak membahas perambatan angka penting pada fungsi logaritma dan trigonometri lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas aturan perkalian pada Subbab 5D dan menjaga konsistensi digit cadangan pada Subbab 5E sebelum masuk ke konversi satuan pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $\pi = 3{,}14$ ($3$ AP) lalu membulatkan hasil pengukuran berpresisi $5$ AP menjadi $3$ AP, atau menganggap faktor eksak $2$ pada rumus $2\pi r$ membatasi hasil akhir menjadi $1$ AP.</p>
 
   </details>
 
@@ -785,7 +842,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa selalu menaikkan angka 5 menimbulkan bias positif</li>
-    <li>Aturan genap (*round-half-to-even* / pembulatan statistik)</li>
+    <li>Aturan genap (<em>round-half-to-even</em> / pembulatan statistik)</li>
     <li>Perbandingan dengan pembulatan komersial biasa</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -868,8 +925,8 @@
   <p>Memahami kapan pembulatan harus dilakukan ke atas atau ke bawah secara sengaja demi keamanan atau kecukupan bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembulatan ke atas (*ceiling*) untuk kebutuhan bahan atau kapasitas</li>
-    <li>Pembulatan ke bawah (*floor*) untuk batas beban aman maksimum</li>
+    <li>Pembulatan ke atas (<em>ceiling</em>) untuk kebutuhan bahan atau kapasitas</li>
+    <li>Pembulatan ke bawah (<em>floor</em>) untuk batas beban aman maksimum</li>
     <li>Perbedaan pembulatan ilmiah tak-bias dengan pembulatan keputusan praktis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -942,7 +999,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jangka sorong tertutup menunjukkan $+0{,}04\text{ cm}$ ($e_0 = +0{,}04\text{ cm}$). Saat mengukur balok terbaca $3{,}58\text{ cm}$, maka panjang sebenarnya $= 3{,}58 - (+0{,}04) = 3{,}54\text{ cm}$. Latihan: Jika neraca pegas kosong menunjuk $-0{,}2\text{ kg}$ ($e_0 = -0{,}2\text{ kg}$) dan saat menimbang terbaca $4{,}6\text{ kg}$, berapa massa sebenarnya? Kunci: $4{,}6 - (-0{,}2) = 4{,}8\text{ kg}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada pergeseran tetap (*offset*) di seluruh rentang skala; kesalahan kemiringan skala (*slope error*) dibahas di Subbab 7C.</p>
+  <p>Terbatas pada pergeseran tetap (<em>offset</em>) di seluruh rentang skala; kesalahan kemiringan skala (<em>slope error</em>) dibahas di Subbab 7C.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan pembacaan skala jangka sorong Subbab 3C dengan koreksi titik nol (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
@@ -959,7 +1016,7 @@
   <p>Memahami penyimpangan proporsional akibat alat belum dikalibrasi ulang atau mengalami pemuaian panjang akibat suhu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan faktor pengali (*scale factor error*)</li>
+    <li>Kesalahan faktor pengali (<em>scale factor error</em>)</li>
     <li>Pengaruh suhu ruangan terhadap pita ukur logam</li>
     <li>Pentingnya sertifikat atau uji kalibrasi berkala</li>
   </ul>
@@ -1139,7 +1196,7 @@
     <li>Prosedur memeriksa ulang sebelum membuang data pencilan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan kasar (*blunder* / pencilan fatal) terjadi akibat kelalaian pengamat atau gangguan mendadak, bukan keterbatasan alami alat.</p>
+  <p>Kesalahan kasar (<em>blunder</em> / pencilan fatal) terjadi akibat kelalaian pengamat atau gangguan mendadak, bukan keterbatasan alami alat.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Susun data dari terkecil ke terbesar. 2. Identifikasi nilai yang melompat jauh melampaui rentang variasi normal lainnya. 3. Periksa catatan lapangan: jika ada bukti kesalahan baca/catat, ulangi pengukuran dan tandai data itu sebagai tidak valid.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1236,7 +1293,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Data $1{,}24; 1{,}26; 1{,}25; 1{,}23; 1{,}27\text{ mm}$ (mikrometer $\text{NST } 0{,}01\text{ mm}$). $\Delta x_R = \frac{1{,}27 - 1{,}23}{2} = 0{,}02\text{ mm}$, lebih besar dari $\frac{1}{2}\text{NST} = 0{,}005\text{ mm}$. Dilaporkan $1{,}25 \pm 0{,}02\text{ mm}$. Latihan: Empat hasil ukur memakai penggaris ($\text{NST } 0{,}1\text{ cm}$) memberi $8{,}4; 8{,}4; 8{,}4; 8{,}4\text{ cm}$; berapa ketidakpastiannya? Kunci: $\Delta x_R = 0$, namun alat tetap punya batas skala $\frac{1}{2}\text{NST} = 0{,}05\text{ cm}$, sehingga dilaporkan $8{,}40 \pm 0{,}05\text{ cm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Metode praktis setengah rentang untuk tingkat aritmetika; simpangan baku sampel (*standard deviation*) dibahas sebagai pengayaan konseptual atau pada statistik lanjut.</p>
+  <p>Metode praktis setengah rentang untuk tingkat aritmetika; simpangan baku sampel (<em>standard deviation</em>) dibahas sebagai pengayaan konseptual atau pada statistik lanjut.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Subbab 9A dan aturan pembulatan Subbab 6C (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
@@ -1400,7 +1457,7 @@
   <p>Menyimpan nilai baca asli secara utuh di kolom tersendiri sebelum menerapkan koreksi nol atau konversi satuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prinsip ketertelusuran (*audit trail*) data lapangan</li>
+    <li>Prinsip ketertelusuran (<em>audit trail</em>) data lapangan</li>
     <li>Kolom data mentah vs kolom nilai terkoreksi</li>
     <li>Menjaga bukti jika ditemukan salah rumus koreksi di kemudian hari</li>
   </ul>
@@ -1521,7 +1578,7 @@
   <ul>
     <li>Diagram batang untuk kategori diskret vs grafik sebar/garis untuk variabel kontinu</li>
     <li>Label sumbu wajib memuat nama besaran dan satuan</li>
-    <li>Risiko memotong sumbu vertikal (*truncated axis*) tanpa tanda pemutus</li>
+    <li>Risiko memotong sumbu vertikal (<em>truncated axis</em>) tanpa tanda pemutus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Skala sumbu grafik harus seragam, mencantumkan satuan, dan sepadan dengan rentang ketelitian data agar tren nyata tidak tampak berlebihan atau hilang.</p>
@@ -1575,7 +1632,7 @@
   <p>Menafsirkan kemiringan dan penyimpangan titik grafik dengan mempertimbangkan lebar batang ketidakpastian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Garis lurus terbaik (*best-fit line*) melewati atau mendekati semua rentang $\pm \Delta y$</li>
+    <li>Garis lurus terbaik (<em>best-fit line</em>) melewati atau mendekati semua rentang $\pm \Delta y$</li>
     <li>Mengenali titik pencilan terhadap tren garis</li>
     <li>Menghindari klaim hubungan terlalu rumit saat ketidakpastian lebar</li>
   </ul>
@@ -1584,7 +1641,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gambar garis tren halus yang membelah sebaran titik secara seimbang. 2. Periksa apakah ada titik yang jaraknya dari garis jauh melebihi $\Delta y$. 3. Tandai titik tersebut untuk diperiksa ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada grafik perpanjangan pegas terhadap beban, garis lurus melewati rentang $\pm 0{,}1\text{ cm}$ pada beban $100\text{ g}, 200\text{ g}, 300\text{ g}, 400\text{ g}$, kecuali titik $300\text{ g}$ yang meleset $0{,}8\text{ cm}$—menandakan kemungkinan salah baca di titik $300\text{ g}$. Latihan: Jika garis tren melewati seluruh rentang $\pm 0{,}5\text{ mL}$ pada kelima titik data, apakah wajar mengganti model menjadi kurva berkelok demi melewati pusat setiap titik tepat? Kunci: Tidak wajar (*overfitting* terhadap fluktuasi acak).</p>
+  <p>Contoh: Pada grafik perpanjangan pegas terhadap beban, garis lurus melewati rentang $\pm 0{,}1\text{ cm}$ pada beban $100\text{ g}, 200\text{ g}, 300\text{ g}, 400\text{ g}$, kecuali titik $300\text{ g}$ yang meleset $0{,}8\text{ cm}$—menandakan kemungkinan salah baca di titik $300\text{ g}$. Latihan: Jika garis tren melewati seluruh rentang $\pm 0{,}5\text{ mL}$ pada kelima titik data, apakah wajar mengganti model menjadi kurva berkelok demi melewati pusat setiap titik tepat? Kunci: Tidak wajar (<em>overfitting</em> terhadap fluktuasi acak).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada pembacaan visual yang jujur secara ilmiah; metode kuadrat terkecil aljabar tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1608,7 +1665,7 @@
     <li>Penomoran berurutan untuk rujukan di dalam laporan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap tabel dan grafik harus bersifat mandiri (*self-contained*): memuat nomor, judul deskriptif, satuan, dan catatan ketidakpastian.</p>
+  <p>Setiap tabel dan grafik harus bersifat mandiri (<em>self-contained</em>): memuat nomor, judul deskriptif, satuan, dan catatan ketidakpastian.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Beri nomor urut (Tabel 1, Grafik 1). 2. Tulis judul yang menyebut besaran utama, subjek, dan kondisi. 3. Tambahkan keterangan $n$ ulangan dan arti batang ketidakpastian.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1663,7 +1720,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan persen perbedaan (*percent difference*) ketika membandingkan dua metode pengukuran tanpa nilai standar mutlak.</p>
+  <p>Menggunakan persen perbedaan (<em>percent difference</em>) ketika membandingkan dua metode pengukuran tanpa nilai standar mutlak.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Beda persen galat (terhadap acuan $x_0$) dengan persen perbedaan (antar dua nilai $x_1, x_2$)</li>
@@ -1815,14 +1872,14 @@
   <ul>
     <li>Kriteria lulus: $\text{Batas Bawah} \le x \le \text{Batas Atas}$</li>
     <li>Menghitung margin sisa terhadap batas terdekat</li>
-    <li>Mengklasifikasikan cacat kurang ukuran (*undersize*) vs lebih ukuran (*oversize*)</li>
+    <li>Mengklasifikasikan cacat kurang ukuran (<em>undersize</em>) vs lebih ukuran (<em>oversize</em>)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Komponen dinyatakan memenuhi spesifikasi dasar apabila $N - b \le x_{\text{ukur}} \le N + a$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung rentang toleransi $[B_{\text{bawah}}, B_{\text{atas}}]$. 2. Bandingkan hasil ukur $x$ terhadap kedua batas. 3. Catat selisih margin jika lulus, atau jenis penyimpangan jika gagal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Spesifikasi celah katup $0{,}25 \pm 0{,}03\text{ mm}$ (rentang $0{,}22\text{–}0{,}28\text{ mm}$). Hasil ukur $0{,}27\text{ mm}$ lulus (margin $0{,}01\text{ mm}$ dari batas atas), sedangkan $0{,}21\text{ mm}$ ditolak (*undersize* $0{,}01\text{ mm}$). Latihan: Pipa harus berdiameter $12{,}0 \pm 0{,}2\text{ mm}$. Uji tiga sampel: A $= 11{,}85\text{ mm}$, B $= 12{,}25\text{ mm}$, C $= 12{,}00\text{ mm}$. Kunci: A lulus, B ditolak (*oversize* $0{,}05\text{ mm}$), C lulus.</p>
+  <p>Contoh: Spesifikasi celah katup $0{,}25 \pm 0{,}03\text{ mm}$ (rentang $0{,}22\text{–}0{,}28\text{ mm}$). Hasil ukur $0{,}27\text{ mm}$ lulus (margin $0{,}01\text{ mm}$ dari batas atas), sedangkan $0{,}21\text{ mm}$ ditolak (<em>undersize</em> $0{,}01\text{ mm}$). Latihan: Pipa harus berdiameter $12{,}0 \pm 0{,}2\text{ mm}$. Uji tiga sampel: A $= 11{,}85\text{ mm}$, B $= 12{,}25\text{ mm}$, C $= 12{,}00\text{ mm}$. Kunci: A lulus, B ditolak (<em>oversize</em> $0{,}05\text{ mm}$), C lulus.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan ketidakpastian alat jauh lebih kecil dari toleransi; pengaruh zona abu-abu ketidakpastian dibahas pada Subbab 13C.</p>
   <h4>Keterkaitan</h4>
@@ -1838,11 +1895,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengevaluasi kasus ketika interval hasil ukur $x \pm \Delta x$ melintasi garis batas toleransi (*guard banding*).</p>
+  <p>Mengevaluasi kasus ketika interval hasil ukur $x \pm \Delta x$ melintasi garis batas toleransi (<em>guard banding</em>).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Zona penerimaan pasti: $[B_{\text{bawah}} + \Delta x,\, B_{\text{atas}} - \Delta x]$</li>
-    <li>Zona ragu-ragu (*indeterminate zone*) di sekitar batas toleransi</li>
+    <li>Zona ragu-ragu (<em>indeterminate zone</em>) di sekitar batas toleransi</li>
     <li>Alasan alat berketelitian rendah mempersempit zona terima aman</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1852,7 +1909,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Toleransi $50{,}0 \pm 0{,}5\text{ mm}$ ($49{,}5\text{–}50{,}5\text{ mm}$), diukur dengan penggaris ($\Delta x = 0{,}5\text{ mm}$). Jika terbaca $50{,}2\text{ mm}$, nilai aslinya bisa $49{,}7\text{–}50{,}7\text{ mm}$ (berisiko melanggar $50{,}5\text{ mm}$)! Pakai jangka sorong ($\Delta x = 0{,}05\text{ mm}$) agar zona terima pasti menjadi $49{,}55\text{–}50{,}45\text{ mm}$. Latihan: Batas atas berat kemasan $105{,}0\text{ g}$ dan timbangan punya $\Delta m = 0{,}5\text{ g}$; berapa batas baca maksimum agar pasti tidak melebihi $105{,}0\text{ g}$? Kunci: $105{,}0 - 0{,}5 = 104{,}5\text{ g}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengenalan konsep *guard banding* aritmetika tanpa perhitungan probabilitas risiko konsumen/produsen.</p>
+  <p>Pengenalan konsep <em>guard banding</em> aritmetika tanpa perhitungan probabilitas risiko konsumen/produsen.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan konsep ketidakpastian Bab 9 dengan aturan toleransi Subbab 13B (JCGM 200:2012 VIM, §4.26).</p>
   <h4>Kesalahan umum</h4>
@@ -1870,7 +1927,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penjumlahan dua bagian: $L_{\text{total}} = L_1 + L_2$</li>
-    <li>Kasus terburuk (*worst-case*) ketika kedua bagian sama-sama maksimum atau sama-sama minimum</li>
+    <li>Kasus terburuk (<em>worst-case</em>) ketika kedua bagian sama-sama maksimum atau sama-sama minimum</li>
     <li>Aturan $\Delta L_{\text{total}} = \Delta L_1 + \Delta L_2$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1880,7 +1937,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dua bilah kayu masing-masing $40{,}0 \pm 0{,}2\text{ cm}$ dan $60{,}0 \pm 0{,}3\text{ cm}$ disambung memanjang. Panjang total dapat berkisar dari $39{,}8 + 59{,}7 = 99{,}5\text{ cm}$ hingga $40{,}2 + 60{,}3 = 100{,}5\text{ cm}$, yaitu $100{,}0 \pm 0{,}5\text{ cm}$. Latihan: Tiga buku setebal masing-masing $2{,}50 \pm 0{,}05\text{ cm}$ ditumpuk; tentukan tebal total beserta toleransi terburuknya. Kunci: $7{,}50 \pm 0{,}15\text{ cm}$ ($7{,}35\text{–}7{,}65\text{ cm}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya memakai penjumlahan batas terburuk (*worst-case*) secara aritmetika; penjumlahan kuadrat statistik (*RSS*) tidak dibahas.</p>
+  <p>Hanya memakai penjumlahan batas terburuk (<em>worst-case</em>) secara aritmetika; penjumlahan kuadrat statistik (<em>RSS</em>) tidak dibahas.</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas toleransi tunggal Subbab 13A ke perakitan multi-komponen (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
@@ -1933,7 +1990,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbedaan tepi fisik penggaris dan garis skala $0{,}0\text{ cm}$</li>
-    <li>Efek kelengkungan pita ukur (*catenary sag*) pada jarak jauh</li>
+    <li>Efek kelengkungan pita ukur (<em>catenary sag</em>) pada jarak jauh</li>
     <li>Teknik memulai ukur dari garis $1{,}0\text{ cm}$ atau $10{,}0\text{ cm}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1988,22 +2045,22 @@
   <p>Mengidentifikasi kesalahan prosedural akibat lupa meniadakan massa wadah (tare) atau memakai alat di luar batas presisi yang dibutuhkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Lupa menekan tombol *tare* atau mengurangkan massa gelas kimia saat menimbang zat</li>
+    <li>Lupa menekan tombol <em>tare</em> atau mengurangkan massa gelas kimia saat menimbang zat</li>
     <li>Memakai timbangan badan untuk menimbang surat atau bahan masakan ringan</li>
     <li>Memakai gelas kimia untuk mengukur volume titrasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Massa bersih bahan adalah $m_{\text{bersih}} = m_{\text{total}} - m_{\text{wadah}}$, kecuali tombol *tare* sudah dinolkan saat wadah kosong di atas neraca.</p>
+  <p>Massa bersih bahan adalah $m_{\text{bersih}} = m_{\text{total}} - m_{\text{wadah}}$, kecuali tombol <em>tare</em> sudah dinolkan saat wadah kosong di atas neraca.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Letakkan wadah kosong di neraca. 2. Catat $m_{\text{wadah}}$ (atau tekan *tare* hingga $0{,}00$). 3. Tambahkan bahan lalu catat bacaan bersih.</p>
+  <p>1. Letakkan wadah kosong di neraca. 2. Catat $m_{\text{wadah}}$ (atau tekan <em>tare</em> hingga $0{,}00$). 3. Tambahkan bahan lalu catat bacaan bersih.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Gelas ukur kosong bermassa $45{,}2\text{ g}$; setelah diisi air terbaca $120{,}2\text{ g}$. Massa air yang benar adalah $120{,}2 - 45{,}2 = 75{,}0\text{ g}$, bukan $120{,}2\text{ g}$. Latihan: Siswa menekan *tare* saat cawan di neraca, menimbang serbuk $12{,}4\text{ g}$, lalu memindahkan cawan lain yang lebih berat $3{,}0\text{ g}$ tanpa *tare* ulang dan membaca $15{,}4\text{ g}$; berapa massa serbuk sebenarnya? Kunci: Tetap $12{,}4\text{ g}$ jika tidak ditambah, atau pembacaan $15{,}4\text{ g}$ kelebihan $+3{,}0\text{ g}$ akibat selisih massa cawan.</p>
+  <p>Contoh: Gelas ukur kosong bermassa $45{,}2\text{ g}$; setelah diisi air terbaca $120{,}2\text{ g}$. Massa air yang benar adalah $120{,}2 - 45{,}2 = 75{,}0\text{ g}$, bukan $120{,}2\text{ g}$. Latihan: Siswa menekan <em>tare</em> saat cawan di neraca, menimbang serbuk $12{,}4\text{ g}$, lalu memindahkan cawan lain yang lebih berat $3{,}0\text{ g}$ tanpa <em>tare</em> ulang dan membaca $15{,}4\text{ g}$; berapa massa serbuk sebenarnya? Kunci: Tetap $12{,}4\text{ g}$ jika tidak ditambah, atau pembacaan $15{,}4\text{ g}$ kelebihan $+3{,}0\text{ g}$ akibat selisih massa cawan.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada kesalahan prosedur penggunaan alat di lapangan; spesifikasi resolusi masing-masing alat telah dibahas di Bab 2.</p>
   <h4>Keterkaitan</h4>
   <p>Mengaitkan Bab 2 dengan kesadaran kesalahan prosedural di laboratorium sekolah (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengangkat wadah lalu menekan *tare* sebelum wadah diletakkan kembali, atau lupa mengurangkan massa wadah.</p>
+  <p>Mengangkat wadah lalu menekan <em>tare</em> sebelum wadah diletakkan kembali, atau lupa mengurangkan massa wadah.</p>
 
   </details>
 
@@ -2016,7 +2073,7 @@
   <p>Menjelaskan dampak merusak dari menyalin data kelompok lain atau merekayasa angka agar persen galat tampak nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Larangan fabrikasi dan pemalsuan data (*dry-labbing*)</li>
+    <li>Larangan fabrikasi dan pemalsuan data (<em>dry-labbing</em>)</li>
     <li>Mengapa variasi nyata $2\%$ dengan catatan jujur lebih bernilai daripada data palsu $0\%$</li>
     <li>Cara memeriksa kemandirian data antar-pengukuran</li>
   </ul>
@@ -2068,7 +2125,7 @@
 <details>
 <summary><h2>Bab 15: Soal Cerita Ketelitian dan Rambatan Ketidakpastian Sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini melatih penyelesaian soal cerita multi-tahap yang menggabungkan pembacaan alat, angka penting, toleransi, dan penaksiran ketidakpastian gabungan sederhana pada penjumlahan maupun perkalian.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penyelesaian soal cerita multi-tahap yang menggabungkan pembacaan alat, angka penting, toleransi, dan penaksiran ketidakpastian gabungan sederhana pada penjumlahan, perkalian, maupun pembagian.</p>
 
   <details>
   <summary><h3>A. Menyusun alur langkah pada soal cerita ketelitian</h3></summary>
@@ -2207,6 +2264,35 @@
   <p>Menyiapkan siswa merancang proyek pengukuran nyata pada Bab 16 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan angka acak berdesimal banyak dalam soal tanpa mencocokkannya dengan kemampuan alat yang dipakai.</p>
+
+  </details>
+<details>
+<summary><h3>F. Soal cerita ketidakpastian gabungan pada pembagian (massa jenis dan kelajuan)</h3></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan soal cerita multi-tahap yang melibatkan pembagian dua besaran terukur—seperti massa jenis ($\rho = \frac{m}{V}$) dan kelajuan rata-rata ($v = \frac{s}{t}$)—lengkap dengan konversi satuan, aturan angka penting, dan penaksiran ketidakpastian relatifnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjumlahkan ketidakpastian relatif pada operasi pembagian $z = \frac{a}{b}$.</li>
+    <li>Mengonversi satuan sebelum atau sesudah menghitung hasil bagi besaran terukur.</li>
+    <li>Menafsirkan hasil akhir bersama rentang ketidakpastiannya untuk memverifikasi identitas bahan atau batas kinerja.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sama seperti perkalian, pada operasi pembagian $z = \frac{a}{b}$ dengan ketidakpastian mutlak $\Delta a$ dan $\Delta b$, batas atas ketidakpastian relatif gabungan ditaksir melalui penjumlahan ketidakpastian relatif masing-masing besaran: $\frac{\Delta z}{z} \approx \frac{\Delta a}{a} + \frac{\Delta b}{b}$ (Urone &amp; Hinrichs, <em>College Physics 2e</em>, OpenStax, 2022, §1.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>Samakan satuan kedua besaran sesuai permintaan soal (misalnya $\text{g}$ dan $\text{cm}^3$, atau $\text{m}$ dan $\text{s}$).</li>
+    <li>Hitung nilai pusat $z = \frac{a}{b}$ dengan menyimpan digit cadangan.</li>
+    <li>Hitung ketidakpastian relatif masing-masing: $\%\Delta a = \frac{\Delta a}{a} \times 100\%$ dan $\%\Delta b = \frac{\Delta b}{b} \times 100\%$.</li>
+    <li>Jumlahkan keduanya untuk memperoleh $\%\Delta z$, lalu hitung $\Delta z = z \times \frac{\%\Delta z}{100\%}$ dan bulatkan $\Delta z$ ke $1$ AP (atau $2$ AP bila digit depan $1$), lalu selaraskan tempat desimal $z$.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seorang siswa mengukur massa balok logam $m = (54{,}0 \pm 0{,}1)\text{ g}$ dan volumenya $V = (20{,}0 \pm 0{,}5)\text{ cm}^3$. Nilai pusat massa jenisnya $\rho = \frac{54{,}0}{20{,}0} = 2{,}70\text{ g/cm}^3$. Ketidakpastian relatif massa adalah $\frac{0{,}1}{54{,}0} \approx 0{,}19\%$ dan volume $\frac{0{,}5}{20{,}0} = 2{,}50\%$, sehingga total ketidakpastian relatif $\approx 2{,}69\%$. Ketidakpastian mutlaknya $\Delta \rho = 2{,}70 \times 0{,}0269 \approx 0{,}073\text{ g/cm}^3 \approx 0{,}07\text{ g/cm}^3$. Hasil akhir dilaporkan $(2{,}70 \pm 0{,}07)\text{ g/cm}^3$ (konsisten dengan aluminium $2{,}70\text{ g/cm}^3$). Latihan: Seorang pelari menempuh jarak $s = (100{,}0 \pm 0{,}2)\text{ m}$ dalam waktu $t = (12{,}5 \pm 0{,}1)\text{ s}$. Tentukan kelajuan rata-rata beserta ketidakpastian mutlaknya! Kunci: $v = 8{,}00\text{ m/s}$, $\%\Delta v = 0{,}20\% + 0{,}80\% = 1{,}00\%$, $\Delta v = 0{,}08\text{ m/s}$, hasil $(8{,}00 \pm 0{,}08)\text{ m/s}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan penaksiran batas atas (penjumlahan linier ketidakpastian relatif) untuk dua besaran terukur dalam pembagian; tidak menggunakan penjumlahan kuadrat (RSS) maupun regresi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi soal cerita perkalian pada Subbab 15C dan menjadi jembatan langsung menuju paket proyek akhir pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi ketidakpastian mutlak secara langsung ($\frac{\Delta m}{\Delta V}$) alih-alih menjumlahkan ketidakpastian relatifnya, atau membulatkan massa jenis tanpa menyelaraskan tempat desimalnya dengan $\Delta \rho$.</p>
 
   </details>
 
@@ -2645,7 +2731,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup Buku 37 secara utuh dan menjadi pengantar penalaran kreatif pada Rumpun 09.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan seluruh Buku 37 dan menjembatani ke Rumpun 09 (*Penalaran &amp; Olimpiade Aritmatika*) pada cabang Aritmatika (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <p>Mengintegrasikan seluruh Buku 37 dan menjembatani ke Rumpun 09 (<em>Penalaran &amp; Olimpiade Aritmatika</em>) pada cabang Aritmatika (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyerah mengatakan 'tidak bisa diukur' ketika benda kecil dapat diukur secara presisi melalui metode kelipatan $N$ objek identik.</p>
 
