@@ -291,7 +291,7 @@
     <li>Periksa ketaksamaannya.</li>
   </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di antara 1,4142 dan 1,4143 terdapat pecahan dengan penyebut besar seperti 14142/10000. Latihan: cari satu rasional di antara 2 dan 2,001.</p>
+  <p>Contoh: di antara 1,4142 dan 1,4143 terdapat pecahan dengan penyebut besar seperti 141425/100000 = 1,41425. Latihan: cari satu rasional di antara 2 dan 2,001.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kerapatan bilangan irasional; kerapatan rasional yang dibuktikan.</p>
   <h4>Keterkaitan</h4>
