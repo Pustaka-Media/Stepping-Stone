@@ -143,7 +143,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Untuk bilangan berakhiran nol genap (misalnya 00 atau 0000), bagi dua banyaknya nol lalu tarik akar bagian depannya. 2) Untuk bilangan berakhiran 25, faktorkan angka di depan 25 sebagai a(a + 1) untuk menemukan a, lalu tulis hasilnya 10a + 5.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung √2025. Angka di depan 25 adalah 20 = 4 × 5, jadi a = 4 dan √2025 = 45. Cek: 45² = 2025. Latihan: Hitung √3600 dan √1225. Kunci: √3600 = 60; √1225 = 35 (karena 12 = 3 × 4).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk kuadrat sempurna kelipatan 100 atau kuadrat bilangan berakhiran 5; akar bilangan berakhiran nol ganjil (misalnya √90) bersifat irasional dan dibahas di Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan daftar 1–20 pada Subbab 2A ke bilangan ratusan dan ribuan tanpa kalkulator (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan daftar 1–20 pada Subbab 2A ke bilangan ratusan dan ribuan tanpa kalkulator (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Mengira √9000 = 300 padahal 9000 memiliki tiga angka nol (ganjil) sehingga bukan kuadrat sempurna bilangan bulat.</p>
   </details>
 
@@ -263,7 +263,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Mulai dari taksiran satu desimal t₀. 2) Hitung x / t₀ hingga tiga desimal. 3) Ambil rata-rata t₁ = (t₀ + x/t₀) / 2 lalu bulatkan ke dua desimal. 4) Uji kuadrat dua angka perseratusan berdekatan untuk memastikan pembulatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Perhalus √5 dari t₀ = 2,2. Hitung 5 / 2,2 ≈ 2,2727, lalu t₁ = (2,2 + 2,2727)/2 = 2,236. Uji: 2,23² = 4,9729 < 5 < 5,0176 = 2,24², dan 5 - 4,9729 = 0,0271 > 0,0176, sehingga √5 ≈ 2,24. Latihan: Perhalus √10 mulai dari t₀ = 3,2 ke dua desimal terdekat. Kunci: (3,2 + 10/3,2)/2 = (3,2 + 3,125)/2 = 3,1625 → √10 ≈ 3,16 (cek: 3,16² = 9,9856).</p>
   <h4>Batas Cakupan</h4><p>Iterasi dibatasi maksimal dua langkah untuk perhitungan manual; analisis galat asimtotik kalkulus berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Memperhalus hasil Subbab 3B dan menjadi dasar tabel taksiran pada Bab 17 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Memperhalus hasil Subbab 3B dan menjadi dasar tabel taksiran pada Bab 17 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menganggap pembulatan hasil bagi pertama (tanpa mengambil rata-rata dengan t₀) sudah merupakan taksiran akhir.</p>
   </details>
 
@@ -321,7 +321,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Taksir √x hingga dua desimal dengan metode Subbab 3C. 2) Tentukan interval persepuluhannya [d, d + 0,1]. 3) Tandai posisi √x secara proporsional di antara d dan d + 0,1.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tempatkan √7 pada garis bilangan. Karena 2,64² = 6,9696 < 7 < 7,0225 = 2,65², maka √7 ≈ 2,65 terletak tepat di tengah-tengah antara 2,6 dan 2,7. Latihan: Tentukan interval persepuluhan untuk √15 dan √22 pada garis bilangan. Kunci: 3,8 < √15 < 3,9 (√15 ≈ 3,87); 4,6 < √22 < 4,7 (√22 ≈ 4,69).</p>
   <h4>Batas Cakupan</h4><p>Konstruksi geometris memakai jangka dan Teorema Pythagoras dibahas pada Bab 14B.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan taksiran numerik Bab 3 dengan representasi visual garis bilangan sebelum Bab 14 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan taksiran numerik Bab 3 dengan representasi visual garis bilangan sebelum Bab 14 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menempatkan √7 di antara 7 dan 8 pada garis bilangan karena melihat angka radicannya 7.</p>
   </details>
 
@@ -422,7 +422,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi bentuk bilangan dalam soal (pecahan atau desimal). 2) Konversi ke bentuk paling mudah (umumnya pecahan berpenyebut kuadrat sempurna). 3) Hitung akar utama dan periksa kewajaran besarannya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi dari kertas karton memiliki luas 0,0625 m². Panjang sisinya = √(625/10.000) = 25/100 = 0,25 m. Perhatikan 0,25 > 0,0625. Latihan: Hitung √(1 7/9) × √0,36. Kunci: √(16/9) × √(36/100) = (4/3) × (6/10) = 24/30 = 4/5 = 0,8.</p>
   <h4>Batas Cakupan</h4><p>Belum melibatkan bentuk akar tak rasional seperti √(2/3); operasi perkalian dan pembagian bentuk akar umum dimulai pada Bab 5 dan Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 4 sekaligus menjadi pengantar sifat perkalian akar di Bab 5 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 4 sekaligus menjadi pengantar sifat perkalian akar di Bab 5 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa menarik akar kuadrat selalu menghasilkan bilangan yang lebih kecil daripada radicannya, padahal untuk 0 < x < 1 justru √x > x (misalnya √(1/4) = 1/2 > 1/4).</p>
   </details>
 
@@ -504,7 +504,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Faktorkan masing-masing radikan menjadi faktor kuadrat atau faktor persekutuan k. 2) Keluarkan pasangan k yang muncul dua kali ke luar tanda akar. 3) Kalikan sisa faktor yang tidak berpasangan di dalam tanda akar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung √24 × √54 tanpa mengalikan 24 × 54. Tulis 24 = 4 × 6 dan 54 = 9 × 6, sehingga √24 × √54 = (2√6)(3√6) = 6 × 6 = 36. Latihan: Hitung √45 × √20 dan √28 × √63 dengan pemecahan faktor. Kunci: (3√5)(2√5) = 30; (2√7)(3√7) = 42.</p>
   <h4>Batas Cakupan</h4><p>Pemilihan faktorisasi prima sistematis untuk bilangan lebih besar diperdalam pada Bab 12.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan keunggulan konseptual sifat hasil kali Subbab 5A dan menjadi jembatan menuju teknik penyederhanaan Bab 7 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan keunggulan konseptual sifat hasil kali Subbab 5A dan menjadi jembatan menuju teknik penyederhanaan Bab 7 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Langsung mengalikan bilangan besar (misalnya 28 × 63 = 1764) lalu kesulitan mencari akar kuadratnya.</p>
   </details>
 
@@ -847,7 +847,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung taksiran desimal sederhana dari setiap suku pada soal. 2) Jumlahkan atau kurangkan taksiran tersebut. 3) Bandingkan dengan taksiran hasil akhir yang diperoleh; jika selisihnya jauh, periksa ulang langkah aljabarnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Cek apakah √8 + √18 = √26 benar. Taksiran: √8 ≈ 2,83 dan √18 ≈ 4,24, jumlahnya ≈ 7,07, sedangkan √26 ≈ 5,10 (jauh lebih kecil, pasti salah!). Yang benar: 2√2 + 3√2 = 5√2 ≈ 5(1,414) = 7,07. Latihan: Gunakan taksiran untuk mengecek apakah 3√12 - √27 = 3√3. Kunci: 3(3,46) - 5,20 = 5,18 ≈ 3(1,73) = 5,19 (sesuai).</p>
   <h4>Batas Cakupan</h4><p>Hanya sebagai alat pemeriksa kewajaran, bukan pengganti penyederhanaan eksak.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kembali keterampilan penaksiran Bab 3 sebagai pengendali mutu atas Bab 8A–8C (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali keterampilan penaksiran Bab 3 sebagai pengendali mutu atas Bab 8A–8C (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menerima hasil √8 + √18 = √26 tanpa menyadari bahwa nilainya tidak masuk akal (2,83 + 4,24 tidak mungkin 5,10).</p>
   </details>
 
@@ -929,7 +929,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Untuk kubik sempurna 4–6 digit, pisahkan 3 digit terakhir dari kanan. 2) Tentukan digit puluhan dari kubik sempurna terbesar ≤ kelompok angka depan. 3) Tentukan digit satuan langsung dari digit terakhir bilangan. 4) Verifikasi dengan memangkatkan tiga.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan ∛19.683 (diketahui kubik sempurna). Pisahkan 19 | 683. Karena 2³ = 8 ≤ 19 < 27 = 3³, digit puluhannya 2. Digit akhir 3 berpasangan dengan 7, jadi kandidatnya 27. Cek: 27³ = 19.683 (benar). Latihan: Tentukan ∛5.832 dan ∛91.125. Kunci: 18 (1³≤5<2³, akhir 2↔8) dan 45 (4³≤91<5³, akhir 5).</p>
   <h4>Batas Cakupan</h4><p>Metode pemisahan 3 digit hanya berlaku untuk bilangan yang sudah dipastikan atau diverifikasi sebagai kubik sempurna.</p>
-  <h4>Keterkaitan</h4><p>Menjadi padanan kubik dari Bab 2 untuk mendukung penaksiran akar pangkat tiga di Bab 11 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menjadi padanan kubik dari Bab 2 untuk mendukung penaksiran akar pangkat tiga di Bab 11 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan trik 3 digit terakhir pada bilangan yang bukan kubik sempurna tanpa menguji pangkat tiganya.</p>
   </details>
 
@@ -1068,7 +1068,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan apakah ekspresi terdefinisi di ℝ. 2) Tentukan tanda akhirnya (+, -, atau 0). 3) Jika membandingkan dua nilai, pangkat tigakan keduanya (untuk akar kubik) atau kuadratkan nilai positifnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Urutkan dari terkecil ke terbesar: ∛(-125), -√16, ∛(-27). Nilainya berturut-turut -5, -4, dan -3, sehingga urutannya ∛(-125) < -√16 < ∛(-27). Latihan: Tentukan mana yang lebih besar antara ∛(-64) dan -√25. Kunci: -4 > -5, jadi ∛(-64) > -√25.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk perbandingan nilai eksak; perbandingan bilangan irasional umum dibahas di Bab 14.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan menyiapkan pemahaman urutan pada penaksiran akar pangkat tiga di Bab 11 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan menyiapkan pemahaman urutan pada penaksiran akar pangkat tiga di Bab 11 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Mengira -3 < -4 sehingga terbalik mengurutkan ∛(-27) < ∛(-64).</p>
   </details>
 
@@ -1112,7 +1112,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Apit n < ∛x < n + 1. 2) Perkirakan posisi awal dengan rasio jarak linear ke selisih kubik. 3) Hitung pangkat tiga dua nilai persepuluhan yang mengapit x. 4) Pilih yang selisih kubiknya terhadap x paling kecil.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Taksir ∛150 hingga satu desimal. Rasio jarak 25 / 91 ≈ 0,27, uji 5,3³ = 148,877 dan 5,4³ = 157,464. Karena 148,877 < 150 < 157,464 dan |150 - 148,877| = 1,123 < 7,464, maka ∛150 ≈ 5,3. Latihan: Taksir ∛40 hingga satu desimal terdekat. Kunci: 3,4³ = 39,304 dan 3,5³ = 42,875 → ∛40 ≈ 3,4.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi hingga satu tempat desimal; iterasi lanjut Newton untuk akar kubik berada di luar cakupan wajib subbab ini.</p>
-  <h4>Keterkaitan</h4><p>Memperhalus hasil Subbab 11A dengan prinsip yang sejajar dengan Subbab 3B (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Memperhalus hasil Subbab 11A dengan prinsip yang sejajar dengan Subbab 3B (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Membulatkan rasio jarak secara langsung menjadi desimal tanpa menguji pangkat tiga (misalnya 5 + 25/91 ≈ 5,27 langsung ditulis 5,2 tanpa cek 5,3³ = 148,877 lebih dekat).</p>
   </details>
 
@@ -1409,9 +1409,9 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Jarak antara titik A(x₁, y₁) dan B(x₂, y₂) pada bidang Cartesius adalah panjang hipotenusa segitiga siku-siku dengan kaki Δx dan Δy, yaitu d = √((x₂ - x₁)² + (y₂ - y₁)²).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung selisih koordinat x (Δx) dan selisih koordinat y (Δy). 2) Kuadratkan masing-masing selisih lalu jumlahkan. 3) Tarik akar kuadrat dan sederhanakan ke bentuk k√m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan jarak titik P(1, 2) dan Q(7, 4). Selisih Δx = 7 - 1 = 6 dan Δy = 4 - 2 = 2, sehingga d = √(6² + 2²) = √(36 + 4) = √40 = 2√10 satuan. Latihan: Hitung jarak titik M(-2, 3) dan N(3, -1). Kunci: Δx = 3 - (-2) = 5 dan Δy = -1 - 3 = -4 → d = √(5² + (-4)²) = √(25 + 16) = √41 satuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan jarak titik P(1, 2) dan Q(5, 8). Selisih Δx = 5 - 1 = 4 dan Δy = 8 - 2 = 6, sehingga d = √(4² + 6²) = √(16 + 36) = √52 = 2√13 satuan. Latihan: Hitung jarak titik M(-2, 3) dan N(3, -1). Kunci: Δx = 3 - (-2) = 5 dan Δy = -1 - 3 = -4 → d = √(5² + (-4)²) = √(25 + 16) = √41 satuan.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada jarak dua titik bidang datar; jarak ruang 3D hanya disinggung melalui diagonal ruang kubus di Subbab 13D.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Teorema Pythagoras Subbab 13C ke geometri analitik dasar (Marecek & Anthony-Smith, Prealgebra 2e, OpenStax, 2020, §9.3; Marecek & Mathis, Intermediate Algebra 2e, OpenStax, 2020, §11.1).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Teorema Pythagoras Subbab 13C ke geometri analitik dasar (Marecek & Mathis, Elementary Algebra 2e, OpenStax, 2020, §9.1 & §9.3).</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan (x₂ - x₁) + (y₂ - y₁) sebelum mengkuadratkan atau tertukar urutan x dan y.</p>
   </details>
 
@@ -1436,7 +1436,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Sederhanakan bentuk akar atau operasi aljabarnya terlebih dahulu (misalnya √18 / √2 = √9 = 3). 2) Periksa apakah bentuk akhirnya masih menyisakan akar dari bilangan bukan kuadrat/kubik sempurna. 3) Klasifikasikan sebagai rasional atau irasional.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Klasifikasikan √12, √(9/16), dan √2 · √8. Nilai √12 = 2√3 (irasional); √(9/16) = 3/4 (rasional); √2 · √8 = √16 = 4 (rasional). Latihan: Mana yang irasional di antara ∛(-27), √50, ∛16, dan √0,25? Kunci: √50 (= 5√2) dan ∛16 (= 2∛2) irasional; ∛(-27) = -3 dan √0,25 = 0,5 rasional.</p>
   <h4>Batas Cakupan</h4><p>Pembuktian formal kontradiksi irasionalitas √2 dibahas secara intuitif-ringkas tanpa teori bilangan tingkat lanjut.</p>
-  <h4>Keterkaitan</h4><p>Mengabstraksi konsep bilangan tak sempurna dari Bab 3, Bab 11, dan Bab 13B ke dalam klasifikasi bilangan real (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Mengabstraksi konsep bilangan tak sempurna dari Bab 3, Bab 11, dan Bab 13B ke dalam klasifikasi bilangan real (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Langsung menyebut √2 · √8 irasional hanya karena melihat masing-masing faktornya memuat tanda akar.</p>
   </details>
 
@@ -1493,7 +1493,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Uji apakah bagian irasional saling meniadakan (seperti +√2 dan -√2) atau membentuk kuadrat sempurna (seperti √3 × √12). 2) Jika tidak, hasil operasinya tetap irasional. 3) Berikan contoh tandingan bila diminta membuktikan ketidak-tertutupan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan apakah (5 - √7) + (2 + √7) dan √12 ÷ √3 rasional atau irasional. Pertama = 7 (rasional); kedua = √4 = 2 (rasional). Latihan: Berikan contoh dua bilangan irasional berbeda yang hasil kalinya bilangan bulat, serta dua bilangan irasional yang jumlahnya rasional. Kunci: Contoh hasil kali √3 × √12 = 6; contoh jumlah (1 + √5) + (4 - √5) = 5.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada contoh konkret aritmetika akar tanpa pembuktian aljabar abstrak lapangan.</p>
-  <h4>Keterkaitan</h4><p>Memperdalam kesadaran konseptual setelah klasifikasi Subbab 14A (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Memperdalam kesadaran konseptual setelah klasifikasi Subbab 14A (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa perkalian dua bilangan irasional selalu menghasilkan bilangan irasional.</p>
   </details>
 
@@ -1512,7 +1512,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Taksir kedua batas irasional ke satu atau dua tempat desimal. 2) Pilih bilangan desimal berakhir/pecahan yang jatuh di antara kedua batas tersebut. 3) Verifikasi dengan mengkuadratkan/memangkat-tigakan batas dan bilangan tengahnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Temukan satu bilangan rasional di antara √10 dan √12. Karena √10 ≈ 3,16 dan √12 ≈ 3,46, pilih 3,2 (atau 3,3 = 33/10). Cek: 10 < 3,2² = 10,24 < 12 (sah). Latihan: Temukan satu bilangan rasional di antara ∛20 dan ∛30. Kunci: 2,7³ = 19,683 dan 3,1³ = 29,791, sehingga 2,8 atau 3 memenuhi (20 < 27 < 30).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 14 sebelum masuk ke kajian sistematis kesalahan lazim di Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Menutup pembahasan teoritis irasionalitas dan menghubungkan ke diagnosis kesalahan di Bab 15 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan teoritis irasionalitas dan menghubungkan ke diagnosis kesalahan di Bab 15 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menyangka tidak ada bilangan rasional di antara √10 dan √12 karena keduanya bilangan irasional.</p>
   </details>
 
@@ -1613,7 +1613,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Periksa domain tiap radikal pada soal. 2) Pastikan tidak ada faktor kuadrat/kubik tersisa dan penyebut sudah rasional. 3) Lakukan pengecekan balik pada langkah kritis. 4) Uji satu ekspresi akhir dengan hampiran √2 ≈ 1,41, √3 ≈ 1,73, √5 ≈ 2,24.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang siswa menjawab √50 - √18 = √32 = 4√2. Cek taksiran: √50 ≈ 7,07, √18 ≈ 4,24, selisihnya ≈ 2,83; sedangkan 4√2 ≈ 5,66 (salah!). Perbaikan: 5√2 - 3√2 = 2√2 ≈ 2,83 (cocok!). Latihan: Gunakan protokol 4 langkah untuk menguji klaim √(12/3) + ∛(-8) = 0. Kunci: √4 + (-2) = 2 - 2 = 0 (domain sah, bentuk sederhana, nilai benar).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 15 sebelum memasuki soal cerita bertingkat pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan evaluatif antara diagnosis kesalahan Bab 15 dan pemecahan masalah terapan di Bab 16 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan evaluatif antara diagnosis kesalahan Bab 15 dan pemecahan masalah terapan di Bab 16 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Hanya mengecek langkah terakhir tanpa memeriksa apakah ada langkah ilegal di baris awal.</p>
   </details>
 
@@ -1676,7 +1676,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Nyatakan hubungan perbandingan L₂ = kL₁ atau V₂ = kV₁. 2) Ambil √k untuk rasio sisi persegi atau ∛k untuk rasio rusuk kubus. 3) Kalikan rasio tersebut dengan ukuran awal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tangki kubus kecil menampung 8 liter air. Jika dibuat tangki kubus baru berkapasitas 27 kali lebih besar (216 liter), berapa kali lipat panjang rusuknya? Faktor volume k = 27, maka rusuknya menjadi ∛27 = 3 kali lipat (dari 2 dm menjadi 6 dm). Latihan: Luas sebuah spanduk persegi diperbesar 2 kali lipat dari sisi awal 3 m. Berapa panjang sisi spanduk baru dalam bentuk akar dan taksiran? Kunci: 3√2 m ≈ 4,24 m.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada penskalaan sebangun (persegi dan kubus).</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan hubungan fungsional kuadrat dan kubik terhadap akarnya (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan hubungan fungsional kuadrat dan kubik terhadap akarnya (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Mengira jika luas persegi menjadi 2 kali lipat maka sisinya juga menjadi 2 kali lipat (padahal 2² = 4 kali luasnya).</p>
   </details>
 
@@ -1687,7 +1687,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu mensubstitusikan data soal ke dalam rumus yang memuat tanda √ atau ∛ serta mengevaluasi nilainya secara benar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh rumus gerak jatuh bebas t = √(h / 5) dan jarak pandang d = 3,57√h</li>
+    <li>Contoh rumus gerak jatuh bebas t = √(h / 5) atau t = (√h)/4</li>
     <li>Contoh rumus panjang sisi dari volume wadah/kolam kubus</li>
     <li>Evaluasi di dalam tanda akar sebelum membagi koefisien di luar akar</li>
   </ul>
@@ -1739,7 +1739,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Buat daftar baris n = 1 hingga n = 20. 2) Isi lebih dulu seluruh entri eksak (√1, √4, √9, √16 serta ∛1, ∛8). 3) Tandai entri yang bisa disederhanakan menggunakan faktor kuadrat/kubik (misalnya √8 = 2√2, √12 = 2√3, ∛16 = 2∛2).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk n = 8, tulis √8: irasional, bentuk sederhana 2√2; ∛8: rasional, nilai eksak 2. Untuk n = 18, tulis √18: irasional, bentuk sederhana 3√2; ∛18: irasional, bentuk sederhana ∛18. Latihan: Lengkapi baris n = 12 dan n = 16 untuk kolom jenis dan bentuk sederhana √n serta ∛n. Kunci: n=12 → √12=2√3 (irasional), ∛12 (irasional); n=16 → √16=4 (rasional), ∛16=2∛2 (irasional).</p>
   <h4>Batas Cakupan</h4><p>Proyek dibatasi pada n = 1 sampai 20 agar seluruh verifikasi dapat dikerjakan manual tanpa kelelahan hitung.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, Bab 7, Bab 9, Bab 12, dan Bab 14 ke dalam satu kerangka proyek (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, Bab 7, Bab 9, Bab 12, dan Bab 14 ke dalam satu kerangka proyek (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Menuliskan √12 ≈ 3,46 pada kolom nilai eksak tanpa membedakan tanda '=' dan '≈'.</p>
   </details>
 
@@ -1796,7 +1796,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Periksa urutan baris 1–20 apakah selalu naik. 2) Untuk setiap entri irasional, hitung t² (atau t³) dan bandingkan dengan n. 3) Jika |t² - n| lebih besar dari jarak ke kandidat tetangga, perbaiki entri tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Uji entri √14 ≈ 3,74. Hitung 3,74² = 13,9876 (selisih 0,0124) dan 3,75² = 14,0625 (selisih 0,0625). Karena 0,0124 < 0,0625, pembulatan 3,74 terverifikasi benar. Latihan: Uji apakah entri √19 lebih tepat dibulatkan ke 4,35 atau 4,36. Kunci: 4,35² = 18,9225 (selisih 0,0775); 4,36² = 19,0096 (selisih 0,0096) → yang benar 4,36.</p>
   <h4>Batas Cakupan</h4><p>Audit menyeluruh ini dilakukan sebelum menyajikan tabel sebagai produk proyek.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teknik verifikasi Subbab 3D pada skala tabel proyek penuh (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teknik verifikasi Subbab 3D pada skala tabel proyek penuh (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Melewatkan uji batas tetangga sehingga entri seperti √19 salah dibulatkan menjadi 4,35.</p>
   </details>
 
@@ -1857,7 +1857,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Ekspresi campuran diselesaikan dengan urutan: (1) evaluasi isi radikan, (2) sederhanakan masing-masing bentuk akar, (3) kalikan/bagi dan rasionalkan penyebut, (4) jumlahkan/kurangkan suku sejenis (indeks dan radikan identik).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Pecah ekspresi panjang menjadi suku-suku yang dipisahkan oleh + atau -. 2) Sederhanakan dan rasionalkan tiap suku secara terpisah. 3) Gabungkan hanya suku yang sejenis. 4) Periksa kewajaran dengan taksiran kasar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sederhanakan √75 - 12/√3 + ∛(-24). Langkah: 5√3 - (12√3)/3 + (-2∛3) = 5√3 - 4√3 - 2∛3 = √3 - 2∛3. Latihan: Sederhanakan (√18 + √32)/√2 + 5/(√7 - √2). Kunci: (3√2 + 4√2)/√2 + 5(√7 + √2)/5 = 7 + √7 + √2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sederhanakan √75 - 12/√3 + ∛(-24). Langkah: 5√3 - (12√3)/3 + (-2∛3) = 5√3 - 4√3 - 2∛3 = √3 - 2∛3. Latihan: Sederhanakan (√18 + √32)/√2 + 6/(3 - √3). Kunci: (3√2 + 4√2)/√2 + 6(3 + √3)/6 = 7 + 3 + √3 = 10 + √3.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada ekspresi numerik (konstanta) tanpa variabel aljabar kompleks.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 5, 6, 7, 8, dan 12 dalam satu paket evaluasi (Marecek & Mathis, Elementary Algebra 2e, OpenStax, 2020, §9.2–§9.5).</p>
   <h4>Kesalahan umum</h4><p>Menggabungkan √3 - 2∛3 menjadi -√3 karena mengabaikan perbedaan indeks 2 dan 3.</p>
@@ -1876,7 +1876,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Penyelesaian masalah terpadu menuntut ketepatan memilih rumus (√L, d = s√2, c = √(a² + b²), s = ∛V) serta mempertahankan nilai eksak hingga tahap akhir.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi semua bangun dan besaran yang terlibat. 2) Konversi satuan ke basis seragam. 3) Hitung besaran antara secara eksak. 4) Sajikan jawaban akhir sesuai permintaan soal (eksak atau desimal).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah kotak kubus bervolume 729 cm³ diletakkan di atas meja. Tentukan panjang diagonal ruang kubus tersebut. Rusuk s = ∛729 = 9 cm, sehingga diagonal ruangnya 9√3 cm (≈ 15,59 cm). Latihan: Sepotong kawat dibentuk menjadi persegi seluas 98 cm², lalu kawat yang sama (tanpa sisa) dibentuk menjadi persegi panjang dengan lebar 3√2 cm. Tentukan panjang persegi panjang tersebut. Kunci: Sisi persegi = √98 = 7√2 cm, keliling = 28√2 cm → 2(p + 3√2) = 28√2 → p = 11√2 cm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah kotak kubus bervolume 512 cm³ diletakkan di atas meja. Tentukan panjang diagonal ruang kubus tersebut. Rusuk s = ∛512 = 8 cm, sehingga diagonal ruangnya 8√3 cm (≈ 13,86 cm). Latihan: Sepotong kawat dibentuk menjadi persegi seluas 98 cm², lalu kawat yang sama (tanpa sisa) dibentuk menjadi persegi panjang dengan lebar 3√2 cm. Tentukan panjang persegi panjang tersebut. Kunci: Sisi persegi = √98 = 7√2 cm, keliling = 28√2 cm → 2(p + 3√2) = 28√2 → p = 11√2 cm.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada bangun datar dan kubus sesuai cakupan buku.</p>
   <h4>Keterkaitan</h4><p>Menguji sintesis Bab 13 dan Bab 16 pada level akhir buku (Kemendikbudristek, Matematika SMP/MTs Kelas VIII, 2022, Bab 1–2).</p>
   <h4>Kesalahan umum</h4><p>Membulatkan √98 ≈ 9,90 di awal sehingga keliling dan panjang persegi panjang kehilangan ketepatan eksaknya.</p>
@@ -1897,7 +1897,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1) Baca solusi soal baris demi baris dari awal. 2) Tandai baris pertama tempat kesamaan (=) tidak lagi berlaku. 3) Jelaskan aturan mana yang dilanggar dengan contoh tandingan atau sifat resmi. 4) Kerjakan ulang dari baris sebelum kesalahan terjadi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Audit solusi: √50 + √32 = √82 = 9,06. Baris salah pertama: √50 + √32 = √82 (melanggar sifat penjumlahan akar, √a + √b ≠ √(a + b)). Perbaikan: 5√2 + 4√2 = 9√2 ≈ 12,73. Latihan: Audit solusi: ∛(-64) + √((-5)²) = -4 + (-5) = -9. Kunci: Baris salah pada √((-5)²) = -5; karena √(x²) = |x|, maka √((-5)²) = √25 = 5, sehingga hasil benar -4 + 5 = 1.</p>
   <h4>Batas Cakupan</h4><p>Berfungsi sebagai evaluasi metakognitif terhadap Bab 15.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kemampuan diagnosis Bab 15 dengan standar penguasaan akhir Bab 18 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011, Bab 8 & Bab 41).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kemampuan diagnosis Bab 15 dengan standar penguasaan akhir Bab 18 (Wu, Understanding Numbers in Elementary School Mathematics, AMS, 2011).</p>
   <h4>Kesalahan umum</h4><p>Langsung memperbaiki jawaban akhir tanpa menunjukkan baris mana yang pertama kali melanggar aturan matematika.</p>
   </details>
 
@@ -1915,10 +1915,19 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Strategi efisien meminimalkan ukuran angka antara: pecah faktor sebelum mengalikan bilangan besar, sederhanakan pecahan sebelum menarik akar, dan gunakan pemangkatan enam untuk membandingkan indeks 2 dan 3.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Amati struktur soal selama 5 detik sebelum menulis. 2) Pilih strategi yang menjaga angka tetap kecil dan menghindari desimal prematur. 3) Selesaikan dan verifikasi dengan cek balik atau taksiran cepat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menghitung (√48 + √27) / √3, strategi tercepat adalah membagi masing-masing suku oleh √3: √16 + √9 = 4 + 3 = 7 (jauh lebih cepat daripada merasionalkan penyebut dengan √3/√3 lalu menjabarkan). Latihan: Pilih strategi tercepat untuk (a) √32 × √50 dan (b) membandingkan ∛15 dengan √6, lalu selesaikan. Kunci: (a) pecah faktor (4√2)(5√2) = 40; (b) pangkat enamkan: 15² = 225 > 6³ = 216, jadi ∛15 > √6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menghitung (√48 + √27) / √3, strategi tercepat adalah membagi masing-masing suku oleh √3: √16 + √9 = 4 + 3 = 7 (jauh lebih cepat daripada merasionalkan penyebut dengan √3/√3 lalu menjabarkan). Latihan: Pilih strategi tercepat untuk (a) √28 × √63 dan (b) membandingkan ∛15 dengan √6, lalu selesaikan. Kunci: (a) pecah faktor (2√7)(3√7) = 42; (b) pangkat enamkan: 15² = 225 > 6³ = 216, jadi ∛15 > √6.</p>
   <h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian Buku 27 dan mengarahkan kelanjutan ke Buku 28 (Bilangan Berpangkat Besar dan Notasi Ilmiah) dalam kelompok yang sama.</p>
   <h4>Keterkaitan</h4><p>Menjadi sintesis penutup seluruh 18 bab Buku 27 (Marecek & Mathis, Elementary Algebra 2e, OpenStax, 2020, Bab 9; Intermediate Algebra 2e, OpenStax, 2020, Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan satu prosedur kaku (seperti selalu mengalikan angka besar atau selalu merasionalkan dengan mengalikan penyebut utuh) sehingga rawan salah hitung.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em>. OpenStax (Rice University). (§5.7: Simplify and Use Square Roots; §9.3: Use Properties of Angles, Triangles, and the Pythagorean Theorem). <a href="https://openstax.org/details/books/prealgebra-2e">https://openstax.org/details/books/prealgebra-2e</a></li>
+  <li>Marecek, L., &amp; Mathis, A. H. (2020). <em>Elementary Algebra 2e</em>. OpenStax (Rice University). (Bab 9: Roots and Radicals — §9.1–§9.5). <a href="https://openstax.org/details/books/elementary-algebra-2e">https://openstax.org/details/books/elementary-algebra-2e</a></li>
+  <li>Marecek, L., &amp; Mathis, A. H. (2020). <em>Intermediate Algebra 2e</em>. OpenStax (Rice University). (Bab 8: Roots and Radicals — §8.1, §8.2, §8.4, §8.6). <a href="https://openstax.org/details/books/intermediate-algebra-2e">https://openstax.org/details/books/intermediate-algebra-2e</a></li>
+  <li>Tohir, M., As'ari, A. R., Anam, A. C., &amp; Taufiq, I. (2022). <em>Matematika untuk SMP/MTs Kelas VIII</em>. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Kemendikbudristek). (Bab 1: Bilangan Berpangkat; Bab 2: Teorema Pythagoras). <a href="https://buku.kemendikdasmen.go.id">https://buku.kemendikdasmen.go.id</a></li>
+  <li>Wu, H. (2011). <em>Understanding Numbers in Elementary School Mathematics</em>. American Mathematical Society (AMS).</li>
+</ul>
