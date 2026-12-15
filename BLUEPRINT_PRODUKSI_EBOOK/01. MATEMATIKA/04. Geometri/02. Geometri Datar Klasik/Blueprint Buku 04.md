@@ -10,68 +10,66 @@
 
 <details>
 <summary><h3>A. Segitiga Sama Sisi</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas definisi segitiga sama sisi serta konsekuensi kesamaan ketiga sisinya terhadap sudut dan garis istimewa.</p>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada identifikasi dan klasifikasi dasar segitiga sama sisi berdasarkan panjang sisi. Penurunan rumus tinggi dan luas serta pembahasan simetri dan garis istimewa secara eksplisit diserahkan ke Bab 13.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengenali segitiga sama sisi, menggunakan sifat sudutnya, dan menentukan besaran yang belum diketahui dari informasi panjang sisi atau besar sudut.</p>
+<p>Pembaca dapat mengenali dan mengklasifikasikan segitiga sama sisi dengan memeriksa kesamaan panjang ketiga sisinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ketiga sisi segitiga sama panjang.</li>
-<li>Ketiga sudut dalam sama besar dan jumlahnya $180^\circ$.</li>
-<li>Garis tinggi, garis berat, garis bagi sudut, dan garis sumbu pada segitiga sama sisi berimpit pada setiap median.</li>
-<li>Hubungan antara sisi, tinggi, dan luas.</li>
+<li>Definisi segitiga sama sisi berdasarkan panjang sisinya.</li>
+<li>Pemeriksaan kesamaan panjang ketiga sisi untuk mengidentifikasi segitiga sama sisi.</li>
+<li>Pembedaan dasar segitiga sama sisi dari segitiga sama kaki dan segitiga sembarang berdasarkan panjang sisi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Segitiga sama sisi adalah segitiga yang ketiga sisinya sama panjang. Untuk $\triangle ABC$, jika $AB=BC=CA=s$, maka ketiga sudutnya sama besar, sehingga masing-masing bernilai $60^\circ$. Luas dapat ditulis sebagai $L=\frac{1}{2}sh$, dengan $h$ tinggi terhadap sisi $s$. (Sumber: OpenStax, 2023, Bab 10.3)</p>
+<p>Segitiga sama sisi adalah segitiga yang ketiga sisinya sama panjang. Untuk $\triangle ABC$, segitiga tersebut sama sisi jika $AB=BC=CA=s$. (Sumber: OpenStax, 2023, Bab 10.3)</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Periksa apakah ketiga panjang sisi sama; jika ya, segitiga tersebut sama sisi.</li>
-<li>Gunakan jumlah sudut segitiga, $\angle A+\angle B+\angle C=180^\circ$; karena ketiganya sama, masing-masing $60^\circ$.</li>
-<li>Jika panjang sisi $s$ diketahui, tinggi dapat diperoleh dengan membagi segitiga menjadi dua segitiga siku-siku: $h=\frac{\sqrt{3}}{2}s$.</li>
-<li>Hitung luas dengan $L=\frac{1}{2}sh=\frac{\sqrt{3}}{4}s^2$.</li>
+<li>Identifikasi panjang ketiga sisi segitiga.</li>
+<li>Bandingkan panjang sisi-sisinya: jika ketiganya sama, segitiga tersebut sama sisi.</li>
+<li>Jika tepat dua sisi sama panjang, segitiga tersebut sama kaki; jika tidak ada sisi yang sama panjang, segitiga tersebut sembarang.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Segitiga sama sisi memiliki sisi $6$ cm. Tentukan tinggi dan luasnya.</p>
-<p><strong>Kunci:</strong> $h=\frac{\sqrt{3}}{2}(6)=3\sqrt{3}$ cm dan $L=\frac{\sqrt{3}}{4}(6^2)=9\sqrt{3}$ cm$^2$.</p>
+<p>Klasifikasikan segitiga dengan panjang sisi $5$ cm, $5$ cm, dan $5$ cm berdasarkan panjang sisinya.</p>
+<p><strong>Kunci:</strong> Ketiga sisinya sama panjang, sehingga segitiga tersebut adalah segitiga sama sisi.</p>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak membahas klasifikasi segitiga berdasarkan sudut secara menyeluruh atau teorema lingkaran. Sudut $60^\circ$ disebut sebagai akibat kesamaan sisi dan jumlah sudut segitiga.</p>
+<p>Subbab ini membatasi pembahasan pada identifikasi dan klasifikasi dasar segitiga sama sisi berdasarkan panjang sisi. Penurunan rumus tinggi ($h=\frac{\sqrt{3}}{2}s$) dan luas ($L=\frac{\sqrt{3}}{4}s^2$), serta pembahasan sifat simetri dan garis istimewa, diserahkan secara eksplisit ke Bab 13. Tinggi dan luas tidak dihitung di Bab 1.A.</p>
 <h4>Keterkaitan</h4>
-<p>Segitiga sama sisi merupakan kasus khusus segitiga sama kaki karena memiliki setidaknya dua sisi sama panjang. Sifatnya juga menjadi pembanding saat menguji apakah segitiga termasuk sama kaki atau sembarang.</p>
+<p>Klasifikasi berdasarkan panjang sisi membantu membedakan segitiga sama sisi, segitiga sama kaki, dan segitiga sembarang. Pembahasan lebih lanjut tentang sifat dan pengukuran segitiga sama sisi terdapat di Bab 13.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan menyimpulkan sebuah segitiga sama sisi hanya dari satu sudut $60^\circ$; harus dipastikan syarat kesamaan ketiga sisinya atau kesamaan ketiga sudutnya. Tinggi juga bukan sisi segitiga, melainkan jarak tegak lurus dari sebuah titik sudut ke sisi di hadapannya.</p>
+<p>Jangan menyimpulkan sebuah segitiga sama sisi hanya dari satu sisi atau satu sudut yang diketahui; pastikan ketiga sisinya sama panjang. Jangan mencampuradukkan klasifikasi berdasarkan panjang sisi dengan pembahasan tinggi, luas, simetri, atau garis istimewa yang berada di luar cakupan Bab 1.A.</p>
 </details>
 
 <details>
 <summary><h3>B. Segitiga Sama Kaki</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menjelaskan pasangan sisi dan sudut yang sama pada segitiga sama kaki serta penggunaan garis dari puncak ke alas.</p>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada pengenalan dan klasifikasi dasar segitiga sama kaki berdasarkan panjang sisinya. Sifat sudut alas, sumbu simetri, dan penerapan Teorema Pythagoras dibahas secara eksplisit di Bab 12.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat mengenali segitiga sama kaki, menentukan sudut alas atau sudut puncak, dan menggunakan hubungan antara tinggi, garis berat, dan garis bagi yang ditarik dari puncak.</p>
+<p>Pembaca dapat mengenali dan mengklasifikasikan segitiga sama kaki berdasarkan panjang sisi-sisinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dua sisi sama panjang disebut kaki; sisi ketiga disebut alas.</li>
-<li>Sudut-sudut yang berhadapan dengan kaki yang sama panjang adalah sama besar.</li>
-<li>Jumlah sudut dalam segitiga adalah $180^\circ$.</li>
-<li>Garis dari puncak ke titik tengah alas sekaligus tegak lurus alas dan membagi sudut puncak.</li>
+<li>Segitiga sama kaki memiliki sekurang-kurangnya dua sisi sama panjang.</li>
+<li>Dua sisi yang sama panjang disebut kaki; sisi ketiga disebut alas.</li>
+<li>Segitiga sama sisi termasuk segitiga sama kaki.</li>
+<li>Klasifikasi didasarkan pada perbandingan panjang sisi-sisi segitiga.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Segitiga sama kaki adalah segitiga yang memiliki sekurang-kurangnya dua sisi sama panjang. Pada $\triangle ABC$ dengan $AB=AC$, sisi $BC$ merupakan alas dan $\angle B=\angle C$ merupakan sudut alas; $\angle A$ adalah sudut puncak. Jika $D$ titik tengah $BC$, maka garis $AD$ merupakan garis berat, garis tinggi, dan garis bagi sudut puncak. (Sumber: Euclid, 1956, Prop. I.5)</p>
+<p>Segitiga sama kaki adalah segitiga yang memiliki sekurang-kurangnya dua sisi sama panjang. Pada $\triangle ABC$ dengan $AB=AC$, sisi $AB$ dan $AC$ merupakan kaki, sedangkan $BC$ merupakan alas. Jika ketiga sisinya sama panjang, segitiga tersebut juga merupakan segitiga sama sisi. (Sumber: Euclid, 1956, Prop. I.5)</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Tetapkan pasangan sisi sama panjang dan identifikasi sudut yang berhadapan dengannya.</li>
-<li>Jika sudut puncak diketahui sebesar $x^\circ$, hitung setiap sudut alas dengan $\frac{180^\circ-x^\circ}{2}$.</li>
-<li>Jika sudut alas diketahui sebesar $y^\circ$, hitung sudut puncak dengan $180^\circ-2y^\circ$.</li>
-<li>Untuk tinggi terhadap alas, gunakan pembagian alas menjadi dua bagian sama panjang; bila perlu, terapkan Teorema Pythagoras pada salah satu segitiga siku-siku yang terbentuk.</li>
+<li>Identifikasi panjang ketiga sisi segitiga.</li>
+<li>Bandingkan panjang sisi-sisinya untuk menentukan apakah ada sekurang-kurangnya dua sisi yang sama panjang.</li>
+<li>Jika tepat dua sisi sama panjang, klasifikasikan segitiga sebagai segitiga sama kaki dan tandai sisi-sisi tersebut sebagai kaki.</li>
+<li>Jika ketiga sisi sama panjang, klasifikasikan segitiga sebagai segitiga sama sisi, yang juga termasuk segitiga sama kaki.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Sudut puncak segitiga sama kaki adalah $40^\circ$. Tentukan besar setiap sudut alas.</p>
-<p><strong>Kunci:</strong> Setiap sudut alas adalah $\frac{180^\circ-40^\circ}{2}=70^\circ$.</p>
+<p>Suatu segitiga memiliki panjang sisi $5$, $5$, dan $8$ satuan. Klasifikasikan segitiga tersebut berdasarkan panjang sisinya.</p>
+<p><strong>Kunci:</strong> Dua sisinya sama panjang, yaitu $5$ dan $5$ satuan. Jadi, segitiga tersebut adalah segitiga sama kaki; kedua sisi yang panjangnya $5$ satuan merupakan kaki, sedangkan sisi yang panjangnya $8$ satuan merupakan alas.</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini adalah kesamaan sisi dan akibatnya pada sudut serta garis dari puncak. Teorema Pythagoras hanya digunakan bila garis tinggi membentuk segitiga siku-siku yang relevan.</p>
+<p>Subbab ini terbatas pada identifikasi dan klasifikasi dasar segitiga sama kaki berdasarkan panjang sisi. Penurunan sifat sudut alas, pembahasan sumbu simetri, serta penerapan Teorema Pythagoras secara eksplisit diserahkan ke Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Segitiga sama sisi termasuk segitiga sama kaki, tetapi segitiga sama kaki tidak harus sama sisi. Sifat pembagian alas membantu menghitung tinggi dan luas pada soal penerapan.</p>
+<p>Klasifikasi berdasarkan sisi membedakan segitiga sama kaki dari segitiga sembarang dan menunjukkan bahwa segitiga sama sisi merupakan kasus khusus segitiga sama kaki. Sifat sudut dan simetri segitiga sama kaki dibahas di Bab 12.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan menyamakan sudut puncak dengan sudut alas tanpa alasan. Pada segitiga sama kaki, yang sama adalah kedua sudut alas; sudut puncak sama dengan keduanya hanya jika segitiga tersebut sama sisi.</p>
+<p>Jangan menganggap segitiga sama kaki harus memiliki tepat dua sisi yang sama panjang; menurut definisi, segitiga sama sisi juga termasuk segitiga sama kaki. Jangan menyimpulkan sifat sudut, sumbu simetri, atau hubungan Pythagoras hanya dari klasifikasi sisi dalam subbab ini.</p>
 </details>
 
 <details>
@@ -411,35 +409,35 @@
 
 <details>
 <summary><h3>B. Sudut luar dan teoremanya</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas pembentukan sudut luar segitiga dan hubungannya dengan dua sudut dalam yang tidak berdekatan dengannya.</p>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan sudut luar segitiga sebagai sudut pelurus sudut dalam yang berdekatan dengannya, berdasarkan jumlah sudut dalam segitiga $180^\circ$.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali sudut luar segitiga dan menggunakan teorema sudut luar untuk menentukan besar sudut yang belum diketahui.</p>
+<p>Pembaca mampu mengenali sudut luar segitiga dan menentukan ukurannya menggunakan hubungan sudut pelurus yang berasal dari jumlah sudut dalam segitiga $180^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Sudut luar terbentuk saat salah satu sisi segitiga diperpanjang.</li>
-<li>Sudut dalam yang berdekatan dengan sudut luar membentuk pasangan sudut berpelurus.</li>
-<li>Besar sudut luar sama dengan jumlah dua sudut dalam yang tidak berdekatan.</li>
-<li>Penggunaan teorema untuk menentukan sudut dan memeriksa kesetaraan perhitungan.</li>
+<li>Sudut luar dan sudut dalam yang berdekatan dengannya membentuk pasangan sudut berpelurus.</li>
+<li>Jumlah sudut dalam segitiga adalah $180^\circ$.</li>
+<li>Ukuran sudut luar dapat ditentukan sebagai pelurus sudut dalam yang berdekatan dengannya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut luar segitiga ialah sudut yang bersebelahan dengan sudut dalam pada satu titik sudut ketika salah satu sisi diperpanjang. Jika sudut dalam yang berdekatan besarnya $C$ dan dua sudut dalam yang tidak berdekatan besarnya $A$ dan $B$, maka sudut luar $E$ memenuhi $E=180^\circ-C=A+B$. (Sumber: Euclid, 1956, Prop. I.32)</p>
+<p>Sudut luar segitiga ialah sudut yang bersebelahan dengan sudut dalam pada satu titik sudut ketika salah satu sisi diperpanjang. Jika sudut dalam yang berdekatan besarnya $C$ dan sudut luar besarnya $E$, maka $E+C=180^\circ$, sehingga $E=180^\circ-C$. (Sumber: Euclid, 1956, Prop. I.32)</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Tentukan sisi yang diperpanjang dan tandai sudut luarnya.</li>
-<li>Identifikasi dua sudut dalam yang tidak berdekatan dengan sudut luar tersebut.</li>
-<li>Gunakan $E=A+B$, atau gunakan $E+C=180^\circ$ jika sudut dalam yang berdekatan diketahui.</li>
-<li>Substitusikan nilai, selesaikan persamaan, lalu pastikan hasil sesuai dengan kedua hubungan tersebut.</li>
+<li>Tentukan sudut dalam segitiga yang berdekatan dengan sudut luar.</li>
+<li>Gunakan jumlah sudut dalam segitiga, yaitu $180^\circ$, untuk memperoleh hubungan sudut pelurus.</li>
+<li>Hitung sudut luar dengan $E=180^\circ-C$, dengan $C$ sebagai sudut dalam yang berdekatan.</li>
+<li>Pastikan hasilnya memenuhi $E+C=180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Dua sudut dalam yang tidak berdekatan dengan suatu sudut luar masing-masing berukuran $42^\circ$ dan $71^\circ$. Tentukan sudut luar itu.</p>
-<p><strong>Kunci:</strong> $E=42^\circ+71^\circ=113^\circ$.</p>
+<p>Sudut dalam segitiga yang berdekatan dengan suatu sudut luar berukuran $67^\circ$. Tentukan sudut luar itu.</p>
+<p><strong>Kunci:</strong> $E=180^\circ-67^\circ=113^\circ$.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan dibatasi pada sudut luar segitiga dan hubungan sudutnya; sudut luar bangun lain tidak dibahas.</p>
+<p>Subbab ini terbatas pada pengenalan sudut luar sebagai pelurus sudut dalam yang berdekatan, berdasarkan jumlah sudut dalam segitiga $180^\circ$. Pembuktian formal Teorema Sudut Luar ($E=A+B$), soal aljabar bervariabel, dan konstruksi sudut luar secara eksplisit diserahkan ke Bab 4.</p>
 <h4>Keterkaitan</h4>
-<p>Teorema sudut luar merupakan akibat dari jumlah sudut segitiga dan membantu menentukan sudut yang belum diketahui.</p>
+<p>Hubungan sudut luar dengan sudut dalam yang berdekatan merupakan akibat langsung jumlah sudut dalam segitiga $180^\circ$.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan menjumlahkan sudut luar dengan sudut dalam yang tidak berdekatan lalu menyamakannya dengan $180^\circ$; pasangan yang berjumlah $180^\circ$ adalah sudut luar dan sudut dalam yang berdekatan dengannya.</p>
+<p>Jangan menyamakan sudut luar dengan sudut dalam yang berdekatan; keduanya membentuk pasangan sudut berpelurus sehingga jumlahnya $180^\circ$.</p>
 </details>
 
 <details>
@@ -931,14 +929,12 @@
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Uji terlebih dahulu syarat ketidaksamaan segitiga untuk ketiga panjang.</li>
-<li>Gambar ruas alas dengan panjang salah satu sisi, misalnya $c$.</li>
-<li>Dengan jangka, gambar busur berpusat pada satu ujung alas dengan jari-jari $a$.</li>
-<li>Gambar busur kedua berpusat pada ujung alas lainnya dengan jari-jari $b$.</li>
-<li>Tandai salah satu titik potong busur sebagai titik sudut ketiga, lalu hubungkan titik itu ke kedua ujung alas.</li>
+<li>Ikuti prosedur konstruksi SSS pada Bab 17.B: gunakan salah satu sisi sebagai alas dan tentukan titik sudut ketiga dari perpotongan dua busur dengan jari-jari sesuai panjang sisi lainnya.</li>
+<li>Hubungkan titik sudut ketiga ke kedua ujung alas.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Jelaskan apakah segitiga dengan sisi $5$ cm, $6$ cm, dan $8$ cm dapat dikonstruksi. Latihan: tentukan apakah panjang $2$ cm, $3$ cm, dan $6$ cm memungkinkan konstruksi segitiga.</p>
-<p><strong>Kunci:</strong> Konstruksi pertama memungkinkan karena $5+6=11&gt;8$. Konstruksi kedua tidak memungkinkan karena $2+3=5&lt;6$.</p>
+<p>Jelaskan apakah segitiga dengan sisi $6$ cm, $7$ cm, dan $10$ cm dapat dikonstruksi. Latihan: tentukan apakah panjang $2$ cm, $3$ cm, dan $6$ cm memungkinkan konstruksi segitiga.</p>
+<p><strong>Kunci:</strong> Konstruksi pertama memungkinkan karena $6+7=13&gt;10$. Konstruksi kedua tidak memungkinkan karena $2+3=5&lt;6$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas konstruksi SSS dengan jangka dan penggaris; konstruksi garis berat, garis tinggi, garis bagi, dan lingkaran tidak diuraikan di sini.</p>
 <h4>Keterkaitan</h4>
@@ -1717,8 +1713,8 @@
 <li>Untuk segitiga siku-siku, gunakan sifat bahwa titik tengah hipotenusa berjarak sama dari ketiga titik sudut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Segitiga siku-siku memiliki panjang kaki $6$ cm dan $8$ cm. Tentukan panjang hipotenusa dan jari-jari lingkaran luarnya.</p>
-<p><strong>Kunci:</strong> Hipotenusa $=\sqrt{6^2+8^2}=10$ cm. Pusat lingkaran luar adalah titik tengah hipotenusa, sehingga jari-jarinya setengah hipotenusa, yaitu $5$ cm. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
+<p>Segitiga siku-siku memiliki panjang kaki $12$ cm dan $16$ cm. Tentukan panjang hipotenusa, keliling, dan jari-jari lingkaran luarnya.</p>
+<p><strong>Kunci:</strong> Hipotenusa $=\sqrt{12^2+16^2}=20$ cm. Keliling $=12+16+20=48$ cm. Pusat lingkaran luar adalah titik tengah hipotenusa, sehingga jari-jarinya setengah hipotenusa, yaitu $10$ cm. (Sumber: Marecek dkk., 2020, Bab 9.3)</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas posisi pusat lingkaran luar; pembuktian sifat panjang sisi segitiga siku-siku secara umum bukan fokusnya.</p>
 <h4>Keterkaitan</h4>
@@ -2750,8 +2746,8 @@
 <li>Substitusikan hasil akhir ke hubungan awal dan tulis kesimpulan beserta satuannya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Periksa penyelesaian berikut untuk segitiga siku-siku dengan sisi siku-siku $8$ cm dan $15$ cm: “$c^2=8^2+15^2=289$, jadi $c=17$ cm.”</p>
-<p><strong>Kunci:</strong> Penyelesaian benar: $8^2+15^2=64+225=289$ dan $\sqrt{289}=17$, sehingga sisi miringnya $17$ cm. Pemeriksaan balik memberi $8^2+15^2=17^2$.</p>
+<p>Periksa penyelesaian berikut untuk segitiga siku-siku dengan sisi siku-siku $9$ cm dan $40$ cm: “$c^2=9^2+40^2=1681$, jadi $c=41$ cm.”</p>
+<p><strong>Kunci:</strong> Penyelesaian benar: $9^2+40^2=81+1600=1681$ dan $\sqrt{1681}=41$, sehingga sisi miringnya $41$ cm. Pemeriksaan balik memberi $9^2+40^2=41^2$.</p>
 <h4>Batas Cakupan</h4>
 <p>Penilaian dibatasi pada penyelesaian teorema Pythagoras dan tidak mencakup pembuktian teorema lain, kongruensi, atau kesebangunan.</p>
 <h4>Keterkaitan</h4>
@@ -2915,15 +2911,13 @@
 <p>Konstruksi jangka dan penggaris menggunakan jangka untuk membuat lingkaran atau busur dan penggaris tanpa skala untuk membuat garis. Untuk konstruksi SSS, panjang sisi yang diberikan harus memenuhi ketaksamaan segitiga agar busur yang sesuai berpotongan pada titik pembentuk segitiga (Sumber: Heinold, 2018).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Gambarkan ruas $AB$ dengan panjang sisi pertama.</li>
-<li>Buat busur berpusat di $A$ dengan jari-jari sepanjang sisi kedua.</li>
-<li>Buat busur berpusat di $B$ dengan jari-jari sepanjang sisi ketiga.</li>
-<li>Tandai titik potong busur sebagai $C$, lalu hubungkan $A$ ke $C$ dan $B$ ke $C$.</li>
-<li>Periksa panjang ketiga sisi dan pastikan titik $C$ tidak terletak pada garis $AB$.</li>
+<li>Untuk konstruksi SSS, ikuti langkah pada Bab 17.B dengan menetapkan ruas dasar dan dua panjang sisi lainnya.</li>
+<li>Tandai salah satu titik potong busur sebagai titik sudut ketiga, lalu hubungkan titik tersebut dengan kedua ujung ruas dasar.</li>
+<li>Periksa panjang ketiga sisi dan pastikan titik sudut ketiga tidak terletak pada garis ruas dasar.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Lukis segitiga dengan panjang sisi $4\text{ cm}$, $5\text{ cm}$, dan $6\text{ cm}$. Apakah konstruksi dapat dilakukan?</p>
-<p><strong>Kunci:</strong> Dapat. Ketaksamaan segitiga terpenuhi karena $4+5&gt;6$, $4+6&gt;5$, dan $5+6&gt;4$. Buat $AB=6\text{ cm}$, busur berpusat di $A$ berjari-jari $4\text{ cm}$, dan busur berpusat di $B$ berjari-jari $5\text{ cm}$; titik potongnya menjadi $C$.</p>
+<p>Lukis segitiga dengan panjang sisi $5\text{ cm}$, $7\text{ cm}$, dan $9\text{ cm}$. Apakah konstruksi dapat dilakukan?</p>
+<p><strong>Kunci:</strong> Dapat. Ketaksamaan segitiga terpenuhi karena $5+7&gt;9$, $5+9&gt;7$, dan $7+9&gt;5$. Dengan mengikuti konstruksi SSS pada Bab 17.B, tetapkan $AB=9\text{ cm}$, $AC=5\text{ cm}$, dan $BC=7\text{ cm}$; titik potong busur menjadi $C$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas konstruksi dasar segitiga dengan jangka dan penggaris; konstruksi bangun lain berada di luar cakupan bab ini.</p>
 <h4>Keterkaitan</h4>
@@ -3073,37 +3067,35 @@
 </details>
 
 <details>
-<summary><h3>D. Menentukan panjang melalui kesebangunan dan trigonometri dasar</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memilih kesebangunan atau perbandingan trigonometri dasar untuk menghubungkan panjang sisi dengan sudut pada konteks yang sesuai.</p>
+<summary><h3>D. Menentukan panjang melalui perbandingan kesebangunan sederhana</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada penggunaan perbandingan kesebangunan segitiga siku-siku untuk menentukan panjang dalam konteks sederhana. Teori dan pembuktian formal kesebangunan dibahas di Buku 07.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan apakah data mendukung penggunaan kesebangunan atau trigonometri segitiga siku-siku, lalu menghitung besaran yang ditanyakan secara tepat.</p>
+<p>Pembaca mampu mengenali situasi sederhana yang dapat dimodelkan dengan segitiga-segitiga sebangun, menyusun perbandingan sisi bersesuaian, dan menentukan panjang yang dicari.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Segitiga sebangun memiliki sudut-sudut bersesuaian yang sama besar dan sisi-sisi bersesuaian yang sebanding.</li>
-<li>Pada segitiga siku-siku, $\sin\theta=\frac{\text{sisi depan}}{\text{sisi miring}}$, $\cos\theta=\frac{\text{sisi samping}}{\text{sisi miring}}$, dan $\tan\theta=\frac{\text{sisi depan}}{\text{sisi samping}}$.</li>
-<li>Penentuan sisi depan dan sisi samping selalu relatif terhadap sudut $\theta$ yang dipilih.</li>
-<li>Nilai trigonometri digunakan dengan mode derajat bila sudut dinyatakan dalam derajat.</li>
+<li>Segitiga-segitiga sebangun memiliki sudut-sudut bersesuaian yang sama besar dan sisi-sisi bersesuaian yang sebanding.</li>
+<li>Bayangan benda tegak pada saat yang sama dapat dimodelkan dengan segitiga-segitiga siku-siku yang sebangun, jika sinar matahari dianggap sejajar.</li>
+<li>Sisi-sisi yang dibandingkan harus bersesuaian dan dinyatakan dengan satuan yang sama.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua segitiga sebangun jika sudut-sudut bersesuaian sama besar; akibatnya, perbandingan sisi-sisi bersesuaian sama. Untuk segitiga siku-siku dan sudut lancip $\theta$, sinus, kosinus, dan tangen didefinisikan melalui perbandingan sisi seperti pada poin bahasan. (Sumber: OpenStax, 2023, Bab 10.8)</p>
+<p>Dua segitiga sebangun jika sudut-sudut bersesuaian sama besar; akibatnya, perbandingan sisi-sisi bersesuaian sama. Pada konteks bayangan, tinggi benda dan panjang bayangannya merupakan pasangan sisi bersesuaian dalam segitiga-segitiga sebangun. (Sumber: OpenStax, 2023, Bab 10.8)</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Periksa apakah soal menyediakan sudut-sudut bersesuaian yang sama untuk menggunakan kesebangunan, atau segitiga siku-siku dengan data sudut dan sisi untuk menggunakan trigonometri.</li>
-<li>Untuk kesebangunan, pasangkan sisi yang bersesuaian sebelum menyusun proporsi.</li>
-<li>Untuk trigonometri, tentukan sisi depan, sisi samping, dan sisi miring terhadap sudut yang diketahui, lalu pilih sinus, kosinus, atau tangen.</li>
-<li>Hitung nilai yang dicari, tuliskan satuan, dan periksa apakah hasil sesuai dengan ukuran pada sketsa serta konteks.</li>
+<li>Gambarkan atau identifikasi segitiga-segitiga yang mewakili situasi, lalu tentukan alasan keduanya sebangun.</li>
+<li>Pasangkan sisi-sisi yang bersesuaian, misalnya tinggi benda dengan tinggi benda dan panjang bayangan dengan panjang bayangan.</li>
+<li>Susun proporsi menggunakan pasangan sisi bersesuaian, lalu selesaikan untuk panjang yang dicari.</li>
+<li>Pastikan satuan konsisten dan periksa apakah hasilnya masuk akal dalam konteks.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah pohon membentuk bayangan sepanjang $8$ m. Pada saat yang sama, tongkat tegak setinggi $1{,}5$ m membentuk bayangan sepanjang $2$ m. Dengan menganggap sinar matahari sejajar dan kedua benda tegak lurus tanah, tentukan tinggi pohon.</p>
-<p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga $\frac{h}{8}=\frac{1{,}5}{2}$. Maka $h=6$ m.</p>
+<p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga $\frac{h}{8}=\frac{1{,}5}{2}$. Maka $2h=12$, sehingga $h=6$ m.</p>
 <h4>Batas Cakupan</h4>
-<p>Trigonometri dibatasi pada perbandingan sisi segitiga siku-siku; identitas trigonometri, fungsi invers secara mendalam, dan penerapan pada segitiga sembarang tidak dibahas.</p>
-  <p>Pembuktian dan pendalaman teori kongruensi maupun kesebangunan dibahas tersendiri pada Buku 07 ("Kongruensi dan Kesebangunan").</p>
-  <h4>Keterkaitan</h4>
-<p>Subbab ini melanjutkan pemodelan dan hubungan sudut, serta memberi metode alternatif ketika Teorema Pythagoras saja belum cukup menentukan panjang.</p>
+<p>Subbab ini membahas penerapan perbandingan kesebangunan sederhana, seperti penentuan tinggi benda melalui bayangannya. Teori dan pembuktian formal kesebangunan dibahas tersendiri pada Buku 07 ("Kongruensi dan Kesebangunan").</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini melanjutkan pemodelan geometri dan memberi cara menentukan panjang ketika situasi dapat direpresentasikan oleh segitiga-segitiga sebangun.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan memasangkan sisi yang tidak bersesuaian pada proporsi, dan jangan menukar sisi depan dengan sisi samping tanpa merujuk pada sudut $\theta$.</p>
+<p>Jangan memasangkan sisi yang tidak bersesuaian pada proporsi. Pastikan pula bahwa asumsi yang digunakan, seperti benda tegak lurus tanah dan sinar matahari sejajar, sesuai dengan konteks soal.</p>
 </details>
 
 <details>
@@ -3161,14 +3153,14 @@
 <p>Segitiga dinotasikan $\triangle ABC$; sisi yang berhadapan dengan $\angle A$, $\angle B$, dan $\angle C$ masing-masing dinotasikan $a$, $b$, dan $c$. Konstruksi jangka-penggaris berarti membentuk objek geometri melalui garis dan perpotongan lingkaran yang dibuat dengan alat tersebut. Busur jangka dapat digunakan untuk memindahkan panjang, tetapi tidak dengan sendirinya menentukan titik yang dimaksud tanpa aturan konstruksi. (Sumber: Euclid, 1956, Prop. I.1)</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Tulis semua data beserta satuannya, misalnya $AB=5$ cm atau $\angle A=60^\circ$.</li>
+<li>Tulis semua data beserta satuannya, misalnya $AB=6$ cm atau $\angle A=60^\circ$.</li>
 <li>Gambar sketsa berlabel untuk memperlihatkan hubungan unsur yang diketahui; jangan menganggap sketsa berskala.</li>
 <li>Tentukan alat yang diperlukan: jangka untuk memindahkan panjang atau membuat busur, dan penggaris untuk menghubungkan titik.</li>
 <li>Tandai titik serta busur sementara dengan jelas agar setiap langkah konstruksi dapat diulang dan diperiksa.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Rencanakan alat dan data untuk mengonstruksi $\triangle ABC$ dengan $AB=5$ cm, $AC=4$ cm, dan $BC=3$ cm. Nyatakan pula apakah sketsa awal harus dianggap berskala.</p>
-<p><strong>Kunci:</strong> Gunakan jangka untuk memindahkan panjang 4 cm dan 3 cm, serta penggaris untuk menggambar $AB$ dan menghubungkan titik potong busur ke $A$ dan $B$. Sketsa awal tidak harus berskala; ukuran ditentukan oleh konstruksi.</p>
+<p>Rencanakan alat dan data untuk mengonstruksi $\triangle ABC$ dengan $AB=6$ cm, $AC=7$ cm, dan $BC=8$ cm. Nyatakan pula apakah sketsa awal harus dianggap berskala.</p>
+<p><strong>Kunci:</strong> Gunakan jangka untuk memindahkan panjang 7 cm dan 8 cm, serta penggaris untuk menggambar $AB$ dan menghubungkan titik potong busur ke $A$ dan $B$. Sketsa awal tidak harus berskala; ukuran ditentukan oleh konstruksi.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membatasi pembahasan pada alat, notasi, dan persiapan data. Konstruksi langkah demi langkah dibahas pada subbab berikutnya; sifat lingkaran tidak dikembangkan sebagai topik tersendiri.</p>
 <h4>Keterkaitan</h4>
@@ -3372,8 +3364,8 @@
 <li>Pastikan jawaban bersatuan tepat dan memenuhi syarat geometris soal.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada segitiga siku-siku, kedua sisi yang saling tegak lurus panjangnya $6$ cm dan $8$ cm. Tentukan sisi miringnya. Untuk latihan, tentukan sudut ketiga jika dua sudut segitiga adalah $44^\circ$ dan $79^\circ$, lalu uji apakah panjang $4$ cm, $7$ cm, dan $12$ cm dapat membentuk segitiga. (Sumber: OpenStax, 2023, Bab 10.3; Marecek dkk., 2020, Bab 9.3)</p>
-<p><strong>Kunci:</strong> Sisi miring $\sqrt{6^2+8^2}=10$ cm; sudut ketiga $57^\circ$; panjang $4$, $7$, dan $12$ cm tidak membentuk segitiga karena $4+7&lt;12$.</p>
+<p>Pada segitiga siku-siku, kedua sisi yang saling tegak lurus panjangnya $20$ cm dan $21$ cm. Tentukan sisi miringnya. Untuk latihan, tentukan sudut ketiga jika dua sudut segitiga adalah $44^\circ$ dan $79^\circ$, lalu uji apakah panjang $4$ cm, $7$ cm, dan $12$ cm dapat membentuk segitiga. (Sumber: OpenStax, 2023, Bab 10.3; Marecek dkk., 2020, Bab 9.3)</p>
+<p><strong>Kunci:</strong> Sisi miring $\sqrt{20^2+21^2}=\sqrt{400+441}=\sqrt{841}=29$ cm; sudut ketiga $57^\circ$; panjang $4$, $7$, dan $12$ cm tidak membentuk segitiga karena $4+7&lt;12$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini hanya menggunakan sifat sudut, ketaksamaan sisi, dan Teorema Pythagoras; pembahasan trigonometri dan klasifikasi segi empat tidak termasuk.</p>
 <h4>Keterkaitan</h4>
