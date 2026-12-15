@@ -2357,7 +2357,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ukur jarak tegak lurus tiap perabot dari dinding acuan sumbu-x dan sumbu-y. 2. Bagi semua ukuran nyata dengan faktor skala k. 3. Catat pasangan koordinat titik ujung untuk setiap objek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan skala 1 : 50 (1 cm = 50 cm = 0,5 m), papan tulis sepanjang 3 m (6 cm di denah) menempel di tengah dinding belakang (y = 12, bentang x = 0..16). Titik tengah dinding adalah (8, 12), sehingga ujung kiri dan kanan papan tulis berada di (5, 12) dan (11, 12). Latihan: Meja guru berukuran nyata 1,5 m &times; 1 m diletakkan sejajar dinding dengan pojok kiri-bawah di jarak 1 m dari dinding kiri dan 9 m? Tidak, kelas 8 m &times; 6 m; di jarak 1 m dari dinding kiri dan 4 m dari dinding depan (y = 0). Tentukan koordinat keempat sudut meja pada skala 1 : 50! Kunci: Pojok kiri-bawah = (2, 8), ukuran meja di denah = 3 cm &times; 2 cm, sehingga keempat sudutnya (2, 8), (5, 8), (5, 10), dan (2, 10).</p>
+  <p>Contoh: Dengan skala 1 : 50 (1 cm = 50 cm = 0,5 m), papan tulis sepanjang 3 m (6 cm di denah) menempel di tengah dinding belakang (y = 12, bentang x = 0..16). Titik tengah dinding adalah (8, 12), sehingga ujung kiri dan kanan papan tulis berada di (5, 12) dan (11, 12). Latihan: Meja guru berukuran nyata 1,5 m &times; 1 m diletakkan sejajar dinding dengan pojok kiri-bawah di jarak 1 m dari dinding kiri (sumbu-y) dan 4 m dari dinding depan (sumbu-x). Tentukan koordinat keempat sudut meja pada skala 1 : 50! Kunci: Pojok kiri-bawah = (2, 8), ukuran meja di denah = 3 cm &times; 2 cm, sehingga keempat sudutnya (2, 8), (5, 8), (5, 10), dan (2, 10).</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada proyeksi tampak atas (top-down) tanpa ketinggian meja 3D.</p>
   <h4>Keterkaitan</h4>
