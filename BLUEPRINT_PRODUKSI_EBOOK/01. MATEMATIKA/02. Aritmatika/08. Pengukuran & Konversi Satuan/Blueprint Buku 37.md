@@ -797,7 +797,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas pangkat bilangan bulat, akar kuadrat, dan konstanta eksak dalam aritmetika pengukuran; tidak membahas perambatan angka penting pada fungsi logaritma dan trigonometri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas aturan perkalian pada Subbab 5D dan menjaga konsistensi digit cadangan pada Subbab 5E sebelum masuk ke konversi satuan pada Bab 6.</p>
+  <p>Memperluas aturan perkalian pada Subbab 5D dan menjaga konsistensi digit cadangan pada Subbab 5E sebelum masuk ke aturan pembulatan hasil ukur pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai $\pi = 3{,}14$ ($3$ AP) lalu membulatkan hasil pengukuran berpresisi $5$ AP menjadi $3$ AP, atau menganggap faktor eksak $2$ pada rumus $2\pi r$ membatasi hasil akhir menjadi $1$ AP.</p>
 
