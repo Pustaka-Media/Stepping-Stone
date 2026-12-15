@@ -1403,7 +1403,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan cincin mana yang berputar relatif terhadap arah beban (beban berputar butuh suaian sesak/transisi, beban diam boleh longgar); 2) Gunakan poros k5/m5 untuk lubang bantalan; 3) Gunakan lubang rumah H7/J7 untuk diameter luar bantalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bantalan bola 6205 memiliki lubang Ø25 mm (toleransi 0 / -10 µm) dan diameter luar Ø52 mm (toleransi 0 / -13 µm). Jika poros berputar dengan beban radial konstan, poros dibuat Ø25 k5 (+2 / +15 µm) menghasilkan suaian transisi-sesak, sedangkan lubang rumah diam dibuat Ø52 H7 (0 / +30 µm) menghasilkan suaian longgar agar bantalan mudah masuk dan bergeser aksial saat memuai. Latihan: Mengapa lubang rumah bantalan tidak boleh dibuat sesak (mis. P7) ketika porosnya sudah sesak (m5) pada bantalan bola non-separable? Kunci: Karena perakitan menjadi sulit dan pemuaian aksial poros tidak dapat bebas sehingga bantalan terjepit aksial.</p>
+  <p>Contoh: Bantalan bola 6205 memiliki lubang Ø25 mm (toleransi 0 / -10 µm) dan diameter luar Ø52 mm (toleransi 0 / -13 µm). Jika poros berputar dengan beban radial konstan, poros dibuat Ø25 k5 (+2 / +11 µm) menghasilkan suaian transisi-sesak, sedangkan lubang rumah diam dibuat Ø52 H7 (0 / +30 µm) menghasilkan suaian longgar agar bantalan mudah masuk dan bergeser aksial saat memuai. Latihan: Mengapa lubang rumah bantalan tidak boleh dibuat sesak (mis. P7) ketika porosnya sudah sesak (m5) pada bantalan bola non-separable? Kunci: Karena perakitan menjadi sulit dan pemuaian aksial poros tidak dapat bebas sehingga bantalan terjepit aksial.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas prinsip dasar suaian pada antarmuka bantalan.</p>
   <h4>Keterkaitan</h4>
