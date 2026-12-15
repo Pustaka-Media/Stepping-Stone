@@ -665,7 +665,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur cek cepat: (1) hitung faktor gabungan kasar (misal diskon 20% lalu PPN 11% -&gt; 0,80 x 1,11 = 0,888, dekat dengan 0,89); (2) kalikan taksiran harga awal dengan faktor gabungan tersebut; (3) bandingkan dengan nominal pada tagihan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Barang Rp500.000,00 didiskon 20% lalu kena PPN 11%. Faktor gabungan = 0,8 x 1,11 = 0,888, sehingga harga akhir pasti sekitar 89% dari Rp500.000 = Rp444.000,00 (eksak: Rp444.000,00). Jika struk menagih Rp455.000,00 (lebih dari 90%), berarti ada komponen salah hitung. Latihan: Perkirakan rentang wajar tagihan Rp1.000.000,00 dengan diskon 15% dan PPN 11%, lalu hitung eksaknya. Kunci: Sekitar 94% (~Rp940.000); eksak 1.000.000 x 0,85 x 1,11 = Rp943.500,00.</p>
+<p>Contoh: Barang Rp500.000,00 didiskon 20% lalu kena PPN 11%. Faktor gabungan = 0,8 x 1,11 = 0,888 (dibulatkan sekitar 89%), sehingga harga akhir pasti sekitar 89% x Rp500.000 = Rp445.000,00 (eksak: Rp444.000,00). Jika struk menagih Rp455.000,00 (lebih dari 90%), berarti ada komponen salah hitung. Latihan: Perkirakan rentang wajar tagihan Rp1.000.000,00 dengan diskon 15% dan PPN 11%, lalu hitung eksaknya. Kunci: Sekitar 94% (~Rp940.000); eksak 1.000.000 x 0,85 x 1,11 = Rp943.500,00.</p>
 <h4>Batas Cakupan</h4>
 <p>Berfungsi sebagai verifikasi logis sebelum pembayaran; detail pembulatan rupiah pecahan terkecil dibahas di Bab 6.</p>
 <h4>Keterkaitan</h4>
@@ -1260,7 +1260,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan konversi volume cair: (1) L -&gt; mL kalikan 1.000; (2) dL -&gt; mL kalikan 100; (3) cL -&gt; mL kalikan 10; (4) untuk naik ke L, bagi sesuai faktornya (dL / 10, cL / 100, mL / 1.000).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Botol parfum bertuliskan 75 cL atau 7,5 dL? Botol parfum 75 mL = 7,5 cL = 0,75 dL = 0,075 L. Sirup botol bertuliskan 33 cL setara dengan 33 x 10 = 330 mL = 0,33 L. Latihan: Nyatakan 2,5 dL dalam mililiter dan liter. Kunci: 250 mL dan 0,25 L.</p>
+<p>Contoh: Botol parfum bertuliskan 75 mL setara dengan 7,5 cL = 0,75 dL = 0,075 L. Sementara itu, kaleng minuman bertuliskan 33 cL setara dengan 33 x 10 = 330 mL = 0,33 L. Latihan: Nyatakan 2,5 dL dalam mililiter dan liter. Kunci: 250 mL dan 0,25 L.</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada satuan kapasitas cairan berbasis liter; konversi m^3 pada meteran air PAM dibahas pada soal cerita Bab 15B.</p>
 <h4>Keterkaitan</h4>
@@ -1876,7 +1876,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan presisi antara: (1) pertahankan nilai eksak atau minimal 4 angka desimal selama perkalian/pembagian berantai; (2) lakukan pembulatan ke 2 desimal (sen) atau kelipatan Rp100 hanya pada hasil akhir tagihan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Barang Rp1.500.000,00 didiskon 15% lalu ditambah PPN 11%, dan harga satuannya dibagi 35 unit. Jika faktor gabungan 0,85 x 1,11 = 0,9435 dibulatkan dini menjadi 0,94, total tagihan jadi 1.500.000 x 0,94 = Rp1.410.000,00, padahal eksaknya 1.500.000 x 0,9435 = Rp1.415.250,00 (meleset Rp5.250,00!). Latihan: Barang USD 12,50 dikali kurs Rp15.840,00 lalu dikenai bea 7,5%. Bandingkan jika hasil USD x kurs dibulatkan ke ribuan terdekat sebelum dikali 1,075 vs dibulatkan di akhir. Kunci: Eksak = 198.000 x 1,075 = Rp212.850,00; tanpa pembulatan dini tepat Rp212.850,00.</p>
+<p>Contoh: Barang Rp1.500.000,00 didiskon 15% lalu ditambah PPN 11%, dan harga satuannya dibagi 35 unit. Jika faktor gabungan 0,85 x 1,11 = 0,9435 dibulatkan dini menjadi 0,94, total tagihan jadi 1.500.000 x 0,94 = Rp1.410.000,00, padahal eksaknya 1.500.000 x 0,9435 = Rp1.415.250,00 (meleset Rp5.250,00!). Latihan: Barang USD 12,50 dikali kurs Rp15.875,00 lalu dikenai bea 7,5%. Bandingkan jika hasil USD x kurs dibulatkan ke ribuan terdekat sebelum dikali 1,075 vs dibulatkan di akhir. Kunci: Tanpa pembulatan dini = 198.437,50 x 1,075 = Rp213.320,31; jika dibulatkan dini ke Rp198.000 menjadi 198.000 x 1,075 = Rp212.850,00 (selisih Rp470,31).</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk rangkaian hitung perkalian dan pembagian uang maupun pengukuran.</p>
 <h4>Keterkaitan</h4>
@@ -2088,7 +2088,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menggunakan faktor cadangan tetap yang diberikan; estimasi teknik sipil skala besar tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 8E dan 16A menuju pengendalian anggaran Subbab 16C. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §5.2 &amp; §5.6, ISBN 978-1-951693-19-0.</p>
+<p>Melanjutkan Subbab 8E dan 16A menuju pengendalian anggaran Subbab 16C. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §6.2–6.3 &amp; §7.5, ISBN 978-1-951693-19-0.</p>
 <h4>Kesalahan umum</h4>
 <p>Membulatkan ke bawah 4,05 batang menjadi 4 batang (24,0 m), sehingga proyek kekurangan 0,3 m besi di tahap akhir.</p>
 </details>
@@ -2138,7 +2138,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya mencakup rekap satu periode proyek; proyeksi arus kas multi-tahun dibahas pada buku keuangan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup siklus perencanaan Subbab 16A–16C dan menjadi dasar evaluasi Subbab 16E. Merujuk pada Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §5.2 &amp; §5.6.</p>
+<p>Menutup siklus perencanaan Subbab 16A–16C dan menjadi dasar evaluasi Subbab 16E. Merujuk pada Dicky Susanto dkk., <i>Matematika SMP/MTs Kelas VII</i>, Kemendikbudristek (2022), ISBN 978-602-244-883-9 dan Marecek dkk., <i>Prealgebra 2e</i>, OpenStax (2020), §6.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Merata-ratakan persentase deviasi antarpos secara langsung (+4,5% dan -7,5% dirata-rata menjadi -1,5%) padahal bobot anggaran tiap pos berbeda.</p>
 </details>
@@ -2430,7 +2430,7 @@
 <p><strong>Daftar Pustaka</strong></p>
 <ul>
 <li>Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek. (2022). <i>Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V</i>. Jakarta: Kemendikbudristek.</li>
-<li>Badan Pengawas Obat dan Makanan RI. (2026). <i>Peraturan BPOM Nomor 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan</i> (mencabut Peraturan BPOM No. 26 Tahun 2021).</li>
+<li>Badan Pengawas Obat dan Makanan RI. (2026). <i>Peraturan BPOM Nomor 10 Tahun 2026 tentang Informasi Nilai Gizi pada Label Pangan Olahan</i> (mencabut Peraturan BPOM No. 26 Tahun 2021), https://standarpangan.pom.go.id/dokumen/Peraturan_Badan_Pengawas_Obat_dan_Makanan_Nomor_10_Tahun_2026_tentang_Informasi_Nilai_Gizi_pada_Label_Pangan_Olahan.pdf.</li>
 <li>Kementerian Keuangan RI. (2024). <i>Peraturan Menteri Keuangan Nomor 131 Tahun 2024 tentang Perlakuan Pajak Pertambahan Nilai atas Impor Barang Kena Pajak, Penyerahan Barang Kena Pajak, Penyerahan Jasa Kena Pajak, Pemanfaatan Barang Kena Pajak Tidak Berwujud dari Luar Daerah Pabean di Dalam Daerah Pabean, dan Pemanfaatan Jasa Kena Pajak dari Luar Daerah Pabean di Dalam Daerah Pabean</i>.</li>
 <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <i>Prealgebra 2e</i> (§5.1–5.3, §5.6, §6.2–6.3, §7.5). Houston, TX: OpenStax, ISBN 978-1-951693-19-0.</li>
 <li>Newell, D. B., &amp; Tiesinga, E. (Eds.). (2019). <i>The International System of Units (SI), 2019 Edition (NIST Special Publication 330)</i>. Gaithersburg, MD: National Institute of Standards and Technology, https://doi.org/10.6028/NIST.SP.330-2019.</li>
@@ -2440,5 +2440,5 @@
 <li>Susanto, D., dkk. (2022). <i>Matematika untuk SMP/MTs Kelas VII</i>. Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi, ISBN 978-602-244-883-9.</li>
 <li>Thompson, A., &amp; Taylor, B. N. (2008). <i>Guide for the Use of the International System of Units (SI) (NIST Special Publication 811)</i>. Gaithersburg, MD: National Institute of Standards and Technology.</li>
 <li>Tim Gakko Tosho. (2021). <i>Belajar Bersama Temanmu Matematika untuk Sekolah Dasar Kelas IV Volume 1</i>. Jakarta: Kemendikbudristek, ISBN 978-602-244-542-5.</li>
-<li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2019). <i>Elementary and Middle School Mathematics: Teaching Developmentally</i> (Ed. ke-10). Boston: Pearson.</li>
+<li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2019). <i>Elementary and Middle School Mathematics: Teaching Developmentally</i> (Ed. ke-10). Boston: Pearson, ISBN 978-0-13-480208-4.</li>
 </ul>
