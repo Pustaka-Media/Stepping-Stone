@@ -610,7 +610,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada menyusun deret baru dari deret yang dikenal: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: mulai dari deret geometri, terapkan operasi yang diinginkan, sesuaikan indeks, lalu periksa dua suku pertamanya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari ∑ x^k diperoleh ∑ (x^k − x^{k+1}) = 1 yang merupakan deret teleskopik. Latihan: bentuk ∑ (1 + k) x^k dari deret geometri. Kunci: ∑_{k=0}^∞ (1 + k) x^k = ∑ x^k + x · d/dx(∑ x^k) = 1/(1 − x) + x/(1 − x)² = 1/(1 − x)² untuk |x| &lt; 1.</p>
+  <p>Contoh: dari ∑ x^k diperoleh ∑ (x^k − x^{k+1}) = 1 yang merupakan deret teleskopik. Latihan: bentuk ∑ (2^k − 1) x^k dari deret geometri. Kunci: pisahkan sebagai ∑_{k=0}^∞ 2^k x^k − ∑_{k=0}^∞ x^k = 1/(1 − 2x) − 1/(1 − x) untuk irisan |x| &lt; 1/2 dan |x| &lt; 1, yaitu |x| &lt; 1/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai turunan atau integral pada subbab ini; keduanya dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -1730,7 +1730,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada latihan turunan deret: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: turunkan suku umumnya, sesuaikan indeks awal, tulis hasilnya, lalu periksa dua suku pertama. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: turunan ∑ x^k/k adalah ∑ x^{k−1} yang sama dengan 1/(1 − x). Latihan: turunkan ∑ x^k/k² dan tulis tiga suku pertamanya. Kunci: d/dx(∑_{k=1}^∞ x^k/k²) = ∑_{k=1}^∞ x^{k−1}/k = 1 + x/2 + x²/3 + ... untuk |x| &lt; 1.</p>
+  <p>Contoh: turunan ∑ x^k/k adalah ∑ x^{k−1} yang sama dengan 1/(1 − x). Latihan: turunkan ∑_{k=0}^∞ x^{2k+1}/(2k + 1) dan tulis tiga suku pertamanya. Kunci: d/dx(∑_{k=0}^∞ x^{2k+1}/(2k + 1)) = ∑_{k=0}^∞ x^{2k} = 1 + x² + x⁴ + ... = 1/(1 − x²) untuk |x| &lt; 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai aturan turunan hasil kali pada deret; hanya turunan suku tunggal.</p>
   <h4>Keterkaitan</h4>
@@ -1933,7 +1933,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada melupakan konstanta integrasi: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: integrasikan suku demi suku, tentukan konstanta dari nilai di pusat, lalu periksa hasilnya di satu titik. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral ∑ x^k adalah ∑ x^{k+1}/(k+1) yang bernilai 0 di pusat sehingga konstantanya nol. Latihan: tentukan konstanta untuk integral ∑ x^k/2^k. Kunci: saat x = 0 jumlah deret integral ∫_0^x ∑ t^k/2^k dt bernilai 0, sehingga konstanta integrasinya C = 0 dan hasilnya ∑_{k=0}^∞ x^{k+1}/((k + 1)2^k).</p>
+  <p>Contoh: integral ∑ x^k adalah ∑ x^{k+1}/(k+1) yang bernilai 0 di pusat sehingga konstantanya nol. Latihan: tentukan konstanta untuk integral ∑_{k=0}^∞ (−1)^k (x − 1)^k dengan syarat awal F(1) = 0. Kunci: antiturunan umumnya adalah C + ∑_{k=0}^∞ (−1)^k (x − 1)^{k+1}/(k + 1); evaluasi di pusat x = 1 membuat seluruh suku deret bernilai 0 sehingga F(1) = C = 0 dan hasilnya ln(x) untuk 0 &lt; x &lt; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integrasi dengan batas bawah bukan pusat; kasus itu dihindari.</p>
   <h4>Keterkaitan</h4>
@@ -2582,7 +2582,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret pangkat menolong bila integran memiliki deret yang mudah diperoleh tetapi antiturunannya tidak elementer, misalnya e^{−x²} atau sin(x)/x.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada kapan deret pangkat menolong: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: periksa antiturunannya, bila tidak elementer cari deret integrannya, integrasikan suku demi suku, lalu jumlahkan. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada kapan deret pangkat menolong: (1) nyatakan integran sebagai deret pangkat di dalam selang kekonvergenan; (2) jalankan prosedur inti: periksa antiturunannya, bila tidak elementer cari deret integrannya, integrasikan suku demi suku, lalu jumlahkan. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ∫ e^{−x²} dx tidak elementer tetapi dapat dihitung lewat deret. Latihan: tentukan cara untuk ∫ sin(x)/x dx. Kunci: ekspansikan sin x = ∑_{k=0}^∞ (−1)^k x^{2k+1}/(2k+1)!, bagi dengan x sehingga sin(x)/x = ∑_{k=0}^∞ (−1)^k x^{2k}/(2k+1)!, lalu integrasikan suku demi suku.</p>
   <h4>Batas Cakupan</h4>
@@ -2610,7 +2610,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret integran diperoleh dari deret baku lewat substitusi, misalnya e^{−x²} dari deret e^u dengan u = −x². Daerah berlakunya mengikuti substitusi itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada membentuk deret integran: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: pilih deret baku, tentukan substitusinya, tulis deret integrannya, lalu periksa daerah berlakunya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada membentuk deret integran: (1) nyatakan integran sebagai deret pangkat di dalam selang kekonvergenan; (2) jalankan prosedur inti: pilih deret baku, tentukan substitusinya, tulis deret integrannya, lalu periksa daerah berlakunya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: e^{−x²} = ∑ (−1)^k x^{2k}/k! yang berlaku untuk semua x. Latihan: susun deret untuk cos(x²). Kunci: substitusi u = x² pada cos u = ∑_{k=0}^∞ (−1)^k u^{2k}/(2k)! menghasilkan cos(x²) = ∑_{k=0}^∞ (−1)^k x^{4k}/(2k)! untuk semua x real.</p>
   <h4>Batas Cakupan</h4>
@@ -2638,7 +2638,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Integral tentu dihitung dengan mengintegrasikan setiap suku deret pada batas yang diberikan, lalu menjumlahkan hasilnya. Batas harus berada di dalam daerah kekonvergenan deret.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada integrasi suku demi suku pada integral tentu: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: integrasikan suku umumnya, terapkan batasnya, jumlahkan beberapa suku, lalu periksa besar sukunya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada integrasi suku demi suku pada integral tentu: (1) nyatakan integran sebagai deret pangkat di dalam selang kekonvergenan; (2) jalankan prosedur inti: integrasikan suku umumnya, terapkan batasnya, jumlahkan beberapa suku, lalu periksa besar sukunya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ∫ dari 0 sampai 1 e^{−x²} dx = 1 − 1/3 + 1/10 − 1/42 + ... ≈ 0,7429, sedangkan nilai acuannya 0,7468. Latihan: hitung dua suku berikutnya. Kunci: dua suku berikutnya adalah +x⁹/(9·4!) = +1/216 ≈ +0,00463 dan −x¹¹/(11·5!) = −1/1.320 ≈ −0,00076.</p>
   <h4>Batas Cakupan</h4>
@@ -2666,9 +2666,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Galat taksiran integral dibatasi oleh jumlah suku-suku yang dibuang setelah penghentian. Untuk deret berganti tanda, batasnya adalah suku pertama yang dibuang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada menaksir nilai integral dan batas galatnya: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: hentikan pada suku ke-N, ambil suku berikutnya sebagai batas galat, lalu tulis hasil beserta batasnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada menaksir nilai integral dan batas galatnya: (1) nyatakan integran sebagai deret pangkat di dalam selang kekonvergenan; (2) jalankan prosedur inti: hentikan pada suku ke-N, ambil suku berikutnya sebagai batas galat, lalu tulis hasil beserta batasnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫ dari 0 sampai 1 e^{−x²} dx dengan empat suku memberi 0,7429 dengan galat di bawah 0,005, dan suku kelima menurunkan galat ke bawah 0,0001. Latihan: tentukan banyak suku agar galat di bawah 10⁻⁴. Kunci: pada deret berganti tanda ini, suku ke-5 bernilai 1/216 ≈ 0,00463 dan suku ke-6 bernilai 1/1.320 ≈ 0,00076, sedangkan suku ke-7 bernilai 1/(13·720) = 1/9360 ≈ 0,000107 dan suku ke-8 bernilai 1/(15·5040) = 1/75600 &lt; 10⁻⁴; jadi diperlukan 7 suku (k = 0 sampai 6) untuk menjamin galat &lt; 10⁻⁴.</p>
+  <p>Contoh: ∫ dari 0 sampai 1 e^{−x²} dx dengan empat suku memberi 0,7429 dengan galat di bawah 0,005, dan suku kelima menurunkan galat ke bawah 0,0008 (yakni 1/1.320 ≈ 0,00076). Latihan: tentukan banyak suku agar galat di bawah 10⁻⁴. Kunci: pada deret berganti tanda ini, suku ke-5 bernilai 1/216 ≈ 0,00463 dan suku ke-6 bernilai 1/1.320 ≈ 0,00076, sedangkan suku ke-7 bernilai 1/(13·720) = 1/9360 ≈ 0,000107 dan suku ke-8 bernilai 1/(15·5040) = 1/75600 &lt; 10⁻⁴; jadi diperlukan 7 suku (k = 0 sampai 6) untuk menjamin galat &lt; 10⁻⁴.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai batas galat integral secara umum; batas deret berganti dianggap cukup.</p>
   <h4>Keterkaitan</h4>
@@ -2694,7 +2694,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Antiturunan yang tidak elementer dapat ditulis sebagai deret pangkat ditambah konstanta. Konstanta ditentukan oleh nilai antiturunan di titik acuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada menuliskan hasil integral sebagai deret: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: integrasikan deretnya, tentukan konstanta dari nilai di titik acuan, lalu tulis hasilnya beserta daerahnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada menuliskan hasil integral sebagai deret: (1) nyatakan integran sebagai deret pangkat di dalam selang kekonvergenan; (2) jalankan prosedur inti: integrasikan deretnya, tentukan konstanta dari nilai di titik acuan, lalu tulis hasilnya beserta daerahnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ∫ e^{−x²} dx = ∑ (−1)^k x^{2k+1}/((2k+1) k!) dengan konstanta nol di titik asal. Latihan: tulis antiturunan sin(x)/x sebagai deret. Kunci: ∫_0^x (sin t)/t dt = ∑_{k=0}^∞ (−1)^k x^{2k+1}/((2k + 1)·(2k + 1)!) dengan konstanta integrasi 0 di x = 0.</p>
   <h4>Batas Cakupan</h4>
@@ -3079,7 +3079,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret pangkat adalah deret fungsi, sehingga jumlah parsial, uji kekonvergenan, dan sifat kelinieran dari Buku 30 tetap berlaku. Perbedaannya terletak pada bentuk suku dan struktur daerahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada persamaan: keduanya deret fungsi suku: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: perlakukan deret pangkat sebagai deret fungsi, lalu terapkan uji yang sesuai pada titik atau selang tertentu. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada persamaan: keduanya deret fungsi suku: (1) identifikasi kelas deret yang dibandingkan serta bentuk domainnya; (2) jalankan prosedur inti: perlakukan deret pangkat sebagai deret fungsi, lalu terapkan uji yang sesuai pada titik atau selang tertentu. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ∑ x^k diuji dengan uji rasio sebagai deret bilangan pada x tetap. Latihan: uji ∑ x^k/2^k di x = 1. Kunci: di x = 1 deret menjadi ∑ 1/2^k, merupakan deret geometri dengan r = 1/2 &lt; 1 sehingga konvergen dengan jumlah 2.</p>
   <h4>Batas Cakupan</h4>
@@ -3107,7 +3107,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Daerah kekonvergenan deret pangkat selalu berbentuk selang berpusat di a dengan radius R. Deret fungsi umum tidak memiliki jaminan bentuk daerah seperti itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada perbedaan: daerah kekonvergenan berupa selang: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: tentukan pusat dan radiusnya, tulis selangnya, lalu bandingkan dengan deret fungsi umum yang daerahnya sembarang. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada perbedaan: daerah kekonvergenan berupa selang: (1) identifikasi kelas deret yang dibandingkan serta bentuk domainnya; (2) jalankan prosedur inti: tentukan pusat dan radiusnya, tulis selangnya, lalu bandingkan dengan deret fungsi umum yang daerahnya sembarang. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret ∑ x^k/k² konvergen pada selang [−1, 1]. Latihan: bandingkan dengan deret fungsi yang daerahnya hanya titik rasional. Kunci: daerah kekonvergenan deret pangkat selalu berbentuk titik tunggal, selang terbatas, atau seluruh garis real (terhubung), sedangkan deret fungsi umum bisa konvergen hanya pada himpunan titik terpisah.</p>
   <h4>Batas Cakupan</h4>
@@ -3135,7 +3135,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada deret pangkat, turunan dan integrasi suku demi suku dijamin di dalam radius. Pada deret fungsi umum, penukaran seperti itu tidak dijamin tanpa syarat tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada perbedaan: operasi yang dijamin: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: periksa apakah deretnya deret pangkat, bila ya operasi penukaran boleh dipakai di dalam radius. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada perbedaan: operasi yang dijamin: (1) identifikasi kelas deret yang dibandingkan serta bentuk domainnya; (2) jalankan prosedur inti: periksa apakah deretnya deret pangkat, bila ya operasi penukaran boleh dipakai di dalam radius. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: turunan ∑ x^k sah untuk |x| &lt; 1, sedangkan deret fungsi umum belum tentu. Latihan: jelaskan mengapa sifat ini memudahkan perhitungan. Kunci: di dalam selang terbuka |x − a| &lt; R, turunan dan integral deret pangkat dijamin sah suku demi suku tanpa perlu membuktikan kekonvergenan seragam dari awal pada tiap soal.</p>
   <h4>Batas Cakupan</h4>
@@ -3163,7 +3163,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret pangkat suatu fungsi memiliki koefisien tunggal, sehingga fungsi dan deretnya saling menentukan. Deret fungsi umum tidak memiliki sifat ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada perbedaan: ketunggalan koefisien: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: bandingkan koefisien dua deret pangkat, lalu simpulkan kesamaannya bila fungsinya sama. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada perbedaan: ketunggalan koefisien: (1) identifikasi kelas deret yang dibandingkan serta bentuk domainnya; (2) jalankan prosedur inti: bandingkan koefisien dua deret pangkat, lalu simpulkan kesamaannya bila fungsinya sama. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dua penulisan 1/(1 − x) sebagai deret pangkat harus memiliki koefisien sama. Latihan: jelaskan akibatnya pada penentuan deret Taylor. Kunci: karena representasi deret pangkat tunggal, koefisien c_k harus selalu sama dengan f^{(k)}(a)/k! sehingga deret Taylor suatu fungsi bersifat unik.</p>
   <h4>Batas Cakupan</h4>
@@ -3191,7 +3191,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret pangkat berada di antara deret bilangan dan deret fungsi umum: ia deret fungsi dengan struktur sangat teratur. Deret Fourier memiliki struktur lain dan dibahas pada Buku 34.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan pada kedudukan deret pangkat di antara deret lain: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: urutkan jenis deret dari yang paling khusus ke paling umum, tempatkan deret pangkat, lalu tandai ciri pembeda tiap tingkat. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
+  <p>Langkah penerapan pada kedudukan deret pangkat di antara deret lain: (1) identifikasi kelas deret yang dibandingkan serta bentuk domainnya; (2) jalankan prosedur inti: urutkan jenis deret dari yang paling khusus ke paling umum, tempatkan deret pangkat, lalu tandai ciri pembeda tiap tingkat. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret bilangan adalah kasus khusus, deret pangkat lebih umum, deret Fourier memakai basis trigonometri. Latihan: tempatkan deret Taylor dalam urutan itu. Kunci: deret Taylor merupakan kelas khusus deret pangkat yang koefisiennya dibangun langsung dari turunan fungsi di pusat, sehingga urutannya: deret bilangan ⊂ deret pangkat (termasuk deret Taylor) ⊂ deret fungsi umum.</p>
   <h4>Batas Cakupan</h4>
