@@ -25,13 +25,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Uang saku mingguan adalah jumlah dana yang dialokasikan untuk memenuhi kebutuhan pribadi pelajar selama satu minggu sekolah atau tujuh hari penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Saku_mingguan = (Biaya_harian x Hari_aktif) + Tabungan_mingguan.</p>
+  <p>Langkah: (1) Jumlahkan biaya harian tetap (ongkos + jajan); (2) Kalikan dengan hari aktif sekolah; (3) Tambahkan target tabungan mingguan. Rumus: Saku_mingguan = (Biaya_harian x Hari_aktif) + Tabungan_mingguan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ongkos angkot PP Rp10.000/hari dan uang jajan Rp15.000/hari untuk 5 hari sekolah, ditambah target tabungan Rp25.000/minggu. Saku_mingguan = ((10.000 + 15.000) x 5) + 25.000 = 125.000 + 25.000 = Rp150.000. Latihan: Jika hari aktif menjadi 6 hari dengan ongkos Rp8.000/hari, jajan Rp12.000/hari, dan tabungan Rp30.000, berapa uang saku mingguannya? Kunci: ((8.000 + 12.000) x 6) + 30.000 = 120.000 + 30.000 = Rp150.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada uang saku pribadi pelajar, bukan anggaran belanja keluarga penuh (dibahas di Bab 17).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar alokasi pos pada Subbab 1B; merujuk pada OJK, Buku Saku Cerdas Mengelola Keuangan (2021), Bab II, dan Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi dasar alokasi pos pada Subbab 1B; merujuk pada OJK, Buku Saku Cerdas Mengelola Keuangan (2021), Bab II, dan Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan biaya harian dengan 7 hari padahal sekolah hanya 5 hari sehingga anggaran menggelembung.</p>
 
@@ -81,7 +81,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sisa uang saku adalah selisih antara dana awal yang diterima pada awal pekan dan total pengeluaran yang terjadi hingga akhir pekan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sisa = Saku_awal - Sum(Pengeluaran_harian).</p>
+  <p>Langkah: (1) Jumlahkan seluruh pengeluaran harian selama pekan berjalan; (2) Kurangkan total pengeluaran dari saku awal siap pakai (di luar tabungan); (3) Tentukan status surplus (+) atau defisit (-). Rumus: Sisa = Saku_awal - Sum(Pengeluaran_harian).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saku awal (di luar tabungan Rp30.000 yang sudah disimpan) adalah Rp120.000. Pengeluaran Senin–Jumat berturut-turut: Rp22.000, Rp25.000, Rp18.000, Rp30.000, dan Rp15.000. Total keluar = 22.000 + 25.000 + 18.000 + 30.000 + 15.000 = Rp110.000. Sisa = 120.000 - 110.000 = Rp10.000 (surplus). Latihan: Jika pada hari Kamis pengeluaran sebenarnya Rp45.000 (bukan Rp30.000), berapa sisa akhirnya? Kunci: Total keluar = Rp125.000; Sisa = 120.000 - 125.000 = -Rp5.000 (defisit Rp5.000).</p>
   <h4>Batas Cakupan</h4>
@@ -109,7 +109,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Catatan pemakaian uang saku adalah tabel kronologis arus kas masuk dan keluar selama satu minggu dengan saldo akhir yang terpantau.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Saldo_baru = Saldo_sebelumnya + Masuk - Keluar.</p>
+  <p>Langkah: (1) Catat tanggal dan uraian setiap transaksi; (2) Isi kolom masuk atau keluar; (3) Perbarui saldo berjalan dengan rumus: Saldo_baru = Saldo_sebelumnya + Masuk - Keluar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saldo awal Senin Rp120.000. Senin keluar ongkos Rp10.000 dan bakso Rp12.000 -&gt; Saldo Senin = 120.000 - 22.000 = Rp98.000. Selasa keluar ongkos Rp10.000 dan buku tulis Rp15.000 -&gt; Saldo Selasa = 98.000 - 25.000 = Rp73.000. Latihan: Jika Rabu menerima tambahan Rp20.000 dari hadiah lomba lalu jajan Rp18.000, berapa saldo akhir Rabu? Kunci: 73.000 + 20.000 - 18.000 = Rp75.000.</p>
   <h4>Batas Cakupan</h4>
@@ -200,13 +200,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Daftar belanja terestimasi adalah tabel rencana pembelian kebutuhan rumah tangga yang memuat nama barang, kuantitas, satuan, dan perkiraan harga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi_total = Sum(Kuantitas_i x Perkiraan_harga_i).</p>
+  <p>Langkah: (1) Kelompokkan daftar barang beserta kuantitas dan satuannya; (2) Kalikan kuantitas dengan perkiraan harga satuan; (3) Jumlahkan seluruh subtotal: Estimasi_total = Sum(Kuantitas_i x Perkiraan_harga_i).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Daftar belanja: 2 kg beras (@Rp15.000 = Rp30.000), 1 kg telur (@Rp28.000 = Rp28.000), 1 liter minyak goreng (Rp18.000), dan 3 ikat bayam (@Rp4.000 = Rp12.000). Estimasi total = 30.000 + 28.000 + 18.000 + 12.000 = Rp88.000. Latihan: Tambah 0,5 kg bawang merah dengan perkiraan harga Rp40.000/kg ke daftar di atas. Berapa estimasi total baru? Kunci: Tambahan = 0,5 x 40.000 = Rp20.000; Total baru = 88.000 + 20.000 = Rp108.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada pembelian konsumen rumah tangga, bukan pengadaan stok pedagang (Buku 24).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan langsung saat membaca harga di Subbab 2B; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi acuan langsung saat membaca harga di Subbab 2B; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis daftar barang tanpa mencantumkan kuantitas sehingga sulit memperkirakan jumlah uang yang harus dibawa.</p>
 
@@ -284,7 +284,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penghitungan total belanja adalah penjumlahan seluruh subtotal barang yang dibeli dalam satu transaksi pasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Total_belanja = Sum(Kuantitas_aktual_i x Harga_sepakat_i).</p>
+  <p>Langkah: (1) Kalikan kuantitas aktual dengan harga sepakat untuk tiap item; (2) Kelompokkan penjumlahan ke puluhan ribu bulat; (3) Jumlahkan seluruhnya: Total_belanja = Sum(Kuantitas_aktual_i x Harga_sepakat_i).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Belanjaan aktual: 2 kg beras @Rp14.500 (Rp29.000), 1,5 kg telur @Rp28.000 (Rp42.000), 3 ikat sayur Rp10.000, dan tempe 4 papan @Rp3.500 (Rp14.000). Kelompokkan: (29.000 + 42.000) + (10.000 + 14.000) = 71.000 + 24.000 = Rp95.000. Latihan: Tambah beli 250 g bawang putih (harga Rp48.000/kg) dan kerupuk Rp7.000. Berapa total belanja sekarang? Kunci: Bawang = 0,25 x 48.000 = Rp12.000; Total = 95.000 + 12.000 + 7.000 = Rp114.000.</p>
   <h4>Batas Cakupan</h4>
@@ -353,7 +353,7 @@
   <h4>Batas Cakupan</h4>
   <p>Mengacu pada format struk ritel dan restoran umum di Indonesia.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan data struk untuk dihitung ulang pada Subbab 3B serta merujuk Subbab 3F–3G; merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.3, dan UU No. 1 Tahun 2022 (UU HKPD).</p>
+  <p>Menyiapkan data struk untuk dihitung ulang pada Subbab 3B serta merujuk Subbab 3F–3G; merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.3, UU No. 1 Tahun 2022 (UU HKPD), dan PMK No. 131 Tahun 2024.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira baris 'PPN Included' di bagian bawah struk minimarket masih harus ditambahkan lagi ke total tagihan.</p>
 
@@ -381,7 +381,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengecekan poin loyalitas non-rupiah.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghasilkan temuan selisih yang dianalisis pada Subbab 3C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menghasilkan temuan selisih yang dianalisis pada Subbab 3C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya melihat angka total paling bawah tanpa memeriksa apakah barang terpindai dua kali (double scan).</p>
 
@@ -465,7 +465,7 @@
   <h4>Batas Cakupan</h4>
   <p>Catatan ringkas untuk arsip pengeluaran rumah tangga.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup siklus audit Subbab 3A–3D sebelum penerapan di Subbab 3F–3G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menutup siklus audit Subbab 3A–3D sebelum penerapan di Subbab 3F–3G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis kesimpulan tanpa mencantumkan angka nominal selisih yang ditemukan.</p>
 
@@ -493,7 +493,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk pembagian tagihan bersama tanpa voucher pribadi sepihak.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Subbab 3A ke interaksi sosial harian; merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.3, dan UU No. 1 Tahun 2022 (UU HKPD).</p>
+  <p>Mengaplikasikan Subbab 3A ke interaksi sosial harian; merujuk pada Marecek dkk., Prealgebra 2e, OpenStax (2020), §6.3, UU No. 1 Tahun 2022 (UU HKPD), dan PMK No. 131 Tahun 2024.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi rata grand total tanpa memperhatikan perbedaan harga pesanan yang jauh.</p>
 
@@ -612,7 +612,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk pembelian tunai pada saat yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan hasil perbandingan untuk diaudit di Subbab 4D; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menyiapkan hasil perbandingan untuk diaudit di Subbab 4D; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil kesimpulan hanya dari satu barang termurah tanpa menjumlahkan seluruh daftar belanja.</p>
 
@@ -703,7 +703,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menggunakan sistem iuran sama rata per anggota, bukan iuran progresif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar proyeksi kas di Subbab 5B dan penerapan di Subbab 5F; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi dasar proyeksi kas di Subbab 5B dan penerapan di Subbab 5F; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi dengan jumlah minggu sehingga menghasilkan iuran satu bulan penuh sebagai iuran mingguan.</p>
 
@@ -787,7 +787,7 @@
   <h4>Batas Cakupan</h4>
   <p>Setiap pengeluaran wajib memiliki keterangan jelas agar dapat diaudit.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 5C menuju audit pembukuan di Subbab 5E; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Melanjutkan Subbab 5C menuju audit pembukuan di Subbab 5E; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangkan pengeluaran yang belum dibayar (masih rencana) dari saldo kas tunai.</p>
 
@@ -878,7 +878,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan biaya kepemilikan atau servis kendaraan pribadi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar penghitungan biaya bulanan di Subbab 6B; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi dasar penghitungan biaya bulanan di Subbab 6B; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengalikan tarif satu arah dengan 2 saat menghitung biaya harian pulang-pergi.</p>
 
@@ -1025,7 +1025,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menggunakan satuan desimal komersial 1 GB = 1.000 MB agar selaras dengan informasi operator telekomunikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar hitung tarif per GB di Subbab 7B serta diperluas ke Subbab 7F–7G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi dasar hitung tarif per GB di Subbab 7B serta diperluas ke Subbab 7F–7G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan angka total iklan (25 GB) sebagai pembagi padahal 10 GB-nya tidak pernah terpakai.</p>
 
@@ -1256,7 +1256,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memperhitungkan bunga peluang (opportunity cost) atas uang yang dibayar di muka.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan biaya tahunan untuk dibandingkan di Subbab 8C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menyiapkan biaya tahunan untuk dibandingkan di Subbab 8C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan uang deposit yang bersifat kembali sebagai biaya pengeluaran permanen setahun.</p>
 
@@ -1364,7 +1364,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Iuran_penghuni = (Sewa_kontrakan + Utilitas_bulanan) / Jumlah_penghuni (jika kamar setara).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tiga mahasiswa mengontrak rumah Rp24.000.000/tahun (Rp2.000.000/bulan) dengan biaya Wi-Fi Rp210.000/bulan dan listrik-air bulan ini Rp390.000. Total biaya bulan ini = 2.000.000 + 210.000 + 390.000 = Rp2.600.000? Hitung teliti: 2.000.000 + 600.000 = Rp2.600.000, dibagi 3 orang = Rp866.667 (dibulatkan Rp867.000/orang, sisa Rp1.000 masuk kas rumah). Latihan: Jika kamar utama ber-AC lebih besar menanggung 40% sewa pokok dan 2 kamar lain masing-masing 30%, sementara utilitas Rp600.000 dibagi rata 3 orang, berapa bayar penghuni kamar utama? Kunci: Sewa = 40% x 2.000.000 = Rp800.000; Utilitas = 600.000 / 3 = Rp200.000; Total = Rp1.000.000.</p>
+  <p>Contoh: Tiga mahasiswa mengontrak rumah Rp24.000.000/tahun (Rp2.000.000/bulan) dengan biaya Wi-Fi Rp210.000/bulan dan listrik-air bulan ini Rp390.000. Total biaya bulan ini = 2.000.000 + 210.000 + 390.000 = Rp2.600.000, dibagi 3 orang = Rp866.667 (dibulatkan Rp867.000/orang, sisa Rp1.000 masuk kas rumah). Latihan: Jika kamar utama ber-AC lebih besar menanggung 40% sewa pokok dan 2 kamar lain masing-masing 30%, sementara utilitas Rp600.000 dibagi rata 3 orang, berapa bayar penghuni kamar utama? Kunci: Sewa = 40% x 2.000.000 = Rp800.000; Utilitas = 600.000 / 3 = Rp200.000; Total = Rp1.000.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembagian mengikuti kesepakatan kontrak internal penghuni.</p>
   <h4>Keterkaitan</h4>
@@ -1459,7 +1459,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menggunakan sistem pembayaran tepat waktu tanpa denda atau pelunasan dipercepat dengan penalti.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan tabel angsuran untuk diperiksa pada Subbab 9D; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menyiapkan tabel angsuran untuk diperiksa pada Subbab 9D; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangkan total cicilan yang sudah dibayar (7 x 560.000 = Rp3.920.000) langsung dari total pokok Rp6.000.000.</p>
 
@@ -1550,7 +1550,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada arisan konvensional tanpa sistem lelang potongan atau bunga.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar hitung durasi siklus di Subbab 10B serta Subbab 10F–10G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi dasar hitung durasi siklus di Subbab 10B serta Subbab 10F–10G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur uang kas konsumsi ke dalam perhitungan uang perolehan pemenang arisan.</p>
 
@@ -1753,7 +1753,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menggunakan pembagi standar darat 6.000 (untuk kargo udara tertentu dipakai 5.000).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengali utama saat membaca tabel tarif di Subbab 11B; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi pengali utama saat membaca tabel tarif di Subbab 11B; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menimbang berat di timbangan dapur tanpa mengukur panjang x lebar x tinggi kardus yang besar.</p>
 
@@ -1900,7 +1900,7 @@
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada golongan pelanggan rumah tangga (R-1).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi data input untuk menghitung selisih pemakaian di Subbab 12B dan Subbab 12F; merujuk pada penetapan tarif PLN oleh Kementerian ESDM (Permen ESDM 28/2016 jo. 8/2023) dan Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menjadi data input untuk menghitung selisih pemakaian di Subbab 12B dan Subbab 12F; merujuk pada penetapan tarif PLN oleh Kementerian ESDM (Permen ESDM 28/2016 jo. 8/2023) dan Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Tertukar antara daya dalam Watt (W) dan energi dalam kWh tanpa membagi 1.000.</p>
 
@@ -1980,7 +1980,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hemat_kWh_bln = (Delta_Watt x Jam_hari x 30) / 1.000; Hemat_Rp = Hemat_kWh_bln x Tarif_kWh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengganti 5 lampu lama @40 W menjadi LED @10 W (hemat 30 W per lampu, total Delta_Watt = 150 W) yang menyala 6 jam/hari selama 30 hari pada tarif Rp1.444,70/kWh. Hemat_kWh = (150 x 6 x 30) / 1.000 = 27 kWh/bulan. Hemat_Rp = 27 x 1.444,70 = Rp39.009/bulan (belum termasuk PBJT). Jika harga 5 lampu LED Rp150.000, modal kembali dalam 150.000 / 39.009 = ~3,85 bulan! Latihan: Mengurangi pemakaian setrika 350 W dari 1 jam/hari menjadi hanya 2 jam/minggu (8 jam/bulan dari 30 jam/bulan). Berapa kWh dihemat per bulan? Kunci: Selisih jam = 30 - 8 = 22 jam; Hemat_kWh = (350 x 22) / 1.000 = 7,7 kWh/bulan.</p>
+  <p>Contoh: Mengganti 5 lampu lama @40 W menjadi LED @10 W (hemat 30 W per lampu, total Delta_Watt = 150 W) yang menyala 6 jam/hari selama 30 hari pada tarif Rp1.444,70/kWh. Hemat_kWh = (150 x 6 x 30) / 1.000 = 27 kWh/bulan. Hemat_Rp = 27 x 1.444,70 = Rp39.006,90/bulan (~Rp39.007/bulan, belum termasuk PBJT). Jika harga 5 lampu LED Rp150.000, modal kembali dalam 150.000 / 39.007 = ~3,85 bulan! Latihan: Mengurangi pemakaian setrika 350 W dari 1 jam/hari menjadi hanya 2 jam/minggu (8 jam/bulan dari 30 jam/bulan). Berapa kWh dihemat per bulan? Kunci: Selisih jam = 30 - 8 = 22 jam; Hemat_kWh = (350 x 22) / 1.000 = 7,7 kWh/bulan.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan penghematan berbasis daya tertera pada label alat.</p>
   <h4>Keterkaitan</h4>
@@ -2008,7 +2008,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek: Meter_tagihan &lt;= Meter_fisik_saat_ini; Delta_kWh_lonjakan ~ kWh_alat_tambahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tagihan tiba-tiba melonjak dari 180 kWh menjadi 380 kWh (naik 200 kWh). Setelah dicek ke kWh meter di dinding rumah, angka saat ini baru menunjuk 4.585 (padahal di tagihan tercetak meter akhir 4.795!). Terbukti ada salah baca 1 digit (seharusnya 4.595 atau 4.585), sehingga pemilik rumah dapat mengajukan koreksi foto meter ke PLN. Latihan: Jika angka meter fisik memang naik 120 kWh karena baru memasang pemanas air 600 W yang menyala 2 jam/hari (30 hari), apakah kenaikan 120 kWh wajar? Kunci: Pemakaian pemanas air = (600 x 2 x 30) / 1.000 = 36 kWh; masih ada sisa kenaikan 84 kWh yang perlu dicek dari alat lain atau kebocoran instalasi.</p>
+  <p>Contoh: Tagihan tiba-tiba melonjak dari 180 kWh menjadi 380 kWh (naik 200 kWh) dengan angka meter awal 4.415 kWh. Setelah dicek ke kWh meter di dinding rumah, angka fisik saat ini baru menunjuk 4.595 kWh (pemakaian sebenarnya 4.595 - 4.415 = 180 kWh), sedangkan di tagihan tercetak 4.795 kWh (salah baca 1 digit ratusan dari 5 menjadi 7, selisih tepat 200 kWh), sehingga pemilik rumah dapat mengajukan koreksi foto meter ke PLN. Latihan: Jika angka meter fisik memang naik 120 kWh karena baru memasang pemanas air 600 W yang menyala 2 jam/hari (30 hari), apakah kenaikan 120 kWh wajar? Kunci: Pemakaian pemanas air = (600 x 2 x 30) / 1.000 = 36 kWh; masih ada sisa kenaikan 84 kWh yang perlu dicek dari alat lain atau kebocoran instalasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Audit tingkat konsumen rumah tangga sebelum pengaduan teknis ke penyedia listrik.</p>
   <h4>Keterkaitan</h4>
@@ -2103,7 +2103,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar cadangan porsi 10% untuk acara keluarga umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan daftar Subbab 13A dengan penjumlahan total di Subbab 13C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menghubungkan daftar Subbab 13A dengan penjumlahan total di Subbab 13C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli tepat sejumlah undangan tanpa cadangan porsi atau membulatkan jumlah dus minuman ke bawah.</p>
 
@@ -2334,7 +2334,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada harga tertera saat pengamatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup siklus inti Bab 14 menuju penerapan di Subbab 14F–14G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menutup siklus inti Bab 14 menuju penerapan di Subbab 14F–14G; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis kesimpulan hanya menyebut harga total kemasan tanpa menyertakan harga per satuan ukurannya.</p>
 
@@ -2386,7 +2386,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan rasio selalu berbentuk Rupiah / Satuan_isi (makin kecil makin murah).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Siswa menghitung: 'Sabun A 500 mL Rp20.000 -&gt; 500 / 20.000 = 0,025. Sabun B 800 mL Rp28.000 -&gt; 800 / 28.000 = 0,0286. Karena 0,025 lebih kecil, Sabun A lebih murah.' Koreksi: Pembagian terbalik! Angka 0,025 dan 0,0286 adalah mL per rupiah (di mana nilai lebih besar justru lebih banyak dapatnya!). Dengan rumus benar (Rp/mL): Sabun A = 20.000 / 500 = Rp40/mL; Sabun B = 28.000 / 800 = Rp35/mL. Jadi Sabun B yang lebih murah! Latihan: Periksa: 'Gula 500 g Rp9.000 vs 1 kg Rp17.500. Karena 9.000 &lt; 17.500, kemasan 500 g lebih murah.' Kunci: Salah! Belum disamakan ke 1 kg: 500 g Rp9.000 setara Rp18.000/kg, jadi kemasan 1 kg (Rp17.500/kg) lebih murah Rp500/kg.</p>
+  <p>Contoh: Siswa menghitung: 'Sabun A 500 mL Rp20.000 -&gt; 500 / 20.000 = 0,025. Sabun B 800 mL Rp28.000 -&gt; 800 / 28.000 = 0,0286. Karena 0,025 lebih kecil, Sabun A lebih murah.' Koreksi: Pembagian terbalik! Angka 0,025 dan 0,0286 adalah mL per rupiah (di mana nilai lebih besar justru lebih banyak dapatnya!). Dengan rumus benar (Rp/mL): Sabun A = 20.000 / 500 = Rp40/mL; Sabun B = 28.000 / 800 = Rp35/mL. Jadi Sabun B yang lebih murah! Latihan: Periksa: 'Sampo botol 170 mL Rp20.400 vs botol 340 mL Rp37.400. Karena 20.400 &lt; 37.400, botol 170 mL lebih murah.' Kunci: Salah! Belum disamakan ke 340 mL (atau per mL): 2 botol 170 mL (= 340 mL) berharga 2 x 20.400 = Rp40.800 (Rp120/mL), sehingga botol 340 mL (Rp37.400 atau Rp110/mL) lebih hemat Rp3.400.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk perbandingan unit price dua produk atau lebih.</p>
   <h4>Keterkaitan</h4>
@@ -2509,7 +2509,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk audit langsung sepulang belanja.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan laporan ringkas belanja di Subbab 15E; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menyiapkan laporan ringkas belanja di Subbab 15E; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa memasukkan biaya parkir atau kantong belanja Rp500–Rp2.000 saat mencocokkan sisa dompet.</p>
 
@@ -2656,7 +2656,7 @@
   <h4>Batas Cakupan</h4>
   <p>Proyeksi rata-rata mengasumsikan pola hari kerja dan akhir pekan terwakili secara proporsional.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan data Subbab 16B menuju pemeriksaan konsistensi di Subbab 16D; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menghubungkan data Subbab 16B menuju pemeriksaan konsistensi di Subbab 16D; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Memproyeksikan biaya sewa rumah yang dibayar sekali sebulan ke dalam rata-rata harian lalu mengalikannya 30 lagi.</p>
 
@@ -2775,7 +2775,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tabungan yang dipindahkan ke rekening terpisah dihitung sebagai pos alokasi keluar dari kas belanja.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan data perbandingan anggaran vs realisasi untuk disajikan pada Subbab 17C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menyiapkan data perbandingan anggaran vs realisasi untuk disajikan pada Subbab 17C; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung selisih anggaran tanpa tanda positif/negatif sehingga tidak terlihat pos mana yang hemat dan pos mana yang jebol.</p>
 
@@ -3006,7 +3006,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk seluruh soal dalam Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan prosedur audit dari Bab 3, Bab 15, dan Bab 17 pada hasil Bab 18; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022).</p>
+  <p>Menerapkan prosedur audit dari Bab 3, Bab 15, dan Bab 17 pada hasil Bab 18; merujuk pada Dicky Susanto dkk., Matematika SMP/MTs Kelas VII (2022, Bab 1–3 Bilangan &amp; Rasio).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengecek ulang komponen persentase kecil seperti PBJT 5% atau premi asuransi 0,2%.</p>
 
@@ -3101,10 +3101,11 @@
 <h2>Daftar Pustaka</h2>
 <ul>
   <li>As'ari, A. R., Tohir, M., Valentino, E., Imron, Z., &amp; Taufiq, I. (2017). <em>Matematika untuk SMP/MTs Kelas VII Semester 2</em> (Edisi Revisi, ISBN 978-602-282-984-3 / 978-602-282-986-7, Bab 6 Aritmetika Sosial). Jakarta: Pusat Kurikulum dan Perbukuan Kemendikbud.</li>
+  <li>Kementerian Keuangan RI. (2024). <em>Peraturan Menteri Keuangan Nomor 131 Tahun 2024 tentang Perlakuan Pajak Pertambahan Nilai atas Impor dan Penyerahan Barang/Jasa Kena Pajak</em>. Jakarta: Kementerian Keuangan RI.</li>
   <li>Kementerian Energi dan Sumber Daya Mineral (ESDM) &amp; PT PLN (Persero). (2023). <em>Permen ESDM No. 28 Tahun 2016 jo. Permen ESDM No. 8 Tahun 2023 tentang Tarif Tenaga Listrik yang Disediakan oleh PT PLN (Persero)</em>. Jakarta: Kementerian ESDM RI.</li>
   <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em> (§5.6 Ratios and Rate; §6.2 Solve General Applications of Percent; §6.3 Solve Sales Tax, Commission, and Discount Applications; §6.4 Solve Simple Interest Applications). Houston: OpenStax.</li>
   <li>Otoritas Jasa Keuangan (OJK). (2021). <em>Buku Saku Cerdas Mengelola Keuangan</em> (Bab I–II &amp; Bab VI Perencanaan Keuangan Keluarga dan Batas Rasio Utang Sehat). Jakarta: OJK.</li>
   <li>Republik Indonesia. (2022). <em>Undang-Undang Nomor 1 Tahun 2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (UU HKPD — Pajak Barang dan Jasa Tertentu / PBJT)</em>. Jakarta: Lembaran Negara RI.</li>
-  <li>Susanto, D., Sihombing, S., Radjawane, M. M., dkk. (2022). <em>Matematika untuk SMP/MTs Kelas VII</em> (ISBN 978-602-244-883-9). Jakarta: Pusat Perbukuan Kemendikbudristek.</li>
+  <li>Susanto, D., Sihombing, S., Radjawane, M. M., dkk. (2022). <em>Matematika untuk SMP/MTs Kelas VII</em> (ISBN 978-602-244-883-9, Bab 1 Bilangan Bulat, Bab 2 Bilangan Rasional, Bab 3 Rasio). Jakarta: Pusat Perbukuan Kemendikbudristek.</li>
   <li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2013). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (8th ed., Ch. 17 Developing Concepts of Decimals and Percents; Ch. 18 Proportional Reasoning). Boston: Pearson.</li>
 </ul>
