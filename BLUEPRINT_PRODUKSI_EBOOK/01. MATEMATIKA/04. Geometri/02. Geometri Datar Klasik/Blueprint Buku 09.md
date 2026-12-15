@@ -540,7 +540,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) pilih segitiga dengan dua sisi diketahui; (2) hitung kuadrat sisi sekutu $BD^2$; (3) gunakan $BD^2$ langsung pada segitiga kedua untuk mencari sisi target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\triangle ABD$ siku-siku di $A$ dengan $AB = 6$ dan $AD = 8$, sehingga hipotenusa sekutunya $BD = 10$. Jika $\triangle BCD$ siku-siku di $C$ dengan $CD = 6$, maka sisi tegak $BC = \sqrt{10^2 - 6^2} = \sqrt{64} = 8$. Latihan: Pada trapesium siku-siku atau layang-layang siku-siku, diketahui $PQ = 9, QR = 12$ ($ngle Q = 90^\circ$) dan $RS = 8$ ($ngle S = 90^\circ$ dengan hipotenusa sekutu $PR$). Hitung $PS$. (Kunci: $PR = 15$, $PS = \sqrt{225 - 64} = \sqrt{161}$).</p>
+  <p>Contoh: $\triangle ABD$ siku-siku di $A$ dengan $AB = 6$ dan $AD = 8$, sehingga hipotenusa sekutunya $BD = 10$. Jika $\triangle BCD$ siku-siku di $C$ dengan $CD = 6$, maka sisi tegak $BC = \sqrt{10^2 - 6^2} = \sqrt{64} = 8$. Latihan: Pada trapesium siku-siku atau layang-layang siku-siku, diketahui $PQ = 9, QR = 12$ ($\angle Q = 90^\circ$) dan $RS = 8$ ($\angle S = 90^\circ$ dengan hipotenusa sekutu $PR$). Hitung $PS$. (Kunci: $PR = 15$, $PS = \sqrt{225 - 64} = \sqrt{161}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada bangun datar dua segitiga bersekutu dengan sudut siku-siku yang diberikan eksplisit; pemakaian garis bantu pada trapesium penuh dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -716,7 +716,7 @@
     <li>Penggunaan tanda biimplikasi $\iff$ pada segitiga datar Euclid</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam geometri Euclid, pernyataan "$ngle C = 90^\circ$" dan "$a^2 + b^2 = c^2$" membentuk biimplikasi: $a^2 + b^2 = c^2$ merupakan syarat perlu sekaligus syarat cukup bagi $\triangle ABC$ untuk siku-siku di $C$.</p>
+  <p>Dalam geometri Euclid, pernyataan "$\angle C = 90^\circ$" dan "$a^2 + b^2 = c^2$" membentuk biimplikasi: $a^2 + b^2 = c^2$ merupakan syarat perlu sekaligus syarat cukup bagi $\triangle ABC$ untuk siku-siku di $C$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah analisis logika: (1) tentukan apakah diketahui sudut $90^\circ$ dan dicari panjang (gunakan teorema maju); (2) atau diketahui tiga panjang sisi dan diuji sudutnya (gunakan kebalikan teorema).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1723,7 +1723,12 @@
   <p><strong>Catatan:</strong> Menegaskan bahwa pengujian $c^2$ versus $a^2 + b^2$ hanya bermakna jika ketiga ruas garis benar-benar dapat membentuk segitiga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyaring himpunan tiga panjang sisi menggunakan ketidaksamaan segitiga sebelum mengklasifikasikan jenis sudutnya.</p>
-  <h4>Poin bahasan</h4><p>['Syarat eksistensi segitiga: $a + b > c$ untuk sisi terurut $a \\le b \\le c$', 'Bahaya menguji $c^2 > a^2 + b^2$ pada tiga segmen yang tidak menutup menjadi segitiga', 'Contoh tandingan seperti $(2, 3, 6)$']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat eksistensi segitiga: $a + b > c$ untuk sisi terurut $a \le b \le c$</li>
+    <li>Bahaya menguji $c^2 > a^2 + b^2$ pada tiga segmen yang tidak menutup menjadi segitiga</li>
+    <li>Contoh tandingan seperti $(2, 3, 6)$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk tiga panjang sisi terurut $a \le b \le c$, segitiga hanya eksis apabila $a + b > c$. Jika $a + b \le c$, ketiga segmen gagal membentuk segitiga sekalipun $c^2 > a^2 + b^2$ terpenuhi secara aritmetika.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur wajib: (1) urutkan $a \le b \le c$; (2) uji $a + b > c$; (3) jika gagal, nyatakan "bukan segitiga" dan hentikan pengujian kuadrat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diberikan panjang $3, 4, 8$. Secara aljabar $8^2 = 64 > 3^2 + 4^2 = 25$, namun $3 + 4 = 7 < 8$ sehingga segitiga tidak mungkin terbentuk. Latihan: Tentukan apakah segmen $(5, 7, 12)$ dan $(5, 7, 11)$ membentuk segitiga sebelum menguji kuadratnya. (Kunci: $(5,7,12)$ bukan segitiga karena $5+7=12$; $(5,7,11)$ membentuk segitiga).</p>
@@ -1737,7 +1742,12 @@
   <p><strong>Catatan:</strong> Menunjukkan alasan geometris mengapa kuadrat sisi terpanjang lebih kecil daripada jumlah kuadrat dua sisi lainnya menandakan semua sudut $< 90^\circ$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menggunakan kriteria $c^2 < a^2 + b^2$ untuk mengidentifikasi segitiga lancip.</p>
-  <h4>Poin bahasan</h4><p>['Perubahan panjang sisi di depan sudut $\\gamma$ saat $\\gamma$ diperkecil di bawah $90^\\circ$', 'Syarat cukup semua sudut lancip: $c^2 < a^2 + b^2$ dengan $c$ sisi terpanjang', 'Pengujian pada segitiga sama sisi dan segitiga lancip umum']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perubahan panjang sisi di depan sudut $\gamma$ saat $\gamma$ diperkecil di bawah $90^\circ$</li>
+    <li>Syarat cukup semua sudut lancip: $c^2 < a^2 + b^2$ dengan $c$ sisi terpanjang</li>
+    <li>Pengujian pada segitiga sama sisi dan segitiga lancip umum</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $a \le b \le c$ memenuhi $a + b > c$ dan $c^2 < a^2 + b^2$, maka sudut terbesar $\gamma$ di depan $c$ kurang dari $90^\circ$, sehingga ketiga sudutnya lancip (segitiga lancip).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) urutkan $a \le b \le c$ dan pastikan $a + b > c$; (2) hitung $c^2$ dan $a^2 + b^2$; (3) jika $c^2 < a^2 + b^2$, simpulkan segitiga lancip.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Uji $(6, 7, 8)$. Cek $6+7 = 13 > 8$. Hitung $8^2 = 64$ dan $6^2 + 7^2 = 36 + 49 = 85$. Karena $64 < 85$, segitiga $(6, 7, 8)$ adalah segitiga lancip. Latihan: Tentukan apakah segitiga bersisi $7, 8, 10$ merupakan segitiga lancip. (Kunci: $100 < 49 + 64 = 113$, lancip).</p>
@@ -1751,7 +1761,12 @@
   <p><strong>Catatan:</strong> Menunjukkan mengapa $c^2 > a^2 + b^2$ (dengan $a+b > c$) memastikan adanya satu sudut $> 90^\circ$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menggunakan kriteria $c^2 > a^2 + b^2$ (bersama $a+b > c$) untuk mengidentifikasi segitiga tumpul.</p>
-  <h4>Poin bahasan</h4><p>['Pelebaran sudut di antara kaki $a$ dan $b$ melebihi $90^\\circ$ memperpanjang sisi hadapan melebihi $\\sqrt{a^2+b^2}$', 'Kombinasi syarat $a^2 + b^2 < c^2 < (a+b)^2$', 'Identifikasi letak sudut tumpul di hadapan sisi terpanjang $c$']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pelebaran sudut di antara kaki $a$ dan $b$ melebihi $90^\circ$ memperpanjang sisi hadapan melebihi $\sqrt{a^2+b^2}$</li>
+    <li>Kombinasi syarat $a^2 + b^2 < c^2 < (a+b)^2$</li>
+    <li>Identifikasi letak sudut tumpul di hadapan sisi terpanjang $c$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $a \le b \le c$ memenuhi $a + b > c$ dan $c^2 > a^2 + b^2$, maka sudut $\gamma$ di hadapan $c$ bernilai lebih dari $90^\circ$ dan kurang dari $180^\circ$, sehingga segitiga disebut segitiga tumpul.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pastikan $a + b > c$; (2) bandingkan $c^2$ dengan $a^2 + b^2$; (3) jika $c^2 > a^2 + b^2$, nyatakan segitiga tumpul dengan sudut tumpul menghadap sisi $c$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Uji $(5, 7, 10)$. Cek $5 + 7 = 12 > 10$. Hitung $10^2 = 100$ dan $5^2 + 7^2 = 25 + 49 = 74$. Karena $100 > 74$, segitiga $(5, 7, 10)$ adalah segitiga tumpul. Latihan: Klasifikasikan segitiga bersisi $8, 9, 13$. (Kunci: $8+9=17>13$ dan $169 > 64+81=145$, segitiga tumpul).</p>
@@ -1765,7 +1780,12 @@
   <p><strong>Catatan:</strong> Menentukan interval nilai sisi $x$ ketika dua sisi lain ($a$ dan $b$) sudah ditetapkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan batas-batas nilai sisi ketiga $x$ agar segitiga bersisi $(a, b, x)$ bersifat lancip, siku-siku, atau tumpul.</p>
-  <h4>Poin bahasan</h4><p>['Batas ketidaksamaan segitiga $|a - b| < x < a + b$', 'Dua kemungkinan peran $x$: sebagai sisi terpanjang atau lebih pendek daripada $b$', 'Irisan interval lancip ($\\sqrt{b^2-a^2} < x < \\sqrt{a^2+b^2}$) dan interval tumpul']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas ketidaksamaan segitiga $|a - b| < x < a + b$</li>
+    <li>Dua kemungkinan peran $x$: sebagai sisi terpanjang atau lebih pendek daripada $b$</li>
+    <li>Irisan interval lancip ($\sqrt{b^2-a^2} < x < \sqrt{a^2+b^2}$) dan interval tumpul</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Diberikan dua sisi $a \le b$. Segitiga terbentuk untuk $|a - b| < x < a + b$. Segitiga siku-siku terjadi tepat di $x = \sqrt{b^2 - a^2}$ atau $x = \sqrt{a^2 + b^2}$; lancip pada selang terbuka $(\sqrt{b^2-a^2}, \sqrt{a^2+b^2})$; dan tumpul pada $(b-a, \sqrt{b^2-a^2}) \cup (\sqrt{a^2+b^2}, a+b)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tentukan batas eksistensi $b - a < x < a + b$; (2) hitung dua titik kritis siku-siku $x_1 = \sqrt{b^2-a^2}$ dan $x_2 = \sqrt{a^2+b^2}$; (3) petakan selang lancip di antara keduanya dan selang tumpul di luar keduanya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui dua sisi $a = 5$ dan $b = 12$. Batas segitiga: $7 < x < 17$. Titik siku-siku: $x_1 = \sqrt{144-25} = \sqrt{119} \approx 10{,}91$ dan $x_2 = \sqrt{25+144} = 13$. Jadi segitiga lancip jika $\sqrt{119} < x < 13$ (untuk $x$ bulat: $11, 12$), dan tumpul jika $7 < x < \sqrt{119}$ atau $13 < x < 17$ (bulat: $8, 9, 10, 14, 15, 16$). Latihan: Berapa banyak panjang sisi bulat $x$ yang membentuk segitiga tumpul bersama sisi $6$ dan $8$? (Kunci: $2 < x < 14$; $x_1=\sqrt{28}\approx 5{,}29$, $x_2=10$; bulat tumpul: $3, 4, 5, 11, 12, 13$ — ada $6$ nilai).</p>
@@ -1779,7 +1799,12 @@
   <p><strong>Catatan:</strong> Melatih ketangkasan menguji jenis segitiga bila panjang sisi disajikan dalam bentuk akar, desimal, dan pecahan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan kuadrat dan mengurutkan tiga panjang sisi berbentuk campuran sebelum menentukan jenis segitiganya.</p>
-  <h4>Poin bahasan</h4><p>['Mengurutkan nilai melalui kuadratnya: $x < y \\iff x^2 < y^2$ untuk $x, y > 0$', 'Uji ketidaksamaan segitiga untuk bentuk akar', 'Klasifikasi tanpa kalkulator melalui manipulasi kuadrat']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengurutkan nilai melalui kuadratnya: $x < y \iff x^2 < y^2$ untuk $x, y > 0$</li>
+    <li>Uji ketidaksamaan segitiga untuk bentuk akar</li>
+    <li>Klasifikasi tanpa kalkulator melalui manipulasi kuadrat</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk sisi berbentuk campuran seperti $2\sqrt{3}$, $3{,}5$, dan $\frac{7}{2}$, pengurutan dilakukan lewat perbandingan kuadratnya, sedangkan uji ketidaksamaan $a + b > c$ dapat dicek dengan menguadratkan kedua ruas: $(a+b)^2 = a^2 + b^2 + 2ab > c^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung kuadrat ketiga sisi; (2) urutkan dari kuadrat terkecil ke terbesar; (3) uji $a + b > c$ (atau taksiran akar sederhana); (4) bandingkan $c^2$ dengan $a^2 + b^2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Uji segitiga bersisi $\sqrt{7}$, $3$, dan $4$. Kuadratnya: $7, 9, 16$. Urutan sudah naik. Cek ketidaksamaan: $\sqrt{7} \approx 2{,}65$, sehingga $2{,}65 + 3 = 5{,}65 > 4$ (sah). Bandingkan: $7 + 9 = 16 = 4^2$, jadi tepat segitiga siku-siku! Latihan: Klasifikasikan segitiga bersisi $2\sqrt{2}$, $3$, dan $\sqrt{19}$. (Kunci: kuadrat $8, 9, 19$; cek eksistensi: $2\sqrt{2} + 3 \approx 2{,}83 + 3 = 5{,}83 > \sqrt{19} \approx 4{,}36$; karena $8+9=17 < 19$, segitiga tumpul).</p>
@@ -1799,7 +1824,12 @@
   <p><strong>Catatan:</strong> Mendiagnosis bias visual siswa yang menganggap sisi bawah (horizontal) selalu alas dan sisi miring selalu berarah diagonal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mendeteksi dan memperbaiki kesalahan penentuan hipotenusa pada segitiga siku-siku yang diputar sehingga sisi miringnya terletak mendatar atau tegak.</p>
-  <h4>Poin bahasan</h4><p>['Bias visual orientasi gambar vs definisi sudut $90^\\circ$', 'Contoh segitiga siku-siku dengan hipotenusa mendatar di bawah', 'Aturan penandaan sudut siku-siku dengan panah ke sisi seberang']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bias visual orientasi gambar vs definisi sudut $90^\circ$</li>
+    <li>Contoh segitiga siku-siku dengan hipotenusa mendatar di bawah</li>
+    <li>Aturan penandaan sudut siku-siku dengan panah ke sisi seberang</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Kesalahan identifikasi terjadi apabila penamaan $c$ didasarkan pada kemiringan visual di kertas alih-alih posisi di seberang sudut $90^\circ$. Dalam setiap orientasi, hipotenusa $c$ adalah sisi yang tidak menyentuh titik sudut $90^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur koreksi: (1) abaikan posisi atas/bawah/miring pada halaman; (2) temukan kotak sudut $90^\circ$; (3) tarik panah dari sudut $90^\circ$ ke sisi di hadapannya dan beri label $c$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah segitiga siku-siku digambar dengan puncak sudut $90^\circ$ di atas dan sisi terpanjang $10$ cm mendatar di bawah, sementara kaki miring kiri $6$ cm dan kaki miring kanan $x$ cm. Siswa yang salah mengira $x$ hipotenusa menulis $x = \sqrt{10^2 + 6^2} = \sqrt{136}$. Koreksi: hipotenusa adalah $10$, jadi $x = \sqrt{10^2 - 6^2} = 8$ cm. Latihan: Pada $\triangle KLM$ dengan $\angle L = 90^\circ$, $KL = 9$ cm dan $KM = 15$ cm, temukan kesalahan pada hitungan $LM = \sqrt{9^2 + 15^2}$ dan perbaiki. (Kunci: $KM$ adalah hipotenusa di seberang $\angle L$, seharusnya $LM = \sqrt{15^2 - 9^2} = 12$ cm).</p>
@@ -1813,7 +1843,12 @@
   <p><strong>Catatan:</strong> Membongkar kesalahan linearitas akar kuadrat (Freshman's Dream) dengan bukti luas dan contoh tandingan numerik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuktikan mengapa $\sqrt{a^2 + b^2} \neq a + b$ dan $(a + b)^2 \neq a^2 + b^2$ untuk semua $a, b > 0$.</p>
-  <h4>Poin bahasan</h4><p>['Suku silang $2ab$ pada penjabaran $(a+b)^2 = a^2 + 2ab + b^2$', 'Contoh tandingan $(3, 4, 5)$: $\\sqrt{3^2+4^2} = 5 \\neq 3 + 4 = 7$', 'Makna geometris: jalur $a + b$ selalu lebih panjang dari jalan pintas $c$']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Suku silang $2ab$ pada penjabaran $(a+b)^2 = a^2 + 2ab + b^2$</li>
+    <li>Contoh tandingan $(3, 4, 5)$: $\sqrt{3^2+4^2} = 5 \neq 3 + 4 = 7$</li>
+    <li>Makna geometris: jalur $a + b$ selalu lebih panjang dari jalan pintas $c$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap bilangan real positif $a, b > 0$, berlaku $\sqrt{a^2 + b^2} < a + b$, karena $(a+b)^2 = a^2 + b^2 + 2ab > a^2 + b^2$. Operasi penarikan akar tidak bersifat distributif terhadap penjumlahan maupun pengurangan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pencegahan: (1) selesaikan seluruh operasi penjumlahan/pengurangan di dalam tanda akar hingga tersisa satu bilangan tunggal; (2) baru tarik akar kuadratnya pada langkah terakhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: $\sqrt{9 + 16} = \sqrt{25} = 5$, bukan $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$. Demikian pula $\sqrt{13^2 - 5^2} = \sqrt{144} = 12$, bukan $13 - 5 = 8$. Latihan: Tunjukkan dengan contoh tandingan numerik mengapa $\sqrt{c^2 - b^2} = c - b$ salah untuk $c=10, b=6$. (Kunci: $\sqrt{100-36}=8$, sedangkan $10-6=4 \neq 8$).</p>
@@ -1827,7 +1862,12 @@
   <p><strong>Catatan:</strong> Mengatasi kecenderungan mekanis siswa yang selalu memakai tanda $+$ pada rumus Pythagoras tanpa memeriksa apa yang ditanyakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan kapan harus menjumlahkan kuadrat (mencari hipotenusa) dan kapan harus mengurangkan kuadrat (mencari sisi tegak).</p>
-  <h4>Poin bahasan</h4><p>['Refleks hafalan $c = \\sqrt{a^2+b^2}$ diterapkan membabi buta pada semua soal', 'Uji konsistensi: sisi tegak tidak boleh lebih panjang dari hipotenusa', 'Penulisan persamaan asli $a^2 + b^2 = c^2$ terlebih dahulu sebelum memindah ruas']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Refleks hafalan $c = \sqrt{a^2+b^2}$ diterapkan membabi buta pada semua soal</li>
+    <li>Uji konsistensi: sisi tegak tidak boleh lebih panjang dari hipotenusa</li>
+    <li>Penulisan persamaan asli $a^2 + b^2 = c^2$ terlebih dahulu sebelum memindah ruas</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Menulis $x = \sqrt{c^2 + b^2}$ saat mencari sisi siku-siku menghasilkan nilai $x > c$, yang melanggar sifat dasar segitiga siku-siku bahwa hipotenusa $c$ adalah sisi terpanjang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pencegahan: (1) selalu tulis persamaan netral $a^2 + b^2 = c^2$ terlebih dahulu; (2) masukkan semua angka pada posisinya masing-masing (letakkan hipotenusa di $c$); (3) pindahkan ruas dengan operasi pengurangan jika $c$ sudah terisi angka.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui sisi miring $25$ cm dan alas $7$ cm. Menulis $t^2 = 25^2 + 7^2 = 674 \Rightarrow t \approx 25{,}96$ cm langsung salah karena $25{,}96 > 25$. Penulisan benar: $7^2 + t^2 = 25^2 \Rightarrow t^2 = 625 - 49 = 576 \Rightarrow t = 24$ cm. Latihan: Perbaiki solusi salah berikut: "Sebuah tangga $10$ m bersandar $6$ m dari dinding, tingginya $\sqrt{10^2+6^2} = \sqrt{136}$ m." (Kunci: tinggi seharusnya $\sqrt{10^2-6^2} = 8$ m).</p>
@@ -1841,7 +1881,12 @@
   <p><strong>Catatan:</strong> Menyoroti jebakan konversi satuan (misalnya meter dengan sentimeter, atau kilometer dengan meter) dalam soal terapan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mendeteksi ketidaksesuaian satuan dan mengonversinya secara seragam sebelum menerapkan $a^2 + b^2 = c^2$.</p>
-  <h4>Poin bahasan</h4><p>['Konversi satuan panjang SI (mm, cm, m, km) sebelum penguadratan', 'Mengapa penjumlahan $1\\text{ m}^2 + 50\\text{ cm}^2$ tidak bermakna secara dimensi', 'Pemilihan satuan paling praktis untuk menghindari angka terlalu besar atau terlalu kecil']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi satuan panjang SI (mm, cm, m, km) sebelum penguadratan</li>
+    <li>Mengapa penjumlahan $1\text{ m}^2 + 50\text{ cm}^2$ tidak bermakna secara dimensi</li>
+    <li>Pemilihan satuan paling praktis untuk menghindari angka terlalu besar atau terlalu kecil</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Dalam persamaan $a^2 + b^2 = c^2$, ketiga besaran $a, b, c$ wajib memiliki dimensi dan satuan panjang yang identik agar kuadratnya sama-sama bersatuan luas yang setara.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) lingkari seluruh satuan yang muncul dalam soal; (2) konversi semuanya ke satu satuan seragam (biasanya satuan yang diminta pada jawaban atau satuan yang menghasilkan bilangan bulat); (3) baru jalankan perhitungan Pythagoras.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tinggi tiang $2{,}4$ m dan jarak pasak $70$ cm. Salah jika langsung menghitung $\sqrt{2{,}4^2 + 70^2}$. Konversi ke sentimeter memberi $240$ cm dan $70$ cm, sehingga kawat $= \sqrt{240^2 + 70^2} = 10\sqrt{24^2 + 7^2} = 250$ cm $= 2{,}5$ m. Latihan: Sebuah layang-layang bertali $0{,}1$ km berada pada jarak mendatar $60$ m. Hitung ketinggian relatifnya dalam meter. (Kunci: $0{,}1\text{ km} = 100$ m, tinggi $\sqrt{100^2 - 60^2} = 80$ m).</p>
@@ -1855,7 +1900,12 @@
   <p><strong>Catatan:</strong> Menunjukkan risiko kesalahan pada soal aljabar atau pengujian tiga sisi ketika syarat segitiga diabaikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memastikan bahwa kandidat jawaban aljabar maupun tiga panjang sisi memenuhi $a + b > c$ dan seluruh sisi positif.</p>
-  <h4>Poin bahasan</h4><p>['Solusi aljabar $a^2 + b^2 = c^2$ bisa menghasilkan panjang sisi nol atau negatif', 'Tiga bilangan dapat memenuhi $c^2 > a^2 + b^2$ tanpa membentuk segitiga', 'Uji substitusi balik ke panjang setiap sisi']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Solusi aljabar $a^2 + b^2 = c^2$ bisa menghasilkan panjang sisi nol atau negatif</li>
+    <li>Tiga bilangan dapat memenuhi $c^2 > a^2 + b^2$ tanpa membentuk segitiga</li>
+    <li>Uji substitusi balik ke panjang setiap sisi</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Setiap solusi persamaan kuadrat yang muncul dari model Pythagoras wajib diuji ulang terhadap syarat $a, b, c > 0$ dan $a + b > c$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) selesaikan persamaan kuadrat; (2) substitusikan setiap akar $x$ ke ekspresi panjang sisi; (3) buang akar yang memberi sisi $\le 0$ atau melanggar $a + b > c$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Soal meminta mencari $x$ agar $(x-2, x, x+2)$ membentuk segitiga siku-siku. Persamaan $(x-2)^2 + x^2 = (x+2)^2 \Rightarrow x^2 - 8x = 0 \Rightarrow x = 0$ atau $x = 8$. Untuk $x = 0$, sisi menjadi $(-2, 0, 2)$ yang mustahil; hanya $x = 8$ ($6, 8, 10$) yang sah. Latihan: Selesaikan $(x-3)^2 + (x+4)^2 = (x+5)^2$ untuk segitiga siku-siku dan tentukan akar mana yang valid. (Kunci: $x^2 - 8x = 0 \Rightarrow x = 0$ atau $x = 8$; $x=0$ memberi sisi $-3$, ditolak; $x=8$ memberi $(5, 12, 13)$, valid).</p>
@@ -1869,7 +1919,14 @@
   <p><strong>Catatan:</strong> Merangkum seluruh strategi pencegahan kesalahan Bab 14 ke dalam protokol pemeriksaan lima langkah yang praktis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan daftar periksa lima langkah untuk mengaudit pekerjaannya sendiri maupun pekerjaan orang lain pada soal Pythagoras.</p>
-  <h4>Poin bahasan</h4><p>['Langkah 1: Cek sudut $90^\\circ$ dan posisi hipotenusa $c$', 'Langkah 2: Cek keseragaman satuan', 'Langkah 3: Cek tanda operasi ($+$ vs $-$) dan ketidaksamaan segitiga', 'Langkah 4: Cek bentuk akar eksak / taksiran batas $\\max(a,b) < c < a+b$', 'Langkah 5: Cek kesesuaian konteks pertanyaan akhir']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: Cek sudut $90^\circ$ dan posisi hipotenusa $c$</li>
+    <li>Langkah 2: Cek keseragaman satuan</li>
+    <li>Langkah 3: Cek tanda operasi ($+$ vs $-$) dan ketidaksamaan segitiga</li>
+    <li>Langkah 4: Cek bentuk akar eksak / taksiran batas $\max(a,b) < c < a+b$</li>
+    <li>Langkah 5: Cek kesesuaian konteks pertanyaan akhir</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Protokol audit diri 5-langkah menjamin konsistensi geometris, kesesuaian dimensi, ketepatan aljabar, dan kesesuaian jawaban terhadap pertanyaan soal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan secara berurutan pada setiap jawaban: (1) Sudut & $c$; (2) Satuan; (3) Tanda & Eksistensi; (4) Estimasi Besar; (5) Konteks & Satuan Akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Soal menanyakan "berapa penurunan puncak tangga $5$ m yang kaki awalnya $3$ m lalu digeser $1$ m menjauh?" Siswa menulis jawaban "$3$ m". Audit 5-langkah: Langkah 1–4 menghitung $y_2 = \sqrt{5^2 - 4^2} = 3$ m sudah benar, namun Langkah 5 (konteks) mendeteksi bahwa yang ditanya adalah *penurunan* $\Delta y = 4 - 3 = 1$ m, bukan tinggi akhir $3$ m! Latihan: Gunakan daftar periksa 5 langkah untuk mengaudit jawaban "$12$ cm" pada soal: "Sebuah belah ketupat memiliki diagonal $10$ cm dan $24$ cm, berapakah kelilingnya?" (Kunci: gagal di Langkah 5 karena $13$ cm adalah panjang satu sisi, bukan $12$, dan belum dikali $4$ sehingga keliling seharusnya $52$ cm).</p>
@@ -1889,7 +1946,12 @@
   <p><strong>Catatan:</strong> Mengubah teks soal cerita yang padat menjadi diagram geometri yang jelas dengan variabel dan satuan terpasang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengekstrak informasi geometris dari soal cerita naratif menjadi sketsa segitiga siku-siku lengkap dengan sudut $90^\circ$ dan besaran yang dicari.</p>
-  <h4>Poin bahasan</h4><p>['Identifikasi kata kunci tegak lurus: "vertikal-horizontal", "utara-timur", "tegak lurus"', 'Pemisahan informasi relevan dari pengecoh naratif', 'Pelabelan titik sudut, panjang diketahui, dan variabel target']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi kata kunci tegak lurus: "vertikal-horizontal", "utara-timur", "tegak lurus"</li>
+    <li>Pemisahan informasi relevan dari pengecoh naratif</li>
+    <li>Pelabelan titik sudut, panjang diketahui, dan variabel target</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Sketsa berlabel adalah representasi visual dari narasi soal yang memetakan kata kunci posisi tegak lurus ke sudut $90^\circ$, panjang penghubung miring ke hipotenusa, serta besaran yang dicari ke peubah eksplisit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur 4 tahap: (1) baca soal untuk menemukan referensi arah tegak lurus; (2) gambar kerangka segitiga siku-siku; (3) cantumkan angka + satuan pada ruas yang tepat; (4) tandai ruas target dengan $x$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: "Sebuah drone terbang naik vertikal $40$ m dari titik $A$, lalu bergerak horizontal ke timur sejauh $30$ m hingga titik $B$. Berapa jarak drone dari titik $A$?" Sketsa: $\triangle AOB$ siku-siku di $O$ ($AO = 40$ m vertikal, $OB = 30$ m horizontal), target hipotenusa $AB = \sqrt{40^2 + 30^2} = 50$ m. Latihan: Terjemahkan narasi berikut ke sketsa berlabel dan hitung hasilnya: "Dua tiang setinggi $12$ m dan $20$ m berdiri tegak berjarak $15$ m di tanah datar. Berapa panjang kabel lurus penghubung kedua puncak tiang?" (Kunci: selisih tinggi $8$ m, jarak datar $15$ m, kabel $\sqrt{8^2+15^2} = 17$ m).</p>
@@ -1903,7 +1965,12 @@
   <p><strong>Catatan:</strong> Melatih keterampilan menarik garis sejajar atau garis tegak lurus imajiner untuk memunculkan segitiga siku-siku tersembunyi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menarik garis bantu yang tepat pada bangun gabungan, trapesium sembarang, dan dua lingkaran/tiang untuk membentuk segitiga siku-siku.</p>
-  <h4>Poin bahasan</h4><p>['Menarik garis sejajar alas dari puncak yang lebih rendah (soal dua tiang / sabuk)', 'Menarik dua garis tinggi pada trapesium tak sama kaki', 'Menghubungkan titik pusat dan titik singgung pada soal sabuk lilitan']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menarik garis sejajar alas dari puncak yang lebih rendah (soal dua tiang / sabuk)</li>
+    <li>Menarik dua garis tinggi pada trapesium tak sama kaki</li>
+    <li>Menghubungkan titik pusat dan titik singgung pada soal sabuk lilitan</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Garis bantu adalah ruas garis tambahan yang sejajar atau tegak lurus sisi acuan sehingga bangun segi banyak non-siku-siku terpecah menjadi persegi panjang dan segitiga siku-siku yang dapat diselesaikan dengan Pythagoras.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) cari sudut siku-siku yang sudah ada atau dua sisi sejajar; (2) tarik garis sejajar sisi datar dari sudut bagian atas untuk memindahkan jarak horizontal ke atas; (3) hitung panjang pada segitiga siku-siku baru yang terbentuk.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada trapesium sembarang $ABCD$ ($AB \parallel CD$) dengan $AB = 25$, $CD = 11$, $AD = 13$, dan $BC = 15$, tarik garis bantu $CE \parallel AD$ ($E$ di $AB$). Terbentuk jajar genjang $AECD$ ($AE=11, CE=13$) dan $\triangle EBC$ bersisi $13, 14, 15$ ($EB = 25-11 = 14$). Dari Bab 10.C, tinggi $\triangle EBC$ (yang juga tinggi trapesium) adalah $12$ satuan! Latihan: Dua roda berjari-jari $10$ cm dan $4$ cm berpusat $10$ cm satu sama lain. Gunakan garis bantu sejajar garis singgung persekutuan luar untuk menghitung panjang garis singgung persekutuan luarnya. (Kunci: kaki $10-4=6$ cm, hipotenusa $10$ cm $\Rightarrow$ garis singgung $\sqrt{10^2-6^2} = 8$ cm).</p>
@@ -1917,7 +1984,12 @@
   <p><strong>Catatan:</strong> Menyusun rencana penyelesaian untuk masalah kontekstual yang membutuhkan dua atau lebih penerapan Pythagoras secara berantai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merancang alur dua tahap untuk memecahkan soal cerita yang memerlukan perhitungan sisi antara sebelum mencapai jawaban akhir.</p>
-  <h4>Poin bahasan</h4><p>['Identifikasi besaran antara (intermediate variable)', 'Menjaga nilai kuadrat eksak di antara tahap pertama dan kedua', 'Aplikasi pada rute bertingkat, menara di atas bukit, atau bangun ruang gabungan']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi besaran antara (intermediate variable)</li>
+    <li>Menjaga nilai kuadrat eksak di antara tahap pertama dan kedua</li>
+    <li>Aplikasi pada rute bertingkat, menara di atas bukit, atau bangun ruang gabungan</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Pada masalah dua tahap, solusi tahap pertama menghasilkan panjang ruas sekutu $s$ (atau $s^2$) yang menjadi masukan langsung pada segitiga siku-siku tahap kedua.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) bekerja mundur dari pertanyaan akhir untuk melihat sisi apa yang kurang; (2) temukan segitiga pertama yang dua sisinya sudah lengkap; (3) hitung kuadrat sisi sekutu $s^2$; (4) selesaikan segitiga kedua.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah menara pengawas berdiri di atas bukit. Dari titik $A$ di lembah, jarak lurus ke dasar menara $130$ m pada beda elevasi $50$ m. Tinggi menara sendiri $35$ m. Berapa jarak lurus dari $A$ ke puncak menara? Tahap 1: jarak horizontal $x = \sqrt{130^2 - 50^2} = 120$ m. Tahap 2: elevasi total puncak $= 50 + 35 = 85$ m, sehingga jarak lurus $= \sqrt{120^2 + 85^2} = 5\sqrt{24^2 + 17^2} = 5\sqrt{865} \approx 147{,}05$ m. Latihan: Diagonal alas sebuah prisma persegi adalah $10\sqrt{2}$ cm dan tinggi prisma $24$ cm. Hitung jarak dari satu sudut alas ke sudut atas yang berseberangan. (Kunci: $\sqrt{(10\sqrt{2})^2 + 24^2} = \sqrt{200 + 576} = \sqrt{776} = 2\sqrt{194} \approx 27{,}86$ cm).</p>
@@ -1931,7 +2003,12 @@
   <p><strong>Catatan:</strong> Menggunakan refleksi geometris agar dua ruas garis patah menjadi satu garis lurus hipotenusa segitiga siku-siku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memecahkan masalah lintasan terpendek (seperti mengambil air di sungai lalu ke tenda) dengan mencerminkan satu titik dan memakai Teorema Pythagoras.</p>
-  <h4>Poin bahasan</h4><p>["Prinsip refleksi: $PB = PB'$ terhadap garis cermin $\\ell$", "Ketidaksamaan segitiga: $AP + PB = AP + PB' \\ge AB'$", "Konstruksi segitiga siku-siku raksasa untuk menghitung panjang minimum $AB'$"]</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip refleksi: $PB = PB'$ terhadap garis cermin $\ell$</li>
+    <li>Ketidaksamaan segitiga: $AP + PB = AP + PB' \ge AB'$</li>
+    <li>Konstruksi segitiga siku-siku raksasa untuk menghitung panjang minimum $AB'$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $A$ dan $B$ berada di sisi yang sama terhadap garis lurus $\ell$ pada jarak tegak lurus $h_1$ dan $h_2$ serta jarak sejajar $d$, maka lintasan terpendek $A \to P \to B$ (dengan $P \in \ell$) diperoleh dengan mencerminkan $B$ menjadi $B'$ di seberang $\ell$, menghasilkan $L_{\min} = \sqrt{d^2 + (h_1 + h_2)^2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) cerminkan titik tujuan $B$ terhadap garis batas $\ell$ menjadi $B'$; (2) hubungkan $A$ ke $B'$ dengan garis lurus; (3) bentuk segitiga siku-siku dengan kaki horizontal $d$ dan kaki vertikal $h_1 + h_2$; (4) hitung $L_{\min} = \sqrt{d^2 + (h_1 + h_2)^2}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pos $A$ berjarak $30$ m dari tepi sungai lurus, dan tenda $B$ berjarak $50$ m dari sungai yang sama. Jarak sejajar sungai antara proyeksi $A$ dan $B$ adalah $60$ m. Berapa jarak terpendek berjalan dari $A$ mengambil air di sungai lalu ke $B$? Dengan pencerminan, kaki vertikalnya $30 + 50 = 80$ m dan horizontal $60$ m, sehingga $L_{\min} = \sqrt{60^2 + 80^2} = 100$ m. Latihan: Dua tiang berjarak $24$ m dengan tinggi $4$ m dan $6$ m dihubungkan kabel yang harus menyentuh tanah datar di antara keduanya. Hitung panjang minimum kabel tersebut. (Kunci: $\sqrt{24^2 + (4+6)^2} = \sqrt{576 + 100} = 26$ m).</p>
@@ -1945,7 +2022,12 @@
   <p><strong>Catatan:</strong> Memecahkan masalah terapan ketika panjang sisi tidak diberikan sebagai angka langsung, melainkan hubungan selisih atau jumlah (seperti bambu patah).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun persamaan kuadrat dari hubungan panjang sisi bervariabel dalam soal cerita (seperti masalah bambu patah atau teratai di kolam) dan menyelesaikannya.</p>
-  <h4>Poin bahasan</h4><p>['Masalah klasik Cina (*Jiuzhang Suanshu*): bambu patah dan teratai di danau', 'Pemodelan tinggi patah $x$ dan bagian miring $L - x$', 'Penyelesaian persamaan linear yang muncul setelah $x^2$ saling meniadakan']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Masalah klasik Cina (*Jiuzhang Suanshu*): bambu patah dan teratai di danau</li>
+    <li>Pemodelan tinggi patah $x$ dan bagian miring $L - x$</li>
+    <li>Penyelesaian persamaan linear yang muncul setelah $x^2$ saling meniadakan</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Banyak soal cerita Pythagoras klasik memiliki satu panjang total $L$ yang terbagi menjadi segmen tegak $x$ dan hipotenusa $L - x$ dengan jarak mendatar $d$. Persamaan $x^2 + d^2 = (L - x)^2$ mereduksi $x^2$ menjadi persamaan linear $2Lx = L^2 - d^2$, sehingga $x = \frac{L^2 - d^2}{2L}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pilih variabel $x$ untuk besaran yang dicari; (2) nyatakan sisi lain dalam $x$; (3) susun persamaan Pythagoras; (4) jabarkan kuadrat dan selesaikan untuk $x$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (Masalah Bambu Patah, *Jiuzhang Suanshu* Bab 9): Sebatang bambu setinggi $10$ kaki patah tertiup angin sehingga ujungnya menyentuh tanah berjarak $3$ kaki dari pangkalnya. Berapa tinggi patahan dari tanah? Misalkan tinggi patahan $x$, maka bagian miringnya $10 - x$. Persamaan: $x^2 + 3^2 = (10 - x)^2 \Rightarrow x^2 + 9 = 100 - 20x + x^2 \Rightarrow 20x = 91 \Rightarrow x = 4{,}55$ kaki. Latihan (Masalah Teratai): Bunga teratai menjulang $2$ dm di atas air. Tertiup angin, bunganya tenggelam menyentuh permukaan air sejauh $6$ dm dari posisi tegaknya. Berapa kedalaman kolam? (Kunci: $x^2 + 6^2 = (x+2)^2 \Rightarrow 36 = 4x + 4 \Rightarrow x = 8$ dm).</p>
@@ -1959,7 +2041,12 @@
   <p><strong>Catatan:</strong> Menutup siklus pemodelan soal cerita dengan menguji apakah solusi aljabar masuk akal secara fisik dan sesuai pertanyaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyeleksi akar persamaan kuadrat pada soal cerita berdasarkan batas fisik (tinggi gedung, lebar jalan, panjang sisa) dan menuliskannya dalam kalimat kesimpulan.</p>
-  <h4>Poin bahasan</h4><p>['Penolakan akar negatif dan akar yang melebihi batas fisik (misal $x > L$)', 'Penerimaan kasus dua solusi fisik yang sama-sama sah (misal dua posisi tangga)', 'Penulisan jawaban akhir dengan satuan dan konteks yang tepat']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penolakan akar negatif dan akar yang melebihi batas fisik (misal $x > L$)</li>
+    <li>Penerimaan kasus dua solusi fisik yang sama-sama sah (misal dua posisi tangga)</li>
+    <li>Penulisan jawaban akhir dengan satuan dan konteks yang tepat</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Sebuah persamaan kuadrat dari soal cerita Pythagoras sering menghasilkan dua akar real; hanya akar yang memenuhi domain geometris dan batasan fisik cerita (misal $0 < x < L_{\text{maks}}$) yang diterima sebagai solusi valid.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penutup soal cerita: (1) uji setiap akar ke syarat fisik cerita; (2) periksa apakah masih ada operasi tambahan (misal mencari selisih, keliling, atau biaya); (3) tulis kesimpulan dalam satu kalimat lengkap.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada soal bingkai foto persegi panjang dengan diagonal $15$ cm dan panjang lebih $3$ cm dari lebarnya, didapat $l^2 + (l+3)^2 = 225 \Rightarrow 2l^2 + 6l - 216 = 0 \Rightarrow (l-9)(l+12) = 0$. Akar $l = -12$ ditolak karena lebar tidak negatif; $l = 9$ cm ($p = 12$ cm) diterima. Latihan: Sebuah taman siku-siku memiliki keliling $24$ m dan hipotenusa $10$ m. Tentukan panjang kedua kakinya dan periksa apakah kedua akar kuadrat menghasilkan pasangan sisi yang sama. (Kunci: $a + b = 14$ dan $a^2 + b^2 = 100 \Rightarrow a^2 - 14a + 48 = 0 \Rightarrow a = 6$ atau $a = 8$; keduanya sah karena merujuk pasangan kaki $(6, 8)$ m).</p>
@@ -1979,7 +2066,12 @@
   <p><strong>Catatan:</strong> Menyiapkan instrumen lapangan murah namun presisi berbekal kebalikan Teorema Pythagoras.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merancang dan mengkalibrasi tali ukur bersimpul atau pita ukur untuk membentuk dan menguji sudut $90^\circ$ di lapangan.</p>
-  <h4>Poin bahasan</h4><p>['Pemilihan tali non-elastis (nilon/benang bangunan) agar panjang segmen tidak mulur', 'Penandaan simpul atau pita pada skala kelipatan $(3, 4, 5)$ dan $(5, 12, 13)$', 'Kalibrasi panjang antar-tanda terhadap meteran standar']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan tali non-elastis (nilon/benang bangunan) agar panjang segmen tidak mulur</li>
+    <li>Penandaan simpul atau pita pada skala kelipatan $(3, 4, 5)$ dan $(5, 12, 13)$</li>
+    <li>Kalibrasi panjang antar-tanda terhadap meteran standar</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Alat uji sudut siku lapangan berbasis tali memanfaatkan tripel $(3k, 4k, 5k)$ atau $(5k, 12k, 13k)$ dengan faktor skala $k$ disesuaikan ukuran objek dan bahan tali memiliki regangan minimal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur kalibrasi: (1) pilih skala $k$; (2) bentangkan tali di atas meteran baja; (3) beri tanda permanen pada jarak $0$, $3k$, $7k$, dan $12k$; (4) ukur ulang jarak antar-tanda untuk memastikan galat nol $\le 1$ mm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk memeriksa sudut pondasi rumah seluas $8 \times 10$ m, dipilih tali $(3, 4, 5)$ meter ($k = 1$ m, total $12$ m) atau $(6, 8, 10)$ meter. Pada $6$ m dan $8$ m, diagonal teoritisnya tepat $10$ m. Latihan: Rancang penandaan pita untuk skala $k = 0{,}5$ m menggunakan tripel $(5, 12, 13)$ dan sebutkan letak keempat titik tandanya dari ujung nol. (Kunci: tanda pada $0$ m, $2{,}5$ m, $8{,}5$ m, dan $15{,}0$ m; total panjang $15$ m).</p>
@@ -1993,7 +2085,12 @@
   <p><strong>Catatan:</strong> Menetapkan tata cara pengukuran tiga sisi di sudut tembok, meja, atau patok lahan agar data tidak bias.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu melaksanakan pengukuran langsung tiga titik membentuk segitiga pada sudut objek nyata secara sistematis dan aman.</p>
-  <h4>Poin bahasan</h4><p>['Menentukan titik sudut $O$ sebagai titik acuan perpotongan dua sisi', 'Menandai titik $A$ berjarak $a$ dan titik $B$ berjarak $b$ di sepanjang masing-masing sisi', 'Mengukur jarak diagonal $AB = c_{\\text{ukur}}$ dengan tali tegang sejajar bidang alas']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan titik sudut $O$ sebagai titik acuan perpotongan dua sisi</li>
+    <li>Menandai titik $A$ berjarak $a$ dan titik $B$ berjarak $b$ di sepanjang masing-masing sisi</li>
+    <li>Mengukur jarak diagonal $AB = c_{\text{ukur}}$ dengan tali tegang sejajar bidang alas</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk menguji sudut $\angle AOB$ pada objek nyata, ukur panjang segmen acuan $OA = a$ pada tepi pertama dan $OB = b$ pada tepi kedua dari titik sudut $O$, lalu ukur panjang diagonal $AB = c_{\text{ukur}}$ dan bandingkan dengan $c_{\text{ideal}} = \sqrt{a^2 + b^2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur lapangan: (1) bersihkan sudut $O$ dari halangan; (2) tandai $A$ di $a = 300$ cm (atau $60$ cm untuk objek kecil) dan $B$ di $b = 400$ cm (atau $80$ cm); (3) ukur jarak lurus $AB$ sebanyak $3$ kali pengulangan untuk mengambil rata-rata.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menguji sudut lantai kamar: dari pojok $O$, diukur $OA = 150$ cm sepanjang dinding kiri dan $OB = 200$ cm sepanjang dinding kanan. Nilai ideal $c_{\text{ideal}} = 250$ cm. Pengukuran $3$ kali memberi rata-rata $251{,}1$ cm. Latihan: Jika $OA = 120$ cm dan $OB = 160$ cm, berapa nilai $c_{\text{ideal}}$ yang diharapkan bila sudut ruangan tepat siku-siku? (Kunci: $200$ cm).</p>
@@ -2007,7 +2104,12 @@
   <p><strong>Catatan:</strong> Mengkuantifikasi seberapa besar selisih diagonal $\Delta c$ yang mengindikasikan sudut melenceng $1^\circ$ atau lebih dari $90^\circ$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menafsirkan selisih $\Delta c = c_{\text{ukur}} - c_{\text{ideal}}$ untuk menyimpulkan apakah sudut objek nyata tumpul ($> 90^\circ$), siku-siku, atau lancip ($< 90^\circ$).</p>
-  <h4>Poin bahasan</h4><p>['Tanda selisih: $c_{\\text{ukur}} > c_{\\text{ideal}} \\Rightarrow$ sudut tumpul; $c_{\\text{ukur}} < c_{\\text{ideal}} \\Rightarrow$ sudut lancip', 'Mengapa kaki ukur yang lebih panjang ($3\\text{ m}$ vs $30\\text{ cm}$) meningkatkan ketelitian', 'Toleransi galat pengukuran pita ukur ($\\pm 2$ mm)']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda selisih: $c_{\text{ukur}} > c_{\text{ideal}} \Rightarrow$ sudut tumpul; $c_{\text{ukur}} < c_{\text{ideal}} \Rightarrow$ sudut lancip</li>
+    <li>Mengapa kaki ukur yang lebih panjang ($3\text{ m}$ vs $30\text{ cm}$) meningkatkan ketelitian</li>
+    <li>Toleransi galat pengukuran pita ukur ($\pm 2$ mm)</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $c_{\text{ukur}}^2 > a^2 + b^2$ melampaui batas ketidakpastian alat ukur, sudut $\angle AOB$ tumpul ($> 90^\circ$); jika $c_{\text{ukur}}^2 < a^2 + b^2$, sudut lancip ($< 90^\circ$). Untuk skala $a=3$ m, $b=4$ m ($c=5$ m), penyimpangan sudut $1^\circ$ menggeser $c$ sekitar $4{,}2$ cm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur analisis: (1) hitung $\Delta c = c_{\text{ukur}} - c_{\text{ideal}}$; (2) bandingkan $|\Delta c|$ dengan taksiran galat meteran; (3) tentukan arah penyimpangan (lancip atau tumpul).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada data Subbab 16.B ($a=150$ cm, $b=200$ cm, $c_{\text{ideal}}=250$ cm, $c_{\text{ukur}}=251{,}1$ cm), selisih $\Delta c = +1{,}1$ cm jauh melebihi toleransi meteran $\pm 0{,}2$ cm, sehingga sudut lantai kamar tersebut sedikit tumpul ($> 90^\circ$). Latihan: Pada uji $a=60$ cm dan $b=80$ cm, terukur $c = 99{,}0$ cm. Tentukan jenis sudutnya. (Kunci: $\Delta c = -1{,}0$ cm, sudut sedikit lancip).</p>
@@ -2021,7 +2123,12 @@
   <p><strong>Catatan:</strong> Menyusun tabel pengamatan, perhitungan kuadrat, kesimpulan, dan rekomendasi koreksi sudut di lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyajikan laporan uji kesiku-sikuan yang memuat tabel data, perhitungan Pythagoras, analisis galat, dan kesimpulan teknis.</p>
-  <h4>Poin bahasan</h4><p>['Format tabel pengamatan: lokasi sudut, $(a, b)$, $c_{\\text{ukur}}$ (3 ulangan), rata-rata, $c_{\\text{ideal}}$, $\\Delta c$', 'Perhitungan persentase galat relatif $\\frac{|\\Delta c|}{c_{\\text{ideal}}} \\times 100\\%$', 'Rekomendasi perbaikan praktis bila sudut menyimpang']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format tabel pengamatan: lokasi sudut, $(a, b)$, $c_{\text{ukur}}$ (3 ulangan), rata-rata, $c_{\text{ideal}}$, $\Delta c$</li>
+    <li>Perhitungan persentase galat relatif $\frac{|\Delta c|}{c_{\text{ideal}}} \times 100\%$</li>
+    <li>Rekomendasi perbaikan praktis bila sudut menyimpang</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Laporan proyek uji sudut siku memuat bukti kuantitatif ($a, b, \bar{c}_{\text{ukur}}, c_{\text{ideal}}, \Delta c$, dan galat relatif $\%$) untuk mendukung keputusan apakah sudut memenuhi toleransi konstruksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pelaporan: (1) tabulasikan minimal $3$–$4$ sudut yang diuji; (2) hitung $\bar{c}_{\text{ukur}}$ dan $c_{\text{ideal}}$; (3) tentukan status tiap sudut; (4) rumuskan saran penyesuaian patok.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Laporan 4 sudut lapangan futsal mini ($a=3$ m, $b=4$ m, $c_{\text{ideal}}=5{,}00$ m): Sudut A ($4{,}99$ m, galat $0{,}2\%$, diterima); Sudut B ($5{,}08$ m, galat $1{,}6\%$, tumpul — geser patok ke dalam). Latihan: Hitung galat relatif jika $c_{\text{ideal}} = 250$ cm dan $\bar{c}_{\text{ukur}} = 251{,}5$ cm. (Kunci: $\frac{1{,}5}{250} \times 100\% = 0{,}6\%$).</p>
@@ -2035,7 +2142,12 @@
   <p><strong>Catatan:</strong> Membandingkan ketangguhan metode tali 3-4-5 dengan peralatan ukur modern seperti siku laser dan teodolit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kelebihan, keterbatasan, dan relevansi metode Pythagoras tradisional dibanding alat ukur optis/elektronis modern.</p>
-  <h4>Poin bahasan</h4><p>['Kelebihan metode Pythagoras: nol biaya tinggi, mudah diverifikasi, tahan kondisi lapangan', 'Keterbatasan: butuh ruang bentang cukup, rawan regangan tali', 'Mengapa prinsip Pythagoras tetap menjadi dasar verifikasi kalibrasi di era laser']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kelebihan metode Pythagoras: nol biaya tinggi, mudah diverifikasi, tahan kondisi lapangan</li>
+    <li>Keterbatasan: butuh ruang bentang cukup, rawan regangan tali</li>
+    <li>Mengapa prinsip Pythagoras tetap menjadi dasar verifikasi kalibrasi di era laser</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Metode tali $(3, 4, 5)$ mengandalkan kesamaan tiga panjang sisi (kebalikan Pythagoras), sedangkan penyiku laser dan teodolit mengukur sudut langsung secara optis; kedua metode saling melengkapi untuk verifikasi silang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur refleksi: (1) bandingkan aspek biaya, jangkauan jarak, dan akurasi; (2) identifikasi situasi di mana metode tali lebih unggul vs kapan teodolit mutlak diperlukan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemasangan keramik ruang tamu $4 \times 5$ m, benang siku $(3, 4, 5)$ m sudah memadai dan sering dipakai untuk mengecek ulang kalibrasi laser penyiku. Latihan: Sebutkan dua alasan mengapa diagonal kedua pojok persegi panjang sering diukur silang oleh tukang bangunan saat memasang kusen pintu. (Kunci: untuk memastikan kedua diagonal sama panjang sekaligus keempat sudutnya siku-siku tanpa alat ukur sudut).</p>
@@ -2055,7 +2167,12 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa hasil $c = \sqrt{a^2 + b^2}$ tidak selalu berupa bilangan bulat atau pecahan rasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan panjang sisi rasional dan irasional yang muncul dari penerapan Teorema Pythagoras serta memahami arti bilangan irasional secara geometris.</p>
-  <h4>Poin bahasan</h4><p>['Contoh paling sederhana: $\\sqrt{1^2 + 1^2} = \\sqrt{2}$ dan $\\sqrt{1^2 + 2^2} = \\sqrt{5}$', 'Ringkasan bukti kontradiksi bahwa $\\sqrt{2}$ bukan pecahan $\\frac{p}{q}$', 'Keberadaan ruas garis $\\sqrt{n}$ yang nyata secara geometris meski desimalnya tak berakhir']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh paling sederhana: $\sqrt{1^2 + 1^2} = \sqrt{2}$ dan $\sqrt{1^2 + 2^2} = \sqrt{5}$</li>
+    <li>Ringkasan bukti kontradiksi bahwa $\sqrt{2}$ bukan pecahan $\frac{p}{q}$</li>
+    <li>Keberadaan ruas garis $\sqrt{n}$ yang nyata secara geometris meski desimalnya tak berakhir</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Sebuah bilangan irasional adalah bilangan real yang tidak dapat ditulis sebagai rasio $\frac{p}{q}$ ($p, q \in \mathbb{Z}, q \neq 0$). Namun panjang irasional seperti $\sqrt{2}$ atau $\sqrt{5}$ eksis secara eksak sebagai hipotenusa segitiga siku-siku bersisi rasional.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi: (1) hitung $N = a^2 + b^2$ untuk bilangan bulat $a, b$; (2) jika $N$ bukan kuadrat sempurna, maka $\sqrt{N}$ pasti irasional; (3) nyatakan dalam bentuk radikal sederhana $k\sqrt{m}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada segitiga siku-siku bersisi $1$ dan $2$, hipotenusanya $\sqrt{5}$ yang merupakan bilangan irasional ($2{,}2360679\dots$). Latihan: Dari pasangan kaki $(3, 4)$, $(2, 3)$, dan $(5, 12)$, manakah yang menghasilkan hipotenusa irasional? (Kunci: hanya $(2, 3)$ karena $\sqrt{13}$ irasional).</p>
@@ -2069,7 +2186,12 @@
   <p><strong>Catatan:</strong> Menentukan batas bawah dan batas atas bilangan bulat untuk setiap $\sqrt{N}$ secara cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengapit nilai $\sqrt{N}$ di antara dua bilangan bulat berurutan $k < \sqrt{N} < k+1$ serta menaksir posisi desimalnya hingga satu angka di belakang koma.</p>
-  <h4>Poin bahasan</h4><p>['Menghafal kuadrat sempurna $1^2$ sampai $25^2$ sebagai jangkar', 'Pengapitan $k^2 < N < (k+1)^2 \\Rightarrow k < \\sqrt{N} < k+1$', 'Uji kuadrat nilai tengah $(k + 0{,}5)^2 = k(k+1) + 0{,}25$']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghafal kuadrat sempurna $1^2$ sampai $25^2$ sebagai jangkar</li>
+    <li>Pengapitan $k^2 < N < (k+1)^2 \Rightarrow k < \sqrt{N} < k+1$</li>
+    <li>Uji kuadrat nilai tengah $(k + 0{,}5)^2 = k(k+1) + 0{,}25$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $k^2 < N < (k+1)^2$ untuk bilangan asli $k$, maka $k < \sqrt{N} < k + 1$. Untuk menguji apakah $\sqrt{N}$ lebih dekat ke $k$ atau $k+1$, bandingkan $N$ dengan $k(k+1) + 0{,}25$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) temukan kuadrat sempurna tepat di bawah ($k^2$) dan di atas ($(k+1)^2$) dari $N$; (2) hitung batas tengah $k(k+1) + 0{,}25$; (3) uji coba kuadrat satu desimal terdekat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Taksir hipotenusa segitiga bersisi $5$ dan $6$: $N = 61$. Karena $49 < 61 < 64$, maka $7 < \sqrt{61} < 8$. Uji $7{,}8^2 = 60{,}84$, sehingga $\sqrt{61} \approx 7{,}81$. Latihan: Apit nilai $\sqrt{130}$ di antara dua bilangan bulat berurutan dan tentukan taksiran satu desimal terbaiknya. (Kunci: $11 < \sqrt{130} < 12$; $11{,}4^2 = 129{,}96 \Rightarrow \sqrt{130} \approx 11{,}4$).</p>
@@ -2083,7 +2205,12 @@
   <p><strong>Catatan:</strong> Memperoleh pendekatan akar kuadrat berpresisi tinggi (3–4 desimal) secara manual dalam 1–2 iterasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggunakan rumus interpolasi linear dan iterasi Babilonia $x_{n+1} = \frac{1}{2}(x_n + \frac{N}{x_n})$ untuk menaksir $\sqrt{N}$.</p>
-  <h4>Poin bahasan</h4><p>['Interpolasi linear: $\\sqrt{k^2 + r} \\approx k + \\frac{r}{2k+1}$', 'Metode Babilonia (Heron): rata-rata tebakan $x_0$ dan $\\frac{N}{x_0}$', 'Konvergensi kuadratik cepat dari metode Babilonia']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Interpolasi linear: $\sqrt{k^2 + r} \approx k + \frac{r}{2k+1}$</li>
+    <li>Metode Babilonia (Heron): rata-rata tebakan $x_0$ dan $\frac{N}{x_0}$</li>
+    <li>Konvergensi kuadratik cepat dari metode Babilonia</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Dua metode praktis untuk menaksir $\sqrt{N}$ dengan $k^2 < N < (k+1)^2$: (1) interpolasi linear $\sqrt{N} \approx k + \frac{N - k^2}{2k+1}$; (2) iterasi Babilonia $x_1 = \frac{1}{2}(x_0 + \frac{N}{x_0})$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur Babilonia: (1) pilih tebakan awal bulat terdekat $x_0 = k$; (2) hitung $x_1 = \frac{1}{2}(x_0 + \frac{N}{x_0})$; (3) ulangi satu kali lagi bila butuh presisi lebih dari 3 desimal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Taksir $\sqrt{52}$ dengan tebakan awal $x_0 = 7$. Metode Babilonia: $x_1 = \frac{1}{2}(7 + \frac{52}{7}) = 7{,}2143$ (nilai sejati $7{,}2111\dots$, galat $< 0{,}004$). Latihan: Gunakan metode Babilonia satu langkah dari $x_0 = 10$ untuk menaksir $\sqrt{104}$. (Kunci: $x_1 = \frac{1}{2}(10 + 10{,}4) = 10{,}2$; nilai sejati $10{,}1980\dots$).</p>
@@ -2097,7 +2224,12 @@
   <p><strong>Catatan:</strong> Melatih keputusan matematis dalam memilih representasi jawaban: simbol radikal eksak atau angka desimal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan kapan harus mempertahankan bentuk akar sederhana ($k\sqrt{m}$) dan kapan harus membulatkannya ke desimal.</p>
-  <h4>Poin bahasan</h4><p>['Bentuk akar eksak untuk pembuktian, soal aljabar, dan hasil antara', 'Pembulatan desimal untuk pengukuran fisik dan konstruksi', 'Penulisan standar: nyatakan bentuk eksak diikuti tanda $\\approx$ desimal']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk akar eksak untuk pembuktian, soal aljabar, dan hasil antara</li>
+    <li>Pembulatan desimal untuk pengukuran fisik dan konstruksi</li>
+    <li>Penulisan standar: nyatakan bentuk eksak diikuti tanda $\approx$ desimal</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Representasi eksak ($k\sqrt{m}$) mempertahankan informasi matematis tanpa kehilangan presisi, sedangkan representasi desimal terbulat diperlukan ketika hasil akan diukur menggunakan alat ukur lapangan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pedoman keputusan: (1) di tengah perhitungan bertahap, pertahankan bentuk akar/kuadrat; (2) pada jawaban akhir soal murni, tulis bentuk akar sederhana; (3) pada soal terapan lapangan, tuliskan bentuk eksak lalu pendekatan desimal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diagonal ruang kubus bersisi $5$ cm ditulis eksak $5\sqrt{3}$ cm; untuk memotong kayu barulah dibulatkan $\approx 8{,}66$ cm. Latihan: Mengapa pada soal dua tahap dengan $c_1 = \sqrt{18}$ dan $b_2 = \sqrt{7}$, lebih baik menulis $c_2 = \sqrt{18 + 7} = 5$ daripada menaksir desimalnya? (Kunci: karena mempertahankan bentuk kuadrat mengungkap hasil bulat eksak $5$).</p>
@@ -2111,7 +2243,12 @@
   <p><strong>Catatan:</strong> Menunjukkan dampak numerik dari pembulatan dini terhadap ketepatan perhitungan berantai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung besarnya penyimpangan akibat pembulatan dini pada perhitungan Pythagoras dua tahap.</p>
-  <h4>Poin bahasan</h4><p>['Perbandingan alur eksak vs alur pembulatan 1 desimal', 'Amplifikasi galat saat nilai terbulat dikuadratkan kembali', 'Aturan emas: simpan minimal 2 angka lebih banyak atau gunakan nilai kuadrat eksak']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan alur eksak vs alur pembulatan 1 desimal</li>
+    <li>Amplifikasi galat saat nilai terbulat dikuadratkan kembali</li>
+    <li>Aturan emas: simpan minimal 2 angka lebih banyak atau gunakan nilai kuadrat eksak</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika nilai $\sqrt{N}$ dibulatkan menjadi $r + \epsilon$, maka penguadratannya pada tahap berikutnya menghasilkan $(r + \epsilon)^2 = N + 2r\epsilon + \epsilon^2$, yang memperbesar galat sebanding dengan $2\sqrt{N}|\epsilon|$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit galat: (1) hitung hasil dengan jalur eksak ($c_2 = \sqrt{N + b_2^2}$); (2) hitung ulang dengan versi pembulatan dini; (3) ukur selisih mutlaknya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $c_1 = \sqrt{200} \approx 14{,}142$. Jika dibulatkan dini menjadi $14{,}1$ lalu dipakai mencari $a = \sqrt{c_1^2 - 14^2}$: jalur eksak memberi $2{,}00$ cm, sedangkan jalur pembulatan dini memberi $\sqrt{198{,}81 - 196} \approx 1{,}68$ cm (meleset $16\%$!). Latihan: Bandingkan $\sqrt{(\sqrt{50})^2 - 7^2}$ dengan $\sqrt{7{,}1^2 - 7^2}$. (Kunci: eksak $= 1$; pembulatan dini $\sqrt{1{,}41} \approx 1{,}19$, galat $+19\%$).</p>
@@ -2125,7 +2262,12 @@
   <p><strong>Catatan:</strong> Melatih kelancaran berhitung manual kombinasi penyederhanaan akar, faktorisasi FPB, dan taksiran Babilonia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan masalah perhitungan Pythagoras berangka tak-bulat tanpa bantuan kalkulator dengan galat di bawah $1\%$.</p>
-  <h4>Poin bahasan</h4><p>['Kombinasi teknik FPB (Bab 3.D) + penyederhanaan akar (Bab 3.B) + Babilonia (Bab 17.C)', 'Taksiran cepat $\\sqrt{2} \\approx 1{,}414$, $\\sqrt{3} \\approx 1{,}732$, $\\sqrt{5} \\approx 2{,}236$', 'Latihan terpadu untuk kasus lapangan dan ujian tanpa alat hitung']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kombinasi teknik FPB (Bab 3.D) + penyederhanaan akar (Bab 3.B) + Babilonia (Bab 17.C)</li>
+    <li>Taksiran cepat $\sqrt{2} \approx 1{,}414$, $\sqrt{3} \approx 1{,}732$, $\sqrt{5} \approx 2{,}236$</li>
+    <li>Latihan terpadu untuk kasus lapangan dan ujian tanpa alat hitung</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Dengan menggabungkan ekstraksi faktor kuadrat $k\sqrt{m}$ dan hafalan tiga konstanta dasar ($\sqrt{2} \approx 1{,}414$, $\sqrt{3} \approx 1{,}732$, $\sqrt{5} \approx 2{,}236$), banyak akar irasional dapat ditaksir dalam hitungan detik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur cepat tanpa kalkulator: (1) faktorkan FPB; (2) sederhanakan radikal menjadi $k\sqrt{m}$; (3) jika $m \in \{2, 3, 5\}$, kalikan konstanta hafalan; jika tidak, lakukan 1 langkah metode Babilonia.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung pendekatan $\sqrt{30^2 + 60^2}$ tanpa kalkulator: $30\sqrt{1^2 + 2^2} = 30\sqrt{5} \approx 30 \times 2{,}236 = 67{,}08$. Latihan: Taksir $\sqrt{12^2 + 12^2}$ dan $\sqrt{18^2 + 24^2 + 30^2}$ tanpa kalkulator. (Kunci: $12\sqrt{2} \approx 16{,}97$; $6\sqrt{50} = 30\sqrt{2} \approx 42{,}43$).</p>
@@ -2145,7 +2287,12 @@
   <p><strong>Catatan:</strong> Menguji refleks konseptual dan kecepatan komputasi dasar dalam 10–15 menit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal-soal fundamental identifikasi hipotenusa, tripel Pythagoras, perhitungan sisi tunggal, serta klasifikasi jenis segitiga dengan akurasi minimal $90\%$.</p>
-  <h4>Poin bahasan</h4><p>['Identifikasi hipotenusa pada segitiga berorientasi acak', 'Rekonstruksi tripel skala $(ka, kb, kc)$ dan pembangkitan Euclid', 'Klasifikasi cepat lancip, siku-siku, tumpul, atau bukan segitiga']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi hipotenusa pada segitiga berorientasi acak</li>
+    <li>Rekonstruksi tripel skala $(ka, kb, kc)$ dan pembangkitan Euclid</li>
+    <li>Klasifikasi cepat lancip, siku-siku, tumpul, atau bukan segitiga</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Paket diagnostik Bab 18.A mencakup 10 butir soal berjenjang dari Bab 1, 2, 3, 4, 5, dan 13 dengan batas waktu pengerjaan mandiri dan kunci verifikasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pengerjaan: (1) kerjakan tanpa catatan atau kalkulator; (2) gunakan uji batas $\max(a,b) < c < a+b$ dan ketidaksamaan segitiga; (3) evaluasi skor.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh butir uji: (1) Pada $\triangle XYZ$ dengan $\angle Y = 90^\circ$, $XY = 21$ dan $XZ = 35$, tentukan $YZ$ (Kunci: $YZ = 28$). (2) Tentukan jenis segitiga bersisi $9, 12, 16$ (Kunci: tumpul karena $256 > 225$). Latihan: Bangkitkan tripel primitif dari $(m, n) = (6, 1)$ lalu tentukan apakah $(18, 24, 32)$ siku-siku. (Kunci: $(12, 35, 37)$; $(18,24,32)$ tumpul).</p>
@@ -2159,7 +2306,12 @@
   <p><strong>Catatan:</strong> Menguji kemampuan menghubungkan beberapa sub-domain dalam satu persoalan multi-langkah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memecahkan soal terpadu yang memadukan bangun datar, bangun ruang 3D, dan koordinat Kartesius.</p>
-  <h4>Poin bahasan</h4><p>['Menentukan jenis segitiga koordinat lalu menghitung tinggi dan luasnya', 'Menghitung jarak sudut ke pusat bidang pada balok/limas', 'Kombinasi trapesium atau belah ketupat dengan segitiga istimewa $30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ$']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan jenis segitiga koordinat lalu menghitung tinggi dan luasnya</li>
+    <li>Menghitung jarak sudut ke pusat bidang pada balok/limas</li>
+    <li>Kombinasi trapesium atau belah ketupat dengan segitiga istimewa $30^\circ\text{–}60^\circ\text{–}90^\circ$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Soal integrasi menggabungkan minimal dua representasi berbeda (misalnya koordinat + kebalikan teorema, atau bangun ruang + tinggi segitiga sama sisi) dalam satu alur penyelesaian koheren.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pecah masalah menjadi sub-masalah berurutan; (2) pilih teorema yang tepat di tiap tahap; (3) pertahankan bentuk akar eksak hingga tahap akhir; (4) cek jawaban dengan protokol 5-langkah Bab 14.F.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh butir terpadu: Diketahui titik $A(0,0)$, $B(6,0)$, dan $C(3, 3\sqrt{3})$. Karena $AB^2=BC^2=AC^2=36$, $\triangle ABC$ sama sisi dengan tinggi $3\sqrt{3}$. Latihan: Sebuah balok memiliki alas persegi dengan luas $100\text{ cm}^2$ dan diagonal ruang $10\sqrt{3}$ cm. Tentukan tinggi balok dan tunjukkan apakah balok itu merupakan kubus. (Kunci: sisi alas $10$ cm, $t = \sqrt{300 - 200} = 10$ cm; ya, kubus).</p>
@@ -2173,7 +2325,12 @@
   <p><strong>Catatan:</strong> Menantang pembaca dengan soal eksploratif seperti lilitan spiral, refleksi terpendek, dan masalah aljabar klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merancang strategi kreatif (garis bantu, pencerminan, atau bentangan jaring-jaring) untuk menyelesaikan soal non-rutin berbasis Teorema Pythagoras.</p>
-  <h4>Poin bahasan</h4><p>['Masalah dua tiang dengan kabel menyentuh tanah (pencerminan)', 'Lintasan terpendek pada permukaan balok/kubus bertingkat', 'Eksplorasi identitas aljabar tripel dan persegi bersarang']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Masalah dua tiang dengan kabel menyentuh tanah (pencerminan)</li>
+    <li>Lintasan terpendek pada permukaan balok/kubus bertingkat</li>
+    <li>Eksplorasi identitas aljabar tripel dan persegi bersarang</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Soal non-rutin menuntut identifikasi struktur tersembunyi melalui transformasi geometris sederhana (pencerminan atau pembukaan jaring-jaring) agar Teorema Pythagoras dapat diterapkan secara langsung.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) baca dan sketsa ulang masalah; (2) coba strategi transformasi (buka jaring-jaring, cerminkan titik, atau tarik garis sejajar); (3) selesaikan dan uji kasus ekstremnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Seekor cicak di tengah sisi bawah dinding depan ruangan kubus bersisi $4$ m menuju titik tengah sisi atas dinding belakang. Lewat dinding samping jaraknya $\sqrt{8^2+4^2} = \sqrt{80} \approx 8{,}94$ m, sedangkan lewat langit-langit jaraknya lurus $4 + 4 = 8$ m (lebih pendek!). Latihan: Dua bangunan setinggi $15$ m dan $25$ m dipisahkan jalan selebar $30$ m. Sebuah kabel ditarik dari puncak pertama ke permukaan jalan lalu ke puncak kedua. Tentukan panjang kabel minimum. (Kunci: $\sqrt{30^2 + (15+25)^2} = 50$ m).</p>
@@ -2187,7 +2344,12 @@
   <p><strong>Catatan:</strong> Menyediakan panduan penilaian diri untuk memeriksa kualitas penulisan pembuktian dan perhitungan langkah demi langkah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menilai kelengkapan, kejelasan logika, dan ketepatan notasi matematis pada solusi tertulis menggunakan rubrik terstruktur.</p>
-  <h4>Poin bahasan</h4><p>['Kriteria 1: Kejelasan definisi variabel dan penyebutan sudut $90^\\circ$', 'Kriteria 2: Ketepatan urutan logika (Pythagoras vs Kebalikan Pythagoras)', 'Kriteria 3: Ketepatan aljabar radikal, satuan, dan kesimpulan kontekstual']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria 1: Kejelasan definisi variabel dan penyebutan sudut $90^\circ$</li>
+    <li>Kriteria 2: Ketepatan urutan logika (Pythagoras vs Kebalikan Pythagoras)</li>
+    <li>Kriteria 3: Ketepatan aljabar radikal, satuan, dan kesimpulan kontekstual</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Rubrik penilaian membagi skor ke dalam empat komponen: (1) Pemodelan & Sketsa ($25\%$); (2) Pemilihan Teorema & Persamaan ($25\%$); (3) Eksekusi Aljabar & Bentuk Akar ($30\%$); (4) Verifikasi & Satuan Akhir ($20\%$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penilaian diri: periksa solusi tertulis baris demi baris terhadap 4 kriteria rubrik dan catat letak cacat logika bila ada langkah yang melompat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Membuktikan $\triangle ABC$ ($AB=8, BC=15, AC=17$) siku-siku dengan langsung menulis "$8^2+15^2=17^2$, terbukti" kehilangan poin definisi karena belum menyebut $AC$ sisi terpanjang dan sudut siku-siku di $\angle B$ via Kebalikan Teorema Pythagoras. Latihan: Perbaiki bukti singkat di atas agar meraih skor penuh pada rubrik. (Kunci: periksa $8+15>17$, hitung $AB^2+BC^2=289$ dan $AC^2=289$ terpisah, simpulkan $\angle B = 90^\circ$ via Kebalikan Teorema Pythagoras).</p>
@@ -2201,7 +2363,12 @@
   <p><strong>Catatan:</strong> Melatih kemampuan komunikasi matematis untuk menjelaskan "mengapa" di balik rumus, bukan sekadar menghitung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun argumen tertulis yang jelas mengenai satu bukti Teorema Pythagoras serta syarat batas di mana teorema ini tidak berlaku.</p>
-  <h4>Poin bahasan</h4><p>['Menjelaskan inti bukti luas persegi atau Garfield dengan kalimat runtut', 'Menjelaskan mengapa $a^2+b^2=c^2$ gagal pada segitiga lancip, tumpul, dan permukaan bola', 'Menjelaskan mengapa "bukti trigonometris" $\\sin^2\\theta+\\cos^2\\theta=1$ bersifat sirkular']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjelaskan inti bukti luas persegi atau Garfield dengan kalimat runtut</li>
+    <li>Menjelaskan mengapa $a^2+b^2=c^2$ gagal pada segitiga lancip, tumpul, dan permukaan bola</li>
+    <li>Menjelaskan mengapa "bukti trigonometris" $\sin^2\theta+\cos^2\theta=1$ bersifat sirkular</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Penjelasan argumentatif matematis memadukan diagram berlabel, definisi presisi, alur deduktif tanpa celah, serta pernyataan eksplisit atas domain asumsi (bidang datar Euclid dan sudut $90^\circ$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur menulis argumen: (1) nyatakan premis dan apa yang hendak dibuktikan; (2) jabarkan argumen dengan kata hubung kausal; (3) tutup dengan syarat batas keberlakuan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh kerangka argumen: "Teorema Pythagoras menyatakan $a^2+b^2=c^2$ pada segitiga siku-siku datar karena luas persegi pada hipotenusa tepat terisi oleh luas dua persegi pada kakinya, sebagaimana ditunjukkan oleh penyusunan empat segitiga kongruen di dalam persegi $(a+b)^2$. Teorema ini bergantung pada bidang datar Euclid; pada permukaan lengkung, jumlah sudut segitiga melebihi $180^\circ$ sehingga hubungan kuadrat tersebut tidak lagi berlaku." Latihan: Tulis paragraf argumentatif (4–5 kalimat) yang menjelaskan mengapa $(4, 5, 6)$ tidak siku-siku dan jenis segitiga apakah itu. (Kunci: $4+5>6$, $4^2+5^2=41 > 36=6^2$, sehingga lancip).</p>
@@ -2215,7 +2382,12 @@
   <p><strong>Catatan:</strong> Memberikan sintesis akhir seluruh perjalanan 18 bab dan memetakan kelanjutan konsep Pythagoras di cabang matematika berikutnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memetakan posisi Teorema Pythagoras sebagai fondasi bagi Geometri Analitik, Trigonometri (Hukum Kosinus), dan Aljabar Linear (norma vektor).</p>
-  <h4>Poin bahasan</h4><p>['Peta ringkas 18 bab: fondasi -> komputasi -> pembuktian -> 2D/3D/koordinat -> pemodelan -> kritik', 'Generalisasi langsung 1: Hukum Kosinus $c^2 = a^2 + b^2 - 2ab\\cos C$ saat $\\angle C \\neq 90^\\circ$', 'Generalisasi langsung 2: Norma Euclidean $\\|\\mathbf{v}\\| = \\sqrt{v_1^2 + \\dots + v_n^2}$ di ruang berdimensi-$n$']</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peta ringkas 18 bab: fondasi -> komputasi -> pembuktian -> 2D/3D/koordinat -> pemodelan -> kritik</li>
+    <li>Generalisasi langsung 1: Hukum Kosinus $c^2 = a^2 + b^2 - 2ab\cos C$ saat $\angle C \neq 90^\circ$</li>
+    <li>Generalisasi langsung 2: Norma Euclidean $\|\mathbf{v}\| = \sqrt{v_1^2 + \dots + v_n^2}$ di ruang berdimensi-$n$</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4><p>Teorema Pythagoras adalah kasus khusus Hukum Kosinus pada $\angle C = 90^\circ$ (karena $\cos 90^\circ = 0$) sekaligus menjadi cikal bakal metrik jarak dan norma Euclidean pada ruang vektor berdimensi-$n$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur refleksi penutup: (1) tinjau ulang peta konsep Bab 1–18; (2) pastikan skor diagnostik Subbab 18.A dan integrasi 18.B telah tuntas; (3) identifikasi prasyarat yang siap dibawa ke Geometri Analitik atau Trigonometri.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh koneksi ke depan: Pada Bab 13 kita mengetahui $c^2 < a^2 + b^2$ untuk segitiga lancip dan $c^2 > a^2 + b^2$ untuk segitiga tumpul. Di Trigonometri, suku koreksi persisnya muncul sebagai $-2ab\cos C$. Latihan: Dengan mengambil $\cos 90^\circ = 0$, tunjukkan bahwa Hukum Kosinus tereduksi menjadi Teorema Pythagoras. (Kunci: $c^2 = a^2 + b^2 - 2ab(0) = a^2 + b^2$).</p>
