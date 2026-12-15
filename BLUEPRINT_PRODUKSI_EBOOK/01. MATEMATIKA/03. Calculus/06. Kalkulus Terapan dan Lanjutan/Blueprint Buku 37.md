@@ -1734,7 +1734,7 @@
 <li>Bandingkan dengan kurva solusi eksak $\mathbf{x}(t)$ dan perbaiki jika ada ketidakcocokan tanda.</li>
 </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Akar $\lambda = -1 \pm 2i$ ($	ext{Re}(\lambda) = -1 < 0$) wajib menghasilkan spiral masuk menuju $(0, 0)$, bukan lingkaran tertutup.<br/><strong>Latihan:</strong> Untuk $\mathbf{x}' = \begin{bmatrix} -1 &amp; -2 \\ 2 &amp; -1 \end{bmatrix}\mathbf{x}$ ($\lambda = -1 \pm 2i$), tentukan arah putar spiralnya dengan menguji titik $(1, 0)$.<br/><strong>Kunci:</strong> Di $(1, 0)$, $\mathbf{x}' = \begin{bmatrix} -1 \\ 2 \end{bmatrix}$, komponen $y' = +2 > 0$ mengarah ke atas, sehingga spiral meluruh ke $(0, 0)$ sambil berputar <strong>berlawanan arah jarum jam</strong>.</p>
+  <p><strong>Contoh:</strong> Akar $\lambda = -1 \pm 2i$ ($\text{Re}(\lambda) = -1 < 0$) wajib menghasilkan spiral masuk menuju $(0, 0)$, bukan lingkaran tertutup.<br/><strong>Latihan:</strong> Untuk $\mathbf{x}' = \begin{bmatrix} -1 &amp; -2 \\ 2 &amp; -1 \end{bmatrix}\mathbf{x}$ ($\lambda = -1 \pm 2i$), tentukan arah putar spiralnya dengan menguji titik $(1, 0)$.<br/><strong>Kunci:</strong> Di $(1, 0)$, $\mathbf{x}' = \begin{bmatrix} -1 \\ 2 \end{bmatrix}$, komponen $y' = +2 > 0$ mengarah ke atas, sehingga spiral meluruh ke $(0, 0)$ sambil berputar <strong>berlawanan arah jarum jam</strong>.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan dengan data pengamatan; pencocokan dua cara analisis yang dipakai.</p>
   <h4>Keterkaitan</h4>
@@ -3177,4 +3177,6 @@
   <li>Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (11th ed., Bab 7 &amp; Bab 9). John Wiley &amp; Sons.</li>
   <li>Dawkins, P. (t.t.). <em>Differential Equations — Systems of Differential Equations &amp; Modeling</em>. Paul's Online Math Notes, Lamar University. <a href="https://tutorial.math.lamar.edu/classes/de/systemsde.aspx">https://tutorial.math.lamar.edu/classes/de/systemsde.aspx</a></li>
   <li>Mattuck, A., Miller, H., Orloff, J., &amp; Lewis, J. (2011). <em>18.03SC Differential Equations: Unit III — Linear Systems, Phase Portraits &amp; Nonlinear Systems</em>. MIT OpenCourseWare. <a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/">https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/</a></li>
+  <li>Stewart, J., Clegg, D. K., &amp; Watson, S. (2021). <em>Calculus: Early Transcendentals</em> (9th ed., Bab 17.1). Cengage Learning.</li>
+  <li>Strang, G., &amp; Herman, E. (2016). <em>Calculus Volume 2</em> (Bab 4: Differential Equations). OpenStax. <a href="https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf">https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf</a></li>
 </ul>
