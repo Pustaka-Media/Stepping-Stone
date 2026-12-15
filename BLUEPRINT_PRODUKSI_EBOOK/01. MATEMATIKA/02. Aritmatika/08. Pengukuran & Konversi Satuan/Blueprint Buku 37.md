@@ -2,4370 +2,2661 @@
 
 <h2>Daftar Bab Buku 37</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Pengukuran dan Ketelitian" menguraikan rangkaian bab berikut: mengukur dan menaksir; alat ukur dan fungsinya; skala terkecil alat; ketelitian dan ketepatan; angka penting; pembulatan hasil ukur; kesalahan sistematis; kesalahan acak — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan yang sama — Buku 31 ("Panjang dan Jarak"); Buku 32 ("Massa dan Berat") — membahas pokoknya masing-masing dan tidak diulang di sini. Bahasan di luar daftar bab itu bukan bagian dari buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &ldquo;Pengukuran dan Ketelitian&rdquo; menguraikan rangkaian 18 bab berikut: mengukur, menaksir, dan bilangan eksak; alat ukur dan kesesuaian rentang; skala terkecil alat dan digit taksiran; ketelitian (presisi) dan ketepatan (akurasi); angka penting dalam pengukuran; pembulatan hasil ukur; kesalahan sistematis; kesalahan acak; mengulang pengukuran dan mengolah sebaran; mencatat data pengukuran secara terstruktur; menyajikan data pengukuran dalam tabel dan grafik; menilai kewajaran dan kesesuaian hasil; toleransi pengukuran dan batas penerimaan; kesalahan lazim dalam pengukuran lapangan; soal cerita ketelitian dan rambatan ketidakpastian sederhana; proyek pengukuran berulang; laporan ilmiah sederhana hasil pengukuran; serta evaluasi terpadu pengukuran dan ketelitian. Buku-buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan yang sama &mdash; Buku 31 (Panjang dan Jarak), Buku 32 (Massa dan Berat), Buku 33 (Volume dan Kapasitas), Buku 34 (Waktu, Kecepatan &amp; Suhu), Buku 35 (Luas dan Keliling), dan Buku 36 (Konversi Satuan dalam Soal) &mdash; membahas definisi satuan baku serta konversi antar-satuan pada besaran masing-masing dan tidak diulang di sini. Buku 37 berfokus penuh pada resolusi instrumen, digit taksiran, ketidakpastian, angka penting, pembulatan ilmiah, analisis kesalahan, toleransi, dan pelaporan data.</p>
 
 <details>
-<summary><h2>Bab 1: Mengukur dan menaksir</h2></summary>
+<summary><h2>Bab 1: Mengukur, Menaksir, dan Bilangan Eksak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui beda keduanya; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengukur dan menaksir sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan hasil pengukuran dengan taksiran dan bilangan eksak hasil membilang atau definisi satuan. Cakupan dibatasi pada pengenalan ketidakpastian bawaan setiap alat ukur, sedangkan teknik pembacaan skala terkecil dibahas pada Bab 3.</p>
 
   <details>
-  <summary><h3>A. Beda keduanya</h3></summary>
+  <summary><h3>A. Mengukur dengan alat versus menaksir tanpa alat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa beda keduanya dengan tepat, sebagai bagian dari penguasaan mengukur dan menaksir.</p>
+  <p>Membedakan hasil pengukuran menggunakan instrumen berskala dan hasil taksiran berbasis acuan tubuh atau pengamatan visual.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mengukur dan menaksir yang menjadi perhatian di sini ialah beda keduanya</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Perbedaan prosedur menaksir dan mengukur langsung</li>
+    <li>Peran acuan pembanding seperti jengkal atau panjang kertas A4</li>
+    <li>Selisih antara nilai taksiran dan nilai hasil pengukuran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengukur memberi nilai dengan alat dan ketelitian tertentu, sedangkan menaksir memberi perkiraan tanpa alat; keduanya berbeda kepastiannya. Pada subbab ini tekanan diberikan pada beda keduanya: Ilustrasinya, taksiran 20 cm yang terukur 21 cm berselisih 1 cm.</p>
+  <p>Menaksir ialah memperkirakan besaran tanpa alat ukur berskala ($\hat{x}$), sedangkan mengukur ialah membandingkan besaran dengan satuan baku memakai instrumen berskala ($x \pm \Delta x$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan beda keduanya berjalan runtut: diawali taksirannya 11 × 20 = 220 cm, dinyatakan sebagai perkiraan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Tetapkan acuan pembanding atau alat ukur. 2. Catat taksiran awal $\hat{x}$ sebelum mengukur. 3. Ukur dengan alat berskala untuk memperoleh $x$. 4. Hitung selisih $|x - \hat{x}|$ dan galat relatif $\frac{|x - \hat{x}|}{x} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misal taksiran panjang buku 20 cm; penggaris menunjukkan 21 cm. Selisih nilai yang dicatat 21 − 20 = 1 cm, tanpa mengklaim nilai benar eksak. Latihan: Taksiran 15 cm, pembacaan 17 cm. Kunci: selisih 2 cm.</p>
+  <p>Contoh: Taksiran panjang meja $\hat{x} = 115\text{ cm}$, hasil ukur meteran $x = 120{,}0\text{ cm}$. Selisihnya $|120{,}0 - 115| = 5{,}0\text{ cm}$ dengan galat relatif $\frac{5{,}0}{120{,}0} \times 100\% \approx 4{,}17\%$. Latihan: Taksiran lebar papan tulis $\hat{x} = 230\text{ cm}$ dan hasil ukur $x = 240{,}0\text{ cm}$; hitung selisih dan galat relatifnya. Kunci: $10{,}0\text{ cm}$ dan $4{,}17\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas beda keduanya; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada perbandingan taksiran awal terhadap hasil ukur tunggal; tidak membahas pengukuran berulang atau statistik sebaran data.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan mengukur dan menaksir.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian mengukur dan menaksir sebagaimana dipakai khusus oleh contoh</li>
-    <li>Keterampilan menuntaskan "taksir 215 cm lebih atau kurang dari taksiran itu?" dalam konteks mengukur dan menaksir sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyamakan hasil taksiran — kekeliruan yang pada contoh wajib dihindari — dengan hasil ukur yang teliti</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam mengukur dan menaksir. Pokok ini ditegaskan lagi dari sisi taksirukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: taksiran 20 cm yang terukur 21 cm berselisih 1 cm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada mengukur dan menaksir, pengerjaan contoh mengikuti alur contohnya sendiri: taksirannya 10 × 20 = 200 cm, dinyatakan sebagai perkiraan; sesudah itu latihan "taksir 215 cm lebih atau kurang dari taksiran itu?" dikerjakan dan dicocokkan dengan kunci lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Rudi yang tengah menyusun data untuk mading diminta menuntaskan taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 10 jengkal. Cara menyelesaikannya: taksirannya 10 × 20 = 200 cm, dinyatakan sebagai perkiraan. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari mengukur dan menaksir sebelum kegiatan lain dikerjakan. Latihan lanjutannya berbunyi taksir 215 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada mengukur dan menaksir berhenti sebelum pokok mengulang dengan alat presisi; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengukur dan menaksir ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah beda keduanya, urutan mengukur dan menaksir berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Fondasi awal Buku 37 sebelum memisahkan bilangan eksak pada Subbab 1B (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas contoh adalah menyamakan hasil taksiran dengan hasil ukur yang teliti. Karena itu latihan "taksir 215 cm lebih atau kurang dari taksiran itu?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci lebih, kira-kira satu jengkal kurang sedikit melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap taksiran yang kebetulan tepat sebagai pengukuran presisi tanpa verifikasi alat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>B. Bilangan eksak versus bilangan hasil ukur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengulang dengan alat presisi dengan tepat, sebagai bagian dari penguasaan mengukur dan menaksir.</p>
+  <p>Memisahkan bilangan eksak hasil pencacahan atau definisi satuan dari bilangan hasil pengukuran yang selalu mengandung ketidakpastian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak mengulang dengan alat presisi di antara subbab-subbab mengukur dan menaksir beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "taksir 135 cm lebih atau kurang dari taksiran itu?" dalam konteks mengukur dan menaksir sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyamakan hasil taksiran — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — dengan hasil ukur yang teliti</li>
+    <li>Bilangan eksak dari membilang objek diskret</li>
+    <li>Bilangan eksak dari definisi konversi baku</li>
+    <li>Ketidakpastian bawaan pada setiap pembacaan instrumen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengulang dengan alat presisi ialah ini: Pokok ini ditegaskan lagi dari sisi taksirukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah taksiran 20 cm yang terukur 21 cm berselisih 1 cm. Karena itu pembahasan mengulang dengan alat presisi tidak dapat ditukar dengan subbab lain dalam mengukur dan menaksir, apalagi bila sampai menyamakan hasil taksiran dengan hasil ukur yang teliti.</p>
+  <p>Bilangan eksak memiliki ketidakpastian nol (misalnya $12$ telur atau $1\text{ inci} = 2{,}54\text{ cm}$ tepat), sedangkan hasil ukur adalah besaran kontinu yang memiliki batas ketelitian alat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengulang dengan alat presisi dalam mengukur dan menaksir, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari taksirannya 6 × 20 = 120 cm, dinyatakan sebagai perkiraan — kemudian menguji diri pada "taksir 135 cm lebih atau kurang dari taksiran itu?" yang jawabannya lebih, kira-kira satu jengkal kurang sedikit.</p>
+  <p>1. Identifikasi asal angka: membilang/definisi atau membaca alat. 2. Tandai bilangan eksak agar tidak membatasi angka penting. 3. Tandai bilangan hasil ukur untuk aturan ketelitian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas menyusun data untuk mading di pos ronda dan memperoleh soal taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 6 jengkal. Ia menulis langkahnya dengan teliti: taksirannya 6 × 20 = 120 cm, dinyatakan sebagai perkiraan. Pengulangan pada mengulang dengan alat presisi memakai alat yang lebih presisi daripada alat awal, sehingga selisih bacaan pada mengukur dan menaksir dapat dijelaskan sumbernya. Latihan penutup untuknya: taksir 135 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
+  <p>Contoh: Dalam $15$ batang pensil identik dengan massa total $94{,}5\text{ g}$, angka $15$ adalah bilangan eksak dan $94{,}5\text{ g}$ adalah hasil ukur, sehingga massa rata-rata per pensil $= \frac{94{,}5}{15} = 6{,}30\text{ g}$ tetap mengikuti 3 angka penting dari $94{,}5$. Latihan: Sebuah kotak berisi $8$ botol berisi total $2{,}00\text{ L}$; tentukan jenis kedua bilangan dan volume per botol. Kunci: $8$ eksak, $2{,}00\text{ L}$ hasil ukur; $0{,}250\text{ L}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengulang dengan alat presisi saja. Begitu pembahasan menyentuh menulis catatan ketelitian, wilayahnya sudah berpindah ke subbab berikutnya dalam mengukur dan menaksir. Penanda batasnya pada mengukur dan menaksir ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Hanya membedakan asal bilangan sebelum operasi hitung; aturan pembulatan hasil operasi dibahas lengkap pada Bab 5 dan Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengulang dengan alat presisi sebagai tekanan baru pada mengukur dan menaksir. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ketelitian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menulis catatan ketelitian di antara subbab-subbab mengukur dan menaksir beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "taksir 135 cm lebih atau kurang dari taksiran itu?" dalam konteks mengukur dan menaksir sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyamakan hasil taksiran — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — dengan hasil ukur yang teliti</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi taksirukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menulis catatan ketelitian menerapkan pengertian mengukur dan menaksir itu pada keadaan khasnya sendiri: taksiran 20 cm yang terukur 21 cm berselisih 1 cm. Penerapan tersebut dijaga dari kekeliruan menyamakan hasil taksiran dengan hasil ukur yang teliti, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menulis catatan ketelitian dikerjakan dengan membaca soal mengukur dan menaksir, meniru alur contoh dari langkah taksirannya 6 × 20 = 120 cm, dinyatakan sebagai perkiraan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu merapikan catatan pelajaran di lapangan kampung, Rudi menerima tantangan taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 6 jengkal. Ia menjawab tantangan itu langkah demi langkah: taksirannya 6 × 20 = 120 cm, dinyatakan sebagai perkiraan. Menulis catatan dalam menulis catatan ketelitian berarti membiarkan jejak hitungan mengukur dan menaksir dapat diperiksa orang lain langkah demi langkah. Tantangan penutupnya: taksir 135 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan ketelitian pada mengukur dan menaksir berhenti sebelum pokok membaca alat dengan teliti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengukur dan menaksir ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengulang dengan alat presisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan ketelitian dalam rangkaian mengukur dan menaksir. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca alat dengan teliti sebagai bekal menguasai mengukur dan menaksir.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian mengukur dan menaksir sebagaimana dipakai khusus oleh membaca alat dengan teliti</li>
-    <li>Keterampilan menuntaskan "taksir 235 cm lebih atau kurang dari taksiran itu?" dalam konteks mengukur dan menaksir sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyamakan hasil taksiran — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — dengan hasil ukur yang teliti</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum membaca alat dengan teliti dikerjakan, pengertian mengukur dan menaksir berikut perlu dipegang: Mengukur memberi nilai dengan alat dan ketelitian tertentu, yang di dalam subbab membaca alat dengan teliti ditekankan secara khusus, sedangkan menaksir memberi perkiraan tanpa alat; keduanya berbeda kepastiannya. Bila pengertian itu diterapkan, muncullah keadaan seperti taksiran 20 cm yang terukur 21 cm berselisih 1 cm; di situlah letak khas membaca alat dengan teliti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja membaca alat dengan teliti pada mengukur dan menaksir dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah taksirannya 11 × 20 = 220 cm, dinyatakan sebagai perkiraan dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Sinta di perpustakaan kecil selagi mengukur keperluan lomba kelas: persoalannya ialah taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 11 jengkal. Tulisannya berbunyi: taksirannya 11 × 20 = 220 cm, dinyatakan sebagai perkiraan. Pada membaca alat dengan teliti, bacaan mengukur dan menaksir diambil perlahan dengan posisi mata tegak lurus skala, lalu diucapkan satuannya dengan lantang. Di bawah catatan itu ia menambahkan latihan taksir 235 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca alat dengan teliti saja. Begitu pembahasan menyentuh penerapan Beda keduanya pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam mengukur dan menaksir. Penanda batasnya pada mengukur dan menaksir ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ketelitian, urutan mengukur dan menaksir berlanjut ke membaca alat dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melanjutkan Subbab 1A dan menjadi syarat mutlak sebelum menentukan angka penting pada Bab 5 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membaca alat dengan teliti karena menyamakan hasil taksiran dengan hasil ukur yang teliti. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci lebih, kira-kira satu jengkal kurang sedikit terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Membatasi hasil pembagian menjadi 1 angka penting hanya karena pembagi bilangan cacah eksak seperti $8$ atau $15$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Beda keduanya pada soal sehari-hari</h3></summary>
+  <summary><h3>C. Sumber ketidakpastian dalam setiap pengukuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Beda keduanya pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan mengukur dan menaksir.</p>
+  <p>Mengidentifikasi empat faktor penyebab munculnya ketidakpastian pada hasil pengukuran besaran fisis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak penerapan Beda keduanya pada soal sehari-hari di antara subbab-subbab mengukur dan menaksir beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "taksir 195 cm lebih atau kurang dari taksiran itu?" dalam konteks mengukur dan menaksir sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyamakan hasil taksiran — kekeliruan yang pada penerapan Beda keduanya pada soal sehari-hari wajib dihindari — dengan hasil ukur yang teliti</li>
+    <li>Keterbatasan resolusi atau skala terkecil alat</li>
+    <li>Keterampilan dan posisi mata pengamat</li>
+    <li>Ketidakseragaman bentuk atau permukaan benda ukur</li>
+    <li>Pengaruh kondisi lingkungan seperti suhu dan getaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada penerapan Beda keduanya pada soal sehari-hari ialah ini: Mengukur memberi nilai dengan alat dan ketelitian tertentu, yang di dalam subbab penerapan Beda keduanya pada soal sehari-hari ditekankan secara khusus, sedangkan menaksir memberi perkiraan tanpa alat; keduanya berbeda kepastiannya. Keadaan yang memperlihatkannya ialah taksiran 20 cm yang terukur 21 cm berselisih 1 cm. Karena itu pembahasan penerapan Beda keduanya pada soal sehari-hari tidak dapat ditukar dengan subbab lain dalam mengukur dan menaksir, apalagi bila sampai menyamakan hasil taksiran dengan hasil ukur yang teliti.</p>
+  <p>Ketidakpastian pengukuran ($u$ atau $\Delta x$) adalah parameter non-negatif yang mencirikan sebaran nilai yang layak bagi besaran terukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, penerapan Beda keduanya pada soal sehari-hari dikerjakan dengan membaca soal mengukur dan menaksir, meniru alur contoh dari langkah taksirannya 9 × 20 = 180 cm, dinyatakan sebagai perkiraan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1. Periksa resolusi alat. 2. Pastikan benda bersih dan rata. 3. Kendalikan posisi baca dan lingkungan. 4. Catat potensi sumber variasi terbesar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Sinta di bengkel sepeda tentang taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 9 jengkal. Sinta menjawab sambil menulis: taksirannya 9 × 20 = 180 cm, dinyatakan sebagai perkiraan. Pada penerapan Beda keduanya pada soal sehari-hari, hitungan mengukur dan menaksir dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Guru menutup dengan latihan taksir 195 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
+  <p>Contoh: Mengukur tebal koin Rp500 dengan penggaris berketelitian $1\text{ mm}$ menghasilkan ketidakpastian $\pm 0{,}5\text{ mm}$ karena tebal koin ($\approx 2{,}3\text{ mm}$) terlalu dekat dengan batas resolusi penggaris. Latihan: Sebutkan dua sumber ketidakpastian saat mengukur tinggi air hujan di ember terbuka berdiameter tidak seragam. Kunci: Ketidakrataan dinding ember (geometri benda) dan goyangan permukaan air (lingkungan/pengamat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan Beda keduanya pada soal sehari-hari dalam bingkai mengukur dan menaksir; kelanjutan berupa penggaris dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengukur dan menaksir ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Beda keduanya pada soal sehari-hari ini.</p>
+  <p>Berhenti pada identifikasi kualitatif sumber ketidakpastian; klasifikasi kesalahan sistematis dan acak dibahas pada Bab 7 dan Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung membaca alat dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Beda keduanya pada soal sehari-hari dalam rangkaian mengukur dan menaksir. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menghubungkan Subbab 1B dengan pemilihan instrumen pada Bab 2 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan Beda keduanya pada soal sehari-hari adalah menyamakan hasil taksiran dengan hasil ukur yang teliti. Karena itu latihan "taksir 195 cm lebih atau kurang dari taksiran itu?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci lebih, kira-kira satu jengkal kurang sedikit melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira alat digital selalu bebas ketidakpastian karena menampilkan angka tanpa garis skala.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menaksir orde besar sebelum mengukur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan penaksiran orde besar untuk mendeteksi kesalahan skala atau salah satuan sebelum dan sesudah pengukuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Taksiran kasar berbasis pangkat sepuluh</li>
+    <li>Pengecekan kewajaran satuan sebelum mencatat data</li>
+    <li>Deteksi dini kesalahan faktor 10 atau 100</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Orde besar adalah pangkat sepuluh terdekat dari suatu besaran, ditulis dalam kisaran $10^n$, untuk menguji apakah nilai ukur masuk akal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan rentang wajar besaran dalam satuan SI. 2. Bandingkan hasil baca alat terhadap rentang tersebut. 3. Tolak atau ulangi pengukuran jika meleset satu orde atau lebih.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panjang ruang kelas ditaksir berorde $10^1\text{ m}$ ($\approx 8\text{ m}$). Jika pembacaan tercatat $80\text{ m}$ atau $0{,}8\text{ m}$, terdeteksi kesalahan faktor $10$. Latihan: Massa sebuah apel ditaksir berorde $10^2\text{ g}$ ($\approx 150\text{ g}$); jika timbangan terbaca $1{,}5\text{ kg}$, berapa kali lipat penyimpangannya? Kunci: $10$ kali lebih besar (salah posisi koma atau satuan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas taksiran orde besar sebagai saringan awal; evaluasi kesesuaian hasil secara numerik penuh dibahas pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 1A dan menjadi jembatan ke uji kewajaran hasil pada Bab 12 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyalin angka layar alat tanpa membandingkannya dengan ukuran nyata benda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membiasakan catatan kondisi pengukuran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun catatan pendamping minimal berupa jenis alat, skala terkecil, dan kondisi lingkungan saat mengukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Komponen catatan pendamping: alat, satuan, NST, dan kondisi</li>
+    <li>Alasan data tanpa konteks alat tidak dapat dibandingkan</li>
+    <li>Format ringkas penulisan catatan ketelitian awal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap nilai ukur $x$ wajib disertai satuan dan keterangan instrumen (misalnya $x = 24{,}5\text{ cm}$, penggaris $\text{NST } 0{,}1\text{ cm}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis nama besaran dan satuan. 2. Catat nilai ukur beserta digit taksiran. 3. Sertakan nama alat dan nilai skala terkecilnya. 4. Tambahkan kondisi khusus bila ada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Catatan lengkap pengukuran suhu air: $T = 36{,}5\,^{\circ}\text{C}$ (termometer raksa $\text{NST } 1\,^{\circ}\text{C}$, diukur setelah diaduk 15 detik). Latihan: Lengkapi catatan berikut agar memenuhi standar: "Massa batu = 142". Kunci: Sertakan satuan ($\text{g}$), jenis timbangan beserta NST (mis. neraca digital $\text{NST } 0{,}1\text{ g}$ atau $1\text{ g}$), dan kondisi batu (kering).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menetapkan kebiasaan pencatatan dasar; rancangan tabel dan laporan ilmiah lengkap dibahas pada Bab 10 dan Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan mempersiapkan pencatatan terstruktur pada Bab 2 dan Bab 10 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis angka hasil ukur tanpa satuan sehingga menimbulkan tafsir ganda di kemudian hari.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Alat ukur dan fungsinya</h2></summary>
+<summary><h2>Bab 2: Alat Ukur dan Kesesuaian Rentang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui penggaris; Meteran; Timbangan; Gelas ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan alat ukur dan fungsinya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan alat ukur panjang, massa, volume, waktu, dan suhu berdasarkan rentang ukur dan resolusinya. Pembahasan cara membaca pembagian skala secara rinci ditempatkan pada Bab 3.</p>
 
   <details>
-  <summary><h3>A. Penggaris</h3></summary>
+  <summary><h3>A. Penggaris, pita ukur, dan jangka sorong</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penggaris tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Memilih alat ukur panjang yang tepat sesuai ukuran benda dan tingkat ketelitian yang dibutuhkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggaris mengukur benda pendek dengan skala sentimeter dan milimeter</li>
-    <li>Keterampilan menuntaskan "bacaan 9 cm 5 mm dalam milimeter" sampai memperoleh kunci 95 mm</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
+    <li>Batas ukur dan NST penggaris ($1\text{ mm}$), meteran gulung ($1\text{ mm}$), dan jangka sorong ($0{,}1\text{ mm}$ atau $0{,}05\text{ mm}$)</li>
+    <li>Kesesuaian alat untuk dimensi luar, dalam, dan kedalaman</li>
+    <li>Risiko kelenturan pita ukur pada jarak jauh</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penggaris adalah alat ukur panjang untuk benda pendek, berskala sentimeter dengan garis kecil milimeter di antaranya. Penggaris kayu atau plastik 30 cm adalah alat ukur pertama yang dikuasai pembaca.</p>
+  <p>Ketepatan pemilihan alat panjang mensyaratkan $\text{batas ukur alat} \ge \text{panjang benda}$ dan $\text{NST} \ll \text{toleransi yang diizinkan}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Letakkan ujung benda tepat pada garis nol penggaris, baca garis pada ujung lainnya dengan mata tegak lurus, dan tuliskan hasil dalam sentimeter.</p>
+  <p>1. Perkirakan ukuran benda dan toleransi yang diminta. 2. Pilih penggaris untuk benda datar $\le 30\text{ cm}$, meteran gulung untuk jarak $> 1\text{ m}$, atau jangka sorong untuk diameter/tebal $< 15\text{ cm}$ yang butuh ketelitian $0{,}1\text{ mm}$. 3. Pastikan titik nol tidak aus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pensil diletakkan pada penggaris dan ujungnya berhenti pada garis 14 lebih 3 garis kecil; berapa panjangnya? Pengerjaan: terbaca 14,3 cm atau 143 mm. Latihan: bacaan 9 cm 5 mm dalam milimeter. Kunci: 95 mm.</p>
+  <p>Contoh: Mengukur diameter dalam pipa sekitar $18\text{ mm}$ dengan syarat ketelitian $0{,}1\text{ mm}$ harus memakai rahang atas jangka sorong, bukan penggaris. Latihan: Alat mana yang paling sesuai untuk mengukur tebal pelat besi sekitar $3{,}4\text{ mm}$ hingga ketelitian $0{,}05\text{ mm}$? Kunci: Jangka sorong berketelitian $0{,}05\text{ mm}$ (atau mikrometer sekrup).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan penggaris berhenti di sini; penggaris berhenti di sini; bentang yang lebih panjang diukur meteran berikutnya. Pokok "Meteran" menjadi urusan subbab sesudahnya.</p>
+  <p>Tidak menguraikan teknik membaca skala nonius secara detail; pembacaan skala nonius dibahas di Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Beda keduanya pada soal sehari-hari"; pengenalan mengukur dan menaksir sebelumnya kini diberi alat pertamanya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menggunakan pemahaman ketidakpastian alat dari Subbab 1C untuk memilih instrumen panjang (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada penggaris ialah memulai pengukuran dari ujung fisik penggaris, bukan dari garis nolnya. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci 95 mm melalui pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memakai penggaris plastik berujung tumpul untuk mengukur diameter silinder yang melengkung.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Meteran</h3></summary>
+  <summary><h3>B. Neraca lengan, pegas, dan timbangan digital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa meteran dengan tepat, sebagai bagian dari penguasaan alat ukur dan fungsinya.</p>
+  <p>Membedakan prinsip kerja, kapasitas maksimum, dan resolusi berbagai alat ukur massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada meteran: pengertian pokoknya dalam alat ukur dan fungsinya</li>
-    <li>Keterampilan menuntaskan "meteran membaca 6 m 40 cm dalam sentimeter" dalam konteks alat ukur dan fungsinya sampai memperoleh kunci 640 cm</li>
-    <li>Kewaspadaan terhadap memakai alat ukur — kekeliruan yang pada meteran wajib dihindari — besaran lain, misalnya mengukur suhu dengan penggaris</li>
+    <li>Neraca tiga lengan (ketelitian $0{,}1\text{ g}$)</li>
+    <li>Neraca pegas/gantung untuk beban kasar</li>
+    <li>Timbangan digital analitik vs timbangan dapur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Meteran, termasuk meteran gulung dan meteran kain, mengukur bentang yang lebih panjang daripada jangkauan penggaris. Pokok ini ditegaskan lagi dari sisi alatukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab meteran menerapkan pengertian alat ukur dan fungsinya itu pada keadaan khasnya sendiri: dalam meteran, besaran pada alat ukur dan fungsinya dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan memakai alat ukur besaran lain, misalnya mengukur suhu dengan penggaris, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Kapasitas maksimum ($M_{\max}$) adalah batas beban aman neraca, sedangkan daya baca ($d$) adalah selisih dua angka berurutan pada tampilan atau skala.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur meteran pada rangkaian alat ukur dan fungsinya bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "meteran membaca 6 m 40 cm dalam sentimeter", dan diakhiri pencocokan dengan kunci 640 cm serta pengerjaan balik.</p>
+  <p>1. Cek kapasitas maksimum agar sensor pegas/load cell tidak rusak. 2. Periksa daya baca ($d$) apakah cukup halus untuk massa benda. 3. Lakukan pengenalan nol (tare/kalibrasi nol) sebelum menimbang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Fajar di serambi masjid selagi menimbang bahan prakarya menghadapi panjang ruang kelas diukur meteran dan terbaca 4 m lebih 70 cm; berapa dalam sentimeter Penyelesaiannya berjalan sebagai berikut: 4 dikali 100 memberi 400 cm, ditambah 70 menjadi 470 cm Soal sejajar untuk latihan ialah meteran membaca 6 m 40 cm dalam sentimeter Kunci: 640 cm.</p>
+  <p>Contoh: Menimbang $2{,}5\text{ g}$ serbuk garam pada timbangan dapur berkapasitas $5\text{ kg}$ ($d = 1\text{ g}$) menghasilkan galat relatif hingga $\frac{0{,}5}{2{,}5} \times 100\% = 20\%$; gunakan neraca $d = 0{,}01\text{ g}$ agar galat turun menjadi $0{,}2\%$. Latihan: Jika neraca berdaya baca $0{,}1\text{ g}$ dipakai menimbang benda $50{,}0\text{ g}$, berapa ketidakpastian relatifnya ($\pm 0{,}05\text{ g}$)? Kunci: $\frac{0{,}05}{50{,}0} \times 100\% = 0{,}10\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah meteran dalam bingkai alat ukur dan fungsinya; kelanjutan berupa timbangan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada alat ukur dan fungsinya ialah besaran, satuan, dan alat yang menjadi ciri subbab meteran ini.</p>
+  <p>Tidak membahas konversi satuan gram-kilogram (sudah dibahas di Buku 32); fokus pada resolusi dan kapasitas alat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penggaris yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke meteran dalam rangkaian alat ukur dan fungsinya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Timbangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup timbangan sebagai bekal menguasai alat ukur dan fungsinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan timbangan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap memakai alat ukur — kekeliruan yang pada timbangan wajib dihindari — besaran lain, misalnya mengukur suhu dengan penggaris</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam alat ukur dan fungsinya, kedudukan timbangan bertumpu pada pengertian berikut. Tiap besaran mempunyai alat ukurnya: panjang dengan penggaris, yang di dalam subbab timbangan ditekankan secara khusus, massa dengan neraca, waktu dengan jam atau stopwatch, suhu dengan termometer. Wujud nyatanya tampak ketika dalam timbangan, besaran pada alat ukur dan fungsinya dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa memakai alat ukur besaran lain, misalnya mengukur suhu dengan penggaris harus dicegah sejak langkah pertama timbangan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja timbangan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah jumlah 513 dibagi 3 = 171 cm dijalankan, dan hasilnya diperiksa balik. Latihan "rata-rata 10, 12, dan 14." menjadi bukti penguasaan karena kuncinya 12.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rudi sedang menyiapkan laporan kelompok di lapangan kampung ketika menjumpai persoalan tiga pengukuran meja memberi 171, 172, dan 170 cm; berapa rata-ratanya? Ia menanganinya begini: jumlah 513 dibagi 3 = 171 cm. Sesudah itu ia berlatih dengan rata-rata 10, 12, dan 14. Kunci: 12.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan timbangan saja. Begitu pembahasan menyentuh gelas ukur, wilayahnya sudah berpindah ke subbab berikutnya dalam alat ukur dan fungsinya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari meteran dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju timbangan sebagai tekanan baru pada alat ukur dan fungsinya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Gelas ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu gelas ukur sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gelas ukur menakar zat cair dalam mililiter dan liter</li>
-    <li>Keterampilan menuntaskan "bacaan 600 ml dalam liter" sampai memperoleh kunci 0,6 liter</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gelas ukur adalah alat penakar volume zat cair bergaris skala mililiter dan liter pada dindingnya. Permukaan cairan dibaca pada bagian bawah lengkungnya dengan mata sejajar garis skala.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tuang cairan tanpa melebihi garis tertinggi, letakkan gelas di permukaan datar, sejajarkan mata dengan permukaan cairan, dan baca garis mililiter terdekat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: air dalam gelas ukur mencapai garis 250; berapa volumenya? Pengerjaan: garis itu menunjukkan 250 ml atau 0,25 liter. Latihan: bacaan 600 ml dalam liter. Kunci: 0,6 liter.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan gelas ukur berhenti di sini; gelas ukur berhenti pada zat cair; benda padat ditimbang dengan alat berikutnya. Pokok "Termometer" menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Timbangan"; alat ukur panjang sebelumnya dilengkapi alat penakar volume di sini. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menerapkan konsep rentang dan resolusi pada besaran massa dan menyambung ke Subbab 3C (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada gelas ukur ialah membaca permukaan cairan dari atas sehingga garis skala terlihat lebih tinggi. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci 0,6 liter melalui pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menimbang sampel sangat kecil pada timbangan berkapasitas besar sehingga angka terakhir berfluktuasi atau tidak terbaca.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Termometer</h3></summary>
+  <summary><h3>C. Gelas ukur, pipet, dan buret untuk volume cairan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil termometer tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Memilih wadah ukur cairan sesuai ketelitian pembacaan meniskus yang diperlukan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa termometer ditempatkan pada rangkaian alat ukur dan fungsinya dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks alat ukur dan fungsinya sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap memakai alat ukur — kekeliruan yang pada termometer wajib dihindari — besaran lain, misalnya mengukur suhu dengan penggaris</li>
+    <li>Gelas kimia (beaker) hanya untuk taksiran kasar</li>
+    <li>Gelas ukur ($\pm 0{,}5\text{ mL}$ hingga $\pm 1\text{ mL}$)</li>
+    <li>Pipet volume dan buret untuk ketelitian tinggi ($\pm 0{,}05\text{ mL}$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Termometer mengukur suhu dari naik turunnya cairan atau sensor di dalamnya, dan hasilnya dinyatakan dalam derajat skala yang dipakai. Dalam alat ukur dan fungsinya, kedudukan termometer bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi alatukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam termometer, besaran pada alat ukur dan fungsinya dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa memakai alat ukur besaran lain, misalnya mengukur suhu dengan penggaris harus dicegah sejak langkah pertama termometer.</p>
+  <p>Volume cairan dibaca pada dasar meniskus cekung (air) atau puncak meniskus cembung (raksa) sejajar mata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur termometer pada rangkaian alat ukur dan fungsinya bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "suhu 30 derajat Celcius dalam Fahrenheit", dan diakhiri pencocokan dengan kunci 86 derajat Fahrenheit serta pengerjaan balik.</p>
+  <p>1. Pilih gelas ukur yang kapasitasnya paling dekat di atas volume target. 2. Letakkan wadah pada bidang datar. 3. Baca sejajar mata pada dasar meniskus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di dapur rumah, Bagas yang tengah menimbang bahan prakarya diminta menuntaskan termometer ruangan menunjukkan 28 derajat Celcius; berapa derajat suhunya dalam Fahrenheit Cara menyelesaikannya: 28 dikali 9/5 memberi 50,4 lalu ditambah 32 menjadi 82,4 derajat Fahrenheit Latihan lanjutannya berbunyi suhu 30 derajat Celcius dalam Fahrenheit Kunci: 86 derajat Fahrenheit.</p>
+  <p>Contoh: Mengukur $12\text{ mL}$ air sebaiknya memakai gelas ukur $25\text{ mL}$ ($\text{NST } 0{,}5\text{ mL}$) daripada gelas ukur $250\text{ mL}$ ($\text{NST } 2\text{ mL}$) agar selisih ketidakpastian mengecil dari $1\text{ mL}$ menjadi $0{,}25\text{ mL}$. Latihan: Mengapa gelas kimia (beaker) bertanda $100\text{ mL}$ tidak layak dipakai untuk eksperimen pengenceran presisi? Kunci: Toleransinya besar (umumnya $\pm 5\%$) dan diameter penampangnya lebar sehingga perubahan tinggi kecil berarti galat volume besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah termometer dalam bingkai alat ukur dan fungsinya; kelanjutan berupa membaca skala dibiarkan untuk subbab sesudahnya. Penanda batasnya pada alat ukur dan fungsinya ialah besaran, satuan, dan alat yang menjadi ciri subbab termometer ini.</p>
+  <p>Fokus pada kesesuaian wadah ukur cairan; perhitungan konversi liter dan mililiter diserahkan ke Buku 33.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung gelas ukur yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke termometer dalam rangkaian alat ukur dan fungsinya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyiapkan teknik pembacaan meniskus yang akan diperdalam pada Subbab 3D (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca skala gelas ukur sambil dipegang miring di udara atau menggunakan gelas kimia sebagai alat ukur akurat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Termometer analog, digital, dan inframerah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih alat ukur suhu berdasarkan rentang ukur, waktu tanggap, dan kontak termal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Termometer alkohol/raksa untuk cairan dan ruang</li>
+    <li>Termometer digital probe untuk pembacaan cepat</li>
+    <li>Termometer inframerah non-kontak dan syarat emisivitas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keseimbangan termal tercapai saat laju perpindahan kalor bersih antara sensor dan benda sama dengan nol, sehingga pembacaan stabil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan rentang alat mencakup suhu target. 2. Tunggu hingga indikator berhenti berubah (waktu tanggap). 3. Untuk inframerah, perhatikan jarak dan sudut tembak sensor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengukur suhu air mendidih ($\approx 100\,^{\circ}\text{C}$) tidak boleh memakai termometer klinis ($35\text{–}42\,^{\circ}\text{C}$) karena melebihi batas ukur dan dapat memecahkan tabung. Latihan: Termometer laboratorium memiliki rentang $-10\,^{\circ}\text{C}$ hingga $110\,^{\circ}\text{C}$ dengan $\text{NST } 1\,^{\circ}\text{C}$; tentukan batas ketidakpastian skala setengah NST-nya. Kunci: $\pm 0{,}5\,^{\circ}\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konversi Celsius-Kelvin-Fahrenheit (dibahas di Buku 34); fokus pada batas rentang dan waktu tanggap alat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pemilihan alat ukur dan menjadi dasar pencegahan kesalahan sistematis suhu di Bab 7 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membaca termometer raksa sesaat setelah dicelupkan sebelum kolom cairan berhenti bergerak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Stopwatch analog, digital, dan sensor waktu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi pengaruh waktu reaksi pengamat dan resolusi pencatat waktu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Stopwatch manual dengan resolusi $0{,}01\text{ s}$ vs reaksi manusia $\approx 0{,}2\text{ s}$</li>
+    <li>Perbedaan resolusi layar dengan akurasi nyata pengukuran</li>
+    <li>Kegunaan gerbang cahaya (photogate) untuk selang waktu singkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total ketidakpastian waktu manual menggabungkan resolusi alat dan waktu reaksi pengamat ($\Delta t_{\text{reaksi}} \approx 0{,}15\text{–}0{,}25\text{ s}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Perkirakan durasi kejadian. 2. Jika durasi $< 5\text{ s}$, ulangi beberapa siklus (misalnya $10$ ayunan bandul) lalu bagi dengan jumlah siklus. 3. Hindari mengklaim ketelitian $0{,}01\text{ s}$ jika tombol ditekan manual.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika $10$ ayunan bandul memakan waktu $14{,}2\text{ s}$ dengan ketidakpastian reaksi $\pm 0{,}2\text{ s}$, maka periode satu ayunan $= 1{,}42\text{ s} \pm 0{,}02\text{ s}$ (galat tereduksi faktor $10$). Latihan: Seorang siswa mengukur jatuh bebas selama $0{,}64\text{ s}$ dengan stopwatch manual ($\Delta t \approx 0{,}2\text{ s}$); berapa persen ketidakpastiannya? Kunci: $\frac{0{,}2}{0{,}64} \times 100\% \approx 31\%$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada keterbatasan resolusi dan waktu reaksi; analisis statistik pengulangan dibahas lebih lanjut pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 tentang kesesuaian alat ukur dan membuka pembahasan skala terkecil pada Bab 3 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hasil stopwatch manual sebagai $2{,}34\text{ s}$ dan menganggap angka $0{,}01\text{ s}$ akurat secara mutlak padahal reaksi jari meleset $0{,}2\text{ s}$.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Skala terkecil alat</h2></summary>
+<summary><h2>Bab 3: Skala Terkecil Alat dan Digit Taksiran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca skala; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skala terkecil alat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara menentukan Nilai Skala Terkecil (NST), membaca skala utama dan nonius, serta menuliskan digit taksiran yang sah. Penerapan aturan angka penting pada perhitungan dibahas di Bab 5.</p>
 
   <details>
-  <summary><h3>A. Membaca skala</h3></summary>
+  <summary><h3>A. Menentukan nilai skala terkecil (NST)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca skala sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menghitung Nilai Skala Terkecil dari pembagian interval angka pada berbagai skala alat ukur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan membaca skala terhadap subbab sebelum dan sesudahnya dalam skala terkecil alat</li>
-    <li>Keterampilan menuntaskan "bacaan 7 cm 3 mm dalam milimeter" dalam konteks skala terkecil alat sampai memperoleh kunci 73 mm</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada membaca skala wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
+    <li>Definisi interval utama dan jumlah ruas bagian</li>
+    <li>Rumus NST $= \frac{\text{selisih dua angka berurutan}}{\text{jumlah bagian}}$</li>
+    <li>Penerapan pada skala dengan tanda garis genap dan ganjil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca skala berarti menentukan garis yang ditunjuk ujung benda lalu menambahkan taksiran di antara dua garis bila alat mengizinkan. Pengertian yang bekerja pada membaca skala ialah ini: Pokok ini ditegaskan lagi dari sisi skalaterkecil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah mistar milimeter tidak dapat dipercaya membaca 0,01 cm. Karena itu pembahasan membaca skala tidak dapat ditukar dengan subbab lain dalam skala terkecil alat, apalagi bila sampai menulis hasil ukur penggaris sampai perseribu sentimeter yang tidak terbaca alat.</p>
+  <p>Nilai Skala Terkecil ($\text{NST}$) adalah selisih nilai antara dua garis skala berdekatan pada instrumen analog.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membaca skala dikerjakan dengan membaca soal skala terkecil alat, meniru alur contoh dari langkah garis sentimeter memberi 2 dan milimeternya 6, terbaca 2 cm 6 mm atau 26 mm, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1. Pilih dua angka berurutan yang tercetak pada skala, misal $a$ dan $b$. 2. Hitung jumlah ruas ($n$) di antara $a$ dan $b$. 3. Hitung $\text{NST} = \frac{b - a}{n}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di taman dekat rumah selagi mengukur keperluan lomba kelas menghadapi ujung pensil berhenti di garis 2 cm lebih 6 mm pada mistar; berapa bacaannya Penyelesaiannya berjalan sebagai berikut: garis sentimeter memberi 2 dan milimeternya 6, terbaca 2 cm 6 mm atau 26 mm Soal sejajar untuk latihan ialah bacaan 7 cm 3 mm dalam milimeter Kunci: 73 mm.</p>
+  <p>Contoh: Pada gelas ukur, antara tanda $20\text{ mL}$ dan $30\text{ mL}$ terdapat $5$ ruas bagian; maka $\text{NST} = \frac{30 - 20}{5} = 2\text{ mL}$. Latihan: Pada skala termometer, antara $30\,^{\circ}\text{C}$ dan $40\,^{\circ}\text{C}$ terdapat $20$ ruas bagian; tentukan NST-nya. Kunci: $\frac{40 - 30}{20} = 0{,}5\,^{\circ}\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca skala saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam skala terkecil alat. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca skala ini.</p>
+  <p>Terbatas pada penentuan NST skala linear tunggal; skala nonius dan mikrometer dibahas pada Subbab 3C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah termometer, urutan skala terkecil alat berlanjut ke membaca skala; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan skala terkecil alat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam skala terkecil alat</li>
-    <li>Keterampilan menuntaskan "neraca berskala terkecil 1 g membaca 157 g; berapa skala terkecilnya?" dalam konteks skala terkecil alat sampai memperoleh kunci 1 g</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada contoh wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam skala terkecil alat. Pokok ini ditegaskan lagi dari sisi skalaterkecil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: mistar milimeter tidak dapat dipercaya membaca 0,01 cm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa contoh: mulai dari kunci 1 g, telusuri kembali langkah contoh pada skala terkecil alat, dan pastikan latihan "neraca berskala terkecil 1 g membaca 157 g; berapa skala terkecilnya?" memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Eko di gudang kecil sekolah selagi mengukur keperluan lomba kelas: persoalannya ialah penggaris berskala terkecil 1 mm mengukur benda 4,5 cm; sampai mana ketelitian bacaan itu? Tulisannya berbunyi: bacaan dinyatakan 4,5 cm dengan skala terkecil 0,1 cm dan satu digit taksiran sesudahnya. Kedudukan contoh di sini ialah jembatan: sesudah contoh skala terkecil alat ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan neraca berskala terkecil 1 g membaca 157 g; berapa skala terkecilnya? Kunci: 1 g.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada skala terkecil alat berhenti sebelum pokok mengulang dengan alat presisi; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah membaca skala, urutan skala terkecil alat berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengulang dengan alat presisi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian skala terkecil alat sebagaimana dipakai khusus oleh mengulang dengan alat presisi</li>
-    <li>Keterampilan menuntaskan "neraca berskala terkecil 1 g membaca 208 g; berapa skala terkecilnya?" dalam konteks skala terkecil alat sampai memperoleh kunci 1 g</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengulang dengan alat presisi ialah ini: Skala terkecil alat menentukan ketelitian bacaan: penggaris milimeter membaca sampai 0, yang di dalam subbab mengulang dengan alat presisi ditekankan secara khusus,1 cm, dan hasil ditulis satu tempat di belakang skala itu dalam taksiran. Keadaan yang memperlihatkannya ialah mistar milimeter tidak dapat dipercaya membaca 0,01 cm. Karena itu pembahasan mengulang dengan alat presisi tidak dapat ditukar dengan subbab lain dalam skala terkecil alat, apalagi bila sampai menulis hasil ukur penggaris sampai perseribu sentimeter yang tidak terbaca alat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengulang dengan alat presisi pada rangkaian skala terkecil alat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "neraca berskala terkecil 1 g membaca 208 g; berapa skala terkecilnya?", dan diakhiri pencocokan dengan kunci 1 g serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Tuti di dapur rumah selagi memeriksa ukuran peralatan menghadapi penggaris berskala terkecil 1 mm mengukur benda 8,6 cm; sampai mana ketelitian bacaan itu? Penyelesaiannya berjalan sebagai berikut: bacaan dinyatakan 8,6 cm dengan skala terkecil 0,1 cm dan satu digit taksiran sesudahnya. Pengulangan pada mengulang dengan alat presisi memakai alat yang lebih presisi daripada alat awal, sehingga selisih bacaan pada skala terkecil alat dapat dijelaskan sumbernya. Soal sejajar untuk latihan ialah neraca berskala terkecil 1 g membaca 208 g; berapa skala terkecilnya? Kunci: 1 g.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengulang dengan alat presisi pada skala terkecil alat berhenti sebelum pokok menulis catatan ketelitian; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengulang dengan alat presisi sebagai tekanan baru pada skala terkecil alat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menjadi prasyarat utama untuk membaca skala dan menentukan ketidakpastian setengah NST pada Subbab 3B (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas mengulang dengan alat presisi adalah menulis hasil ukur penggaris sampai perseribu sentimeter yang tidak terbaca alat. Karena itu latihan "neraca berskala terkecil 1 g membaca 208 g; berapa skala terkecilnya?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1 g melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap setiap garis kecil pada semua alat selalu bernilai $1$ atau $0{,}1$ tanpa menghitung jumlah ruas.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
+  <summary><h3>B. Membaca nilai pasti dan satu digit taksiran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan ketelitian secara berurutan dan tidak melompat langkah.</p>
+  <p>Menuliskan hasil baca alat ukur analog sebagai gabungan digit pasti dan tepat satu digit taksiran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak menulis catatan ketelitian di antara subbab-subbab skala terkecil alat beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "neraca berskala terkecil 1 g membaca 156 g; berapa skala terkecilnya?" dalam konteks skala terkecil alat sampai memperoleh kunci 1 g</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
+    <li>Digit pasti yang ditunjukkan langsung oleh garis skala</li>
+    <li>Aturan memperkirakan satu digit taksiran di antara dua garis</li>
+    <li>Ketidakpastian pembacaan analog $\pm \frac{1}{2}\text{ NST}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum menulis catatan ketelitian dikerjakan, pengertian skala terkecil alat berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi skalaterkecil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti mistar milimeter tidak dapat dipercaya membaca 0,01 cm; di situlah letak khas menulis catatan ketelitian.</p>
+  <p>Jika jarum/ujung benda berada di antara dua garis skala, pembacaan dilaporkan hingga satu tempat desimal lebih halus dari NST (atau ditaksir ke setengah ruas terkecil), dengan $\Delta x = \frac{1}{2}\text{ NST}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ketelitian dalam skala terkecil alat, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari bacaan dinyatakan 7,3 cm dengan skala terkecil 0,1 cm dan satu digit taksiran sesudahnya — kemudian menguji diri pada "neraca berskala terkecil 1 g membaca 156 g; berapa skala terkecilnya?" yang jawabannya 1 g.</p>
+  <p>1. Baca garis skala terakhir yang terlewati benda (digit pasti). 2. Perkirakan posisi sisa di antara dua garis dalam persepuluhan atau setengah ruas. 3. Gabungkan menjadi nilai ukur beserta $\pm \Delta x$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di toko kelontong, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan penggaris berskala terkecil 1 mm mengukur benda 7,3 cm; sampai mana ketelitian bacaan itu? Cara menyelesaikannya: bacaan dinyatakan 7,3 cm dengan skala terkecil 0,1 cm dan satu digit taksiran sesudahnya. Catatan menulis catatan ketelitian membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan skala terkecil alat tidak tercampur aduk. Latihan lanjutannya berbunyi neraca berskala terkecil 1 g membaca 156 g; berapa skala terkecilnya? Kunci: 1 g.</p>
+  <p>Contoh: Penggaris ber-NST $1\text{ mm}$ ($0{,}1\text{ cm}$) menunjukkan ujung pensil di antara $14{,}3\text{ cm}$ dan $14{,}4\text{ cm}$, sedikit lebih dekat ke $14{,}4\text{ cm}$; ditulis $14{,}36\text{ cm}$ (atau dengan ketidakpastian $\pm 0{,}05\text{ cm}$). Latihan: Gelas ukur ber-NST $1\text{ mL}$ menunjukkan dasar meniskus tepat pada garis $22\text{ mL}$; bagaimana penulisan nilai dengan satu digit taksiran? Kunci: $22{,}0\text{ mL}$ (angka $0$ di belakang koma adalah digit taksiran).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ketelitian dalam bingkai skala terkecil alat; kelanjutan berupa membaca alat dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
+  <p>Hanya berlaku untuk alat analog garis skala; pembacaan layar digital dibahas pada Subbab 3E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengulang dengan alat presisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan ketelitian dalam rangkaian skala terkecil alat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca alat dengan teliti sebagai bekal menguasai skala terkecil alat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak membaca alat dengan teliti di antara subbab-subbab skala terkecil alat beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "neraca berskala terkecil 1 g membaca 248 g; berapa skala terkecilnya?" dalam konteks skala terkecil alat sampai memperoleh kunci 1 g</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud membaca alat dengan teliti pada skala terkecil alat? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi skalaterkecil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah mistar milimeter tidak dapat dipercaya membaca 0,01 cm, dan dari keadaan itulah pembaca melihat beda membaca alat dengan teliti dari subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membaca alat dengan teliti dikerjakan dengan membaca soal skala terkecil alat, meniru alur contoh dari langkah bacaan dinyatakan 8,5 cm dengan skala terkecil 0,1 cm dan satu digit taksiran sesudahnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Dedi di taman dekat rumah selagi merapikan catatan pelajaran menghadapi penggaris berskala terkecil 1 mm mengukur benda 8,5 cm; sampai mana ketelitian bacaan itu? Penyelesaiannya berjalan sebagai berikut: bacaan dinyatakan 8,5 cm dengan skala terkecil 0,1 cm dan satu digit taksiran sesudahnya. Membaca dengan teliti dalam membaca alat dengan teliti berarti menunggu cairan atau jarum alat skala terkecil alat benar-benar berhenti sebelum angka dicatat. Soal sejajar untuk latihan ialah neraca berskala terkecil 1 g membaca 248 g; berapa skala terkecilnya? Kunci: 1 g.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca alat dengan teliti saja. Begitu pembahasan menyentuh penerapan Membaca skala pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam skala terkecil alat. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan ketelitian dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca alat dengan teliti sebagai tekanan baru pada skala terkecil alat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melanjutkan Subbab 3A dan mendasari konsep jumlah angka penting pada Bab 5 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas membaca alat dengan teliti adalah menulis hasil ukur penggaris sampai perseribu sentimeter yang tidak terbaca alat. Karena itu latihan "neraca berskala terkecil 1 g membaca 248 g; berapa skala terkecilnya?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1 g melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menghilangkan angka nol di belakang koma (menulis $22\text{ mL}$ alih-alih $22{,}0\text{ mL}$) saat posisi tepat pada garis skala.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Membaca skala pada soal sehari-hari</h3></summary>
+  <summary><h3>C. Membaca skala nonius jangka sorong dan mikrometer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Membaca skala pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan hasil ukur jangka sorong dan mikrometer sekrup dengan menjumlahkan skala utama dan skala nonius/putar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan penerapan Membaca skala pada soal sehari-hari terhadap subbab sebelum dan sesudahnya dalam skala terkecil alat</li>
-    <li>Keterampilan menuntaskan "bacaan 7 cm 3 mm dalam milimeter" dalam konteks skala terkecil alat sampai memperoleh kunci 73 mm</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada penerapan Membaca skala pada soal sehari-hari wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
+    <li>Skala utama ($1\text{ mm}$) dan skala nonius ($0{,}1\text{ mm}$ atau $0{,}05\text{ mm}$ atau $0{,}02\text{ mm}$)</li>
+    <li>Skala utama ($0{,}5\text{ mm}$) dan selubung putar mikrometer ($0{,}01\text{ mm}$)</li>
+    <li>Cara memeriksa garis yang paling berimpit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca skala berarti menentukan garis yang ditunjuk ujung benda lalu menambahkan taksiran di antara dua garis bila alat mengizinkan. Dalam skala terkecil alat, kedudukan penerapan Membaca skala pada soal sehari-hari bertumpu pada pengertian berikut. Skala terkecil alat menentukan ketelitian bacaan: penggaris milimeter membaca sampai 0, yang di dalam subbab penerapan Membaca skala pada soal sehari-hari ditekankan secara khusus,1 cm, dan hasil ditulis satu tempat di belakang skala itu dalam taksiran. Wujud nyatanya tampak ketika mistar milimeter tidak dapat dipercaya membaca 0,01 cm; dari wujud itu pula terlihat mengapa menulis hasil ukur penggaris sampai perseribu sentimeter yang tidak terbaca alat harus dicegah sejak langkah pertama penerapan Membaca skala pada soal sehari-hari.</p>
+  <p>Hasil ukur $= \text{Skala Utama} + (n_{\text{berimpit}} \times \text{NST alat})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja penerapan Membaca skala pada soal sehari-hari pada skala terkecil alat dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah garis sentimeter memberi 4 dan milimeternya 7, terbaca 4 cm 7 mm atau 47 mm penerapan penerapan membaca skala pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai skala terkecil alat tanpa disadari, dan subbab ini menunjukkannya secara eksplisit dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Baca angka skala utama tepat di sebelah kiri angka nol nonius (atau tepi selubung mikrometer). 2. Cari garis nonius yang paling lurus berimpit dengan garis skala utama. 3. Kalikan nomor garis dengan NST lalu jumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Dedi di toko kelontong selagi mengukur keperluan lomba kelas: persoalannya ialah ujung pensil berhenti di garis 4 cm lebih 7 mm pada mistar; berapa bacaannya Tulisannya berbunyi: garis sentimeter memberi 4 dan milimeternya 7, terbaca 4 cm 7 mm atau 47 mm penerapan penerapan Membaca skala pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai skala terkecil alat tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Di bawah catatan itu ia menambahkan latihan bacaan 7 cm 3 mm dalam milimeter Kunci: 73 mm.</p>
+  <p>Contoh: Skala utama jangka sorong terbaca $2{,}4\text{ cm}$ ($24\text{ mm}$), garis ke-$6$ nonius berimpit dengan $\text{NST} = 0{,}01\text{ cm}$ ($0{,}1\text{ mm}$); hasil $= 2{,}4\text{ cm} + 0{,}06\text{ cm} = 2{,}46\text{ cm}$. Latihan: Mikrometer ($\text{NST } 0{,}01\text{ mm}$) menunjukkan skala utama $5{,}5\text{ mm}$ dan garis ke-$28$ pada selubung putar berimpit dengan sumbu horizontal; berapa hasil ukurnya? Kunci: $5{,}5 + 0{,}28 = 5{,}78\text{ mm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup penerapan Membaca skala pada soal sehari-hari pada skala terkecil alat berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Membaca skala; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Membaca skala pada soal sehari-hari ini.</p>
+  <p>Membatasi pada pembacaan skala tanpa kesalahan nol; koreksi kesalahan nol (*zero error*) dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah membaca alat dengan teliti, urutan skala terkecil alat berlanjut ke penerapan Membaca skala pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengembangkan Subbab 2A dan 3A ke instrumen presisi mekanik (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca skala pada soal sehari-hari ialah menulis hasil ukur penggaris sampai perseribu sentimeter yang tidak terbaca alat. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 73 mm dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Salah membaca garis $0{,}5\text{ mm}$ pada skala utama mikrometer sekrup sehingga hasil meleset setengah milimeter.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Membaca skala</h3></summary>
+  <summary><h3>D. Membaca meniskus cairan dan posisi mata tegak lurus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Membaca skala sebagai bekal menguasai skala terkecil alat.</p>
+  <p>Mencegah kesalahan paralaks dan keliru membaca tepi lengkungan permukaan cairan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa pemeriksaan hasil pekerjaan tentang Membaca skala ditempatkan pada rangkaian skala terkecil alat dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "bacaan 7 cm 3 mm dalam milimeter" dalam konteks skala terkecil alat sampai memperoleh kunci 73 mm</li>
-    <li>Kewaspadaan terhadap menulis hasil ukur — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Membaca skala wajib dihindari — penggaris sampai perseribu sentimeter yang tidak terbaca alat</li>
+    <li>Meniskus cekung pada air dan larutan encer</li>
+    <li>Meniskus cembung pada raksa</li>
+    <li>Aturan posisi mata tegak lurus terhadap bidang skala</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca skala berarti menentukan garis yang ditunjuk ujung benda lalu menambahkan taksiran di antara dua garis bila alat mengizinkan. Apa yang dimaksud pemeriksaan hasil pekerjaan tentang Membaca skala pada skala terkecil alat? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi skalaterkecil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah mistar milimeter tidak dapat dipercaya membaca 0,01 cm, dan dari keadaan itulah pembaca melihat beda pemeriksaan hasil pekerjaan tentang Membaca skala dari subbab tetangganya.</p>
+  <p>Kesalahan paralaks terjadi ketika garis pandang tidak membentuk sudut $90^{\circ}$ terhadap skala, menyebabkan pergeseran semu pembacaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada skala terkecil alat, pengerjaan pemeriksaan hasil pekerjaan tentang Membaca skala mengikuti alur contohnya sendiri: garis sentimeter memberi 4 dan milimeternya 3, terbaca 4 cm 3 mm atau 43 mm Subbab pemeriksaan hasil pekerjaan tentang Membaca skala menutup rangkaian skala terkecil alat dengan memeriksa pekerjaan memakai cara kedua yang berbeda dari cara pertama; sesudah itu latihan "bacaan 7 cm 3 mm dalam milimeter" dikerjakan dan dicocokkan dengan kunci 73 mm.</p>
+  <p>1. Letakkan wadah di meja datar. 2. Turunkan posisi mata hingga sejajar permukaan cairan. 3. Baca garis skala tepat di titik singgung dasar meniskus cekung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di kios fotokopi, Lala yang tengah membantu pekerjaan rumah diminta menuntaskan ujung pensil berhenti di garis 4 cm lebih 3 mm pada mistar; berapa bacaannya Cara menyelesaikannya: garis sentimeter memberi 4 dan milimeternya 3, terbaca 4 cm 3 mm atau 43 mm Subbab pemeriksaan hasil pekerjaan tentang Membaca skala menutup rangkaian skala terkecil alat dengan memeriksa pekerjaan memakai cara kedua yang berbeda dari cara pertama. Latihan lanjutannya berbunyi bacaan 7 cm 3 mm dalam milimeter Kunci: 73 mm.</p>
+  <p>Contoh: Pada buret ber-NST $0{,}1\text{ mL}$, dasar meniskus air berada di antara $18{,}4\text{ mL}$ dan $18{,}5\text{ mL}$; dibaca $18{,}45\text{ mL}$. Latihan: Jika pengamat membaca gelas ukur dari posisi mata lebih tinggi dari permukaan air (melihat ke bawah), apakah hasil bacaannya cenderung lebih besar atau lebih kecil dari volume sebenarnya pada skala yang naik ke atas? Kunci: Lebih kecil (karena garis pandang memotong skala di bawah dasar meniskus yang sebenarnya).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Membaca skala pada skala terkecil alat berhenti sebelum pokok arti ketelitian; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada skala terkecil alat ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Membaca skala ini.</p>
+  <p>Membahas teknik visual pembacaan; pengukuran kuantitatif efek paralaks sebagai kesalahan sistematis dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari penerapan Membaca skala pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pemeriksaan hasil pekerjaan tentang Membaca skala sebagai tekanan baru pada skala terkecil alat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Melanjutkan Subbab 2C dan menghubungkan dengan praktik pencatatan akurat di Bab 10 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca tepi atas cairan yang menempel di dinding kaca alih-alih dasar lengkungan tengah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca alat digital dan memaknai digit terakhir</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menafsirkan ketidakpastian pada tampilan angka alat ukur digital.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti daya baca ($d$) pada layar digital</li>
+    <li>Ketidakpastian minimum $\pm 1\text{ digit terakhir}$ atau $\pm \frac{1}{2}d$</li>
+    <li>Perbedaan kestabilan digit terakhir saat benda berubah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada alat digital tanpa spesifikasi khusus, ketidakpastian bawaan pembacaan adalah $\pm 1$ pada digit paling kanan (atau $\pm 0{,}5d$ bila pembulatan internal diketahui).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tunggu angka layar stabil. 2. Catat seluruh digit yang tampil termasuk nol di belakang koma. 3. Nyatakan ketidakpastian minimal sesuai daya baca instrumen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Neraca digital menampilkan $12{,}40\text{ g}$ dengan daya baca $0{,}01\text{ g}$; angka $0$ terakhir tetap wajib ditulis karena menunjukkan massa berada di kisaran $12{,}39\text{–}12{,}41\text{ g}$. Latihan: Multimeter digital menampilkan tegangan $4{,}8\text{ V}$ dengan spesifikasi ketelitian $\pm 1$ digit terakhir; tuliskan rentang nilai yang mungkin. Kunci: $4{,}7\text{ V}$ hingga $4{,}9\text{ V}$ ($4{,}8 \pm 0{,}1\text{ V}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pembacaan tampilan digital; perbedaan resolusi layar dengan akurasi kalibrasi dibahas pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 3B untuk alat non-analog dan mendasari pemahaman angka penting nol di belakang koma pada Bab 5 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus angka nol terakhir pada layar digital saat menyalin ke buku catatan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Ketelitian dan ketepatan</h2></summary>
+<summary><h2>Bab 4: Ketelitian (Presisi) dan Ketepatan (Akurasi)</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti ketelitian; Arti ketepatan; Contoh; Mengulang dengan alat presisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketelitian dan ketepatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan konsep ketepatan (akurasi) dan ketelitian (presisi) sesuai standar metrologi internasional VIM, serta mengenalkan persen galat dan jangkauan sebaran data.</p>
 
   <details>
-  <summary><h3>A. Arti ketelitian</h3></summary>
+  <summary><h3>A. Arti ketepatan (akurasi) terhadap nilai acuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil arti ketelitian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menjelaskan ketepatan sebagai kedekatan hasil ukur terhadap nilai benar atau nilai acuan yang diterima.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada arti ketelitian: pengertian pokoknya dalam ketelitian dan ketepatan</li>
-    <li>Keterampilan menuntaskan "skala terkecil mistar 1 mm; berapa ketelitian bacaannya" dalam konteks ketelitian dan ketepatan sampai memperoleh kunci sampai 1 mm</li>
-    <li>Kewaspadaan terhadap menyamakan ketelitian alat — kekeliruan yang pada arti ketelitian wajib dihindari — dengan ketepatan hasil akhir pengukuran</li>
+    <li>Definisi akurasi menurut JCGM VIM</li>
+    <li>Peran nilai acuan atau standar kalibrasi</li>
+    <li>Hubungan akurasi dengan galat absolut dan persen galat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketelitian adalah kemampuan alat dan pembaca menghasilkan bacaan yang rapat terhadap skala terkecil alat itu. Pengertian yang bekerja pada arti ketelitian ialah ini: Bacaan yang teliti belum tentu tepat apabila alatnya sendiri bergeser nolnya. Keadaan yang memperlihatkannya ialah dalam arti ketelitian, besaran pada ketelitian dan ketepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan arti ketelitian tidak dapat ditukar dengan subbab lain dalam ketelitian dan ketepatan, apalagi bila sampai menyamakan ketelitian alat dengan ketepatan hasil akhir pengukuran.</p>
+  <p>Ketepatan (akurasi) ialah kedekatan kesesuaian antara nilai hasil ukur ($x$) dan nilai acuan benar ($x_0$); diukur lewat $|x - x_0|$ dan $\text{persen galat} = \frac{|x - x_0|}{|x_0|} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur arti ketelitian pada rangkaian ketelitian dan ketepatan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "skala terkecil mistar 1 mm; berapa ketelitian bacaannya", dan diakhiri pencocokan dengan kunci sampai 1 mm serta pengerjaan balik.</p>
+  <p>1. Tentukan nilai acuan standar $x_0$. 2. Hitung selisih $|x - x_0|$. 3. Hitung persen galat terhadap $x_0$. 4. Nilai makin kecil berarti makin akurat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas memeriksa ukuran peralatan di toko kelontong dan memperoleh soal penggaris milimeter dipakai membaca pensil 24 mm; sampai mana ketelitian bacaan itu Ia menulis langkahnya dengan teliti: bacaan dinyatakan 24 mm dengan skala terkecil 1 mm dan tanpa angka taksiran tambahan yang dibuat-buat Latihan penutup untuknya: skala terkecil mistar 1 mm; berapa ketelitian bacaannya Kunci: sampai 1 mm.</p>
+  <p>Contoh: Anak timbangan standar $x_0 = 100{,}0\text{ g}$ terbaca $99{,}6\text{ g}$ pada neraca; galat absolutnya $0{,}4\text{ g}$ dan persen galat $= \frac{0{,}4}{100{,}0} \times 100\% = 0{,}4\%$. Latihan: Suhu titik didih air pada tekanan $1\text{ atm}$ adalah $100{,}0\,^{\circ}\text{C}$, sedangkan termometer membaca $98{,}5\,^{\circ}\text{C}$; hitung persen galatnya. Kunci: $\frac{1{,}5}{100{,}0} \times 100\% = 1{,}5\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan arti ketelitian saja. Begitu pembahasan menyentuh arti ketepatan, wilayahnya sudah berpindah ke subbab berikutnya dalam ketelitian dan ketepatan. Penanda batasnya pada ketelitian dan ketepatan ialah besaran, satuan, dan alat yang menjadi ciri subbab arti ketelitian ini.</p>
+  <p>Terbatas pada kedekatan terhadap nilai acuan; konsistensi antar-pengukuran berulang dibahas pada Subbab 4B.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Membaca skala dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju arti ketelitian sebagai tekanan baru pada ketelitian dan ketepatan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Arti ketepatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa arti ketepatan dengan tepat, sebagai bagian dari penguasaan ketelitian dan ketepatan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa arti ketepatan ditempatkan pada rangkaian ketelitian dan ketepatan dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "hasil ukur 48 cm terhadap pembanding 50 cm; selisihnya" dalam konteks ketelitian dan ketepatan sampai memperoleh kunci 2 cm</li>
-    <li>Kewaspadaan terhadap menyamakan ketelitian alat — kekeliruan yang pada arti ketepatan wajib dihindari — dengan ketepatan hasil akhir pengukuran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketepatan adalah kedekatan hasil ukur terhadap nilai yang diterima sebagai pembanding untuk benda yang sama. Bacaan yang teliti belum tentu tepat apabila alatnya sendiri bergeser nolnya. Subbab arti ketepatan menerapkan pengertian ketelitian dan ketepatan itu pada keadaan khasnya sendiri: dalam arti ketepatan, besaran pada ketelitian dan ketepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyamakan ketelitian alat dengan ketepatan hasil akhir pengukuran, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk arti ketepatan dalam ketelitian dan ketepatan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari selisihnya 3 cm dari nilai pembanding, jadi hasil itu kurang tepat walaupun alatnya teliti — kemudian menguji diri pada "hasil ukur 48 cm terhadap pembanding 50 cm; selisihnya" yang jawabannya 2 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di teras rumah tetangga selagi menimbang bahan prakarya menghadapi panjang meja diterima 320 cm sedangkan hasil ukur kelompok 323 cm; bagaimana ketepatannya Penyelesaiannya berjalan sebagai berikut: selisihnya 3 cm dari nilai pembanding, jadi hasil itu kurang tepat walaupun alatnya teliti Soal sejajar untuk latihan ialah hasil ukur 48 cm terhadap pembanding 50 cm; selisihnya Kunci: 2 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup arti ketepatan pada ketelitian dan ketepatan berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada ketelitian dan ketepatan ialah besaran, satuan, dan alat yang menjadi ciri subbab arti ketepatan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari arti ketelitian dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju arti ketepatan sebagai tekanan baru pada ketelitian dan ketepatan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai ketelitian dan ketepatan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak contoh di antara subbab-subbab ketelitian dan ketepatan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "selisih bacaan 20,1 dan 20,4 cm." dalam konteks ketelitian dan ketepatan sampai memperoleh kunci 0,3 cm</li>
-    <li>Kewaspadaan terhadap menyamakan ketelitian alat — kekeliruan yang pada contoh wajib dihindari — dengan ketepatan hasil akhir pengukuran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Ketelitian adalah kedekatan bacaan terhadap skala terkecil alat, yang di dalam subbab contoh ditekankan secara khusus, sedangkan ketepatan adalah kedekatan hasil terhadap nilai yang diterima sebagai pembanding. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada ketelitian dan ketepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam ketelitian dan ketepatan, apalagi bila sampai menyamakan ketelitian alat dengan ketepatan hasil akhir pengukuran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam ketelitian dan ketepatan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari selisihnya 0,5 cm, lebih besar dari skala terkecil 0,1 cm sehingga cara membacanya perlu diperiksa — kemudian menguji diri pada "selisih bacaan 20,1 dan 20,4 cm." yang jawabannya 0,3 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bima beraktivitas menyusun data untuk mading di taman dekat rumah dan memperoleh soal dua bacaan panjang pensil 14,2 cm dan 14,7 cm diperoleh dari penggaris yang sama; berapa selisihnya? Ia menulis langkahnya dengan teliti: selisihnya 0,5 cm, lebih besar dari skala terkecil 0,1 cm sehingga cara membacanya perlu diperiksa. Kedudukan contoh di sini ialah jembatan: sesudah contoh ketelitian dan ketepatan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: selisih bacaan 20,1 dan 20,4 cm. Kunci: 0,3 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai ketelitian dan ketepatan; kelanjutan berupa mengulang dengan alat presisi dibiarkan untuk subbab sesudahnya. Penanda batasnya pada ketelitian dan ketepatan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah arti ketepatan, urutan ketelitian dan ketepatan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menindaklanjuti konsep sumber ketidakpastian pada Bab 1 dengan ukuran kuantitatif terhadap nilai standar (JCGM 200:2012 VIM, §2.13).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena menyamakan ketelitian alat dengan ketepatan hasil akhir pengukuran. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 0,3 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyamakan akurasi dengan banyaknya angka di belakang koma.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>B. Arti ketelitian (presisi) dalam pengulangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengulang dengan alat presisi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menjelaskan ketelitian sebagai kedekatan hasil-hasil ukur ulang satu sama lain dalam kondisi yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa mengulang dengan alat presisi ditempatkan pada rangkaian ketelitian dan ketepatan dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "selisih bacaan 20,1 dan 20,4 cm." dalam konteks ketelitian dan ketepatan sampai memperoleh kunci 0,3 cm</li>
-    <li>Kewaspadaan terhadap menyamakan ketelitian alat — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — dengan ketepatan hasil akhir pengukuran</li>
+    <li>Definisi presisi sebagai konsistensi antar-pengulangan</li>
+    <li>Mengukur presisi lewat rentang ($R = x_{\max} - x_{\min}$)</li>
+    <li>Kaitan presisi alat dengan resolusi skala</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengulang dengan alat presisi ialah ini: Bacaan yang teliti belum tentu tepat apabila alatnya sendiri bergeser nolnya. Keadaan yang memperlihatkannya ialah dalam mengulang dengan alat presisi, besaran pada ketelitian dan ketepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan mengulang dengan alat presisi tidak dapat ditukar dengan subbab lain dalam ketelitian dan ketepatan, apalagi bila sampai menyamakan ketelitian alat dengan ketepatan hasil akhir pengukuran.</p>
+  <p>Ketelitian (presisi) ialah kedekatan kesesuaian antara indikasi atau nilai ukur yang diperoleh dari pengukuran ulang pada objek sama, diindikasikan oleh rentang $R = x_{\max} - x_{\min}$ yang kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa mengulang dengan alat presisi: mulai dari kunci 0,3 cm, telusuri kembali langkah contoh pada ketelitian dan ketepatan, dan pastikan latihan "selisih bacaan 20,1 dan 20,4 cm." memang menuntut langkah yang sama.</p>
+  <p>1. Kumpulkan data pengukuran ulang ($x_1, x_2, \dots, x_n$). 2. Cari nilai maksimum dan minimum. 3. Hitung rentang $R = x_{\max} - x_{\min}$. 4. Bandingkan $R$ antar-alat atau metode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di teras rumah tetangga, Putri yang tengah mengatur jadwal piket diminta menuntaskan dua bacaan panjang pensil 14,8 cm dan 15,3 cm diperoleh dari penggaris yang sama; berapa selisihnya? Cara menyelesaikannya: selisihnya 0,5 cm, lebih besar dari skala terkecil 0,1 cm sehingga cara membacanya perlu diperiksa. Alat presisi pada mengulang dengan alat presisi memperlihatkan angka di belakang skala alat biasa; angka tambahan itulah yang dibahas pada ketelitian dan ketepatan ini. Latihan lanjutannya berbunyi selisih bacaan 20,1 dan 20,4 cm. Kunci: 0,3 cm.</p>
+  <p>Contoh: Empat kali pengukuran panjang balok menghasilkan $12{,}1\text{ cm}; 12{,}2\text{ cm}; 12{,}1\text{ cm}; 12{,}2\text{ cm}$. Rentangnya $R = 12{,}2 - 12{,}1 = 0{,}1\text{ cm}$ (presisi tinggi). Latihan: Pengukuran kedua memberi $11{,}8\text{ cm}; 12{,}5\text{ cm}; 12{,}0\text{ cm}; 12{,}4\text{ cm}$. Hitung rentangnya dan bandingkan presisinya. Kunci: $R = 12{,}5 - 11{,}8 = 0{,}7\text{ cm}$ (presisi jauh lebih rendah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengulang dengan alat presisi saja. Begitu pembahasan menyentuh membaca alat dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam ketelitian dan ketepatan. Penanda batasnya pada ketelitian dan ketepatan ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Hanya memakai rentang $R$ sebagai ukuran sebaran sederhana; rata-rata dan deviasi rata-rata dibahas pada Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan ketelitian dan ketepatan berlanjut ke mengulang dengan alat presisi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Berpasangan dengan Subbab 4A untuk membentuk empat kuadran analisis pada Subbab 4C (JCGM 200:2012 VIM, §2.15).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai data yang sangat rapat sebagai data yang pasti benar tanpa memeriksa kalibrasi alat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
+  <summary><h3>C. Empat kombinasi akurasi dan presisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca alat dengan teliti dengan tepat, sebagai bagian dari penguasaan ketelitian dan ketepatan.</p>
+  <p>Menganalisis empat skenario hasil pengukuran menggunakan analogi papan sasaran dan kumpulan data numerik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan membaca alat dengan teliti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "selisih bacaan 20,1 dan 20,4 cm." dalam konteks ketelitian dan ketepatan sampai memperoleh kunci 0,3 cm</li>
-    <li>Kewaspadaan terhadap menyamakan ketelitian alat — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — dengan ketepatan hasil akhir pengukuran</li>
+    <li>Tepat dan teliti (akurat &amp; presisi)</li>
+    <li>Teliti tetapi tidak tepat (presisi tinggi, bias sistematis)</li>
+    <li>Tepat secara rata-rata tetapi tidak teliti (acak besar)</li>
+    <li>Tidak tepat dan tidak teliti</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketelitian adalah kedekatan bacaan terhadap skala terkecil alat, yang di dalam subbab membaca alat dengan teliti ditekankan secara khusus, sedangkan ketepatan adalah kedekatan hasil terhadap nilai yang diterima sebagai pembanding. Subbab membaca alat dengan teliti menerapkan pengertian ketelitian dan ketepatan itu pada keadaan khasnya sendiri: dalam membaca alat dengan teliti, besaran pada ketelitian dan ketepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyamakan ketelitian alat dengan ketepatan hasil akhir pengukuran, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Kombinasi akurasi-presisi menentukan strategi perbaikan: bias diperbaiki dengan kalibrasi, sedangkan sebaran acak diperbaiki dengan pengulangan dan alat beresolusi lebih baik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membaca alat dengan teliti pada rangkaian ketelitian dan ketepatan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "selisih bacaan 20,1 dan 20,4 cm.", dan diakhiri pencocokan dengan kunci 0,3 cm serta pengerjaan balik.</p>
+  <p>1. Hitung rata-rata $\bar{x}$ dan bandingkan dengan nilai acuan $x_0$ (cek akurasi). 2. Hitung rentang $R$ (cek presisi). 3. Kelompokkan ke salah satu dari 4 kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rudi sedang mengatur jadwal piket di kelas seusai pelajaran ketika menjumpai persoalan dua bacaan panjang pensil 14,8 cm dan 15,3 cm diperoleh dari penggaris yang sama; berapa selisihnya? Ia menanganinya begini: selisihnya 0,5 cm, lebih besar dari skala terkecil 0,1 cm sehingga cara membacanya perlu diperiksa. Membaca dengan teliti dalam membaca alat dengan teliti berarti menunggu cairan atau jarum alat ketelitian dan ketepatan benar-benar berhenti sebelum angka dicatat. Sesudah itu ia berlatih dengan selisih bacaan 20,1 dan 20,4 cm. Kunci: 0,3 cm.</p>
+  <p>Contoh: Nilai benar $296\text{ mL}$. Dispenser A memberi $283{,}3; 284{,}1; 283{,}9\text{ mL}$ ($\bar{x} = 283{,}8\text{ mL}$, $R = 0{,}8\text{ mL}$): presisi tinggi tetapi tidak akurat. Dispenser B memberi $295{,}8; 296{,}1; 296{,}0\text{ mL}$ ($\bar{x} = 296{,}0\text{ mL}$, $R = 0{,}3\text{ mL}$): akurat dan presisi. Latihan: Tentukan kuadran untuk data $290; 302; 297; 295\text{ mL}$ terhadap acuan $296\text{ mL}$. Kunci: Rata-rata $296{,}0\text{ mL}$ (akurat secara rata-rata), namun $R = 12\text{ mL}$ (presisi rendah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca alat dengan teliti saja. Begitu pembahasan menyentuh aturan, wilayahnya sudah berpindah ke subbab berikutnya dalam ketelitian dan ketepatan. Penanda batasnya pada ketelitian dan ketepatan ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
+  <p>Terbatas pada diagnostik kategori data; langkah perbaikan masing-masing jenis galat dibahas di Bab 7 dan Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengulang dengan alat presisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca alat dengan teliti dalam rangkaian ketelitian dan ketepatan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengintegrasikan Subbab 4A dan 4B dan menjadi jembatan langsung ke Bab 7 dan Bab 8 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan istilah 'tidak presisi' dengan 'tidak akurat' saat menuliskan kesimpulan laporan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Resolusi tinggi tidak menjamin akurasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan secara numerik bahwa alat berdigit banyak dapat menghasilkan data yang konsisten namun keliru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan resolusi tampilan dengan kebenaran kalibrasi</li>
+    <li>Contoh timbangan digital yang bergeser titik nolnya</li>
+    <li>Kebutuhan verifikasi berkala dengan anak standar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika alat memiliki pergeseran nol $b \neq 0$, maka setiap pembacaan memenuhi $x_{\text{baca}} = x_{\text{benar}} + b$ meskipun resolusinya $0{,}001$ unit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji alat menggunakan massa atau panjang standar. 2. Amati apakah selisih konstan muncul. 3. Catat bias $b$ dan lakukan kalibrasi nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Timbangan digital beresolusi $0{,}01\text{ g}$ belum di-tare saat piringan menahan debu $0{,}45\text{ g}$. Menimbang beban standar $10{,}00\text{ g}$ terbaca $10{,}45; 10{,}45; 10{,}46\text{ g}$ (presisi $0{,}01\text{ g}$, tetapi meleset $+0{,}45\text{ g}$). Latihan: Jika hasil baca $50{,}32\text{ g}$ pada neraca yang punya bias $+0{,}30\text{ g}$, berapa nilai terkoreksinya? Kunci: $50{,}32 - 0{,}30 = 50{,}02\text{ g}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada kesadaran konseptual resolusi vs kalibrasi; prosedur lengkap koreksi galat nol dibahas pada Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam Subbab 3E dan Subbab 4C tentang bias sistematis (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai hasil ukur hanya karena tampilannya memuat tiga angka di belakang koma.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menentukan batas ketelitian yang diperlukan oleh konteks</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih tingkat akurasi dan presisi yang proporsional dengan tujuan pekerjaan agar tidak boros alat atau kurang teliti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kebutuhan ketelitian dalam memasak, pertukangan, dan laboratorium</li>
+    <li>Biaya dan waktu alat berpresisi sangat tinggi</li>
+    <li>Aturan praktis memilih NST terhadap toleransi kerja</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alat yang memadai umumnya memiliki $\text{NST} \le \frac{1}{5}$ hingga $\frac{1}{10}$ dari batas toleransi besaran yang diizinkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kenali batas toleransi pekerjaan. 2. Bagi toleransi dengan $5$ atau $10$ untuk menentukan NST maksimum alat yang layak. 3. Pilih instrumen yang paling sederhana namun memenuhi batas tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pemotongan kayu rak buku bertoleransi $\pm 2\text{ mm}$ cukup diukur dengan meteran $\text{NST } 1\text{ mm}$, sedangkan pembuatan poros mesin bertoleransi $\pm 0{,}05\text{ mm}$ menuntut mikrometer $\text{NST } 0{,}01\text{ mm}$. Latihan: Jika resep obat mensyaratkan toleransi $\pm 0{,}1\text{ g}$, berapa NST maksimum neraca yang disarankan menurut aturan seperlima? Kunci: $\frac{0{,}1}{5} = 0{,}02\text{ g}$ (atau lebih halus seperti $0{,}01\text{ g}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan pengantar kesesuaian konteks; perhitungan interval toleransi formal dibahas pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 dan menghubungkan konsep ketelitian dengan representasi angka penting pada Bab 5 serta toleransi pada Bab 13 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan mikrometer untuk mengukur panjang papan kayu atau sebaliknya memakai meteran kain untuk diameter kawat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Angka penting</h2></summary>
+<summary><h2>Bab 5: Angka Penting dalam Pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angka penting sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan aturan identifikasi angka penting (termasuk perlakuan angka nol), notasi ilmiah untuk menghindari ambiguitas, dan aturan angka penting pada operasi aritmetika.</p>
 
   <details>
-  <summary><h3>A. Aturan</h3></summary>
+  <summary><h3>A. Aturan menentukan jumlah angka penting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu aturan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menghitung jumlah angka penting pada bilangan desimal maupun bilangan bulat secara tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian angka penting sebagaimana dipakai khusus oleh aturan</li>
-    <li>Keterampilan menuntaskan "angka penting 0,032." sampai memperoleh kunci dua, yaitu 3 dan 2</li>
-    <li>Kewaspadaan terhadap menghitung angka penting — kekeliruan yang pada aturan wajib dihindari — dari nol di sebelah kiri koma bilangan kecil</li>
+    <li>Semua angka bukan nol adalah angka penting</li>
+    <li>Angka nol di antara angka bukan nol (nol apit) adalah penting</li>
+    <li>Angka nol di depan (leading zeros) tidak penting</li>
+    <li>Angka nol di belakang koma desimal adalah penting</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Angka penting pada hasil ukur mencakup semua digit yang pasti dan satu digit taksiran terakhir. Subbab aturan menerapkan pengertian angka penting itu pada keadaan khasnya sendiri: dalam aturan, besaran pada angka penting dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menghitung angka penting dari nol di sebelah kiri koma bilangan kecil, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Jumlah angka penting ($\text{AP}$) mencerminkan jumlah digit pasti ditambah satu digit taksiran dari suatu hasil pengukuran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk aturan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "angka penting 0,032." yang jawabannya dua, yaitu 3 dan 2. Pemeriksaan balik menutup rangkaian aturan ini.</p>
+  <p>1. Abaikan semua nol di paling kiri sebelum angka bukan nol pertama. 2. Hitung semua digit dari angka bukan nol pertama hingga digit paling kanan jika ada koma desimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Lala di serambi masjid selagi menyusun data untuk mading menghadapi hasil ukur 20,2 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 2. Penyelesaiannya berjalan sebagai berikut:  Soal sejajar untuk latihan ialah angka penting 0,032. Kunci: dua, yaitu 3 dan 2.</p>
+  <p>Contoh: $0{,}04050\text{ m}$ memiliki $4$ angka penting ($4, 0, 5, 0$); dua nol di depan hanya penunjuk letak desimal. Latihan: Tentukan jumlah angka penting pada $0{,}00320\text{ kg}$ dan $105{,}0\text{ cm}$. Kunci: $3$ AP ($3, 2, 0$) dan $4$ AP ($1, 0, 5, 0$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup aturan pada angka penting berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Belum membahas bilangan bulat besar berakhiran nol tanpa desimal; ambiguitas tersebut diselesaikan pada Subbab 5B.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca alat dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju aturan sebagai tekanan baru pada angka penting. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak contoh di antara subbab-subbab angka penting beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "angka penting 0,038." sampai memperoleh kunci dua, yaitu 3 dan 8</li>
-    <li>Kewaspadaan terhadap menghitung angka penting — kekeliruan yang pada contoh wajib dihindari — dari nol di sebelah kiri koma bilangan kecil</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Angka penting pada hasil ukur mencakup semua digit yang pasti dan satu digit taksiran terakhir. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada angka penting dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam angka penting, apalagi bila sampai menghitung angka penting dari nol di sebelah kiri koma bilangan kecil.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "angka penting 0,038.", dan diakhiri pencocokan dengan kunci dua, yaitu 3 dan 8 serta pengerjaan balik khas angka penting.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Eko sedang menimbang bahan prakarya di kios fotokopi ketika menjumpai persoalan hasil ukur 20,8 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 8. Ia menanganinya begini:  Sesudah itu ia berlatih dengan angka penting 0,038. Kunci: dua, yaitu 3 dan 8.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengulang dengan alat presisi, wilayahnya sudah berpindah ke subbab berikutnya dalam angka penting.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung aturan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian angka penting. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengulang dengan alat presisi sebagai bekal menguasai angka penting.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama angka penting dibedah dari sisi mengulang dengan alat presisi</li>
-    <li>Keterampilan menyelesaikan soal "angka penting 0,065" sampai memperoleh kunci dua, yaitu 6 dan 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Angka penting pada hasil ukur mencakup semua digit yang pasti dan satu digit taksiran terakhir. Tekanan subbab ini ada pada mengulang dengan alat presisi: Ilustrasinya, pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas mengulang dengan alat presisi tampak ketika pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengulang dengan alat presisi, langkah yang dilatih ialah: Contoh: hasil ukur 20,5 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 5. Latihan: angka penting 0,065. Kunci: dua, yaitu 6 dan 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; dilanjutkan angka seperti 3 dan 4 menuntut pengerjaan baru dari awal; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil ukur 20,5 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 5. Latihan: angka penting 0,065. Kunci: dua, yaitu 6 dan 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 4 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari taman dekat rumah yang melibatkan Rina: hasil ukur 20,1 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 1. Keadaan tambahan ini memperlihatkan bahwa mengulang dengan alat presisi bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengulang dengan alat presisi. Materi "Menulis catatan ketelitian" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan ketelitian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ketelitian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok angka penting ditinjau khusus lewat menulis catatan ketelitian</li>
-    <li>Keterampilan menyelesaikan soal "angka penting 0,058" sampai memperoleh kunci dua, yaitu 5 dan 8</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Angka penting pada hasil ukur mencakup semua digit yang pasti dan satu digit taksiran terakhir. Pada subbab ini tekanan diberikan pada menulis catatan ketelitian: Ilustrasinya, pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas menulis catatan ketelitian tampak ketika pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis catatan ketelitian dapat dibaca dari contoh: pertama Contoh: hasil ukur 20,8 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 8. Latihan: angka penting 0,058. Kunci: dua, yaitu 5 dan 8. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil ukur 20,8 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 8. Latihan: angka penting 0,058. Kunci: dua, yaitu 5 dan 8. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari dapur rumah yang melibatkan Putri: hasil ukur 20,5 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 5. Keadaan tambahan ini memperlihatkan bahwa menulis catatan ketelitian bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan ketelitian; pokok "Membaca alat dengan teliti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengulang dengan alat presisi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membaca alat dengan teliti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca alat dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama angka penting dibedah dari sisi membaca alat dengan teliti</li>
-    <li>Keterampilan menyelesaikan soal "angka penting 0,088" sampai memperoleh kunci dua, yaitu 8 dan 8</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi angkapenting agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada membaca alat dengan teliti: Ilustrasinya, pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas membaca alat dengan teliti tampak ketika pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membaca alat dengan teliti berjalan runtut: diawali Contoh: hasil ukur 20,8 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 8. Latihan: angka penting 0,088. Kunci: dua, yaitu 8 dan 8. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil ukur 20,8 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 8. Latihan: angka penting 0,088. Kunci: dua, yaitu 8 dan 8. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Bima di lapangan kampung menghadapi keadaan ini: hasil ukur 20,0 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 0. Keadaan keseharian semacam itu sengaja dipilih agar membaca alat dengan teliti terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas membaca alat dengan teliti; kelanjutannya pada "penerapan Aturan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan ketelitian" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Aturan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Aturan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Aturan pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok angka penting ditinjau khusus lewat penerapan Aturan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "angka penting 0,062" sampai memperoleh kunci dua, yaitu 6 dan 2</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi angkapenting agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Aturan pada soal sehari-hari: Ilustrasinya, pada pokok pengukuran dan ketelitian besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Aturan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula Contoh: hasil ukur 20,2 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 2. Latihan: angka penting 0,062. Kunci: dua, yaitu 6 dan 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil ukur 20,2 cm mempunyai tiga angka penting karena nol di tengah digit bukan nol ikut penting. Pengerjaan menghitung digit 2, 0, dan 2. Latihan: angka penting 0,062. Kunci: dua, yaitu 6 dan 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Aturan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan hasil ukur".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca alat dengan teliti", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan hasil ukur". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menerapkan digit pasti dan taksiran dari Bab 3 ke aturan hitung formal (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Aturan pada soal sehari-hari ialah menghitung angka penting dari nol di sebelah kiri koma bilangan kecil. Obatnya, pengerjaan 20 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menghitung angka nol di depan seperti pada $0{,}04050$ sebagai angka penting.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengatasi ambiguitas nol akhir dengan notasi ilmiah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghilangkan keraguan jumlah angka penting pada bilangan bulat berakhiran nol memakai notasi ilmiah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ambiguitas bilangan seperti $1300\text{ m}$ atau $25000\text{ g}$</li>
+    <li>Penulisan baku $a \times 10^n$ dengan $1 \le a < 10$</li>
+    <li>Menampilkan tepat jumlah AP pada faktor mantisa $a$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan $a \times 10^n$ memiliki jumlah angka penting yang sama persis dengan jumlah angka penting pada mantisa $a$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan jumlah AP sebenarnya dari NST alat. 2. Geser koma desimal agar menjadi $1 \le a < 10$. 3. Tulis angka nol di belakang koma pada $a$ hanya jika angka itu penting.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak $1300\text{ m}$ yang diukur hingga ketelitian puluhan meter (3 AP) ditulis $1{,}30 \times 10^3\text{ m}$, sedangkan jika ketelitian ratusan meter (2 AP) ditulis $1{,}3 \times 10^3\text{ m}$. Latihan: Tuliskan massa $45000\text{ g}$ dalam notasi ilmiah dengan $3$ angka penting. Kunci: $4{,}50 \times 10^4\text{ g}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada fungsi notasi ilmiah untuk menyatakan ketelitian; sifat operasi eksponen telah dibahas di Rumpun 07 (Buku 28).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan celah Subbab 5A dan menjadi format baku laporan hasil pada Subbab 5C–5E (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $1300$ tanpa notasi ilmiah maupun garis batas bawah sehingga pembaca tidak tahu apakah nolnya hasil ukur atau sekadar pembulatan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Angka penting pada penjumlahan dan pengurangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan jumlah tempat desimal hasil penjumlahan dan pengurangan besaran hasil ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan tempat desimal paling sedikit (least decimal places)</li>
+    <li>Alasan penjumlahan dibatasi oleh posisi nilai tempat paling kasar</li>
+    <li>Penyelarasan satuan sebelum menjumlahkan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $x \pm y$, hasil akhir dibulatkan mengikuti bilangan dengan jumlah angka di belakang koma (tempat desimal) paling sedikit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Samakan satuan seluruh suku. 2. Hitung hasil penjumlahan/pengurangan penuh. 3. Identifikasi suku dengan tempat desimal paling sedikit. 4. Bulatkan hasil akhir ke posisi nilai tempat tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $1{,}0023\text{ g} + 4{,}383\text{ g} = 5{,}3853\text{ g}$; karena $4{,}383$ hanya memiliki $3$ desimal, hasilnya dibulatkan menjadi $5{,}385\text{ g}$. Latihan: Hitung $486\text{ g} - 421{,}23\text{ g}$ sesuai aturan angka penting. Kunci: $64{,}77\text{ g}$ dibulatkan ke satuan terdekat ($486$ memiliki $0$ desimal) menjadi $65\text{ g}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus operasi tambah dan kurang; aturan kali dan bagi dibahas pada Subbab 5D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan hasil identifikasi Subbab 5A dan mempersiapkan operasi campuran pada Subbab 5E (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan 'jumlah AP paling sedikit' pada penjumlahan sehingga memotong digit yang sebenarnya sah atau mempertahankan digit tak pasti berlebih.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Angka penting pada perkalian dan pembagian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan jumlah angka penting hasil perkalian dan pembagian besaran hasil ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan jumlah angka penting paling sedikit (fewest significant figures)</li>
+    <li>Perlakuan bilangan eksak dalam perkalian/pembagian</li>
+    <li>Menjaga ketepatan selama langkah antara sebelum pembulatan akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $x \times y$ atau $x / y$, hasil akhir dibulatkan agar memiliki jumlah angka penting yang sama dengan faktor terukur yang memiliki angka penting paling sedikit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jumlah AP setiap faktor terukur (abaikan bilangan eksak). 2. Lakukan perkalian atau pembagian tanpa membulatkan angka tengah. 3. Bulatkan hasil akhir ke jumlah AP terkecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Luas persegi panjang $0{,}6238\text{ cm} \times 6{,}6\text{ cm} = 4{,}11708\text{ cm}^2$; karena $6{,}6\text{ cm}$ hanya memiliki $2$ AP, hasilnya ditulis $4{,}1\text{ cm}^2$. Latihan: Hitung massa jenis $\rho = \frac{421{,}23\text{ g}}{486\text{ mL}}$ sesuai aturan AP. Kunci: $0{,}866728\dots\text{ g/mL}$ dibulatkan menjadi $0{,}867\text{ g/mL}$ ($3$ AP mengikuti $486$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada operasi kali dan bagi satu tahap; aturan pembulatan genap dan perhitungan bertingkat dibahas pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 5C untuk operasi hitung pengukuran (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan hasil di setiap langkah antara (*intermediate rounding*) yang menyebabkan pergeseran nilai akhir.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Operasi campuran dan penjagaan digit cadangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan aturan angka penting secara berurutan pada perhitungan bertingkat yang menggabungkan tambah/kurang dan kali/bagi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjaga minimal 1–2 digit cadangan (*guard digits*) selama perhitungan antara</li>
+    <li>Menentukan jumlah AP pada batas langkah tambah/kurang sebelum kali/bagi</li>
+    <li>Contoh perhitungan selisih massa dibagi volume</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam operasi campuran, lacak ketelitian pada setiap tahapan tanpa membulatkan angka antara, lalu bulatkan hanya pada hasil final.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung operasi di dalam kurung dan catat posisi desimal atau AP yang berhak diwakili (tandai dengan garis bawah, jangan dibulatkan dulu). 2. Lanjutkan ke operasi berikutnya dengan tetap membawa digit cadangan. 3. Bulatkan hasil akhir sesuai jejak ketelitian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\frac{24{,}82\text{ g} - 24{,}1\text{ g}}{0{,}50\text{ mL}}$. Selisih atas $= 0{,}72\text{ g}$ (secara aturan kurang hanya sah 1 desimal yaitu $0{,}7\text{ g}$, berarti $1$ AP). Membagi $0{,}72 / 0{,}50 = 1{,}44\text{ g/mL}$ dibulatkan ke $1$ AP menjadi $1\text{ g/mL}$. Latihan: Hitung $\frac{15{,}40\text{ cm} - 12{,}2\text{ cm}}{2{,}0\text{ s}}$ dengan pelacakan AP. Kunci: Selisih atas $3{,}20$ sah hingga 1 desimal ($3{,}2$, 2 AP); $3{,}20 / 2{,}0 = 1{,}6\text{ cm/s}$ ($2$ AP).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perambatan ketidakpastian kalkulus turunan parsial; fokus pada pelacakan digit cadangan aritmetika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dan menjadi jembatan langsung ke aturan pembulatan Bab 6 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan hasil pengurangan terlalu dini atau lupa bahwa pengurangan dua angka berdekatan dapat memangkas jumlah angka penting secara drastis.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Pembulatan hasil ukur</h2></summary>
+<summary><h2>Bab 6: Pembulatan Hasil Ukur</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan hasil ukur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menetapkan aturan pembulatan baku pada angka hasil pengukuran, termasuk perlakuan khusus angka tepat 5 (round-half-to-even), pembulatan ke setengah atau sepersepuluh skala alat, serta penghindaran galat pembulatan berulang.</p>
 
   <details>
-  <summary><h3>A. Aturan</h3></summary>
+  <summary><h3>A. Aturan pembulatan standar (kurang dari 5 dan lebih dari 5)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup aturan sebagai bekal menguasai pembulatan hasil ukur.</p>
+  <p>Membulatkan bilangan hasil hitung ke tempat desimal atau angka penting tertentu berdasarkan digit buangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan aturan terhadap subbab sebelum dan sesudahnya dalam pembulatan hasil ukur</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks pembulatan hasil ukur sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap membulatkan hasil ukur — kekeliruan yang pada aturan wajib dihindari — sesukanya tanpa melihat ketelitian alat</li>
+    <li>Digit buangan $< 5$: bulatkan ke bawah (pertahankan digit simpan)</li>
+    <li>Digit buangan $> 5$, atau $= 5$ diikuti angka bukan nol: bulatkan ke atas</li>
+    <li>Penandaan posisi digit simpan sebelum memotong</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud aturan pada pembulatan hasil ukur? Jawabannya bertumpu pada pengertian ini: Pembulatan hasil ukur mengikuti tempat angka penting yang diizinkan alat, yang di dalam subbab aturan ditekankan secara khusus, bukan keinginan penulis hasil. Contoh keadaannya ialah keadaan khas aturan di dalam rangkaian pembulatan hasil ukur yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda aturan dari subbab tetangganya. Berbeda dari penerapan Aturan pada soal sehari-hari yang mendahuluinya, subbab ini menekankan aturan; sesudahnya barulah contoh dikerjakan.</p>
+  <p>Jika digit pertama yang dibuang $< 5$, digit terakhir yang dipertahankan tetap; jika $> 5$ (atau tepat $5$ diikuti digit tak nol), digit dipertahankan naik $1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada pembulatan hasil ukur, pengerjaan aturan mengikuti alur contohnya sendiri: jumlah 393 dibagi 3 = 131 cm; sesudah itu latihan "rata-rata 10, 12, dan 14." dikerjakan dan dicocokkan dengan kunci 12.</p>
+  <p>1. Tandai batas digit yang dipertahankan. 2. Lihat satu digit tepat di sebelah kanannya. 3. Terapkan aturan naik atau tetap, lalu ubah digit buangan di bagian bulat menjadi nol jika perlu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di taman dekat rumah, Rudi yang tengah membantu pekerjaan rumah diminta menuntaskan tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Cara menyelesaikannya: jumlah 393 dibagi 3 = 131 cm. Latihan lanjutannya berbunyi rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh.</p>
+  <p>Contoh: Bulatkan $8{,}1649\text{ cm}$ ke $3$ AP $\to$ digit ke-$4$ adalah $4$ ($< 5$), hasil $8{,}16\text{ cm}$. Bulatkan $3{,}1452\text{ g}$ ke $3$ AP $\to$ digit ke-$4$ adalah $5$ diikuti $2$ ($\neq 0$), hasil $3{,}15\text{ g}$. Latihan: Bulatkan $0{,}0038661\text{ m}$ menjadi $3$ AP. Kunci: $0{,}00387\text{ m}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah aturan dalam bingkai pembulatan hasil ukur; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pembulatan hasil ukur ialah besaran, satuan, dan alat yang menjadi ciri subbab aturan ini.</p>
+  <p>Belum membahas kasus angka buangan tepat $5$ tanpa digit lanjutan bukan nol; hal itu dibahas di Subbab 6B.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Aturan pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke aturan dalam rangkaian pembulatan hasil ukur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Melanjutkan penerapan angka penting Bab 5 ke eksekusi pembulatan angka (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan secara berantai dari kanan ke kiri (misalnya $8{,}1649 \to 8{,}165 \to 8{,}17$, padahal seharusnya $8{,}16$).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Aturan pembulatan angka tepat 5 ke genap (round-half-to-even)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menerapkan aturan pembulatan tak-bias ketika digit buangan tepat 5 tanpa angka bukan nol di belakangnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara aturan dan mengulang dengan alat presisi, hanya subbab inilah yang menuntaskan contoh dalam rangkaian pembulatan hasil ukur.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks pembulatan hasil ukur sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap membulatkan hasil ukur — kekeliruan yang pada contoh wajib dihindari — sesukanya tanpa melihat ketelitian alat</li>
+    <li>Mengapa selalu menaikkan angka 5 menimbulkan bias positif</li>
+    <li>Aturan genap (*round-half-to-even* / pembulatan statistik)</li>
+    <li>Perbandingan dengan pembulatan komersial biasa</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum contoh dikerjakan, pengertian pembulatan hasil ukur berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi bulatukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas contoh di dalam rangkaian pembulatan hasil ukur yang tidak dibahas subbab lain; di situlah letak khas contoh. Di antara aturan dan mengulang dengan alat presisi, hanya subbab inilah yang menuntaskan contoh dalam rangkaian pembulatan hasil ukur.</p>
+  <p>Jika digit buangan tepat $5$ (diikuti hanya nol atau tidak ada digit lagi), bulatkan ke angka genap terdekat: naik $1$ bila digit simpan ganjil, tetap bila digit simpan genap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam pembulatan hasil ukur, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 393 dibagi 3 = 131 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
+  <p>1. Pastikan tidak ada digit bukan nol setelah angka $5$. 2. Periksa paritas digit simpan terakhir. 3. Jika genap ($0,2,4,6,8$), biarkan; jika ganjil ($1,3,5,7,9$), naikkan $1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Maya beraktivitas merapikan catatan pelajaran di taman dekat rumah dan memperoleh soal tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Ia menulis langkahnya dengan teliti: jumlah 393 dibagi 3 = 131 cm. Kedudukan contoh di sini ialah jembatan: sesudah contoh pembulatan hasil ukur ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki mengulang dengan alat presisi.</p>
+  <p>Contoh: $0{,}051065$ dibulatkan ke $4$ AP menjadi $0{,}05106$ (karena $6$ genap), sedangkan $0{,}90275$ dibulatkan ke $4$ AP menjadi $0{,}9028$ (karena $7$ ganjil naik ke $8$). Latihan: Bulatkan $421{,}25$ dan $28683{,}5$ masing-masing ke $4$ AP dan $5$ AP memakai aturan genap. Kunci: $421{,}2$ ($2$ genap) dan $28684$ ($3$ ganjil naik ke $4$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada pembulatan hasil ukur berhenti sebelum pokok mengulang dengan alat presisi; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pembulatan hasil ukur ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Khusus untuk pembulatan data ilmiah/statistik agar rata-rata sekumpulan data tidak bergeser naik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung aturan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian pembulatan hasil ukur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memperhalus Subbab 6A untuk mencegah akumulasi bias pembulatan dalam Bab 9 dan Bab 16 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu membulatkan ke atas untuk setiap angka $5$ dalam kumpulan data besar sehingga rata-rata bergeser sistematis ke atas.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>C. Pembulatan hasil ukur menyesuaikan NST alat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengulang dengan alat presisi secara berurutan dan tidak melompat langkah.</p>
+  <p>Menyelaraskan jumlah desimal hasil perhitungan atau rata-rata agar tidak melampaui ketelitian alat ukur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan mengulang dengan alat presisi dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks pembulatan hasil ukur sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap membulatkan hasil ukur — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — sesukanya tanpa melihat ketelitian alat</li>
+    <li>Aturan menyamakan posisi desimal rata-rata dengan ketelitian alat</li>
+    <li>Pembulatan ke kelipatan setengah NST untuk ketidakpastian</li>
+    <li>Menjaga konsistensi nilai dan ketidakpastian ($x \pm \Delta x$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum mengulang dengan alat presisi dikerjakan, pengertian pembulatan hasil ukur berikut perlu dipegang: Pembulatan hasil ukur mengikuti tempat angka penting yang diizinkan alat, yang di dalam subbab mengulang dengan alat presisi ditekankan secara khusus, bukan keinginan penulis hasil. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas mengulang dengan alat presisi di dalam rangkaian pembulatan hasil ukur yang tidak dibahas subbab lain; di situlah letak khas mengulang dengan alat presisi. Di antara contoh dan menulis catatan ketelitian, hanya subbab inilah yang menuntaskan mengulang dengan alat presisi dalam rangkaian pembulatan hasil ukur.</p>
+  <p>Posisi desimal nilai terukur $x$ wajib sepadan dengan posisi desimal ketidakpastiannya $\Delta x$ (umumnya $\Delta x$ dibulatkan ke $1$ angka penting).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengulang dengan alat presisi pada rangkaian pembulatan hasil ukur bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "rata-rata 10, 12, dan 14.", dan diakhiri pencocokan dengan kunci 12 serta pengerjaan balik.</p>
+  <p>1. Bulatkan $\Delta x$ ke $1$ angka penting (atau $2$ AP jika digit pertamanya $1$). 2. Catat posisi desimal $\Delta x$. 3. Bulatkan nilai utama $x$ ke posisi desimal yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di kelas seusai pelajaran selagi menimbang bahan prakarya menghadapi tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Penyelesaiannya berjalan sebagai berikut: jumlah 393 dibagi 3 = 131 cm. Alat presisi pada mengulang dengan alat presisi memperlihatkan angka di belakang skala alat biasa; angka tambahan itulah yang dibahas pada pembulatan hasil ukur ini. Soal sejajar untuk latihan ialah rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menulis catatan ketelitian.</p>
+  <p>Contoh: Hasil rata-rata $\bar{x} = 14{,}268\text{ cm}$ dengan ketidakpastian $\Delta x = 0{,}13\text{ cm}$. Bulatkan $\Delta x$ menjadi $0{,}1\text{ cm}$, lalu bulatkan $\bar{x}$ ke persepuluhan menjadi $14{,}3 \pm 0{,}1\text{ cm}$. Latihan: Laporkan hasil $x = 5{,}482\text{ s}$ dan $\Delta x = 0{,}047\text{ s}$ secara konsisten. Kunci: $\Delta x = 0{,}05\text{ s}$, sehingga $5{,}48 \pm 0{,}05\text{ s}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengulang dengan alat presisi saja. Begitu pembahasan menyentuh menulis catatan ketelitian, wilayahnya sudah berpindah ke subbab berikutnya dalam pembulatan hasil ukur. Penanda batasnya pada pembulatan hasil ukur ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Berfokus pada keselarasan desimal $x$ dan $\Delta x$; penurunan nilai $\Delta x$ dari data ulang dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengulang dengan alat presisi sebagai tekanan baru pada pembulatan hasil ukur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menghubungkan aturan pembulatan dengan format pelaporan $x \pm \Delta x$ pada Bab 10 dan Bab 17 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hasil yang tidak sepadan seperti $14{,}268 \pm 0{,}1\text{ cm}$ (desimal nilai lebih banyak daripada ketelitian ketidakpastiannya).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
+  <summary><h3>D. Menghindari pembulatan terlalu dini pada langkah antara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan ketelitian secara berurutan dan tidak melompat langkah.</p>
+  <p>Menunjukkan dampak pembulatan dini terhadap galat hasil akhir dan cara menyimpannya dengan digit cadangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada menulis catatan ketelitian: pengertian pokoknya dalam pembulatan hasil ukur</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks pembulatan hasil ukur sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap membulatkan hasil ukur — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — sesukanya tanpa melihat ketelitian alat</li>
+    <li>Galat pembulatan bertingkat pada perkalian atau pembagian berulang</li>
+    <li>Aturan membawa minimal 2 digit cadangan sebelum hasil akhir</li>
+    <li>Membandingkan selisih hasil pembulatan dini vs pembulatan akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan ketelitian ialah ini: Pembulatan hasil ukur mengikuti tempat angka penting yang diizinkan alat, yang di dalam subbab menulis catatan ketelitian ditekankan secara khusus, bukan keinginan penulis hasil. Keadaan yang memperlihatkannya ialah keadaan khas menulis catatan ketelitian di dalam rangkaian pembulatan hasil ukur yang tidak dibahas subbab lain. Karena itu pembahasan menulis catatan ketelitian tidak dapat ditukar dengan subbab lain dalam pembulatan hasil ukur, apalagi bila sampai membulatkan hasil ukur sesukanya tanpa melihat ketelitian alat. Berbeda dari mengulang dengan alat presisi yang mendahuluinya, subbab ini menekankan menulis catatan ketelitian; sesudahnya barulah membaca alat dengan teliti dikerjakan.</p>
+  <p>Jika nilai antara $y_1$ dibulatkan sebelum dikalikan faktor $k$, galat pembulatan ikut membesar sebanding dengan $|k|$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menulis catatan ketelitian dikerjakan dengan membaca soal pembulatan hasil ukur, meniru alur contoh dari langkah jumlah 423 dibagi 3 = 141 cm, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1. Simpan nilai penuh (atau tambah 2 digit ekstra) di kalkulator/kertas kerja pada langkah antara. 2. Lakukan pembulatan hanya satu kali di baris jawaban akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyiapkan laporan kelompok di lapangan kampung, Tuti menerima tantangan tiga pengukuran meja memberi 141, 142, dan 140 cm; berapa rata-ratanya? Ia menjawab tantangan itu langkah demi langkah: jumlah 423 dibagi 3 = 141 cm. Catatan pada menulis catatan ketelitian ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan pembulatan hasil ukur ini. Tantangan penutupnya: rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki membaca alat dengan teliti.</p>
+  <p>Contoh: Menghitung volume $12$ balok identik dengan $V_1 = 2{,}34\text{ cm} \times 1{,}2\text{ cm} \times 1{,}5\text{ cm} = 4{,}212\text{ cm}^3$. Pembulatan dini ke 2 AP ($4{,}2$) memberi $12 \times 4{,}2 = 50{,}4 \to 50\text{ cm}^3$, sedangkan menyimpan digit cadangan memberi $12 \times 4{,}212 = 50{,}544 \to 51\text{ cm}^3$ (bergeser $1\text{ cm}^3$). Latihan: Hitung $25 \times (3{,}14 \times 1{,}4)$ tanpa pembulatan dini, lalu bulatkan ke $2$ AP. Kunci: $25 \times 4{,}396 = 109{,}9 \to 1{,}1 \times 10^2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ketelitian dalam bingkai pembulatan hasil ukur; kelanjutan berupa membaca alat dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pembulatan hasil ukur ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
+  <p>Fokus pada disiplin penyimpanan digit selama berhitung; pemodelan rambatan galat lanjutan tidak dibahas di tingkat aritmetika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengulang dengan alat presisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan ketelitian dalam rangkaian pembulatan hasil ukur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memperdalam Subbab 5E dengan pembuktian selisih numerik (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan setiap hasil antara di buku catatan lalu memasukkannya kembali ke rumus berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
+  <summary><h3>E. Pembulatan dalam konteks praktis dan keamanan batas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membaca alat dengan teliti secara berurutan dan tidak melompat langkah.</p>
+  <p>Memahami kapan pembulatan harus dilakukan ke atas atau ke bawah secara sengaja demi keamanan atau kecukupan bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis catatan ketelitian dan sebelum arti, dan tekanan membaca alat dengan teliti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks pembulatan hasil ukur sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap membulatkan hasil ukur — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — sesukanya tanpa melihat ketelitian alat</li>
+    <li>Pembulatan ke atas (*ceiling*) untuk kebutuhan bahan atau kapasitas</li>
+    <li>Pembulatan ke bawah (*floor*) untuk batas beban aman maksimum</li>
+    <li>Perbedaan pembulatan ilmiah tak-bias dengan pembulatan keputusan praktis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud membaca alat dengan teliti pada pembulatan hasil ukur? Jawabannya bertumpu pada pengertian ini: Pembulatan hasil ukur mengikuti tempat angka penting yang diizinkan alat, yang di dalam subbab membaca alat dengan teliti ditekankan secara khusus, bukan keinginan penulis hasil. Contoh keadaannya ialah keadaan khas membaca alat dengan teliti di dalam rangkaian pembulatan hasil ukur yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda membaca alat dengan teliti dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menulis catatan ketelitian dan sebelum arti, dan tekanan membaca alat dengan teliti tidak dibahas oleh keduanya.</p>
+  <p>Pembulatan berbasis risiko tidak mengikuti aturan terdekat/genap, melainkan memilih batas aman: $\lceil x \rceil$ untuk kecukupan atau $\lfloor x \rfloor$ untuk batas kekuatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membaca alat dengan teliti dalam pembulatan hasil ukur, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 543 dibagi 3 = 181 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
+  <p>1. Tentukan apakah kekurangan atau kelebihan nilai yang berisiko. 2. Jika kekurangan berbahaya (mis. panjang kabel atau jumlah ubin), bulatkan ke atas. 3. Jika kelebihan berbahaya (mis. batas berat jembatan), bulatkan ke bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Lala di bengkel sepeda selagi merapikan catatan pelajaran menghadapi tiga pengukuran meja memberi 181, 182, dan 180 cm; berapa rata-ratanya? Penyelesaiannya berjalan sebagai berikut: jumlah 543 dibagi 3 = 181 cm. Ketelitian pada membaca alat dengan teliti menuntut mata sejajar skala alat pada pembulatan hasil ukur agar tidak terjadi kesalahan paralaks. Soal sejajar untuk latihan ialah rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki arti.</p>
+  <p>Contoh: Kebutuhan cat dinding tercatat $3{,}15\text{ kaleng}$; secara matematis $3{,}15$ dibulatkan ke $3$, tetapi secara praktis harus dibeli $4\text{ kaleng}$ agar tidak kurang. Sebaliknya, kapasitas angkut tali $248{,}7\text{ kg}$ dibulatkan aman ke bawah menjadi $240\text{ kg}$ atau $248\text{ kg}$. Latihan: Jika satu kotak ubin menutup $1{,}4\text{ m}^2$ dan luas lantai $10{,}0\text{ m}^2$, berapa kotak yang harus dibeli ($10{,}0 / 1{,}4 = 7{,}14$)? Kunci: $8\text{ kotak}$ (dibulatkan ke atas agar lantai tertutup penuh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup membaca alat dengan teliti pada pembulatan hasil ukur berhenti sebelum pokok arti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pembulatan hasil ukur ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
+  <p>Menutup Bab 6 dengan membedakan pembulatan pelaporan data ilmiah dan pembulatan pengadaan/keamanan lapangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ketelitian, urutan pembulatan hasil ukur berlanjut ke membaca alat dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menjembatani Bab 6 menuju toleransi batas aman pada Bab 13 dan soal cerita pada Bab 15 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan jumlah bahan ke bawah secara kaku lalu kekurangan bahan saat proyek berlangsung.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Kesalahan sistematis</h2></summary>
+<summary><h2>Bab 7: Kesalahan Sistematis</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan sistematis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan sumber, ciri, dan cara mengoreksi kesalahan sistematis (kesalahan nol, kalibrasi, paralaks, dan faktor lingkungan tetap). Variasi acak tak-berpola dibahas pada Bab 8.</p>
 
   <details>
-  <summary><h3>A. Arti</h3></summary>
+  <summary><h3>A. Ciri dan definisi kesalahan sistematis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup arti sebagai bekal menguasai kesalahan sistematis.</p>
+  <p>Mengenali kesalahan sistematis sebagai penyimpangan satu arah yang konsisten dan tidak hilang meskipun pengukuran diulang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa arti ditempatkan pada rangkaian kesalahan sistematis dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan sistematis sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap kesalahan sistematis — kekeliruan yang pada arti wajib dihindari — hilang dengan banyak pengulangan</li>
+    <li>Definisi kesalahan sistematis menurut VIM</li>
+    <li>Sifat searah (selalu lebih besar atau selalu lebih kecil)</li>
+    <li>Mengapa mengulang pengukuran dengan alat yang sama tidak menghilangkan bias</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud arti pada kesalahan sistematis? Jawabannya bertumpu pada pengertian ini: Kesalahan sistematis menggeser semua bacaan ke arah yang sama, yang di dalam subbab arti ditekankan secara khusus, misalnya penggaris yang titik nolnya aus atau timbangan yang belum dinolkan. Contoh keadaannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan dari keadaan itulah pembaca melihat beda arti dari subbab tetangganya. Berbeda dari membaca alat dengan teliti yang mendahuluinya, subbab ini menekankan arti; sesudahnya barulah contoh dikerjakan.</p>
+  <p>Kesalahan sistematis ($e_{\text{sist}}$) ialah komponen kesalahan pengukuran yang dalam pengulangan tetap konstan atau berubah secara dapat diprediksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kesalahan sistematis, pengerjaan arti mengikuti alur contohnya sendiri: jumlah 423 dibagi 3 = 141 cm; sesudah itu latihan "rata-rata 10, 12, dan 14." dikerjakan dan dicocokkan dengan kunci 12.</p>
+  <p>1. Bandingkan hasil rata-rata alat terhadap benda standar. 2. Amati apakah seluruh pembacaan bergeser ke sisi yang sama. 3. Rencanakan kalibrasi atau koreksi matematis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sari sedang mengatur jadwal piket di lapangan kampung ketika menjumpai persoalan tiga pengukuran meja memberi 141, 142, dan 140 cm; berapa rata-ratanya? Ia menanganinya begini: jumlah 423 dibagi 3 = 141 cm. Sesudah itu ia berlatih dengan rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki contoh.</p>
+  <p>Contoh: Termometer bergeser $+1{,}2\,^{\circ}\text{C}$ pada es melebur ($0{,}0\,^{\circ}\text{C}$ terbaca $1{,}2\,^{\circ}\text{C}$); pengulangan $10$ kali tetap memberi rata-rata sekitar $1{,}2\,^{\circ}\text{C}$. Latihan: Empat kali penimbangan standar $50{,}0\text{ g}$ menghasilkan $49{,}2; 49{,}3; 49{,}2; 49{,}3\text{ g}$. Berapa taksiran bias sistematisnya? Kunci: Rata-rata $49{,}25\text{ g}$, bias $\approx -0{,}75\text{ g}$ (selalu lebih rendah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup arti pada kesalahan sistematis berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada kesalahan sistematis ialah besaran, satuan, dan alat yang menjadi ciri subbab arti ini.</p>
+  <p>Membahas pengenalan pola sistematis; kesalahan acak yang berfluktuasi dua arah dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah membaca alat dengan teliti, urutan kesalahan sistematis berlanjut ke arti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan kesalahan sistematis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah arti dan sebelum mengulang dengan alat presisi, dan tekanan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan sistematis sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap kesalahan sistematis — kekeliruan yang pada contoh wajib dihindari — hilang dengan banyak pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan sistematis, kedudukan contoh bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi kesalahansistematis agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; dari wujud itu pula terlihat mengapa menganggap kesalahan sistematis hilang dengan banyak pengulangan harus dicegah sejak langkah pertama contoh. Kedudukannya khas: subbab ini berdiri sesudah arti dan sebelum mengulang dengan alat presisi, dan tekanan contoh tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan kesalahan sistematis dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu jumlah 423 dibagi 3 = 141 cm; (3) uji pada latihan "rata-rata 10, 12, dan 14."; (4) cocokkan dengan kunci 12.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang membantu pekerjaan rumah di warung ibu ketika menjumpai persoalan tiga pengukuran meja memberi 141, 142, dan 140 cm; berapa rata-ratanya? Ia menanganinya begini: jumlah 423 dibagi 3 = 141 cm. Kedudukan contoh di sini ialah jembatan: sesudah contoh kesalahan sistematis ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki mengulang dengan alat presisi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai kesalahan sistematis; kelanjutan berupa mengulang dengan alat presisi dibiarkan untuk subbab sesudahnya. Penanda batasnya pada kesalahan sistematis ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung arti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian kesalahan sistematis. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengulang dengan alat presisi dengan tepat, sebagai bagian dari penguasaan kesalahan sistematis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengulang dengan alat presisi; sesudahnya barulah menulis catatan ketelitian dikerjakan.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan sistematis sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap kesalahan sistematis — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — hilang dengan banyak pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengulang dengan alat presisi ialah ini: Kesalahan sistematis menggeser semua bacaan ke arah yang sama, yang di dalam subbab mengulang dengan alat presisi ditekankan secara khusus, misalnya penggaris yang titik nolnya aus atau timbangan yang belum dinolkan. Keadaan yang memperlihatkannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Karena itu pembahasan mengulang dengan alat presisi tidak dapat ditukar dengan subbab lain dalam kesalahan sistematis, apalagi bila sampai menganggap kesalahan sistematis hilang dengan banyak pengulangan. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengulang dengan alat presisi; sesudahnya barulah menulis catatan ketelitian dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengulang dengan alat presisi pada rangkaian kesalahan sistematis bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "rata-rata 10, 12, dan 14.", dan diakhiri pencocokan dengan kunci 12 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di gudang kecil sekolah, Lala menerima tantangan tiga pengukuran meja memberi 141, 142, dan 140 cm; berapa rata-ratanya? Ia menjawab tantangan itu langkah demi langkah: jumlah 423 dibagi 3 = 141 cm. Pengulangan pada mengulang dengan alat presisi memakai alat yang lebih presisi daripada alat awal, sehingga selisih bacaan pada kesalahan sistematis dapat dijelaskan sumbernya. Tantangan penutupnya: rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis catatan ketelitian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengulang dengan alat presisi saja. Begitu pembahasan menyentuh menulis catatan ketelitian, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan sistematis. Penanda batasnya pada kesalahan sistematis ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan kesalahan sistematis berlanjut ke mengulang dengan alat presisi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ketelitian dengan tepat, sebagai bagian dari penguasaan kesalahan sistematis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan ketelitian dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan sistematis sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap kesalahan sistematis — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — hilang dengan banyak pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan ketelitian ialah ini: Kesalahan sistematis menggeser semua bacaan ke arah yang sama, yang di dalam subbab menulis catatan ketelitian ditekankan secara khusus, misalnya penggaris yang titik nolnya aus atau timbangan yang belum dinolkan. Keadaan yang memperlihatkannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Karena itu pembahasan menulis catatan ketelitian tidak dapat ditukar dengan subbab lain dalam kesalahan sistematis, apalagi bila sampai menganggap kesalahan sistematis hilang dengan banyak pengulangan. Berbeda dari mengulang dengan alat presisi yang mendahuluinya, subbab ini menekankan menulis catatan ketelitian; sesudahnya barulah membaca alat dengan teliti dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menulis catatan ketelitian dikerjakan dengan membaca soal kesalahan sistematis, meniru alur contoh dari langkah jumlah 393 dibagi 3 = 131 cm, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rina di kelas seusai pelajaran selagi mengukur keperluan lomba kelas menghadapi tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Penyelesaiannya berjalan sebagai berikut: jumlah 393 dibagi 3 = 131 cm. Menulis catatan dalam menulis catatan ketelitian berarti membiarkan jejak hitungan kesalahan sistematis dapat diperiksa orang lain langkah demi langkah. Soal sejajar untuk latihan ialah rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki membaca alat dengan teliti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan ketelitian pada kesalahan sistematis berhenti sebelum pokok membaca alat dengan teliti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada kesalahan sistematis ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari mengulang dengan alat presisi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan ketelitian sebagai tekanan baru pada kesalahan sistematis. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca alat dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan membaca alat dengan teliti terhadap subbab sebelum dan sesudahnya dalam kesalahan sistematis</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan sistematis sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap kesalahan sistematis — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — hilang dengan banyak pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan sistematis, kedudukan membaca alat dengan teliti bertumpu pada pengertian berikut. Kesalahan sistematis menggeser semua bacaan ke arah yang sama, yang di dalam subbab membaca alat dengan teliti ditekankan secara khusus, misalnya penggaris yang titik nolnya aus atau timbangan yang belum dinolkan. Wujud nyatanya tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; dari wujud itu pula terlihat mengapa menganggap kesalahan sistematis hilang dengan banyak pengulangan harus dicegah sejak langkah pertama membaca alat dengan teliti. Kedudukannya khas: subbab ini berdiri sesudah menulis catatan ketelitian dan sebelum penerapan Arti pada soal sehari-hari, dan tekanan membaca alat dengan teliti tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa membaca alat dengan teliti: mulai dari kunci 12, telusuri kembali langkah contoh pada kesalahan sistematis, dan pastikan latihan "rata-rata 10, 12, dan 14." memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Joko di taman dekat rumah selagi merapikan catatan pelajaran menghadapi tiga pengukuran meja memberi 151, 152, dan 150 cm; berapa rata-ratanya? Penyelesaiannya berjalan sebagai berikut: jumlah 453 dibagi 3 = 151 cm. Membaca dengan teliti dalam membaca alat dengan teliti berarti menunggu cairan atau jarum alat kesalahan sistematis benar-benar berhenti sebelum angka dicatat. Soal sejajar untuk latihan ialah rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki penerapan Arti pada soal sehari-hari.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca alat dengan teliti dalam bingkai kesalahan sistematis; kelanjutan berupa penerapan Arti pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada kesalahan sistematis ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan ketelitian dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca alat dengan teliti sebagai tekanan baru pada kesalahan sistematis. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Arti pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Arti pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan kesalahan sistematis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan sistematis yang menjadi perhatian di sini ialah penerapan Arti pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "rata-rata 10, 12, dan 14" sampai memperoleh kunci 12</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahansistematis agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada penerapan Arti pada soal sehari-hari: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Satu gambaran yang hanya dibahas di sini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Dari gambaran itu pembaca melihat wujud nyata penerapan Arti pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Arti pada soal sehari-hari berjalan runtut: diawali jumlah 543 dibagi 3 = 181 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tiga pengukuran meja memberi 181, 182, dan 180 cm; berapa rata-ratanya? Pengerjaan: jumlah 543 dibagi 3 = 181 cm. Latihan: rata-rata 10, 12, dan 14. Kunci: 12. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Arti pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Arti" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca alat dengan teliti", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Arti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengoperasionalkan kuadran 'presisi tetapi tidak akurat' dari Subbab 4C (JCGM 200:2012 VIM, §2.17).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Arti pada soal sehari-hari ialah menganggap kesalahan sistematis hilang dengan banyak pengulangan. Karena itu hasil pengerjaan 181 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Berusaha menghilangkan bias alat rusak dengan cara memperbanyak jumlah pengulangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti</h3></summary>
+  <summary><h3>B. Kesalahan nol (zero error) dan cara mengoreksinya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Arti sebagai bekal menguasai kesalahan sistematis.</p>
+  <p>Mengidentifikasi serta mengoreksi kesalahan titik nol positif maupun negatif pada penggaris, neraca, dan jangka sorong.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian kesalahan sistematis sebagaimana dipakai khusus oleh pemeriksaan hasil pekerjaan tentang Arti</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan sistematis sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap kesalahan sistematis — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Arti wajib dihindari — hilang dengan banyak pengulangan</li>
+    <li>Kesalahan nol positif (angka nol bergeser maju)</li>
+    <li>Kesalahan nol negatif (angka nol bergeser mundur)</li>
+    <li>Rumus koreksi $x_{\text{benar}} = x_{\text{baca}} - e_0$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan sistematis menggeser semua bacaan ke arah yang sama, yang di dalam subbab pemeriksaan hasil pekerjaan tentang Arti ditekankan secara khusus, misalnya penggaris yang titik nolnya aus atau timbangan yang belum dinolkan. Subbab pemeriksaan hasil pekerjaan tentang Arti menerapkan pengertian kesalahan sistematis itu pada keadaan khasnya sendiri: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penerapan tersebut dijaga dari kekeliruan menganggap kesalahan sistematis hilang dengan banyak pengulangan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah penerapan Arti pada soal sehari-hari dan sebelum arti, dan tekanan pemeriksaan hasil pekerjaan tentang Arti tidak dibahas oleh keduanya.</p>
+  <p>Jika posisi nol instrumen terbaca $e_0$ saat besaran masukan nol, maka nilai terkoreksi adalah $x_{\text{benar}} = x_{\text{baca}} - e_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Arti dalam kesalahan sistematis, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 363 dibagi 3 = 121 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
+  <p>1. Tutup rahang alat atau kosongkan piringan neraca. 2. Baca posisi nol aktual $e_0$ (bertanda $+$ jika di kanan/atas nol, $-$ jika di kiri/bawah nol). 3. Kurangkan $e_0$ dari setiap hasil pembacaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Bagas di kelas seusai pelajaran selagi menyusun data untuk mading menghadapi tiga pengukuran meja memberi 121, 122, dan 120 cm; berapa rata-ratanya? Penyelesaiannya berjalan sebagai berikut: jumlah 363 dibagi 3 = 121 cm. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Arti ialah kesesuaian satuan dan kewajaran hasil kesalahan sistematis; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Soal sejajar untuk latihan ialah rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Bagas sebelum memasuki arti.</p>
+  <p>Contoh: Jangka sorong tertutup menunjukkan $+0{,}04\text{ cm}$ ($e_0 = +0{,}04\text{ cm}$). Saat mengukur balok terbaca $3{,}58\text{ cm}$, maka panjang sebenarnya $= 3{,}58 - (+0{,}04) = 3{,}54\text{ cm}$. Latihan: Jika neraca pegas kosong menunjuk $-0{,}2\text{ kg}$ ($e_0 = -0{,}2\text{ kg}$) dan saat menimbang terbaca $4{,}6\text{ kg}$, berapa massa sebenarnya? Kunci: $4{,}6 - (-0{,}2) = 4{,}8\text{ kg}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Arti pada kesalahan sistematis berhenti sebelum pokok arti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada kesalahan sistematis ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Arti ini.</p>
+  <p>Terbatas pada pergeseran tetap (*offset*) di seluruh rentang skala; kesalahan kemiringan skala (*slope error*) dibahas di Subbab 7C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Arti pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Arti dalam rangkaian kesalahan sistematis. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menerapkan pembacaan skala jangka sorong Subbab 3C dengan koreksi titik nol (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan kesalahan nol positif alih-alih mengurangkannya sehingga hasil ukur semakin menyimpang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan kalibrasi dan pemuaian alat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami penyimpangan proporsional akibat alat belum dikalibrasi ulang atau mengalami pemuaian panjang akibat suhu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesalahan faktor pengali (*scale factor error*)</li>
+    <li>Pengaruh suhu ruangan terhadap pita ukur logam</li>
+    <li>Pentingnya sertifikat atau uji kalibrasi berkala</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika suatu alat ukur memuai sebesar $\alpha \Delta T$ per satuan panjang, maka setiap pembacaan $L_{\text{baca}}$ menyimpang proporsional terhadap panjang yang diukur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa kondisi kalibrasi dan suhu ruang saat pengukuran presisi. 2. Bandingkan alat terhadap standar pada minimal dua titik (bawah dan atas). 3. Gunakan faktor koreksi bila penyimpangan terukur konsisten.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Meteran baja dikalibrasi pada $20\,^{\circ}\text{C}$, tetapi dipakai di terik matahari $40\,^{\circ}\text{C}$ sehingga memuai sekitar $0{,}24\text{ mm}$ per meter; pada jarak $50\text{ m}$ alat menjadi $12\text{ mm}$ lebih panjang sehingga benda $50{,}000\text{ m}$ terbaca $49{,}988\text{ m}$. Latihan: Sebuah stopwatch berjalan $2\%$ terlalu lambat; jika ia mencatat $100{,}0\text{ s}$, apakah waktu sebenarnya lebih dari atau kurang dari $100{,}0\text{ s}$? Kunci: Lebih dari $100{,}0\text{ s}$ ($\frac{100{,}0}{0{,}98} \approx 102{,}0\text{ s}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rumus termodinamika pemuaian linear secara mendalam (domain Fisika); fokus pada akibat proporsional terhadap hasil ukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 7B dari kesalahan titik nol menuju kesalahan skala proporsional (JCGM 200:2012 VIM, §2.17).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pita ukur kain atau logam tetap akurat di segala suhu atau setelah ditarik terlalu kencang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan paralaks yang konsisten dari posisi baca</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis bagaimana kebiasaan posisi mata yang miring tetap menciptakan kesalahan sistematis searah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah pergeseran pembacaan ketika mata di sebelah kiri atau kanan jarum</li>
+    <li>Jarak celah antara jarum penunjuk dan bidang skala</li>
+    <li>Cermin pada skala meter analog untuk meniadakan paralaks</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika jarak jarum ke skala adalah $d$ dan garis pandang menyimpang sudut $\theta$ dari garis normal, timbul bias baca sebesar $\Delta s = d \tan\theta$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa jarak celah antara jarum/benda dan garis skala. 2. Posisikan mata tepat tegak lurus di atas titik baca (sejajarkan jarum dengan bayangannya jika ada cermin). 3. Catat apakah pengamat sebelumnya membaca dari sisi tetap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada penggaris tebal $4\text{ mm}$, melihat ujung pensil selalu dari sisi kanan dengan sudut miring menyebabkan pembacaan konsisten bergeser lebih kecil sekitar $0{,}8\text{ mm}$. Latihan: Pada skala voltmeter analog yang dilengkapi cermin di bawah jarum, apa tanda bahwa mata sudah berada pada posisi bebas paralaks? Kunci: Jarum tepat menutupi bayangannya di cermin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas dampak sistematis kebiasaan posisi pandang; dasar posisi mata telah dikenalkan di Subbab 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan teknik pembacaan Subbab 3D dengan klasifikasi galat sistematis Subbab 7A (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur dari sudut samping meja karena malas berdiri atau menyejajarkan mata dengan skala.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Strategi meminimalkan dan mencatat koreksi sistematis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun prosedur pemeriksaan pra-ukur untuk mendeteksi dan mengoreksi kesalahan sistematis sebelum pengambilan data.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar periksa pra-ukur: kebersihan alat, uji nol, dan verifikasi terhadap acuan</li>
+    <li>Mendokumentasikan nilai koreksi secara transparan alih-alih mengubah data mentah diam-diam</li>
+    <li>Menjaga data mentah dan data terkoreksi terpisah dalam tabel</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelaporan yang jujur mencantumkan $x_{\text{mentah}}$, besar koreksi sistematis $c = -e_0$, dan $x_{\text{koreksi}} = x_{\text{mentah}} + c$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji titik nol dan benda acuan sebelum memulai. 2. Catat semua bacaan mentah apa adanya. 3. Buat kolom terpisah untuk nilai terkoreksi. 4. Jelaskan dasar koreksi pada catatan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengukuran panjang meja mencatat $x_{\text{mentah}} = 120{,}4\text{ cm}$ memakai meteran yang ujungnya terpotong $0{,}3\text{ cm}$ ($e_0 = +0{,}3\text{ cm}$ atau memakai acuan titik $10{,}0\text{ cm}$). Maka $x_{\text{koreksi}} = 120{,}4 - 0{,}3 = 120{,}1\text{ cm}$. Latihan: Jika suatu pengukuran dimulai dari tanda $1{,}0\text{ cm}$ penggaris karena ujung nol rusak dan ujung kanan benda berada di tanda $16{,}7\text{ cm}$, berapa panjang sebenarnya? Kunci: $16{,}7 - 1{,}0 = 15{,}7\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berhenti pada prosedur koreksi sederhana; perancangan tabel data lengkap dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan membandingkannya dengan penanganan kesalahan acak di Bab 8 (JCGM 200:2012 VIM, §2.17).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menimpa angka mentah di catatan tanpa menuliskan bahwa alat dimulai dari tanda $1{,}0\text{ cm}$ atau punya bias nol.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Kesalahan acak</h2></summary>
+<summary><h2>Bab 8: Kesalahan Acak</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan acak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kesalahan acak yang berfluktuasi naik-turun di sekitar nilai rata-rata akibat faktor tak terkendali, serta cara mengendalikannya melalui pengulangan pengukuran.</p>
 
   <details>
-  <summary><h3>A. Arti</h3></summary>
+  <summary><h3>A. Arti dan sifat kesalahan acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu arti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Membedakan kesalahan acak dari kesalahan sistematis berdasarkan arah fluktuasi dan keterulangannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak arti di antara subbab-subbab kesalahan acak beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan acak sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap satu kali — kekeliruan yang pada arti wajib dihindari — ukur cukup dan paling benar tanpa pengulangan</li>
+    <li>Definisi kesalahan acak menurut JCGM VIM</li>
+    <li>Fluktuasi positif dan negatif yang tidak dapat diprediksi per pengulangan</li>
+    <li>Alasan kesalahan acak tidak dapat dikoreksi dengan pengurangan konstanta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum arti dikerjakan, pengertian kesalahan acak berikut perlu dipegang: Kesalahan acak menyebar di sekitar nilai yang diukur karena posisi mata dan keadaan sesaat, yang di dalam subbab arti ditekankan secara khusus, ia dikurangi dengan pengulangan dan rata-rata. Bila pengertian itu diterapkan, muncullah keadaan seperti kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; di situlah letak khas arti. Berbeda dari pemeriksaan hasil pekerjaan tentang Arti yang mendahuluinya, subbab ini menekankan arti; sesudahnya barulah contoh dikerjakan.</p>
+  <p>Kesalahan acak ($e_{\text{acak}}$) ialah komponen kesalahan pengukuran yang dalam pengulangan bervariasi secara tidak terduga di sekitar nilai harapan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kesalahan acak, pengerjaan arti mengikuti alur contohnya sendiri: jumlah 453 dibagi 3 = 151 cm; sesudah itu latihan "rata-rata 10, 12, dan 14." dikerjakan dan dicocokkan dengan kunci 12.</p>
+  <p>1. Amati rangkaian data ulang pada kondisi identik. 2. Jika nilai bervariasi naik-turun di sekitar suatu pusat, identifikasi sebagai sebaran acak. 3. Jangan menerapkan koreksi konstan tunggal untuk menghilangkannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di warung ibu, Rina yang tengah mengukur keperluan lomba kelas diminta menuntaskan tiga pengukuran meja memberi 151, 152, dan 150 cm; berapa rata-ratanya? Cara menyelesaikannya: jumlah 453 dibagi 3 = 151 cm. Latihan lanjutannya berbunyi rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki contoh.</p>
+  <p>Contoh: Lima kali penimbangan uang logam dengan neraca peka menghasilkan $5{,}42; 5{,}45; 5{,}41; 5{,}44; 5{,}43\text{ g}$. Selisih terhadap pusat $5{,}43\text{ g}$ bertanda negatif dan positif ($-0{,}01; +0{,}02; -0{,}02; +0{,}01; 0{,}00\text{ g}$). Latihan: Manakah yang menunjukkan kesalahan acak: hasil selalu lebih besar $+0{,}5\text{ cm}$ atau hasil bervariasi antara $9{,}8\text{ cm}$ dan $10{,}2\text{ cm}$? Kunci: Hasil yang bervariasi naik-turun $9{,}8\text{–}10{,}2\text{ cm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan arti saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan acak. Penanda batasnya pada kesalahan acak ialah besaran, satuan, dan alat yang menjadi ciri subbab arti ini.</p>
+  <p>Fokus pada pengenalan sifat fluktuatif; perhitungan rata-rata dan ukuran sebaran lengkap dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah pemeriksaan hasil pekerjaan tentang Arti, urutan kesalahan acak berlanjut ke arti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari arti yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah mengulang dengan alat presisi dikerjakan.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan acak sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap satu kali — kekeliruan yang pada contoh wajib dihindari — ukur cukup dan paling benar tanpa pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi kesalahanacak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam kesalahan acak, apalagi bila sampai menganggap satu kali ukur cukup dan paling benar tanpa pengulangan. Berbeda dari arti yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah mengulang dengan alat presisi dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada kesalahan acak dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah jumlah 513 dibagi 3 = 171 cm dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Dedi di pasar pagi tentang tiga pengukuran meja memberi 171, 172, dan 170 cm; berapa rata-ratanya? Dedi menjawab sambil menulis: jumlah 513 dibagi 3 = 171 cm. Kedudukan contoh di sini ialah jembatan: sesudah contoh kesalahan acak ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Guru menutup dengan latihan rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki mengulang dengan alat presisi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai kesalahan acak; kelanjutan berupa mengulang dengan alat presisi dibiarkan untuk subbab sesudahnya. Penanda batasnya pada kesalahan acak ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari arti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada kesalahan acak. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melanjutkan kontras terhadap Bab 7 tentang kesalahan sistematis (JCGM 200:2012 VIM, §2.19).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena menganggap satu kali ukur cukup dan paling benar tanpa pengulangan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 12 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menghapus satu angka pengukuran yang sedikit lebih tinggi karena dikira salah hitung, padahal merupakan fluktuasi acak normal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>B. Sumber fluktuasi acak di lapangan dan laboratorium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengulang dengan alat presisi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mengidentifikasi pemicu variasi acak dari lingkungan, pengamat, maupun kondisi sesaat benda ukur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan mengulang dengan alat presisi terhadap subbab sebelum dan sesudahnya dalam kesalahan acak</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan acak sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap satu kali — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — ukur cukup dan paling benar tanpa pengulangan</li>
+    <li>Arus udara pada neraca analitik dan goyangan tangan</li>
+    <li>Perubahan sesaat waktu reaksi tombol stopwatch</li>
+    <li>Ketidakrataan kecil permukaan saat meletakkan benda berulang kali</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud mengulang dengan alat presisi pada kesalahan acak? Jawabannya bertumpu pada pengertian ini: Kesalahan acak menyebar di sekitar nilai yang diukur karena posisi mata dan keadaan sesaat, yang di dalam subbab mengulang dengan alat presisi ditekankan secara khusus, ia dikurangi dengan pengulangan dan rata-rata. Contoh keadaannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan dari keadaan itulah pembaca melihat beda mengulang dengan alat presisi dari subbab tetangganya. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengulang dengan alat presisi; sesudahnya barulah menulis catatan ketelitian dikerjakan.</p>
+  <p>Total kesalahan pengukuran merupakan jumlah dua komponen: $e_{\text{total}} = e_{\text{sist}} + e_{\text{acak}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah mengulang dengan alat presisi dapat ditulis bernomor: (1) baca persoalan kesalahan acak dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu jumlah 513 dibagi 3 = 171 cm; (3) uji pada latihan "rata-rata 10, 12, dan 14."; (4) cocokkan dengan kunci 12.</p>
+  <p>1. Isolasi getaran, angin, atau suhu yang berubah-ubah cepat. 2. Standarkan cara meletakkan benda dan menekan tombol. 3. Catat sumber variasi acak yang tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di teras rumah tetangga, Nina yang tengah menimbang bahan prakarya diminta menuntaskan tiga pengukuran meja memberi 171, 172, dan 170 cm; berapa rata-ratanya? Cara menyelesaikannya: jumlah 513 dibagi 3 = 171 cm. Pengulangan pada mengulang dengan alat presisi memakai alat yang lebih presisi daripada alat awal, sehingga selisih bacaan pada kesalahan acak dapat dijelaskan sumbernya. Latihan lanjutannya berbunyi rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menulis catatan ketelitian.</p>
+  <p>Contoh: Mengukur waktu jatuh bola kertas di ruang berangin menghasilkan selang waktu $1{,}82; 2{,}05; 1{,}76; 1{,}94\text{ s}$ karena hembusan angin dan jeda reaksi jari bervariasi tiap percobaan. Latihan: Sebutkan dua sumber kesalahan acak saat mengukur diameter batang kayu kasar dengan penggaris. Kunci: Variasi letak penempatan titik ukur pada permukaan kasar dan variasi penaksiran digit terakhir oleh mata.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengulang dengan alat presisi dalam bingkai kesalahan acak; kelanjutan berupa menulis catatan ketelitian dibiarkan untuk subbab sesudahnya. Penanda batasnya pada kesalahan acak ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Tidak memodelkan distribusi peluang kontinu (domain Statistika lanjutan); fokus pada identifikasi sumber fisis dan pengamatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengulang dengan alat presisi sebagai tekanan baru pada kesalahan acak. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan ketelitian sebagai bekal menguasai kesalahan acak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan ketelitian dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan acak sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap satu kali — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — ukur cukup dan paling benar tanpa pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi kesalahanacak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menulis catatan ketelitian menerapkan pengertian kesalahan acak itu pada keadaan khasnya sendiri: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penerapan tersebut dijaga dari kekeliruan menganggap satu kali ukur cukup dan paling benar tanpa pengulangan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Di antara mengulang dengan alat presisi dan membaca alat dengan teliti, hanya subbab inilah yang menuntaskan menulis catatan ketelitian dalam rangkaian kesalahan acak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ketelitian dalam kesalahan acak, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 513 dibagi 3 = 171 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Andi yang tengah mengatur jadwal piket diminta menuntaskan tiga pengukuran meja memberi 171, 172, dan 170 cm; berapa rata-ratanya? Cara menyelesaikannya: jumlah 513 dibagi 3 = 171 cm. Catatan pada menulis catatan ketelitian ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan kesalahan acak ini. Latihan lanjutannya berbunyi rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Andi sebelum memasuki membaca alat dengan teliti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ketelitian dalam bingkai kesalahan acak; kelanjutan berupa membaca alat dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada kesalahan acak ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengulang dengan alat presisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan ketelitian dalam rangkaian kesalahan acak. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca alat dengan teliti dengan tepat, sebagai bagian dari penguasaan kesalahan acak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian kesalahan acak sebagaimana dipakai khusus oleh membaca alat dengan teliti</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks kesalahan acak sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap satu kali — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — ukur cukup dan paling benar tanpa pengulangan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum membaca alat dengan teliti dikerjakan, pengertian kesalahan acak berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi kesalahanacak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; di situlah letak khas membaca alat dengan teliti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kesalahan acak, pengerjaan membaca alat dengan teliti mengikuti alur contohnya sendiri: jumlah 483 dibagi 3 = 161 cm; sesudah itu latihan "rata-rata 10, 12, dan 14." dikerjakan dan dicocokkan dengan kunci 12.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Rudi di pos ronda tentang tiga pengukuran meja memberi 161, 162, dan 160 cm; berapa rata-ratanya? Rudi menjawab sambil menulis: jumlah 483 dibagi 3 = 161 cm. Pada membaca alat dengan teliti, bacaan kesalahan acak diambil perlahan dengan posisi mata tegak lurus skala, lalu diucapkan satuannya dengan lantang. Guru menutup dengan latihan rata-rata 10, 12, dan 14. Kunci: 12.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup membaca alat dengan teliti pada kesalahan acak berhenti sebelum pokok penerapan Arti pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada kesalahan acak ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ketelitian, urutan kesalahan acak berlanjut ke membaca alat dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Arti pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Arti pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan acak ditinjau khusus lewat penerapan Arti pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "rata-rata 10, 12, dan 14" sampai memperoleh kunci 12</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi kesalahanacak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada penerapan Arti pada soal sehari-hari: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; keadaan tersebut menjadi ciri penerapan Arti pada soal sehari-hari pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Arti pada soal sehari-hari, langkah yang dilatih ialah: jumlah 543 dibagi 3 = 181 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tiga pengukuran meja memberi 181, 182, dan 180 cm; berapa rata-ratanya? Pengerjaan: jumlah 543 dibagi 3 = 181 cm. Latihan: rata-rata 10, 12, dan 14. Kunci: 12. Angka 9 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sinta di pasar pagi: tiga pengukuran meja memberi 121, 122, dan 120 cm; berapa rata-ratanya? Pengerjaan: jumlah 363 dibagi 3 = 121 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Arti pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Arti pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Mengulang pengukuran".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membaca alat dengan teliti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Mengulang pengukuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengaitkan Subbab 1C dan Subbab 2E ke dalam kerangka kesalahan acak (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Arti pada soal sehari-hari ialah menganggap satu kali ukur cukup dan paling benar tanpa pengulangan. Obatnya, pengerjaan 181 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Mengabaikan hembusan kipas angin saat menimbang kertas atau serbuk ringan di neraca peka.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengapa pengulangan meredam kesalahan acak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara aritmetika mengapa merata-ratakan hasil pengukuran ulang membuat penyimpangan acak saling meniadakan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peniadaan simpangan positif dan negatif dalam penjumlahan</li>
+    <li>Hubungan jumlah pengulangan ($n$) dengan kestabilan rata-rata</li>
+    <li>Kapan pengulangan tidak lagi banyak membantu (batas NST alat)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena kesalahan acak berpeluang muncul positif maupun negatif secara seimbang, nilai rata-rata $\bar{x} = \frac{1}{n}\sum_{i=1}^n x_i$ mendekati nilai pusat jauh lebih baik daripada pengukuran tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan minimal $3$ hingga $5$ kali pengukuran ulang pada kondisi sama. 2. Jumlahkan seluruh nilai dan bagi dengan $n$. 3. Amati bagaimana simpangan ekstrem tunggal teredam oleh nilai lain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika nilai pusat $10{,}0\text{ s}$ dan tiga pengukuran menghasilkan simpangan acak $+0{,}3; -0{,}2; -0{,}1\text{ s}$ ($10{,}3; 9{,}8; 9{,}9\text{ s}$), maka jumlah simpangannya $0{,}0\text{ s}$ sehingga rata-ratanya tepat $10{,}0\text{ s}$. Latihan: Empat kali pengukuran suhu memberi simpangan acak $+0{,}2; -0{,}4; +0{,}1; -0{,}1\,^{\circ}\text{C}$ dari $25{,}0\,^{\circ}\text{C}$; berapa selisih rata-ratanya terhadap $25{,}0\,^{\circ}\text{C}$? Kunci: Rata-rata simpangan $= \frac{-0{,}2}{4} = -0{,}05\,^{\circ}\text{C}$ (teredam menjadi seperempat dari simpangan terbesar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada intuisi aritmetika dan contoh berhingga; rumus statistik formal rata-rata dan deviasi dibahas di Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan logis bagi prosedur Bab 9 (JCGM 200:2012 VIM, §2.19).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih 'nilai yang paling disukai' atau hanya mengambil angka pertama jika hasil pengulangan sedikit berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membedakan fluktuasi acak wajar dari kesalahan kasar (blunder)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memisahkan variasi acak normal dari kesalahan fatal manusia (salah baca angka, salah tulis koma, atau alat tergeser).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri fluktuasi acak normal (mengelompok di sekitar rata-rata)</li>
+    <li>Ciri kesalahan kasar / blunder (pencilan ekstrem akibat lalai)</li>
+    <li>Prosedur memeriksa ulang sebelum membuang data pencilan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan kasar (*blunder* / pencilan fatal) terjadi akibat kelalaian pengamat atau gangguan mendadak, bukan keterbatasan alami alat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun data dari terkecil ke terbesar. 2. Identifikasi nilai yang melompat jauh melampaui rentang variasi normal lainnya. 3. Periksa catatan lapangan: jika ada bukti kesalahan baca/catat, ulangi pengukuran dan tandai data itu sebagai tidak valid.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Data waktu lari $100\text{ m}$ seorang pelari adalah $14{,}2; 14{,}4; 24{,}3; 14{,}1; 14{,}3\text{ s}$. Angka $24{,}3\text{ s}$ melompat $10\text{ s}$ (diduga lupa me-reset atau salah baca digit puluhan); tidak boleh dirata-ratakan sebelum diverifikasi. Latihan: Pada data $5{,}1; 5{,}2; 5{,}0; 51{,}0; 5{,}1\text{ cm}$, manakah kesalahan kasar dan apa kemungkinan penyebabnya? Kunci: $51{,}0\text{ cm}$, kemungkinan salah letak tanda koma desimal ($5{,}10\text{ cm}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memakai uji statistik pencilan kompleks seperti uji Grubbs; cukup identifikasi lonjakan jelas dan verifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan uji orde besar Subbab 1D ke pembersihan data sebelum menghitung rata-rata di Bab 9 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang data sesuka hati hanya karena tidak sesuai harapan tanpa mengecek apakah terjadi kesalahan prosedur.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengendalikan kondisi untuk menekan sebaran acak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun teknik praktis menstabilkan alat, benda, dan pengamat sebelum melakukan pengukuran berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghindari getaran meja dan aliran udara</li>
+    <li>Menunggu kestabilan bacaan digital atau osilasi jarum</li>
+    <li>Membagi tugas pengamat dan pencatat pada pengukuran cepat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengendalian lingkungan menjaga agar sebaran acak $R$ tetap sekecil mungkin sehingga jumlah pengulangan yang diperlukan tetap efisien.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan alas datar dan kokoh. 2. Tutup pintu/jendela jika angin memengaruhi timbangan. 3. Lakukan satu kali uji coba pemanasan sebelum pencatatan resmi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengukur waktu ayunan bandul pada ruang ber-AC yang berhembus langsung menghasilkan rentang $R = 0{,}6\text{ s}$; setelah hembusan ditutup penghalang kertas, rentang menyusut menjadi $R = 0{,}1\text{ s}$. Latihan: Mengapa menimbang serbuk pada neraca digital berketelitian $0{,}001\text{ g}$ wajib menutup kaca pelindung neraca? Kunci: Untuk mencegah arus udara menekan piringan secara acak sehingga digit terakhir tidak stabil.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 8 tentang kesalahan acak dan menyiapkan pengambilan data bersih di Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan prosedur pengukuran berulang Bab 9 dan proyek lapangan Bab 16 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengulang-ulang pengukuran di lingkungan berangin/bergetar tanpa menstabilkan kondisi terlebih dahulu.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Mengulang pengukuran</h2></summary>
+<summary><h2>Bab 9: Mengulang Pengukuran dan Mengolah Sebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menghitung rata-rata; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengulang pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengolahan aritmetika atas hasil pengukuran berulang: menghitung rata-rata, rentang, simpangan rata-rata sederhana, serta menuliskan nilai terbaik beserta ketidakpastiannya. Tabel pencatatan lengkap dibahas pada Bab 10.</p>
 
   <details>
-  <summary><h3>A. Menghitung rata-rata</h3></summary>
+  <summary><h3>A. Menghitung nilai rata-rata aritmetika hasil ukur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menghitung rata-rata dengan tepat, sebagai bagian dari penguasaan mengulang pengukuran.</p>
+  <p>Menghitung rata-rata dari $n$ kali pengukuran berulang dan membulatkannya selaras dengan skala alat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa menghitung rata-rata ditempatkan pada rangkaian mengulang pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks mengulang pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap merata-ratakan bacaan yang — kekeliruan yang pada menghitung rata-rata wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
+    <li>Rumus rata-rata $\bar{x} = \frac{x_1 + x_2 + \dots + x_n}{n}$</li>
+    <li>Menjumlahkan dengan teliti sebelum membagi</li>
+    <li>Penyelarasan pembulatan rata-rata terhadap NST atau ketidakpastian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menghitung rata-rata dibedakan oleh tekanannya sendiri di dalam mengulang pengukuran. Mengulang pengukuran beberapa kali lalu merata-ratakan hasilnya mengurangi pengaruh kesalahan acak dan menunjukkan sebaran bacaan. Keadaan penandanya: dalam menghitung rata-rata, besaran pada mengulang pengukuran dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
+  <p>Nilai terbaik dari $n$ pengukuran berulang dengan kondisi sama adalah rata-rata aritmetika $\bar{x} = \frac{1}{n}\sum_{i=1}^n x_i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung rata-rata dalam mengulang pengukuran, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 363 dibagi 3 = 121 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
+  <p>1. Pastikan tidak ada blunder dalam data. 2. Jumlahkan seluruh $n$ nilai ukur. 3. Bagi jumlah dengan $n$. 4. Simpan digit cadangan hingga ketidakpastian $\Delta x$ dihitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Dedi di gudang kecil sekolah tentang tiga pengukuran meja memberi 121, 122, dan 120 cm; berapa rata-ratanya? Dedi menjawab sambil menulis: jumlah 363 dibagi 3 = 121 cm. Guru menutup dengan latihan rata-rata 10, 12, dan 14. Kunci: 12.</p>
+  <p>Contoh: Pengukuran diameter kawat menghasilkan $1{,}24; 1{,}26; 1{,}25; 1{,}23; 1{,}27\text{ mm}$. Jumlah $= 6{,}25\text{ mm}$, sehingga $\bar{x} = \frac{6{,}25}{5} = 1{,}25\text{ mm}$. Latihan: Hitung rata-rata dari empat bacaan $20{,}2; 20{,}4; 20{,}1; 20{,}3\text{ mL}$. Kunci: $\frac{81{,}0}{4} = 20{,}25\text{ mL}$ (disesuaikan desimalnya setelah $\Delta x$ ditentukan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menghitung rata-rata pada mengulang pengukuran berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengulang pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab menghitung rata-rata ini.</p>
+  <p>Hanya memakai rata-rata aritmetika sederhana untuk data bebas kesalahan kasar; modus/median tidak dipakai sebagai nilai utama pengukuran fisis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Arti pada soal sehari-hari, urutan mengulang pengukuran berlanjut ke menghitung rata-rata; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menerapkan prinsip peredaman acak Bab 8 ke perhitungan numerik pertama (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menghitung rata-rata adalah merata-ratakan bacaan yang satuannya berbeda tanpa menyamakannya. Karena itu latihan "rata-rata 10, 12, dan 14." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 12 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Membagi dengan jumlah angka yang salah atau membulatkan rata-rata ke bilangan bulat sehingga menghilangkan ketelitian alat.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Mengukur sebaran dengan setengah rentang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai mengulang pengukuran.</p>
+  <p>Menentukan ketidakpastian praktis pengukuran berulang menggunakan setengah selisih nilai maksimum dan minimum.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian mengulang pengukuran sebagaimana dipakai khusus oleh contoh</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks mengulang pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap merata-ratakan bacaan yang — kekeliruan yang pada contoh wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
+    <li>Rumus rentang $R = x_{\max} - x_{\min}$</li>
+    <li>Ketidakpastian setengah rentang $\Delta x_R = \frac{x_{\max} - x_{\min}}{2}$</li>
+    <li>Membandingkan $\Delta x_R$ dengan ketidakpastian skala alat $\frac{1}{2}\text{NST}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum contoh dikerjakan, pengertian mengulang pengukuran berikut perlu dipegang: Mengulang pengukuran beberapa kali lalu merata-ratakan hasilnya mengurangi pengaruh kesalahan acak dan menunjukkan sebaran bacaan. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas contoh di dalam rangkaian mengulang pengukuran yang tidak dibahas subbab lain; di situlah letak khas contoh. Di antara menghitung rata-rata dan mengulang dengan alat presisi, hanya subbab inilah yang menuntaskan contoh dalam rangkaian mengulang pengukuran.</p>
+  <p>Untuk $n$ pengukuran kecil ($3 \le n \le 5$), ketidakpastian sebaran dapat ditaksir dengan $\Delta x_R = \frac{x_{\max} - x_{\min}}{2}$, dan ketidakpastian lapor mengambil nilai terbesar antara $\Delta x_R$ dan $\frac{1}{2}\text{NST}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan mengulang pengukuran dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu jumlah 423 dibagi 3 = 141 cm; (3) uji pada latihan "rata-rata 10, 12, dan 14."; (4) cocokkan dengan kunci 12.</p>
+  <p>1. Cari $x_{\max}$ dan $x_{\min}$. 2. Hitung $\Delta x_R = \frac{x_{\max} - x_{\min}}{2}$. 3. Bandingkan dengan $\frac{1}{2}\text{NST}$; ambil yang lebih besar. 4. Bulatkan ke 1 AP dan selaraskan desimal $\bar{x}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Sinta di pasar pagi tentang tiga pengukuran meja memberi 141, 142, dan 140 cm; berapa rata-ratanya? Sinta menjawab sambil menulis: jumlah 423 dibagi 3 = 141 cm. Kedudukan contoh di sini ialah jembatan: sesudah contoh mengulang pengukuran ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Guru menutup dengan latihan rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki mengulang dengan alat presisi.</p>
+  <p>Contoh: Data $1{,}24; 1{,}26; 1{,}25; 1{,}23; 1{,}27\text{ mm}$ (mikrometer $\text{NST } 0{,}01\text{ mm}$). $\Delta x_R = \frac{1{,}27 - 1{,}23}{2} = 0{,}02\text{ mm}$, lebih besar dari $\frac{1}{2}\text{NST} = 0{,}005\text{ mm}$. Dilaporkan $1{,}25 \pm 0{,}02\text{ mm}$. Latihan: Empat hasil ukur memakai penggaris ($\text{NST } 0{,}1\text{ cm}$) memberi $8{,}4; 8{,}4; 8{,}4; 8{,}4\text{ cm}$; berapa ketidakpastiannya? Kunci: $\Delta x_R = 0$, namun alat tetap punya batas skala $\frac{1}{2}\text{NST} = 0{,}05\text{ cm}$, sehingga dilaporkan $8{,}40 \pm 0{,}05\text{ cm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengulang dengan alat presisi, wilayahnya sudah berpindah ke subbab berikutnya dalam mengulang pengukuran. Penanda batasnya pada mengulang pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Metode praktis setengah rentang untuk tingkat aritmetika; simpangan baku sampel (*standard deviation*) dibahas sebagai pengayaan konseptual atau pada statistik lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menghitung rata-rata, urutan mengulang pengukuran berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melanjutkan Subbab 9A dan aturan pembulatan Subbab 6C (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas contoh adalah merata-ratakan bacaan yang satuannya berbeda tanpa menyamakannya. Karena itu latihan "rata-rata 10, 12, dan 14." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 12 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menulis ketidakpastian $\pm 0$ hanya karena beberapa bacaan ulang kebetulan menghasilkan angka yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>C. Menghitung simpangan rata-rata (mean absolute deviation)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengulang dengan alat presisi sebagai bekal menguasai mengulang pengukuran.</p>
+  <p>Menghitung rata-rata selisih absolut setiap data terhadap rata-rata sebagai ukuran sebaran yang lebih stabil daripada rentang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengulang dengan alat presisi; sesudahnya barulah menulis catatan ketelitian dikerjakan.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks mengulang pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap merata-ratakan bacaan yang — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
+    <li>Selisih mutlak tiap bacaan $|x_i - \bar{x}|$</li>
+    <li>Rumus simpangan rata-rata $\overline{|\Delta x|} = \frac{1}{n}\sum_{i=1}^n |x_i - \bar{x}|$</li>
+    <li>Keunggulan simpangan rata-rata terhadap satu nilai tepi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam mengulang pengukuran, kedudukan mengulang dengan alat presisi bertumpu pada pengertian berikut. Mengulang pengukuran beberapa kali lalu merata-ratakan hasilnya mengurangi pengaruh kesalahan acak dan menunjukkan sebaran bacaan. Wujud nyatanya tampak ketika keadaan khas mengulang dengan alat presisi di dalam rangkaian mengulang pengukuran yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa merata-ratakan bacaan yang satuannya berbeda tanpa menyamakannya harus dicegah sejak langkah pertama mengulang dengan alat presisi. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengulang dengan alat presisi; sesudahnya barulah menulis catatan ketelitian dikerjakan.</p>
+  <p>Simpangan rata-rata $\overline{|\Delta x|} = \frac{\sum_{i=1}^n |x_i - \bar{x}|}{n}$ mengukur jarak rata-rata seluruh data dari pusat $\bar{x}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada mengulang pengukuran, pengerjaan mengulang dengan alat presisi mengikuti alur contohnya sendiri: jumlah 453 dibagi 3 = 151 cm; sesudah itu latihan "rata-rata 10, 12, dan 14." dikerjakan dan dicocokkan dengan kunci 12.</p>
+  <p>1. Hitung $\bar{x}$. 2. Hitung $|x_i - \bar{x}|$ untuk setiap data (semua bernilai positif). 3. Jumlahkan seluruh selisih mutlak dan bagi dengan $n$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Joko di perpustakaan kecil tentang tiga pengukuran meja memberi 151, 152, dan 150 cm; berapa rata-ratanya? Joko menjawab sambil menulis: jumlah 453 dibagi 3 = 151 cm. Alat presisi pada mengulang dengan alat presisi memperlihatkan angka di belakang skala alat biasa; angka tambahan itulah yang dibahas pada mengulang pengukuran ini. Guru menutup dengan latihan rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menulis catatan ketelitian.</p>
+  <p>Contoh: Data $10{,}1; 10{,}3; 10{,}2; 10{,}2; 10{,}2\text{ s}$ memiliki $\bar{x} = 10{,}2\text{ s}$. Selisih mutlaknya $0{,}1; 0{,}1; 0{,}0; 0{,}0; 0{,}0$. Jumlah $= 0{,}2$, sehingga $\overline{|\Delta x|} = \frac{0{,}2}{5} = 0{,}04\text{ s}$. Latihan: Hitung simpangan rata-rata untuk data $5{,}0; 5{,}4; 5{,}2; 5{,}2\text{ g}$. Kunci: $\bar{x} = 5{,}2\text{ g}$; selisih mutlak $0{,}2; 0{,}2; 0{,}0; 0{,}0$; simpangan rata-rata $= \frac{0{,}4}{4} = 0{,}1\text{ g}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengulang dengan alat presisi pada mengulang pengukuran berhenti sebelum pokok menulis catatan ketelitian; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengulang pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Menggunakan simpangan mutlak rata-rata aritmetika agar siswa dapat menghitung tanpa operasi kuadrat dan akar statistik lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengulang dengan alat presisi dalam rangkaian mengulang pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menawarkan ukuran sebaran alternatif yang lebih peka terhadap seluruh data dibanding Subbab 9B (JCGM 200:2012 VIM, §2.15).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan selisih bertanda $(x_i - \bar{x})$ tanpa tanda mutlak sehingga jumlahnya selalu nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
+  <summary><h3>D. Menghitung ketidakpastian relatif dan persen ketelitian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan ketelitian secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengubah ketidakpastian absolut $\Delta x$ menjadi persentase agar tingkat ketelitian dua pengukuran berbeda satuan dapat dibandingkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian mengulang pengukuran sebagaimana dipakai khusus oleh menulis catatan ketelitian</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks mengulang pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap merata-ratakan bacaan yang — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
+    <li>Rumus ketidakpastian relatif $\frac{\Delta x}{\bar{x}}$</li>
+    <li>Rumus persen ketidakpastian $= \frac{\Delta x}{\bar{x}} \times 100\%$</li>
+    <li>Membandingkan ketelitian pengukuran benda kecil vs benda besar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menulis catatan ketelitian dibedakan oleh tekanannya sendiri di dalam mengulang pengukuran. Mengulang pengukuran beberapa kali lalu merata-ratakan hasilnya mengurangi pengaruh kesalahan acak dan menunjukkan sebaran bacaan. Keadaan penandanya: keadaan khas menulis catatan ketelitian di dalam rangkaian mengulang pengukuran yang tidak dibahas subbab lain. Berbeda dari mengulang dengan alat presisi yang mendahuluinya, subbab ini menekankan menulis catatan ketelitian; sesudahnya barulah membaca alat dengan teliti dikerjakan.</p>
+  <p>Persen ketidakpastian $= \frac{\Delta x}{|\bar{x}|} \times 100\%$ menyatakan seberapa besar ketidakpastian dibanding nilai rata-rata terukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ketelitian dalam mengulang pengukuran, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 483 dibagi 3 = 161 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
+  <p>1. Pastikan $\bar{x}$ dan $\Delta x$ bersatuan sama. 2. Bagi $\Delta x$ dengan $\bar{x}$. 3. Kalikan dengan $100\%$ dan bulatkan ke $2$ angka penting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di bengkel sepeda, Maya yang tengah menimbang bahan prakarya diminta menuntaskan tiga pengukuran meja memberi 161, 162, dan 160 cm; berapa rata-ratanya? Cara menyelesaikannya: jumlah 483 dibagi 3 = 161 cm. Catatan pada menulis catatan ketelitian ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan mengulang pengukuran ini. Latihan lanjutannya berbunyi rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki membaca alat dengan teliti.</p>
+  <p>Contoh: Hasil ukur panjang meja $120{,}0 \pm 0{,}1\text{ cm}$ memiliki persen ketidakpastian $\frac{0{,}1}{120{,}0} \times 100\% \approx 0{,}083\%$, sedangkan tebal buku $2{,}0 \pm 0{,}1\text{ cm}$ memiliki $\frac{0{,}1}{2{,}0} \times 100\% = 5{,}0\%$. Latihan: Hitung persen ketidakpastian dari $25{,}0 \pm 0{,}5\text{ mL}$. Kunci: $\frac{0{,}5}{25{,}0} \times 100\% = 2{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan ketelitian saja. Begitu pembahasan menyentuh membaca alat dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam mengulang pengukuran. Penanda batasnya pada mengulang pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
+  <p>Hanya menghitung persen ketidakpastian masing-masing besaran; rambatan persen ketidakpastian pada perkalian dibahas sekilas di contoh terapan Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari mengulang dengan alat presisi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan ketelitian sebagai tekanan baru pada mengulang pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menyambungkan Subbab 9B–9C ke perbandingan ketelitian antar-alat (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan ketelitian karena merata-ratakan bacaan yang satuannya berbeda tanpa menyamakannya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 12 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap ketidakpastian absolut yang sama ($\pm 0{,}1\text{ cm}$) berarti kualitas pengukuran yang sama untuk benda pendek dan benda panjang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
+  <summary><h3>E. Menentukan jumlah pengulangan yang memadai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca alat dengan teliti dengan tepat, sebagai bagian dari penguasaan mengulang pengukuran.</p>
+  <p>Menilai kapan pengulangan tambahan diperlukan dan kapan penambahan ulangan tidak lagi efektif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada membaca alat dengan teliti: pengertian pokoknya dalam mengulang pengukuran</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks mengulang pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap merata-ratakan bacaan yang — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
+    <li>Batas praktis $3$–$5$ kali ulangan untuk pengukuran rutin</li>
+    <li>Menambah ulangan menjadi $8$–$10$ kali jika sebaran masih lebar</li>
+    <li>Menghentikan pengulangan bila sebaran sudah lebih kecil dari $\frac{1}{2}\text{NST}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada membaca alat dengan teliti ialah ini: Pokok ini ditegaskan lagi dari sisi ulangukur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas membaca alat dengan teliti di dalam rangkaian mengulang pengukuran yang tidak dibahas subbab lain. Karena itu pembahasan membaca alat dengan teliti tidak dapat ditukar dengan subbab lain dalam mengulang pengukuran, apalagi bila sampai merata-ratakan bacaan yang satuannya berbeda tanpa menyamakannya. Berbeda dari menulis catatan ketelitian yang mendahuluinya, subbab ini menekankan membaca alat dengan teliti; sesudahnya barulah menyusun tabel dikerjakan.</p>
+  <p>Jika sebaran acak $\Delta x_R < \frac{1}{2}\text{NST}$, maka ketidakpastian didominasi oleh keterbatasan skala alat sehingga pengulangan tambahan tidak memperhalus hasil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah membaca alat dengan teliti dapat ditulis bernomor: (1) baca persoalan mengulang pengukuran dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu jumlah 393 dibagi 3 = 131 cm; (3) uji pada latihan "rata-rata 10, 12, dan 14."; (4) cocokkan dengan kunci 12.</p>
+  <p>1. Lakukan $3$ pengukuran awal. 2. Cek $\Delta x_R$: jika $\Delta x_R > 2 \times \text{NST}$, tambah pengulangan atau perbaiki kontrol lingkungan. 3. Jika stabil, cukupkan dan laporkan $\bar{x} \pm \Delta x$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyusun data untuk mading di taman dekat rumah, Bima menerima tantangan tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Ia menjawab tantangan itu langkah demi langkah: jumlah 393 dibagi 3 = 131 cm. Membaca dengan teliti dalam membaca alat dengan teliti berarti menunggu cairan atau jarum alat mengulang pengukuran benar-benar berhenti sebelum angka dicatat. Tantangan penutupnya: rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki menyusun tabel.</p>
+  <p>Contoh: Tiga kali mengukur tebal kaca dengan penggaris ($\text{NST } 1\text{ mm}$) selalu memberi $4{,}0\text{ mm}$; menambah $20$ kali lagi tetap terbatas pada $\pm 0{,}5\text{ mm}$ karena penggaris tidak mampu membaca lebih halus—solusinya ganti ke jangka sorong. Latihan: Kapan pengulangan dari $3$ menjadi $6$ kali masih bermanfaat? Kunci: Ketika variasi acak antar-ulangan masih jauh lebih besar daripada setengah NST alat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca alat dengan teliti saja. Begitu pembahasan menyentuh menyusun tabel, wilayahnya sudah berpindah ke subbab berikutnya dalam mengulang pengukuran. Penanda batasnya pada mengulang pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
+  <p>Menutup Bab 9 tentang pengolahan pengulangan dan mempersiapkan pencatatan tabel resmi pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan ketelitian yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca alat dengan teliti dalam rangkaian mengulang pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Merangkum Bab 9 dan mengarahkan perencanaan pengambilan data proyek pada Bab 16 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca alat dengan teliti ialah merata-ratakan bacaan yang satuannya berbeda tanpa menyamakannya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 12 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengulang pengukuran puluhan kali pada alat beresolusi kasar tanpa memperbaiki alat atau metode.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Mencatat data pengukuran</h2></summary>
+<summary><h2>Bab 10: Mencatat Data Pengukuran Secara Terstruktur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun tabel; Menulis satuan; Contoh; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencatat data pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengatur standar pencatatan data mentah di lapangan atau laboratorium: merancang kepala tabel, meletakkan satuan di judul kolom, memisahkan data mentah dari hasil olahan, serta mencatat koreksi dan catatan ketelitian.</p>
 
   <details>
-  <summary><h3>A. Menyusun tabel</h3></summary>
+  <summary><h3>A. Merancang kepala kolom tabel dan penempatan satuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun tabel secara berurutan dan tidak melompat langkah.</p>
+  <p>Menyusun tabel pengukuran yang bersih dengan meletakkan nama besaran, simbol, satuan, dan NST alat pada kepala kolom.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok mencatat data pengukuran ditinjau khusus lewat menyusun tabel</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
+    <li>Penulisan satuan di kepala kolom (mis. Panjang $L$ (cm))</li>
+    <li>Mencantumkan NST atau ketidakpastian alat pada judul kolom</li>
+    <li>Menghindari pengulangan tulisan satuan di setiap sel angka</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Catatan pengukuran yang baik memuat besaran, alat, satuan, dan hasil tiap ulangan secara terpisah. Pada subbab ini tekanan diberikan pada menyusun tabel: Ilustrasinya, tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel.</p>
+  <p>Format kepala kolom baku memuat <code>Besaran (Simbol, Satuan, NST)</code> sehingga isi sel hanya berupa angka murni yang seragam desimalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun tabel berjalan runtut: diawali 6 × 100 = 600 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Daftar semua besaran bebas dan terikat yang dicatat. 2. Buat kolom nomor ulangan, nilai mentah, nilai terkoreksi (jika ada), dan keterangan. 3. Tuliskan satuan serta NST tepat di baris header.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Header kolom berbunyi <code>Massa Bola (g, ±0,01 g)</code> dengan isi sel <code>14,20</code>, <code>14,22</code>, <code>14,19</code> — bukan <code>14,2 g</code>, <code>14,22g</code>, <code>14,19 gr</code>. Latihan: Perbaiki header dan sel berikut agar baku: Kolom berisi <code>25 cm</code>, <code>25,2 cm</code>, <code>24,9 cm</code> memakai penggaris NST $0{,}1\text{ cm}$. Kunci: Header <code>Panjang (cm, ±0,05 cm)</code> dan sel <code>25,0</code>, <code>25,2</code>, <code>24,9</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyusun tabel; kelanjutannya pada "Menulis satuan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada struktur tabel pencatatan mentah; penyajian grafik untuk pembaca laporan dibahas pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis satuan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengoperasionalkan kebiasaan catatan Subbab 1E dan keseragaman desimal Subbab 3B–3E (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tabel ialah mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menulis satuan berbeda-beda di dalam sel tabel yang sama (misalnya mencampur <code>0,5 m</code> dan <code>52 cm</code> dalam satu kolom).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menulis satuan</h3></summary>
+  <summary><h3>B. Menjaga jumlah desimal seragam dalam satu kolom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis satuan secara berurutan dan tidak melompat langkah.</p>
+  <p>Memastikan seluruh angka pada kolom yang berasal dari alat ukur sama ditulis dengan jumlah tempat desimal yang identik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan menulis satuan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "12 meter ke sentimeter." sampai memperoleh kunci 1200 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menulis satuan wajib dihindari — catatdata dan menyamakannya dengan pokok tetangga</li>
+    <li>Mengapa angka bulat seperti $12$ harus ditulis $12{,}0$ atau $12{,}00$</li>
+    <li>Kesesuaian desimal sel dengan NST alat</li>
+    <li>Deteksi cepat kesalahan salin dari perbedaan jumlah desimal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mencatat data pengukuran berarti menuliskan hasil tiap ulangan dalam tabel beserta alat dan satuannya. Subbab menulis satuan menerapkan pengertian mencatat data pengukuran itu pada keadaan khasnya sendiri: tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Seluruh bacaan dari satu instrumen berdaya baca $d = 10^{-k}$ wajib memiliki tepat $k$ angka di belakang koma (atau $k+1$ jika memakai satu digit taksiran analog).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menulis satuan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 10 × 100 = 1000 cm dijalankan, dan hasilnya diperiksa balik. Latihan "12 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 1200 cm.</p>
+  <p>1. Tentukan jumlah tempat desimal wajib berdasarkan NST alat. 2. Lengkapi angka nol di belakang koma bila hasil jatuh tepat pada garis skala. 3. Periksa kolom secara vertikal sebelum meninggalkan meja ukur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Fajar beraktivitas mengatur jadwal piket di pos ronda dan memperoleh soal nyatakan 10 meter dalam sentimeter. Ia menulis langkahnya dengan teliti: 10 × 100 = 1000 cm. Latihan penutup untuknya: 12 meter ke sentimeter. Kunci: 1200 cm.</p>
+  <p>Contoh: Pada neraca digital berdaya baca $0{,}01\text{ g}$, deretan data harus ditulis <code>10,00</code>, <code>10,12</code>, <code>10,10</code>—bukan <code>10</code>, <code>10,12</code>, <code>10,1</code>. Latihan: Penggaris ber-NST $0{,}1\text{ cm}$ dengan satu digit taksiran ($0{,}05\text{ cm}$) dipakai mengukur tiga batang; dua batang tercatat <code>5,25</code> dan <code>5,40</code>, sementara batang ketiga tepat di garis <code>6 cm</code>. Bagaimana penulisannya? Kunci: <code>6,00</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis satuan saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam mencatat data pengukuran.</p>
+  <p>Khusus penyeragaman penulisan kolom data mentah; pembulatan hasil hitungan rata-rata telah dibahas pada Subbab 6C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun tabel yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis satuan dalam rangkaian mencatat data pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mencatat data pengukuran dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok mencatat data pengukuran perlu ditegaskan lebih dulu. Catatan pengukuran yang baik memuat besaran, alat, satuan, dan hasil tiap ulangan secara terpisah. Ilustrasinya, tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × 100 = 500 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa data" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis satuan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa data". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menerapkan aturan digit taksiran Bab 3 ke dalam kolom tabel Subbab 10A (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Menggunakan pengolah angka yang otomatis menghapus angka nol di belakang koma sehingga informasi ketelitian hilang.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa data</h3></summary>
+  <summary><h3>C. Memisahkan data mentah dan data terkoreksi atau terolah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa data secara berurutan dan tidak melompat langkah.</p>
+  <p>Menyimpan nilai baca asli secara utuh di kolom tersendiri sebelum menerapkan koreksi nol atau konversi satuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok mencatat data pengukuran ditinjau khusus lewat memeriksa data</li>
-    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Prinsip ketertelusuran (*audit trail*) data lapangan</li>
+    <li>Kolom data mentah vs kolom nilai terkoreksi</li>
+    <li>Menjaga bukti jika ditemukan salah rumus koreksi di kemudian hari</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa data, pengertian pokok mencatat data pengukuran perlu ditegaskan lebih dulu. Catatan pengukuran yang baik memuat besaran, alat, satuan, dan hasil tiap ulangan secara terpisah. Ilustrasinya, tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel.</p>
+  <p>Jika ada koreksi sistematis $c$, tabel wajib memuat $x_{\text{mentah}}$ dan $x_{\text{koreksi}} = x_{\text{mentah}} + c$ secara terpisah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa data, langkah yang dilatih ialah: 4 × 100 = 400 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Catat bacaan langsung dari alat pada kolom <code>Bacaan Mentah</code>. 2. Tuliskan besar koreksi di catatan kaki atau header. 3. Hitung <code>Nilai Terkoreksi</code> di kolom berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Jangka sorong memiliki $e_0 = +0{,}02\text{ cm}$. Tabel mencatat <code>Bacaan Mentah (cm)</code>: <code>4,15</code>, <code>4,16</code> dan <code>Panjang Terkoreksi (cm)</code>: <code>4,13</code>, <code>4,14</code>. Latihan: Mengapa menimpa bacaan mentah $4{,}15$ langsung menjadi $4{,}13$ di buku catatan berisiko? Kunci: Jika ternyata tanda $e_0$ keliru atau jangka sorong yang dipakai berbeda, data asli tidak dapat dipulihkan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa data; kelanjutannya pada "Menulis catatan ketelitian" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada pemisahan mentah-terkoreksi dalam tabel; prosedur mencari nilai $e_0$ sudah dibahas di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis catatan ketelitian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ketelitian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mencatat data pengukuran ditinjau khusus lewat menulis catatan ketelitian</li>
-    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mencatat data pengukuran berarti menuliskan hasil tiap ulangan dalam tabel beserta alat dan satuannya. Tekanan subbab ini ada pada menulis catatan ketelitian: Ilustrasinya, tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ketelitian, langkah yang dilatih ialah: 7 × 100 = 700 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis catatan ketelitian; kelanjutannya pada "penerapan Menyusun tabel pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa data", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Menyusun tabel pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengimplementasikan dokumentasi jujur Subbab 7E dalam format tabel terstruktur (JCGM 200:2012 VIM, §2.17).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan ketelitian karena mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga. Pada pengerjaan 7 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Menghapus atau mencoret habis data mentah setelah menghitung rata-rata atau koreksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menyusun tabel pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Mencatat anomali, kondisi khusus, dan alasan data ditandai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menyusun tabel pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mendokumentasikan gangguan sesaat atau kejadian tak terduga di kolom keterangan tanpa menghapus data secara diam-diam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan penerapan Menyusun tabel pada soal sehari-hari dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "7 meter ke sentimeter." sampai memperoleh kunci 700 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada penerapan Menyusun tabel pada soal sehari-hari wajib dihindari — catatdata dan menyamakannya dengan pokok tetangga</li>
+    <li>Kolom catatan/keterangan untuk kondisi lingkungan atau gangguan</li>
+    <li>Cara menandai data dugaan blunder dengan tanda kurung atau asteriks</li>
+    <li>Transparansi ilmiah saat mengecualikan suatu data</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam mencatat data pengukuran, kedudukan penerapan Menyusun tabel pada soal sehari-hari bertumpu pada pengertian berikut. Mencatat data pengukuran berarti menuliskan hasil tiap ulangan dalam tabel beserta alat dan satuannya. Wujud nyatanya tampak ketika tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama penerapan Menyusun tabel pada soal sehari-hari.</p>
+  <p>Data yang dicurigai mengandung blunder tetap dicatat dalam tabel dengan penanda (mis. <code>[24,3]*</code>) disertai alasan terukur di kolom keterangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Menyusun tabel pada soal sehari-hari, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "7 meter ke sentimeter." yang jawabannya 700 cm. Pemeriksaan balik menutup rangkaian penerapan Menyusun tabel pada soal sehari-hari ini.</p>
+  <p>1. Segera tulis kejadian aneh (mis. pintu terbuka, bola menyentuh tepi, baterai lemah) di baris yang sama. 2. Jika dilakukan pengukuran ulang pengganti, tambahkan baris baru tanpa menghapus baris lama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Andi di taman dekat rumah selagi merapikan catatan pelajaran menghadapi nyatakan 5 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 5 × 100 = 500 cm. Soal sejajar untuk latihan ialah 7 meter ke sentimeter. Kunci: 700 cm.</p>
+  <p>Contoh: Baris 3 mencatat waktu <code>24,3*</code> dengan keterangan <code>*Stopwatch terlambat dihentikan karena tombol tersangkut; diulang pada Baris 6 (14,2 s)</code>. Latihan: Saat menimbang sampel, AC ruang menyala dan angka bergoyang sebelum sempat dimatikan. Apa yang harus ditulis pada baris catatan? Kunci: Catat waktu/nomor ulangan beserta keterangan <code>Terjadi aliran udara AC; bacaan berfluktuasi, dilakukan ulangan tambahan setelah AC dimatikan</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan Menyusun tabel pada soal sehari-hari dalam bingkai mencatat data pengukuran; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Menyusun tabel dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas dokumentasi anomali dalam catatan; kriteria penentuan blunder sudah dibahas pada Subbab 8D.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ketelitian, urutan mencatat data pengukuran berlanjut ke penerapan Menyusun tabel pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melanjutkan Subbab 8D dan Subbab 10C untuk menjaga integritas catatan lapangan (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menyusun tabel pada soal sehari-hari karena mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 700 cm terbukti kembali.</p>
-  
-  
+  <p>Menghapus baris data bermasalah menggunakan tipe-x atau menghapus baris spreadsheet tanpa jejak.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menyusun tabel</h3></summary>
+  <summary><h3>E. Memeriksa kelengkapan catatan sebelum menutup sesi ukur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Menyusun tabel dengan tepat, sebagai bagian dari penguasaan mencatat data pengukuran.</p>
+  <p>Melakukan pemeriksaan cepat atas tanggal, identitas alat, jumlah ulangan, satuan, dan kewajaran angka sebelum alat dibereskan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mencatat data pengukuran yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Menyusun tabel</li>
-    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Daftar periksa penutup sesi: tanggal, pelaku, alat &amp; NST, satuan, jumlah $n$</li>
+    <li>Pemeriksaan cepat rata-rata dan rentang di lokasi</li>
+    <li>Mengapa pengecekan di tempat mencegah pengulangan sesi total</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mencatat data pengukuran berarti menuliskan hasil tiap ulangan dalam tabel beserta alat dan satuannya. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Menyusun tabel: Ilustrasinya, tiga bacaan 20,1; 20,2; dan 20,1 cm ditulis berurutan dalam tabel.</p>
+  <p>Sesi pengambilan data dinyatakan lengkap hanya jika seluruh kolom terisi seragam dan $\Delta x_R$ sementara masih berada dalam batas wajar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Menyusun tabel, langkah yang dilatih ialah: 8 × 100 = 800 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Hitung cepat rentang $R$ tiap kelompok data sebelum membongkar alat. 2. Periksa adanya sel kosong atau satuan hilang. 3. Pastikan identitas alat dan nilai koreksi nol tercatat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Sebelum merapikan lab, pengamat mengecek tabel: 5 ulangan lengkap, desimal 2 angka konsisten, $e_0 = 0{,}00\text{ mm}$ tertulis, $R = 0{,}04\text{ mm}$ wajar. Latihan: Apa dampak jika lupa mencatat NST termometer sebelum mengembalikannya ke lemari alat? Kunci: Ketidakpastian skala $\pm \frac{1}{2}\text{NST}$ tidak dapat ditentukan dan kesahihan jumlah desimal data tidak dapat diverifikasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyusun tabel; sambungan materinya diteruskan pada bab berikutnya, "Menyajikan data pengukuran".</p>
+  <p>Menutup Bab 10 tentang pencatatan data mentah dan mengantar penyajian visual pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Menyusun tabel pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menyajikan data pengukuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menyiapkan data mentah bersih untuk diolah menjadi tabel ringkas dan grafik pada Bab 11 serta laporan Bab 17 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menyusun tabel ialah mengabaikan kekhasan pokok catatdata dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Langsung membongkar rangkaian alat setelah angka terakhir tertulis tanpa memeriksa konsistensi dan sebaran data.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Menyajikan data pengukuran</h2></summary>
+<summary><h2>Bab 11: Menyajikan Data Pengukuran dalam Tabel dan Grafik</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui tabel; Grafik sederhana; Contoh; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyajikan data pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara meringkas data mentah menjadi tabel ringkas dan grafik yang mencerminkan ketelitian pengukuran, termasuk menampilkan rentang ketidakpastian (error bar sederhana).</p>
 
   <details>
-  <summary><h3>A. Tabel</h3></summary>
+  <summary><h3>A. Meringkas data ulangan ke dalam tabel ringkas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu tabel sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menyusun tabel ringkas yang menampilkan nilai rata-rata, ketidakpastian, dan persen ketelitian tiap kondisi ukur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa tabel ditempatkan pada rangkaian menyajikan data pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "6 meter ke sentimeter." sampai memperoleh kunci 600 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada tabel wajib dihindari — sajidata dan menyamakannya dengan pokok tetangga</li>
+    <li>Perbedaan tabel data mentah dan tabel ringkas hasil olahan</li>
+    <li>Kolom nilai terbaik ($\bar{x}$), ketidakpastian ($\pm \Delta x$), dan persen ketidakpastian</li>
+    <li>Menjaga keselarasan pembulatan di seluruh baris tabel ringkas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam menyajikan data pengukuran, kedudukan tabel bertumpu pada pengertian berikut. Penyajian data dapat berupa tabel ringkas atau diagram batang dari hasil pengukuran yang sama. Wujud nyatanya tampak ketika rata-rata tiga bacaan disajikan sebagai satu baris ringkasan tabel; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok sajidata dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama tabel.</p>
+  <p>Tabel ringkas menyajikan satu nilai representatif $\bar{x} \pm \Delta x$ per perlakuan atau objek, merujuk pada $n$ ulangan dari tabel mentah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tabel bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "6 meter ke sentimeter.", dan diakhiri pencocokan dengan kunci 600 cm serta pengerjaan balik khas menyajikan data pengukuran.</p>
+  <p>1. Hitung $\bar{x}$, $\Delta x$, dan persen ketidakpastian tiap kelompok. 2. Selaraskan desimal $\bar{x}$ dengan $\Delta x$. 3. Cantumkan jumlah ulangan $n$ pada keterangan tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas menimbang bahan prakarya di kelas seusai pelajaran dan memperoleh soal nyatakan 4 meter dalam sentimeter. Ia menulis langkahnya dengan teliti: 4 × 100 = 400 cm. Latihan penutup untuknya: 6 meter ke sentimeter. Kunci: 600 cm.</p>
+  <p>Contoh: Mengukur tiga jenis kawat ($n = 5$ masing-masing) diringkas menjadi: Kawat A $= 1{,}25 \pm 0{,}02\text{ mm}$ ($1{,}6\%$); Kawat B $= 2{,}10 \pm 0{,}01\text{ mm}$ ($0{,}5\%$). Latihan: Data ulangan waktu $4{,}1; 4{,}3; 4{,}2\text{ s}$ pada suhu $30\,^{\circ}\text{C}$ diringkas dalam satu baris tabel; tuliskan isi kolom <code>Waktu ± Δt (s)</code> dan <code>% Ketidakpastian</code>. Kunci: <code>4,2 ± 0,1</code> dan <code>2,4%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup tabel pada menyajikan data pengukuran berhenti sebelum pokok grafik sederhana; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Terbatas pada ringkasan tabel deskriptif; analisis uji hipotesis statistik tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah pemeriksaan hasil pekerjaan tentang Menyusun tabel, urutan menyajikan data pengukuran berlanjut ke tabel; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
+  <p>Mengolah data tabel mentah Bab 10 menjadi ringkasan siap saji sebelum dibuat grafik pada Subbab 11B (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan tabel berisi puluhan angka mentah di bagian kesimpulan tanpa ringkasan rata-rata dan ketidakpastian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Grafik sederhana</h3></summary>
+  <summary><h3>B. Memilih jenis grafik dan skala sumbu yang jujur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa grafik sederhana dengan tepat, sebagai bagian dari penguasaan menyajikan data pengukuran.</p>
+  <p>Menentukan jenis grafik yang tepat (grafik garis/sebar vs diagram batang) dan memilih skala sumbu agar tidak memelintir perbedaan ketelitian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian menyajikan data pengukuran sebagaimana dipakai khusus oleh grafik sederhana</li>
-    <li>Keterampilan menuntaskan "9 meter ke sentimeter." sampai memperoleh kunci 900 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada grafik sederhana wajib dihindari — sajidata dan menyamakannya dengan pokok tetangga</li>
+    <li>Diagram batang untuk kategori diskret vs grafik sebar/garis untuk variabel kontinu</li>
+    <li>Label sumbu wajib memuat nama besaran dan satuan</li>
+    <li>Risiko memotong sumbu vertikal (*truncated axis*) tanpa tanda pemutus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada grafik sederhana ialah ini: Penyajian data dapat berupa tabel ringkas atau diagram batang dari hasil pengukuran yang sama. Keadaan yang memperlihatkannya ialah rata-rata tiga bacaan disajikan sebagai satu baris ringkasan tabel. Karena itu pembahasan grafik sederhana tidak dapat ditukar dengan subbab lain dalam menyajikan data pengukuran, apalagi bila sampai mengabaikan kekhasan pokok sajidata dan menyamakannya dengan pokok tetangga.</p>
+  <p>Skala sumbu grafik harus seragam, mencantumkan satuan, dan sepadan dengan rentang ketelitian data agar tren nyata tidak tampak berlebihan atau hilang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja grafik sederhana dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 7 × 100 = 700 cm dijalankan, dan hasilnya diperiksa balik. Latihan "9 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 900 cm.</p>
+  <p>1. Identifikasi jenis variabel bebas (kategorik atau kontinu). 2. Tentukan sumbu $x$ (variabel bebas) dan sumbu $y$ (variabel terukur). 3. Pilih interval kisi yang mudah dibaca dan tulis label lengkap dengan satuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Fajar di bengkel sepeda selagi menyusun data untuk mading menghadapi nyatakan 7 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 7 × 100 = 700 cm. Soal sejajar untuk latihan ialah 9 meter ke sentimeter. Kunci: 900 cm.</p>
+  <p>Contoh: Hubungan waktu pemanasan (menit) terhadap suhu air ($^{\circ}\text{C}$) memakai grafik sebar dengan garis tren, bukan diagram batang. Sumbu $y$ dimulai dari $20\,^{\circ}\text{C}$ dengan tanda pemutus <code>//</code> yang jelas bila tidak mulai dari $0$. Latihan: Jenis grafik apa yang paling tepat untuk membandingkan massa jenis lima jenis logam berbeda (besi, aluminium, tembaga, seng, timah)? Kunci: Diagram batang (karena jenis logam adalah kategori diskret).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup grafik sederhana pada menyajikan data pengukuran berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Terbatas pada grafik dua dimensi dasar; regresi matematis lanjutan tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah tabel, urutan menyajikan data pengukuran berlanjut ke grafik sederhana; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
+  <p>Melanjutkan ringkasan Subbab 11A ke visualisasi data dan mempersiapkan batang galat pada Subbab 11C (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan titik-titik acak secara paksa dengan garis patah-patah atau menghilangkan satuan di sumbu grafik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh</h3></summary>
+  <summary><h3>C. Menggambar batang ketidakpastian (error bar) sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menambahkan garis rentang $\pm \Delta y$ pada titik grafik untuk menunjukkan seberapa pasti posisi titik tersebut.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa contoh ditempatkan pada rangkaian menyajikan data pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "12 meter ke sentimeter." sampai memperoleh kunci 1200 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada contoh wajib dihindari — sajidata dan menyamakannya dengan pokok tetangga</li>
+    <li>Arti batang atas dan bawah ($\bar{y} + \Delta y$ hingga $\bar{y} - \Delta y$)</li>
+    <li>Membandingkan dua titik yang batang ketidakpastiannya tumpang tindih</li>
+    <li>Kapan ketidakpastian terlalu kecil untuk digambar di skala grafik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyajikan data pengukuran berarti mengolah catatan menjadi tabel ringkas atau diagram yang mudah dibaca. Subbab contoh menerapkan pengertian menyajikan data pengukuran itu pada keadaan khasnya sendiri: rata-rata tiga bacaan disajikan sebagai satu baris ringkasan tabel. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok sajidata dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Batang ketidakpastian vertikal membentang dari $\bar{y} - \Delta y$ sampai $\bar{y} + \Delta y$ di setiap titik data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "12 meter ke sentimeter." yang jawabannya 1200 cm. Pemeriksaan balik menutup rangkaian contoh ini.</p>
+  <p>1. Plot titik $(\bar{x}, \bar{y})$. 2. Gambar ruas garis vertikal sepanjang $\Delta y$ ke atas dan $\Delta y$ ke bawah dari titik pusat. 3. Jika batang terlalu kecil dibanding ukuran titik, tulis catatan di keterangan grafik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang menyusun data untuk mading di toko kelontong ketika menjumpai persoalan nyatakan 10 meter dalam sentimeter. Ia menanganinya begini: 10 × 100 = 1000 cm. Sesudah itu ia berlatih dengan 12 meter ke sentimeter. Kunci: 1200 cm.</p>
+  <p>Contoh: Titik suhu pada menit ke-4 adalah $48{,}0 \pm 1{,}5\,^{\circ}\text{C}$; batang vertikal digambar dari $46{,}5\,^{\circ}\text{C}$ hingga $49{,}5\,^{\circ}\text{C}$. Jika metode A memberi $48{,}0 \pm 1{,}5\,^{\circ}\text{C}$ dan metode B memberi $49{,}0 \pm 1{,}5\,^{\circ}\text{C}$, rentang keduanya bertumpuk ($46{,}5\text{–}49{,}5$ dan $47{,}5\text{–}50{,}5$), sehingga selisihnya belum tentu bermakna. Latihan: Titik data bernilai $12{,}4 \pm 0{,}6\text{ cm}$; tentukan batas atas dan bawah batang ketidakpastiannya. Kunci: $11{,}8\text{ cm}$ hingga $13{,}0\text{ cm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai menyajikan data pengukuran; kelanjutan berupa memeriksa data dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya membahas batang ketidakpastian satu sumbu secara visual; perhitungan selang kepercayaan statistik lanjut tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah grafik sederhana, urutan menyajikan data pengukuran berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
+  <p>Memvisualisasikan nilai $\Delta x$ dari Bab 9 dan menjadi dasar penilaian perbedaan hasil di Bab 12 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik kesimpulan bahwa 'Nilai A pasti lebih tinggi dari B' hanya karena $48{,}0 < 49{,}0$, padahal batang ketidakpastian keduanya bertumpuk lebar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa data</h3></summary>
+  <summary><h3>D. Membaca tren grafik tanpa mengabaikan ketidakpastian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa data tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menafsirkan kemiringan dan penyimpangan titik grafik dengan mempertimbangkan lebar batang ketidakpastian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti menyajikan data pengukuran yang menjadi perhatian di sini ialah memeriksa data</li>
-    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Garis lurus terbaik (*best-fit line*) melewati atau mendekati semua rentang $\pm \Delta y$</li>
+    <li>Mengenali titik pencilan terhadap tren garis</li>
+    <li>Menghindari klaim hubungan terlalu rumit saat ketidakpastian lebar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menyajikan data pengukuran berarti mengolah catatan menjadi tabel ringkas atau diagram yang mudah dibaca. Tekanan subbab ini ada pada memeriksa data: Ilustrasinya, rata-rata tiga bacaan disajikan sebagai satu baris ringkasan tabel.</p>
+  <p>Suatu model garis lurus konsisten dengan data pengamatan apabila garis tersebut melewati sebagian besar rentang batang ketidakpastian titik-titik data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa data berjalan runtut: diawali 5 × 100 = 500 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Gambar garis tren halus yang membelah sebaran titik secara seimbang. 2. Periksa apakah ada titik yang jaraknya dari garis jauh melebihi $\Delta y$. 3. Tandai titik tersebut untuk diperiksa ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Pada grafik perpanjangan pegas terhadap beban, garis lurus melewati rentang $\pm 0{,}1\text{ cm}$ pada beban $100\text{ g}, 200\text{ g}, 300\text{ g}, 400\text{ g}$, kecuali titik $300\text{ g}$ yang meleset $0{,}8\text{ cm}$—menandakan kemungkinan salah baca di titik $300\text{ g}$. Latihan: Jika garis tren melewati seluruh rentang $\pm 0{,}5\text{ mL}$ pada kelima titik data, apakah wajar mengganti model menjadi kurva berkelok demi melewati pusat setiap titik tepat? Kunci: Tidak wajar (*overfitting* terhadap fluktuasi acak).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa data; kelanjutannya pada "Menulis catatan ketelitian" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Fokus pada pembacaan visual yang jujur secara ilmiah; metode kuadrat terkecil aljabar tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis catatan ketelitian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
+  <p>Mengembangkan Subbab 11C menuju penilaian kewajaran hasil pada Bab 12 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan kurva naik-turun melewati setiap titik pengukuran yang sebenarnya hanya bergeser akibat kesalahan acak.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis catatan ketelitian</h3></summary>
+  <summary><h3>E. Menulis keterangan gambar dan tabel yang mandiri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ketelitian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menyusun judul serta catatan kaki tabel dan grafik agar pembaca langsung memahami konteks tanpa membaca teks panjang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa menulis catatan ketelitian ditempatkan pada rangkaian menyajikan data pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "8 meter ke sentimeter." sampai memperoleh kunci 800 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — sajidata dan menyamakannya dengan pokok tetangga</li>
+    <li>Komponen judul tabel/grafik: objek, variabel, kondisi, dan jumlah ulangan $n$</li>
+    <li>Catatan kaki untuk menjelaskan simbol atau data bertanda</li>
+    <li>Penomoran berurutan untuk rujukan di dalam laporan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam menyajikan data pengukuran, kedudukan menulis catatan ketelitian bertumpu pada pengertian berikut. Menyajikan data pengukuran berarti mengolah catatan menjadi tabel ringkas atau diagram yang mudah dibaca. Wujud nyatanya tampak ketika rata-rata tiga bacaan disajikan sebagai satu baris ringkasan tabel; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok sajidata dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama menulis catatan ketelitian.</p>
+  <p>Setiap tabel dan grafik harus bersifat mandiri (*self-contained*): memuat nomor, judul deskriptif, satuan, dan catatan ketidakpastian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ketelitian, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "8 meter ke sentimeter." yang jawabannya 800 cm. Pemeriksaan balik menutup rangkaian menulis catatan ketelitian ini.</p>
+  <p>1. Beri nomor urut (Tabel 1, Grafik 1). 2. Tulis judul yang menyebut besaran utama, subjek, dan kondisi. 3. Tambahkan keterangan $n$ ulangan dan arti batang ketidakpastian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di teras rumah tetangga, Joko yang tengah mengukur keperluan lomba kelas diminta menuntaskan nyatakan 6 meter dalam sentimeter. Cara menyelesaikannya: 6 × 100 = 600 cm. Latihan lanjutannya berbunyi 8 meter ke sentimeter. Kunci: 800 cm.</p>
+  <p>Contoh: <code>Grafik 1. Pertambahan panjang pegas baja terhadap massa beban (g) pada suhu ruang 26 °C (n = 4 ulangan per titik; batang menunjukkan ±ΔL setengah rentang).</code> Latihan: Perbaiki judul <code>Grafik Hasil Percobaan</code> agar memenuhi standar mandiri untuk pengukuran laju pendinginan air selama 10 menit. Kunci: <code>Grafik 1. Penurunan suhu air (°C) terhadap waktu pendinginan (menit) pada ruang 25 °C (n = 3 ulangan; ketidakpastian ±0,5 °C).</code></p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan ketelitian pada menyajikan data pengukuran berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Menutup Bab 11 tentang penyajian data dan menjadi komponen langsung penyusunan laporan ilmiah di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa data yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan ketelitian dalam rangkaian menyajikan data pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
+  <p>Merangkum Bab 11 dan menyambung ke Bab 17 tentang struktur laporan ilmiah (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memberi judul singkat yang kosong makna seperti <code>Tabel Data</code> atau <code>Grafik 1</code> tanpa keterangan satuan dan jumlah ulangan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Menilai kewajaran hasil</h2></summary>
+<summary><h2>Bab 12: Menilai Kewajaran dan Kesesuaian Hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Mengulang dengan alat presisi; Memutuskan; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menilai kewajaran hasil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penguji kewajaran angka hasil ukur menggunakan perbandingan nilai acuan, persen perbedaan, tumpang-tindih rentang ketidakpastian, dan pemeriksaan dimensi/satuan.</p>
 
   <details>
-  <summary><h3>A. Contoh</h3></summary>
+  <summary><h3>A. Uji kewajaran terhadap batas fisis dan akal sehat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai menilai kewajaran hasil.</p>
+  <p>Memeriksa apakah hasil ukur atau hasil hitung melanggar batas fisis yang mustahil atau tidak masuk akal di dunia nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak contoh di antara subbab-subbab menilai kewajaran hasil beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "panjang pensil tertulis 150 cm." dalam konteks menilai kewajaran hasil sampai memperoleh kunci tidak wajar, kira-kira 15 cm</li>
-    <li>Kewaspadaan terhadap menerima hasil ukur — kekeliruan yang pada contoh wajib dihindari — yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya</li>
+    <li>Batas fisis dasar (massa tidak negatif, persentase rendemen $\le 100\%$, kecepatan wajar)</li>
+    <li>Pengecekan orde besar ulang setelah perhitungan</li>
+    <li>Menelusuri sumber kelainan: salah baca, salah konversi, atau rumus terbalik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh menilai kewajaran hasil memperlihatkan bacaan alat yang mustahil ditolak sejak awal: tinggi siswa tidak mungkin 15 meter. Kewajaran dinilai dengan membandingkan bacaan terhadap taksiran dan pengetahuan tentang bendanya.</p>
+  <p>Suatu hasil ukur $x$ dianggap tidak wajar jika melanggar batasan fisis objek atau berada di luar rentang orde besar yang masuk akal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis taksiran sebelum membaca alat, bandingkan bacaan dengan taksiran itu, dan putuskan menerima atau mengukur ulang berdasarkan besar selisihnya.</p>
+  <p>1. Bandingkan angka akhir dengan batas minimum/maksimum nyata objek. 2. Periksa satuan dan posisi koma. 3. Telusuri langkah balik jika muncul nilai mustahil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: catatan menyebut tinggi Rani 15 m; wajarkah? Pengerjaan: tinggi siswa sekitar 1,5 m, jadi catatan itu salah koma dan seharusnya 150 cm. Latihan: panjang pensil tertulis 150 cm. Kunci: tidak wajar, kira-kira 15 cm.</p>
+  <p>Contoh: Menghitung massa jenis kayu menghasilkan $18{,}5\text{ g/cm}^3$ (mendekati emas, padahal kayu mengapung di air $< 1\text{ g/cm}^3$); setelah dicek, volume tercatat dalam $\text{mL}$ namun dikali $10$ secara keliru. Latihan: Seorang siswa melaporkan panjang langkah kakinya $6{,}5\text{ m}$ dan tinggi gelas minum $1{,}2\text{ mm}$; kesalahan apa yang paling mungkin terjadi? Kunci: Salah satuan atau koma desimal (seharusnya sekitar $0{,}65\text{ m}$ dan $12\text{ cm}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai menilai kewajaran hasil; kelanjutan berupa mengulang dengan alat presisi dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menilai kewajaran hasil ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Berhenti pada saringan kewajaran fisis sebelum perbandingan kuantitatif antar-nilai pada Subbab 12B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ketelitian, urutan menilai kewajaran hasil berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengembangkan uji orde besar Subbab 1D menjadi verifikasi pasca-hitung (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.4).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena menerima hasil ukur yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci tidak wajar, kira-kira 15 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menerima begitu saja hasil kalkulator tanpa bertanya apakah angka tersebut masuk akal secara fisis.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>B. Membandingkan dua hasil ukur dengan persen perbedaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengulang dengan alat presisi dengan tepat, sebagai bagian dari penguasaan menilai kewajaran hasil.</p>
+  <p>Menggunakan persen perbedaan (*percent difference*) ketika membandingkan dua metode pengukuran tanpa nilai standar mutlak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan mengulang dengan alat presisi terhadap subbab sebelum dan sesudahnya dalam menilai kewajaran hasil</li>
-    <li>Keterampilan menuntaskan "panjang pensil tertulis 150 cm." dalam konteks menilai kewajaran hasil sampai memperoleh kunci tidak wajar, kira-kira 15 cm</li>
-    <li>Kewaspadaan terhadap menerima hasil ukur — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya</li>
+    <li>Beda persen galat (terhadap acuan $x_0$) dengan persen perbedaan (antar dua nilai $x_1, x_2$)</li>
+    <li>Rumus $\text{Persen Perbedaan} = \frac{|x_1 - x_2|}{(x_1 + x_2)/2} \times 100\%$</li>
+    <li>Menafsirkan kedekatan dua metode ukur berbeda</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengulang dengan alat presisi ialah ini: Menilai kewajaran hasil ukur berarti membandingkan hasil itu dengan taksiran dan pengetahuan tentang benda yang diukur. Keadaan yang memperlihatkannya ialah keadaan khas mengulang dengan alat presisi di dalam rangkaian menilai kewajaran hasil yang tidak dibahas subbab lain. Karena itu pembahasan mengulang dengan alat presisi tidak dapat ditukar dengan subbab lain dalam menilai kewajaran hasil, apalagi bila sampai menerima hasil ukur yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya. Di antara contoh dan memutuskan, hanya subbab inilah yang menuntaskan mengulang dengan alat presisi dalam rangkaian menilai kewajaran hasil.</p>
+  <p>Jika tidak ada nilai benar mutlak, kedekatan dua hasil ukur $x_1$ dan $x_2$ dihitung dengan $\frac{|x_1 - x_2|}{\frac{x_1 + x_2}{2}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, mengulang dengan alat presisi dikerjakan dengan membaca soal menilai kewajaran hasil, meniru alur contoh dari langkah pintu lazimnya sekitar 2 m, jadi 30 m tidak wajar dan kemungkinan salah menulis koma, seharusnya 2,1 m, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1. Hitung selisih mutlak $|x_1 - x_2|$. 2. Hitung rata-rata keduanya $\frac{x_1 + x_2}{2}$. 3. Bagi selisih dengan rata-rata lalu kalikan $100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Fajar di halaman sekolah tentang catatan menyebut tinggi pintu 30 m; wajarkah catatan itu? Fajar menjawab sambil menulis: pintu lazimnya sekitar 2 m, jadi 30 m tidak wajar dan kemungkinan salah menulis koma, seharusnya 2,1 m. Pengulangan pada mengulang dengan alat presisi memakai alat yang lebih presisi daripada alat awal, sehingga selisih bacaan pada menilai kewajaran hasil dapat dijelaskan sumbernya. Guru menutup dengan latihan panjang pensil tertulis 150 cm. Kunci: tidak wajar, kira-kira 15 cm. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki memutuskan.</p>
+  <p>Contoh: Pengukuran volume batu memakai metode dimensi memberi $42{,}0\text{ cm}^3$ dan metode gelas berpancuran memberi $44{,}0\text{ cm}^3$. Persen perbedaannya $= \frac{|42{,}0 - 44{,}0|}{43{,}0} \times 100\% \approx 4{,}65\%$. Latihan: Dua tim mengukur lebar aula dan mendapat $12{,}4\text{ m}$ dan $12{,}8\text{ m}$; hitung persen perbedaannya. Kunci: $\frac{0{,}4}{12{,}6} \times 100\% \approx 3{,}17\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengulang dengan alat presisi dalam bingkai menilai kewajaran hasil; kelanjutan berupa memutuskan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menilai kewajaran hasil ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Khusus perbandingan dua nilai seimbang tanpa nilai acuan baku; persen galat terhadap standar sudah dibahas di Subbab 4A.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengulang dengan alat presisi sebagai tekanan baru pada menilai kewajaran hasil. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memutuskan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memutuskan dengan tepat, sebagai bagian dari penguasaan menilai kewajaran hasil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada memutuskan: pengertian pokoknya dalam menilai kewajaran hasil</li>
-    <li>Keterampilan menuntaskan "panjang pensil tertulis 150 cm." dalam konteks menilai kewajaran hasil sampai memperoleh kunci tidak wajar, kira-kira 15 cm</li>
-    <li>Kewaspadaan terhadap menerima hasil ukur — kekeliruan yang pada memutuskan wajib dihindari — yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, memutuskan dibedakan oleh tekanannya sendiri di dalam menilai kewajaran hasil. Menilai kewajaran hasil ukur berarti membandingkan hasil itu dengan taksiran dan pengetahuan tentang benda yang diukur. Keadaan penandanya: keadaan khas memutuskan di dalam rangkaian menilai kewajaran hasil yang tidak dibahas subbab lain. Berbeda dari mengulang dengan alat presisi yang mendahuluinya, subbab ini menekankan memutuskan; sesudahnya barulah menulis catatan ketelitian dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah memutuskan dapat ditulis bernomor: (1) baca persoalan menilai kewajaran hasil dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu pintu lazimnya sekitar 2 m, jadi 50 m tidak wajar dan kemungkinan salah menulis koma, seharusnya 2,1 m; (3) uji pada latihan "panjang pensil tertulis 150 cm."; (4) cocokkan dengan kunci tidak wajar, kira-kira 15 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di kelas seusai pelajaran selagi memeriksa ukuran peralatan menghadapi catatan menyebut tinggi pintu 50 m; wajarkah catatan itu? Penyelesaiannya berjalan sebagai berikut: pintu lazimnya sekitar 2 m, jadi 50 m tidak wajar dan kemungkinan salah menulis koma, seharusnya 2,1 m. Soal sejajar untuk latihan ialah panjang pensil tertulis 150 cm. Kunci: tidak wajar, kira-kira 15 cm. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki menulis catatan ketelitian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan memutuskan saja. Begitu pembahasan menyentuh menulis catatan ketelitian, wilayahnya sudah berpindah ke subbab berikutnya dalam menilai kewajaran hasil. Penanda batasnya pada menilai kewajaran hasil ialah besaran, satuan, dan alat yang menjadi ciri subbab memutuskan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah mengulang dengan alat presisi, urutan menilai kewajaran hasil berlanjut ke memutuskan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan ketelitian sebagai bekal menguasai menilai kewajaran hasil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari memutuskan yang mendahuluinya, subbab ini menekankan menulis catatan ketelitian; sesudahnya barulah membaca alat dengan teliti dikerjakan.</li>
-    <li>Keterampilan menuntaskan "panjang pensil tertulis 150 cm." dalam konteks menilai kewajaran hasil sampai memperoleh kunci tidak wajar, kira-kira 15 cm</li>
-    <li>Kewaspadaan terhadap menerima hasil ukur — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menulis catatan ketelitian pada penilaian kewajaran berarti mendampingkan taksiran, bacaan alat, dan keputusan dalam satu tabel. Keputusan menerima atau mengulang ukur menjadi dapat ditelusuri alasannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat kolom taksiran, bacaan, selisih, dan keputusan; isi setiap baris dari satu pengukuran dan tanda tangani keputusan yang diambil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: catatan menulis taksiran meja 120 cm, bacaan 121 cm, selisih 1 cm, keputusan diterima. Pengerjaan: selisih kecil terhadap skala penggaris sehingga bacaan diterima. Latihan: taksiran 80 cm, bacaan 95 cm. Kunci: selisih 15 cm, ukur ulang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan ketelitian saja. Begitu pembahasan menyentuh membaca alat dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam menilai kewajaran hasil. Penanda batasnya pada menilai kewajaran hasil ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah memutuskan, urutan menilai kewajaran hasil berlanjut ke menulis catatan ketelitian; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melengkapi Subbab 4A untuk situasi tanpa standar acuan (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menulis catatan ketelitian adalah menerima hasil ukur yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya. Karena itu latihan "panjang pensil tertulis 150 cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci tidak wajar, kira-kira 15 cm melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Membagi selisih $|x_1 - x_2|$ dengan salah satu nilai saja padahal keduanya sama-sama mengandung ketidakpastian.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
+  <summary><h3>C. Uji konsistensi lewat irisan interval ketidakpastian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca alat dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menentukan apakah dua hasil pengukuran saling konsisten atau bertentangan secara bermakna dengan memeriksa irisan intervalnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara menulis catatan ketelitian dan penerapan Contoh pada soal sehari-hari, hanya subbab inilah yang menuntaskan membaca alat dengan teliti dalam rangkaian menilai kewajaran hasil.</li>
-    <li>Keterampilan menuntaskan "panjang pensil tertulis 150 cm." dalam konteks menilai kewajaran hasil sampai memperoleh kunci tidak wajar, kira-kira 15 cm</li>
-    <li>Kewaspadaan terhadap menerima hasil ukur — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya</li>
+    <li>Interval hasil ukur $[x - \Delta x,\, x + \Delta x]$</li>
+    <li>Kondisi konsisten (interval beririsan) vs berbeda bermakna (interval terpisah)</li>
+    <li>Keterbatasan kesimpulan ketika ketidakpastian sangat lebar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca alat dengan teliti pada penilaian kewajaran adalah langkah sesudah bacaan pertama dicurigai. Pembacaan kedua yang hati-hati memutuskan apakah alat atau penulislah yang keliru pada bacaan pertama.</p>
+  <p>Dua hasil $x_1 \pm \Delta x_1$ dan $x_2 \pm \Delta x_2$ dinyatakan konsisten (sesuai dalam batas ketidakpastian) apabila $|x_1 - x_2| \le \Delta x_1 + \Delta x_2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sejajarkan mata dengan skala, baca ulang benda yang sama tanpa mengubah posisinya, dan bandingkan bacaan kedua dengan bacaan pertama serta taksiran.</p>
+  <p>1. Tulis interval $[x_1 - \Delta x_1, x_1 + \Delta x_1]$ dan $[x_2 - \Delta x_2, x_2 + \Delta x_2]$. 2. Periksa apakah kedua interval beririsan (atau cek $|x_1 - x_2| \le \Delta x_1 + \Delta x_2$). 3. Nyatakan konsisten atau tidak konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacaan pertama tinggi pintu 21 m dicurigai; bacaan teliti kedua menunjukkan 2,1 m. Pengerjaan: bacaan kedua masuk akal untuk pintu, jadi bacaan pertama salah membaca koma. Latihan: bacaan pertama meja 1.200 cm, teliti kedua 120 cm. Kunci: yang benar 120 cm.</p>
+  <p>Contoh: Nilai acuan literatur $9{,}81 \pm 0{,}01\text{ m/s}^2$ dan hasil percobaan $9{,}65 \pm 0{,}20\text{ m/s}^2$. Selisih pusat $= 0{,}16$, sedangkan jumlah ketidakpastian $= 0{,}21$. Karena $0{,}16 \le 0{,}21$ (interval $[9{,}80; 9{,}82]$ berada di dalam $[9{,}45; 9{,}85]$), hasil konsisten dengan acuan. Latihan: Apakah $25{,}2 \pm 0{,}3\text{ g}$ konsisten dengan $26{,}1 \pm 0{,}2\text{ g}$? Kunci: Tidak konsisten, karena selisih pusat $0{,}9 > 0{,}3 + 0{,}2 = 0{,}5\text{ g}$ (interval $[24{,}9; 25{,}5]$ dan $[25{,}9; 26{,}3]$ tidak beririsan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca alat dengan teliti dalam bingkai menilai kewajaran hasil; kelanjutan berupa penerapan Contoh pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menilai kewajaran hasil ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
+  <p>Menggunakan uji irisan rentang ketidakpastian langsung; uji-t statistik tidak dibahas pada level aritmetika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan ketelitian yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca alat dengan teliti dalam rangkaian menilai kewajaran hasil. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Contoh pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Contoh pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara membaca alat dengan teliti dan arti toleransi, hanya subbab inilah yang menuntaskan penerapan Contoh pada soal sehari-hari dalam rangkaian menilai kewajaran hasil.</li>
-    <li>Keterampilan menuntaskan "panjang pensil tertulis 150 cm." dalam konteks menilai kewajaran hasil sampai memperoleh kunci tidak wajar, kira-kira 15 cm</li>
-    <li>Kewaspadaan terhadap menerima hasil ukur — kekeliruan yang pada penerapan Contoh pada soal sehari-hari wajib dihindari — yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menerapkan penilaian kewajaran pada soal sehari-hari berarti berani menolak angka yang mustahil dalam cerita: paket tas sekolah 500 kg atau kolam sedalam 30 m. Penolakan itu disertai taksiran pengganti yang masuk akal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca jawaban cerita, bandingkan dengan benda sejenis yang dikenal, nyatakan wajar atau tidak, dan beri taksiran yang lebih masuk akal bila ditolak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal menyebut berat tas sekolah 500 kg; nilai kewajarannya. Pengerjaan: tas sekolah kira-kira 5 kg, jadi 500 kg tidak wajar dan kemungkinan salah satuan gram. Latihan: berat sepeda tertulis 150 kg. Kunci: tidak wajar, kira-kira 15 kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan penerapan Contoh pada soal sehari-hari saja. Begitu pembahasan menyentuh arti toleransi, wilayahnya sudah berpindah ke subbab berikutnya dalam menilai kewajaran hasil. Penanda batasnya pada menilai kewajaran hasil ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Contoh pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca alat dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Contoh pada soal sehari-hari sebagai tekanan baru pada menilai kewajaran hasil. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengoperasionalkan pengamatan batang galat tumpang-tindih dari Subbab 11C menjadi kriteria keputusan numerik (JCGM 200:2012 VIM, §2.26).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Contoh pada soal sehari-hari karena menerima hasil ukur yang mustahil (misalnya tinggi siswa 15 meter) tanpa memeriksanya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci tidak wajar, kira-kira 15 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Langsung menyatakan percobaan gagal hanya karena angka tengah $9{,}65$ tidak persis sama dengan $9{,}81$ tanpa mengecek rentang ketidakpastiannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa kewajaran lewat perhitungan balik dan konsistensi satuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji keabsahan hasil ukur tidak langsung dengan melakukan pengerjaan balik dan mengecek dimensi satuan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengerjaan balik dari hasil ke besaran asal</li>
+    <li>Pemeriksaan konsistensi satuan di ruas kiri dan kanan</li>
+    <li>Mendeteksi salah penempatan pembagi atau pengali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $z = x / y$, maka pengerjaan balik $z \times y$ harus mengembalikan nilai $x$ (dalam batas pembulatan digit cadangan).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kalikan atau jumlahkan balik hasil akhir untuk menguji kebenaran hitung. 2. Pastikan satuan ruas kiri setara dengan gabungan satuan ruas kanan. 3. Periksa selisih akibat pembulatan akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari massa $421{,}23\text{ g}$ dan volume $486\text{ mL}$ diperoleh $\rho = 0{,}867\text{ g/mL}$. Pengerjaan balik: $0{,}867\text{ g/mL} \times 486\text{ mL} = 421{,}36\text{ g}$ (sangat dekat dengan $421{,}23\text{ g}$, selisih $0{,}13\text{ g}$ hanya akibat pembulatan $3$ AP). Latihan: Jika kecepatan dihitung $v = \frac{150\text{ m}}{12{,}0\text{ s}} = 12{,}5\text{ m/s}$, lakukan pengerjaan balik dan cek satuannya. Kunci: $12{,}5\text{ m/s} \times 12{,}0\text{ s} = 150\text{ m}$ (satuan $\text{s}$ saling meniadakan, hasil tepat kembali ke $150\text{ m}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada verifikasi aritmetika dan satuan hasil ukur; konversi satuan bertingkat telah dibahas di Buku 36.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali keterampilan pemeriksaan balik dengan evaluasi hasil proyek di Bab 16 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan satuan saat mengecek rumus sehingga menghasilkan luas bersatuan cm atau massa jenis bersatuan mL/g.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengambil keputusan menerima, mengulang, atau mengkalibrasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merumuskan tindak lanjut objektif berdasarkan hasil uji kewajaran, persen galat, dan konsistensi interval.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keputusan diterima bila konsisten dan dalam batas ketelitian</li>
+    <li>Keputusan ulangi pengukuran bila sebaran acak terlalu lebar atau ada blunder</li>
+    <li>Keputusan kalibrasi atau ganti alat bila bias konsisten muncul</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keputusan mutu pengukuran bertumpu pada tiga kondisi: bebas blunder, sebaran acak sesuai kebutuhan, dan konsisten terhadap standar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek hasil terhadap batas fisis dan interval acuan. 2. Jika gagal karena sebaran lebar, perbaiki kontrol lingkungan dan ulangi. 3. Jika gagal karena pergeseran searah, kalibrasi atau ganti alat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hasil timbang standar $100{,}0\text{ g}$ terbaca $97{,}5 \pm 0{,}1\text{ g}$ ($R$ kecil, tetapi selisih $2{,}5\text{ g} > 0{,}1\text{ g}$); keputusannya bukan mengulang lagi, melainkan melakukan kalibrasi neraca. Latihan: Pengukuran diameter silinder memberi $14{,}2; 14{,}8; 13{,}7\text{ mm}$ dengan syarat toleransi $\pm 0{,}1\text{ mm}$; apa keputusannya? Kunci: Tolak sementara dan ulangi dengan alat yang lebih stabil/presisi (mis. jangka sorong pada posisi tegak lurus) karena $\Delta d_R = 0{,}55\text{ mm}$ jauh melampaui toleransi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 12 dan menjadi dasar penetapan batas terima-tolak formal pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan evaluasi hasil Bab 12 dengan aturan toleransi industri dan laboratorium pada Bab 13 (JCGM 200:2012 VIM, §2.26 &amp; §4.26).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang-ulang pengambilan data dengan alat yang jelas-jelas butuh kalibrasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Toleransi pengukuran</h2></summary>
+<summary><h2>Bab 13: Toleransi Pengukuran dan Batas Penerimaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti toleransi; Contoh; Mengulang dengan alat presisi; Menulis catatan ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan toleransi pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan konsep toleransi teknis (batas atas dan batas bawah yang diizinkan), cara menguji apakah benda memenuhi spesifikasi, serta hubungan antara ketidakpastian ukur dan lebar toleransi.</p>
 
   <details>
-  <summary><h3>A. Arti toleransi</h3></summary>
+  <summary><h3>A. Arti toleransi dan penulisan batas spesifikasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu arti toleransi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memahami toleransi sebagai selisih penyimpangan yang masih diizinkan dari nilai nominal suatu produk atau proses.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa arti toleransi ditempatkan pada rangkaian toleransi pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "sasaran 50 cm toleransi 5 cm; rentang diterima" dalam konteks toleransi pengukuran sampai memperoleh kunci 45 sampai 55 cm</li>
-    <li>Kewaspadaan terhadap menganggap hasil di — kekeliruan yang pada arti toleransi wajib dihindari — luar toleransi masih dapat diterima</li>
+    <li>Nilai nominal ($N$), batas atas ($N + T$), dan batas bawah ($N - T$)</li>
+    <li>Toleransi simetris ($N \pm T$) vs toleransi asimetris ($N^{+a}_{-b}$)</li>
+    <li>Perbedaan definisi toleransi spesifikasi dengan ketidakpastian alat ukur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Toleransi adalah rentang penyimpangan yang masih diterima dari nilai sasaran suatu pengukuran atau pembuatan benda. Pengertian yang bekerja pada arti toleransi ialah ini: Toleransi adalah rentang penyimpangan hasil ukur yang masih diterima, yang di dalam subbab arti toleransi ditekankan secara khusus, misalnya panjang 20 cm dengan toleransi 0,5 cm berarti 19,5 sampai 20,5 cm. Keadaan yang memperlihatkannya ialah dalam arti toleransi, besaran pada toleransi pengukuran dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan arti toleransi tidak dapat ditukar dengan subbab lain dalam toleransi pengukuran, apalagi bila sampai menganggap hasil di luar toleransi masih dapat diterima.</p>
+  <p>Toleransi ($\pm T$) menetapkan rentang penerimaan $[N - T,\, N + T]$ yang ditetapkan oleh desain atau standar, bukan oleh keterbatasan alat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk arti toleransi dalam toleransi pengukuran, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari rentang diterimanya 30 kurang 2 sampai 30 tambah 2, yaitu 28 sampai 32 cm — kemudian menguji diri pada "sasaran 50 cm toleransi 5 cm; rentang diterima" yang jawabannya 45 sampai 55 cm.</p>
+  <p>1. Baca nilai nominal $N$ dan batas penyimpangan $+a$ serta $-b$. 2. Hitung Batas Bawah $= N - b$ dan Batas Atas $= N + a$. 3. Hitung lebar zona toleransi $= a + b$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di dapur rumah, Eko yang tengah menimbang bahan prakarya diminta menuntaskan panjang tali disasar 30 cm dengan toleransi 2 cm; rentang berapa yang diterima Cara menyelesaikannya: rentang diterimanya 30 kurang 2 sampai 30 tambah 2, yaitu 28 sampai 32 cm Latihan lanjutannya berbunyi sasaran 50 cm toleransi 5 cm; rentang diterima Kunci: 45 sampai 55 cm.</p>
+  <p>Contoh: Panjang baut berspesifikasi $50{,}0 \pm 0{,}4\text{ mm}$ memiliki Batas Bawah $49{,}6\text{ mm}$, Batas Atas $50{,}4\text{ mm}$, dan lebar toleransi $0{,}8\text{ mm}$. Untuk spesifikasi asimetris $20{,}0^{+0{,}3}_{-0{,}1}\text{ mm}$, rentangnya $[19{,}9;\, 20{,}3]\text{ mm}$. Latihan: Tentukan batas bawah, batas atas, dan lebar toleransi dari kemasan kopi bertulis $250 \pm 5\text{ g}$. Kunci: Batas bawah $245\text{ g}$, batas atas $255\text{ g}$, lebar toleransi $10\text{ g}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup arti toleransi pada toleransi pengukuran berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada toleransi pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab arti toleransi ini.</p>
+  <p>Membahas pembacaan interval spesifikasi; keputusan uji terima-tolak terhadap hasil ukur berketidakpastian dibahas pada Subbab 13C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Contoh pada soal sehari-hari, urutan toleransi pengukuran berlanjut ke arti toleransi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menghubungkan batas konteks Subbab 4E dengan standar toleransi formal (JCGM 200:2012 VIM, §4.26).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan angka toleransi spesifikasi pabrik dengan ketidakpastian pembacaan alat ukur.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Menguji komponen terhadap batas toleransi tunggal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Menentukan status lulus atau ditolak suatu produk berdasarkan nilai ukur dan batas spesifikasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam toleransi pengukuran</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks toleransi pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap hasil di — kekeliruan yang pada contoh wajib dihindari — luar toleransi masih dapat diterima</li>
+    <li>Kriteria lulus: $\text{Batas Bawah} \le x \le \text{Batas Atas}$</li>
+    <li>Menghitung margin sisa terhadap batas terdekat</li>
+    <li>Mengklasifikasikan cacat kurang ukuran (*undersize*) vs lebih ukuran (*oversize*)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam toleransi pengukuran, kedudukan contoh bertumpu pada pengertian berikut. Toleransi adalah rentang penyimpangan hasil ukur yang masih diterima, yang di dalam subbab contoh ditekankan secara khusus, misalnya panjang 20 cm dengan toleransi 0,5 cm berarti 19,5 sampai 20,5 cm. Wujud nyatanya tampak ketika keadaan khas contoh di dalam rangkaian toleransi pengukuran yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa menganggap hasil di luar toleransi masih dapat diterima harus dicegah sejak langkah pertama contoh. Kedudukannya khas: subbab ini berdiri sesudah arti toleransi dan sebelum mengulang dengan alat presisi, dan tekanan contoh tidak dibahas oleh keduanya.</p>
+  <p>Komponen dinyatakan memenuhi spesifikasi dasar apabila $N - b \le x_{\text{ukur}} \le N + a$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada toleransi pengukuran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah jumlah 483 dibagi 3 = 161 cm dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Hitung rentang toleransi $[B_{\text{bawah}}, B_{\text{atas}}]$. 2. Bandingkan hasil ukur $x$ terhadap kedua batas. 3. Catat selisih margin jika lulus, atau jenis penyimpangan jika gagal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di taman dekat rumah, Tuti menerima tantangan tiga pengukuran meja memberi 161, 162, dan 160 cm; berapa rata-ratanya? Ia menjawab tantangan itu langkah demi langkah: jumlah 483 dibagi 3 = 161 cm. Kedudukan contoh di sini ialah jembatan: sesudah contoh toleransi pengukuran ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki mengulang dengan alat presisi.</p>
+  <p>Contoh: Spesifikasi celah katup $0{,}25 \pm 0{,}03\text{ mm}$ (rentang $0{,}22\text{–}0{,}28\text{ mm}$). Hasil ukur $0{,}27\text{ mm}$ lulus (margin $0{,}01\text{ mm}$ dari batas atas), sedangkan $0{,}21\text{ mm}$ ditolak (*undersize* $0{,}01\text{ mm}$). Latihan: Pipa harus berdiameter $12{,}0 \pm 0{,}2\text{ mm}$. Uji tiga sampel: A $= 11{,}85\text{ mm}$, B $= 12{,}25\text{ mm}$, C $= 12{,}00\text{ mm}$. Kunci: A lulus, B ditolak (*oversize* $0{,}05\text{ mm}$), C lulus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengulang dengan alat presisi, wilayahnya sudah berpindah ke subbab berikutnya dalam toleransi pengukuran. Penanda batasnya pada toleransi pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Mengasumsikan ketidakpastian alat jauh lebih kecil dari toleransi; pengaruh zona abu-abu ketidakpastian dibahas pada Subbab 13C.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari arti toleransi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada toleransi pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menerapkan definisi Subbab 13A pada pengujian sampel sederhana (JCGM 200:2012 VIM, §4.26).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meloloskan angka yang tepat melampaui batas tipis (mis. $12{,}25\text{ mm}$ untuk batas $12{,}2\text{ mm}$) dengan alasan 'cuma beda sedikit'.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>C. Zona aman dan pengaruh ketidakpastian alat pada tepi toleransi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengulang dengan alat presisi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Mengevaluasi kasus ketika interval hasil ukur $x \pm \Delta x$ melintasi garis batas toleransi (*guard banding*).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menulis catatan ketelitian, dan tekanan mengulang dengan alat presisi tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks toleransi pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap hasil di — kekeliruan yang pada mengulang dengan alat presisi wajib dihindari — luar toleransi masih dapat diterima</li>
+    <li>Zona penerimaan pasti: $[B_{\text{bawah}} + \Delta x,\, B_{\text{atas}} - \Delta x]$</li>
+    <li>Zona ragu-ragu (*indeterminate zone*) di sekitar batas toleransi</li>
+    <li>Alasan alat berketelitian rendah mempersempit zona terima aman</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, mengulang dengan alat presisi dibedakan oleh tekanannya sendiri di dalam toleransi pengukuran. Toleransi adalah rentang penyimpangan hasil ukur yang masih diterima, yang di dalam subbab mengulang dengan alat presisi ditekankan secara khusus, misalnya panjang 20 cm dengan toleransi 0,5 cm berarti 19,5 sampai 20,5 cm. Keadaan penandanya: keadaan khas mengulang dengan alat presisi di dalam rangkaian toleransi pengukuran yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menulis catatan ketelitian, dan tekanan mengulang dengan alat presisi tidak dibahas oleh keduanya.</p>
+  <p>Untuk memastikan komponen benar-benar berada di dalam toleransi, harus dipenuhi $B_{\text{bawah}} + \Delta x \le x \le B_{\text{atas}} - \Delta x$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengulang dengan alat presisi dalam toleransi pengukuran, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari jumlah 453 dibagi 3 = 151 cm — kemudian menguji diri pada "rata-rata 10, 12, dan 14." yang jawabannya 12.</p>
+  <p>1. Tentukan batas toleransi dan ketidakpastian alat $\Delta x$. 2. Kurangi zona toleransi dengan $\Delta x$ di kedua ujung untuk mendapat zona terima pasti. 3. Jika $x$ jatuh di zona ragu-ragu, gunakan alat dengan $\Delta x$ lebih kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas mengatur jadwal piket di taman dekat rumah dan memperoleh soal tiga pengukuran meja memberi 151, 152, dan 150 cm; berapa rata-ratanya? Ia menulis langkahnya dengan teliti: jumlah 453 dibagi 3 = 151 cm. Alat presisi pada mengulang dengan alat presisi memperlihatkan angka di belakang skala alat biasa; angka tambahan itulah yang dibahas pada toleransi pengukuran ini. Latihan penutup untuknya: rata-rata 10, 12, dan 14. Kunci: 12. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menulis catatan ketelitian.</p>
+  <p>Contoh: Toleransi $50{,}0 \pm 0{,}5\text{ mm}$ ($49{,}5\text{–}50{,}5\text{ mm}$), diukur dengan penggaris ($\Delta x = 0{,}5\text{ mm}$). Jika terbaca $50{,}2\text{ mm}$, nilai aslinya bisa $49{,}7\text{–}50{,}7\text{ mm}$ (berisiko melanggar $50{,}5\text{ mm}$)! Pakai jangka sorong ($\Delta x = 0{,}05\text{ mm}$) agar zona terima pasti menjadi $49{,}55\text{–}50{,}45\text{ mm}$. Latihan: Batas atas berat kemasan $105{,}0\text{ g}$ dan timbangan punya $\Delta m = 0{,}5\text{ g}$; berapa batas baca maksimum agar pasti tidak melebihi $105{,}0\text{ g}$? Kunci: $105{,}0 - 0{,}5 = 104{,}5\text{ g}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengulang dengan alat presisi dalam bingkai toleransi pengukuran; kelanjutan berupa menulis catatan ketelitian dibiarkan untuk subbab sesudahnya. Penanda batasnya pada toleransi pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab mengulang dengan alat presisi ini.</p>
+  <p>Pengenalan konsep *guard banding* aritmetika tanpa perhitungan probabilitas risiko konsumen/produsen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengulang dengan alat presisi dalam rangkaian toleransi pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyatukan konsep ketidakpastian Bab 9 dengan aturan toleransi Subbab 13B (JCGM 200:2012 VIM, §4.26).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai alat yang ketidakpastiannya sama besar dengan toleransi sehingga mustahil membuktikan barang memenuhi syarat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan ketelitian</h3></summary>
+  <summary><h3>D. Toleransi gabungan pada penjumlahan dua bagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan ketelitian secara berurutan dan tidak melompat langkah.</p>
+  <p>Menghitung toleransi total ketika dua komponen yang masing-masing memiliki toleransi disambung atau ditumpuk.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian toleransi pengukuran sebagaimana dipakai khusus oleh menulis catatan ketelitian</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks toleransi pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap hasil di — kekeliruan yang pada menulis catatan ketelitian wajib dihindari — luar toleransi masih dapat diterima</li>
+    <li>Penjumlahan dua bagian: $L_{\text{total}} = L_1 + L_2$</li>
+    <li>Kasus terburuk (*worst-case*) ketika kedua bagian sama-sama maksimum atau sama-sama minimum</li>
+    <li>Aturan $\Delta L_{\text{total}} = \Delta L_1 + \Delta L_2$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menulis catatan ketelitian dibedakan oleh tekanannya sendiri di dalam toleransi pengukuran. Pokok ini ditegaskan lagi dari sisi toleransi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: dalam menulis catatan ketelitian, besaran pada toleransi pengukuran dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
+  <p>Pada penyambungan dua bagian $L_1 \pm T_1$ dan $L_2 \pm T_2$, batas penyimpangan gabungan terburuk adalah $(L_1 + L_2) \pm (T_1 + T_2)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa menulis catatan ketelitian: mulai dari kunci 12, telusuri kembali langkah contoh pada toleransi pengukuran, dan pastikan latihan "rata-rata 10, 12, dan 14." memang menuntut langkah yang sama.</p>
+  <p>1. Jumlahkan nilai nominal $L_1 + L_2$. 2. Jumlahkan batas toleransi $T_1 + T_2$. 3. Periksa apakah toleransi gabungan masih masuk syarat perakitan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Andi beraktivitas merapikan catatan pelajaran di bengkel sepeda dan memperoleh soal tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Ia menulis langkahnya dengan teliti: jumlah 393 dibagi 3 = 131 cm. Catatan menulis catatan ketelitian membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan toleransi pengukuran tidak tercampur aduk. Latihan penutup untuknya: rata-rata 10, 12, dan 14. Kunci: 12.</p>
+  <p>Contoh: Dua bilah kayu masing-masing $40{,}0 \pm 0{,}2\text{ cm}$ dan $60{,}0 \pm 0{,}3\text{ cm}$ disambung memanjang. Panjang total dapat berkisar dari $39{,}8 + 59{,}7 = 99{,}5\text{ cm}$ hingga $40{,}2 + 60{,}3 = 100{,}5\text{ cm}$, yaitu $100{,}0 \pm 0{,}5\text{ cm}$. Latihan: Tiga buku setebal masing-masing $2{,}50 \pm 0{,}05\text{ cm}$ ditumpuk; tentukan tebal total beserta toleransi terburuknya. Kunci: $7{,}50 \pm 0{,}15\text{ cm}$ ($7{,}35\text{–}7{,}65\text{ cm}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ketelitian dalam bingkai toleransi pengukuran; kelanjutan berupa membaca alat dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada toleransi pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ketelitian ini.</p>
+  <p>Hanya memakai penjumlahan batas terburuk (*worst-case*) secara aritmetika; penjumlahan kuadrat statistik (*RSS*) tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengulang dengan alat presisi, urutan toleransi pengukuran berlanjut ke menulis catatan ketelitian; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memperluas toleransi tunggal Subbab 13A ke perakitan multi-komponen (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap toleransi tidak ikut bertambah saat beberapa komponen disambungkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca alat dengan teliti</h3></summary>
+  <summary><h3>E. Toleransi persentase pada komponen standar dan pengemasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca alat dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menghitung batas atas dan bawah dari toleransi yang dinyatakan dalam bentuk persen (misalnya $\pm 5\%$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan membaca alat dengan teliti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "rata-rata 10, 12, dan 14." dalam konteks toleransi pengukuran sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap menganggap hasil di — kekeliruan yang pada membaca alat dengan teliti wajib dihindari — luar toleransi masih dapat diterima</li>
+    <li>Konversi toleransi persen ke nilai absolut: $T = \frac{p}{100} \times N$</li>
+    <li>Penerapan pada resistor, kemasan bahan pangan, dan alat ukur kaca</li>
+    <li>Membandingkan toleransi relatif antar-ukuran berbeda</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam toleransi pengukuran, kedudukan membaca alat dengan teliti bertumpu pada pengertian berikut. Toleransi adalah rentang penyimpangan hasil ukur yang masih diterima, yang di dalam subbab membaca alat dengan teliti ditekankan secara khusus, misalnya panjang 20 cm dengan toleransi 0,5 cm berarti 19,5 sampai 20,5 cm. Wujud nyatanya tampak ketika dalam membaca alat dengan teliti, besaran pada toleransi pengukuran dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menganggap hasil di luar toleransi masih dapat diterima harus dicegah sejak langkah pertama membaca alat dengan teliti.</p>
+  <p>Untuk nilai nominal $N$ dengan toleransi $\pm p\%$, batas penerimaannya adalah $[N(1 - \frac{p}{100}),\, N(1 + \frac{p}{100})]$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah membaca alat dengan teliti dapat ditulis bernomor: (1) baca persoalan toleransi pengukuran dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu jumlah 393 dibagi 3 = 131 cm; (3) uji pada latihan "rata-rata 10, 12, dan 14."; (4) cocokkan dengan kunci 12.</p>
+  <p>1. Kalikan $N$ dengan $\frac{p}{100}$ untuk memperoleh $\pm T$. 2. Hitung $N - T$ dan $N + T$. 3. Uji hasil ukur terhadap kedua batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di warung ibu, Rina yang tengah menimbang bahan prakarya diminta menuntaskan tiga pengukuran meja memberi 131, 132, dan 130 cm; berapa rata-ratanya? Cara menyelesaikannya: jumlah 393 dibagi 3 = 131 cm. Membaca dengan teliti dalam membaca alat dengan teliti berarti menunggu cairan atau jarum alat toleransi pengukuran benar-benar berhenti sebelum angka dicatat. Latihan lanjutannya berbunyi rata-rata 10, 12, dan 14. Kunci: 12.</p>
+  <p>Contoh: Sebuah resistor bertulis $220\,\Omega \pm 5\%$ memiliki $T = 0{,}05 \times 220 = 11\,\Omega$, sehingga rentang penerimaannya $209\,\Omega$ hingga $231\,\Omega$. Latihan: Gelas ukur $100\text{ mL}$ kelas B bertoleransi $\pm 1\%$; tentukan rentang volume sebenarnya saat diisi tepat di garis $100\text{ mL}$. Kunci: $99{,}0\text{ mL}$ hingga $101{,}0\text{ mL}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca alat dengan teliti dalam bingkai toleransi pengukuran; kelanjutan berupa salah membaca dibiarkan untuk subbab sesudahnya. Penanda batasnya pada toleransi pengukuran ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca alat dengan teliti ini.</p>
+  <p>Menutup Bab 13 dengan menjembatani toleransi absolut dan persen sebelum masuk ke audit kesalahan lapangan pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ketelitian, urutan toleransi pengukuran berlanjut ke membaca alat dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menghubungkan persen ketidakpastian Subbab 9D dengan spesifikasi produk nyata (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan angka persen langsung ke nilai nominal (mis. menulis $220 \pm 5 = 215\text{–}225\,\Omega$ alih-alih $5\%$ dari $220$).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Kesalahan lazim pengukuran</h2></summary>
+<summary><h2>Bab 14: Kesalahan Lazim dalam Pengukuran Lapangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah membaca; Salah satuan; Salah memilih alat; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan kesalahan prosedural yang paling sering terjadi saat mengukur di kelas atau lapangan—mulai dari salah titik nol, salah baca satuan, salah pilih alat, hingga teknik pemeriksaan cepatnya.</p>
 
   <details>
-  <summary><h3>A. Salah membaca</h3></summary>
+  <summary><h3>A. Salah titik awal penggaris dan pita ukur yang melengkung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat salah membaca secara berurutan dan tidak melompat langkah.</p>
+  <p>Mengenali serta mencegah galat akibat menyamakan tepi ujung penggaris yang aus dengan garis nol atau menarik pita ukur terlalu kendur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama kesalahan lazim pengukuran dibedah dari sisi salah membaca</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Perbedaan tepi fisik penggaris dan garis skala $0{,}0\text{ cm}$</li>
+    <li>Efek kelengkungan pita ukur (*catenary sag*) pada jarak jauh</li>
+    <li>Teknik memulai ukur dari garis $1{,}0\text{ cm}$ atau $10{,}0\text{ cm}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami salah membaca, pengertian pokok kesalahan lazim pengukuran perlu ditegaskan lebih dulu. Bab kesalahan lazim pengukuran dan ketelitian mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
+  <p>Panjang terukur sah ialah $L = x_{\text{akhir}} - x_{\text{awal}}$; jika $x_{\text{awal}} \neq 0$, pengurangan wajib dilakukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah membaca berjalan runtut: diawali 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Periksa posisi garis nol penggaris terhadap tepi plastiknya. 2. Bila ujung nol aus/patah, mulai dari angka bulat $1{,}0\text{ cm}$ atau $10{,}0\text{ cm}$. 3. Pastikan pita ukur tegang lurus dan menempel rata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Mengukur lebar buku memakai ujung penggaris yang terpotong $2\text{ mm}$ menyebabkan semua ukuran terlalu besar $2\text{ mm}$. Dengan memulai dari garis $1{,}0\text{ cm}$ dan membaca $22{,}5\text{ cm}$ di ujung kanan, panjang tepat $= 22{,}5 - 1{,}0 = 21{,}5\text{ cm}$. Latihan: Pita ukur dimulai di tanda $10{,}0\text{ cm}$ dan ujung meja berada di $135{,}4\text{ cm}$; berapa panjang meja? Kunci: $125{,}4\text{ cm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah membaca. Materi "Salah satuan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Fokus pada kesalahan fisik peletakan alat panjang; kesalahan nol jangka sorong sudah dibahas pada Subbab 7B.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah satuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu salah satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa salah satuan ditempatkan pada rangkaian kesalahan lazim pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "ubah 8 m 25 cm ke cm." sampai memperoleh kunci 825 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan pengukuran — kekeliruan yang pada salah satuan wajib dihindari — dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada salah satuan ialah ini: Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Karena itu pembahasan salah satuan tidak dapat ditukar dengan subbab lain dalam kesalahan lazim pengukuran, apalagi bila sampai mengulangi kesalahan pengukuran dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah satuan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 8 m 25 cm ke cm." yang jawabannya 825 cm. Pemeriksaan balik menutup rangkaian salah satuan ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di pos ronda, Dedi yang tengah mengatur jadwal piket diminta menuntaskan ubah 7 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm. Latihan lanjutannya berbunyi ubah 8 m 25 cm ke cm. Kunci: 825 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup salah satuan pada kesalahan lazim pengukuran berhenti sebelum pokok salah memilih alat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari salah membaca dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju salah satuan sebagai tekanan baru pada kesalahan lazim pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah memilih alat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa salah memilih alat dengan tepat, sebagai bagian dari penguasaan kesalahan lazim pengukuran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan salah memilih alat dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "ubah 10 m 25 cm ke cm." sampai memperoleh kunci 1025 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan pengukuran — kekeliruan yang pada salah memilih alat wajib dihindari — dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan lazim pengukuran, kedudukan salah memilih alat bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; dari wujud itu pula terlihat mengapa mengulangi kesalahan pengukuran dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua harus dicegah sejak langkah pertama salah memilih alat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah memilih alat, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 10 m 25 cm ke cm." yang jawabannya 1025 cm. Pemeriksaan balik menutup rangkaian salah memilih alat ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Eko di balai warga selagi merapikan catatan pelajaran menghadapi ubah 9 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm. Soal sejajar untuk latihan ialah ubah 10 m 25 cm ke cm. Kunci: 1025 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah salah memilih alat dalam bingkai kesalahan lazim pengukuran; kelanjutan berupa cara memeriksa dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah salah satuan, urutan kesalahan lazim pengukuran berlanjut ke salah memilih alat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil cara memeriksa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan cara memeriksa terhadap subbab sebelum dan sesudahnya dalam kesalahan lazim pengukuran</li>
-    <li>Keterampilan menuntaskan "ubah 5 m 25 cm ke cm." sampai memperoleh kunci 525 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan pengukuran — kekeliruan yang pada cara memeriksa wajib dihindari — dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab cara memeriksa menerapkan pengertian kesalahan lazim pengukuran itu pada keadaan khasnya sendiri: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penerapan tersebut dijaga dari kekeliruan mengulangi kesalahan pengukuran dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja cara memeriksa dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 450 cm, dan dibagi 100 kembali 4 m lebih 50 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 5 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 525 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nina sedang mengatur jadwal piket di perpustakaan kecil ketika menjumpai persoalan ubah 4 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 450 cm, dan dibagi 100 kembali 4 m lebih 50 cm. Sesudah itu ia berlatih dengan ubah 5 m 25 cm ke cm. Kunci: 525 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah cara memeriksa dalam bingkai kesalahan lazim pengukuran; kelanjutan berupa latihan bertingkat dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari salah memilih alat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju cara memeriksa sebagai tekanan baru pada kesalahan lazim pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menerapkan koreksi titik awal Bab 7 ke kebiasaan praktik di kelas dan bengkel (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memeriksa ialah mengulangi kesalahan pengukuran dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 525 cm dengan pengerjaan balik.</p>
-  
-  
+  <p>Menyandarkan ujung kayu penggaris langsung ke dinding saat mengukur lebar meja tanpa mengecek jarak celah ke garis nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
+  <summary><h3>B. Salah baca skala berbalik dan salah satuan pada alat ganda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat latihan bertingkat secara berurutan dan tidak melompat langkah.</p>
+  <p>Mencegah tertukarnya pembacaan skala inci dengan sentimeter, atau pembacaan skala yang angkanya menurun dari kiri ke kanan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak latihan bertingkat di antara subbab-subbab kesalahan lazim pengukuran beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." sampai memperoleh kunci 625 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan pengukuran — kekeliruan yang pada latihan bertingkat wajib dihindari — dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
+    <li>Penggaris bersisi ganda (cm/mm di satu sisi, inci di sisi lain)</li>
+    <li>Skala buret yang bertambah ke bawah ($0$ di atas, $50$ di bawah)</li>
+    <li>Kesalahan membaca $1{,}8$ sebagai $2{,}2$ pada skala menurun</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada latihan bertingkat ialah ini: Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Karena itu pembahasan latihan bertingkat tidak dapat ditukar dengan subbab lain dalam kesalahan lazim pengukuran, apalagi bila sampai mengulangi kesalahan pengukuran dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua.</p>
+  <p>Pada skala menurun seperti buret, pembacaan antara $18$ dan $19$ yang lebih dekat ke $18$ bernilai $18{,}2$, bukan $19{,}8$ atau $17{,}8$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja latihan bertingkat dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 6 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 625 cm.</p>
+  <p>1. Periksa arah pertambahan angka skala (naik ke kanan/atas atau turun ke bawah) sebelum membaca. 2. Pastikan sisi skala yang dibaca sesuai satuan yang diminta (SI). 3. Baca angka patokan sebelum dan sesudah posisi jarum/meniskus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di gudang kecil sekolah, Rudi yang tengah merapikan catatan pelajaran diminta menuntaskan ubah 5 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm. Latihan lanjutannya berbunyi ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
+  <p>Contoh: Pada buret (angka $0$ di atas, $50$ di bawah), dasar meniskus berada $3$ garis kecil di bawah angka $15{,}0\text{ mL}$ ($\text{NST } 0{,}1\text{ mL}$); pembacaan yang benar ialah $15{,}3\text{ mL}$, bukan $14{,}7\text{ mL}$. Latihan: Penggaris sisi inci menunjukkan $4$ garis kecil di kanan angka $2\text{ inci}$ pada skala ber-NST $\frac{1}{8}\text{ inci}$; berapa panjangnya dalam inci? Kunci: $2\frac{4}{8} = 2{,}5\text{ inci}$ (bukan $2{,}4\text{ cm}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan latihan bertingkat saja. Begitu pembahasan menyentuh penerapan Salah membaca pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim pengukuran.</p>
+  <p>Terbatas pada pembacaan arah skala dan pemilihan sisi satuan; konversi inci ke cm dibahas di Buku 31/36.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah cara memeriksa, urutan kesalahan lazim pengukuran berlanjut ke latihan bertingkat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Salah membaca pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Salah membaca pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim pengukuran yang menjadi perhatian di sini ialah penerapan Salah membaca pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Salah membaca pada soal sehari-hari, pengertian pokok kesalahan lazim pengukuran perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Salah membaca pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 640 cm, dan dibagi 100 kembali 6 m lebih 40 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 640 cm, dan dibagi 100 kembali 6 m lebih 40 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Salah membaca pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Salah membaca" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Salah membaca". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Melengkapi Subbab 3A dan 3D dengan pencegahan kekeliruan arah skala buret dan alat dua sisi (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Salah membaca pada soal sehari-hari karena mengulangi kesalahan pengukuran dan ketelitian yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Membaca skala inci namun menuliskan satuannya sebagai sentimeter pada tabel pengamatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Salah membaca</h3></summary>
+  <summary><h3>C. Salah memilih alat atau mengabaikan tare wadah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Salah membaca dengan tepat, sebagai bagian dari penguasaan kesalahan lazim pengukuran.</p>
+  <p>Mengidentifikasi kesalahan prosedural akibat lupa meniadakan massa wadah (tare) atau memakai alat di luar batas presisi yang dibutuhkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama kesalahan lazim pengukuran dibedah dari sisi pemeriksaan hasil pekerjaan tentang Salah membaca</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Lupa menekan tombol *tare* atau mengurangkan massa gelas kimia saat menimbang zat</li>
+    <li>Memakai timbangan badan untuk menimbang surat atau bahan masakan ringan</li>
+    <li>Memakai gelas kimia untuk mengukur volume titrasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bab kesalahan lazim pengukuran dan ketelitian mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Salah membaca: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
+  <p>Massa bersih bahan adalah $m_{\text{bersih}} = m_{\text{total}} - m_{\text{wadah}}$, kecuali tombol *tare* sudah dinolkan saat wadah kosong di atas neraca.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Salah membaca mengikuti alur pengerjaan contohnya sendiri: mula-mula 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Letakkan wadah kosong di neraca. 2. Catat $m_{\text{wadah}}$ (atau tekan *tare* hingga $0{,}00$). 3. Tambahkan bahan lalu catat bacaan bersih.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Gelas ukur kosong bermassa $45{,}2\text{ g}$; setelah diisi air terbaca $120{,}2\text{ g}$. Massa air yang benar adalah $120{,}2 - 45{,}2 = 75{,}0\text{ g}$, bukan $120{,}2\text{ g}$. Latihan: Siswa menekan *tare* saat cawan di neraca, menimbang serbuk $12{,}4\text{ g}$, lalu memindahkan cawan lain yang lebih berat $3{,}0\text{ g}$ tanpa *tare* ulang dan membaca $15{,}4\text{ g}$; berapa massa serbuk sebenarnya? Kunci: Tetap $12{,}4\text{ g}$ jika tidak ditambah, atau pembacaan $15{,}4\text{ g}$ kelebihan $+3{,}0\text{ g}$ akibat selisih massa cawan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Salah membaca; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita ketelitian".</p>
+  <p>Berfokus pada kesalahan prosedur penggunaan alat di lapangan; spesifikasi resolusi masing-masing alat telah dibahas di Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Salah membaca pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita ketelitian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
+  <p>Mengaitkan Bab 2 dengan kesadaran kesalahan prosedural di laboratorium sekolah (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengangkat wadah lalu menekan *tare* sebelum wadah diletakkan kembali, atau lupa mengurangkan massa wadah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Meniru angka teman atau mengubah data agar pas teori</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan dampak merusak dari menyalin data kelompok lain atau merekayasa angka agar persen galat tampak nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Larangan fabrikasi dan pemalsuan data (*dry-labbing*)</li>
+    <li>Mengapa variasi nyata $2\%$ dengan catatan jujur lebih bernilai daripada data palsu $0\%$</li>
+    <li>Cara memeriksa kemandirian data antar-pengukuran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketidakpastian dan selisih kecil terhadap teori adalah ciri alami pengukuran empiris yang sah selama dilaporkan jujur sesuai fakta alat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat setiap hasil baca sebagaimana adanya pada detik pengukuran. 2. Jika meleset jauh dari prediksi, cek prosedur dan ulangi pengukuran secara terbuka, bukan memalsukan angka. 3. Laporkan semua pengulangan valid.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dua kelompok mengukur percepatan gravitasi; kelompok A melapor $9{,}72 \pm 0{,}15\text{ m/s}^2$ (konsisten dengan $9{,}81$ dan jujur terhadap reaksi stopwatch), sedangkan kelompok B menulis <code>9,81; 9,81; 9,81</code> dari stopwatch manual $0{,}01\text{ s}$ yang secara fisik hampir mustahil identik sempurna. Latihan: Mengapa tiga kali pengukuran waktu ayun manual yang semuanya tertulis persis $10{,}00\text{ s}$ patut dicurigai saat audit data? Kunci: Karena waktu reaksi manusia bervariasi sekitar $\pm 0{,}2\text{ s}$ sehingga angka identik hingga $0{,}01\text{ s}$ sangat jarang terjadi berturut-turut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas etika pencatatan data pengukuran pada tingkat edukasi sains; pelaporan lengkap dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Subbab 10C–10D mengenai integritas data mentah (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah satu atau dua angka di belakang koma agar grafik terlihat lurus sempurna.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa audit mandiri sebelum data diolah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan rutinitas pemeriksaan lima langkah untuk menyaring kesalahan lazim sebelum menghitung rata-rata atau toleransi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lima pos pemeriksaan: titik nol, satuan, posisi mata/meniskus, kestabilan alat, dan keseragaman desimal</li>
+    <li>Latihan menemukan kesalahan tersembunyi pada tabel sampel</li>
+    <li>Perbaikan segera sebelum tahap analisis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit pra-olah memastikan tidak ada cacat prosedural (Subbab 14A–14D) yang lolos masuk ke tahap perhitungan Bab 15.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek titik nol dan tare. 2. Verifikasi satuan pada seluruh kolom. 3. Periksa orde besar dan adanya blunder. 4. Pastikan jumlah desimal seragam sesuai NST. 5. Tandai data layak olah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tabel siswa memuat data panjang tali: <code>100 cm</code>, <code>1,02 m</code>, <code>99,8</code>, <code>100,5 cm</code>, <code>10,1 cm</code>. Audit 5 langkah menemukan tiga masalah: satuan campur (<code>m</code> dan <code>cm</code>), baris ke-3 tanpa satuan dan desimal tak seragam, dan baris ke-5 blunder orde ($10{,}1\text{ cm}$ bukan $100{,}1\text{ cm}$). Latihan: Temukan dua kesalahan lazim pada catatan suhu air: <code>25 °C; 25,4 °C; 25,3 °C</code> (termometer NST $1\,^{\circ}\text{C}$, dibaca langsung 2 detik setelah dicelup). Kunci: Desimal tidak seragam (<code>25</code> vs <code>25,4</code>) dan waktu tunggu terlalu singkat sebelum keseimbangan termal tercapai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 14 tentang kesalahan lazim dan mengantar penerapan soal cerita terpadu pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyaring data sebelum memasuki pemecahan masalah multi-langkah di Bab 15 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memasukkan semua angka di buku catatan ke kalkulator rata-rata tanpa melakukan audit pra-olah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita ketelitian</h2></summary>
+<summary><h2>Bab 15: Soal Cerita Ketelitian dan Rambatan Ketidakpastian Sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Mengulang dengan alat presisi; Menulis catatan ketelitian; Pengukuran lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita ketelitian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penyelesaian soal cerita multi-tahap yang menggabungkan pembacaan alat, angka penting, toleransi, dan penaksiran ketidakpastian gabungan sederhana pada penjumlahan maupun perkalian.</p>
 
   <details>
-  <summary><h3>A. Menyusun langkah</h3></summary>
+  <summary><h3>A. Menyusun alur langkah pada soal cerita ketelitian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun langkah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memecah soal cerita pengukuran yang kompleks menjadi urutan identifikasi besaran, alat, operasi hitung, dan aturan pembulatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita ketelitian yang menjadi perhatian di sini ialah menyusun langkah</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Membaca informasi tersembunyi (NST alat, bilangan eksak vs ukur, syarat toleransi)</li>
+    <li>Menyusun peta hitung sebelum menyentuh angka</li>
+    <li>Menjaga digit cadangan sepanjang langkah antara</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi cerita agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menyusun langkah: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Alur baku penyelesaian soal cerita ketelitian: $\text{Identifikasi data} \to \text{Samakan satuan} \to \text{Hitung dengan digit cadangan} \to \text{Bulatkan sesuai AP/toleransi}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun langkah, langkah yang dilatih ialah: 480 cm, dan dibagi 100 kembali 4 m lebih 80 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Garis bawahi setiap bilangan dan tandai apakah eksak atau hasil ukur. 2. Catat jumlah AP atau desimal masing-masing. 3. Tulis rumus dan hitung penuh. 4. Terapkan aturan pembulatan akhir dan cek kewajaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 480 cm, dan dibagi 100 kembali 4 m lebih 80 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di lapangan kampung, Joko menjumpai persoalan berikut: ubah 9 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 970 cm, dan dibagi 100 kembali 9 m lebih 70 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Sebatang besi sepanjang $1{,}250\text{ m}$ dipotong menjadi $4$ bagian sama panjang, lalu tiap bagian diamplas berkurang $1{,}2\text{ mm}$. Hitung panjang akhir tiap potongan! Langkah: $1{,}250\text{ m} / 4 = 0{,}3125\text{ m} = 312{,}5\text{ mm}$ ($4$ adalah eksak, jadi $312{,}5\text{ mm}$ sah 4 AP / 1 desimal). Dikurangi $1{,}2\text{ mm}$ menjadi $311{,}3\text{ mm}$. Latihan: $6$ botol identik berisi total $4{,}50\text{ L}$ minyak; setelah dituang $0{,}15\text{ L}$ dari satu botol, berapa sisa volume di botol itu? Kunci: $4{,}50 / 6 = 0{,}750\text{ L}$; $0{,}750 - 0{,}15 = 0{,}60\text{ L}$ (2 desimal mengikuti $0{,}15$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyusun langkah. Materi "Mengulang dengan alat presisi" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada soal multi-tahap dengan satu jenis ketidakpastian dominan; penjumlahan ketidakpastian dua besaran dibahas pada Subbab 15B–15C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Mengulang dengan alat presisi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengintegrasikan Bab 1, Bab 5, dan Bab 6 ke dalam konteks soal cerita terstruktur (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun langkah karena berhenti pada angka hasil pengukuran dan ketelitian tanpa menafsirkan maknanya dalam cerita. Pada pengerjaan 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Membulatkan hasil pembagian terlalu awal atau mengira angka pembagi jumlah potongan membatasi angka penting.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengulang dengan alat presisi</h3></summary>
+  <summary><h3>B. Soal cerita ketidakpastian gabungan pada penjumlahan dan pengurangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengulang dengan alat presisi dengan tepat, sebagai bagian dari penguasaan soal cerita ketelitian.</p>
+  <p>Menentukan ketidakpastian maksimum saat dua besaran terukur dijumlahkan atau dikurangkan dalam masalah nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita ketelitian yang menjadi perhatian di sini ialah mengulang dengan alat presisi</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Prinsip batas maksimum-minimum pada $z = x + y$ dan $z = x - y$</li>
+    <li>Mengapa pada pengurangan $(x - y)$ ketidakpastian tetap DIJUMLAHKAN ($\Delta z = \Delta x + \Delta y$)</li>
+    <li>Dampak pengurangan dua angka berdekatan terhadap persen ketidakpastian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Soal cerita pengukuran dan ketelitian menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Tekanan subbab ini ada pada mengulang dengan alat presisi: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Baik pada $z = x + y$ maupun $z = x - y$, batas ketidakpastian gabungan terburuk adalah $\Delta z = \Delta x + \Delta y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mengulang dengan alat presisi dapat dibaca dari contoh: pertama 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Hitung nilai utama $x + y$ atau $x - y$. 2. Jumlahkan kedua ketidakpastian absolut $\Delta x + \Delta y$. 3. Bulatkan $\Delta z$ dan selaraskan desimal $z$. 4. Hitung persen ketidakpastian akhir bila diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Andi di pasar pagi: ubah 4 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengulang dengan alat presisi tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Massa gelas + air $= 154{,}2 \pm 0{,}1\text{ g}$ dan massa gelas kosong $= 148{,}0 \pm 0{,}1\text{ g}$. Massa air $= 154{,}2 - 148{,}0 = 6{,}2\text{ g}$, dengan $\Delta m = 0{,}1 + 0{,}1 = 0{,}2\text{ g}$ (bukan $0{,}0\text{ g}$!). Persen ketidakpastiannya melonjak menjadi $\frac{0{,}2}{6{,}2} \times 100\% \approx 3{,}2\%$. Latihan: Dua pipa berpanjang $2{,}40 \pm 0{,}02\text{ m}$ dan $1{,}85 \pm 0{,}02\text{ m}$ disambung; nyatakan panjang total beserta ketidakpastiannya. Kunci: $4{,}25 \pm 0{,}04\text{ m}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengulang dengan alat presisi; pokok "Menulis catatan ketelitian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Menggunakan aturan batas terburuk aritmetika ($\Delta x + \Delta y$) sesuai tingkat pra-kalkulus/SMP-SMA awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun langkah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis catatan ketelitian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ketelitian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama soal cerita ketelitian dibedah dari sisi menulis catatan ketelitian</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi cerita agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menulis catatan ketelitian: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Satu gambaran yang hanya dibahas di sini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Dari gambaran itu pembaca melihat wujud nyata menulis catatan ketelitian dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan ketelitian mengikuti alur pengerjaan contohnya sendiri: mula-mula 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di halaman sekolah, Bagas menjumpai persoalan berikut: ubah 6 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 630 cm, dan dibagi 100 kembali 6 m lebih 30 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis catatan ketelitian. Materi "Pengukuran lain yang setara" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengulang dengan alat presisi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Pengukuran lain yang setara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Memperluas konsep toleransi gabungan Subbab 13D ke perhitungan selisih dan jumlah pengukuran (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menulis catatan ketelitian adalah berhenti pada angka hasil pengukuran dan ketelitian tanpa menafsirkan maknanya dalam cerita. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Mengurangkan ketidakpastian ($\Delta x - \Delta y = 0$) saat menghitung selisih dua pengukuran sehingga seolah-olah bebas galat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pengukuran lain yang setara</h3></summary>
+  <summary><h3>C. Soal cerita ketidakpastian gabungan pada perkalian (luas dan volume)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pengukuran lain yang setara secara berurutan dan tidak melompat langkah.</p>
+  <p>Menaksir ketidakpastian luas atau volume benda dengan menjumlahkan persen ketidakpastian panjang, lebar, dan tingginya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama soal cerita ketelitian dibedah dari sisi pengukuran lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Aturan penjumlahan persen ketidakpastian pada perkalian</li>
+    <li>Contoh menghitung luas $A = p \times l$ beserta $\Delta A$</li>
+    <li>Mengubah kembali persen ketidakpastian akhir ke ketidakpastian absolut</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi cerita agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada pengukuran lain yang setara: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Satu gambaran yang hanya dibahas di sini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Dari gambaran itu pembaca melihat wujud nyata pengukuran lain yang setara dalam bab ini.</p>
+  <p>Untuk $A = p \times l$, persen ketidakpastian gabungan ditaksir melalui $\%\Delta A \approx \%\Delta p + \%\Delta l$, lalu $\Delta A = \frac{\%\Delta A}{100\%} \times A$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pengukuran lain yang setara berjalan runtut: diawali 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Hitung nilai utama $A = p \times l$. 2. Hitung $\%\Delta p = \frac{\Delta p}{p} \times 100\%$ dan $\%\Delta l = \frac{\Delta l}{l} \times 100\%$. 3. Jumlahkan keduanya untuk mendapat $\%\Delta A$. 4. Hitung $\Delta A$, bulatkan ke $1$ AP, dan selaraskan desimal $A$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Joko di halaman sekolah: ubah 6 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 660 cm, dan dibagi 100 kembali 6 m lebih 60 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang pengukuran lain yang setara tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Pelat memiliki $p = 4{,}00 \pm 0{,}10\text{ cm}$ ($2{,}5\%$) dan $l = 3{,}00 \pm 0{,}03\text{ cm}$ ($1{,}0\%$). Luas $A = 12{,}0\text{ cm}^2$, total ketidakpastian $= 2{,}5\% + 1{,}0\% = 3{,}5\%$, sehingga $\Delta A = 0{,}035 \times 12{,}0 = 0{,}42 \approx 0{,}4\text{ cm}^2$. Dilaporkan $12{,}0 \pm 0{,}4\text{ cm}^2$. Latihan: Balok berpanjang $10{,}0 \pm 0{,}1\text{ cm}$ ($1{,}0\%$) dan lebar $5{,}0 \pm 0{,}1\text{ cm}$ ($2{,}0\%$); tentukan luas beserta $\Delta A$-nya. Kunci: $A = 50{,}0\text{ cm}^2$, total $3{,}0\% \to \Delta A = 1{,}5 \approx 2\text{ cm}^2$, ditulis $50 \pm 2\text{ cm}^2$ (atau $50{,}0 \pm 1{,}5\text{ cm}^2$ jika 2 AP dipertahankan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas pengukuran lain yang setara; kelanjutannya pada "Menyusun soal serupa" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Hanya menggunakan penjumlahan persen ketidakpastian linear tanpa akar kuadrat jumlah kuadrat; cukup untuk taksiran batas aman.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis catatan ketelitian" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menyusun soal serupa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun soal serupa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun soal serupa dengan tepat, sebagai bagian dari penguasaan soal cerita ketelitian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama soal cerita ketelitian dibedah dari sisi menyusun soal serupa</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi cerita agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menyusun soal serupa: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Satu gambaran yang hanya dibahas di sini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Dari gambaran itu pembaca melihat wujud nyata menyusun soal serupa dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun soal serupa, langkah yang dilatih ialah: 850 cm, dan dibagi 100 kembali 8 m lebih 50 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 850 cm, dan dibagi 100 kembali 8 m lebih 50 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Joko di perpustakaan kecil: ubah 5 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 570 cm, dan dibagi 100 kembali 5 m lebih 70 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyusun soal serupa tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun soal serupa; pokok "penerapan Menyusun langkah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pengukuran lain yang setara" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun langkah pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menerapkan persen ketidakpastian Subbab 9D pada perhitungan luas/volume nyata (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun soal serupa karena berhenti pada angka hasil pengukuran dan ketelitian tanpa menafsirkan maknanya dalam cerita. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Mengalikan $\Delta p \times \Delta l$ secara langsung untuk mencari $\Delta A$ ($0{,}10 \times 0{,}03 = 0{,}003\text{ cm}^2$, hasil yang salah jauh terlalu kecil).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menyusun langkah pada soal sehari-hari</h3></summary>
+  <summary><h3>D. Soal cerita perbandingan ketelitian dua instrumen atau metode</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Menyusun langkah pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Memecahkan masalah pemilihan alat dan evaluasi biaya-ketelitian dalam skenario praktis sehari-hari.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok soal cerita ketelitian ditinjau khusus lewat penerapan Menyusun langkah pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <li>Membandingkan galat relatif dua skenario alat berbeda</li>
+    <li>Menentukan titik di mana alat kasar tidak lagi memenuhi syarat proyek</li>
+    <li>Menghitung selisih efisiensi dan ketepatan keputusan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita pengukuran dan ketelitian menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Pada subbab ini tekanan diberikan pada penerapan Menyusun langkah pada soal sehari-hari: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
+  <p>Alat lebih baik bukan sekadar ber-NST terkecil, melainkan yang menghasilkan persen ketidakpastian di bawah batas syarat tugas dengan biaya/waktu wajar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menyusun langkah pada soal sehari-hari berjalan runtut: diawali 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Hitung ketidakpastian relatif masing-masing opsi alat pada besaran target. 2. Bandingkan dengan syarat batas tugas. 3. Pilih opsi yang memenuhi syarat secara paling efisien.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Untuk mengecek apakah kadar garam larutan sesuai resep $50{,}0 \pm 0{,}5\text{ g}$ ($1\%$), timbangan dapur ($\Delta m = 0{,}5\text{ g}$, $1\%$) terlalu berisiko di zona batas (Subbab 13C), sedangkan neraca digital ($\Delta m = 0{,}05\text{ g}$, $0{,}1\%$) memberi margin aman $49{,}55\text{–}50{,}45\text{ g}$. Latihan: Untuk mengukur volume $5{,}0\text{ mL}$ dengan syarat galat maksimal $2\%$, pilih antara gelas ukur $\Delta V = 0{,}5\text{ mL}$ atau pipet ukur $\Delta V = 0{,}05\text{ mL}$. Kunci: Pipet ukur ($\frac{0{,}05}{5{,}0} \times 100\% = 1\% \le 2\%$, sedangkan gelas ukur $10\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menyusun langkah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Proyek pengukuran berulang".</p>
+  <p>Menghubungkan keputusan alat Bab 2 dengan zona aman toleransi Bab 13 dalam format soal cerita.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun soal serupa" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek pengukuran berulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menjadi latihan penalaran terapan sebelum masuk ke perancangan proyek mandiri di Bab 16 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menyusun langkah pada soal sehari-hari adalah berhenti pada angka hasil pengukuran dan ketelitian tanpa menafsirkan maknanya dalam cerita. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Memilih alat hanya berdasarkan kebiasaan tanpa menghitung berapa persen ketidakpastian yang ditimbulkannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Merancang variasi soal cerita mandiri yang realistis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun soal cerita pengukuran beserta kunci jawaban dan alasan pembulatan yang konsisten dengan alat nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan alat dan NST yang masuk akal bagi objek soal</li>
+    <li>Menjamin angka pada soal konsisten dengan NST alat tersebut</li>
+    <li>Menyusun kunci jawaban lengkap dengan pemeriksaan satuan dan AP</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal cerita pengukuran yang sah tidak boleh mencantumkan angka lebih presisi daripada resolusi alat yang disebutkan di dalam cerita.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih objek dan alat ukur nyata lengkap dengan NST-nya. 2. Buat data angka dengan jumlah desimal tepat sesuai alat. 3. Selesaikan sendiri untuk memastikan tidak ada kontradiksi AP atau toleransi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rancangan soal yang cacat: 'Menggunakan penggaris $\text{NST } 1\text{ mm}$, Ali mengukur panjang daun $8{,}437\text{ cm}$.' Perbaikan: '...mengukur panjang daun $8{,}45\text{ cm}$ ($\pm 0{,}05\text{ cm}$).' Latihan: Perbaiki rancangan soal berikut: 'Dengan stopwatch manual, pelari mencatat $11{,}248\text{ s}$ dan dianggap akurat hingga perseribu detik.' Kunci: Stopwatch manual beresolusi $0{,}01\text{ s}$ dan dibatasi waktu reaksi $\approx 0{,}2\text{ s}$, sehingga data wajarnya $11{,}2 \pm 0{,}2\text{ s}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 15 dengan kemampuan memvalidasi kewajaran konstruksi soal maupun data percobaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan siswa merancang proyek pengukuran nyata pada Bab 16 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan angka acak berdesimal banyak dalam soal tanpa mencocokkannya dengan kemampuan alat yang dipakai.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Proyek pengukuran berulang</h2></summary>
+<summary><h2>Bab 16: Proyek Pengukuran Berulang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun rencana; Mengumpulkan data; Menganalisis; Menyajikan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek pengukuran berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memandu pelaksanaan proyek pengukuran nyata dari awal hingga akhir: menyusun rancangan kerja, mengambil data berulang di bawah kendali kondisi, mengolah sebaran, menyajikan grafik, dan mengevaluasi keterbatasan.</p>
 
   <details>
-  <summary><h3>A. Menyusun rencana</h3></summary>
+  <summary><h3>A. Menyusun rencana proyek dan protokol pengukuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun rencana dengan tepat, sebagai bagian dari penguasaan proyek pengukuran berulang.</p>
+  <p>Merumuskan tujuan proyek, memilih alat ukur terkalibrasi, menetapkan jumlah ulangan, dan membuat tabel kosong siap isi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan menyusun rencana dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "ubah 5 m 25 cm ke cm." sampai memperoleh kunci 525 cm</li>
-    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada menyusun rencana wajib dihindari — pengukuran dan ketelitian tanpa tabel data yang mendasarinya</li>
+    <li>Pertanyaan proyek yang terukur dan spesifik</li>
+    <li>Daftar alat, NST, dan uji titik nol pra-proyek</li>
+    <li>Protokol standar agar setiap ulangan dilakukan dengan cara sama</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam proyek pengukuran berulang, kedudukan menyusun rencana bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika hasil proyek diumumkan bersama tabel ukurannya; dari wujud itu pula terlihat mengapa menyajikan hasil proyek pengukuran dan ketelitian tanpa tabel data yang mendasarinya harus dicegah sejak langkah pertama menyusun rencana.</p>
+  <p>Protokol proyek wajib mendefinisikan variabel ukur, alat ($\text{NST}$), jumlah ulangan ($n \ge 5$), serta cara pengendalian gangguan lingkungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun rencana, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 5 m 25 cm ke cm." yang jawabannya 525 cm. Pemeriksaan balik menutup rangkaian menyusun rencana ini.</p>
+  <p>1. Tetapkan objek dan besaran yang diukur. 2. Pilih alat sesuai aturan seperlima toleransi. 3. Uji nol dan buat tabel pencatatan mentah kosong (Bab 10). 4. Tulis langkah kerja tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Lala di dapur rumah selagi membantu pekerjaan rumah menghadapi ubah 4 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm. Soal sejajar untuk latihan ialah ubah 5 m 25 cm ke cm. Kunci: 525 cm.</p>
+  <p>Contoh: Proyek mengukur massa jenis kelereng kaca ($n = 5$ kelereng atau $5$ kali ukur diameter &amp; massa) memakai jangka sorong ($\text{NST } 0{,}05\text{ mm}$) dan neraca digital ($d = 0{,}01\text{ g}$). Latihan: Buat protokol singkat 3 poin untuk proyek mengukur laju tetes keran air bocor ($\text{mL/menit}$). Kunci: (1) Gunakan gelas ukur $100\text{ mL}$ ($\text{NST } 1\text{ mL}$) dan stopwatch ($\Delta t \approx 0{,}2\text{ s}$); (2) Tampung selama tepat $60{,}0\text{ s}$ per ulangan agar galat waktu $< 0{,}4\%$; (3) Ulangi $5$ kali pada bukaan keran tetap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menyusun rencana saja. Begitu pembahasan menyentuh mengumpulkan data, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek pengukuran berulang.</p>
+  <p>Berfokus pada tahap perencanaan sebelum menyentuh alat; pengumpulan data dilakukan pada Subbab 16B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Menyusun langkah pada soal sehari-hari, urutan proyek pengukuran berulang berlanjut ke menyusun rencana; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menggabungkan Bab 2, Bab 7, dan Bab 10 ke dalam rancangan proyek terpadu (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyusun rencana adalah menyajikan hasil proyek pengukuran dan ketelitian tanpa tabel data yang mendasarinya. Karena itu latihan "ubah 5 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 525 cm melalui cara kedua.</p>
-  
-  
+  <p>Langsung mengambil data tanpa rencana jumlah ulangan maupun tabel pencatatan sehingga format angka berantakan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengumpulkan data</h3></summary>
+  <summary><h3>B. Mengumpulkan data berulang dengan kontrol kondisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengumpulkan data dengan tepat, sebagai bagian dari penguasaan proyek pengukuran berulang.</p>
+  <p>Melaksanakan pengambilan data sesuai protokol sambil menjaga konsistensi posisi mata, kondisi alat, dan pencatatan mentah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek pengukuran berulang dibedah dari sisi mengumpulkan data</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menjaga kondisi lingkungan dan cara baca identik di tiap ulangan</li>
+    <li>Mencatat angka mentah langsung saat itu juga</li>
+    <li>Menangani gangguan mendadak atau dugaan blunder secara transparan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada mengumpulkan data: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Pembeda nyatanya terletak pada keadaan berikut: hasil proyek diumumkan bersama tabel ukurannya. Keadaan itu dipakai untuk menunjukkan maksud mengumpulkan data secara khusus.</p>
+  <p>Setiap pengulangan $i = 1, 2, \dots, n$ dicatat langsung dengan desimal seragam beserta catatan kondisi sesaat bila ada anomali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengumpulkan data, langkah yang dilatih ialah: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Lakukan uji nol/tare sebelum mulai. 2. Lakukan pengukuran ulang sebanyak $n$ kali tanpa mengubah setelan alat. 3. Periksa rentang sementara sebelum membongkar alat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Bima di perpustakaan kecil: ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengumpulkan data tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Pada proyek keran bocor ($5$ ulangan masing-masing $60{,}0\text{ s}$), volume tertampung: $42{,}0; 43{,}0; 42{,}5; 42{,}5; 43{,}0\text{ mL}$ (gelas ukur $\text{NST } 1\text{ mL}$, satu digit taksiran $0{,}5\text{ mL}$). Latihan: Jika pada ulangan ke-4 gelas ukur sempat tersenggol dan air tumpah sedikit, apa tindakan yang benar? Kunci: Catat kejadian di kolom keterangan ulangan ke-4, jangan pakai angkanya untuk rata-rata, dan tambah ulangan ke-6 sebagai pengganti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengumpulkan data; kelanjutannya pada "Menganalisis" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada eksekusi pengambilan data mentah; pengolahan numerik dilakukan di Subbab 16C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyusun rencana", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menganalisis". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
+  <p>Menerapkan praktik Bab 3, Bab 8, dan Bab 10 secara langsung di lapangan (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengingat-ingat angka hasil ukur di kepala lalu baru menuliskannya setelah semua pengukuran selesai.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menganalisis</h3></summary>
+  <summary><h3>C. Mengolah data proyek: rata-rata, sebaran, dan ketidakpastian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menganalisis dengan tepat, sebagai bagian dari penguasaan proyek pengukuran berulang.</p>
+  <p>Menghitung nilai terbaik $\bar{x}$, ketidakpastian $\Delta x$, serta persen ketidakpastian dari data proyek yang terkumpul.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian proyek pengukuran berulang sebagaimana dipakai khusus oleh menganalisis</li>
-    <li>Keterampilan menuntaskan "ubah 8 m 25 cm ke cm." sampai memperoleh kunci 825 cm</li>
-    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada menganalisis wajib dihindari — pengukuran dan ketelitian tanpa tabel data yang mendasarinya</li>
+    <li>Pembersihan blunder terverifikasi sebelum hitung</li>
+    <li>Perhitungan $\bar{x}$, $\Delta x_R$, dan perbandingan dengan $\frac{1}{2}\text{NST}$</li>
+    <li>Penyelarasan pembulatan nilai proyek</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proyek pengukuran dan ketelitian meminta kelompok mengukur atau mencatat benda nyata, yang di dalam subbab menganalisis ditekankan secara khusus, mengolah hasilnya, dan menyajikannya untuk dinilai. Subbab menganalisis menerapkan pengertian proyek pengukuran berulang itu pada keadaan khasnya sendiri: hasil proyek diumumkan bersama tabel ukurannya. Penerapan tersebut dijaga dari kekeliruan menyajikan hasil proyek pengukuran dan ketelitian tanpa tabel data yang mendasarinya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Hasil akhir proyek dilaporkan dalam bentuk $\bar{x} \pm \Delta x$ dengan $\Delta x = \max(\Delta x_R,\, \frac{1}{2}\text{NST})$ dan posisi desimal yang selaras.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menganalisis, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 8 m 25 cm ke cm." yang jawabannya 825 cm. Pemeriksaan balik menutup rangkaian menganalisis ini.</p>
+  <p>1. Pastikan semua data bersih. 2. Hitung $\bar{x}$ dan $\Delta x_R = \frac{x_{\max} - x_{\min}}{2}$. 3. Bandingkan dengan $\frac{1}{2}\text{NST}$. 4. Bulatkan dan hitung persen ketidakpastian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bagas beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal ubah 7 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Ia menulis langkahnya dengan teliti: 760 cm, dan dibagi 100 kembali 7 m lebih 60 cm. Latihan penutup untuknya: ubah 8 m 25 cm ke cm. Kunci: 825 cm.</p>
+  <p>Contoh: Dari data proyek keran bocor ($42{,}0; 43{,}0; 42{,}5; 42{,}5; 43{,}0\text{ mL}$), $\bar{V} = \frac{213{,}0}{5} = 42{,}6\text{ mL}$. $\Delta V_R = \frac{43{,}0 - 42{,}0}{2} = 0{,}5\text{ mL}$ (sama dengan $\frac{1}{2}\text{NST} = 0{,}5\text{ mL}$). Dilaporkan $42{,}6 \pm 0{,}5\text{ mL/menit}$ ($1{,}2\%$). Latihan: Hitung hasil lapor proyek jika $5$ ulangan panjang menghasilkan $15{,}2; 15{,}6; 15{,}4; 15{,}5; 15{,}3\text{ cm}$ ($\text{NST } 0{,}1\text{ cm}$). Kunci: $\bar{x} = 15{,}4\text{ cm}$, $\Delta x_R = 0{,}2\text{ cm} > 0{,}05\text{ cm}$, dilaporkan $15{,}4 \pm 0{,}2\text{ cm}$ ($1{,}3\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menganalisis saja. Begitu pembahasan menyentuh menyajikan hasil, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek pengukuran berulang.</p>
+  <p>Menggunakan metode aritmetika rentang dan rata-rata; penyajian visual dibahas di Subbab 16D.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengumpulkan data, urutan proyek pengukuran berulang berlanjut ke menganalisis; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
+  <p>Mengoperasionalkan seluruh Bab 6 dan Bab 9 pada data proyek nyata (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil proyek hanya sebagai angka rata-rata tunggal tanpa $\pm \Delta x$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyajikan hasil</h3></summary>
+  <summary><h3>D. Menyajikan hasil proyek dan membandingkan dengan acuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyajikan hasil dengan tepat, sebagai bagian dari penguasaan proyek pengukuran berulang.</p>
+  <p>Menyusun tabel ringkas, grafik berbatang ketidakpastian, dan uji konsistensi hasil proyek terhadap nilai standar atau teori.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti proyek pengukuran berulang yang menjadi perhatian di sini ialah menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Pembuatan tabel ringkas dan grafik yang mandiri</li>
+    <li>Uji konsistensi interval terhadap nilai literatur atau spesifikasi</li>
+    <li>Menjelaskan sumber kesalahan terbesar yang memengaruhi proyek</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyajikan hasil, pengertian pokok proyek pengukuran berulang perlu ditegaskan lebih dulu. Proyek pengukuran dan ketelitian meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
+  <p>Evaluasi proyek menilai apakah hasil $\bar{x} \pm \Delta x$ beririsan dengan acuan serta mengidentifikasi faktor dominan penyumbang ketidakpastian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyajikan hasil dapat dibaca dari contoh: pertama 480 cm, dan dibagi 100 kembali 4 m lebih 80 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Buat tabel ringkas dan grafik hasil (Bab 11). 2. Lakukan uji irisan interval atau persen galat (Bab 12). 3. Identifikasi apakah faktor dominan berasal dari NST alat, reaksi pengamat, atau lingkungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 480 cm, dan dibagi 100 kembali 4 m lebih 80 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Proyek mengukur massa jenis aluminium menghasilkan $2{,}65 \pm 0{,}08\text{ g/cm}^3$ dibanding acuan $2{,}70\text{ g/cm}^3$. Karena $2{,}70$ masuk di dalam $[2{,}57;\, 2{,}73]$, hasil konsisten (galat $1{,}85\%$), dengan sumber ketidakpastian terbesar pada pembacaan gelas ukur ($\pm 0{,}5\text{ mL}$). Latihan: Jika proyek menghasilkan $2{,}40 \pm 0{,}05\text{ g/cm}^3$ terhadap acuan $2{,}70\text{ g/cm}^3$, apa diagnosis utamanya? Kunci: Selisih $0{,}30 > 0{,}05$; kemungkinan ada bias sistematis (mis. gelembung udara menempel di aluminium dalam gelas ukur sehingga volume terbaca terlalu besar).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyajikan hasil; pokok "Menilai hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Fokus pada evaluasi teknis proyek; format penulisan dokumen laporan utuh dibahas di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menganalisis" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menilai hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
+  <p>Menghubungkan Bab 11 dan Bab 12 untuk menuntaskan analisis proyek (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kesimpulan klise 'mungkin kurang teliti' tanpa menyebut angka dan sumber fisik spesifik.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menilai hasil</h3></summary>
+  <summary><h3>E. Menilai kualitas proyek dan merumuskan saran perbaikan konkret</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menilai hasil dengan tepat, sebagai bagian dari penguasaan proyek pengukuran berulang.</p>
+  <p>Mengevaluasi keberhasilan proyek berdasarkan ketelitian yang dicapai dan menyusun usulan perbaikan alat atau prosedur yang terukur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok proyek pengukuran berulang ditinjau khusus lewat menilai hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Kriteria proyek bermutu: data jujur, sebaran terkendali, analisis logis</li>
+    <li>Saran perbaikan spesifik (ganti alat ber-NST lebih kecil, perbanyak siklus, tambah pelindung angin)</li>
+    <li>Menutup siklus proyek sebelum penulisan laporan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proyek pengukuran dan ketelitian meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada menilai hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
+  <p>Saran perbaikan proyek harus menargetkan sumber ketidakpastian terbesar yang terukur pada Subbab 16D.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai hasil, langkah yang dilatih ialah: 870 cm, dan dibagi 100 kembali 8 m lebih 70 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Tinjau ulang persen ketidakpastian akhir. 2. Hubungkan sumber error terbesar dengan satu perbaikan alat atau prosedur yang realistis. 3. Perkirakan berapa kali lipat perbaikan tersebut akan menurunkan ketidakpastian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 870 cm, dan dibagi 100 kembali 8 m lebih 70 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Mengganti gelas ukur $\text{NST } 1\text{ mL}$ dengan gelas ukur $\text{NST } 0{,}2\text{ mL}$ atau mengukur $5$ batang aluminium sekaligus akan menurunkan ketidakpastian relatif volume dari $4\%$ menjadi di bawah $1\%$. Latihan: Jika sumber error terbesar pada proyek bandul adalah stopwatch manual ($\pm 0{,}2\text{ s}$) untuk $1$ ayunan ($\approx 1{,}5\text{ s}$), sebutkan satu perbaikan tanpa membeli alat baru. Kunci: Ukur waktu untuk $10$ atau $20$ ayunan sekaligus lalu bagi hasilnya dengan jumlah ayunan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menilai hasil; sambungan materinya diteruskan pada bab berikutnya, "Laporan ilmiah sederhana".</p>
+  <p>Menutup Bab 16 tentang pelaksanaan proyek dan mengarahkan penyusunan laporan tertulis pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyajikan hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Laporan ilmiah sederhana". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
+  <p>Menjembatani praktik proyek Bab 16 dengan penulisan laporan ilmiah pada Bab 17 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis saran perbaikan yang mustahil atau tidak nyambung dengan sumber ketidakpastian data.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Laporan ilmiah sederhana</h2></summary>
+<summary><h2>Bab 17: Laporan Ilmiah Sederhana Hasil Pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui struktur laporan; Menyajikan data; Menulis catatan ketelitian; Memeriksa isi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan laporan ilmiah sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan struktur penulisan laporan ilmiah sederhana yang jujur, ringkas, dan dapat diaudit: dari tujuan, metode dan spesifikasi alat, penyajian data beserta ketidakpastian, hingga kesimpulan yang proporsional.</p>
 
   <details>
-  <summary><h3>A. Struktur laporan</h3></summary>
+  <summary><h3>A. Struktur baku laporan pengukuran sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat struktur laporan secara berurutan dan tidak melompat langkah.</p>
+  <p>Menyusun kerangka laporan yang runtut sehingga pembaca dapat mengulangi pengukuran dengan kondisi yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok laporan ilmiah sederhana ditinjau khusus lewat struktur laporan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Bagian inti: Judul &amp; Identitas, Tujuan, Alat &amp; Spesifikasi NST, Prosedur, Data &amp; Pengolahan, Analisis &amp; Kesimpulan</li>
+    <li>Fungsi setiap bagian agar tidak tumpang tindih</li>
+    <li>Penomoran rapi tabel dan grafik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan pengukuran dan ketelitian menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Dalam subbab ini pengertian tersebut difokuskan pada struktur laporan: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
+  <p>Laporan pengukuran yang dapat direproduksi wajib memuat spesifikasi lengkap alat (jenis, rentang, NST, koreksi nol) di bagian Metode/Alat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk struktur laporan, langkah yang dilatih ialah: 640 cm, dan dibagi 100 kembali 6 m lebih 40 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Tulis tujuan dalam satu kalimat terukur. 2. Daftar alat beserta NST dan kondisi kalibrasinya. 3. Paparkan langkah ringkas dalam kalimat pasif atau urutan bernomor. 4. Pisahkan data mentah, hasil olahan, dan kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 640 cm, dan dibagi 100 kembali 6 m lebih 40 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: Daftar alat pada laporan bukan sekadar <code>1. Penggaris, 2. Neraca</code>, melainkan <code>1. Penggaris plastik 30 cm (NST 0,1 cm, nol utuh); 2. Neraca digital (kapasitas 500 g, daya baca 0,01 g, dikalibrasi nol sebelum pakai)</code>. Latihan: Bagian mana dari laporan yang tepat untuk menempatkan tabel bacaan 5 ulangan sebelum dirata-ratakan? Kunci: Bagian Data Pengamatan (atau Lampiran Data Mentah jika tabel terlalu panjang, sementara tabel ringkas di Hasil).</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya struktur laporan. Materi "Menyajikan data" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada laporan ilmiah sederhana tingkat sekolah/dasar; format artikel jurnal profesional tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menyajikan data". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyajikan data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyajikan data tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok laporan ilmiah sederhana ditinjau khusus lewat menyajikan data</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Laporan pengukuran dan ketelitian menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Tekanan subbab ini ada pada menyajikan data: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu laporan memuat tabel hasil ukur beserta satuannya; keadaan tersebut menjadi ciri menyajikan data pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyajikan data dapat dibaca dari contoh: pertama 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari warung ibu yang melibatkan Dedi: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Keadaan tambahan ini memperlihatkan bahwa menyajikan data bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyajikan data; pokok "Menulis catatan ketelitian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Struktur laporan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis catatan ketelitian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis catatan ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan ketelitian sebagai bekal menguasai laporan ilmiah sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama laporan ilmiah sederhana dibedah dari sisi menulis catatan ketelitian</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi laporan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menulis catatan ketelitian: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Satu gambaran yang hanya dibahas di sini: laporan memuat tabel hasil ukur beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata menulis catatan ketelitian dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis catatan ketelitian berjalan runtut: diawali 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan ketelitian; pokok "Memeriksa isi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyajikan data" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa isi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa isi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa isi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok laporan ilmiah sederhana ditinjau khusus lewat memeriksa isi</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi laporan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada memeriksa isi: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: laporan memuat tabel hasil ukur beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa isi, langkah yang dilatih ialah: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Bima di taman dekat rumah menghadapi keadaan ini: ubah 10 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa isi terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa isi; pokok "Menilai laporan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan ketelitian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menilai laporan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menilai laporan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok laporan ilmiah sederhana ditinjau khusus lewat menilai laporan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laporan pengukuran dan ketelitian menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Dalam subbab ini pengertian tersebut difokuskan pada menilai laporan: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Satu gambaran yang hanya dibahas di sini: laporan memuat tabel hasil ukur beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata menilai laporan dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menilai laporan berjalan runtut: diawali 570 cm, dan dibagi 100 kembali 5 m lebih 70 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 570 cm, dan dibagi 100 kembali 5 m lebih 70 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Eko di halaman sekolah: ubah 5 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menilai laporan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menilai laporan; pokok "penerapan Struktur laporan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa isi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Struktur laporan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Struktur laporan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Struktur laporan pada soal sehari-hari sebagai bekal menguasai laporan ilmiah sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti laporan ilmiah sederhana yang menjadi perhatian di sini ialah penerapan Struktur laporan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Laporan pengukuran dan ketelitian menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Tekanan subbab ini ada pada penerapan Struktur laporan pada soal sehari-hari: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Satu gambaran yang hanya dibahas di sini: laporan memuat tabel hasil ukur beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata penerapan Struktur laporan pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Struktur laporan pada soal sehari-hari, langkah yang dilatih ialah: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji. Di kelas seusai pelajaran, Andi menjumpai persoalan berikut: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Struktur laporan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pengukuran".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menilai laporan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pengukuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Mengubah hasil proyek Bab 16 menjadi dokumen tertulis yang tertib (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Struktur laporan pada soal sehari-hari adalah menulis laporan pengukuran dan ketelitian tanpa kesimpulan yang menjawab tujuannya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Mencampurkan angka data mentah, rumus perhitungan, dan kesimpulan di dalam satu paragraf panjang tanpa subjudul.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menyajikan hasil hitung dan ketidakpastian dalam narasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan hasil ukur, persen ketidakpastian, dan perbandingan acuan di dalam paragraf analisis dengan bahasa Indonesia baku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format penulisan $\bar{x} \pm \Delta x$ lengkap dengan satuan di belakang</li>
+    <li>Menyebutkan nilai persen galat atau status irisan interval</li>
+    <li>Menghindari klaim kepastian mutlak pada hasil empiris</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penulisan baku di dalam kalimat adalah <code>$(12{,}0 \pm 0{,}4)\text{ cm}^2$</code> atau <code>$12{,}0 \pm 0{,}4\text{ cm}^2$</code> dengan jumlah desimal konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan hasil utama beserta ketidakpastiannya. 2. Bandingkan dengan nilai acuan atau batas toleransi. 3. Jelaskan apakah selisih masih berada dalam rentang ketidakpastian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: <code>Massa jenis sampel aluminium terukur sebesar (2,65 ± 0,08) g/cm³ (ketidakpastian relatif 3,0%). Nilai ini berselisih 1,85% dari nilai acuan 2,70 g/cm³ dan masih konsisten karena nilai acuan berada di dalam rentang pengukuran (2,57–2,73 g/cm³).</code> Latihan: Perbaiki kalimat laporan berikut: <code>Hasilnya 14,258 cm padahal penggaris NST 0,1 cm dan beda sedikit dari 14,3 cm.</code> Kunci: <code>Panjang batang terukur sebesar (14,26 ± 0,05) cm, konsisten dengan acuan 14,3 cm karena selisih 0,04 cm lebih kecil daripada ketidakpastian alat.</code></p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada gaya penulisan numerik yang akurat dalam teks laporan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan aturan Bab 6, Bab 9, dan Bab 12 ke dalam kalimat laporan baku (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kalimat kabur seperti 'hasilnya mendekati benar' atau 'terjadi sedikit kesalahan' tanpa menyebut angka.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyertakan catatan ketelitian dan batas kesimpulan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan keterbatasan ruang lingkup pengukuran sehingga pembaca tidak menggeneralisasi hasil secara berlebihan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyebutkan rentang suhu/kondisi berlakunya data</li>
+    <li>Membedakan keterbatasan alat dari kesalahan prosedural</li>
+    <li>Menjaga kesimpulan tetap ditopang oleh bukti data</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesimpulan laporan hanya boleh mengklaim hal yang terbukti di dalam rentang pengukuran dan ketelitian instrumen yang digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan batas kondisi percobaan (mis. suhu, rentang beban, jumlah sampel). 2. Sebutkan sumber ketidakpastian dominan yang teridentifikasi. 3. Hindari pernyataan 'terbukti berlaku untuk semua bahan'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada pengukuran pegas hingga beban $400\text{ g}$, kesimpulan ditulis: <code>Dalam rentang beban 100–400 g pada suhu 26 °C, pertambahan panjang pegas baja bersifat linear terhadap massa beban dengan ketidakpastian pembacaan ±0,1 cm.</code> Latihan: Mengapa menyimpulkan <code>Semua jenis kayu memiliki massa jenis 0,65 g/cm³</code> dari pengukuran 1 balok kayu jati keliru? Kunci: Pengukuran hanya mewakili 1 sampel kayu jati dengan kondisi kadar air tertentu; tidak dapat digeneralisasi ke semua jenis kayu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menekankan kejujuran batas klaim ilmiah di bagian diskusi dan kesimpulan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan konsep batas cakupan pengukuran dengan etika penulisan laporan (JCGM 200:2012 VIM, §2.26).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat kesimpulan bombastis yang melampaui data yang benar-benar diukur.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa konsistensi internal antar-bagian laporan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melakukan audit silang antara tabel data mentah, grafik, perhitungan, dan kesimpulan laporan sebelum dikumpulkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kecocokan angka di tabel, grafik, dan teks kesimpulan</li>
+    <li>Kecocokan satuan dan jumlah angka penting di seluruh dokumen</li>
+    <li>Kelengkapan daftar rujukan nilai acuan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan bebas kontradiksi apabila setiap angka pada kesimpulan dapat ditelusuri kembali langkah demi langkah ke tabel data mentah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cocokkan angka rata-rata di teks dengan tabel ringkas dan titik grafik. 2. Cek ulang salah satu perhitungan secara acak dari data mentah. 3. Pastikan sumber nilai acuan (mis. buku teks atau tabel standar) dicantumkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Audit silang menemukan tabel ringkas tertulis <code>2,65 ± 0,08 g/cm³</code>, tetapi di paragraf kesimpulan tertulis <code>2,68 g/cm³</code> dan di sumbu grafik tertulis <code>kg/m³</code>; ketiganya harus diselaraskan. Latihan: Jika bagian Metode menyebut memakai penggaris $\text{NST } 1\text{ mm}$, tetapi tabel data berisi <code>12,438 cm</code>, bagian mana yang bermasalah? Kunci: Terdapat inkonsistensi ketelitian antara spesifikasi alat ($\pm 0{,}05\text{ cm}$) dan angka tabel ($3$ desimal cm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pemeriksaan silang dokumen laporan; evaluasi ujian konsep dibahas pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti audit tabel Subbab 10E ke skala satu dokumen laporan utuh (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah satu angka di tabel tetapi lupa memperbarui grafik dan teks kesimpulannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menilai mutu laporan memakai rubrik objektif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan daftar kriteria terukur untuk menilai apakah sebuah laporan pengukuran sudah memenuhi standar ketelitian ilmiah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lima kriteria rubrik: spesifikasi alat, kejujuran data mentah, ketepatan AP &amp; pembulatan, kejelasan tabel/grafik, dan ketajaman kesimpulan</li>
+    <li>Memberi umpan balik perbaikan yang konkret pada draf laporan</li>
+    <li>Pembiasaan evaluasi diri sebelum pengumpulan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skor mutu laporan diukur dari keterlacakan data, kepatuhan aturan angka penting/ketidakpastian, dan kejujuran batas kesimpulan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa kelima kriteria satu per satu pada draf laporan. 2. Tandai bagian yang masih memakai kalimat umum tanpa angka. 3. Lakukan satu putaran revisi sebelum laporan difinalkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Draf laporan mendapat nilai kurang pada kriteria 'ketepatan AP' karena menulis luas $4{,}0\text{ cm} \times 3{,}12\text{ cm} = 12{,}48\text{ cm}^2$; setelah direvisi menjadi $12\text{ cm}^2$ ($2$ AP), kriteria terpenuhi. Latihan: Beri dua umpan balik perbaikan untuk kesimpulan: <code>Percobaan berhasil dengan sangat baik karena hasilnya bagus.</code> Kunci: (1) Ganti kata 'bagus' dengan nilai terukur $\bar{x} \pm \Delta x$ dan persen galat terhadap acuan; (2) Sebutkan sumber ketidakpastian utama serta batas kondisi berlakunya hasil.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 17 tentang laporan ilmiah dan mengantarkan bab penutup pengujian terpadu pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca menghadapi ujian terpadu pengukuran dan ketelitian pada Bab 18 (Inabuy dkk., IPA SMP Kelas VII, Kemendikbudristek, 2021, Bab 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai laporan hanya dari kerapian sampul dan panjang halaman tanpa memeriksa kebenaran angka penting dan ketidakpastiannya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menguji pengukuran</h2></summary>
+<summary><h2>Bab 18: Evaluasi Terpadu Pengukuran dan Ketelitian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pengukuran dan Ketelitian" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menguji penguasaan menyeluruh pembaca atas seluruh materi Buku 37 melalui soal cepat ketelitian, soal campuran multi-konsep, soal cerita terpadu, teknik verifikasi jawaban, dan strategi pemilihan metode ukur.</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <summary><h3>A. Soal cepat identifikasi NST, angka penting, dan pembulatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cepat sebagai bekal menguasai menguji pengukuran.</p>
+  <p>Melatih ketangkasan menjawab soal singkat tentang pembacaan NST, jumlah angka penting, notasi ilmiah, dan pembulatan genap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menguji pengukuran dibedah dari sisi soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
+    <li>Latihan cepat NST dan pembacaan digit taksiran</li>
+    <li>Penentuan jumlah angka penting pada desimal dan notasi ilmiah</li>
+    <li>Pembulatan angka tepat 5 ke genap terdekat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ujian pengukuran dan ketelitian mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Sisi khas soal cepat tampak ketika soal ujian dikerjakan dari konversi yang paling dikuasai. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Ketangkasan awal diuji melalui ketepatan membaca skala ($\text{NST}$ dan $\pm \frac{1}{2}\text{NST}$) serta konsistensi aturan angka penting.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Baca jenis soal (NST, AP, atau pembulatan). 2. Terapkan aturan langsung tanpa menebak. 3. Cek ulang digit nol depan vs nol belakang koma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: (a) Berapa AP pada $0{,}07040\text{ g}$? Jawab: $4$ AP ($7,0,4,0$). (b) Bulatkan $6{,}345$ ke $3$ AP dengan aturan genap: $6{,}34$ ($4$ genap). Latihan cepat: (1) Tentukan NST jika antara $10$ dan $20$ terdapat $20$ ruas; (2) Tulis $32000\text{ m}$ dengan $3$ AP; (3) Bulatkan $18{,}75$ ke $3$ AP (aturan genap). Kunci: (1) $0{,}5$; (2) $3{,}20 \times 10^4\text{ m}$; (3) $18{,}8$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada soal satu langkah berdurasi singkat; soal multi-tahap ditempatkan pada Subbab 18B dan 18C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal campuran sebagai bekal menguasai menguji pengukuran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan soal campuran dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "ubah 7 m 25 cm ke cm." sampai memperoleh kunci 725 cm</li>
-    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada soal campuran wajib dihindari — satu soal ujian pengukuran dan ketelitian dan melewatkan soal lain</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam menguji pengukuran, kedudukan soal campuran bertumpu pada pengertian berikut. Ujian pengukuran dan ketelitian mencampur soal cepat konversi, yang di dalam subbab soal campuran ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Wujud nyatanya tampak ketika soal ujian dikerjakan dari konversi yang paling dikuasai; dari wujud itu pula terlihat mengapa menghabiskan waktu pada satu soal ujian pengukuran dan ketelitian dan melewatkan soal lain harus dicegah sejak langkah pertama soal campuran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk soal campuran, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 7 m 25 cm ke cm." yang jawabannya 725 cm. Pemeriksaan balik menutup rangkaian soal campuran ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan ubah 6 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 690 cm, dan dibagi 100 kembali 6 m lebih 90 cm. Sesudah itu ia berlatih dengan ubah 7 m 25 cm ke cm. Kunci: 725 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah soal campuran dalam bingkai menguji pengukuran; kelanjutan berupa soal cerita dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung soal cepat yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke soal campuran dalam rangkaian menguji pengukuran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil soal cerita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji pengukuran yang menjadi perhatian di sini ialah soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami soal cerita, pengertian pokok menguji pengukuran perlu ditegaskan lebih dulu. Ujian pengukuran dan ketelitian mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal cerita mengikuti alur pengerjaan contohnya sendiri: mula-mula 970 cm, dan dibagi 100 kembali 9 m lebih 70 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 970 cm, dan dibagi 100 kembali 9 m lebih 70 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa jawaban secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji pengukuran dibedah dari sisi memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ujian pengukuran dan ketelitian mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Tekanan subbab ini ada pada memeriksa jawaban: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Catatan pembeda subbab ini: soal ujian dikerjakan dari konversi yang paling dikuasai; gambaran itu menegaskan sisi memeriksa jawaban yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa jawaban mengikuti alur pengerjaan contohnya sendiri: mula-mula 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menjelaskan strategi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menjelaskan strategi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menjelaskan strategi ditempatkan pada rangkaian menguji pengukuran dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "ubah 9 m 25 cm ke cm." sampai memperoleh kunci 925 cm</li>
-    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada menjelaskan strategi wajib dihindari — satu soal ujian pengukuran dan ketelitian dan melewatkan soal lain</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menjelaskan strategi menerapkan pengertian menguji pengukuran itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari konversi yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan menghabiskan waktu pada satu soal ujian pengukuran dan ketelitian dan melewatkan soal lain, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menjelaskan strategi dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 840 cm, dan dibagi 100 kembali 8 m lebih 40 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 9 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 925 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sinta sedang menyiapkan laporan kelompok di bengkel sepeda ketika menjumpai persoalan ubah 8 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 840 cm, dan dibagi 100 kembali 8 m lebih 40 cm. Sesudah itu ia berlatih dengan ubah 9 m 25 cm ke cm. Kunci: 925 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menjelaskan strategi pada menguji pengukuran berhenti sebelum pokok penerapan Soal cepat pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa jawaban, urutan menguji pengukuran berlanjut ke menjelaskan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Soal cepat pada soal sehari-hari sebagai bekal menguasai menguji pengukuran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji pengukuran dibedah dari sisi penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian pengukuran dan ketelitian mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama 1070 cm, dan dibagi 100 kembali 10 m lebih 70 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1070 cm, dan dibagi 100 kembali 10 m lebih 70 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Soal cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Soal cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  <p>Menguji kembali konsep dasar Bab 3, Bab 5, dan Bab 6 secara ringkas (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah menghabiskan waktu pada satu soal ujian pengukuran dan ketelitian dan melewatkan soal lain. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Tergesa-gesa menghitung angka nol di depan pada $0{,}07040$ atau lupa aturan genap pada angka tepat 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <summary><h3>B. Soal campuran akurasi, presisi, dan koreksi sistematis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Menggabungkan analisis kuadran akurasi-presisi, koreksi kesalahan nol, rata-rata ulangan, dan setengah rentang dalam satu paket soal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menguji pengukuran dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Mendiagnosis data berbias vs data bersebaran acak</li>
+    <li>Menerapkan koreksi $x_{\text{benar}} = x_{\text{baca}} - e_0$ sebelum menghitung rata-rata</li>
+    <li>Menentukan $\bar{x} \pm \Delta x$ dan persen galat terhadap acuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ujian pengukuran dan ketelitian mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Satu gambaran yang hanya dibahas di sini: soal ujian dikerjakan dari konversi yang paling dikuasai. Dari gambaran itu pembaca melihat wujud nyata pemeriksaan hasil pekerjaan tentang Soal cepat dalam bab ini.</p>
+  <p>Jika seluruh data mentah memiliki kesalahan nol $e_0$, koreksi berlaku seragam sehingga $\bar{x}_{\text{benar}} = \bar{x}_{\text{mentah}} - e_0$, sementara sebaran $\Delta x_R$ tetap tidak berubah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Soal cepat berjalan runtut: diawali 930 cm, dan dibagi 100 kembali 9 m lebih 30 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Koreksi nilai mentah dengan $e_0$ (atau koreksi rata-ratanya). 2. Hitung $\bar{x}$ dan $\Delta x = \max(\Delta x_R, \frac{1}{2}\text{NST})$. 3. Hitung persen galat terhadap acuan dan cek irisan interval.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 930 cm, dan dibagi 100 kembali 9 m lebih 30 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Jangka sorong ($\text{NST } 0{,}01\text{ cm}$) punya $e_0 = +0{,}03\text{ cm}$. Tiga bacaan diameter silinder: $2{,}45; 2{,}47; 2{,}46\text{ cm}$. $\bar{x}_{\text{mentah}} = 2{,}46\text{ cm}$, terkoreksi $= 2{,}46 - 0{,}03 = 2{,}43\text{ cm}$, $\Delta x_R = 0{,}01\text{ cm} > 0{,}005\text{ cm}$. Dilaporkan $2{,}43 \pm 0{,}01\text{ cm}$. Latihan: Jika nilai acuan diameter $2{,}40\text{ cm}$, apakah hasil terkoreksi di atas konsisten dan berapa persen galatnya? Kunci: Selisih $0{,}03 > 0{,}01$ (masih ada sedikit deviasi $1{,}25\%$ di luar rentang).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Berfokus pada soal gabungan pengolahan data dan diagnostik galat; konteks cerita aplikasi dibahas pada Subbab 18C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
+  <p>Mengintegrasikan Bab 4, Bab 7, Bab 9, dan Bab 12 dalam satu alur analisis (JCGM 200:2012 VIM, §2.13–§2.17).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan $e_0$ ke nilai ketidakpastian $\Delta x_R$, padahal pergeseran konstanta hanya menggeser nilai rata-rata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Soal cerita terpadu toleransi dan ketidakpastian gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memecahkan studi kasus nyata yang menuntut perhitungan rambatan ketidakpastian dan keputusan lulus-tolak batas toleransi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung massa jenis atau luas beserta ketidakpastian gabungannya</li>
+    <li>Menguji hasil ukur berketidakpastian terhadap zona terima pasti toleransi</li>
+    <li>Menentukan apakah alat perlu diganti ke resolusi lebih tinggi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keputusan lulus-tolak yang sah harus memeriksa apakah seluruh rentang $[x - \Delta x,\, x + \Delta x]$ berada di dalam batas spesifikasi $[B_{\text{bawah}},\, B_{\text{atas}}]$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung besaran turunan beserta $\Delta$-nya (Subbab 15B–15C). 2. Hitung batas toleransi (Subbab 13A atau 13E). 3. Bandingkan kedua interval untuk mengambil keputusan pasti, ragu, atau tolak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pelat persegi panjang berspesifikasi luas $60{,}0 \pm 3{,}0\text{ cm}^2$ ($57{,}0\text{–}63{,}0\text{ cm}^2$). Pengukuran memberi $p = 10{,}0 \pm 0{,}1\text{ cm}$ ($1\%$) dan $l = 5{,}80 \pm 0{,}05\text{ cm}$ ($0{,}86\%$). Luas $A = 58{,}0\text{ cm}^2$ dengan total ketidakpastian $1{,}86\% \to \Delta A \approx 1{,}1\text{ cm}^2$ (dibulatkan $1\text{ cm}^2$ atau $1{,}1\text{ cm}^2$). Rentang ukur $[56{,}9;\, 59{,}1]\text{ cm}^2$ sedikit menyentuh bawah $57{,}0\text{ cm}^2$ (zona ragu-ragu!). Latihan: Jika $l$ terukur $5{,}90 \pm 0{,}05\text{ cm}$ ($0{,}85\%$), apakah pelat pasti lulus toleransi $57{,}0\text{–}63{,}0\text{ cm}^2$? Kunci: $A = 59{,}0\text{ cm}^2$, $\Delta A \approx 1{,}1\text{ cm}^2$, rentang $[57{,}9;\, 60{,}1]\text{ cm}^2$ seluruhnya di dalam $[57{,}0;\, 63{,}0]$ — pasti lulus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyatukan Bab 13 dan Bab 15 sebagai puncak kemampuan analisis terapan dalam Buku 37.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kemampuan hitung Bab 15 dengan keputusan mutu teknik Bab 13 (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek nilai tengah $58{,}0\text{ cm}^2$ tanpa menyadari batas bawah rentang ukurnya ($56{,}9\text{ cm}^2$) berisiko melanggar spesifikasi $57{,}0\text{ cm}^2$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik verifikasi jawaban: orde besar, satuan, dan pembulatan akhir</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan daftar periksa empat tahap untuk memverifikasi keabsahan jawaban ujian atau laporan sebelum dikumpulkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan orde besar dan kewajaran fisis</li>
+    <li>Pemeriksaan konsistensi satuan dan pengerjaan balik</li>
+    <li>Pemeriksaan keselarasan desimal $x$ dan $\Delta x$ serta angka penting</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jawaban akhir yang terverifikasi lolos empat uji: (1) wajar secara fisis, (2) satuannya benar, (3) digit cadangan terjaga hingga akhir, (4) desimal nilai selaras dengan $\Delta x$ atau AP.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji orde besar jawaban terhadap intuisi nyata. 2. Lakukan pengerjaan balik singkat. 3. Pastikan jumlah AP/desimal sesuai aturan operasi terakhir. 4. Cek penulisan satuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jawaban tertulis <code>$V = 124{,}832 \pm 0{,}5\text{ mL}$</code>. Uji 4 tahap langsung menangkap inkonsistensi desimal ($3$ desimal vs $1$ desimal pada $\Delta V$), sehingga dikoreksi menjadi <code>$124{,}8 \pm 0{,}5\text{ mL}$</code>. Latihan: Verifikasi jawaban luas lingkaran <code>$r = 3{,}5\text{ cm}$</code>, <code>$L = \pi r^2 = 38{,}4845\text{ cm}^2$</code>: apa perbaikannya? Kunci: <code>$r$</code> memiliki $2$ AP ($\pi$ eksak/konstanta), sehingga hasilnya wajib dibulatkan ke $2$ AP menjadi <code>$38\text{ cm}^2$</code>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus teknik verifikasi mandiri pada tahap penyelesaian akhir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh kaidah verifikasi dari Bab 5, Bab 6, Bab 12, dan Bab 17 (Flowers dkk., Chemistry 2e, OpenStax, 2019, §1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan hasil mentah layar kalkulator ($38{,}4845$) sebagai jawaban akhir pengukuran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menjelaskan strategi pemilihan alat dan metode ukur terbaik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi dan membenarkan pilihan alat, jumlah ulangan, serta metode koreksi terbaik untuk kasus baru yang belum pernah ditemui.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sintesis pemilihan instrumen berbasis rentang, NST, dan toleransi</li>
+    <li>Strategi meredam galat sistematis vs acak sesuai kasus</li>
+    <li>Persiapan menjembatani ke Rumpun 09 (Penalaran &amp; Olimpiade Aritmatika)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi pengukuran optimal memilih instrumen dengan $\text{NST} \le \frac{1}{5}T$, mengkalibrasi titik nol, mengendalikan lingkungan, dan mengulang secukupnya hingga $\Delta x_R$ terkendali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi jenis besaran dan toleransi yang disyaratkan. 2. Tentukan NST maksimum dan pilih instrumen. 3. Rancang langkah nol/tare dan kontrol paralaks. 4. Tetapkan jumlah ulangan serta cara pelaporan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk memverifikasi ketebalan kertas HVS ($\approx 0{,}10\text{ mm}$ per lembar) memakai penggaris biasa ($\text{NST } 1\text{ mm}$), strategi terbaik ialah menumpuk $100$ lembar ($\approx 10{,}0\text{ mm} \pm 0{,}5\text{ mm}$) lalu membagi $100$ (eksak), menghasilkan $0{,}100 \pm 0{,}005\text{ mm}$! Latihan: Rancang strategi serupa untuk menimbang massa $1$ butir beras ($\approx 0{,}02\text{ g}$) jika hanya tersedia neraca digital berdaya baca $0{,}1\text{ g}$. Kunci: Timbang $100$ butir beras sekaligus (mis. $2{,}0 \pm 0{,}1\text{ g}$), lalu bagi $100$ (eksak) untuk memperoleh $0{,}020 \pm 0{,}001\text{ g}$ per butir.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 37 secara utuh dan menjadi pengantar penalaran kreatif pada Rumpun 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh Buku 37 dan menjembatani ke Rumpun 09 (*Penalaran &amp; Olimpiade Aritmatika*) pada cabang Aritmatika (Urone &amp; Hinrichs, College Physics 2e, OpenStax, 2022, §1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerah mengatakan 'tidak bisa diukur' ketika benda kecil dapat diukur secara presisi melalui metode kelipatan $N$ objek identik.</p>
 
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Flowers, P., Theopold, K., Langley, R., &amp; Robinson, W. R. (2019). <em>Chemistry 2e</em> (&sect;1.5 Measurement Uncertainty, Accuracy, and Precision). Houston, TX: OpenStax, Rice University. <a href="https://openstax.org/details/books/chemistry-2e">https://openstax.org/details/books/chemistry-2e</a></li>
+  <li>Inabuy, V., Sutia, C., Maryana, O. F. T., Hardanie, B. D., &amp; Lestari, S. H. (2021). <em>Ilmu Pengetahuan Alam untuk SMP Kelas VII</em> (Bab 1: Hakikat Ilmu Sains dan Metode Ilmiah). Jakarta: Pusat Kurikulum dan Perbukuan, Kemendikbudristek. <a href="https://buku.kemendikdasmen.go.id">https://buku.kemendikdasmen.go.id</a></li>
+  <li>Joint Committee for Guides in Metrology (JCGM) / BIPM. (2012). <em>International Vocabulary of Metrology &mdash; Basic and General Concepts and Associated Terms (VIM)</em> (ed. ke-3, JCGM 200:2012). S&egrave;vres: BIPM. <a href="https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf">https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf</a></li>
+  <li>Urone, P. P., &amp; Hinrichs, R. (2022). <em>College Physics 2e</em> (&sect;1.2 Physical Quantities and Units; &sect;1.3 Accuracy, Precision, and Significant Figures; &sect;1.4 Approximation). Houston, TX: OpenStax, Rice University. <a href="https://openstax.org/details/books/college-physics-2e">https://openstax.org/details/books/college-physics-2e</a></li>
+</ul>
