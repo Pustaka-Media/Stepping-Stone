@@ -1,6 +1,6 @@
 <h1>Analisis Real untuk Kalkulus</h1>
 
-<p><strong>Catatan:</strong> Batas: landasan analisis real yang dipakai kalkulus — limit epsilon-delta, kekontinuan, integral Riemann, dan konvergensi; aksioma lapangan abstrak menjadi milik Aljabar rumpun 04 dan analisis fungsi kompleks menjadi milik Aljabar Buku 10.</p>
+<p><strong>Catatan:</strong> Batas: landasan analisis real yang dipakai kalkulus - limit epsilon-delta, kekontinuan, integral Riemann, dan konvergensi; aksioma lapangan abstrak menjadi milik Aljabar rumpun 04 dan analisis fungsi kompleks menjadi milik Aljabar Buku 10.</p>
 
 <h2>Daftar Bab Buku 39</h2>
 
@@ -29,7 +29,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan rasional memiliki lubang: himpunan bilangan rasional yang kuadratnya kurang dari dua tidak memiliki batas atas terkecil di dalam rasional. Konstruksi bilangan real menutup lubang itu sehingga setiap himpunan terbatas atas memiliki supremum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan satu lubang pada rasional, hubungkan dengan kebutuhan supremum, lalu nyatakan perlunya konstruksi.</p>
+  <ol>
+    <li>Tunjukkan satu lubang pada rasional, hubungkan dengan kebutuhan supremum.</li>
+    <li>Nyatakan perlunya konstruksi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: himpunan rasional dengan kuadrat kurang dari dua tidak memiliki batas atas terkecil di dalam rasional. Latihan: tunjukkan lubang serupa untuk himpunan rasional yang kuadratnya kurang dari tiga.</p>
   <h4>Batas Cakupan</h4>
@@ -57,7 +60,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Potongan Dedekind adalah himpunan bagian bilangan rasional yang tertutup ke bawah, tidak kosong, bukan seluruh rasional, dan tidak memiliki unsur terbesar. Setiap potongan itu kemudian disebut satu bilangan real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa keempat syaratnya pada satu himpunan, lalu tentukan apakah himpunan itu potongan.</p>
+  <ol>
+    <li>Periksa keempat syaratnya pada satu himpunan.</li>
+    <li>Tentukan apakah himpunan itu potongan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: himpunan rasional yang kurang dari nol merupakan potongan, sedangkan himpunan rasional yang kurang dari atau sama dengan nol bukan potongan karena memiliki unsur terbesar. Latihan: periksa himpunan rasional yang kuadratnya kurang dari dua.</p>
   <h4>Batas Cakupan</h4>
@@ -85,7 +91,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan didefinisikan melalui himpunan bagian, sedangkan penjumlahan didefinisikan dengan menjumlahkan anggotanya. Perkalian menuntut penanganan tanda karena potongan dapat bernilai negatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan urutannya lewat relasi himpunan bagian, susun operasinya, lalu periksa bahwa hasilnya tetap potongan.</p>
+  <ol>
+    <li>Tetapkan urutannya lewat relasi himpunan bagian, susun operasinya.</li>
+    <li>Periksa bahwa hasilnya tetap potongan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: potongan yang menyatakan nol ditambah potongan apa pun menghasilkan potongan itu sendiri. Latihan: periksa apakah hasil penjumlahan dua potongan tetap tertutup ke bawah.</p>
   <h4>Batas Cakupan</h4>
@@ -113,7 +122,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Aksioma kelengkapan menyatakan bahwa setiap himpunan bilangan real tak kosong yang terbatas atas memiliki batas atas terkecil di dalam bilangan real. Aksioma itu yang membedakan bilangan real dari bilangan rasional.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil himpunan terbatas atas, tuntut adanya supremum, lalu hubungkan dengan sifat yang gagal pada rasional.</p>
+  <ol>
+    <li>Ambil himpunan terbatas atas, tuntut adanya supremum.</li>
+    <li>Hubungkan dengan sifat yang gagal pada rasional.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: himpunan bilangan real yang kurang dari akar dua memiliki supremum akar dua itu sendiri. Latihan: tentukan supremum himpunan bilangan real yang kurang dari lima.</p>
   <h4>Batas Cakupan</h4>
@@ -141,7 +153,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dari kelengkapan mengalir sifat Archimedes, kerapatan bilangan rasional, dan keberadaan akar kuadrat setiap bilangan positif. Ketiga konsekuensi itu dipakai pada bab-bab berikutnya tanpa dibangun ulang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunkan satu konsekuensi sebagai contoh, lalu catat keduanya yang lain beserta tempat pemakaiannya.</p>
+  <ol>
+    <li>Turunkan satu konsekuensi sebagai contoh.</li>
+    <li>Catat keduanya yang lain beserta tempat pemakaiannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: keberadaan akar dua dibuktikan dari kelengkapan, bukan diandaikan. Latihan: sebutkan tempat sifat Archimedes dipakai pada Bab 2.</p>
   <h4>Batas Cakupan</h4>
@@ -169,7 +184,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembuktian melingkar terjadi bila suatu sifat dipakai untuk membuktikan sifat lain yang menjadi dasarnya. Pencegahan dilakukan dengan mencatat urutan ketergantungan dan hanya merujuk hasil yang sudah dibuktikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar hasil yang sudah terbukti, periksa rujukan tiap langkah, lalu susun urutan yang tidak melingkar.</p>
+  <ol>
+    <li>Daftar hasil yang sudah terbukti, periksa rujukan tiap langkah.</li>
+    <li>Susun urutan yang tidak melingkar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memakai teorema nilai antara untuk membuktikan kelengkapan merupakan pembuktian melingkar. Latihan: periksa apakah bukti keberadaan akar dua pada Subbab E melingkar.</p>
   <h4>Batas Cakupan</h4>
@@ -206,7 +224,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat Archimedes menyatakan bahwa untuk setiap bilangan real ada bilangan asli yang lebih besar. Sifat itu menjamin tidak ada bilangan real yang lebih besar daripada semua bilangan asli.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu bilangan real, tunjukkan adanya bilangan asli yang melebihinya, lalu jelaskan akibatnya.</p>
+  <ol>
+    <li>Ambil satu bilangan real, tunjukkan adanya bilangan asli yang melebihinya.</li>
+    <li>Jelaskan akibatnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk bilangan real 1000 ada bilangan asli 1001 yang lebih besar. Latihan: tunjukkan bilangan asli yang melebihi sejuta.</p>
   <h4>Batas Cakupan</h4>
@@ -234,7 +255,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penurunan dilakukan dengan mengandaikan adanya bilangan real yang melebihi semua bilangan asli, lalu memakai supremum himpunan bilangan asli untuk memperoleh pertentangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Andaikan kebalikannya, ambil supremumnya, turunkan pertentangan, lalu simpulkan sifat Archimedes.</p>
+  <ol>
+    <li>Andaikan kebalikannya, ambil supremumnya, turunkan pertentangan.</li>
+    <li>Simpulkan sifat Archimedes.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: andaikan bilangan real x melebihi semua bilangan asli, maka x dikurangi satu masih batas atas yang lebih kecil. Latihan: susun pertentangan serupa untuk himpunan bilangan asli itu sendiri.</p>
   <h4>Batas Cakupan</h4>
@@ -262,7 +286,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembuktian kerapatan memakai sifat Archimedes untuk memilih penyebut yang cukup besar, lalu memilih pembilang terkecil yang menempatkan pecahannya di antara kedua bilangan real itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil dua bilangan real berjarak positif, pilih penyebut dengan Archimedes, tentukan pembilangnya, lalu periksa ketaksamaannya.</p>
+  <ol>
+    <li>Ambil dua bilangan real berjarak positif, pilih penyebut dengan Archimedes, tentukan pembilangnya.</li>
+    <li>Periksa ketaksamaannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: di antara 1,4142 dan 1,4143 terdapat pecahan dengan penyebut besar seperti 14142/10000. Latihan: cari satu rasional di antara 2 dan 2,001.</p>
   <h4>Batas Cakupan</h4>
@@ -290,7 +317,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kerapatan menjamin bahwa setiap bilangan real dapat dihampiri bilangan rasional dengan galat sekecil apa pun. Jaminan itu menjadi dasar penulisan desimal dan perhitungan numerik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu bilangan real dan satu toleransi, gunakan kerapatan untuk memilih rasionalnya, lalu periksa galatnya.</p>
+  <ol>
+    <li>Ambil satu bilangan real dan satu toleransi, gunakan kerapatan untuk memilih rasionalnya.</li>
+    <li>Periksa galatnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: akar dua dapat dihampiri 1,4142 dengan galat kurang dari 0,00002. Latihan: hampiri akar tiga dengan galat kurang dari 0,001.</p>
   <h4>Batas Cakupan</h4>
@@ -318,7 +348,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kerapatan dipakai untuk memilih titik rasional di dalam selang, sedangkan Archimedes dipakai untuk memilih indeks yang cukup besar. Keduanya muncul berulang pada bukti limit dan kekontinuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai hasil yang tersedia, hubungkan dengan bab pemakainya, lalu catat bentuk pemakaiannya.</p>
+  <ol>
+    <li>Tandai hasil yang tersedia, hubungkan dengan bab pemakainya.</li>
+    <li>Catat bentuk pemakaiannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Archimedes dipakai memilih indeks sehingga suku barisan masuk ke dalam selang epsilon. Latihan: sebutkan bentuk pemakaian kerapatan pada bukti kekontinuan.</p>
   <h4>Batas Cakupan</h4>
@@ -355,7 +388,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Definisi limit menuntut bahwa untuk setiap epsilon positif ada delta positif sedemikian rupa sehingga setiap titik dekat titik limit dengan jarak kurang dari delta memberi nilai fungsi dekat nilai limit dengan jarak kurang dari epsilon.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis urutan kuantornya, tandai peubah yang boleh bergantung pada peubah lain, lalu periksa ketergantungannya.</p>
+  <ol>
+    <li>Tulis urutan kuantornya, tandai peubah yang boleh bergantung pada peubah lain.</li>
+    <li>Periksa ketergantungannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada fungsi linear, delta dapat dipilih sebesar epsilon dibagi kemiringannya. Latihan: tentukan ketergantungan delta pada epsilon untuk fungsi kuadrat di titik satu.</p>
   <h4>Batas Cakupan</h4>
@@ -383,7 +419,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemilihan delta dinyatakan sah bila ekspresi yang hendak dibatasi memang lebih kecil daripada epsilon untuk semua titik yang memenuhi syarat jaraknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Taksir ekspresinya, pilih delta yang membuat taksirannya lebih kecil daripada epsilon, lalu periksa untuk semua titik.</p>
+  <ol>
+    <li>Taksir ekspresinya, pilih delta yang membuat taksirannya lebih kecil daripada epsilon.</li>
+    <li>Periksa untuk semua titik.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk fungsi dengan nilai mutlak, memilih delta sebesar epsilon bekerja langsung. Latihan: pilih delta untuk fungsi yang ekspresinya memuat kuadrat jarak.</p>
   <h4>Batas Cakupan</h4>
@@ -411,7 +450,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penolakan definisi menukar urutan kuantornya: ada epsilon positif sehingga untuk setiap delta positif terdapat titik dekat titik limit yang nilainya tetap jauh dari nilai limit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tukar kuantornya satu per satu, periksa hasilnya, lalu susun contoh yang memenuhi penolakan itu.</p>
+  <ol>
+    <li>Tukar kuantornya satu per satu, periksa hasilnya.</li>
+    <li>Susun contoh yang memenuhi penolakan itu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi yang melompat di satu titik menolak definisi limit karena ada epsilon yang tidak dapat dipenuhi. Latihan: tuliskan penolakan untuk kekontinuan di satu titik.</p>
   <h4>Batas Cakupan</h4>
@@ -439,7 +481,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Definisi menuntut berlakunya pernyataan untuk setiap epsilon positif, bukan untuk satu nilai tertentu. Memakai satu epsilon tetap membuat buktinya tidak sah meskipun hasilnya benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah epsilon dinyatakan sebarang, telusuri pemakaiannya, lalu pastikan tidak ada nilai khusus yang disisipkan.</p>
+  <ol>
+    <li>Periksa apakah epsilon dinyatakan sebarang, telusuri pemakaiannya.</li>
+    <li>Pastikan tidak ada nilai khusus yang disisipkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bukti yang memulai dengan mengambil epsilon sama dengan satu hanya membuktikan satu kasus. Latihan: perbaiki bukti semacam itu untuk fungsi linear.</p>
   <h4>Batas Cakupan</h4>
@@ -467,7 +512,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekontinuan di satu titik menuntut limit di titik itu ada dan nilainya sama dengan nilai fungsi di titik tersebut. Karena itu definisi limit menjadi prasyarat bagi definisi kekontinuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis definisi limitnya, tambahkan syarat nilai fungsinya, lalu simpulkan definisi kekontinuannya.</p>
+  <ol>
+    <li>Tulis definisi limitnya, tambahkan syarat nilai fungsinya.</li>
+    <li>Simpulkan definisi kekontinuannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi yang limitnya ada tetapi nilainya berbeda di titik itu tidak kontinu di titik tersebut. Latihan: tentukan apakah fungsi yang tidak terdefinisi di satu titik dapat kontinu di titik itu.</p>
   <h4>Batas Cakupan</h4>
@@ -504,7 +552,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas atas adalah bilangan yang tidak lebih kecil daripada semua anggota himpunan, sedangkan batas atas terkecil adalah yang paling kecil di antara batas atas itu. Nilainya tunggal bila ada.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan satu batas atas, bandingkan dengan batas atas lain, lalu tetapkan yang terkecil beserta ketunggalannya.</p>
+  <ol>
+    <li>Tunjukkan satu batas atas, bandingkan dengan batas atas lain.</li>
+    <li>Tetapkan yang terkecil beserta ketunggalannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: himpunan bilangan berbentuk satu dikurangi satu per n memiliki batas atas satu, dan satu itu juga batas atas terkecilnya. Latihan: tentukan supremum himpunan bilangan berbentuk satu per n.</p>
   <h4>Batas Cakupan</h4>
@@ -532,7 +583,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Suatu bilangan adalah supremum bila ia batas atas dan untuk setiap epsilon positif ada anggota himpunan yang lebih besar daripada bilangan itu dikurangi epsilon. Sifat itu dipakai sebagai alat bukti baku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan batas atasnya, lalu untuk setiap epsilon tunjukkan adanya anggota yang melewati bilangan itu dikurangi epsilon.</p>
+  <ol>
+    <li>Tunjukkan batas atasnya.</li>
+    <li>Untuk setiap epsilon tunjukkan adanya anggota yang melewati bilangan itu dikurangi epsilon.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membuktikan satu sebagai supremum himpunan satu dikurangi satu per n menuntut pemilihan n yang cukup besar. Latihan: buktikan supremum himpunan satu per n adalah satu.</p>
   <h4>Batas Cakupan</h4>
@@ -560,7 +614,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Infimum adalah batas bawah terbesar, dan nilainya dapat diperoleh dari supremum himpunan yang dicerminkan tandanya. Karena itu bukti tentang infimum biasanya dipindahkan menjadi bukti tentang supremum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cerminkan himpunannya, cari supremumnya, lalu kembalikan tandanya untuk memperoleh infimum.</p>
+  <ol>
+    <li>Cerminkan himpunannya, cari supremumnya.</li>
+    <li>Kembalikan tandanya untuk memperoleh infimum.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: infimum himpunan satu per n adalah nol, diperoleh dari supremum himpunan negatifnya. Latihan: tentukan infimum himpunan bilangan berbentuk satu ditambah satu per n.</p>
   <h4>Batas Cakupan</h4>
@@ -588,7 +645,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keluarga selang tertutup yang bersarang memiliki paling sedikit satu titik persekutuan. Jaminan itu diperoleh dengan mengambil supremum titik ujung kirinya dan menunjukkan bahwa titik itu berada di semua selang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil titik ujung kirinya, tunjukkan himpunannya terbatas atas, ambil supremumnya, lalu periksa keanggotaannya di setiap selang.</p>
+  <ol>
+    <li>Ambil titik ujung kirinya, tunjukkan himpunannya terbatas atas, ambil supremumnya.</li>
+    <li>Periksa keanggotaannya di setiap selang.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: selang tertutup dari nol sampai satu per n bersarang dan berpotongan di nol. Latihan: periksa apakah selang terbuka dengan bentuk sama tetap berpotongan.</p>
   <h4>Batas Cakupan</h4>
@@ -616,7 +676,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada keluarga selang terbuka yang panjangnya mengecil menuju nol, titik persekutuannya dapat hilang karena titik ujungnya tidak termasuk. Perbandingan itu menunjukkan bahwa syarat tertutup tidak dapat diabaikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil contoh selang terbuka bersarang, periksa titik persekutuannya, lalu bandingkan dengan kasus tertutup.</p>
+  <ol>
+    <li>Ambil contoh selang terbuka bersarang, periksa titik persekutuannya.</li>
+    <li>Bandingkan dengan kasus tertutup.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: selang terbuka dari nol sampai satu per n tidak memiliki titik persekutuan karena nol tidak termasuk. Latihan: berikan contoh lain dengan titik persekutuan tunggal.</p>
   <h4>Batas Cakupan</h4>
@@ -653,7 +716,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi disebut kontinu pada selang tertutup bila ia kontinu di setiap titik dalamnya dan memenuhi syarat sepihak di kedua titik ujungnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kekontinuan di titik dalam, lalu periksa syarat sepihak di titik ujungnya.</p>
+  <ol>
+    <li>Periksa kekontinuan di titik dalam.</li>
+    <li>Periksa syarat sepihak di titik ujungnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi akar kontinu pada selang tertutup dari nol sampai satu karena syarat sepihaknya terpenuhi di nol. Latihan: periksa kekontinuan fungsi satu per x pada selang tertutup yang memuat nol.</p>
   <h4>Batas Cakupan</h4>
@@ -681,7 +747,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema nilai antara menyatakan bahwa fungsi kontinu pada selang tertutup mengambil setiap nilai di antara nilai di kedua ujungnya. Pembuktiannya memakai pembagian selang berulang sehingga diperoleh selang bersarang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil nilai sasaran, bagi dua selangnya berulang, pilih bagian yang memuat perubahan tanda, lalu gunakan titik persekutuannya.</p>
+  <ol>
+    <li>Ambil nilai sasaran, bagi dua selangnya berulang, pilih bagian yang memuat perubahan tanda.</li>
+    <li>Gunakan titik persekutuannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi pangkat tiga dikurangi fungsi dikurangi satu bernilai negatif di satu dan positif di dua sehingga akarnya terletak di antaranya. Latihan: tunjukkan akar fungsi pangkat tiga dikurangi dua berada di antara satu dan dua.</p>
   <h4>Batas Cakupan</h4>
@@ -709,7 +778,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema nilai ekstrem menyatakan bahwa fungsi kontinu pada selang tertutup terbatas dan mencapai nilai terbesar serta terkecilnya di dalam selang itu. Kedua syarat, yaitu kontinu dan selang tertutup terbatas, diperlukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan keterbatasannya, tunjukkan pencapaian nilai terbesarnya, lalu lakukan hal yang sama untuk nilai terkecil.</p>
+  <ol>
+    <li>Tunjukkan keterbatasannya, tunjukkan pencapaian nilai terbesarnya.</li>
+    <li>Lakukan hal yang sama untuk nilai terkecil.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi satu per x tidak mencapai maksimum pada selang terbuka nol sampai satu sehingga syarat selang tertutup diperlukan. Latihan: tentukan nilai terbesar fungsi kuadrat pada selang tertutup dari nol sampai dua.</p>
   <h4>Batas Cakupan</h4>
@@ -737,7 +809,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekontinuan seragam menuntut satu delta yang berlaku untuk semua titik pada selang, tidak bergantung pada titiknya. Pada selang tertutup terbatas, setiap fungsi kontinu otomatis kontinu seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan kedua definisinya, periksa ketergantungan delta pada titik, lalu gunakan teorema pada selang tertutup.</p>
+  <ol>
+    <li>Bandingkan kedua definisinya, periksa ketergantungan delta pada titik.</li>
+    <li>Gunakan teorema pada selang tertutup.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi satu per x kontinu tetapi tidak kontinu seragam pada selang terbuka nol sampai satu. Latihan: periksa kekontinuan seragam fungsi kuadrat pada selang tertutup dari nol sampai dua.</p>
   <h4>Batas Cakupan</h4>
@@ -765,7 +840,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema nilai antara dan teorema nilai ekstrem dibuktikan pada bab ini dengan memakai kelengkapan dan selang bersarang. Kelengkapan sendiri diterima dari Bab 1 sebagai aksioma hasil konstruksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar teoremanya, tandai statusnya, lalu susun urutan ketergantungannya.</p>
+  <ol>
+    <li>Daftar teoremanya, tandai statusnya.</li>
+    <li>Susun urutan ketergantungannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema nilai antara bergantung pada kelengkapan dan jaminan selang bersarang. Latihan: susun urutan ketergantungan untuk teorema nilai ekstrem.</p>
   <h4>Batas Cakupan</h4>
@@ -802,7 +880,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan disebut mengerut bila jarak dua hasilnya selalu tidak lebih besar daripada konstanta mengerut dikali jarak dua masukannya, dengan konstanta itu kurang dari satu. Akibatnya jarak hasil berulang mengecil menuju nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung nisbah jarak hasil terhadap jarak masukan, periksa apakah nisbahnya terbatas oleh konstanta kurang dari satu, lalu simpulkan.</p>
+  <ol>
+    <li>Hitung nisbah jarak hasil terhadap jarak masukan, periksa apakah nisbahnya terbatas oleh konstanta kurang dari satu.</li>
+    <li>Simpulkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: aturan satu ditambah satu per satu ditambah x memiliki konstanta mengerut sekitar 0,1716 pada lingkungan titik tetapnya. Latihan: periksa aturan setengah x ditambah satu.</p>
   <h4>Batas Cakupan</h4>
@@ -830,7 +911,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan iterasi aturan mengerut memiliki jarak antar suku yang mengecil mengikuti deret geometri. Karena itu barisannya bersifat Cauchy dan karenanya konvergen pada bilangan real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Taksir jarak antar suku berurutan, jumlahkan dengan deret geometri, lalu simpulkan sifat Cauchy-nya.</p>
+  <ol>
+    <li>Taksir jarak antar suku berurutan, jumlahkan dengan deret geometri.</li>
+    <li>Simpulkan sifat Cauchy-nya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: iterasi mulai dari satu memberi barisan 1; 1,5; 1,4; 1,4167; 1,4138 yang menuju akar dua. Latihan: hitung dua suku berikutnya.</p>
   <h4>Batas Cakupan</h4>
@@ -858,7 +942,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Limit barisan iterasi merupakan titik tetap aturan itu. Pembuktiannya memakai kekontinuan aturan sehingga limit dapat dipindahkan ke dalam aturan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil limit barisan iterasinya, gunakan kekontinuan aturannya, lalu tunjukkan bahwa limit itu memenuhi persamaan titik tetap.</p>
+  <ol>
+    <li>Ambil limit barisan iterasinya, gunakan kekontinuan aturannya.</li>
+    <li>Tunjukkan bahwa limit itu memenuhi persamaan titik tetap.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: limit barisan iterasi aturan yang disebut pada Subbab B adalah akar dua yang memenuhi persamaan titik tetapnya. Latihan: tentukan titik tetap aturan setengah x ditambah satu.</p>
   <h4>Batas Cakupan</h4>
@@ -886,7 +973,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketunggalan dibuktikan dengan mengandaikan adanya dua titik tetap, lalu memakai sifat mengerut untuk menunjukkan bahwa jaraknya harus lebih kecil daripada dirinya sendiri, suatu pertentangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Andaikan dua titik tetap berbeda, terapkan sifat mengerutnya, lalu tunjukkan pertentangannya.</p>
+  <ol>
+    <li>Andaikan dua titik tetap berbeda, terapkan sifat mengerutnya.</li>
+    <li>Tunjukkan pertentangannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dua titik tetap berbeda akan memberi jarak yang lebih kecil daripada dirinya sendiri sehingga keduanya harus sama. Latihan: susun bukti serupa untuk aturan yang konstanta mengerutnya setengah.</p>
   <h4>Batas Cakupan</h4>
@@ -914,7 +1004,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Galat setelah sejumlah langkah dapat ditaksir dari jarak dua suku berurutan dibagi satu dikurangi konstanta mengerutnya. Taksiran itu dipakai untuk menghentikan iterasi ketika ketelitian yang dikehendaki tercapai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung jarak dua suku terakhir, bagi dengan satu dikurangi konstanta mengerutnya, lalu bandingkan dengan toleransi.</p>
+  <ol>
+    <li>Hitung jarak dua suku terakhir, bagi dengan satu dikurangi konstanta mengerutnya.</li>
+    <li>Bandingkan dengan toleransi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: iterasi akar dua mencapai galat di bawah satu per sejuta setelah sekitar dua puluh langkah dengan konstanta mengerut 0,1716. Latihan: taksir jumlah langkah untuk galat satu per seribu.</p>
   <h4>Batas Cakupan</h4>
@@ -951,7 +1044,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Polinomial berderajat ganjil dengan koefisien terdepan positif bernilai negatif untuk bilangan sangat negatif dan positif untuk bilangan sangat positif. Karena itu tandanya berbeda di kedua ujung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa derajat dan koefisien terdepannya, tentukan tanda di kedua ujung, lalu simpulkan perbedaan tandanya.</p>
+  <ol>
+    <li>Periksa derajat dan koefisien terdepannya, tentukan tanda di kedua ujung.</li>
+    <li>Simpulkan perbedaan tandanya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: polinomial pangkat tiga dikurangi fungsi dikurangi satu bernilai negatif di satu dan positif di dua. Latihan: tentukan tanda di kedua ujung untuk polinomial pangkat tiga ditambah fungsi.</p>
   <h4>Batas Cakupan</h4>
@@ -979,7 +1075,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Karena tandanya berbeda di kedua ujung dan polinomialnya kontinu, teorema nilai antara menjamin adanya titik yang nilainya nol. Titik itu adalah akar real polinomialnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan perbedaan tandanya, gunakan kekontinuan polinomial, lalu terapkan teorema nilai antara.</p>
+  <ol>
+    <li>Tunjukkan perbedaan tandanya, gunakan kekontinuan polinomial.</li>
+    <li>Terapkan teorema nilai antara.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: polinomial pangkat tiga dikurangi fungsi dikurangi satu memiliki akar di antara satu dan dua. Latihan: tunjukkan keberadaan akar untuk polinomial pangkat lima dikurangi fungsi.</p>
   <h4>Batas Cakupan</h4>
@@ -1007,7 +1106,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penaksiran dilakukan dengan membagi selang yang memuat akar menjadi dua dan memilih bagian yang tandanya masih berlawanan. Setiap pembagian memperkecil panjang selang menjadi separuhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan selang awal bertanda berlawanan, bagi dua, pilih bagian yang mempertahankan perbedaan tanda, lalu ulangi.</p>
+  <ol>
+    <li>Tentukan selang awal bertanda berlawanan, bagi dua, pilih bagian yang mempertahankan perbedaan tanda.</li>
+    <li>Ulangi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: akar polinomial pangkat tiga dikurangi fungsi dikurangi satu terletak di antara 1,25 dan 1,375 setelah dua pembagian. Latihan: lanjutkan tiga pembagian berikutnya.</p>
   <h4>Batas Cakupan</h4>
@@ -1035,7 +1137,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Panjang selang setelah n pembagian adalah panjang awal dibagi dua pangkat n. Jumlah pembagian yang diperlukan ditentukan dengan membandingkan panjang itu terhadap toleransi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung panjang awal, tentukan n yang membuat panjangnya di bawah toleransi, lalu periksa hasilnya.</p>
+  <ol>
+    <li>Hitung panjang awal, tentukan n yang membuat panjangnya di bawah toleransi.</li>
+    <li>Periksa hasilnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: selang awal berpanjang satu mencapai panjang di bawah seperseribu setelah sepuluh pembagian. Latihan: hitung n untuk toleransi satu per sejuta.</p>
   <h4>Batas Cakupan</h4>
@@ -1063,7 +1168,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penaksiran ini hanya memberi letak satu akar real tanpa rumus eksaknya, dan tidak memberi informasi tentang akar kompleks. Untuk keperluan lain, metode lain diperlukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat hasil yang diperoleh, tandai yang tidak diperoleh, lalu hubungkan dengan kebutuhan lain.</p>
+  <ol>
+    <li>Catat hasil yang diperoleh, tandai yang tidak diperoleh.</li>
+    <li>Hubungkan dengan kebutuhan lain.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: penaksiran memberi letak akar tetapi tidak memberi nilai eksaknya dalam bentuk akar. Latihan: sebutkan dua hal yang tidak diberikan oleh penaksiran ini.</p>
   <h4>Batas Cakupan</h4>
@@ -1100,7 +1208,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketunggalan dibuktikan dengan mengandaikan dua nilai limit berbeda, lalu memakai dua lingkungan yang saling terpisah untuk memperoleh pertentangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Andaikan dua nilai limit, pilih dua lingkungan terpisah, gunakan definisinya, lalu tunjukkan pertentangannya.</p>
+  <ol>
+    <li>Andaikan dua nilai limit, pilih dua lingkungan terpisah, gunakan definisinya.</li>
+    <li>Tunjukkan pertentangannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dua nilai limit yang berjarak positif tidak dapat keduanya memenuhi definisi. Latihan: susun bukti ketunggalan limit barisan sebagai pembanding.</p>
   <h4>Batas Cakupan</h4>
@@ -1128,7 +1239,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembuktian sifat penjumlahan memakai ketaksamaan segitiga dengan membagi epsilon menjadi dua bagian. Sifat perkalian memerlukan pembatasan salah satu faktor lebih dahulu agar hasil kalinya kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Taksir selisihnya dengan ketaksamaan segitiga, bagi epsilon, lalu pilih delta terkecil yang memenuhi kedua bagian.</p>
+  <ol>
+    <li>Taksir selisihnya dengan ketaksamaan segitiga, bagi epsilon.</li>
+    <li>Pilih delta terkecil yang memenuhi kedua bagian.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pembuktian limit jumlah menuntut delta yang membuat masing-masing suku kurang dari setengah epsilon. Latihan: susun bukti serupa untuk limit selisih.</p>
   <h4>Batas Cakupan</h4>
@@ -1156,7 +1270,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Limit mempertahankan ketaksamaan tak tegas, dan fungsi yang terapit dua fungsi lain yang limitnya sama memiliki limit yang sama pula. Kedua sifat itu dibuktikan langsung dari definisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun ketiga ketaksamaannya, gunakan definisi pada kedua fungsi pengapit, lalu simpulkan limit fungsi yang diapitnya.</p>
+  <ol>
+    <li>Susun ketiga ketaksamaannya, gunakan definisi pada kedua fungsi pengapit.</li>
+    <li>Simpulkan limit fungsi yang diapitnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi yang nilainya di antara dua fungsi menuju nol juga menuju nol. Latihan: apit fungsi sinus dibagi peubah di sekitar nol.</p>
   <h4>Batas Cakupan</h4>
@@ -1184,7 +1301,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Limit komposisi dapat dipindahkan ke dalam fungsi luar bila fungsi luar kontinu di titik limit yang bersangkutan. Tanpa syarat itu, pemindahan tersebut tidak sah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kekontinuan fungsi luarnya, periksa nilai antara yang terlibat, lalu pindahkan limitnya bila syaratnya terpenuhi.</p>
+  <ol>
+    <li>Periksa kekontinuan fungsi luarnya, periksa nilai antara yang terlibat.</li>
+    <li>Pindahkan limitnya bila syaratnya terpenuhi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memindahkan limit ke dalam fungsi akar sah bila nilai limitnya positif. Latihan: tentukan syarat untuk fungsi luar berupa nilai mutlak.</p>
   <h4>Batas Cakupan</h4>
@@ -1212,7 +1332,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perhitungan limit yang sah menyebut teorema yang dipakai pada tiap langkah. Manipulasi aljabar tanpa rujukan membuat bukti tidak lengkap meskipun hasilnya benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis langkahnya, rujuk teoremanya, lalu periksa bahwa syarat tiap teorema terpenuhi.</p>
+  <ol>
+    <li>Tulis langkahnya, rujuk teoremanya.</li>
+    <li>Periksa bahwa syarat tiap teorema terpenuhi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: menghitung limit polinomial memakai sifat aritmetika dan kekontinuan polinomial secara bertahap. Latihan: hitung limit fungsi rasional dengan menyebut rujukannya.</p>
   <h4>Batas Cakupan</h4>
@@ -1249,7 +1372,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Turunan di satu titik adalah limit hasil bagi beda ketika jarak menuju nol. Fungsi disebut terdiferensiasi di titik itu bila limit tersebut ada dan berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun hasil bagi bedanya, sederhanakan, hitung limitnya, lalu simpulkan keterdiferensiatannya.</p>
+  <ol>
+    <li>Susun hasil bagi bedanya, sederhanakan, hitung limitnya.</li>
+    <li>Simpulkan keterdiferensiatannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: turunan fungsi kuadrat di titik satu diperoleh dari limit hasil bagi beda yang tereduksi menjadi dua. Latihan: hitung turunan fungsi pangkat tiga di titik dua dari definisinya.</p>
   <h4>Batas Cakupan</h4>
@@ -1277,7 +1403,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi yang terdiferensiasi di satu titik pasti kontinu di titik itu. Kebalikannya tidak berlaku, seperti ditunjukkan fungsi nilai mutlak di nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis selisih nilai fungsinya, nyatakan sebagai hasil bagi beda dikali jarak, lalu gunakan keterbatasan hasil baginya.</p>
+  <ol>
+    <li>Tulis selisih nilai fungsinya, nyatakan sebagai hasil bagi beda dikali jarak.</li>
+    <li>Gunakan keterbatasan hasil baginya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi nilai mutlak kontinu di nol tetapi tidak terdiferensiasi di sana. Latihan: tunjukkan fungsi tangga tidak terdiferensiasi di titik lompatannya.</p>
   <h4>Batas Cakupan</h4>
@@ -1305,7 +1434,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan turunan dibuktikan dengan menyusun hasil bagi beda dari bentuk yang bersangkutan, lalu memakai teorema limit. Aturan rantai menuntut penambahan dan pengurangan suku antara agar hasil bagi bedanya terurai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun hasil bagi bedanya, tambahkan suku antara bila perlu, hitung limitnya, lalu tulis aturannya.</p>
+  <ol>
+    <li>Susun hasil bagi bedanya, tambahkan suku antara bila perlu, hitung limitnya.</li>
+    <li>Tulis aturannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: aturan hasil kali muncul dari menambahkan dan mengurangi hasil kali antara di pembilangnya. Latihan: buktikan aturan turunan fungsi kebalikan.</p>
   <h4>Batas Cakupan</h4>
@@ -1333,7 +1465,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada titik dalam tempat fungsi mencapai nilai ekstrem lokal dan turunannya ada, turunannya harus nol. Syarat itu hanya perlu, karena turunan nol juga dapat terjadi tanpa ekstrem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bahwa titiknya di dalam selang, periksa turunannya ada, lalu gunakan syarat turunan nol sebagai syarat perlu.</p>
+  <ol>
+    <li>Periksa bahwa titiknya di dalam selang, periksa turunannya ada.</li>
+    <li>Gunakan syarat turunan nol sebagai syarat perlu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi pangkat tiga memiliki turunan nol di nol, tetapi titik itu bukan ekstrem. Latihan: periksa titik dengan turunan nol pada fungsi pangkat empat.</p>
   <h4>Batas Cakupan</h4>
@@ -1361,7 +1496,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Definisi turunan yang dipakai hanya berlaku di titik dalam selang dan hanya memberi nilai berhingga. Turunan tak hingga dan titik ujung selang tidak tercakup, sehingga keduanya perlu penanganan terpisah bila muncul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa letak titiknya, periksa keberhinggaan limitnya, lalu catat kasus yang tidak tercakup.</p>
+  <ol>
+    <li>Periksa letak titiknya, periksa keberhinggaan limitnya.</li>
+    <li>Catat kasus yang tidak tercakup.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi akar memiliki turunan tak hingga di nol sehingga definisi berhingga tidak berlaku di titik itu. Latihan: sebutkan dua kasus yang tidak tercakup definisi ini.</p>
   <h4>Batas Cakupan</h4>
@@ -1398,7 +1536,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema Rolle menyatakan bahwa fungsi kontinu pada selang tertutup, terdiferensiasi di dalamnya, dan bernilai sama di kedua ujungnya memiliki titik dengan turunan nol. Pembuktiannya memakai teorema nilai ekstrem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa ketiga syaratnya, gunakan teorema nilai ekstrem, lalu tunjukkan titik ekstremnya memberi turunan nol.</p>
+  <ol>
+    <li>Periksa ketiga syaratnya, gunakan teorema nilai ekstrem.</li>
+    <li>Tunjukkan titik ekstremnya memberi turunan nol.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi yang bernilai nol di nol dan di dua memiliki titik dengan turunan nol di antaranya. Latihan: tentukan titik itu untuk fungsi kuadrat yang sesuai.</p>
   <h4>Batas Cakupan</h4>
@@ -1426,7 +1567,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema nilai rata-rata dibuktikan dengan menyusun fungsi bantu berupa selisih fungsi asal dan garis potong kedua titik ujungnya. Fungsi bantu itu memenuhi syarat Rolle sehingga turunannya nol di suatu titik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun fungsi bantunya, periksa syarat Rolle, lalu terjemahkan kesimpulannya ke bentuk teorema nilai rata-rata.</p>
+  <ol>
+    <li>Susun fungsi bantunya, periksa syarat Rolle.</li>
+    <li>Terjemahkan kesimpulannya ke bentuk teorema nilai rata-rata.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi bantu untuk selang nol sampai dua memakai garis potong yang menghubungkan kedua nilai ujungnya. Latihan: susun fungsi bantu untuk selang satu sampai tiga.</p>
   <h4>Batas Cakupan</h4>
@@ -1454,7 +1598,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila turunan fungsi nol di seluruh selang, maka fungsi itu konstan. Buktinya memakai teorema nilai rata-rata pada dua titik sebarang di dalam selang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil dua titik sebarang, terapkan teorema nilai rata-rata, lalu simpulkan kesamaan nilainya.</p>
+  <ol>
+    <li>Ambil dua titik sebarang, terapkan teorema nilai rata-rata.</li>
+    <li>Simpulkan kesamaan nilainya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi yang turunannya nol di semua titik bernilai sama di setiap titik. Latihan: gunakan akibat ini untuk menunjukkan dua antiturunan hanya berbeda konstanta.</p>
   <h4>Batas Cakupan</h4>
@@ -1482,7 +1629,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Turunan yang positif di seluruh selang menjamin fungsi naik tegas, sedangkan turunan negatif menjamin fungsi turun tegas. Keduanya dibuktikan dengan teorema nilai rata-rata pada dua titik sebarang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil dua titik berurutan, terapkan teorema nilai rata-rata, lalu gunakan tanda turunannya untuk membandingkan nilainya.</p>
+  <ol>
+    <li>Ambil dua titik berurutan, terapkan teorema nilai rata-rata.</li>
+    <li>Gunakan tanda turunannya untuk membandingkan nilainya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi dengan turunan positif di semua titik bernilai lebih besar di titik yang lebih kanan. Latihan: tentukan kemonotonan fungsi kuadrat pada selang positif.</p>
   <h4>Batas Cakupan</h4>
@@ -1510,7 +1660,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema Rolle dan teorema nilai rata-rata dibuktikan pada bab ini. Keduanya bergantung pada teorema nilai ekstrem, yang bergantung pada kelengkapan, sehingga rantainya tetap linear dari bab pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar teoremanya, tandai statusnya, lalu susun urutan ketergantungannya sampai kelengkapan.</p>
+  <ol>
+    <li>Daftar teoremanya, tandai statusnya.</li>
+    <li>Susun urutan ketergantungannya sampai kelengkapan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema nilai rata-rata bergantung pada Rolle, yang bergantung pada nilai ekstrem dan kelengkapan. Latihan: susun rantai yang sama untuk akibat kemonotonan.</p>
   <h4>Batas Cakupan</h4>
@@ -1547,7 +1700,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan fungsi konvergen titik per titik bila di setiap titik nilai barisannya konvergen. Indeks yang diperlukan untuk mencapai ketelitian tertentu boleh bergantung pada titiknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu titik, tentukan barisan nilainya, lalu periksa kekonvergenannya beserta ketergantungan indeksnya.</p>
+  <ol>
+    <li>Ambil satu titik, tentukan barisan nilainya.</li>
+    <li>Periksa kekonvergenannya beserta ketergantungan indeksnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan fungsi pangkat n pada selang nol sampai satu konvergen titik per titik menuju nol di dalam selang dan satu di titik satu. Latihan: tentukan fungsi limitnya.</p>
   <h4>Batas Cakupan</h4>
@@ -1575,7 +1731,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan fungsi konvergen seragam bila satu indeks berlaku untuk semua titik pada selangnya. Ukurannya adalah supremum selisih antara fungsi dan limitnya, bukan selisih di satu titik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung supremum selisihnya, periksa apakah nilainya menuju nol, lalu bandingkan dengan kasus titik per titik.</p>
+  <ol>
+    <li>Hitung supremum selisihnya, periksa apakah nilainya menuju nol.</li>
+    <li>Bandingkan dengan kasus titik per titik.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan fungsi pangkat n pada selang nol sampai satu tidak konvergen seragam karena supremum selisihnya tetap satu. Latihan: periksa kekonvergenan seragam barisan itu pada selang nol sampai setengah.</p>
   <h4>Batas Cakupan</h4>
@@ -1603,7 +1762,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Limit seragam barisan fungsi kontinu tetap kontinu. Pembuktiannya memecah selisih nilai menjadi tiga suku dan memilih indeks yang berlaku untuk semua titik berkat keseragamannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pecah selisihnya menjadi tiga, pilih indeks dengan keseragaman, lalu pilih lingkungan titik yang cukup kecil.</p>
+  <ol>
+    <li>Pecah selisihnya menjadi tiga, pilih indeks dengan keseragaman.</li>
+    <li>Pilih lingkungan titik yang cukup kecil.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi limit barisan yang konvergen seragam pada selang tertutup tetap kontinu di setiap titiknya. Latihan: tunjukkan kekontinuan gagal pada contoh Subbab B.</p>
   <h4>Batas Cakupan</h4>
@@ -1631,7 +1793,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Uji praktis yang lazim adalah menghitung supremum selisih antara fungsi dan limitnya, lalu memeriksa apakah nilainya menuju nol. Bila ya, kekonvergenannya seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis fungsi limitnya, susun selisihnya, cari supremumnya, lalu periksa apakah nilainya menuju nol.</p>
+  <ol>
+    <li>Tulis fungsi limitnya, susun selisihnya, cari supremumnya.</li>
+    <li>Periksa apakah nilainya menuju nol.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: selisih fungsi pangkat n dan nol memiliki supremum satu sehingga tidak seragam. Latihan: periksa keseragaman barisan fungsi linear nol sampai satu per n.</p>
   <h4>Batas Cakupan</h4>
@@ -1659,7 +1824,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bab ini belum membahas penurunan dan pengintegralan per suku. Kedua hal itu menuntut syarat tambahan dan dibahas pada bab deret fungsi serta integrabilitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat hasil yang diperoleh, tandai yang belum, lalu hubungkan dengan bab pemakainya.</p>
+  <ol>
+    <li>Catat hasil yang diperoleh, tandai yang belum.</li>
+    <li>Hubungkan dengan bab pemakainya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: kekontinuan fungsi limit sudah diperoleh, sedangkan penurunan per suku belum. Latihan: sebutkan dua hal yang belum dibahas pada bab ini.</p>
   <h4>Batas Cakupan</h4>
@@ -1696,7 +1864,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret didefinisikan sebagai limit barisan jumlah bagiannya. Deret disebut konvergen bila limit itu ada dan berhingga, dan nilainya adalah limit tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun barisan jumlah bagiannya, hitung limitnya, lalu simpulkan kekonvergenan dan nilainya.</p>
+  <ol>
+    <li>Susun barisan jumlah bagiannya, hitung limitnya.</li>
+    <li>Simpulkan kekonvergenan dan nilainya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret satu per dua pangkat n memiliki jumlah bagian yang menuju satu sehingga nilainya satu. Latihan: hitung jumlah bagian keempat untuk memeriksa kecenderungannya.</p>
   <h4>Batas Cakupan</h4>
@@ -1724,7 +1895,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila deret konvergen, sukunya harus menuju nol. Kebalikannya tidak berlaku: deret harmonik memiliki suku menuju nol tetapi jumlahnya tidak berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa limit sukunya, bila tidak nol simpulkan divergen, bila nol lanjutkan dengan pemeriksaan lain.</p>
+  <ol>
+    <li>Periksa limit sukunya.</li>
+    <li>Bila tidak nol simpulkan divergen.</li>
+    <li>Bila nol lanjutkan dengan pemeriksaan lain.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret harmonik dengan sepuluh suku pertama berjumlah sekitar 2,9290 dan terus bertambah. Latihan: periksa syarat perlu untuk deret satu per akar n.</p>
   <h4>Batas Cakupan</h4>
@@ -1752,7 +1927,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk deret bersuku positif, perbandingan dengan deret yang kekonvergenannya sudah diketahui memberi kesimpulan langsung. Bila sukunya lebih kecil daripada deret konvergen, deretnya konvergen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih deret pembanding, tunjukkan ketaksamaan sukunya, lalu simpulkan kekonvergenannya.</p>
+  <ol>
+    <li>Pilih deret pembanding, tunjukkan ketaksamaan sukunya.</li>
+    <li>Simpulkan kekonvergenannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret satu per n kuadrat berjumlah sekitar 1,6449, sedangkan jumlah sepuluh suku pertamanya sekitar 1,5498. Latihan: bandingkan deret satu per n pangkat tiga dengan deret itu.</p>
   <h4>Batas Cakupan</h4>
@@ -1780,7 +1958,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret disebut konvergen mutlak bila deret nilai mutlak sukunya konvergen. Deret yang konvergen tetapi tidak mutlak disebut konvergen bersyarat, dan hanya pada deret semacam itu pengaturan ulang suku dapat mengubah nilainya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa deret nilai mutlaknya, tentukan jenis kekonvergenannya, lalu tentukan apakah pengaturan ulang suku dibolehkan.</p>
+  <ol>
+    <li>Periksa deret nilai mutlaknya, tentukan jenis kekonvergenannya.</li>
+    <li>Tentukan apakah pengaturan ulang suku dibolehkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret berganti tanda satu per n konvergen bersyarat sehingga nilai jumlahnya bergantung urutan sukunya. Latihan: tentukan jenis kekonvergenan deret berganti tanda satu per n kuadrat.</p>
   <h4>Batas Cakupan</h4>
@@ -1808,7 +1989,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret berganti tanda yang sukunya menurun menuju nol selalu konvergen. Sisa setelah sejumlah suku dibatasi oleh besar suku berikutnya sehingga ketelitian taksirannya mudah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pola tandanya, periksa suku yang menurun menuju nol, lalu taksir sisanya dengan suku berikutnya.</p>
+  <ol>
+    <li>Periksa pola tandanya, periksa suku yang menurun menuju nol.</li>
+    <li>Taksir sisanya dengan suku berikutnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret berganti tanda satu per n faktorial konvergen sangat cepat sehingga suku kesebelas sudah memberi ketelitian sekitar satu per seratus juta. Latihan: taksir sisa setelah lima suku.</p>
   <h4>Batas Cakupan</h4>
@@ -1845,7 +2029,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret fungsi adalah barisan jumlah bagiannya. Karena itu kekonvergenan seragam deret fungsi berarti kekonvergenan seragam barisan jumlah bagiannya, dan hasil bab sebelumnya dapat dipindahkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun barisan jumlah bagiannya, periksa keseragamannya, lalu pindahkan hasil yang berlaku.</p>
+  <ol>
+    <li>Susun barisan jumlah bagiannya, periksa keseragamannya.</li>
+    <li>Pindahkan hasil yang berlaku.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret pangkat dengan koefisien mengecil cepat memberi jumlah bagian yang konvergen seragam. Latihan: tulis jumlah bagian ketiga untuk deret satu per dua pangkat n kali fungsi pangkat n.</p>
   <h4>Batas Cakupan</h4>
@@ -1873,7 +2060,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Uji Weierstrass menyatakan bahwa bila setiap suku deret fungsi dibatasi oleh suku deret bilangan yang konvergen, maka deret fungsinya konvergen seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari batas tiap sukunya, tunjukkan deret batasnya konvergen, lalu simpulkan keseragamannya.</p>
+  <ol>
+    <li>Cari batas tiap sukunya, tunjukkan deret batasnya konvergen.</li>
+    <li>Simpulkan keseragamannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret fungsi dengan suku dibatasi satu per dua pangkat n konvergen seragam karena deret batasnya konvergen. Latihan: periksa syarat uji untuk deret dengan batas satu per n kuadrat.</p>
   <h4>Batas Cakupan</h4>
@@ -1901,7 +2091,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila setiap suku deret fungsi kontinu dan deretnya konvergen seragam, jumlahnya kontinu. Kesimpulan itu diperoleh dengan memindahkan limit ke dalam jumlah memakai keseragaman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kekontinuan tiap sukunya, periksa keseragamannya, lalu pindahkan limitnya ke dalam jumlah.</p>
+  <ol>
+    <li>Periksa kekontinuan tiap sukunya, periksa keseragamannya.</li>
+    <li>Pindahkan limitnya ke dalam jumlah.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: jumlah deret pangkat yang konvergen seragam pada selang tertutup di dalam jari-jarinya tetap kontinu. Latihan: periksa kekontinuan jumlah deret yang konvergen seragam pada selang nol sampai satu.</p>
   <h4>Batas Cakupan</h4>
@@ -1929,7 +2122,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Turunan per suku dibolehkan bila deret turunannya konvergen seragam pada selang dan deret aslinya konvergen di paling sedikit satu titik. Kedua syarat itu perlu dinyatakan bersama hipotesis selangnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa keseragaman deret turunannya, periksa konvergensi di satu titik, lalu simpulkan turunan per sukunya.</p>
+  <ol>
+    <li>Periksa keseragaman deret turunannya, periksa konvergensi di satu titik.</li>
+    <li>Simpulkan turunan per sukunya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret pangkat dapat diturunkan per suku di dalam jari-jari kekonvergenannya. Latihan: periksa syarat turunan per suku untuk deret dengan suku fungsi pangkat n dibagi n kuadrat.</p>
   <h4>Batas Cakupan</h4>
@@ -1957,7 +2153,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pengintegralan per suku dibolehkan bila deretnya konvergen seragam dan setiap sukunya kontinu. Keseragaman itulah yang membolehkan penukaran urutan limit dan integral.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa keseragamannya, periksa kekontinuan sukunya, lalu tukar urutan limit dan integralnya.</p>
+  <ol>
+    <li>Periksa keseragamannya, periksa kekontinuan sukunya.</li>
+    <li>Tukar urutan limit dan integralnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret pangkat dapat diintegralkan per suku di dalam jari-jarinya sehingga diperoleh deret antiturunannya. Latihan: tentukan syarat untuk mengintegralkan deret satu per n kuadrat kali fungsi pangkat n.</p>
   <h4>Batas Cakupan</h4>
@@ -1994,7 +2193,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Partisi membagi selang menjadi bagian-bagian. Jumlah bawah memakai infimum tiap bagian, sedangkan jumlah atas memakai supremumnya, sehingga jumlah bawah tidak pernah melebihi jumlah atas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun partisinya, tentukan infimum dan supremum tiap bagian, lalu hitung kedua jumlahnya.</p>
+  <ol>
+    <li>Susun partisinya, tentukan infimum dan supremum tiap bagian.</li>
+    <li>Hitung kedua jumlahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi identitas pada selang nol sampai satu dengan empat bagian memberi jumlah bawah 0,375 dan jumlah atas 0,625. Latihan: hitung kedua jumlah itu untuk fungsi kuadrat dengan empat bagian.</p>
   <h4>Batas Cakupan</h4>
@@ -2022,7 +2224,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Integral bawah adalah supremum semua jumlah bawah, sedangkan integral atas adalah infimum semua jumlah atas. Fungsi terintegralkan bila kedua nilai itu sama, dan nilai bersamanya menjadi integralnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung integral bawah dan atasnya, bandingkan, lalu simpulkan keterintegralkannya beserta nilainya.</p>
+  <ol>
+    <li>Hitung integral bawah dan atasnya, bandingkan.</li>
+    <li>Simpulkan keterintegralkannya beserta nilainya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi konstan bernilai dua pada selang nol sampai satu memiliki kedua nilai sama dengan dua. Latihan: tentukan integral bawah dan atas fungsi tangga sederhana.</p>
   <h4>Batas Cakupan</h4>
@@ -2050,7 +2255,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi terbatas terintegralkan bila untuk setiap epsilon positif ada partisi yang membuat selisih jumlah atas dan bawahnya kurang dari epsilon. Kriteria itu dipakai sebagai alat bukti utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil epsilon, pilih partisi yang membuat selisihnya kecil, lalu simpulkan keterintegralkannya.</p>
+  <ol>
+    <li>Ambil epsilon, pilih partisi yang membuat selisihnya kecil.</li>
+    <li>Simpulkan keterintegralkannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi kontinu pada selang tertutup memenuhi kriteria itu karena selisihnya dapat dibuat kecil dengan partisi cukup halus. Latihan: periksa kriteria untuk fungsi yang melompat di satu titik.</p>
   <h4>Batas Cakupan</h4>
@@ -2078,7 +2286,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi kontinu pada selang tertutup terintegralkan, demikian pula fungsi monoton. Fungsi dengan sejumlah hingga lompatan juga terintegralkan, sedangkan fungsi dengan lompatan tak hingga banyaknya perlu pemeriksaan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kelas fungsinya, tentukan apakah kriteria terpenuhi, lalu simpulkan keterintegralkannya.</p>
+  <ol>
+    <li>Periksa kelas fungsinya, tentukan apakah kriteria terpenuhi.</li>
+    <li>Simpulkan keterintegralkannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi tangga dengan dua nilai terintegralkan meskipun tidak kontinu. Latihan: periksa keterintegralkan fungsi yang melompat di setiap bilangan rasional.</p>
   <h4>Batas Cakupan</h4>
@@ -2106,7 +2317,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Integral bersifat linear, terbatas oleh panjang selang dikali batas fungsinya, dan mempertahankan ketaksamaan. Sifat-sifat itu dibuktikan dari definisi jumlah atas dan bawah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar sifatnya, tandai status pembuktiannya, lalu pakai sifat yang sudah terbukti.</p>
+  <ol>
+    <li>Daftar sifatnya, tandai status pembuktiannya.</li>
+    <li>Pakai sifat yang sudah terbukti.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: keterbatasan integral fungsi bernilai paling besar dua pada selang panjang satu memberi nilai paling besar dua. Latihan: buktikan sifat kelinearan untuk fungsi konstan.</p>
   <h4>Batas Cakupan</h4>
@@ -2143,7 +2357,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bagian pertama menyatakan bahwa fungsi akumulasi dari fungsi kontinu terdiferensiasi dan turunannya sama dengan fungsi aslinya. Pembuktiannya menaksir hasil bagi bedanya dengan nilai fungsi di titik itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun fungsi akumulasinya, taksir hasil bagi bedanya, gunakan kekontinuan fungsinya, lalu simpulkan turunannya.</p>
+  <ol>
+    <li>Susun fungsi akumulasinya, taksir hasil bagi bedanya, gunakan kekontinuan fungsinya.</li>
+    <li>Simpulkan turunannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi akumulasi dari fungsi identitas memiliki turunan yang sama dengan fungsi identitas itu. Latihan: tentukan turunan fungsi akumulasi dari fungsi kuadrat.</p>
   <h4>Batas Cakupan</h4>
@@ -2171,7 +2388,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bagian kedua menyatakan bahwa integral fungsi kontinu sama dengan selisih nilai antiturunannya di kedua ujung selang. Pembuktiannya memakai bagian pertama dan akibat bahwa dua antiturunan hanya berbeda konstanta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil antiturunannya, gunakan akibat selisih konstan, lalu hitung selisih nilai di kedua ujungnya.</p>
+  <ol>
+    <li>Ambil antiturunannya, gunakan akibat selisih konstan.</li>
+    <li>Hitung selisih nilai di kedua ujungnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integral fungsi identitas dari nol sampai satu bernilai setengah, sesuai selisih nilai antiturunannya. Latihan: hitung integral fungsi kuadrat dari nol sampai dua dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -2199,7 +2419,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema dasar kalkulus bergantung pada integrabilitas, kekontinuan, teorema nilai ekstrem, dan akhirnya kelengkapan. Penelusuran rantai itu menunjukkan bahwa hasil akhir kalkulus berdiri di atas aksioma pertama buku ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar teorema perantaranya, susun urutannya, lalu hubungkan dengan kelengkapan sebagai akarnya.</p>
+  <ol>
+    <li>Daftar teorema perantaranya, susun urutannya.</li>
+    <li>Hubungkan dengan kelengkapan sebagai akarnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bagian pertama bergantung pada kriteria keterintegralkan dan kekontinuan seragam pada selang tertutup. Latihan: susun rantai untuk bagian kedua.</p>
   <h4>Batas Cakupan</h4>
@@ -2227,7 +2450,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perhitungan integral dengan antiturunan menjadi sah karena teorema dasar kalkulus. Hasilnya diperiksa dengan menaksir nilainya lewat jumlah atas dan bawah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari antiturunannya, hitung selisihnya di kedua ujung, lalu periksa dengan taksiran jumlah.</p>
+  <ol>
+    <li>Cari antiturunannya, hitung selisihnya di kedua ujung.</li>
+    <li>Periksa dengan taksiran jumlah.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integral fungsi kuadrat dari nol sampai satu bernilai sepertiga, terletak antara jumlah bawah 0,21875 dan jumlah atas 0,46875 dengan empat bagian. Latihan: periksa integral fungsi identitas dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -2255,7 +2481,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema yang dibuktikan dibatasi pada fungsi kontinu di selang tertutup. Perluasan ke fungsi yang terintegralkan tetapi tidak kontinu hanya disebut sebagai catatan tanpa bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa syarat fungsinya, periksa selangnya, lalu tentukan apakah teoremanya berlaku.</p>
+  <ol>
+    <li>Periksa syarat fungsinya, periksa selangnya.</li>
+    <li>Tentukan apakah teoremanya berlaku.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi dengan satu lompatan masih terintegralkan, tetapi bagian pertama teorema tidak berlaku di titik lompatan. Latihan: sebutkan dua syarat yang tidak boleh dilanggar.</p>
   <h4>Batas Cakupan</h4>
@@ -2292,7 +2521,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menukar urutan dua kuantor mengubah arti pernyataan secara menyeluruh. Pernyataan dengan delta yang boleh bergantung pada epsilon tidak sama dengan pernyataan dengan delta yang berlaku untuk semua epsilon.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis pernyataannya, tandai urutan kuantornya, lalu periksa peubah mana yang boleh bergantung pada peubah lain.</p>
+  <ol>
+    <li>Tulis pernyataannya, tandai urutan kuantornya.</li>
+    <li>Periksa peubah mana yang boleh bergantung pada peubah lain.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: definisi kekontinuan seragam berbeda dari kekontinuan biasa justru pada urutan dua kuantornya. Latihan: tulis kedua definisi itu berdampingan.</p>
   <h4>Batas Cakupan</h4>
@@ -2320,7 +2552,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada satu bukti, epsilon harus dinyatakan sebarang di awal dan tidak boleh diganti nilai tertentu di tengah. Bila epsilon dibagi menjadi beberapa bagian, pembagiannya harus dijumlahkan kembali dengan benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan epsilon sebarang, catat setiap pembagiannya, lalu periksa jumlahnya kembali menjadi epsilon.</p>
+  <ol>
+    <li>Nyatakan epsilon sebarang, catat setiap pembagiannya.</li>
+    <li>Periksa jumlahnya kembali menjadi epsilon.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membagi epsilon menjadi dua untuk dua suku menuntut masing-masing suku kurang dari setengah epsilon. Latihan: periksa konsistensi epsilon pada bukti jumlah tiga suku.</p>
   <h4>Batas Cakupan</h4>
@@ -2348,7 +2583,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti yang mengandaikan kesimpulannya sendiri tidak sah karena tidak memberi informasi baru. Bukti tak langsung yang sah mengandaikan penolakan kesimpulan untuk memperoleh pertentangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis hipotesisnya, tulis kesimpulannya, lalu periksa bahwa yang diandaikan bukan kesimpulan itu sendiri.</p>
+  <ol>
+    <li>Tulis hipotesisnya, tulis kesimpulannya.</li>
+    <li>Periksa bahwa yang diandaikan bukan kesimpulan itu sendiri.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membuktikan ketunggalan dengan mengandaikan titiknya tunggal tidak membuktikan apa pun. Latihan: susun bukti tak langsung ketunggalan yang sah.</p>
   <h4>Batas Cakupan</h4>
@@ -2376,7 +2614,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekeliruan notasi lazim adalah memakai ketaksamaan tegas pada tempat yang menuntut tak tegas, atau menulis selang terbuka untuk himpunan yang memuat titik ujungnya. Ketelitian notasi menentukan kebenaran pernyataan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa setiap ketaksamaan, periksa keanggotaan titik ujungnya, lalu perbaiki notasinya.</p>
+  <ol>
+    <li>Periksa setiap ketaksamaan, periksa keanggotaan titik ujungnya.</li>
+    <li>Perbaiki notasinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: potongan Dedekind menuntut ketaksamaan tegas agar tidak memiliki unsur terbesar. Latihan: perbaiki notasi selang yang seharusnya memuat titik ujung kirinya.</p>
   <h4>Batas Cakupan</h4>
@@ -2404,7 +2645,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pernyataan berkuantor universal tidak dapat dibuktikan dengan beberapa contoh, tetapi dapat dibantah dengan satu contoh penyangkal. Pembedaan itu sering terlewat pada latihan bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bentuk pernyataannya, tentukan apakah contoh cukup, lalu susun bukti umum atau contoh penyangkal sesuai kebutuhan.</p>
+  <ol>
+    <li>Periksa bentuk pernyataannya, tentukan apakah contoh cukup.</li>
+    <li>Susun bukti umum atau contoh penyangkal sesuai kebutuhan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memeriksa keseragaman pada tiga fungsi tidak membuktikan keseragaman semua fungsi. Latihan: bantah satu pernyataan dengan contoh penyangkal.</p>
   <h4>Batas Cakupan</h4>
@@ -2441,7 +2685,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pola bukti supremum selalu terdiri atas dua langkah: menunjukkan bilangan itu batas atas, lalu menunjukkan tidak ada batas atas yang lebih kecil dengan memakai sifat epsilon.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan batas atasnya, ambil epsilon sebarang, pilih anggota himpunan yang melewati bilangan dikurangi epsilon, lalu simpulkan.</p>
+  <ol>
+    <li>Tunjukkan batas atasnya, ambil epsilon sebarang, pilih anggota himpunan yang melewati bilangan dikurangi epsilon.</li>
+    <li>Simpulkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membuktikan satu sebagai supremum himpunan satu dikurangi satu per n menuntut pemilihan n yang cukup besar. Latihan: buktikan supremum himpunan satu per n adalah satu.</p>
   <h4>Batas Cakupan</h4>
@@ -2469,7 +2716,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Klaim tentang infimum dipindahkan menjadi klaim tentang supremum himpunan yang dicerminkan tandanya. Pola itu menghindari penulisan ulang bukti yang serupa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cerminkan himpunannya, buktikan supremumnya dengan pola baku, lalu kembalikan tandanya.</p>
+  <ol>
+    <li>Cerminkan himpunannya, buktikan supremumnya dengan pola baku.</li>
+    <li>Kembalikan tandanya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: infimum himpunan satu per n adalah nol, dibuktikan lewat supremum himpunan negatifnya. Latihan: buktikan infimum himpunan satu ditambah satu per n adalah satu.</p>
   <h4>Batas Cakupan</h4>
@@ -2497,7 +2747,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Klaim kerapatan pada kasus konkret dibuktikan dengan memilih penyebut yang cukup besar, lalu memilih pembilang terkecil yang menempatkan pecahannya di antara kedua bilangan itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan kedua bilangannya, pilih penyebut dengan Archimedes, tentukan pembilangnya, lalu periksa ketaksamaannya.</p>
+  <ol>
+    <li>Tetapkan kedua bilangannya, pilih penyebut dengan Archimedes, tentukan pembilangnya.</li>
+    <li>Periksa ketaksamaannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: di antara akar dua dan akar dua ditambah seperseribu terdapat pecahan dengan penyebut seribu. Latihan: cari rasional di antara sepertiga dan 0,334.</p>
   <h4>Batas Cakupan</h4>
@@ -2525,7 +2778,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat Archimedes dipakai untuk memilih bilangan asli yang melebihi suatu bilangan real. Pemilihan itu menjadi langkah awal pada banyak bukti limit dan kerapatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan bilangan realnya, pilih bilangan asli yang melebihinya, lalu pakai pilihan itu pada langkah berikutnya.</p>
+  <ol>
+    <li>Tetapkan bilangan realnya, pilih bilangan asli yang melebihinya.</li>
+    <li>Pakai pilihan itu pada langkah berikutnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk membuktikan satu per n kurang dari seperseribu cukup dipilih n lebih besar daripada seribu. Latihan: pilih n yang membuat satu per n kurang dari satu per sejuta.</p>
   <h4>Batas Cakupan</h4>
@@ -2553,7 +2809,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan bukti supremum mencakup kelengkapan dua langkahnya, ketepatan urutan kuantornya, dan konsistensi pemakaian epsilon. Ketiga hal itu menangkap kekeliruan yang paling sering muncul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kedua langkahnya, periksa urutan kuantornya, lalu periksa konsistensi epsilonnya.</p>
+  <ol>
+    <li>Periksa kedua langkahnya, periksa urutan kuantornya.</li>
+    <li>Periksa konsistensi epsilonnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bukti yang hanya menunjukkan batas atas belum membuktikan supremum. Latihan: periksa bukti Latihan Subbab A dengan daftar ini.</p>
   <h4>Batas Cakupan</h4>
@@ -2590,7 +2849,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada fungsi linear, selisih nilai fungsi terhadap limitnya sebanding dengan jarak titiknya. Karena itu delta dapat dipilih sebesar epsilon dibagi kemiringannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Taksir selisihnya, pilih delta yang sesuai, lalu periksa bahwa syaratnya terpenuhi untuk semua titik.</p>
+  <ol>
+    <li>Taksir selisihnya, pilih delta yang sesuai.</li>
+    <li>Periksa bahwa syaratnya terpenuhi untuk semua titik.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi dua x ditambah satu menuju tiga di titik satu menuntut delta sebesar setengah epsilon. Latihan: buktikan limit fungsi tiga x dikurangi dua di titik dua.</p>
   <h4>Batas Cakupan</h4>
@@ -2618,7 +2880,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada fungsi kuadratik, selisihnya memuat faktor jarak dan faktor lain yang harus dibatasi. Pembatasan dilakukan dengan memilih delta lebih kecil daripada satu terlebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Batasi delta lebih dahulu, taksir faktor lainnya, lalu pilih delta akhir yang memenuhi epsilon.</p>
+  <ol>
+    <li>Batasi delta lebih dahulu, taksir faktor lainnya.</li>
+    <li>Pilih delta akhir yang memenuhi epsilon.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi kuadrat di titik satu menuntut pembatasan delta menjadi paling besar satu agar faktornya terbatas oleh tiga. Latihan: buktikan limit fungsi kuadrat di titik dua.</p>
   <h4>Batas Cakupan</h4>
@@ -2646,7 +2911,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekontinuan di satu titik dibuktikan dengan menunjukkan bahwa limit fungsinya di titik itu sama dengan nilai fungsinya. Buktinya memakai pola limit yang sama dengan tambahan pemeriksaan nilainya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan limitnya, periksa nilai fungsinya di titik itu, lalu bandingkan keduanya.</p>
+  <ol>
+    <li>Buktikan limitnya, periksa nilai fungsinya di titik itu.</li>
+    <li>Bandingkan keduanya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi nilai mutlak kontinu di nol meskipun tidak terdiferensiasi di sana. Latihan: buktikan kekontinuan fungsi akar di titik satu.</p>
   <h4>Batas Cakupan</h4>
@@ -2674,7 +2942,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketidakkontinuan dibuktikan dengan menolak definisi: memilih satu epsilon yang tidak dapat dipenuhi oleh delta mana pun, lalu menunjukkan titik penyangkalnya untuk setiap delta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih epsilon yang sesuai, ambil delta sebarang, tunjukkan titik penyangkalnya, lalu simpulkan ketidakkontinuannya.</p>
+  <ol>
+    <li>Pilih epsilon yang sesuai, ambil delta sebarang, tunjukkan titik penyangkalnya.</li>
+    <li>Simpulkan ketidakkontinuannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi tangga yang melompat di nol tidak kontinu di titik itu karena selisihnya tetap satu. Latihan: buktikan ketidakkontinuan fungsi satu per x di nol.</p>
   <h4>Batas Cakupan</h4>
@@ -2702,7 +2973,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan bukti limit mencakup pernyataan epsilon sebarang, ketergantungan delta yang sah, dan konsistensi pemakaiannya. Ketiganya menangkap kekeliruan yang paling sering muncul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pernyataan epsilonnya, periksa ketergantungan deltanya, lalu periksa konsistensi pemakaiannya.</p>
+  <ol>
+    <li>Periksa pernyataan epsilonnya, periksa ketergantungan deltanya.</li>
+    <li>Periksa konsistensi pemakaiannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bukti yang memilih delta lebih besar daripada satu pada kasus kuadratik tidak sah bila tidak dibatasi lebih dahulu. Latihan: periksa bukti Latihan Subbab B dengan daftar ini.</p>
   <h4>Batas Cakupan</h4>
@@ -2739,7 +3013,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembuktian turunan dimulai dengan menyusun hasil bagi beda, lalu menyederhanakannya sehingga limitnya dapat dihitung tanpa bentuk tak tentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun hasil bagi bedanya, sederhanakan dengan aljabar, hitung limitnya, lalu tulis hasilnya.</p>
+  <ol>
+    <li>Susun hasil bagi bedanya, sederhanakan dengan aljabar, hitung limitnya.</li>
+    <li>Tulis hasilnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: turunan fungsi kuadrat di titik dua diperoleh dari hasil bagi beda yang tereduksi menjadi empat. Latihan: buktikan turunan fungsi kebalikan dari definisinya.</p>
   <h4>Batas Cakupan</h4>
@@ -2767,7 +3044,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penerapan teorema Rolle menuntut pemeriksaan ketiga syaratnya: kontinu pada selang tertutup, terdiferensiasi di dalamnya, dan bernilai sama di kedua ujung. Setelah itu titik dengan turunan nol dapat dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa ketiga syaratnya, tentukan titik dengan turunan nol, lalu periksa letaknya di dalam selang.</p>
+  <ol>
+    <li>Periksa ketiga syaratnya, tentukan titik dengan turunan nol.</li>
+    <li>Periksa letaknya di dalam selang.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi yang bernilai nol di nol dan di dua memiliki titik turunan nol di satu. Latihan: tentukan titik itu untuk fungsi yang bernilai sama di satu dan tiga.</p>
   <h4>Batas Cakupan</h4>
@@ -2795,7 +3075,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema nilai rata-rata menyatakan bahwa laju sesaat di suatu titik sama dengan laju rata-rata pada selangnya. Akibatnya perubahan fungsi dapat ditaksir dari batas turunannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung laju rata-ratanya, cari titik dengan laju sesaat sama, lalu pakai batas turunannya untuk menaksir perubahan.</p>
+  <ol>
+    <li>Hitung laju rata-ratanya, cari titik dengan laju sesaat sama.</li>
+    <li>Pakai batas turunannya untuk menaksir perubahan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi dengan turunan paling besar dua pada selang panjang satu berubah paling banyak dua. Latihan: taksir perubahan fungsi dengan turunan paling besar lima pada selang panjang dua.</p>
   <h4>Batas Cakupan</h4>
@@ -2823,7 +3106,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketaksamaan antara dua fungsi dibuktikan dengan memeriksa tanda selisihnya melalui turunannya. Bila turunan selisihnya bertanda tertentu dan nilainya nol di satu titik, ketaksamaannya berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun selisih kedua fungsinya, periksa tanda turunannya, periksa nilai di satu titik, lalu simpulkan ketaksamaannya.</p>
+  <ol>
+    <li>Susun selisih kedua fungsinya, periksa tanda turunannya, periksa nilai di satu titik.</li>
+    <li>Simpulkan ketaksamaannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi eksponensial melebihi satu ditambah peubahnya untuk peubah positif, dibuktikan dari tanda turunan selisihnya. Latihan: buktikan ketaksamaan serupa untuk fungsi logaritma.</p>
   <h4>Batas Cakupan</h4>
@@ -2851,7 +3137,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan bukti turunan mencakup penggunaan definisi yang tepat, pemeriksaan syarat teorema, dan pemeriksaan hasil terhadap nilai yang sudah diketahui. Ketiganya menangkap kekeliruan yang sering muncul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa definisi yang dipakai, periksa syarat teoremanya, lalu bandingkan hasilnya dengan nilai yang diketahui.</p>
+  <ol>
+    <li>Periksa definisi yang dipakai, periksa syarat teoremanya.</li>
+    <li>Bandingkan hasilnya dengan nilai yang diketahui.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memakai teorema nilai rata-rata pada fungsi yang tidak kontinu di satu titik tidak sah. Latihan: periksa bukti Latihan Subbab C dengan daftar ini.</p>
   <h4>Batas Cakupan</h4>
@@ -2888,7 +3177,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembuktian kekonvergenan dengan perbandingan menuntut deret pembanding yang kekonvergenannya sudah diketahui, lalu ketaksamaan suku yang menunjukkan suku deret lebih kecil daripada suku pembandingnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih deret pembanding, tunjukkan ketaksamaannya, lalu simpulkan kekonvergenan deretnya.</p>
+  <ol>
+    <li>Pilih deret pembanding, tunjukkan ketaksamaannya.</li>
+    <li>Simpulkan kekonvergenan deretnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret satu per n kuadrat dikurangi n berhingga jumlahnya dan dapat dibandingkan dengan deret satu per n kuadrat yang berjumlah sekitar 1,6449. Latihan: buktikan kekonvergenan deret satu per n pangkat tiga ditambah satu.</p>
   <h4>Batas Cakupan</h4>
@@ -2916,7 +3208,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Divergensi deret harmonik dibuktikan dengan mengelompokkan sukunya menjadi blok dengan jumlah tetap di atas setengah. Karena jumlahnya tumbuh tanpa batas, deretnya divergen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan sukunya, tunjukkan tiap blok berjumlah paling sedikit setengah, lalu simpulkan divergensinya.</p>
+  <ol>
+    <li>Kelompokkan sukunya, tunjukkan tiap blok berjumlah paling sedikit setengah.</li>
+    <li>Simpulkan divergensinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: jumlah sepuluh suku pertama deret harmonik sekitar 2,9290 dan terus tumbuh perlahan. Latihan: buktikan bahwa jumlah seratus suku pertama melebihi lima.</p>
   <h4>Batas Cakupan</h4>
@@ -2944,7 +3239,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekonvergenan mutlak dibuktikan dengan menunjukkan deret nilai mutlaknya konvergen. Setelah itu kebergantian suku dibolehkan tanpa mengubah nilai jumlahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun deret nilai mutlaknya, buktikan kekonvergenannya, lalu simpulkan kebergantian sukunya.</p>
+  <ol>
+    <li>Susun deret nilai mutlaknya, buktikan kekonvergenannya.</li>
+    <li>Simpulkan kebergantian sukunya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret berganti tanda satu per n kuadrat konvergen mutlak sehingga pengaturan ulang sukunya tidak mengubah nilainya. Latihan: buktikan kekonvergenan mutlak deret satu per n faktorial.</p>
   <h4>Batas Cakupan</h4>
@@ -2972,7 +3270,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keterintegralkan dibuktikan dengan memilih partisi yang membuat selisih jumlah atas dan bawahnya kurang dari epsilon. Pemilihan partisi biasanya memanfaatkan keteraturan fungsi seperti kemonotonan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil epsilon, pilih partisi yang sesuai, hitung selisih jumlahnya, lalu simpulkan keterintegralkannya.</p>
+  <ol>
+    <li>Ambil epsilon, pilih partisi yang sesuai, hitung selisih jumlahnya.</li>
+    <li>Simpulkan keterintegralkannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi monoton pada selang tertutup memenuhi kriteria dengan partisi terbagi rata yang cukup halus. Latihan: buktikan keterintegralkan fungsi tangga sederhana.</p>
   <h4>Batas Cakupan</h4>
@@ -3000,7 +3301,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah deret dengan suku menurun dapat ditaksir dengan integral fungsi yang bersesuaian. Taksiran itu memberi batas atas dan bawah bagi sisa deretnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun integral pembandingnya, taksir sisanya, lalu periksa batas atas dan bawahnya.</p>
+  <ol>
+    <li>Susun integral pembandingnya, taksir sisanya.</li>
+    <li>Periksa batas atas dan bawahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: sisa deret satu per n kuadrat setelah sepuluh suku terletak di antara integral berikutnya. Latihan: taksir sisa deret satu per n pangkat tiga.</p>
   <h4>Batas Cakupan</h4>
@@ -3028,7 +3332,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan bukti mencakup rujukan teorema yang tepat, pemenuhan seluruh syaratnya, dan kesesuaian kesimpulan dengan yang hendak dibuktikan. Ketiganya menangkap kekeliruan yang sering muncul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa rujukannya, periksa syaratnya, lalu bandingkan kesimpulannya dengan klaimnya.</p>
+  <ol>
+    <li>Periksa rujukannya, periksa syaratnya.</li>
+    <li>Bandingkan kesimpulannya dengan klaimnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memakai uji perbandingan pada deret dengan suku negatif tidak sah tanpa memeriksa tandanya. Latihan: periksa bukti Latihan Subbab A dengan daftar ini.</p>
   <h4>Batas Cakupan</h4>
@@ -3065,7 +3372,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kelengkapan menjadi akar rantai karena semua teorema berikutnya bergantung padanya, baik langsung maupun melalui teorema perantara. Kelengkapan sendiri diterima sebagai hasil konstruksi pada Bab 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai kelengkapan sebagai akar, daftar teorema yang bergantung langsung padanya, lalu hubungkan dengan mata rantai berikutnya.</p>
+  <ol>
+    <li>Tandai kelengkapan sebagai akar, daftar teorema yang bergantung langsung padanya.</li>
+    <li>Hubungkan dengan mata rantai berikutnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema nilai ekstrem bergantung langsung pada kelengkapan melalui supremum. Latihan: sebutkan dua teorema lain yang bergantung langsung padanya.</p>
   <h4>Batas Cakupan</h4>
@@ -3093,7 +3403,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Supremum dan jaminan selang bersarang merupakan mata rantai pertama. Keduanya meneruskan kelengkapan menjadi alat bukti bagi teorema kekontinuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tempatkan supremum dan jaminan selang, lalu hubungkan dengan teorema kekontinuan di atasnya.</p>
+  <ol>
+    <li>Tempatkan supremum dan jaminan selang.</li>
+    <li>Hubungkan dengan teorema kekontinuan di atasnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: jaminan selang bersarang dipakai membuktikan teorema nilai antara. Latihan: sebutkan teorema lain yang memakai jaminan itu.</p>
   <h4>Batas Cakupan</h4>
@@ -3121,7 +3434,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema nilai antara dan teorema nilai ekstrem berdiri di atas jaminan selang, sedangkan teorema nilai rata-rata berdiri di atas teorema nilai ekstrem dan definisi turunan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun urutannya, hubungkan tiap teorema dengan yang di bawahnya, lalu tandai ketergantungannya.</p>
+  <ol>
+    <li>Susun urutannya, hubungkan tiap teorema dengan yang di bawahnya.</li>
+    <li>Tandai ketergantungannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema Rolle bergantung pada teorema nilai ekstrem, lalu teorema nilai rata-rata bergantung pada Rolle. Latihan: susun rantai untuk akibat kemonotonan.</p>
   <h4>Batas Cakupan</h4>
@@ -3149,7 +3465,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kriteria keterintegralkan berdiri di atas kekontinuan, sedangkan teorema dasar kalkulus berdiri di atas kriteria itu dan akibat antiturunan. Keseragaman barisan dan deret fungsi menambah mata rantai bagi deret fungsi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tempatkan kriteria, teorema dasar, dan keseragaman dalam urutan yang benar, lalu hubungkan dengan klaim akhirnya.</p>
+  <ol>
+    <li>Tempatkan kriteria, teorema dasar, dan keseragaman dalam urutan yang benar.</li>
+    <li>Hubungkan dengan klaim akhirnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema dasar kalkulus bagian kedua bergantung pada bagian pertama dan akibat selisih antiturunan. Latihan: tempatkan kekonvergenan seragam pada rantai.</p>
   <h4>Batas Cakupan</h4>
@@ -3177,7 +3496,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Peta akhir memperlihatkan kelengkapan di akar, supremum dan selang sebagai penerus, lalu kekontinuan, turunan, deret, dan integral, dengan teorema dasar kalkulus sebagai klaim puncaknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun petanya, tandai klaim puncaknya, lalu sebutkan titik yang masih diterima tanpa bukti.</p>
+  <ol>
+    <li>Susun petanya, tandai klaim puncaknya.</li>
+    <li>Sebutkan titik yang masih diterima tanpa bukti.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: klaim puncak rantai ini adalah teorema dasar kalkulus dari sifat kelengkapan. Latihan: sebutkan dua titik yang masih diterima tanpa bukti rinci.</p>
   <h4>Batas Cakupan</h4>
@@ -3214,7 +3536,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Buku ini membuktikan kelengkapan sebagai hasil konstruksi, teorema kekontinuan, teorema nilai rata-rata, kekonvergenan seragam, kriteria keterintegralkan, dan teorema dasar kalkulus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar teoremanya, tandai yang dibuktikan, lalu hubungkan dengan bab pembuktiannya.</p>
+  <ol>
+    <li>Daftar teoremanya, tandai yang dibuktikan.</li>
+    <li>Hubungkan dengan bab pembuktiannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema nilai antara dan teorema dasar kalkulus termasuk yang dibuktikan penuh. Latihan: sebutkan dua teorema lain yang termasuk daftar ini.</p>
   <h4>Batas Cakupan</h4>
@@ -3242,7 +3567,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Buku ini menerima aksioma lapangan dan urutan dari buku aljabar, sifat fungsi eksponensial dan logaritma dari buku kalkulus, serta rumus turunan fungsi elementer setelah keberadaannya dijamin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar hasil yang diterima, sebutkan asal buku atau rumpunnya, lalu tandai bahwa hasil itu tidak dibuktikan di sini.</p>
+  <ol>
+    <li>Daftar hasil yang diterima, sebutkan asal buku atau rumpunnya.</li>
+    <li>Tandai bahwa hasil itu tidak dibuktikan di sini.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: rumus turunan fungsi sinus dipakai tanpa diturunkan dari definisi pada buku ini. Latihan: sebutkan dua hasil lain yang diterima dari buku kalkulus.</p>
   <h4>Batas Cakupan</h4>
@@ -3270,7 +3598,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Buku ini tidak membuktikan teorema Taylor secara penuh, tidak membahas persamaan diferensial, dan tidak membahas analisis fungsi kompleks. Ketiganya diserahkan pada buku teknik atau rumpun lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar hasil yang diserahkan, sebutkan penerimanya, lalu tandai bahwa buku ini tidak menjanjikannya.</p>
+  <ol>
+    <li>Daftar hasil yang diserahkan, sebutkan penerimanya.</li>
+    <li>Tandai bahwa buku ini tidak menjanjikannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: penggunaan deret Taylor di buku teknik tidak disertai bukti sisa di buku ini. Latihan: sebutkan dua hasil lain yang diserahkan ke rumpun lain.</p>
   <h4>Batas Cakupan</h4>
@@ -3298,7 +3629,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas cakupan yang tegas mencegah klaim berlebih dan mencegah celah pembuktian yang tidak disadari. Setiap teorema yang dipakai harus punya pemilik yang jelas beserta tempat pembuktiannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa satu teorema yang dipakai, telusuri pemiliknya, lalu pastikan tempat pembuktiannya tercatat.</p>
+  <ol>
+    <li>Periksa satu teorema yang dipakai, telusuri pemiliknya.</li>
+    <li>Pastikan tempat pembuktiannya tercatat.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memakai teorema Taylor tanpa menandai bahwa buktinya di buku lain membuat rantainya tampak lengkap padahal tidak. Latihan: telusuri pemilik dua teorema yang Anda pakai.</p>
   <h4>Batas Cakupan</h4>
@@ -3326,7 +3660,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ringkasan kepemilikan memuat tiga golongan: yang dibuktikan di buku ini, yang diterima dari buku lain, dan yang diserahkan ke buku lain. Tiap golongan disertai tempat pembuktiannya dan bentuk pemakaiannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabelnya, isi tiap golongan, lalu periksa tidak ada teorema yang tidak tergolong.</p>
+  <ol>
+    <li>Susun tabelnya, isi tiap golongan.</li>
+    <li>Periksa tidak ada teorema yang tidak tergolong.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema nilai ekstrem tergolong golongan pertama dengan pembuktian pada Bab 5. Latihan: lengkapi tabel untuk lima teorema yang Anda pilih.</p>
   <h4>Batas Cakupan</h4>
@@ -3363,7 +3700,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Buku kalkulus sering menerima kelengkapan dan teorema kekontinuan berdasarkan gambaran grafik. Penerimaan itu wajar untuk keperluan berhitung, tetapi tidak memenuhi standar bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar klaim yang diterima intuitif, sebutkan alasan penerimaannya, lalu tandai bahwa alasan itu bukan bukti.</p>
+  <ol>
+    <li>Daftar klaim yang diterima intuitif, sebutkan alasan penerimaannya.</li>
+    <li>Tandai bahwa alasan itu bukan bukti.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teorema nilai antara diterima karena grafik kontinu tampak tidak melompat. Latihan: sebutkan dua klaim lain yang diterima dengan cara serupa.</p>
   <h4>Batas Cakupan</h4>
@@ -3391,7 +3731,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian klaim intuitif gagal tanpa syarat tambahan: fungsi kontinu belum tentu terdiferensiasi, fungsi terbatas belum tentu mencapai maksimum pada selang terbuka, dan konvergensi titik belum tentu seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu klaim, cari contoh penyangkalnya, lalu tentukan syarat yang perlu ditambahkan.</p>
+  <ol>
+    <li>Ambil satu klaim, cari contoh penyangkalnya.</li>
+    <li>Tentukan syarat yang perlu ditambahkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: fungsi nilai mutlak kontinu tetapi tidak terdiferensiasi di nol. Latihan: cari contoh penyangkal untuk klaim bahwa konvergensi titik menjamin keseragaman.</p>
   <h4>Batas Cakupan</h4>
@@ -3419,7 +3762,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penerjemahan dimulai dengan menuliskan pernyataan secara tegas beserta kuantornya, dilanjutkan memilih bentuk bukti, dan ditutup dengan menyusun langkahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis pernyataannya, tetapkan kuantornya, pilih bentuk buktinya, lalu susun langkahnya.</p>
+  <ol>
+    <li>Tulis pernyataannya, tetapkan kuantornya, pilih bentuk buktinya.</li>
+    <li>Susun langkahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: intuisi bahwa fungsi kontinu tidak melompat diterjemahkan menjadi pernyataan kuantor tentang nilai antara. Latihan: terjemahkan intuisi bahwa barisan mengecil pasti konvergen.</p>
   <h4>Batas Cakupan</h4>
@@ -3447,7 +3793,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Contoh memperjelas pernyataan dan contoh penyangkal membantahnya, tetapi tidak ada contoh yang dapat membuktikan pernyataan universal. Kedudukan itu perlu dinyatakan tegas pada penulisan bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bentuk pernyataannya, tentukan peran contoh yang dipakai, lalu susun bukti umum bila diperlukan.</p>
+  <ol>
+    <li>Periksa bentuk pernyataannya, tentukan peran contoh yang dipakai.</li>
+    <li>Susun bukti umum bila diperlukan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: satu fungsi yang gagal seragam membantah klaim bahwa semua fungsi kontinu seragam pada selang terbuka. Latihan: bantah satu klaim dengan contoh penyangkal.</p>
   <h4>Batas Cakupan</h4>
@@ -3475,7 +3824,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pendekatan formal menunjukkan batas keberlakuan setiap hasil sehingga pemakaiannya tidak melampaui syaratnya. Nilai itu terasa ketika sebuah masalah menuntut syarat tambahan yang tidak tampak pada pendekatan intuitif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu hasil yang biasa dipakai, periksa syaratnya, lalu tentukan apakah pemakaian Anda memenuhinya.</p>
+  <ol>
+    <li>Ambil satu hasil yang biasa dipakai, periksa syaratnya.</li>
+    <li>Tentukan apakah pemakaian Anda memenuhinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: penggunaan turunan per suku pada deret menuntut keseragaman deret turunannya. Latihan: periksa satu pemakaian hasil pada buku teknik terhadap syaratnya.</p>
   <h4>Batas Cakupan</h4>
@@ -3512,7 +3864,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Klaim akhir rantai ini adalah teorema dasar kalkulus dari sifat kelengkapan. Daftar mata rantainya memuat supremum, jaminan selang bersarang, teorema nilai ekstrem, dan kriteria keterintegralkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan klaim akhirnya, susun daftar mata rantainya, lalu periksa tiap ketergantungannya.</p>
+  <ol>
+    <li>Tetapkan klaim akhirnya, susun daftar mata rantainya.</li>
+    <li>Periksa tiap ketergantungannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: rantai memuat kelengkapan, supremum, teorema nilai ekstrem, kriteria keterintegralkan, dan teorema dasar kalkulus. Latihan: susun daftar mata rantai untuk klaim akhir berupa teorema nilai rata-rata.</p>
   <h4>Batas Cakupan</h4>
@@ -3540,7 +3895,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mata rantai pertama membuktikan keberadaan supremum bagi himpunan terbatas atas. Pembuktiannya memakai kelengkapan dan pola dua langkah yang baku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan klaimnya, gunakan kelengkapan, lalu jalankan pola dua langkah supremum.</p>
+  <ol>
+    <li>Nyatakan klaimnya, gunakan kelengkapan.</li>
+    <li>Jalankan pola dua langkah supremum.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: himpunan bilangan berbentuk satu dikurangi satu per n memiliki supremum satu dengan bukti dua langkah. Latihan: buktikan supremum himpunan satu per n.</p>
   <h4>Batas Cakupan</h4>
@@ -3568,7 +3926,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Supremum memberi jaminan selang bersarang, yang lalu dipakai membuktikan teorema nilai antara. Teorema nilai ekstrem diperoleh dari kelengkapan melalui himpunan nilai fungsi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sambungkan supremum ke jaminan selang, gunakan jaminan itu untuk teorema nilai antara, lalu catat ketergantungannya.</p>
+  <ol>
+    <li>Sambungkan supremum ke jaminan selang, gunakan jaminan itu untuk teorema nilai antara.</li>
+    <li>Catat ketergantungannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: keberadaan akar polinomial pangkat tiga dikurangi fungsi dikurangi satu mengikuti teorema nilai antara. Latihan: sambungkan rantai itu ke teorema nilai rata-rata.</p>
   <h4>Batas Cakupan</h4>
@@ -3596,7 +3957,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekontinuan yang sudah diperoleh dipakai membuktikan kriteria keterintegralkan, yang lalu dipakai membuktikan kedua bagian teorema dasar kalkulus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sambungkan kekontinuan ke kriteria, gunakan kriteria untuk teorema dasar, lalu periksa kelengkapan rantainya.</p>
+  <ol>
+    <li>Sambungkan kekontinuan ke kriteria, gunakan kriteria untuk teorema dasar.</li>
+    <li>Periksa kelengkapan rantainya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integral fungsi kuadrat dari nol sampai satu bernilai sepertiga, diperoleh lewat antiturunan yang keabsahannya berasal dari teorema dasar. Latihan: hitung integral fungsi identitas dengan rantai yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -3624,7 +3988,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan menelusuri rantai dari klaim akhir ke akar untuk memastikan tidak ada mata rantai yang hilang. Titik yang masih diterima tanpa bukti rinci, seperti kelengkapan sebagai hasil konstruksi, harus disebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Telusuri rantai dari akhir ke akar, tandai mata rantai yang hilang, lalu sebutkan titik yang masih diterima.</p>
+  <ol>
+    <li>Telusuri rantai dari akhir ke akar, tandai mata rantai yang hilang.</li>
+    <li>Sebutkan titik yang masih diterima.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: rantai ini utuh asalkan kelengkapan diterima dari konstruksi potongan Dedekind. Latihan: periksa rantai Anda sendiri dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -3637,3 +4004,13 @@
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li><strong>Abbott, S.</strong> (2015). <em>Understanding Analysis</em> (Edisi ke-2). Springer Undergraduate Texts in Mathematics. ISBN 978-1-4939-2711-1.</li>
+  <li><strong>Bartle, R. G., &amp; Sherbert, D. R.</strong> (2011). <em>Introduction to Real Analysis</em> (Edisi ke-4). John Wiley &amp; Sons. ISBN 978-0-471-43331-6.</li>
+  <li><strong>Rudin, W.</strong> (1976). <em>Principles of Mathematical Analysis</em> (Edisi ke-3). McGraw-Hill. ISBN 978-0-07-054235-8.</li>
+  <li><strong>Spivak, M.</strong> (2008). <em>Calculus</em> (Edisi ke-4). Publish or Perish. ISBN 978-0-914098-91-1.</li>
+  <li><strong>Stewart, J., Clegg, D. K., &amp; Watson, S.</strong> (2021). <em>Calculus: Early Transcendentals</em> (Edisi ke-9). Cengage Learning. ISBN 978-1-337-61392-7.</li>
+  <li><strong>Tao, T.</strong> (2022). <em>Analysis I</em> (Edisi ke-4). Springer, Texts and Readings in Mathematics. ISBN 978-981-19-7261-4.</li>
+</ul>
