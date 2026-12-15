@@ -261,10 +261,10 @@
 <li>Alasan dapat berupa pecahan senilai berpenyebut 100 atau hasil pembagian.</li>
 <li>Gunakan kata “sekitar” untuk hasil pembulatan.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Kesimpulan merangkum hasil dan dasar perhitungan; gunakan $=$ untuk nilai tepat dan $\approx$ untuk nilai dibulatkan. Contohnya, $\frac{3}{8}=37{,}5\%$, sedangkan $\frac{2}{9}\approx22{,}22\%$ hingga dua angka desimal.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan merangkum hasil dan dasar perhitungan; gunakan $=$ untuk nilai tepat dan $\approx$ untuk nilai dibulatkan. Contohnya, $\frac{7}{8}=87{,}5\%$, sedangkan $\frac{2}{9}\approx22{,}22\%$ hingga dua angka desimal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tampilkan hasil dan alasan agar langkah yang digunakan jelas.</p><ol>
 <li>Nyatakan pecahan yang dikonversi.</li><li>Tulis perhitungan utama, termasuk faktor pengali atau pembagian.</li><li>Simpulkan nilai persen dan nyatakan pembulatan jika ada.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $3\div8=0{,}375$, sehingga $0{,}375\times100\%=37{,}5\%$. Kesimpulan: $\frac{3}{8}$ sama dengan $37{,}5\%$. Latihan: ubah $\frac{5}{6}$ menjadi persen hingga dua angka desimal, lalu simpulkan. Jawaban: $5\div6=0{,}8333\ldots$, maka $\frac{5}{6}\approx83{,}33\%$. Kesimpulan: $\frac{5}{6}$ sekitar $83{,}33\%$ jika dibulatkan hingga dua angka desimal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $7\div8=0{,}875$, sehingga $0{,}875\times100\%=87{,}5\%$. Kesimpulan: $\frac{7}{8}$ sama dengan $87{,}5\%$. Latihan: ubah $\frac{5}{6}$ menjadi persen hingga dua angka desimal, lalu simpulkan. Jawaban: $5\div6=0{,}8333\ldots$, maka $\frac{5}{6}\approx83{,}33\%$. Kesimpulan: $\frac{5}{6}$ sekitar $83{,}33\%$ jika dibulatkan hingga dua angka desimal.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas penyampaian hasil, bukan pemeriksaan pada subbab D atau soal cerita pada subbab F. Diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Buku 18 membahas nilai tempat desimal, sedangkan Buku 20 membahas tabel ekuivalen tiga bentuk dan desimal berulang.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah menyelesaikan konversi dan membedakan nilai tepat dari pendekatan; kesimpulan merangkum pemeriksaan subbab D dan menyiapkan penerapan pada subbab F. Rujukan: Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 2: Bilangan Rasional.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: menulis “$\frac{5}{6}=83{,}33\%$” sebagai nilai tepat. Koreksi: gunakan $\approx$, sebab $83{,}33\%$ adalah pembulatan dari $83{,}333\ldots\%$.</p>
@@ -282,10 +282,10 @@
 <h4>Definisi &amp; notasi</h4><p>Jika $b$ dari $n$ benda memenuhi suatu keadaan, proporsinya $\frac{b}{n}$ dan persentasenya $\frac{b}{n}\times100\%$. Pembilang ialah bagian yang ditanyakan dan penyebut keseluruhan acuannya, sehingga mengganti keseluruhan mengubah persentase.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan bagian dan keseluruhan sebelum menghitung.</p><ol>
 <li>Tandai jumlah keseluruhan dan bagian yang ditanyakan.</li><li>Bentuk pecahan bagian terhadap keseluruhan.</li><li>Ubah pecahan menjadi persen dan sebutkan kelompok acuannya.</li><li>Periksa kewajaran, terutama apakah bagian tidak melebihi keseluruhan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dari 40 bibit, 14 tumbuh. Bagian yang tumbuh ialah $\frac{14}{40}=\frac{35}{100}=35\%$, jadi 35% bibit tumbuh. Latihan: kelas mengumpulkan 18 dari 24 lembar tugas. Berapa persen yang terkumpul? Jawaban: $\frac{18}{24}=\frac{3}{4}=\frac{75}{100}=75\%$; jadi 75% lembar tugas terkumpul.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dari 40 bibit, 18 tumbuh. Bagian yang tumbuh ialah $\frac{18}{40}=\frac{45}{100}=45\%$, jadi 45% bibit tumbuh. Latihan: kelas mengumpulkan 18 dari 24 lembar tugas. Berapa persen yang terkumpul? Jawaban: $\frac{18}{24}=\frac{3}{4}=\frac{75}{100}=75\%$; jadi 75% lembar tugas terkumpul.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini mengubah bagian terhadap keseluruhan yang diketahui menjadi persen; diskon, pajak, dan bunga tunggal dibahas pada Bab 12-14 buku ini. Buku 18 membahas nilai tempat desimal, sedangkan Buku 20 membahas tabel ekuivalen tiga bentuk dan desimal berulang; pemeriksaan hasil mengikuti subbab D.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah membedakan bagian dan keseluruhan serta memahami pecahan senilai; prosedur konversi berasal dari subbab A dan B, sedangkan jawaban kontekstual memakai bekal subbab E. Rujukan: Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, edisi 10 (2021), Bab 17: Developing Concepts of Decimals and Percents; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 2: Bilangan Rasional.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: menyatakan 14 bibit dari 40 sebagai $\frac{40}{14}$. Koreksi: bagian menjadi pembilang, sehingga $\frac{14}{40}=35\%$.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyatakan 18 bibit dari 40 sebagai $\frac{40}{18}$. Koreksi: bagian menjadi pembilang, sehingga $\frac{18}{40}=45\%$.</p>
 </details>
 
 <details><summary><h3>G. Pemeriksaan hasil pekerjaan tentang penyamaan penyebut seratus</h3></summary>
@@ -1289,12 +1289,12 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung bunga tunggal untuk waktu yang dinyatakan dalam bulan.</p>
 <h4>Poin bahasan</h4><ul><li>Tingkat bunga dinyatakan per tahun.</li><li>Lama waktu dikonversi menjadi bagian tahun.</li><li>Bunga sebanding dengan jumlah bulan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk $t$ bulan, bagian tahun ialah $t/12$. Dengan modal $M$ dan tingkat tahunan $p\%$, bunga dihitung atas modal awal.</p>
-<h4>Rumus &amp; prosedur</h4><p>$B=M\times(p/100)\times(t/12)$.</p><ol><li>Catat modal, tingkat tahunan, dan bulan.</li><li>Ubah bulan menjadi $t/12$ tahun.</li><li>Hitung bunga, lalu periksa satuannya.</li></ol>
+<h4>Definisi &amp; notasi</h4><p>Untuk waktu $m$ bulan, bagian tahun ialah $t=m/12$ tahun. Dengan modal $M$ dan tingkat tahunan $p\%$, bunga dihitung atas modal awal.</p>
+<h4>Rumus &amp; prosedur</h4><p>$B=M\times(p/100)\times(m/12)$ dengan $t=m/12$.</p><ol><li>Catat modal, tingkat tahunan, dan lama $m$ bulan.</li><li>Ubah $m$ bulan menjadi $t=m/12$ tahun.</li><li>Hitung bunga, lalu periksa satuannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Rp960.000 pada 10% selama 6 bulan menghasilkan $960.000\times0{,}10\times6/12=\text{Rp}48.000$. Latihan: Rp1.440.000 pada 5% selama 3 bulan; Jawaban: Rp18.000.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan dibatasi pada bunga tunggal bulanan, bukan bunga majemuk atau perbandingan pinjaman yang berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>B mengembangkan rumus bunga tahunan pada A dengan mengubah bulan menjadi bagian tahun ($m/12$); cara menyesuaikan besaran sebanding ini dipakai saat menyelesaikan contoh pada C. Rujukan rasio waktu: Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio.</p>
-<h4>Kesalahan umum</h4><p>Mengalikan bunga tahunan langsung dengan jumlah bulan tanpa membagi 12; gunakan faktor $t/12$.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan bunga tahunan langsung dengan jumlah bulan $m$ tanpa membagi 12; gunakan faktor $t=m/12$.</p>
 </details>
 
 <details>
@@ -1359,8 +1359,8 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menemukan serta mengoreksi kekeliruan hitung atau pemilihan besaran pada pengerjaan soal bunga tunggal.</p>
 <h4>Poin bahasan</h4><ul><li>Cocokkan modal awal, laju, dan satuan waktu.</li><li>Periksa konversi bulan ke tahun ($m/12$).</li><li>Pastikan pembagi suku bunga ialah modal awal, bukan jumlah akhir.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pada $B=Mrt$, kesalahan umum terjadi saat $t$ dalam bulan tidak dibagi 12 atau saat jumlah akhir $A=M+B$ dipakai menggantikan modal awal $M$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Audit langkah dengan $B=M(p/100)(m/12)$ dan pulihkan laju memakai $p=100B/(Mt)$.</p><ol><li>Periksa kesesuaian modal awal, laju desimal, dan satuan waktu $t$.</li><li>Tandai kekeliruan rumus atau substitusi pada jawaban siswa.</li><li>Hitung ulang nilai yang benar dan nyatakan perbaikannya.</li></ol>
+<h4>Definisi &amp; notasi</h4><p>Pada $B=Mrt$ dengan $t$ dalam tahun (atau $t=m/12$ untuk $m$ bulan), kesalahan umum terjadi saat $m$ tidak dibagi 12 atau saat jumlah akhir $A=M+B$ dipakai menggantikan modal awal $M$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Audit langkah dengan $B=M(p/100)(m/12)$ untuk waktu $m$ bulan dan pulihkan laju memakai $p=100B/(Mt)$ dengan $t$ dalam tahun.</p><ol><li>Periksa kesesuaian modal awal, laju desimal, dan satuan waktu $t$.</li><li>Tandai kekeliruan rumus atau substitusi pada jawaban siswa.</li><li>Hitung ulang nilai yang benar dan nyatakan perbaikannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: siswa menghitung bunga 9 bulan atas modal Rp2.400.000 pada 8% setahun dengan $2.400.000\times0{,}08\times9=\text{Rp}1.728.000$ karena lupa membagi 9 dengan 12. Koreksi: $B=2.400.000\times0{,}08\times\frac{9}{12}=\text{Rp}144.000$. Latihan: siswa memakai jumlah akhir Rp1.620.000 (modal Rp1.500.000, bunga Rp120.000, 1 tahun) untuk menghitung laju $120.000/1.620.000\approx7{,}4\%$. Temukan kekeliruannya dan hitung laju yang benar. Jawaban: pembagi seharusnya modal awal Rp1.500.000, sehingga $r=120.000/1.500.000=8\%$ setahun.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya mengaudit kesalahan pengerjaan bunga tunggal, bukan bunga majemuk atau materi Buku 18 dan Buku 20.</p>
 <h4>Keterkaitan</h4><p>G menutup rangkaian dengan audit kekeliruan langkah pada penerapan bunga tunggal F, berbeda dari pemeriksaan umum di D karena fokus pada deteksi salah pembagi dan konversi waktu. Rujukan: Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.4; Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 2: Bilangan Rasional.</p>
@@ -1564,7 +1564,7 @@
 <h4>Tujuan</h4><p>Mengumpulkan dan mencatat jawaban survei dengan jumlah responden yang diketahui.</p>
 <h4>Poin bahasan</h4><ul><li>Tentukan pertanyaan yang mudah dijawab dan tidak menggiring responden.</li><li>Catat setiap jawaban satu kali, lalu hitung seluruh responden.</li><li>Periksa kelengkapan catatan sebelum menghitung proporsi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Data adalah catatan jawaban; banyak seluruh responden dilambangkan $n$, sedangkan banyak responden dalam satu kategori dilambangkan $k$. Proporsi kategori dihitung terhadap $n$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Proporsi $=k/n$; persen $=(k/n)\times100\%$.</p><ol><li>Tetapkan pertanyaan dan kategori jawaban.</li><li>Catat jawaban, lalu tentukan $n$ dan $k$.</li><li>Pastikan jumlah kategori sesuai dengan catatan survei.</li></ol>
+<h4>Rumus &amp; prosedur</h4><p>Proporsi $=k/n$; persen $=(k/n)\times100\%$, dengan $n&gt;0$.</p><ol><li>Tetapkan pertanyaan dan kategori jawaban.</li><li>Catat jawaban, lalu tentukan $n$ dan $k$.</li><li>Pastikan jumlah kategori sesuai dengan catatan survei.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: dari 25 siswa, 10 memilih bersepeda; $n=25$, $k=10$, sehingga proporsinya $10/25=0{,}4$. Latihan: dari 18 siswa, 6 memilih membaca. Jawaban: $n=18$, $k=6$, proporsi $6/18=1/3$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada pengumpulan dan pencatatan data frekuensi survei kelas secara manual.</p>
 <h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami bagian dan keseluruhan; data yang terkumpul menjadi masukan subbab B, sejalan dengan Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §6.1.</p>
@@ -1577,7 +1577,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengubah banyak jawaban kategori menjadi persen dengan memakai jumlah seluruh responden sebagai acuan.</p>
 <h4>Poin bahasan</h4><ul><li>Bedakan banyak kategori dari banyak seluruh responden.</li><li>Gunakan pembagian untuk memperoleh proporsi kategori.</li><li>Kalikan proporsi dengan 100 untuk mendapatkan persen.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus dan ditulis dengan simbol %. Jika $k$ dari $n$ responden memilih jawaban tertentu, persennya adalah $k/n\times100\%$.</p>
+<h4>Definisi &amp; notasi</h4><p>Persen berarti per seratus dan ditulis dengan simbol %. Jika $k$ dari $n$ responden ($n&gt;0$) memilih jawaban tertentu, persennya adalah $k/n\times100\%$.</p>
 <h4>Rumus &amp; prosedur</h4><p>$p=(k/n)\times100\%$, dengan $p$ sebagai persen kategori.</p><ol><li>Temukan banyak kategori $k$ dan jumlah responden $n$.</li><li>Hitung $k\div n$.</li><li>Kalikan hasilnya dengan 100 dan tulis simbol %.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 9 dari 30 siswa memilih apel; $(9/30)\times100\%=30\%$. Latihan: 7 dari 28 siswa memilih pir. Jawaban: $(7/28)\times100\%=25\%$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menghitung persentase tiap kategori dari jumlah responden kelas tanpa inferensi populasi.</p>
@@ -1633,7 +1633,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan pencatatan dan perhitungan persen pada persoalan sehari-hari tanpa mengabaikan ukuran keseluruhan.</p>
 <h4>Poin bahasan</h4><ul><li>Kenali jumlah keseluruhan dan bagian yang ditanyakan.</li><li>Catat data sederhana secara konsisten dan hindari hitung ganda.</li><li>Nyatakan hasil sebagai persen serta jelaskan konteksnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dalam situasi sehari-hari, keseluruhan $n$ adalah jumlah benda atau orang yang diamati dan bagian $k$ adalah jumlah yang memenuhi kondisi. Persen bagian diperoleh dari $k/n\times100\%$.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam situasi sehari-hari, keseluruhan $n$ adalah jumlah benda atau orang yang diamati dan bagian $k$ adalah jumlah yang memenuhi kondisi. Persen bagian diperoleh dari $k/n\times100\%$, dengan $n&gt;0$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bagian dalam persen $=(k/n)\times100\%$; pastikan $k\leq n$.</p><ol><li>Tentukan apa yang dihitung sebagai keseluruhan.</li><li>Catat bagian yang memenuhi kondisi dan hitung $k$ serta $n$.</li><li>Hitung persen, lalu periksa apakah hasilnya masuk akal.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: 21 dari 28 buah di keranjang matang; $21/28\times100\%=75\%$. Latihan: 15 dari 24 lampu menyala. Jawaban: $15/24\times100\%=62{,}5\%$.</p>
 <h4>Batas Cakupan</h4><p>Contoh dibatasi pada penerapan persen untuk data kelas yang diketahui; evaluasi menyeluruh buku ini dibahas pada Bab 18.</p>
@@ -1737,8 +1737,8 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memvalidasi hasil lintas topik persen dan mendeteksi kesalahan basis atau satuan.</p>
 <h4>Poin bahasan</h4><ul><li>Pastikan basis sesuai konteks: harga awal, keseluruhan, atau pokok.</li><li>Bedakan bagian, keseluruhan, persentase, diskon, pajak, bunga, dan jumlah akhir.</li><li>Periksa satuan dan waktu; gunakan estimasi atau operasi balik.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Basis adalah nilai acuan persentase: $N$ dalam $B=(p/100)N$, bilangan pembagi dalam persentase dua bilangan, dan harga sebelum perubahan pada diskon atau pajak. Dalam $I=Prt$, satuan $t$ harus sesuai dengan laju $r$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Validasi dengan model yang sesuai: $B=(p/100)N$, $p=(A/N)100\%$, $P=H/(1-d/100)$ untuk membalik diskon, atau $I=Prt$ untuk bunga tunggal; periksa satuan dan estimasi.</p><ol><li>Baca ulang pertanyaan dan tandai besaran yang diminta serta basisnya.</li><li>Periksa kecocokan model dan operasi, termasuk penulisan persen.</li><li>Periksa satuan, urutan operasi, dan kewajaran dengan estimasi atau operasi balik.</li></ol>
+<h4>Definisi &amp; notasi</h4><p>Basis adalah nilai acuan persentase: $N$ dalam $B=(p/100)N$, bilangan pembagi dalam persentase dua bilangan, dan harga awal $H$ sebelum diskon (harga akhir $A$) atau pajak. Dalam $I=Prt$, $P$ ialah pokok dan satuan $t$ harus sesuai dengan laju $r$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Validasi dengan model yang sesuai: $B=(p/100)N$, $p=(A/N)100\%$, $H=A/(1-d/100)$ untuk membalik diskon, atau $I=Prt$ untuk bunga tunggal; periksa satuan dan estimasi.</p><ol><li>Baca ulang pertanyaan dan tandai besaran yang diminta serta basisnya.</li><li>Periksa kecocokan model dan operasi, termasuk penulisan persen.</li><li>Periksa satuan, urutan operasi, dan kewajaran dengan estimasi atau operasi balik.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Jika siswa menyebut 30 sebagai $25\%$ dari 90 dengan membagi 90 oleh 30, basisnya keliru: $30/90=1/3$, atau sekitar $33{,}3\%$. Untuk bunga 6% per tahun selama 2 tahun, gunakan $t=2$ tahun; 24 bulan memerlukan laju per bulan. Latihan: siswa menyatakan harga bayar setelah diskon 25% dari Rp240.000 adalah Rp60.000. Jawaban: Rp60.000 ialah besar diskon; harga bayar Rp180.000, dan $180.000/240.000=75\%$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini merangkum validasi basis, satuan, dan hasil untuk topik persen dalam Buku 19; tabel konversi tiga bentuk dan desimal berulang didalami di Buku 20.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan menggabungkan konversi, bagian-keseluruhan, persentase dua bilangan, persen di atas 100%, diskon, pajak, dan bunga tunggal. Pemeriksaan kedua membantu mengungkap kesalahan, sejalan dengan Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio, dan Marecek dkk., <em>Prealgebra 2e</em>, OpenStax (2020), §6.2 dan §6.5.</p>
