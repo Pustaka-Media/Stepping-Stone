@@ -34,7 +34,7 @@
   <p>Kapasitas pemrosesan datapath berlebar W bit dengan jumlah register R dan laju clock f_clk dinyatakan oleh bandwidth transfer puncak B = W * f_clk (bit/s), sedangkan lebar kata kendali K = sum(log2(M_i)) untuk i mux berlebar M_i masukan ditambah sinyal enable register.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah unit akumulator 16-bit memiliki 4 register (R0–R3), 1 ALU 4-fungsi, dan 2 mux 4:1 pada masukan ALU. Lebar kata kendali minimum K adalah 2 bit (pemilih tulis R0–R3) + 4 bit (enable masing-masing register) + 2 bit (operasi ALU) + 2*2 bit (pemilih mux) = 12 bit; pada f_clk = 100 MHz, bandwidth transfer register mencapai 16 * 100e6 = 1,6 Gbps. Latihan: Rancang daftar sinyal kendali dan status untuk unit penghitung rata-rata 8 sampel 12-bit.</p>
+  <p>Contoh: Sebuah unit akumulator 16-bit memiliki 4 register (R0–R3), 1 ALU 4-fungsi, dan 2 mux 4:1 pada masukan ALU. Dengan memakai dekoder tulis 2-ke-4, lebar kata kendali minimum K adalah 2 bit (alamat tulis R0–R3) + 1 bit (wr_en) + 2 bit (operasi ALU) + 2*2 bit (pemilih mux) = 9 bit; pada f_clk = 100 MHz, bandwidth transfer register mencapai 16 * 100e6 = 1,6 Gbps. Latihan: Rancang daftar sinyal kendali dan status untuk unit penghitung rata-rata 8 sampel 12-bit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas implementasi transistor tiap sel register atau mux (Buku 02) maupun sintaksis modul Verilog/VHDL (Buku 04).</p>
@@ -793,7 +793,7 @@
   <details>
   <summary><h3>F. Timed FSM, Counter-Extended State, dan Penjaga Timeout (Timeout Guard)</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab ini membahas perluasan model FSM murni dengan pencacah waktu (timer/counter) terpadu untuk menangani durasi siklus dan pencegahan hang pada protokol nyata. (Rujukan: Vahid, 2010, Bab 3; Harris &amp; Harris, 2021, Bab 3).</p>
+  <p><strong>Catatan:</strong> Subbab ini membahas perluasan model FSM murni dengan pencacah waktu (timer/counter) terpadu untuk menangani durasi siklus dan pencegahan hang pada protokol nyata.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -817,7 +817,7 @@
   <p>Jumlah flip-flop state + counter: N_FF_ext = ceil(log2(|S|)) + ceil(log2(T_max)), dibandingkan N_FF_flat = ceil(log2(|S| + T_max - 1)) pada pengkodean biner atau |S| + T_max - 1 pada one-hot. Nilai muat/banding pencacah untuk tunda t_req pada periode clock T_clk: K = ceil(t_req / T_clk) - 1 (untuk pencacah naik dari 0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah pengendali jabat-tangan I2C/SPI menunggu sinyal ack paling lama 100 us pada f_clk = 50 MHz (T_clk = 20 ns). Diperlukan K + 1 = 5.000 siklus. Daripada membuat 5.000 state WAIT_0..WAIT_4999, perancang memakai 1 state WAIT_ACK dan pencacah 13-bit (2^13 = 8.192 >= 5.000). Jika ack == 0 hingga cnt_q == 4999, FSM berpindah ke TIMEOUT_ERR dan menaikkan err_flag = 1.</p>
+  <p>Contoh: Sebuah pengendali jabat-tangan SPI menunggu sinyal ack paling lama 100 us pada f_clk = 50 MHz (T_clk = 20 ns), sehingga diperlukan K + 1 = 5.000 siklus. Daripada membuat 5.000 state WAIT_0..WAIT_4999, perancang memakai 1 state WAIT_ACK dan pencacah 13-bit (2^13 = 8.192 >= 5.000). Jika ack == 0 hingga cnt_q == 4999, FSM berpindah ke TIMEOUT_ERR dan menaikkan err_flag = 1. Latihan: Hitung lebar bit pencacah minimum dan nilai ambang K untuk batas tunggu 250 us pada f_clk = 80 MHz.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas perancangan arsitektur RTL timer/counter terintegrasi FSM untuk protokol sinkron. Tidak membahas sintaksis blok always SystemVerilog secara mendalam (Buku 04) maupun kalibrasi timer analog/PLL (Buku 02).</p>
@@ -862,7 +862,7 @@
   <p>Untuk mendeteksi pola biner sepanjang L bit, mesin Mealy memerlukan tepat L state (menyimpan awalan panjang 0 hingga L-1), sedangkan mesin Moore memerlukan L + 1 state (termasuk state terpisah saat pola panjang L tercapai).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Detektor pola '1011' model Moore membutuhkan 5 state: S0 (reset), S1 ('1'), S2 ('10'), S3 ('101'), S4 ('1011', Z=1). Pada S4 ('1011'), akhiran '1' cocok dengan awalan pola (S1): sehingga pada mode overlapping jika bit berikutnya X=0 maka akhiran '10110' tidak membentuk awalan pola sehingga menuju S0, sedangkan jika X=1 maka '1' terakhir tetap berlaku sebagai awalan menuju S1! Pada mode non-overlapping, dari S4 dengan X=0 kembali ke S0 dan dengan X=1 ke S1 (atau S0 lalu mulai baru; karena X=1 memulai pola baru, ke S1 jika langsung membaca atau ke S0 jika 1-siklus reset). Latihan: Buat tabel transisi Mealy 4-state untuk detektor '1101' mode overlapping.</p>
+  <p>Contoh: Detektor pola '1011' model Moore membutuhkan 5 state: S0 (reset), S1 ('1'), S2 ('10'), S3 ('101'), S4 ('1011', Z=1). Pada S4 ('1011'), untuk mode overlapping jika bit berikutnya X=0 maka 5 bit terakhir adalah '10110' yang memiliki akhiran 2 bit '10' sehingga berpindah ke S2 ('10'), sedangkan jika X=1 maka '1' terakhir berlaku sebagai awalan menuju S1 ('1')! Pada mode non-overlapping, dari S4 dengan X=0 kembali ke S0 dan dengan X=1 ke S1 (jika langsung membaca pola baru) atau ke S0 (jika menunggu 1 siklus reset). Latihan: Buat tabel transisi Mealy 4-state untuk detektor '1101' mode overlapping.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pencocokan string perangkat lunak (KMP) di memori utama.</p>
@@ -938,7 +938,7 @@
   <p>Pada FSM dengan N state, tabel implikasi memiliki N*(N-1)/2 sel pasangan. Algoritma partisi konvergen dalam paling banyak N - 1 iterasi, dan setiap kelas ekuivalensi dalam partisi akhir P_final direduksi menjadi tepat 1 state representatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah FSM 6-state {A, B, C, D, E, F} memiliki partisi keluaran awal P_0 = {A, B, C, E}{D, F} (karena D dan F mengeluarkan Z=1, sisanya Z=0). Setelah mengecek transisi untuk X=0 dan X=1: pada X=0, A->B, B->C, C->B, E->F; karena E menuju ke blok {D,F} sementara A,B,C menuju ke blok {A,B,C}, E terpisah sehingga P_1 = {A, B, C}{E}{D, F}. Selanjutnya pada X=1, D->A dan F->B (keduanya di blok {A,B,C}), sehingga D~F dan A~B~C bertahan pada P_2 = P_1, menghasilkan FSM minimal 3-state! Latihan: Verifikasi hasil reduksi 6 -> 3 state di atas menggunakan tabel implikasi 15 sel.</p>
+  <p>Contoh: Sebuah FSM Moore 6-state {A, B, C, D, E, F} memiliki keluaran Z=0 untuk {A, B, C, E} dan Z=1 untuk {D, F}, dengan fungsi transisi penuh (X=0 / X=1): A->(B, A), B->(C, A), C->(B, A), D->(D, A), E->(F, E), F->(D, B). Partisi keluaran awal adalah P_0 = {A, B, C, E}{D, F}. Pada X=0, A->B, B->C, C->B (tetap di blok {A,B,C,E}), sedangkan E->F (masuk ke blok {D,F}), sehingga E terpisah menjadi P_1 = {A, B, C}{E}{D, F}. Pada tahap berikutnya untuk P_1: pada X=0, D->D dan F->D (keduanya di blok {D,F}); pada X=1, D->A dan F->B (keduanya di blok {A,B,C}), sementara A, B, C selalu kembali ke {A,B,C} baik saat X=0 maupun X=1. Maka P_2 = P_1, menghasilkan FSM minimal 3-state! Latihan: Verifikasi hasil reduksi 6 -> 3 state di atas menggunakan tabel implikasi 15 sel.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Minimisasi boolean gerbang kombinasional pasca-pengkodean state tidak diulang dari Buku 01.</p>
@@ -2083,7 +2083,7 @@
   <p>Untuk simpul v berdurasi d(v) = 1 siklus: t_ASAP(v) = 1 + max_{u in Pred(v)} t_ASAP(u) (dengan t_ASAP = 1 untuk simpul tanpa pendahulu), dan t_ALAP(v) = min_{w in Succ(v)} t_ALAP(w) - 1 (dengan t_ALAP = L untuk simpul tanpa penerus).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menggunakan DFG dari 11.A dengan durasi tiap operasi = 1 siklus (L_min = 3 siklus: v1,v2,v3 di siklus 1? v1,v2 -> v4 -> v5 memakan 3 siklus). Jadwal ASAP: t_ASAP(v1)=1, t_ASAP(v2)=1, t_ASAP(v3)=1, t_ASAP(v4)=2, t_ASAP(v5)=3. Jadwal ALAP untuk L=3: t_ALAP(v5)=3, t_ALAP(v4)=2, t_ALAP(v1)=1, t_ALAP(v2)=1, namun v3 hanya menuju v5 sehingga t_ALAP(v3)=2! Jadi mobility mu(v3) = 2 - 1 = 1 siklus (v3 boleh digeser ke siklus 2 untuk menghemat multiplier tanpa menunda hasil!). Latihan: Hitung ASAP, ALAP, dan mobility untuk DFG 6-operasi dengan L = 4.</p>
+  <p>Contoh: Menggunakan DFG dari 11.A dengan durasi tiap operasi = 1 siklus (L_min = 3 siklus karena lintasan kritis v1 -> v4 -> v5 atau v2 -> v4 -> v5 terdiri atas 3 operasi berurutan). Jadwal ASAP: t_ASAP(v1)=1, t_ASAP(v2)=1, t_ASAP(v3)=1, t_ASAP(v4)=2, t_ASAP(v5)=3. Jadwal ALAP untuk L=3: t_ALAP(v5)=3, t_ALAP(v4)=2, t_ALAP(v1)=1, t_ALAP(v2)=1, namun v3 hanya menuju v5 sehingga t_ALAP(v3)=2! Jadi mobility mu(v3) = 2 - 1 = 1 siklus (v3 boleh digeser ke siklus 2 untuk menghemat multiplier tanpa menunda hasil!). Latihan: Hitung ASAP, ALAP, dan mobility untuk DFG 6-operasi dengan L = 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>ASAP dan ALAP belum mempertimbangkan batas jumlah unit adder/multiplier yang tersedia.</p>
@@ -2408,39 +2408,38 @@
   </details>
 
   <details>
-  <summary><h3>F. Pipeline Berumpan-Balik Parsial dan Forwarding Multi-Stage</h3></summary>
+  <summary><h3>F. Pipeline Berumpan-Balik Parsial, Loop-Carried Dependence, dan C-Way Interleaving</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab ini memfokuskan kajian pada kasus ketika aliran data pipa tidak murni maju (feedforward), melainkan memiliki ketergantungan lintas-tahap berjarak d > 1 siklus. (Rujukan: Dally &amp; Harting, 2012, Bab 22; Harris &amp; Harris, 2021, Bab 7).</p>
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan kajian pada kasus ketika aliran data pipa memiliki lintasan umpan-balik siklik (loop-carried dependence) berjarak iterasi d.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengatasi penurunan throughput pada pipeline RTL yang memiliki ketergantungan balik (loop-carried dependence) atau akumulasi rekursif melalui jaringan forwarding multi-stage dan interleaving aliran independen.</p>
+  <p>Menganalisis batasan throughput pada pipeline RTL yang memiliki lintasan umpan-balik siklik (loop-carried dependence) melalui perhitungan Minimum Initiation Interval (MII) dan teknik C-way interleaving untuk memulihkan utilitas jalur pipa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Identifikasi jarak ketergantungan (dependence distance d) dan pengaruhnya terhadap Minimum Initiation Interval (MII)</li>
-    <li>Jaringan bypass/forwarding multi-stage: meneruskan hasil dari tahap EX, MEM, atau WB langsung ke masukan tahap awal lewat multiplexer prioritas</li>
-    <li>Penanganan ketergantungan jarak 1 siklus pada operasi latensi > 1 (load-use hazard) melalui kombinasi stall 1 siklus dan forwarding</li>
-    <li>Teknik C-way interleaving (multithreading perangkat keras atau pemrosesan C kanal bergantian) untuk mengisi slot tunda jalur umpan-balik</li>
-    <li>Biaya perangkat keras jaringan forwarding: penambahan fan-in multiplexer pada masukan ALU serta dampaknya terhadap jalur kritis</li>
-    <li>Rujukan utama: Dally &amp; Harting (2012), Bab 22; Harris &amp; Harris (2021), Bab 7 (§7.5).</li>
+    <li>Identifikasi jarak ketergantungan iterasi (dependence distance d) dan latensi lintasan siklik (L_loop) pada pipeline berumpan-balik</li>
+    <li>Penurunan batas Minimum Initiation Interval (MII = max(ceil(L_loop / d), 1)) dan dampaknya terhadap efisiensi pipeline</li>
+    <li>Teknik C-way interleaving (multithreading perangkat keras atau pemrosesan C kanal independen bergiliran) untuk mengisi slot tunggu lintasan balik</li>
+    <li>Trade-off penambahan bank register status untuk C kanal terhadap peningkatan throughput hingga 100% (MII efektif = 1)</li>
+    <li>Rujukan utama: Dally &amp; Harting (2012), Bab 23; Harris &amp; Harris (2021), Bab 7 (§7.5).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pipeline berumpan-balik parsial adalah arsitektur pipa k-tahap di mana keluaran tahap m (m <= k) dirutekan kembali ke tahap n (n < m) melalui register pipa, sehingga membentuk lintasan siklik berlatensi L_loop = (m - n + 1) siklus clock.</p>
+  <p>Pipeline berumpan-balik parsial adalah arsitektur pipa k-tahap di mana keluaran tahap m (m <= k) dirutekan kembali ke masukan tahap n (n < m) melalui register pipa, sehingga membentuk lintasan siklik (loop-carried dependence) berlatensi L_loop = (m - n + 1) siklus clock.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Minimum Initiation Interval untuk aliran data tunggal dengan satu lintasan balik: MII = max(ceil(L_loop / d), 1), dengan d adalah jarak iterasi ketergantungan. Efisiensi throughput efektif dengan MII > 1 tanpa interleaving: Eta = 1 / MII.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Akumulator floating-point 3-tahap (L_loop = 3 siklus) menjumlahkan satu larik berurutan (d = 1). Tanpa interleaving, hasil penjumlahan baru tersedia setiap 3 siklus (MII = 3, throughput 33%). Dengan memecah larik menjadi 3 akumulator parsial independen (sum0, sum1, sum2) secara bergiliran tiap siklus, jarak efektif menjadi d = 3 sehingga MII = 3/3 = 1 (throughput 100%).</p>
+  <p>Contoh: Akumulator floating-point 3-tahap (L_loop = 3 siklus) menjumlahkan satu larik berurutan (d = 1). Tanpa interleaving, hasil penjumlahan baru tersedia setiap 3 siklus (MII = 3, efisiensi throughput Eta = 1/3 = 33,3%). Dengan memecah larik menjadi C = 3 akumulator parsial independen (sum0, sum1, sum2) yang disisipkan bergiliran tiap siklus, jarak efektif menjadi d = 3 sehingga MII = ceil(3/3) = 1 dan efisiensi throughput naik menjadi 100%. Latihan: Hitung MII dan jumlah kanal interleaving C minimum yang dibutuhkan agar suatu filter IIR 4-tahap (L_loop = 4, d = 1) mencapai throughput 100%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas mikroarsitektur forwarding dan penjadwalan aliran pada level RTL. Tidak membahas optimasi layout routing fisik kabel bypass panjang (Buku 08) ataupun analisis STA rinci lintas corner (Buku 06).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas bahasan hazard RAW pada Subbab 12.C dan menjadi landasan langsung bagi teknik C-slow retiming pada Bab 13.</p>
+  <p>Melengkapi bahasan hazard RAW pada Subbab 12.C dengan fokus khusus pada ketergantungan siklik lintas-iterasi dan menjadi landasan langsung bagi teknik C-slow retiming pada Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Prioritas multiplexer forwarding yang keliru ketika dua tahap berurutan sama-sama menulis ke register tujuan yang sama (seharusnya tahap yang lebih muda menang), serta melupakan dampak tunda multiplexer forwarding yang sering kali justru menjadi jalur kritis baru.</p>
@@ -2479,7 +2478,7 @@
   <p>Untuk setiap lintasan berarah p dari u ke v, bobot register baru memenuhi w_r(p) = w(p) + r(v) - r(u); khususnya pada setiap siklus tertutup C (di mana u = v), r(v) - r(u) = 0 sehingga total register dalam loop selalu kekal: w_r(C) = w(C).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah jalur terdiri dari simpul A (tunda 4 ns) -> simpul B (tunda 4 ns) -> simpul C (tunda 1 ns), dengan 1 register berada setelah C (w(A->B)=0, w(B->C)=0, w(C->out)=1; jalur kritis = 4+4+1 = 9 ns). Dengan menggeser register dari C->out mundur ke depan A menggunakan lag r(C) = +1, r(B) = +1, r(A) = 0 (dan r(host) = 0): maka w_r(A->B) = 0 + 1 - 0 = 1, w_r(B->C) = 0 + 1 - 1 = 0, dan w_r(C->out) = 1 + 0 - 1 = 0! Kini jalur kritis terpotong dari 9 ns menjadi max(4 ns, 4+1 = 5 ns), naik kecepatan 1,8x tanpa menambah satu pun register! Latihan: Uji apakah penugasan r(A)=1, r(B)=0 pada contoh tersebut menghasilkan w_r(e) < 0 (ilegal).</p>
+  <p>Contoh: Sebuah jalur terdiri dari simpul A (tunda 4 ns) -> simpul B (tunda 4 ns) -> simpul C (tunda 1 ns), dengan 1 register berada setelah C (w(A->B)=0, w(B->C)=0, w(C->out)=1; jalur kritis = 4+4+1 = 9 ns). Dengan menggeser register dari C->out mundur ke antara A dan B (di depan masukan B) menggunakan lag r(C) = +1, r(B) = +1, r(A) = 0 (dan r(host) = 0): maka w_r(A->B) = 0 + 1 - 0 = 1, w_r(B->C) = 0 + 1 - 1 = 0, dan w_r(C->out) = 1 + 0 - 1 = 0! Kini jalur kritis terpotong dari 9 ns menjadi max(4 ns, 4+1 = 5 ns), naik kecepatan 1,8x tanpa menambah satu pun register! Latihan: Uji apakah penugasan r(A)=1, r(B)=0 pada contoh tersebut menghasilkan w_r(e) < 0 (ilegal).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pemecahan sistem pertidaksamaan Bellman–Ford/MILP retiming di dalam alat sintesis (Buku 05).</p>
@@ -2987,7 +2986,7 @@
   <p>Untuk satu burst berjumlah B kata yang ditulis pada laju efektif R_wr (kata/detik) selama T_burst = B / R_wr sementara pembaca menguras secara kontinu pada laju R_rd < R_wr, jumlah data maksimum yang menumpuk di FIFO adalah D_min = ceil( B * (1 - R_rd / R_wr) ); untuk kasus dua burst berdekatan tanpa jeda antar-burst, ganti B dengan B_eff = 2 * B (jika jeda antar-burst bisa 0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah modul DMA menulis burst B = 100 kata dengan pola 80 kata per 100 siklus clock pada f_clk = 100 MHz (R_wr = 80 MSPS; durasi 100 kata pada laju puncak atau skenario terburuk back-to-back: misalkan burst 100 kata ditulis berturut-turut dalam 100 siklus di sisi hulu -> B = 100, f_wr = 100 MHz, sementara sisi hilir hanya membaca 1 kata setiap 2 siklus -> R_rd = 50 MSPS). Selama 100 siklus penulis mengirimkan 100 kata, pembaca baru mengambil 100 * (50/100) = 50 kata, sehingga sisa menumpuk D_min = 100 - 50 = 50 kata! Jika dua burst 100 kata dapat muncul berturut-turut tanpa jeda idle (200 kata beruntun), D_min menjadi 100 kata, sehingga dipilih FIFO berukuran 2^7 = 128 entri. Latihan: Hitung D_min jika f_wr = 120 MHz (menulis 60 kata dalam 60 siklus lalu idle 60 siklus) dan f_rd = 80 MHz (membaca 1 kata per siklus domain baca secara kontinu).</p>
+  <p>Contoh: Sebuah modul DMA menulis burst back-to-back sepanjang B = 100 kata berturut-turut dalam 100 siklus pada f_wr = 100 MHz (R_wr = 100 MSPS), sementara sisi hilir hanya membaca 1 kata setiap 2 siklus (R_rd = 50 MSPS). Selama 100 siklus penulis mengirimkan 100 kata, pembaca baru mengambil 100 * (50/100) = 50 kata, sehingga sisa menumpuk D_min = 100 - 50 = 50 kata! Jika dua burst 100 kata dapat muncul berturut-turut tanpa jeda idle (200 kata beruntun), D_min menjadi 100 kata, sehingga dipilih FIFO berukuran 2^7 = 128 entri. Latihan: Hitung D_min jika f_wr = 120 MHz (menulis 60 kata dalam 60 siklus lalu idle 60 siklus) dan f_rd = 80 MHz (membaca 1 kata per siklus domain baca secara kontinu).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis teori antrean stokastik (M/M/1) untuk trafik acak tanpa batas burst deterministik.</p>
@@ -3238,7 +3237,7 @@
   <details>
   <summary><h3>F. Verifikasi Struktural CDC dan Simulasi Metasabilitas RTL</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab ini memfokuskan kajian pada metode verifikasi aturan struktural Clock Domain Crossing serta teknik injeksi jitter/metastabilitas acak pada simulasi fungsional RTL. (Rujukan: Cummings, 2008, hlm. 1-38; Sutherland, 2017, Bab 10).</p>
+  <p><strong>Catatan:</strong> Subbab ini memfokuskan kajian pada metode verifikasi aturan struktural Clock Domain Crossing serta teknik injeksi jitter/metastabilitas acak pada simulasi fungsional RTL.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3262,7 +3261,7 @@
   <p>Ketidakpastian kedatangan lintas-sinkronisator untuk dua sinyal paralel: Delta_t_skew = +/- 1 * T_dst + t_route_diff. Jika Delta_t_skew != 0 menyebabkan kombinasi keadaan ilegal pada domain tujuan, probabilitas kegagalan per transisi mendekati 1 tanpa enkoding Gray atau DMUX handshake.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua sinyal kontrol req_a dan req_b dari clk_src (100 MHz) masing-masing melewati 2-FF synchronizer terpisah menuju clk_dst (133 MHz), lalu masuk ke gerbang AND (start = req_a_sync &amp; req_b_sync). Karena perbedaan routing dan jitter, pada satu siklus req_a_sync sudah bernilai 1 sementara req_b_sync masih 0 (atau sebaliknya). Dengan menginjeksikan penundaan acak {0, 1} siklus pada model simulasi, bug ini langsung tertangkap saat verifikasi.</p>
+  <p>Contoh: Dua sinyal kontrol req_a dan req_b dari domain clk_src (100 MHz) masing-masing melewati 2-FF synchronizer terpisah menuju domain clk_dst (f_dst = 133 MHz, T_dst = 7,52 ns), lalu digabung oleh gerbang AND (start = req_a_sync &amp; req_b_sync). Dengan selisih tunda routing t_route_diff = 0,40 ns, jendela ketidakpastian kedatangan mencapai Delta_t_skew = +/- 7,52 + 0,40 ns (rentang -7,12 ns hingga +7,92 ns), sehingga selama 1 siklus penuh pasangan (req_a_sync, req_b_sync) dapat bernilai transien ilegal 2'b10 atau 2'b01 dan memicu pulsa start palsu; injeksi penundaan acak {0, 1} siklus pada simulasi langsung menangkap cacat reconvergence ini. Latihan: Hitung rentang Delta_t_skew jika f_dst = 200 MHz (T_dst = 5,00 ns) dan t_route_diff = 0,35 ns, lalu jelaskan cara memperbaiki arsitektur sinyal req_a/req_b agar bebas reconvergence.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas prinsip verifikasi struktural CDC dan pemodelan uji di level RTL. Tidak membahas sintaksis khusus berkas SDC/PrimeTime (Buku 06) maupun metodologi testbench UVM penuh (Buku 04).</p>
