@@ -9,10 +9,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memetakan jenis masalah komputasi, konvensi ukuran masukan biner, dan fungsi pertumbuhan waktu sebagai landasan kelas kompleksitas. Ruang lingkupnya berhenti pada klasifikasi efisiensi asimtotik sebelum memasuki definisi formal kelas P di Bab 2.</p>
 
-<p><em>Konteks bab:</em> Bab pembuka ini membangun kerangka ukur untuk membedakan masalah yang mudah diselesaikan dari masalah yang diduga sukar secara komputasional dalam kajian NP-completeness.</p>
-
   <details>
   <summary><h3>A. Masalah Keputusan, Pencarian, dan Optimasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Masalah Keputusan, Pencarian, dan Optimasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -34,7 +34,7 @@
   <p>Untuk masalah minimasi f(I) dengan rentang bilangan bulat [0, M], versi keputusan bertanya apakah terdapat solusi s dengan c(s) ≤ B. Jika versi keputusan dapat dijawab dalam waktu T(n), maka nilai optimal ditemukan dalam O(log M * T(n)) langkah melalui pencarian biner (Cormen et al., 2022, Bab 34.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan graf G dengan bobot sisi bulat positif dan total bobot 64. Pertanyaan optimasi mencari tur terpendek, sedangkan versi keputusan menanyakan apakah terdapat tur dengan panjang total paling banyak B = 28. Jika B = 28 dijawab ya dan B = 27 dijawab tidak, nilai optimal adalah 28.</p>
+  <p>Diberikan graf G dengan bobot sisi bulat positif dan total bobot 64. Pertanyaan optimasi mencari tur terpendek, sedangkan versi keputusan menanyakan apakah terdapat tur dengan panjang total paling banyak B = 28. Jika B = 28 dijawab ya dan B = 27 dijawab tidak, nilai optimal adalah 28. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemrograman linear atau metode simpleks; fokus terbatas pada taksonomi formal masalah komputasi.</p>
@@ -49,6 +49,8 @@
 
   <details>
   <summary><h3>B. Pengkodean Biner dan Ukuran Masukan n</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pengkodean Biner dan Ukuran Masukan n.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -70,7 +72,7 @@
   <p>Untuk bilangan bulat positif N ≥ 2, panjang biner adalah L(N) = ceil(log2(N + 1)), sedangkan pengkodean unari membutuhkan N bit. Akibatnya, algoritma berwaktu O(N) memakan waktu O(2^{L(N)}) terhadap panjang masukan biner L(N) (Arora & Barak, 2009, Bab 1.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah graf berarah dengan 12 simpul dan 20 sisi membutuhkan 144 bit pada matriks ketetanggaan biner, atau sekitar 20 * 2 * 4 = 160 bit pada daftar ketetanggaan. Sebaliknya, bilangan bulat N = 1.048.576 hanya memakan 21 bit dalam biner, bukan 1.048.576 bit.</p>
+  <p>Sebuah graf berarah dengan 12 simpul dan 20 sisi membutuhkan 144 bit pada matriks ketetanggaan biner, atau sekitar 20 * 2 * 4 = 160 bit pada daftar ketetanggaan. Sebaliknya, bilangan bulat N = 1.048.576 hanya memakan 21 bit dalam biner, bukan 1.048.576 bit. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengkodean bilangan titik mengambang IEEE 754 maupun kompresi data entropi.</p>
@@ -82,6 +84,8 @@
 
   <details>
   <summary><h3>C. Pertumbuhan Asimtotik Polinomial vs Eksponensial</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pertumbuhan Asimtotik Polinomial vs Eksponensial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -103,7 +107,7 @@
   <p>Jika komputer melakukan 10^9 operasi per detik dan waktu eksekusi dibatasi 3.600 detik (3,6 * 10^12 operasi), ukuran maksimum n untuk T(n) = 2^n memenuhi 2^n ≤ 3,6 * 10^12, yakni n ≤ 41. Jika kecepatan naik 1.000 kali, batas hanya naik sebesar log2(1000) sekitar 10 menjadi n ≤ 51 (Garey & Johnson, 1979, Bab 1.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 50, algoritma O(n^3) memerlukan 125.000 langkah (kurang dari 1 milidetik), sedangkan algoritma O(2^n) memerlukan 1,125 * 10^15 langkah (sekitar 13 hari pada kecepatan 10^9 operasi per detik).</p>
+  <p>Pada n = 50, algoritma O(n^3) memerlukan 125.000 langkah (kurang dari 1 milidetik), sedangkan algoritma O(2^n) memerlukan 1,125 * 10^15 langkah (sekitar 13 hari pada kecepatan 10^9 operasi per detik). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kompleksitas kasus rata-rata atau analisis teramortisasi.</p>
@@ -115,6 +119,8 @@
 
   <details>
   <summary><h3>D. Kelas Waktu Deterministik DTIME(f(n))</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Kelas Waktu Deterministik DTIME(f(n)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -136,7 +142,7 @@
   <p>Kelas P didefinisikan sebagai gabungan terhitung P = union_{k ≥ 1} DTIME(n^k). Simulasi antar model deterministik standar memicu perlambatan paling banyak kuadratik atau kubik, yaitu dari T(n) menjadi O(T(n)^2) atau O(T(n)^3) (Arora & Barak, 2009, Bab 1.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Algoritma pengurutan Merge Sort berjalan dalam DTIME(n log n), yang berada di dalam DTIME(n^2) sehingga termasuk anggota P. Sebaliknya, pengecekan semua himpunan bagian berada di DTIME(2^n).</p>
+  <p>Pada masukan berpanjang n = 1.000, Merge Sort melakukan sekitar 1.000 * 10 = 10.000 perbandingan (DTIME(n log n) ⊆ P), sedangkan pengecekan seluruh himpunan bagian atas 30 elemen membutuhkan 2^30 = 1.073.741.824 langkah (DTIME(2^n)). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konstruksi detail pita dan head mekanis model abstrak (dibahas pada Buku 14).</p>
@@ -148,6 +154,8 @@
 
   <details>
   <summary><h3>E. Tesis Cobham-Edmonds dan Batas Kepraktisan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Tesis Cobham-Edmonds dan Batas Kepraktisan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -169,7 +177,7 @@
   <p>Kriteria polinomial menjamin ketertutupan terhadap komposisi subrutin: memanggil prosedur O(n^a) sebanyak O(n^b) kali dengan masukan membesar maksimal O(n^c) tetap menghasilkan waktu total O(n^{b + a*c}), yang masih polinomial (Sipser, 2012, Bab 7.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Algoritma uji keprimaan AKS berjalan dalam O(n^6) hingga O(n^12) pada panjang bit n dan masuk P, tetapi dalam praktik sering kalah cepat dibanding uji probabilistik Miller-Rabin yang berjalan dalam O(k * n^3).</p>
+  <p>Untuk bilangan 512-bit, AKS dengan batas teoretis n^6 membutuhkan sekitar 512^6 sekitar 1,8 * 10^16 operasi, sedangkan Miller-Rabin k = 40 iterasi dalam O(k * n^3) hanya butuh 40 * 512^3 sekitar 5,4 * 10^9 operasi. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kompleksitas kuantum (BQP) atau model komputasi analog.</p>
@@ -184,6 +192,8 @@
 
   <details>
   <summary><h3>F. Peta Relasi Kelas P, NP, dan NP-Complete</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Peta Relasi Kelas P, NP, dan NP-Complete.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -202,10 +212,10 @@
   <p>Dalam teori kompleksitas waktu, P adalah himpunan masalah yang dapat diselesaikan cepat, NP adalah himpunan masalah yang solusinya dapat diverifikasi cepat, dan NP-Complete adalah himpunan masalah di NP yang menjadi tujuan reduksi seluruh masalah NP lainnya (Cormen et al., 2022, Bab 34.0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan inklusi dasar yang telah terbukti tanpa syarat adalah P ≤ NP ≤ EXP dan P ≤ co-NP ≤ EXP, di mana EXP = union_{k ≥ 1} DTIME(2^{n^k}). Jika terdapat satu saja bahasa L di NP-Complete yang juga anggota P, maka P = NP = co-NP (Arora & Barak, 2009, Bab 2.2).</p>
+  <p>Hubungan inklusi dasar yang telah terbukti tanpa syarat adalah P ⊆ NP ⊆ EXP dan P ⊆ co-NP ⊆ EXP, di mana EXP = union_{k ≥ 1} DTIME(2^{n^k}). Jika terdapat satu saja bahasa L di NP-Complete yang juga anggota P, maka P = NP = co-NP (Arora & Barak, 2009, Bab 2.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah jalur terpendek Dijkstra berada di P; masalah 3-SAT dan k-Clique berada di NP-Complete; versi optimasi TSP berada di NP-Hard namun di luar NP karena keluarannya berupa nilai biaya, bukan keputusan ya/tidak.</p>
+  <p>Untuk graf 6 simpul, Dijkstra mencari jalur terpendek dalam ≤ 36 operasi (kelas P), 3-SAT dengan 4 variabel diverifikasi dalam ≤ 12 evaluasi literal (NPC), dan optimasi biaya tur terpendek bernilai integer 23 berada di NP-Hard. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kelas kompleksitas ruang seperti PSPACE atau L.</p>
@@ -222,10 +232,10 @@
 
 <p><strong>Catatan:</strong> Bab ini mengulas struktur aljabar kelas P serta studi kasus algoritma polinomial klasik sebagai pembanding langsung terhadap masalah NP-Complete. Pembahasan difokuskan pada bukti keanggotaan dalam P tanpa masuk ke optimasi lanjut.</p>
 
-<p><em>Konteks bab:</em> Memahami ciri khas masalah di dalam kelas P membantu pembaca melihat batas tipis yang memisahkan masalah mudah seperti 2-SAT atau MST dari masalah sukar seperti 3-SAT atau TSP.</p>
-
   <details>
   <summary><h3>A. Definisi Formal dan Sifat Ketertutupan Kelas P</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Formal dan Sifat Ketertutupan Kelas P.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -244,10 +254,10 @@
   <p>Kelas P tertutup terhadap operasi biner maupun uner apabila hasil operasi atas bahasa di P tetap dapat diputuskan dalam waktu polinomial terhadap panjang masukan n (Sipser, 2012, Bab 7.2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji apakah w = w1...wn berada di L1 . L2, uji seluruh n + 1 kemungkinan pemisahan i in [0, n]. Total waktu adalah sum_{i=0}^n (T1(i) + T2(n - i)) = O(n * (T1(n) + T2(n))), yang tetap polinomial (Sipser, 2012, Teorema 7.14).</p>
+  <p>Untuk menguji apakah w = w1...wn berada di L1 . L2, uji seluruh n + 1 kemungkinan pemisahan i in [0, n]. Total waktu adalah sum_{i=0}^n (T1(i) + T2(n - i)) = O(n * (T1(n) + T2(n))), yang tetap polinomial (Sipser, 2012, Teorema 7.14). Untuk L*, bangun tabel Boolean T[i] (apakah prefiks w[1..i] in L*) dengan T[0] = True dan T[i] = OR_{j=0}^{i-1} (T[j] AND w[j+1..i] in L), memakan waktu O(n^2 * T_L(n)) yang tetap polinomial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan L1 = {x | x habis dibagi 3} dan L2 = {x | x berakhir digit 0}. Keduanya dapat diuji dalam O(n). Menguji apakah suatu string w berpanjang n = 10 dapat dipecah menjadi xy dengan x in L1 dan y in L2 hanya membutuhkan 11 kali pemeriksaan pasangan potongan.</p>
+  <p>Misalkan L1 = {x | jumlah digit mod 3 = 0} dan L2 = {x | berakhir '0'}. Untuk string w = '1230' (n = 4), pemisahan i = 3 memberi x = '123' (jumlah 6 mod 3 = 0, di L1) dan y = '0' (di L2), sehingga w in L1 . L2 terverifikasi pada pemisahan ke-4 dari 5 pemisahan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ketertutupan terhadap homomorfisme umum karena tidak selalu menjaga keanggotaan di P.</p>
@@ -259,6 +269,8 @@
 
   <details>
   <summary><h3>B. Jalur Terpendek dan Pohon Merentang Minimum dalam P</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Jalur Terpendek dan Pohon Merentang Minimum dalam P.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -280,7 +292,7 @@
   <p>Pencarian BFS menyelesaikan PATH dalam O(|V| + |E|). Algoritma Kruskal menyelesaikan MST dalam O(|E| log |E|) menggunakan struktur disjoint-set, jauh lebih kecil dari batas polinomial berderajat tinggi (Cormen et al., 2022, Bab 21 & 22).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf dengan 6 simpul dan 9 sisi berbobot, jumlah pohon merentang bisa mencapai puluhan, tetapi Kruskal cukup mengurutkan 9 sisi lalu memilih 5 sisi berbiaya terkecil tanpa membentuk siklus.</p>
+  <p>Diberikan graf 4 simpul {A,B,C,D} dengan 5 sisi: (A,B)=2, (B,C)=3, (A,C)=4, (C,D)=1, (B,D)=5. Kruskal mengurutkan sisi menjadi (C,D)=1, (A,B)=2, (B,C)=3, lalu memilih ketiganya sehingga diperoleh MST berbiaya total 1 + 2 + 3 = 6. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma jarak terpendek semua pasangan dengan bobot negatif secara mendalam.</p>
@@ -292,6 +304,8 @@
 
   <details>
   <summary><h3>C. Pemrograman Dinamis Polinomial dan Batasnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pemrograman Dinamis Polinomial dan Batasnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -313,7 +327,7 @@
   <p>Pada algoritma Edit Distance dua string berpanjang m dan k, ukuran tabel adalah (m + 1) * (k + 1) dan waktu per sel O(1), menghasilkan waktu total O(m * k) ≤ O(n^2) di mana n = m + k (Kleinberg & Tardos, 2005, Bab 6.6).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menghitung Edit Distance antara dua kata berpanjang 100 membutuhkan sekitar 10.000 sel. Sebaliknya, tabel DP Subset Sum dengan target T = 10^18 dan 50 elemen memerlukan 50 * 10^18 sel walaupun panjang masukan hanya beberapa ratus bit.</p>
+  <p>Menghitung Edit Distance antara dua kata berpanjang 100 membutuhkan sekitar 10.000 sel. Sebaliknya, tabel DP Subset Sum dengan target T = 10^18 dan 50 elemen memerlukan 50 * 10^18 sel walaupun panjang masukan hanya beberapa ratus bit. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi ruang memori DP atau metode Knuth-Yao.</p>
@@ -325,6 +339,8 @@
 
   <details>
   <summary><h3>D. Masalah RELPRIME dan Pengujian Keprimaan dalam P</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Masalah RELPRIME dan Pengujian Keprimaan dalam P.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -346,7 +362,7 @@
   <p>Pada algoritma Euklides, nilai argumen kedua b menyusut sekurang-kurangnya setengahnya setiap dua langkah: b_{k+2} < b_k / 2. Oleh karena itu jumlah iterasi maksimal adalah 2 * log2(b) = O(n), dengan setiap modulo memakan O(n^2) operasi bit, total O(n^3) (Sipser, 2012, Teorema 7.15).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menguji apakah 1.000.000.007 dan 1.000.000.009 relatif prima hanya butuh kurang dari 5 langkah pembagian Euklides, bukan 10^9 kali pengecekan pembagi.</p>
+  <p>Menguji apakah 1.000.000.007 dan 1.000.000.009 relatif prima hanya butuh kurang dari 5 langkah pembagian Euklides, bukan 10^9 kali pengecekan pembagi. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan teorema polinomial siklotomik pada algoritma AKS secara aljabar penuh.</p>
@@ -359,6 +375,8 @@
   <details>
   <summary><h3>E. Batas Kemampuan P pada Masalah Pencarian Kombinatorial</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus: Batas Kemampuan P pada Masalah Pencarian Kombinatorial.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -366,9 +384,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbandingan Eulerian Cycle (di P) vs Hamiltonian Cycle (diduga di luar P).</li>
     <li>Perbandingan Shortest Path (di P) vs Longest Simple Path (NP-Hard).</li>
     <li>Perbandingan Minimum Cut (di P) vs Maximum Cut (NP-Hard).</li>
+    <li>Pengantar singkat batas syarat lokal (misal Eulerian vs Hamiltonian, dibahas rinci di Bab 13.E).</li>
     <li>Fenomena ledakan kombinatorial ketika kendala lokal bertumpuk menjadi kendala global.</li>
   </ul>
 
@@ -376,10 +394,10 @@
   <p>Kemampuan kelas P terhenti ketika struktur masalah tidak lagi mengizinkan dekomposisi lokal bebas konflik, sehingga setiap keputusan variabel di satu lokasi memengaruhi syarat kelayakan di seluruh bagian masukan (Garey & Johnson, 1979, Bab 1.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk Eulerian Cycle, syarat perlu dan cukup bersifat lokal: graf terhubung dan setiap simpul berderajat genap, dapat diperiksa dalam O(|V| + |E|). Untuk Hamiltonian Cycle, belum ada syarat lokal berwaktu polinomial yang setara (Garey & Johnson, 1979, Bab 1.2).</p>
+  <p>Pada Min-Cut, Teorema Max-Flow Min-Cut menyelesaikannya dalam O(|V| * |E|^2) anggota P. Sebaliknya, pada Longest Simple Path dan Max-Cut, tidak ada substruktur optimal lokal bebas siklus sehingga pencarian memaksa pelacakan himpunan simpul yang telah dikunjungi (Garey & Johnson, 1979, Bab 1.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf bipartit lengkap K_{3,3}, memeriksa keberadaan sirkuit Euler langsung gagal karena tiap simpul berderajat 3 (ganjil), memakan 6 langkah pengecekan. Namun mencari jalur terpanjang sederhana di graf berbobot positif memaksa pelacakan himpunan simpul yang telah dikunjungi.</p>
+  <p>Pada graf 4 simpul {1,2,3,4} dengan bobot sisi seragam 1 pada semua 6 pasang sisi (K_4), Min-Cut bernilai 3 sisi, sedangkan mencari Max-Cut (mempartisi simpul agar sisi lintas potongan maksimal) menghasilkan 4 sisi lintas partisi {1,2} vs {3,4}. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma heuristik atau metaheuristik untuk masalah kombinatorial.</p>
@@ -399,10 +417,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memformalkan kelas NP dari dua sudut pandang yang setara: verifikator polinomial atas sertifikat dan komputasi nondeterministik berwaktu polinomial.</p>
 
-<p><em>Konteks bab:</em> Definisi verifikator dalam bab ini adalah alat uji paling praktis untuk membuktikan bagian pertama dari setiap pembuktian NP-Completeness, yakni L anggota NP.</p>
-
   <details>
   <summary><h3>A. Verifikator Waktu Polinomial dan Sertifikat</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Verifikator Waktu Polinomial dan Sertifikat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -424,7 +442,7 @@
   <p>Jika panjang masukan adalah n = |x|, maka batas panjang sertifikat adalah |c| ≤ c1 * n^{k1} dan waktu verifikasi T_V(|x| + |c|) ≤ c2 * n^{k2}. Perhatikan bahwa jika x bukan anggota L, V wajib menolak untuk semua kemungkinan sertifikat c (Sipser, 2012, Definisi 7.18).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk masalah COMPOSITE(N), bilangan N = 221 memiliki panjang 8 bit. Sertifikatnya adalah faktor c = 13 (4 bit). Verifikator cukup membagi 221 dengan 13 dan mengecek 1 < 13 < 221 serta sisa pembagian 0, selesai dalam beberapa operasi bit.</p>
+  <p>Untuk masalah COMPOSITE(N), bilangan N = 221 memiliki panjang 8 bit. Sertifikatnya adalah faktor c = 13 (4 bit). Verifikator cukup membagi 221 dengan 13 dan mengecek 1 < 13 < 221 serta sisa pembagian 0, selesai dalam beberapa operasi bit. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas verifikator probabilistik (PCP) atau bukti interaktif (IP).</p>
@@ -436,6 +454,8 @@
 
   <details>
   <summary><h3>B. Kesetaraan Verifikator Polinomial dan Nondeterminisme</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Kesetaraan Verifikator Polinomial dan Nondeterminisme.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -457,7 +477,7 @@
   <p>Jika verifikator V berjalan dalam waktu n^k atas masukan (x, c) dengan |c| ≤ n^m, prosedur nondeterministik menebak c dalam n^m langkah lalu mensimulasikan V dalam O((n + n^m)^k) langkah. Sebaliknya, deretan pilihan cabang biner sepanjang t(n) menjadi sertifikat c bagi V (Arora & Barak, 2009, Teorema 2.6).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan penebak nondeterministik memilih urutan 6 simpul dalam graf untuk diuji sebagai siklus Hamiltonian. Pilihan 6 simpul tersebut persis sama dengan sertifikat c sepanjang 6 * 3 = 18 bit yang diberikan ke verifikator deterministik.</p>
+  <p>Misalkan penebak nondeterministik memilih urutan 6 simpul dalam graf untuk diuji sebagai siklus Hamiltonian. Pilihan 6 simpul tersebut persis sama dengan sertifikat c sepanjang 6 * 3 = 18 bit yang diberikan ke verifikator deterministik. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagram transisi formal mesin nondeterministik multi-pita.</p>
@@ -472,6 +492,8 @@
 
   <details>
   <summary><h3>C. Contoh Sertifikat pada Masalah Graf dan Logika</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Contoh Sertifikat pada Masalah Graf dan Logika.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -493,7 +515,7 @@
   <p>Untuk 3-Coloring pada graf G = (V, E), sertifikat berupa fungsi warna c: V → {1, 2, 3} sepanjang O(|V| log 3) bit. Verifikator memeriksa setiap (u, v) in E apakah c(u) != c(v) dalam waktu O(|V| + |E|) (Kleinberg & Tardos, 2005, Bab 8.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf beranggotakan 5 simpul dan 7 sisi, sertifikat pewarnaan [1, 2, 3, 1, 2] diperiksa terhadap 7 sisi dalam 7 operasi perbandingan. Untuk SAT dengan 4 variabel dan 6 klausa, sertifikat [T, F, T, F] dievaluasi ke seluruh 6 klausa dalam paling banyak 18 pemeriksaan literal.</p>
+  <p>Untuk graf 4 simpul {1,2,3,4} dengan sisi {(1,2),(2,3),(3,4),(1,3)}, sertifikat 3-Coloring [1,2,3,1] lolos 4 cek sisi (1!=2, 2!=3, 3!=1, 1!=1 salah → ditolak; ganti simpul 4 jadi warna 2 → [1,2,3,2] lolos). Untuk SAT (x1 OR x2) AND (NOT x1 OR x3), sertifikat [1,0,1] lolos kedua klausa. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian NP-Hardness dari masalah-masalah tersebut pada subbab ini.</p>
@@ -506,10 +528,12 @@
   <details>
   <summary><h3>D. Inklusi P <= NP <= EXP dan Simulasi Brute Force</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus: Inklusi P <= NP <= EXP dan Simulasi Brute Force.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan rantai inklusi P ≤ NP ≤ EXP dengan mengonstruksi simulasi enumerasi sertifikat.</p>
+  <p>Membuktikan rantai inklusi P ⊆ NP ⊆ EXP dengan mengonstruksi simulasi enumerasi sertifikat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -520,13 +544,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rantai inklusi dasar menyatakan bahwa setiap masalah di P otomatis berada di NP, dan setiap masalah di NP dapat diselesaikan deterministik dalam waktu eksponensial, yakni NP ≤ EXP = union_{k ≥ 1} DTIME(2^{n^k}) (Arora & Barak, 2009, Klaim 2.3).</p>
+  <p>Rantai inklusi dasar menyatakan bahwa setiap masalah di P otomatis berada di NP, dan setiap masalah di NP dapat diselesaikan deterministik dalam waktu eksponensial, yakni NP ⊆ EXP = union_{k ≥ 1} DTIME(2^{n^k}) (Arora & Barak, 2009, Klaim 2.3).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika L in NP memiliki verifikator V berwaktu O(n^a) dan panjang sertifikat p(n) = O(n^b), algoritma deterministik dapat mencoba seluruh 2^{c * n^b} string biner sebagai sertifikat, memakan waktu O(2^{c * n^b} * n^a) = O(2^{n^{b+1}}) yang masuk EXP (Arora & Barak, 2009, Bab 2.1.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika panjang sertifikat dibatasi p(n) = n^2 dan n = 10, algoritma enumerasi mencoba maksimal 2^100 kemungkinan sertifikat. Jumlah ini masih tergolong eksponensial tunggal, bukan tak terputuskan.</p>
+  <p>Jika panjang sertifikat dibatasi p(n) = n^2 dan n = 10, algoritma enumerasi mencoba maksimal 2^100 kemungkinan sertifikat. Jumlah ini masih tergolong eksponensial tunggal, bukan tak terputuskan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas Teorema Hierarki Waktu untuk membuktikan P != EXP.</p>
@@ -538,6 +562,8 @@
 
   <details>
   <summary><h3>E. Sifat Ketertutupan Kelas NP</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Sifat Ketertutupan Kelas NP.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -559,7 +585,7 @@
   <p>Untuk L1 intersect L2, sertifikat baru adalah pasangan c = (c1, c2) dengan panjang |c1| + |c2| ≤ p1(n) + p2(n). Verifikator V menerima jika dan hanya jika V1(x, c1) menerima DAN V2(x, c2) menerima (Sipser, 2012, Bab 7.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk memverifikasi bahwa x berada di SAT intersect 3-COLORING (dalam pengkodean berpasangan), sertifikat cukup memuat penugasan Boolean sekaligus tabel pewarnaan 3 warna. Sebaliknya, membalik hasil verifikator SAT untuk menguji UNSAT keliru karena satu penugasan salah tidak membuktikan semua penugasan salah.</p>
+  <p>Misalkan L1 = SAT dan phi1 = (x1 OR NOT x2) dengan sertifikat (1,1), serta L2 = 3-Coloring pada K_3 dengan sertifikat [1,2,3]. Pasangan sertifikat ((1,1), [1,2,3]) langsung diterima untuk L1 ∩ L2. Namun untuk UNSAT, penugasan (0,0) yang gagal pada (x1 OR x2) tidak membuktikan semua 4 penugasan gagal. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kelas kompleksitas di atas NP seperti Sigma_2^P dalam Polynomial Hierarchy.</p>
@@ -579,10 +605,10 @@
 
 <p><strong>Catatan:</strong> Bab ini mengulas simetri dan asimetri verifikasi melalui kelas co-NP serta merangkum makna ilmiah pertanyaan terbuka P versus NP.</p>
 
-<p><em>Konteks bab:</em> Banyak masalah penting seperti UNSAT dan TAUTOLOGI secara alami berada di co-NP, sehingga memahami hubungan co-NP dengan NP sangat krusial sebelum membahas reduksi.</p>
-
   <details>
   <summary><h3>A. Definisi Formal co-NP dan Penyangkal Polinomial</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Formal co-NP dan Penyangkal Polinomial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -604,7 +630,7 @@
   <p>Untuk formula Boolean phi, phi in TAUTOLOGY jika dan hanya jika untuk setiap penugasan kebenaran a in {0, 1}^m, nilai phi(a) = 1. Jika phi bukan tautologi, cukup satu penugasan a dengan phi(a) = 0 sebagai sertifikat keanggotaan di NON-TAUTOLOGY in NP (Cormen et al., 2022, Bab 34.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Formula (x1 OR NOT x1) AND (x2 OR NOT x2) adalah tautologi. Namun membuktikan bahwa formula berjumlah 200 variabel tidak memiliki satu pun penugasan yang membuatnya bernilai 0 jauh lebih sulit dibanding menunjukkan satu baris tabel kebenaran yang bernilai 0.</p>
+  <p>Formula (x1 OR NOT x1) AND (x2 OR NOT x2) adalah tautologi. Namun membuktikan bahwa formula berjumlah 200 variabel tidak memiliki satu pun penugasan yang membuatnya bernilai 0 jauh lebih sulit dibanding menunjukkan satu baris tabel kebenaran yang bernilai 0. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian sistem deduksi logika seperti sistem Frege.</p>
@@ -616,6 +642,8 @@
 
   <details>
   <summary><h3>B. Perbandingan NP = co-NP dan Asimetri Bukti</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Perbandingan NP = co-NP dan Asimetri Bukti.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -637,40 +665,42 @@
   <p>Misalkan L adalah NP-Complete dan L in co-NP. Untuk sembarang A in NP, terdapat reduksi A ≤_P L, yang berarti A_bar ≤_P L_bar. Karena L in co-NP maka L_bar in NP; sebab NP tertutup terhadap reduksi polinomial, A_bar in NP sehingga A in co-NP, membuktikan NP = co-NP (Arora & Barak, 2009, Bab 2.6).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ditemukan cara menyusun sertifikat polinomial untuk membuktikan sebuah formula 3-SAT tidak dapat dipenuhi (UNSAT in NP), maka secara otomatis setiap masalah NP lainnya juga memiliki sertifikat ketidakberadaan berpanjang polinomial.</p>
+  <p>Andaikan terdapat sertifikat berpanjang ≤ 2m bit yang membuktikan UNSAT atas m variabel. Karena SAT adalah NP-Complete, setiap instans graf Hamiltonian berjumlah 10 simpul dapat direduksi ke SAT, sehingga ketidakberadaan siklus Hamiltonian juga memiliki sertifikat berpanjang polinomial. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hierarki polinomial PH secara penuh melampaui tingkat pertama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan pentingnya posisi irisan NP intersect co-NP pada subbab berikutnya. Sumber: Sipser (2012, Bab 7.4); Arora & Barak (2009, Bab 2.6).</p>
+  <p>Menegaskan pentingnya posisi irisan NP ∩ co-NP pada subbab berikutnya. Sumber: Sipser (2012, Bab 7.4); Arora & Barak (2009, Bab 2.6).</p>
 
   </details>
 
   <details>
   <summary><h3>C. Irisan Kelas P, NP, dan co-NP</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus: Irisan Kelas P, NP, dan co-NP.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi masalah penting yang berada di irisan NP intersect co-NP namun belum tentu terbukti berada di P.</p>
+  <p>Mengidentifikasi masalah penting yang berada di irisan NP ∩ co-NP namun belum tentu terbukti berada di P.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Alasan P ≤ NP intersect co-NP berlaku tanpa syarat.</li>
-    <li>Mengapa masalah dengan karakterisasi ganda (seperti Faktorisasi Prima) berada di NP intersect co-NP.</li>
-    <li>Sejarah Linear Programming dan PRIMES yang berpindah dari NP intersect co-NP ke dalam P.</li>
-    <li>Signifikansi masalah di NP intersect co-NP: sangat kecil kemungkinannya menjadi NP-Complete.</li>
+    <li>Alasan P ⊆ NP ∩ co-NP berlaku tanpa syarat.</li>
+    <li>Mengapa masalah dengan karakterisasi ganda (seperti Faktorisasi Prima) berada di NP ∩ co-NP.</li>
+    <li>Sejarah Linear Programming dan PRIMES yang berpindah dari NP ∩ co-NP ke dalam P.</li>
+    <li>Signifikansi masalah di NP ∩ co-NP: sangat kecil kemungkinannya menjadi NP-Complete.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Irisan NP intersect co-NP memuat masalah yang baik instans ya maupun instans tidak keduanya memiliki sertifikat verifikasi berwaktu polinomial (Garey & Johnson, 1979, Bab 7.1).</p>
+  <p>Irisan NP ∩ co-NP memuat masalah yang baik instans ya maupun instans tidak keduanya memiliki sertifikat verifikasi berwaktu polinomial (Garey & Johnson, 1979, Bab 7.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk versi keputusan pemfaktoran FACT = {&lt;N, K&gt; | N memiliki faktor prima ≤ K}, sertifikat untuk instans ya adalah daftar faktor prima N beserta sertifikat keprimaan Pratt-nya. Sertifikat untuk instans tidak adalah faktorisasi prima lengkap N di mana seluruh faktor > K (Arora & Barak, 2009, Bab 2.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bilangan N = 91 dengan batas K = 10 memiliki sertifikat ya berupa faktor 7 ≤ 10 (karena 91 = 7 * 13). Untuk K = 5, sertifikat tidak berupa pasangan prima {7, 13} yang hasil kalinya 91 dan keduanya > 5.</p>
+  <p>Bilangan N = 91 dengan batas K = 10 memiliki sertifikat ya berupa faktor 7 ≤ 10 (karena 91 = 7 * 13). Untuk K = 5, sertifikat tidak berupa pasangan prima {7, 13} yang hasil kalinya 91 dan keduanya > 5. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan detail teknis sertifikat keprimaan Pratt secara lengkap.</p>
@@ -682,6 +712,8 @@
 
   <details>
   <summary><h3>D. Masalah Terbuka P versus NP dan Maknanya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Masalah Terbuka P versus NP dan Maknanya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -703,7 +735,7 @@
   <p>Secara matematis, P = NP berarti untuk setiap verifikator polinomial V dan polinomial p, terdapat algoritma deterministik A berwaktu n^c yang memutuskan {x | exists c, |c| ≤ p(|x|), V(x, c) = 1} tanpa menerima c sebagai masukan (Arora & Barak, 2009, Bab 2.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Memeriksa apakah sebuah teka-teki Sudoku berukuran 25 x 25 yang sudah diisi memenuhi aturan baris, kolom, dan kotak hanya butuh kurang dari seribu pengecekan, tetapi menemukannya dari papan kosong bisa memakan ribuan pencabangan.</p>
+  <p>Memeriksa papan Sudoku 25 x 25 yang sudah terisi penuh (625 sel) cukup mengecek 75 grup (25 baris, 25 kolom, dan 25 sub-kotak) masing-masing 25 elemen, atau tepat 3 * 625 = 1.875 pemeriksaan keanggotaan himpunan {1..25}, sedangkan menyelesaikannya dari papan kosong memicu pencabangan eksponensial. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hambatan teknis pembuktian seperti relativisasi (Baker-Gill-Solovay) atau bukti natural (Razborov-Rudich).</p>
@@ -715,6 +747,8 @@
 
   <details>
   <summary><h3>E. Konsekuensi Jika P = NP bagi Sains dan Industri</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Konsekuensi Jika P = NP bagi Sains dan Industri.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -736,7 +770,7 @@
   <p>Melalui reduksi mandiri (self-reducibility), jika SAT in P dalam waktu T(n), maka penugasan pemuas berpanjang m variabel dapat direkonstruksi dalam paling banyak m + 1 panggilan ke pemecah keputusan SAT, yaitu O(m * T(n)) (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menguji keberadaan bukti teorema berpanjang maksimal 5.000 karakter, masalah tersebut dapat dikodekan sebagai instans SAT lalu dicari sertifikatnya bit demi bit dalam 5.000 langkah pemanggilan.</p>
+  <p>Untuk menguji keberadaan bukti teorema berpanjang maksimal 5.000 karakter, masalah tersebut dapat dikodekan sebagai instans SAT lalu dicari sertifikatnya bit demi bit dalam 5.000 langkah pemanggilan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas skenario Algorithmica vs Impagliazzo's Five Worlds secara menyeluruh.</p>
@@ -753,10 +787,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memformalkan mekanisme reduksi waktu polinomial (many-one/Karp reduction) beserta sifat aljabarnya sebagai alat pembuktian utama kekerasan masalah.</p>
 
-<p><em>Konteks bab:</em> Seluruh rantai pembuktian dari SAT ke 3-SAT, Clique, Vertex Cover, Hamiltonian Cycle, TSP, dan Subset Sum bertumpu pada definisi dan lema di bab ini.</p>
-
   <details>
   <summary><h3>A. Fungsi Komputabel Waktu Polinomial dan Notasi <=_P</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Fungsi Komputabel Waktu Polinomial dan Notasi <=_P.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -778,7 +812,7 @@
   <p>Karena f dihitung dalam waktu O(n^k) pada masukan x berpanjang n, maka panjang keluaran |f(x)| paling besar adalah c * n^k. Perhatikan dua arah biimplikasi wajib: (1) jika x in A maka f(x) in B (kelengkapan), dan (2) jika f(x) in B maka x in A (keabsahan/soundness) (Cormen et al., 2022, Bab 34.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengubah instans 2-pewarnaan graf G menjadi instans 2-SAT f(G) dengan membuat variabel x_v untuk setiap simpul v dan klausa (x_u OR x_v) AND (NOT x_u OR NOT x_v) untuk setiap sisi (u, v). Transformasi selesai dalam O(|V| + |E|).</p>
+  <p>Mengubah instans 2-pewarnaan graf G menjadi instans 2-SAT f(G) dengan membuat variabel x_v untuk setiap simpul v dan klausa (x_u OR x_v) AND (NOT x_u OR NOT x_v) untuk setiap sisi (u, v). Transformasi selesai dalam O(|V| + |E|). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi log-space (≤_L) untuk kelas P-complete.</p>
@@ -790,6 +824,8 @@
 
   <details>
   <summary><h3>B. Teorema Transfer Kemudahan dan Kekerasan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Teorema Transfer Kemudahan dan Kekerasan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -811,7 +847,7 @@
   <p>Misalkan f dihitung dalam O(n^a) sehingga |f(x)| ≤ c * n^a, dan B diputuskan oleh algoritma M_B dalam O(m^b) untuk masukan berpanjang m. Algoritma untuk A menjalankan f(x) lalu M_B(f(x)) dengan waktu total O(n^a + (c * n^a)^b) = O(n^{a*b}), yang tetap polinomial (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika f memetakan graf 100 bit menjadi formula SAT 5.000 bit dalam waktu O(n^2) dan pemecah SAT berjalan dalam O(m^3), waktu total untuk masalah asal masih berorde O(n^6).</p>
+  <p>Jika reduksi f memetakan instans n = 100 bit menjadi formula SAT berukuran m = 500 bit dalam waktu n^2 = 10.000 langkah dan pemecah SAT berjalan dalam m^2 = 250.000 langkah, total waktu gabungan adalah 260.000 langkah (masih di orde O(n^4)). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas transfer kompleksitas eksponensial halus seperti Exponential Time Hypothesis (ETH).</p>
@@ -823,6 +859,8 @@
 
   <details>
   <summary><h3>C. Sifat Refleksif dan Transitif Reduksi Polinomial</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Sifat Refleksif dan Transitif Reduksi Polinomial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -844,7 +882,7 @@
   <p>Jika f1 berjalan dalam O(n^a) dengan keluaran ≤ c1 * n^a, dan f2 berjalan dalam O(m^b), maka f(x) = f2(f1(x)) berjalan dalam waktu O(n^a + (c1 * n^a)^b) = O(n^{a*b}), dan x in A ⇔ f1(x) in B ⇔ f2(f1(x)) in C (Arora & Barak, 2009, Klaim 2.8).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena SAT ≤_P 3-SAT, 3-SAT ≤_P CLIQUE, dan CLIQUE ≤_P INDEPENDENT-SET, maka tanpa menulis transformasi langsung baru, kita langsung memperoleh SAT ≤_P INDEPENDENT-SET.</p>
+  <p>Jika reduksi f1 dari 3-SAT ke CLIQUE memetakan 10 klausa menjadi 30 simpul (O(n^2)) dan f2 ke VERTEX-COVER memetakan 30 simpul menjadi target k' = 30 - 10 = 20 (O(n)), komposisi f2(f1(x)) memetakan 10 klausa langsung ke target 20 dalam waktu O(n^2). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas derajat ekuivalensi reduksi (NP-degree) atau struktur parsial antar bahasa.</p>
@@ -859,6 +897,8 @@
 
   <details>
   <summary><h3>D. Perbandingan Reduksi Karp dan Reduksi Cook</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Perbandingan Reduksi Karp dan Reduksi Cook.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -880,7 +920,7 @@
   <p>Dengan reduksi Cook, TAUTOLOGY ≤_T^P SAT berlaku mudah lewat pemanggilan SAT(NOT phi) lalu membalik ya menjadi tidak. Namun dengan reduksi Karp, SAT ≤_P TAUTOLOGY akan memaksa NP = co-NP (Garey & Johnson, 1979, Bab 5.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mencari nilai biaya minimum TSP dari pemecah keputusan TSP-DEC memakai reduksi Cook (memanggil oracle O(log B) kali), sedangkan membuktikan SAT ke 3-SAT cukup satu kali pemetaan menggunakan reduksi Karp.</p>
+  <p>Untuk mencari panjang tur TSP optimal pada batas biaya B in [0, 64], reduksi Cook memanggil oracle TSP-DEC maksimal ceil(log2(65)) = 7 kali (misalnya uji B = 32 → ya, B = 16 → tidak, dst.), sedangkan reduksi Karp memetakan instans sekali saja tanpa pemanggilan berulang. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi acak atau reduksi non-adaptif (truth-table reduction).</p>
@@ -892,6 +932,8 @@
 
   <details>
   <summary><h3>E. Anatomi Konstruksi Gadget pada Reduksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Anatomi Konstruksi Gadget pada Reduksi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -913,7 +955,7 @@
   <p>Dalam pembuktian berbasis gadget, total simpul atau elemen keluaran f(x) harus memenuhi |V(f(x))| = O(|x|^k), dan pembuktian kebenaran dibagi menjadi: (1) solusi di A menginduksi pilihan valid pada tiap gadget di f(x), dan (2) setiap solusi valid di f(x) dipaksa oleh struktur gadget untuk merepresentasikan solusi di A (Kleinberg & Tardos, 2005, Bab 8.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk memaksa pemilihan tepat satu dari dua opsi x_i atau NOT x_i dalam masalah Vertex Cover, digunakan gadget sepasang simpul yang dihubungkan oleh satu sisi (edge) dengan anggaran 1 simpul penutup.</p>
+  <p>Pada gadget variabel Vertex Cover, dua simpul (x_1, NOT x_1) dihubungkan 1 sisi dengan anggaran 1 simpul. Jika dipilih x_1, sisi terpenuhi dan x_1 = 1; memilih keduanya akan memboroskan anggaran dan gagal memenuhi sisi klausa lainnya. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuatan gadget terotomatisasi berbasis pemrograman bilangan bulat.</p>
@@ -925,6 +967,8 @@
 
   <details>
   <summary><h3>F. Dua Arah Pembuktian Kebenaran Reduksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Dua Arah Pembuktian Kebenaran Reduksi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -946,7 +990,7 @@
   <p>Secara logika, membuktikan biimplikasi P ⇔ Q setara dengan membuktikan dua implikasi terpisah: (P ⇒ Q) dan (Q ⇒ P), atau kontraposisinya (NOT P ⇒ NOT Q). Pada reduksi kombinatorial, Q ⇒ P biasanya dibuktikan secara konstruktif dengan mengekstrak sertifikat A dari sertifikat B (Sipser, 2012, Bab 7.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada reduksi 3-SAT ke k-CLIQUE, jika kita lupa melarang sisi antara dua simpul di dalam kelompok klausa yang sama, maka 3 simpul dari satu klausa saja akan membentuk 3-clique liar meskipun formula aslinya tidak dapat dipenuhi.</p>
+  <p>Pada formula tak terpuaskan (x1) AND (NOT x1) (2 klausa, 6 simpul), jika sisi dilarang antar x1 dan NOT x1, tidak ada pasangan simpul dari V1 dan V2 yang terhubung sehingga klik maksimum berukuran 1 < 2. Jika lupa melarang sisi internal di V1, terbentuk klik liar berukuran 3. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas verifikasi formal reduksi menggunakan pembantu bukti seperti Coq atau Lean.</p>
@@ -963,10 +1007,10 @@
 
 <p><strong>Catatan:</strong> Bab ini membedakan secara tegas definisi NP-Hard dan NP-Complete serta menetapkan protokol baku pembuktian NP-Completeness yang bebas dari kesalahan arah reduksi.</p>
 
-<p><em>Konteks bab:</em> Setelah memahami reduksi Karp di Bab 5, pembaca kini siap menguasai taksonomi kekerasan masalah sebelum membuktikan Cook-Levin di Bab 8.</p>
-
   <details>
   <summary><h3>A. Definisi Formal Masalah NP-Hard</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Formal Masalah NP-Hard.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -988,7 +1032,7 @@
   <p>Secara formal: H in NP-Hard jika dan hanya jika forall L in NP, L ≤_P H (atau memakai reduksi Cook ≤_T^P untuk masalah non-keputusan). Jika H in P, maka untuk setiap L in NP berlaku L in P, sehingga P = NP (Cormen et al., 2022, Bab 34.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah Halting Problem (HALT) bersifat tak terputuskan sehingga jelas di luar NP. Namun setiap masalah NP dapat direduksi ke HALT (simulasikan pencarian sertifikat; berhenti jika ketemu, loop tak terbatas jika gagal), sehingga HALT termasuk NP-Hard.</p>
+  <p>Masalah HALT bersifat tak terputuskan sehingga di luar NP. Namun instans 3-SAT berjumlah 4 variabel dapat dikodekan menjadi program P yang menguji semua 2^4 = 16 penugasan: berhenti jika ketemu, atau masuk loop 'while True' jika gagal; sehingga 3-SAT ≤_P HALT dan HALT berstatus NP-Hard. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas tingkat ketakterputusan di atas Halting Problem dalam hierarki aritmetika.</p>
@@ -1000,6 +1044,8 @@
 
   <details>
   <summary><h3>B. Definisi Formal Masalah NP-Complete (NPC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Formal Masalah NP-Complete (NPC).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1021,7 +1067,7 @@
   <p>Karena setiap A in NP tereduksi ke B, dan setiap masalah NPC lain C berada di NP, maka berlaku A ≤_P B ≤_P C dan C ≤_P B secara simetris. Akibatnya, seluruh kelas NPC membentuk satu kelas ekuivalensi tunggal: B in P ⇔ P = NP (Cormen et al., 2022, Teorema 34.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>SAT, 3-SAT, k-CLIQUE, VERTEX-COVER, HAM-CYCLE, dan SUBSET-SUM semuanya terikat nasibnya: menemukan solusi polinomial bagi salah satunya berarti menyelesaikan semuanya sekaligus.</p>
+  <p>Jika ditemukan algoritma O(n^3) untuk 3-SAT, maka instans CLIQUE 30 simpul dapat direduksi ke 3-SAT berukuran m sekitar 900 klausa lalu diselesaikan dalam sekitar 900^3 = 7,29 * 10^8 langkah, menarik seluruh kelas NPC masuk ke P. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah PSPACE-complete seperti QBF.</p>
@@ -1033,6 +1079,8 @@
 
   <details>
   <summary><h3>C. Protokol Empat Langkah Pembuktian NP-Complete</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Protokol Empat Langkah Pembuktian NP-Complete.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1054,7 +1102,7 @@
   <p>Jika K in NPC dan K ≤_P X, maka untuk setiap A in NP berlaku A ≤_P K (karena K NP-Hard) dan K ≤_P X; berdasarkan sifat transitif, A ≤_P X sehingga X in NP-Hard. Digabung dengan X in NP, disimpulkan X in NPC (Sipser, 2012, Teorema 7.36).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk membuktikan 3-COLORING NP-Complete, kita cukup (1) menunjukkan pewarnaan 3 warna dicek dalam O(|V|+|E|), (2) memilih 3-SAT sebagai sumber, (3) memetakan formula ke graf dalam waktu polinomial, dan (4) membuktikan formula terpenuhi ⇔ graf bisa diwarnai 3 warna.</p>
+  <p>Untuk membuktikan 3-COLORING NP-Complete: (1) pewarnaan graf 6 simpul, 9 sisi diverifikasi dalam 9 cek sisi (in NP); (2) pilih 3-SAT; (3) petakan 2 klausa ke graf ~20 simpul dalam O(n); (4) buktikan 3-SAT terpuaskan ⇔ graf terwarnai 3 warna. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian berbasis reduksi acak.</p>
@@ -1066,6 +1114,8 @@
 
   <details>
   <summary><h3>D. Kesalahan Fatal Membalik Arah Reduksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Kesalahan Fatal Membalik Arah Reduksi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1087,7 +1137,7 @@
   <p>Ingat aturan arah: [Masalah NP-Complete Lama] ≤_P [Masalah Baru]. Jika Anda membuktikan X ≤_P SAT, maka bila SAT in P berakibat X in P, tetapi jika X in P tidak memberi informasi apa pun mengenai SAT (Garey & Johnson, 1979, Bab 3.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah penjumlahan dua bilangan atau 2-SAT (yang berada di P) sangat mudah direduksi ke 3-SAT. Jika seseorang menyimpulkan 2-SAT NP-Complete dari 2-SAT ≤_P 3-SAT, maka seluruh kelas P akan keliru dianggap NP-Complete.</p>
+  <p>Instans 2-SAT (x1 OR x2) AND (NOT x1 OR x2) mudah diselesaikan dalam 4 langkah di graf implikasi (kelas P), dan dapat dipad menjadi instans 3-SAT (x1 OR x2 OR p) AND (x1 OR x2 OR NOT p) dst. Membuktikan 2-SAT ≤_P 3-SAT tidak menjadikan 2-SAT NP-Complete. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi antar masalah mudah di dalam kelas P.</p>
@@ -1102,6 +1152,8 @@
 
   <details>
   <summary><h3>E. Strategi Memilih Masalah Sumber dan Kasus Khusus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Strategi Memilih Masalah Sumber dan Kasus Khusus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1123,7 +1175,7 @@
   <p>Jika terdapat pembatasan polinomial atas instans X yang identik dengan K, maka fungsi identitas atau penyisipan sederhana f: K → X memenuhi x in K ⇔ f(x) in X dalam O(n) waktu (Garey & Johnson, 1979, Bab 3.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah Subgraph Isomorphism (apakah graf G1 memuat subgraf isomorfik dengan G2) langsung terbukti NP-Complete lewat pembatasan: tetapkan G2 sebagai graf lengkap K_k, yang mereduksi masalah CLIQUE secara langsung ke Subgraph Isomorphism.</p>
+  <p>Untuk membuktikan Subgraph Isomorphism NP-Complete lewat Restriction, tetapkan graf kecil G2 = K_4 (4 simpul, 6 sisi) dan G1 graf 10 simpul; mencari salinan G2 di dalam G1 persis sama dengan menguji 4-CLIQUE pada G1. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik reduksi berantai lebih dari dua langkah untuk masalah penjadwalan kompleks.</p>
@@ -1140,10 +1192,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memaparkan sintaks formula Boolean, bentuk normal konjungtif (CNF), serta kontras tajam antara kemudahan 2-SAT dan kekerasan 3-SAT.</p>
 
-<p><em>Konteks bab:</em> Logika proposisional berfungsi sebagai bahasa mesin bagi teori NP-Completeness karena hampir seluruh rantai reduksi bermula dari masalah kepuasan Boolean.</p>
-
   <details>
   <summary><h3>A. Variabel Boolean, Literal, Klausa, dan Formula</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Variabel Boolean, Literal, Klausa, dan Formula.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1165,7 +1217,7 @@
   <p>Sebuah formula atas m variabel memiliki tepat 2^m kemungkinan penugasan kebenaran. Untuk mengevaluasi satu penugasan sigma pada formula berukuran s operator, pohon sintaksnya dapat dievaluasi dari bawah ke atas dalam waktu O(s) (Cormen et al., 2022, Bab 34.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Formula phi = (x1 OR NOT x2) AND (NOT x1 OR x3) memiliki 3 variabel dan 8 kombinasi penugasan. Penugasan (x1=1, x2=0, x3=1) membuat kedua klausa bernilai 1, sehingga phi terpuaskan.</p>
+  <p>Formula phi = (x1 OR NOT x2) AND (NOT x1 OR x3) memiliki 3 variabel dan 8 kombinasi penugasan. Penugasan (x1=1, x2=0, x3=1) membuat kedua klausa bernilai 1, sehingga phi terpuaskan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas logika predikat orde pertama atau kuantor universal pada QBF.</p>
@@ -1177,6 +1229,8 @@
 
   <details>
   <summary><h3>B. Bentuk Normal Konjungtif (CNF) dan Transformasi Tseitin</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Bentuk Normal Konjungtif (CNF) dan Transformasi Tseitin.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1198,7 +1252,7 @@
   <p>Untuk satu gerbang z = x AND y, kesetaraan z ⇔ (x AND y) dikodekan sebagai tiga klausa CNF: (NOT z OR x) AND (NOT z OR y) AND (z OR NOT x OR NOT y). Setiap gerbang OR atau NOT juga hanya memakan maksimal 3 klausa berpanjang paling banyak 3 literal (Arora & Barak, 2009, Bab 2.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Formula (a AND b) OR (c AND d) jika didistribusikan langsung menjadi 4 klausa; untuk n suku serupa, distribusi menghasilkan 2^n klausa. Dengan variabel bantu g1 = a AND b, g2 = c AND d, dan g3 = g1 OR g2, ukuran CNF tetap linear 9 klausa.</p>
+  <p>Formula (a AND b) OR (c AND d) jika didistribusikan langsung menjadi 4 klausa; untuk n suku serupa, distribusi menghasilkan 2^n klausa. Dengan variabel bantu g1 = a AND b, g2 = c AND d, dan g3 = g1 OR g2, ukuran CNF tetap linear 9 klausa. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas normalisasi bentuk disjungtif (DNF) untuk pencacahan model.</p>
@@ -1210,6 +1264,8 @@
 
   <details>
   <summary><h3>C. Formulasi Masalah SAT dan k-SAT</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Formulasi Masalah SAT dan k-SAT.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1231,7 +1287,7 @@
   <p>Misalkan phi memiliki m variabel dan r klausa dengan panjang pengkodean n. Sertifikat berupa vektor biner sigma sepanjang m ≤ n bit. Verifikator mengganti tiap literal dan memeriksa setiap klausa dalam waktu O(n), membuktikan SAT in NP (Sipser, 2012, Bab 7.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada formula (x1 OR x2 OR NOT x3) AND (NOT x1 OR x3 OR x4) AND (NOT x2 OR NOT x3 OR NOT x4), terdapat m = 4 variabel dan r = 3 klausa (instans 3-SAT). Penugasan x1=1, x2=0, x3=1, x4=0 memuaskan ketiga klausa.</p>
+  <p>Pada formula (x1 OR x2 OR NOT x3) AND (NOT x1 OR x3 OR x4) AND (NOT x2 OR NOT x3 OR NOT x4), terdapat m = 4 variabel dan r = 3 klausa (instans 3-SAT). Penugasan x1=1, x2=0, x3=1, x4=0 memuaskan ketiga klausa. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah Max-SAT atau #SAT (penghitungan jumlah solusi) secara rinci.</p>
@@ -1243,6 +1299,8 @@
 
   <details>
   <summary><h3>D. Algoritma Linear untuk 2-SAT Melalui Graf Implikasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Algoritma Linear untuk 2-SAT Melalui Graf Implikasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1264,7 +1322,7 @@
   <p>Untuk r klausa atas m variabel, graf implikasi memiliki 2m simpul dan 2r sisi. Pencarian Strongly Connected Components (SCC) berjalan dalam waktu O(m + r), diikuti penetapan nilai benar untuk komponen secara urutan topologis terbalik (Kleinberg & Tardos, 2005, Bab 8.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Formula (x1 OR x2) AND (NOT x1 OR x2) AND (x1 OR NOT x2) AND (NOT x1 OR NOT x2) membentuk siklus implikasi x1 → x2 → NOT x1 → NOT x2 → x1. Karena x1 dan NOT x1 berada dalam satu SCC, formula langsung terbukti tidak terpuaskan.</p>
+  <p>Formula (x1 OR x2) AND (NOT x1 OR x2) AND (x1 OR NOT x2) AND (NOT x1 OR NOT x2) membentuk siklus implikasi x1 → x2 → NOT x1 → NOT x2 → x1. Karena x1 dan NOT x1 berada dalam satu SCC, formula langsung terbukti tidak terpuaskan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kasus 2-SAT berbatas bobot (Weighted Max-2-SAT yang bersifat NP-Hard).</p>
@@ -1276,6 +1334,8 @@
 
   <details>
   <summary><h3>E. Batas Transisi Kompleksitas antara 2-SAT dan 3-SAT</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Batas Transisi Kompleksitas antara 2-SAT dan 3-SAT.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1297,7 +1357,7 @@
   <p>Pada 2-SAT, nilai salah pada satu literal memaksa nilai literal pasangannya secara unik. Pada 3-SAT, nilai salah pada satu literal hanya menyisakan disjungsi dua literal (b OR c), yang memberi dua pilihan cabang bebas sehingga struktur kendala tidak lagi dapat direpresentasikan sebagai graf implikasi sederhana (Arora & Barak, 2009, Bab 2.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika x1 = 0 pada klausa (x1 OR x2 OR x3), kita hanya tahu x2 OR x3 harus bernilai 1; terdapat 3 pasangan nilai sah untuk (x2, x3) sehingga algoritma tidak bisa mempropagasi nilai tunggal secara deterministik.</p>
+  <p>Pada 2-SAT (x1 OR x2) AND (NOT x1 OR x3), menetapkan x1 = 0 memaksa x2 = 1 secara tunggal (1 cabang). Pada 3-SAT (x1 OR x2 OR x3), menetapkan x1 = 0 menyisakan 3 kombinasi sah untuk (x2, x3) yaitu {(0,1), (1,0), (1,1)} sehingga pencarian harus bercabang. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fenomena transisi fase probabilistik pada ambang rasio r/m sekitar 4,26 secara statistik mendalam.</p>
@@ -1314,10 +1374,10 @@
 
 <p><strong>Catatan:</strong> Bab ini menguraikan inti pembuktian Teorema Cook-Levin secara konseptual melalui tabel eksekusi komputasi polinomial dan jendela lokal 2x3 tanpa mendalami konstruksi mekanis pita mesin abstrak.</p>
 
-<p><em>Konteks bab:</em> Teorema Cook-Levin adalah batu penjuru teori NP-Completeness karena menyediakan masalah NP-Complete pertama yang menjadi akar seluruh reduksi selanjutnya.</p>
-
   <details>
   <summary><h3>A. Konteks Sejarah Penemuan Cook (1971) dan Levin (1973)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Konteks Sejarah Penemuan Cook (1971) dan Levin (1973).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1339,7 +1399,7 @@
   <p>Sebelum 1971, untuk membuktikan masalah X sulit di NP orang harus mereduksi setiap L in NP satu per satu. Setelah Cook membuktikan forall L in NP, L ≤_P SAT, pembuktian baru cukup menunjukkan SAT ≤_P X (Sipser, 2012, Teorema 7.37).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada makalah 1971 hanya sepanjang 8 halaman, Cook mengkodekan langkah komputasi berbatas polinomial n^k menjadi formula logika, lalu langsung mereduksi SAT ke masalah subgraph klik dan 3-SAT dalam naskah yang sama.</p>
+  <p>Pada makalah 1971 hanya sepanjang 8 halaman, Cook mengkodekan langkah komputasi berbatas polinomial n^k menjadi formula logika, lalu langsung mereduksi SAT ke masalah subgraph klik dan 3-SAT dalam naskah yang sama. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas biografi pribadi tokoh di luar konteks kronologi penemuan ilmiahnya.</p>
@@ -1351,6 +1411,8 @@
 
   <details>
   <summary><h3>B. Representasi Komputasi Polinomial sebagai Tableau p(n) x p(n)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Representasi Komputasi Polinomial sebagai Tableau p(n) x p(n).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1372,7 +1434,7 @@
   <p>Jika himpunan simbol konfigurasi (gabungan alfabet memori dan tanda status kontrol) berukuran tetap c, maka jumlah total variabel Boolean yang dibutuhkan untuk menyandikan seluruh tableau adalah c * N^2 = O(p(n)^2), yang bersifat polinomial terhadap ukuran masukan n (Sipser, 2012, Bab 7.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk masukan berpanjang n = 4 dengan batas waktu p(n) = 16 dan 10 simbol konfigurasi, tableau memiliki 16 x 16 = 256 sel, sehingga dibutuhkan paling banyak 2.560 variabel Boolean x_{i, j, s}.</p>
+  <p>Untuk masukan berpanjang n = 4 dengan batas waktu p(n) = 16 dan 10 simbol konfigurasi, tableau memiliki 16 x 16 = 256 sel, sehingga dibutuhkan paling banyak 2.560 variabel Boolean x_{i, j, s}. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail transisi pita tunggal atau alfabet pita khusus secara mekanis (dibahas di Buku 14).</p>
@@ -1384,6 +1446,8 @@
 
   <details>
   <summary><h3>C. Empat Kelompok Klausa Pengkodean Eksekusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Empat Kelompok Klausa Pengkodean Eksekusi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1405,7 +1469,7 @@
   <p>Untuk menjamin setiap sel (i, j) memuat tepat satu simbol dari himpunan C, phi_cell menyertakan klausa eksistensi OR_{s in C} x_{i, j, s} dan klausa keunikan AND_{s != t} (NOT x_{i, j, s} OR NOT x_{i, j, t}). Total klausa phi_cell berorde O(|C|^2 * N^2) (Sipser, 2012, Bab 7.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika himpunan simbol C memiliki 8 elemen, setiap sel menghasilkan 1 klausa OR berpanjang 8 dan 8*7/2 = 28 klausa keunikan berpanjang 2, memastikan tidak ada sel yang kosong ataupun berisi dua simbol sekaligus.</p>
+  <p>Jika himpunan simbol C memiliki 8 elemen, setiap sel menghasilkan 1 klausa OR berpanjang 8 dan 8*7/2 = 28 klausa keunikan berpanjang 2, memastikan tidak ada sel yang kosong ataupun berisi dua simbol sekaligus. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan variasi pembuktian alternatif berbasis sirkuit Boolean secara penuh.</p>
@@ -1417,6 +1481,8 @@
 
   <details>
   <summary><h3>D. Verifikasi Transisi Lokal Menggunakan Jendela 2 x 3</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Verifikasi Transisi Lokal Menggunakan Jendela 2 x 3.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1438,7 +1504,7 @@
   <p>Pada tableau N x N, terdapat (N - 1) * (N - 2) jendela 2 x 3. Karena jumlah kombinasi simbol 6-tupel legal adalah konstanta tetap bergantung pada |C|, penyandian hukum tiap jendela memakan ukuran O(1) klausa, sehingga phi_move berukuran O(N^2) (Sipser, 2012, Bab 7.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika tiga sel atas pada jendela 2 x 3 tidak mengandung penanda posisi kontrol aktif, maka tiga sel tepat di bawahnya wajib identik simbolnya. Jika ada penanda posisi kontrol di tengah, jendela bawah wajib mencerminkan pembaruan simbol dan pergeseran posisi kontrol satu langkah ke kiri atau kanan.</p>
+  <p>Jika tiga sel atas pada jendela 2 x 3 tidak mengandung penanda posisi kontrol aktif, maka tiga sel tepat di bawahnya wajib identik simbolnya. Jika ada penanda posisi kontrol di tengah, jendela bawah wajib mencerminkan pembaruan simbol dan pergeseran posisi kontrol satu langkah ke kiri atau kanan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas trik optimasi ukuran formula menjadi O(t log t) dengan algoritma pengurutan jaringan.</p>
@@ -1450,6 +1516,8 @@
 
   <details>
   <summary><h3>E. Analisis Kompleksitas Pembuktian dan Dampaknya bagi Teori</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Analisis Kompleksitas Pembuktian dan Dampaknya bagi Teori.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1471,7 +1539,7 @@
   <p>Ukuran total keluaran adalah |phi_cell| + |phi_start| + |phi_accept| + |phi_move| = O(N^2) + O(N) + O(N^2) + O(N^2) = O(p(n)^2), dengan derajat eksponen polinomial bergantung hanya pada verifikator L dan bebas dari w (Cormen et al., 2022, Bab 34.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika bahasa L memiliki verifikator berwaktu n^2, maka masukan w sepanjang n = 10 menghasilkan N = 100 dan formula CNF berukuran sekitar puluhan ribu literal, yang dibangun secara deterministik dalam waktu O(n^4).</p>
+  <p>Jika bahasa L memiliki verifikator berwaktu n^2, maka masukan w sepanjang n = 10 menghasilkan N = 100 dan formula CNF berukuran sekitar puluhan ribu literal, yang dibangun secara deterministik dalam waktu O(n^4). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian Teorema Cook-Levin versi paralel (NC) atau versi probabilistik (PCP Theorem).</p>
@@ -1488,10 +1556,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memaparkan reduksi resmi dari SAT ke 3-SAT melalui pemecahan klausa dan padding literal, lalu mengulas varian terstruktur seperti NAE-3SAT, 1-in-3 SAT, dan Horn-SAT.</p>
 
-<p><em>Konteks bab:</em> Hampir seluruh reduksi graf dan aritmetika di bab-bab berikutnya lebih mudah berangkat dari 3-SAT yang setiap klausanya seragam berpanjang tiga literal.</p>
-
   <details>
   <summary><h3>A. Pemecahan Klausa Panjang k > 3 dengan Variabel Bantu</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pemecahan Klausa Panjang k > 3 dengan Variabel Bantu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1513,7 +1581,7 @@
   <p>Untuk klausa berpanjang k ≥ 4, jumlah klausa 3-literal yang dihasilkan adalah k - 2 dan jumlah variabel tambahan adalah k - 3. Apabila l_j = 1, tetapkan z1 = ... = z_{j-2} = 1 (jika j ≥ 3) dan z_{j-1} = ... = z_{k-3} = 0 sehingga seluruh k - 2 klausa bernilai 1 (Sipser, 2012, Bab 7.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Klausa berpanjang 5: (x1 OR NOT x2 OR x3 OR NOT x4 OR x5) dipecah memakai 2 variabel bantu z1, z2 menjadi 3 klausa: (x1 OR NOT x2 OR z1) AND (NOT z1 OR x3 OR z2) AND (NOT z2 OR NOT x4 OR x5). Jika hanya x3 = 1, pilih z1 = 1 dan z2 = 0 sehingga ketiga klausa bernilai 1.</p>
+  <p>Klausa berpanjang 5: (x1 OR NOT x2 OR x3 OR NOT x4 OR x5) dipecah memakai 2 variabel bantu z1, z2 menjadi 3 klausa: (x1 OR NOT x2 OR z1) AND (NOT z1 OR x3 OR z2) AND (NOT z2 OR NOT x4 OR x5). Jika hanya x3 = 1, pilih z1 = 1 dan z2 = 0 sehingga ketiga klausa bernilai 1. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyederhanaan klausa duplikat atau penghapusan literal murni pada pre-processing pemecah SAT.</p>
@@ -1525,6 +1593,8 @@
 
   <details>
   <summary><h3>B. Penanganan Klausa Pendek Berpanjang 1 dan 2</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Penanganan Klausa Pendek Berpanjang 1 dan 2.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1546,7 +1616,7 @@
   <p>Klausa (l1 OR l2) diganti menjadi (l1 OR l2 OR p) AND (l1 OR l2 OR NOT p), yang bernilai 1 jika dan hanya jika (l1 OR l2) = 1. Klausa (l1) diganti dengan konjungsi 4 klausa (l1 OR p OR q) AND (l1 OR p OR NOT q) AND (l1 OR NOT p OR q) AND (l1 OR NOT p OR NOT q) (Cormen et al., 2022, Bab 34.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Klausa tunggal (x1) dengan variabel bantu p, q menjadi 4 klausa berpanjang 3. Jika x1 = 0, apa pun nilai (p, q) yang dipilih di {0,1}^2, tepat satu dari empat klausa itu menjadi (0 OR 0 OR 0) = 0, memaksa x1 wajib bernilai 1.</p>
+  <p>Klausa tunggal (x1) dengan variabel bantu p, q menjadi 4 klausa berpanjang 3. Jika x1 = 0, apa pun nilai (p, q) yang dipilih di {0,1}^2, tepat satu dari empat klausa itu menjadi (0 OR 0 OR 0) = 0, memaksa x1 wajib bernilai 1. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik reduksi unit propagation sebagai algoritma heuristik.</p>
@@ -1558,6 +1628,8 @@
 
   <details>
   <summary><h3>C. Bukti Lengkap Kesetaraan SAT ke 3-SAT</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Bukti Lengkap Kesetaraan SAT ke 3-SAT.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1579,7 +1651,7 @@
   <p>Jika formula CNF awal memiliki L total kemunculan literal pada r klausa, transformasi menghasilkan paling banyak 4 * L klausa 3-literal dan maksimal L variabel tambahan, dengan waktu konstruksi O(L) (Cormen et al., 2022, Teorema 34.10).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Formula SAT dengan 3 klausa berpanjang masing-masing 1, 2, dan 5 literal (total 8 literal) diubah menjadi 4 + 2 + 3 = 9 klausa 3-SAT menggunakan 2 + 1 + 2 = 5 variabel bantu baru.</p>
+  <p>Formula SAT dengan 3 klausa berpanjang masing-masing 1, 2, dan 5 literal (total 8 literal) diubah menjadi 4 + 2 + 3 = 9 klausa 3-SAT menggunakan 2 + 1 + 2 = 5 variabel bantu baru. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi jumlah klausa memakai bentuk Tseitin bertingkat.</p>
@@ -1594,6 +1666,8 @@
 
   <details>
   <summary><h3>D. Varian NAE-3SAT dan 1-in-3 SAT</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Varian NAE-3SAT dan 1-in-3 SAT.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1615,7 +1689,7 @@
   <p>Untuk mereduksi 3-SAT ke NAE-4SAT, tambahkan variabel global s ke setiap klausa: (l1 OR l2 OR l3 OR s). Karena penugasan komplementer sigma_bar juga sah pada NAE, salah satu dari sigma atau sigma_bar menetapkan s = 0, memaksa (l1 OR l2 OR l3) punya minimal satu literal 1 (Garey & Johnson, 1979, Bab 3.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada NAE-3SAT, klausa (1, 1, 0) diterima karena ada nilai 1 dan 0, sedangkan (1, 1, 1) ditolak. Pada 1-in-3 SAT, klausa (1, 0, 0) diterima sedangkan (1, 1, 0) ditolak.</p>
+  <p>Pada NAE-3SAT, klausa (1, 1, 0) diterima karena ada nilai 1 dan 0, sedangkan (1, 1, 1) ditolak. Pada 1-in-3 SAT, klausa (1, 0, 0) diterima sedangkan (1, 1, 0) ditolak. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas varian Planar 3-SAT atau Monotone SAT secara rinci.</p>
@@ -1627,6 +1701,8 @@
 
   <details>
   <summary><h3>E. Horn-SAT sebagai Fragmen Polinomial</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Horn-SAT sebagai Fragmen Polinomial.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1648,18 +1724,20 @@
   <p>Mulai dengan seluruh variabel bernilai 0. Selama masih ada klausa implikasi (p1 AND ... AND pk → q) dengan semua p_i = 1 dan q = 0, ubah q menjadi 1. Terakhir periksa seluruh klausa negatif murni (NOT p1 OR ... OR NOT pk); waktu total O(L) dengan L total literal (Arora & Barak, 2009, Soal 2.13).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan fakta (x1) dan aturan (x1 → x2), (x1 AND x2 → x3), serta syarat negatif (NOT x2 OR NOT x3). Propagasi memaksa x1=1, lalu x2=1, lalu x3=1, sehingga syarat negatif (0 OR 0) dilanggar dan instans dinyatakan tak terpuaskan.</p>
+  <p>Diberikan fakta (x1) dan aturan (x1 → x2), (x1 AND x2 → x3), serta syarat negatif (NOT x2 OR NOT x3). Propagasi memaksa x1=1, lalu x2=1, lalu x3=1, sehingga syarat negatif (0 OR 0) dilanggar dan instans dinyatakan tak terpuaskan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mesin inferensi SLD-resolution pada bahasa Prolog.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi peta fragmen logika: 2-SAT dan Horn-SAT berada di kelas P, sedangkan 3-SAT dan NAE-3SAT adalah NP-Complete. Sumber: Cormen et al. (2022, Bab 34.4); Arora & Barak (2009, Bab 2).</p>
+  <p>Melengkapi peta fragmen logika: 2-SAT dan Horn-SAT berada di kelas P, sedangkan 3-SAT dan NAE-3SAT adalah NP-Complete. Sumber: Cormen et al. (2022, Soal 34-3 / Bab 34.4); Arora & Barak (2009, Soal 2.13).</p>
 
   </details>
 
   <details>
   <summary><h3>F. Reduksi Circuit-SAT ke 3-SAT</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi Circuit-SAT ke 3-SAT.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1681,7 +1759,7 @@
   <p>Jika sirkuit C memiliki g gerbang, tiap gerbang dikodekan menjadi maksimal 4 klausa berpanjang paling banyak 3 literal (setelah padding), ditambah satu klausa tunggal (w_out) yang dipad menjadi 4 klausa. Total klausa 3-SAT paling banyak 4g + 4 = O(g) (Cormen et al., 2022, Bab 34.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sirkuit kecil dengan masukan x1, x2, gerbang g1 = NOT x1, gerbang g2 = g1 AND x2, dan keluaran g2 = 1 menghasilkan variabel {x1, x2, g1, g2} dengan 2 klausa untuk NOT, 3 klausa untuk AND, dan syarat g2 = 1, yang terpuaskan oleh (x1=0, x2=1, g1=1, g2=1).</p>
+  <p>Sirkuit kecil dengan masukan x1, x2, gerbang g1 = NOT x1, gerbang g2 = g1 AND x2, dan keluaran g2 = 1 menghasilkan variabel {x1, x2, g1, g2} dengan 2 klausa untuk NOT, 3 klausa untuk AND, dan syarat g2 = 1, yang terpuaskan oleh (x1=0, x2=1, g1=1, g2=1). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian langsung NP-Hardness Circuit-SAT dari komputasi polinomial.</p>
@@ -1698,10 +1776,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memaparkan reduksi klasik pertama dari domain logika ke domain graf: membuktikan masalah k-Clique bersifat NP-Complete melalui reduksi langsung dari 3-SAT.</p>
 
-<p><em>Konteks bab:</em> Reduksi 3-SAT ke k-Clique menjadi jembatan utama menuju keluarga masalah graf seperti Independent Set (Bab 11) dan Vertex Cover (Bab 12).</p>
-
   <details>
   <summary><h3>A. Definisi Formal Masalah k-Clique dan Keanggotaannya di NP</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Formal Masalah k-Clique dan Keanggotaannya di NP.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1717,13 +1795,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada graf tak berarah G = (V, E), suatu klik berukuran k adalah himpunan bagian S ≤ V dengan |S| = k sedemikian rupa sehingga untuk setiap pasangan simpul berbeda u, v in S berlaku (u, v) in E (Sipser, 2012, Bab 7.5).</p>
+  <p>Pada graf tak berarah G = (V, E), suatu klik berukuran k adalah himpunan bagian S ⊆ V dengan |S| = k sedemikian rupa sehingga untuk setiap pasangan simpul berbeda u, v in S berlaku (u, v) in E (Sipser, 2012, Bab 7.5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menguji apakah CLIQUE in NP, gunakan himpunan S berisi k simpul sebagai sertifikat. Verifikator memeriksa |S| = k, keunikan elemen S, dan keberadaan k*(k-1)/2 sisi di E dalam waktu O(k^2 * |E|) ≤ O(|V|^4), yang bersifat polinomial terhadap ukuran masukan (Cormen et al., 2022, Bab 34.5.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika k = 4 merupakan konstanta tetap, mencari 4-clique selesai dalam O(|V|^4) yang masuk kelas P. Masalah menjadi NP-Complete hanya ketika k menjadi parameter bebas dalam masukan (misalnya k = |V|/3).</p>
+  <p>Pada graf 5 simpul {1,2,3,4,5} dengan 7 sisi, untuk menguji sertifikat S = {1,2,4} (k = 3), verifikator memeriksa tepat 3*2/2 = 3 pasang sisi: (1,2), (1,4), dan (2,4). Jika ketiganya ada di E, sertifikat diterima. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pencarian klik maksimal seperti algoritma Bron-Kerbosch.</p>
@@ -1735,6 +1813,8 @@
 
   <details>
   <summary><h3>B. Pengkodean Klausa 3-SAT Menjadi Kelompok Tiga Simpul</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pengkodean Klausa 3-SAT Menjadi Kelompok Tiga Simpul.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1756,7 +1836,7 @@
   <p>Jumlah simpul total adalah |V| = 3k. Karena tidak ada sisi di dalam kelompok V_i yang sama, setiap k-clique yang mungkin terbentuk di graf G wajib memilih tepat satu simpul dari setiap kelompok V_i (untuk i = 1, ..., k) melalui prinsip rumah merpati (pigeonhole principle) (Sipser, 2012, Bab 7.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika formula 3-SAT memiliki k = 4 klausa, graf hasil reduksi memiliki 12 simpul yang terpartisi ke dalam 4 kolom masing-masing 3 simpul, dengan target ukuran klik k = 4.</p>
+  <p>Jika formula 3-SAT memiliki k = 4 klausa, graf hasil reduksi memiliki 12 simpul yang terpartisi ke dalam 4 kolom masing-masing 3 simpul, dengan target ukuran klik k = 4. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas varian reduksi jika formula memiliki klausa berpanjang tidak seragam.</p>
@@ -1768,6 +1848,8 @@
 
   <details>
   <summary><h3>C. Aturan Pemasangan Sisi Antarkelompok dan Konsistensi Literal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Aturan Pemasangan Sisi Antarkelompok dan Konsistensi Literal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1789,7 +1871,7 @@
   <p>Graf G memiliki maksimal (3k * (3k - 3)) / 2 = O(k^2) sisi. Pengecekan apakah dua literal saling menegasikan memakan O(log m) waktu, sehingga total waktu konstruksi graf &lt;G, k&gt; adalah O(k^2 * log m), yang jelas polinomial terhadap panjang formula phi (Sipser, 2012, Bab 7.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Simpul bernilai x1 di klausa 1 dihubungkan ke simpul x1 dan simpul x2 di klausa 2, tetapi tidak dihubungkan ke simpul NOT x1 di klausa 2. Dengan demikian, klik berukuran k tidak pernah dapat memilih x1 dan NOT x1 secara bersamaan.</p>
+  <p>Simpul bernilai x1 di klausa 1 dihubungkan ke simpul x1 dan simpul x2 di klausa 2, tetapi tidak dihubungkan ke simpul NOT x1 di klausa 2. Dengan demikian, klik berukuran k tidak pernah dapat memilih x1 dan NOT x1 secara bersamaan. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas representasi matriks ketetanggaan terkompresi.</p>
@@ -1804,6 +1886,8 @@
 
   <details>
   <summary><h3>D. Pembuktian Biimplikasi Penugasan Benar dan k-Clique</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pembuktian Biimplikasi Penugasan Benar dan k-Clique.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1825,7 +1909,7 @@
   <p>Arah balik: misalkan S adalah klik berukuran k di G. Karena setiap kelompok V_i adalah himpunan bebas (tanpa sisi internal), |S intersect V_i| ≤ 1 untuk semua i, memaksa |S intersect V_i| = 1. Setiap simpul di S menentukan nilai literalnya menjadi 1; karena tidak ada pasangan bertentangan yang terhubung sisi, penugasan ke variabel bersifat konsisten (Cormen et al., 2022, Bab 34.5.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika klik S memilih x1 dari V_1, NOT x2 dari V_2, dan x1 dari V_3, penugasan menetapkan x1 = 1 dan x2 = 0. Variabel lain seperti x3 yang tidak muncul di S boleh diberi nilai 0 atau 1 secara bebas tanpa merusak ketiga klausa.</p>
+  <p>Pada graf 3 kelompok V1={x1, x2, NOT x3}, V2={NOT x1, x2, x3}, V3={x1, NOT x2, x3}, memilih klik S = {x1 di V1, x2 di V2, x1 di V3} memulihkan penugasan konsisten x1 = 1, x2 = 1, dan x3 = 0 (bebas). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas jumlah klik yang terbentuk dari jumlah penugasan pemuas yang berbeda.</p>
@@ -1837,6 +1921,8 @@
 
   <details>
   <summary><h3>E. Simulasi Numerik Reduksi 3 Klausa Menjadi Graf 9 Simpul</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Simulasi Numerik Reduksi 3 Klausa Menjadi Graf 9 Simpul.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1858,7 +1944,7 @@
   <p>Pada instans 3 klausa dengan 9 simpul, jumlah pasangan antarkelompok maksimal adalah 3 * (3 * 3) = 27 pasang sisi potensial. Setelah membuang pasangan kontradiktif (seperti x1 di V_1 dengan NOT x1 di V_2), tersisa sisi-sisi konsisten yang dapat diperiksa langsung untuk menemukan segitiga (3-clique) (Cormen et al., 2022, Bab 34.5.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Memilih x1 dari V_1, x2 dari V_2, dan x1 dari V_3 membentuk segitiga karena tidak ada pasangan yang bertentangan. Penugasan x1 = 1, x2 = 1 (dan x3 = 0) memuaskan ketiga klausa: (1 OR 0 OR 0)=1, (0 OR 1 OR 0)=1, (1 OR 1 OR 1)=1.</p>
+  <p>Memilih x1 dari V_1, x2 dari V_2, dan x1 dari V_3 membentuk segitiga karena tidak ada pasangan yang bertentangan. Penugasan x1 = 1, x2 = 1 (dan x3 = 0) memuaskan ketiga klausa: (1 OR 0 OR 0)=1, (0 OR 1 OR 0)=1, (1 OR 1 OR 1)=1. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas visualisasi graf skala besar dengan ratusan klausa.</p>
@@ -1875,10 +1961,10 @@
 
 <p><strong>Catatan:</strong> Bab ini membuktikan NP-Completeness masalah Independent Set lewat transformasi komplemen graf dari k-Clique serta alternatif reduksi langsung dari 3-SAT.</p>
 
-<p><em>Konteks bab:</em> Hubungan simetris antara Clique dan Independent Set melalui komplemen graf adalah salah satu teknik reduksi paling ringkas dalam teori graf.</p>
-
   <details>
   <summary><h3>A. Definisi Himpunan Bebas (Independent Set) dan Keanggotaan NP</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Himpunan Bebas (Independent Set) dan Keanggotaan NP.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1887,20 +1973,20 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian independent set S ≤ V: tidak ada dua simpul di S yang terhubung oleh sisi di E.</li>
+    <li>Pengertian independent set S ⊆ V: tidak ada dua simpul di S yang terhubung oleh sisi di E.</li>
     <li>Definisi bahasa INDEPENDENT-SET = {&lt;G, k&gt; | G memiliki himpunan bebas berukuran k}.</li>
     <li>Verifikator polinomial O(k^2 + |E|) untuk memeriksa ketiadaan sisi internal pada sertifikat S.</li>
     <li>Perbedaan himpunan bebas maksimal (maximal) versus maksimum (maximum).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada graf tak berarah G = (V, E), himpunan simpul S ≤ V disebut independent set apabila untuk setiap pasangan simpul u, v in S, sisi (u, v) tidak terdapat di dalam E (Kleinberg & Tardos, 2005, Bab 8.1).</p>
+  <p>Pada graf tak berarah G = (V, E), himpunan simpul S ⊆ V disebut independent set apabila untuk setiap pasangan simpul u, v in S, sisi (u, v) tidak terdapat di dalam E (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Sertifikat keanggotaan INDEPENDENT-SET adalah daftar k simpul S. Verifikator memastikan |S| = k dan mengecek setiap pasang u, v in S bahwa (u, v) not in E dalam waktu O(k^2) menggunakan matriks ketetanggaan atau O(|V| + |E|) dengan penandaan array, membuktikan INDEPENDENT-SET in NP (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf siklus C_6 (6 simpul membentuk lingkaran), himpunan simpul bernomor ganjil {1, 3, 5} adalah independent set berukuran 3 karena tidak ada sisi yang menghubungkan 1-3, 3-5, maupun 1-5.</p>
+  <p>Pada graf siklus C_6 (6 simpul membentuk lingkaran), himpunan simpul bernomor ganjil {1, 3, 5} adalah independent set berukuran 3 karena tidak ada sisi yang menghubungkan 1-3, 3-5, maupun 1-5. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah Weighted Independent Set pada pohon yang dapat diselesaikan dengan DP linear.</p>
@@ -1912,6 +1998,8 @@
 
   <details>
   <summary><h3>B. Konstruksi Graf Komplemen dan Waktu Transformasinya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Konstruksi Graf Komplemen dan Waktu Transformasinya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1933,7 +2021,7 @@
   <p>Untuk n = |V| simpul, jumlah total pasangan tak terurut adalah n*(n-1)/2. Membangun E_bar memakan waktu O(n^2), yang masih kuadratik dan sepenuhnya polinomial terhadap ukuran masukan pengkodean graf G (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Graf lintasan P_4 (4 simpul: 1-2-3-4) memiliki 3 sisi. Graf komplemennya P_4_bar memiliki 6 - 3 = 3 sisi yaitu (1,3), (1,4), dan (2,4), yang membentuk graf lintasan isomorfik 3-1-4-2.</p>
+  <p>Graf lintasan P_4 (4 simpul: 1-2-3-4) memiliki 3 sisi. Graf komplemennya P_4_bar memiliki 6 - 3 = 3 sisi yaitu (1,3), (1,4), dan (2,4), yang membentuk graf lintasan isomorfik 3-1-4-2. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah pengenalan graf self-complementary.</p>
@@ -1945,6 +2033,8 @@
 
   <details>
   <summary><h3>C. Bukti Kesetaraan k-Clique di G dengan k-Independent Set di G_bar</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Bukti Kesetaraan k-Clique di G dengan k-Independent Set di G_bar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1960,13 +2050,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berdasarkan dualitas ketiadaan sisi, sebuah himpunan bagian simpul S ≤ V membentuk klik berukuran k pada graf G jika dan hanya jika himpunan S yang sama membentuk independent set berukuran k pada graf komplemen G_bar (Kleinberg & Tardos, 2005, Teorema 8.1).</p>
+  <p>Berdasarkan dualitas ketiadaan sisi, sebuah himpunan bagian simpul S ⊆ V membentuk klik berukuran k pada graf G jika dan hanya jika himpunan S yang sama membentuk independent set berukuran k pada graf komplemen G_bar (Kleinberg & Tardos, 2005, Teorema 8.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Secara kuantor logika: (forall u != v in S, (u, v) in E) ⇔ (forall u != v in S, (u, v) not in E_bar). Karena kedua pernyataan ekuivalen identik dan transformasi berjalan dalam O(|V|^2), maka CLIQUE ≤_P INDEPENDENT-SET terbukti lengkap (Arora & Barak, 2009, Bab 2.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf bintang K_{1,3} dengan pusat 0 dan daun {1, 2, 3}, himpunan {1, 2, 3} adalah independent set berukuran 3. Di graf komplemennya, pusat 0 terisolasi dan {1, 2, 3} terhubung penuh membentuk segitiga (3-clique).</p>
+  <p>Pada graf bintang K_{1,3} dengan pusat 0 dan daun {1, 2, 3}, himpunan {1, 2, 3} adalah independent set berukuran 3. Di graf komplemennya, pusat 0 terisolasi dan {1, 2, 3} terhubung penuh membentuk segitiga (3-clique). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah Independent Dominating Set.</p>
@@ -1978,6 +2068,8 @@
 
   <details>
   <summary><h3>D. Reduksi Langsung Alternatif dari 3-SAT ke Independent Set</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi Langsung Alternatif dari 3-SAT ke Independent Set.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1999,7 +2091,7 @@
   <p>Karena setiap segitiga hanya mengizinkan maksimal satu simpul terpilih ke dalam independent set, memilih k simpul memaksa tepat satu simpul dipilih per segitiga. Adanya sisi konflik antara x_m dan NOT x_m memastikan tidak ada variabel yang diberi nilai ganda 1 dan 0 sekaligus (Kleinberg & Tardos, 2005, Teorema 8.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 2 klausa (x1 OR x2 OR x3) AND (NOT x1 OR NOT x2 OR x3), terbentuk dua segitiga (total 6 simpul, 6 sisi segitiga) ditambah 2 sisi konflik (x1-NOT x1 dan x2-NOT x2). Memilih x1 di segitiga pertama dan NOT x2 di segitiga kedua membentuk independent set berukuran 2.</p>
+  <p>Untuk 2 klausa (x1 OR x2 OR x3) AND (NOT x1 OR NOT x2 OR x3), terbentuk dua segitiga (total 6 simpul, 6 sisi segitiga) ditambah 2 sisi konflik (x1-NOT x1 dan x2-NOT x2). Memilih x1 di segitiga pertama dan NOT x2 di segitiga kedua membentuk independent set berukuran 2. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi ke planar independent set.</p>
@@ -2011,6 +2103,8 @@
 
   <details>
   <summary><h3>E. Aplikasi Graf Interferensi dan Penjadwalan Bebas Konflik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Aplikasi Graf Interferensi dan Penjadwalan Bebas Konflik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2032,7 +2126,7 @@
   <p>Jika konflik antar tugas hanya berasal dari irisan selang waktu pada satu garis lurus (interval graph), algoritma serakah Earliest Finish Time menyelesaikannya dalam O(n log n) anggota P. Namun jika konflik melibatkan kendala ganda (ruangan dan instruktur sekaligus), graf konflik bersifat umum sehingga mencari k tugas bebas konflik menjadi NP-Complete (Kleinberg & Tardos, 2005, Bab 4.1 & 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah stasiun penyiaran memiliki 20 kandidat menara pemancar; dua menara tidak boleh memakai kanal yang sama jika jaraknya kurang dari 50 km. Memilih 8 menara yang aman memakai kanal sama berarti mencari independent set berukuran 8 pada graf jarak tersebut.</p>
+  <p>Diberikan 5 menara {A,B,C,D,E} dengan konflik jarak dekat {(A,B), (B,C), (C,D), (D,E), (A,E)}. Memilih {A, C} adalah independent set berukuran 2 (valid), sedangkan menambah E melanggar sisi konflik (A, E), sehingga maksimum menara berkanal sama adalah 2. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pewarnaan graf untuk multi-kanal secara rinci.</p>
@@ -2049,10 +2143,10 @@
 
 <p><strong>Catatan:</strong> Bab ini membuktikan NP-Completeness masalah Vertex Cover melalui relasi komplemen himpunan simpul terhadap Independent Set serta mengaitkannya dengan Set Cover.</p>
 
-<p><em>Konteks bab:</em> Vertex Cover adalah salah satu masalah NP-Complete paling penting karena memiliki dualitas bersih dengan Independent Set dan algoritma aproksimasi rasio 2 yang sangat sederhana.</p>
-
   <details>
   <summary><h3>A. Definisi Penutup Simpul (Vertex Cover) dan Keanggotaan NP</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Penutup Simpul (Vertex Cover) dan Keanggotaan NP.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2061,20 +2155,20 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi vertex cover C ≤ V: setiap sisi (u, v) in E memiliki minimal satu ujung di dalam C.</li>
+    <li>Definisi vertex cover C ⊆ V: setiap sisi (u, v) in E memiliki minimal satu ujung di dalam C.</li>
     <li>Definisi bahasa VERTEX-COVER = {&lt;G, k&gt; | G memiliki vertex cover berukuran paling banyak k}.</li>
     <li>Alasan syarat 'paling banyak k' setara dengan 'tepat k' untuk k ≤ |V|.</li>
     <li>Verifikator polinomial O(|V| + |E|) yang mengecek cakupan seluruh sisi graf.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada graf tak berarah G = (V, E), suatu vertex cover berukuran k adalah himpunan bagian simpul C ≤ V dengan |C| ≤ k sehingga untuk setiap sisi (u, v) in E berlaku u in C atau v in C (Cormen et al., 2022, Bab 34.5.2).</p>
+  <p>Pada graf tak berarah G = (V, E), suatu vertex cover berukuran k adalah himpunan bagian simpul C ⊆ V dengan |C| ≤ k sehingga untuk setiap sisi (u, v) in E berlaku u in C atau v in C (Cormen et al., 2022, Bab 34.5.2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Diberikan sertifikat himpunan C, verifikator menandai simpul anggota C dalam array Boolean berukuran |V| dalam O(|V|), memastikan |C| ≤ k, lalu memindai setiap sisi (u, v) in E untuk memeriksa apakah tanda[u] OR tanda[v] bernilai benar. Total waktu O(|V| + |E|) membuktikan VERTEX-COVER in NP (Cormen et al., 2022, Bab 34.5.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf bintang K_{1,4} dengan pusat 0 dan 4 daun {1, 2, 3, 4}, himpunan {0} saja sudah merupakan vertex cover berukuran 1 karena keempat sisi graf semuanya menyentuh simpul 0.</p>
+  <p>Pada graf bintang K_{1,4} dengan pusat 0 dan 4 daun {1, 2, 3, 4}, himpunan {0} saja sudah merupakan vertex cover berukuran 1 karena keempat sisi graf semuanya menyentuh simpul 0. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah Edge Cover (yang dapat diselesaikan dalam waktu polinomial lewat pencocokan maksimum).</p>
@@ -2086,6 +2180,8 @@
 
   <details>
   <summary><h3>B. Lema Fundamental: Komplemen Himpunan Simpul</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Lema Fundamental: Komplemen Himpunan Simpul.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2101,13 +2197,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk sembarang graf G = (V, E) dan himpunan bagian S ≤ V, himpunan S merupakan independent set jika dan hanya jika komplemennya V \ S merupakan vertex cover pada graf G yang sama (Kleinberg & Tardos, 2005, Lema 8.3).</p>
+  <p>Untuk sembarang graf G = (V, E) dan himpunan bagian S ⊆ V, himpunan S merupakan independent set jika dan hanya jika komplemennya V \ S merupakan vertex cover pada graf G yang sama (Kleinberg & Tardos, 2005, Lema 8.3).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pernyataan 'tidak ada sisi (u, v) in E dengan u in S dan v in S' secara logika ekuivalen dengan kontraposisinya 'untuk semua (u, v) in E, berlaku u not in S atau v not in S', yang persis berarti u in (V \ S) atau v in (V \ S). Akibatnya ukuran himpunan bebas maksimum alpha(G) dan penutup simpul minimum tau(G) memenuhi alpha(G) + tau(G) = |V| (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf persegi C_4 dengan simpul {1, 2, 3, 4} dan sisi {1-2, 2-3, 3-4, 4-1}, himpunan {1, 3} adalah independent set berukuran 2, dan komplemennya {2, 4} adalah vertex cover berukuran 4 - 2 = 2.</p>
+  <p>Pada graf persegi C_4 dengan simpul {1, 2, 3, 4} dan sisi {1-2, 2-3, 3-4, 4-1}, himpunan {1, 3} adalah independent set berukuran 2, dan komplemennya {2, 4} adalah vertex cover berukuran 4 - 2 = 2. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teorema Gallai bagian kedua tentang edge cover dan matching.</p>
@@ -2122,6 +2218,8 @@
 
   <details>
   <summary><h3>C. Reduksi Linear Independent Set ke Vertex Cover</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi Linear Independent Set ke Vertex Cover.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2143,7 +2241,7 @@
   <p>Jika 0 ≤ k ≤ |V|, keluaran reduksi adalah &lt;G, |V| - k&gt;; jika k > |V|, petakan ke instans penolakan tetap berukuran O(1). Karena graf G tidak berubah dan pengurangan |V| - k memakan waktu O(log |V|), seluruh reduksi berjalan dalam waktu linear O(|&lt;G, k&gt;|) (Cormen et al., 2022, Bab 34.5.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk mengetahui apakah sebuah graf dengan 15 simpul memiliki independent set berukuran k = 6, cukup ajukan pertanyaan ke pemecah VERTEX-COVER apakah graf tersebut memiliki vertex cover berukuran paling banyak 15 - 6 = 9.</p>
+  <p>Untuk mengetahui apakah sebuah graf dengan 15 simpul memiliki independent set berukuran k = 6, cukup ajukan pertanyaan ke pemecah VERTEX-COVER apakah graf tersebut memiliki vertex cover berukuran paling banyak 15 - 6 = 9. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi langsung dari 3-SAT ke VERTEX-COVER memakai gadget sisi.</p>
@@ -2155,6 +2253,8 @@
 
   <details>
   <summary><h3>D. Vertex Cover pada Graf Bipartit vs Graf Umum</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Vertex Cover pada Graf Bipartit vs Graf Umum.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2176,7 +2276,7 @@
   <p>Pada segitiga K_3 (graf non-bipartit), ukuran maximum matching adalah 1 sisi, sedangkan minimum vertex cover berukuran 2 simpul (tau(K_3) = 2 > 1). Sebaliknya pada graf bipartit manapun, selalu berlaku tau(G) = nu(G) dan solusinya dikonstruksi dari arus maksimum atau lintasan penambah (Kleinberg & Tardos, 2005, Bab 7.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah graf bipartit 6 simpul dengan 3 pasang sisi terpisah memiliki maximum matching berukuran 3 dan minimum vertex cover berukuran 3, yang dapat ditemukan dalam milidetik tanpa pencarian eksponensial.</p>
+  <p>Sebuah graf bipartit 6 simpul dengan 3 pasang sisi terpisah memiliki maximum matching berukuran 3 dan minimum vertex cover berukuran 3, yang dapat ditemukan dalam milidetik tanpa pencarian eksponensial. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pencocokan Edmonds Blossom pada graf non-bipartit.</p>
@@ -2188,6 +2288,8 @@
 
   <details>
   <summary><h3>E. Reduksi Lanjutan Vertex Cover ke Set Cover</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi Lanjutan Vertex Cover ke Set Cover.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2206,10 +2308,10 @@
   <p>Masalah SET-COVER menanyakan apakah terdapat paling banyak k himpunan bagian dari koleksi F = {S_1, ..., S_m} yang gabungannya sama dengan semesta U; masalah ini dibuktikan NP-Complete lewat reduksi langsung VERTEX-COVER ≤_P SET-COVER (Kleinberg & Tardos, 2005, Teorema 8.5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Diberikan &lt;G, k&gt;, tetapkan U = E dan F = {S_v | v in V} di mana S_v = {e in E | e menempel pada v}. Ukuran masukan reduksi adalah O(|V| + |E|), dan C ≤ V adalah vertex cover berukuran ≤ k jika dan hanya jika union_{v in C} S_v = E (Kleinberg & Tardos, 2005, Bab 8.1).</p>
+  <p>Diberikan &lt;G, k&gt;, tetapkan U = E dan F = {S_v | v in V} di mana S_v = {e in E | e menempel pada v}. Ukuran masukan reduksi adalah O(|V| + |E|), dan C ⊆ V adalah vertex cover berukuran ≤ k jika dan hanya jika union_{v in C} S_v = E (Kleinberg & Tardos, 2005, Bab 8.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf dengan 4 simpul {A, B, C, D} dan 4 sisi {e1=(A,B), e2=(B,C), e3=(C,D), e4=(A,D)}, terbentuk S_A={e1,e4}, S_B={e1,e2}, S_C={e2,e3}, S_D={e3,e4}. Memilih {S_A, S_C} menutup seluruh semesta {e1, e2, e3, e4} sama seperti vertex cover {A, C}.</p>
+  <p>Pada graf dengan 4 simpul {A, B, C, D} dan 4 sisi {e1=(A,B), e2=(B,C), e3=(C,D), e4=(A,D)}, terbentuk S_A={e1,e4}, S_B={e1,e2}, S_C={e2,e3}, S_D={e3,e4}. Memilih {S_A, S_C} menutup seluruh semesta {e1, e2, e3, e4} sama seperti vertex cover {A, C}. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas batas inaproksimabilitas ln(n) pada Set Cover.</p>
@@ -2226,10 +2328,10 @@
 
 <p><strong>Catatan:</strong> Bab ini memaparkan pembuktian NP-Completeness masalah Hamiltonian Cycle melalui konstruksi gadget berlian dan gadget klausa dari 3-SAT, serta konversinya ke graf tak berarah.</p>
 
-<p><em>Konteks bab:</em> Masalah Hamiltonian Cycle adalah gerbang utama menuju Traveling Salesperson Problem (TSP) pada Bab 14 karena memperkenalkan kendala kunjungan tepat satu kali.</p>
-
   <details>
   <summary><h3>A. Definisi Hamiltonian Cycle dan Path serta Keanggotaan NP</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi Hamiltonian Cycle dan Path serta Keanggotaan NP.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2251,7 +2353,7 @@
   <p>Sertifikat berupa barisan n = |V| simpul (v_1, v_2, ..., v_n). Verifikator memeriksa: (1) setiap simpul di V muncul tepat sekali dalam daftar, (2) untuk i = 1..n-1 berlaku (v_i, v_{i+1}) in E, dan (3) (v_n, v_1) in E. Seluruh pemeriksaan memakan waktu O(|V| + |E|), membuktikan HAM-CYCLE in NP (Cormen et al., 2022, Bab 34.5.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf lengkap K_5, urutan (1, 2, 3, 4, 5, 1) adalah siklus Hamiltonian valid. Sebaliknya, gabungan dua segitiga terpisah (1, 2, 3, 1) dan (4, 5, 6, 4) mencakup seluruh 6 simpul tetapi bukan siklus Hamiltonian karena tidak membentuk satu siklus tunggal.</p>
+  <p>Pada graf lengkap K_5, urutan (1, 2, 3, 4, 5, 1) adalah siklus Hamiltonian valid. Sebaliknya, gabungan dua segitiga terpisah (1, 2, 3, 1) dan (4, 5, 6, 4) mencakup seluruh 6 simpul tetapi bukan siklus Hamiltonian karena tidak membentuk satu siklus tunggal. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas syarat derajat cukup seperti Teorema Dirac atau Teorema Ore.</p>
@@ -2263,6 +2365,8 @@
 
   <details>
   <summary><h3>B. Gadget Pemilih Nilai Variabel (Diamond Gadget)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Gadget Pemilih Nilai Variabel (Diamond Gadget).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2284,7 +2388,7 @@
   <p>Untuk formula dengan m variabel dan k klausa, setiap gadget variabel i memuat 3k + 3 simpul (atau 2k + 2 tergantung konvensi penyisipan pemisah). Jumlah total simpul variabel adalah m * (3k + 3) = O(m * k), dengan pintu masuk atas dan pintu keluar bawah yang merangkai semua m gadget secara berurutan (Sipser, 2012, Bab 7.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ada m = 3 variabel dan k = 2 klausa, setiap variabel memiliki baris 9 simpul berarah dua arah. Siklus yang masuk dari ujung kiri atas wajib berjalan ke ujung kanan lalu turun ke gadget variabel kedua, yang menyandikan x1 = 1.</p>
+  <p>Jika ada m = 3 variabel dan k = 2 klausa, setiap variabel memiliki baris 9 simpul berarah dua arah. Siklus yang masuk dari ujung kiri atas wajib berjalan ke ujung kanan lalu turun ke gadget variabel kedua, yang menyandikan x1 = 1. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas variasi gadget berarah tanpa sisi dua arah.</p>
@@ -2296,6 +2400,8 @@
 
   <details>
   <summary><h3>C. Gadget Klausa dan Penguncian Lintasan Wajib</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Gadget Klausa dan Penguncian Lintasan Wajib.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2311,13 +2417,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Gadget klausa berupa satu simpul c_j per klausa C_j yang disisipkan sebagai jalan memutar pada pasangan simpul berdekatan di baris gadget variabel sesuai arah kebenaran literalnya (Sipser, 2012, Bab 7.5).</p>
+  <p>Gadget klausa berupa satu simpul c_j per klausa C_j yang disisipkan sebagai jalan memutar pada pasangan simpul berdekatan di baris gadget variabel sesuai arah kebenaran literalnya, dilengkapi dua simpul gerbang global (simpul awal s dan simpul akhir t dengan sisi balik t → s) (Sipser, 2012, Bab 7.5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Misalkan pasangan simpul pada baris x_i adalah (u, v) dengan selang satu simpul pemisah antarklausa. Jika literal positif x_i ada di C_j, pasang sisi berarah u → c_j dan c_j → v; jika literal negatif NOT x_i ada di C_j, pasang v → c_j dan c_j → u. Karena ada k simpul klausa, total simpul graf adalah m*(3k + 3) + k + 2 = O(m * k) (Sipser, 2012, Bab 7.5).</p>
+  <p>Misalkan pasangan simpul pada baris x_i adalah (u, v) dengan selang satu simpul pemisah antarklausa. Jika literal positif x_i ada di C_j, pasang sisi berarah u → c_j dan c_j → v; jika literal negatif NOT x_i ada di C_j, pasang v → c_j dan c_j → u. Ditambah 2 simpul gerbang s (masuk ke gadget x_1) dan t (keluar dari gadget x_m dengan sisi t → s), total simpul graf adalah m*(3k + 3) + k + 2 = O(m * k) (Sipser, 2012, Bab 7.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika C_1 = (x1 OR NOT x2 OR x3) terpuaskan oleh x2 = 0, maka saat siklus berjalan dari kanan ke kiri di baris x2, siklus membelok v → c_1 → u tepat sekali untuk mengunjungi c_1 lalu melanjutkan langkah ke kiri sampai ujung baris x2.</p>
+  <p>Jika C_1 = (x1 OR NOT x2 OR x3) terpuaskan oleh x2 = 0, maka saat siklus berjalan dari kanan ke kiri di baris x2, siklus membelok v → c_1 → u tepat sekali untuk mengunjungi c_1 lalu melanjutkan langkah ke kiri sampai ujung baris x2. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyederhanaan gadget bila satu variabel muncul dua kali dalam klausa yang sama.</p>
@@ -2332,6 +2438,8 @@
 
   <details>
   <summary><h3>D. Reduksi Directed ke Undirected Hamiltonian Cycle</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi Directed ke Undirected Hamiltonian Cycle.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2353,7 +2461,7 @@
   <p>Graf G' memiliki |V'| = 3 * |V| simpul dan |E'| = 2 * |V| + |E| sisi. Karena setiap v_mid hanya bertetangga dengan v_in dan v_out, setiap siklus Hamiltonian di G' wajib melintasi triplet dalam urutan (v_in, v_mid, v_out) seragam untuk seluruh simpul atau terbalik seragam (v_out, v_mid, v_in), yang setara dengan orientasi graf berarah G (Cormen et al., 2022, Bab 34.5.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah graf berarah beranggotakan 4 simpul dan 6 sisi berarah diubah menjadi graf tak berarah beranggotakan 12 simpul dan 8 + 6 = 14 sisi dalam waktu linear.</p>
+  <p>Sebuah graf berarah beranggotakan 4 simpul dan 6 sisi berarah diubah menjadi graf tak berarah beranggotakan 12 simpul dan 8 + 6 = 14 sisi dalam waktu linear. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi tambahan dari HAM-CYCLE ke HAM-PATH tanpa simpul awal-akhir tetap.</p>
@@ -2365,6 +2473,8 @@
 
   <details>
   <summary><h3>E. Kontras Sirkuit Euler (di P) vs Siklus Hamiltonian (NPC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Kontras Sirkuit Euler (di P) vs Siklus Hamiltonian (NPC).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2386,7 +2496,7 @@
   <p>Pada Sirkuit Euler, dua sub-siklus yang berpotongan di satu simpul selalu dapat digabung (spliced) menjadi satu siklus tunggal dalam O(1). Pada Siklus Hamiltonian, menggabung dua sub-siklus gagal karena simpul persimpangan akan dikunjungi dua kali, melanggar syarat kesederhanaan (Garey & Johnson, 1979, Bab 1.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Graf lengkap K_4 (4 simpul, semua berderajat 3 ganjil) memiliki Siklus Hamiltonian (1-2-3-4-1) tetapi tidak memiliki Sirkuit Euler. Sebaliknya, dua segitiga yang bertemu di satu simpul pusat (graf kupu-kupu 5 simpul) memiliki Sirkuit Euler tetapi mustahil memiliki Siklus Hamiltonian.</p>
+  <p>Graf lengkap K_4 (4 simpul, semua berderajat 3 ganjil) memiliki Siklus Hamiltonian (1-2-3-4-1) tetapi tidak memiliki Sirkuit Euler. Sebaliknya, dua segitiga yang bertemu di satu simpul pusat (graf kupu-kupu 5 simpul) memiliki Sirkuit Euler tetapi mustahil memiliki Siklus Hamiltonian. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas masalah Chinese Postman (yang juga berada di P).</p>
@@ -2403,10 +2513,10 @@
 
 <p><strong>Catatan:</strong> Bab ini membuktikan NP-Completeness versi keputusan Traveling Salesperson Problem melalui reduksi dari Hamiltonian Cycle serta membedakan versi optimasinya yang berstatus NP-Hard.</p>
 
-<p><em>Konteks bab:</em> TSP adalah masalah optimasi kombinatorial paling terkenal di dunia industri logistik dan menjadi jembatan ke topik algoritma aproksimasi di Bab 17.</p>
-
   <details>
   <summary><h3>A. Formulasi Keputusan TSP-DEC dengan Batas Biaya B</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Formulasi Keputusan TSP-DEC dengan Batas Biaya B.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2428,7 +2538,7 @@
   <p>Diberikan sertifikat permutasi (v_1, v_2, ..., v_n), verifikator memeriksa keunikan n simpul lalu menghitung S = c(v_n, v_1) + sum_{i=1}^{n-1} c(v_i, v_{i+1}) dan menguji S ≤ B dalam O(n) operasi aritmetika berpanjang O(log B) bit, membuktikan TSP-DEC in NP (Cormen et al., 2022, Bab 34.5.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf 4 kota dengan matriks jarak simetris dan batas B = 25, tur (A, B, D, C, A) berbiaya 5 + 8 + 6 + 4 = 23 ≤ 25 merupakan sertifikat valid yang langsung diterima.</p>
+  <p>Pada graf 4 kota dengan matriks jarak simetris dan batas B = 25, tur (A, B, D, C, A) berbiaya 5 + 8 + 6 + 4 = 23 ≤ 25 merupakan sertifikat valid yang langsung diterima. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas varian Asymmetric TSP (ATSP) pada graf berarah secara khusus.</p>
@@ -2440,6 +2550,8 @@
 
   <details>
   <summary><h3>B. Reduksi Hamiltonian Cycle ke TSP Bobot {1, 2}</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi Hamiltonian Cycle ke TSP Bobot {1, 2}.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2461,7 +2573,7 @@
   <p>Setiap tur melalui n = |V| simpul menggunakan tepat n sisi dengan bobot masing-masing minimal 1. Oleh karena itu, total bobot tur S ≥ n. Kesamaan S ≤ n tercapai jika dan hanya jika setiap sisi pada tur memiliki bobot 1, yaitu seluruh sisi tur berada di E (Kleinberg & Tardos, 2005, Bab 8.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika graf G memiliki 6 simpul, semua sisi yang ada diberi jarak 1 dan sisi yang tidak ada diberi jarak 2, dengan batas B = 6. Tur yang memakai satu saja sisi non-E akan berbiaya minimal 5*1 + 1*2 = 7 > 6, sehingga otomatis ditolak.</p>
+  <p>Jika graf G memiliki 6 simpul, semua sisi yang ada diberi jarak 1 dan sisi yang tidak ada diberi jarak 2, dengan batas B = 6. Tur yang memakai satu saja sisi non-E akan berbiaya minimal 5*1 + 1*2 = 7 > 6, sehingga otomatis ditolak. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas variasi bobot {0, 1} (keduanya sah, namun bobot {1, 2} langsung memenuhi ketidaksamaan segitiga).</p>
@@ -2473,6 +2585,8 @@
 
   <details>
   <summary><h3>C. Metric TSP dan Ketidaksamaan Segitiga</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Metric TSP dan Ketidaksamaan Segitiga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2488,13 +2602,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Metric TSP adalah kasus khusus TSP di mana fungsi jarak memenuhi ketidaksamaan segitiga. Karena reduksi bobot {1, 2} selalu memenuhi 2 ≤ 1 + 1, versi keputusan Metric TSP tetap bersifat NP-Complete (Cormen et al., 2022, Bab 35.2; Arora & Barak, 2009, Bab 11).</p>
+  <p>Metric TSP adalah kasus khusus TSP di mana fungsi jarak memenuhi ketidaksamaan segitiga. Karena reduksi bobot {1, 2} selalu memenuhi 2 ≤ 1 + 1, versi keputusan Metric TSP tetap bersifat NP-Complete (Cormen et al., 2022, Bab 34.5.4 & 35.2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk tiga simpul berbeda u, v, w pada graf bobot {1, 2}, nilai c(u, w) paling besar 2, sedangkan c(u, v) + c(v, w) paling kecil 1 + 1 = 2; sehingga c(u, w) ≤ c(u, v) + c(v, w) selalu terpenuhi tanpa syarat tambahan (Cormen et al., 2022, Bab 34.5.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf 5 simpul dengan jarak antar kota memenuhi {1, 2}, tur terpendek jika ada siklus Hamiltonian adalah 5, atau 6 jika satu lompatan jarak-2 diperlukan; sifat metrik menjamin tidak ada jalan pintas yang menghemat jarak di bawah batas tersebut.</p>
+  <p>Pada graf 5 simpul dengan jarak antar kota memenuhi {1, 2}, tur terpendek jika ada siklus Hamiltonian adalah 5, atau 6 jika satu lompatan jarak-2 diperlukan; sifat metrik menjamin tidak ada jalan pintas yang menghemat jarak di bawah batas tersebut. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma Arora atau Mitchell untuk PTAS pada Euclidean TSP secara detail.</p>
@@ -2506,6 +2620,8 @@
 
   <details>
   <summary><h3>D. Status Versi Keputusan (NPC) vs Versi Optimasi (NP-Hard)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Status Versi Keputusan (NPC) vs Versi Optimasi (NP-Hard).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2527,7 +2643,7 @@
   <p>Jika tersedia algoritma polinomial A_opt untuk TSP-OPT, kita dapat memutuskan TSP-DEC(&lt;G, c, B&gt;) dengan memanggil A_opt(G, c) untuk mendapat tur terbaik T* lalu menguji apakah biaya(T*) ≤ B. Jadi TSP-DEC ≤_T^P TSP-OPT, menjadikan TSP-OPT NP-Hard (Garey & Johnson, 1979, Bab 5.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika seseorang memberi tur berbiaya 42 dan mengklaimnya sebagai tur terpendek di graf 30 kota, verifikator dapat mengonfirmasi biayanya memang 42 dalam beberapa puluh langkah, namun tidak dapat memverifikasi dalam waktu polinomial bahwa mustahil ada tur berbiaya 41.</p>
+  <p>Jika seseorang memberi tur berbiaya 42 dan mengklaimnya sebagai tur terpendek di graf 30 kota, verifikator dapat mengonfirmasi biayanya memang 42 dalam beberapa puluh langkah, namun tidak dapat memverifikasi dalam waktu polinomial bahwa mustahil ada tur berbiaya 41. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kelas fungsi FNP dan FP secara formal.</p>
@@ -2539,6 +2655,8 @@
 
   <details>
   <summary><h3>E. Pencarian Biner Nilai Optimal dan Pemulihan Tur</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pencarian Biner Nilai Optimal dan Pemulihan Tur.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2560,7 +2678,7 @@
   <p>Pencarian biner menemukan B* dalam ceil(log2(C_max + 1)) panggilan oracle. Selanjutnya untuk setiap sisi e dari n*(n-1)/2 sisi graf, naikkan sementara bobot e menjadi B* + 1 dan panggil TSP-DEC(&lt;G, c', B*&gt;). Jika jawabannya tidak, sisi e wajib dipertahankan sebagai bagian tur optimal (Arora & Barak, 2009, Bab 2.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf 5 kota (10 sisi) dengan jumlah semua bobot 100, pencarian biner memakan 7 panggilan untuk mengunci B* = 22, lalu paling banyak 10 panggilan lagi untuk mengeliminasi 5 sisi yang tidak diperlukan sehingga tersisa 5 sisi pembentuk tur optimal.</p>
+  <p>Pada graf 5 kota (10 sisi) dengan jumlah semua bobot 100, pencarian biner memakan 7 panggilan untuk mengunci B* = 22, lalu paling banyak 10 panggilan lagi untuk mengeliminasi 5 sisi yang tidak diperlukan sehingga tersisa 5 sisi pembentuk tur optimal. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pemrograman dinamis Held-Karp berwaktu O(n^2 * 2^n) untuk menyelesaikan TSP eksak.</p>
@@ -2577,10 +2695,10 @@
 
 <p><strong>Catatan:</strong> Bab ini membuktikan NP-Completeness masalah Subset Sum dari 3-SAT menggunakan penyandian digit desimal bebas bawaan serta membedakan NP-Completeness lemah dan kuat.</p>
 
-<p><em>Konteks bab:</em> Berbeda dengan graf yang strukturnya geometris, masalah aritmetika seperti Subset Sum dan Knapsack memperlihatkan peran krusial representasi angka terhadap kompleksitas waktu.</p>
-
   <details>
   <summary><h3>A. Definisi SUBSET-SUM dan Pengkodean Bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Definisi SUBSET-SUM dan Pengkodean Bilangan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2602,7 +2720,7 @@
   <p>Jika masukan terdiri dari n bilangan yang masing-masing maksimal bernilai M, panjang masukan adalah B = O(n * log M). Sertifikat S' berpanjang ≤ n bit (vektor pilihan biner) diverifikasi dalam O(n * log M) waktu bit, membuktikan SUBSET-SUM in NP (Cormen et al., 2022, Bab 34.5.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk S = {3, 7, 12, 19, 25} dan target T = 34, subhimpunan S' = {3, 12, 19} berjumlah 3 + 12 + 19 = 34. Dalam 0/1-Knapsack keputusan, tiap elemen juga membawa nilai v_i dengan syarat berat ≤ W dan nilai ≥ V.</p>
+  <p>Untuk S = {3, 7, 12, 19, 25} dan target T = 34, subhimpunan S' = {3, 12, 19} berjumlah 3 + 12 + 19 = 34. Dalam 0/1-Knapsack keputusan, tiap elemen juga membawa nilai v_i dengan syarat berat ≤ W dan nilai ≥ V. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas Fractional Knapsack (yang berada di kelas P lewat algoritma serakah).</p>
@@ -2614,6 +2732,8 @@
 
   <details>
   <summary><h3>B. Reduksi 3-SAT ke Subset Sum dengan Tabel Digit Bebas Bawaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Reduksi 3-SAT ke Subset Sum dengan Tabel Digit Bebas Bawaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2635,7 +2755,7 @@
   <p>Pada kolom variabel i, hanya v_i dan v'_i yang memiliki digit 1 (total maksimal 2 < 10), memaksa tepat satu dari keduanya terpilih untuk mencapai digit 1 di target T. Pada kolom klausa j, maksimal 3 angka literal menyumbang digit 1 dan maksimal 2 angka slack menyumbang digit 1 + 2 = 3 (total maksimal 6 < 10). Target digit 4 di kolom klausa j memaksa minimal satu literal klausa j terpilih agar jumlahnya bisa mencapai 4 dengan bantuan slack {0, 1, 2, 3} (Cormen et al., 2022, Bab 34.5.5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan m = 2 variabel, k = 1 klausa C1 = (x1 OR NOT x2 OR x1). Kolom angka memiliki 3 digit. Target T = 114. Angka v1 = 101, v'1 = 100, v2 = 010, v'2 = 011, slack s1 = 001, s'1 = 002. Memilih v1 (x1=1), v2 (x2=1), dan s1 + s'1 menghasilkan 101 + 010 + 001 + 002 = 114.</p>
+  <p>Misalkan m = 2 variabel, k = 1 klausa C1 = (x1 OR NOT x2 OR x1). Kolom angka memiliki 3 digit. Target T = 114. Angka v1 = 101, v'1 = 100, v2 = 010, v'2 = 011, slack s1 = 001, s'1 = 002. Memilih v1 (x1=1), v2 (x2=1), dan s1 + s'1 menghasilkan 101 + 010 + 001 + 002 = 114. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas reduksi berbasis basis 2 atau basis 4 yang lebih ringkas.</p>
@@ -2647,6 +2767,8 @@
 
   <details>
   <summary><h3>C. Pemrograman Dinamis Pseudopolynomial O(n * T)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pemrograman Dinamis Pseudopolynomial O(n * T).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2668,7 +2790,7 @@
   <p>Tabel DP berukuran (n + 1) x (T + 1) berjalan dalam O(n * T) operasi. Jika T dikodekan dalam b = ceil(log2(T + 1)) bit, maka T ≥ 2^{b-1}, sehingga waktu eksekusi sebenarnya adalah Omega(n * 2^b). Pada instans hasil reduksi 3-SAT, m + k = 50 menghasilkan T sekitar 10^{50} yang mustahil ditampung memori (Kleinberg & Tardos, 2005, Bab 8.8).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika n = 20 dan T = 1.000, tabel DP hanya 20.000 sel (selesai < 1 ms). Namun jika tiap bilangan berukuran 64 bit (T sekitar 10^{19}), tabel DP membutuhkan 2 * 10^{20} sel meskipun ukuran file masukan hanya sekitar 160 byte.</p>
+  <p>Jika n = 20 dan T = 1.000, tabel DP hanya 20.000 sel (selesai < 1 ms). Namun jika tiap bilangan berukuran 64 bit (T sekitar 10^{19}), tabel DP membutuhkan 2 * 10^{20} sel meskipun ukuran file masukan hanya sekitar 160 byte. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik meet-in-the-middle O(2^{n/2}) untuk Subset Sum.</p>
@@ -2683,6 +2805,8 @@
 
   <details>
   <summary><h3>D. Weakly NP-Complete vs Strongly NP-Complete</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Weakly NP-Complete vs Strongly NP-Complete.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2704,7 +2828,7 @@
   <p>Untuk 3-PARTITION (mempartisi 3m bilangan bulat ke dalam m kelompok berjumlah sama B di mana B/4 < a_i < B/2), pembuktian reduksi dari 3-Dimensional Matching menggunakan angka yang hanya berorde polinomial terhadap m, sehingga 3-PARTITION tetap NP-Complete meski seluruh angkanya kecil (Garey & Johnson, 1979, Bab 4.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>PARTITION (membagi himpunan menjadi 2 bagian berjumlah sama) bersifat Weakly NP-Complete karena dapat diselesaikan DP dalam O(n * sum), sedangkan 3-PARTITION bersifat Strongly NP-Complete karena tidak ada algoritma DP polinomial terhadap m dan B sekalipun B dibatasi m^4.</p>
+  <p>PARTITION (membagi himpunan menjadi 2 bagian berjumlah sama) bersifat Weakly NP-Complete karena dapat diselesaikan DP dalam O(n * sum), sedangkan 3-PARTITION bersifat Strongly NP-Complete karena tidak ada algoritma DP polinomial terhadap m dan B sekalipun B dibatasi m^4. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian reduksi lengkap 3-DM ke 3-PARTITION.</p>
@@ -2716,6 +2840,8 @@
 
   <details>
   <summary><h3>E. Pengaruh Pengkodean Unari vs Biner pada Kompleksitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pengaruh Pengkodean Unari vs Biner pada Kompleksitas.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2737,13 +2863,13 @@
   <p>Jika instans &lt;S, T&gt; dikodekan secara unari, panjang masukan menjadi N_unari ≥ T + sum_{a in S} a. Algoritma DP O(n * T) kini dibatasi oleh O(N_unari^2), yang berada di kelas P! Sebaliknya, pada masalah Strongly NP-Complete, nilai numerik awal sudah polinomial sehingga konversi unari hanya memperbesar ukuran masukan secara polinomial dan mempertahankan NP-Completeness (Arora & Barak, 2009, Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bilangan T = 1.000 dalam biner berpanjang 10 bit, sedangkan dalam unari berpanjang 1.000 karakter. Pengkodean unari secara prinsip menggelembungkan ukuran masukan secara eksponensial untuk menyembunyikan biaya algoritma DP.</p>
+  <p>Bilangan T = 1.000 dalam biner berpanjang 10 bit, sedangkan dalam unari berpanjang 1.000 karakter. Pengkodean unari secara prinsip menggelembungkan ukuran masukan secara eksponensial untuk menyembunyikan biaya algoritma DP. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kelas kompleksitas log-space pada masukan unari.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup bahasan reduksi aritmetika dan melengkapi katalog masalah utama sebelum meninjau peta Karp 21 dan Teorema Ladner di Bab 16. Sumber: Garey & Johnson (1979, Bab 4.2); Arora & Barak (2009, Bab 2).</p>
+  <p>Menutup bahasan reduksi aritmetika dan melengkapi katalog masalah utama sebelum meninjau peta Karp 21 dan Teorema Ladner di Bab 16. Sumber: Garey & Johnson (1979, Bab 4.2); Arora & Barak (2009, Bab 2.1-2.2).</p>
 
   </details>
 
@@ -2754,10 +2880,10 @@
 
 <p><strong>Catatan:</strong> Bab ini mensintesis peta 21 masalah NP-Complete klasik Richard Karp (1972), teknik pewarnaan graf 3-Coloring, serta Teorema Ladner mengenai keberadaan masalah NP-Intermediate.</p>
 
-<p><em>Konteks bab:</em> Setelah menguasai reduksi inti pada bab-bab sebelumnya, pembaca kini melihat gambaran utuh jaringan reduksi NP-Completeness beserta ruang masalah yang berada di antara P dan NPC.</p>
-
   <details>
   <summary><h3>A. Peta 21 Masalah NP-Complete Klasik Karp (1972)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Peta 21 Masalah NP-Complete Klasik Karp (1972).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2779,18 +2905,20 @@
   <p>Karp menyusun rantai transitif terarah mulai dari SAT ≤_P CLIQUE ≤_P VERTEX-COVER ≤_P SET-COVER, serta 3-SAT ≤_P 3-COLORING dan Exact Cover ≤_P KNAPSACK ≤_P PARTITION, menunjukkan bahwa ribuan variasi masalah optimasi memiliki akar kesulitan tunggal (Karp, 1972, hal. 94).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah 0-1 Integer Programming mudah direduksi dari SAT: tiap klausa (x1 OR NOT x2 OR x3) cukup ditulis sebagai pertidaksamaan linear x1 + (1 - x2) + x3 ≥ 1 dengan x_i in {0, 1}.</p>
+  <p>Masalah 0-1 Integer Programming mudah direduksi dari SAT: tiap klausa (x1 OR NOT x2 OR x3) cukup ditulis sebagai pertidaksamaan linear x1 + (1 - x2) + x3 ≥ 1 dengan x_i in {0, 1}. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ratusan masalah tambahan pada lampiran buku Garey & Johnson secara satu per satu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyusun kerangka besar tempat seluruh masalah dari Bab 7 hingga Bab 15 saling terhubung. Sumber: Karp (1972, hal. 85-103); Garey & Johnson (1979, Bab 3).</p>
+  <p>Menyusun kerangka besar tempat seluruh masalah dari Bab 7 hingga Bab 15 saling terhubung. Sumber: Karp (1972, hal. 85-103); Garey & Johnson (1979, Bab 3.1-3.2).</p>
 
   </details>
 
   <details>
   <summary><h3>B. Teknik Reduksi Pembatasan (Restriction) dan Penggantian Lokal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Teknik Reduksi Pembatasan (Restriction) dan Penggantian Lokal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2812,7 +2940,7 @@
   <p>Pada teknik Restriction, misalnya 0-1 Integer Programming ke General Integer Programming atau Hitting Set ke Set Cover, fungsi transformasi cukup menyalin instans asal apa adanya atau menyetel batas tambahan konstan dalam waktu O(n) (Garey & Johnson, 1979, Bab 3.2.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah Minimum Spanning Tree dengan Batas Derajat ≤ 2 (Degree-Constrained Spanning Tree dengan k = 2) terbukti NP-Complete lewat teknik Restriction: merentang semua simpul dengan derajat tiap simpul maksimal 2 pada graf tak berbobot tidak lain adalah Hamiltonian Path.</p>
+  <p>Masalah Minimum Spanning Tree dengan Batas Derajat ≤ 2 (Degree-Constrained Spanning Tree dengan k = 2) terbukti NP-Complete lewat teknik Restriction: merentang semua simpul dengan derajat tiap simpul maksimal 2 pada graf tak berbobot tidak lain adalah Hamiltonian Path. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian berbasis reduksi parsimonious untuk pencacahan solusi.</p>
@@ -2824,6 +2952,8 @@
 
   <details>
   <summary><h3>C. Masalah Pewarnaan Graf (3-Coloring) Lewat Gadget Segitiga</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Masalah Pewarnaan Graf (3-Coloring) Lewat Gadget Segitiga.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2845,7 +2975,7 @@
   <p>Karena x_i dan NOT x_i terhubung satu sama lain dan keduanya bertetangga dengan B, maka keduanya wajib mengambil warna berbeda dari {T, F}. Gadget klausa OR dirancang sehingga jika ketiga literal masukannya berwarna F, simpul keluaran klausa dipaksa berwarna F, namun keluaran tersebut dihubungkan ke B dan F sehingga memicu kontradiksi warna (Kleinberg & Tardos, 2005, Bab 8.7).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menguji 2-COLORING pada graf 1.000 simpul, algoritma BFS cukup memeriksa tidak adanya siklus ganjil dalam milidetik. Sebaliknya, menambah satu warna menjadi 3-COLORING langsung memaksa kompleksitas NP-Complete bahkan pada graf planar berderajat maksimal 4.</p>
+  <p>Pada graf segitiga pusat {T, F, B}, tetapkan warna T=Merah, F=Biru, B=Hijau. Jika variabel x1=Merah dan NOT x1=Biru, lalu sebuah gadget klausa memiliki masukan seluruhnya Biru (F), simpul keluaran dipaksa berwarna Biru yang bentrok dengan sisi ke simpul F. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas Teorema 4 Warna pada graf planar.</p>
@@ -2857,6 +2987,8 @@
 
   <details>
   <summary><h3>D. Teorema Ladner dan Keberadaan Masalah NP-Intermediate</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Teorema Ladner dan Keberadaan Masalah NP-Intermediate.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2878,7 +3010,7 @@
   <p>Bukti Ladner mendefinisikan fungsi lambat H(n) yang mengimbangi simulasi enumerasi algoritma polinomial atas SAT dengan padding nol berpanjang n^{H(n)}. Bahasa buatan SAT_H berada di NP, namun jika SAT_H in P atau SAT_H in NPC, konstruksi H(n) memicu kontradiksi terhadap asumsi P != NP (Arora & Barak, 2009, Bab 3.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Secara visual pada diagram kelas kompleksitas, apabila P != NP, terdapat lapisan tak berhingga masalah berjenjang di ruang antara batas lingkaran P dan batas lingkaran NP-Complete.</p>
+  <p>Jika SAT_H memperlambat reduksi dengan padding nol sepanjang n^{H(n)} di mana H(n) tumbuh lambat (misal H(n) = 2 saat n = 100), instans 100-bit dipad menjadi 100^2 = 10.000 bit, memutus kekuatan reduksi polinomial dari SAT tanpa menurunkan masalah menjadi mudah. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan fungsi definisi rekursif H(n) secara teknis baris demi baris.</p>
@@ -2891,6 +3023,8 @@
   <details>
   <summary><h3>E. Kandidat NP-Intermediate: Graph Isomorphism dan Factoring</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus: Kandidat NP-Intermediate: Graph Isomorphism dan Factoring.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2898,26 +3032,26 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Masalah Integer Factorization (pemfaktoran bilangan bulat) yang berada di NP intersect co-NP.</li>
-    <li>Masalah Discrete Logarithm (logaritma diskrit pada grup berhingga) sebagai tulang punggung Diffie-Hellman.</li>
     <li>Masalah Graph Isomorphism (apakah G1 isomorfik dengan G2) beserta terobosan algoritma quasi-polinomial Babai (2015).</li>
-    <li>Mengapa jika salah satu masalah di NP intersect co-NP menjadi NP-Complete, maka NP = co-NP.</li>
+    <li>Masalah Discrete Logarithm (logaritma diskrit pada grup berhingga) sebagai tulang punggung Diffie-Hellman.</li>
+    <li>Posisi Integer Factorization yang keanggotaannya di NP ∩ co-NP telah dibuktikan pada Bab 4.C.</li>
+    <li>Mengapa masalah dengan struktur aljabar simetris diduga mengisi ruang NP-Intermediate.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kandidat NP-Intermediate alami adalah masalah keputusan di NP yang belum memiliki algoritma polinomial namun juga sangat kecil kemungkinannya bersifat NP-Complete karena struktur aljabarnya atau keanggotaannya di NP intersect co-NP (Garey & Johnson, 1979, Bab 7.1; Arora & Barak, 2009, Bab 2.1).</p>
+  <p>Kandidat NP-Intermediate alami adalah masalah keputusan di NP yang belum memiliki algoritma polinomial namun juga sangat kecil kemungkinannya bersifat NP-Complete karena struktur aljabarnya atau keanggotaannya di NP ∩ co-NP (Garey & Johnson, 1979, Bab 7.1; Arora & Barak, 2009, Bab 2.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Graph Isomorphism, algoritma Laszlo Babai (2015) mencapai kompleksitas waktu quasi-polinomial exp(O((log n)^c)), jauh lebih cepat dari eksponensial penuh tetapi belum polinomial. Sementara Factoring dapat diselesaikan dalam waktu polinomial pada model kuantum (algoritma Shor), namun tetap sulit pada model klasik (Arora & Barak, 2009, Bab 2.1 & 10).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menguji apakah dua graf berukuran 12 simpul sama bentuknya dapat dicek dengan permutasi, dan pada graf alami umumnya cepat; tetapi untuk graf reguler kuat tertentu belum ada algoritma polinomial deterministik yang terbukti.</p>
+  <p>Untuk dua graf 5 simpul G1 (siklus 1-2-3-4-5-1) dan G2 (siklus 1-3-5-2-4-1), permutasi pi = (1, 3, 5, 2, 4) membuktikan keduanya isomorfik dalam 5 cek sisi, tetapi untuk graf reguler kuat berukuran besar belum ditemukan algoritma polinomial penuh. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail algoritma grup permutasi Babai ataupun sirkuit kuantum Shor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani teori kompleksitas menuju strategi penyelesaian praktis di Bab 17 dan penggunaan masalah di NP intersect co-NP pada kriptografi di Bab 18. Sumber: Garey & Johnson (1979, Bab 7.1); Arora & Barak (2009, Bab 2.1).</p>
+  <p>Menjembatani teori kompleksitas menuju strategi penyelesaian praktis di Bab 17 dan penggunaan masalah di NP ∩ co-NP pada kriptografi di Bab 18. Sumber: Garey & Johnson (1979, Bab 7.1); Arora & Barak (2009, Bab 2.1).</p>
 
   </details>
 
@@ -2928,10 +3062,10 @@
 
 <p><strong>Catatan:</strong> Bab ini mengulas bagaimana insinyur dan ilmuwan menyiasati tembok NP-Completeness dalam praktik melalui algoritma aproksimasi, FPT, pemecah SAT modern, dan ILP.</p>
 
-<p><em>Konteks bab:</em> Mengetahui bahwa sebuah masalah bersifat NP-Complete bukan akhir dari pekerjaan rekayasa, melainkan sinyal untuk beralih ke jaminan aproksimasi, parameterisasi, atau pemecah industri.</p>
-
   <details>
   <summary><h3>A. Algoritma Aproksimasi Rasio 2 untuk Vertex Cover</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Algoritma Aproksimasi Rasio 2 untuk Vertex Cover.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2953,7 +3087,7 @@
   <p>Misalkan M adalah himpunan sisi yang dipilih algoritma (membentuk maximal matching). Karena tidak ada dua sisi di M yang berbagi ujung, setiap vertex cover optimal C* harus memuat sekurang-kurangnya satu ujung dari setiap sisi di M, sehingga |C*| ≥ |M|. Algoritma memilih kedua ujung setiap sisi di M sehingga |C| = 2 * |M| ≤ 2 * |C*| (Cormen et al., 2022, Teorema 35.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada graf bintang K_{1, 5}, sisi pertama yang dipilih (0, 1) memasukkan {0, 1} ke C dan langsung menutup semua 5 sisi. Ukuran solusi adalah 2, sedangkan OPT = |{0}| = 1, tepat memenuhi rasio 2 ≤ 2 * 1.</p>
+  <p>Pada graf bintang K_{1, 5}, sisi pertama yang dipilih (0, 1) memasukkan {0, 1} ke C dan langsung menutup semua 5 sisi. Ukuran solusi adalah 2, sedangkan OPT = |{0}| = 1, tepat memenuhi rasio 2 ≤ 2 * 1. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konjektur Unique Games untuk ketidakmungkinan rasio di bawah 2 - epsilon.</p>
@@ -2965,6 +3099,8 @@
 
   <details>
   <summary><h3>B. Aproksimasi Metric TSP Berbasis MST dan Christofides</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Aproksimasi Metric TSP Berbasis MST dan Christofides.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2986,7 +3122,7 @@
   <p>Menghapus satu sisi dari tur TSP optimal menghasilkan sebuah spanning tree sehingga c(MST) ≤ OPT. Penggandaan sisi memberi tur Euler berbiaya 2 * c(MST) ≤ 2 * OPT, dan lewat ketidaksamaan segitiga, biaya hasil shortcutting ≤ 2 * OPT. Pada Christofides, biaya matching M pada simpul ganjil ≤ OPT / 2, menghasilkan total ≤ c(MST) + OPT/2 ≤ 1,5 * OPT (Cormen et al., 2022, Bab 35.2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika biaya MST jaringan 6 kota adalah 40, kita langsung tahu tur optimal tidak mungkin lebih murah dari 40, dan tur hasil shortcutting MST pasti memiliki biaya paling banyak 80.</p>
+  <p>Jika biaya MST jaringan 6 kota adalah 40, kita langsung tahu tur optimal tidak mungkin lebih murah dari 40, dan tur hasil shortcutting MST pasti memiliki biaya paling banyak 80. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hasil mutakhir algoritma aproksimasi Metric TSP berasio 1,5 - 10^{-36}.</p>
@@ -2998,6 +3134,8 @@
 
   <details>
   <summary><h3>C. Skema Aproksimasi PTAS, FPTAS, dan Batas Inaproksimabilitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Skema Aproksimasi PTAS, FPTAS, dan Batas Inaproksimabilitas.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3013,24 +3151,26 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Skema FPTAS adalah algoritma yang untuk setiap epsilon > 0 menghasilkan solusi dalam rentang faktor (1 + epsilon) dari optimal dalam waktu polinomial terhadap ukuran masukan n dan 1/epsilon; 0/1-Knapsack memiliki FPTAS, sedangkan TSP umum tidak memiliki aproksimasi rasio konstan apa pun kecuali P = NP (Cormen et al., 2022, Bab 35.5; Garey & Johnson, 1979, Bab 6.2).</p>
+  <p>Skema FPTAS adalah algoritma yang untuk setiap epsilon > 0 menghasilkan solusi dalam rentang faktor (1 + epsilon) dari optimal dalam waktu polinomial terhadap ukuran masukan n dan 1/epsilon; 0/1-Knapsack memiliki FPTAS, sedangkan TSP umum tidak memiliki aproksimasi rasio konstan apa pun kecuali P = NP (Kleinberg & Tardos, 2005, Bab 11.8; Garey & Johnson, 1979, Bab 6.2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada FPTAS Knapsack, setiap nilai barang v_i diskalakan menjadi v'_i = floor(v_i / K) dengan K = (epsilon * v_max) / n. DP atas nilai terskala berjalan dalam O(n^2 * floor(v_max / K)) = O(n^3 / epsilon) dan menjamin nilai total ≥ (1 - epsilon) * OPT (Cormen et al., 2022, Bab 35.5).</p>
+  <p>Pada FPTAS Knapsack, setiap nilai barang v_i diskalakan menjadi v'_i = floor(v_i / K) dengan K = (epsilon * v_max) / n. DP atas nilai terskala berjalan dalam O(n^2 * floor(n / epsilon)) = O(n^3 / epsilon) untuk tabel 2D (atau O(n^2 / epsilon) memori 1D) dan menjamin nilai total ≥ (1 - epsilon) * OPT (Kleinberg & Tardos, 2005, Bab 11.8).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika seorang insinyur bersedia menerima solusi Knapsack minimal 99% dari optimal (epsilon = 0,01) untuk 50 barang, penskalaan nilai memangkas tabel DP dari jutaan sel menjadi sekitar 125.000 sel.</p>
+  <p>Untuk n = 3 barang bernilai (v1=105, v2=210, v3=300) dengan epsilon = 0,3, skala K = (0,3 * 300)/3 = 30 menghasilkan nilai terskala (3, 7, 10) yang mudah ditabulasi. Untuk n = 50 dan epsilon = 0,01, tabel DP 2D berukuran sekitar 50 * (50^2 / 0,01) = 12.500.000 sel (atau 250.000 sel pada array 1D). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian Teorema PCP (Probabilistically Checkable Proofs) untuk batas bawah Max-3SAT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan bahwa tidak semua masalah NP-Complete sama kerasnya saat diturunkan menjadi versi aproksimasi. Sumber: Cormen et al. (2022, Bab 35.5); Garey & Johnson (1979, Bab 6.2).</p>
+  <p>Memperlihatkan bahwa tidak semua masalah NP-Complete sama kerasnya saat diturunkan menjadi versi aproksimasi. Sumber: Kleinberg & Tardos (2005, Bab 11.8); Garey & Johnson (1979, Bab 6.2).</p>
 
   </details>
 
   <details>
   <summary><h3>D. Parameterized Complexity (FPT) dan Kernelisasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Parameterized Complexity (FPT) dan Kernelisasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3052,7 +3192,7 @@
   <p>Pada k-Vertex Cover, ambil sembarang sisi (u, v): solusi wajib memilih u atau v, menghasilkan pohon biner pencabangan berkedalaman maksimal k (jumlah simpul pohon ≤ 2^{k+1}) dengan waktu total O(2^k * (|V| + |E|)). Melalui kernelisasi Buss, simpul berderajat > k wajib dipilih sehingga graf sisa memiliki maksimal k^2 sisi (Kleinberg & Tardos, 2005, Bab 10.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada jaringan berisi n = 100.000 simpul namun hanya membutuhkan k = 12 titik pengawas (Vertex Cover), algoritma O(n^k) butuh 10^{60} langkah, sedangkan algoritma FPT O(2^k * n) hanya butuh sekitar 4.096 * 100.000 = 4 * 10^8 operasi (selesai dalam kurang dari 1 detik).</p>
+  <p>Pada jaringan berisi n = 100.000 simpul namun hanya membutuhkan k = 12 titik pengawas (Vertex Cover), algoritma O(n^k) butuh 10^{60} langkah, sedangkan algoritma FPT O(2^k * n) hanya butuh sekitar 4.096 * 100.000 = 4 * 10^8 operasi (selesai dalam kurang dari 1 detik). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hierarki W[1] dan W[2] untuk membuktikan k-Clique diduga bukan FPT.</p>
@@ -3064,6 +3204,8 @@
 
   <details>
   <summary><h3>E. Pemecah SAT Modern (CDCL) dan Pemrograman Bilangan Bulat (ILP)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pemecah SAT Modern (CDCL) dan Pemrograman Bilangan Bulat (ILP).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3085,13 +3227,13 @@
   <p>Alih-alih mencoba seluruh 2^m penugasan, ketika cabang memicu kontradiksi, CDCL menganalisis graf implikasi konflik untuk menyimpulkan satu klausa baru berpanjang pendek yang langsung memangkas seluruh sub-pohon pencabangan yang gagal dengan alasan serupa (Arora & Barak, 2009, Bab 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam verifikasi perangkat keras prosesor dan penjadwalan maskapai penerbangan, jutaan kendala dikodekan menjadi file CNF atau model ILP lalu diselesaikan oleh pemecah standar dalam hitungan menit, sementara instans buatan berukuran kecil (seperti pengkodean faktorisasi prima) tetap macet berhari-hari.</p>
+  <p>Diberikan 3 klausa (x1 OR x2) AND (NOT x1 OR x3) AND (NOT x2 OR NOT x3). Jika CDCL mencoba x1 = 1 dan x2 = 1, unit propagation memaksa x3 = 1 pada klausa 2 sehingga klausa 3 (0 OR 0) konflik; CDCL mempelajari klausa baru (NOT x1 OR NOT x2) agar kombinasi itu tak dicoba lagi. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kode implementasi struktur data watched literals pada pemecah SAT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengantarkan pembaca ke bab penutup tentang mengapa kekerasan kasus rata-rata dan aplikasi kriptografi memerlukan syarat lebih ketat daripada sekadar NP-Completeness. Sumber: Arora & Barak (2009, Bab 2); Cormen et al. (2022, Bab 29).</p>
+  <p>Mengantarkan pembaca ke bab penutup tentang mengapa kekerasan kasus rata-rata dan aplikasi kriptografi memerlukan syarat lebih ketat daripada sekadar NP-Completeness. Sumber: Kleinberg & Tardos (2005, Bab 10); Cormen et al. (2022, Bab 29).</p>
 
   </details>
 
@@ -3102,10 +3244,10 @@
 
 <p><strong>Catatan:</strong> Bab penutup ini mengulas hubungan dan perbedaan mendasar antara NP-Completeness (kekerasan kasus terburuk) dan kriptografi modern (kekerasan kasus rata-rata), lengkap dengan pelajaran dari Knapsack dan bukti Zero-Knowledge.</p>
 
-<p><em>Konteks bab:</em> Banyak pemula keliru mengira masalah NP-Complete otomatis cocok dijadikan algoritma enkripsi; bab ini meluruskan batas tersebut sebagai penutup buku.</p>
-
   <details>
   <summary><h3>A. Kekerasan Kasus Terburuk vs Kekerasan Kasus Rata-Rata</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Kekerasan Kasus Terburuk vs Kekerasan Kasus Rata-Rata.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3127,7 +3269,7 @@
   <p>Jika suatu algoritma pemecah memecahkan 99,9% instans acak suatu skema enkripsi dalam waktu O(n^2) dan hanya gagal pada 0,1% instans patologis, masalah tersebut mungkin tetap NP-Hard secara teoretis, namun sistem enkripsinya hancur total secara praktis (Arora & Barak, 2009, Bab 9.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah pewarnaan graf 3-Coloring bersifat NP-Complete, tetapi bila graf dibangkitkan secara acak dengan kepadatan sisi rata-rata tinggi, hampir setiap graf acak mudah dibuktikan tidak bisa diwarnai 3 warna hanya dengan mencari satu subgraf K_4 kecil.</p>
+  <p>Jika sebuah graf acak beranggotakan 100 simpul dibangkitkan dengan peluang sisi p = 0,5, peluang munculnya subgraf lengkap K_4 sangat tinggi sehingga algoritma sederhana bisa langsung menolak 3-Coloring dalam O(1) waktu rata-rata, meski 3-Coloring tetap NP-Complete. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konstruksi reduksi worst-case to average-case pada kriptografi kisi (lattice-based cryptography) secara matematis penuh.</p>
@@ -3139,6 +3281,8 @@
 
   <details>
   <summary><h3>B. Fungsi Satu Arah (One-Way Functions) dan P != NP</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Fungsi Satu Arah (One-Way Functions) dan P != NP.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3160,7 +3304,7 @@
   <p>Untuk setiap polinomial p(n) dan setiap algoritma probabilistik polinomial A, berlaku Pr_{x <- {0,1}^n}[f(A(f(x))) = f(x)] < 1 / p(n) untuk n cukup besar. Jika P = NP, pembalik A dapat mencari x' memakai mesin NP sehingga OWF tidak mungkin ada (Arora & Barak, 2009, Bab 9.1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengalikan dua bilangan prima acak 1.024-bit p * q = N dilakukan dalam mikrodetik, namun membalikkan N untuk menemukan p dan q diyakini melampaui kemampuan algoritma polinomial klasik.</p>
+  <p>Misalkan p = 61 dan q = 53, maka f(p, q) = 61 * 53 = 3.233 dihitung dalam satu perkalian. Pada skala 2.048-bit, perkalian selesai dalam mikrodetik, sedangkan membalikkan N menjadi p dan q membutuhkan operasi sub-eksponensial. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian pembangkit bilangan acak semu (PRG) dari fungsi satu arah (Håstad et al.).</p>
@@ -3172,6 +3316,8 @@
 
   <details>
   <summary><h3>C. Pelajaran Historis dari Sistem Kriptografi Merkle-Hellman Knapsack</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Pelajaran Historis dari Sistem Kriptografi Merkle-Hellman Knapsack.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3187,57 +3333,61 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sistem kriptografi Merkle-Hellman (1978) mendasarkan kunci publiknya pada masalah Subset Sum, tetapi runtuh oleh serangan polinomial Adi Shamir (1982) karena instans yang dibangkitkan memiliki struktur aljabar tersembunyi (trapdoor) yang dapat dieksploitasi algoritma kisi (Garey & Johnson, 1979, Bab 7; Arora & Barak, 2009, Bab 9).</p>
+  <p>Sistem kriptografi Merkle-Hellman (1978) mendasarkan kunci publiknya pada masalah Subset Sum, tetapi runtuh oleh serangan polinomial Adi Shamir (1982) karena instans yang dibangkitkan memiliki struktur aljabar tersembunyi (trapdoor) yang dapat dieksploitasi algoritma kisi (Shamir, 1982; Arora & Barak, 2009, Bab 9).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada barisan superincreasing seperti {2, 5, 11, 23, 49}, penentuan apakah target T = 65 terbentuk cukup membandingkan dari terbesar (65 ≥ 49 → ambil 49, sisa 16; 16 < 23 → lewati; 16 ≥ 11 → ambil 11, sisa 5; ambil 5 → tepat 0) dalam O(n) langkah. Transformasi modular W * a_i mod M yang tampak acak ternyata meninggalkan vektor pendek yang ditemukan oleh algoritma LLL dalam waktu polinomial (Arora & Barak, 2009, Bab 9).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Meskipun Subset Sum secara umum adalah NP-Complete, hanya kurang dari 1% instans acak dengan kepadatan rendah yang memiliki struktur trapdoor seperti Merkle-Hellman, dan himpunan bagian kecil itulah yang diserang oleh kriptanalis.</p>
+  <p>Meskipun Subset Sum secara umum adalah NP-Complete, hanya kurang dari 1% instans acak dengan kepadatan rendah yang memiliki struktur trapdoor seperti Merkle-Hellman, dan himpunan bagian kecil itulah yang diserang oleh kriptanalis. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan detail matematis algoritma reduksi basis kisi Lenstra-Lenstra-Lovasz (LLL).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa kriptografi kunci publik klasik beralih ke masalah aljabar di NP intersect co-NP seperti Factoring. Sumber: Arora & Barak (2009, Bab 9); Garey & Johnson (1979, Bab 7).</p>
+  <p>Menjelaskan mengapa kriptografi kunci publik klasik beralih ke masalah aljabar di NP ∩ co-NP seperti Factoring. Sumber: Shamir (1982); Arora & Barak (2009, Bab 9).</p>
 
   </details>
 
   <details>
   <summary><h3>D. Kriptografi Berbasis Masalah di NP intersect co-NP: RSA dan Factoring</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus: Kriptografi Berbasis Masalah di NP intersect co-NP: RSA dan Factoring.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjelaskan alasan mengapa masalah di NP intersect co-NP seperti pemfaktoran prima dan logaritma diskrit lebih cocok sebagai fondasi kriptografi kunci publik.</p>
+  <p>Menjelaskan alasan mengapa masalah di NP ∩ co-NP seperti pemfaktoran prima dan logaritma diskrit lebih cocok sebagai fondasi kriptografi kunci publik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keunggulan struktur aljabar (grup siklik dan aritmetika modular) untuk membangun fungsi trapdoor yang bersih.</li>
     <li>Kemudahan membangkitkan pasangan kunci acak dari bilangan prima besar dengan distribusi seragam yang tetap sukar dipecahkan.</li>
-    <li>Sifat random self-reducibility pada masalah aljabar: kesulitan kasus terburuk terkait langsung dengan kesulitan kasus acak.</li>
+    <li>Sifat random self-reducibility pada masalah aljabar (yang keanggotaannya di NP ∩ co-NP telah dibahas pada Bab 4.C).</li>
     <li>Konsekuensi terhadap RSA apabila suatu hari P = NP atau algoritma pemfaktoran polinomial ditemukan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriptografi kunci publik klasik seperti RSA bertumpu pada masalah bilangan di irisan NP intersect co-NP (Factoring dan RSA problem) yang diduga berada di ruang NP-Intermediate dan memiliki sifat acak yang seragam (Arora & Barak, 2009, Bab 9.3).</p>
+  <p>Kriptografi kunci publik klasik seperti RSA bertumpu pada masalah bilangan di irisan NP ∩ co-NP (Factoring dan RSA problem) yang diduga berada di ruang NP-Intermediate dan memiliki sifat acak yang seragam (Arora & Barak, 2009, Bab 9.3).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada RSA dengan modulus N = p * q dan eksponen publik e, enkripsi menghitung c = m^e mod N dan dekripsi memakai d = e^{-1} mod (p-1)(q-1). Menemukan pesan m dari c dan (N, e) tanpa faktor p, q berada di NP intersect co-NP; namun jika P = NP, masalah keputusan keanggotaan bit pesan ke-i langsung dapat dipecahkan dalam waktu polinomial (Arora & Barak, 2009, Bab 9.3).</p>
+  <p>Pada RSA dengan modulus N = p * q dan eksponen publik e, enkripsi menghitung c = m^e mod N dan dekripsi memakai d = e^{-1} mod (p-1)(q-1). Menemukan pesan m dari c dan (N, e) tanpa faktor p, q berada di NP ∩ co-NP; namun jika P = NP, masalah keputusan keanggotaan bit pesan ke-i langsung dapat dipecahkan dalam waktu polinomial (Arora & Barak, 2009, Bab 9.3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada grup perkalian bilangan bulat modulo prima besar p, membangkitkan bilangan acak g^x mod p lalu menyembunyikan x (masalah Logaritma Diskrit) menghasilkan instans acak yang secara seragam sama sulitnya dengan kasus terburuk pada grup tersebut.</p>
+  <p>Pada RSA kecil dengan p = 11, q = 13 (N = 143, phi(N) = 120), pilih e = 7 sehingga d = 103 (7 * 103 = 721 mod 120 = 1). Pesan m = 9 dienkripsi menjadi c = 9^7 mod 143 = 48, dan didekripsi balik 48^{103} mod 143 = 9. Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ancaman komputer kuantum atau kriptografi pasca-kuantum berbasis kisi (LWE) secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kembali bahasan irisian NP intersect co-NP dari Bab 4 dengan praktik keamanan digital masa kini. Sumber: Arora & Barak (2009, Bab 9.3).</p>
+  <p>Menghubungkan kembali bahasan irisian NP ∩ co-NP dari Bab 4 dengan praktik keamanan digital masa kini. Sumber: Arora & Barak (2009, Bab 9.3).</p>
 
   </details>
 
   <details>
   <summary><h3>E. Bukti Zero-Knowledge untuk Masalah NP-Complete (3-Coloring)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus: Bukti Zero-Knowledge untuk Masalah NP-Complete (3-Coloring).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3259,7 +3409,7 @@
   <p>Pada setiap ronde protokol untuk graf G dengan |E| sisi: Prover mengacak permutasi pi dari 3 warna, mengunci warna tiap simpul ke dalam komitmen tertutup, lalu Verifier memilih satu sisi acak (u, v) in E untuk dibuka. Jika G tidak bisa diwarnai 3 warna, minimal ada satu sisi cacat sehingga Prover gagal dengan peluang ≥ 1/|E|. Pengulangan t = k * |E| ronde menurunkan peluang kecurangan menjadi ≤ (1 - 1/|E|)^{k*|E|} ≤ e^{-k} (Arora & Barak, 2009, Bab 9.4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena setiap masalah di NP dapat direduksi dalam waktu polinomial ke 3-Coloring, pembukti yang ingin membuktikan dirinya mengetahui kunci rahasia atau solusi Sudoku dapat mereduksi masalahnya ke graf 3-Coloring lalu menjalankan protokol komitmen warna tanpa pernah membuka solusinya.</p>
+  <p>Pada graf dengan |E| = 100 sisi, setiap ronde yang jujur gagal ditipu dengan peluang maksimal 1 - 1/100 = 0,99. Jika protokol diulang t = 500 ronde, peluang penipu lolos seluruh ronde turun drastis menjadi (0,99)^500 sekitar 0,00657 (< 0,7%). Latihan: Uji ulang langkah di atas dengan mengubah satu parameter atau kendala masukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas varian non-interaktif zk-SNARKs atau sistem pembuktian modern pada blockchain secara rinci.</p>
@@ -3275,10 +3425,12 @@
 <ul>
   <li>Arora, S., &amp; Barak, B. (2009). <em>Computational Complexity: A Modern Approach</em>. Cambridge University Press.</li>
   <li>Cook, S. A. (1971). The complexity of theorem-proving procedures. <em>Proceedings of the 3rd Annual ACM Symposium on Theory of Computing (STOC)</em>, 151-158.</li>
+  <li>Cook, S. A. (2000). <em>The P versus NP Problem</em>. Clay Mathematics Institute Millennium Prize Problems.</li>
   <li>Cormen, T. H., Leiserson, C. E., Rivest, R. L., &amp; Stein, C. (2022). <em>Introduction to Algorithms</em> (4th ed.). MIT Press.</li>
   <li>Garey, M. R., &amp; Johnson, D. S. (1979). <em>Computers and Intractability: A Guide to the Theory of NP-Completeness</em>. W. H. Freeman.</li>
   <li>Karp, R. M. (1972). Reducibility among combinatorial problems. Dalam R. E. Miller &amp; J. W. Thatcher (Eds.), <em>Complexity of Computer Computations</em> (hal. 85-103). Plenum Press.</li>
   <li>Kleinberg, J., &amp; Tardos, E. (2005). <em>Algorithm Design</em> (1st ed.). Pearson / Addison-Wesley.</li>
   <li>Levin, L. A. (1973). Universal sequential search problems. <em>Problemy Peredachi Informatsii</em>, 9(3), 115-116.</li>
+  <li>Shamir, A. (1982). A polynomial time algorithm for breaking the basic Merkle-Hellman cryptosystem. <em>Proceedings of the 23rd Annual Symposium on Foundations of Computer Science (FOCS)</em>, 145-152.</li>
   <li>Sipser, M. (2012). <em>Introduction to the Theory of Computation</em> (3rd ed.). Cengage Learning.</li>
 </ul>
