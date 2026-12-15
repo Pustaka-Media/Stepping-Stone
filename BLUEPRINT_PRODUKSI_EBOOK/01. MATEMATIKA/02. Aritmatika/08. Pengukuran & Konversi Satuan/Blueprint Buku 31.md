@@ -2,3230 +2,1455 @@
 
 <h2>Daftar Bab Buku 31</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Panjang dan Jarak" menguraikan rangkaian bab berikut: besaran panjang; satuan panjang; mengubah satuan ke satuan lebih kecil; mengubah satuan ke satuan lebih besar; mengukur dengan penggaris; mengukur dengan meteran; mengukur benda tidak lurus; keliling bangun datar — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan yang sama — Buku 32 ("Massa dan Berat"); Buku 33 ("Waktu dan Kalender") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &ldquo;Panjang dan Jarak&rdquo; menguraikan rangkaian bab berikut: besaran panjang; satuan panjang; mengubah satuan ke satuan lebih kecil; mengubah satuan ke satuan lebih besar; mengukur dengan penggaris; mengukur dengan meteran; mengukur benda tidak lurus; keliling bangun datar; panjang sambungan; selisih panjang; jarak pada peta; jarak tempuh; taksiran panjang; kesalahan lazim panjang; soal cerita panjang; proyek mengukur ruangan; laporan pengukuran panjang; dan menguji panjang dan jarak. Buku-buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan yang sama, yaitu Buku 32 (&ldquo;Massa dan Berat&rdquo;) dan Buku 33 (&ldquo;Waktu dan Kalender&rdquo;), membahas pokoknya masing-masing dan tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Besaran panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti panjang; Satuan baku; Alat ukur panjang; Contoh benda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Arti panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup arti panjang sebagai bekal menguasai besaran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama besaran panjang dibedah dari sisi arti panjang</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 55 cm menjadi sentimeter" sampai memperoleh kunci 555 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Panjang mengukur jarak antara dua titik; meter (m) adalah satuan SI, dan 1 m = 100 cm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk arti panjang, langkah yang dilatih ialah: 4 m = 400 cm; dilanjutkan jumlahkan dengan 50 cm menjadi 450 cm; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pita 1 m dan 50 cm panjangnya 100 + 50 = 150 cm, karena 1 m = 100 cm. Latihan: Ubah panjang 2 m 25 cm menjadi cm. Kunci: 225 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas arti panjang; kelanjutannya pada "Satuan baku" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Satuan baku". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Satuan baku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa satuan baku dengan tepat, sebagai bagian dari penguasaan besaran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama besaran panjang dibedah dari sisi satuan baku</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 35 cm menjadi sentimeter" sampai memperoleh kunci 535 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada satuan baku: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi satuan baku yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur satuan baku mengikuti alur pengerjaan contohnya sendiri: mula-mula 4 m = 400 cm; sesudah itu jumlahkan dengan 30 cm menjadi 430 cm; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Meter adalah satuan baku panjang; 2 m = 200 cm. Latihan: Nyatakan 3 m dalam cm. Kunci: 300 cm. Satu lagi keadaan dari dapur rumah yang melibatkan Sinta: ubah 9 m 90 cm menjadi sentimeter seluruhnya. Pengerjaan: 9 m = 900 cm; jumlahkan dengan 90 cm menjadi 990 cm. Keadaan tambahan ini memperlihatkan bahwa satuan baku bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas satuan baku; kelanjutannya pada "Alat ukur panjang" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Arti panjang" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Alat ukur panjang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Alat ukur panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil alat ukur panjang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti besaran panjang yang menjadi perhatian di sini ialah alat ukur panjang</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 85 cm menjadi sentimeter" sampai memperoleh kunci 685 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada alat ukur panjang: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud alat ukur panjang secara khusus. Catatan pembeda subbab ini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi alat ukur panjang yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk alat ukur panjang, langkah yang dilatih ialah: 5 m = 500 cm; dilanjutkan jumlahkan dengan 80 cm menjadi 580 cm; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 80 cm menjadi sentimeter seluruhnya. Pengerjaan: 5 m = 500 cm; jumlahkan dengan 80 cm menjadi 580 cm. Latihan: ubah 6 m 85 cm menjadi sentimeter. Kunci: 685 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Eko di pasar pagi menghadapi keadaan ini: ubah 8 m 40 cm menjadi sentimeter seluruhnya. Pengerjaan: 8 m = 800 cm; jumlahkan dengan 40 cm menjadi 840 cm. Keadaan keseharian semacam itu sengaja dipilih agar alat ukur panjang terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari halaman sekolah yang melibatkan Bagas: ubah 4 m 70 cm menjadi sentimeter seluruhnya. Pengerjaan: 4 m = 400 cm; jumlahkan dengan 70 cm menjadi 470 cm. Keadaan tambahan ini memperlihatkan bahwa alat ukur panjang bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas alat ukur panjang; kelanjutannya pada "Contoh benda" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Satuan baku" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh benda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab alat ukur panjang adalah mengukur panjang dari ujung penggaris, bukan dari titik nol skalanya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh benda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh benda dengan tepat, sebagai bagian dari penguasaan besaran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti besaran panjang yang menjadi perhatian di sini ialah contoh benda</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 55 cm menjadi sentimeter" sampai memperoleh kunci 955 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada contoh benda: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud contoh benda secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh benda dapat dibaca dari contoh: pertama 8 m = 800 cm; berikutnya jumlahkan dengan 50 cm menjadi 850 cm; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 50 cm menjadi sentimeter seluruhnya. Pengerjaan: 8 m = 800 cm; jumlahkan dengan 50 cm menjadi 850 cm. Latihan: ubah 9 m 55 cm menjadi sentimeter. Kunci: 955 cm. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari lapangan kampung yang melibatkan Nina: ubah 8 m 20 cm menjadi sentimeter seluruhnya. Pengerjaan: 8 m = 800 cm; jumlahkan dengan 20 cm menjadi 820 cm. Keadaan tambahan ini memperlihatkan bahwa contoh benda bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh benda; pokok "Memeriksa hasil ukur" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Alat ukur panjang" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil ukur". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat contoh benda ialah mengukur panjang dari ujung penggaris, bukan dari titik nol skalanya. Karena itu hasil pengerjaan 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil ukur secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok besaran panjang ditinjau khusus lewat memeriksa hasil ukur</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm menjadi sentimeter" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil ukur: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil ukur dapat dibaca dari contoh: pertama 9 m = 900 cm; berikutnya jumlahkan dengan 20 cm menjadi 920 cm; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 20 cm menjadi sentimeter seluruhnya. Pengerjaan: 9 m = 900 cm; jumlahkan dengan 20 cm menjadi 920 cm. Latihan: ubah 10 m 25 cm menjadi sentimeter. Kunci: 1025 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil ukur; pokok "penerapan Arti panjang pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh benda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Arti panjang pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Arti panjang pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Arti panjang pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti besaran panjang yang menjadi perhatian di sini ialah penerapan Arti panjang pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 95 cm menjadi sentimeter" sampai memperoleh kunci 1095 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Arti panjang pada soal sehari-hari, pengertian pokok besaran panjang perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Arti panjang pada soal sehari-hari berjalan runtut: diawali 9 m = 900 cm; diteruskan jumlahkan dengan 90 cm menjadi 990 cm; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 90 cm menjadi sentimeter seluruhnya. Pengerjaan: 9 m = 900 cm; jumlahkan dengan 90 cm menjadi 990 cm. Latihan: ubah 10 m 95 cm menjadi sentimeter. Kunci: 1095 cm. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Arti panjang pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Satuan panjang".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil ukur" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Satuan panjang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Arti panjang pada soal sehari-hari karena mengukur panjang dari ujung penggaris, bukan dari titik nol skalanya. Pada pengerjaan 9 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<p>Bab ini mengenalkan makna besaran panjang, satuan baku meter, pemilihan alat ukur, serta pemeriksaan kewajaran hasil pengukuran.</p>
+<details>
+<summary><h3>A. Arti panjang</h3></summary>
+<p><strong>Catatan:</strong> Panjang menyatakan jarak antara dua titik sepanjang garis lurus atau lintasan tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami panjang sebagai jarak antar dua titik dan menyatakannya dengan bilangan serta satuan.</p>
+<h4>Poin bahasan</h4><ul><li>Panjang membandingkan jarak dua ujung benda.</li><li>Pengukuran selalu memadukan nilai angka dan satuan.</li><li>Satuan dasar SI untuk panjang ialah meter ($\text{m}$).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Panjang $L$ ialah ukuran jarak antara titik awal dan titik akhir suatu ruas atau lintasan. Dalam Sistem Internasional (SI), satuan pokok panjang adalah meter ($\text{m}$), dengan $1\text{ m}=100\text{ cm}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Nyatakan panjang sebagai pasangan angka dan satuan, misalnya $L=1\text{ m}\;50\text{ cm}=150\text{ cm}$.</p><ol><li>Tentukan dua titik ujung yang diukur.</li><li>Amati ukuran dalam satuan yang tersedia.</li><li>Gabungkan ke satu satuan bila diperlukan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pita sepanjang $1\text{ m}\;45\text{ cm}$ sama dengan $100+45=145\text{ cm}$. Latihan: nyatakan panjang meja $2\text{ m}\;15\text{ cm}$ dalam sentimeter. Jawaban: $215\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada pengertian panjang dua titik; daftar satuan baku dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Konsep jarak dua titik ini menjadi landasan bagi satuan baku pada subbab B, sejalan dengan Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts.</p>
+<h4>Kesalahan umum</h4><p>Menuliskan angka $215$ tanpa satuan $\text{cm}$ membuat ukuran tidak jelas; selalu sertakan satuan di belakang angka.</p>
 </details>
-
+<details>
+<summary><h3>B. Satuan baku</h3></summary>
+<p><strong>Catatan:</strong> Satuan baku memberi hasil ukur yang sama di mana pun dan oleh siapa pun pengukuran dilakukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan satuan baku dan tak baku serta mengenal kegunaan satuan metrik.</p>
+<h4>Poin bahasan</h4><ul><li>Satuan tak baku seperti jengkal bergantung pada orang yang mengukur.</li><li>Satuan baku seperti $\text{cm}$ dan $\text{m}$ bersifat tetap.</li><li>Satuan metrik tersusun atas kelipatan sepuluh.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Satuan baku adalah satuan yang disepakati secara standar sehingga nilainya seragam, seperti milimeter ($\text{mm}$), sentimeter ($\text{cm}$), dan meter ($\text{m}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satuan baku agar hasil pengukuran dapat dibandingkan: $1\text{ m}=100\text{ cm}$ dan $1\text{ cm}=10\text{{ mm}}$.</p><ol><li>Identifikasi satuan yang digunakan pada alat ukur.</li><li>Pastikan satuan tersebut bersifat baku.</li><li>Catat nilai beserta simbol satuannya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang buku tulis $21\text{ cm}$ lebih konsisten daripada $1$ jengkal karena $1$ jengkal tiap orang berbeda. Latihan: mana yang termasuk satuan baku, langkah kaki atau sentimeter? Jawaban: sentimeter.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengenalkan fungsi satuan baku secara umum; tangga lengkap konversi dibahas pada Bab 2.</p>
+<h4>Keterkaitan</h4><p>Pengertian satuan baku melanjutkan subbab A dan mendasari pemilihan alat pada subbab C, sesuai Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts.</p>
+<h4>Kesalahan umum</h4><p>Menganggap hasil ukur $5$ jengkal sama dengan $5\text{ cm}$ adalah keliru; gunakan penggaris berskala baku.</p>
+</details>
+<details>
+<summary><h3>C. Alat ukur panjang</h3></summary>
+<p><strong>Catatan:</strong> Pemilihan alat ukur bergantung pada panjang benda dan ketelitian yang dibutuhkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih alat ukur panjang yang sesuai antara penggaris, meteran gulung, dan jangka sorong.</p>
+<h4>Poin bahasan</h4><ul><li>Penggaris cocok untuk benda pendek hingga $30\text{ cm}$.</li><li>Meteran gulung cocok untuk panjang ruangan atau kain.</li><li>Alat berbeda memiliki batas ukur dan ketelitian berbeda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Alat ukur panjang meliputi penggaris (ketelitian $1\text{{ mm}}$), meteran pita/gulung (jangkauan beberapa meter), dan mikrometer atau jangka sorong untuk benda kecil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan perkiraan panjang benda $L$ dengan rentang ukur alat $R$ sehingga $L\le R$.</p><ol><li>Perkirakan panjang benda terlebih dahulu.</li><li>Pilih alat dengan batas ukur lebih besar dari benda.</li><li>Pastikan skala alat masih terbaca jelas.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: mengukur lebar pintu $90\text{ cm}$ lebih praktis memakai meteran gulung daripada penggaris $15\text{ cm}$. Latihan: alat apa yang paling sesuai untuk mengukur panjang garis $12\text{ cm}$ di buku gambar? Jawaban: penggaris.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pemilihan alat ukur; teknik membaca skala penggaris dan meteran didalami pada Bab 5 dan Bab 6.</p>
+<h4>Keterkaitan</h4><p>Pemilihan alat yang tepat memerlukan pemahaman satuan baku dari subbab B dan dipakai saat mengamati benda nyata di subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Memakai penggaris $30\text{ cm}$ berulang kali untuk mengukur lapangan sepanjang $25\text{ m}$ memicu kesalahan sambungan; gunakan meteran panjang.</p>
+</details>
+<details>
+<summary><h3>D. Contoh benda</h3></summary>
+<p><strong>Catatan:</strong> Mengaitkan ukuran panjang dengan benda sehari-hari membangun kepekaan terhadap besar satuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperkirakan dan mencocokkan panjang benda sekitar dengan satuan $\text{mm}$, $\text{cm}$, $\text{m}$, atau $\text{km}$.</p>
+<h4>Poin bahasan</h4><ul><li>Tebal koin sekitar beberapa milimeter.</li><li>Panjang pensil sekitar $15\text{ cm}$ hingga $18\text{ cm}$.</li><li>Tinggi pintu sekitar $2\text{ m}$, sedangkan jarak antarkota memakai $\text{km}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Acuan benda nyata membantu menilai kewajaran ukuran: $1\text{{ mm}}$ kira-kira tebal kartu identitas, $1\text{ cm}$ lebar kuku jari, dan $1\text{ m}$ panjang langkah lebar orang dewasa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan benda dengan acuan terdekat sebelum mengukur tepat.</p><ol><li>Amati ukuran benda secara visual.</li><li>Pasangkan dengan satuan yang sebanding.</li><li>Nyatakan perkiraan dalam satuan baku.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang penghapus papan tulis sekitar $14\text{ cm}$, sedangkan tinggi tiang bendera sekitar $10\text{ m}$. Latihan: nyatakan satuan paling wajar untuk tebal buku paket $12$ ..., $\text{mm}$ atau $\text{km}$? Jawaban: $\text{mm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pengenalan ukuran benda sekitar; teknik taksiran terstruktur dibahas pada Bab 13.</p>
+<h4>Keterkaitan</h4><p>Pengalaman membandingkan benda nyata memperkuat pemilihan alat dari subbab C dan menjadi dasar pemeriksaan di subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menuliskan tinggi meja belajar sebagai $75\text{ m}$ alih-alih $75\text{ cm}$ terjadi karena lupa membandingkan dengan tinggi pintu ($2\text{ m}$).</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa hasil ukur</h3></summary>
+<p><strong>Catatan:</strong> Hasil pengukuran perlu diuji dengan taksiran dan pengukuran ulang agar bebas salah baca.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa kewajaran angka dan satuan hasil pengukuran panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa apakah angka sesuai dengan taksiran benda.</li><li>Pastikan posisi nol alat ukur tepat di ujung benda.</li><li>Ulangi pengukuran bila hasil meragukan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemeriksaan hasil ukur adalah pengecekan ulang nilai $L$ terhadap taksiran batas wajar $L_{\min}\le L\le L_{\max}$ serta kesesuaian satuannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil ukur dengan taksiran acuan dan uji satuan melalui konversi balik sederhana.</p><ol><li>Cek posisi titik nol pada ujung benda.</li><li>Bandingkan nilai terukur dengan taksiran kasar.</li><li>Pastikan satuan tidak tertukar antara $\text{cm}$ dan $\text{m}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa mencatat panjang buku tulis $210\text{ cm}$; taksiran buku tulis ialah sekitar $20\text{ cm}$, jadi angka benar $210\text{{ mm}}=21\text{ cm}$. Latihan: panjang pensil dicatat $1{,}6\text{ m}$, padahal pensil kurang dari setengah meter. Berapa ukuran wajarnya dalam $\text{cm}$? Jawaban: $16\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada kewajaran panjang dasar; audit kesalahan skala khusus dibahas pada Bab 14.</p>
+<h4>Keterkaitan</h4><p>Acuan benda dari subbab D dipakai untuk menguji kewajaran di sini sebelum diterapkan pada soal subbab F (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menerima hasil baca $210\text{ cm}$ untuk buku tulis tanpa memeriksa kewajaran membuat kesalahan $10$ kali lipat lolos begitu saja.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan arti panjang pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Masalah sehari-hari sering menuntut penggabungan dua ukuran panjang atau penyamaan satuan sebelum dijumlahkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal kontekstual sederhana tentang panjang benda dengan satuan yang disamakan.</p>
+<h4>Poin bahasan</h4><ul><li>Samakan satuan sebelum menjumlah atau mengurangkan panjang.</li><li>Tulis satuan pada hasil akhir.</li><li>Periksa kewajaran hasil terhadap konteks soal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika dua panjang dinyatakan dalam satuan berbeda, ubah keduanya ke satuan yang sama terlebih dahulu sebelum dioperasikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk $L_1$ dalam $\text{m}$ dan $L_2$ dalam $\text{cm}$, ubah $L_1$ menjadi $100L_1\text{ cm}$, lalu jumlahkan.</p><ol><li>Baca kedua ukuran dan satuannya.</li><li>Ubah ke satuan yang sama.</li><li>Hitung hasil dan nyatakan lengkap dengan satuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sebuah rak memiliki tinggi $1\text{ m}$ dan diberi kaki tambahan $18\text{ cm}$; tinggi totalnya $100+18=118\text{ cm}$. Latihan: panjang tali $3\text{ m}$ dipotong $45\text{ cm}$; berapa sisa tali dalam $\text{cm}$? Jawaban: $300-45=255\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Penerapan dibatasi pada hubungan sederhana $\text{m}$ dan $\text{cm}$; soal sambungan majemuk dan selisih multi-satuan dibahas pada Bab 9 dan Bab 10.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup Bab 1 dengan menerapkan pemahaman A hingga E sebagai persiapan mempelajari tangga satuan di Bab 2 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan $1\text{ m}+18\text{ cm}$ langsung menjadi $19\text{ cm}$ keliru karena satuannya belum disamakan.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 2: Satuan panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui milimeter sampai kilometer; Hubungan antar satuan; Memilih satuan tepat; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Milimeter sampai kilometer</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa milimeter sampai kilometer dengan tepat, sebagai bagian dari penguasaan satuan panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan milimeter sampai kilometer dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "9 meter ke sentimeter." sampai memperoleh kunci 900 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada milimeter sampai kilometer wajib dihindari — satuanpanjang31 dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada milimeter sampai kilometer ialah ini: Satuan panjang bertingkat kilometer sampai milimeter, yang di dalam subbab milimeter sampai kilometer ditekankan secara khusus, tiap tingkat berselisih sepuluh kali tingkat di bawahnya. Keadaan yang memperlihatkannya ialah 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Karena itu pembahasan milimeter sampai kilometer tidak dapat ditukar dengan subbab lain dalam satuan panjang, apalagi bila sampai mengabaikan kekhasan pokok satuanpanjang31 dan menyamakannya dengan pokok tetangga.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk milimeter sampai kilometer, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "9 meter ke sentimeter." yang jawabannya 900 cm. Pemeriksaan balik menutup rangkaian milimeter sampai kilometer ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan nyatakan 7 meter dalam sentimeter. Cara menyelesaikannya: 7 × 100 = 700 cm. Latihan lanjutannya berbunyi 9 meter ke sentimeter. Kunci: 900 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup milimeter sampai kilometer pada satuan panjang berhenti sebelum pokok hubungan antar satuan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari penerapan Arti panjang pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju milimeter sampai kilometer sebagai tekanan baru pada satuan panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan antar satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat hubungan antar satuan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok satuan panjang ditinjau khusus lewat hubungan antar satuan</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami hubungan antar satuan, pengertian pokok satuan panjang perlu ditegaskan lebih dulu. Satuan panjang bertingkat kilometer sampai milimeter; tiap tingkat berselisih sepuluh kali tingkat di bawahnya. Ilustrasinya, 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Pembeda nyatanya terletak pada keadaan berikut: 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Keadaan itu dipakai untuk menunjukkan maksud hubungan antar satuan secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Dari gambaran itu pembaca melihat wujud nyata hubungan antar satuan dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hubungan antar satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 100 = 600 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Rudi di taman dekat rumah: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang hubungan antar satuan tanpa bantuan lambang contoh utama. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Tuti: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Keadaan tambahan ini memperlihatkan bahwa hubungan antar satuan bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada hubungan antar satuan; pokok "Memilih satuan tepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Milimeter sampai kilometer", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih satuan tepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memilih satuan tepat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memilih satuan tepat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak memilih satuan tepat di antara subbab-subbab satuan panjang beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "12 meter ke sentimeter." sampai memperoleh kunci 1200 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada memilih satuan tepat wajib dihindari — satuanpanjang31 dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tangga satuan panjang bergerak sepuluh kali tiap tingkat, yang di dalam subbab memilih satuan tepat ditekankan secara khusus, berbeda dari tangga massa yang bergerak seribu kali. Subbab memilih satuan tepat menerapkan pengertian satuan panjang itu pada keadaan khasnya sendiri: 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok satuanpanjang31 dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih satuan tepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "12 meter ke sentimeter.", dan diakhiri pencocokan dengan kunci 1200 cm serta pengerjaan balik khas satuan panjang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Dedi di warung ibu selagi menyusun data untuk mading menghadapi nyatakan 10 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 10 × 100 = 1000 cm. Soal sejajar untuk latihan ialah 12 meter ke sentimeter. Kunci: 1200 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup memilih satuan tepat pada satuan panjang berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung hubungan antar satuan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memilih satuan tepat dalam rangkaian satuan panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai satuan panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok satuan panjang ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satuan panjang bertingkat kilometer sampai milimeter; tiap tingkat berselisih sepuluh kali tingkat di bawahnya. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Sisi khas contoh tampak ketika 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus. Catatan pembeda subbab ini: 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, langkah yang dilatih ialah: 6 × 100 = 600 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 2 menuntut pengerjaan baru dari awal. Di lapangan kampung, Bima menjumpai persoalan berikut: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari lapangan kampung yang melibatkan Joko: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol. Di taman dekat rumah, Rudi menjumpai persoalan berikut: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Mengukur ulang dengan alat lain" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memilih satuan tepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengukur ulang dengan alat lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang dengan alat lain dengan tepat, sebagai bagian dari penguasaan satuan panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa mengukur ulang dengan alat lain ditempatkan pada rangkaian satuan panjang dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "12 meter ke sentimeter." sampai memperoleh kunci 1200 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — satuanpanjang31 dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam satuan panjang, kedudukan mengukur ulang dengan alat lain bertumpu pada pengertian berikut. Tangga satuan panjang bergerak sepuluh kali tiap tingkat, yang di dalam subbab mengukur ulang dengan alat lain ditekankan secara khusus, berbeda dari tangga massa yang bergerak seribu kali. Wujud nyatanya tampak ketika 1 km sama dengan 1.000 m dan 1 m sama dengan 100 cm; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok satuanpanjang31 dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama mengukur ulang dengan alat lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "12 meter ke sentimeter." yang jawabannya 1200 cm. Pemeriksaan balik menutup rangkaian mengukur ulang dengan alat lain ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sari beraktivitas menyiapkan laporan kelompok di dapur rumah dan memperoleh soal nyatakan 10 meter dalam sentimeter. Ia menulis langkahnya dengan teliti: 10 × 100 = 1000 cm. Latihan penutup untuknya: 12 meter ke sentimeter. Kunci: 1200 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengukur ulang dengan alat lain pada satuan panjang berhenti sebelum pokok aturan perkalian sepuluh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang dengan alat lain sebagai tekanan baru pada satuan panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas mengukur ulang dengan alat lain adalah mengabaikan kekhasan pokok satuanpanjang31 dan menyamakannya dengan pokok tetangga. Karena itu latihan "12 meter ke sentimeter." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1200 cm melalui cara kedua.</p>
-  
-  
-  
-
-  </details>
-
+<p>Bab ini menguraikan tujuh tingkat satuan panjang metrik dari milimeter hingga kilometer beserta hubungan kelipatan sepuluhnya.</p>
+<details>
+<summary><h3>A. Milimeter sampai kilometer</h3></summary>
+<p><strong>Catatan:</strong> Ketujuh satuan panjang metrik tersusun teratur dari yang terkecil hingga terbesar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurutkan satuan panjang metrik dari $\text{mm}$ sampai $\text{km}$ beserta singkatannya.</p>
+<h4>Poin bahasan</h4><ul><li>Urutan naik: $\text{mm}, \text{cm}, \text{dm}, \text{m}, \text{dam}, \text{hm}, \text{km}$.</li><li>Meter adalah satuan acuan utama.</li><li>Awalan menunjukkan kelipatan atau pecahan sepuluh dari meter.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tujuh satuan metrik berurutan dari kecil ke besar ialah milimeter ($\text{mm}$), sentimeter ($\text{cm}$), desimeter ($\text{dm}$), meter ($\text{m}$), dekameter ($\text{dam}$), hektometer ($\text{hm}$), dan kilometer ($\text{km}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan tetap $\text{km} - \text{hm} - \text{dam} - \text{m} - \text{dm} - \text{cm} - \text{mm}$ untuk menentukan banyak langkah konversi.</p><ol><li>Hafalkan urutan awalan dari $\text{kilo}$ hingga $\text{mili}$.</li><li>Tentukan satuan awal dan satuan tujuan.</li><li>Hitung jarak langkah antarsatuan pada urutan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dari $\text{m}$ ke $\text{cm}$ berjarak $2$ tingkat ke kanan, sedangkan dari $\text{m}$ ke $\text{km}$ berjarak $3$ tingkat ke kiri. Latihan: sebutkan satuan yang tepat berada satu tingkat di atas $\text{cm}$. Jawaban: $\text{dm}$ (desimeter).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya mengenalkan urutan nama dan singkatan; faktor pengali sepuluh dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Urutan satuan ini menyusun kerangka untuk memahami hubungan kelipatan sepuluh di subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menukar posisi $\text{dam}$ dan $\text{dm}$ terjadi karena singkatan mirip; ingat bahwa $\text{dam}$ (deka) lebih besar daripada $\text{m}$, sedangkan $\text{dm}$ (desi) lebih kecil.</p>
 </details>
-
+<details>
+<summary><h3>B. Hubungan antar satuan</h3></summary>
+<p><strong>Catatan:</strong> Setiap perpindahan satu tingkat pada tangga satuan metrik berarti perkalian atau pembagian dengan $10$.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan faktor kelipatan sepuluh antara dua satuan panjang metrik.</p>
+<h4>Poin bahasan</h4><ul><li>Turun $1$ tingkat berarti dikali $10$; naik $1$ tingkat dibagi $10$.</li><li>$1\text{ km}=1.000\text{ m}$ karena turun $3$ tingkat.</li><li>$1\text{ m}=1.000\text{{ mm}}$ karena turun $3$ tingkat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika jarak antar dua satuan pada tangga metrik adalah $k$ tingkat, faktor konversinya ialah $10^k$. Misalnya $1\text{ km}=10^3\text{ m}=1.000\text{ m}$ dan $1\text{ cm}=10^{-2}\text{ m}=0{,}01\text{ m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk $k$ tingkat ke satuan lebih kecil, kalikan $10^k$; untuk $k$ tingkat ke satuan lebih besar, bagi $10^k$.</p><ol><li>Hitung jumlah tingkat $k$ antara dua satuan.</li><li>Tentukan arah konversi (turun atau naik).</li><li>Terapkan faktor $10^k$ sesuai arahnya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: antara $\text{hm}$ dan $\text{m}$ terdapat $2$ tingkat turun, sehingga $1\text{ hm}=10^2\text{ m}=100\text{ m}$. Latihan: berapa faktor pengali dari $\text{dm}$ ke $\text{mm}$? Jawaban: $100$ (turun $2$ tingkat).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini fokus pada penentuan faktor $10^k$; latihan konversi bilangan desimal dan besar didalami pada Bab 3 dan Bab 4.</p>
+<h4>Keterkaitan</h4><p>Hubungan pangkat sepuluh dari subbab ini menjadi dasar memilih satuan pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menganggap $1\text{ km}=100\text{ m}$ karena hanya mengingat $\text{cm}$ ke $\text{m}$ keliru; dari $\text{km}$ ke $\text{m}$ ada $3$ tingkat sehingga faktornya $1.000$.</p>
+</details>
+<details>
+<summary><h3>C. Memilih satuan tepat</h3></summary>
+<p><strong>Catatan:</strong> Satuan yang tepat menghasilkan bilangan yang ringkas dan mudah dibayangkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih satuan panjang metrik paling sesuai untuk objek atau jarak tertentu.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan $\text{mm}$ untuk ketebalan benda tipis.</li><li>Gunakan $\text{cm}$ atau $\text{m}$ untuk ukuran ruangan dan perabot.</li><li>Gunakan $\text{km}$ untuk jarak tempuh antarkota.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemilihan satuan tepat bertujuan menghindari angka terlalu besar atau terlalu kecil, misalnya $3{,}5\text{ km}$ lebih mudah dibaca daripada $350.000\text{ cm}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satuan sehingga nilai ukur berada pada kisaran praktis (umumnya $1$ sampai $1.000$).</p><ol><li>Perkirakan skala objek (kecil, sedang, atau jauh).</li><li>Cocokkan dengan satuan $\text{mm}$, $\text{cm}$, $\text{m}$, atau $\text{km}$.</li><li>Uji apakah angkanya mudah dibaca.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak dua sekolah yang berjauhan $2{,}4\text{ km}$ lebih wajar dinyatakan dalam $\text{km}$ daripada $\text{mm}$. Latihan: satuan mana paling cocok untuk lebar layar ponsel, $\text{cm}$ atau $\text{km}$? Jawaban: $\text{cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pemilihan satuan metrik panjang; satuan massa dan waktu dibahas di Buku 32 dan Buku 33.</p>
+<h4>Keterkaitan</h4><p>Pemahaman skala tiap satuan dari subbab B dipakai langsung dalam contoh konversi pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan jarak antardesa $4.500.000\text{{ mm}}$ menyulitkan pembaca; ubah ke $4{,}5\text{ km}$.</p>
+</details>
+<details>
+<summary><h3>D. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Penerapan langsung faktor kelipatan sepuluh mengubah ukuran dari satu satuan ke satuan lain.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah satuan panjang sederhana menggunakan tabel hubungan $\text{mm}$, $\text{cm}$, $\text{m}$, dan $\text{km}$.</p>
+<h4>Poin bahasan</h4><ul><li>Turun tingkat menambah nol atau menggeser koma ke kanan.</li><li>Naik tingkat mengurangi nol atau menggeser koma ke kiri.</li><li>Selalu cek satuan tujuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Nilai $x$ dalam satuan asal sama dengan $x\times10^k$ (jika turun $k$ tingkat) atau $x\div10^k$ (jika naik $k$ tingkat) dalam satuan tujuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $1\text{ km}=1.000\text{ m}$, $1\text{ m}=100\text{ cm}$, dan $1\text{ cm}=10\text{{ mm}}$.</p><ol><li>Identifikasi satuan asal dan tujuan.</li><li>Tentukan apakah perlu dikali atau dibagi.</li><li>Hitung dan tulis satuan baru.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $6\text{ m}=6\times100=600\text{ cm}$, dan $85\text{{ mm}}=85\div10=8{,}5\text{ cm}$. Latihan: ubah $3{,}2\text{ km}$ menjadi meter. Jawaban: $3.200\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Contoh di sini membatasi pada konversi satu langkah atau dua tingkat umum; konversi sistematis semua tingkat dibahas di Bab 3 dan Bab 4.</p>
+<h4>Keterkaitan</h4><p>Hasil konversi pada contoh ini akan diuji dengan pengukuran alat berbeda pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengubah $85\text{{ mm}}$ menjadi $850\text{ cm}$ keliru arah; karena $\text{cm}$ lebih besar dari $\text{mm}$, angkanya harus mengecil menjadi $8{,}5\text{ cm}$.</p>
+</details>
+<details>
+<summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Pengukuran ulang dengan alat bersatuan berbeda membuktikan bahwa panjang benda tidak berubah meskipun satuannya berganti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi kesetaraan satuan dengan mengukur benda yang sama memakai dua alat berbeda.</p>
+<h4>Poin bahasan</h4><ul><li>Satu benda memiliki satu panjang nyata.</li><li>Alat berskala $\text{mm}$ dan $\text{cm}$ memberi angka berbeda yang nilainya setara.</li><li>Konversi memeriksa kesesuaian dua hasil ukur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika sebuah benda diukur dengan penggaris $\text{cm}$ menghasilkan $L_{\text{cm}}$ dan dengan skala $\text{mm}$ menghasilkan $L_{\text{mm}}$, maka $L_{\text{mm}}=10\times L_{\text{cm}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kesamaan dua hasil ukur dengan mengubah keduanya ke satuan yang sama.</p><ol><li>Ukur benda dengan alat pertama (misalnya dalam $\text{cm}$).</li><li>Ukur ulang benda yang sama dengan alat kedua (misalnya dalam $\text{mm}$).</li><li>Konversikan salah satu hasil untuk memastikan keduanya sama.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang kartu diukur $8{,}6\text{ cm}$ pada penggaris dan $86\text{{ mm}}$ pada jangka sorong; karena $8{,}6\times10=86\text{{ mm}}$, kedua hasil cocok. Latihan: meja diukur $1{,}25\text{ m}$ dengan meteran dan $125\text{ cm}$ dengan mistar; apakah keduanya setara? Jawaban: ya, karena $1{,}25\times100=125\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada verifikasi kesetaraan dua hasil ukur; teknik membaca skala alat dibahas di Bab 5 dan Bab 6.</p>
+<h4>Keterkaitan</h4><p>Verifikasi kesetaraan ini menutup Bab 2 dan menyiapkan aturan perkalian sepuluh secara umum di Bab 3 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengira $86\text{{ mm}}$ lebih panjang daripada $8{,}6\text{ cm}$ karena angkanya lebih besar adalah salah paham tentang pengaruh ukuran satuan.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 3: Mengubah satuan ke satuan lebih kecil</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan perkalian sepuluh; Contoh; Mengukur ulang dengan alat lain; Membaca skala dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah satuan ke satuan lebih kecil sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Aturan perkalian sepuluh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu aturan perkalian sepuluh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengubah satuan ke satuan lebih kecil ditinjau khusus lewat aturan perkalian sepuluh</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 55 cm menjadi sentimeter" sampai memperoleh kunci 855 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengubah satuan panjang ke satuan yang lebih kecil mengalikan dengan sepuluh, seratus, atau seribu menurut tingkat satuannya. Tekanan subbab ini ada pada aturan perkalian sepuluh: Ilustrasinya, tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur aturan perkalian sepuluh mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 m = 700 cm; sesudah itu jumlahkan dengan 50 cm menjadi 750 cm; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 50 cm menjadi sentimeter seluruhnya. Pengerjaan: 7 m = 700 cm; jumlahkan dengan 50 cm menjadi 750 cm. Latihan: ubah 8 m 55 cm menjadi sentimeter. Kunci: 855 cm. Angka 7 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari taman dekat rumah yang melibatkan Andi: ubah 6 m 50 cm menjadi sentimeter seluruhnya. Pengerjaan: 6 m = 600 cm; jumlahkan dengan 50 cm menjadi 650 cm. Keadaan tambahan ini memperlihatkan bahwa aturan perkalian sepuluh bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada aturan perkalian sepuluh; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengubah satuan ke satuan lebih kecil yang menjadi perhatian di sini ialah contoh</li>
-    <li>Keterampilan menyelesaikan soal "ubah 4 m 65 cm menjadi sentimeter" sampai memperoleh kunci 465 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok mengubah satuan ke satuan lebih kecil perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh. Pembeda nyatanya terletak pada keadaan berikut: tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 3 m = 300 cm; berikutnya jumlahkan dengan 60 cm menjadi 360 cm; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 3 m 60 cm menjadi sentimeter seluruhnya. Pengerjaan: 3 m = 300 cm; jumlahkan dengan 60 cm menjadi 360 cm. Latihan: ubah 4 m 65 cm menjadi sentimeter. Kunci: 465 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Putri: ubah 4 m 30 cm menjadi sentimeter seluruhnya. Pengerjaan: 4 m = 400 cm; jumlahkan dengan 30 cm menjadi 430 cm. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Mengukur ulang dengan alat lain" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Aturan perkalian sepuluh" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengukur ulang dengan alat lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengukur ulang dengan alat lain sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak mengukur ulang dengan alat lain di antara subbab-subbab mengubah satuan ke satuan lebih kecil beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 4 m 95 cm menjadi sentimeter." sampai memperoleh kunci 495 cm</li>
-    <li>Kewaspadaan terhadap membagi saat mengubah — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — ke satuan yang lebih kecil, tertukar arah faktornya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam mengubah satuan ke satuan lebih kecil, kedudukan mengukur ulang dengan alat lain bertumpu pada pengertian berikut. Mengubah satuan panjang ke satuan yang lebih kecil mengalikan dengan sepuluh, yang di dalam subbab mengukur ulang dengan alat lain ditekankan secara khusus, seratus, atau seribu menurut tingkat satuannya. Wujud nyatanya tampak ketika tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh; dari wujud itu pula terlihat mengapa membagi saat mengubah ke satuan yang lebih kecil, tertukar arah faktornya harus dicegah sejak langkah pertama mengukur ulang dengan alat lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 4 m 95 cm menjadi sentimeter." yang jawabannya 495 cm. Pemeriksaan balik menutup rangkaian mengukur ulang dengan alat lain ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Putri di pos ronda selagi merapikan catatan pelajaran menghadapi ubah 3 m 90 cm menjadi sentimeter seluruhnya. Penyelesaiannya berjalan sebagai berikut: 3 m = 300 cm; Langkah tersebut memang inti mengukur ulang dengan alat lain di dalam mengubah satuan ke satuan lebih kecil, jadi Putri tidak melompatinya. jumlahkan dengan 90 cm menjadi 390 cm. Soal sejajar untuk latihan ialah ubah 4 m 95 cm menjadi sentimeter. Kunci: 495 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengukur ulang dengan alat lain saja. Begitu pembahasan menyentuh membaca skala dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam mengubah satuan ke satuan lebih kecil.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan mengubah satuan ke satuan lebih kecil berlanjut ke mengukur ulang dengan alat lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang dengan alat lain ialah membagi saat mengubah ke satuan yang lebih kecil, tertukar arah faktornya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 495 cm dengan pengerjaan balik.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membaca skala dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca skala dengan teliti sebagai bekal menguasai mengubah satuan ke satuan lebih kecil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada membaca skala dengan teliti: pengertian pokoknya dalam mengubah satuan ke satuan lebih kecil</li>
-    <li>Keterampilan menuntaskan "ubah 4 m 85 cm menjadi sentimeter." sampai memperoleh kunci 485 cm</li>
-    <li>Kewaspadaan terhadap membagi saat mengubah — kekeliruan yang pada membaca skala dengan teliti wajib dihindari — ke satuan yang lebih kecil, tertukar arah faktornya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam mengubah satuan ke satuan lebih kecil, kedudukan membaca skala dengan teliti bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh; dari wujud itu pula terlihat mengapa membagi saat mengubah ke satuan yang lebih kecil, tertukar arah faktornya harus dicegah sejak langkah pertama membaca skala dengan teliti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca skala dengan teliti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 4 m 85 cm menjadi sentimeter.", dan diakhiri pencocokan dengan kunci 485 cm serta pengerjaan balik khas mengubah satuan ke satuan lebih kecil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas merapikan catatan pelajaran di halaman sekolah dan memperoleh soal ubah 3 m 80 cm menjadi sentimeter seluruhnya. Ia menulis langkahnya dengan teliti: 3 m = 300 cm; Pada titik ini Lala menegaskan kembali maksud membaca skala dengan teliti sebelum melangkah, sebab di situlah letak tekanan subbab ini. jumlahkan dengan 80 cm menjadi 380 cm. Latihan penutup untuknya: ubah 4 m 85 cm menjadi sentimeter. Kunci: 485 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup membaca skala dengan teliti pada mengubah satuan ke satuan lebih kecil berhenti sebelum pokok menulis catatan ukur; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang dengan alat lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca skala dengan teliti dalam rangkaian mengubah satuan ke satuan lebih kecil. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan ukur tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian mengubah satuan ke satuan lebih kecil sebagaimana dipakai khusus oleh menulis catatan ukur</li>
-    <li>Keterampilan menuntaskan "ubah 10 m 85 cm menjadi sentimeter." sampai memperoleh kunci 1085 cm</li>
-    <li>Kewaspadaan terhadap membagi saat mengubah — kekeliruan yang pada menulis catatan ukur wajib dihindari — ke satuan yang lebih kecil, tertukar arah faktornya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan ukur ialah ini: Mengubah satuan panjang ke satuan yang lebih kecil mengalikan dengan sepuluh, yang di dalam subbab menulis catatan ukur ditekankan secara khusus, seratus, atau seribu menurut tingkat satuannya. Keadaan yang memperlihatkannya ialah tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh. Karena itu pembahasan menulis catatan ukur tidak dapat ditukar dengan subbab lain dalam mengubah satuan ke satuan lebih kecil, apalagi bila sampai membagi saat mengubah ke satuan yang lebih kecil, tertukar arah faktornya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menulis catatan ukur dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 9 m = 900 cm; bagi subbab menulis catatan ukur, bagian inilah yang paling menentukan dan putri mengerjakannya paling hati-hati dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 10 m 85 cm menjadi sentimeter." menjadi bukti penguasaan karena kuncinya 1085 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas menyiapkan laporan kelompok di balai warga dan memperoleh soal ubah 9 m 80 cm menjadi sentimeter seluruhnya. Ia menulis langkahnya dengan teliti: 9 m = 900 cm; Bagi subbab menulis catatan ukur, bagian inilah yang paling menentukan dan Putri mengerjakannya paling hati-hati. jumlahkan dengan 80 cm menjadi 980 cm. Latihan penutup untuknya: ubah 10 m 85 cm menjadi sentimeter. Kunci: 1085 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ukur dalam bingkai mengubah satuan ke satuan lebih kecil; kelanjutan berupa penerapan Aturan perkalian sepuluh pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca skala dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan ukur sebagai tekanan baru pada mengubah satuan ke satuan lebih kecil. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Aturan perkalian sepuluh pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Aturan perkalian sepuluh pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan mengubah satuan ke satuan lebih kecil.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengubah satuan ke satuan lebih kecil dibedah dari sisi penerapan Aturan perkalian sepuluh pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 95 cm menjadi sentimeter" sampai memperoleh kunci 1095 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengubah satuan panjang ke satuan yang lebih kecil mengalikan dengan sepuluh, seratus, atau seribu menurut tingkat satuannya. Tekanan subbab ini ada pada penerapan Aturan perkalian sepuluh pada soal sehari-hari: Ilustrasinya, tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Aturan perkalian sepuluh pada soal sehari-hari, langkah yang dilatih ialah: 9 m = 900 cm; dilanjutkan jumlahkan dengan 90 cm menjadi 990 cm; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 90 cm menjadi sentimeter seluruhnya. Pengerjaan: 9 m = 900 cm; jumlahkan dengan 90 cm menjadi 990 cm. Latihan: ubah 10 m 95 cm menjadi sentimeter. Kunci: 1095 cm. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Aturan perkalian sepuluh pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan ukur" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Aturan perkalian sepuluh pada soal sehari-hari adalah membagi saat mengubah ke satuan yang lebih kecil, tertukar arah faktornya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengubah satuan ke satuan lebih kecil yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 95 cm menjadi sentimeter" sampai memperoleh kunci 695 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh: Ilustrasinya, tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh. Pembeda nyatanya terletak pada keadaan berikut: tangga km-hm-dam-m-dm-cm-mm turun satu anak tangga berarti kali sepuluh. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 m = 500 cm; sesudah itu jumlahkan dengan 90 cm menjadi 590 cm; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 90 cm menjadi sentimeter seluruhnya. Pengerjaan: 5 m = 500 cm; jumlahkan dengan 90 cm menjadi 590 cm. Latihan: ubah 6 m 95 cm menjadi sentimeter. Kunci: 695 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh; sambungan materinya diteruskan pada bab berikutnya, "Mengubah satuan ke satuan lebih besar".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Aturan perkalian sepuluh pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengubah satuan ke satuan lebih besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas konversi dari satuan panjang besar ke satuan lebih kecil melalui perkalian pangkat sepuluh beserta verifikasi skala.</p>
+<details>
+<summary><h3>A. Aturan perkalian sepuluh</h3></summary>
+<p><strong>Catatan:</strong> Mengubah satuan besar ke satuan lebih kecil selalu memperbanyak jumlah satuannya karena setiap satuan kecil muat berkali-kali.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan aturan perkalian $10^k$ saat mengonversi ke satuan yang lebih kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap turun $1$ tingkat pada tangga metrik, kalikan dengan $10$.</li><li>Untuk bilangan desimal, geser tanda koma ke kanan sebanyak $k$ tempat.</li><li>Tambahkan angka nol jika digit di kanan koma habis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika satuan tujuan berada $k$ tingkat di bawah satuan asal, maka nilai baru diperoleh dari $x\times10^k$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{baru}}=L_{\text{asal}}\times10^k$ dengan $k\ge1$ jumlah langkah turun.</p><ol><li>Tentukan jumlah tingkat turun $k$ dari satuan asal ke tujuan.</li><li>Kalikan nilai asal dengan $10^k$ (geser koma $k$ kali ke kanan).</li><li>Tulis hasil beserta satuan barunya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $4\text{ dam}$ ke $\text{dm}$ turun $2$ tingkat, sehingga $4\times100=400\text{ dm}$. Latihan: ubah $7\text{ m}$ menjadi $\text{mm}$. Jawaban: $7.000\text{{ mm}}$ (turun $3$ tingkat).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada aturan perkalian sepuluh; kebalikannya dibahas pada Bab 4.</p>
+<h4>Keterkaitan</h4><p>Aturan perkalian sepuluh ini merupakan kelanjutan Bab 2B dan dipakai dalam soal contoh di subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Membagi alih-alih mengalikan saat turun tingkat menghasilkan angka lebih kecil, padahal satuan lebih kecil selalu membutuhkan bilangan lebih besar.</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Berbagai variasi bilangan bulat dan desimal melatih ketepatan menggeser koma ke kanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi bilangan bulat dan desimal dari satuan lebih besar ke satuan lebih kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Bilangan bulat tinggal ditambah nol sesuai jumlah tingkat turun.</li><li>Bilangan desimal menggeser koma ke kanan sebelum menambah nol.</li><li>Periksa kembali letak koma.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada konversi $x\times10^k$, tiap pergeseran koma satu langkah ke kanan setara dengan perkalian $10$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $x\times10$, $x\times100$, atau $x\times1.000$ sesuai selisih tingkat satuan.</p><ol><li>Catat angka desimal atau bulat awal.</li><li>Hitung banyak langkah turun $k$.</li><li>Geser koma ke kanan $k$ langkah dan tulis satuan tujuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $2{,}45\text{ m}$ ke $\text{cm}$ turun $2$ tingkat, koma bergeser $2$ tempat ke kanan menjadi $245\text{ cm}$; sedangkan $0{,}8\text{ km}=0{,}8\times1.000=800\text{ m}$. Latihan: ubah $3{,}05\text{ m}$ menjadi $\text{mm}$. Jawaban: $3.050\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada satuan metrik panjang; konversi satuan imperial berada di luar cakupan buku ini.</p>
+<h4>Keterkaitan</h4><p>Keterampilan menggeser koma pada subbab B diuji silang dengan alat ukur lain pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menulis $0{,}8\text{ km}=80\text{ m}$ terjadi karena hanya menggeser koma $2$ langkah alih-alih $3$ langkah ke kanan.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Pengukuran ulang menguji apakah hasil konversi perkalian cocok dengan pembacaan alat bersatuan lebih kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan hasil konversi hitungan dengan pembacaan alat bersatuan lebih kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Hasil hitung $L\times10^k$ harus cocok dengan bacaan alat langsung.</li><li>Alat lebih halus memberi angka lebih besar untuk panjang yang sama.</li><li>Selisih besar menandakan kesalahan faktor pengali.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keselarasan uji silang terpenuhi apabila hasil konversi matematis sama dengan bacaan alat bersatuan kecil dalam batas ketelitian alat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan hasil alat bersatuan besar ke satuan alat kedua, lalu bandingkan.</p><ol><li>Baca panjang pada alat pertama (misalnya meteran dalam $\text{m}$).</li><li>Kalikan dengan faktor $10^k$ ke satuan alat kedua (misalnya $\text{cm}$).</li><li>Cocokkan dengan bacaan alat kedua.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: meteran menunjukkan $1{,}8\text{ m}$; hitungan memberi $1{,}8\times100=180\text{ cm}$, cocok dengan mistar $180\text{ cm}$. Latihan: jika meteran membaca $2{,}4\text{ m}$ dan mistar membaca $24\text{ cm}$, manakah yang keliru konversinya? Jawaban: hasil mistar seharusnya $240\text{ cm}$ ($2{,}4\times100$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada verifikasi konversi turun; pembacaan garis skala rinci dibahas pada subbab D.</p>
+<h4>Keterkaitan</h4><p>Pengujian dengan alat kedua dari subbab ini diperkuat ketelitian bacanya pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menghitung $1{,}8\times10=18\text{ cm}$ saat membandingkan meteran dan mistar akan gagal saat dicocokkan langsung pada benda.</p>
+</details>
+<details>
+<summary><h3>D. Membaca skala dengan teliti</h3></summary>
+<p><strong>Catatan:</strong> Ketelitian membaca garis skala kecil mencegah selisih milimeter saat mengonversi ke satuan lebih kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca garis skala milimeter dan sentimeter secara tepat saat mengonversi hasil ukur.</p>
+<h4>Poin bahasan</h4><ul><li>Satu sentimeter terbagi menjadi $10$ bagian milimeter.</li><li>Garis tengah menandai $0{,}5\text{ cm}$ atau $5\text{{ mm}}$.</li><li>Mata harus tegak lurus di atas garis skala.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Setiap strip terkecil pada penggaris standar bernilai $1\text{{ mm}}=0{,}1\text{ cm}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Nyatakan bacaan dalam $\text{cm}$ desimal lalu kalikan $10$ untuk memperoleh nilai $\text{mm}$: $L_{\text{mm}}=10\times L_{\text{cm}}$.</p><ol><li>Temukan angka $\text{cm}$ utuh terakhir sebelum ujung benda.</li><li>Hitung strip $\text{mm}$ sesudahnya.</li><li>Gabungkan menjadi desimal $\text{cm}$, lalu kalikan $10$ ke $\text{mm}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ujung pita berhenti di $3$ strip setelah angka $7\text{ cm}$, yaitu $7{,}3\text{ cm}=73\text{{ mm}}$. Latihan: sebuah pensil berakhir pada $6$ strip setelah angka $14\text{ cm}$; nyatakan panjangnya dalam $\text{mm}$. Jawaban: $146\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Ketelitian skala di sini dibatasi pada penggaris $\text{cm}/\text{mm}$; teknik menghindari paralaks didalami di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Pembacaan akurat dari subbab D dicatat secara tertib pada subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membaca $7$ strip sebagai $7{,}07\text{ cm}$ keliru karena setiap strip bernilai sepersepuluh sentimeter ($0{,}1\text{ cm}$), bukan seperseratus.</p>
+</details>
+<details>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan ukur yang rapi memisahkan nilai asal, faktor pengali, dan hasil konversi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan pengukuran dan konversi ke satuan lebih kecil secara sistematis.</p>
+<h4>Poin bahasan</h4><ul><li>Cantumkan nilai awal dan satuannya.</li><li>Tulis langkah perkalian $10^k$.</li><li>Simpulkan hasil akhir dengan satuan tujuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan ukur baku memuat kolom atau baris: besaran awal, operasi konversi, dan hasil akhir bersatuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format catatan: $L_{\text{asal}}\rightarrow L_{\text{asal}}\times10^k=L_{\text{tujuan}}$.</p><ol><li>Tulis nama benda yang diukur.</li><li>Catat hasil ukur awal lengkap dengan satuannya.</li><li>Tuliskan perhitungan dan hasil konversinya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Panjang papan tulis: $2{,}4\text{ m}\rightarrow2{,}4\times100=240\text{ cm}$. Latihan: susun catatan konversi untuk lebar jendela $1{,}35\text{ m}$ ke $\text{mm}$. Jawaban: Lebar jendela: $1{,}35\text{ m}\rightarrow1{,}35\times1.000=1.350\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada catatan konversi turun satu baris; penyusunan tabel laporan lengkap dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4><p>Catatan rapi ini memudahkan penyelesaian soal cerita pada subbab F (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menulis hasil akhir tanpa mencatat angka awal menyulitkan pelacakan jika terjadi kesalahan hitung.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan aturan perkalian sepuluh pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Banyak kebutuhan harian seperti memotong kayu, kain, atau kabel memerlukan perubahan dari meter ke sentimeter atau milimeter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal sehari-hari menggunakan konversi satuan ke tingkat lebih kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Ubah seluruh ukuran ke satuan terkecil yang diminta soal.</li><li>Lakukan pembagian atau perkalian sesuai kebutuhan soal.</li><li>Nyatakan jawaban lengkap dengan satuannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Mengubah satuan besar ke satuan kecil menyederhanakan pembagian panjang menjadi bilangan bulat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika panjang total $L$ dalam $\text{m}$ dibagi menjadi potongan $p$ dalam $\text{cm}$, hitung banyak potongan $n=(100L)/p$.</p><ol><li>Ubah panjang total ke satuan potongan.</li><li>Bagi atau kurangkan sesuai pertanyaan soal.</li><li>Periksa sisa panjang dan satuannya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pita sepanjang $4{,}5\text{ m}$ dipotong menjadi bagian $30\text{ cm}$; $4{,}5\text{ m}=450\text{ cm}$, sehingga diperoleh $450\div30=15$ potong. Latihan: kabel sepanjang $6\text{ m}$ dipotong-potong masing-masing $25\text{ cm}$; berapa potongan yang dihasilkan? Jawaban: $600\div25=24$ potong.</p>
+<h4>Batas Cakupan</h4><p>Penerapan dibatasi pada konversi ke satuan lebih kecil; soal campuran konversi naik dan turun dibahas pada Bab 15.</p>
+<h4>Keterkaitan</h4><p>Hasil penerapan di sini akan diaudit kebenaran langkahnya pada subbab G (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Membagi $4{,}5\text{ m}$ langsung dengan $30\text{ cm}$ ($4{,}5\div30=0{,}15$) tanpa menyamakan satuan membuat jawaban salah $100$ kali lipat.</p>
+</details>
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang aturan perkalian sepuluh</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan kerja konversi memastikan arah pergeseran koma dan jumlah tingkat tangga sudah benar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengaudit dan memperbaiki kekeliruan konversi ke satuan yang lebih kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Cek selisih tingkat pada tangga satuan metrik.</li><li>Pastikan hasil angka lebih besar daripada angka awal.</li><li>Uji balik dengan membagi hasil oleh $10^k$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk konversi ke satuan lebih kecil ($k\ge1$), selalu berlaku $L_{\text{baru}}>L_{\text{asal}}$ jika panjang positif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan hitung balik $L_{\text{baru}}\div10^k$ dan pastikan kembali ke $L_{\text{asal}}$.</p><ol><li>Periksa jumlah tingkat $k$ antara dua satuan.</li><li>Cek apakah angka membesar sesuai arah konversi turun.</li><li>Bagikan hasil dengan $10^k$ untuk mengonfirmasi.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa menulis $0{,}45\text{ m}=4{,}5\text{ cm}$; audit menunjukkan $\text{m}$ ke $\text{cm}$ turun $2$ tingkat (kali $100$), bukan $10$, sehingga jawaban benar $45\text{ cm}$. Latihan: periksa pekerjaan $1{,}2\text{ km}=120\text{ m}$ dan tuliskan perbaikannya. Jawaban: keliru karena $\text{km}$ ke $\text{m}$ turun $3$ tingkat (kali $1.000$); hasil benar $1.200\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada konversi perkalian sepuluh; audit konversi pembagian dibahas pada Bab 4 dan Bab 14.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup Bab 3 dan menjadi cermin bagi aturan pembagian sepuluh di Bab 4 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Hanya memeriksa perkalian dengan $10$ tanpa mengecek ulang posisi satuan pada tangga metrik sering meloloskan kesalahan $10$ kali lipat.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 4: Mengubah satuan ke satuan lebih besar</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan pembagian sepuluh; Contoh; Mengukur ulang dengan alat lain; Membaca skala dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah satuan ke satuan lebih besar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Aturan pembagian sepuluh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup aturan pembagian sepuluh sebagai bekal menguasai mengubah satuan ke satuan lebih besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengubah satuan ke satuan lebih besar yang menjadi perhatian di sini ialah aturan pembagian sepuluh</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 55 cm menjadi sentimeter" sampai memperoleh kunci 655 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada aturan pembagian sepuluh: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri aturan pembagian sepuluh pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada aturan pembagian sepuluh dapat dibaca dari contoh: pertama 5 m = 500 cm; berikutnya jumlahkan dengan 50 cm menjadi 550 cm; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 50 cm menjadi sentimeter seluruhnya. Pengerjaan: 5 m = 500 cm; jumlahkan dengan 50 cm menjadi 550 cm. Latihan: ubah 6 m 55 cm menjadi sentimeter. Kunci: 655 cm. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari warung ibu yang melibatkan Joko: ubah 4 m 50 cm menjadi sentimeter seluruhnya. Pengerjaan: 4 m = 400 cm; jumlahkan dengan 50 cm menjadi 450 cm. Keadaan tambahan ini memperlihatkan bahwa aturan pembagian sepuluh bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya aturan pembagian sepuluh. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "ubah 4 m 85 cm menjadi sentimeter." sampai memperoleh kunci 485 cm</li>
-    <li>Kewaspadaan terhadap mengalikan saat mengubah — kekeliruan yang pada contoh wajib dihindari — ke satuan yang lebih besar</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengubah satuan panjang ke satuan yang lebih besar berarti menyatakan bentang yang sama dengan bilangan yang lebih kecil, sebab satuannya lebih besar: sentimeter menjadi meter dengan membagi seratus. Arah ubahan ini kebalikan dari meter ke sentimeter.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi bilangan sentimeter dengan 100 untuk memperoleh meter; koma desimal bergeser dua tempat ke kiri. Periksa dengan mengalikan kembali hasil meter itu dengan 100.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: panjang pita 250 cm dinyatakan dalam meter. Pengerjaan: 250 dibagi 100 sama dengan 2,5, jadi pita itu 2,5 m. Latihan: 400 cm dalam meter. Kunci: 4 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai mengubah satuan ke satuan lebih besar; kelanjutan berupa mengukur ulang dengan alat lain dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah aturan pembagian sepuluh, urutan mengubah satuan ke satuan lebih besar berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengukur ulang dengan alat lain sebagai bekal menguasai mengubah satuan ke satuan lebih besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengubah satuan ke satuan lebih besar yang menjadi perhatian di sini ialah mengukur ulang dengan alat lain</li>
-    <li>Keterampilan menyelesaikan soal "ubah 4 m 65 cm menjadi sentimeter" sampai memperoleh kunci 465 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengukur ulang dengan alat lain, pengertian pokok mengubah satuan ke satuan lebih besar perlu ditegaskan lebih dulu. Mengubah satuan panjang ke satuan yang lebih besar membagi dengan sepuluh, seratus, atau seribu menurut tingkat satuannya. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengukur ulang dengan alat lain berjalan runtut: diawali 3 m = 300 cm; diteruskan jumlahkan dengan 60 cm menjadi 360 cm; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 3 m 60 cm menjadi sentimeter seluruhnya. Pengerjaan: 3 m = 300 cm; jumlahkan dengan 60 cm menjadi 360 cm. Latihan: ubah 4 m 65 cm menjadi sentimeter. Kunci: 465 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Dedi di warung ibu: ubah 3 m 20 cm menjadi sentimeter seluruhnya. Pengerjaan: 3 m = 300 cm; jumlahkan dengan 20 cm menjadi 320 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengukur ulang dengan alat lain tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengukur ulang dengan alat lain. Materi "Membaca skala dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membaca skala dengan teliti". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang dengan alat lain ialah mengalikan saat mengubah ke satuan yang lebih besar. Obatnya, pengerjaan 3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membaca skala dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca skala dengan teliti sebagai bekal menguasai mengubah satuan ke satuan lebih besar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian mengubah satuan ke satuan lebih besar sebagaimana dipakai khusus oleh membaca skala dengan teliti</li>
-    <li>Keterampilan menuntaskan "ubah 8 m 25 cm menjadi sentimeter." sampai memperoleh kunci 825 cm</li>
-    <li>Kewaspadaan terhadap mengalikan saat mengubah — kekeliruan yang pada membaca skala dengan teliti wajib dihindari — ke satuan yang lebih besar</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab membaca skala dengan teliti menerapkan pengertian mengubah satuan ke satuan lebih besar itu pada keadaan khasnya sendiri: dalam membaca skala dengan teliti, besaran pada mengubah satuan ke satuan lebih besar dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan mengalikan saat mengubah ke satuan yang lebih besar, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja membaca skala dengan teliti dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 7 m = 700 cm; bagi subbab membaca skala dengan teliti, bagian inilah yang paling menentukan dan lala mengerjakannya paling hati-hati dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 8 m 25 cm menjadi sentimeter." menjadi bukti penguasaan karena kuncinya 825 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas mengukur keperluan lomba kelas di kios fotokopi dan memperoleh soal ubah 7 m 20 cm menjadi sentimeter seluruhnya. Ia menulis langkahnya dengan teliti: 7 m = 700 cm; Bagi subbab membaca skala dengan teliti, bagian inilah yang paling menentukan dan Lala mengerjakannya paling hati-hati. jumlahkan dengan 20 cm menjadi 720 cm. Latihan penutup untuknya: ubah 8 m 25 cm menjadi sentimeter. Kunci: 825 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca skala dengan teliti saja. Begitu pembahasan menyentuh menulis catatan ukur, wilayahnya sudah berpindah ke subbab berikutnya dalam mengubah satuan ke satuan lebih besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang dengan alat lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca skala dengan teliti dalam rangkaian mengubah satuan ke satuan lebih besar. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan ukur tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengubah satuan ke satuan lebih besar ditinjau khusus lewat menulis catatan ukur</li>
-    <li>Keterampilan menyelesaikan soal "ubah 4 m 85 cm menjadi sentimeter" sampai memperoleh kunci 485 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menulis catatan ukur: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud menulis catatan ukur secara khusus. Pembeda nyatanya terletak pada keadaan berikut: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud menulis catatan ukur secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ukur, langkah yang dilatih ialah: 3 m = 300 cm; dilanjutkan jumlahkan dengan 80 cm menjadi 380 cm; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 3 m 80 cm menjadi sentimeter seluruhnya. Pengerjaan: 3 m = 300 cm; jumlahkan dengan 80 cm menjadi 380 cm. Latihan: ubah 4 m 85 cm menjadi sentimeter. Kunci: 485 cm. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sinta di kelas seusai pelajaran: ubah 5 m 60 cm menjadi sentimeter seluruhnya. Pengerjaan: 5 m = 500 cm; jumlahkan dengan 60 cm menjadi 560 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis catatan ukur tanpa bantuan lambang contoh utama. Di kelas seusai pelajaran, Tuti menjumpai persoalan berikut: ubah 6 m 30 cm menjadi sentimeter seluruhnya. Pengerjaan: 6 m = 600 cm; jumlahkan dengan 30 cm menjadi 630 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan ukur; sambungan materinya diteruskan pada bab berikutnya, "Mengukur dengan penggaris".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membaca skala dengan teliti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Mengukur dengan penggaris". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas konversi dari satuan panjang kecil ke satuan lebih besar melalui pembagian pangkat sepuluh.</p>
+<details>
+<summary><h3>A. Aturan pembagian sepuluh</h3></summary>
+<p><strong>Catatan:</strong> Mengubah satuan kecil ke satuan lebih besar selalu menghasilkan angka yang lebih kecil karena setiap satuan besar merangkum banyak satuan kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan aturan pembagian $10^k$ saat mengonversi ke satuan yang lebih besar.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap naik $1$ tingkat pada tangga metrik, bagi dengan $10$.</li><li>Tanda koma bergeser ke kiri sebanyak $k$ tempat.</li><li>Tambahkan nol di depan jika digit di kiri koma kurang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika satuan tujuan berada $k$ tingkat di atas satuan asal, maka nilai baru diperoleh dari $x\div10^k$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{baru}}=L_{\text{asal}}\div10^k$ dengan $k\ge1$ jumlah langkah naik.</p><ol><li>Tentukan jumlah tingkat naik $k$ dari satuan asal ke tujuan.</li><li>Bagi nilai asal dengan $10^k$ (geser koma $k$ kali ke kiri).</li><li>Tulis hasil beserta satuan barunya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $3.500\text{ m}$ ke $\text{km}$ naik $3$ tingkat, sehingga $3.500\div1.000=3{,}5\text{ km}$. Latihan: ubah $480\text{ cm}$ menjadi meter. Jawaban: $4{,}8\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada aturan pembagian sepuluh; variasi soal disajikan pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Aturan pembagian sepuluh merupakan kebalikan langsung dari Bab 3A dan mendasari contoh di subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengalikan saat naik tingkat membuat $480\text{ cm}$ menjadi $48.000\text{ m}$, padahal meter lebih besar daripada sentimeter.</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Latihan dengan angka ribuan, ratusan, dan desimal membiasakan pergeseran koma ke kiri termasuk penambahan nol awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi berbagai ukuran panjang dari satuan kecil ke satuan lebih besar.</p>
+<h4>Poin bahasan</h4><ul><li>Hapus nol di belakang atau geser koma ke kiri.</li><li>Gunakan nol di depan koma untuk bilangan di bawah $1$.</li><li>Pastikan satuan akhir sesuai pertanyaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada pembagian $x\div10^k$, jika $x<10^k$, hasilnya berupa desimal kurang dari $1$, misalnya $7\text{ cm}=0{,}07\text{ m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Geser koma ke kiri sebanyak $k$ langkah, sisipkan nol di kiri jika diperlukan.</p><ol><li>Tulis bilangan awal dengan koma desimal di kanannya bila bulat.</li><li>Hitung langkah naik $k$.</li><li>Geser koma ke kiri $k$ langkah dan rapikan nol.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $65\text{{ mm}}=6{,}5\text{ cm}$ (naik $1$ tingkat) dan $45\text{ cm}=0{,}45\text{ m}$ (naik $2$ tingkat). Latihan: ubah $9\text{{ mm}}$ menjadi sentimeter. Jawaban: $0{,}9\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini fokus pada konversi naik; pengujian dengan alat berbeda dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Contoh konversi naik ini diuji konsistensinya dengan alat lain pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menulis $45\text{ cm}=4{,}5\text{ m}$ karena hanya menggeser $1$ tempat ke kiri mengabaikan adanya satuan $\text{dm}$ di antara $\text{cm}$ dan $\text{m}$.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Membaca benda yang sama dengan alat bersatuan besar mengonfirmasi hasil pembagian sepuluh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi hasil konversi pembagian dengan pembacaan alat bersatuan lebih besar.</p>
+<h4>Poin bahasan</h4><ul><li>Hasil bagi $L\div10^k$ harus cocok dengan bacaan alat bersatuan besar.</li><li>Ubah satuan kecil ke satuan besar agar mudah dibandingkan.</li><li>Periksa bila ada selisih akibat pembulatan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika bacaan alat kecil $L_{\text{kecil}}$ dikonversi ke satuan alat besar menghasilkan $L_{\text{kecil}}\div10^k$, nilainya harus sesuai dengan bacaan alat besar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kecocokan dengan menghitung $L_{\text{kecil}}\div10^k\approx L_{\text{besar}}$.</p><ol><li>Catat hasil ukur pada alat bersatuan kecil (misalnya $\text{mm}$).</li><li>Bagi dengan $10^k$ sesuai satuan alat kedua (misalnya $\text{cm}$ atau $\text{m}$).</li><li>Bandingkan dengan bacaan alat kedua.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lebar buku diukur $210\text{{ mm}}$ dengan jangka dan $21\text{ cm}$ dengan penggaris; karena $210\div10=21\text{ cm}$, kedua hasil sesuai. Latihan: panjang meja $150\text{ cm}$ diukur meteran sebagai $1{,}5\text{ m}$; apakah cocok? Jawaban: cocok, karena $150\div100=1{,}5\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada kesetaraan alat bersatuan metrik; kalibrasi alat tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Uji silang alat ini melengkapi ketelitian baca skala pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membandingkan $210\text{{ mm}}$ dan $21\text{ cm}$ tanpa menyamakan satuan bisa menimbulkan dugaan palsu bahwa keduanya berbeda.</p>
+</details>
+<details>
+<summary><h3>D. Membaca skala dengan teliti</h3></summary>
+<p><strong>Catatan:</strong> Pembacaan skala meter dan desimeter membantu menaksir pecahan desimal saat naik ke satuan besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca skala alat secara teliti sebelum menyatakannya dalam satuan lebih besar.</p>
+<h4>Poin bahasan</h4><ul><li>Tiap strip $\text{cm}$ adalah $0{,}01\text{ m}$ pada meteran.</li><li>Tiap strip $\text{mm}$ adalah $0{,}1\text{ cm}$ pada penggaris.</li><li>Tulis angka desimal secara tepat sebelum dikonversi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada meteran berskala $\text{cm}$, tanda $100\text{ cm}$ berimpit dengan $1\text{ m}$, sehingga $1\text{ cm}=0{,}01\text{ m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca nilai pada skala kecil lalu bagi $100$ (dari $\text{cm}$ ke $\text{m}$) atau $10$ (dari $\text{mm}$ ke $\text{cm}$).</p><ol><li>Baca tanda skala utama dan strip kecil secara tegak lurus.</li><li>Catat hasil dalam satuan skala alat.</li><li>Konversikan ke satuan lebih besar dengan pembagian $10^k$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: meteran berhenti di $1\text{ m}$ lebih $38\text{ cm}$, yaitu $138\text{ cm}=1{,}38\text{ m}$. Latihan: jika penggaris menunjukkan $54\text{{ mm}}$, nyatakan dalam $\text{cm}$ dan $\text{m}$. Jawaban: $5{,}4\text{ cm}=0{,}054\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Pembacaan skala di sini membatasi pada hubungan desimal $\text{mm}, \text{cm}, \text{m}$; teknik ukur penggaris rinci ada di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Pembacaan skala teliti menjadi masukan pencatatan hasil di subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membaca $1\text{ m}$ lebih $8\text{ cm}$ sebagai $1{,}8\text{ m}$ keliru; $8\text{ cm}=0{,}08\text{ m}$, sehingga panjangnya $1{,}08\text{ m}$.</p>
+</details>
+<details>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan ukur yang mencantumkan pembagian $10^k$ mencegah hilangnya nol di belakang koma atau salah letak desimal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menuliskan catatan konversi dari satuan kecil ke satuan lebih besar secara lengkap dan rapi.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan ukuran awal berserta satuannya.</li><li>Tulis operasi pembagian $10^k$.</li><li>Cantumkan satuan hasil akhir.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Format catatan baku konversi naik: $L_{\text{asal}}\rightarrow L_{\text{asal}}\div10^k=L_{\text{tujuan}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan tanda sama dengan hanya jika kedua sisi menyertakan satuan yang benar.</p><ol><li>Catat ukuran awal hasil bacaan.</li><li>Tuliskan faktor pembagi $10^k$.</li><li>Hitung dan tulis satuan tujuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jarak lari: $2.400\text{ m}\rightarrow2.400\div1.000=2{,}4\text{ km}$. Latihan: catat konversi tinggi pintu $205\text{ cm}$ menjadi meter. Jawaban: Tinggi pintu: $205\text{ cm}\rightarrow205\div100=2{,}05\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 4 dengan catatan satu baris; penyusunan tabel multi-data dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4><p>Penguasaan konversi naik Bab 4 bersama konversi turun Bab 3 menjadi bekal utama mengukur dengan penggaris di Bab 5 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menghilangkan angka nol tengah pada $205\div100$ menjadi $2{,}5\text{ m}$ keliru; nilai yang benar adalah $2{,}05\text{ m}$.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 5: Mengukur dengan penggaris</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca skala; Ketelitian alat; Contoh; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengukur dengan penggaris sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca skala tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengukur dengan penggaris dibedah dari sisi membaca skala</li>
-    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penggaris mengukur panjang pendek dengan skala sentimeter dan milimeter, dibaca dari titik nol penggaris. Pada subbab ini tekanan diberikan pada membaca skala: Ilustrasinya, pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Catatan pembeda subbab ini: pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14; gambaran itu menegaskan sisi membaca skala yang tidak ditekankan subbab lain. Sisi khas membaca skala tampak ketika pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada membaca skala dapat dibaca dari contoh: pertama 4 × 100 = 400 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membaca skala tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Sinta di lapangan kampung menghadapi keadaan ini: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Keadaan keseharian semacam itu sengaja dipilih agar membaca skala terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya membaca skala. Materi "Ketelitian alat" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Ketelitian alat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ketelitian alat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat ketelitian alat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan ketelitian alat terhadap subbab sebelum dan sesudahnya dalam mengukur dengan penggaris</li>
-    <li>Keterampilan menuntaskan "12 meter ke sentimeter." sampai memperoleh kunci 1200 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada ketelitian alat wajib dihindari — ukurpenggaris dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bacaan penggaris dimulai dari garis nol, yang di dalam subbab ketelitian alat ditekankan secara khusus, bukan dari ujung fisik penggaris yang mungkin aus. Subbab ketelitian alat menerapkan pengertian mengukur dengan penggaris itu pada keadaan khasnya sendiri: pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok ukurpenggaris dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk ketelitian alat, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "12 meter ke sentimeter." yang jawabannya 1200 cm. Pemeriksaan balik menutup rangkaian ketelitian alat ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Bima yang tengah mengatur jadwal piket diminta menuntaskan nyatakan 10 meter dalam sentimeter. Cara menyelesaikannya: 10 × 100 = 1000 cm. Latihan lanjutannya berbunyi 12 meter ke sentimeter. Kunci: 1200 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah ketelitian alat dalam bingkai mengukur dengan penggaris; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung membaca skala yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke ketelitian alat dalam rangkaian mengukur dengan penggaris. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat ketelitian alat karena mengabaikan kekhasan pokok ukurpenggaris dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1200 cm terbukti kembali.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan mengukur dengan penggaris.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur dengan penggaris ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penggaris mengukur panjang pendek dengan skala sentimeter dan milimeter, dibaca dari titik nol penggaris. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Catatan pembeda subbab ini: pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14; keadaan tersebut menjadi ciri contoh pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 9 × 100 = 900 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Latihan memakai bilangan lain, antara lain 8 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di halaman sekolah, Putri menjumpai persoalan berikut: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di pasar pagi, Maya menjumpai persoalan berikut: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Ketelitian alat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan lazim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat kesalahan lazim secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak kesalahan lazim di antara subbab-subbab mengukur dengan penggaris beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "6 meter ke sentimeter." sampai memperoleh kunci 600 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada kesalahan lazim wajib dihindari — ukurpenggaris dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam mengukur dengan penggaris, kedudukan kesalahan lazim bertumpu pada pengertian berikut. Penggaris mengukur panjang pendek dengan skala sentimeter dan milimeter, yang di dalam subbab kesalahan lazim ditekankan secara khusus, dibaca dari titik nol penggaris. Wujud nyatanya tampak ketika pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok ukurpenggaris dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama kesalahan lazim.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kesalahan lazim, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "6 meter ke sentimeter." yang jawabannya 600 cm. Pemeriksaan balik menutup rangkaian kesalahan lazim ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sari sedang mengukur keperluan lomba kelas di taman dekat rumah ketika menjumpai persoalan nyatakan 4 meter dalam sentimeter. Ia menanganinya begini: 4 × 100 = 400 cm. Sesudah itu ia berlatih dengan 6 meter ke sentimeter. Kunci: 600 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah kesalahan lazim dalam bingkai mengukur dengan penggaris; kelanjutan berupa mengukur ulang dengan alat lain dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke kesalahan lazim dalam rangkaian mengukur dengan penggaris. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat kesalahan lazim karena mengabaikan kekhasan pokok ukurpenggaris dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 600 cm terbukti kembali.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang dengan alat lain dengan tepat, sebagai bagian dari penguasaan mengukur dengan penggaris.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur dengan penggaris ditinjau khusus lewat mengukur ulang dengan alat lain</li>
-    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penggaris mengukur panjang pendek dengan skala sentimeter dan milimeter, dibaca dari titik nol penggaris. Dalam subbab ini pengertian tersebut difokuskan pada mengukur ulang dengan alat lain: Ilustrasinya, pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, langkah yang dilatih ialah: 8 × 100 = 800 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengukur ulang dengan alat lain; kelanjutannya pada "penerapan Membaca skala pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca skala pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang dengan alat lain ialah mengabaikan kekhasan pokok ukurpenggaris dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Membaca skala pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Membaca skala pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur dengan penggaris ditinjau khusus lewat penerapan Membaca skala pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Membaca skala pada soal sehari-hari, pengertian pokok mengukur dengan penggaris perlu ditegaskan lebih dulu. Bacaan penggaris dimulai dari garis nol, bukan dari ujung fisik penggaris yang mungkin aus. Ilustrasinya, pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14. Catatan pembeda subbab ini: pensil terbaca 14 cm pada penggaris sebab ujungnya berhenti di garis 14; gambaran itu menegaskan sisi penerapan Membaca skala pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Membaca skala pada soal sehari-hari berjalan runtut: diawali 9 × 100 = 900 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Membaca skala pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Mengukur dengan meteran".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengukur ulang dengan alat lain", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengukur dengan meteran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Membaca skala pada soal sehari-hari adalah mengabaikan kekhasan pokok ukurpenggaris dan menyamakannya dengan pokok tetangga. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<p>Bab ini melatih teknik mengukur dengan penggaris, memahami ketelitian $1\text{{ mm}}$, menghindari kesalahan titik nol dan paralaks, serta menerapkannya.</p>
+<details>
+<summary><h3>A. Membaca skala</h3></summary>
+<p><strong>Catatan:</strong> Penggaris standar memuat garis panjang tiap sentimeter dan garis pendek tiap milimeter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca panjang benda pada penggaris dengan menggabungkan skala $\text{cm}$ dan $\text{mm}$.</p>
+<h4>Poin bahasan</h4><ul><li>Angka besar pada penggaris menyatakan sentimeter ($\text{cm}$).</li><li>Sepuluh bagian kecil di antara dua angka adalah milimeter ($\text{mm}$).</li><li>Garis sedang di tengah menunjukkan setengah sentimeter ($0{,}5\text{ cm}$).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pembacaan penggaris dinyatakan sebagai $a + b\times0{,}1\text{ cm}$, dengan $a$ angka $\text{cm}$ utuh dan $b$ banyak strip $\text{mm}$ ($0\le b\le9$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca angka $\text{cm}$ di kiri ujung benda, lalu tambahkan $0{,}1\text{ cm}$ per strip $\text{mm}$.</p><ol><li>Letakkan titik $0$ penggaris tepat di satu ujung benda.</li><li>Amati ujung lainnya pada skala penggaris.</li><li>Jumlahkan nilai $\text{cm}$ utuh dan strip $\text{mm}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ujung pensil sejajar $4$ strip di kanan angka $11\text{ cm}$, maka panjangnya $11{,}4\text{ cm}$. Latihan: penghapus sejajar $7$ strip di kanan angka $3\text{ cm}$; berapa panjangnya dalam $\text{cm}$ dan $\text{mm}$? Jawaban: $3{,}7\text{ cm}$ atau $37\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pembacaan langsung dari titik nol; pengukuran bila titik nol rusak dibahas pada subbab D.</p>
+<h4>Keterkaitan</h4><p>Keterampilan membaca skala pada subbab A dilanjutkan dengan memahami batas ketelitian alat pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menghitung angka pada penggaris dari $1$ alih-alih $0$ menyebabkan hasil ukur selalu kelebihan $1\text{ cm}$.</p>
 </details>
-
+<details>
+<summary><h3>B. Ketelitian alat</h3></summary>
+<p><strong>Catatan:</strong> Setiap alat ukur memiliki batas ketelitian terkecil yang menentukan seberapa rinci angka dapat dilaporkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan tingkat ketelitian penggaris milimeter dan menuliskan hasil ukur sesuai ketelitiannya.</p>
+<h4>Poin bahasan</h4><ul><li>Skala terkecil penggaris sekolah umumnya $1\text{{ mm}}$ ($0{,}1\text{ cm}$).</li><li>Hasil baca dilaporkan hingga persepuluhan sentimeter terdekat.</li><li>Jangan menulis angka di luar kemampuan skala alat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ketelitian (nilai skala terkecil) penggaris standar adalah $1\text{{ mm}}=0{,}1\text{ cm}$, artinya hasil ukur akurat hingga kelipatan $1\text{{ mm}}$ terdekat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bulatkan bacaan penggaris ke garis $1\text{{ mm}}$ ($0{,}1\text{ cm}$) terdekat.</p><ol><li>Amati jarak antargaris terkecil pada penggaris.</li><li>Tentukan garis milimeter paling dekat dengan ujung benda.</li><li>Catat hasil dengan satu angka di belakang koma untuk satuan $\text{cm}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ujung krayon berada tepat di antara $8{,}2\text{ cm}$ dan $8{,}3\text{ cm}$, lebih dekat ke $8{,}3\text{ cm}$, sehingga dicatat $8{,}3\text{ cm}$. Latihan: berapakah nilai skala terkecil penggaris yang membagi $1\text{ cm}$ menjadi $10$ bagian? Jawaban: $1\text{{ mm}}$ ($0{,}1\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas ketidakpastian baku lanjutan atau jangka sorong nonius.</p>
+<h4>Keterkaitan</h4><p>Pemahaman ketelitian $1\text{ mm}$ dipakai saat mengerjakan contoh ukur di subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menulis panjang benda $8{,}247\text{ cm}$ dari penggaris berskala $1\text{{ mm}}$ tidak realistis karena alat tidak mampu membedakan seperseratus sentimeter.</p>
+</details>
+<details>
+<summary><h3>C. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Berbagai posisi benda termasuk pengukuran dari titik bukan nol melatih kecekatan memakai penggaris.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan panjang benda dari berbagai posisi skala pada penggaris.</p>
+<h4>Poin bahasan</h4><ul><li>Jika dimulai dari $0$, panjang langsung terbaca di ujung akhir.</li><li>Jika dimulai dari angka $x_1\neq0$, panjang adalah $x_2-x_1$.</li><li>Selisih ujung selalu memberi panjang sebenarnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk benda yang ujung-ujungnya sejajar dengan tanda $x_1$ dan $x_2$ ($x_2>x_1$), panjang benda ialah $L=x_2-x_1$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L=x_{\text{akhir}}-x_{\text{awal}}$ bila pangkal penggaris tidak berada di $0$.</p><ol><li>Catat posisi ujung kiri benda ($x_1$).</li><li>Catat posisi ujung kanan benda ($x_2$).</li><li>Kurangkan $x_2-x_1$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: paku membentang dari tanda $2{,}0\text{ cm}$ hingga $9{,}5\text{ cm}$, maka panjangnya $9{,}5-2{,}0=7{,}5\text{ cm}$. Latihan: pita membentang dari $3{,}4\text{ cm}$ hingga $12{,}1\text{ cm}$; berapa panjangnya? Jawaban: $8{,}7\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada benda lurus sepanjang penggaris; benda lebih panjang dari penggaris dibahas di Bab 6.</p>
+<h4>Keterkaitan</h4><p>Pengukuran dari titik bukan nol di sini membantu mengenali kesalahan lazim pada subbab D (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Langsung membaca angka $9{,}5\text{ cm}$ tanpa mengurangi titik awal $2{,}0\text{ cm}$ membuat hasil ukur lebih panjang $2\text{ cm}$ dari kenyataan.</p>
+</details>
+<details>
+<summary><h3>D. Kesalahan lazim</h3></summary>
+<p><strong>Catatan:</strong> Kesalahan paralaks dan salah penempatan titik nol menjadi penyebab utama hasil penggaris meleset.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi dan menghindari kesalahan posisi nol, kemiringan penggaris, dan sudut pandang mata.</p>
+<h4>Poin bahasan</h4><ul><li>Ujung penggaris plastik sering memiliki jarak kosong sebelum tanda $0$.</li><li>Penggaris yang miring menghasilkan ukuran lebih panjang dari sebenarnya.</li><li>Mata miring (paralaks) menggeser garis bacaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan paralaks terjadi ketika arah pandang mata tidak tegak lurus terhadap bidang skala penggaris.</p>
+<h4>Rumus &amp; prosedur</h4><p>Posisikan mata $90^\circ$ tepat di atas tanda bacaan dan sejajarkan tepi penggaris dengan sisi benda.</p><ol><li>Pastikan tanda garis $0$ (bukan ujung plastik) menempel di tepi benda.</li><li>Luruskan penggaris sejajar sisi benda.</li><li>Arahkan mata tegak lurus di atas ujung benda saat membaca.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: membaca dari samping kiri membuat jarum pada $5{,}0\text{ cm}$ tampak di $5{,}2\text{ cm}$; menggeser kepala hingga tegak lurus mengembalikan bacaan tepat $5{,}0\text{ cm}$. Latihan: mengapa menempelkan tepi plastik penggaris pada ujung benda sering menghasilkan ukuran terlalu kecil? Jawaban: karena garis $0$ berada agak masuk dari tepi plastik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini fokus pada kesalahan penggunaan penggaris; kesalahan konversi dan satuan dibahas pada Bab 14.</p>
+<h4>Keterkaitan</h4><p>Menghindari kesalahan subbab D diverifikasi melalui pengukuran ulang pada subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menganggap tepi fisik penggaris selalu tepat berada di angka $0$ menyebabkan bagian awal antara tepi dan garis $0$ tidak terhitung.</p>
+</details>
+<details>
+<summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan bacaan penggaris dengan meteran atau penggaris kedua mendeteksi keausan skala atau salah baca.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa keakuratan hasil penggaris dengan mengukur ulang memakai alat pembanding.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan penggaris lain atau meteran pita sebagai pembanding.</li><li>Bandingkan selisih kedua hasil.</li><li>Ambil ukuran yang konsisten bila selisih nol atau $1\text{{ mm}}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dua pengukuran atas benda yang sama dinyatakan konsisten apabila selisihnya tidak melebihi batas ketelitian alat ($|L_1-L_2|\le1\text{{ mm}}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung selisih $|L_1-L_2|$ dalam satuan yang sama.</p><ol><li>Ukur benda dengan penggaris pertama.</li><li>Ukur kembali dengan alat kedua.</li><li>Hitung selisih dan nilai konsistensinya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang kartu diukur $8{,}5\text{ cm}$ dengan penggaris dan $85\text{{ mm}}$ dengan jangka; selisihnya $0\text{{ mm}}$. Latihan: pengukuran pertama $14{,}2\text{ cm}$ dan kedua $14{,}3\text{ cm}$; apakah masih dalam batas ketelitian $1\text{{ mm}}$? Jawaban: ya, karena selisihnya $0{,}1\text{ cm}=1\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada perbandingan dua alat sederhana; analisis statistik data tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Kebiasaan verifikasi ini mendukung ketepatan penyelesaian soal penerapan pada subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membuang hasil yang berselisih $1\text{{ mm}}$ sebagai gagal total keliru karena $1\text{{ mm}}$ adalah batas ketelitian alami penggaris.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan membaca skala pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Membaca skala penggaris sering digunakan dalam membuat kerajinan, menggambar pola, dan memotong bahan kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal sehari-hari berbasis pembacaan skala penggaris.</p>
+<h4>Poin bahasan</h4><ul><li>Baca posisi awal dan akhir pada gambar skala.</li><li>Hitung panjang benda atau sisa bahan.</li><li>Konversikan ke $\text{mm}$ bila diperlukan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Panjang benda atau selisih potongan pada penggaris dihitung dari pembacaan skala akurat sebelum dioperasikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan $L=x_2-x_1$ pada skala, lalu kurangkan dari panjang bahan awal.</p><ol><li>Baca panjang yang ditunjukkan gambar atau deskripsi skala.</li><li>Hitung kebutuhan atau sisa potongan.</li><li>Sertakan satuan $\text{cm}$ atau $\text{mm}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sebatang sedotan membentang dari $0\text{ cm}$ ke $19{,}5\text{ cm}$ lalu dipotong $6{,}8\text{ cm}$; sisanya $19{,}5-6{,}8=12{,}7\text{ cm}$. Latihan: kertas sepanjang $24\text{ cm}$ dipotong mengikuti tanda $0$ hingga $15{,}4\text{ cm}$; berapa panjang sisa kertas? Jawaban: $8{,}6\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Penerapan dibatasi pada benda berdimensi pendek dalam jangkauan penggaris; benda panjang dibahas pada Bab 6.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup Bab 5 dan menyiapkan teknik pengukuran benda lebih panjang dengan meteran di Bab 6 (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Lupa mengurangkan angka posisi awal saat bahan tidak diletakkan di titik $0$ menghasilkan ukuran potongan yang salah.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 6: Mengukur dengan meteran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui benda panjang; Membaca angka; Mencatat hasil; Mengukur ulang dengan alat lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengukur dengan meteran sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Benda panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa benda panjang dengan tepat, sebagai bagian dari penguasaan mengukur dengan meteran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada benda panjang: pengertian pokoknya dalam mengukur dengan meteran</li>
-    <li>Keterampilan menuntaskan "8 meter ke sentimeter." sampai memperoleh kunci 800 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada benda panjang wajib dihindari — ukurmeteran dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada benda panjang ialah ini: Meteran mengukur bentang yang lebih panjang dari penggaris, yang di dalam subbab benda panjang ditekankan secara khusus, misalnya panjang ruangan, dalam meter dan sentimeter. Keadaan yang memperlihatkannya ialah panjang kelas terbaca 8 m pada meteran gulung. Karena itu pembahasan benda panjang tidak dapat ditukar dengan subbab lain dalam mengukur dengan meteran, apalagi bila sampai mengabaikan kekhasan pokok ukurmeteran dan menyamakannya dengan pokok tetangga.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada benda panjang bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "8 meter ke sentimeter.", dan diakhiri pencocokan dengan kunci 800 cm serta pengerjaan balik khas mengukur dengan meteran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sari sedang mengatur jadwal piket di dapur rumah ketika menjumpai persoalan nyatakan 6 meter dalam sentimeter. Ia menanganinya begini: 6 × 100 = 600 cm. Sesudah itu ia berlatih dengan 8 meter ke sentimeter. Kunci: 800 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan benda panjang saja. Begitu pembahasan menyentuh membaca angka, wilayahnya sudah berpindah ke subbab berikutnya dalam mengukur dengan meteran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Membaca skala pada soal sehari-hari, urutan mengukur dengan meteran berlanjut ke benda panjang; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membaca angka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca angka tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan membaca angka terhadap subbab sebelum dan sesudahnya dalam mengukur dengan meteran</li>
-    <li>Keterampilan menuntaskan "10 meter ke sentimeter." sampai memperoleh kunci 1000 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada membaca angka wajib dihindari — ukurmeteran dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Meteran mengukur bentang yang lebih panjang dari penggaris, yang di dalam subbab membaca angka ditekankan secara khusus, misalnya panjang ruangan, dalam meter dan sentimeter. Subbab membaca angka menerapkan pengertian mengukur dengan meteran itu pada keadaan khasnya sendiri: panjang kelas terbaca 8 m pada meteran gulung. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok ukurmeteran dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja membaca angka dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 8 × 100 = 800 cm dijalankan, dan hasilnya diperiksa balik. Latihan "10 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 1000 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bagas beraktivitas mengatur jadwal piket di gudang kecil sekolah dan memperoleh soal nyatakan 8 meter dalam sentimeter. Ia menulis langkahnya dengan teliti: 8 × 100 = 800 cm. Latihan penutup untuknya: 10 meter ke sentimeter. Kunci: 1000 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca angka saja. Begitu pembahasan menyentuh mencatat hasil, wilayahnya sudah berpindah ke subbab berikutnya dalam mengukur dengan meteran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari benda panjang dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca angka sebagai tekanan baru pada mengukur dengan meteran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas membaca angka adalah mengabaikan kekhasan pokok ukurmeteran dan menyamakannya dengan pokok tetangga. Karena itu latihan "10 meter ke sentimeter." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1000 cm melalui cara kedua.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mencatat hasil sebagai bekal menguasai mengukur dengan meteran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur dengan meteran ditinjau khusus lewat mencatat hasil</li>
-    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Meteran yang kendur atau melengkung membuat bacaan lebih panjang dari bentang sebenarnya. Tekanan subbab ini ada pada mencatat hasil: Ilustrasinya, panjang kelas terbaca 8 m pada meteran gulung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mencatat hasil, langkah yang dilatih ialah: 10 × 100 = 1000 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mencatat hasil. Materi "Mengukur ulang dengan alat lain" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membaca angka" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengukur ulang dengan alat lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang dengan alat lain dengan tepat, sebagai bagian dari penguasaan mengukur dengan meteran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur dengan meteran ditinjau khusus lewat mengukur ulang dengan alat lain</li>
-    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengukur ulang dengan alat lain, pengertian pokok mengukur dengan meteran perlu ditegaskan lebih dulu. Meteran mengukur bentang yang lebih panjang dari penggaris, misalnya panjang ruangan, dalam meter dan sentimeter. Ilustrasinya, panjang kelas terbaca 8 m pada meteran gulung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mengukur ulang dengan alat lain dapat dibaca dari contoh: pertama 7 × 100 = 700 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengukur ulang dengan alat lain; kelanjutannya pada "Menulis catatan ukur" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mencatat hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis catatan ukur". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang dengan alat lain karena mengabaikan kekhasan pokok ukurmeteran dan menyamakannya dengan pokok tetangga. Pada pengerjaan 7 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ukur dengan tepat, sebagai bagian dari penguasaan mengukur dengan meteran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengukur dengan meteran dibedah dari sisi menulis catatan ukur</li>
-    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Meteran mengukur bentang yang lebih panjang dari penggaris, misalnya panjang ruangan, dalam meter dan sentimeter. Tekanan subbab ini ada pada menulis catatan ukur: Ilustrasinya, panjang kelas terbaca 8 m pada meteran gulung. Catatan pembeda subbab ini: panjang kelas terbaca 8 m pada meteran gulung; gambaran itu menegaskan sisi menulis catatan ukur yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan ukur mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × 100 = 500 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Andi di lapangan kampung: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis catatan ukur tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan ukur; sambungan materinya diteruskan pada bab berikutnya, "Mengukur benda tidak lurus".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengukur ulang dengan alat lain" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Mengukur benda tidak lurus". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas penggunaan meteran gulung dan meteran pita untuk benda panjang, cara membaca angka gabungan meter dan sentimeter, serta pencatatannya.</p>
+<details>
+<summary><h3>A. Benda panjang</h3></summary>
+<p><strong>Catatan:</strong> Benda yang melebihi $30\text{ cm}$ seperti meja, lemari, dan lebar ruangan diukur lebih tepat memakai meteran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan meteran gulung atau meteran pita untuk mengukur benda yang lebih panjang dari penggaris.</p>
+<h4>Poin bahasan</h4><ul><li>Meteran gulung praktis untuk ukuran $1\text{ m}$ hingga $10\text{ m}$.</li><li>Meteran harus ditarik lurus dan tegang.</li><li>Ujung pengait meteran diletakkan tepat pada tepi benda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Meteran adalah alat ukur panjang fleksibel dengan jangkauan beberapa meter yang memadukan penanda meter ($\text{m}$) dan sentimeter ($\text{cm}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan lintasan meteran lurus sehingga panjang terukur sama dengan jarak terpendek antartitik ujung.</p><ol><li>Kaitkan ujung nol meteran pada satu sisi benda.</li><li>Tarik meteran lurus hingga sisi seberang tanpa kendur.</li><li>Tahan pita agar tidak bergeser sebelum dibaca.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lebar papan tulis diukur dengan meteran gulung menghasilkan $240\text{ cm}=2{,}4\text{ m}$, jauh lebih cepat dan akurat daripada menyambung penggaris $8$ kali. Latihan: mengapa meteran pita harus ditarik lurus saat mengukur lebar kamar? Jawaban: karena meteran yang melengkung atau kendur menghasilkan angka lebih besar daripada jarak sebenarnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas teknik penarikan meteran; cara membaca penanda angka pada pita dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Pengukuran benda panjang melanjutkan Bab 5 menuju pembacaan angka meteran pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membiarkan meteran melengkung di tengah bentangan menyebabkan hasil ukur melebihi panjang sebenarnya.</p>
 </details>
-
+<details>
+<summary><h3>B. Membaca angka</h3></summary>
+<p><strong>Catatan:</strong> Pita meteran biasanya menandai angka kelipatan $10\text{ cm}$ dan menonjolkan penanda setiap $1\text{ m}$ ($100\text{ cm}$).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca penanda meter, puluhan sentimeter, dan satuan sentimeter pada pita meteran.</p>
+<h4>Poin bahasan</h4><ul><li>Angka besar berwarna berbeda biasanya menandai kelipatan $1\text{ m}$ ($100\text{ cm}$).</li><li>Angka kecil di antara tanda meter menunjukkan sisa sentimeter.</li><li>Beberapa meteran memakai tanda $1\text{ m}\;25\text{ cm}$ atau langsung $125\text{ cm}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika meteran melewati $m$ tanda meter penuh dan berhenti di $c$ sentimeter berikutnya, panjangnya $m\text{ m}\;c\text{ cm}=(100m+c)\text{ cm}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jumlahkan bagian meter penuh ($100m\text{ cm}$) dengan sisa sentimeter $c$.</p><ol><li>Temukan tanda meter penuh terakhir sebelum ujung benda.</li><li>Baca angka sentimeter yang tersisa setelah tanda meter tersebut.</li><li>Nyatakan dalam $\text{cm}$ atau desimal $\text{m}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pita melewati tanda $2\text{ m}$ dan berhenti di angka $35\text{ cm}$, maka panjangnya $2\text{ m}\;35\text{ cm}=235\text{ cm}=2{,}35\text{ m}$. Latihan: pita melewati $1\text{ m}$ dan berhenti di $8\text{ cm}$; nyatakan panjangnya dalam $\text{m}$. Jawaban: $1{,}08\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pembacaan meteran $\text{m}/\text{cm}$; meteran berangka inci tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Pembacaan angka dari subbab B harus dicatat secara konsisten pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Membaca tanda $1\text{ m}$ lebih $8\text{ cm}$ sebagai $1{,}8\text{ m}$ keliru karena $8\text{ cm}=0{,}08\text{ m}$, bukan $0{,}8\text{ m}$.</p>
+</details>
+<details>
+<summary><h3>C. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Pencatatan hasil meteran harus menjaga konsistensi satuan agar ukuran panjang dan lebar mudah dijumlah atau dibandingkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencatat hasil pengukuran meteran dalam satu satuan baku yang seragam.</p>
+<h4>Poin bahasan</h4><ul><li>Pilih satu satuan utama, misalnya $\text{cm}$ atau $\text{m}$.</li><li>Sertakan nama bagian benda yang diukur.</li><li>Hindari mencampur penulisan tanpa konversi jelas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan hasil ukur meteran yang baik memuat objek, sisi yang diukur, nilai numerik, dan satuannya dalam format seragam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan seluruh ukuran ke satu satuan (misalnya $\text{m}$ dengan dua angka desimal).</p><ol><li>Tulis nama benda dan dimensi (panjang, lebar, atau tinggi).</li><li>Catat bacaan meteran.</li><li>Samakan satuan semua dimensi benda.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Meja guru: panjang $1{,}40\text{ m}$, lebar $0{,}75\text{ m}$, tinggi $0{,}72\text{ m}$. Latihan: ubah catatan lemari dengan tinggi $185\text{ cm}$ dan lebar $90\text{ cm}$ seluruhnya ke satuan meter. Jawaban: tinggi $1{,}85\text{ m}$, lebar $0{,}90\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pencatatan dimensi benda tunggal; proyek pemetaan ruangan utuh dibahas di Bab 16.</p>
+<h4>Keterkaitan</h4><p>Catatan rapi ini diuji keakuratannya dengan alat pembanding pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mencatat panjang $1{,}4\text{ m}$ dan lebar $75\text{ cm}$ lalu langsung menjumlahkannya menghasilkan kesalahan satuan.</p>
+</details>
+<details>
+<summary><h3>D. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Mengukur ulang hasil meteran gulung dengan meteran kain atau penggaris panjang memastikan pengait ujung meteran tidak longgar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi hasil meteran dengan pengukuran ulang menggunakan alat kedua.</p>
+<h4>Poin bahasan</h4><ul><li>Pengait ujung meteran gulung memang dirancang bergeser sedikit sesuai tebalnya.</li><li>Pengukuran ulang memastikan tidak ada selisih akibat pengait macet.</li><li>Selisih wajar untuk benda panjang ialah beberapa milimeter.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pengukuran ulang benda sepanjang $L$ dikatakan andal bila selisih antara alat pertama dan kedua tetap kecil ($|L_1-L_2|\le0{,}5\text{ cm}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kedua hasil setelah disamakan satuannya.</p><ol><li>Ukur objek dengan meteran pertama.</li><li>Ukur ulang objek dengan meteran kedua.</li><li>Periksa apakah selisihnya kecil dan dapat diterima.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang pintu diukur $204{,}2\text{ cm}$ dengan meteran gulung dan $204{,}0\text{ cm}$ dengan meteran pita; selisih $0{,}2\text{ cm}$ masih wajar. Latihan: lebar karpet terukur $180\text{ cm}$ lalu terukur $1{,}80\text{ m}$ dengan alat lain; apakah konsisten? Jawaban: konsisten penuh ($180\text{ cm}=1{,}80\text{ m}$).</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada benda berdimensi lurus; benda lengkung dibahas pada Bab 7.</p>
+<h4>Keterkaitan</h4><p>Hasil yang terverifikasi di sini dituangkan dalam catatan konversi baku pada subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengukur dari angka $10\text{ cm}$ pada meteran tanpa mengurangi $10\text{ cm}$ dari angka akhir akan langsung terungkap saat diukur ulang.</p>
+</details>
+<details>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan akhir pengukuran meteran merangkum hasil terverifikasi beserta bentuk ekuivalen dalam satuan lain bila dibutuhkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan akhir pengukuran meteran yang terverifikasi dan siap digunakan untuk perhitungan.</p>
+<h4>Poin bahasan</h4><ul><li>Cantumkan hasil terukur dan hasil cek ulang.</li><li>Sertakan konversi satuan bila diperlukan.</li><li>Tulis kesimpulan ukuran akhir.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan akhir memuat panjang terverifikasi $L$ dalam satuan utama dan ekuivalennya, misalnya $2{,}40\text{ m}\;(240\text{ cm})$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Nyatakan $L$ dalam bentuk desimal meter dan sentimeter bulat.</p><ol><li>Ambil hasil ukur yang telah diverifikasi.</li><li>Tulis nilai utama dan padanannya.</li><li>Simpan catatan untuk perhitungan lanjutan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Panjang papan kelas: terukur $240\text{ cm}$ (cek ulang $2{,}40\text{ m}$); ukuran final $2{,}40\text{ m}$. Latihan: lengkapi catatan untuk lebar jendela $125\text{ cm}$ dalam satuan $\text{m}$ dan $\text{cm}$. Jawaban: $1{,}25\text{ m}\;(125\text{ cm})$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 6; pengukuran lintasan lengkung dan keliling dibahas pada Bab 7 dan Bab 8.</p>
+<h4>Keterkaitan</h4><p>Pengukuran lurus dengan meteran pada Bab 6 menjadi dasar mengukur benda tidak lurus memakai tali pada Bab 7 (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menulis $2{,}4\text{ m}$ tanpa mencantumkan satuan di tabel ringkas berisiko dibaca sebagai sentimeter oleh orang lain.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 7: Mengukur benda tidak lurus</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui memakai tali; Menandai titik; Mengukur tali; Mengukur ulang dengan alat lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengukur benda tidak lurus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memakai tali</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memakai tali sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengukur benda tidak lurus dibedah dari sisi memakai tali</li>
-    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memakai tali, pengertian pokok mengukur benda tidak lurus perlu ditegaskan lebih dulu. Benda tidak lurus diukur dengan benang atau meteran lentur yang mengikuti lekuk benda lalu dibentangkan pada penggaris. Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memakai tali mengikuti alur pengerjaan contohnya sendiri: mula-mula 10 × 100 = 1000 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memakai tali. Materi "Menandai titik" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menandai titik". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menandai titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menandai titik dengan tepat, sebagai bagian dari penguasaan mengukur benda tidak lurus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengukur benda tidak lurus dibedah dari sisi menandai titik</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Benang penanda harus diregangkan lurus di atas penggaris sesudah mengikuti lekuk benda. Dalam subbab ini pengertian tersebut difokuskan pada menandai titik: Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Satu gambaran yang hanya dibahas di sini: benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Dari gambaran itu pembaca melihat wujud nyata menandai titik dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menandai titik mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 100 = 600 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari halaman sekolah yang melibatkan Bagas: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Keadaan tambahan ini memperlihatkan bahwa menandai titik bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menandai titik; pokok "Mengukur tali" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memakai tali", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Mengukur tali". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur tali</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur tali dengan tepat, sebagai bagian dari penguasaan mengukur benda tidak lurus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur benda tidak lurus ditinjau khusus lewat mengukur tali</li>
-    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengukur tali, pengertian pokok mengukur benda tidak lurus perlu ditegaskan lebih dulu. Benang penanda harus diregangkan lurus di atas penggaris sesudah mengikuti lekuk benda. Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengukur tali berjalan runtut: diawali 4 × 100 = 400 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengukur tali; kelanjutannya pada "Mengukur ulang dengan alat lain" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menandai titik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengukur ulang dengan alat lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur tali karena mengabaikan kekhasan pokok ukurlentur dan menyamakannya dengan pokok tetangga. Pada pengerjaan 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengukur ulang dengan alat lain sebagai bekal menguasai mengukur benda tidak lurus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengukur benda tidak lurus ditinjau khusus lewat mengukur ulang dengan alat lain</li>
-    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengukur ulang dengan alat lain, pengertian pokok mengukur benda tidak lurus perlu ditegaskan lebih dulu. Benda tidak lurus diukur dengan benang atau meteran lentur yang mengikuti lekuk benda lalu dibentangkan pada penggaris. Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Satu gambaran yang hanya dibahas di sini: benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Dari gambaran itu pembaca melihat wujud nyata mengukur ulang dengan alat lain dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, langkah yang dilatih ialah: 9 × 100 = 900 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Putri di dapur rumah menghadapi keadaan ini: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Keadaan keseharian semacam itu sengaja dipilih agar mengukur ulang dengan alat lain terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari pasar pagi yang melibatkan Sinta: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Keadaan tambahan ini memperlihatkan bahwa mengukur ulang dengan alat lain bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengukur ulang dengan alat lain; kelanjutannya pada "Menulis catatan ukur" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengukur tali" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis catatan ukur". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang dengan alat lain ialah mengabaikan kekhasan pokok ukurlentur dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ukur dengan tepat, sebagai bagian dari penguasaan mengukur benda tidak lurus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengukur benda tidak lurus yang menjadi perhatian di sini ialah menulis catatan ukur</li>
-    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Benda tidak lurus diukur dengan benang atau meteran lentur yang mengikuti lekuk benda lalu dibentangkan pada penggaris. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan ukur: Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis catatan ukur dapat dibaca dari contoh: pertama 8 × 100 = 800 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis catatan ukur; kelanjutannya pada "penerapan Memakai tali pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengukur ulang dengan alat lain" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Memakai tali pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Memakai tali pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Memakai tali pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengukur benda tidak lurus dibedah dari sisi penerapan Memakai tali pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Memakai tali pada soal sehari-hari, pengertian pokok mengukur benda tidak lurus perlu ditegaskan lebih dulu. Benang penanda harus diregangkan lurus di atas penggaris sesudah mengikuti lekuk benda. Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Pembeda nyatanya terletak pada keadaan berikut: benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Keadaan itu dipakai untuk menunjukkan maksud penerapan Memakai tali pada soal sehari-hari secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Memakai tali pada soal sehari-hari berjalan runtut: diawali 9 × 100 = 900 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 5, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Memakai tali pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Memakai tali" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis catatan ukur", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Memakai tali". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Memakai tali pada soal sehari-hari ialah mengabaikan kekhasan pokok ukurlentur dan menyamakannya dengan pokok tetangga. Karena itu hasil pengerjaan 9 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Memakai tali</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Memakai tali dengan tepat, sebagai bagian dari penguasaan mengukur benda tidak lurus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengukur benda tidak lurus yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Memakai tali</li>
-    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Memakai tali, pengertian pokok mengukur benda tidak lurus perlu ditegaskan lebih dulu. Benda tidak lurus diukur dengan benang atau meteran lentur yang mengikuti lekuk benda lalu dibentangkan pada penggaris. Ilustrasinya, benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: benang mengikuti keliling gelas lalu dibentangkan terbaca 24 cm, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Memakai tali mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × 100 = 500 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Angka 4 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari dapur rumah yang melibatkan Bagas: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Memakai tali bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Memakai tali; sambungan materinya diteruskan pada bab berikutnya, "Keliling bangun datar".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Memakai tali pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keliling bangun datar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas teknik mengukur panjang benda melengkung atau berliku dengan bantuan tali dan penggaris atau meteran.</p>
+<details>
+<summary><h3>A. Memakai tali</h3></summary>
+<p><strong>Catatan:</strong> Penggaris kaku tidak dapat mengikuti lekukan benda lengkung, sehingga tali lentur dipakai sebagai perantara.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan tali tidak mulur untuk menjiplak panjang benda yang melengkung.</p>
+<h4>Poin bahasan</h4><ul><li>Pilih tali atau benang yang tidak mudah melar.</li><li>Tempelkan tali tepat mengikuti jalur lengkungan benda.</li><li>Jangan menarik tali terlalu kencang atau terlalu kendur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Panjang garis lengkung $L_{\text{lengkung}}$ diukur secara tidak langsung dengan menyamakan panjang tali lentur yang ditempelkan di sepanjang lengkungan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tempelkan tali mengikuti lintasan, lalu ukur panjang bentangan tali lurus: $L_{\text{lengkung}}\approx L_{\text{tali}}$.</p><ol><li>Siapkan tali tak mulur yang lebih panjang dari lengkungan.</li><li>Letakkan ujung tali di titik awal lengkungan.</li><li>Susuri seluruh lengkungan dengan tali menempel rapat.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengukur keliling gelas bundar, lilitkan benang katun rapat mengelilingi bibir gelas tanpa celah. Latihan: mengapa karet gelang tidak cocok dipakai sebagai tali ukur? Jawaban: karena karet gelang dapat melar sehingga panjangnya berubah saat diluruskan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pemilihan dan penempelan tali; penandaan titik ujung dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Penempelan tali ini dilanjutkan dengan penandaan titik batas pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Memakai benang wol yang melar membuat panjang saat diluruskan tidak lagi sama dengan panjang lengkungan.</p>
 </details>
-
+<details>
+<summary><h3>B. Menandai titik</h3></summary>
+<p><strong>Catatan:</strong> Penandaan titik awal dan titik akhir pada tali memastikan bagian tali yang diukur tepat sepanjang lengkungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menandai titik pertemuan atau titik ujung pada tali secara akurat.</p>
+<h4>Poin bahasan</h4><ul><li>Tandai titik awal jika tidak memakai ujung tali.</li><li>Beri tanda spidol halus atau jepitan tepat di titik akhir.</li><li>Pada benda tertutup seperti lingkaran, tandai titik temu lilitan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika titik awal tali di $T_1$ dan titik akhir di $T_2$, panjang yang diukur ialah jarak sepanjang tali di antara $T_1$ dan $T_2$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Beri tanda tipis pada tali tepat sejajar batas akhir lengkungan.</p><ol><li>Tahan posisi tali agar tidak bergeser.</li><li>Tandai titik temu atau ujung akhir dengan spidol halus.</li><li>Angkat tali dengan hati-hati.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: saat melilitkan pita kertas di sekeliling botol, beri garis pensil tepat di tempat ujung awal bertemu bagian pita. Latihan: apa akibatnya jika tanda spidol terlalu tebal $4\text{{ mm}}$ pada benda kecil? Jawaban: pembacaan menjadi kurang teliti hingga $\pm2\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penandaan titik pada tali; pengukuran panjang tali lurus dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Tanda pada tali dari subbab B menjadi batas ukur saat tali diluruskan pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Memegang titik batas hanya dengan jari tanpa menandainya sering bergeser ketika tali dilepas dari benda.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur tali</h3></summary>
+<p><strong>Catatan:</strong> Setelah dilepas dari benda, tali direntangkan lurus di samping penggaris atau meteran untuk membaca panjangnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Meluruskan tali bertanda di atas penggaris atau meteran untuk memperoleh nilai panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Bentangkan tali lurus di atas permukaan datar.</li><li>Sejajarkan titik awal tali tepat di tanda $0$ alat ukur.</li><li>Baca skala pada titik tanda akhir tali.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Panjang lintasan lengkung sama dengan jarak antara tanda awal dan tanda akhir pada tali setelah dibentangkan lurus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur jarak $T_1$ ke $T_2$ pada skala penggaris atau meteran dalam $\text{cm}$ atau $\text{mm}$.</p><ol><li>Letakkan tali di sebelah penggaris atau meteran.</li><li>Tahan tali agar lurus namun tidak ditarik melar.</li><li>Baca posisi tanda akhir pada skala.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: benang penjiplak keliling cangkir direntangkan dari $0\text{ cm}$ hingga $23{,}5\text{ cm}$, jadi keliling cangkir $23{,}5\text{ cm}$. Latihan: tali penjiplak jalur berkelok membentang dari $2{,}0\text{ cm}$ hingga $17{,}6\text{ cm}$ pada penggaris; berapa panjang jalurnya? Jawaban: $15{,}6\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Pengukuran tali dibatasi pada alat ukur lurus $\text{cm}/\text{mm}$; rumus keliling lingkaran $\pi d$ tidak dibahas di sini.</p>
+<h4>Keterkaitan</h4><p>Hasil ukur tali dari subbab C diverifikasi ulang pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menarik tali terlalu kuat saat membentangkannya di atas penggaris menambah panjang semu jika tali agak elastis.</p>
+</details>
+<details>
+<summary><h3>D. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Mengulang penjiplakan tali atau memakai meteran pita fleksibel mengonfirmasi ketepatan ukur benda lengkung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa hasil pengukuran lengkung dengan mengulang memakai meteran pita atau tali kedua.</p>
+<h4>Poin bahasan</h4><ul><li>Meteran pita kain dapat langsung melingkari benda silinder.</li><li>Bandingkan bacaan tali dengan bacaan meteran pita.</li><li>Selisih kecil wajar pada permukaan lengkung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika panjang tali $L_{\text{tali}}$ dan bacaan meteran pita $L_{\text{pita}}$ memenuhi $|L_{\text{tali}}-L_{\text{pita}}|\le0{,}3\text{ cm}$, pengukuran dinyatakan konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan dua kali pengukuran lalu bandingkan selisihnya.</p><ol><li>Ukur lengkungan menggunakan tali dan penggaris.</li><li>Ukur ulang lengkungan yang sama menggunakan meteran pita.</li><li>Bandingkan kedua angka.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: keliling pot terukur $31{,}4\text{ cm}$ dengan tali dan $31{,}5\text{ cm}$ dengan meteran pita; selisih $0{,}1\text{ cm}$ sangat konsisten. Latihan: jika pengukuran tali memberi $28{,}0\text{ cm}$ dan meteran pita memberi $29{,}8\text{ cm}$, apa yang perlu dilakukan? Jawaban: ukur ulang karena selisih $1{,}8\text{ cm}$ terlalu besar (kemungkinan tali meleset atau kendur).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada verifikasi benda lengkung sederhana; analisis kesalahan sistematis dibahas pada Bab 14.</p>
+<h4>Keterkaitan</h4><p>Hasil terverifikasi dari subbab D dicatat pada subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Langsung mengambil hasil pertama pada benda lengkung tanpa cek ulang sering meloloskan kesalahan tali yang miring.</p>
+</details>
+<details>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan ukur benda tidak lurus perlu menyebut metode tali yang digunakan beserta hasil akhirnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan pengukuran benda melengkung secara jelas dan lengkap.</p>
+<h4>Poin bahasan</h4><ul><li>Catat nama benda dan bagian yang diukur.</li><li>Sebutkan alat bantu tali dan alat baca.</li><li>Tulis hasil dalam satuan baku.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan pengukuran tak langsung mencantumkan objek, metode (tali + penggaris/meteran), serta nilai panjang terverifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format catatan: Objek (bagian) | Metode | Panjang terverifikasi.</p><ol><li>Tulis nama benda dan sisi lengkungnya.</li><li>Cantumkan hasil pertama dan cek ulang.</li><li>Simpulkan ukuran yang dipakai.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Keliling stoples kaca (tali katun + penggaris): $26{,}4\text{ cm}$ (cek meteran pita: $26{,}5\text{ cm}$). Latihan: buat catatan ukur untuk panjang lengkungan pegangan tas yang terukur $34{,}2\text{ cm}$ dengan benang dan penggaris. Jawaban: Panjang pegangan tas (metode tali + penggaris): $34{,}2\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada satu objek lengkung; tabel data proyek ruangan dibahas pada Bab 16 dan Bab 17.</p>
+<h4>Keterkaitan</h4><p>Catatan ini mendukung pemecahan soal sehari-hari benda lengkung pada subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Tidak mencatat bahwa ukuran diperoleh memakai tali menyulitkan pembaca memahami mengapa ketelitiannya sedikit berbeda dari garis lurus.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan memakai tali pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Pengukuran lengkung berguna saat membuat pita hias, mengukur lingkar pohon, atau merancang jalur berkelok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan persoalan praktis menggunakan hasil pengukuran benda tidak lurus.</p>
+<h4>Poin bahasan</h4><ul><li>Ukur keliling atau panjang lengkung sebelum memotong bahan.</li><li>Tambahkan panjang sambungan bila bahan perlu diikat.</li><li>Samakan satuan sebelum menghitung kebutuhan total.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kebutuhan bahan untuk melingkari $n$ benda identik ialah $n\times L_{\text{keliling}}$, ditambah cadangan simpul jika ada.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung total bahan $L_{\text{total}}=n\times L_{\text{keliling}}+L_{\text{simpul}}$.</p><ol><li>Tentukan panjang satu keliling dari metode tali.</li><li>Kalikan dengan jumlah benda atau lilitan.</li><li>Tambahkan panjang simpul bila diminta soal.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: keliling satu pot bunga $42\text{ cm}$ akan dililit pita masing-masing $1$ putaran tanpa simpul; untuk $5$ pot dibutuhkan $5\times42=210\text{ cm}=2{,}1\text{ m}$ pita. Latihan: lingkar batang pohon $65\text{ cm}$ diikat tali dengan tambahan $15\text{ cm}$ untuk simpul; berapa panjang tali yang dibutuhkan? Jawaban: $80\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Penerapan dibatasi pada kelipatan keliling dan tambahan simpul; rumus keliling poligon dibahas pada Bab 8.</p>
+<h4>Keterkaitan</h4><p>Hasil penerapan pada subbab F diaudit langkahnya pada subbab G (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Lupa menambahkan panjang cadangan simpul saat memotong pita membuat pita tidak dapat diikat.</p>
+</details>
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang memakai tali</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan kerja mengukur lengkungan menilai apakah metode tali sesuai dan perhitungannya logis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengaudit langkah pengukuran benda tidak lurus serta hitungan panjang totalnya.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa apakah tali ditempelkan rapat mengikuti seluruh lengkungan.</li><li>Cek konversi satuan pada hasil ukur tali.</li><li>Uji apakah keliling lebih besar daripada garis tengah benda.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk benda bundar atau lonjong tertutup, panjang keliling selalu lebih besar daripada garis tengah terlebarnya ($K>d$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil keliling dengan garis tengah ($K>d$) dan periksa kembali perkalian kebutuhan bahan.</p><ol><li>Periksa metode penjiplakan tali yang dijelaskan.</li><li>Bandingkan keliling dengan lebar benda.</li><li>Hitung ulang perkalian dan konversi satuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa mengukur tutup toples berdiameter $10\text{ cm}$ dan memperoleh keliling $9{,}5\text{ cm}$; audit menunjukkan hasil mustahil karena keliling harus lebih besar daripada $10\text{ cm}$ (sekitar $31{,}4\text{ cm}$). Latihan: siswa butuh $4$ lilitan keliling $35\text{ cm}$ dan menulis total $120\text{ cm}$; temukan kesalahannya. Jawaban: $4\times35=140\text{ cm}$, bukan $120\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 7; perhitungan keliling bangun datar beraturan dibahas pada Bab 8.</p>
+<h4>Keterkaitan</h4><p>Pengalaman mengukur keliling benda lengkung di Bab 7 menjadi jembatan menuju rumus keliling bangun datar di Bab 8 (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menerima hasil keliling yang lebih kecil daripada diameter benda menunjukkan kurangnya pemeriksaan kewajaran.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 8: Keliling bangun datar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui persegi; Persegi panjang; Bangun gabungan; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keliling bangun datar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat persegi secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keliling bangun datar dibedah dari sisi persegi</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 11 cm" sampai memperoleh kunci 44 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami persegi, pengertian pokok keliling bangun datar perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi keliling agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud persegi secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk persegi, langkah yang dilatih ialah: 2×(11 + 4) = 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 11 cm × 4 cm; berapa kelilingnya? Pengerjaan: 2×(11 + 4) = 30 cm. Latihan: persegi bersisi 11 cm. Kunci: 44 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal. Di perpustakaan kecil, Joko menjumpai persoalan berikut: persegi panjang 7 cm × 7 cm; berapa kelilingnya? Pengerjaan: 2×(7 + 7) = 28 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada persegi; pokok "Persegi panjang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Persegi panjang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Persegi panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup persegi panjang sebagai bekal menguasai keliling bangun datar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keliling bangun datar dibedah dari sisi persegi panjang</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 10 cm" sampai memperoleh kunci 40 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi keliling agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada persegi panjang: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri persegi panjang pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri persegi panjang pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk persegi panjang, langkah yang dilatih ialah: 2×(10 + 4) = 28 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 10 cm × 4 cm; berapa kelilingnya? Pengerjaan: 2×(10 + 4) = 28 cm. Latihan: persegi bersisi 10 cm. Kunci: 40 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 2, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Joko di lapangan kampung: persegi panjang 8 cm × 6 cm; berapa kelilingnya? Pengerjaan: 2×(8 + 6) = 28 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang persegi panjang tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Rudi di pasar pagi: persegi panjang 6 cm × 4 cm; berapa kelilingnya? Pengerjaan: 2×(6 + 4) = 20 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang persegi panjang tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada persegi panjang; pokok "Bangun gabungan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Persegi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Bangun gabungan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada persegi panjang ialah mengalikan dua sisi dan menyebutnya keliling, tertukar dengan luas. Obatnya, pengerjaan 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bangun gabungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat bangun gabungan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok keliling bangun datar ditinjau khusus lewat bangun gabungan</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 10 cm" sampai memperoleh kunci 40 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keliling bangun datar adalah jumlah seluruh panjang sisinya, dinyatakan dalam satuan panjang. Pada subbab ini tekanan diberikan pada bangun gabungan: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri bangun gabungan pada bab ini. Catatan pembeda subbab ini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi bangun gabungan yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk bangun gabungan, langkah yang dilatih ialah: 2×(10 + 7) = 34 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 10 cm × 7 cm; berapa kelilingnya? Pengerjaan: 2×(10 + 7) = 34 cm. Latihan: persegi bersisi 10 cm. Kunci: 40 cm. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Putri: persegi panjang 8 cm × 5 cm; berapa kelilingnya? Pengerjaan: 2×(8 + 5) = 26 cm. Keadaan tambahan ini memperlihatkan bahwa bangun gabungan bekerja juga di luar soal bersimbol. Satu lagi keadaan dari warung ibu yang melibatkan Lala: persegi panjang 6 cm × 5 cm; berapa kelilingnya? Pengerjaan: 2×(6 + 5) = 22 cm. Keadaan tambahan ini memperlihatkan bahwa bangun gabungan bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada bangun gabungan; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Persegi panjang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai keliling bangun datar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak contoh di antara subbab-subbab keliling bangun datar beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "persegi bersisi 11 cm." sampai memperoleh kunci 44 cm</li>
-    <li>Kewaspadaan terhadap mengalikan dua sisi — kekeliruan yang pada contoh wajib dihindari — dan menyebutnya keliling, tertukar dengan luas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keliling bangun datar adalah jarak sekali mengelilingi tepi bangun itu. Pada persegi panjang, keliling dihitung dari dua pasang sisi yang berhadapan, bukan dari luas daerah di dalamnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlahkan panjang dan lebar, kalikan dua untuk keliling persegi panjang; untuk persegi kalikan sisinya dengan empat. Satuan keliling tetap satuan panjang, bukan satuan persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kebun kecil 12 m kali 8 m dipagari sekali keliling; berapa panjang pagar? Pengerjaan: 12 tambah 8 adalah 20, dikali 2 menjadi 40 m. Latihan: keliling persegi sisi 9 m. Kunci: 36 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada keliling bangun datar berhenti sebelum pokok mengukur ulang dengan alat lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung bangun gabungan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian keliling bangun datar. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengukur ulang dengan alat lain sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada mengukur ulang dengan alat lain: pengertian pokoknya dalam keliling bangun datar</li>
-    <li>Keterampilan menuntaskan "persegi bersisi 11 cm." sampai memperoleh kunci 44 cm</li>
-    <li>Kewaspadaan terhadap mengalikan dua sisi — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — dan menyebutnya keliling, tertukar dengan luas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengukur ulang dengan alat lain ialah ini: Keliling bangun datar adalah jumlah seluruh panjang sisinya, yang di dalam subbab mengukur ulang dengan alat lain ditekankan secara khusus, dinyatakan dalam satuan panjang. Keadaan yang memperlihatkannya ialah dalam mengukur ulang dengan alat lain, besaran pada keliling bangun datar dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan mengukur ulang dengan alat lain tidak dapat ditukar dengan subbab lain dalam keliling bangun datar, apalagi bila sampai mengalikan dua sisi dan menyebutnya keliling, tertukar dengan luas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "persegi bersisi 11 cm." yang jawabannya 44 cm. Pemeriksaan balik menutup rangkaian mengukur ulang dengan alat lain ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Andi yang tengah mengukur keperluan lomba kelas diminta menuntaskan persegi panjang 11 cm × 8 cm; berapa kelilingnya? Cara menyelesaikannya: 2×(11 + 8) = 38 cm. Latihan lanjutannya berbunyi persegi bersisi 11 cm. Kunci: 44 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang dengan alat lain dalam bingkai keliling bangun datar; kelanjutan berupa penerapan Persegi pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengukur ulang dengan alat lain dalam rangkaian keliling bangun datar. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang dengan alat lain karena mengalikan dua sisi dan menyebutnya keliling, tertukar dengan luas. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 44 cm terbukti kembali.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Persegi pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Persegi pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan keliling bangun datar.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama keliling bangun datar dibedah dari sisi penerapan Persegi pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 7 cm" sampai memperoleh kunci 28 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi keliling agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada penerapan Persegi pada soal sehari-hari: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Persegi pada soal sehari-hari berjalan runtut: diawali 2×(7 + 4) = 22 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 7 cm × 4 cm; berapa kelilingnya? Pengerjaan: 2×(7 + 4) = 22 cm. Latihan: persegi bersisi 7 cm. Kunci: 28 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Persegi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Panjang sambungan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengukur ulang dengan alat lain" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Panjang sambungan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Persegi pada soal sehari-hari adalah mengalikan dua sisi dan menyebutnya keliling, tertukar dengan luas. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas perhitungan keliling persegi, persegi panjang, dan bangun gabungan dari sisi-sisi yang diukur.</p>
+<details>
+<summary><h3>A. Persegi</h3></summary>
+<p><strong>Catatan:</strong> Persegi memiliki empat sisi sama panjang sehingga kelilingnya empat kali panjang satu sisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung keliling persegi dari panjang sisinya atau mencari sisi dari kelilingnya.</p>
+<h4>Poin bahasan</h4><ul><li>Keempat sisi persegi sama panjang.</li><li>Keliling persegi adalah jumlah keempat sisinya.</li><li>Jika keliling diketahui, sisi diperoleh dengan membagi $4$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk persegi bersisi $s$, kelilingnya $K=4\times s$, dan kebalikannya $s=K\div4$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $K=4s$ dengan menyertakan satuan panjang yang sama dengan sisi $s$.</p><ol><li>Identifikasi panjang sisi $s$.</li><li>Kalikan $s$ dengan $4$.</li><li>Tulis satuan panjang pada hasil keliling.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ubin persegi bersisi $30\text{ cm}$ memiliki keliling $4\times30=120\text{ cm}$. Latihan: kebun persegi memiliki keliling $48\text{ m}$; berapa panjang tiap sisinya? Jawaban: $48\div4=12\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada keliling persegi; luas persegi berada di luar cakupan buku panjang ini.</p>
+<h4>Keterkaitan</h4><p>Konsep menjumlahkan sisi pada persegi berlanjut ke persegi panjang pada subbab B (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menghitung keliling persegi dengan rumus $s\times s$ mencampuradukkan keliling dengan luas.</p>
 </details>
-
+<details>
+<summary><h3>B. Persegi panjang</h3></summary>
+<p><strong>Catatan:</strong> Persegi panjang memiliki dua pasang sisi berhadapan yang sama panjang: panjang ($p$) dan lebar ($l$).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung keliling persegi panjang menggunakan panjang dan lebarnya.</p>
+<h4>Poin bahasan</h4><ul><li>Ada dua sisi panjang dan dua sisi lebar.</li><li>Kelilingnya $p+l+p+l=2\times(p+l)$.</li><li>Samakan satuan $p$ dan $l$ sebelum dijumlahkan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk persegi panjang dengan panjang $p$ dan lebar $l$ dalam satuan yang sama, kelilingnya $K=2\times(p+l)=2p+2l$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jumlahkan $p+l$ terlebih dahulu, lalu kalikan hasilnya dengan $2$.</p><ol><li>Pastikan $p$ dan $l$ bersatuan sama.</li><li>Hitung $p+l$.</li><li>Kalikan hasil penjumlahan dengan $2$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: buku gambar berukuran $p=32\text{ cm}$ dan $l=24\text{ cm}$ berkeliling $2\times(32+24)=2\times56=112\text{ cm}$. Latihan: lapangan berukuran $p=28\text{ m}$ dan $l=15\text{ m}$; berapa kelilingnya? Jawaban: $2\times(28+15)=86\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada persegi panjang tunggal; bangun gabungan berbentuk huruf L atau T dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Penggunaan dua pasang sisi ini menjadi bekal memecah sisi luar bangun gabungan pada subbab C (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menghitung $2\times p+l$ tanpa tanda kurung melupakan satu sisi lebar sehingga kelilingnya kurang.</p>
+</details>
+<details>
+<summary><h3>C. Bangun gabungan</h3></summary>
+<p><strong>Catatan:</strong> Keliling bangun gabungan hanya menjumlahkan sisi-sisi bagian luar, tidak termasuk garis batas di dalam bangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan keliling bangun datar gabungan dengan menelusuri seluruh tepi luarnya.</p>
+<h4>Poin bahasan</h4><ul><li>Telusuri tepi luar bangun secara berurutan.</li><li>Cari panjang sisi yang belum tertulis dari sisi sejajar.</li><li>Jangan ikut menjumlahkan garis sekatan di dalam bangun.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keliling bangun gabungan $K_{\text{gabungan}}$ adalah jumlah panjang seluruh ruas garis yang membentuk batas terluar bangun.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $K=\sum s_{\text{luar}}$ setelah melengkapi sisi-sisi luar yang belum diketahui.</p><ol><li>Tandai semua sisi terluar secara memutar agar tidak ada yang terlewat atau ganda.</li><li>Tentukan panjang sisi kosong memakai selisih sisi sejajar.</li><li>Jumlahkan seluruh sisi terluar.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bangun huruf L tersusun dari tepi luar berurutan $10\text{ cm}, 8\text{ cm}, 4\text{ cm}, 5\text{ cm}, 6\text{ cm}, 3\text{ cm}$; kelilingnya $10+8+4+5+6+3=36\text{ cm}$. Latihan: persegi $6\text{ cm}$ ditempel berimpit penuh dengan persegi $6\text{ cm}$ di salah satu sisinya membentuk persegi panjang $12\text{ cm}\times6\text{ cm}$; berapa keliling gabungannya? Jawaban: $36\text{ cm}$ (bukan $24+24=48\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Bangun gabungan dibatasi pada gabungan persegi dan persegi panjang bersudut siku-siku.</p>
+<h4>Keterkaitan</h4><p>Penjumlahan tepi luar pada subbab C diterapkan dalam soal hitungan bervariasi pada subbab D (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan keliling dua bangun terpisah tanpa mengurangi $2$ kali sisi yang berimpit membuat hasil keliling terlalu besar.</p>
+</details>
+<details>
+<summary><h3>D. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Latihan mencari sisi tak diketahui dari keliling dan membandingkan keliling bangun melatih keluwesan aljabar sederhana.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan variasi soal keliling persegi, persegi panjang, dan bangun gabungan.</p>
+<h4>Poin bahasan</h4><ul><li>Mencari lebar bila keliling dan panjang diketahui: $l=(K\div2)-p$.</li><li>Pastikan satuan keliling dan sisi sama.</li><li>Periksa ulang dengan menjumlahkan semua sisi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dari $K=2(p+l)$, setengah keliling adalah $p+l=K\div2$, sehingga $l=(K\div2)-p$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bagi keliling dengan $2$ untuk mendapatkan $p+l$, lalu kurangkan panjang $p$.</p><ol><li>Ubah satuan bila berbeda.</li><li>Hitung setengah keliling $K\div2$.</li><li>Kurangkan sisi yang diketahui dan cek ulang.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bingkai persegi panjang berkeliling $90\text{ cm}$ dan panjangnya $28\text{ cm}$; setengah keliling $45\text{ cm}$, jadi lebarnya $45-28=17\text{ cm}$. Latihan: keliling persegi panjang $1\text{ m}$ dan lebarnya $18\text{ cm}$; berapa panjangnya dalam $\text{cm}$? Jawaban: $(100\div2)-18=32\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada contoh hitungan keliling tanpa pengukuran fisik langsung.</p>
+<h4>Keterkaitan</h4><p>Hasil hitungan keliling diuji langsung dengan pengukuran benda nyata pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengurangi langsung $K-p$ tanpa membagi $K$ dengan $2$ memberi hasil lebih besar dari setengah keliling.</p>
+</details>
+<details>
+<summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Mengukur keliling bingkai atau meja menggunakan tali lalu membandingkannya dengan rumus $2(p+l)$ memadukan metode praktis dan teoritis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi keliling hasil rumus dengan pengukuran keliling secara langsung memakai tali atau meteran.</p>
+<h4>Poin bahasan</h4><ul><li>Ukur panjang dan lebar lalu hitung dengan rumus.</li><li>Lilitkan tali atau meteran pita di sepanjang tepi luar.</li><li>Bandingkan kedua nilai keliling.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Nilai keliling rumus $K_{\text{rumus}}=2(p+l)$ harus cocok dengan panjang tali pengeliling $K_{\text{tali}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kesesuaian dengan menghitung selisih $|K_{\text{rumus}}-K_{\text{tali}}|$.</p><ol><li>Ukur sisi-sisi bangun dan hitung keliling dengan rumus.</li><li>Ukur tepi luar bangun secara langsung memakai meteran pita.</li><li>Cocokkan kedua hasil.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ubin $20\text{ cm}\times30\text{ cm}$ berumus $K=2(20+30)=100\text{ cm}$; lilitan pita di tepinya memberi $100\text{ cm}$. Latihan: meja $120\text{ cm}\times60\text{ cm}$ dililit tali sepanjang $359\text{ cm}$; apakah sesuai dengan rumus keliling? Jawaban: sesuai, rumus memberi $360\text{ cm}$ dengan selisih $1\text{ cm}$ dari panjang $360\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada bangun datar bertepi lurus.</p>
+<h4>Keterkaitan</h4><p>Pengujian langsung ini memperkuat ketepatan penyelesaian soal pagar dan bingkai di subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Lupa memperhitungkan sudut yang sedikit melengkung saat melilitkan tali dapat membuat $K_{\text{tali}}$ sedikit lebih kecil.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan persegi pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Pemasangan pagar kebun, pita bingkai foto, dan lis papan tulis merupakan penerapan nyata keliling bangun datar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal kontekstual mengenai keliling pagar, bingkai, atau lintasan lari.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan apakah soal meminta satu kali keliling atau beberapa putaran.</li><li>Kurangkan lebar pintu bila pagar menyisakan celah masuk.</li><li>Hitung biaya atau bahan berdasarkan keliling terpakai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika kebun berkeliling $K$ dipagari dengan celah gerbang selebar $g$, panjang pagar yang dibutuhkan adalah $K-g$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{bahan}}=n\times K - g$ sesuai jumlah putaran $n$ dan celah $g$.</p><ol><li>Hitung keliling bangun terlebih dahulu.</li><li>Kalikan jumlah putaran atau kurangkan celah pintu.</li><li>Nyatakan hasil dalam satuan yang diminta soal.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: taman persegi bersisi $15\text{ m}$ dipagari sekelilingnya kecuali pintu gerbang $3\text{ m}$; panjang pagarnya $4\times15-3=57\text{ m}$. Latihan: Adi berlari $3$ putaran mengelilingi lapangan persegi $25\text{ m}$; berapa meter jarak larinya? Jawaban: $3\times(4\times25)=300\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 8; penyambungan potongan bahan secara umum dibahas pada Bab 9.</p>
+<h4>Keterkaitan</h4><p>Penjumlahan sisi keliling pada Bab 8 menjadi bekal menghitung panjang sambungan pada Bab 9 (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Tidak mengurangkan lebar gerbang pada soal pagar atau lupa mengalikan jumlah putaran pada soal lari menyebabkan jawaban keliru.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 9: Panjang sambungan</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyambung potongan; Contoh; Mengukur ulang dengan alat lain; Menulis catatan ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan panjang sambungan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menyambung potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyambung potongan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok panjang sambungan ditinjau khusus lewat menyambung potongan</li>
-    <li>Keterampilan menyelesaikan soal "tali 2 m dan 3 m bertumpuk 10 cm" sampai memperoleh kunci 490 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Panjang sambungan dua benda adalah jumlah panjang keduanya dikurangi bagian yang bertumpuk bila ada. Dalam subbab ini pengertian tersebut difokuskan pada menyambung potongan: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menyambung potongan yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata menyambung potongan dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyambung potongan mengikuti alur pengerjaan contohnya sendiri: mula-mula (8 + 4) × 100 = 1200 cm, dikurangi 20 menjadi 1180 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tali 8 m disambung tali 4 m dengan tumpukan 20 cm; berapa panjang sambungannya? Pengerjaan: (8 + 4) × 100 = 1200 cm, dikurangi 20 menjadi 1180 cm. Latihan: tali 2 m dan 3 m bertumpuk 10 cm. Kunci: 490 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 8, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Sinta di pasar pagi menghadapi keadaan ini: tali 5 m disambung tali 6 m dengan tumpukan 20 cm; berapa panjang sambungannya? Pengerjaan: (5 + 6) × 100 = 1100 cm, dikurangi 20 menjadi 1080 cm. Keadaan keseharian semacam itu sengaja dipilih agar menyambung potongan terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyambung potongan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai panjang sambungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian panjang sambungan sebagaimana dipakai khusus oleh contoh</li>
-    <li>Keterampilan menuntaskan "tali 2 m dan 3 m bertumpuk 10 cm." dalam konteks panjang sambungan sampai memperoleh kunci 490 cm</li>
-    <li>Kewaspadaan terhadap menjumlahkan dua panjang — kekeliruan yang pada contoh wajib dihindari — tanpa mengurangi tumpukan sambungannya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Panjang sambungan dua benda adalah jumlah panjang keduanya dikurangi bagian yang bertumpuk bila ada. Subbab contoh menerapkan pengertian panjang sambungan itu pada keadaan khasnya sendiri: dalam contoh, besaran pada panjang sambungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menjumlahkan dua panjang tanpa mengurangi tumpukan sambungannya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada panjang sambungan, pengerjaan contoh mengikuti alur contohnya sendiri: (6 + 3) × 100 = 900 cm, dikurangi 20 menjadi 880 cm; sesudah itu latihan "tali 2 m dan 3 m bertumpuk 10 cm." dikerjakan dan dicocokkan dengan kunci 490 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tuti sedang mengukur keperluan lomba kelas di teras rumah tetangga ketika menjumpai persoalan tali 6 m disambung tali 3 m dengan tumpukan 20 cm; berapa panjang sambungannya? Ia menanganinya begini: (6 + 3) × 100 = 900 cm, dikurangi 20 menjadi 880 cm. Kedudukan contoh di sini ialah jembatan: sesudah contoh panjang sambungan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan tali 2 m dan 3 m bertumpuk 10 cm. Kunci: 490 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada panjang sambungan berhenti sebelum pokok mengukur ulang dengan alat lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada panjang sambungan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyambung potongan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian panjang sambungan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang dengan alat lain dengan tepat, sebagai bagian dari penguasaan panjang sambungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan mengukur ulang dengan alat lain dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "tali 2 m dan 3 m bertumpuk 10 cm." dalam konteks panjang sambungan sampai memperoleh kunci 490 cm</li>
-    <li>Kewaspadaan terhadap menjumlahkan dua panjang — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — tanpa mengurangi tumpukan sambungannya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam panjang sambungan, kedudukan mengukur ulang dengan alat lain bertumpu pada pengertian berikut. Bagian yang bertumpuk pada sambungan terhitung dua kali bila tidak dikurangkan. Wujud nyatanya tampak ketika dalam mengukur ulang dengan alat lain, besaran pada panjang sambungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menjumlahkan dua panjang tanpa mengurangi tumpukan sambungannya harus dicegah sejak langkah pertama mengukur ulang dengan alat lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja mengukur ulang dengan alat lain pada panjang sambungan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah (2 + 4) × 100 = 600 cm, dikurangi 20 menjadi 580 cm dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rudi beraktivitas mengatur jadwal piket di dapur rumah dan memperoleh soal tali 2 m disambung tali 4 m dengan tumpukan 20 cm; berapa panjang sambungannya? Ia menulis langkahnya dengan teliti: (2 + 4) × 100 = 600 cm, dikurangi 20 menjadi 580 cm. Mengukur ulang dalam mengukur ulang dengan alat lain bukan mengulang asal-asalan: alat dinolkan kembali dan posisi benda diatur ulang sebelum bacaan kedua diambil. Latihan penutup untuknya: tali 2 m dan 3 m bertumpuk 10 cm. Kunci: 490 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengukur ulang dengan alat lain saja. Begitu pembahasan menyentuh menulis catatan ukur, wilayahnya sudah berpindah ke subbab berikutnya dalam panjang sambungan. Penanda batasnya pada panjang sambungan ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang dengan alat lain ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan panjang sambungan berlanjut ke mengukur ulang dengan alat lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang dengan alat lain karena menjumlahkan dua panjang tanpa mengurangi tumpukan sambungannya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 490 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ukur dengan tepat, sebagai bagian dari penguasaan panjang sambungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian panjang sambungan sebagaimana dipakai khusus oleh menulis catatan ukur</li>
-    <li>Keterampilan menuntaskan "tali 2 m dan 3 m bertumpuk 10 cm." sampai memperoleh kunci 490 cm</li>
-    <li>Kewaspadaan terhadap menjumlahkan dua panjang — kekeliruan yang pada menulis catatan ukur wajib dihindari — tanpa mengurangi tumpukan sambungannya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan ukur ialah ini: Bagian yang bertumpuk pada sambungan terhitung dua kali bila tidak dikurangkan. Keadaan yang memperlihatkannya ialah dalam menulis catatan ukur, besaran pada panjang sambungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan ukur tidak dapat ditukar dengan subbab lain dalam panjang sambungan, apalagi bila sampai menjumlahkan dua panjang tanpa mengurangi tumpukan sambungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ukur, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "tali 2 m dan 3 m bertumpuk 10 cm." yang jawabannya 490 cm. Pemeriksaan balik menutup rangkaian menulis catatan ukur ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang mengukur keperluan lomba kelas di kios fotokopi ketika menjumpai persoalan tali 6 m disambung tali 3 m dengan tumpukan 20 cm; berapa panjang sambungannya? Ia menanganinya begini: (6 + 3) × 100 = 900 cm, dikurangi 20 menjadi 880 cm. Sesudah itu ia berlatih dengan tali 2 m dan 3 m bertumpuk 10 cm. Kunci: 490 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ukur dalam bingkai panjang sambungan; kelanjutan berupa ukuran lain yang setara dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang dengan alat lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan ukur dalam rangkaian panjang sambungan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ukuran lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu ukuran lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan ukuran lain yang setara dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "tali 2 m dan 3 m bertumpuk 10 cm." dalam konteks panjang sambungan sampai memperoleh kunci 490 cm</li>
-    <li>Kewaspadaan terhadap menjumlahkan dua panjang — kekeliruan yang pada ukuran lain yang setara wajib dihindari — tanpa mengurangi tumpukan sambungannya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada ukuran lain yang setara ialah ini: Panjang sambungan dua benda adalah jumlah panjang keduanya dikurangi bagian yang bertumpuk bila ada. Keadaan yang memperlihatkannya ialah dalam ukuran lain yang setara, besaran pada panjang sambungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan ukuran lain yang setara tidak dapat ditukar dengan subbab lain dalam panjang sambungan, apalagi bila sampai menjumlahkan dua panjang tanpa mengurangi tumpukan sambungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada panjang sambungan, pengerjaan ukuran lain yang setara mengikuti alur contohnya sendiri: (2 + 2) × 100 = 400 cm, dikurangi 20 menjadi 380 cm; sesudah itu latihan "tali 2 m dan 3 m bertumpuk 10 cm." dikerjakan dan dicocokkan dengan kunci 490 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang mengatur jadwal piket di pasar pagi ketika menjumpai persoalan tali 2 m disambung tali 2 m dengan tumpukan 20 cm; berapa panjang sambungannya? Ia menanganinya begini: (2 + 2) × 100 = 400 cm, dikurangi 20 menjadi 380 cm. Bentuk setara pada ukuran lain yang setara memperlihatkan jawaban panjang sambungan yang sama dalam satuan berbeda, dan pembaca memilih bentuk yang paling mudah dibaca. Sesudah itu ia berlatih dengan tali 2 m dan 3 m bertumpuk 10 cm. Kunci: 490 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah ukuran lain yang setara dalam bingkai panjang sambungan; kelanjutan berupa membandingkan dua ukuran dibiarkan untuk subbab sesudahnya. Penanda batasnya pada panjang sambungan ialah besaran, satuan, dan alat yang menjadi ciri subbab ukuran lain yang setara ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan ukur, urutan panjang sambungan berlanjut ke ukuran lain yang setara; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<p>Bab ini membahas cara menghitung panjang total dari beberapa potongan yang disambung, baik ujung-ke-ujung maupun dengan bagian tumpang tindih.</p>
+<details>
+<summary><h3>A. Menyambung potongan</h3></summary>
+<p><strong>Catatan:</strong> Menyambung dua atau lebih potongan tanpa tumpang tindih menjumlahkan panjangnya, sedangkan sambungan bertumpuk mengurangi panjang total.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung panjang total potongan yang disambung ujung-ke-ujung maupun yang bertumpang tindih.</p>
+<h4>Poin bahasan</h4><ul><li>Sambungan ujung-ke-ujung: $L_{\text{total}}=L_1+L_2$.</li><li>Sambungan bertumpuk (overlap) sepanjang $t$: $L_{\text{total}}=L_1+L_2-t$.</li><li>Untuk $n$ potongan dengan $n-1$ sambungan bertumpuk $t$, kurangkan $(n-1)t$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $n$ potongan disambung berurutan dengan masing-masing sambungan bertumpang tindih sepanjang $t$, maka panjang totalnya $L_{\text{total}}=\sum_{i=1}^{n}L_i - (n-1)t$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Samakan satuan seluruh potongan dan tumpang tindih, lalu kurangkan total bagian bertumpuk.</p><ol><li>Samakan satuan semua potongan dan panjang tumpang tindih.</li><li>Jumlahkan panjang semua potongan.</li><li>Kurangkan $(n-1)\times t$ jika terdapat bagian bertumpuk.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua bilah kayu sepanjang $80\text{ cm}$ dan $65\text{ cm}$ disambung dengan tumpang tindih $5\text{ cm}$; panjang gabungannya $80+65-5=140\text{ cm}$. Latihan: tiga pita masing-masing $50\text{ cm}$ disambung ujung-ke-ujung tanpa bertumpuk; berapa panjang totalnya? Jawaban: $150\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada sambungan garis lurus; sudut sambungan atau las tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Prinsip penjumlahan dan pengurangan bagian tumpang tindih ini dilatih pada variasi soal subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan langsung $80+65=145\text{ cm}$ tanpa mengurangi bagian bertumpuk $5\text{ cm}$ membuat panjang sambungan berlebih.</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Contoh dengan tiga atau empat potongan dan satuan campuran melatih ketelitian menghitung banyak titik sambungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal sambungan bertumpuk dan sambungan multi-potongan dengan satuan campuran.</p>
+<h4>Poin bahasan</h4><ul><li>Banyak titik sambungan pada $n$ potong berderet adalah $n-1$.</li><li>Ubah satuan $\text{mm}$ atau $\text{m}$ ke $\text{cm}$ sebelum menghitung.</li><li>Periksa banyak sambungan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk $3$ batang yang disambung berderet, terdapat $3-1=2$ titik sambungan; untuk $4$ batang terdapat $3$ titik sambungan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{total}}=nL - (n-1)t$ untuk $n$ batang sama panjang $L$.</p><ol><li>Tentukan jumlah potongan $n$ dan jumlah sambungan $n-1$.</li><li>Samakan satuan $L$ dan $t$.</li><li>Hitung $nL-(n-1)t$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tiga batang pipa sepanjang masing-masing $1{,}2\text{ m}$ ($120\text{ cm}$) disambung berderet dengan dua sambungan masing-masing masuk $4\text{ cm}$; panjang total $3(120)-2(4)=360-8=352\text{ cm}=3{,}52\text{ m}$. Latihan: empat potong kertas sepanjang $25\text{ cm}$ dilem berderet dengan tumpang tindih $2\text{ cm}$ di tiap sambungan; berapa panjang seluruhnya? Jawaban: $4(25)-3(2)=94\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada sambungan lurus sejajar.</p>
+<h4>Keterkaitan</h4><p>Hasil hitungan sambungan pada subbab B diuji silang dengan pengukuran fisik pada subbab C (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Mengurangi $n\times t$ (menganggap ada $4$ sambungan untuk $4$ potong kertas) keliru karena $4$ potong hanya punya $3$ sambungan.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Setelah potongan disambung, panjang sebenarnya dapat langsung diukur dengan meteran untuk menguji hitungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi panjang hasil sambungan secara langsung dengan meteran.</p>
+<h4>Poin bahasan</h4><ul><li>Ukur benda utuh setelah disambung dari ujung ke ujung.</li><li>Bandingkan dengan hasil hitung $L_{\text{hitung}}$.</li><li>Selisih menunjukkan tumpang tindih meleset dari rencana.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika panjang terukur $L_{\text{ukur}}$ cocok dengan $L_{\text{hitung}}=\sum L_i-(n-1)t$, maka sambungan tepat sesuai ukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan $L_{\text{ukur}}$ terhadap $L_{\text{hitung}}$ dalam satuan yang sama.</p><ol><li>Rangkai dan rekatkan potongan sesuai ukuran tumpang tindih.</li><li>Ukur panjang total dari ujung paling kiri ke paling kanan memakai meteran.</li><li>Bandingkan dengan hasil hitungan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua tali $60\text{ cm}$ dan $40\text{ cm}$ diikat memakai $6\text{ cm}$ untuk simpul; hitungan memberi $94\text{ cm}$ dan meteran membaca $94\text{ cm}$. Latihan: hasil hitung sambungan $210\text{ cm}$, tetapi hasil ukur meteran $206\text{ cm}$; kemungkinan apa yang terjadi? Jawaban: bagian tumpang tindih masuk lebih dalam sekitar $4\text{ cm}$ daripada rencana.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada sambungan lurus.</p>
+<h4>Keterkaitan</h4><p>Hasil verifikasi dari subbab C dirangkum ke dalam catatan ukur subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengukur potongan sebelum disambung saja tanpa mengecek hasil akhirnya dapat melewatkan panjang tali yang terserap simpul.</p>
+</details>
+<details>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan sambungan perlu menulis panjang tiap potongan, panjang tumpang tindih, dan panjang bersih akhirnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan ukuran sambungan yang memuat komponen awal dan hasil bersih.</p>
+<h4>Poin bahasan</h4><ul><li>Tulis panjang masing-masing potongan.</li><li>Catat banyak sambungan dan ukuran tumpang tindih.</li><li>Tuliskan panjang total bersih beserta satuannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan sambungan mencakup daftar potongan, panjang tumpang tindih $t$, dan panjang bersih $L_{\text{bersih}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format catatan: Potongan ($n$) - Tumpang tindih ($(n-1)t$) = Panjang bersih.</p><ol><li>Catat panjang semua potongan dalam satu satuan.</li><li>Hitung total tumpang tindih.</li><li>Tulis panjang bersih dan konversinya bila perlu.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $2$ papan ($150\text{ cm} + 120\text{ cm}$), tumpang tindih $1\times10\text{ cm} \rightarrow L_{\text{bersih}}=260\text{ cm}=2{,}60\text{ m}$. Latihan: susun catatan untuk $3$ pita $40\text{ cm}$ dengan $2$ sambungan masing-masing $3\text{ cm}$. Jawaban: $3\times40\text{ cm}-2\times3\text{ cm}=114\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada satu rangkaian sambungan.</p>
+<h4>Keterkaitan</h4><p>Catatan ini mempermudah pengubahan ke satuan setara pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mencatat panjang bersih tanpa keterangan panjang tumpang tindih menyulitkan bila bahan harus dibongkar dan dipotong ulang.</p>
+</details>
+<details>
+<summary><h3>E. Ukuran lain yang setara</h3></summary>
+<p><strong>Catatan:</strong> Panjang sambungan sering dinyatakan dalam meter pada proyek bangunan, tetapi diukur dalam sentimeter saat memotong.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatakan panjang total sambungan dalam berbagai satuan metrik yang setara.</p>
+<h4>Poin bahasan</h4><ul><li>Hasil dalam $\text{cm}$ dapat diubah ke $\text{m}$ atau $\text{mm}$.</li><li>Gunakan pembagian atau perkalian $10^k$.</li><li>Pilih satuan paling ringkas untuk laporan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sebuah panjang sambungan bersih $L$ dalam $\text{cm}$ setara dengan $L\div100\text{ m}$ dan $10L\text{{ mm}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan hasil bersih ke satuan yang diminta laporan.</p><ol><li>Ambil panjang bersih dalam satuan awal.</li><li>Tentukan satuan setara yang dibutuhkan.</li><li>Lakukan konversi pangkat sepuluh dan cek nilainya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang sambungan pagar $485\text{ cm}$ setara dengan $4{,}85\text{ m}$ atau $4.850\text{{ mm}}$. Latihan: panjang sambungan kabel $3{,}45\text{ m}$; nyatakan dalam $\text{cm}$ dan $\text{mm}$. Jawaban: $345\text{ cm}$ atau $3.450\text{{ mm}}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 9; perbandingan selisih dua ukuran panjang dibahas pada Bab 10.</p>
+<h4>Keterkaitan</h4><p>Penguasaan penjumlahan panjang sambungan di Bab 9 berlanjut ke pengurangan selisih panjang pada Bab 10 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengubah $485\text{ cm}$ menjadi $48{,}5\text{ m}$ salah karena pembagian $100$ menggeser koma dua tempat ke kiri.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 10: Selisih panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membandingkan dua ukuran; Contoh; Mengukur ulang dengan alat lain; Menulis catatan ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membandingkan dua ukuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua ukuran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti selisih panjang yang menjadi perhatian di sini ialah membandingkan dua ukuran</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 55 cm menjadi sentimeter" sampai memperoleh kunci 855 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Selisih panjang adalah panjang yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Tekanan subbab ini ada pada membandingkan dua ukuran: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas membandingkan dua ukuran tampak ketika pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan dua ukuran mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 m = 700 cm; sesudah itu jumlahkan dengan 50 cm menjadi 750 cm; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 50 cm menjadi sentimeter seluruhnya. Pengerjaan: 7 m = 700 cm; jumlahkan dengan 50 cm menjadi 750 cm. Latihan: ubah 8 m 55 cm menjadi sentimeter. Kunci: 855 cm. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Maya di kelas seusai pelajaran: ubah 4 m 60 cm menjadi sentimeter seluruhnya. Pengerjaan: 4 m = 400 cm; jumlahkan dengan 60 cm menjadi 460 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membandingkan dua ukuran tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas membandingkan dua ukuran; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua ukuran ialah mengurangkan dua panjang yang satuannya belum disamakan. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam selisih panjang</li>
-    <li>Keterampilan menuntaskan "ubah 8 m 75 cm menjadi sentimeter." sampai memperoleh kunci 875 cm</li>
-    <li>Kewaspadaan terhadap mengurangkan dua panjang — kekeliruan yang pada contoh wajib dihindari — yang satuannya belum disamakan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih panjang adalah sisa panjang benda yang lebih panjang sesudah diambil sepanjang benda yang lebih pendek. Kedua panjang wajib satu satuan sebelum dikurangkan, jika tidak selisihnya tidak mempunyai arti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Samakan satuan kedua panjang, kurangkan yang lebih besar dengan yang lebih kecil, lalu tuliskan selisih beserta satuannya. Pemeriksaan: selisih ditambah panjang yang pendek harus kembali menjadi panjang yang besar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tali pertama 3 m dan tali kedua 175 cm; berapa selisihnya? Pengerjaan: 3 m adalah 300 cm, dikurangi 175 menjadi 125 cm. Latihan: 2 m melawan 150 cm. Kunci: 50 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai selisih panjang; kelanjutan berupa mengukur ulang dengan alat lain dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah membandingkan dua ukuran, urutan selisih panjang berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengukur ulang dengan alat lain secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan mengukur ulang dengan alat lain terhadap subbab sebelum dan sesudahnya dalam selisih panjang</li>
-    <li>Keterampilan menuntaskan "ubah 6 m 25 cm menjadi sentimeter." sampai memperoleh kunci 625 cm</li>
-    <li>Kewaspadaan terhadap mengurangkan dua panjang — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — yang satuannya belum disamakan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam selisih panjang, kedudukan mengukur ulang dengan alat lain bertumpu pada pengertian berikut. Selisih panjang adalah panjang yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Wujud nyatanya tampak ketika dalam mengukur ulang dengan alat lain, besaran pada selisih panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa mengurangkan dua panjang yang satuannya belum disamakan harus dicegah sejak langkah pertama mengukur ulang dengan alat lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 6 m 25 cm menjadi sentimeter." yang jawabannya 625 cm. Pemeriksaan balik menutup rangkaian mengukur ulang dengan alat lain ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Tuti di pasar pagi selagi mengatur jadwal piket menghadapi ubah 5 m 20 cm menjadi sentimeter seluruhnya. Penyelesaiannya berjalan sebagai berikut: 5 m = 500 cm; Langkah tersebut memang inti mengukur ulang dengan alat lain di dalam selisih panjang, jadi Tuti tidak melompatinya. jumlahkan dengan 20 cm menjadi 520 cm. Soal sejajar untuk latihan ialah ubah 6 m 25 cm menjadi sentimeter. Kunci: 625 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang dengan alat lain dalam bingkai selisih panjang; kelanjutan berupa menulis catatan ukur dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang dengan alat lain sebagai tekanan baru pada selisih panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang dengan alat lain karena mengurangkan dua panjang yang satuannya belum disamakan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 625 cm terbukti kembali.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ukur dengan tepat, sebagai bagian dari penguasaan selisih panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menulis catatan ukur di antara subbab-subbab selisih panjang beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 10 m 55 cm menjadi sentimeter." sampai memperoleh kunci 1055 cm</li>
-    <li>Kewaspadaan terhadap mengurangkan dua panjang — kekeliruan yang pada menulis catatan ukur wajib dihindari — yang satuannya belum disamakan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menulis catatan ukur menerapkan pengertian selisih panjang itu pada keadaan khasnya sendiri: dalam menulis catatan ukur, besaran pada selisih panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan mengurangkan dua panjang yang satuannya belum disamakan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menulis catatan ukur dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 9 m = 900 cm; pada titik ini tuti menegaskan kembali maksud menulis catatan ukur sebelum melangkah, sebab di situlah letak tekanan subbab ini dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 10 m 55 cm menjadi sentimeter." menjadi bukti penguasaan karena kuncinya 1055 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Tuti di lapangan kampung selagi menyiapkan laporan kelompok menghadapi ubah 9 m 50 cm menjadi sentimeter seluruhnya. Penyelesaiannya berjalan sebagai berikut: 9 m = 900 cm; Pada titik ini Tuti menegaskan kembali maksud menulis catatan ukur sebelum melangkah, sebab di situlah letak tekanan subbab ini. jumlahkan dengan 50 cm menjadi 950 cm. Soal sejajar untuk latihan ialah ubah 10 m 55 cm menjadi sentimeter. Kunci: 1055 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan ukur dalam bingkai selisih panjang; kelanjutan berupa ukuran lain yang setara dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang dengan alat lain, urutan selisih panjang berlanjut ke menulis catatan ukur; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ukuran lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat ukuran lain yang setara secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama selisih panjang dibedah dari sisi ukuran lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 65 cm menjadi sentimeter" sampai memperoleh kunci 565 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada ukuran lain yang setara: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk ukuran lain yang setara, langkah yang dilatih ialah: 4 m = 400 cm; dilanjutkan jumlahkan dengan 60 cm menjadi 460 cm; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 60 cm menjadi sentimeter seluruhnya. Pengerjaan: 4 m = 400 cm; jumlahkan dengan 60 cm menjadi 460 cm. Latihan: ubah 5 m 65 cm menjadi sentimeter. Kunci: 565 cm. Angka 4 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas ukuran lain yang setara; kelanjutannya pada "penerapan Membandingkan dua ukuran pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan ukur" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membandingkan dua ukuran pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Membandingkan dua ukuran pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Membandingkan dua ukuran pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok selisih panjang ditinjau khusus lewat penerapan Membandingkan dua ukuran pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 4 m 35 cm menjadi sentimeter" sampai memperoleh kunci 435 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Membandingkan dua ukuran pada soal sehari-hari, pengertian pokok selisih panjang perlu ditegaskan lebih dulu. Selisih panjang adalah panjang yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata penerapan Membandingkan dua ukuran pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Membandingkan dua ukuran pada soal sehari-hari dapat dibaca dari contoh: pertama 3 m = 300 cm; berikutnya jumlahkan dengan 30 cm menjadi 330 cm; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 3 m 30 cm menjadi sentimeter seluruhnya. Pengerjaan: 3 m = 300 cm; jumlahkan dengan 30 cm menjadi 330 cm. Latihan: ubah 4 m 35 cm menjadi sentimeter. Kunci: 435 cm. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Membandingkan dua ukuran pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Ukuran lain yang setara", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Membandingkan dua ukuran pada soal sehari-hari ialah mengurangkan dua panjang yang satuannya belum disamakan. Karena itu hasil pengerjaan 3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran sebagai bekal menguasai selisih panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok selisih panjang ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 85 cm menjadi sentimeter" sampai memperoleh kunci 685 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran, pengertian pokok selisih panjang perlu ditegaskan lebih dulu. Selisih panjang adalah panjang yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran tampak ketika pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran dapat dibaca dari contoh: pertama 5 m = 500 cm; berikutnya jumlahkan dengan 80 cm menjadi 580 cm; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 80 cm menjadi sentimeter seluruhnya. Pengerjaan: 5 m = 500 cm; jumlahkan dengan 80 cm menjadi 580 cm. Latihan: ubah 6 m 85 cm menjadi sentimeter. Kunci: 685 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran; sambungan materinya diteruskan pada bab berikutnya, "Jarak pada peta".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Membandingkan dua ukuran pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Jarak pada peta". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran ialah mengurangkan dua panjang yang satuannya belum disamakan. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas perbandingan dua ukuran panjang untuk mencari selisihnya setelah menyamakan satuan.</p>
+<details>
+<summary><h3>A. Membandingkan dua ukuran</h3></summary>
+<p><strong>Catatan:</strong> Dua panjang hanya dapat dibandingkan dan dikurangkan secara langsung bila satuannya sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan dua ukuran panjang dan menentukan mana yang lebih panjang beserta selisihnya.</p>
+<h4>Poin bahasan</h4><ul><li>Samakan satuan kedua ukuran terlebih dahulu.</li><li>Kurangkan ukuran lebih kecil dari ukuran lebih besar.</li><li>Nyatakan selisih beserta satuannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Selisih panjang antara $L_1$ dan $L_2$ (dalam satuan sama) ialah $\Delta L=|L_1-L_2|$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah $L_1$ dan $L_2$ ke satuan yang sama, lalu hitung $\Delta L=L_{\text{besar}}-L_{\text{kecil}}$.</p><ol><li>Baca kedua nilai panjang beserta satuannya.</li><li>Konversikan salah satu atau keduanya ke satuan sama.</li><li>Hitung selisih dengan pengurangan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pita biru $1{,}8\text{ m}$ ($180\text{ cm}$) dan pita merah $145\text{ cm}$; selisihnya $180-145=35\text{ cm}$. Latihan: bandingkan $250\text{ mm}$ dengan $32\text{ cm}$, berapa selisihnya dalam $\text{cm}$? Jawaban: $32-25=7\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada selisih dua ukuran tunggal; selisih jarak rute dibahas pada Bab 12.</p>
+<h4>Keterkaitan</h4><p>Penyamaan satuan sebelum pengurangan di sini menjadi dasar variasi contoh subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengurangkan $145-1{,}8=143{,}2$ tanpa menyamakan satuan menghasilkan selisih yang tidak bermakna.</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Beragam contoh dengan angka desimal dan bilangan campuran memperkuat ketelitian pengurangan panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung selisih panjang pada soal bersatuan campuran $\text{m}-\text{cm}$ dan $\text{cm}-\text{mm}$.</p>
+<h4>Poin bahasan</h4><ul><li>Ubah satuan campuran ke satu satuan kecil agar mudah dikurang.</li><li>Periksa peminjaman angka desimal saat mengurang.</li><li>Tulis selisih lengkap dengan satuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ukuran campuran $m\text{ m}\;c\text{ cm}$ diubah menjadi $(100m+c)\text{ cm}$ sebelum dikurangkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan setiap ukuran campuran ke satuan terkecil, lalu kurangkan.</p><ol><li>Ubah ukuran campuran ke satuan sama.</li><li>Susun pengurangan secara bersusun atau desimal.</li><li>Catat selisih dan periksa dengan penjumlahan balik.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: selisih tinggi dua pintu $2\text{ m}\;15\text{ cm}$ dan $1\text{ m}\;88\text{ cm}$ adalah $215-188=27\text{ cm}$. Latihan: hitung selisih antara $4\text{ m}\;5\text{ cm}$ dan $3{,}4\text{ m}$ dalam $\text{cm}$. Jawaban: $405-340=65\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada contoh perhitungan selisih; pengecekan fisik dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Hasil hitungan selisih diuji secara langsung pada benda nyata di subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengubah $4\text{ m}\;5\text{ cm}$ menjadi $450\text{ cm}$ keliru karena $5\text{ cm}$ hanya menambah $5$, bukan $50$, sehingga benar $405\text{ cm}$.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Menjajarkan dua benda dan mengukur bagian lebihnya langsung dengan penggaris atau meteran mengonfirmasi hasil pengurangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi selisih dua panjang dengan pengukuran langsung selisih ujungnya.</p>
+<h4>Poin bahasan</h4><ul><li>Sejajarkan pangkal kedua benda di titik yang sama.</li><li>Ukur jarak antara ujung benda pendek dan ujung benda panjang.</li><li>Bandingkan hasil ukur selisih dengan hasil pengurangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika dua batang disejajarkan pangkalnya, jarak antarujung lainnya secara langsung mengukur $\Delta L=L_1-L_2$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur $\Delta L$ secara langsung lalu cocokkan dengan $L_{\text{panjang}}-L_{\text{pendek}}$.</p><ol><li>Sejajarkan kedua benda pada ujung awal.</li><li>Ukur selisih ujung akhirnya memakai penggaris atau meteran.</li><li>Bandingkan dengan hasil hitungan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua penggaris kayu $100\text{ cm}$ dan $72\text{ cm}$ disejajarkan pangkalnya; sisa ujungnya terukur $28\text{ cm}$, cocok dengan $100-72=28\text{ cm}$. Latihan: selisih hitungan $45\text{ cm}$, namun saat disejajarkan selisihnya $42\text{ cm}$; apa yang perlu dicek? Jawaban: periksa apakah kedua pangkal benar-benar sejajar dan cek ulang panjang masing-masing benda.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada benda lurus yang dapat disejajarkan.</p>
+<h4>Keterkaitan</h4><p>Hasil terverifikasi di sini didokumentasikan pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Tidak menyejajarkan pangkal kedua benda saat mengukur selisih langsung membuat bacaan meleset.</p>
+</details>
+<details>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan selisih perlu memuat kedua ukuran awal beserta nilai selisihnya agar pembaca tahu mana yang lebih panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menuliskan catatan perbandingan dan selisih panjang secara jelas dan sistematis.</p>
+<h4>Poin bahasan</h4><ul><li>Sebutkan kedua objek dan ukurannya dalam satuan sama.</li><li>Tulis selisih dan nyatakan objek mana yang lebih panjang.</li><li>Sertakan hasil cek balik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan selisih baku memuat $L_A$, $L_B$, dan pernyataan pembanding $\Delta L=L_A-L_B$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format: Objek A ($L_A$) vs Objek B ($L_B$) $\rightarrow$ Selisih $\Delta L$.</p><ol><li>Catat ukuran kedua benda dalam satuan seragam.</li><li>Tuliskan operasi pengurangan.</li><li>Rumuskan kalimat perbandingan yang jelas.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Papan A ($240\text{ cm}$) vs Papan B ($195\text{ cm}$); papan A lebih panjang $45\text{ cm}$. Latihan: catat perbandingan tali $3{,}2\text{ m}$ dan $275\text{ cm}$. Jawaban: Tali 1 ($320\text{ cm}$) lebih panjang $45\text{ cm}$ daripada Tali 2 ($275\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada perbandingan dua objek.</p>
+<h4>Keterkaitan</h4><p>Catatan ini dapat dinyatakan dalam satuan lain yang setara pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menulis 'selisih $45\text{ cm}$' tanpa menyebut benda mana yang lebih panjang membuat catatan kurang informatif.</p>
+</details>
+<details>
+<summary><h3>E. Ukuran lain yang setara</h3></summary>
+<p><strong>Catatan:</strong> Selisih dalam sentimeter sering perlu dilaporkan dalam meter atau milimeter sesuai kebutuhan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah hasil selisih panjang ke satuan metrik lain yang setara.</p>
+<h4>Poin bahasan</h4><ul><li>Terapkan perkalian atau pembagian $10^k$ pada nilai selisih.</li><li>Gunakan $\text{mm}$ untuk selisih sangat kecil.</li><li>Gunakan $\text{m}$ atau $\text{km}$ untuk selisih besar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Nilai selisih $\Delta L$ bersifat tetap meski dinyatakan dalam satuan berbeda, misalnya $35\text{ cm}=0{,}35\text{ m}=350\text{ mm}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan $\Delta L$ ke satuan tujuan memakai $10^k$.</p><ol><li>Ambil nilai selisih terverifikasi.</li><li>Tentukan satuan setara yang diminta.</li><li>Lakukan konversi dan cek kewajarannya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: selisih tinggi $18\text{ cm}$ setara dengan $180\text{ mm}$ atau $0{,}18\text{ m}$. Latihan: selisih jarak lari $1{,}25\text{ km}$; nyatakan dalam meter. Jawaban: $1.250\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada konversi hasil selisih; soal cerita kontekstual dibahas pada subbab F.</p>
+<h4>Keterkaitan</h4><p>Keterampilan konversi selisih membantu menyelesaikan soal sehari-hari pada subbab F (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengubah $18\text{ cm}$ menjadi $1{,}8\text{ m}$ salah karena pembagian $100$ menghasilkan $0{,}18\text{ m}$.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan membandingkan dua ukuran pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan tinggi pintu dengan lemari atau selisih jarak tempuh dua siswa menentukan apakah suatu benda muat atau siapa lebih jauh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal sehari-hari yang meminta perbandingan atau selisih dua panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Identifikasi batas ruang dan ukuran benda.</li><li>Samakan satuan sebelum membandingkan.</li><li>Tafsirkan selisih sebagai sisa ruang atau kekurangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika ruang tersedia $L_{\text{ruang}}$ dan benda berukuran $L_{\text{benda}}$, sisa ruang adalah $L_{\text{ruang}}-L_{\text{benda}}$ (muat bila $\ge0$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{ruang}}-L_{\text{benda}}$ dalam satuan yang sama.</p><ol><li>Samakan satuan ukuran ruang dan benda.</li><li>Hitung selisihnya.</li><li>Simpulkan apakah muat atau kurang berapa.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: celah dinding selebar $1{,}2\text{ m}$ ($120\text{ cm}$) hendak diisi rak selebar $95\text{ cm}$; rak muat dengan sisa ruang $25\text{ cm}$. Latihan: tinggi mobil boks $2{,}45\text{ m}$ melewati portal setinggi $230\text{ cm}$; apakah lolos dan berapa selisihnya? Jawaban: tidak lolos, mobil lebih tinggi $15\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Penerapan dibatasi pada perbandingan langsung tanpa skala peta.</p>
+<h4>Keterkaitan</h4><p>Pekerjaan pada subbab F akan diperiksa kesesuaian satuannya pada subbab G (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Melupakan konversi satuan saat mengecek portal $230\text{ cm}$ dan mobil $2{,}45\text{ m}$ dapat berujung kesimpulan keliru.</p>
+</details>
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang membandingkan dua ukuran</h3></summary>
+<p><strong>Catatan:</strong> Audit jawaban selisih menguji apakah satuan sudah disamakan, pengurangan benar, dan simpulan menjawab pertanyaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa dan memperbaiki kekeliruan pada pekerjaan perbandingan dua ukuran panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Cek apakah kedua ukuran sudah bersatuan sama sebelum dikurang.</li><li>Uji hasil selisih dengan penjumlahan balik: $L_{\text{kecil}}+\Delta L=L_{\text{besar}}$.</li><li>Pastikan satuan pada jawaban akhir benar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pengurangan benar jika dan hanya jika $L_{\text{kecil}}+\Delta L=L_{\text{besar}}$ dalam satuan yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan uji jumlah balik dan periksa konversi satuan.</p><ol><li>Periksa konversi satuan pada langkah awal.</li><li>Jumlahkan ukuran kecil dengan selisih untuk menguji hasil.</li><li>Perbaiki langkah yang meleset.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa menulis selisih $3\text{ m}$ dan $85\text{ cm}$ adalah $82\text{ cm}$; audit menunjukkan $3\text{ m}=300\text{ cm}$, sehingga selisih benar $300-85=215\text{ cm}$. Latihan: siswa mendapat selisih $1{,}5\text{ m}$ dan $90\text{ cm}$ sebesar $0{,}75\text{ m}$; cek dengan penjumlahan balik dan koreksi. Jawaban: $0{,}90+0{,}75=1{,}65\neq1{,}50$; selisih benar $0{,}60\text{ m}$ ($60\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 10; perbandingan berskala pada peta dibahas pada Bab 11.</p>
+<h4>Keterkaitan</h4><p>Kemampuan membandingkan dua ukuran pada Bab 10 menyiapkan pemahaman perbandingan jarak peta dan jarak nyata di Bab 11 (Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio).</p>
+<h4>Kesalahan umum</h4><p>Tidak melakukan penjumlahan balik membuat kesalahan pinjam angka desimal lolos tanpa terdeteksi.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 11: Jarak pada peta</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui memakai skala; Contoh; Mengukur ulang dengan alat lain; Menulis catatan ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak pada peta sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memakai skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memakai skala tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jarak pada peta dibedah dari sisi memakai skala</li>
-    <li>Keterampilan menyelesaikan soal "9 cm pada skala sama" sampai memperoleh kunci 81 km</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak pada peta berbanding lurus dengan jarak sebenarnya menurut skala yang tertulis pada peta. Dalam subbab ini pengertian tersebut difokuskan pada memakai skala: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memakai skala dapat dibaca dari contoh: pertama 8 × 900.000 = 7.200.000 cm = 72 km; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jarak peta 8 cm pada skala 1:900.000; berapa jarak sebenarnya? Pengerjaan: 8 × 900.000 = 7.200.000 cm = 72 km. Latihan: 9 cm pada skala sama. Kunci: 81 km. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memakai skala; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai jarak pada peta.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jarak pada peta dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "5 cm pada skala sama" sampai memperoleh kunci 30 km</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak pada peta berbanding lurus dengan jarak sebenarnya menurut skala yang tertulis pada peta. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 4 × 600.000 = 2.400.000 cm = 24 km; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jarak peta 4 cm pada skala 1:600.000; berapa jarak sebenarnya? Pengerjaan: 4 × 600.000 = 2.400.000 cm = 24 km. Latihan: 5 cm pada skala sama. Kunci: 30 km. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Mengukur ulang dengan alat lain" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memakai skala", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengukur ulang dengan alat lain". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengukur ulang dengan alat lain secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti jarak pada peta yang menjadi perhatian di sini ialah mengukur ulang dengan alat lain</li>
-    <li>Keterampilan menyelesaikan soal "8 cm pada skala sama" sampai memperoleh kunci 40 km</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengukur ulang dengan alat lain, pengertian pokok jarak pada peta perlu ditegaskan lebih dulu. Jarak pada peta berbanding lurus dengan jarak sebenarnya menurut skala yang tertulis pada peta. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud mengukur ulang dengan alat lain secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang dengan alat lain, langkah yang dilatih ialah: 7 × 500.000 = 3.500.000 cm = 35 km; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jarak peta 7 cm pada skala 1:500.000; berapa jarak sebenarnya? Pengerjaan: 7 × 500.000 = 3.500.000 cm = 35 km. Latihan: 8 cm pada skala sama. Kunci: 40 km. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di pasar pagi, Fajar menjumpai persoalan berikut: jarak peta 8 cm pada skala 1:500.000; berapa jarak sebenarnya? Pengerjaan: 8 × 500.000 = 4.000.000 cm = 40 km. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengukur ulang dengan alat lain; pokok "Menulis catatan ukur" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis catatan ukur". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat mengukur ulang dengan alat lain ialah mengalikan jarak sebenarnya dengan skala untuk mendapat jarak peta, arah terbalik. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ukur dengan tepat, sebagai bagian dari penguasaan jarak pada peta.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian jarak pada peta sebagaimana dipakai khusus oleh menulis catatan ukur</li>
-    <li>Keterampilan menuntaskan "7 cm pada skala sama." sampai memperoleh kunci 42 km</li>
-    <li>Kewaspadaan terhadap mengalikan jarak sebenarnya — kekeliruan yang pada menulis catatan ukur wajib dihindari — dengan skala untuk mendapat jarak peta, arah terbalik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam jarak pada peta, kedudukan menulis catatan ukur bertumpu pada pengertian berikut. Jarak pada peta berbanding lurus dengan jarak sebenarnya menurut skala yang tertulis pada peta. Wujud nyatanya tampak ketika dalam menulis catatan ukur, besaran pada jarak pada peta dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa mengalikan jarak sebenarnya dengan skala untuk mendapat jarak peta, arah terbalik harus dicegah sejak langkah pertama menulis catatan ukur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ukur, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "7 cm pada skala sama." yang jawabannya 42 km. Pemeriksaan balik menutup rangkaian menulis catatan ukur ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Eko beraktivitas memeriksa ukuran peralatan di kios fotokopi dan memperoleh soal jarak peta 6 cm pada skala 1:600.000; berapa jarak sebenarnya? Ia menulis langkahnya dengan teliti: 6 × 600.000 = 3.600.000 cm = 36 km. Latihan penutup untuknya: 7 cm pada skala sama. Kunci: 42 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan ukur pada jarak pada peta berhenti sebelum pokok membaca skala dengan teliti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang dengan alat lain, urutan jarak pada peta berlanjut ke menulis catatan ukur; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca skala dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca skala dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa membaca skala dengan teliti ditempatkan pada rangkaian jarak pada peta dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "5 cm pada skala sama." sampai memperoleh kunci 45 km</li>
-    <li>Kewaspadaan terhadap mengalikan jarak sebenarnya — kekeliruan yang pada membaca skala dengan teliti wajib dihindari — dengan skala untuk mendapat jarak peta, arah terbalik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam jarak pada peta, kedudukan membaca skala dengan teliti bertumpu pada pengertian berikut. Jarak pada peta berbanding lurus dengan jarak sebenarnya menurut skala yang tertulis pada peta. Wujud nyatanya tampak ketika dalam membaca skala dengan teliti, besaran pada jarak pada peta dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa mengalikan jarak sebenarnya dengan skala untuk mendapat jarak peta, arah terbalik harus dicegah sejak langkah pertama membaca skala dengan teliti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca skala dengan teliti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "5 cm pada skala sama.", dan diakhiri pencocokan dengan kunci 45 km serta pengerjaan balik khas jarak pada peta.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di pos ronda selagi mengatur jadwal piket menghadapi jarak peta 4 cm pada skala 1:900.000; berapa jarak sebenarnya? Penyelesaiannya berjalan sebagai berikut: 4 × 900.000 = 3.600.000 cm = 36 km. Soal sejajar untuk latihan ialah 5 cm pada skala sama. Kunci: 45 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca skala dengan teliti dalam bingkai jarak pada peta; kelanjutan berupa menjumlah rute dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan ukur dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca skala dengan teliti sebagai tekanan baru pada jarak pada peta. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-
-  </details>
-
+<p>Bab ini membahas penggunaan skala peta untuk mengubah jarak pada peta menjadi jarak sebenarnya dan sebaliknya.</p>
+<details>
+<summary><h3>A. Memakai skala</h3></summary>
+<p><strong>Catatan:</strong> Skala peta menyatakan perbandingan jarak pada gambar terhadap jarak sebenarnya dalam satuan yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami arti skala $1:k$ dan menggunakannya untuk menghubungkan jarak peta dengan jarak nyata.</p>
+<h4>Poin bahasan</h4><ul><li>Skala $1:k$ berarti $1\text{ cm}$ pada peta mewakili $k\text{ cm}$ jarak sebenarnya.</li><li>Jarak sebenarnya $=$ jarak peta $\times k$.</li><li>Ubah hasil $\text{cm}$ ke $\text{m}$ atau $\text{km}$ agar bermakna.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika skala peta $1:k$, jarak peta $J_p$, dan jarak sebenarnya $J_s$ (dalam satuan sama), maka $\text{Skala}=\frac{J_p}{J_s}=\frac{1}{k}$ dengan $J_s>0$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $J_s=J_p\times k$ dalam $\text{cm}$, lalu ubah ke $\text{km}$ dengan membagi $100.000$ (atau ke $\text{m}$ dengan membagi $100$).</p><ol><li>Baca nilai skala $1:k$ dan jarak peta $J_p$ dalam $\text{cm}$.</li><li>Kalikan $J_p$ dengan $k$.</li><li>Konversikan hasil $\text{cm}$ ke $\text{m}$ atau $\text{km}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: skala $1:100.000$ berarti $1\text{ cm}$ di peta mewakili $100.000\text{ cm}=1\text{ km}$; jarak peta $4\text{ cm}$ berarti $4\text{ km}$. Latihan: pada skala $1:50.000$, berapa $\text{km}$ jarak sebenarnya yang diwakili $1\text{ cm}$? Jawaban: $0{,}5\text{ km}$ ($500\text{ m}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pengenalan skala angka $1:k$; variasi soal hitung disajikan pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Pengertian rasio skala $1:k$ di sini langsung diterapkan dalam contoh hitung pada subbab B (Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio).</p>
+<h4>Kesalahan umum</h4><p>Mengira $1:100.000$ berarti $1\text{ cm}$ mewakili $100.000\text{ km}$ keliru; kedua sisi skala selalu bersatuan sama (umumnya $\text{cm}$).</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Menghitung jarak sebenarnya, jarak pada peta, maupun menentukan nilai skala melatih penguasaan penuh rumus skala.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung jarak sebenarnya dan jarak pada peta menggunakan rumus skala.</p>
+<h4>Poin bahasan</h4><ul><li>$J_s = J_p \times k$ untuk mencari jarak sebenarnya.</li><li>$J_p = J_s \div k$ untuk mencari jarak pada peta (samakan satuan dulu).</li><li>Skala $= J_p : J_s$ setelah keduanya bersatuan $\text{cm}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dari $\frac{J_p}{J_s}=\frac{1}{k}$, diperoleh $J_s=J_p\times k$ dan $J_p=\frac{J_s}{k}$ dengan syarat $J_p, J_s$ bersatuan sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Samakan satuan ke $\text{cm}$ sebelum menghitung jarak peta atau menentukan skala.</p><ol><li>Identifikasi besaran yang diketahui ($J_p$, $J_s$, atau $k$).</li><li>Ubah $J_s$ ke $\text{cm}$ jika mencari $J_p$ atau skala.</li><li>Hitung dan konversikan jawaban akhir ke satuan yang diminta.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak dua kota $18\text{ km}=1.800.000\text{ cm}$ digambar dengan skala $1:300.000$; jarak pada peta $1.800.000\div300.000=6\text{ cm}$. Latihan: jarak pada peta $7\text{ cm}$ dengan skala $1:200.000$; berapa $\text{km}$ jarak sebenarnya? Jawaban: $7\times200.000=1.400.000\text{ cm}=14\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada skala peta lurus dua titik.</p>
+<h4>Keterkaitan</h4><p>Hasil hitung jarak peta diuji dengan pengukuran ulang memakai alat lain pada subbab C (Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio).</p>
+<h4>Kesalahan umum</h4><p>Membagi $18\text{ km}$ langsung dengan $300.000$ tanpa mengubah ke $\text{cm}$ menghasilkan jarak peta yang terlalu kecil.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Mengukur jarak dua kota di peta kertas memakai penggaris dan benang (untuk jalan berliku) menguji konsistensi pembacaan jarak peta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi jarak pada peta dengan mengukur ulang memakai penggaris dan benang.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan penggaris untuk jarak lurus antar dua titik.</li><li>Gunakan benang untuk rute jalan berliku di peta.</li><li>Ulangi pembacaan sebelum mengalikan dengan skala.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan $1\text{ mm}$ pada peta berskala $1:100.000$ berarti selisih $100\text{ m}$ di lapangan, sehingga pengukuran ulang sangat penting.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur $J_p$ dua kali, pastikan selisih $\le0{,}1\text{ cm}$, lalu hitung $J_s$.</p><ol><li>Ukur jarak di peta dengan penggaris pertama.</li><li>Ukur ulang dengan penggaris kedua atau benang.</li><li>Gunakan nilai terverifikasi untuk menghitung jarak nyata.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak dua titik di peta $1:50.000$ terbaca $4{,}2\text{ cm}$ dan cek ulang $4{,}2\text{ cm}$, sehingga jarak nyatanya $4{,}2\times50.000=210.000\text{ cm}=2{,}1\text{ km}$. Latihan: pada peta skala $1:100.000$, bacaan pertama $3{,}0\text{ cm}$ dan kedua $3{,}2\text{ cm}$; berapa selisih jarak sebenarnya? Jawaban: $0{,}2\times100.000\text{ cm}=200\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada peta cetak datar.</p>
+<h4>Keterkaitan</h4><p>Pengukuran jarak peta yang terverifikasi dicatat lengkap pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan selisih $0{,}5\text{ cm}$ pada peta berskala besar menyebabkan perkiraan jarak lapangan meleset ratusan meter.</p>
+</details>
+<details>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan jarak peta wajib menyertakan skala peta, jarak pada peta ($\text{cm}$), dan jarak sebenarnya ($\text{m}$ atau $\text{km}$).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan perhitungan skala peta secara lengkap dan terstruktur.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan skala peta yang tercantum.</li><li>Catat jarak terukur pada peta dalam $\text{cm}$.</li><li>Tuliskan hasil konversi jarak sebenarnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan peta baku memuat: Skala ($1:k$), $J_p$ ($\text{cm}$), dan $J_s$ ($\text{km}$ atau $\text{m}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Format: Skala $1:k$, $J_p=\dots\text{ cm}\rightarrow J_s=\dots\text{ km}$.</p><ol><li>Catat skala peta.</li><li>Tulis hasil ukur $J_p$.</li><li>Cantumkan perhitungan ke $J_s$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Peta Kabupaten (skala $1:250.000$): $J_p=8\text{ cm}\rightarrow J_s=8\times250.000=2.000.000\text{ cm}=20\text{ km}$. Latihan: susun catatan untuk denah skala $1:500$ dengan panjang halaman $6\text{ cm}$. Jawaban: Denah (skala $1:500$): $J_p=6\text{ cm}\rightarrow J_s=6\times500=3.000\text{ cm}=30\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada satu ruas jarak peta.</p>
+<h4>Keterkaitan</h4><p>Ketelitian membaca garis skala peta pada subbab E melengkapi catatan ini (Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio).</p>
+<h4>Kesalahan umum</h4><p>Mencatat jarak sebenarnya tanpa mencantumkan skala peta membuat angka tidak dapat diperiksa ulang.</p>
+</details>
+<details>
+<summary><h3>E. Membaca skala dengan teliti</h3></summary>
+<p><strong>Catatan:</strong> Membaca garis skala peta dan milimeter pada penggaris secara teliti menghindari kesalahan ratusan meter di dunia nyata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca jarak peta hingga ketelitian milimeter serta membaca skala batang pada peta.</p>
+<h4>Poin bahasan</h4><ul><li>Perhatikan angka milimeter pada penggaris saat mengukur peta.</li><li>Pada skala batang, cocokkan panjang segmen batang dengan $\text{cm}$.</li><li>Konversikan desimal $\text{cm}$ dengan cermat saat mengalikan $k$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika jarak peta terbaca $a{,}b\text{ cm}$ pada peta berskala $1:k$, setiap $0{,}1\text{ cm}$ mewakili $0{,}1\times k\text{ cm}$ jarak nyata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca $J_p$ sampai satu angka desimal $\text{cm}$, lalu kalikan $k$.</p><ol><li>Tempatkan nol penggaris tepat di pusat simbol kota awal.</li><li>Baca garis $\text{mm}$ di pusat simbol kota tujuan.</li><li>Kalikan desimal $\text{cm}$ tersebut dengan $k$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak pada peta $1:100.000$ terbaca $5{,}4\text{ cm}$; jarak sebenarnya $5{,}4\times100.000=540.000\text{ cm}=5{,}4\text{ km}$. Latihan: pada peta $1:50.000$, jarak terbaca $2{,}8\text{ cm}$; berapa $\text{km}$ jarak nyatanya? Jawaban: $2{,}8\times50.000=140.000\text{ cm}=1{,}4\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 11; penjumlahan beberapa segmen jarak tempuh dibahas pada Bab 12.</p>
+<h4>Keterkaitan</h4><p>Pengukuran jarak peta di Bab 11 berlanjut ke penjumlahan total jarak tempuh rute majemuk di Bab 12 (Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio).</p>
+<h4>Kesalahan umum</h4><p>Membulatkan $5{,}4\text{ cm}$ menjadi $5\text{ cm}$ pada peta $1:100.000$ menghilangkan $400\text{ m}$ jarak sebenarnya.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 12: Jarak tempuh</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menjumlah rute; Contoh; Mengukur ulang dengan alat lain; Menulis catatan ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak tempuh sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menjumlah rute</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menjumlah rute tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menjumlah rute ditempatkan pada rangkaian jarak tempuh dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "12 km ditambah 8 km." sampai memperoleh kunci 20 km</li>
-    <li>Kewaspadaan terhadap menyatakan jarak tempuh — kekeliruan yang pada menjumlah rute wajib dihindari — dalam satuan waktu pada laporan perjalanan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak tempuh perjalanan pulang-pergi adalah dua kali jarak satu arahnya. Subbab menjumlah rute menerapkan pengertian jarak tempuh itu pada keadaan khasnya sendiri: dalam menjumlah rute, besaran pada jarak tempuh dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyatakan jarak tempuh dalam satuan waktu pada laporan perjalanan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menjumlah rute dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 8 + 5 = 13 km dijalankan, dan hasilnya diperiksa balik. Latihan "12 km ditambah 8 km." menjadi bukti penguasaan karena kuncinya 20 km.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di teras rumah tetangga, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan perjalanan pagi 8 km dilanjutkan sore 5 km; berapa jarak tempuh seluruhnya? Cara menyelesaikannya: 8 + 5 = 13 km. Latihan lanjutannya berbunyi 12 km ditambah 8 km. Kunci: 20 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menjumlah rute saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam jarak tempuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah membaca skala dengan teliti, urutan jarak tempuh berlanjut ke menjumlah rute; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah rute ialah menyatakan jarak tempuh dalam satuan waktu pada laporan perjalanan. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 20 km dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak contoh di antara subbab-subbab jarak tempuh beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "12 km ditambah 8 km." sampai memperoleh kunci 20 km</li>
-    <li>Kewaspadaan terhadap menyatakan jarak tempuh — kekeliruan yang pada contoh wajib dihindari — dalam satuan waktu pada laporan perjalanan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak tempuh adalah seluruh panjang lintasan yang dilalui sejak berangkat sampai berhenti, menggabungkan setiap potong perjalanan. Jarak tempuh berbeda dari jarak lurus antara titik awal dan titik akhir.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlahkan potong-potongan lintasan sesudah satuannya sama; perjalanan pulang-pergi menggandakan jarak satu arahnya. Hasil akhir ditulis dalam meter atau kilometer mengikuti besarnya lintasan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pagi hari ditempuh 12 km dan sore hari 8,5 km; berapa jarak tempuh hari itu? Pengerjaan: 12 ditambah 8,5 sama dengan 20,5 km. Latihan: 15 km ditambah 9 km. Kunci: 24 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada jarak tempuh berhenti sebelum pokok mengukur ulang dengan alat lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menjumlah rute yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian jarak tempuh. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengukur ulang dengan alat lain secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan mengukur ulang dengan alat lain terhadap subbab sebelum dan sesudahnya dalam jarak tempuh</li>
-    <li>Keterampilan menuntaskan "12 km ditambah 8 km." sampai memperoleh kunci 20 km</li>
-    <li>Kewaspadaan terhadap menyatakan jarak tempuh — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — dalam satuan waktu pada laporan perjalanan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengukur ulang dengan alat lain ialah ini: Jarak tempuh perjalanan pulang-pergi adalah dua kali jarak satu arahnya. Keadaan yang memperlihatkannya ialah dalam mengukur ulang dengan alat lain, besaran pada jarak tempuh dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan mengukur ulang dengan alat lain tidak dapat ditukar dengan subbab lain dalam jarak tempuh, apalagi bila sampai menyatakan jarak tempuh dalam satuan waktu pada laporan perjalanan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur ulang dengan alat lain bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "12 km ditambah 8 km.", dan diakhiri pencocokan dengan kunci 20 km serta pengerjaan balik khas jarak tempuh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Rudi yang tengah merapikan catatan pelajaran diminta menuntaskan perjalanan pagi 2 km dilanjutkan sore 4 km; berapa jarak tempuh seluruhnya? Cara menyelesaikannya: 2 + 4 = 6 km. Latihan lanjutannya berbunyi 12 km ditambah 8 km. Kunci: 20 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang dengan alat lain dalam bingkai jarak tempuh; kelanjutan berupa menulis catatan ukur dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengukur ulang dengan alat lain dalam rangkaian jarak tempuh. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang dengan alat lain ialah menyatakan jarak tempuh dalam satuan waktu pada laporan perjalanan. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 20 km dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ukur sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jarak tempuh dibedah dari sisi menulis catatan ukur</li>
-    <li>Keterampilan menyelesaikan soal "12 km ditambah 8 km" sampai memperoleh kunci 20 km</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis catatan ukur, pengertian pokok jarak tempuh perlu ditegaskan lebih dulu. Jarak tempuh perjalanan pulang-pergi adalah dua kali jarak satu arahnya. Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan ukur, langkah yang dilatih ialah: 8 + 9 = 17 km; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perjalanan pagi 8 km dilanjutkan sore 9 km; berapa jarak tempuh seluruhnya? Pengerjaan: 8 + 9 = 17 km. Latihan: 12 km ditambah 8 km. Kunci: 20 km. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis catatan ukur. Materi "Ukuran lain yang setara" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengukur ulang dengan alat lain" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Ukuran lain yang setara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ukuran lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup ukuran lain yang setara sebagai bekal menguasai jarak tempuh.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok jarak tempuh ditinjau khusus lewat ukuran lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "12 km ditambah 8 km" sampai memperoleh kunci 20 km</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak tempuh adalah panjang lintasan yang dilalui selama perjalanan, dinyatakan dalam meter atau kilometer. Pada subbab ini tekanan diberikan pada ukuran lain yang setara: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata ukuran lain yang setara dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada ukuran lain yang setara dapat dibaca dari contoh: pertama 3 + 7 = 10 km; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perjalanan pagi 3 km dilanjutkan sore 7 km; berapa jarak tempuh seluruhnya? Pengerjaan: 3 + 7 = 10 km. Latihan: 12 km ditambah 8 km. Kunci: 20 km. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari taman dekat rumah yang melibatkan Eko: perjalanan pagi 5 km dilanjutkan sore 9 km; berapa jarak tempuh seluruhnya? Pengerjaan: 5 + 9 = 14 km. Keadaan tambahan ini memperlihatkan bahwa ukuran lain yang setara bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya ukuran lain yang setara. Materi "penerapan Menjumlah rute pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis catatan ukur" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Menjumlah rute pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat ukuran lain yang setara ialah menyatakan jarak tempuh dalam satuan waktu pada laporan perjalanan. Karena itu hasil pengerjaan 3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menjumlah rute pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Menjumlah rute pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jarak tempuh dibedah dari sisi penerapan Menjumlah rute pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "12 km ditambah 8 km" sampai memperoleh kunci 20 km</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarak tempuh adalah panjang lintasan yang dilalui selama perjalanan, dinyatakan dalam meter atau kilometer. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menjumlah rute pada soal sehari-hari: Ilustrasinya, pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok panjang dan jarak besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Menjumlah rute pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 + 2 = 10 km; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perjalanan pagi 8 km dilanjutkan sore 2 km; berapa jarak tempuh seluruhnya? Pengerjaan: 8 + 2 = 10 km. Latihan: 12 km ditambah 8 km. Kunci: 20 km. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di pasar pagi, Eko menjumpai persoalan berikut: perjalanan pagi 2 km dilanjutkan sore 4 km; berapa jarak tempuh seluruhnya? Pengerjaan: 2 + 4 = 6 km. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menjumlah rute pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Taksiran panjang".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Ukuran lain yang setara" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran panjang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menjumlah rute pada soal sehari-hari karena menyatakan jarak tempuh dalam satuan waktu pada laporan perjalanan. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas perhitungan total jarak perjalanan dari beberapa ruas rute, satuan $\text{km}$ dan $\text{m}$, serta verifikasinya.</p>
+<details>
+<summary><h3>A. Menjumlah rute</h3></summary>
+<p><strong>Catatan:</strong> Jarak tempuh adalah panjang seluruh lintasan yang dilalui dari titik berangkat hingga titik tiba melalui setiap persinggahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung jarak tempuh total dari rangkaian beberapa segmen perjalanan.</p>
+<h4>Poin bahasan</h4><ul><li>Jarak tempuh menjumlahkan semua segmen rute yang dilewati.</li><li>Perjalanan pulang-pergi menggandakan jarak satu arah.</li><li>Samakan satuan setiap segmen sebelum menjumlahkan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk rute yang terdiri atas segmen $d_1, d_2, \dots, d_n$ dalam satuan sama, jarak tempuh total adalah $D=\sum_{i=1}^n d_i$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan seluruh segmen ke satuan yang sama ($\text{m}$ atau $\text{km}$), lalu jumlahkan.</p><ol><li>Daftar semua ruas rute yang dilalui sesuai urutan.</li><li>Samakan satuan setiap ruas.</li><li>Jumlahkan seluruh ruas untuk memperoleh total jarak tempuh.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa berjalan $450\text{ m}$ ke halte lalu naik bus $3{,}2\text{ km}$ ($3.200\text{ m}$) ke sekolah; jarak tempuhnya $450+3.200=3.650\text{ m}=3{,}65\text{ km}$. Latihan: rute lari terdiri dari $800\text{ m}$, $1{,}5\text{ km}$, dan $700\text{ m}$; berapa $\text{km}$ jarak totalnya? Jawaban: $0{,}8+1{,}5+0{,}7=3\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada jarak lintasan; perhitungan waktu tempuh dan kecepatan berada di Buku 33.</p>
+<h4>Keterkaitan</h4><p>Penjumlahan ruas rute ini dilatih dengan variasi pulang-pergi dan persinggahan pada subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan $450\text{ m}+3{,}2\text{ km}$ langsung menjadi $453{,}2$ salah karena satuannya berbeda.</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Contoh rute pulang-pergi dan rute melingkar melatih ketelitian menghitung lintasan berulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung jarak tempuh pada perjalanan pergi-pulang dan rute bertahap.</p>
+<h4>Poin bahasan</h4><ul><li>Rute pergi-pulang melalui jalur yang sama berarti $D=2\times d_{\text{pergi}}$.</li><li>Rute berbeda saat pulang menjumlahkan kedua jalur.</li><li>Periksa apakah jarak diminta dalam $\text{m}$ atau $\text{km}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Perjalanan pulang-pergi menempuh lintasan $D_{\text{PP}}=D_{\text{pergi}}+D_{\text{pulang}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jarak satu arah terlebih dahulu, lalu tambahkan jarak kembali.</p><ol><li>Tentukan panjang jalur pergi.</li><li>Tentukan panjang jalur pulang (sama atau berbeda).</li><li>Jumlahkan dan nyatakan dalam satuan yang diminta.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak rumah ke pasar $1{,}35\text{ km}$; bila ibu pergi ke pasar lalu pulang lewat jalur sama selama $2$ hari berturut-turut, jarak totalnya $2\times2\times1{,}35=5{,}4\text{ km}$. Latihan: kurir menempuh $4{,}2\text{ km}$ dari gudang ke toko A, lalu $2{,}8\text{ km}$ ke toko B, dan kembali langsung ke gudang sejauh $5{,}5\text{ km}$; berapa jarak totalnya? Jawaban: $12{,}5\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada penjumlahan jarak tanpa kelajuan.</p>
+<h4>Keterkaitan</h4><p>Hasil hitungan jarak rute diverifikasi dengan peta atau odometer pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Lupa mengalikan $2$ pada soal pergi-pulang hanya menghitung setengah perjalanan.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan jumlah segmen rute terhadap bacaan odometer atau peta skala memastikan tidak ada ruas yang terlewat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi total jarak tempuh menggunakan alat atau sumber kedua seperti peta skala atau odometer.</p>
+<h4>Poin bahasan</h4><ul><li>Bandingkan jumlah segmen catatan dengan selisih odometer akhir dan awal.</li><li>Atau bandingkan dengan pengukuran rute di peta.</li><li>Periksa bila ada selisih mencolok.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Selisih odometer $O_{\text{akhir}}-O_{\text{awal}}$ harus sesuai dengan jumlah segmen rute $D=\sum d_i$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $D_{\text{odo}}=O_{\text{akhir}}-O_{\text{awal}}$ dan cocokkan dengan $\sum d_i$.</p><ol><li>Catat angka odometer awal dan akhir (atau ukur rute di peta).</li><li>Hitung selisihnya.</li><li>Bandingkan dengan penjumlahan segmen rute.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: catatan segmen menunjukkan $12{,}4\text{ km}$; odometer awal $1.240{,}0\text{ km}$ dan akhir $1.252{,}4\text{ km}$ memberi selisih $12{,}4\text{ km}$, cocok persis. Latihan: jumlah segmen rute tercatat $8{,}5\text{ km}$, sedangkan odometer naik dari $510{,}0\text{ km}$ ke $521{,}0\text{ km}$; apa artinya? Jawaban: ada tambahan jarak $2{,}5\text{ km}$ yang belum tercatat (misalnya memutar atau salah belok).</p>
+<h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada pencocokan angka jarak.</p>
+<h4>Keterkaitan</h4><p>Data jarak tempuh terverifikasi dicatat rapi pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membaca angka odometer akhir $1.252{,}4\text{ km}$ sebagai jarak tempuh tanpa mengurangi angka awal $1.240{,}0\text{ km}$ menghasilkan angka keliru.</p>
+</details>
+<details>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan jarak tempuh merinci setiap ruas perjalanan dan menyimpulkan total akhirnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan perjalanan yang memuat tiap ruas rute dan jumlah totalnya.</p>
+<h4>Poin bahasan</h4><ul><li>Tulis nama titik awal dan tujuan tiap ruas.</li><li>Sertakan satuan konsisten di semua ruas.</li><li>Jumlahkan di baris terakhir.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Log jarak tempuh mencantumkan daftar ruas $d_i$ dalam satu satuan seragam dan total $D=\sum d_i$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format: Ruas 1 + Ruas 2 + ... = Total jarak tempuh.</p><ol><li>Susun daftar ruas secara berurutan.</li><li>Konversikan semua ruas ke satuan seragam.</li><li>Tuliskan total jarak tempuh.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Rumah ke Halte ($0{,}60\text{ km}$) + Halte ke Stasiun ($4{,}20\text{ km}$) + Stasiun ke Kantor ($0{,}45\text{ km}$) = $5{,}25\text{ km}$. Latihan: catat perjalanan $350\text{ m}$ + $2{,}1\text{ km}$ + $550\text{ m}$ dalam $\text{km}$. Jawaban: $0{,}35+2{,}10+0{,}55=3{,}00\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada jarak tempuh satu perjalanan.</p>
+<h4>Keterkaitan</h4><p>Total jarak tersebut dapat dinyatakan dalam satuan setara pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mencampur $\text{m}$ dan $\text{km}$ di kolom penjumlahan tanpa menyamakannya membuat total menjadi salah.</p>
+</details>
+<details>
+<summary><h3>E. Ukuran lain yang setara</h3></summary>
+<p><strong>Catatan:</strong> Jarak tempuh dalam $\text{km}$ sering diubah ke $\text{m}$ untuk kebutuhan laporan olahraga atau penghitungan langkah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah total jarak tempuh antara $\text{km}$, $\text{hm}$, dan $\text{m}$.</p>
+<h4>Poin bahasan</h4><ul><li>$1\text{ km}=1.000\text{ m}$ dan $1\text{ km}=10\text{ hm}$.</li><li>Kalikan $1.000$ untuk mengubah $\text{km}$ ke $\text{m}$.</li><li>Bagi $1.000$ untuk mengubah $\text{m}$ ke $\text{km}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jarak tempuh $D$ dalam $\text{km}$ setara dengan $1.000D$ dalam $\text{m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan konversi $D_{\text{m}}=1.000\times D_{\text{km}}$.</p><ol><li>Ambil total jarak tempuh.</li><li>Tentukan faktor konversi ke satuan target.</li><li>Hitung dan tuliskan hasilnya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak lari $4{,}25\text{ km}$ setara dengan $4.250\text{ m}$. Latihan: jarak bersepeda $7.600\text{ m}$; nyatakan dalam $\text{km}$. Jawaban: $7{,}6\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada satuan jarak metrik.</p>
+<h4>Keterkaitan</h4><p>Keterampilan konversi diterapkan pada soal harian jarak tempuh di subbab F (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengubah $4{,}25\text{ km}$ menjadi $425\text{ m}$ salah karena hanya mengalikan $100$, bukan $1.000$.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan menjumlah rute pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Perencanaan rute antar barang, lari pagi, dan perjalanan sekolah memanfaatkan penjumlahan jarak tempuh untuk memilih jalur terpendek.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal sehari-hari yang membandingkan total jarak beberapa pilihan rute.</p>
+<h4>Poin bahasan</h4><ul><li>Hitung total jarak masing-masing pilihan rute.</li><li>Bandingkan total jarak untuk menentukan rute terpendek.</li><li>Hitung selisih jarak antar rute bila ditanyakan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rute optimal berdasarkan jarak ialah rute dengan nilai $D=\sum d_i$ paling kecil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $D_A$ dan $D_B$ dalam satuan sama, lalu bandingkan.</p><ol><li>Jumlahkan semua segmen pada rute pertama.</li><li>Jumlahkan semua segmen pada rute kedua.</li><li>Bandingkan dan nyatakan pilihan serta selisihnya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jalur A terdiri dari $1{,}8\text{ km}+2{,}4\text{ km}=4{,}2\text{ km}$, sedangkan Jalur B $950\text{ m}+3{,}1\text{ km}=4{,}05\text{ km}$; Jalur B lebih pendek $0{,}15\text{ km}$ ($150\text{ m}$). Latihan: Rute P ($1{,}2\text{ km}+1{,}5\text{ km}$) vs Rute Q ($800\text{ m}+1{,}7\text{ km}$); mana lebih dekat dan berapa selisihnya? Jawaban: Rute Q ($2{,}5\text{ km}$) lebih dekat $200\text{ m}$ daripada Rute P ($2{,}7\text{ km}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 12; penaksiran panjang tanpa alat ukur dibahas pada Bab 13.</p>
+<h4>Keterkaitan</h4><p>Penguasaan jarak tempuh di Bab 12 dilanjutkan dengan melatih kepekaan menaksir panjang di Bab 13 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Memilih rute hanya berdasarkan segmen pertamanya yang pendek tanpa menjumlahkan seluruh segmen sering menghasilkan total jarak lebih jauh.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 13: Taksiran panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menaksir tanpa alat; Contoh; Mengukur ulang dengan alat lain; Menulis catatan ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menaksir tanpa alat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menaksir tanpa alat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menaksir tanpa alat di antara subbab-subbab taksiran panjang beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran panjang sampai memperoleh kunci kira-kira 25 kg</li>
-    <li>Kewaspadaan terhadap menyatakan taksiran sebagai — kekeliruan yang pada menaksir tanpa alat wajib dihindari — nilai persis tanpa kata kira-kira</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menaksir adalah memperkirakan besaran dengan pembanding yang dikenal sebelum alat ukur dipakai, lalu hasilnya dipakai menilai kewajaran bacaan alat. Dalam taksiran panjang, kedudukan menaksir tanpa alat bertumpu pada pengertian berikut. Taksiran panjang adalah perkiraan bentang benda dengan pembanding yang dikenal sebelum diukur teliti. Wujud nyatanya tampak ketika dalam menaksir tanpa alat, besaran pada taksiran panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menyatakan taksiran sebagai nilai persis tanpa kata kira-kira harus dicegah sejak langkah pertama menaksir tanpa alat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menaksir tanpa alat pada rangkaian taksiran panjang bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "taksir massa 25 liter air", dan diakhiri pencocokan dengan kunci kira-kira 25 kg serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Fajar beraktivitas merapikan catatan pelajaran di lapangan kampung dan memperoleh soal massa se karung beras ditaksir dari pembanding satu liter air; karung itu kira-kira 50 liter ukurannya Ia menulis langkahnya dengan teliti: dengan patokan satu liter air kira-kira 1 kg, taksirannya kira-kira 50 kg Latihan penutup untuknya: taksir massa 25 liter air Kunci: kira-kira 25 kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menaksir tanpa alat dalam bingkai taksiran panjang; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran panjang ialah besaran, satuan, dan alat yang menjadi ciri subbab menaksir tanpa alat ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Menjumlah rute pada soal sehari-hari, urutan taksiran panjang berlanjut ke menaksir tanpa alat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menaksir tanpa alat karena menyatakan taksiran sebagai nilai persis tanpa kata kira-kira. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 25 kg terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan taksiran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian taksiran panjang sebagaimana dipakai khusus oleh contoh</li>
-    <li>Keterampilan menuntaskan "taksir 175 cm lebih atau kurang dari taksiran itu?" dalam konteks taksiran panjang sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyatakan taksiran sebagai — kekeliruan yang pada contoh wajib dihindari — nilai persis tanpa kata kira-kira</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum contoh dikerjakan, pengertian taksiran panjang berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti dalam contoh, besaran pada taksiran panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain; di situlah letak khas contoh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal taksiran panjang, meniru alur contoh dari langkah taksirannya 8 × 20 = 160 cm, dinyatakan sebagai perkiraan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dedi sedang mengatur jadwal piket di pasar pagi ketika menjumpai persoalan taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 8 jengkal. Ia menanganinya begini: taksirannya 8 × 20 = 160 cm, dinyatakan sebagai perkiraan. Kedudukan contoh di sini ialah jembatan: sesudah contoh taksiran panjang ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan taksir 175 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai taksiran panjang; kelanjutan berupa mengukur ulang dengan alat lain dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran panjang ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menaksir tanpa alat, urutan taksiran panjang berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang dengan alat lain dengan tepat, sebagai bagian dari penguasaan taksiran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan mengukur ulang dengan alat lain terhadap subbab sebelum dan sesudahnya dalam taksiran panjang</li>
-    <li>Keterampilan menuntaskan "taksir 195 cm lebih atau kurang dari taksiran itu?" dalam konteks taksiran panjang sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyatakan taksiran sebagai — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — nilai persis tanpa kata kira-kira</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, mengukur ulang dengan alat lain dibedakan oleh tekanannya sendiri di dalam taksiran panjang. Taksiran panjang adalah perkiraan bentang benda dengan pembanding yang dikenal sebelum diukur teliti. Keadaan penandanya: dalam mengukur ulang dengan alat lain, besaran pada taksiran panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja mengukur ulang dengan alat lain pada taksiran panjang dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah taksirannya 9 × 20 = 180 cm, dinyatakan sebagai perkiraan dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Nina di dapur rumah tentang taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 9 jengkal. Nina menjawab sambil menulis: taksirannya 9 × 20 = 180 cm, dinyatakan sebagai perkiraan. Pengukuran ulang pada mengukur ulang dengan alat lain membandingkan bacaan kedua dengan bacaan pertama pada taksiran panjang; bila keduanya berbeda jauh, bacaan ketiga menjadi penengah. Guru menutup dengan latihan taksir 195 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang dengan alat lain dalam bingkai taksiran panjang; kelanjutan berupa menulis catatan ukur dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran panjang ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang dengan alat lain ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan taksiran panjang berlanjut ke mengukur ulang dengan alat lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang dengan alat lain karena menyatakan taksiran sebagai nilai persis tanpa kata kira-kira. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci lebih, kira-kira satu jengkal kurang sedikit terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan ukur dengan tepat, sebagai bagian dari penguasaan taksiran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan ukur dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "taksir 115 cm lebih atau kurang dari taksiran itu?" dalam konteks taksiran panjang sampai memperoleh kunci lebih, kira-kira satu jengkal kurang sedikit</li>
-    <li>Kewaspadaan terhadap menyatakan taksiran sebagai — kekeliruan yang pada menulis catatan ukur wajib dihindari — nilai persis tanpa kata kira-kira</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan ukur ialah ini: Taksiran panjang adalah perkiraan bentang benda dengan pembanding yang dikenal sebelum diukur teliti. Keadaan yang memperlihatkannya ialah dalam menulis catatan ukur, besaran pada taksiran panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan ukur tidak dapat ditukar dengan subbab lain dalam taksiran panjang, apalagi bila sampai menyatakan taksiran sebagai nilai persis tanpa kata kira-kira.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa menulis catatan ukur: mulai dari kunci lebih, kira-kira satu jengkal kurang sedikit, telusuri kembali langkah contoh pada taksiran panjang, dan pastikan latihan "taksir 115 cm lebih atau kurang dari taksiran itu?" memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Fajar di balai warga tentang taksir panjang meja dengan jengkal 20 cm; meja terukur kira-kira 5 jengkal. Fajar menjawab sambil menulis: taksirannya 5 × 20 = 100 cm, dinyatakan sebagai perkiraan. Catatan pada menulis catatan ukur ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan taksiran panjang ini. Guru menutup dengan latihan taksir 115 cm lebih atau kurang dari taksiran itu? Kunci: lebih, kira-kira satu jengkal kurang sedikit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan ukur saja. Begitu pembahasan menyentuh membaca skala dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran panjang. Penanda batasnya pada taksiran panjang ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan ukur ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang dengan alat lain, urutan taksiran panjang berlanjut ke menulis catatan ukur; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca skala dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca skala dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan membaca skala dengan teliti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "bacaan 7 cm 3 mm dalam milimeter" dalam konteks taksiran panjang sampai memperoleh kunci 73 mm</li>
-    <li>Kewaspadaan terhadap menyatakan taksiran sebagai — kekeliruan yang pada membaca skala dengan teliti wajib dihindari — nilai persis tanpa kata kira-kira</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membaca skala berarti menentukan garis yang ditunjuk ujung benda lalu menambahkan taksiran di antara dua garis bila alat mengizinkan. Pengertian yang bekerja pada membaca skala dengan teliti ialah ini: Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam membaca skala dengan teliti, besaran pada taksiran panjang dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan membaca skala dengan teliti tidak dapat ditukar dengan subbab lain dalam taksiran panjang, apalagi bila sampai menyatakan taksiran sebagai nilai persis tanpa kata kira-kira.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membaca skala dengan teliti dalam taksiran panjang, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari garis sentimeter memberi 4 dan milimeternya 3, terbaca 4 cm 3 mm atau 43 mm ketelitian pada membaca skala dengan teliti menuntut mata sejajar skala alat pada taksiran panjang agar tidak terjadi kesalahan paralaks — kemudian menguji diri pada "bacaan 7 cm 3 mm dalam milimeter" yang jawabannya 73 mm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bagas beraktivitas menyusun data untuk mading di serambi masjid dan memperoleh soal ujung pensil berhenti di garis 4 cm lebih 3 mm pada mistar; berapa bacaannya Ia menulis langkahnya dengan teliti: garis sentimeter memberi 4 dan milimeternya 3, terbaca 4 cm 3 mm atau 43 mm Ketelitian pada membaca skala dengan teliti menuntut mata sejajar skala alat pada taksiran panjang agar tidak terjadi kesalahan paralaks. Latihan penutup untuknya: bacaan 7 cm 3 mm dalam milimeter Kunci: 73 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca skala dengan teliti dalam bingkai taksiran panjang; kelanjutan berupa salah satuan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran panjang ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca skala dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan ukur yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca skala dengan teliti dalam rangkaian taksiran panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<p>Bab ini melatih keterampilan menaksir panjang benda tanpa alat menggunakan acuan tubuh atau benda dikenal serta mengujinya dengan alat ukur.</p>
+<details>
+<summary><h3>A. Menaksir tanpa alat</h3></summary>
+<p><strong>Catatan:</strong> Menaksir panjang memakai acuan pribadi seperti lebar kuku ($1\text{ cm}$), jengkal ($20\text{ cm}$), atau langkah ($0{,}7\text{ m}$) membantu memperkirakan ukuran cepat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menaksir panjang atau jarak tanpa alat ukur menggunakan patokan acuan pribadi yang diketahui ukurannya.</p>
+<h4>Poin bahasan</h4><ul><li>Kenali acuan pribadi (lebar jari $\approx1\text{ cm}$, jengkal $\approx20\text{ cm}$, langkah $\approx0{,}7\text{ m}$).</li><li>Hitung berapa kali acuan muat pada benda.</li><li>Kalikan jumlah acuan dengan panjang satu acuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Taksiran panjang $L_{\text{taksir}}=n\times L_{\text{acuan}}$, dengan $n$ banyak pengulangan acuan pribadi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih acuan yang sepadan dengan skala benda, hitung kelipatannya, lalu bulatkan ke satuan rapi.</p><ol><li>Pilih acuan pribadi yang sesuai ukuran benda.</li><li>Ulangi penempatan acuan secara perkiraan atau langsung.</li><li>Kalikan banyak acuan dengan ukuran rata-rata acuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lebar meja muat sekitar $6$ jengkal; jika $1$ jengkal kira-kira $20\text{ cm}$, taksirannya $6\times20=120\text{ cm}$. Latihan: panjang lorong muat $12$ langkah dengan $1$ langkah sekitar $0{,}75\text{ m}$; berapa meter taksiran panjang lorong? Jawaban: $12\times0{,}75=9\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penggunaan acuan pribadi; variasi contoh taksiran dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Strategi acuan pribadi pada subbab A diterapkan pada berbagai ukuran benda di subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan acuan jengkal orang lain tanpa mengetahui ukuran jengkal sendiri membuat taksiran jauh meleset.</p>
 </details>
-
+<details>
+<summary><h3>B. Contoh</h3></summary>
+<p><strong>Catatan:</strong> Beragam benda dari pensil hingga tinggi pintu melatih pemakaian acuan pembanding benda terkenal di sekitar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menaksir panjang berbagai benda menggunakan acuan benda standar seperti tinggi pintu atau panjang ubin.</p>
+<h4>Poin bahasan</h4><ul><li>Ubin keramik standar sering berukuran $30\text{ cm}$ atau $40\text{ cm}$ atau $60\text{ cm}$.</li><li>Tinggi pintu umumnya sekitar $2\text{ m}$.</li><li>Panjang buku tulis sekitar $21\text{ cm}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika lantai tersusun dari $n$ ubin bersisi $u$, taksiran panjang lantai adalah $n\times u$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jumlah acuan benda standar yang sejajar dengan objek lalu kalikan ukurannya.</p><ol><li>Cari benda berulang di sekitar objek (seperti ubin atau bata).</li><li>Hitung banyaknya benda acuan tersebut.</li><li>Kalikan dengan ukuran standar benda acuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lebar kelas memuat $15$ ubin keramik berukuran $40\text{ cm}\times40\text{ cm}$; taksiran lebarnya $15\times40=600\text{ cm}=6\text{ m}$. Latihan: lemari setinggi sekitar tinggi pintu ($2\text{ m}$), tepatnya sedikit lebih rendah sekitar setengah jengkal ($10\text{ cm}$); berapa taksiran tinggi lemari? Jawaban: sekitar $1{,}9\text{ m}$ ($190\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada benda sekitar yang mudah diamati.</p>
+<h4>Keterkaitan</h4><p>Ketepatan taksiran pada subbab B selalu perlu diuji memakai alat ukur pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan semua ubin berukuran $30\text{ cm}$ padahal ubin di ruangan tersebut $60\text{ cm}$ membuat taksiran meleset separuh.</p>
+</details>
+<details>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Mengukur benda dengan penggaris atau meteran setelah menaksir melatih kalibrasi kepekaan taksiran pribadi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan hasil taksiran dengan ukuran sebenarnya menggunakan alat ukur baku.</p>
+<h4>Poin bahasan</h4><ul><li>Selalu ukur nilai sebenarnya setelah menaksir.</li><li>Hitung selisih $|L_{\text{taksir}}-L_{\text{nyata}}|$.</li><li>Gunakan selisih itu untuk memperbaiki perkiraan berikutnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Galat taksiran adalah $|L_{\text{taksir}}-L_{\text{nyata}}|$; taksiran dinilai baik jika galat relatifnya kecil (misalnya di bawah $10\%$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur benda memakai alat baku lalu hitung $|L_{\text{taksir}}-L_{\text{nyata}}|$.</p><ol><li>Catat angka taksiran sebelum menyentuh alat ukur.</li><li>Ukur panjang sebenarnya dengan penggaris atau meteran.</li><li>Hitung selisih antara taksiran dan ukuran nyata.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: taksiran panjang meja $130\text{ cm}$, setelah diukur meteran ternyata $125\text{ cm}$; selisihnya hanya $5\text{ cm}$ ($4\%$). Latihan: taksiran tinggi rak $180\text{ cm}$ dan hasil ukur $160\text{ cm}$; berapa selisihnya dan apakah taksiran terlalu tinggi atau rendah? Jawaban: selisih $20\text{ cm}$, taksiran terlalu tinggi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada perbandingan taksiran dan hasil ukur.</p>
+<h4>Keterkaitan</h4><p>Hasil perbandingan tersebut dicatat dalam catatan taksiran pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengubah angka taksiran agar sama setelah melihat hasil meteran menghilangkan manfaat latihan kalibrasi.</p>
+</details>
+<details>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan taksiran menyandingkan kolom taksiran, hasil ukur nyata, dan selisihnya untuk melacak perkembangan ketepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencatat hasil taksiran dan ukuran sebenarnya secara berdampingan.</p>
+<h4>Poin bahasan</h4><ul><li>Pisahkan kolom taksiran dan kolom hasil ukur.</li><li>Tulis selisih di kolom ketiga.</li><li>Gunakan satuan yang sama di ketiga kolom.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan taksiran baku memuat pasangan $(L_{\text{taksir}}, L_{\text{nyata}}, \Delta L)$ dalam satu satuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format: Objek | Taksiran | Ukur Nyata | Selisih.</p><ol><li>Tulis taksiran sebelum mengukur.</li><li>Catat hasil ukur alat baku.</li><li>Hitung dan tulis selisihnya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Lebar buku | Taksiran: $16\text{ cm}$ | Ukur: $15{,}5\text{ cm}$ | Selisih: $0{,}5\text{ cm}$. Latihan: lengkapi catatan untuk panjang papan: taksiran $2{,}5\text{ m}$, ukur $2{,}40\text{ m}$. Jawaban: Panjang papan | Taksiran: $2{,}50\text{ m}$ | Ukur: $2{,}40\text{ m}$ | Selisih: $0{,}10\text{ m}$ ($10\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada tabel taksiran sederhana.</p>
+<h4>Keterkaitan</h4><p>Membaca skala teliti pada subbab E mendukung ketepatan angka ukur pembanding (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menulis taksiran dalam $\text{m}$ dan hasil ukur dalam $\text{cm}$ tanpa penyamaan menyulitkan pembacaan selisih.</p>
+</details>
+<details>
+<summary><h3>E. Membaca skala dengan teliti</h3></summary>
+<p><strong>Catatan:</strong> Saat menguji taksiran dengan penggaris atau meteran, membaca skala hingga milimeter atau sentimeter terdekat memberi patokan akurat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca alat ukur pembanding secara cermat untuk mengevaluasi hasil taksiran.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan alat ukur baku dengan posisi mata tegak lurus.</li><li>Catat hasil ukur sesuai ketelitian alat.</li><li>Bandingkan angka pasti tersebut dengan taksiran bulat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Evaluasi taksiran yang akurat membutuhkan nilai pembanding $L_{\text{nyata}}$ yang dibaca bebas paralaks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca $L_{\text{nyata}}$ hingga $0{,}1\text{ cm}$ pada penggaris atau $1\text{ cm}$ pada meteran panjang.</p><ol><li>Posisikan nol alat ukur di tepi benda.</li><li>Baca skala secara tegak lurus.</li><li>Bandingkan dengan nilai taksiran.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: taksiran panjang spidol $14\text{ cm}$; pembacaan teliti pada penggaris memberi $13{,}8\text{ cm}$, selisih $0{,}2\text{ cm}$. Latihan: mengapa mata harus tegak lurus saat memverifikasi taksiran benda kecil? Jawaban: agar tidak muncul kesalahan paralaks yang menggeser hasil pembanding.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 13; rangkuman kesalahan lazim panjang dibahas pada Bab 14.</p>
+<h4>Keterkaitan</h4><p>Kemampuan menaksir di Bab 13 menjadi alat deteksi cepat terhadap kesalahan lazim di Bab 14 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membaca alat ukur pembanding secara asal-asalan merusak akurasi evaluasi taksiran.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 14: Kesalahan lazim panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah satuan; Salah membaca skala; Salah konversi; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Salah satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa salah satuan dengan tepat, sebagai bagian dari penguasaan kesalahan lazim panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim panjang ditinjau khusus lewat salah satuan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada salah satuan: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Satu gambaran yang hanya dibahas di sini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Dari gambaran itu pembaca melihat wujud nyata salah satuan dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada salah satuan dapat dibaca dari contoh: pertama 890 cm, dan dibagi 100 kembali 8 m lebih 90 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 890 cm, dan dibagi 100 kembali 8 m lebih 90 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Bagas di warung ibu: ubah 10 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang salah satuan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada salah satuan; pokok "Salah membaca skala" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah membaca skala". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah membaca skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat salah membaca skala secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim panjang ditinjau khusus lewat salah membaca skala</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim panjang dan jarak mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Dalam subbab ini pengertian tersebut difokuskan pada salah membaca skala: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Satu gambaran yang hanya dibahas di sini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Dari gambaran itu pembaca melihat wujud nyata salah membaca skala dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah membaca skala, langkah yang dilatih ialah: 760 cm, dan dibagi 100 kembali 7 m lebih 60 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 760 cm, dan dibagi 100 kembali 7 m lebih 60 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 2, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah membaca skala; kelanjutannya pada "Salah konversi" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah satuan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah konversi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah konversi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil salah konversi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim panjang yang menjadi perhatian di sini ialah salah konversi</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim panjang dan jarak mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Pada subbab ini tekanan diberikan pada salah konversi: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Catatan pembeda subbab ini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; gambaran itu menegaskan sisi salah konversi yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur salah konversi mengikuti alur pengerjaan contohnya sendiri: mula-mula 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah konversi. Materi "Cara memeriksa" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah membaca skala" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat salah konversi karena mengulangi kesalahan panjang dan jarak yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Pada pengerjaan 9 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa cara memeriksa dengan tepat, sebagai bagian dari penguasaan kesalahan lazim panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim panjang yang menjadi perhatian di sini ialah cara memeriksa</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada cara memeriksa: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan cara memeriksa berjalan runtut: diawali 1070 cm, dan dibagi 100 kembali 10 m lebih 70 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1070 cm, dan dibagi 100 kembali 10 m lebih 70 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada cara memeriksa; pokok "Latihan bertingkat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah konversi" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memeriksa ialah mengulangi kesalahan panjang dan jarak yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Obatnya, pengerjaan 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat latihan bertingkat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama kesalahan lazim panjang dibedah dari sisi latihan bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami latihan bertingkat, pengertian pokok kesalahan lazim panjang perlu ditegaskan lebih dulu. Bab kesalahan lazim panjang dan jarak mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Catatan pembeda subbab ini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; gambaran itu menegaskan sisi latihan bertingkat yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk latihan bertingkat, langkah yang dilatih ialah: 630 cm, dan dibagi 100 kembali 6 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 630 cm, dan dibagi 100 kembali 6 m lebih 30 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas latihan bertingkat; kelanjutannya pada "penerapan Salah satuan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Cara memeriksa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Salah satuan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Salah satuan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Salah satuan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian kesalahan lazim panjang sebagaimana dipakai khusus oleh penerapan Salah satuan pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." sampai memperoleh kunci 625 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan panjang — kekeliruan yang pada penerapan Salah satuan pada soal sehari-hari wajib dihindari — dan jarak yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan lazim panjang, kedudukan penerapan Salah satuan pada soal sehari-hari bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi kesalahan31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; dari wujud itu pula terlihat mengapa mengulangi kesalahan panjang dan jarak yang sudah dibahas karena tidak memeriksa satuan dan cara kedua harus dicegah sejak langkah pertama penerapan Salah satuan pada soal sehari-hari.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja penerapan Salah satuan pada soal sehari-hari dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 6 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 625 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Dedi beraktivitas memeriksa ukuran peralatan di kios fotokopi dan memperoleh soal ubah 5 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Ia menulis langkahnya dengan teliti: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm. Latihan penutup untuknya: ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan Salah satuan pada soal sehari-hari dalam bingkai kesalahan lazim panjang; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Salah satuan dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari latihan bertingkat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Salah satuan pada soal sehari-hari sebagai tekanan baru pada kesalahan lazim panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Salah satuan pada soal sehari-hari ialah mengulangi kesalahan panjang dan jarak yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 625 cm dengan pengerjaan balik.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Salah satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Salah satuan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim panjang yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Salah satuan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim panjang dan jarak mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Salah satuan: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Salah satuan, langkah yang dilatih ialah: 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Salah satuan; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita panjang".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Salah satuan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita panjang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab ini membedah kesalahan yang paling sering terjadi dalam pengukuran dan konversi panjang beserta cara mendeteksi dan memperbaikinya.</p>
+<details>
+<summary><h3>A. Salah satuan</h3></summary>
+<p><strong>Catatan:</strong> Kesalahan satuan muncul saat angka benar dipasangkan dengan satuan keliru atau dua satuan berbeda langsung dioperasikan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali dan memperbaiki kesalahan pemilihan serta pencampuran satuan panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa apakah satuan cocok dengan ukuran benda.</li><li>Jangan menjumlah atau mengurangkan ukuran berbeda satuan.</li><li>Selalu tulis satuan di belakang angka.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan satuan terjadi bila hasil $L$ dilaporkan dengan satuan berbeda faktor $10^k$ atau dihitung dari suku berbeda satuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kesesuaian satuan tiap suku sebelum operasi dan uji kewajaran satuan hasil.</p><ol><li>Cek satuan seluruh bilangan yang diketahui.</li><li>Samakan satuan sebelum melakukan operasi hitung.</li><li>Uji apakah satuan akhir masuk akal bagi benda.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi pintu ditulis $200\text{ m}$ alih-alih $200\text{ cm}$ ($2\text{ m}$); perbaikannya ubah satuan menjadi $\text{cm}$. Latihan: temukan kesalahan pada $3\text{ m}+25\text{ cm}=28\text{ m}$ dan perbaiki. Jawaban: satuannya dicampur; yang benar $300\text{ cm}+25\text{ cm}=325\text{ cm}=3{,}25\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini fokus pada kesalahan satuan; kesalahan membaca alat dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Pengenalan salah satuan di subbab A berlanjut ke kesalahan baca skala pada subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Mengira angka perhitungan sudah benar tanpa memeriksa satuan di belakangnya sering menghasilkan jawaban yang mustahil secara fisik.</p>
 </details>
-
+<details>
+<summary><h3>B. Salah membaca skala</h3></summary>
+<p><strong>Catatan:</strong> Salah membaca skala terjadi akibat tidak mulai dari garis nol, salah menghitung strip milimeter, atau sudut pandang miring.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi dan mengoreksi kesalahan pembacaan skala penggaris maupun meteran.</p>
+<h4>Poin bahasan</h4><ul><li>Mulai dari angka $1$ memberi kelebihan $1\text{ cm}$.</li><li>Membaca garis $0{,}5\text{ cm}$ secara keliru menggeser $5\text{ mm}$.</li><li>Paralaks membuat bacaan bergeser $1\text{ mm}$ hingga $2\text{ mm}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika ujung awal benda diletakkan pada tanda $x_1\neq0$ dan ujung akhir di $x_2$, membaca $x_2$ saja menghasilkan galat sebesar $x_1$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan ujung awal di $0$, atau hitung $L=x_2-x_1$.</p><ol><li>Periksa posisi ujung awal benda pada skala.</li><li>Hitung strip $\text{mm}$ dengan teliti dari garis $\text{cm}$ terdekat.</li><li>Pastikan pandangan mata tegak lurus.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: penggaris patah di ujung sehingga benda diletakkan di tanda $1{,}0\text{ cm}$ dan berakhir di $9{,}4\text{ cm}$; membaca $9{,}4\text{ cm}$ salah, panjang benar $9{,}4-1{,}0=8{,}4\text{ cm}$. Latihan: meteran terbaca $1\text{ m}$ lebih $6\text{ cm}$ dan dicatat $1{,}6\text{ m}$; apa kesalahannya? Jawaban: $6\text{ cm}=0{,}06\text{ m}$, sehingga bacaan benar $1{,}06\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada kesalahan baca skala; kesalahan konversi dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Koreksi bacaan skala di subbab B melengkapi perbaikan konversi pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menghitung tanda angka $1$ sebagai nol pada penggaris yang ujungnya terpotong selalu menambah panjang palsu $1\text{ cm}$.</p>
+</details>
+<details>
+<summary><h3>C. Salah konversi</h3></summary>
+<p><strong>Catatan:</strong> Salah konversi paling sering berupa salah arah (mengali saat seharusnya membagi) atau salah menghitung jumlah tingkat tangga metrik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi dan memperbaiki kesalahan arah maupun faktor $10^k$ pada konversi satuan panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Turun tingkat memperbesar angka; naik tingkat memperkecil angka.</li><li>Hitung tingkat di antara $\text{km}$ dan $\text{m}$ adalah $3$ tingkat ($1.000$).</li><li>Antara $\text{m}$ dan $\text{cm}$ ada $2$ tingkat ($100$).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan konversi $k$ tingkat muncul jika pengali/pembagi yang dipakai bukan $10^k$ atau arah operasinya terbalik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan ukuran satuan asal dan tujuan: jika satuan baru lebih kecil, angka harus membesar.</p><ol><li>Tentukan satuan mana yang lebih besar antara asal dan tujuan.</li><li>Hitung selisih tingkat $k$ pada tangga $\text{km}-\text{hm}-\text{dam}-\text{m}-\text{dm}-\text{cm}-\text{mm}$.</li><li>Terapkan $10^k$ dengan arah yang tepat.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $2{,}5\text{ km}$ ditulis $250\text{ m}$; salah karena dari $\text{km}$ ke $\text{m}$ turun $3$ tingkat, seharusnya $2.500\text{ m}$. Latihan: perbaiki konversi keliru $35\text{ cm}=3{,}5\text{ m}$. Jawaban: $\text{cm}$ ke $\text{m}$ naik $2$ tingkat (bagi $100$), sehingga benar $0{,}35\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini fokus pada kesalahan konversi metrik; teknik pemeriksaan sistematis dibahas pada subbab D.</p>
+<h4>Keterkaitan</h4><p>Pola salah konversi di subbab C dirangkum cara pemeriksaannya pada subbab D (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Melompati satuan $\text{dm}$, $\text{dam}$, atau $\text{hm}$ saat menghitung tingkat konversi adalah sumber kesalahan paling umum.</p>
+</details>
+<details>
+<summary><h3>D. Cara memeriksa</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan berlapis menggabungkan taksiran kewajaran, cek arah konversi, dan hitung balik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan daftar periksa tiga langkah untuk memverifikasi hasil pengukuran dan konversi panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Langkah 1: cek taksiran benda nyata.</li><li>Langkah 2: cek arah membesar/mengecil saat konversi.</li><li>Langkah 3: lakukan operasi balik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hasil panjang lolos pemeriksaan bila wajar secara fisik, satuannya konsisten, dan operasi baliknya mengembalikan nilai awal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji hasil $L_{\text{baru}}$ dengan $L_{\text{baru}}\div10^k=L_{\text{asal}}$ (untuk turun) atau $L_{\text{baru}}\times10^k=L_{\text{asal}}$ (untuk naik).</p><ol><li>Bandingkan angka akhir dengan ukuran benda nyata.</li><li>Periksa kesesuaian arah perubahan angka terhadap ukuran satuan.</li><li>Hitung balik ke satuan awal.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: hasil $4{,}2\text{ m}=420\text{ cm}$ diperiksa: $420\text{ cm}$ wajar untuk papan panjang, angka membesar karena $\text{cm}$ lebih kecil, dan $420\div100=4{,}2\text{ m}$. Latihan: periksa klaim $0{,}08\text{ m}=80\text{ cm}$ dengan tiga langkah. Jawaban: $0{,}08\times100=8\text{ cm}$, jadi $80\text{ cm}$ keliru ($80\div100=0{,}8\text{ m}$).</p>
+<h4>Batas Cakupan</h4><p>Daftar periksa dibatasi pada pengukuran dan konversi panjang.</p>
+<h4>Keterkaitan</h4><p>Prosedur pemeriksaan ini dilatih pada soal bertingkat di subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Hanya memeriksa ulang perkalian dengan faktor yang sama (misalnya sama-sama memakai $10$) tidak akan menangkap kesalahan tingkat.</p>
+</details>
+<details>
+<summary><h3>E. Latihan bertingkat</h3></summary>
+<p><strong>Catatan:</strong> Latihan dari identifikasi kesalahan sederhana hingga perbaikan soal majemuk menguatkan ketelitian siswa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi dan mengoreksi kesalahan satuan, bacaan skala, dan konversi pada soal bertingkat.</p>
+<h4>Poin bahasan</h4><ul><li>Tingkat 1: temukan salah satuan tunggal.</li><li>Tingkat 2: koreksi salah konversi desimal.</li><li>Tingkat 3: perbaiki rangkaian operasi dengan beberapa kesalahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Setiap perbaikan harus menyebutkan letak kesalahan, alasan matematisnya, dan jawaban yang benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Audit langkah demi langkah dari pembacaan hingga satuan hasil akhir.</p><ol><li>Periksa ketepatan bacaan awal.</li><li>Uji konversi satuan tiap suku.</li><li>Hitung ulang operasi dan tulis jawaban benar.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: soal keliling persegi panjang $1{,}2\text{ m}\times50\text{ cm}$ dijawab $2(1{,}2+50)=102{,}4\text{ cm}$; salah karena $1{,}2\text{ m}$ tidak diubah ke $120\text{ cm}$, keliling benar $2(120+50)=340\text{ cm}$. Latihan: perbaiki hitungan $3\text{ km}-400\text{ m}=2{,}96\text{ km}$. Jawaban: $400\text{ m}=0{,}4\text{ km}$, sehingga $3-0{,}4=2{,}6\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Latihan dibatasi pada topik panjang Bab 1 hingga Bab 13.</p>
+<h4>Keterkaitan</h4><p>Kemampuan mengoreksi kesalahan di subbab E diterapkan pada soal sehari-hari di subbab F (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Memperbaiki angka tanpa menjelaskan kekeliruan satuannya berisiko membuat kesalahan yang sama terulang pada soal lain.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan salah satuan pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Kesalahan satuan dalam kehidupan nyata seperti membeli kabel, kain, atau memesan kusen dapat menyebabkan pemborosan atau bahan tidak muat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari dan memperbaiki kesalahan satuan pada situasi belanja, pertukangan, dan perjalanan.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa satuan pada label barang dan kebutuhan proyek.</li><li>Konversikan sebelum menghitung biaya atau jumlah potongan.</li><li>Bandingkan hasil dengan perkiraan kasar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan memilih satuan $10\times$ atau $100\times$ pada pesanan bahan langsung berdampak pada kekurangan atau kelebihan bahan secara drastis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Samakan satuan kebutuhan dan satuan jual bahan sebelum menghitung jumlah beli.</p><ol><li>Baca satuan kebutuhan dan satuan produk.</li><li>Konversikan ke satuan yang sama.</li><li>Hitung kebutuhan dan periksa kewajarannya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tukang butuh lis kayu $250\text{ cm}$ dan toko menjual batangan $3\text{ m}$; karena $3\text{ m}=300\text{ cm}$, satu batang cukup dengan sisa $50\text{ cm}$ (bukan kurang). Latihan: pelari menargetkan $5\text{ km}$ dan baru menempuh $3.400\text{ m}$; ia mengira masih kurang $4.600\text{ m}$. Koreksi kesalahannya. Jawaban: $5\text{ km}=5.000\text{ m}$, jadi sisa jarak $5.000-3.400=1.600\text{ m}$ ($1{,}6\text{ km}$).</p>
+<h4>Batas Cakupan</h4><p>Penerapan dibatasi pada situasi sehari-hari berbasis panjang.</p>
+<h4>Keterkaitan</h4><p>Pekerjaan perbaikan di subbab F diperiksa kembali ketepatannya pada subbab G (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menganggap $3\text{ m}$ lebih pendek daripada $250\text{ cm}$ karena $3<250$ adalah jebakan salah satuan yang klasik.</p>
+</details>
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang salah satuan</h3></summary>
+<p><strong>Catatan:</strong> Audit pekerjaan koreksi memastikan solusi perbaikan tidak menimbulkan kesalahan konversi baru.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi hasil koreksi kesalahan satuan dan perhitungan panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan satuan awal dan hasil perbaikan cocok.</li><li>Hitung ulang operasi sesudah konversi.</li><li>Konfirmasi bahwa kesimpulan menjawab soal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Koreksi dinyatakan tuntas apabila kesalahan asli teridentifikasi jelas dan hasil baru lolos uji hitung balik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek kesetaraan satuan dan uji hasil perbaikan terhadap konteks.</p><ol><li>Verifikasi alasan kesalahan yang ditulis.</li><li>Hitung ulang konversi dan operasi perbaikan.</li><li>Pastikan jawaban akhir logis.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa mengoreksi $4\text{ m}+60\text{ cm}$ menjadi $400+60=460\text{ cm}=4{,}6\text{ m}$; cek balik $4{,}6\times100=460\text{ cm}$, benar. Latihan: siswa mengoreksi $1{,}5\text{ km}+250\text{ m}$ menjadi $150+250=400\text{ m}$; temukan cacat pada koreksinya. Jawaban: $1{,}5\text{ km}=1.500\text{ m}$, bukan $150\text{ m}$; jumlah benar $1.750\text{ m}$ ($1{,}75\text{ km}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 14; penyusunan strategi soal cerita dibahas pada Bab 15.</p>
+<h4>Keterkaitan</h4><p>Kepekaan terhadap kesalahan di Bab 14 melindungi langkah penyelesaian soal cerita panjang di Bab 15 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Terburu-buru menerima koreksi tanpa mengecek ulang konversi di dalam koreksi itu sendiri masih dapat meloloskan kesalahan.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 15: Soal cerita panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Mengukur ulang dengan alat lain; Menulis catatan ukur; Ukuran lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menyusun langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun langkah secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian soal cerita panjang sebagaimana dipakai khusus oleh menyusun langkah</li>
-    <li>Keterampilan menuntaskan "ubah 10 m 25 cm ke cm." sampai memperoleh kunci 1025 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada menyusun langkah wajib dihindari — hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menyusun langkah ialah ini: Pokok ini ditegaskan lagi dari sisi cerita31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Karena itu pembahasan menyusun langkah tidak dapat ditukar dengan subbab lain dalam soal cerita panjang, apalagi bila sampai berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun langkah bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 10 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 1025 cm serta pengerjaan balik khas soal cerita panjang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Maya sedang mengukur keperluan lomba kelas di pos ronda ketika menjumpai persoalan ubah 9 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm. Sesudah itu ia berlatih dengan ubah 10 m 25 cm ke cm. Kunci: 1025 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menyusun langkah saja. Begitu pembahasan menyentuh mengukur ulang dengan alat lain, wilayahnya sudah berpindah ke subbab berikutnya dalam soal cerita panjang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Salah satuan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun langkah dalam rangkaian soal cerita panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyusun langkah adalah berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita. Karena itu latihan "ubah 10 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1025 cm melalui cara kedua.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengukur ulang dengan alat lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengukur ulang dengan alat lain sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak mengukur ulang dengan alat lain di antara subbab-subbab soal cerita panjang beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 11 m 25 cm ke cm." sampai memperoleh kunci 1125 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada mengukur ulang dengan alat lain wajib dihindari — hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam soal cerita panjang, kedudukan mengukur ulang dengan alat lain bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi cerita31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; dari wujud itu pula terlihat mengapa berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita harus dicegah sejak langkah pertama mengukur ulang dengan alat lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur ulang dengan alat lain bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 11 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 1125 cm serta pengerjaan balik khas soal cerita panjang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Andi di kios fotokopi selagi merapikan catatan pelajaran menghadapi ubah 10 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 1090 cm, dan dibagi 100 kembali 10 m lebih 90 cm. Soal sejajar untuk latihan ialah ubah 11 m 25 cm ke cm. Kunci: 1125 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang dengan alat lain dalam bingkai soal cerita panjang; kelanjutan berupa menulis catatan ukur dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menyusun langkah dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang dengan alat lain sebagai tekanan baru pada soal cerita panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang dengan alat lain karena berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1125 cm terbukti kembali.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menulis catatan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan ukur sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti soal cerita panjang yang menjadi perhatian di sini ialah menulis catatan ukur</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi cerita31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan ukur: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis catatan ukur berjalan runtut: diawali 780 cm, dan dibagi 100 kembali 7 m lebih 80 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 780 cm, dan dibagi 100 kembali 7 m lebih 80 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan ukur; pokok "Ukuran lain yang setara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengukur ulang dengan alat lain", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Ukuran lain yang setara". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis catatan ukur ialah berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Ukuran lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu ukuran lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita panjang ditinjau khusus lewat ukuran lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami ukuran lain yang setara, pengertian pokok soal cerita panjang perlu ditegaskan lebih dulu. Soal cerita panjang dan jarak menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Sisi khas ukuran lain yang setara tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Keadaan itu dipakai untuk menunjukkan maksud ukuran lain yang setara secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk ukuran lain yang setara, langkah yang dilatih ialah: 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari pasar pagi yang melibatkan Dedi: ubah 10 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1020 cm, dan dibagi 100 kembali 10 m lebih 20 cm. Keadaan tambahan ini memperlihatkan bahwa ukuran lain yang setara bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Putri di taman dekat rumah: ubah 7 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 750 cm, dan dibagi 100 kembali 7 m lebih 50 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang ukuran lain yang setara tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada ukuran lain yang setara; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan ukur" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal serupa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun soal serupa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun soal serupa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita panjang ditinjau khusus lewat menyusun soal serupa</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita panjang dan jarak menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Dalam subbab ini pengertian tersebut difokuskan pada menyusun soal serupa: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Sisi khas menyusun soal serupa tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyusun soal serupa dapat dibaca dari contoh: pertama 850 cm, dan dibagi 100 kembali 8 m lebih 50 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 850 cm, dan dibagi 100 kembali 8 m lebih 50 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari pasar pagi yang melibatkan Fajar: ubah 8 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 890 cm, dan dibagi 100 kembali 8 m lebih 90 cm. Keadaan tambahan ini memperlihatkan bahwa menyusun soal serupa bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun soal serupa; pokok "penerapan Menyusun langkah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Ukuran lain yang setara", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun langkah pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun soal serupa ialah berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyusun langkah pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menyusun langkah pada soal sehari-hari sebagai bekal menguasai soal cerita panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti soal cerita panjang yang menjadi perhatian di sini ialah penerapan Menyusun langkah pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi cerita31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada penerapan Menyusun langkah pada soal sehari-hari: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Menyusun langkah pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menyusun langkah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Proyek mengukur ruangan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek mengukur ruangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menyusun langkah pada soal sehari-hari ialah berhenti pada angka hasil panjang dan jarak tanpa menafsirkan maknanya dalam cerita. Karena itu hasil pengerjaan 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<p>Bab ini melatih penyelesaian soal cerita multi-langkah tentang panjang, konversi, keliling, sambungan, dan skala.</p>
+<details>
+<summary><h3>A. Menyusun langkah</h3></summary>
+<p><strong>Catatan:</strong> Soal cerita panjang membutuhkan pemetaan besaran yang diketahui, penyamaan satuan, pemilihan operasi, dan pemeriksaan akhir.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun rencana penyelesaian bertahap untuk soal cerita panjang dan jarak.</p>
+<h4>Poin bahasan</h4><ul><li>Daftar semua ukuran dan satuannya dari soal.</li><li>Tentukan satuan target yang diminta pertanyaan.</li><li>Pilih urutan operasi (konversi, tambah, kurang, kali, atau bagi).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemecahan soal cerita terstruktur mengikuti alur: identifikasi data $\rightarrow$ samakan satuan $\rightarrow$ eksekusi operasi $\rightarrow$ verifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun rencana langkah sebelum menghitung angka.</p><ol><li>Garisbawahi angka, satuan, dan apa yang ditanyakan.</li><li>Samakan semua satuan terlebih dahulu.</li><li>Tentukan urutan operasi yang diperlukan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: taman persegi panjang $12\text{ m}\times800\text{ cm}$ dipagari $2$ lapis kawat; langkah: ubah $800\text{ cm}=8\text{ m}$, hitung $K=2(12+8)=40\text{ m}$, kalikan $2$ lapis $=80\text{ m}$. Latihan: tali $4\text{ m}$ dipotong $125\text{ cm}$ lalu sisanya dibagi $5$ sama panjang; susun langkah dan hitung panjang tiap potongan dalam $\text{cm}$. Jawaban: $400-125=275\text{ cm}$, tiap potongan $275\div5=55\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini fokus pada penyusunan rencana langkah; pengujian dengan pengukuran atau cara lain dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Kerangka langkah pada subbab A diuji silang dengan strategi pembanding pada subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Langsung mengalikan atau membagi angka dari soal cerita sebelum menyamakan satuan menimbulkan hasil yang salah.</p>
 </details>
-
+<details>
+<summary><h3>B. Mengukur ulang dengan alat lain</h3></summary>
+<p><strong>Catatan:</strong> Untuk soal cerita yang berasal dari konteks nyata, menguji hasil dengan sketsa berskala atau pengukuran model memastikan logika soal benar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi jawaban soal cerita panjang dengan metode kedua atau simulasi pengukuran sederhana.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan satuan pembanding lain untuk menghitung ulang.</li><li>Atau buat sketsa sederhana untuk mengecek keliling/sambungan.</li><li>Bandingkan kedua hasil.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika soal diselesaikan dalam satuan $\text{cm}$ dan dihitung ulang dalam satuan $\text{m}$, kedua hasil harus setara ($L_{\text{cm}}=100L_{\text{m}}$).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung ulang soal memakai satuan alternatif lalu cocokkan hasilnya.</p><ol><li>Selesaikan soal dalam satuan pertama (misalnya $\text{cm}$).</li><li>Hitung ulang dari awal dalam satuan kedua (misalnya $\text{m}$).</li><li>Pastikan hasil keduanya setara.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: soal pita $3\text{ m}$ dipotong $75\text{ cm}$ memberi $300-75=225\text{ cm}$; dihitung dalam meter memberi $3-0{,}75=2{,}25\text{ m}$, cocok persis. Latihan: uji hasil $5\text{ m}+140\text{ cm}=640\text{ cm}$ dengan menghitung dalam satuan meter. Jawaban: $5+1{,}40=6{,}40\text{ m}$, setara dengan $640\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada verifikasi silang dua satuan atau sketsa.</p>
+<h4>Keterkaitan</h4><p>Hasil yang terverifikasi dituangkan ke dalam catatan penyelesaian pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Memeriksa jawaban hanya dengan membaca ulang hitungan yang sama sering gagal menangkap kesalahan konsep awal.</p>
+</details>
+<details>
+<summary><h3>C. Menulis catatan ukur</h3></summary>
+<p><strong>Catatan:</strong> Catatan penyelesaian soal cerita merangkum data diketahui, konversi, langkah hitung, dan kalimat kesimpulan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menuliskan langkah penyelesaian soal cerita panjang secara runtut dan komunikatif.</p>
+<h4>Poin bahasan</h4><ul><li>Tuliskan bagian Diketahui, Ditanya, dan Jawab secara ringkas.</li><li>Sertakan satuan di setiap baris perhitungan.</li><li>Akhiri dengan kalimat kesimpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Catatan lengkap soal cerita mengaitkan operasi matematika kembali ke konteks pertanyaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Format: Data (satuan seragam) $\rightarrow$ Operasi $\rightarrow$ Kalimat jawaban.</p><ol><li>Catat data soal beserta konversi satuannya.</li><li>Tulis perhitungan bernomor.</li><li>Tuliskan kesimpulan lengkap dengan satuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui jarak $A-B=2{,}4\text{ km}$, $B-C=850\text{ m}=0{,}85\text{ km}$. Total $=2{,}4+0{,}85=3{,}25\text{ km}$. Jadi, jarak tempuh seluruhnya $3{,}25\text{ km}$. Latihan: tulis catatan lengkap untuk keliling bingkai $45\text{ cm}\times30\text{ cm}$. Jawaban: $K=2\times(45+30)=150\text{ cm}$; jadi panjang lis bingkai $150\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Catatan dibatasi pada penyelesaian satu soal cerita.</p>
+<h4>Keterkaitan</h4><p>Hasil akhir pada catatan sering diminta dalam satuan setara pada subbab D (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menulis angka akhir tanpa kalimat kesimpulan menyulitkan pemeriksaan apakah angka tersebut benar menjawab pertanyaan soal.</p>
+</details>
+<details>
+<summary><h3>D. Ukuran lain yang setara</h3></summary>
+<p><strong>Catatan:</strong> Soal cerita sering menyajikan data dalam $\text{cm}$ tetapi menanyakan jawaban akhir dalam $\text{m}$ atau $\text{km}$.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi jawaban akhir soal cerita ke berbagai satuan metrik yang setara sesuai permintaan soal.</p>
+<h4>Poin bahasan</h4><ul><li>Baca ulang satuan yang diminta kalimat tanya.</li><li>Konversikan hasil akhir bila berbeda dari satuan kerja.</li><li>Periksa kewajaran angka setelah konversi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesetaraan jawaban akhir terjamin jika $L_{\text{tanya}}$ diperoleh dari konversi tepat $10^k$ atas hasil kerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah hasil akhir ke satuan yang diminta pada kalimat tanya.</p><ol><li>Selesaikan hitungan dalam satuan paling mudah (misalnya $\text{cm}$).</li><li>Cek satuan yang diminta pertanyaan.</li><li>Lakukan konversi akhir dan cek ulang.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang pagar terhitung $2.400\text{ cm}$; karena toko menjual per meter, nyatakan sebagai $24\text{ m}$. Latihan: jumlah potongan pita $350\text{ cm}$; nyatakan dalam $\text{m}$ dan $\text{mm}$. Jawaban: $3{,}5\text{ m}$ dan $3.500\text{ mm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada konversi hasil soal cerita.</p>
+<h4>Keterkaitan</h4><p>Penguasaan struktur soal cerita membantu pembaca menyusun soal serupa pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Berhenti pada angka $2.400\text{ cm}$ padahal soal meminta jawaban dalam meter mengurangi nilai ketepatan jawaban.</p>
+</details>
+<details>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
+<p><strong>Catatan:</strong> Menyusun soal cerita baru dengan angka sendiri menguji pemahaman mendalam terhadap hubungan antarsatuan dan operasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuat soal cerita panjang baru yang logis, memiliki satuan jelas, serta dilengkapi kunci jawaban.</p>
+<h4>Poin bahasan</h4><ul><li>Pilih konteks nyata (pita, pagar, rute, atau peta).</li><li>Gunakan minimal dua satuan berbeda agar melatih konversi.</li><li>Sertakan penyelesaian dan kunci jawabannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Soal cerita buatan yang baik memiliki ukuran realistis, pertanyaan jelas, dan satu jawaban pasti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rancang skenario $\rightarrow$ tetapkan ukuran realistis $\rightarrow$ susun pertanyaan dan kunci jawaban.</p><ol><li>Pilih tema ukuran (keliling, sambungan, atau rute).</li><li>Tetapkan dua atau tiga ukuran realistis dalam satuan berbeda.</li><li>Selesaikan sendiri untuk memastikan soal dapat dijawab.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Budi menyambung dua kayu sepanjang $1{,}4\text{ m}$ dan $85\text{ cm}$ dengan tumpang tindih $15\text{ cm}$; berapa $\text{cm}$ panjang totalnya? Kunci: $140+85-15=210\text{ cm}$. Latihan: buatlah satu soal cerita selisih panjang antara satuan $\text{m}$ dan $\text{cm}$ beserta jawabannya. Jawaban: contoh valid: panjang tali A $2{,}5\text{ m}$ dan tali B $175\text{ cm}$; selisihnya $250-175=75\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penyusunan soal teks; penerapan proyek kelas dibahas pada Bab 16.</p>
+<h4>Keterkaitan</h4><p>Kemampuan menyusun soal ini diperkuat dalam penerapan harian pada subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membuat soal dengan ukuran mustahil (misalnya pensil sepanjang $12\text{ m}$) atau lupa menyamakan satuan pada kunci jawaban.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan menyusun langkah pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Menata langkah pengukuran dan perhitungan menjadi kebiasaan penting saat merencanakan proyek rumah atau sekolah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan alur pemecahan soal cerita pada perencanaan bahan berbasis panjang di kehidupan nyata.</p>
+<h4>Poin bahasan</h4><ul><li>Hitung total kebutuhan dari keliling atau panjang lintasan.</li><li>Bagi dengan panjang bahan per kemasan untuk tahu jumlah beli.</li><li>Perhitungkan sisa bahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Banyak kemasan yang dibeli untuk total panjang $L_{\text{butuh}}$ dengan panjang per kemasan $L_{\text{satuan}}$ adalah pembulatan ke atas dari $L_{\text{butuh}}\div L_{\text{satuan}}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{butuh}}$, bagi dengan $L_{\text{satuan}}$, dan bulatkan ke atas bila ada sisa.</p><ol><li>Hitung panjang total bahan yang dibutuhkan.</li><li>Samakan satuan dengan panjang per gulung/batang.</li><li>Tentukan jumlah gulung/batang utuh yang harus dibeli.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: butuh $11{,}5\text{ m}$ pita, sedangkan pita dijual per gulung $4\text{ m}$; $11{,}5\div4=2{,}875$, jadi harus membeli $3$ gulung ($12\text{ m}$, sisa $0{,}5\text{ m}$). Latihan: butuh $750\text{ cm}$ kawat yang dijual per rol $2\text{ m}$; berapa rol yang harus dibeli? Jawaban: $7{,}5\div2=3{,}75$, jadi beli $4$ rol.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 15; praktik pengukuran ruangan langsung dibahas pada Bab 16.</p>
+<h4>Keterkaitan</h4><p>Perencanaan langkah di Bab 15 menjadi panduan proyek mengukur ruangan nyata pada Bab 16 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membulatkan ke bawah ($2$ gulung untuk $11{,}5\text{ m}$) menyebabkan bahan kurang dan pekerjaan tidak selesai.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 16: Proyek mengukur ruangan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyiapkan alat; Mengumpulkan data; Menyajikan hasil; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek mengukur ruangan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menyiapkan alat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyiapkan alat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek mengukur ruangan dibedah dari sisi menyiapkan alat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyiapkan alat, pengertian pokok proyek mengukur ruangan perlu ditegaskan lebih dulu. Proyek panjang dan jarak meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyiapkan alat dapat dibaca dari contoh: pertama 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Nina di kelas seusai pelajaran menghadapi keadaan ini: ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Keadaan keseharian semacam itu sengaja dipilih agar menyiapkan alat terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyiapkan alat. Materi "Mengumpulkan data" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mengumpulkan data". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengumpulkan data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengumpulkan data sebagai bekal menguasai proyek mengukur ruangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok proyek mengukur ruangan ditinjau khusus lewat mengumpulkan data</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengumpulkan data pada proyek ruangan berarti mengukur panjang dan lebar ruangan yang sebenarnya lalu mencatatnya apa adanya. Data mentah ini belum diubah dan belum dibulatkan; ia menjadi bahan hitungan proyek berikutnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ukur tiap sisi ruangan dengan meteran, catat benda yang diukur beserta bacaannya, dan jangan mengubah satuan di lembar lapangan. Data ganda untuk sisi yang sama ditulis keduanya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kelompok mencatat panjang kelas 8 m dan lebar kelas 6 m pada lembar data. Pengerjaan: kedua bacaan ditulis dengan satuannya sebelum dihitung luasnya. Latihan: catat lebar pintu 90 cm dalam meter. Kunci: 0,9 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengumpulkan data; pokok "Menyajikan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyiapkan alat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menyajikan hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyajikan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok proyek mengukur ruangan ditinjau khusus lewat menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyajikan hasil, pengertian pokok proyek mengukur ruangan perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi proyek31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Sisi khas menyajikan hasil tampak ketika hasil proyek diumumkan bersama tabel ukurannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: hasil proyek diumumkan bersama tabel ukurannya. Keadaan itu dipakai untuk menunjukkan maksud menyajikan hasil secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyajikan hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di perpustakaan kecil: ubah 6 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 670 cm, dan dibagi 100 kembali 6 m lebih 70 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyajikan hasil tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyajikan hasil; kelanjutannya pada "Memeriksa data" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengumpulkan data" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa data". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa data tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek mengukur ruangan dibedah dari sisi memeriksa data</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa data proyek berarti mencocokkan catatan lapangan dengan hitungan ubahan satuannya. Pemeriksaan menemukan catatan yang salah tulis sebelum data dipakai menyimpulkan ukuran ruangan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu baris data, ubah satuannya dengan pengerjaan tertulis, dan bandingkan dengan kolom hasil pada catatan. Baris yang tidak cocok ditandai dan diukur ulang bila perlu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: catatan menulis panjang kelas 800 cm atau 8 m; periksalah. Pengerjaan: 800 dibagi 100 sama dengan 8, jadi catatan itu cocok. Latihan: periksa 450 cm sama dengan 4,5 m. Kunci: cocok, sebab 450 dibagi 100 adalah 4,5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa data. Materi "Menilai hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyajikan hasil" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menilai hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menilai hasil sebagai bekal menguasai proyek mengukur ruangan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek mengukur ruangan dibedah dari sisi menilai hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proyek panjang dan jarak meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Pada subbab ini tekanan diberikan pada menilai hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Pembeda nyatanya terletak pada keadaan berikut: hasil proyek diumumkan bersama tabel ukurannya. Keadaan itu dipakai untuk menunjukkan maksud menilai hasil secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menilai hasil dapat dibaca dari contoh: pertama 830 cm, dan dibagi 100 kembali 8 m lebih 30 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 830 cm, dan dibagi 100 kembali 8 m lebih 30 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menilai hasil; sambungan materinya diteruskan pada bab berikutnya, "Laporan pengukuran panjang".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa data" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Laporan pengukuran panjang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab ini memandu proyek pengukuran panjang, lebar, keliling, dan perabot di dalam ruangan secara sistematis.</p>
+<details>
+<summary><h3>A. Menyiapkan alat</h3></summary>
+<p><strong>Catatan:</strong> Persiapan alat ukur yang sesuai, alat tulis, dan pembagian peran membuat pengukuran ruangan berjalan cepat dan tertib.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyiapkan alat ukur, lembar pencatatan, dan rencana titik ukur sebelum mengukur ruangan.</p>
+<h4>Poin bahasan</h4><ul><li>Siapkan meteran gulung minimal $5\text{ m}$ dan penggaris $30\text{ cm}$.</li><li>Siapkan papan jalan, pensil, dan tabel catatan kosong.</li><li>Tentukan daftar sisi ruangan dan benda yang akan diukur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kelengkapan proyek ukur terdiri atas alat ukur primer (meteran), alat bantu (tali/penanda), dan lembar log data.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan jangkauan meteran dengan perkiraan lebar ruangan sebelum mulai mengukur.</p><ol><li>Periksa kondisi pengait dan skala meteran.</li><li>Susun daftar objek ukur (panjang lantai, lebar lantai, pintu, meja).</li><li>Tentukan satuan baku proyek (misalnya $\text{cm}$ atau $\text{m}$).</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk mengukur ruang kelas sekitar $8\text{ m}\times7\text{ m}$, siapkan meteran $10\text{ m}$ agar dapat diukur dalam sekali bentang tanpa menyambung. Latihan: mengapa meteran $2\text{ m}$ kurang ideal untuk mengukur panjang kelas $8\text{ m}$? Jawaban: karena harus menyambung $4$ kali sehingga berisiko menimbulkan kesalahan sambungan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada persiapan proyek; pengumpulan data lapangan dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Persiapan alat pada subbab A dilanjutkan dengan pelaksanaan pengukuran data di subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Memulai pengukuran tanpa menetapkan satuan baku yang seragam membuat catatan anggota kelompok berbeda-beda.</p>
 </details>
-
+<details>
+<summary><h3>B. Mengumpulkan data</h3></summary>
+<p><strong>Catatan:</strong> Pengukuran ruangan dilakukan dengan menempelkan meteran lurus sejajar dinding atau lantai dari sudut ke sudut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengumpulkan data ukuran dimensi ruangan dan perabot secara teliti dan konsisten.</p>
+<h4>Poin bahasan</h4><ul><li>Tarik meteran lurus sejajar dinding dari sudut ke sudut.</li><li>Catat langsung angka beserta satuannya.</li><li>Ukur tiap dimensi dua kali untuk memastikan konsistensi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Data proyek ruangan mencakup panjang ($p$), lebar ($l$), tinggi pintu, dan dimensi perabot dalam satuan seragam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan dua kali bacaan per sisi dan pastikan $|L_1-L_2|\le1\text{ cm}$ untuk ruangan.</p><ol><li>Ukur panjang dan lebar ruangan di sepanjang tepi lantai.</li><li>Ukur lebar pintu dan jendela.</li><li>Catat semua angka pada lembar kerja.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ruang belajar terukur panjang $4{,}20\text{ m}$, lebar $3{,}50\text{ m}$, dan lebar pintu $0{,}85\text{ m}$. Latihan: jika lebar ruangan $3{,}50\text{ m}$ dan akan diletakkan meja $1{,}80\text{ m}$ serta rak $0{,}90\text{ m}$ berjajar, berapa sisa ruang? Jawaban: $3{,}50-(1{,}80+0{,}90)=0{,}80\text{ m}$ ($80\text{ cm}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pengumpulan data proyek; penyajian hasil dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Data lapangan dari subbab B disusun menjadi denah atau ringkasan terstruktur pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengukur melintang miring di lantai alih-alih sejajar dinding menghasilkan panjang lebih besar daripada lebar sebenarnya.</p>
+</details>
+<details>
+<summary><h3>C. Menyajikan hasil</h3></summary>
+<p><strong>Catatan:</strong> Hasil pengukuran ruangan disajikan dalam bentuk daftar ukuran teratur atau sketsa denah berlabel ukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyajikan data pengukuran ruangan dalam daftar berlabel dan perhitungan keliling ruangan.</p>
+<h4>Poin bahasan</h4><ul><li>Tulis label tiap sisi dengan satuan yang sama.</li><li>Hitung keliling lantai ruangan $K=2(p+l)$.</li><li>Cantumkan perbandingan ukuran perabot terhadap ruangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penyajian hasil proyek memadukan tabel ukuran dimensi dan ringkasan besaran turunan seperti keliling $K=2(p+l)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sajikan ukuran sisi dalam $\text{m}$ (dua angka desimal) dan hitung kelilingnya.</p><ol><li>Rapikan data ukuran ke dalam daftar terstruktur.</li><li>Hitung keliling ruangan.</li><li>Periksa kesesuaian satuan di seluruh penyajian.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Ruang tamu $p=4{,}50\text{ m}$, $l=3{,}20\text{ m}$, sehingga keliling lantai $K=2(4{,}50+3{,}20)=15{,}40\text{ m}$. Latihan: sajikan keliling ruang kelas berukuran $8{,}00\text{ m}\times7{,}00\text{ m}$ beserta panjang lis dinding jika terdapat pintu selebar $1{,}00\text{ m}$. Jawaban: $K=30{,}00\text{ m}$, lis dinding $30{,}00-1{,}00=29{,}00\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Penyajian dibatasi pada daftar dimensi dan keliling ruangan; desain arsitektur tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Penyajian hasil di subbab C diperiksa ulang keabsahannya pada subbab D (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Menyajikan panjang dalam $\text{m}$ dan lebar dalam $\text{cm}$ pada denah yang sama membingungkan pembaca.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa data</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa data proyek memastikan sisi berhadapan pada ruangan persegi panjang konsisten dan tidak ada angka yang terbalik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa konsistensi dan kewajaran data hasil pengukuran ruangan.</p>
+<h4>Poin bahasan</h4><ul><li>Pada ruangan persegi panjang, sisi berhadapan harus hampir sama panjang.</li><li>Cek apakah lebar pintu lebih kecil daripada lebar dindingnya.</li><li>Periksa ulang perhitungan keliling.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Data ruangan konsisten apabila $|p_1-p_2|$ dan $|l_1-l_2|$ kecil serta seluruh bagian berada dalam batas ukuran ruangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sisi berhadapan dan hitung ulang $K=2(p+l)$.</p><ol><li>Bandingkan ukuran dinding utara-selatan dan timur-barat.</li><li>Cek satuan setiap baris.</li><li>Hitung ulang seluruh penjumlahan dan keliling.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dinding kiri tercatat $4{,}20\text{ m}$ dan dinding kanan $4{,}22\text{ m}$ (wajar), sedangkan lebar pintu tercatat $9{,}0\text{ m}$; audit menemukan salah tulis koma dari $0{,}90\text{ m}$. Latihan: panjang ruangan $5{,}0\text{ m}$ dan lebar $4{,}0\text{ m}$, tetapi keliling ditulis $9{,}0\text{ m}$; perbaiki. Jawaban: $9{,}0\text{ m}$ hanya setengah keliling; keliling benar $2\times9{,}0=18{,}0\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada data proyek ruangan.</p>
+<h4>Keterkaitan</h4><p>Data yang lolos pemeriksaan siap dinilai kualitas keseluruhannya pada subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Tidak membandingkan kedua pasang sisi berhadapan membuat kesalahan baca $1\text{ m}$ pada satu sisi tidak terdeteksi.</p>
+</details>
+<details>
+<summary><h3>E. Menilai hasil</h3></summary>
+<p><strong>Catatan:</strong> Penilaian proyek mengukur ketuntasan data, ketepatan satuan, konsistensi ukur ulang, dan kesimpulan pemanfaatan ruang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengevaluasi kualitas hasil proyek pengukuran ruangan berdasarkan rubrik ketelitian dan kelengkapan.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa kelengkapan semua objek yang direncanakan.</li><li>Nilai ketepatan konversi dan hitungan keliling.</li><li>Rumuskan rekomendasi praktis dari hasil ukur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Evaluasi proyek mencakup tiga aspek: keakuratan alat dan bacaan, konsistensi satuan, serta kejelasan kesimpulan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar cek: lengkap, bersatuan seragam, terverifikasi, dan benar hitungannya.</p><ol><li>Cek apakah semua dimensi ruangan dan perabot sudah terukur.</li><li>Pastikan seluruh hasil koreksi sudah diterapkan.</li><li>Tulis kesimpulan singkat hasil proyek.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: proyek dinilai baik karena seluruh $6$ dimensi diukur dua kali dengan selisih $\le0{,}5\text{ cm}$, bersatuan $\text{m}$, dan keliling $15{,}40\text{ m}$ terhitung benar. Latihan: aspek apa yang belum tuntas jika laporan hanya mencatat angka tanpa satuan dan tanpa cek ulang? Jawaban: konsistensi satuan dan verifikasi pengukuran ulang.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 16; penulisan laporan formal pengukuran panjang dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4><p>Proyek pengukuran ruangan pada Bab 16 menjadi bahan baku penyusunan laporan terstruktur di Bab 17 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menganggap proyek selesai setelah angka terkumpul tanpa melakukan penilaian konsistensi data.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 17: Laporan pengukuran panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun tabel; Menulis satuan; Menghitung rata-rata; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan laporan pengukuran panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menyusun tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun tabel secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama laporan pengukuran panjang dibedah dari sisi menyusun tabel</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyusun tabel, pengertian pokok laporan pengukuran panjang perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi laporan31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun tabel, langkah yang dilatih ialah: 960 cm, dan dibagi 100 kembali 9 m lebih 60 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 960 cm, dan dibagi 100 kembali 9 m lebih 60 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun tabel; pokok "Menulis satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tabel ialah menulis laporan panjang dan jarak tanpa kesimpulan yang menjawab tujuannya. Obatnya, pengerjaan 9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menulis satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis satuan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama laporan pengukuran panjang dibedah dari sisi menulis satuan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Laporan panjang dan jarak menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Tekanan subbab ini ada pada menulis satuan: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis satuan; pokok "Menghitung rata-rata" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyusun tabel", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menghitung rata-rata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung rata-rata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menghitung rata-rata dengan tepat, sebagai bagian dari penguasaan laporan pengukuran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama laporan pengukuran panjang dibedah dari sisi menghitung rata-rata</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laporan panjang dan jarak menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Dalam subbab ini pengertian tersebut difokuskan pada menghitung rata-rata: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung rata-rata, langkah yang dilatih ialah: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menghitung rata-rata; pokok "Memeriksa data" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis satuan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa data". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menghitung rata-rata adalah menulis laporan panjang dan jarak tanpa kesimpulan yang menjawab tujuannya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa data secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok laporan pengukuran panjang ditinjau khusus lewat memeriksa data</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi laporan31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa data: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu laporan memuat tabel hasil ukur beserta satuannya; keadaan tersebut menjadi ciri memeriksa data pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa data mengikuti alur pengerjaan contohnya sendiri: mula-mula 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa data; pokok "Menilai laporan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung rata-rata" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menilai laporan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab memeriksa data adalah menulis laporan panjang dan jarak tanpa kesimpulan yang menjawab tujuannya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menilai laporan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok laporan pengukuran panjang ditinjau khusus lewat menilai laporan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laporan panjang dan jarak menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Pada subbab ini tekanan diberikan pada menilai laporan: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Satu gambaran yang hanya dibahas di sini: laporan memuat tabel hasil ukur beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata menilai laporan dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menilai laporan dapat dibaca dari contoh: pertama 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 580 cm, dan dibagi 100 kembali 5 m lebih 80 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Bagas menjumpai persoalan berikut: ubah 9 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menilai laporan; kelanjutannya pada "penerapan Menyusun tabel pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa data" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun tabel pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyusun tabel pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Menyusun tabel pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan laporan pengukuran panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok laporan pengukuran panjang ditinjau khusus lewat penerapan Menyusun tabel pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun tabel pada laporan pengukuran berarti memindahkan hasil ukur lapangan ke baris-baris berisi benda, hasil bacaan, dan satuan. Tabel yang baik membuat laporan dapat diperiksa tanpa mengulang pengukuran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis nama benda pada kolom pertama, hasil bacaan pada kolom kedua, dan satuan pada kolom ketiga; ubah satuan hanya pada kolom tersendiri agar angka asal tetap terbaca.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan mencatat meja 120 cm lalu diubah menjadi 1,2 m pada kolom meter. Pengerjaan: 120 dibagi 100 sama dengan 1,2. Latihan: catat 250 cm dalam meter pada tabel. Kunci: 2,5 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menyusun tabel pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji panjang dan jarak".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menilai laporan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji panjang dan jarak". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menyusun tabel pada soal sehari-hari ialah menulis laporan panjang dan jarak tanpa kesimpulan yang menjawab tujuannya. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<p>Bab ini membahas penyusunan tabel laporan pengukuran panjang, penulisan satuan baku, penghitungan rata-rata pengukuran berulang, serta audit laporan.</p>
+<details>
+<summary><h3>A. Menyusun tabel</h3></summary>
+<p><strong>Catatan:</strong> Tabel merangkum banyak hasil pengukuran dalam baris dan kolom sehingga mudah dibandingkan dan dijumlahkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun tabel data pengukuran panjang dengan judul kolom, objek, dan hasil ulang yang rapi.</p>
+<h4>Poin bahasan</h4><ul><li>Beri judul tabel yang menjelaskan isi data.</li><li>Buat kolom: No, Objek, Ukur 1, Ukur 2, dan Rata-rata.</li><li>Cantumkan satuan pada kepala kolom atau setiap nilai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tabel pengukuran baku mengelompokkan objek pada baris dan variabel pengukuran pada kolom dengan satuan seragam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis satuan utama di kepala kolom (misalnya `Panjang (cm)`) agar isi sel ringkas dan seragam.</p><ol><li>Tentukan kolom yang diperlukan (Objek, Pengukuran, Rata-rata).</li><li>Tetapkan satu satuan pada kepala kolom.</li><li>Isi data secara teratur baris demi baris.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Tabel Ukuran Meja (`cm`): Meja A | $120{,}0$ | $120{,}2$ | $120{,}1$; Meja B | $119{,}8$ | $120{,}0$ | $119{,}9$. Latihan: buatlah header kolom untuk tabel pengukuran lebar $4$ jendela dalam satuan meter. Jawaban: `No | Jendela | Ukur 1 (m) | Ukur 2 (m) | Rata-rata (m)`.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada struktur tabel panjang; penulisan satuan di dalam tabel dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Struktur tabel pada subbab A dilengkapi aturan penulisan satuan pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mencampur satuan $\text{cm}$ dan $\text{m}$ di dalam satu kolom yang berkepala `(cm)` merusak keterbacaan dan perhitungan tabel.</p>
 </details>
-
+<details>
+<summary><h3>B. Menulis satuan</h3></summary>
+<p><strong>Catatan:</strong> Penulisan satuan baku di tabel dan narasi harus taat asas memakai simbol resmi tanpa titik dan huruf kecil ($	ext{mm}, \text{cm}, \text{m}, \text{km}$).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menulis simbol satuan panjang SI secara baku dan konsisten di seluruh laporan.</p>
+<h4>Poin bahasan</h4><ul><li>Simbol satuan metrik ditulis huruf kecil: $\text{mm}, \text{cm}, \text{m}, \text{km}$.</li><li>Jangan menambahkan tanda titik atau huruf 's' jamak (bukan `cms` atau `cm.`).</li><li>Beri spasi antara angka dan satuan ($25\text{ cm}$).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol satuan SI panjang bersifat tetap dan tidak berubah untuk tunggal maupun jamak, misalnya $1\text{ m}$ dan $15\text{ m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terapkan aturan penulisan `angka + spasi + simbol satuan` di seluruh teks laporan.</p><ol><li>Periksa seluruh simbol satuan agar berhuruf kecil.</li><li>Hapus titik atau huruf tambahan di belakang simbol.</li><li>Pastikan satuan pada tabel dan paragraf selaras.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: penulisan benar ialah $45\text{ cm}$ dan $2{,}5\text{ km}$, bukan `45 Cm.` atau `2,5 Kms`. Latihan: perbaiki penulisan `panjang tali 3,2 Mtr. dan lebar 15 Cms`. Jawaban: `panjang tali 3,2 m dan lebar 15 cm`.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penulisan simbol satuan panjang.</p>
+<h4>Keterkaitan</h4><p>Penulisan satuan yang seragam ini memudahkan perhitungan rata-rata pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menulis `M` (kapital) atau `cm.` (bertitik) menyalahi aturan penulisan simbol SI baku.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung rata-rata</h3></summary>
+<p><strong>Catatan:</strong> Menghitung rata-rata dari beberapa kali pengukuran mengurangi pengaruh selisih kecil akibat pembacaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung rata-rata hasil pengukuran panjang berulang dalam satuan yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Jumlahkan seluruh hasil pengukuran benda yang sama.</li><li>Bagi jumlah tersebut dengan banyak pengukuran $n$ ($n>0$).</li><li>Bulatkan rata-rata sesuai ketelitian alat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rata-rata dari $n$ pengukuran ($n>0$) adalah $\bar{L}=\frac{L_1+L_2+\dots+L_n}{n}$ dengan satuan sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Samakan satuan semua bacaan, jumlahkan, lalu bagi dengan $n$.</p><ol><li>Pastikan semua bacaan $L_i$ dalam satuan sama.</li><li>Jumlahkan $L_1+L_2+\dots+L_n$.</li><li>Bagi dengan $n$ dan sertakan satuan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tiga kali pengukuran lebar meja menghasilkan $74{,}8\text{ cm}$, $75{,}0\text{ cm}$, dan $75{,}2\text{ cm}$; rata-ratanya $(74{,}8+75{,}0+75{,}2)\div3=225{,}0\div3=75{,}0\text{ cm}$. Latihan: empat pengukuran panjang pita memberi $40{,}2\text{ cm}$, $40{,}0\text{ cm}$, $40{,}1\text{ cm}$, $40{,}1\text{ cm}$; berapa rata-ratanya? Jawaban: $160{,}4\div4=40{,}1\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada rata-rata ukur berulang sederhana; simpangan baku tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Nilai rata-rata dari subbab C diverifikasi kelogisannya pada subbab D (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Menghitung rata-rata dari bacaan yang berbeda satuan (misalnya $1{,}2\text{ m}$ dan $120\text{ cm}$) menghasilkan nilai tengah yang salah total.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa data</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan data laporan memastikan rata-rata berada di antara nilai terkecil dan terbesar serta bebas dari salah ketik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa keabsahan data tabel, rata-rata, dan konversi dalam laporan pengukuran.</p>
+<h4>Poin bahasan</h4><ul><li>Nilai rata-rata harus selalu memenuhi $L_{\min}\le\bar{L}\le L_{\max}$.</li><li>Cek apakah ada satu bacaan menyimpang jauh (outlier).</li><li>Uji ulang penjumlahan dan pembagian tiap baris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk himpunan bacaan dengan minimum $L_{\min}$ dan maksimum $L_{\max}$, setiap rata-rata sah wajib berada pada selang $[L_{\min}, L_{\max}]$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa $L_{\min}\le\bar{L}\le L_{\max}$ pada setiap baris tabel.</p><ol><li>Cek batas minimum dan maksimum tiap baris.</li><li>Bandingkan nilai rata-rata terhadap batas tersebut.</li><li>Hitung ulang jika ada nilai di luar batas atau menyimpang jauh.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bacaan $62{,}0\text{ cm}$, $62{,}2\text{ cm}$, $62{,}1\text{ cm}$ tertulis rata-rata $63{,}1\text{ cm}$; mustahil karena melebihi $62{,}2\text{ cm}$, seharusnya $62{,}1\text{ cm}$. Latihan: tiga bacaan $1{,}50\text{ m}$, $1{,}52\text{ m}$, dan $15{,}1\text{ m}$; mana yang perlu diukur ulang? Jawaban: $15{,}1\text{ m}$ karena kemungkinan salah ketik dari $1{,}51\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada tabel laporan panjang.</p>
+<h4>Keterkaitan</h4><p>Data terverifikasi dari subbab D menjadi dasar penilaian laporan di subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menerima nilai rata-rata di luar rentang data terkecil-terbesar tanpa mengecek ulang pembagian.</p>
+</details>
+<details>
+<summary><h3>E. Menilai laporan</h3></summary>
+<p><strong>Catatan:</strong> Penilaian laporan melihat kejelasan tabel, ketepatan simbol satuan, kebenaran rata-rata, dan kesimpulan tertulis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengevaluasi kelengkapan dan ketepatan laporan pengukuran panjang secara menyeluruh.</p>
+<h4>Poin bahasan</h4><ul><li>Cek kelengkapan judul, tabel, satuan, dan kesimpulan.</li><li>Pastikan angka rata-rata sesuai ketelitian alat.</li><li>Nilai kesesuaian antara data tabel dan narasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Laporan pengukuran panjang dinilai baik bila data konsisten, simbol SI tepat, dan kesimpulan merujuk angka terverifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa: struktur tabel, simbol SI, akurasi rata-rata, dan kesimpulan.</p><ol><li>Cocokkan angka di narasi kesimpulan dengan angka di tabel.</li><li>Periksa penulisan simbol satuan SI.</li><li>Berikan catatan perbaikan bila ada kekurangan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: laporan memuat tabel bersatuan `cm`, rata-rata terhitung tepat $75{,}0\text{ cm}$, dan kesimpulan sesuai; laporan dinyatakan memenuhi standar. Latihan: jika narasi laporan menyebut 'lebar meja $75\text{ m}$' padahal tabel menulis $75{,}0\text{ cm}$, apa perbaikannya? Jawaban: samakan narasi menjadi $75{,}0\text{ cm}$ ($0{,}75\text{ m}$).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada evaluasi laporan pengukuran panjang.</p>
+<h4>Keterkaitan</h4><p>Prinsip penyusunan tabel laporan diterapkan pada situasi nyata di subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Membiarkan perbedaan angka atau satuan antara tabel dan paragraf kesimpulan menurunkan keandalan laporan.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan menyusun tabel pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Menyusun tabel ukuran barang, tinggi bibit tanaman, atau jarak lari harian membantu memantau perkembangan dari waktu ke waktu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan tabel pengukuran panjang untuk mencatat dan membandingkan data sehari-hari.</p>
+<h4>Poin bahasan</h4><ul><li>Catat ukuran berkala dalam tabel bersatuan seragam.</li><li>Hitung selisih pertumbuhan atau rata-rata jarak.</li><li>Tarik kesimpulan tren dari tabel.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Selisih kemajuan berkala dari waktu $t_1$ ke $t_2$ ialah $\Delta L=L(t_2)-L(t_1)$ dari baris tabel yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun data berkala dalam tabel, lalu hitung selisih atau rata-ratanya.</p><ol><li>Masukkan data pengukuran ke tabel bersatuan sama.</li><li>Hitung rata-rata atau selisih antarperiode.</li><li>Simpulkan hasil pengamatan.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak lari Senin $2{,}4\text{ km}$, Rabu $2{,}8\text{ km}$, Jumat $3{,}2\text{ km}$; total $8{,}4\text{ km}$ dan rata-rata $2{,}8\text{ km}$ per hari. Latihan: tinggi bibit minggu ke-1 $12\text{ cm}$ dan minggu ke-3 $27\text{ cm}$; berapa rata-rata pertambahan tinggi per minggu dalam $2$ minggu? Jawaban: $(27-12)\div2=7{,}5\text{ cm}$ per minggu.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 17; evaluasi menyeluruh seluruh materi buku dibahas pada Bab 18.</p>
+<h4>Keterkaitan</h4><p>Kemampuan membaca dan menyusun laporan tabel di Bab 17 melengkapi kesiapan menghadapi uji menyeluruh di Bab 18 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Membagi $27\text{ cm}$ dengan $3$ untuk mencari pertambahan per minggu tanpa mengurangi tinggi awal $12\text{ cm}$ menghasilkan angka keliru.</p>
+</details>
+</details>
 <details>
 <summary><h2>Bab 18: Menguji panjang dan jarak</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Panjang dan Jarak" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji panjang dan jarak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal cepat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal cepat dengan tepat, sebagai bagian dari penguasaan menguji panjang dan jarak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji panjang dan jarak dibedah dari sisi soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal cepat pada ujian panjang menuntut ubahan satuan pokok dijawab tanpa pengerjaan panjang: meter ke sentimeter, kilometer ke meter, dan sebaliknya. Kecepatan hanya sah bila faktor pengalinya tepat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebutkan faktor pengali dalam hati, hitung, lalu tuliskan satuan jawaban sebelum berpindah soal. Sisakan waktu untuk memeriksa arah ubahan pada soal terakhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal cepat: 5 m sama dengan berapa sentimeter? Pengerjaan: 5 dikali 100 sama dengan 500 cm. Latihan cepat: 7 m dalam sentimeter. Kunci: 700 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat soal campuran secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji panjang dan jarak yang menjadi perhatian di sini ialah soal campuran</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian panjang dan jarak mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Pada subbab ini tekanan diberikan pada soal campuran: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal campuran berjalan runtut: diawali 440 cm, dan dibagi 100 kembali 4 m lebih 40 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 440 cm, dan dibagi 100 kembali 4 m lebih 40 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cerita sebagai bekal menguasai menguji panjang dan jarak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji panjang dan jarak ditinjau khusus lewat soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian panjang dan jarak mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada soal cerita: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Catatan pembeda subbab ini: soal ujian dikerjakan dari konversi yang paling dikuasai; gambaran itu menegaskan sisi soal cerita yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal cerita dapat dibaca dari contoh: pertama 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa jawaban sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji panjang dan jarak yang menjadi perhatian di sini ialah memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa jawaban, pengertian pokok menguji panjang dan jarak perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi ujian31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Pembeda nyatanya terletak pada keadaan berikut: soal ujian dikerjakan dari konversi yang paling dikuasai. Keadaan itu dipakai untuk menunjukkan maksud memeriksa jawaban secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa jawaban; pokok "Menjelaskan strategi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menjelaskan strategi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menjelaskan strategi dengan tepat, sebagai bagian dari penguasaan menguji panjang dan jarak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji panjang dan jarak yang menjadi perhatian di sini ialah menjelaskan strategi</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi ujian31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menjelaskan strategi: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menjelaskan strategi, langkah yang dilatih ialah: 670 cm, dan dibagi 100 kembali 6 m lebih 70 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 670 cm, dan dibagi 100 kembali 6 m lebih 70 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Soal cepat pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak penerapan Soal cepat pada soal sehari-hari di antara subbab-subbab menguji panjang dan jarak beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 9 m 25 cm ke cm." sampai memperoleh kunci 925 cm</li>
-    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada penerapan Soal cepat pada soal sehari-hari wajib dihindari — satu soal ujian panjang dan jarak dan melewatkan soal lain</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi ujian31 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab penerapan Soal cepat pada soal sehari-hari menerapkan pengertian menguji panjang dan jarak itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari konversi yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan menghabiskan waktu pada satu soal ujian panjang dan jarak dan melewatkan soal lain, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Soal cepat pada soal sehari-hari bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 9 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 925 cm serta pengerjaan balik khas menguji panjang dan jarak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di pos ronda, Sinta yang tengah membantu pekerjaan rumah diminta menuntaskan ubah 8 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 840 cm, dan dibagi 100 kembali 8 m lebih 40 cm. Latihan lanjutannya berbunyi ubah 9 m 25 cm ke cm. Kunci: 925 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan Soal cepat pada soal sehari-hari dalam bingkai menguji panjang dan jarak; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Soal cepat dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menjelaskan strategi, urutan menguji panjang dan jarak berlanjut ke penerapan Soal cepat pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan Soal cepat pada soal sehari-hari adalah menghabiskan waktu pada satu soal ujian panjang dan jarak dan melewatkan soal lain. Karena itu latihan "ubah 9 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 925 cm melalui cara kedua.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Soal cepat dengan tepat, sebagai bagian dari penguasaan menguji panjang dan jarak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji panjang dan jarak yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ujian panjang dan jarak mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Soal cepat dapat dibaca dari contoh: pertama 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
-  
-
-  </details>
-
+<p>Bab penutup ini menguji penguasaan seluruh materi Buku 31 melalui soal cepat, campuran, cerita, pemeriksaan balik, strategi, dan penerapan.</p>
+<details>
+<summary><h3>A. Soal cepat</h3></summary>
+<p><strong>Catatan:</strong> Soal cepat menguji kelancaran konversi langsung $\text{mm}, \text{cm}, \text{m}, \text{km}$ dan keliling bangun sederhana.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal konversi satuan panjang dan keliling dasar secara cepat dan tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Ingat $1\text{ km}=1.000\text{ m}$, $1\text{ m}=100\text{ cm}$, $1\text{ cm}=10\text{ mm}$.</li><li>Gunakan keliling persegi $4s$ dan persegi panjang $2(p+l)$.</li><li>Pastikan satuan jawaban tepat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Konversi satu langkah dan keliling dasar diselesaikan langsung memakai faktor $10^k$ dan rumus $K$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi satuan awal-tujuan atau panjang sisi, lalu hitung langsung.</p><ol><li>Baca angka dan satuan soal dengan cermat.</li><li>Terapkan faktor $10^k$ atau rumus keliling.</li><li>Tulis jawaban beserta satuannya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $4{,}5\text{ m}=450\text{ cm}$, dan keliling persegi bersisi $9\text{ cm}$ ialah $36\text{ cm}$. Latihan: ubah $7.200\text{ m}$ ke $\text{km}$, dan hitung keliling persegi panjang $12\text{ cm}\times8\text{ cm}$. Jawaban: $7{,}2\text{ km}$ dan $40\text{ cm}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada soal satu langkah cepat; soal gabungan multi-topik dibahas pada subbab B.</p>
+<h4>Keterkaitan</h4><p>Kelancaran soal cepat di subbab A menjadi dasar mengerjakan soal campuran pada subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Tergesa-gesa menjawab $7.200\text{ m}=72\text{ km}$ terjadi karena membagi $100$ alih-alih $1.000$.</p>
+</details>
+<details>
+<summary><h3>B. Soal campuran</h3></summary>
+<p><strong>Catatan:</strong> Soal campuran memadukan konversi satuan, selisih panjang, sambungan, dan skala dalam satu rangkaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal campuran lintas bab dari konversi hingga skala dan keliling.</p>
+<h4>Poin bahasan</h4><ul><li>Samakan satuan semua besaran sebelum operasi.</li><li>Perhatikan kata kunci: selisih, sambungan bertumpuk, atau skala.</li><li>Periksa kembali setiap langkah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Soal campuran menggabungkan konversi $10^k$ dengan operasi penjumlahan, pengurangan, atau skala $1:k$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan ke satuan seragam terlebih dahulu, lalu jalankan operasi sesuai konteks.</p><ol><li>Tandai setiap besaran dan satuannya.</li><li>Ubah ke satu satuan kerja.</li><li>Selesaikan operasi dan konversikan jika diminta satuan lain.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua pita $1{,}6\text{ m}$ dan $90\text{ cm}$ disambung tumpang tindih $10\text{ cm}$; panjang total $160+90-10=240\text{ cm}=2{,}4\text{ m}$. Latihan: jarak pada peta skala $1:50.000$ ialah $6\text{ cm}$, lalu rute ditambah jalan kaki $500\text{ m}$; berapa $\text{km}$ totalnya? Jawaban: $6\times50.000\text{ cm}=3\text{ km}$, total $3+0{,}5=3{,}5\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada soal campuran hitungan terstruktur.</p>
+<h4>Keterkaitan</h4><p>Penguasaan soal campuran diteruskan ke pemecahan soal cerita kontekstual pada subbab C (Susanto dkk., <em>Matematika untuk SMP/MTs Kelas VII</em>, Kemendikbudristek (2022), Bab 3: Rasio).</p>
+<h4>Kesalahan umum</h4><p>Melupakan pengurangan bagian bertumpuk atau lupa mengubah $\text{cm}$ peta ke $\text{km}$ sebelum dijumlahkan dengan $\text{m}$.</p>
+</details>
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+<p><strong>Catatan:</strong> Soal cerita menguji kemampuan menerjemahkan narasi dunia nyata menjadi model perhitungan panjang yang tepat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan soal cerita komprehensif mengenai panjang, keliling, rute, dan skala.</p>
+<h4>Poin bahasan</h4><ul><li>Pahami alur situasi yang diceritakan soal.</li><li>Ubah semua ukuran ke satuan yang sesuai.</li><li>Tulis kesimpulan yang menjawab pertanyaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemodelan soal cerita panjang memilih operasi sesuai situasi: keliling untuk tepi luar, sambungan untuk gabungan potongan, dan skala untuk peta.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terjemahkan teks ke sketsa atau daftar ukuran bersatuan sama, lalu hitung.</p><ol><li>Baca soal dua kali untuk menangkap semua syarat (seperti celah pintu atau beberapa putaran).</li><li>Samakan satuan.</li><li>Hitung dan tulis kalimat jawaban.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: halaman berukuran $18\text{ m}\times12\text{ m}$ dipagari sekelilingnya menyisakan gerbang $3\text{ m}$; panjang pagarnya $2(18+12)-3=57\text{ m}$. Latihan: pelari menempuh $4$ putaran lapangan persegi $150\text{ m}$ per sisi; berapa $\text{km}$ jarak larinya? Jawaban: $4\times(4\times150)=2.400\text{ m}=2{,}4\text{ km}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada soal cerita panjang dan jarak; soal kecepatan dibahas di Buku 33.</p>
+<h4>Keterkaitan</h4><p>Jawaban soal cerita pada subbab C diuji kebenarannya memakai strategi pemeriksaan di subbab D (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Kesalahan umum</h4><p>Melewatkan informasi gerbang atau jumlah putaran saat terburu-buru menghitung keliling.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan akhir menguji hasil menggunakan operasi balik, taksiran ukuran nyata, dan konsistensi satuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa ketepatan jawaban soal panjang dan jarak sebelum diserahkan.</p>
+<h4>Poin bahasan</h4><ul><li>Lakukan hitung balik untuk konversi dan rata-rata.</li><li>Bandingkan jawaban dengan taksiran kasar benda.</li><li>Pastikan satuan jawaban sesuai dengan pertanyaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jawaban sah memenuhi tiga syarat: satuan tepat, nilai wajar secara fisik, dan operasi balik cocok.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji hasil dengan konversi balik $10^k$ atau penjumlahan balik selisih.</p><ol><li>Cek satuan akhir terhadap kalimat tanya.</li><li>Lakukan operasi balik pada langkah utama.</li><li>Bandingkan dengan perkiraan wajar.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak peta $5\text{ cm}$ pada skala $1:200.000$ menghasilkan $10\text{ km}$; cek balik $10\text{ km}=1.000.000\text{ cm}$, dibagi $200.000$ kembali ke $5\text{ cm}$. Latihan: periksa klaim panjang pagar halaman $10\text{ m}\times8\text{ m}$ adalah $80\text{ m}$. Jawaban: keliru karena $10\times8$ menghitung luas ($\text{m}^2$), keliling pagar seharusnya $2(10+8)=36\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pemeriksaan jawaban uji panjang.</p>
+<h4>Keterkaitan</h4><p>Kebiasaan memeriksa jawaban di subbab D didukung pemilihan strategi yang tepat pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Tidak membedakan rumus keliling ($2(p+l)$) dengan rumus luas ($p\times l$) saat memeriksa soal pagar.</p>
+</details>
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan mengapa memilih mengali atau membagi, atau mengapa memakai tali alih-alih penggaris, menunjukkan penguasaan konsep sejati.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan alasan pemilihan alat ukur, satuan, dan strategi operasi pada persoalan panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Jelaskan alasan memilih satuan tertentu.</li><li>Jelaskan mengapa memilih $\times10^k$ atau $\div10^k$.</li><li>Bedakan situasi keliling, sambungan bertumpuk, dan jarak tempuh.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penjelasan strategi menghubungkan sifat fisik masalah (lurus vs lengkung, turun vs naik tangga satuan) dengan metode matematisnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Nyatakan strategi yang dipilih beserta alasan konseptual dan contoh singkatnya.</p><ol><li>Sebutkan sifat masalah yang dihadapi.</li><li>Jelaskan langkah atau alat yang dipilih.</li><li>Berikan alasan mengapa strategi lain kurang tepat.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: "Untuk mengubah $3{,}4\text{ km}$ ke meter, saya mengalikan $1.000$ karena meter lebih kecil daripada kilometer dan berjarak $3$ tingkat turun, sehingga diperoleh $3.400\text{ m}$." Latihan: jelaskan mengapa mengukur keliling botol memakai benang lalu penggaris lebih akurat daripada memutar penggaris kaku. Jawaban: karena benang lentur mengikuti kelengkungan permukaan botol tanpa celah, lalu panjangnya dibaca lurus pada penggaris.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penjelasan strategi panjang dan jarak.</p>
+<h4>Keterkaitan</h4><p>Pemahaman strategi pada subbab E diterapkan pada soal cepat kontekstual di subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Hanya menghafal 'geser ke kanan' tanpa memahami bahwa satuan lebih kecil membutuhkan bilangan lebih besar.</p>
+</details>
+<details>
+<summary><h3>F. Penerapan soal cepat pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Keputusan cepat seperti menilai apakah lemari muat di pintu atau menaksir jarak perjalanan memakai patokan ukuran yang sudah terlatih.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan taksiran dan hitungan cepat panjang untuk mengambil keputusan sehari-hari.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan taksiran cepat untuk menyaring pilihan mustahil.</li><li>Lakukan konversi mental $\text{m}\leftrightarrow\text{cm}$ dan $\text{km}\leftrightarrow\text{m}$.</li><li>Verifikasi dengan hitungan tepat bila ukuran sangat mepet.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hitungan cepat memanfaatkan kesetaraan inti: $1\text{ m}=100\text{ cm}$ dan $1\text{ km}=1.000\text{ m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan dua ukuran secara mental dalam $\text{cm}$ atau $\text{m}$ untuk keputusan cepat.</p><ol><li>Ubah salah satu ukuran secara mental ke satuan yang sama.</li><li>Bandingkan selisih kasarnya.</li><li>Simpulkan keputusan dengan cepat dan cek ulang bila selisih tipis.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tali jemuran $3{,}5\text{ m}$ ($350\text{ cm}$) cukup untuk jarak antar tiang $320\text{ cm}$ karena bersisa $30\text{ cm}$. Latihan: perjalanan tersisa $1{,}8\text{ km}$; apakah jaraknya lebih dari $1.500\text{ m}$? Jawaban: ya, karena $1{,}8\text{ km}=1.800\text{ m}>1.500\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pada soal cepat harian.</p>
+<h4>Keterkaitan</h4><p>Keputusan cepat pada subbab F akan diperiksa ketelitiannya pada subbab G (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Mengandalkan taksiran cepat saja ketika selisih ruangan dan perabot hanya $1\text{ cm}$ berisiko membuat barang tidak muat; selalu ukur tepat bila selisih tipis.</p>
+</details>
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang soal cepat</h3></summary>
+<p><strong>Catatan:</strong> Penutup buku mengaudit pekerjaan soal cepat dan harian untuk memastikan tidak ada kesalahan satuan, skala, atau keliling yang terlewat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengaudit pekerjaan penyelesaian soal panjang dan jarak secara menyeluruh dan mengoreksi kekeliruannya.</p>
+<h4>Poin bahasan</h4><ul><li>Cek satuan dan faktor konversi $10^k$.</li><li>Cek perbedaan keliling dan luas serta selisih skala.</li><li>Uji kewajaran hasil akhir terhadap benda nyata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Audit akhir memeriksa kesesuaian data soal, ketepatan konversi, keabsahan rumus, dan kebenaran satuan jawaban.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa langkah demi langkah dan berikan koreksi berbasis rumus yang benar.</p><ol><li>Identifikasi klaim jawaban yang diperiksa.</li><li>Temukan letak kesalahan (satuan, arah konversi, atau rumus).</li><li>Hitung ulang nilai yang benar beserta satuannya.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa menjawab jarak $4\text{ cm}$ pada peta $1:100.000$ adalah $40\text{ km}$; audit menemukan $4\times100.000=400.000\text{ cm}=4\text{ km}$, bukan $40\text{ km}$. Latihan: siswa menyatakan $2\text{ m}+35\text{ cm}=2{,}035\text{ m}$; temukan kesalahannya dan perbaiki. Jawaban: $35\text{ cm}=0{,}35\text{ m}$ (bukan $0{,}035\text{ m}$), sehingga jumlah benar $2{,}35\text{ m}$.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menutup seluruh Buku 31 (Panjang dan Jarak); topik massa dan waktu dibahas pada Buku 32 dan Buku 33.</p>
+<h4>Keterkaitan</h4><p>Penguasaan seluruh materi Buku 31 menjadi dasar kuat untuk mempelajari pengukuran massa dan berat pada Buku 32 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
+<h4>Kesalahan umum</h4><p>Melewatkan satu angka nol saat mengonversi $\text{cm}$ ke $\text{m}$ atau $\text{km}$ ke $\text{m}$ adalah kesalahan kecil yang berakibat besar jika tidak diaudit.</p>
+</details>
 </details>
