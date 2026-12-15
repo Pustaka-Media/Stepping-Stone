@@ -644,7 +644,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tetapkan Q = {q}, Σ = T, Γ = V ∪ T, Z₀ = S. 2) Untuk setiap A → α ∈ P, masukkan (q, α) ke δ(q, ε, A) (jika α = ε, hasilnya (q, ε)). 3) Untuk setiap a ∈ T, tetapkan δ(q, a, a) = {(q, ε)}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk G: S → aSb | ε, PDA memiliki δ(q, ε, S) = {(q, aSb), (q, ε)}, δ(q, a, a) = {(q, ε)}, δ(q, b, b) = {(q, ε)}. Pelacakan 'ab': (q, ab, S) ⊢ (q, ab, aSb) ⊢ (q, b, Sb) ⊢ (q, b, b) ⊢ (q, ε, ε) — diterima! Latihan: Tulis transisi δ PDA satu-state untuk E → E + T | T, T → id (kunci: δ(q,ε,E)={(q,E+T),(q,T)}, δ(q,ε,T)={(q,id)}, δ(q,+,+)={(q,ε)}, δ(q,id,id)={(q,ε)}).</p>
+<p>Untuk G: S → aSb | ε, PDA memiliki δ(q, ε, S) = {(q, aSb), (q, ε)}, δ(q, a, a) = {(q, ε)}, δ(q, b, b) = {(q, ε)}. Pelacakan 'ab': (q, ab, S) ⊢ (q, ab, aSb) ⊢ (q, b, Sb) ⊢ (q, b, b) ⊢ (q, ε, ε), sehingga diterima! Latihan: Tulis transisi δ PDA satu-state untuk E → E + T | T, T → id (kunci: δ(q,ε,E)={(q,E+T),(q,T)}, δ(q,ε,T)={(q,id)}, δ(q,+,+)={(q,ε)}, δ(q,id,id)={(q,ε)}).</p>
 <h4>Batas Cakupan</h4>
 <p>Konstruksi ini menghasilkan PDA nondeterministik; simulasi deterministik top-down memerlukan tabel LL(1) pada Bab 8–9.</p>
 <h4>Keterkaitan</h4>
@@ -1782,7 +1782,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Urutkan deklarasi dari presedensi TERENDAH ke TERTINGGI, misalnya `%left '+' '-'`, `%left '*' '/'`, `%right '^'`, `%nonassoc '&lt;' '='`, `%right UMINUS`. 2) Untuk konflik S/R antara `E → E op₁ E` dan lookahead `op₂`, bandingkan levelnya. 3) Level lebih tinggi menang; jika seri, `%left` Reduce, `%right` Shift, `%nonassoc` menolak rangkaian seperti `a &lt; b &lt; c`.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada stack `$ E + E` dengan lookahead `*`, produksi berpresedensi `+` (level 1), sedangkan `*` level 2: Shift → `a + (b * c)`. Dengan lookahead `+`, keduanya `%left` level 1: Reduce → `(a + b) + c`. Pada `E → '-' E %prec UMINUS`, `-a * b` dibaca `(-a) * b`. Latihan: aksi pada `$ E &lt; E` dengan lookahead `&lt;` jika `%nonassoc`? (kunci: Error—menolak `a &lt; b &lt; c`).</p>
+<p>Pada stack `$ E + E` dengan lookahead `*`, produksi berpresedensi `+` (level 1), sedangkan `*` level 2: Shift → `a + (b * c)`. Dengan lookahead `+`, keduanya `%left` level 1: Reduce → `(a + b) + c`. Pada `E → '-' E %prec UMINUS`, `-a * b` dibaca `(-a) * b`. Latihan: aksi pada `$ E &lt; E` dengan lookahead `&lt;` jika `%nonassoc`? (kunci: Error, yakni menolak `a &lt; b &lt; c`).</p>
 <h4>Batas Cakupan</h4>
 <p>Menyelesaikan konflik S/R, bukan R/R.</p>
 <h4>Keterkaitan</h4>
@@ -1991,7 +1991,7 @@
 <li>Rujukan: Ford (2002, Packrat Parsing: Simple, Powerful, Lazy, Linear Time, ICFP '02, hlm. 36–47); Ford (2004, POPL '04).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Tanpa memoization, PEG backtracking dapat mengevaluasi aturan berulang kali pada posisi yang sama hingga waktu eksponensial. Packrat menyimpan hasil `parse_A(pos)`—AST dan posisi akhir, atau `FAIL`—dalam `memo[A, pos]`.</p>
+<p>Tanpa memoization, PEG backtracking dapat mengevaluasi aturan berulang kali pada posisi yang sama hingga waktu eksponensial. Packrat menyimpan hasil `parse_A(pos)` (AST dan posisi akhir, atau `FAIL`) dalam `memo[A, pos]`.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Sebelum `parse_A(pos)`, periksa `memo[A][pos]`; jika terisi, kembalikan hasilnya. 2) Jika kosong, jalankan aturan A, simpan `(status, next_pos, ast)`, lalu kembalikan. 3) Untuk mengurangi memori, gunakan *sliding window* atau memoization hanya pada non-terminal mahal.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2230,7 +2230,7 @@
 <ul>
 <li>Tata bahasa JSON (RFC 8259): `Value → Object | Array | STRING | NUMBER | 'true' | 'false' | 'null'`, `Object → '{' (Pair (',' Pair)*)? '}'`, `Array → '[' (Value (',' Value)*)? ']'`.</li>
 <li>JSON LL(1): FIRST alternatif `Value` saling lepas (`{'{', '[', STRING, NUMBER, 'true', 'false', 'null'}`); bentuk kosong dipilih lewat `'}'` versus `STRING`.</li>
-<li>S-Expression: `SExpr → ATOM | '(' SExpr* ')'` — juga LL(1).</li>
+<li>S-Expression: `SExpr → ATOM | '(' SExpr* ')'`, juga merupakan LL(1).</li>
 <li>Rujukan: Bray (2017, RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format); Cooper &amp; Torczon (2011, Ed. 2, ISBN 978-0120884780) Bab 3 §3.3.2.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -2452,7 +2452,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan token lexer Buku 12 sebagai terminal parser Buku 13. 2) Jangan ulangi konstruksi Thompson atau minimisasi DFA Hopcroft; cukup rujuk Buku 12. 3) Jangan uraikan bukti Halting Problem atau P vs NP; nyatakan hasil decidability CFG di Subbab C dan arahkan bukti ke Buku 14–15.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pemisahan kompilator: Buku 12 menghasilkan `next_token()` (Flex/DFA); Buku 13 memakai `yyparse()` / `parse_expr()` untuk membentuk `AST` siap validasi tipe dan pengodean. Latihan: Pembuktian EQ_CFG tak terputuskan melalui reduksi PCP termasuk buku mana? (kunci: Buku 14 — Mesin Turing: Decidability dan Reduksi).</p>
+<p>Pemisahan kompilator: Buku 12 menghasilkan `next_token()` (Flex/DFA); Buku 13 memakai `yyparse()` / `parse_expr()` untuk membentuk `AST` siap validasi tipe dan pengodean. Latihan: Pembuktian EQ_CFG tak terputuskan melalui reduksi PCP termasuk buku mana? (kunci: Buku 14: Mesin Turing, Decidability, dan Reduksi).</p>
 <h4>Batas Cakupan</h4>
 <p>Menetapkan cakupan final 18 bab Buku 13 sebelum penulisan naskah.</p>
 <h4>Keterkaitan</h4>
