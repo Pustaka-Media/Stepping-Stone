@@ -177,7 +177,6 @@
 <h4>Kesalahan umum</h4><p>Kesalahan: menulis skala sebagai teks tetap meskipun skala viewport berubah; cegah dengan menautkan Field ke properti viewport dan menguji hasil setelah perubahan skala.</p>
 <p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide; Omura &amp; Benton (2019)</p>
 </details>
-</details
 </details>
 
 <details>
@@ -260,18 +259,18 @@
 </details>
 
 <details>
-<summary><h3>F. Pemeriksaan Berkas, Pertukaran Data, dan Kesiapan Terbit</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini berfokus pada pemeriksaan konsistensi properti dan kesiapan berkas CAD 2D untuk dipertukarkan atau diterbitkan.</p>
+<summary><h3>F. Validasi Standar Layer dan Properti Garis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada validasi konsistensi standar layer, warna ACI, LTSCALE, dan ketebalan garis pada gambar CAD 2D.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta dapat memeriksa nama layer, properti objek, teks, referensi, dan keluaran plot sebelum menyerahkan berkas gambar.</p>
-<h4>Poin bahasan</h4><p>Pemeriksaan data objek dan kode DXF; keterbacaan teks serta istilah teknis; pengelolaan XREF, eTransmit, dan konfigurasi plot.</p>
-<h4>Definisi &amp; notasi</h4><p>DXF adalah format pertukaran gambar CAD yang memuat kode grup untuk merepresentasikan data objek; XREF adalah referensi eksternal ke berkas lain, sedangkan eTransmit mengemas berkas dan dependensi terkait. Tinggi teks dan ukuran elemen gambar ditetapkan dalam mm; ketentuan lettering dan istilah teknis perlu konsisten dengan dokumentasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jalankan pemeriksaan layer dan properti ByLayer, pastikan tidak ada layer atau referensi yang tidak diperlukan, lalu periksa teks, dimensi, ketebalan, dan pratinjau plot. Untuk penyerahan, gunakan eTransmit atau metode paket proyek yang disepakati; buka salinan paket untuk memastikan XREF, gaya plot, dan berkas pendukung tersedia.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika gambar menggunakan XREF rangka.dwg, paket penyerahan harus menyertakan referensi itu dan konfigurasi plot yang diperlukan agar penerima memperoleh tampilan yang diharapkan. Latihan: siapkan satu gambar dengan XREF, jalankan eTransmit, buka paket pada lokasi lain, lalu catat setiap berkas hilang atau perubahan tampilan.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan pengembangan aplikasi AutoCAD, penyuntingan kode DXF secara programatis, atau administrasi sistem pengelolaan dokumen perusahaan.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menjadi pemeriksaan akhir atas struktur layer, penamaan, properti, dan tampilan yang dibahas pada Subbab A sampai E.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyerahkan DWG yang masih bergantung pada XREF atau gaya plot lokal yang tidak disertakan; cegah dengan mengemas berkas dan menguji salinan paket di lokasi terpisah.</p>
-<p><strong>Sumber:</strong> ISO 3098-1 (2015); ISO 10209 (2022); ISO 5457 (1999); ISO 7200 (2004); Autodesk (2024), DXF Reference &amp; Group Codes Documentation; Autodesk (2024), AutoCAD User's Guide - Plot Styles, CTB/STB, Annotative Objects, XREF, and eTransmit</p>
+<h4>Tujuan</h4><p>Peserta dapat memeriksa kesesuaian nama dan fungsi layer, penerapan warna ACI, skala pola garis LTSCALE, serta ketebalan garis berdasarkan konvensi proyek dan rujukan ISO 13567-1 serta ISO 128-20.</p>
+<h4>Poin bahasan</h4><p>Konsistensi nama dan fungsi layer terhadap tabel standar proyek; kesesuaian warna ACI dan properti ByLayer; keterbacaan pola garis pada pengaturan LTSCALE; serta hierarki ketebalan garis menurut konvensi proyek dengan acuan ISO 128-20 dan organisasi layer ISO 13567-1.</p>
+<h4>Definisi &amp; notasi</h4><p>Validasi layer adalah pemeriksaan bahwa nama, fungsi, warna ACI, linetype, dan lineweight sesuai dengan tabel standar proyek. ACI merupakan indeks warna AutoCAD; LTSCALE mengendalikan skala pola linetype gambar. Ketebalan garis dinyatakan dalam mm, sedangkan kode dan susunan nama layer perlu mengikuti ketentuan proyek yang didokumentasikan selaras dengan kerangka ISO 13567-1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan setiap layer dengan tabel standar proyek dan tandai nama, fungsi, warna ACI, linetype, atau lineweight yang menyimpang. Pastikan properti objek menggunakan ByLayer bila ditetapkan oleh standar; tinjau pola garis pada skala gambar yang dituju dan sesuaikan LTSCALE bila perlu. Periksa tampilan lineweight serta hierarki ketebalan terhadap konvensi proyek dan prinsip penyajian garis ISO 128-20, kemudian catat hasil validasi dan koreksi yang dilakukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika tabel proyek menetapkan layer kontur menggunakan warna ACI tertentu, linetype Continuous, dan lineweight 0,35 mm, periksa bahwa nama layer serta objek pada layer itu mengikuti ketentuan tersebut; lakukan pemeriksaan serupa pada layer sumbu dengan linetype yang sesuai dan LTSCALE yang menghasilkan pola terbaca. Latihan: validasi layer kontur, dimensi, arsiran, dan sumbu terhadap tabel proyek, lalu catat setiap ketidaksesuaian warna, skala pola, atau ketebalan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini terbatas pada validasi standar layer dan properti garis. Pengaturan serta proses plotting CTB/STB dibahas pada Bab 13, sedangkan pengemasan berkas dan dependensi untuk penyerahan dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4><p>Validasi ini merangkum penerapan pemisahan layer, penamaan, pewarisan properti, warna ACI, LTSCALE, dan ketebalan garis pada Subbab A sampai E. Untuk proses plotting CTB/STB, rujuk Bab 13; untuk pengemasan berkas, rujuk Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap nama layer, warna ACI, atau lineweight yang dipakai sebagai ketentuan universal tanpa memeriksa tabel proyek, atau menilai pola garis hanya dari tampilan layar; cegah dengan memvalidasi tiap properti terhadap standar proyek dan memeriksa pola pada skala yang dituju.</p>
+<p><strong>Sumber:</strong> ISO 13567-1 (2017); ISO 128-20 (1996)</p>
 </details>
 </details>
 
@@ -291,7 +290,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas sistem koordinat 3D, UCS berputar, atau pengaturan struktur layer secara lengkap.</p>
 <h4>Keterkaitan</h4><p>Materi ini menjadi prasyarat untuk koordinat polar pada Subbab B dan pemilihan titik presisi dengan Object Snap pada Subbab C.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memasukkan dx,dy tanpa awalan @ sehingga nilainya dibaca sebagai koordinat absolut; pastikan format masukan sesuai jenis koordinat.</p>
-<p><strong>Sumber:</strong> ISO 13567-1 (2017) &amp; ISO 13567-2 (2017); ISO 10209 (2022)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide; Bethune &amp; Byrnes (2023)</p>
 </details>
 
 <details>
@@ -351,7 +350,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan pemilihan kertas, pengisian kolom blok judul, atau standardisasi huruf dan garis secara terperinci.</p>
 <h4>Keterkaitan</h4><p>Alur ini menggabungkan Subbab A sampai D dan menjadi landasan untuk pembahasan tata letak, anotasi, serta penyajian gambar pada bab lain.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan celah kecil antarruas akibat pemilihan titik perkiraan; gunakan OSNAP Endpoint dan periksa keterhubungan profil sebelum melanjutkan.</p>
-<p><strong>Sumber:</strong> ISO 5457 (1999) &amp; ISO 7200 (2004); ISO 3098-1 (2015)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide; Bethune &amp; Byrnes (2023)</p>
 </details>
 </details>
 
@@ -412,7 +411,7 @@
 <h4>Poin bahasan</h4><p>Penentuan batas potong; pemilihan segmen yang dihapus atau diperpanjang; pemeriksaan pertemuan dan penutupan kontur.</p>
 <h4>Definisi &amp; notasi</h4><p>TRIM menghapus bagian objek yang melewati batas potong; EXTEND memperpanjang objek sampai batas. Gunakan B untuk batas, P untuk titik perpotongan, dan L untuk panjang segmen dalam mm.</p>
 <h4>Rumus &amp; prosedur</h4><p>Panjang segmen garis antara P₁(x₁,y₁) dan P₂(x₂,y₂) ialah L = √((x₂ − x₁)² + (y₂ − y₁)²). Jalankan TRIM, tentukan batas dan segmen yang dipotong; jalankan EXTEND, tentukan batas dan objek yang diperpanjang, lalu periksa hasil dengan zoom dan osnap Endpoint.</p>
-<h4>Contoh &amp; latihan</h4><p>Perpanjang dua garis hingga bertemu batas lingkaran, lalu potong bagian yang berada di luar kontur; ukur sisa segmen untuk memastikan letak pertemuan. Latihan: rapikan profil pelat dengan tiga batas potong dan dua objek yang perlu diperpanjang.</p>
+<h4>Contoh &amp; latihan</h4><p>Garis dari (0,0) ke (50,0) yang dipotong pada batas vertikal x = 35 menghasilkan panjang sisa L = √((35 − 0)² + (0 − 0)²) = 35 mm. Perpanjang dua garis hingga bertemu batas lingkaran, lalu potong bagian yang berada di luar kontur; ukur sisa segmen untuk memastikan letak pertemuan. Latihan: rapikan profil pelat dengan tiga batas potong dan dua objek yang perlu diperpanjang.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penyuntingan topologi 3D, penggabungan solid, atau perbaikan otomatis gambar hasil impor.</p>
 <h4>Keterkaitan</h4><p>Trim dan extend menyelesaikan geometri dasar sebelum pola lubang dan pencerminan pada subbab E dan F.</p>
 <h4>Kesalahan umum</h4><p>Segmen yang salah terhapus karena batas belum dikenali dengan benar; pastikan objek pembatas dipilih dan gunakan pratinjau atau batalkan jika hasil tidak sesuai.</p>
@@ -431,7 +430,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan ukuran baut, kelas ulir, jarak tepi minimum, atau kekuatan sambungan.</p>
 <h4>Keterkaitan</h4><p>Pemahaman lingkaran dari subbab B menjadi prasyarat untuk menentukan pusat dan lingkaran baut pada array polar.</p>
 <h4>Kesalahan umum</h4><p>Pusat array polar dipilih pada pusat lubang sumber, bukan pusat lingkaran baut; masukkan pusat pola yang benar dan periksa jarak antarpusat.</p>
-<p><strong>Sumber:</strong> ISO 5457 (1999) dan ISO 7200 (2004); Autodesk (2024), AutoCAD User's Guide</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide; Omura &amp; Benton (2019)</p>
 </details>
 
 <details>
@@ -685,18 +684,18 @@
   <p><strong>Sumber:</strong> ISO 13567-1 (2017); ISO 13567-2 (2017)</p>
   </details>
   <details>
-  <summary><h3>E. Pemeriksaan, Plot, dan Pertukaran Berkas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memeriksa konsistensi hatch sebelum gambar dicetak atau diserahkan.</p>
+  <summary><h3>E. Validasi Pola Arsiran dan Skala Anotatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini berfokus pada pemeriksaan pola arsiran, keterbacaan skala anotatif, batas tertutup, dan kesesuaian material dengan konvensi ISO 128-50.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memvalidasi batas, pola, skala, dan hasil plot serta menyiapkan berkas untuk pertukaran.</p>
-  <h4>Poin bahasan</h4><p>Pemeriksaan batas dan keterbacaan; pengaruh CTB/STB pada keluaran; pemeriksaan referensi dan paket berkas</p>
-  <h4>Definisi &amp; notasi</h4><p>CTB memetakan warna ke gaya plot, sedangkan STB menggunakan gaya bernama; XREF ialah referensi eksternal dan eTransmit mengemas berkas beserta dependensinya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jalankan pratinjau plot, periksa garis hatch dan warna, lalu koreksi skala atau gaya plot. Perbarui XREF, simpan gambar, dan gunakan eTransmit untuk mengemas dependensi sebelum pengiriman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: hatch merah pada CTB dapat dicetak hitam dengan ketebalan yang dipetakan; latihan, buat paket eTransmit dan verifikasi hasil PDF serta XREF pada komputer lain.</p>
-  <h4>Batas Cakupan</h4><p>Administrasi revisi, tanda tangan digital, dan alur persetujuan dokumen dibahas pada materi pengelolaan dokumen teknik.</p>
-  <h4>Keterkaitan</h4><p>Pemeriksaan ini menutup pengaturan Subbab A sampai D dan mengacu pada format lembar serta blok judul gambar.</p>
-  <h4>Kesalahan umum</h4><p>Hatch tampak benar di layar tetapi hilang atau terlalu rapat saat dicetak; cegah dengan pratinjau plot dan uji berkas hasil.</p>
-  <p><strong>Sumber:</strong> ISO 5457 (1999); Autodesk (2024), AutoCAD User's Guide</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memvalidasi pola hatch terhadap material dan legenda, memastikan skala anotatif terbaca, serta memeriksa batas tertutup tanpa mengabaikan celah yang bermakna.</p>
+  <h4>Poin bahasan</h4><p>Kesesuaian pola dengan material dan legenda menurut ISO 128-50; keterbacaan hatch pada skala anotasi yang digunakan; penutupan batas dan pemilihan nilai HPGAPTOL yang wajar</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala anotatif ialah skala tampilan yang ditetapkan agar objek anotatif terbaca pada skala gambar yang dituju; HPGAPTOL ialah toleransi celah yang digunakan saat pencarian batas hatch.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pola dan identitas material mengikuti legenda serta konvensi ISO 128-50 yang berlaku pada proyek. Periksa hatch pada setiap skala anotasi yang digunakan, lalu pastikan jarak garis tetap terbaca dan tidak saling menutupi. Verifikasi bahwa batas tertutup; atur HPGAPTOL sekecil mungkin sesuai satuan gambar dan celah yang memang boleh diabaikan, kemudian periksa kembali hasil boundary.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: periksa hatch penampang baja pada skala anotasi 1:1 dan 1:2, pastikan pola sesuai legenda dan tetap terbaca pada kedua skala; latihan, uji batas dengan celah kecil menggunakan HPGAPTOL konservatif, lalu koreksi geometri terbuka alih-alih menaikkan toleransi secara berlebihan.</p>
+  <h4>Batas Cakupan</h4><p>Pengaturan layout, viewport, gaya plot, ekspor PDF, dan penyiapan berkas keluaran dibahas pada Bab 13-14.</p>
+  <h4>Keterkaitan</h4><p>Validasi ini menggabungkan konvensi pola pada Subbab A, pengaturan skala pada Subbab B, dan pemeriksaan batas pada Subbab C. Untuk proses plotting dan pemeriksaan keluaran, rujuk Bab 13-14.</p>
+  <h4>Kesalahan umum</h4><p>Pola dianggap mewakili material tanpa merujuk legenda; skala anotasi tidak diperiksa pada semua skala yang digunakan; atau HPGAPTOL diperbesar hingga celah desain tertutup. Cegah dengan memeriksa legenda dan keterbacaan tiap skala serta memakai toleransi sekecil mungkin yang sesuai.</p>
+  <p><strong>Sumber:</strong> ISO 128-50 (2001); Autodesk (2024), AutoCAD User's Guide</p>
   </details>
 </details>
 
@@ -807,7 +806,7 @@
 <h4>Poin bahasan</h4><p>DIMASZ dan pilihan bentuk panah; DIMEXE serta DIMEXO untuk garis ekstensi; DIMTXT, DIMDEC, dan DIMDSEP untuk teks dan angka.</p>
 <h4>Definisi &amp; notasi</h4><p>DIMEXE adalah panjang perpanjangan garis ekstensi melewati garis dimensi, DIMEXO adalah jarak awal garis ekstensi dari titik ukur, dan DIMDSEP menentukan pemisah desimal; nilai ukuran dinyatakan dalam mm.</p>
 <h4>Rumus &amp; prosedur</h4><p>Di DIMSTYLE, atur Symbols and Arrows dan Text, lalu pada Primary Units tetapkan DIMDEC = 2 serta DIMDSEP sesuai format gambar; cek hasil pada dimensi uji dan samakan ukuran teks dengan kebutuhan lembar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: nilai 25,5 mm ditampilkan sebagai 25,50 dengan DIMDEC = 2 dan pemisah titik; latihan: tampilkan nilai yang sama dengan pemisah koma dan catat perbedaannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: nilai 25,5 mm ditampilkan sebagai 25.50 dengan DIMDEC = 2 dan pemisah titik (.); latihan: tampilkan nilai yang sama dengan pemisah koma dan catat perbedaannya.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan toleransi geometrik atau aturan pemilihan ukuran huruf untuk semua jenis dokumen.</p>
 <h4>Keterkaitan</h4><p>Pengaturan teks berkaitan dengan konvensi lettering, sedangkan ketebalan dan tampilan garis berkaitan dengan standar garis dan gaya plot.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan: memakai pemisah desimal yang berbeda dalam satu berkas; cegah dengan menetapkan DIMDSEP pada gaya standar dan menguji hasil cetak.</p>
@@ -860,18 +859,18 @@
 </details>
 
 <details>
-<summary><h3>F. Pemeriksaan Konsistensi, Layer, dan Keluaran Gambar</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memeriksa konsistensi dimensi pada lembar dan kesiapan berkas untuk pertukaran.</p>
+<summary><h3>F. Audit Konsistensi DIMSTYLE dan Keterbacaan Antar-Viewport</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada audit konsistensi DIMSTYLE, skala anotatif, dan keterbacaan dimensi di seluruh viewport.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca dapat memeriksa gaya, layer, keterbacaan, dan keluaran gambar sebelum berkas diserahkan.</p>
-<h4>Poin bahasan</h4><p>Penamaan dan pemisahan layer dimensi; konsistensi kolom judul dan lembar; pemeriksaan plot, referensi eksternal, dan pengemasan berkas.</p>
-<h4>Definisi &amp; notasi</h4><p>Layer adalah lapisan pengelompokan objek CAD, CTB/STB mengatur gaya plot, XREF adalah referensi eksternal, dan eTransmit mengemas berkas beserta dependensinya; ukuran lembar dinyatakan dalam mm.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa nama dan properti layer dimensi, cocokkan lembar serta kolom judul, lalu pratinjau plot dengan CTB/STB; jalankan pemeriksaan XREF dan gunakan eTransmit untuk menyiapkan paket berkas.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: letakkan dimensi pada layer DIM, pratinjau lembar A3, lalu kemas DWG dan dependensinya dengan eTransmit; latihan: periksa satu berkas dan catat dimensi yang bertumpuk atau tidak terbaca.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas administrasi standar layer organisasi atau konfigurasi lengkap sistem pencetakan.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan gaya dan jenis dimensi pada subbab A sampai E dengan aturan layer, garis, lettering, dan tata letak lembar.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan: dimensi berada pada layer yang ikut tersembunyi atau tercetak dengan ketebalan salah; cegah dengan memeriksa visibilitas layer dan pratinjau plot.</p>
-<p><strong>Sumber:</strong> ISO 13567-1 (2017) &amp; ISO 13567-2 (2017); ISO 128-50 (2001); ISO 7200 (2004); Autodesk (2024), AutoCAD User's Guide</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengaudit keseragaman gaya dimensi dan memastikan semua dimensi anotatif tampil jelas pada viewport dengan skala berbeda.</p>
+<h4>Poin bahasan</h4><p>Pemeriksaan DIMSTYLE yang digunakan; kesesuaian ukuran teks, panah, garis, dan presisi; kelengkapan skala anotasi; keterbacaan serta potensi tumpang tindih dimensi antar-viewport.</p>
+<h4>Definisi &amp; notasi</h4><p>Audit DIMSTYLE adalah pemeriksaan kesesuaian pengaturan gaya dimensi terhadap standar gambar; skala anotatif menentukan representasi anotasi pada viewport berskala tertentu; keterbacaan dinilai dari kejelasan teks, simbol, dan garis dimensi pada tiap viewport.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa gaya yang diterapkan pada dimensi melalui DIMSTYLE dan pastikan variabel utama serta format angka konsisten; bandingkan tinggi teks, ukuran panah, dan jarak garis pada viewport 1:1, 1:2, dan 1:5; verifikasi skala anotasi yang tersedia pada setiap dimensi, lalu tandai teks yang bertumpuk, terpotong, atau sulit dibaca untuk diperbaiki.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: audit satu lembar dengan viewport 1:1, 1:2, dan 1:5, lalu catat perbedaan tampilan dimensi dan skala anotasi yang belum tersedia; latihan: periksa seluruh dimensi pada satu layout dan susun daftar koreksi DIMSTYLE atau skala anotatif.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pengaturan plot atau pencetakan; proses tersebut dirujuk pada Bab 13-14.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan gaya dan jenis dimensi pada subbab A sampai E. Pemeriksaan plot dan keluaran gambar dibahas pada Bab 13-14.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menganggap satu skala anotasi cukup untuk semua viewport atau membiarkan dimensi bertumpuk; cegah dengan mengaudit skala yang tersedia dan memeriksa keterbacaan pada setiap viewport.</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide; ISO 5457 (1999)</p>
 </details>
 </details>
 
@@ -1066,7 +1065,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuatan semua warna ACI atau administrasi standar CAD organisasi.</p>
 <h4>Keterkaitan</h4><p>Pemahaman ini menjadi prasyarat untuk screening, konversi tabel, dan pemetaan ketebalan pada subbab B sampai D.</p>
 <h4>Kesalahan umum</h4><p>Mengirim gambar tanpa tabel plot yang sesuai dapat mengubah hasil cetak; sertakan tabel yang benar dan verifikasi jalur pencariannya.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); Omura &amp; Benton (2019)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide: Plot Styles; Omura &amp; Benton (2019)</p>
 </details>
 
 <details>
@@ -1081,7 +1080,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas kalibrasi perangkat cetak atau manajemen warna tingkat lanjut.</p>
 <h4>Keterkaitan</h4><p>Screening melengkapi pemetaan ketebalan garis ISO pada subbab D dan pemeriksaan lembar gambar.</p>
 <h4>Kesalahan umum</h4><p>Screening rendah pada garis tipis dapat membuatnya nyaris hilang; uji cetak atau pratinjau pada skala keluaran yang dituju.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); Bethune &amp; Byrnes (2023)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide: Plot Styles; Bethune &amp; Byrnes (2023)</p>
 </details>
 
 <details>
@@ -1096,7 +1095,7 @@
 <h4>Batas Cakupan</h4><p>Konversi tidak menjamin seluruh tampilan identik, terutama jika pemetaan warna dan gaya tidak setara.</p>
 <h4>Keterkaitan</h4><p>Subbab ini menggunakan pemahaman model pada A serta parameter screening pada B.</p>
 <h4>Kesalahan umum</h4><p>Menjalankan konversi pada berkas sumber tanpa salinan berisiko mengubah hasil kerja; buat cadangan dan validasi keluaran.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); Omura &amp; Benton (2019)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide: Plot Styles; Omura &amp; Benton (2019)</p>
 </details>
 
 <details>
@@ -1126,7 +1125,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penyusunan lengkap standar lapisan, format pertukaran, atau tata bahasa gambar teknik.</p>
 <h4>Keterkaitan</h4><p>Validasi merangkum CTB/STB, screening, konversi, serta ketebalan dari subbab A sampai D.</p>
 <h4>Kesalahan umum</h4><p>Mengirim DWG tanpa XREF atau tabel plot menyebabkan keluaran berbeda; verifikasi paket pada lokasi terpisah sebelum distribusi.</p>
-<p><strong>Sumber:</strong> ISO 5457 (1999); Autodesk (2024)</p>
+<p><strong>Sumber:</strong> ISO 5457 (1999); Autodesk (2024), AutoCAD User's Guide: Plot Styles</p>
 </details>
 </details>
 
@@ -1226,7 +1225,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini membahas karakteristik penggunaan, bukan spesifikasi internal lengkap DWG atau algoritme pengodean biner.</p>
 <h4>Keterkaitan</h4><p>Menjadi prasyarat untuk memahami kode DXF pada Subbab B dan pemeriksaan pertukaran pada Subbab C.</p>
 <h4>Kesalahan umum</h4><p>Menganggap semua perangkat lunak membaca setiap versi DXF dengan cara identik; cegah dengan menguji berkas pada perangkat lunak penerima.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); Bethune &amp; Byrnes (2023)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), DXF Reference &amp; Group Codes Documentation; Bethune &amp; Byrnes (2023)</p>
 </details>
 
 <details>
@@ -1241,7 +1240,7 @@
 <h4>Batas Cakupan</h4><p>Rentang kode dijelaskan sebagai pengenalan, bukan daftar lengkap; arti kode tertentu bergantung pada jenis entitas dan konteks DXF.</p>
 <h4>Keterkaitan</h4><p>Melanjutkan perbandingan format pada Subbab A dan mendukung pemeriksaan berkas untuk proses pada Subbab F.</p>
 <h4>Kesalahan umum</h4><p>Menganggap semua kode dalam satu rentang selalu berarti tipe data yang sama; cegah dengan merujuk dokumentasi kode dan konteks entitas.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); ISO 10209 (2022)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), DXF Reference &amp; Group Codes Documentation; ISO 10209 (2022)</p>
 </details>
 
 <details>
@@ -1256,7 +1255,7 @@
 <h4>Batas Cakupan</h4><p>Subbab ini tidak menjamin kesetaraan seluruh fitur khusus aplikasi dan tidak membahas pengaturan jaringan atau pengelolaan lisensi.</p>
 <h4>Keterkaitan</h4><p>Menggunakan pemahaman format pada Subbab A dan kode pada Subbab B; terkait pengaturan lembar dan anotasi dalam bab dokumentasi gambar.</p>
 <h4>Kesalahan umum</h4><p>Mengirim DXF tanpa membuka ulang hasil ekspor; cegah dengan pemeriksaan geometri dan plot sebelum penyerahan.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); Omura &amp; Benton (2019)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), DXF Reference &amp; Group Codes Documentation; Omura &amp; Benton (2019)</p>
 </details>
 
 <details>
@@ -1286,7 +1285,7 @@
 <h4>Batas Cakupan</h4><p>Pembersihan tidak menggantikan pemeriksaan desain dan tidak menjamin semua masalah geometri dapat diperbaiki otomatis.</p>
 <h4>Keterkaitan</h4><p>Mendukung validasi berkas pada Subbab C dan persiapan geometri untuk Subbab F.</p>
 <h4>Kesalahan umum</h4><p>Menjalankan OVERKILL tanpa meninjau objek yang terpilih; cegah dengan membuat salinan dan memeriksa geometri setelah perintah.</p>
-<p><strong>Sumber:</strong> Autodesk (2024); Bethune &amp; Byrnes (2023)</p>
+<p><strong>Sumber:</strong> Autodesk (2024), DXF Reference &amp; Group Codes Documentation; Bethune &amp; Byrnes (2023)</p>
 </details>
 
 <details>
@@ -1371,17 +1370,17 @@
 
 <details>
 <summary><h3>E. Validasi Hasil Otomasi dan Batas Menuju AutoLISP</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membatasi penggunaan otomasi pengantar dan menekankan pemeriksaan berkas sebelum diserahkan.</p>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada validasi eksekusi skrip .scr, Tool Palette, dan Action Macro agar bebas galat perintah serta sesuai alur kerja yang direncanakan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca dapat memeriksa hasil palette, makro, atau skrip terhadap ukuran, layer, teks, dan kelengkapan berkas gambar.</p>
-<h4>Poin bahasan</h4><p>Memeriksa geometri dan layer; memastikan tata letak serta blok judul; memahami batas otomasi tetap sebelum AutoLISP.</p>
-<h4>Definisi &amp; notasi</h4><p>Validasi ialah pemeriksaan hasil terhadap persyaratan gambar; CTB/STB mengatur gaya plot; XREF adalah referensi gambar eksternal; satuan geometri contoh adalah mm.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jalankan otomasi pada salinan; periksa layer, ukuran, teks, dan plot; pastikan lembar serta kolom blok judul sesuai kebutuhan; gunakan eTransmit untuk mengemas berkas terkait bila diperlukan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: skrip membuat persegi 20 mm, lalu pengguna memeriksa dimensinya, layer, dan pratinjau plot. Latihan: buat daftar tiga pemeriksaan dan terapkan pada satu gambar otomasi.</p>
-<h4>Batas Cakupan</h4><p>Bab ini tidak mengajarkan sintaks AutoLISP, pengelolaan basis data DXF, atau otomasi produksi multi-berkas; materi tersebut diserahkan ke buku atau bab lanjutan.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menutup alur dari palette, Action Recorder, hingga skrip; pemeriksaan mengikuti standar dokumentasi dan penyajian gambar teknik.</p>
-<h4>Kesalahan umum</h4><p>Gambar dianggap benar hanya karena skrip selesai; periksa geometri, anotasi, plot, referensi eksternal, dan berkas pendukung secara terpisah.</p>
-<p><strong>Sumber:</strong> ISO 5457 (1999), ISO 7200 (2004), ISO 3098-1 (2015), dan ISO 10209 (2022); Autodesk (2024), AutoCAD User's Guide</p>
+<h4>Tujuan</h4><p>Pembaca dapat menguji skrip, entri Tool Palette, dan Action Macro pada salinan gambar, mengenali galat eksekusi, serta memastikan hasil mengikuti urutan kerja yang diharapkan.</p>
+<h4>Poin bahasan</h4><p>Memeriksa urutan perintah dan respons terhadap prompt; menguji sisipan dari Tool Palette; memutar ulang Action Macro; membandingkan hasil dengan keluaran yang diharapkan.</p>
+<h4>Definisi &amp; notasi</h4><p>Validasi otomasi ialah pemeriksaan bahwa setiap langkah berjalan tanpa galat perintah dan menghasilkan keluaran sesuai alur kerja; berkas uji dan geometri contoh menggunakan satuan mm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan salinan gambar atau gambar uji; jalankan skrip .scr dan cocokkan setiap masukan dengan prompt yang tampil; uji entri Tool Palette untuk titik sisip, skala, rotasi, dan layer; putar ulang Action Macro dan periksa urutan tindakan serta hasil geometri. Jika terjadi galat, hentikan proses, koreksi langkah yang tidak sesuai, lalu ulangi pengujian dari awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jalankan skrip yang membuat persegi 20 mm, sisipkan simbol dari Tool Palette, lalu putar ulang Action Macro; pastikan semua perintah selesai dan hasil berada pada lokasi serta layer yang diharapkan. Latihan: catat tiga pemeriksaan untuk masing-masing jenis otomasi dan uji pada gambar latihan.</p>
+<h4>Batas Cakupan</h4><p>Validasi di sini terbatas pada eksekusi otomasi pengantar, bukan pemeriksaan atau pengemasan proyek multi-berkas; pengemasan proyek dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup alur dari Tool Palette, Action Recorder, hingga skrip .scr dengan menekankan pengujian sebelum penggunaan rutin; pengemasan proyek dan berkas terkait dirujuk ke Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Otomasi dianggap berhasil hanya karena proses berjalan sampai selesai; periksa pula respons terhadap prompt, urutan langkah, geometri hasil, lokasi sisipan, skala, rotasi, dan layer.</p>
+<p><strong>Sumber:</strong> Autodesk (2024), AutoCAD User's Guide; Omura &amp; Benton (2019)</p>
 </details>
 </details>
 
