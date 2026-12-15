@@ -1,6 +1,6 @@
 <h1>Pengantar Persamaan Diferensial Biasa: Formulasi dan Model Dasar</h1>
 
-<p><strong>Catatan:</strong> Batas: pengantar persamaan diferensial biasa orde satu — istilah dan orde, formulasi model, solusi eksponensial dan logistik, masalah nilai awal, persamaan linear dengan faktor pengintegral, pemeriksaan solusi, bidang arah, tinjauan keberadaan, solusi implisit, kasus khusus tanpa salah satu peubah, analisis dimensi, serta studi kasus; orde tinggi menjadi milik Buku 36, sistem menjadi milik Buku 37, dan metode lanjut beserta persamaan diferensial parsial menjadi milik cabang Persamaan Diferensial.</p>
+<p><strong>Catatan:</strong> Batas: pengantar persamaan diferensial biasa orde satu - istilah dan orde, formulasi model, solusi eksponensial dan logistik, masalah nilai awal, persamaan linear dengan faktor pengintegral, pemeriksaan solusi, bidang arah, tinjauan keberadaan, solusi implisit, kasus khusus tanpa salah satu peubah, analisis dimensi, serta studi kasus; orde tinggi menjadi milik Buku 36, sistem menjadi milik Buku 37, dan metode lanjut beserta persamaan diferensial parsial menjadi milik cabang Persamaan Diferensial.</p>
 
 <h2>Daftar Bab Buku 35</h2>
 
@@ -27,15 +27,15 @@
     <li>Bukan bilangan sebagai jawaban</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan diferensial memuat turunan fungsi yang belum diketahui. Jawabannya bukan sebuah bilangan, melainkan sebuah fungsi yang memenuhi persamaan itu pada suatu selang.</p>
+  <p>Persamaan diferensial biasa (PDB) adalah persamaan yang mengaitkan peubah bebas t (atau x), fungsi tak diketahui y(t), dan satu atau lebih turunan biasa dy/dt, d^2y/dt^2, ..., d^ny/dt^n. Solusi PDB adalah suatu fungsi y(t) yang terdiferensialkan dan memenuhi persamaan pada suatu selang I, bukan sekadar sebuah bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah persamaan memuat turunan, tentukan fungsi yang dicari, lalu nyatakan selang berlakunya jawaban.</p>
+  <p>Bentuk umum implisit PDB orde-n: F(t, y, y', ..., y^(n)) = 0. Pemeriksaan: apakah ada turunan terhadap satu peubah bebas tunggal (PDB) atau lebih dari satu peubah bebas (PDP)?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 2x memuat turunan dan jawabannya adalah fungsi y = x² + C. Latihan: tentukan jawaban persamaan y' = 3x².</p>
+  <p>Contoh: Persamaan aljabar y^2 - 4 = 0 berjawab bilangan y = +/-2, sedangkan PDB y' = 2x berjawab keluarga fungsi y(x) = x^2 + C pada (-infinity, infinity). Latihan: Tentukan apakah y(x) = e^(3x) adalah solusi dari PDB y' - 3y = 0 pada R. Kunci: y'(x) = 3 e^(3x), sehingga y' - 3y = 3e^(3x) - 3e^(3x) = 0; jadi y(x) = e^(3x) adalah solusi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan yang memuat turunan parsial; hanya turunan biasa yang dipakai.</p>
+  <p>Hanya meninjau turunan biasa terhadap satu peubah bebas; persamaan diferensial parsial (PDP) menjadi milik cabang Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan kalkulus turunan dan integral Buku 01–02 serta membuka cara kerja baru. Sumber: Paul's Online Math Notes, *Differential Equations — Definitions*, definisi PDB, orde, linearitas, dan penyelesaian.</p>
+  <p>Membuka Rumpun 06 (Kalkulus Terapan dan Lanjutan) setelah aproksimasi deret Buku 31-34. Sumber: Strang &amp; Herman, Calculus Volume 2 (OpenStax, 2016), §4.1 Basics of Differential Equations; Boyce &amp; DiPrima (2012), §1.2-1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjawab persamaan diferensial dengan sebuah bilangan karena terbiasa pada persamaan aljabar.</p>
 
@@ -55,15 +55,15 @@
     <li>Notasi titik untuk waktu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Turunan dapat ditulis dengan aksen, dengan bentuk dy/dx yang menegaskan peubah bebasnya, atau dengan titik bila peubah bebasnya waktu. Ketiga notasi menyatakan hal yang sama.</p>
+  <p>Tiga notasi turunan baku dalam PDB adalah notasi Leibniz (dy/dt, d^2y/dt^2) yang menampakkan peubah bebas, notasi Lagrange/aksen (y', y'') yang ringkas, dan notasi Newton (y-titik / dot) yang lazim dalam mekanika terhadap waktu t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan peubah bebasnya, pilih notasi yang paling menjelaskan, lalu pakai satu notasi secara konsisten dalam satu soal.</p>
+  <p>dy/dx = y'(x); d^2y/dx^2 = y''(x); untuk turunan ke-n (n &gt;= 4) dipakai y^(n) atau d^ny/dx^n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dy/dx = 2x sama dengan y' = 2x pada peubah bebas x. Latihan: tulis dT/dt = −kT dengan notasi titik.</p>
+  <p>Contoh: Persamaan hukum gerak d^2x/dt^2 + 4x = 0 dapat ditulis ringkas sebagai x'' + 4x = 0 atau x_ddot + 4x = 0, namun pada pemisahan peubah bentuk Leibniz dy/dx = 2xy langsung menunjukkan dx dan dy yang dipisahkan. Latihan: Ubah PDB x*(dy/dx) - 3y = x^2 ke notasi Lagrange (aksen) bila peubah bebasnya x. Kunci: x y' - 3y = x^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas notasi turunan orde tinggi selain bentuk y'' dan d²y/dx².</p>
+  <p>Notasi operator D = d/dx hanya disinggung tanpa aljabar operator orde tinggi (Buku 36).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kesepakatan penulisan seluruh buku. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.1 pengertian persamaan diferensial dan ordenya.</p>
+  <p>Menjamin konsistensi notasi di seluruh Buku 35. Sumber: Strang &amp; Herman (2016), §4.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur notasi dalam satu perhitungan sehingga peubah bebasnya menjadi kabur.</p>
 
@@ -83,15 +83,15 @@
     <li>Derajat sebagai pangkat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Orde persamaan diferensial adalah orde turunan tertinggi yang muncul di dalamnya. Derajat menyatakan pangkat turunan tertinggi itu setelah persamaan ditata rapi.</p>
+  <p>Orde PDB adalah pangkat turunan tertinggi yang muncul dalam persamaan, sedangkan derajat (degree) adalah pangkat aljabar dari turunan tertinggi setelah persamaan dibebaskan dari bentuk akar/pecahan terhadap turunan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari turunan tertinggi, tentukan ordenya, lalu periksa pangkatnya bila derajat ditanyakan.</p>
+  <p>Orde = maks{k : y^(k) muncul dalam persamaan}; derajat = pangkat polinomial pada y^(orde).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y'' + 3y' + 2y = 0 berorde dua, sedangkan (y')² = x berorde satu berderajat dua. Latihan: tentukan orde dan derajat persamaan y''' = x + y.</p>
+  <p>Contoh: Persamaan (y'')^3 + 2(y')^5 - y = e^x memiliki orde 2 (turunan tertinggi y'') dan derajat 3 (pangkat dari y''). Latihan: Tentukan orde dan derajat dari PDB y' + sqrt(y') = x^2. Kunci: Kuadratkan atau pindah ruas -&gt; (x^2 - y')^2 = y', tetap berorde 1 (turunan tertinggi y') dan berderajat 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan berderajat tak tentu akibat akar; contoh diambil dari bentuk polinomial.</p>
+  <p>Buku 35 memfokuskan pengerjaan pada PDB orde satu (orde dua ke atas dibahas di Buku 36).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi penentu batas cakupan buku. Sumber: Paul's Online Math Notes, *Differential Equations — Definitions*, definisi PDB, orde, linearitas, dan penyelesaian.</p>
+  <p>Menentukan klasifikasi awal sebelum memilih metode penyelesaian. Sumber: Boyce &amp; DiPrima (2012), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan orde dari pangkat tertinggi, bukan dari turunan tertinggi.</p>
 
@@ -111,15 +111,15 @@
     <li>Larangan hasil kali y dan y′</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan orde satu disebut linear bila dapat ditulis dengan y dan y' berpangkat satu serta tidak memuat hasil kali keduanya. Bentuk baku linear adalah y' + p(x)y = g(x).</p>
+  <p>PDB orde-n dikatakan linear apabila berbentuk a_n(x) y^(n) + ... + a_1(x) y' + a_0(x) y = g(x), yaitu y beserta seluruh turunannya hanya muncul berpangkat satu dan tidak dikalikan satu sama lain atau masuk ke fungsi nonlinear (sin y, e^y, y^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata persamaan ke bentuk baku, periksa pangkat y dan y', lalu simpulkan linearnya.</p>
+  <p>PDB linear orde satu: a_1(x) y' + a_0(x) y = g(x) atau bentuk baku y' + P(x) y = Q(x). Koefisien P(x), Q(x) boleh nonlinear dalam x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' + 2xy = x² linear, sedangkan y' = y² tak linear. Latihan: periksa kelinearan persamaan y' + y sin x = 1.</p>
+  <p>Contoh: y' + (sin x) y = x^2 adalah PDB linear (karena y dan y' linier), sedangkan y' + y^2 = x dan y*y' = 1 adalah PDB tak linear. Latihan: Tentukan apakah persamaan e^x y' + ln(x) y = cos(x) dan y' + cos(y) = x bersifat linear atau tak linear. Kunci: Persamaan pertama linear (koefisien hanya fungsi x); persamaan kedua tak linear karena memuat cos(y).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas linearisasi persamaan tak linear; hanya penggolongan yang dilakukan.</p>
+  <p>Klasifikasi linear/tak linear difokuskan pada orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab C dan menentukan metode yang boleh dipakai pada Bab 6. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 dasar persamaan diferensial dan istilahnya.</p>
+  <p>Menjadi syarat penerapan metode faktor pengintegral di Bab 6. Sumber: Boyce &amp; DiPrima (2012), §1.3 &amp; §2.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut persamaan linear hanya karena fungsi x-nya sederhana, tanpa memeriksa pangkat y.</p>
 
@@ -139,15 +139,15 @@
     <li>Solusi yang tidak tercakup</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Solusi umum memuat konstanta sembarang, solusi khusus diperoleh setelah konstanta itu ditentukan, sedangkan solusi singular tidak dapat diperoleh dari solusi umum dengan nilai konstanta apa pun.</p>
+  <p>Solusi umum PDB orde satu memuat satu konstanta sembarang C (keluarga kurva 1-parameter); solusi khusus diperoleh dengan menetapkan nilai C dari syarat awal; solusi singular adalah solusi yang tidak dapat diperoleh dari pilihan konstanta C mana pun pada solusi umum.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa banyak konstanta, tentukan dengan nilai awal bila ada, lalu periksa apakah ada solusi lain yang tidak tercakup.</p>
+  <p>Solusi umum: y = Phi(x, C) (atau implisit G(x, y, C) = 0); solusi khusus: tetapkan C = C_0 dari y(x_0) = y_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y = x² + C adalah solusi umum y' = 2x, dan C = 1 memberi solusi khusus. Latihan: tentukan konstanta dari syarat y(0) = 3.</p>
+  <p>Contoh: PDB y' = y^(1/2) memiliki solusi umum y = (x/2 + C)^2 (untuk x/2 + C &gt;= 0), solusi khusus dengan y(0) = 1 adalah y = (x/2 + 1)^2, dan solusi singular y(x) = 0 (tidak ada nilai C terhingga yang menghasilkan y = 0 untuk semua x). Latihan: Untuk y' = 2x y, solusi umumnya adalah y = C e^(x^2). Tentukan solusi khusus bila y(0) = 5. Kunci: 5 = C e^0 = C, sehingga solusi khususnya y = 5 e^(x^2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas teori kelengkapan solusi secara formal; contoh dipakai sebagai penjelas.</p>
+  <p>Solusi singular hanya dicatat sebagai fenomena pada persamaan tak linear tanpa teori selubung (envelope) penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 1 dan menyambung ke formulasi model Bab 2. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, notasi dan tafsiran solusi PDB.</p>
+  <p>Menutup Bab 1 dan mendasari Bab 5 (Masalah Nilai Awal). Sumber: Strang &amp; Herman (2016), §4.1; Boyce &amp; DiPrima (2012), §1.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut satu solusi khusus sebagai solusi umum karena tidak memuat konstanta.</p>
 
@@ -176,15 +176,15 @@
     <li>Nilai awal dan satuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Formulasi dimulai dengan menetapkan besaran yang berubah beserta satuannya, lalu menuliskan lajunya sebagai selisih masukan dan keluaran, dan ditutup dengan nilai awal.</p>
+  <p>Formulasi model PDB mengubah deskripsi proses perubahan nyata menjadi persamaan laju: identifikasi peubah bebas dan tak bebas, nyatakan laju perubahan dy/dt sebagai selisih laju masuk dan laju keluar, tuliskan asumsi, dan periksa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan besaran dan satuan, tuliskan laju sebagai masukan dikurangi keluaran, lalu pasang nilai awal beserta satuannya.</p>
+  <p>dy/dt = (laju pertambahan) - (laju pengurangan), disertai kondisi awal y(t_0) = y_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada tangki, besaran Q berupa massa garam dalam gram dan lajunya ditulis Q' = masuk − keluar. Latihan: formulasikan model untuk suhu minuman yang didinginkan.</p>
+  <p>Contoh: Saldo tabungan S(t) dengan bunga kontinu r dan penarikan tetap W per tahun mengikuti model dS/dt = r S - W, S(0) = S_0. Latihan: Susun PDB untuk populasi ikan P(t) yang bertumbuh proporsional terhadap jumlah saat ini dengan laju k dan dipanen tetap H ekor per tahun. Kunci: dP/dt = k P - H, P(0) = P_0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas model dengan lebih dari satu besaran yang saling terkait; model satu besaran dipakai.</p>
+  <p>Hanya model deterministik kontinu satu kompartemen; model diskret dan stokastik tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan istilah PDB Bab 1 dan menjadi prosedur seluruh bab. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, langkah menyusun model laju masuk dan keluar.</p>
+  <p>Memulai blok pemodelan Bab 2-4. Sumber: Boyce &amp; DiPrima (2012), §1.1 &amp; §2.3 Modeling with First-Order Equations.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan persamaan sebelum menetapkan satuan sehingga suku-sukunya tidak sepadan.</p>
 
@@ -204,15 +204,15 @@
     <li>Volume yang berubah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada tangki berpengaduk, laju perubahan massa zat terlarut sama dengan laju masuk dikurangi laju keluar. Laju keluar memakai konsentrasi di dalam tangki, yaitu massa dibagi volume pada saat itu.</p>
+  <p>Model tangki (mixing problem) memodelkan jumlah zat terlarut Q(t) (gram atau kg) di dalam tangki bervolume V(t) dengan menyamakan dQ/dt terhadap laju massa masuk dikurangi laju massa keluar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis laju masuk dari aliran dan konsentrasinya, tulis laju keluar dari massa dibagi volume, lalu susun selisihnya.</p>
+  <p>dQ/dt = (c_masuk * r_masuk) - ([Q(t) / V(t)] * r_keluar), dengan V(t) = V_0 + (r_masuk - r_keluar) t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran masuk 3 liter per menit berkonsentrasi 2 gram per liter dan aliran keluar 3 liter per menit dari tangki bervolume tetap 100 liter memberi Q' = 6 − 0,03Q. Latihan: susun model bila aliran keluar lebih besar.</p>
+  <p>Contoh: Tangki berisi 100 L air murni (Q(0)=0) dialiri larutan garam 2 g/L dengan laju masuk 5 L/menit dan keluar 5 L/menit (V tetap 100 L). Maka dQ/dt = 2*5 - (Q/100)*5 = 10 - 0.05 Q. Latihan: Ubah model di atas jika laju keluar hanya 3 L/menit sehingga volume tangki bertambah. Kunci: V(t) = 100 + (5 - 3)t = 100 + 2t, sehingga dQ/dt = 10 - [3 / (100 + 2t)] Q.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tangki yang tidak teraduk sempurna; pengadukan sempurna dianggap asumsi wajib.</p>
+  <p>Mengasumsikan pengadukan sempurna seketika (well-stirred tank).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi contoh baku model laju. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, formulasi model tangki dan populasi.</p>
+  <p>Diselesaikan secara eksplisit memakai faktor pengintegral di Bab 6 Subbab E dan Bab 10. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai konsentrasi aliran masuk untuk laju keluar sehingga modelnya menjadi terlalu sederhana.</p>
 
@@ -232,15 +232,15 @@
     <li>Pengaruh pilihan pada bentuk persamaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan peubah mempengaruhi bentuk persamaan. Memakai selisih terhadap nilai keseimbangan sering menyederhanakan persamaan menjadi bentuk peluruhan biasa.</p>
+  <p>Memilih peubah tak bebas yang tepat (misalnya memilih massa zat Q(t) dalam gram daripada konsentrasi C(t) = Q(t)/V(t) saat volume berubah) membuat persamaan neraca laju jauh lebih sederhana dan linear.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa besaran yang berubah, coba peubah asli dan peubah selisih, lalu pilih yang memberi bentuk paling sederhana.</p>
+  <p>Jika V(t) berubah terhadap waktu, tuliskan neraca untuk kuantitas ekstensif Q(t), lalu hitung konsentrasi C(t) = Q(t)/V(t) di akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu T dapat diganti peubah u = T − 20 sehingga model pendinginan menjadi u' = −ku. Latihan: pilih peubah untuk model tangki yang menuju keseimbangan.</p>
+  <p>Contoh: Pada tangki volume berubah V(t) = 100 + 2t, menulis dQ/dt = 10 - 3 Q/(100+2t) langsung menghasilkan PDB linear orde satu, sedangkan mencoba langsung menulis dC/dt memaksa penggunaan aturan hasil bagi (Q/V)'. Latihan: Dalam model pendinginan benda, mengapa memilih selisih suhu u(t) = T(t) - T_lingkungan menyederhanakan dT/dt = -k(T - T_lingkungan)? Kunci: Karena du/dt = dT/dt, sehingga PDB langsung menjadi du/dt = -k u yang terpisahkan sederhana.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penggantian peubah yang mengubah satuan; satuan tetap dipertahankan.</p>
+  <p>Hanya untuk pemilihan satu peubah skalar utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi keterampilan formulasi. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.1 pemodelan dengan persamaan diferensial.</p>
+  <p>Menjadi kebiasaan pemodelan untuk Bab 10 dan Bab 11. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti peubah tanpa menyebutkan hubungannya dengan besaran asal sehingga hasilnya sulit ditafsirkan.</p>
 
@@ -260,15 +260,15 @@
     <li>Batas keberlakuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap model memuat asumsi yang menyederhanakan kenyataan. Asumsi itu perlu ditulis karena menentukan batas keberlakuan hasil model.</p>
+  <p>Setiap model PDB hanya berlaku di bawah asumsi penyederhanaan (pengadukan merata, suhu ruang konstan, daya dukung tetap, tanpa hambatan); asumsi wajib ditulis eksplisit untuk menetapkan batas validitas prediksi model.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar asumsi yang dipakai, tuliskan bersama persamaannya, lalu tandai keadaan yang melanggarnya.</p>
+  <p>Cantumkan daftar asumsi fisik/biologis di samping PDB serta batas domain (t &gt;= 0, Q &gt;= 0, V(t) &gt; 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model tangki mengasumsikan pengadukan sempurna dan laju aliran tetap. Latihan: tuliskan asumsi model pendinginan.</p>
+  <p>Contoh: Model tangki V(t) = 100 - 2t hanya berlaku sampai tangki kosong di t = 50 menit (domain 0 &lt;= t &lt; 50), bukan untuk t -&gt; infinity. Latihan: Sebutkan dua asumsi utama pada model pertumbuhan eksponensial dP/dt = k P. Kunci: (1) Sumber daya/ruang tidak terbatas; (2) laju kelahiran dan kematian bersih konstan tanpa migrasi atau musiman.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas model yang memasukkan gangguan acak; asumsi dianggap pasti.</p>
+  <p>Tidak membahas validasi statistik data empiris.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan C serta menjadi kebiasaan wajib. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 pemodelan pertumbuhan dan peluruhan.</p>
+  <p>Menyiapkan transisi ke model logistik di Bab 4. Sumber: Boyce &amp; DiPrima (2012), §1.1 &amp; §2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyembunyikan asumsi lalu memakai hasil model di luar keadaan yang diandaikan.</p>
 
@@ -288,15 +288,15 @@
     <li>Penemuan kekeliruan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satuan pada kedua ruas harus sama. Pemeriksaan satuan menangkap kekeliruan yang tidak terlihat dari bentuk aljabar, misalnya laju yang tertukar dengan besaran.</p>
+  <p>Pemeriksaan kesesuaian satuan memastikan setiap suku pada ruas kiri dan ruas kanan PDB memiliki dimensi fisik yang identik (misalnya kg/menit atau C/detik) sebelum perhitungan dimulai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis satuan tiap suku, bandingkan kedua ruas, lalu perbaiki suku yang satuannya tidak sepadan.</p>
+  <p>[dy/dt] = [y] / [t]; setiap suku di ruas kanan wajib berdimensi [y]/[t].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada Q' = 6 − 0,03Q, suku 6 bersatuan gram per menit dan 0,03Q juga gram per menit. Latihan: periksa satuan model pendinginan.</p>
+  <p>Contoh: Pada dQ/dt = 10 - 0.05 Q (Q dalam gram, t dalam menit): ruas kiri bersatuan g/menit; suku 10 = (2 g/L)*(5 L/menit) bersatuan g/menit; koefisien 0.05 = (5 L/menit)/(100 L) bersatuan 1/menit sehingga 0.05 Q bersatuan g/menit (sepadan!). Latihan: Tentukan satuan konstanta k pada persamaan dT/dt = -k(T - T_env) jika T dalam Kelvin dan t dalam detik. Kunci: [dT/dt] = K/s dan [T - T_env] = K, sehingga [k] = 1/s (s^-1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas analisis dimensi yang lebih rinci; pemeriksaan satuan dasar dianggap cukup.</p>
+  <p>Hanya cek kesepadanan satuan dasar; analisis tak berdimensi penuh dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 2 dan menyambung ke solusi eksponensial Bab 3. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, langkah menyusun model laju masuk dan keluar.</p>
+  <p>Menutup Bab 2 dan diperdalam menjadi analisis dimensi penuh pada Bab 15. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satuan karena angkanya tampak masuk akal.</p>
 
@@ -325,15 +325,15 @@
     <li>Penentuan konstanta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan y' = ky diselesaikan dengan memisahkan peubah sehingga muncul bentuk logaritma, lalu dieksponensialkan. Nilai awal menentukan konstanta yang tersisa.</p>
+  <p>PDB pertumbuhan dan peluruhan eksponensial dy/dt = k y (k konstan) adalah persamaan terpisahkan paling dasar dengan solusi umum y(t) = y_0 e^(kt).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan peubah, integrasikan kedua ruas, eksponensialkan, lalu tentukan konstanta dari nilai awal.</p>
+  <p>Pisahkan peubah: dy/y = k dt (y != 0) -&gt; ln|y| = k t + C_1 -&gt; y(t) = C e^(kt), dengan C = y(0) = y_0 (termasuk kasus C = 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 3y dengan y(0) = 2 memberi y = 2e^{3t}, sehingga y(1) = 40,171. Latihan: selesaikan y' = 0,5y dengan y(0) = 4.</p>
+  <p>Contoh: Jika y' = 0.04 y dan y(0) = 250, maka y(t) = 250 e^(0.04 t); pada t = 10, y(10) = 250 e^0.4 ≈ 372.96. Latihan: Selesaikan PDB dy/dt = -0.2 y dengan y(0) = 80 dan hitung y(5). Kunci: y(t) = 80 e^(-0.2 t); y(5) = 80 e^-1 ≈ 29.43.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penyelesaian dengan deret; pemisahan peubah dianggap cukup.</p>
+  <p>Mengasumsikan tetapan laju k tetap terhadap waktu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan formulasi model Bab 2 dan menjadi rumus dasar bab ini. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, penyelesaian y' = ky dengan nilai awal.</p>
+  <p>Menerapkan teknik pemisahan peubah dari Kalkulus II. Sumber: Strang &amp; Herman, Calculus Volume 2 (OpenStax, 2016), §4.3 Separable Equations.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan konstanta integrasi setelah eksponensialkan sehingga bentuk jawabannya keliru.</p>
 
@@ -353,15 +353,15 @@
     <li>Hubungan dengan laju persen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapan laju positip menandakan pertumbuhan dan tetapan negatif menandakan peluruhan. Waktu ganda adalah lama waktu agar besaran berlipat dua, yang hanya bergantung pada tetapan laju.</p>
+  <p>Untuk k &gt; 0 (pertumbuhan eksponensial), waktu ganda (doubling time) T_d adalah selang waktu yang diperlukan agar kuantitas menjadi dua kali lipat; nilai T_d bergantung hanya pada k dan tidak bergantung pada nilai awal y_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan tanda tetapan, hitung waktu ganda sebagai logaritma dua dibagi tetapan, lalu tafsirkan hasilnya.</p>
+  <p>2 y_0 = y_0 e^(k T_d) =&gt; T_d = (ln 2) / k ≈ 0.69315 / k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 5 persen per tahun memberi waktu ganda sekitar 13,86 tahun. Latihan: hitung waktu ganda untuk laju 8 persen per tahun.</p>
+  <p>Contoh: Koloni bakteri bertumbuh dengan laju k = 0.03 per menit memiliki waktu ganda T_d = (ln 2)/0.03 ≈ 23.10 menit. Latihan: Jika populasi berlipat ganda setiap 14 tahun, tentukan nilai tetapan laju k. Kunci: k = (ln 2) / 14 ≈ 0.04951 per tahun (4.95% per tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas laju yang berubah terhadap waktu; tetapan laju dianggap tetap.</p>
+  <p>Berlaku selama pertumbuhan belum terhambat oleh daya dukung lingkungan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi tafsiran praktis. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, contoh populasi dan peluruhan zat.</p>
+  <p>Berpasangan dengan waktu paruh pada Subbab C. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap waktu ganda bergantung pada besaran awal, padahal tidak.</p>
 
@@ -381,15 +381,15 @@
     <li>Sisa setelah selang tertentu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Waktu paruh adalah lama waktu agar separuh zat meluruh. Dari waktu paruh, tetapan peluruhan dihitung sebagai logaritma dua dibagi waktu paruh.</p>
+  <p>Untuk k &lt; 0 (peluruhan y' = -lambda y dengan lambda &gt; 0), waktu paruh (half-life) T_(1/2) adalah selang waktu hingga massa zat meluruh menjadi tepat setengah dari nilai awalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan waktu paruh, hitung tetapan peluruhannya, lalu hitung sisa zat pada waktu yang ditanyakan.</p>
+  <p>0.5 y_0 = y_0 e^(-lambda T_(1/2)) =&gt; T_(1/2) = (ln 2) / lambda; sehingga y(t) = y_0 * (1/2)^(t / T_(1/2)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karbon-14 berwaktu paruh 5730 tahun memberi tetapan 0,00012097 per tahun dan sisa 29,83 persen setelah 10000 tahun. Latihan: hitung sisa setelah 20000 tahun.</p>
+  <p>Contoh: Karbon-14 memiliki T_(1/2) = 5730 tahun, sehingga lambda = (ln 2)/5730 ≈ 1.2097e-4 per tahun. Jika fosil menyisakan 25% C-14 awal, umurnya t = 2 * 5730 = 11.460 tahun. Latihan: Suatu isotop meluruh dari 40 gram menjadi 10 gram dalam 18 hari. Tentukan waktu paruhnya dan tetapan peluruhannya. Kunci: 40 -&gt; 20 -&gt; 10 adalah 2 kali paruh, jadi T_(1/2) = 18/2 = 9 hari; lambda = (ln 2)/9 ≈ 0.07702 per hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas rantai peluruhan berantai; satu zat dianggap cukup.</p>
+  <p>Hanya peluruhan orde satu murni tanpa produksi isotop anak yang terakumulasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan B serta menjadi contoh peluruhan baku. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 model pertumbuhan dan peluruhan eksponensial.</p>
+  <p>Menjadi dasar model reaksi kimia orde satu di Bab 10. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai tanda positif pada tetapan peluruhan sehingga zatnya bertambah.</p>
 
@@ -409,15 +409,15 @@
     <li>Nilai setelah t tahun</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bunga majemuk kontinu mengandaikan bunga ditambahkan setiap saat sehingga saldo memenuhi S' = rS. Penyelesaiannya adalah eksponensial, dan nilainya lebih tinggi daripada bunga tahunan pada laju yang sama.</p>
+  <p>Bunga majemuk kontinu memodelkan pertumbuhan modal S(t) ketika bunga berlipat secara terus-menerus dengan suku bunga nominal tahunan r (dS/dt = r S), menjadi batas dari pemajemukan n kali per tahun saat n -&gt; infinity.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan laju dan saldo awal, selesaikan S' = rS, lalu bandingkan hasilnya dengan bunga tahunan.</p>
+  <p>S(t) = S_0 e^(rt); hasil ini adalah limit lim_{n-&gt;infinity} S_0 (1 + r/n)^(nt).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saldo 1000 dengan laju 6 persen kontinu menjadi 1061,84 setelah satu tahun, sedangkan bunga tahunan memberi 1060. Latihan: hitung untuk laju 10 persen.</p>
+  <p>Contoh: Modal Rp10.000.000 dengan bunga kontinu r = 6% = 0.06 per tahun setelah 5 tahun menjadi 10.000.000 * e^(0.30) ≈ Rp13.498.588. Latihan: Berapa tahun yang dibutuhkan agar modal berlipat tiga pada bunga majemuk kontinu r = 8% per tahun? Kunci: 3 = e^(0.08 t) =&gt; t = (ln 3)/0.08 ≈ 1.0986 / 0.08 ≈ 13.73 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas bunga majemuk bulanan secara rinci; hanya dua bentuk dibandingkan.</p>
+  <p>Tidak menyertakan setoran/penarikan berkala (yang memunculkan suku tak homogen seperti di Bab 6).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi penerapan keuangan sederhana. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 persamaan diferensial pertumbuhan dan peluruhan.</p>
+  <p>Menghubungkan PDB dengan aplikasi keuangan dasar. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus bunga tahunan untuk kasus kontinu sehingga hasilnya sedikit terlalu kecil.</p>
 
@@ -437,15 +437,15 @@
     <li>Pemeriksaan tanda</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban model diperiksa dengan menurunkan kembali fungsinya dan mensubstitusikannya ke persamaan, lalu memeriksa nilai awalnya. Pemeriksaan tanda memastikan arah pertumbuhan atau peluruhan benar.</p>
+  <p>Pemeriksaan jawaban model eksponensial memverifikasi bahwa (1) nilai di t = 0 cocok dengan y_0, (2) tanda k sesuai arah naik/turun yang diharapkan, dan (3) hasil pada t tertentu konsisten dengan aturan kelipatan T_d atau T_(1/2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunkan jawaban, substitusikan, periksa nilai awal, lalu periksa tanda tetapan lajunya.</p>
+  <p>Cek y(0) = y_0, cek y'(t) = k y(t), dan cek batas logis (untuk peluruhan, 0 &lt; y(t) &lt;= y_0 untuk t &gt;= 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y = 2e^{3t} memberi y' = 6e^{3t} = 3y dan y(0) = 2 sehingga jawabannya benar. Latihan: periksa jawaban y = 4e^{0,5t}.</p>
+  <p>Contoh: Jika waktu paruh zat adalah 6 jam dan pada t = 12 jam hitungan menghasilkan 30% sisa, pemeriksaan cepat langsung menolak hasil itu karena 12 jam = 2 kali paruh seharusnya menyisakan 25%. Latihan: Seorang siswa memperoleh model y(t) = 100 e^(0.2t) untuk zat radioaktif yang meluruh. Apa kesalahan mendasarnya? Kunci: Tanda eksponen positif (+0.2) membuat zat bertumbuh tak terbatas alih-alih meluruh (seharusnya -0.2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan dengan data; pemeriksaan aljabar dianggap cukup.</p>
+  <p>Hanya untuk model eksponensial homogen.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 3 dan menyambung ke model logistik Bab 4. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, contoh populasi dan peluruhan zat.</p>
+  <p>Menutup Bab 3 dan menyiapkan model terbatas Bab 4. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa nilai awal saja tanpa memeriksa apakah persamaannya dipenuhi.</p>
 
@@ -474,15 +474,15 @@
     <li>Perbandingan dengan data</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model eksponensial meramalkan pertumbuhan tanpa batas, sedangkan lingkungan memiliki daya tampung terbatas. Karena itu laju perlu dikurangi ketika populasi mendekati batas itu.</p>
+  <p>Pertumbuhan eksponensial y = y_0 e^(kt) (k &gt; 0) menghasilkan populasi menuju takhingga saat t -&gt; infinity, yang mustahil secara fisik akibat keterbatasan sumber daya, ruang, atau daya dukung lingkungan K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa perilaku jangka panjang model eksponensial, bandingkan dengan daya tampung, lalu susun bentuk laju yang mengecil.</p>
+  <p>Ganti laju relatif konstan (1/P)(dP/dt) = r menjadi laju relatif menurun linear terhadap P: (1/P)(dP/dt) = r*(1 - P/K).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: populasi 10 dengan laju 50 persen per tahun akan melewati 100 dalam waktu sekitar 4,61 tahun menurut model eksponensial. Latihan: hitung kapan populasi mencapai 1000.</p>
+  <p>Contoh: Populasi ragi dalam cawan berkapasitas K = 1000 sel tumbuh hampir eksponensial saat P = 10 (faktor 1 - 10/1000 = 0.99), tetapi melambat drastis saat P = 950 (faktor 0.05). Latihan: Hitung laju relatif (1/P)(dP/dt) pada P = 200 dan P = 800 jika r = 0.5 dan K = 1000. Kunci: Pada P = 200: 0.5*(1 - 0.2) = 0.40; pada P = 800: 0.5*(1 - 0.8) = 0.10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas model dengan penundaan waktu; laju dianggap bergantung pada keadaan saat itu.</p>
+  <p>Hanya motivasi model logistik deterministik tunggal (tanpa pemangsa atau efek tunda).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan solusi eksponensial Bab 3 dan menjadi alasan model logistik. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, contoh populasi dengan batas.</p>
+  <p>Memperbaiki model Bab 3 agar realistis pada t besar. Sumber: Strang &amp; Herman, Calculus Volume 2 (OpenStax, 2016), §4.4 The Logistic Equation.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai model eksponensial untuk jangka panjang lalu menyimpulkan populasinya tak terbatas.</p>
 
@@ -502,15 +502,15 @@
     <li>Faktor (1 − y/K)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan logistik ditulis y' = ry(1 − y/K) dengan K daya tampung. Faktor kurung membuat laju mengecil ketika y mendekati K dan menjadi nol tepat di K.</p>
+  <p>Persamaan diferensial logistik (Verhulst) berbunyi dP/dt = r P (1 - P/K), dengan r &gt; 0 laju pertumbuhan intrinsik dan K &gt; 0 daya dukung lingkungan (carrying capacity).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan r dan K dari keterangan soal, tulis persamaannya, lalu periksa nilai laju di y = 0 dan y = K.</p>
+  <p>dP/dt = r P (1 - P/K), memiliki dua solusi keseimbangan konstan: P = 0 (tak stabil) dan P = K (stabil).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 0,5 dan K = 100 memberi y' = 0,5y(1 − y/100). Latihan: tulis persamaan untuk r = 0,2 dan K = 500.</p>
+  <p>Contoh: Untuk dP/dt = 0.4 P (1 - P/500), r = 0.4 dan daya dukung K = 500; jika P(0) = 600 &gt; K, maka dP/dt &lt; 0 sehingga populasi turun menuju 500. Latihan: Tulis persamaan logistik untuk populasi dengan laju intrinsik r = 0.25 per tahun dan daya dukung K = 2000, lalu tentukan tanda dP/dt saat P = 1500 dan P = 2500. Kunci: dP/dt = 0.25 P (1 - P/2000); pada P = 1500 bertanda positif (+93.75), pada P = 2500 bertanda negatif (-156.25).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penaksiran r dan K dari data; keduanya dianggap diketahui.</p>
+  <p>Tidak membahas model logistik dengan pemanenan (Allee effect atau harvesting).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi bentuk baku model. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 model logistik dan daya tampung.</p>
+  <p>Mengenalkan istilah keseimbangan yang diperluas di Bab 8 Subbab D. Sumber: Strang &amp; Herman (2016), §4.4; Boyce &amp; DiPrima (2012), §2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan K di pembilang sehingga faktor pembatasnya berbalik arah.</p>
 
@@ -530,15 +530,15 @@
     <li>Bentuk akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penyelesaian logistik memerlukan penguraian pecahan agar pemisahan peubah dapat diintegralkan. Bentuk akhirnya memuat eksponensial di penyebut sehingga populasi mendekati K dari bawah.</p>
+  <p>Persamaan logistik adalah PDB terpisahkan yang diselesaikan dengan memecah 1 / [P(1 - P/K)] = 1/P + (1/K)/(1 - P/K) menggunakan pecahan parsial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan peubah, uraikan pecahan, integrasikan, tentukan konstanta dari nilai awal, lalu tata ke bentuk akhir.</p>
+  <p>P(t) = K / (1 + A e^(-rt)), dengan A = (K - P_0) / P_0 untuk P_0 != 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan r = 0,5, K = 100, dan y(0) = 10 diperoleh y = 100/(1 + 9e^{−0,5t}). Latihan: hitung y(5) dari rumus itu.</p>
+  <p>Contoh: Untuk dP/dt = 0.2 P (1 - P/100) dengan P(0) = 20: A = (100 - 20)/20 = 4, sehingga P(t) = 100 / (1 + 4 e^(-0.2 t)). Pada t = 10, P(10) = 100 / (1 + 4 e^-2) ≈ 64.88. Latihan: Tentukan rumus eksplisit P(t) untuk dP/dt = 0.5 P (1 - P/1000) dengan P(0) = 200, dan hitung P(0) serta lim_{t-&gt;infinity} P(t). Kunci: A = (1000 - 200)/200 = 4, P(t) = 1000 / (1 + 4 e^(-0.5 t)); P(0) = 200 dan limit saat t -&gt; infinity adalah 1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penyelesaian dengan substitusi Bernoulli; pemisahan peubah dipakai.</p>
+  <p>Hanya untuk kondisi awal P_0 &gt; 0.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menjadi inti perhitungan bab ini. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, bentuk logistik dan penyelesaiannya lewat pemisahan peubah.</p>
+  <p>Menjadi latihan pecahan parsial terpadu dalam pemisahan peubah. Sumber: Strang &amp; Herman (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa menentukan konstanta dari nilai awal sehingga kurvanya bergeser.</p>
 
@@ -558,15 +558,15 @@
     <li>Pendataran menuju K</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kurva logistik menanjak cepat pada awalnya, lalu melambat setelah melewati titik belok di y = K/2, dan mendatar menuju K. Titik belok itu menandai laju pertumbuhan terbesar.</p>
+  <p>Untuk 0 &lt; P_0 &lt; K/2, kurva logistik berbentuk huruf S (sigmoid): cekung ke atas pada P &lt; K/2, mencapai laju pertumbuhan dP/dt maksimum di titik belok P = K/2 (dengan laju maksimum r K / 4), lalu cekung ke bawah mendekati asimtot K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung y pada beberapa waktu, tentukan letak laju terbesar, lalu gambar bentuk kurvanya.</p>
+  <p>d^2P/dt^2 = r^2 P (1 - P/K)(1 - 2P/K); titik belok tepat terjadi di P = K/2 pada waktu t_belok = (ln A)/r (bila P_0 &lt; K/2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada model dengan K = 100, titik belok terjadi di y = 50 yang dicapai sekitar waktu 4,39. Latihan: tentukan titik belok untuk K = 500.</p>
+  <p>Contoh: Untuk P(t) = 100 / (1 + 4 e^(-0.2 t)), titik belok P = 50 tercapai saat 4 e^(-0.2 t) = 1 =&gt; t = (ln 4)/0.2 ≈ 6.93 tahun, dengan laju pertumbuhan puncak 0.2*100/4 = 5 per tahun. Latihan: Tentukan waktu t saat populasi P(t) = 1000 / (1 + 9 e^(-0.3 t)) mencapai laju pertumbuhan paling cepat. Kunci: P = K/2 = 500 terjadi saat 9 e^(-0.3 t) = 1 =&gt; t = (ln 9)/0.3 ≈ 7.324 satuan waktu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penaksiran titik belok dari data; nilainya dihitung dari model.</p>
+  <p>Tidak membahas titik belok jika P_0 &gt;= K/2 (kurva langsung cekung ke bawah menuju K atau cekung ke atas turun dari atas K).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab C dan menjadi tafsiran bentuk. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 model pertumbuhan dengan batas daya tampung.</p>
+  <p>Menghubungkan kalkulus turunan kedua dengan dinamika populasi. Sumber: Strang &amp; Herman (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap laju terbesar terjadi di awal, padahal terjadi di K/2.</p>
 
@@ -586,15 +586,15 @@
     <li>Pemilihan model</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada jangka pendek kedua model hampir sama karena faktor pembatas masih dekat satu. Pada jangka panjang keduanya berbeda jauh: eksponensial terus naik, sedangkan logistik mendatar.</p>
+  <p>Pada t kecil saat P &lt;&lt; K, model logistik hampir berimpit dengan pertumbuhan eksponensial P_0 e^(rt), tetapi menyimpang drastis pada t sedang dan besar karena adanya batas asimtotik K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung kedua model pada beberapa waktu, bandingkan selisihnya, lalu pilih model yang sesuai keadaan.</p>
+  <p>Saat P/K &lt;&lt; 1, (1 - P/K) ≈ 1 sehingga dP/dt ≈ r P; selisih kedua model membesar cepat begitu P melewati 0.1 K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada y(0) = 10 dan r = 0,5, model eksponensial memberi 121,8 di t = 5, sedangkan logistik memberi 57,5. Latihan: bandingkan keduanya di t = 10.</p>
+  <p>Contoh: Dengan r = 0.2, P_0 = 20, K = 100 pada t = 1: eksponensial memberi 20 e^0.2 ≈ 24.43, logistik memberi 100/(1 + 4 e^-0.2) ≈ 23.40 (selisih ~4%). Pada t = 15, eksponensial meledak ke 401.7 sedangkan logistik tertahan di 83.4! Latihan: Jika P_0 = 10 dan K = 1000 dengan r = 0.1, pada t = 1 bandingkan nilai model eksponensial dengan model logistik (e^0.1 ≈ 1.1052, e^-0.1 ≈ 0.9048). Kunci: Eksponensial = 11.052; Logistik = 1000 / (1 + 99*0.9048) ≈ 11.040 (hampir identik saat P &lt;&lt; K!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas uji kecocokan statistik; perbandingan nilai dipakai.</p>
+  <p>Perbandingan terbatas pada satu pasangan (r, P_0).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 4 dan menyambung ke masalah nilai awal Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 model logistik dan daya tampung.</p>
+  <p>Menutup Bab 4 dan mengantar pembahasan Masalah Nilai Awal Bab 5. Sumber: Strang &amp; Herman (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih model logistik untuk data jangka pendek lalu menyimpulkan pertumbuhannya sudah terbatas.</p>
 
@@ -623,15 +623,15 @@
     <li>Selang berlakunya jawaban</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Masalah nilai awal terdiri atas persamaan diferensial dan satu syarat berbentuk y(t₀) = y₀. Pasangan itu memilih satu solusi khusus dari keluarga solusi umum.</p>
+  <p>Masalah nilai awal (MNA / Initial Value Problem) untuk PDB orde satu terdiri atas satu persamaan y' = f(t, y) bersama satu syarat awal y(t_0) = y_0 yang menentukan satu kurva solusi unik yang melewati titik (t_0, y_0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis persamaan, tulis syarat beserta titiknya, lalu tentukan selang tempat jawaban berlaku.</p>
+  <p>MNA orde satu: y' = f(t, y), y(t_0) = y_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 2y dengan y(0) = 3 adalah masalah nilai awal dengan satu syarat. Latihan: tulis masalah nilai awal untuk y' = −y dengan y(1) = 5.</p>
+  <p>Contoh: y' = 3x^2 y dengan y(0) = 2 adalah MNA orde satu yang mengikat satu kurva y = 2 e^(x^3) dari keluarga takhingga y = C e^(x^3). Latihan: Nyatakan apakah sistem {y'' + y = 0, y(0) = 1} sudah merupakan MNA lengkap untuk PDB orde dua. Kunci: Belum lengkap, karena PDB orde dua memerlukan dua syarat (misalnya y(0) = 1 dan y'(0) = 0); MNA satu syarat khusus untuk orde satu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas masalah syarat batas di dua titik; hanya satu titik awal yang dipakai.</p>
+  <p>Hanya MNA orde satu dengan syarat di satu titik t_0 (masalah nilai batas dua titik berada di cabang lanjut).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan solusi umum Bab 1 dan model Bab 3–4. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 masalah nilai awal orde satu.</p>
+  <p>Memformalkan syarat awal yang sudah dipakai di Bab 3-4 dan mendasari Bab 9. Sumber: Boyce &amp; DiPrima (2012), §1.2-1.3; Strang &amp; Herman (2016), §4.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan syarat awal tanpa menyebut titiknya sehingga konstanta tidak dapat ditentukan.</p>
 
@@ -651,15 +651,15 @@
     <li>Penulisan jawaban akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konstanta ditentukan dengan memasukkan nilai t₀ ke solusi umum dan menyamakannya dengan y₀. Setelah konstanta diperoleh, jawaban khusus ditulis tanpa konstanta sembarang.</p>
+  <p>Menentukan konstanta C dilakukan dengan menyubstitusikan t = t_0 dan y = y_0 ke solusi umum (baik bentuk eksplisit maupun implisit) setelah seluruh integrasi selesai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan titik awal ke solusi umum, selesaikan konstantanya, lalu tulis jawaban khususnya.</p>
+  <p>1. Cari solusi umum Phi(t, y, C) = 0. 2. Substitusi (t_0, y_0) untuk menyelesaikan C. 3. Tulis ulang solusi khusus dengan C tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: solusi umum y = Ce^{2t} dengan y(0) = 3 memberi C = 3 sehingga y = 3e^{2t}. Latihan: tentukan C untuk y(1) = 5 pada persamaan yang sama.</p>
+  <p>Contoh: Untuk y' = -x/y dengan y(0) = 3: pemisahan peubah memberi x^2 + y^2 = C. Substitusi (0, 3) -&gt; 0 + 9 = C, sehingga y = +sqrt(9 - x^2) (diambil akar positif karena y(0) = 3 &gt; 0). Latihan: Tentukan solusi khusus dari y' = (2x)/(y + 1) yang memenuhi y(0) = 1 (solusi umum: y^2 + 2y = 2x^2 + C). Kunci: 1^2 + 2(1) = 0 + C =&gt; C = 3; jadi (y + 1)^2 = 2x^2 + 4, dan karena y(0)+1 = 2 &gt; 0, maka y = -1 + sqrt(2x^2 + 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penentuan konstanta dari dua syarat; orde satu hanya memerlukan satu syarat.</p>
+  <p>Hanya satu konstanta C untuk PDB orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi prosedur baku. Sumber: Paul's Online Math Notes, *Differential Equations — Definitions*, perbedaan solusi umum dan solusi yang memenuhi nilai awal.</p>
+  <p>Menjadi langkah rutin yang diulang di Bab 6 dan Bab 12. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mensubstitusikan syarat awal ke turunan, bukan ke fungsi solusinya.</p>
 
@@ -679,15 +679,15 @@
     <li>Kesimpulan tidak ada solusi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian syarat awal tidak dapat dipenuhi karena menghasilkan persamaan yang bertentangan, misalnya nilai nol pada solusi yang tidak pernah nol. Keadaan itu berarti masalahnya tidak memiliki solusi.</p>
+  <p>Syarat awal (t_0, y_0) menjadi mustahil atau tidak valid apabila titik tersebut berada di luar domain fungsi f(t, y), menyebabkan pembagian oleh nol pada y' = f(t, y), atau tidak ada nilai C yang dapat memenuhinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan syarat, periksa apakah persamaannya dapat diselesaikan, lalu simpulkan ada atau tidaknya solusi.</p>
+  <p>Periksa domain f(t, y) di sekitar (t_0, y_0) sebelum menyelesaikannya; waspadai titik singularitas seperti t_0 = 0 pada t y' + y = 1 atau y_0 = 0 pada y' = x/y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y = Ce^{2t} tidak dapat memenuhi y(0) = 0 kecuali C = 0, sehingga y ≡ 0 adalah satu-satunya kemungkinan. Latihan: periksa syarat y(0) = −1 pada solusi y = e^{t}.</p>
+  <p>Contoh: Untuk x y' = 2y (solusi umum y = C x^2), syarat awal y(0) = 3 mustahil dipenuhi karena pada x = 0 setiap anggota C*(0)^2 = 0 != 3! Sebaliknya y(0) = 0 dipenuhi oleh takhingga banyaknya nilai C. Latihan: Mengapa MNA y' = 1/(y - 2) dengan y(0) = 2 bermasalah pada bentuk standar y' = f(x, y)? Kunci: Ruas kanan 1/(y - 2) tak terdefinisi di y = 2 (namun jika ditulis (y - 2) dy = dx, solusi berbentuk (y - 2)^2 = 2x yang vertikal di x = 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas kriteria keberadaan yang formal; pemeriksaan aljabar dipakai.</p>
+  <p>Tidak membahas teori Frobenius di sekitar titik singular reguler (cakupan Buku 36+).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menjadi peringatan penting. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 masalah nilai awal dan solusi khusus.</p>
+  <p>Menyiapkan teorema keberadaan dan keunikan di Bab 9. Sumber: Boyce &amp; DiPrima (2012), §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan nilai konstanta yang tidak ada agar syaratnya terpenuhi.</p>
 
@@ -707,15 +707,15 @@
     <li>Pemilihan cabang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan tak linear dapat menghasilkan solusi berbentuk akar atau pecahan sehingga ada beberapa cabang. Syarat awal memilih cabang yang berlaku.</p>
+  <p>Pada PDB tak linear, solusi dapat meledak ke takhingga dalam waktu terhingga (finite-time blow-up) yang letaknya bergantung langsung pada nilai awal y_0, atau bercabang apabila syarat keunikan gagal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan solusi umum, periksa cabang yang tersedia, pilih cabang yang memenuhi syarat, lalu periksa selangnya.</p>
+  <p>Untuk y' = y^2 dengan y(0) = y_0 &gt; 0, solusi y(t) = y_0 / (1 - y_0 t) meledak di t* = 1 / y_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = y² dengan y(0) = 1 memberi y = 1/(1 − t) yang hanya berlaku untuk t < 1. Latihan: tentukan cabang untuk y(0) = −1.</p>
+  <p>Contoh: Pada y' = y^2: jika y(0) = 1, solusi y = 1/(1 - t) hanya berlaku sampai t &lt; 1; jika y(0) = 10, ledakan terjadi lebih cepat di t = 0.1! Ini sangat berbeda dengan PDB linear yang tidak meledak selama koefisiennya kontinu. Latihan: Tentukan waktu ledakan t* untuk y' = 2 y^2 dengan syarat awal y(0) = 5. Kunci: Pisahkan peubah: -1/y = 2t + C; y(0) = 5 -&gt; C = -1/5, sehingga y(t) = 1 / (1/5 - 2t) = 5 / (1 - 10t), meledak di t* = 0.1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas perlekatan cabang solusi; pemilihan cabang dilakukan lewat syarat awal.</p>
+  <p>Hanya meninjau fenomena ledakan pada contoh tak linear sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menjadi contoh solusi yang berhenti berlaku. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, penerapan syarat awal pada solusi umum.</p>
+  <p>Terhubung langsung dengan Subbab E dan Bab 9 Subbab B-C. Sumber: Boyce &amp; DiPrima (2012), §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai solusi di luar selang berlakunya sehingga nilainya meloncat tak berhingga.</p>
 
@@ -735,15 +735,15 @@
     <li>Pemeriksaan jawaban</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Selang berlaku dibatasi oleh titik tempat jawaban tidak terdefinisi atau oleh titik awal penyelesaian. Di luar selang itu, rumus jawaban tidak lagi mewakili solusi.</p>
+  <p>Selang berlaku (interval of validity) solusi MNA adalah selang terbuka terbesar (a, b) yang memuat titik awal t_0 di mana fungsi solusi y(t) kontinu, terdiferensialkan, dan memenuhi PDB.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari titik singular, tentukan selang yang memuat titik awal, lalu periksa jawaban di dalam selang itu.</p>
+  <p>Tentukan seluruh titik diskontinuitas/singularitas solusi khusus (akar negatif, pembagi nol, asimtot), lalu ambil satu selang terbuka terhubung yang mengandung t_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jawaban y = 1/(1 − t) berlaku pada selang t < 1 karena di t = 1 penyebutnya nol. Latihan: tentukan selang untuk y = 1/(2 − t).</p>
+  <p>Contoh: Untuk y' = -x/y dengan y(0) = 3, solusi y = sqrt(9 - x^2) hanya memiliki selang berlaku (-3, 3) (bukan [-3, 3] karena turunan y' -&gt; +/-infinity di x = +/-3). Untuk y' = 1/(x - 2) dengan y(0) = 1, solusi y = ln|x - 2| + 1 - ln 2 memiliki selang berlaku (-infinity, 2) karena x = 0 berada di sebelah kiri asimtot x = 2. Latihan: Tentukan selang berlaku untuk solusi MNA y' = y^2 dengan y(1) = -1. Kunci: y(x) = -1 / x (karena y(1) = -1); diskontinuitas di x = 0, dan karena x_0 = 1 &gt; 0, selang berlakunya adalah (0, infinity).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas perpanjangan solusi melewati titik singular; batas selang dianggap tegas.</p>
+  <p>Hanya satu selang terbuka terhubung di sekitar t_0.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menyambung ke persamaan linear Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 masalah nilai awal orde satu.</p>
+  <p>Menutup Bab 5 dan menjadi butir pemeriksaan wajib di Bab 7 serta Bab 14E. Sumber: Boyce &amp; DiPrima (2012), §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut jawaban berlaku untuk semua t padahal ada titik singular.</p>
 
@@ -772,15 +772,15 @@
     <li>Pembagian koefisien</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk baku menempatkan koefisien y' menjadi satu, sehingga fungsi p(t) dan g(t) dapat dibaca langsung. Persamaan yang belum berbentuk baku perlu dibagi koefisien y' lebih dahulu.</p>
+  <p>Bentuk baku PDB linear orde satu adalah dy/dx + P(x) y = Q(x), diperoleh dengan membagi seluruh suku oleh koefisien di depan dy/dx (dengan syarat koefisien itu tak nol pada selang kerja).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pindahkan suku y ke ruas kiri, bagi dengan koefisien y', lalu baca p(t) dan g(t) dari hasilnya.</p>
+  <p>Dari a_1(x) y' + a_0(x) y = g(x) -&gt; y' + P(x) y = Q(x), di mana P(x) = a_0(x)/a_1(x) dan Q(x) = g(x)/a_1(x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2y' + 4y = 6 ditata menjadi y' + 2y = 3 dengan p = 2 dan g = 3. Latihan: tata xy' − y = x² ke bentuk baku.</p>
+  <p>Contoh: Mengubah x y' + 2y = 4x^2 (x &gt; 0) ke bentuk baku memberi y' + (2/x) y = 4x, sehingga P(x) = 2/x dan Q(x) = 4x. Latihan: Tulis bentuk baku PDB (x^2 + 1) y' - 2x y = x^2 + 1 dan identifikasi P(x) serta Q(x). Kunci: y' - [2x/(x^2 + 1)] y = 1, dengan P(x) = -2x/(x^2 + 1) dan Q(x) = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan dengan koefisien nol pada y'; keadaan itu dianggap kasus terpisah.</p>
+  <p>Hanya untuk PDB linear orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan kelinearan Bab 1 dan menjadi syarat seluruh langkah berikutnya. Sumber: Paul's Online Math Notes, *Differential Equations — Linear Equations*, penurunan faktor pengintegral dan langkah penyelesaian.</p>
+  <p>Memulai teknik faktor pengintegral Bab 6. Sumber: Strang &amp; Herman, Calculus Volume 2 (OpenStax, 2016), §4.5 First-Order Linear Equations; Boyce &amp; DiPrima (2012), §2.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai persamaan yang belum berbentuk baku sehingga p(t) yang dibaca keliru.</p>
 
@@ -800,15 +800,15 @@
     <li>Penyederhanaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Faktor pengintegral adalah eksponensial dari integral p(t). Konstanta integrasi tidak perlu disertakan karena hanya mengalikan seluruh persamaan dengan tetapan.</p>
+  <p>Faktor pengintegral (integrating factor) mu(x) adalah fungsi pengali tak nol yang membuat ruas kiri mu(x) y' + mu(x) P(x) y tepat sama dengan turunan hasil kali d/dx [mu(x) y].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung integral p, eksponensialkan hasilnya, lalu sederhanakan bila mungkin.</p>
+  <p>mu'(x) = mu(x) P(x) =&gt; mu(x) = exp(integral P(x) dx) (ambil konstanta integrasi = 0 karena cukup satu faktor pengintegral).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: p = 2 memberi faktor e^{2t}, sedangkan p = 1/t memberi faktor t. Latihan: susun faktor untuk p = 3/t.</p>
+  <p>Contoh: Untuk y' + (2/x) y = 4x (x &gt; 0), mu(x) = exp(integral (2/x) dx) = exp(2 ln x) = x^2. Latihan: Tentukan faktor pengintegral mu(x) untuk PDB y' - 3y = e^(2x) dan untuk y' + (tan x) y = cos^2(x) pada (-pi/2, pi/2). Kunci: (1) mu(x) = e^(-3x); (2) integral tan(x) dx = -ln|cos x| = ln(sec x), sehingga mu(x) = sec(x).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas faktor yang memuat nilai mutlak secara rinci; bentuk positif dipakai.</p>
+  <p>P(x) harus kontinu pada selang kerja agar integral P(x) terdefinisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kunci metode. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.5 persamaan linear orde satu.</p>
+  <p>Langsung diterapkan pada Subbab C-D. Sumber: Strang &amp; Herman (2016), §4.5; Boyce &amp; DiPrima (2012), §2.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan konstanta integrasi pada faktor sehingga persamaan menjadi berbelit tanpa manfaat.</p>
 
@@ -828,15 +828,15 @@
     <li>Pemeriksaan langkah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setelah dikalikan faktor pengintegral, ruas kiri persamaan menjadi turunan dari hasil kali faktor dengan y. Bentuk itu memungkinkan kedua ruas diintegralkan langsung.</p>
+  <p>Setelah mengalikan kedua ruas bentuk baku dengan mu(x), ruas kiri mu(x) y' + mu(x) P(x) y dikemas menjadi turunan tunggal d/dx [mu(x) y] = mu(x) Q(x).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan seluruh persamaan dengan faktor, tulis ruas kiri sebagai turunan hasil kali, lalu periksa kesesuaiannya.</p>
+  <p>mu(x) y' + mu(x) P(x) y = mu(x) Q(x) =&gt; (d/dx)[mu(x) y] = mu(x) Q(x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' + 2y = 4 dikalikan e^{2t} memberi (e^{2t}y)' = 4e^{2t}. Latihan: lakukan hal yang sama untuk y' + 3y = 1.</p>
+  <p>Contoh: Mengalikan y' + (2/x) y = 4x dengan mu(x) = x^2 memberi x^2 y' + 2x y = 4x^3, yang langsung dikenali sebagai d/dx(x^2 y) = 4x^3. Latihan: Tulis bentuk turunan hasil kali untuk PDB y' - (1/x) y = x^2 (x &gt; 0) setelah dikalikan mu(x) = 1/x. Kunci: d/dx[(1/x) y] = (1/x)*x^2 = x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak memakai aturan hasil kali secara formal; pengenalan pola dipakai.</p>
+  <p>Jangan pernah mengalikan hanya ruas kiri dengan mu(x) dan melupakan ruas kanan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menjadi langkah yang paling rawan kekeliruan. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.5 persamaan linear dan faktor pengintegral.</p>
+  <p>Menjadi inti mekanisme metode faktor pengintegral. Sumber: Strang &amp; Herman (2016), §4.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan hanya ruas kiri sehingga persamaan tidak lagi setara.</p>
 
@@ -856,15 +856,15 @@
     <li>Penerapan syarat awal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kedua ruas diintegralkan setelah ruas kiri menjadi turunan hasil kali. Hasilnya dibagi faktor pengintegral, lalu konstanta ditentukan dari syarat awal.</p>
+  <p>Mengintegralkan kedua ruas terhadap x menghasilkan mu(x) y = integral mu(x) Q(x) dx + C; membagi dengan mu(x) memberi solusi umum eksplisit y(x), lalu C ditentukan bila syarat awal diberikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Integralkan kedua ruas, bagi dengan faktor, tentukan konstanta dari syarat awal, lalu tulis jawabannya.</p>
+  <p>y(x) = [1 / mu(x)] * [integral mu(x) Q(x) dx + C].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' + 2y = 4 dengan y(0) = 1 memberi y = 2 − e^{−2t}. Latihan: tentukan jawaban untuk y(1) = 1.</p>
+  <p>Contoh: Melanjutkan d/dx(x^2 y) = 4x^3 dengan syarat y(1) = 3: x^2 y = x^4 + C =&gt; y = x^2 + C/x^2; syarat y(1) = 3 memberi 1 + C = 3 =&gt; C = 2, jadi y(x) = x^2 + 2/x^2 (x &gt; 0). Latihan: Selesaikan MNA y' - 3y = e^(2x) dengan y(0) = 1. Kunci: mu(x) = e^(-3x); d/dx(e^(-3x) y) = e^(-x) =&gt; e^(-3x) y = -e^(-x) + C =&gt; y = -e^(2x) + C e^(3x). Dengan y(0) = 1: -1 + C = 1 =&gt; C = 2, jadi y(x) = 2 e^(3x) - e^(2x).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas jawaban berbentuk integral yang tidak elementer; contoh dipilih yang terintegralkan.</p>
+  <p>Bila integral mu(x) Q(x) dx non-elementer, jawaban dibiarkan berbentuk integral tentu dari x_0 sampai x.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab C dan menjadi penyelesaian lengkap metode. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, penyelesaian linear dengan faktor pengintegral.</p>
+  <p>Diterapkan pada masalah tangki nyata di Subbab E. Sumber: Strang &amp; Herman (2016), §4.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi dengan faktor pengintegral sehingga konstanta larut dalam eksponensial.</p>
 
@@ -884,15 +884,15 @@
     <li>Hasil dan tafsirannya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada tangki dengan laju masuk dan keluar berbeda, volume berubah sehingga faktor pengintegralnya bergantung waktu. Model itu menjadi linear dengan p = laju keluar dibagi volume.</p>
+  <p>Model tangki dengan konsentrasi masuk atau volume berubah menghasilkan PDB linear y' + P(t) y = Q(t) yang tidak terpisahkan, sehingga faktor pengintegral menjadi alat penyelesaian utamanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun model laju, tata ke bentuk baku, susun faktor, selesaikan, lalu tafsirkan hasilnya.</p>
+  <p>Untuk dQ/dt + [r_keluar / V(t)] Q = c_masuk * r_masuk: mu(t) = exp(integral [r_keluar / V(t)] dt).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aliran masuk 5 liter per menit berkonsentrasi 10 gram per liter dan aliran keluar 4 liter per menit dari tangki 200 liter memberi Q' + 4Q/(200 + t) = 50. Latihan: hitung laju awal perubahan Q bila Q = 1000 gram.</p>
+  <p>Contoh: Tangki V = 100 L (r_masuk = r_keluar = 5 L/menit, c_masuk = 2 g/L, Q(0) = 0): dQ/dt + 0.05 Q = 10. Faktor pengintegral mu(t) = e^(0.05 t) memberi e^(0.05 t) Q = 200 e^(0.05 t) + C; Q(0) = 0 -&gt; C = -200, sehingga Q(t) = 200(1 - e^(-0.05 t)) gram. Latihan: Dengan data sama, berapa menit hingga jumlah garam mencapai 100 gram (setengah dari kapasitas tunak 200 g)? Kunci: 100 = 200(1 - e^(-0.05 t)) =&gt; e^(-0.05 t) = 0.5 =&gt; t = (ln 2)/0.05 ≈ 13.86 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tangki yang meluap; volume dianggap masih tertampung.</p>
+  <p>Hanya untuk satu tangki tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab D dan model tangki Bab 2. Sumber: Paul's Online Math Notes, *Differential Equations — Linear Equations*, penurunan faktor pengintegral dan langkah penyelesaian.</p>
+  <p>Menuntaskan model tangki Bab 2 Subbab B dan berlanjut ke Bab 10. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai volume tetap padahal laju masuk dan keluar berbeda.</p>
 
@@ -912,15 +912,15 @@
     <li>Pilihan yang lebih singkat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan yang dapat dipisah lebih cepat diselesaikan dengan pemisahan peubah, sedangkan persamaan linear yang tidak terpisah menuntut faktor pengintegral. Kedua cara memberi jawaban yang sama bila keduanya berlaku.</p>
+  <p>Bila P(x) dan Q(x) keduanya konstan atau Q(x) = 0, PDB linear juga dapat diselesaikan dengan pemisahan peubah; namun bila P(x) dan Q(x) keduanya fungsi x tak nol (seperti y' + 2y = e^x), pemisahan peubah gagal dan hanya faktor pengintegral yang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah peubahnya dapat dipisah, bila tidak gunakan faktor pengintegral, lalu periksa hasilnya.</p>
+  <p>Uji cepat: jika y' + P(x)y = Q(x) dapat ditulis y' = f(x) g(y), boleh pilih pemisahan peubah atau faktor pengintegral; jika tidak, wajib faktor pengintegral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 2ty terpisah, sedangkan y' + 2y = 4 tidak terpisah. Latihan: tentukan cara untuk y' + y = t.</p>
+  <p>Contoh: Untuk y' + 2y = 6, baik pemisahan peubah dy/(6 - 2y) = dx maupun mu(x) = e^(2x) menghasilkan y = 3 + C e^(-2x); tetapi untuk y' + 2y = sin(x), pemisahan peubah mustahil dan mu(x) = e^(2x) wajib dipakai. Latihan: Tentukan apakah y' + (1/x) y = cos(x) dapat dipisahkan peubahnya, dan sebutkan metode yang tepat. Kunci: Tidak dapat dipisahkan (karena (cos x - y/x) bukan hasil kali f(x) g(y)); wajib memakai faktor pengintegral mu(x) = x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membandingkan panjang perhitungan secara rinci; pilihan didasarkan pada keterpisahan.</p>
+  <p>Hanya membandingkan dua metode inti PDB orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menyambung ke pemeriksaan solusi Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.5 persamaan linear orde satu.</p>
+  <p>Menutup Bab 6 dan menjadi bagian peta metode Bab 17. Sumber: Boyce &amp; DiPrima (2012), §2.1-2.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan pemisahan peubah pada persamaan linear yang tidak terpisah.</p>
 
@@ -949,15 +949,15 @@
     <li>Penyederhanaan sampai identitas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemeriksaan dilakukan dengan menurunkan jawaban, lalu memasukkan jawaban dan turunannya ke persamaan asal. Bila diperoleh identitas, jawaban itu benar.</p>
+  <p>Substitusi langsung menguji calon solusi y(x) dengan menghitung turunan y'(x) lalu menyubstitusikan y dan y' ke ruas kiri dan ruas kanan PDB secara terpisah untuk memastikan keduanya identik di seluruh selang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunkan jawaban, substitusikan ke persamaan, sederhanakan, lalu simpulkan benar atau salah.</p>
+  <p>Hitung RK = ruas_kiri(x, y(x), y'(x)) dan RKa = ruas_kanan(x, y(x), y'(x)); valid jika RK - RKa = 0 secara aljabar untuk semua x in I.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y = 2 − e^{−2t} memberi y' + 2y = 2e^{−2t} + 4 − 2e^{−2t} = 4 sehingga memenuhi persamaan. Latihan: periksa y = 1/3 + Ce^{−3t}.</p>
+  <p>Contoh: Uji y(x) = 2 e^(3x) - e^(2x) pada y' - 3y = e^(2x): y'(x) = 6 e^(3x) - 2 e^(2x), sehingga RK = (6 e^(3x) - 2 e^(2x)) - 3(2 e^(3x) - e^(2x)) = +e^(2x) = RKa (terbukti!). Latihan: Periksa dengan substitusi langsung apakah y(x) = x^2 + 3/x adalah solusi dari x y' + y = 3x^2 pada (0, infinity). Kunci: y' = 2x - 3/x^2; RK = x(2x - 3/x^2) + (x^2 + 3/x) = 2x^2 - 3/x + x^2 + 3/x = 3x^2 = RKa (cocok!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan dengan bantuan perangkat lunak; pemeriksaan tangan dilatih.</p>
+  <p>Untuk solusi eksplisit; pemeriksaan solusi implisit dibahas di Bab 12 Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan penyelesaian Bab 3 sampai Bab 6 dan menjadi kebiasaan wajib. Sumber: Paul's Online Math Notes, *Differential Equations — Definitions*, pemeriksaan solusi dengan substitusi.</p>
+  <p>Memulai bab pemeriksaan solusi Bab 7. Sumber: Strang &amp; Herman (2016), §4.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan jawaban benar karena bentuknya mirip contoh, tanpa mensubstitusikannya.</p>
 
@@ -977,15 +977,15 @@
     <li>Pemeriksaan konstanta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Syarat awal diperiksa dengan memasukkan titik awalnya ke jawaban. Bila nilainya tidak sesuai, konstanta pada jawaban perlu ditentukan ulang.</p>
+  <p>Pemeriksaan syarat awal mengonfirmasi bahwa solusi khusus memenuhi tepat y(t_0) = y_0 (bukan nilai lain akibat salah tanda atau lupa membagi dengan mu(t_0)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Masukkan titik awal ke jawaban, bandingkan dengan nilai yang diminta, lalu perbaiki konstantanya bila perlu.</p>
+  <p>Evaluasi y(t_0) dari rumus akhir dan cocokkan dengan nilai target y_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y = 2 − e^{−2t} di t = 0 memberi 1 sesuai syarat y(0) = 1. Latihan: periksa syarat y(0) = 3 pada jawaban yang sama.</p>
+  <p>Contoh: Pada y(x) = x^2 + 2/x^2 dengan syarat awal y(1) = 3, substitusi x = 1 memberi 1 + 2 = 3 (cocok). Latihan: Seorang mahasiswa mendapat solusi y(x) = 3 e^(-2x) + 4 untuk MNA y' + 2y = 8 dengan y(0) = 5. Apakah syarat awalnya terpenuhi? Kunci: Tidak, karena y(0) = 3(1) + 4 = 7 != 5 (seharusnya y = e^(-2x) + 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan syarat awal pada titik singular; titik awal dianggap di dalam selang.</p>
+  <p>Hanya untuk satu syarat awal orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi pemeriksaan kedua. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 pemeriksaan solusi dan syarat awal.</p>
+  <p>Melengkapi substitusi langsung Subbab A. Sumber: Strang &amp; Herman (2016), §4.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa syarat awal dengan memasukkan nilai y, bukan nilai t.</p>
 
@@ -1005,15 +1005,15 @@
     <li>Kewajaran hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban harus selaras dengan model: besaran yang seharusnya bertambah tidak boleh menurun, dan nilai keseimbangan harus tercapai bila model meramalkannya. Ketidakselarasan menandakan kekeliruan tanda atau konstanta.</p>
+  <p>Pemeriksaan keselarasan model (sanity check) membandingkan perilaku kualitatif solusi (tanda, asimtot saat t -&gt; infinity, kemonotonan, dan keterbatasan) dengan konteks nyata masalah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa arah perubahan, hitung nilai keseimbangan, bandingkan dengan ramalan model, lalu telusuri kekeliruan.</p>
+  <p>Uji: (1) lim_{t-&gt;infinity} y(t) masuk akal secara fisis? (2) apakah kuantitas positif seperti massa/populasi/suhu mutlak tetap positif?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada tangki dengan masukan 50 gram per menit dan Q = 1000 gram, laju awalnya 30 gram per menit sehingga Q masih bertambah. Latihan: periksa arah perubahan bila Q = 3000 gram.</p>
+  <p>Contoh: Pada tangki garam Bab 6E dengan aliran masuk 2 g/L, konsentrasi Q(t)/100 = 2(1 - e^(-0.05t)) naik monoton dari 0 menuju 2 g/L saat t -&gt; infinity; jika hasilnya menuju 200 g/L atau negatif, model pasti salah. Latihan: Model pendinginan kopi 85 C di ruang 25 C menghasilkan T(t) = 25 - 60 e^(-0.1t). Apakah hasil ini selaras dengan fisika? Kunci: Tidak selaras, karena T(0) = 25 - 60 = -35 C dan suhu justru naik ke 25 C (tanda konstanta salah, seharusnya 25 + 60 e^(-0.1t)).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan statistik terhadap data; keselarasan kualitatif yang diperiksa.</p>
+  <p>Pemeriksaan kualitatif batas fisis tanpa pengujian eksperimental.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menambah pemeriksaan kualitatif. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 pemeriksaan jawaban persamaan diferensial.</p>
+  <p>Menghubungkan Bab 2 dengan verifikasi solusi. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima jawaban yang menurun padahal modelnya meramalkan kenaikan.</p>
 
@@ -1033,15 +1033,15 @@
     <li>Gejala faktor pengintegral</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gejala yang muncul saat pemeriksaan menunjuk jenis kekeliruan tertentu: tanda yang berbalik biasanya berasal dari tanda p(t), nilai awal yang meleset biasanya berasal dari konstanta, dan bentuk yang tidak menyederhana biasanya berasal dari faktor pengintegral yang salah.</p>
+  <p>Gejala kegagalan pemeriksaan langsung menunjuk ke jenis kesalahan spesifik: syarat awal gagal -&gt; salah hitung C atau lupa dibagi mu(x); suku homogen cocok tetapi ruas kanan meleset -&gt; salah integral mu*Q; kedua suku meleset -&gt; salah tanda pada mu(x).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat gejala, cocokkan dengan jenis kekeliruan yang mungkin, lalu periksa langkah yang bersangkutan.</p>
+  <p>Tabel diagnosis: (1) y(t_0) != y_0 -&gt; cek C dan pembagian mu; (2) RK = c*Q(x) (c != 1) -&gt; cek integral Q*mu; (3) koefisien y tidak saling hapus -&gt; cek tanda P(x) di mu(x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jawaban yang tidak memenuhi persamaan pada suku y menandakan kesalahan faktor pengintegral. Latihan: telusuri kekeliruan pada satu jawaban yang gagal diperiksa.</p>
+  <p>Contoh: Menguji y = e^(3x) + e^(-2x) pada y' + 2y = 5 e^(3x) memberi RK = (3e^(3x) - 2e^(-2x)) + 2(e^(3x) + e^(-2x)) = 5e^(3x) (cocok), sedangkan jika tertulis y = e^(3x) + e^(2x), suku e^(2x) tidak saling hapus sehingga langsung ketahuan mu(x) salah tanda! Latihan: Jika substitusi calon solusi ke y' - 2y = 4x menghasilkan 4x + 2, kemungkinan bagian mana yang keliru saat mengintegralkan mu(x)*4x? Kunci: Kesalahan konstanta atau tanda pada integrasi parsial integral (4x e^(-2x)) dx.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penelusuran otomatis; penelusuran dilakukan langkah demi langkah.</p>
+  <p>Membantu diagnosis cepat pada pengerjaan manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A sampai C serta menjadi keterampilan memperbaiki. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, pemeriksaan solusi lewat substitusi dan nilai awal.</p>
+  <p>Terhubung langsung dengan daftar kesalahan Bab 14. Sumber: Dawkins, Paul's Online Math Notes (Differential Equations).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang seluruh perhitungan tanpa memusatkan pemeriksaan pada langkah yang dicurigai.</p>
 
@@ -1061,15 +1061,15 @@
     <li>Pencatatan hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar pemeriksaan memuat tiga hal: substitusi ke persamaan, pemenuhan syarat awal, dan keselarasan dengan model. Ketiganya dikerjakan sebelum jawaban disajikan.</p>
+  <p>Kebiasaan pemeriksaan tiga langkah (substitusi ke PDB -&gt; evaluasi syarat awal -&gt; cek perilaku asimtotik/satuan) menjadi gerbang mutu wajib sebelum jawaban MNA dianggap tuntas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa persamaan, periksa syarat awal, periksa keselarasan, lalu catat hasilnya bersama jawaban.</p>
+  <p>Checklist 3 butir: [1] RK == RKa pada selang I; [2] y(t_0) == y_0; [3] Perilaku t -&gt; infinity &amp; satuan konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jawaban y = 2 − e^{−2t} lolos ketiga pemeriksaan untuk model y' + 2y = 4 dengan y(0) = 1. Latihan: terapkan daftar itu pada satu jawaban pilihan.</p>
+  <p>Contoh: Sebelum menutup solusi logistik P(t) = 100/(1 + 4e^(-0.2t)), cek P(0) = 20, P'(0) = 0.2*20*(0.8) = 3.2 (turunan langsung dari rumus: 100*0.8*e^0 / 25 = 3.2), dan lim P(t) = 100. Latihan: Terapkan pemeriksaan 3 langkah pada y(t) = 50 - 30 e^(-0.4t) untuk MNA y' + 0.4 y = 20, y(0) = 20. Kunci: (1) y' + 0.4 y = 12 e^(-0.4t) + 0.4(50 - 30 e^(-0.4t)) = 20 (cocok); (2) y(0) = 50 - 30 = 20 (cocok); (3) saat t -&gt; infinity, y -&gt; 50 (titik keseimbangan 20/0.4 = 50, selaras!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menyediakan format baku; urutan tiga pemeriksaan dianggap cukup.</p>
+  <p>Menutup Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 7 dan menyambung ke bidang arah Bab 8. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 pemeriksaan jawaban persamaan diferensial.</p>
+  <p>Menutup Bab 7 dan menjadi bagian peta pemeriksaan Bab 17C. Sumber: Strang &amp; Herman (2016), §4.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati pemeriksaan karena jawaban sudah terlihat rapi.</p>
 
@@ -1098,15 +1098,15 @@
     <li>Segmen kemiringan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Medan arah dibuat dengan menghitung nilai f(x, y) pada sejumlah titik, lalu menggambar segmen pendek dengan kemiringan sebesar nilai itu. Kumpulan segmen itu menunjukkan arah solusi di setiap titik.</p>
+  <p>Bidang arah (direction field / slope field) untuk y' = f(t, y) menggambar segmen garis pendek bergradien m = f(t, y) di setiap titik kisi (t, y), memvisualisasikan seluruh keluarga solusi tanpa perlu mengintegralkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih kisi titik, hitung f di tiap titik, gambar segmen sesuai kemiringan, lalu periksa kesimetriannya.</p>
+  <p>Pada setiap titik kisi (t_i, y_j), hitung kemiringan m_(i,j) = f(t_i, y_j) dan gambar segmen pendek bersudut arctan(m_(i,j)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk y' = x − y, titik (0; 1) memberi kemiringan −1 dan titik (1; 0) memberi kemiringan 1. Latihan: hitung kemiringan di (2; 0) dan (1; 1).</p>
+  <p>Contoh: Untuk y' = t - y: di (0, 0) gradien = 0 (mendatar), di (1, 0) gradien = 1 (naik 45 derajat), di (0, 1) gradien = -1 (turun 45 derajat). Latihan: Hitung kemiringan bidang arah untuk y' = y(2 - y) di titik (0, 0), (1, 1), (2, 2), dan (0, 3). Kunci: Di (0, 0): 0; di (1, 1): 1; di (2, 2): 0; di (0, 3): -3 (turun curam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penggambaran dengan perangkat lunak; gambar tangan pada kisi kecil dipakai.</p>
+  <p>Hanya untuk PDB orde satu eksplisit y' = f(t, y) dua dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pemeriksaan solusi Bab 7 dan membuka cara membaca tanpa menyelesaikan. Sumber: Paul's Online Math Notes, *Differential Equations — Direction Fields*, cara menggambar dan membaca medan arah.</p>
+  <p>Menghubungkan kembali metode Euler Buku 33 Bab 12 dengan analisis kualitatif Buku 35. Sumber: Strang &amp; Herman, Calculus Volume 2 (OpenStax, 2016), §4.2 Direction Fields; Boyce &amp; DiPrima (2012), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggambar segmen dengan kemiringan terbalik sehingga arah medannya salah.</p>
 
@@ -1126,15 +1126,15 @@
     <li>Bentuk kurva</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kurva solusi ditelusuri dari satu titik awal dengan mengikuti arah segmen di sekitarnya. Kurva itu tidak pernah berpotongan dengan kurva solusi lain dari titik awal berbeda.</p>
+  <p>Kurva solusi melalui titik awal (t_0, y_0) ditelusuri pada bidang arah dengan menggambar kurva mulus yang selalu menyinggung segmen garis di setiap titik yang dilaluinya dan tidak pernah memotong kurva solusi lain (jika f kontinu dan df/dy kontinu).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai titik awal, telusuri arah medan, gambar kurvanya, lalu periksa apakah bentuknya masuk akal.</p>
+  <p>Mulai dari (t_0, y_0), ikuti arah panah/segmen ke kanan dan ke kiri; dua kurva solusi berbeda tidak berpotongan di daerah teorema keunikan berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada y' = x − y, kurva dari (0; 1) menurun lalu mendatar mengikuti garis y = x − 1. Latihan: telusuri kurva dari titik (0; −1).</p>
+  <p>Contoh: Pada y' = t - y, sketsa dari (0, 2) awalnya turun mengikuti gradien -2, lalu membelok naik mendekati garis asimtot y = t - 1 saat t membesar. Latihan: Pada bidang arah y' = y - 3, jelaskan arah kurva solusi jika dimulai dari (0, 5) dan jika dimulai dari (0, 1). Kunci: Dari (0, 5), y' = 2 &gt; 0 sehingga kurva naik menjauhi y = 3; dari (0, 1), y' = -2 &lt; 0 sehingga kurva turun menjauhi y = 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas ketelitian gambar; bentuk kurva yang dibaca, bukan angkanya.</p>
+  <p>Sketsa bersifat kualitatif; nilai numerik presisi tetap memakai Euler/analitik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kegunaan utama medan arah. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.2 medan arah dan kurva solusi.</p>
+  <p>Memvisualisasikan solusi khusus MNA Bab 5. Sumber: Strang &amp; Herman (2016), §4.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menelusuri kurva melawan arah medan sehingga bentuknya terbalik.</p>
 
@@ -1154,15 +1154,15 @@
     <li>Garis keseimbangan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Isoklin adalah himpunan titik yang memenuhi f(x, y) = c, yaitu tempat semua segmen bermiringan sama. Isoklin dengan c = 0 menunjukkan tempat solusi mendatar.</p>
+  <p>Isoklin (isocline) adalah kurva pada bidang (t, y) tempat kemiringan f(t, y) bernilai konstanta tetap c: f(t, y) = c. Isoklin c = 0 (nullcline) menandai tempat kurva solusi mendatar (kandidat ekstrem lokal).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan c, susun persamaan f(x, y) = c, gambar himpunannya, lalu tandai isoklin dengan c = 0.</p>
+  <p>Tetapkan f(t, y) = c untuk beberapa nilai c (mis. c = -1, 0, 1, 2), gambar kurvanya, lalu pasang segmen bergradien c di sepanjang kurva tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk y' = x − y, isoklin dengan kemiringan nol adalah garis y = x. Latihan: tentukan isoklin untuk kemiringan 1.</p>
+  <p>Contoh: Untuk y' = x + y, isoklinnya adalah garis-garis sejajar x + y = c (y = -x + c); pada garis y = -x (c = 0) semua segmen mendatar, pada y = -x + 1 (c = 1) semua segmen miring 45 derajat. Latihan: Tentukan persamaan isoklin c = 0 dan c = 2 untuk PDB y' = y - x^2. Kunci: Isoklin c = 0 adalah parabola y = x^2 (segmen mendatar); isoklin c = 2 adalah parabola y = x^2 + 2 (segmen bergradien 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas isoklin pada persamaan tak linear yang rumit; contoh dipilih yang mudah digambar.</p>
+  <p>Hanya untuk PDB dengan persamaan isoklin aljabar sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi alat bantu menggambar. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, isoklin dan pembacaan medan arah.</p>
+  <p>Mempercepat pembuatan bidang arah manual dari Subbab A. Sumber: Boyce &amp; DiPrima (2012), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap isoklin dengan kemiringan nol sebagai solusi, padahal hanya tempat solusi mendatar.</p>
 
@@ -1182,15 +1182,15 @@
     <li>Kestabilan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada persamaan autonom y' = f(y), keseimbangan terjadi di titik tempat f(y) = 0. Keseimbangan stabil bila solusi di sekitarnya bergerak menuju titik itu, dan tidak stabil bila menjauh.</p>
+  <p>Persamaan autonom (autonomous) berbentuk dy/dt = f(y) tidak bergantung eksplisit pada t. Titik keseimbangan (equilibrium solution) y* memenuhi f(y*) = 0; keseimbangan disebut stabil asimtotik jika solusi di dekatnya menuju y*, tak stabil jika menjauh, dan semistabil jika menuju di satu sisi tetapi menjauh di sisi lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari titik f(y) = 0, periksa tanda f di kiri dan kanannya, lalu simpulkan arah gerak solusi di sekitar titik itu.</p>
+  <p>1. Selesaikan f(y) = 0 untuk mendapat y*. 2. Uji tanda f(y) di antara akar pada garis fase (phase line): f &gt; 0 berarti y naik, f &lt; 0 berarti y turun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Persamaan y' = y(1 − y) memiliki keseimbangan di 0 dan 1; titik 1 stabil karena solusi di bawahnya naik menuju 1. Latihan: tentukan kestabilan titik 0.</p>
+  <p>Contoh: Untuk y' = y(y - 3), akar f(y) = 0 adalah y = 0 dan y = 3. Uji tanda: y &lt; 0 -&gt; f &gt; 0 (naik ke 0); 0 &lt; y &lt; 3 -&gt; f &lt; 0 (turun ke 0); y &gt; 3 -&gt; f &gt; 0 (naik menjauh dari 3). Jadi y = 0 stabil dan y = 3 tak stabil! Latihan: Tentukan titik keseimbangan dan kestabilan masing-masing untuk PDB autonom y' = (y - 1)^2 (4 - y). Kunci: Titik keseimbangan y = 1 dan y = 4. Tanda: y &lt; 1 (f &gt; 0, naik ke 1), 1 &lt; y &lt; 4 (f &gt; 0, naik menjauh dari 1 menuju 4), y &gt; 4 (f &lt; 0, turun ke 4). Jadi y = 1 semistabil dan y = 4 stabil asimtotik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak memakai uji turunan secara formal; pemeriksaan tanda dipakai sebagai pengganti.</p>
+  <p>Hanya analisis garis fase 1D; diagram bifurkasi berparameter dibahas pada cabang lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan model logistik Bab 4 dan Subbab C serta menjadi pembacaan kestabilan. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.2 bidang arah dan garis solusi.</p>
+  <p>Memperdalam analisis keseimbangan model logistik Bab 4 dan kasus khusus Bab 13B. Sumber: Strang &amp; Herman (2016), §4.2; Boyce &amp; DiPrima (2012), §2.5 Autonomous Equations.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan kestabilan dari arah medan di satu sisi saja.</p>
 
@@ -1210,15 +1210,15 @@
     <li>Keterbatasan pembacaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembacaan medan arah cukup bila pertanyaannya menyangkut perilaku jangka panjang, arah perubahan, atau letak keseimbangan. Pembacaan itu tidak cukup bila nilai solusi pada waktu tertentu dituntut dengan ketelitian tinggi.</p>
+  <p>Pembacaan kualitatif sudah memadai ketika pertanyaan hanya menyangkut perilaku jangka panjang (lim_{t-&gt;infinity} y(t)), kestabilan, ambang batas kritis, atau arah perubahan tanpa membutuhkan angka eksak pada waktu t tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pertanyaannya, tentukan apakah bentuk atau nilai yang dicari, lalu pilih pembacaan kualitatif atau penyelesaian eksak.</p>
+  <p>Jika PDB tidak dapat diintegralkan elementer tetapi hanya ditanyakan 'menuju ke mana sistem saat t besar?', cukup analisis garis fase/bidang arah tanpa integrasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pertanyaan tentang apakah populasi menuju 100 dapat dijawab dari medan, sedangkan pertanyaan tentang populasi pada tahun kelima memerlukan penyelesaian. Latihan: tentukan cara untuk pertanyaan tentang waktu mencapai separuh daya tampung.</p>
+  <p>Contoh: Untuk model populasi ikan dengan panen dP/dt = 0.5 P (1 - P/100) - 8, kita cukup mencari akar kuadrat ruas kanan (P = 20 dan P = 80) dan garis fasenya untuk menyimpulkan bahwa selama P_0 &gt; 20 populasi lestari menuju 80, tanpa perlu menyelesaikan integral logistiknya! Latihan: Pada PDB autonom y' = sin(y) dengan y(0) = 1 (radian), tanpa menyelesaikan PDB, tentukan lim_{t-&gt;infinity} y(t). Kunci: Antara 0 dan pi, sin(y) &gt; 0 sehingga y naik menuju titik keseimbangan stabil terdekat di y = pi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas gabungan pembacaan kualitatif dan hitungan numerik secara rinci; pilihan cara yang ditekankan.</p>
+  <p>Tidak menggantikan solusi numerik/analitik bila nilai y(t_1) spesifik diminta.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 8 dan menyambung ke tinjauan keberadaan Bab 9. Sumber: Paul's Online Math Notes, *Differential Equations — Direction Fields*, cara menggambar dan membaca medan arah.</p>
+  <p>Menutup Bab 8 dan mengantar kajian keberadaan/keunikan Bab 9. Sumber: Boyce &amp; DiPrima (2012), §2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pembacaan medan untuk menuntut angka yang sebenarnya tidak dapat dibaca dari gambar.</p>
 
@@ -1247,15 +1247,15 @@
     <li>Selang jaminan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila f dan turunan parsialnya terhadap y kontinu di sekitar titik awal, masalah nilai awal memiliki solusi tunggal pada suatu selang di sekitar titik itu. Syarat ini cukup, bukan syarat perlu.</p>
+  <p>Teorema Picard-Lindelof (Keberadaan dan Keunikan) untuk MNA y' = f(t, y), y(t_0) = y_0: jika f(t, y) dan turunan parsial df/dy kontinu pada persegi panjang terbuka R yang memuat (t_0, y_0), maka terdapat selang terbuka (t_0 - h, t_0 + h) tempat MNA memiliki tepat satu solusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kekontinuan f dan turunan parsialnya di sekitar titik awal, lalu simpulkan jaminan yang berlaku.</p>
+  <p>Syarat cukup keberadaan: f(t, y) kontinu di sekitar (t_0, y_0). Syarat cukup keunikan: df/dy juga kontinu di sekitar (t_0, y_0) (atau memenuhi syarat Lipschitz). Untuk PDB linear y' + P(t)y = Q(t), jika P dan Q kontinu pada (a, b) yang memuat t_0, solusi unik dijamin ada di seluruh (a, b).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = x − y memiliki f dan turunan parsialnya kontinu di seluruh bidang sehingga solusinya tunggal di setiap titik awal. Latihan: periksa syarat itu untuk y' = √y di titik awal nol.</p>
+  <p>Contoh: Untuk y' = t^2 + y^2 dengan y(0) = 1, f(t, y) = t^2 + y^2 dan df/dy = 2y keduanya kontinu di seluruh R^2, sehingga solusi unik dijamin ada pada suatu selang di sekitar t = 0. Latihan: Periksa apakah MNA y' = (t - 1)/(y + 2), y(0) = 1 memiliki solusi unik di sekitar t = 0. Kunci: f = (t-1)/(y+2) dan df/dy = -(t-1)/(y+2)^2 kontinu di seluruh daerah y != -2 yang memuat (0, 1), jadi solusi unik terjamin di sekitar t = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membuktikan teorema; pernyataan dan pemakaiannya yang dibahas.</p>
+  <p>Pernyataan dan penerapan teorema tanpa pembuktian iterasi Picard lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pembacaan medan Bab 8 dan menjadi jaminan pekerjaan penyelesaian. Sumber: Paul's Online Math Notes, *Differential Equations — Intervals of Validity*, pernyataan keberadaan dan keunikan orde satu.</p>
+  <p>Memberi landasan teoretis bagi MNA Bab 5 dan bidang arah Bab 8. Sumber: Boyce &amp; DiPrima (2012), §2.4 Theorem 2.4.1 &amp; Theorem 2.4.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap syarat teorema sebagai syarat perlu sehingga menyimpulkan tidak ada solusi terlalu cepat.</p>
 
@@ -1275,15 +1275,15 @@
     <li>Contoh akar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keunikan tidak dijamin di titik tempat turunan parsial f terhadap y tidak kontinu, misalnya karena pembagian oleh nol atau akar yang turunannya tak terbatas. Di titik semacam itu, dua solusi berbeda dapat melalui titik yang sama.</p>
+  <p>Keunikan solusi dapat gagal di titik tempat df/dy tidak kontinu atau tak terbatas (meskipun f sendiri masih kontinu sehingga solusi tetap ada tetapi bercabang menjadi lebih dari satu kurva melalui (t_0, y_0)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung turunan parsial, cari titik tempatnya tidak kontinu, lalu periksa apakah titik awal berada di sana.</p>
+  <p>Cari titik tempat f atau df/dy gagal kontinu; pada titik tersebut uji apakah lebih dari satu kurva solusi melewati (t_0, y_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = √y memiliki turunan parsial 1/(2√y) yang tak terbatas di y = 0, sehingga keunikan tidak dijamin di sana. Latihan: periksa titik awal (0; 1).</p>
+  <p>Contoh: Untuk y' = 3 y^(2/3) dengan y(0) = 0, f = 3 y^(2/3) kontinu di mana-mana, tetapi df/dy = 2 y^(-1/3) tak terdefinisi di y = 0. Akibatnya, baik y(t) = 0 maupun y(t) = t^3 keduanya memenuhi y(0) = 0! Latihan: Mengapa MNA y' = sqrt(|y|), y(0) = 0 tidak dijamin memiliki solusi tunggal oleh teorema Picard-Lindelof? Kunci: Karena df/dy = 1/(2 sqrt(|y|)) menjadi tak terbatas (tidak kontinu) di y = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas contoh dua solusi secara rinci; gejalanya yang ditunjukkan.</p>
+  <p>Hanya meninjau kegagalan keunikan pada contoh 1D standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi peringatan praktis. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, gagasan keberadaan dan keunikan tanpa pembuktian formal.</p>
+  <p>Menjelaskan asal solusi singular dari Bab 1 Subbab E. Sumber: Boyce &amp; DiPrima (2012), §2.4 Example 3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan masalah tidak memiliki solusi hanya karena keunikan tidak dijamin.</p>
 
@@ -1303,15 +1303,15 @@
     <li>Perbedaan keduanya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema menjamin solusi pada suatu selang di sekitar titik awal, tetapi selang itu tidak selalu yang terluas. Selang sebenarnya ditentukan oleh bentuk jawaban, misalnya oleh titik singular.</p>
+  <p>Teorema Picard-Lindelof untuk persamaan tak linear hanya menjamin keberadaan pada selang kecil (t_0 - h, t_0 + h) (selang jaminan lokal), sedangkan selang berlaku sebenarnya bisa lebih sempit dari persegi R karena ledakan solusi (finite-time blow-up) atau seluas seluruh R.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan selang jaminan dari teorema, tentukan selang jawaban dari rumusnya, lalu bandingkan keduanya.</p>
+  <p>Untuk PDB linear: selang jaminan = seluruh selang kekontinuan P(t) dan Q(t). Untuk PDB tak linear: hitung solusi eksplisit atau batas pertumbuhan untuk mengetahui selang sebenarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = y² dengan y(0) = 1 dijamin pada selang kecil, sedangkan jawabannya berlaku sampai t < 1. Latihan: tentukan selang jawaban untuk y(0) = 0,5.</p>
+  <p>Contoh: Pada y' = y^2, y(0) = 1, f dan df/dy kontinu di seluruh R^2, namun solusi sebenarnya y(t) = 1/(1 - t) hanya ada di (-infinity, 1) dan meledak di t = 1. Sebaliknya pada y' + (1/(t-3))y = t, y(0) = 1 (linear), P(t) kontinu pada (-infinity, 3), sehingga solusi dijamin ada di seluruh (-infinity, 3). Latihan: Tentukan selang jaminan keberadaan solusi unik untuk PDB linear (t^2 - 4) y' + 3t y = sin(t) dengan y(1) = 0. Kunci: Dalam bentuk baku, P(t) = 3t/(t^2 - 4) dan Q(t) = sin(t)/(t^2 - 4) diskontinu di t = -2 dan t = 2; karena t_0 = 1 berada di antara -2 dan 2, selang jaminannya adalah (-2, 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas perluasan selang jaminan; perbandingan dua selang yang ditekankan.</p>
+  <p>Tidak menghitung rumus eksplisit jari-jari h dari konstanta Lipschitz M.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan selang berlaku Bab 5. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 catatan keberadaan solusi masalah nilai awal.</p>
+  <p>Membedakan sifat linear vs tak linear yang disinggung pada Bab 5 Subbab D-E. Sumber: Boyce &amp; DiPrima (2012), §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut selang jaminan sebagai selang terluas tempat jawaban berlaku.</p>
 
@@ -1331,15 +1331,15 @@
     <li>Batas penerapan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila syarat terpenuhi, pencarian solusi tidak sia-sia karena solusinya pasti ada dan tunggal. Namun jawaban yang diperoleh tetap perlu diperiksa, karena jaminan tidak menunjukkan bentuk jawabannya.</p>
+  <p>Secara praktis, kepastian keunikan menjamin bahwa: (1) solusi yang berhasil ditemukan (analitik maupun numerik) memang satu-satunya jawaban sah, dan (2) dua kurva solusi berbeda tidak pernah berpotongan pada daerah kontinu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa syarat, kerjakan penyelesaian, periksa jawaban, lalu tentukan selang berlakunya.</p>
+  <p>Jika y_1(t) solusi keseimbangan konstan dan f, df/dy kontinu, maka kurva solusi lain dengan y(t_0) != y_1 tidak boleh pernah menyentuh garis y = y_1 dalam waktu terhingga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jaminan pada y' = x − y membuat penyelesaian y = x − 1 + 2e^{−x} dapat dipercaya sebagai satu-satunya solusi. Latihan: periksa jaminan untuk satu masalah pilihan.</p>
+  <p>Contoh: Pada model logistik dP/dt = 0.2 P (1 - P/100), karena P = 0 dan P = 100 adalah solusi keseimbangan dan ruas kanan mulus (polinomial), populasi dengan P(0) = 20 dijamin secara matematis selalu memenuhi 0 &lt; P(t) &lt; 100 untuk semua t &gt; 0 (hanya mendekati 100 secara asimtotik!). Latihan: Untuk y' = y^2 - 4 dengan y(0) = 0, apakah kurva solusi bisa melewati garis y = 2 atau y = -2? Kunci: Tidak bisa, karena y = 2 dan y = -2 adalah solusi keseimbangan dan f, df/dy kontinu di mana-mana, sehingga kurva terjebak di -2 &lt; y(t) &lt; 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan yang tidak memenuhi syarat namun tetap memiliki solusi; kasus itu disebut sebagai kemungkinan.</p>
+  <p>Berlaku selama daerah tempat (t_0, y_0) memenuhi syarat teorema.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A sampai C dan menyambung ke model terapan Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 catatan keunikan solusi.</p>
+  <p>Menguatkan aturan sketsa bidang arah Bab 8 Subbab B. Sumber: Boyce &amp; DiPrima (2012), §2.4-2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap jaminan teorema menggantikan pemeriksaan jawaban.</p>
 
@@ -1359,15 +1359,15 @@
     <li>Pilihan metode</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemeriksaan syarat dilakukan lebih dahulu karena titik awal di daerah yang tidak memenuhi syarat menuntut kehati-hatian khusus. Di daerah yang memenuhi syarat, metode baku dapat dipakai dengan tenang.</p>
+  <p>Pemeriksaan syarat keberadaan dan keunikan sebelum memilih metode mencegah pemborosan usaha pada titik singular atau kesalahan menerima solusi tunggal padahal bercabang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai titik awal, periksa kekontinuan di sekitarnya, lalu pilih metode dan catat selang jaminannya.</p>
+  <p>1. Tulis ke bentuk y' = f(t, y). 2. Cek kekontinuan P(t), Q(t) (bila linear) atau f, df/dy (bila tak linear) di (t_0, y_0). 3. Catat titik singularitas sebagai batas selang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik awal pada y = 0 untuk y' = √y menuntut pemeriksaan tambahan sebelum memakai pemisahan peubah. Latihan: periksa satu titik awal pilihan.</p>
+  <p>Contoh: Melihat t y' + 2y = t^2 dengan y(0) = 1: membagi dengan t memberi P(t) = 2/t yang diskontinu di t_0 = 0 -&gt; langsung terdeteksi bermasalah sebelum mengintegralkan! Latihan: Periksa syarat keberadaan dan keunikan di (0, 0) untuk y' = t / y dan y' = y / (t - 1). Kunci: Pada y' = t/y, (0, 0) membuat penyebut nol (gagal kontinu); pada y' = y/(t - 1), t = 0 berada di (-infinity, 1) di mana P(t) = -1/(t-1) kontinu, sehingga solusi unik y = 0 ada di (-infinity, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penanganan titik yang tidak memenuhi syarat; hanya pemeriksaannya yang dilatih.</p>
+  <p>Menutup Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menyambung ke model kimia Bab 10. Sumber: Paul's Online Math Notes, *Differential Equations — Intervals of Validity*, pernyataan keberadaan dan keunikan orde satu.</p>
+  <p>Menutup Bab 9 dan membuka bab aplikasi kimia (Bab 10) dan fisika (Bab 11). Sumber: Boyce &amp; DiPrima (2012), §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung memakai metode baku tanpa memeriksa letak titik awalnya.</p>
 
@@ -1396,15 +1396,15 @@
     <li>Waktu paruh</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada peluruhan orde satu, laju berkurangnya zat sebanding dengan jumlah zat yang tersisa. Penyelesaiannya eksponensial dengan tetapan laju negatif.</p>
+  <p>Peluruhan zat orde satu (reaksi unimolekuler A -&gt; Produk) memiliki laju pengurangan massa atau konsentrasi sebanding dengan jumlah zat yang masih tersisa: dC/dt = -k C (k &gt; 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis A' = −kA, selesaikan dengan nilai awal, lalu hitung waktu paruh dari tetapan lajunya.</p>
+  <p>dC/dt = -k C, C(0) = C_0 =&gt; C(t) = C_0 e^(-kt), dengan satuan k dalam s^-1 atau menit^-1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Zat dengan waktu paruh 8 hari memberi k = 0,08664 per hari dan sisa 12,5 persen setelah 24 hari. Latihan: hitung sisa setelah 16 hari.</p>
+  <p>Contoh: Dekomposisi N2O5 orde satu dengan k = 0.002 s^-1 dan C_0 = 0.40 mol/L memberi C(t) = 0.40 e^(-0.002 t); setelah 500 s tersisa 0.40 e^-1 ≈ 0.147 mol/L. Latihan: Jika konsentrasi awal reaktan 0.80 M turun menjadi 0.20 M dalam 20 menit pada reaksi orde satu, tentukan tetapan laju k. Kunci: 0.20 = 0.80 e^(-20k) =&gt; e^(-20k) = 0.25 =&gt; k = (ln 4)/20 ≈ 0.06931 menit^-1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas peluruhan orde dua; hanya orde satu yang dipakai.</p>
+  <p>Hanya kinetika reaksi orde satu (reaksi orde dua dC/dt = -k C^2 disinggung sebagai perbandingan terpisahkan).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan solusi eksponensial Bab 3 dan menjadi model kimia pertama. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 penerapan peluruhan pada zat.</p>
+  <p>Menerapkan Bab 3 pada konteks kimia dasar. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai waktu paruh sebagai tetapan laju sehingga hasilnya keliru.</p>
 
@@ -1424,15 +1424,15 @@
     <li>Waktu untuk mencapai sisa tertentu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada reaksi orde satu, konsentrasi zat berkurang dengan laju sebanding konsentrasinya. Bentuk persamaannya sama dengan peluruhan, hanya besarannya konsentrasi.</p>
+  <p>Dalam kinetika kimia, selain konsentrasi sisa C(t), sering dicari waktu pencapaian fraksi konversi tertentu (misalnya 90% terurai berarti C(t) = 0.10 C_0) atau laju reaksi sesaat pada waktu t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis C' = −kC, selesaikan, lalu cari waktu saat konsentrasi mencapai nilai yang diminta.</p>
+  <p>Fraksi sisa f_sisa = C(t)/C_0 = e^(-kt); waktu konversi x_konv (0 &lt; x_konv &lt; 1): t = -[ln(1 - x_konv)] / k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Konsentrasi awal 0,5 mol per liter dengan k = 0,1 per detik mencapai 0,25 mol per liter setelah 6,93 detik. Latihan: hitung waktu mencapai 0,1 mol per liter.</p>
+  <p>Contoh: Untuk k = 0.05 menit^-1, waktu yang dibutuhkan agar 90% reaktan habis bereaksi (tersisa 10%) adalah t = -(ln 0.10)/0.05 = (ln 10)/0.05 ≈ 46.05 menit. Latihan: Suatu obat tereliminasi secara orde satu dengan waktu paruh 4 jam. Berapa jam hingga tersisa hanya 12.5% dari dosis awal? Kunci: 12.5% = 1/8 = (1/2)^3, sehingga tepat 3 kali waktu paruh = 12 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pengaruh suhu terhadap tetapan laju; tetapan dianggap tetap.</p>
+  <p>Tidak membahas reaksi berantai (A -&gt; B -&gt; C) yang membutuhkan sistem PDB (Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi penerapan kedua. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 model peluruhan dan laju perubahan besaran.</p>
+  <p>Melanjutkan Subbab A ke perhitungan waktu konversi. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap konsentrasi sisa bergantung pada konsentrasi awal melalui penjumlahan, bukan perkalian.</p>
 
@@ -1452,15 +1452,15 @@
     <li>Konsentrasi sebagai hasil bagi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsentrasi keluaran adalah massa zat terlarut dibagi volume tangki pada saat itu. Karena keduanya berubah, konsentrasi keluaran juga berubah meskipun konsentrasi masukan tetap.</p>
+  <p>Model pencampuran kimia menghitung massa zat terlarut Q(t) serta konsentrasi aliran keluar C_keluar(t) = Q(t)/V(t) ketika larutan masuk bercampur merata dengan isi reaktor atau tangki.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun model massa, selesaikan, lalu hitung konsentrasi keluaran sebagai hasil bagi massa dengan volume.</p>
+  <p>dQ/dt + [r_keluar / V(t)] Q = c_masuk * r_masuk; konsentrasi keluaran C(t) = Q(t)/V(t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Model Q' = 6 − 0,03Q dari tangki 100 liter memberi Q(10) = 14,48 gram, sehingga konsentrasinya 0,1448 gram per liter. Latihan: hitung konsentrasi pada waktu 30.</p>
+  <p>Contoh: Reaktor 200 L mula-mula berisi larutan garam 0.5 kg/L (Q(0) = 100 kg). Air tawar (c_masuk = 0) masuk 10 L/menit dan campuran keluar 10 L/menit. Maka dQ/dt = -(10/200) Q = -0.05 Q =&gt; Q(t) = 100 e^(-0.05t) kg, sehingga konsentrasi keluaran C(t) = 0.5 e^(-0.05t) kg/L. Latihan: Pada contoh di atas, jika yang masuk adalah larutan 2 kg/L (bukan air tawar), tulis PDB dan syarat awalnya. Kunci: dQ/dt = 2*10 - 0.05 Q = 20 - 0.05 Q, Q(0) = 100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tangki dengan lebih dari satu masukan; satu masukan dipakai.</p>
+  <p>Mengasumsikan pencampuran ideal seketika tanpa gradien spasial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan model tangki Bab 2 dan Bab 6 serta menjadi penerapan ketiga. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, contoh tangki dan konsentrasi.</p>
+  <p>Menghubungkan Bab 6 Subbab E dengan perhitungan konsentrasi keluaran. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai konsentrasi masukan sebagai konsentrasi keluaran sehingga modelnya tidak lagi bergantung pada Q.</p>
 
@@ -1480,15 +1480,15 @@
     <li>Waktu mendekati tetap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsentrasi tetap tercapai ketika laju masuk sama dengan laju keluar sehingga Q tidak berubah. Nilai itu diperoleh dengan menyelesaikan persamaan laju sama dengan nol.</p>
+  <p>Pada tangki bervolume tetap V dengan aliran masuk dan keluar sama r dan konsentrasi masuk konstan c_masuk, sistem menuju konsentrasi tunak (steady-state) Q_ss = c_masuk * V, atau C_ss = c_masuk, secara eksponensial tanpa bergantung pada Q(0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis laju sama dengan nol, selesaikan untuk Q, lalu bandingkan dengan hasil model pada waktu besar.</p>
+  <p>Q(t) = c_masuk * V + (Q_0 - c_masuk * V) e^(-(r/V) t); konstanta waktu sistem adalah tau = V / r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada Q' = 6 − 0,03Q tercapai keseimbangan di Q = 200 gram, dan Q(30) = 19,25 gram masih jauh di bawahnya. Latihan: tentukan keseimbangan bila laju masuk menjadi 9 gram per menit.</p>
+  <p>Contoh: Pada latihan Subbab C (V = 200 L, r = 10 L/menit, c_masuk = 2 kg/L, Q_0 = 100 kg): Q_ss = 2*200 = 400 kg, sehingga Q(t) = 400 - 300 e^(-0.05 t) kg dan C(t) = 2 - 1.5 e^(-0.05 t) kg/L -&gt; 2 kg/L. Latihan: Berapa nilai konstanta waktu tau = V/r pada sistem tersebut, dan berapa persen selisih dari keadaan tunak yang tersisa pada t = tau? Kunci: tau = 200/10 = 20 menit; pada t = tau tersisa e^-1 ≈ 36.79% dari selisih awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas laju pendekatan keseimbangan secara formal; perbandingan nilai dipakai.</p>
+  <p>Keadaan tunak konstan hanya berlaku bila r_masuk = r_keluar dan c_masuk konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab C dan menjadi tafsiran jangka panjang. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, model laju orde satu pada proses kimia sederhana.</p>
+  <p>Mengaitkan solusi analitik dengan titik keseimbangan autonom Bab 8D. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap keseimbangan tercapai seketika sehingga waktu prosesnya diabaikan.</p>
 
@@ -1508,15 +1508,15 @@
     <li>Nilai batas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemeriksaan model kimia mencakup satuan laju, tanda yang menunjukkan berkurangnya zat, dan nilai batas yang tidak melampaui jumlah zat awal.</p>
+  <p>Pemeriksaan kesesuaian model kimia memastikan konsentrasi C(t) tidak pernah bernilai negatif, selalu berada di antara C(0) dan c_masuk (bila V tetap), serta memiliki konstanta laju berdimensi 1/waktu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa satuan, periksa tanda, lalu periksa apakah jawaban melampaui batas fisisnya.</p>
+  <p>Verifikasi: (1) min(C_0, c_masuk) &lt;= C(t) &lt;= maks(C_0, c_masuk); (2) lim_{t-&gt;infinity} C(t) = c_masuk; (3) satuan [r/V] = 1/waktu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada peluruhan, jawaban tidak boleh melebihi jumlah awal atau bernilai negatif. Latihan: periksa satu model pilihan.</p>
+  <p>Contoh: Jika tangki mula-mula 0.5 kg/L dialiri larutan 2 kg/L, kurva C(t) harus naik monoton di dalam [0.5, 2.0]; hasil hitung C(10) = 2.4 kg/L langsung menandakan kesalahan perhitungan. Latihan: Pada model pencampuran dQ/dt = 20 - 0.05 Q, Q(0) = 100, berapa nilai Q(t) di t = 0 dan berapa laju perubahan awalnya Q'(0)? Kunci: Q(0) = 100 kg; Q'(0) = 20 - 0.05*(100) = +15 kg/menit (positif, artinya massa garam bertambah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan dengan data laboratorium; pemeriksaan kewajaran yang dilakukan.</p>
+  <p>Hanya memeriksa model satu tangki ideal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 10 dan menyambung ke model fisika Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 penerapan peluruhan pada zat.</p>
+  <p>Menutup Bab 10 dan mengantar ke model fisika Bab 11. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima jawaban negatif pada besaran yang seharusnya tidak negatif.</p>
 
@@ -1545,15 +1545,15 @@
     <li>Nilai keseimbangan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hukum pendinginan Newton menyatakan laju penurunan suhu sebanding dengan selisih suhu benda terhadap suhu lingkungan. Modelnya menjadi linear orde satu dengan keseimbangan di suhu lingkungan.</p>
+  <p>Hukum pendinginan Newton menyatakan bahwa laju perubahan suhu benda T(t) sebanding dengan selisih suhu antara benda dan suhu lingkungan konstan T_env: dT/dt = -k (T - T_env) dengan k &gt; 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis T' = −k(T − L), selesaikan dengan suhu awal, lalu tentukan tetapan k dari satu pengamatan.</p>
+  <p>dT/dt = -k (T - T_env), T(0) = T_0 =&gt; T(t) = T_env + (T_0 - T_env) e^(-kt).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Benda bersuhu 90 derajat di lingkungan 20 derajat mencapai 70 derajat setelah 10 menit, memberi k = 0,03365 per menit. Latihan: hitung suhu pada menit ke-20.</p>
+  <p>Contoh: Sup panas T_0 = 95 C diletakkan di ruang bersuhu T_env = 25 C dengan k = 0.05/menit: T(t) = 25 + 70 e^(-0.05 t); pada t = 20 menit, T(20) = 25 + 70 e^-1 ≈ 50.75 C. Latihan: Tulis solusi T(t) untuk benda dingin T_0 = 5 C yang diletakkan di ruang T_env = 25 C dengan k = 0.1/menit, dan hitung T(10). Kunci: T(t) = 25 - 20 e^(-0.1 t); T(10) = 25 - 20 e^-1 ≈ 17.64 C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pendinginan dengan suhu lingkungan yang berubah; suhu lingkungan dianggap tetap.</p>
+  <p>Mengasumsikan suhu ruangan T_env konstan dan suhu benda seragam di seluruh volumenya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan model peluruhan Bab 3 dan menjadi model fisika pertama. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 hukum pendinginan Newton.</p>
+  <p>Menerapkan PDB linear/terpisahkan dari Bab 3 dan Bab 6 ke termodinamika dasar. Sumber: Boyce &amp; DiPrima (2012), §2.3; Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai suhu benda, bukan selisih suhu, sehingga keseimbangannya bergeser ke nol.</p>
 
@@ -1573,15 +1573,15 @@
     <li>Pemeriksaan hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapan pendinginan ditentukan dari dua pengamatan suhu pada waktu berbeda. Penyelesaiannya memakai logaritma dari nisbah selisih suhu.</p>
+  <p>Tetapan pendinginan k tidak diketahui dari teori saja, melainkan ditentukan dari dua titik pengukuran suhu (biasanya T(0) = T_0 dan satu pengukuran lanjutan T(t_1) = T_1) memakai logaritma natural.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis selisih suhu pada dua waktu, susun nisbahnya, ambil logaritmanya, lalu selesaikan tetapannya.</p>
+  <p>k = -(1 / t_1) * ln[(T_1 - T_env) / (T_0 - T_env)].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 90 ke 70 derajat dalam 10 menit dengan lingkungan 20 derajat diperoleh k = 0,03365 per menit. Latihan: tentukan k bila suhu mencapai 60 derajat dalam 15 menit.</p>
+  <p>Contoh: Kopi T_0 = 90 C di ruang T_env = 20 C turun menjadi 60 C setelah t_1 = 10 menit: k = -(1/10)*ln((60-20)/(90-20)) = -0.1*ln(4/7) ≈ 0.05596 menit^-1. Latihan: Dengan data sama, berapa menit total dari t = 0 hingga suhu kopi turun menjadi 40 C? Kunci: 40 - 20 = 70 e^(-0.05596 t) =&gt; t = -ln(20/70) / 0.05596 = 1.2528 / 0.05596 ≈ 22.39 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penaksiran tetapan dari banyak data; dua titik dipakai.</p>
+  <p>Jika lebih dari 2 titik data tersedia dengan derau, regresi log-linear dibahas di Statistika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi cara menyesuaikan model dengan data. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 model pendinginan dan gerak dengan hambatan.</p>
+  <p>Menghubungkan pemodelan PDB dengan kalibrasi parameter di studi kasus Bab 19C. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil logaritma suhu, bukan logaritma selisih suhu, sehingga tetapannya keliru.</p>
 
@@ -1601,15 +1601,15 @@
     <li>Kecepatan batas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada benda jatuh dengan hambatan sebanding kecepatan, model kecepatannya adalah v' = g − (k/m)v. Kecepatannya mendekati nilai tetap yang disebut kecepatan batas.</p>
+  <p>Gerak jatuh benda bermassa m di bawah gravitasi g (ke bawah positif) dengan hambatan udara linear sebanding kecepatan F_hambat = -b v (b &gt; 0) memenuhi hukum Newton kedua: m (dv/dt) = m g - b v.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis model kecepatan, selesaikan dengan kecepatan awal, lalu hitung kecepatan batasnya.</p>
+  <p>dv/dt + (b/m) v = g, v(0) = v_0 =&gt; v(t) = (m g / b) + (v_0 - m g / b) e^(-(b/m) t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan g = 9,8, k/m = 0,5, dan kecepatan awal nol diperoleh v = 19,6(1 − e^{−0,5t}) sehingga batasnya 19,6 meter per detik. Latihan: hitung kecepatan pada t = 2.</p>
+  <p>Contoh: Bola m = 2 kg jatuh dari diam (v_0 = 0) dengan g = 9.8 m/s^2 dan b = 0.4 kg/s: dv/dt + 0.2 v = 9.8 =&gt; v(t) = 49 (1 - e^(-0.2 t)) m/s. Pada t = 5 s, v(5) = 49*(1 - e^-1) ≈ 30.97 m/s. Latihan: Hitung kecepatan pada t = 2 s untuk penerjun m = 80 kg, v_0 = 0, b = 16 kg/s, g = 10 m/s^2 (e^-0.4 ≈ 0.6703). Kunci: b/m = 0.2 s^-1, mg/b = 50 m/s; v(2) = 50*(1 - e^-0.4) ≈ 50*(0.3297) ≈ 16.48 m/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas hambatan kuadratik; hambatan linear dipakai sebagai pengantar.</p>
+  <p>Hanya hambatan linear -b v (hambatan kuadratik -c v^2 disinggung sebagai perbandingan terpisahkan).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi model fisika kedua. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, contoh benda jatuh dengan hambatan udara.</p>
+  <p>Menerapkan langsung metode faktor pengintegral Bab 6 ke mekanika. Sumber: Boyce &amp; DiPrima (2012), §1.1 &amp; §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kecepatan bertambah tanpa batas padahal ada kecepatan batas.</p>
 
@@ -1629,15 +1629,15 @@
     <li>Waktu praktis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan batas adalah nilai kecepatan ketika percepatannya nol. Pendekatan ke nilai itu berlangsung eksponensial sehingga secara praktis tercapai setelah beberapa kali tetapan waktu.</p>
+  <p>Kecepatan batas (terminal velocity) v_term adalah solusi keseimbangan m g - b v = 0, yaitu kecepatan konstan saat gaya hambatan udara tepat mengimbangi gaya berat; sistem mendekati v_term secara asimtotik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung kecepatan batas dengan menyetel percepatan nol, lalu hitung waktu sampai kecepatan mencapai sebagian besar nilai batas itu.</p>
+  <p>v_term = m g / b (untuk hambatan linear) atau v_term = sqrt(m g / c) (untuk hambatan kuadratik). Waktu mencapai 99% v_term dari diam: t_99 = (m/b) ln(100) ≈ 4.605 (m/b).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada v = 19,6(1 − e^{−0,5t}), kecepatan mencapai 90 persen batas pada t = 4,61 detik. Latihan: hitung waktu mencapai 99 persen batas.</p>
+  <p>Contoh: Pada bola m = 2 kg, b = 0.4 kg/s, g = 9.8 m/s^2, v_term = 2*9.8/0.4 = 49 m/s, dan waktu mencapai 95% v_term adalah (1/0.2) ln(20) ≈ 14.98 detik. Latihan: Tentukan kecepatan batas penerjun m = 80 kg dengan g = 9.8 m/s^2 dan b = 16 kg/s, lalu hitung waktu mencapai 50% v_term dari diam. Kunci: v_term = 80*9.8/16 = 49 m/s; t_50 = (80/16) ln(2) = 5 * 0.6931 ≈ 3.47 detik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pengaruh massa terhadap waktu pendekatan secara terpisah; contoh memakai satu nilai.</p>
+  <p>Secara matematis v(t) -&gt; v_term hanya saat t -&gt; infinity, sehingga waktu praktis diukur lewat fraksi 95% atau 99%.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab C dan menjadi tafsiran penting. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, model pendinginan dan kecepatan batas.</p>
+  <p>Menghubungkan titik keseimbangan autonom Bab 8D dengan mekanika gerak jatuh. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut kecepatan batas tercapai pada waktu berhingga yang pasti.</p>
 
@@ -1657,15 +1657,15 @@
     <li>Pemilihan model</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanpa hambatan, kecepatan bertambah terus secara linear, sedangkan dengan hambatan kecepatannya mendekati batas. Pada jangka pendek keduanya hampir sama, tetapi jangka panjangnya sangat berbeda.</p>
+  <p>Model jatuh bebas tanpa hambatan (dv/dt = g =&gt; v = v_0 + g t) menaksir kecepatan tumbuh linear tanpa batas, yang hanya akurat pada t sangat kecil (b*t/m &lt;&lt; 1); pada t sedang dan besar, hambatan udara membelokkan kurva menuju v_term.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung kedua model pada beberapa waktu, bandingkan hasilnya, lalu pilih model yang sesuai keadaan.</p>
+  <p>Ekspansi Taylor e^(-bt/m) ≈ 1 - bt/m memberi v(t) ≈ g t (untuk v_0 = 0 dan t kecil), cocok dengan jatuh bebas; penyimpangan membesar saat t mendekati konstanta waktu m/b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah 10 detik model tanpa hambatan memberi 98 meter per detik, sedangkan model dengan hambatan hanya 19,5 meter per detik. Latihan: bandingkan keduanya pada t = 1.</p>
+  <p>Contoh: Untuk penerjun dengan m/b = 5 s dan g = 10 m/s^2: pada t = 1 s, tanpa hambatan v = 10 m/s sedangkan dengan hambatan v = 50(1 - e^-0.2) ≈ 9.06 m/s (selisih ~9%). Pada t = 15 s, tanpa hambatan v = 150 m/s padahal dengan hambatan v ≈ 47.5 m/s! Latihan: Bandingkan jarak tempuh atau kecepatan di t = 10 s antara jatuh bebas (g = 9.8) dan model hambatan b/m = 0.2 (v_0 = 0, e^-2 ≈ 0.1353). Kunci: Tanpa hambatan: v(10) = 98 m/s; dengan hambatan: v(10) = 49*(1 - 0.1353) ≈ 42.37 m/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemilihan model berdasarkan data; perbandingan nilai dipakai.</p>
+  <p>Mengasumsikan percepatan gravitasi g dan koefisien hambatan b konstan sepanjang lintasan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 11 dan menyambung ke solusi implisit Bab 12. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 model pendinginan dan gerak dengan hambatan.</p>
+  <p>Menutup Bab 11 dan sejajar dengan perbandingan eksponensial vs logistik Bab 4E. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai model tanpa hambatan untuk benda yang jatuh lama sehingga kecepatannya ditaksir terlalu besar.</p>
 
@@ -1694,15 +1694,15 @@
     <li>Bentuk hubungan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setelah pemisahan peubah dan integrasi, jawaban sering berbentuk persamaan yang tidak dapat diselesaikan untuk y dengan fungsi elementer. Dalam keadaan itu jawaban dibiarkan sebagai hubungan implisit.</p>
+  <p>Solusi PDB terpisahkan M(x) dx + N(y) dy = 0 menghasilkan persamaan implisit F(x, y) = C. Jawaban dibiarkan berbentuk implisit apabila y tidak dapat dipecahkan secara elementer (misalnya memuat y + sin(y) atau y^5 + y = g(x)) atau bila pengakaran +/- memecah cabang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Integrasikan kedua ruas, periksa apakah y dapat dinyatakan sendiri, bila tidak biarkan bentuk implisitnya.</p>
+  <p>integral g(y) dy = integral f(x) dx + C =&gt; G(y) - F(x) = C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = y/(1 + y²) memberi ln|y| + y²/2 = t + C yang tidak dapat diselesaikan untuk y. Latihan: tentukan bentuk implisit untuk y' = y²/(1 + t²).</p>
+  <p>Contoh: PDB dy/dx = (2x) / (1 + cos y) menghasilkan y + sin(y) = x^2 + C; karena tidak ada rumus tertutup invers untuk y + sin(y), jawaban wajib dibiarkan dalam bentuk implisit. Latihan: Selesaikan PDB dy/dx = (3x^2 + 1) / (e^y + 2y) dan jelaskan mengapa bentuknya tetap implisit. Kunci: e^y + y^2 = x^3 + x + C; tetap implisit karena campuran suku eksponensial e^y dan polinomial y^2 tidak dapat diisolasi secara aljabar elementer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas keberadaan fungsi khusus untuk menyatakan y; bentuk implisit dianggap jawaban sah.</p>
+  <p>Hanya meninjau solusi implisit dari PDB terpisahkan dan eksak sederhana tanpa metode deret inversi Lagrange.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pemisahan peubah dan menjadi alasan bab ini. Sumber: Paul's Online Math Notes, *Differential Equations — Separable Equations*, solusi implisit dan penyelesaiannya.</p>
+  <p>Memperluas teknik pemisahan peubah dari Bab 3-4. Sumber: Boyce &amp; DiPrima (2012), §2.2 Separable Equations.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa menyatakan y secara eksplisit dengan manipulasi yang keliru.</p>
 
@@ -1722,15 +1722,15 @@
     <li>Pemeriksaan dengan turunan implisit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban implisit ditata dengan mengumpulkan suku y di satu ruas dan suku t di ruas lain, serta menggabungkan konstanta menjadi satu huruf. Setelah rapi, jawaban diperiksa dengan turunan implisit.</p>
+  <p>Penulisan jawaban implisit yang rapi menyatukan seluruh konstanta integrasi menjadi satu konstanta tunggal C pada satu ruas, bebas dari bentuk pecahan tak perlu, serta mencantumkan pembatasan domain atau solusi keseimbangan yang terbuang saat pembagian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kumpulkan suku, gabungkan konstanta, lalu turunkan secara implisit untuk memeriksa kebenarannya.</p>
+  <p>Tulis H(x, y) = C dengan catatan domain (mis. y != 0) dan cek apakah y = r (akar penyebut pemisahan) juga merupakan solusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bentuk ln|y| + y²/2 − t = C dapat diperiksa dengan menurunkan kedua ruas terhadap t. Latihan: tata dan periksa satu bentuk implisit pilihan.</p>
+  <p>Contoh: Dari dy/dx = (x y)/(x^2 + 1), integrasi memberi ln|y| = 0.5 ln(x^2 + 1) + C_1, yang dapat dirapikan menjadi y^2 / (x^2 + 1) = C_2 (atau y = C sqrt(x^2 + 1) termasuk C = 0). Latihan: Rapikan solusi implisit (1/2) ln|y^2 + 1| = x - (1/3)x^3 + C_1 menjadi bentuk tanpa logaritma. Kunci: y^2 + 1 = K e^(2x - (2/3)x^3) dengan K &gt; 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemilihan bentuk yang paling sederhana; penataan secukupnya dilakukan.</p>
+  <p>Tidak mengubah bentuk yang memang tidak terpecahkan (seperti y + e^y = x + C) secara paksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kebiasaan penulisan. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 penyelesaian implisit.</p>
+  <p>Menjadi standar penulisan jawaban Bab 12. Sumber: Boyce &amp; DiPrima (2012), §2.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan dua konstanta berbeda pada satu jawaban sehingga bentuknya membingungkan.</p>
 
@@ -1750,15 +1750,15 @@
     <li>Pemeriksaan hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konstanta pada jawaban implisit ditentukan dengan memasukkan titik awal ke bentuk implisitnya, bukan ke bentuk eksplisit yang tidak tersedia.</p>
+  <p>Untuk menentukan konstanta C pada jawaban implisit, substitusikan langsung (x_0, y_0) ke persamaan implisit H(x, y) = C tanpa perlu memecahkan y terlebih dahulu!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Masukkan titik awal ke bentuk implisit, selesaikan konstantanya, lalu tulis jawaban lengkapnya.</p>
+  <p>C = H(x_0, y_0), lalu tuliskan solusi khusus implisit H(x, y) = H(x_0, y_0) (dan pilih cabang bila bentuk eksplisit dimungkinkan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bentuk ln|y| + y²/2 − t = C dengan y(0) = 1 memberi C = 0,5. Latihan: tentukan C untuk y(0) = 2.</p>
+  <p>Contoh: Pada y + sin(y) = x^2 + C dengan syarat awal y(2) = pi: substitusi langsung memberi pi + sin(pi) = 2^2 + C =&gt; C = pi - 4, sehingga solusi khusus implisitnya adalah y + sin(y) = x^2 + pi - 4. Latihan: Tentukan konstanta C pada solusi implisit e^y + y^2 = x^3 + x + C bila diketahui y(1) = 0. Kunci: e^0 + 0^2 = 1 + 1 + C =&gt; 1 = 2 + C =&gt; C = -1, jadi e^y + y^2 = x^3 + x - 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas syarat awal yang membuat jawaban tidak terdefinisi; titik awal dianggap sah.</p>
+  <p>Jika solusi eksplisit dibutuhkan pada x_1 tertentu untuk bentuk implisit, nilai y(x_1) dapat dicari secara numerik (Newton-Raphson Buku 33).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan B serta menjadi penerapan syarat awal. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, bentuk implisit dan penafsirannya.</p>
+  <p>Menghubungkan Bab 5B dengan bentuk implisit. Sumber: Boyce &amp; DiPrima (2012), §2.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan konstanta dari bentuk eksplisit yang sebenarnya tidak ada.</p>
 
@@ -1778,15 +1778,15 @@
     <li>Batas keberlakuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban implisit tetap dapat dipakai menghitung nilai y pada t tertentu secara numerik, membaca arah perubahan dari tanda turunannya, dan menentukan batas keberlakuannya dari titik singular.</p>
+  <p>Kurva tingkat H(x, y) = C dapat ditafsirkan secara geometris dan kualitatif dengan menentukan titik potong sumbu, simetri, titik puncak/garis singgung mendatar (dy/dx = 0), serta garis singgung vertikal (dx/dy = 0) sebagai batas selang berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan t yang ditanyakan, selesaikan y secara numerik bila perlu, lalu tafsirkan arah dan batasnya.</p>
+  <p>Dari H(x, y) = C: turunkan implisit H_x + H_y y' = 0; titik vertikal terjadi bila H_y = 0 dan H_x != 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari ln|y| + y²/2 = t + 0,5 dapat ditaksir y pada t = 1 dengan penyelesaian numerik sederhana. Latihan: taksir y pada t = 2.</p>
+  <p>Contoh: Solusi implisit x^2 + 4 y^2 = 16 menggambarkan keluarga elips berpusat di (0, 0); bila syarat awal (0, 2) diberikan, cabang atas y = sqrt(16 - x^2)/2 memiliki garis singgung vertikal di x = +/-4 sehingga selang berlakunya terbatas pada (-4, 4). Latihan: Untuk kurva solusi implisit y^3 - 3y = x^2 - 2 yang melalui (1, 2), di nilai y berapa garis singgungnya menjadi vertikal (sehingga cabang solusi berhenti)? Kunci: 3y^2 - 3 = 0 =&gt; y = +/-1 (ketika y mencapai 1 atau -1, dy/dx tak terbatas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas metode numerik secara rinci; penaksiran sederhana dipakai.</p>
+  <p>Hanya untuk kurva bidang 2D sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 12 dan menyambung ke kasus khusus Bab 13. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 pemisahan peubah pada persamaan tak linear.</p>
+  <p>Menghubungkan geometri kurva tingkat dengan selang berlaku Bab 5E. Sumber: Boyce &amp; DiPrima (2012), §2.2 &amp; §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan jawaban tidak berguna karena tidak berbentuk eksplisit.</p>
 
@@ -1806,15 +1806,15 @@
     <li>Penyederhanaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban implisit diperiksa dengan menurunkan hubungannya terhadap t, lalu mengganti y' dengan bentuk yang diberikan persamaan asal. Bila diperoleh identitas, jawaban itu benar.</p>
+  <p>Solusi implisit H(x, y) = C diverifikasi menggunakan diferensiasi implisit terhadap x: turunkan kedua ruas terhadap x (ingat aturan rantai pada suku y, seperti d/dx(y^2) = 2y y'), lalu pecahkan untuk y' dan cocokkan dengan PDB asal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunkan hubungan secara implisit, ganti y' dengan ruas kanan persamaan, lalu sederhanakan sampai identitas.</p>
+  <p>(d/dx) H(x, y(x)) = 0 =&gt; nyatakan y' = -H_x / H_y dan bandingkan dengan f(x, y).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hubungan ln y + y²/2 = t + 0,5 diturunkan memberi y'/y + y y' = 1 sehingga y' = y/(1 + y²). Latihan: periksa satu hubungan implisit pilihan.</p>
+  <p>Contoh: Uji solusi implisit e^y + y^2 = x^3 + x - 1 terhadap y' = (3x^2 + 1)/(e^y + 2y): diferensiasi implisit memberi e^y y' + 2y y' = 3x^2 + 1 =&gt; y'*(e^y + 2y) = 3x^2 + 1 =&gt; y' = (3x^2 + 1)/(e^y + 2y) (terbukti cocok!). Latihan: Verifikasi dengan diferensiasi implisit bahwa y + ln|y| = x^2 + C memenuhi PDB y' = (2x y) / (y + 1). Kunci: Turunkan terhadap x: y' + (1/y) y' = 2x =&gt; y'*(y + 1)/y = 2x =&gt; y' = 2xy / (y + 1) (cocok!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas turunan implisit dari awal; pembaca dianggap sudah mengenalnya dari Buku 01.</p>
+  <p>Mengasumsikan H_y != 0 di sekitar titik yang diuji.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A sampai C dan menutup Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 penyelesaian implisit.</p>
+  <p>Menutup Bab 12 dan melengkapi teknik pemeriksaan Bab 7. Sumber: Boyce &amp; DiPrima (2012), §2.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan hubungan tanpa mengingat bahwa y bergantung pada t sehingga suku y dianggap tetap.</p>
 
@@ -1843,15 +1843,15 @@
     <li>Bentuk implisit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan yang tidak memuat t berbentuk y' = f(y) sehingga dapat dipisah langsung menjadi dy/f(y) = dt. Penyelesaiannya sering berbentuk implisit.</p>
+  <p>PDB yang tidak memuat peubah bebas t secara eksplisit berbentuk dy/dt = f(y) (persamaan autonom). Persamaan ini selalu dapat dipisahkan menjadi dy / f(y) = dt, dan solusinya memiliki sifat invarian pergeseran waktu: jika y(t) solusi, maka y(t - t_0) juga solusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali ketiadaan t, pisahkan peubah, integrasikan kedua ruas, lalu tata hasilnya.</p>
+  <p>integral dy / f(y) = t + C (untuk f(y) != 0); periksa pula akar f(y) = 0 sebagai solusi konstan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 1 − y dapat ditulis dy/(1 − y) = dt sehingga jawabannya −ln|1 − y| = t + C. Latihan: selesaikan y' = y(2 − y).</p>
+  <p>Contoh: Untuk dy/dt = y^2 + 1 dengan y(0) = 0: integral dy/(y^2 + 1) = integral dt =&gt; arctan(y) = t + C; y(0) = 0 -&gt; C = 0, sehingga y(t) = tan(t) pada (-pi/2, pi/2). Latihan: Selesaikan PDB autonom dy/dt = 1 - y^2 dengan y(0) = 0. Kunci: integral dy/(1 - y^2) = integral dt =&gt; 0.5 ln|(1+y)/(1-y)| = t + C; y(0)=0 -&gt; C=0 =&gt; y(t) = (e^(2t) - 1)/(e^(2t) + 1) = tanh(t).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan autonom orde dua; hanya orde satu yang dipakai.</p>
+  <p>Hanya persamaan orde satu autonom; orde dua autonom (y'' = f(y)) menjadi milik Buku 36.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pemisahan peubah Bab 12 dan menjadi kasus khusus pertama. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, persamaan autonom dan penyelesaian implisitnya.</p>
+  <p>Menghubungkan kembali analisis kualitatif Bab 8D dengan solusi analitik eksplisit. Sumber: Boyce &amp; DiPrima (2012), §2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan t ke dalam f(y) padahal persamaan itu tidak memuatnya.</p>
 
@@ -1871,15 +1871,15 @@
     <li>Perilaku menuju atau menjauh</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada persamaan autonom, titik tempat f(y) = 0 memberi solusi konstan. Tanda f di antara titik itu menentukan apakah solusi bergerak menuju atau menjauh dari titik keseimbangan.</p>
+  <p>Pada persamaan autonom dy/dt = f(y), solusi keseimbangan y* memenuhi f(y*) = 0; analisis kestabilan dengan turunan pertama menguji tanda f'(y*): jika f'(y*) &lt; 0 stabil asimtotik, dan jika f'(y*) &gt; 0 tak stabil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari titik nol f, bagi garis bilangan menurut titik itu, periksa tanda f, lalu simpulkan arah geraknya.</p>
+  <p>Titik keseimbangan: f(y*) = 0. Uji linearisasi: f'(y*) &lt; 0 -&gt; stabil; f'(y*) &gt; 0 -&gt; tak stabil; f'(y*) = 0 -&gt; uji tanda garis fase di kiri dan kanan y*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = y(1 − y) memiliki keseimbangan di 0 dan 1; di antara keduanya f positif sehingga solusinya naik menuju 1. Latihan: tentukan arah gerak untuk y di atas 1.</p>
+  <p>Contoh: Pada dy/dt = y(2 - y)(y - 5), titik keseimbangan adalah 0, 2, 5. Turunan f'(y) = (2-y)(y-5) - y(y-5) - y(2-y): f'(0) = -10 &lt; 0 (stabil), f'(2) = 2*(-3)*(-1) = +6 &gt; 0 (tak stabil), f'(5) = 5*(-3) = -15 &lt; 0 (stabil). Latihan: Tentukan kestabilan semua titik keseimbangan PDB dy/dt = y^2 - 9 memakai uji f'(y*). Kunci: Titik keseimbangan y* = -3 dan y* = 3; f'(y) = 2y. f'(-3) = -6 &lt; 0 (stabil asimtotik); f'(3) = +6 &gt; 0 (tak stabil).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak memakai uji kestabilan formal; pemeriksaan tanda dipakai.</p>
+  <p>Kasus f'(y*) = 0 wajib dicek dengan garis fase karena bisa semistabil.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan model logistik Bab 4 dan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.2 persamaan autonom dan perilakunya.</p>
+  <p>Memperdalam Bab 8 Subbab D dengan uji turunan cepat. Sumber: Boyce &amp; DiPrima (2012), §2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap titik nol f merupakan keseimbangan stabil.</p>
 
@@ -1899,15 +1899,15 @@
     <li>Konstanta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan yang tidak memuat y berbentuk y' = g(t) sehingga penyelesaiannya hanya integrasi langsung terhadap t. Konstanta ditentukan dari syarat awal.</p>
+  <p>PDB yang tidak memuat peubah tak bebas y secara eksplisit berbentuk dy/dx = f(x), yang langsung diselesaikan dengan integrasi biasa y(x) = integral f(x) dx + C (masalah antiturunan kalkulus).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali ketiadaan y, integrasikan g(t), tambahkan konstanta, lalu tentukan dari syarat awal.</p>
+  <p>dy/dx = f(x), y(x_0) = y_0 =&gt; y(x) = y_0 + integral_{x_0}^x f(s) ds.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 3t² memberi y = t³ + C. Latihan: selesaikan y' = cos t dengan y(0) = 1.</p>
+  <p>Contoh: Untuk y' = x e^(-x^2) dengan y(0) = 2: y(x) = 2 + integral_0^x s e^(-s^2) ds = 2 + 0.5*(1 - e^(-x^2)). Latihan: Selesaikan MNA dy/dx = sin(2x) + 3x^2 dengan y(0) = 4. Kunci: y(x) = -0.5 cos(2x) + x^3 + C; y(0) = -0.5 + C = 4 =&gt; C = 4.5, jadi y(x) = 4.5 - 0.5 cos(2x) + x^3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan berbentuk y' = g(t, y') yang lebih rumit; bentuk sederhana dipakai.</p>
+  <p>Jika f(x) tidak berantiturunan elementer, gunakan kuadratur numerik (Buku 33).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kasus khusus kedua. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 penyelesaian persamaan yang tidak memuat peubah bebas.</p>
+  <p>Menunjukkan titik temu langsung antara Kalkulus Integral dan PDB orde satu. Sumber: Strang &amp; Herman (2016), §4.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap persamaan itu memerlukan faktor pengintegral padahal cukup integrasi langsung.</p>
 
@@ -1927,15 +1927,15 @@
     <li>Pengembalian peubah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebagian persamaan menyerupai bentuk tertentu setelah diganti peubahnya, misalnya v = ay + bt. Setelah penggantian, persamaan menjadi terpisah dan dapat diselesaikan.</p>
+  <p>Penggantian peubah (substitusi) mengubah PDB yang belum terpisahkan atau nonlinear menjadi PDB terpisahkan atau linear; dua substitusi baku pada orde satu adalah substitusi homogen v = y/x (untuk y' = F(y/x)) dan substitusi Bernoulli u = y^(1-n) (untuk y' + P(x)y = Q(x)y^n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih penggantian, turunkan hubungannya, substitusikan, selesaikan persamaan baru, lalu kembalikan peubahnya.</p>
+  <p>Untuk y' = F(y/x): misalkan y = v x =&gt; y' = v + x v', menghasilkan x (dv/dx) = F(v) - v (terpisahkan!). Untuk y' + P(x)y = Q(x)y^n: misalkan u = y^(1-n) =&gt; u' + (1-n)P(x)u = (1-n)Q(x) (linear!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = (y + t)² menyerupai bentuk kuadrat setelah diganti v = y + t. Latihan: pilih penggantian untuk y' = (2y − t)².</p>
+  <p>Contoh: Pada PDB homogen x y' = y + x e^(y/x) (y' = y/x + e^(y/x)), misalkan y = v x -&gt; v + x v' = v + e^v =&gt; e^(-v) dv = dx/x =&gt; -e^(-v) = ln|x| + C, atau e^(-y/x) = -ln|x| - C. Latihan: Gunakan substitusi linear u = x + y untuk mengubah PDB dy/dx = (x + y)^2 menjadi persamaan terpisahkan dalam u dan x. Kunci: du/dx = 1 + dy/dx = 1 + u^2, sehingga du/(1 + u^2) = dx =&gt; arctan(x + y) = x + C =&gt; y = tan(x + C) - x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas semua jenis penggantian; satu jenis dipakai sebagai contoh.</p>
+  <p>Hanya meninjau substitusi aljabar sederhana (homogen derajat 0, u = ax + by, dan pengantar Bernoulli).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi perluasan kasus khusus. Sumber: Paul's Online Math Notes, *Differential Equations — Substitutions*, persamaan autonom dan penggantian peubah.</p>
+  <p>Memperluas jangkauan metode analitik sebelum Bab 17. Sumber: Boyce &amp; DiPrima (2012), §2.2 &amp; §2.4 (Bernoulli).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti peubah tanpa menurunkan hubungannya sehingga muncul y' yang tidak terganti.</p>
 
@@ -1955,15 +1955,15 @@
     <li>Persamaan bersubstitusi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan berbentuk y' = g(t) diselesaikan langsung, bentuk terpisah diselesaikan dengan pemisahan, dan bentuk serupa diselesaikan dengan penggantian. Pilihan itu menghemat langkah yang tidak perlu.</p>
+  <p>Pemilihan strategi antara integrasi langsung, pemisahan peubah, faktor pengintegral, dan substitusi mengikuti struktur kemunculan x dan y dalam persamaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bentuknya, cocokkan dengan tiga kemungkinan, lalu pilih cara yang paling singkat dan periksa hasilnya.</p>
+  <p>1. Hanya memuat x -&gt; integrasi langsung. 2. Berbentuk f(x)g(y) atau f(y) saja -&gt; pemisahan peubah. 3. Linear y' + P(x)y = Q(x) -&gt; faktor pengintegral. 4. Berbentuk F(y/x) atau F(ax+by) -&gt; substitusi peubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = 3t² langsung, y' = ty terpisah, sedangkan y' = (y + t)² memerlukan penggantian. Latihan: tentukan cara untuk y' = e^{y}.</p>
+  <p>Contoh: y' = x/(y+1) (terpisahkan), y' = x + y (linear: y' - y = x dengan mu = e^-x, atau substitusi u = x+y!), y' = (x^2 + y^2)/(xy) (homogen v = y/x). Latihan: Pilih metode tercepat untuk tiga PDB: (a) y' = cos(x), (b) y' + 2y = e^x, (c) y' = (x + y + 1)^2. Kunci: (a) Integrasi langsung; (b) Faktor pengintegral mu = e^(2x); (c) Substitusi u = x + y + 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan yang tidak dapat diselesaikan dengan ketiga cara itu; kasus tersebut disebut sebagai batas.</p>
+  <p>Hanya empat metode inti PDB orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menyambung ke kesalahan umum Bab 14. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.2 persamaan autonom dan perilakunya.</p>
+  <p>Menutup Bab 13 dan menjadi bagian peta metode Bab 17A. Sumber: Boyce &amp; DiPrima (2012), §2.1-2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai penggantian pada persamaan yang sebenarnya cukup dipisah, lalu menambah peluang kekeliruan.</p>
 
@@ -1992,15 +1992,15 @@
     <li>Suku masuk dan keluar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kekeliruan lazim pada formulasi adalah menuliskan besaran, bukan turunannya, sebagai ruas kiri, atau mencampur satuan laju dengan satuan besaran. Akibatnya model tidak lagi menyatakan laju perubahan.</p>
+  <p>Kesalahan formulasi paling mendasar terjadi saat menulis tanda laju perubahan (pertambahan vs pengurangan), tertukar antara konsentrasi dan massa total pada tangki, atau menulis laju sebanding dengan waktu t alih-alih besaran y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa ruas kiri sebagai turunan, periksa satuan tiap suku, lalu periksa arah suku masuk dan keluar.</p>
+  <p>Periksa tanda (+/-) setiap suku di ruas kanan pada skenario ekstrem (mis. jika y sangat besar atau jika laju masuk = 0, apakah dy/dt bertanda tepat?).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menulis Q = 6 − 0,03Q, bukan Q' = 6 − 0,03Q, membuat model tidak lagi persamaan diferensial. Latihan: perbaiki satu model yang ruas kirinya keliru.</p>
+  <p>Contoh: Menulis hukum pendinginan sebagai dT/dt = +k(T - T_env) membuat benda panas semakin panas tak terbatas! Menulis laju garam keluar sebagai c_masuk*r_keluar alih-alih (Q/V)*r_keluar mengabaikan pengenceran tangki. Latihan: Seorang pemodel menulis dQ/dt = 5 - 3 Q untuk tangki 100 L dengan laju keluar 3 L/menit. Apa kesalahannya? Kunci: Laju keluar seharusnya (Q / 100)*3 = 0.03 Q (bukan 3 Q, lupa membagi volume 100 L sehingga satuan pun tidak cocok).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas model dengan lebih dari satu besaran; satu besaran dipakai.</p>
+  <p>Fokus pada kesalahan formulasi model orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan formulasi model Bab 2 dan menjadi kekeliruan pertama. Sumber: Paul's Online Math Notes, *Differential Equations — Linear Equations*, peringatan konstanta integrasi dan faktor pengintegral.</p>
+  <p>Memulai blok kesalahan umum Bab 14 dan mengaitkan kembali Bab 2. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan besaran sebagai ruas kiri karena terbiasa pada persamaan aljabar.</p>
 
@@ -2020,15 +2020,15 @@
     <li>Pemeriksaan setelahnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemisahan peubah menuntut pembagian oleh fungsi y, sehingga solusi yang membuat pembagi itu nol hilang dari jawaban umum. Solusi konstan tersebut perlu ditambahkan kembali.</p>
+  <p>Saat memisahkan peubah dy/dx = f(x) g(y) dengan membagi kedua ruas oleh g(y), semua akar y = r yang memenuhi g(r) = 0 hilang dari langkah integrasi; jika r tidak dicek ulang, solusi keseimbangan bisa terlewat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat titik tempat pembagi nol, periksa apakah titik itu solusi, lalu tambahkan bila memang solusi.</p>
+  <p>Sebelum membagi oleh g(y), selesaikan g(y) = 0 dan uji apakah y(t) = r merupakan solusi konstan; setelah integrasi selesai, cek apakah r masuk ke dalam keluarga solusi C atau berdiri sendiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada y' = y(1 − y), pembagian oleh y(1 − y) menghilangkan solusi y ≡ 0 dan y ≡ 1. Latihan: tentukan solusi yang hilang pada y' = y².</p>
+  <p>Contoh: Pada dy/dx = y^2 - 1, membagi oleh (y^2 - 1) mengasumsikan y != +/-1. Jika syarat awal y(0) = 1 diberikan, solusi sebenarnya adalah y(x) = 1 secara identik, bukan bentuk pecahan umum dengan C! Latihan: Temukan solusi konstan yang mungkin terlewat jika langsung membagi dengan (y - 3) pada PDB dy/dx = x (y - 3)^2. Kunci: y(x) = 3 adalah solusi keseimbangan (dan tidak dihasilkan oleh nilai C terhingga dalam rumus y = 3 - 1/(x^2/2 + C)).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pelengkapan solusi secara umum; pemeriksaan titik nol pembagi dipakai.</p>
+  <p>Hanya untuk pemisahan peubah dengan g(y) aljabar sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kekeliruan kedua. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.3 peringatan pembagian oleh nol saat memisah peubah.</p>
+  <p>Menjelaskan asal solusi hilang pada Bab 3 dan Bab 12B. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan solusi konstan karena hanya memakai jawaban hasil integrasi.</p>
 
@@ -2048,15 +2048,15 @@
     <li>Ketidakmampuan memenuhi syarat awal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menghilangkan konstanta integrasi membuat jawaban kehilangan keluarga solusinya, sehingga syarat awal tidak dapat dipenuhi. Kesalahan ini sering muncul saat mengintegralkan kedua ruas persamaan linear.</p>
+  <p>Melupakan konstanta integrasi C (atau baru menambahkan + C setelah mengalikan/membagi persamaan, seperti menulis y = [1/mu] int mu Q dx + C alih-alih [1/mu]*(int mu Q dx + C)) menghasilkan keluarga solusi yang salah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah jawaban masih memuat konstanta, lalu tentukan konstantanya dari syarat awal.</p>
+  <p>Tambahkan + C tepat saat tanda integral dihilangkan, dan pastikan C ikut terbagi oleh mu(x) pada PDB linear: y = (1/mu)*integral(mu Q dx) + C / mu(x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jawaban y = 2 tanpa konstanta tidak dapat memenuhi y(0) = 1 pada model y' + 2y = 4. Latihan: tambahkan konstanta pada satu jawaban yang keliru.</p>
+  <p>Contoh: Pada y' + 2y = 4 (mu = e^(2x)), menulis e^(2x) y = 2 e^(2x) + C memberi hasil benar y = 2 + C e^(-2x); menulis y = 2 + C (lupa membagi C dengan e^(2x)) memberi fungsi konstan yang salah! Latihan: Perbaiki kesalahan pada langkah: 'y' + (1/x) y = x -&gt; d/dx(xy) = x^2 -&gt; xy = x^3/3 -&gt; y = x^2/3 + C'. Kunci: Konstanta C wajib muncul saat mengintegralkan x^2: xy = x^3/3 + C, sehingga y = x^2/3 + C/x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penempatan konstanta pada ruas mana; keberadaannya yang ditekankan.</p>
+  <p>Menjadi cek aljabar rutin pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan faktor pengintegral Bab 6 dan menjadi kekeliruan ketiga. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 kekeliruan lazim pada pemeriksaan solusi.</p>
+  <p>Menegaskan prosedur Bab 6 Subbab D. Sumber: Dawkins, Paul's Online Math Notes (Linear Equations).</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan konstanta hanya pada satu suku sehingga bentuk jawabannya tidak lengkap.</p>
 
@@ -2076,15 +2076,15 @@
     <li>Pemeriksaan hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Syarat awal harus diterapkan pada solusi lengkap, bukan pada solusi homogen atau pada suku tertentu saja. Menerapkannya pada bagian solusi menghasilkan konstanta yang keliru.</p>
+  <p>Menerapkan syarat awal y(t_0) = y_0 sebelum proses integrasi selesai, atau menerapkannya pada bentuk umum sebelum menyederhanakan nilai mutlak/tanda akar, menghasilkan konstanta C atau cabang yang keliru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan jawaban sudah lengkap, baru terapkan syarat awal, lalu periksa hasilnya pada persamaan asal.</p>
+  <p>Selalu selesaikan integrasi dan bentuk solusi umum terlebih dahulu (atau perhatikan tanda cabang akar/nilai mutlak saat substitusi), lalu tentukan C dari (t_0, y_0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menerapkan y(0) = 1 pada e^{−2t} saja, tanpa suku tetap 2, memberi konstanta yang salah. Latihan: perbaiki satu penerapan syarat yang keliru.</p>
+  <p>Contoh: Pada dy/dx = -x/y dengan y(0) = -3, solusi umum x^2 + y^2 = C memberi C = 9; mengambil akar positif y = +sqrt(9 - x^2) salah karena y(0) = -3 &lt; 0, wajib memilih cabang negatif y = -sqrt(9 - x^2). Latihan: Untuk dy/dx = y/x dengan y(-1) = 2, solusi umum adalah |y| = K |x| (atau y = C x). Tentukan solusi khususnya tanpa salah tanda nilai mutlak. Kunci: Karena melalui (-1, 2), C = y/x = 2/(-1) = -2, jadi y(x) = -2x pada (-infinity, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas persamaan orde dua; kasusnya dibatasi pada orde satu.</p>
+  <p>Hanya untuk MNA satu syarat awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan masalah nilai awal Bab 5 dan menjadi kekeliruan keempat. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, kesalahan umum pada penerapan syarat awal.</p>
+  <p>Memperkuat Bab 5 Subbab B dan Bab 12 Subbab C. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan syarat awal pada jawaban yang belum lengkap lalu menyalahkan syaratnya.</p>
 
@@ -2104,15 +2104,15 @@
     <li>Penyajian hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban yang memuat pecahan atau logaritma memiliki titik singular yang membatasi selang berlakunya. Memakai jawaban di luar selang itu memberi nilai yang tidak bermakna.</p>
+  <p>Mengabaikan selang berlaku (interval of validity) membuat solusi dipakai melampaui asimtot vertikal (ledakan solusi) atau melampaui batas fisik model (seperti tangki kosong atau akar negatif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari titik singular, tentukan selang yang memuat titik awal, lalu sajikan jawaban bersama selangnya.</p>
+  <p>Sertakan selalu selang terbuka (a, b) yang memuat t_0 tempat solusi kontinu dan terdefinisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jawaban y = 1/(1 − t) tidak berlaku di t = 1 sehingga nilainya tidak boleh dipakai di sana. Latihan: tentukan selang untuk satu jawaban pilihan.</p>
+  <p>Contoh: Untuk y' = y^2 dengan y(0) = 1, solusi y(t) = 1/(1 - t) memberi nilai negatif y(2) = -1 secara aljabar, padahal kurva solusi dari t = 0 sudah meledak ke +infinity di t = 1 dan tidak sah dilanjutkan ke t = 2! Latihan: Mengapa solusi y(t) = 1/(1 - t) untuk y' = y^2, y(0) = 1 tidak boleh dievaluasi di t = 2? Kunci: Karena titik awal t_0 = 0 dipisahkan dari t = 2 oleh asimtot vertikal di t = 1; selang berlakunya hanyalah (-infinity, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas perpanjangan solusi melewati titik singular; batas selang dianggap tegas.</p>
+  <p>Menutup Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menyambung ke analisis dimensi Bab 15. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 kekeliruan lazim pada pemeriksaan solusi.</p>
+  <p>Mengaitkan kembali Bab 5 Subbab E dan Bab 9 Subbab C. Sumber: Boyce &amp; DiPrima (2012), §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyajikan jawaban tanpa selang lalu memakainya di luar batas yang sah.</p>
 
@@ -2141,15 +2141,15 @@
     <li>Penolakan model</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ruas kiri persamaan diferensial memiliki satuan besaran dibagi satuan waktu, sehingga setiap suku di ruas kanan harus memiliki satuan yang sama. Suku yang tidak sepadan menandakan model keliru.</p>
+  <p>Prinsip homogenitas dimensional menuntut setiap suku yang dijumlahkan atau disamakan dalam suatu PDB memiliki dimensi fisik [M^a L^b T^c ...] yang identik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis satuan ruas kiri, tulis satuan tiap suku kanan, bandingkan, lalu tolak model yang tidak sepadan.</p>
+  <p>[d^k y / dt^k] = [y] / [t]^k; tiap suku pada PDB wajib berdimensi sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada Q' = 6 − 0,03Q, ruas kiri bersatuan gram per menit, dan suku 6 serta 0,03Q juga gram per menit. Latihan: periksa satuan model pendinginan.</p>
+  <p>Contoh: Pada persamaan gerak m (dv/dt) = m g - c v^2: suku kiri [kg * m/s^2 = N]; suku m g [N]; maka suku c v^2 wajib [N = kg*m/s^2], sehingga [c] = [N / (m^2/s^2)] = kg/m. Latihan: Periksa kesepadanan satuan pada model logistik dP/dt = r P (1 - P/K) jika P dalam [individu] dan t dalam [tahun]. Kunci: Rasio P/K harus tak berdimensi sehingga [K] = [individu]; ruas kiri [individu/tahun], sehingga [r] = 1/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas sistem satuan selain yang dipakai pada contoh; satuan dasar dianggap cukup.</p>
+  <p>Hanya analisis dimensi mekanis/fisik dasar tanpa teorema Buckingham-Pi penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pemeriksaan satuan Bab 2 dan menjadi alat utama bab ini. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, pemeriksaan satuan pada model tangki.</p>
+  <p>Memperdalam Bab 2 Subbab E menjadi analisis dimensi sistematis. Sumber: Boyce &amp; DiPrima (2012), §2.3 &amp; §2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan suku bersatuan berbeda karena angkanya dianggap cukup.</p>
 
@@ -2169,15 +2169,15 @@
     <li>Tetapan pada model logistik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapan laju pada model eksponensial bersatuan satu per waktu, sedangkan tetapan pembatas pada model logistik bersatuan satu per besaran per waktu. Satuan itu dapat ditebak dari kesepadanan ruas.</p>
+  <p>Ketika tetapan model (seperti k, b, c, atau K) belum diberi satuan dalam soal cerita, analisis dimensi menentukan satuan wajibnya agar persamaan konsisten secara fisis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis persamaan, susun kesepadanan satuan, lalu selesaikan satuan tetapan yang belum diketahui.</p>
+  <p>Tulis persamaan dimensi [ruas kiri] = [konstanta] * [faktor peubah], lalu selesaikan untuk [konstanta].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada y' = ky dengan y bersatuan gram, k harus bersatuan satu per detik. Latihan: tentukan satuan k pada persamaan pendinginan.</p>
+  <p>Contoh: Pada hukum pendinginan dT/dt = -k(T - T_env) dengan T dalam Celsius dan t dalam jam, [dT/dt] = C/jam dan [T - T_env] = C, sehingga [k] wajib 1/jam (jam^-1). Latihan: Tentukan satuan konstanta a pada model peluruhan orde dua dC/dt = -a C^2 jika C bersatuan mol/L dan t bersatuan detik. Kunci: [dC/dt] = mol/(L*s) dan [C^2] = mol^2/L^2, maka [a] = L / (mol*s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tetapan yang bergantung pada beberapa besaran; satu tetapan dipakai per model.</p>
+  <p>Hanya menentukan dimensi, bukan nilai numerik konstanta.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi kegunaan praktis analisis dimensi. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 catatan satuan pada model diferensial.</p>
+  <p>Melanjutkan Subbab A ke penentuan satuan parameter tak dikenal. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap tetapan laju tak bersatuan sehingga hasil akhirnya tidak dapat ditafsirkan.</p>
 
@@ -2197,15 +2197,15 @@
     <li>Perbandingan dengan data</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kebalikan tetapan laju memberi skala waktu khas proses itu, yaitu waktu yang diperlukan untuk perubahan berarti. Skala waktu membantu menilai kewajaran tetapan hasil penyesuaian data.</p>
+  <p>Membentuk kombinasi parameter yang berdimensi waktu menghasilkan skala waktu karakteristik tau (seperti tau = 1/k pada peluruhan, tau = V/r pada tangki, atau tau = m/b pada gerak jatuh) dan besaran khas (seperti K atau v_term) yang memandu penentuan skala sumbu atau langkah numerik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung kebalikan tetapan, tafsirkan sebagai waktu perubahan berarti, lalu bandingkan dengan selang pengamatan.</p>
+  <p>Skala waktu karakteristik tau = [1 / laju_relatif]; perubahan utama sistem berlangsung pada rentang t ≈ 1*tau hingga 5*tau.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tetapan 0,03 per menit memberi skala waktu sekitar 33 menit, sedangkan waktu paruh Q terhadap keseimbangannya sekitar 23,1 menit. Latihan: tentukan skala waktu untuk tetapan 0,2 per jam.</p>
+  <p>Contoh: Pada tangki V = 500 L dengan debit r = 25 L/menit, tau = V/r = 20 menit; ini langsung memberi tahu kita bahwa dalam ~5*tau = 100 menit sistem sudah mencapai &gt;99% keadaan tunak, dan untuk metode Euler Buku 33 langkah h harus jauh lebih kecil dari 20 menit! Latihan: Tentukan skala waktu karakteristik tau dan suhu khas pada model dT/dt = -0.05 (T - 20), T(0) = 100. Kunci: tau = 1/0.05 = 20 satuan waktu; selisih suhu khas Delta_T = 100 - 20 = 80 C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas skala waktu pada model tak linear secara formal; tetapan linear dipakai.</p>
+  <p>Pengenalan skala tak berdimensi (t* = t/tau) dibatasi pada satu peubah skala tanpa asimtotik pertubasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menjadi tafsiran praktis. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, pemeriksaan dimensi pada persamaan diferensial.</p>
+  <p>Menghubungkan konstanta waktu Bab 10D dengan pemilihan langkah numerik Buku 33. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap tetapan kecil selalu berarti proses cepat tanpa menghitung kebalikannya.</p>
 
@@ -2225,15 +2225,15 @@
     <li>Perbaikan model</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemeriksaan satuan dilakukan sebelum penyelesaian karena model yang tidak sepadan pasti salah. Penolakan awal menghemat pekerjaan dan memusatkan perhatian pada formulasi.</p>
+  <p>Model PDB yang menyamakan atau menjumlahkan dua suku berdimensi berbeda (misalnya dP/dt + P^2 = t tanpa konstanta pengali berdimensi tepat) langsung tertolak oleh pemeriksaan dimensi sebelum diselesaikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa satuan, tolak model yang gagal, perbaiki formulasi, lalu periksa kembali sebelum menyelesaikan.</p>
+  <p>Uji setiap tanda (+) dan (-) serta (=) dalam persamaan; satu ketidakcocokan dimensi sudah cukup untuk menolak atau mengoreksi koefisien model.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Model yang menambahkan laju aliran langsung ke massa zat tanpa mengalikan konsentrasi gagal pemeriksaan satuan. Latihan: perbaiki satu model yang gagal.</p>
+  <p>Contoh: Persamaan dv/dt = g - b v (tanpa membagi b dengan massa m) memiliki ruas kiri [m/s^2] dan suku b*v [(kg/s)*(m/s) = kg*m/s^2] yang tidak sepadan; perbaikan wajibnya adalah membagi b dengan m menjadi dv/dt = g - (b/m) v. Latihan: Seorang siswa menulis model tangki dQ/dt = c_masuk - (Q/V)*r_keluar. Mengapa persamaan ini salah secara dimensi? Kunci: c_masuk bersatuan [massa/volume], sedangkan dQ/dt dan (Q/V)*r_keluar bersatuan [massa/waktu]; c_masuk lupa dikalikan r_masuk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas model yang lolos pemeriksaan satuan namun tetap salah secara fisis; hal itu menjadi batas analisis dimensi.</p>
+  <p>Analisis dimensi tidak dapat mendeteksi kesalahan faktor angka tak berdimensi (seperti salah faktor 2 atau tanda minus).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A sampai C dan menjadi kebiasaan kerja. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, pemeriksaan satuan pada model tangki.</p>
+  <p>Menjadi alat saring cepat pada formulasi Bab 2 dan Bab 14. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyelesaikan model yang jelas tidak sepadan lalu membuang hasilnya setelah menghabiskan waktu.</p>
 
@@ -2253,15 +2253,15 @@
     <li>Perlu data</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Analisis dimensi hanya memastikan kesepadanan satuan, bukan kebenaran model. Model yang sepadan masih dapat salah karena tetapan dan bentuk hubungannya keliru.</p>
+  <p>Batas analisis dimensi: pemeriksaan satuan hanya memastikan bentuk persamaan masuk akal secara fisis, tetapi tidak dapat menentukan faktor konstanta tak berdimensi (seperti pi, 1/2, atau 0.693), tanda kestabilan, maupun solusi eksaknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa satuan, lalu periksa kebenaran bentuk hubungan dengan data atau penalaran fisis.</p>
+  <p>Gunakan analisis dimensi sebagai saringan awal, lalu lanjutkan dengan pemecahan analitik/numerik dan uji syarat awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Model pertumbuhan linear dan eksponensial keduanya sepadan satuannya, tetapi hanya satu yang sesuai data. Latihan: sebutkan satu model sepadan yang tetap salah.</p>
+  <p>Contoh: Kedua persamaan dT/dt = +k(T - T_env) dan dT/dt = -k(T - T_env) sama-sama konsisten secara dimensi, tetapi hanya tanda minus yang benar secara termodinamika. Latihan: Mengapa analisis dimensi tidak bisa membedakan model pertumbuhan dP/dt = r P dari model peluruhan dP/dt = -r P? Kunci: Karena tanda negatif bersifat tak berdimensi sehingga dimensi kedua persamaan identik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas uji kecocokan data secara rinci; pemberian contoh yang ditekankan.</p>
+  <p>Menutup Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 15 dan menyambung ke latihan terpadu Bab 16. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 satuan pada model pertumbuhan.</p>
+  <p>Menutup Bab 15 dan membuka latihan terpadu Bab 16. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan model benar hanya karena satuannya sepadan.</p>
 
@@ -2290,15 +2290,15 @@
     <li>Penaksiran waktu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal jenis ini menuntut penentuan tetapan lebih dahulu, lalu penaksiran waktu atau besaran pada waktu tertentu. Penyelesaiannya selalu menyertakan pemeriksaan nilai awal.</p>
+  <p>Latihan terpadu pertumbuhan dan peluruhan menggabungkan penentuan parameter k dari dua data waktu dengan prediksi maju/mundur (seperti penanggalan radiokarbon atau pertumbuhan populasi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun model, tentukan tetapan dari data, hitung besaran yang ditanyakan, lalu periksa nilai awalnya.</p>
+  <p>Gunakan y(t) = y_0 e^(kt); selesaikan k = (1/t_1) ln(y_1/y_0), lalu hitung y(t_2) atau t saat y = y_target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Populasi berlipat dua setiap 12 tahun berawal 300 mencapai 1200 setelah 24 tahun. Latihan: hitung populasi pada tahun ke-18.</p>
+  <p>Contoh: Sampel kayu purba mengandung 60% kadar C-14 kayu hidup (T_(1/2) = 5730 tahun). Karena lambda = (ln 2)/5730 ≈ 1.2097e-4/tahun, umurnya t = -ln(0.60) / 1.2097e-4 ≈ 0.5108 / 1.2097e-4 ≈ 4223 tahun. Latihan: Populasi bakteri tumbuh eksponensial dari 1.000 menjadi 4.000 dalam 6 jam. Berapa jumlahnya pada t = 9 jam? Kunci: Waktu ganda = 3 jam (1000-&gt;2000-&gt;4000 dalam 6 jam); pada t = 9 jam (3 kali ganda) menjadi 8.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas model dengan daya tampung; model eksponensial dipakai pada subbab ini.</p>
+  <p>Hanya model eksponensial satu tahap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan model Bab 3 dan Bab 4 dalam bentuk latihan. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 soal terapan pertumbuhan dan peluruhan.</p>
+  <p>Menerapkan Bab 3 dan Bab 5 dalam soal cerita lengkap. Sumber: Strang &amp; Herman (2016), §4.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan tetapan dari besaran akhir tanpa memperhatikan waktu yang bersesuaian.</p>
 
@@ -2318,15 +2318,15 @@
     <li>Konsentrasi akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tangki dengan laju masuk dan keluar berbeda menuntut model linear dengan faktor pengintegral bergantung waktu. Penyelesaiannya memberi massa zat, dan konsentrasinya diperoleh dengan membagi volume.</p>
+  <p>Soal tangki dengan volume berubah V(t) = V_0 + (r_masuk - r_keluar) t menghasilkan koefisien P(t) = r_keluar / V(t) yang bergantung pada waktu sehingga faktor pengintegralnya berbentuk pangkat (V(t))^m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun model, tata ke bentuk baku, susun faktor, selesaikan, lalu hitung konsentrasinya.</p>
+  <p>mu(t) = exp(integral [r_keluar / (V_0 + Delta_r * t)] dt) = (V_0 + Delta_r * t)^(r_keluar / Delta_r), dengan Delta_r = r_masuk - r_keluar != 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tangki 200 liter dengan masukan 10 gram per liter pada 5 liter per menit dan keluaran 4 liter per menit menuntut penyelesaian linear. Latihan: hitung massa zat pada menit ke-20.</p>
+  <p>Contoh: Tangki 100 L berisi 20 kg garam dialiri larutan 0.5 kg/L dengan r_masuk = 4 L/menit dan r_keluar = 2 L/menit: V(t) = 100 + 2t, dQ/dt + [2/(100+2t)] Q = 2. Faktor pengintegral mu(t) = 100 + 2t memberi d/dt[(100+2t)Q] = 2(100+2t) =&gt; (100+2t)Q = (100+2t)^2/2 + C. Dengan Q(0)=20: 2000 = 5000 + C -&gt; C = -3000, jadi Q(t) = 0.5*(100+2t) - 3000/(100+2t). Latihan: Dengan rumus Q(t) tersebut, hitung konsentrasi C(50) = Q(50)/V(50) pada t = 50 menit (saat V = 200 L). Kunci: Q(50) = 0.5*(200) - 3000/200 = 100 - 15 = 85 kg; C(50) = 85/200 = 0.425 kg/L.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas tangki yang meluap; volume dianggap masih tertampung.</p>
+  <p>Berlaku hingga kapasitas maksimum tangki tercapai (atau hingga tangki kosong jika r_keluar &gt; r_masuk).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan faktor pengintegral Bab 6 dalam bentuk latihan. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, soal campuran tangki dan populasi.</p>
+  <p>Menerapkan Bab 2B, Bab 6, dan Bab 10C secara penuh. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap volume tetap sehingga faktor pengintegralnya menjadi salah.</p>
 
@@ -2346,15 +2346,15 @@
     <li>Selang berlaku</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik awal yang bukan nol menuntut substitusi t₀, bukan nol, ke solusi umum. Kesalahan pada langkah itu membuat seluruh jawaban bergeser.</p>
+  <p>Soal nilai awal dengan syarat tak lazim (seperti syarat di t_0 != 0, syarat asimtotik lim_{t-&gt;infinity} y(t) = L, atau syarat pada turunan y'(0)) menguji keluwesan penentuan konstanta C serta pemeriksaan keberadaan/keunikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis solusi umum, substitusikan t₀, selesaikan konstanta, lalu tentukan selang berlakunya.</p>
+  <p>Cari solusi umum terlebih dahulu, lalu terjemahkan syarat batas/asimtotik menjadi persamaan untuk C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah y' + 2y = 4 dengan y(1) = 1 memberi y = 2 − e^{2}e^{−2t}. Latihan: hitung y(2) dari jawaban itu.</p>
+  <p>Contoh: Cari solusi y' + 2y = 6 e^(-t) yang tetap terbatas saat t -&gt; -infinity: solusi umumnya y(t) = 6 e^(-t) + C e^(-2t); karena e^(-2t) meledak saat t -&gt; -infinity (sementara e^(-t) juga meledak, jadi ubah ke t -&gt; +infinity atau syarat y'(0) = 0!). Untuk y'(0) = 0: y'(t) = -6 e^(-t) - 2C e^(-2t) -&gt; -6 - 2C = 0 =&gt; C = -3, jadi y(t) = 6 e^(-t) - 3 e^(-2t). Latihan: Tentukan C pada solusi umum y(x) = C e^(-x) + e^(2x) dari PDB y' + y = 3 e^(2x) jika diketahui garis singgung kurva di x = 0 mendatar (y'(0) = 0). Kunci: y'(x) = -C e^(-x) + 2 e^(2x); y'(0) = -C + 2 = 0 =&gt; C = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas syarat awal di titik singular; titik awal dianggap sah.</p>
+  <p>Masih tetap satu kondisi penentu karena PDB berorde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan masalah nilai awal Bab 5 dalam bentuk latihan. Sumber: MIT OpenCourseWare 18.03SC, *Problem Set: First Order ODEs*, soal berjenjang formulasi dan penyelesaian.</p>
+  <p>Memperluas Bab 5 dan Bab 9. Sumber: Boyce &amp; DiPrima (2012), §2.1 &amp; §2.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mensubstitusikan t = 0 padahal titik awalnya bukan nol.</p>
 
@@ -2374,15 +2374,15 @@
     <li>Penaksiran waktu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal logistik sering hanya memberi daya tampung dan satu pasangan data. Dari data itu tetapan laju ditentukan, lalu waktu atau populasi lain ditaksir.</p>
+  <p>Soal logistik dengan data terbatas menuntut penentuan kedua parameter r dan K (atau K dari asimtot/titik belok) menggunakan 2-3 titik data observasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan K, susun penyelesaian logistik, tentukan r dari data, lalu hitung besaran yang diminta.</p>
+  <p>Gunakan P(t) = K / (1 + A e^(-rt)) dengan A = (K - P_0)/P_0; bila K diketahui dari batas daya dukung, satu titik data (t_1, P_1) cukup untuk mencari r = -(1/t_1) ln[(K/P_1 - 1)/A].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan K = 100, populasi awal 10, dan populasi 50 pada waktu 4,39 diperoleh r = 0,5. Latihan: hitung populasi pada waktu 8.</p>
+  <p>Contoh: Populasi berdaya dukung K = 500 bermula dari P_0 = 50 (A = 9) dan mencapai P(4) = 125. Maka 125 = 500/(1 + 9 e^(-4r)) =&gt; 1 + 9 e^(-4r) = 4 =&gt; e^(-4r) = 1/3 =&gt; r = (ln 3)/4 ≈ 0.2747 per tahun. Latihan: Dengan data tersebut, tanpa menghitung ulang r, berapakah P(8)? (Petunjuk: e^(-8r) = (e^(-4r))^2). Kunci: e^(-8r) = (1/3)^2 = 1/9, sehingga P(8) = 500 / (1 + 9*(1/9)) = 500/2 = 250 (tepat di titik belok K/2!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penaksiran K dari data; K dianggap diketahui.</p>
+  <p>Estimasi parameter deterministik dari titik eksak (tanpa pencocokan kuadrat terkecil).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan model logistik Bab 4 dalam bentuk latihan. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 latihan model orde satu.</p>
+  <p>Menerapkan Bab 4 secara terbalik dari data ke parameter. Sumber: Strang &amp; Herman (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan r dari data tanpa memperhatikan titik belok sehingga nilainya keliru.</p>
 
@@ -2402,15 +2402,15 @@
     <li>Pemeriksaan hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal mandiri menuntut pembacaan keterangan untuk menentukan apakah lajunya sebanding besaran, dibatasi daya tampung, atau bergantung pada selisih terhadap keseimbangan.</p>
+  <p>Soal mandiri melatih pembaca membaca narasi baru tanpa label bab, menyusun PDB dari nol, memeriksa satuan, memilih metode (terpisahkan, linear, atau kualitatif), menyelesaikan, dan melakukan pemeriksaan 3 langkah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca keterangan, tandai kata kunci laju, pilih model, selesaikan, lalu periksa kewajaran hasilnya.</p>
+  <p>Alur 5 langkah: Rumuskan PDB + Syarat Awal -&gt; Cek Dimensi -&gt; Pilih Metode &amp; Selesaikan -&gt; Tentukan C &amp; Selang -&gt; Verifikasi 3 Langkah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Keterangan tentang laju yang melambat mendekati batas menunjuk model logistik, sedangkan laju sebanding selisih suhu menunjuk model pendinginan. Latihan: pilih model untuk keterangan tentang obat yang berkurang sebanding kadarnya.</p>
+  <p>Contoh: 'Suatu kolam 1000 L tercemar 50 kg limbah. Air bersih mengalir masuk dan keluar 20 L/menit. Kapan limbah tersisa 5 kg?' Model: dQ/dt = -(20/1000)Q = -0.02 Q, Q(0) = 50 -&gt; Q(t) = 50 e^(-0.02t). Untuk Q = 5: e^(-0.02t) = 0.1 =&gt; t = (ln 10)/0.02 ≈ 115.13 menit. Latihan: Suatu benda 20 C dipanaskan di oven 200 C dan mencapai 80 C dalam 10 menit. Tulis model Newton dan tentukan e^(-10k). Kunci: dT/dt = -k(T - 200), T(0)=20 -&gt; T(t) = 200 - 180 e^(-kt); T(10) = 80 =&gt; 180 e^(-10k) = 120 =&gt; e^(-10k) = 2/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menyediakan kunci tunggal; ketepatan alasan pemilihan yang dinilai.</p>
+  <p>Masih dibatasi pada satu PDB orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 16 dan menyambung ke tinjauan terpadu Bab 17. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, soal campuran tangki dan populasi.</p>
+  <p>Menutup Bab 16 dan menyiapkan tinjauan menyeluruh Bab 17. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih model paling dikenal tanpa memeriksa kata kunci pada keterangannya.</p>
 
@@ -2440,15 +2440,15 @@
     <li>Langsung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan terpisah diselesaikan dengan pemisahan peubah, persamaan linear dengan faktor pengintegral, persamaan autonom dengan pemisahan dan pembacaan keseimbangan, sedangkan bentuk y' = g(t) cukup diintegralkan langsung.</p>
+  <p>Peta jenis persamaan memetakan setiap PDB orde satu ke metode paling efisien: Integrasi langsung (y' = f(x)), Pemisahan peubah (y' = f(x)g(y) atau autonom), Faktor pengintegral (y' + P(x)y = Q(x)), atau Substitusi (homogen F(y/x) / u = ax+by / Bernoulli).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali bentuk persamaan, cocokkan dengan peta, pilih metode, lalu periksa hasilnya.</p>
+  <p>Diagram alir klasifikasi: Cek linearitas -&gt; Cek pemisahan peubah -&gt; Cek substitusi homogen/Bernoulli -&gt; Jika tidak terintegralkan analitik, pakai bidang arah (Bab 8) atau Euler (Buku 33).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y' = ty terpisah, y' + 2y = 4 linear, dan y' = y(1 − y) autonom. Latihan: petakan empat persamaan pilihan.</p>
+  <p>Contoh: y' + y/x = x^2 (linear, mu = x); y' = (x^2 + 1)/(y + 2) (terpisahkan); y' = sin(x y) (tak terintegralkan analitik -&gt; analisis bidang arah / Euler). Latihan: Petakan metode untuk (a) y' = y(1 - y), (b) y' + 3y = sin(x), (c) x y' = y + sqrt(x^2 + y^2). Kunci: (a) Terpisahkan (dan autonom); (b) Faktor pengintegral mu = e^(3x); (c) Substitusi homogen v = y/x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menambah metode di luar yang telah dibahas; peta hanya merangkum.</p>
+  <p>Hanya metode yang dicakup dalam Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 6 sampai Bab 13. Sumber: Paul's Online Math Notes, *Differential Equations — First Order DE's*, ringkasan metode orde satu.</p>
+  <p>Merangkum Bab 1, 3, 4, 6, 8, 12, dan 13. Sumber: Boyce &amp; DiPrima (2012), §2.1-2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai faktor pengintegral pada persamaan yang cukup dipisah sehingga pekerjaannya berlipat.</p>
 
@@ -2469,15 +2469,15 @@
     <li>Gerak dengan hambatan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pertumbuhan dan peluruhan memakai model sebanding besaran, pendinginan memakai selisih suhu, pencampuran memakai selisih masukan dan keluaran, sedangkan gerak dengan hambatan memakai selisih gaya berat dan gaya hambat.</p>
+  <p>Peta model merangkum lima keluarga model terapan Buku 35 (eksponensial, logistik, tangki pencampuran, peluruhan/reaksi kimia, serta pendinginan Newton &amp; gerak jatuh) beserta besaran kunci yang biasanya dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali gejalanya, tentukan bentuk lajunya, susun model, lalu selesaikan dan tafsirkan.</p>
+  <p>Eksponensial (T_d, T_(1/2)); Logistik (K, titik belok K/2); Tangki (Q(t), C_ss, tau = V/r); Pendinginan (T(t), k); Gerak jatuh (v(t), v_term = mg/b).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu yang menurun mendekati suhu ruang menunjuk model pendinginan dengan keseimbangan di suhu ruang. Latihan: petakan empat gejala pilihan.</p>
+  <p>Contoh: Semua model berstruktur dy/dt = -a(y - y_ss) memiliki pola solusi tunggal y(t) = y_ss + (y_0 - y_ss) e^(-at) dengan konstanta waktu tau = 1/a! Latihan: Tunjukkan bahwa model pendinginan dT/dt = -k(T - T_env) dan model tangki dQ/dt = c_in r - (r/V)Q memiliki struktur matematis yang identik. Kunci: Keduanya berbentuk dy/dt = -a(y - y_ss) dengan a = k, y_ss = T_env pada pendinginan dan a = r/V, y_ss = c_in*V pada tangki.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas gejala di luar empat kelompok itu; model lain berada di luar cakupan buku.</p>
+  <p>Hanya model satu kompartemen orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 3, Bab 4, dan Bab 10 sampai Bab 11. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), ringkasan §4.1 sampai §4.5.</p>
+  <p>Menunjukkan kesatuan struktur di balik aplikasi Bab 3, 4, 10, dan 11. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai model pertumbuhan untuk gejala yang sebenarnya dibatasi daya tampung.</p>
 
@@ -2498,15 +2498,15 @@
     <li>Kewajaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap jawaban diperiksa dengan substitusi ke persamaan, pemenuhan syarat awal, penentuan selang berlaku, dan pemeriksaan kewajaran hasil terhadap model.</p>
+  <p>Peta pemeriksaan wajib menyatukan lima pemeriksaan sebelum hasil PDB diterima: cek dimensi, cek syarat Picard-Lindelof, cek solusi keseimbangan yang terbuang, substitusi balik (eksplisit/implisit), dan cek syarat awal + asimtotik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan keempat pemeriksaan berurutan, catat hasilnya, lalu sajikan jawaban bersama selangnya.</p>
+  <p>5 Cek Wajib: [1] Dimensi; [2] Domain &amp; keunikan di (t_0, y_0); [3] Akar g(y) = 0; [4] Substitusi ke PDB; [5] y(t_0) = y_0 &amp; selang berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jawaban y = 2 − e^{−2t} lolos keempat pemeriksaan untuk model y' + 2y = 4 dengan y(0) = 1. Latihan: terapkan pada satu jawaban pilihan.</p>
+  <p>Contoh: Pada y' = 2x y^2, y(0) = -1: cek domain aman, solusi keseimbangan y = 0 bukan solusi MNA ini, solusi y = -1/(x^2 + 1) terverifikasi y' = 2x/(x^2+1)^2 = 2x y^2, y(0) = -1, selang berlaku seluruh R (karena x^2 + 1 &gt;= 1). Latihan: Sebutkan dua pemeriksaan yang paling penting ketika menyelesaikan PDB y' = (y - 2)/(x - 1) dengan y(0) = 0. Kunci: (1) Domain/keunikan: x = 1 adalah titik diskontinuitas sehingga selang berlaku terbatas pada (-infinity, 1); (2) uji akar g(y) = 0 (y = 2) dan substitusi y(0) = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; pemeriksaan tangan dilatih.</p>
+  <p>Standar verifikasi tingkat sarjana awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum pemeriksaan solusi Bab 7 dan kesalahan umum Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), ringkasan §9.1 sampai §9.5.</p>
+  <p>Merangkum Bab 7, 9, 12E, dan 15. Sumber: Strang &amp; Herman (2016), §4.1-4.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati pemeriksaan selang sehingga jawaban dipakai di luar batasnya.</p>
 
@@ -2526,15 +2526,15 @@
     <li>Pembagi nol</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan tanda biasanya berasal dari tetapan laju atau faktor pengintegral, konstanta yang hilang berasal dari integrasi, dan solusi yang hilang berasal dari pembagian oleh nol saat memisah peubah.</p>
+  <p>Peta kesalahan paling sering mengelompokkan jebakan klasik Bab 14 (salah tanda laju, lupa + C sebelum dibagi mu, menghilangkan solusi g(y) = 0, salah cabang akar/nilai mutlak, dan mengabaikan selang berlaku).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat gejala, cocokkan dengan jenis kesalahan, lalu periksa langkah yang bersangkutan.</p>
+  <p>Gunakan peta ini sebagai daftar periksa diagnosis ketika hasil substitusi balik tidak cocok atau perilaku fisis aneh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jawaban yang menurun padahal modelnya menaik menandakan kesalahan tanda pada tetapan laju. Latihan: telusuri satu gejala pilihan.</p>
+  <p>Contoh: Jika hasil hitung tangki melampaui konsentrasi masuk c_masuk atau menjadi negatif, langsung periksa tanda P(t) dalam mu(t) dan penentuan C di t = 0. Latihan: Kesalahan mana dari daftar Bab 14 yang menyebabkan hilangnya solusi y = 0 pada y' = x y^(1/2)? Kunci: Membagi kedua ruas dengan y^(1/2) tanpa memeriksa akar pembagi y = 0 (Bab 14B).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas kesalahan di luar daftar itu; daftar dianggap sudah mewakili kasus lazim.</p>
+  <p>Merangkum Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum kesalahan umum Bab 14 dan analisis dimensi Bab 15. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, peta metode dan pemeriksaan pada orde satu.</p>
+  <p>Menutup ringkasan mutu sebelum melihat jembatan ke orde tinggi Bab 18. Sumber: Dawkins, Paul's Online Math Notes.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang seluruh perhitungan tanpa memusatkan pemeriksaan pada langkah yang dicurigai.</p>
 
@@ -2555,15 +2555,15 @@
     <li>Teori lanjut</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Buku ini membatasi diri pada orde satu. Orde tinggi dibahas pada Buku 36, sistem pada Buku 37, sedangkan metode lanjut dan persamaan diferensial parsial berada di cabang Persamaan Diferensial.</p>
+  <p>Peta batas cakupan Buku 35 menegaskan topik yang dituntaskan di buku ini (PDB orde satu analitik, kualitatif, pemodelan dasar) dan topik yang secara eksplisit diserahkan ke Buku 36 (orde dua &amp; tinggi), Buku 37 (sistem PDB), serta cabang Persamaan Diferensial (Laplace, deret kuasa, PDP).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa orde persamaan, tentukan buku yang sesuai, lalu lanjutkan ke pembahasan di sana.</p>
+  <p>Cakupan Buku 35 = PDB Orde 1 (1 persamaan, 1 fungsi tak diketahui y(t)); di luar itu masuk Buku 36-37 dan cabang PD.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y'' + y = 0 berada di luar cakupan buku ini dan dibahas pada Buku 36. Latihan: tentukan tempat bagi satu persamaan pilihan.</p>
+  <p>Contoh: Persamaan pegas teredam m x'' + c x' + k x = 0 berorde 2 dan sistem mangsa-pemangsa (dx/dt, dy/dt) memiliki dua peubah tak bebas, sehingga keduanya berada di luar cakupan Buku 35 dan dilanjutkan di Buku 36-37. Latihan: Tentukan apakah y'' + 4y = cos(t) dan x y' + y = sin(x) termasuk cakupan Buku 35. Kunci: x y' + y = sin(x) termasuk cakupan Buku 35 (linear orde 1); y'' + 4y = cos(t) berorde 2 sehingga masuk Buku 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas isi buku lanjutan; hanya batasnya yang ditandai.</p>
+  <p>Menjaga batas antar-buku dalam Rumpun 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menyambung ke jembatan Bab 18. Sumber: Paul's Online Math Notes, *Differential Equations — First Order DE's*, ringkasan metode orde satu.</p>
+  <p>Menutup Bab 17 dan langsung mengantar jembatan konseptual Bab 18. Sumber: Strang &amp; Herman (2016), §4.1; Boyce &amp; DiPrima (2012), §1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan metode orde satu pada persamaan orde dua sehingga jawabannya tidak lengkap.</p>
 
@@ -2592,15 +2592,15 @@
     <li>Perilaku berosilasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan orde dua memuat turunan kedua sehingga solusi umumnya memiliki dua konstanta dan menuntut dua syarat awal. Perilakunya dapat berosilasi, sesuatu yang tidak muncul pada orde satu.</p>
+  <p>Ketika orde PDB naik dari satu ke dua (atau n), jumlah konstanta sembarang dalam solusi umum naik menjadi dua (C_1, C_2) dan MNA membutuhkan dua syarat awal (y(t_0) dan y'(t_0)), serta muncul fenomena osilasi periodik (sin, cos) yang tidak mungkin terjadi pada PDB autonom orde satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa orde tertinggi, hitung jumlah konstanta, lalu tentukan jumlah syarat awal yang diperlukan.</p>
+  <p>Orde 2: y'' = f(t, y, y'), dengan 2 syarat awal y(t_0) = y_0, y'(t_0) = v_0; solusi umum berbentuk y = c_1 y_1(t) + c_2 y_2(t) untuk kasus linear homogen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y'' + y = 0 memiliki solusi umum dengan dua konstanta sehingga memerlukan y(0) dan y'(0). Latihan: tentukan jumlah syarat untuk persamaan orde tiga.</p>
+  <p>Contoh: Bandingkan y' + y = 0 (solusi C e^(-t), selalu monoton menuju 0) dengan y'' + y = 0 (solusi c_1 cos(t) + c_2 sin(t), berosilasi harmonik!). Latihan: Mengapa solusi PDB autonom orde satu dy/dt = f(y) tidak pernah bisa berosilasi periodik? Kunci: Karena pada garis fase 1D, jika f(y) &gt; 0 solusi hanya bisa naik monoton dan tidak pernah berbalik arah turun tanpa memotong dirinya sendiri (melanggar keunikan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas metode penyelesaian orde dua; hanya ciri umumnya.</p>
+  <p>Hanya pengenalan konseptual tanpa teknik akar karakteristik penuh (milik Buku 36).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup rangkaian orde satu dan membuka orde tinggi. Sumber: MIT OpenCourseWare 18.03SC, *Notes: Second Order ODEs*, hubungan orde dua dengan sistem orde satu.</p>
+  <p>Membuka jembatan dari Buku 35 menuju Buku 36. Sumber: Boyce &amp; DiPrima (2012), §3.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memberi satu syarat awal pada persamaan orde dua sehingga solusinya belum tertentu.</p>
 
@@ -2620,15 +2620,15 @@
     <li>Sistem yang setara</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan orde dua dapat ditulis sebagai sistem dua persamaan orde satu dengan menetapkan peubah baru untuk turunan pertama. Sistem itu setara dengan persamaan asalnya.</p>
+  <p>Setiap PDB orde dua y'' = f(t, y, y') dapat diubah secara eksak menjadi sistem dua PDB orde satu dengan mendefinisikan peubah keadaan posisi x_1 = y dan kecepatan x_2 = y'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan peubah baru, tulis turunannya, susun sistemnya, lalu periksa kesetaraannya.</p>
+  <p>x_1 = y, x_2 = y' =&gt; x_1' = x_2 dan x_2' = f(t, x_1, x_2), dengan syarat awal x_1(t_0) = y_0, x_2(t_0) = v_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: y'' + y = 0 menjadi y' = v dan v' = −y. Latihan: ubah y'' + 2y' + y = 0 menjadi sistem.</p>
+  <p>Contoh: Persamaan osilator teredam y'' + 2 y' + 5 y = 0 dengan y(0) = 1, y'(0) = 0 diubah menjadi sistem orde satu: x_1' = x_2, x_2' = -5 x_1 - 2 x_2, dengan x_1(0) = 1, x_2(0) = 0. Latihan: Ubah PDB orde dua nonlinear y'' + sin(y) = 0 (pendulum) menjadi sistem dua PDB orde satu. Kunci: Tetapkan x_1 = y dan x_2 = y'; sistemnya adalah x_1' = x_2 dan x_2' = -sin(x_1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menyelesaikan sistemnya; hanya penulisan ulang yang dilatih.</p>
+  <p>Hanya pengubahan bentuk persamaan tanpa metode matriks nilai eigen (milik Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi jembatan ke Buku 37. Sumber: Paul's Online Math Notes, *Differential Equations — Second Order DE's*, pengantar orde dua dan syarat awalnya.</p>
+  <p>Menghubungkan Buku 35 dengan metode Euler vektor/sistem dan Buku 37. Sumber: Boyce &amp; DiPrima (2012), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan peubah baru tanpa menuliskan turunannya sehingga sistemnya tidak lengkap.</p>
 
@@ -2648,15 +2648,15 @@
     <li>Model mekanis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sistem diperlukan ketika beberapa besaran saling memengaruhi sehingga laju tiap besaran bergantung pada besaran lain. Model dua populasi dan model mekanis dengan beberapa massa termasuk keadaan itu.</p>
+  <p>Sistem PDB diperlukan ketika dua atau lebih besaran saling bergantung secara simultan (misalnya populasi pemangsa dan mangsa, dua tangki terhubung, atau konsentrasi reaksi berantai A -&gt; B -&gt; C).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa jumlah besaran yang saling terkait, bila lebih dari satu susun sistem, lalu tentukan syarat awalnya.</p>
+  <p>Sistem 2D: dx/dt = f(t, x, y), dy/dt = g(t, x, y), dengan x(t_0) = x_0 dan y(t_0) = y_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model pemangsa dan mangsa menuntut dua persamaan yang saling bergantung. Latihan: sebutkan satu gejala lain yang menuntut sistem.</p>
+  <p>Contoh: Pada tangki A dan B yang saling memompa larutan, laju perubahan garam di A bergantung pada konsentrasi di B dan sebaliknya: dQ_A/dt = -r_1 Q_A/V_A + r_2 Q_B/V_B, sehingga tidak bisa diselesaikan terpisah sebagai satu PDB orde satu. Latihan: Jelaskan mengapa model penyebaran penyakit SIR (Susceptible-Infected-Recovered) membutuhkan sistem PDB alih-alih satu PDB orde satu. Kunci: Karena laju pertambahan orang terinfeksi dI/dt bergantung pada jumlah rentan S sekaligus jumlah terinfeksi I (interaksi dua peubah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penyelesaian sistem; hanya perlunya sistem yang dijelaskan.</p>
+  <p>Pengenalan motivasi pemodelan sistem tanpa analisis bidang fase 2D penuh (Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menjadi alasan Buku 37. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.1 pengantar orde dua dan arah lanjutan.</p>
+  <p>Menjadi pengantar langsung menuju Buku 37 (Sistem PDB). Sumber: Boyce &amp; DiPrima (2012), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan model satu besaran pada gejala yang jelas melibatkan dua besaran.</p>
 
@@ -2676,15 +2676,15 @@
     <li>Osilasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembacaan kualitatif pada orde tinggi memakai gagasan yang sama seperti orde satu: titik keseimbangan dan arah gerak di sekitarnya. Perbedaannya, gerak dapat berputar mengelilingi keseimbangan.</p>
+  <p>Pembacaan kualitatif pada orde tinggi dan sistem mengamati jenis perilaku solusi yang mungkin muncul: osilasi teredam, osilasi tak teredam, resonansi, serta kestabilan titik keseimbangan pada bidang fase (x_1, x_2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan keseimbangan, periksa arah gerak di sekitarnya, lalu simpulkan apakah solusinya menuju, menjauh, atau berputar.</p>
+  <p>Pada sistem x_1' = x_2, x_2' = f(x_1, x_2), titik keseimbangan terjadi saat kecepatan x_2 = 0 dan percepatan f(x_1, 0) = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada sistem dari y'' + y = 0, solusi berputar mengelilingi titik asal tanpa menuju atau menjauh. Latihan: tentukan arah putaran untuk sistem hasil Subbab B.</p>
+  <p>Contoh: Pada pendulum x_1' = x_2, x_2' = -sin(x_1), titik keseimbangan di (0, 0) (menggantung ke bawah) bersifat stabil (pusat osilasi), sedangkan di (pi, 0) (tegak lurus ke atas) bersifat tak stabil. Latihan: Tentukan titik keseimbangan sistem pegas x_1' = x_2, x_2' = -4 x_1 - 0.5 x_2. Kunci: x_2 = 0 dan -4 x_1 = 0 =&gt; titik keseimbangan tunggal di (x_1, x_2) = (0, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas klasifikasi keseimbangan secara formal; gambaran kualitatifnya yang diberikan.</p>
+  <p>Hanya interpretasi fisis dasar tanpa perhitungan nilai eigen matriks.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pembacaan medan Bab 8 dan menjadi bekal Buku 37. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.1 catatan orde lebih tinggi sebagai lanjutan.</p>
+  <p>Memperluas pemikiran kualitatif Bab 8 ke dua dimensi. Sumber: Boyce &amp; DiPrima (2012), §7.1 &amp; §9.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua solusi orde tinggi menuju keseimbangan seperti pada orde satu.</p>
 
@@ -2704,15 +2704,15 @@
     <li>Pemeriksaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar pertanyaan itu memuat jumlah syarat awal yang diperlukan, bentuk solusi yang diharapkan, dan cara memeriksa jawaban. Daftar tersebut memudahkan peralihan ke Buku 36.</p>
+  <p>Daftar pertanyaan penuntun sebelum melangkah ke Buku 36-37 merangkum kesiapan konsep prasyarat: penguasaan faktor pengintegral, sifat linearitas, masalah nilai awal, aljabar eksponensial/trigonometri, serta kemampuan mengubah orde dua menjadi sistem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ketiga pertanyaan, jawab dengan bekal buku ini, lalu tandai yang belum terjawab sebagai bahan Buku 36.</p>
+  <p>Checklist prasyarat lanjut: (1) PDB linear orde 1? (2) MNA &amp; keunikan? (3) Substitusi e^(rt)? (4) Konversi orde-2 ke sistem?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pertanyaan tentang cara menentukan dua konstanta dijawab oleh dua syarat awal. Latihan: susun daftar untuk satu persamaan pilihan.</p>
+  <p>Contoh: Pertanyaan kunci menuju Buku 36: 'Jika y' = r y bersolusi e^(rt), bagaimana tebakan y = e^(rt) bekerja pada a y'' + b y' + c y = 0 dan apa artinya jika r berupa bilangan kompleks?' Latihan: Mengapa penguasaan rumus Euler e^(i*theta) = cos(theta) + i sin(theta) (juga dibahas di Buku 34 Bab 18) penting sebelum masuk ke Buku 36? Kunci: Karena akar kompleks persamaan karakteristik pada pegas tak teredam/teredam lemah menghasilkan solusi osilasi cos dan sin lewat rumus Euler.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menjawab pertanyaan orde tinggi; daftar disiapkan sebagai bekal.</p>
+  <p>Menutup Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 18 dan menyambung ke studi kasus Bab 19. Sumber: MIT OpenCourseWare 18.03SC, *Notes: Second Order ODEs*, hubungan orde dua dengan sistem orde satu.</p>
+  <p>Menghubungkan Buku 34 dan Buku 35 sebagai persiapan Buku 36. Sumber: Boyce &amp; DiPrima (2012), §3.1-3.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Melanjutkan ke orde tinggi tanpa menyadari bahwa jumlah syarat awalnya berbeda.</p>
 
@@ -2741,15 +2741,15 @@
     <li>Keterangan yang tidak dipakai</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Langkah pertama adalah menetapkan besaran yang berubah, satuannya, dan keterangan mana yang tidak diperlukan untuk model. Penetapan itu mencegah penggunaan data yang tidak relevan.</p>
+  <p>Tahap awal studi kasus membaca narasi masalah nyata, mengidentifikasi peubah bebas t dan tak bebas y(t) beserta satuannya, serta mencatat seluruh nilai awal dan kondisi batas yang diberikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar besaran dan satuannya, tandai keterangan yang dipakai, lalu abaikan yang tidak relevan.</p>
+  <p>Buat tabel besaran: Simbol | Arti Fisis | Satuan | Nilai Awal / Data Diketahui.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kasus pendinginan, besaran yang berubah adalah suhu benda, sedangkan suhu lingkungan menjadi tetapan. Latihan: tetapkan besaran untuk kasus serupa dengan dua benda.</p>
+  <p>Contoh: Studi kasus peluruhan suhu minuman di ruang ber-AC: t = waktu [menit], T(t) = suhu minuman [C], T_env = 22 C, T(0) = 92 C, dan data uji T(15) = 57 C. Latihan: Identifikasi besaran, satuan, dan data awal dari narasi: 'Tangki 400 L berisi air bersih dialiri larutan gula 0.25 kg/L dengan debit masuk dan keluar masing-masing 8 L/menit'. Kunci: t [menit], Q(t) = massa gula [kg], V = 400 L (konstan), Q(0) = 0 kg, c_in = 0.25 kg/L, r = 8 L/menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas gejala dengan lebih dari satu besaran yang berubah; satu besaran dipakai.</p>
+  <p>Hanya studi kasus satu peubah tak bebas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan formulasi Bab 2 dan membuka studi kasus. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, pola penyelesaian masalah terapan orde satu.</p>
+  <p>Memulai studi kasus penutup Bab 19. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan semua angka yang disebut keterangan tanpa memilah yang relevan.</p>
 
@@ -2769,15 +2769,15 @@
     <li>Pengadukan suhu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model pendinginan disusun dari hukum Newton dengan asumsi suhu lingkungan tetap dan suhu benda seragam. Kedua asumsi itu menentukan batas keberlakuan hasil.</p>
+  <p>Tahap pemodelan menyusun PDB berdasarkan hukum laju yang berlaku (neraca massa, pendinginan Newton, atau laju reaksi/populasi), menuliskan asumsi eksplisit, dan menguji kesepadanan dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis model, tulis asumsinya, lalu tandai keadaan yang melanggar asumsi itu.</p>
+  <p>Tulis PDB + syarat awal + daftar asumsi + cek dimensi [ruas kiri] = [ruas kanan].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model T' = −0,03365(T − 20) berlaku selama suhu lingkungan tetap 20 derajat. Latihan: tentukan asumsi yang dilanggar bila ruangan dibuka.</p>
+  <p>Contoh: Untuk studi kasus minuman di ruang 22 C: dT/dt = -k(T - 22), T(0) = 92, dengan asumsi T_env = 22 C konstan dan suhu minuman seragam; cek dimensi [C/menit] = [1/menit]*[C] (sepadan!). Latihan: Susun PDB, syarat awal, dan cek dimensi untuk kasus tangki gula 400 L dari Subbab A. Kunci: dQ/dt = 0.25*8 - (Q/400)*8 = 2 - 0.02 Q, Q(0) = 0; dimensi kedua ruas [kg/menit].</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pendinginan dengan suhu lingkungan berubah; asumsi tetap dipakai.</p>
+  <p>Tidak menambah faktor gangguan eksternal tak terukur.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan Bab 11. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 studi kasus pendinginan.</p>
+  <p>Menerapkan Bab 2 dan Bab 15 dalam studi kasus. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai model di luar asumsinya lalu menyimpulkan modelnya salah.</p>
 
@@ -2797,15 +2797,15 @@
     <li>Pemeriksaan hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapan pendinginan ditentukan dari dua pengamatan suhu. Nisbah selisih suhu pada dua waktu memberi persamaan eksponensial yang diselesaikan dengan logaritma.</p>
+  <p>Tahap kalibrasi menentukan konstanta integrasi C dari syarat awal serta tetapan model (seperti k) dari data pengamatan kedua, lalu menuliskan solusi eksplisit lengkap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung selisih suhu pada dua waktu, susun nisbahnya, ambil logaritma, lalu selesaikan tetapannya.</p>
+  <p>Selesaikan PDB -&gt; substitusi T(0) untuk C -&gt; substitusi T(t_1) untuk k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 90 ke 70 derajat dalam 10 menit dengan lingkungan 20 derajat diperoleh k = 0,03365 per menit. Latihan: tentukan k bila suhu mencapai 65 derajat dalam 10 menit.</p>
+  <p>Contoh: Pada dT/dt = -k(T - 22), T(0) = 92 memberi T(t) = 22 + 70 e^(-kt). Data T(15) = 57 memberi 57 = 22 + 70 e^(-15k) =&gt; e^(-15k) = 35/70 = 0.5 =&gt; k = (ln 2)/15 ≈ 0.04621 menit^-1, sehingga T(t) = 22 + 70 * (0.5)^(t/15). Latihan: Untuk tangki gula dQ/dt + 0.02 Q = 2, Q(0) = 0, tentukan solusi eksplisit Q(t). Kunci: Faktor pengintegral mu(t) = e^(0.02t); e^(0.02t) Q = 100 e^(0.02t) + C; Q(0) = 0 -&gt; C = -100; jadi Q(t) = 100 (1 - e^(-0.02 t)) kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penyesuaian tetapan dengan banyak data; dua titik dipakai.</p>
+  <p>Kalibrasi deterministik tanpa pencocokan statistik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan Bab 11. Sumber: Paul's Online Math Notes, *Differential Equations — Modeling with First Order DE's*, contoh tangki lengkap.</p>
+  <p>Menerapkan Bab 5, Bab 6, dan Bab 11B. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil logaritma suhu, bukan selisih suhu, sehingga tetapannya terlalu kecil.</p>
 
@@ -2825,15 +2825,15 @@
     <li>Ketelitian jawaban</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setelah tetapan diketahui, pertanyaan waktu dijawab dengan menyelesaikan persamaan suhu, sedangkan pertanyaan suhu dijawab dengan mensubstitusikan waktunya. Keduanya disajikan dengan ketelitian yang wajar.</p>
+  <p>Tahap pemecahan masalah menggunakan solusi eksplisit T(t) atau Q(t) untuk menjawab seluruh pertanyaan spesifik studi kasus (nilai pada waktu tertentu, waktu pencapaian target, dan keadaan tunak).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan besaran yang ditanyakan, susun persamaannya, selesaikan, lalu sajikan dengan ketelitian yang sesuai.</p>
+  <p>Substitusi t_target untuk mencari y(t_target), atau balikkan rumus y(t) = y_target menggunakan logaritma untuk mencari t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan model itu suhu mencapai 60 derajat pada menit ke-16,6. Latihan: hitung waktu mencapai 30 derajat.</p>
+  <p>Contoh: Pada model minuman T(t) = 22 + 70*(0.5)^(t/15): (a) suhu pada t = 30 menit adalah T(30) = 22 + 70*(0.25) = 39.5 C; (b) waktu mencapai T = 30 C: 8 = 70*(0.5)^(t/15) =&gt; t = 15 * ln(8/70)/ln(0.5) ≈ 46.94 menit. Latihan: Pada tangki gula Q(t) = 100(1 - e^(-0.02 t)), hitung berapa menit hingga konsentrasi tangki mencapai 0.15 kg/L (Q = 60 kg). Kunci: 60 = 100(1 - e^(-0.02 t)) =&gt; e^(-0.02 t) = 0.4 =&gt; t = -(ln 0.4)/0.02 ≈ 45.81 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas ketidakpastian tetapan; nilai tetapan dianggap tepat.</p>
+  <p>Jawaban dibulatkan wajar sesuai ketelitian data awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab C dan menjadi kegunaan model. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §9.4 penyelesaian lengkap satu model.</p>
+  <p>Menjawab pertanyaan aplikatif dari Subbab A. Sumber: Boyce &amp; DiPrima (2012), §2.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyajikan jawaban dengan banyak angka padahal tetapan hanya diketahui dari dua titik.</p>
 
@@ -2853,15 +2853,15 @@
     <li>Tafsiran fisis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hasil diperiksa dengan memastikan suhu awal terpenuhi dan suhu menuju suhu lingkungan. Tafsirannya menyebutkan waktu yang diperlukan dan batas keberlakuan modelnya.</p>
+  <p>Tahap verifikasi dan penafsiran memeriksa solusi akhir dengan substitusi balik ke PDB, memeriksa syarat awal/data uji, mengecek batas asimtotik, serta menafsirkan keterbatasan model di dunia nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa suhu awal, periksa nilai keseimbangan, lalu tulis tafsiran beserta batas keberlakuannya.</p>
+  <p>Cek: [1] dT/dt + k(T - T_env) == 0; [2] T(0) == T_0 &amp; T(t_1) == T_1; [3] lim_{t-&gt;infinity} T(t) == T_env; [4] Catat batas validitas asumsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: model memberi suhu awal 90 derajat dan menuju 20 derajat, sesuai gejala pendinginan. Latihan: tafsirkan hasil untuk satu kasus pilihan.</p>
+  <p>Contoh: Pada T(t) = 22 + 70 e^(-0.04621 t): T'(t) = -0.04621*(70 e^(-0.04621t)) = -0.04621*(T - 22) (cocok!), T(0) = 92, T(15) = 57, dan saat t -&gt; infinity suhu menuju 22 C (suhu ruang). Catatan fisis: bila AC dimatikan sehingga T_env berubah, model k konstan tidak lagi akurat. Latihan: Lakukan pemeriksaan tiga langkah pada solusi tangki Q(t) = 100(1 - e^(-0.02 t)) untuk dQ/dt + 0.02 Q = 2, Q(0) = 0. Kunci: (1) Q'(t) + 0.02 Q = 2 e^(-0.02t) + 0.02*(100 - 100 e^(-0.02t)) = 2 (cocok!); (2) Q(0) = 0 (cocok!); (3) lim Q(t) = 100 kg =&gt; C_ss = 100/400 = 0.25 kg/L = c_masuk (selaras!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pembandingan dengan data nyata; pemeriksaan kewajaran dipakai.</p>
+  <p>Verifikasi analitik dan fisis lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab D dan menutup studi kasus. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §4.3 studi kasus pendinginan.</p>
+  <p>Menerapkan seluruh daftar periksa Bab 7 dan Bab 17C. Sumber: Strang &amp; Herman (2016), §4.1 &amp; §4.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan hasil tanpa menyebut batas keberlakuan asumsinya.</p>
 
@@ -2881,18 +2881,26 @@
     <li>Jawaban dan batas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan memuat model beserta asumsinya, tetapan yang diperoleh, jawaban pertanyaan, dan batas keberlakuan. Susunan itu memudahkan pemeriksaan ulang.</p>
+  <p>Laporan singkat studi kasus merangkum definisi peubah, formulasi PDB &amp; asumsi, kalibrasi parameter, jawaban numerik beserta verifikasi tiga langkah, serta catatan transisi ke PDB orde tinggi dan sistem (Buku 36-37).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis model dan asumsi, tetapan, jawaban, lalu batas keberlakuan beserta pemeriksaan yang dilakukan.</p>
+  <p>Format 5 bagian: (1) Peubah &amp; Data; (2) Model PDB, Asumsi &amp; Dimensi; (3) Solusi Analitik &amp; Kalibrasi; (4) Jawaban Pertanyaan; (5) Verifikasi &amp; Kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan memuat T' = −0,03365(T − 20), suhu 55,7 derajat pada menit ke-20, dan batas suhu lingkungan tetap. Latihan: susun laporan untuk kasus pendinginan lain.</p>
+  <p>Contoh: Laporan lengkap studi kasus pendinginan minuman merangkum dT/dt = -0.04621(T - 22), T(t) = 22 + 70 e^(-0.04621 t), suhu 39.5 C pada menit ke-30, waktu turun ke 30 C sekitar 46.9 menit, serta seluruh verifikasi terpenuhi. Latihan: Susun ringkasan eksekutif 3 kalimat untuk hasil studi kasus tangki gula 400 L dari Subbab A-E. Kunci: Tangki 400 L dimodelkan oleh dQ/dt + 0.02 Q = 2 dengan Q(0) = 0, menghasilkan solusi terverifikasi Q(t) = 100(1 - e^(-0.02t)) kg. Konsentrasi meningkat monoton dari 0 menuju keadaan tunak 0.25 kg/L dengan konstanta waktu 50 menit, dan mencapai 0.15 kg/L (60 kg) pada t ≈ 45.81 menit. Hasil lulus pemeriksaan substitusi langsung, syarat awal, kesepadanan satuan, dan batas asimtotik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak menyediakan format baku; empat bagian itu dianggap cukup.</p>
+  <p>Menutup seluruh rangkaian Buku 35; PDB orde dua ke atas dan sistem dilanjutkan pada Buku 36 dan Buku 37.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 19 dan seluruh rangkaian Buku 35. Sumber: MIT OpenCourseWare 18.03SC, *Notes: First Order ODEs*, pola penyelesaian masalah terapan orde satu.</p>
+  <p>Menutup Bab 19 dan Buku 35 secara tuntas sebagai pintu gerbang menuju Buku 36. Sumber: Strang &amp; Herman (2016), §4.1-4.5; Boyce &amp; DiPrima (2012), §1.1-2.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyerahkan jawaban tanpa model dan asumsinya sehingga tidak dapat diperiksa.</p>
 
   </details>
 
 </details>
+
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Strang, G., &amp; Herman, E. (2016). <em>Calculus Volume 2</em> (Bab 4: Introduction to Differential Equations, §4.1-4.5). OpenStax, Rice University. (<a href="https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf">OpenStax Calculus Vol. 2 PDF</a>)</li>
+  <li>Boyce, W. E., &amp; DiPrima, R. C. (2012). <em>Elementary Differential Equations and Boundary Value Problems</em> (ed. ke-10, Bab 1-2 &amp; §7.1). John Wiley &amp; Sons. (<a href="http://anggtwu.net/tmp/boyce-diprima__cap2.pdf">Materi Bab 2 Boyce &amp; DiPrima</a>)</li>
+  <li>Dawkins, P. <em>Paul's Online Math Notes: Differential Equations (First Order DEs)</em>. Lamar University. (<a href="https://tutorial.math.lamar.edu/Classes/DE/FirstOrder.aspx">tutorial.math.lamar.edu</a>)</li>
+</ul>
