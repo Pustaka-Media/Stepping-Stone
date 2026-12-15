@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 22</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Perbandingan Senilai dan Berbalik Nilai" (Bidang 01 Matematika, Cabang Aritmatika, Rumpun 06. Perbandingan, Rasio &amp; Aritmatika Sosial) menguraikan 20 bab berjenjang yang mencakup Bab 1 (Hakikat Perbandingan, Laju Satuan, dan Proporsi); Bab 2 (Tabel Rasio dan Garis Bilangan Ganda); Bab 3 (Perbandingan Berantai dan Tiga Besaran); Bab 4 (Konsep dan Ciri Perbandingan Senilai); Bab 5 (Menyelesaikan Nilai Hilang pada Perbandingan Senilai); Bab 6 (Grafik Perbandingan Senilai pada Bidang Kartesius); Bab 7 (Konsep dan Ciri Perbandingan Berbalik Nilai); Bab 8 (Menyelesaikan Nilai Hilang pada Perbandingan Berbalik Nilai); Bab 9 (Grafik Perbandingan Berbalik Nilai (Kurva Hiperbola Kuadran I)); Bab 10 (Membedakan Perbandingan Senilai, Berbalik Nilai, dan Non-Proporsional); Bab 11 (Pemodelan Pekerja, Waktu, dan Beban Kerja (Person-Days)); Bab 12 (Pemodelan Kecepatan, Waktu, dan Jarak Tetap); Bab 13 (Perbandingan dalam Takaran Resep, Dosis, dan Formulasi); Bab 14 (Perbandingan pada Laju Pengisian, Pengosongan, dan Debit); Bab 15 (Perbandingan pada Roda Gigi, Katrol, dan Tuas Sederhana); Bab 16 (Variasi Gabungan dan Perbandingan Bertingkat (Compound Proportion)); Bab 17 (Taksiran, Pembulatan Kontekstual, dan Uji Kewajaran); Bab 18 (Diagnosis Kesalahan Lazim dan Miskonsepsi Proporsional); Bab 19 (Pemecahan Soal Cerita Kompleks dan Penulisan Soal Serupa); Bab 20 (Proyek Mini Data Empiris dan Evaluasi Komprehensif). Materi difokuskan pada pemodelan kovariasi positif dua atau lebih besaran melalui perbandingan senilai ($y = kx$), perbandingan berbalik nilai ($xy = k$), variasi gabungan, pemecahan masalah pekerja-waktu, kecepatan-waktu, resep, debit, mekanika sederhana, diskriminasi model non-proporsional, serta proyek pengamatan data empiris. Buku-buku lain dalam rumpun yang sama — Buku 23 ("Rasio, Skala, dan Peta"), Buku 24 ("Untung, Rugi, dan Harga Beli"), dan Buku 25 — membahas pokok bahasannya masing-masing dan tidak diambil alih di sini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Perbandingan Senilai dan Berbalik Nilai" (Bidang 01 Matematika, Cabang Aritmatika, Rumpun 06. Perbandingan, Rasio &amp; Aritmatika Sosial) menguraikan 20 bab berjenjang yang mencakup Bab 1 (Hakikat Perbandingan, Laju Satuan, dan Proporsi); Bab 2 (Tabel Rasio dan Garis Bilangan Ganda); Bab 3 (Perbandingan Berantai dan Tiga Besaran); Bab 4 (Konsep dan Ciri Perbandingan Senilai); Bab 5 (Menyelesaikan Nilai Hilang pada Perbandingan Senilai); Bab 6 (Grafik Perbandingan Senilai pada Bidang Kartesius); Bab 7 (Konsep dan Ciri Perbandingan Berbalik Nilai); Bab 8 (Menyelesaikan Nilai Hilang pada Perbandingan Berbalik Nilai); Bab 9 (Grafik Perbandingan Berbalik Nilai (Kurva Hiperbola Kuadran I)); Bab 10 (Membedakan Perbandingan Senilai, Berbalik Nilai, dan Non-Proporsional); Bab 11 (Pemodelan Pekerja, Waktu, dan Beban Kerja (Person-Days)); Bab 12 (Pemodelan Kecepatan, Waktu, dan Jarak Tetap); Bab 13 (Perbandingan dalam Takaran Resep, Dosis, dan Formulasi); Bab 14 (Perbandingan pada Laju Pengisian, Pengosongan, dan Debit); Bab 15 (Perbandingan pada Roda Gigi, Katrol, dan Tuas Sederhana); Bab 16 (Variasi Gabungan dan Perbandingan Bertingkat (Compound Proportion)); Bab 17 (Taksiran, Pembulatan Kontekstual, dan Uji Kewajaran); Bab 18 (Diagnosis Kesalahan Lazim dan Miskonsepsi Proporsional); Bab 19 (Pemecahan Soal Cerita Kompleks dan Penulisan Soal Serupa); Bab 20 (Proyek Mini Data Empiris dan Evaluasi Komprehensif). Materi difokuskan pada pemodelan kovariasi positif dua atau lebih besaran melalui perbandingan senilai ($y = kx$), perbandingan berbalik nilai ($xy = k$), variasi gabungan, pemecahan masalah pekerja-waktu, kecepatan-waktu, resep, debit, mekanika sederhana, diskriminasi model non-proporsional, serta proyek pengamatan data empiris. Buku-buku lain dalam rumpun yang sama — Buku 23 ("Rasio, Skala, dan Peta"), Buku 24 ("Untung, Rugi, dan Harga Beli"), dan Buku 25 ('Hitung Rumah Tangga dan Belanja') — membahas pokok bahasannya masing-masing dan tidak diambil alih di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Hakikat Perbandingan, Laju Satuan, dan Proporsi</h2></summary>
@@ -108,7 +108,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan penyusunan: Baris 1 menyatakan besaran $X$ (satuan $S_X$), Baris 2 menyatakan besaran $Y$ (satuan $S_Y$), kolom ke-$i$ memenuhi $x_i : y_i = x_1 : y_1$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $3\text{ bungkus}$ teh seharga Rp12.000, susun baris jumlah bungkus $(3, 6, 9, 1)$ dan baris harga dalam ribu rupiah $(12, 24, 36, 4)$. Latihan: Buatlah tabel rasio dengan minimal $4$ kolom untuk laju konsumsi $4\text{ L}$ bahan bakar per $52\text{ km}$.</p>
   <h4>Batas Cakupan</h4><p>Tabel pada subbab ini khusus untuk hubungan ekuivalen searah (senilai); tabel berbalik nilai dibahas pada Bab 7.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan konsep laju satuan dari Bab 1.E dan mendasari penskalaan tabel pada Subbab 2.B (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan konsep laju satuan dari Bab 1.E dan mendasari penskalaan tabel pada Subbab 2.B (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Menukar posisi pasangan nilai pada satu kolom sehingga korespondensi $x_i$ dengan $y_i$ menjadi terbalik.</p>
   </details>
 
@@ -122,7 +122,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kombinasi linear antar-kolom: jika $(x_1, y_1)$ dan $(x_2, y_2)$ seproporsi, maka $(x_1 + x_2, y_1 + y_2)$ juga seproporsi dengan konstanta $k$ yang sama.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $12\text{ kue}$ butuh $300\text{ g}$ tepung. Bagi $4$ untuk memperoleh $3\text{ kue} \to 75\text{ g}$, lalu kalikan $5$ menjadi $15\text{ kue} \to 375\text{ g}$. Latihan: Dari $8\text{ m}$ kain seharga Rp200.000, gunakan langkah bagi dan kali pada tabel untuk mencari harga $14\text{ m}$ kain.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada pasangan yang dapat dicapai dalam 2–3 langkah faktor rasional sederhana.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan struktur tabel dari Subbab 2.A dan menyiapkan metode faktor skala pada Bab 5.B (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan struktur tabel dari Subbab 2.A dan menyiapkan metode faktor skala pada Bab 5.B (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Menambahkan bilangan konstan yang sama ke kedua baris (misal $+3$ di atas dan $+3$ di bawah), bukan mengalikan.</p>
   </details>
 
@@ -226,7 +226,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$A = a \cdot \frac{\Delta}{|r_i - r_j|}$, $B = b \cdot \frac{\Delta}{|r_i - r_j|}$, $C = c \cdot \frac{\Delta}{|r_i - r_j|}$, dan $T = (a+b+c) \cdot u$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Rasio kelereng X, Y, Z adalah $3 : 5 : 8$. Jika selisih kelereng Z dan X adalah $35$ butir, maka $8 - 3 = 5$ bagian $= 35$, sehingga $1$ bagian $= 7$ butir; maka X $= 21$, Y $= 35$, Z $= 56$. Latihan: Jika rasio panjang tiga tali $4 : 7 : 9$ dan tali terpanjang lebih panjang $30\text{ cm}$ dari tali kedua, hitung panjang ketiga tali.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas selisih dua besaran pada rasio dua suku yang dibahas pada Bab 3 Buku 23.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan penggabungan rasio Subbab 3.B dan melengkapi metode jumlah total pada Subbab 3.C (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan penggabungan rasio Subbab 3.B dan melengkapi metode jumlah total pada Subbab 3.C (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Memakai jumlah $a + b + c$ sebagai pembagi selisih $\Delta$, padahal pembagi haruslah selisih suku rasio yang bersesuaian.</p>
   </details>
 
@@ -350,7 +350,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$u = \frac{y_1}{x_1} \implies y_2 = u \cdot x_2$. Jika yang dicari $x_2$ dari $y_2$ diketahui, maka $x_2 = \frac{y_2}{u}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin mencetak $240\text{ lembar}$ dalam $6\text{ menit}$. Dalam $1\text{ menit}$ tercetak $\frac{240}{6} = 40\text{ lembar}$, sehingga dalam $11\text{ menit}$ tercetak $40 \times 11 = 440\text{ lembar}$. Latihan: Jika $9\text{ karung}$ semen bermassa $450\text{ kg}$, berapa banyak karung yang bermassa $650\text{ kg}$?</p>
   <h4>Batas Cakupan</h4><p>Jika pembagian $y_1 / x_1$ tidak habis dan menghasilkan desimal panjang, simpan sebagai pecahan atau gunakan metode perkalian silang di Subbab 5.C.</p>
-  <h4>Keterkaitan</h4><p>Memformalkan jembatan tabel pada Bab 2.D menjadi prosedur aritmatika ringkas (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Memformalkan jembatan tabel pada Bab 2.D menjadi prosedur aritmatika ringkas (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Membagi $y_2$ dengan $u$ ketika seharusnya mengalikan, atau membalik pembilang dan penyebut saat mencari $u$.</p>
   </details>
 
@@ -390,7 +390,7 @@
   <h4>Poin bahasan</h4><ul><li>Mengubah $\frac{a}{x} = \frac{c}{d}$ menjadi persamaan linear $cx = ad$ melalui perkalian silang atau invers kedua ruas.</li><li>Alternatif membalik kedua pecahan menjadi $\frac{x}{a} = \frac{d}{c}$ ($a, c \neq 0$).</li><li>Memastikan pembagi akhir adalah koefisien $c$ dari variabel $x$, dengan syarat $c \neq 0$.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Proporsi bervariabel di penyebut adalah persamaan $\frac{a}{x} = \frac{c}{d}$ dengan $x &gt; 0$ dan $c \neq 0$.</p>
   <h4>Rumus &amp; prosedur</h4><p>$\frac{a}{x} = \frac{c}{d} \implies cx = ad \implies x = \frac{ad}{c}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $1\text{ USD} = 12{,}54\text{ peso}$ dan Josiah menukar $p$ dolar atau mencari nilai setara: pada $\frac{9}{x} = \frac{15}{40}$, kalikan silang menjadi $15x = 360$, sehingga $x = 24$. Latihan: Tentukan nilai $n$ pada $\frac{7}{n} = \frac{3{,}5}{12}$ dan periksa hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan nilai $x$ pada proporsi $\frac{9}{x} = \frac{15}{40}$. Kalikan silang menjadi $15x = 360$, sehingga $x = 24$. Latihan: Tentukan nilai $n$ pada $\frac{7}{n} = \frac{3{,}5}{12}$ dan periksa hasilnya.</p>
   <h4>Batas Cakupan</h4><p>Variabel di penyebut tidak boleh bernilai nol ($x \neq 0$).</p>
   <h4>Keterkaitan</h4><p>Merujuk langsung pada contoh variabel di penyebut dalam OpenStax Prealgebra 2e (Marecek dkk., 2020), §6.5 Solve Proportions and their Applications.</p>
   <h4>Kesalahan umum</h4><p>Langsung memindahkan $a$ menjadi $x = \frac{c}{d} \cdot a$ tanpa menyadari bahwa $x$ berada di penyebut sehingga seharusnya $x = \frac{a \cdot d}{c}$.</p>
@@ -510,7 +510,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selisih vertikal pada $x = x_0$: $\Delta y = (k_A - k_B) x_0$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Garis A ($y = 80x$) dan garis B ($y = 60x$) menggambarkan dua mobil. Pada $x = 3\text{ jam}$, garis A lebih tinggi $60\text{ km}$ daripada garis B. Latihan: Dua keran A dan B mengisi ember pada grafik yang sama; garis A melewati $(4, 24)$ dan B melewati $(5, 25)$. Keran mana lebih cepat dan berapa selisih volumenya pada menit ke-10?</p>
   <h4>Batas Cakupan</h4><p>Karena kedua garis memancar dari $(0,0)$ dengan $k_A \neq k_B$, keduanya tidak pernah berpotongan lagi untuk $x &gt; 0$.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan perbandingan dua skenario tarif dan laju pada Bab 19.D (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan perbandingan dua skenario tarif dan laju pada Bab 19.D (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan garis lebih curam berarti lebih lambat karena melihat nilai $x$ yang lebih kecil untuk $y$ tertentu secara terbalik.</p>
   </details>
 
@@ -556,7 +556,7 @@
   <h4>Poin bahasan</h4><ul><li>Menghitung $k = x_1 \cdot y_1$ beserta satuan gabungannya (misalnya $\text{orang-hari}$, $\text{km}$, atau $\text{cm}^2$).</li><li>Prosedur empat langkah menulis persamaan variasi terbalik.</li><li>Mengapa $k$ tetap invariant ketika $x$ dan $y$ berubah berlawanan.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Konstanta hasil kali $k = x \cdot y$ menyatakan total kapasitas, total beban kerja, jarak total, atau luas total yang dipertahankan konstan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) Tulis $y = \frac{k}{x}$; (2) Substitusi $(x_1, y_1)$; (3) Hitung $k = x_1 y_1$; (4) Tulis persamaan $y = \frac{k}{x}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $y$ berbanding terbalik dengan $x$ dan $y = 20$ ketika $x = 8$, maka $k = 8 \cdot 20 = 160$, sehingga $y = \frac{160}{x}$. Latihan: Konsumsi bahan bakar $f$ berbanding terbalik dengan bobot kendaraan yang tidak relevan—ganti dengan frekuensi nada dawai $f$ berbanding terbalik dengan panjang dawai $L$; jika $f = 440\text{ Hz}$ saat $L = 60\text{ cm}$, tentukan persamaan $f$ dalam $L$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $y$ berbanding terbalik dengan $x$ dan $y = 20$ ketika $x = 8$, maka $k = 8 \cdot 20 = 160$, sehingga $y = \frac{160}{x}$. Latihan: Frekuensi nada dawai $f$ berbanding terbalik dengan panjang dawai $L$. Jika $f = 440\text{ Hz}$ saat $L = 60\text{ cm}$, tentukan persamaan $f$ dalam $L$ dan hitung frekuensi saat $L = 40\text{ cm}$.</p>
   <h4>Batas Cakupan</h4><p>Konstanta $k$ berlaku hanya selama kondisi total sistem (misalnya jarak rute atau volume pekerjaan) tidak berubah.</p>
   <h4>Keterkaitan</h4><p>Mengikuti prosedur variasi terbalik pada OpenStax Elementary Algebra 2e (Marecek, 2020), §8.9 Use Direct and Inverse Variation dan mendasari Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menghitung $k = y_1 / x_1$ karena terbiasa dengan perbandingan senilai, padahal untuk berbalik nilai $k = x_1 \cdot y_1$.</p>
@@ -614,7 +614,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$p_1 \ell_1 = p_2 \ell_2 = L$; keliling $K = 2(p + L/p)$ tidak konstan dan minimum saat persegi ($p = \sqrt{L}$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Petak kebun seluas $60\text{ m}^2$ bila dibuat selebar $5\text{ m}$ panjangnya $12\text{ m}$; jika lebarnya dipersempit menjadi $3\text{ m}$, panjangnya menjadi $20\text{ m}$. Latihan: Daftarlah semua pasangan bilangan bulat $(p, \ell)$ untuk luas $48\text{ cm}^2$ dan tunjukkan bahwa kelilingnya berubah-ubah.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas optimasi keliling menggunakan turunan kalkulus.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri sederhana dengan interpretasi luas di bawah kurva hiperbola pada Bab 9.C (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri sederhana dengan interpretasi luas di bawah kurva hiperbola pada Bab 9.C (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Mengira jika panjang ditambah $2\text{ cm}$ maka lebar harus dikurangi $2\text{ cm}$ agar luas tetap sama.</p>
   </details>
 
@@ -752,7 +752,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Titik-titik pada kurva yang sama memenuhi $L_1 = x_1 y_1 = L_2 = x_2 y_2 = k$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada suatu kurva di kuadran I terbaca titik $(4, 15)$ dan $(10, 6)$. Karena luas kedua persegi panjang koordinatnya sama ($4 \times 15 = 60$ dan $10 \times 6 = 60$), kurva tersebut memenuhi $y = 60/x$. Latihan: Grafik melewati titik $(5, 16)$ dan $(8, 12)$; buktikan melalui luas persegi panjang koordinat bahwa kurva ini bukan hiperbola $xy = k$.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk luas persegi panjang koordinat masing-masing titik, bukan luas integral di bawah kurva.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri Bab 7.F dengan verifikasi grafik berbalik nilai pada Bab 10.A (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri Bab 7.F dengan verifikasi grafik berbalik nilai pada Bab 10.A (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Mengira jarak titik ke titik asal $\sqrt{x^2 + y^2}$ yang konstan (lingkaran) sama dengan $xy = k$.</p>
   </details>
 
@@ -1062,7 +1062,7 @@
   <h4>Poin bahasan</h4><ul><li>Memeriksa apakah kecepatan bertambah menghasilkan waktu lebih singkat.</li><li>Membandingkan hasil hitung dengan batas wajar moda (pejalan kaki $\approx 4\text{–}6\text{ km/jam}$, sepeda $\approx 15\text{–}25\text{ km/jam}$, mobil jalan raya $\approx 40\text{–}100\text{ km/jam}$).</li><li>Mendeteksi kesalahan konversi menit ke jam lewat uji taksiran.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Uji kewajaran kinematik mengecek kompatibilitas hasil numerik terhadap arah relasi ($v \uparrow \implies t \downarrow$) dan orde besaran fisik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika $v_2 &gt; v_1$ pada jarak sama, wajib berlaku $0 &lt; t_2 &lt; t_1$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika hasil hitungan kecepatan bersepeda menghasilkan $480\text{ km/jam}$, cek kembali apakah lupa membagi menit dengan $60$ atau salah menempatkan pengali. Latihan: Seorang siswa menghitung waktu jalan kaki sejauh $6\text{ km}$ pada laju $4\text{ km/jam}$ dan memperoleh $40\text{ menit}$; jelaskan mengapa itu tidak masuk akal dan perbaiki hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Seorang pesepeda menempuh jarak $24\text{ km}$ dalam $30\text{ menit}$ ($0{,}5\text{ jam}$). Jika siswa lupa mengonversi menit ke jam dan mengalikan $24 \times 20 = 480\text{ km/jam}$, hasil itu langsung tertangkap tidak wajar karena kecepatan sepeda normal $15\text{–}25\text{ km/jam}$, sedangkan hitungan benar adalah $\frac{24}{0{,}5} = 48\text{ km/jam}$. Latihan: Seorang siswa menghitung waktu jalan kaki sejauh $6\text{ km}$ pada laju $4\text{ km/jam}$ dan memperoleh $40\text{ menit}$; jelaskan mengapa itu tidak masuk akal dan perbaiki hasilnya ($1{,}5\text{ jam} = 90\text{ menit}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika hambatan udara atau tanjakan.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12 dengan kebiasaan verifikasi yang konsisten dengan Bab 5.G dan Bab 17 (OpenStax Prealgebra 2e (Marecek dkk., 2020), §6.5 Solve Proportions and their Applications).</p>
   <h4>Kesalahan umum</h4><p>Menerima angka mentah seperti $0{,}04\text{ jam}$ atau $240\text{ km/jam}$ untuk sepeda tanpa memeriksa satuannya.</p>
@@ -1084,7 +1084,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$b_{i, \text{baru}} = b_{i, \text{asal}} \cdot \frac{P_2}{P_1}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Resep $8\text{ porsi}$ memakai $320\text{ g}$ tepung, $2\frac{1}{2}\text{ sdm}$ gula, dan $400\text{ mL}$ susu. Untuk $12\text{ porsi}$, $c = \frac{12}{8} = 1{,}5$, sehingga menjadi $480\text{ g}$ tepung, $3{,}75\text{ sdm}$ ($3\frac{3}{4}\text{ sdm}$) gula, dan $600\text{ mL}$ susu. Latihan: Skalakan resep $6\text{ loyang}$ yang butuh $450\text{ g}$ mentega dan $9\text{ butir}$ telur menjadi $10\text{ loyang}$.</p>
   <h4>Batas Cakupan</h4><p>Waktu pemanggangan dan suhu oven tidak ikut dikali $c$ (bersifat non-proporsional).</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan metode faktor skala Bab 5.B dalam konteks kuliner (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan metode faktor skala Bab 5.B dalam konteks kuliner (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Menambah porsi dengan menambahkan jumlah tetap (misalnya $+4\text{ porsi} \implies +4\text{ gram}$ untuk setiap bahan) alih-alih mengalikan $c$.</p>
   </details>
 
@@ -1216,7 +1216,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk $n$ keran pengisi paralel tanpa kebocoran: $0 &lt; t_{\text{gab}} &lt; \min(t_1, t_2, \dots, t_n)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika tangki sudah penuh dan pipa keluar ($t_{\text{kuras}} = 5\text{ jam}$) terbuka bersama keran masuk ($t_{\text{isi}} = 8\text{ jam}$), laju pengosongan neto adalah $\frac{1}{5} - \frac{1}{8} = \frac{3}{40}$ per jam, sehingga tangki kosong dalam $\frac{40}{3} = 13\frac{1}{3}\text{ jam}$. Latihan: Periksa apakah jawaban $t_{\text{gab}} = 14\text{ menit}$ untuk dua keran ($12\text{ menit}$ dan $18\text{ menit}$) mungkin benar.</p>
   <h4>Batas Cakupan</h4><p>Model mengabaikan variasi tekanan akibat ketinggian air (hukum Torricelli dibahas di Fisika).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 14 dengan uji kewajaran spesifik fluida menuju Bab 17 (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14 dengan uji kewajaran spesifik fluida menuju Bab 17 (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Menerima jawaban waktu gabungan lebih lama daripada keran tercepat ketika semua keran sedang mengisi bersama.</p>
   </details>
 
@@ -1278,7 +1278,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$m_1 d_1 = m_2 d_2 \implies d_2 = \frac{m_1 d_1}{m_2}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada jungkat-jungkit, anak bermassa $36\text{ kg}$ duduk sejauh $1{,}5\text{ m}$ dari titik tumpu. Agar seimbang, anak bermassa $27\text{ kg}$ harus duduk sejauh $\frac{36 \times 1{,}5}{27} = 2\text{ m}$ di sisi berlawanan. Latihan: Batu bermassa $80\text{ kg}$ diletakkan $0{,}4\text{ m}$ dari titik tumpu linggis; berapa gaya massa minimum di ujung lengan sepanjang $1{,}6\text{ m}$ untuk mengimbanginya?</p>
   <h4>Batas Cakupan</h4><p>Massa batang tuas diabaikan (batang ideal tak bermassa) dan arah gaya tegak lurus batang.</p>
-  <h4>Keterkaitan</h4><p>Merupakan aplikasi klasik keseimbangan berbalik nilai dalam ajaran aritmatika dan pre-aljabar (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Merupakan aplikasi klasik keseimbangan berbalik nilai dalam ajaran aritmatika dan pre-aljabar (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Mengukur $d_2$ dari ujung papan atau posisi anak pertama, bukan dari titik tumpu.</p>
   </details>
 
@@ -1290,7 +1290,7 @@
   <h4>Poin bahasan</h4><ul><li>Mengapa $N_1 \omega_1 = N_2 \omega_2$ berlaku eksak untuk gigi kaku, sedangkan $D_1 \omega_1 = D_2 \omega_2$ mengabaikan selip sabuk.</li><li>Peran massa batang pada tuas nyata dan arah beban.</li><li>Batasan cakupan antara Matematika Aritmatika (buku ini) dan Fisika Mekanika (Bidang 03).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Idealisasi model adalah penyederhanaan kondisi fisik (tanpa selip, tanpa gesekan, batang tak bermassa) agar relasi aritmatika $xy = k$ berlaku.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dalam model ideal: efisiensi transmisi $= 100\%$ dan $\omega_2 = \omega_{2,\text{ideal}}$. Pada sabuk nyata dengan selip $s$: $\omega_{2,\text{nyata}} &lt; \omega_{2,\text{ideal}}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada konveyor pabrik dengan selip sabuk ringan, putaran puli pengikut sedikit lebih rendah daripada hitungan $D_1 \omega_1 / D_2$. Sebaliknya roda gigi bergerigi saling mengunci sehingga rasio putarannya tetap eksak $\frac{N_1}{N_2}$. Latihan: Identifikasi tiga asumsi ideal yang dipakai ketika menghitung keseimbangan papan jungkat-jungkit dengan $m_1 d_1 = m_2 d_2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor berdiameter puli $12\text{ cm}$ berputar $1.200\text{ rpm}$ menggerakkan puli $30\text{ cm}$ sehingga putaran ideal $\omega_{2,\text{ideal}} = \frac{12 \times 1.200}{30} = 480\text{ rpm}$; bila terjadi selip sabuk $5\%$, putaran nyata turun menjadi $480 \times 0{,}95 = 456\text{ rpm}$. Sebaliknya roda gigi bergerigi saling mengunci sehingga rasio putarannya tetap eksak $\frac{N_1}{N_2}$. Latihan: Identifikasi tiga asumsi ideal yang dipakai ketika menghitung keseimbangan papan jungkat-jungkit dengan $m_1 d_1 = m_2 d_2$.</p>
   <h4>Batas Cakupan</h4><p>Analisis vektor momen gaya $\vec{\tau} = \vec{r} \times \vec{F}$ dan rugi daya gesek dibahas pada Bidang Fisika dan Teknik Mesin.</p>
   <h4>Keterkaitan</h4><p>Menjaga kepatuhan batas disiplin agar tetap berada di ranah aritmatika proporsional (De Bock, Van Dooren, Janssens, &amp; Verschaffel (2007), The Illusion of Linearity (Springer)).</p>
   <h4>Kesalahan umum</h4><p>Menganggap hitungan model ideal $D_1 \omega_1 = D_2 \omega_2$ menjamin kecepatan nyata tanpa memeriksa kemungkinan selip sabuk.</p>
@@ -1368,7 +1368,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$u = \frac{W_1}{n_1 \cdot t_1} \implies W_2 = u \cdot n_2 \cdot t_2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: $4\text{ tukang}$ dalam $3\text{ hari}$ memasang $72\text{ m}^2$ keramik. Maka $1\text{ tukang}$ dalam $3\text{ hari}$ memasang $18\text{ m}^2$, dan $1\text{ tukang}$ dalam $1\text{ hari}$ memasang $6\text{ m}^2$. Untuk $5\text{ tukang}$ selama $4\text{ hari}$: $6 \times 5 \times 4 = 120\text{ m}^2$. Latihan: Jika $3\text{ pompa}$ dalam $5\text{ jam}$ memindahkan $90\text{ m}^3$ air, berapa $\text{m}^3$ dipindahkan $7\text{ pompa}$ dalam $2\text{ jam}$?</p>
   <h4>Batas Cakupan</h4><p>Jika pembagian awal tidak menghasilkan bilangan bulat, simpan $u$ dalam bentuk pecahan.</p>
-  <h4>Keterkaitan</h4><p>Memperluas metode nilai satuan Bab 5.A ke masalah multi-variabel (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Memperluas metode nilai satuan Bab 5.A ke masalah multi-variabel (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Membagi $W_1$ hanya dengan satu variabel lalu langsung mengalikan dua variabel target.</p>
   </details>
 
@@ -1380,7 +1380,7 @@
   <h4>Poin bahasan</h4><ul><li>Menulis satuan eksplisit di setiap suku perkalian dan pembagian.</li><li>Memastikan satuan yang tidak diinginkan saling mencoret sehingga tersisa tepat satuan target.</li><li>Mendeteksi rumus terbalik ketika satuan hasil menjadi terbalik (misal $\text{hari}^{-1}$).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Pemeriksaan dimensi adalah verifikasi aljabar bahwa satuan ruas kiri dan ruas kanan persamaan identik setelah penyederhanaan faktor satuan.</p>
   <h4>Rumus &amp; prosedur</h4><p>$[\text{hasil}] = \left[\frac{\text{hasil}}{\text{orang} \cdot \text{jam}}\right] \cdot [\text{orang}] \cdot [\text{jam}]$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Ingin mencari jumlah hari ($h_2$): susun $h_2 = \frac{W_2}{k \cdot n_2 \cdot j_2} = \frac{\text{unit}}{(\frac{\text{unit}}{\text{orang}\cdot\text{hari}\cdot\text{jam}}) \cdot \text{orang} \cdot \frac{\text{jam}}{\text{hari}}}$ tidak konsisten jika $k$ per orang-jam; seharusnya $h_2 = \frac{W_2}{(\frac{\text{unit}}{\text{orang}\cdot\text{jam}}) \cdot \text{orang} \cdot (\frac{\text{jam}}{\text{hari}})}$ yang menyisakan satuan $\text{hari}$. Latihan: Lakukan pencoretan satuan pada rumus variasi campuran truk-ton-hari dari Subbab 16.B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ingin mencari jumlah hari ($h_2$) untuk memproduksi $W_2 = 300\text{ unit}$ dengan $n_2 = 10\text{ orang}$, $j_2 = 5\text{ jam/hari}$, dan laju $k = 0{,}5\text{ unit/(orang}\cdot\text{jam)}$. Bila keliru menaruh $j_2$ di pembilang ($\frac{W_2 \cdot j_2}{k \cdot n_2}$), satuan menjadi $\frac{\text{unit} \cdot (\text{jam}/\text{hari})}{(\frac{\text{unit}}{\text{orang}\cdot\text{jam}}) \cdot \text{orang}} = \frac{\text{jam}^2}{\text{hari}}$ yang salah; susunan benar $h_2 = \frac{W_2}{k \cdot n_2 \cdot j_2} = \frac{300\text{ unit}}{0{,}5\frac{\text{unit}}{\text{orang}\cdot\text{jam}} \cdot 10\text{ orang} \cdot 5\frac{\text{jam}}{\text{hari}}} = 12\text{ hari}$ menyisakan tepat satuan $\text{hari}$. Latihan: Lakukan pencoretan satuan pada rumus variasi campuran truk-ton-hari dari Subbab 16.B.</p>
   <h4>Batas Cakupan</h4><p>Analisis dimensi memverifikasi posisi variabel namun tidak menangkap kesalahan faktor pengali angka tak bersatuan.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16 dengan teknik verifikasi fisik-matematis berstandar tinggi (OpenStax Prealgebra 2e (Marecek dkk., 2020), §6.5 Solve Proportions and their Applications).</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan satuan saat menyusun rumus bertingkat sehingga suku senilai dan berbalik nilai tertukar tanpa disadari.</p>
@@ -1402,7 +1402,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Taksiran $y_2 \approx y_1 \cdot \tilde{c}$ di mana $\tilde{c} \approx \frac{x_2}{x_1}$ adalah rasio patokan mudah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Harga $7{,}8\text{ kg}$ buah jika $2{,}5\text{ kg}$ berharga Rp62.000. Karena $7{,}8 / 2{,}5$ sedikit lebih dari $3$ ($7{,}5 / 2{,}5 = 3$), taksirannya sedikit di atas $3 \times 62.000 = \text{Rp}186.000$ (nilai eksak Rp193.440). Latihan: Taksir secara mental waktu tempuh pada $58\text{ km/jam}$ jika pada $42\text{ km/jam}$ memakan waktu $2\text{ jam } 50\text{ menit}$.</p>
   <h4>Batas Cakupan</h4><p>Taksiran tidak dipakai sebagai jawaban akhir apabila soal meminta nilai eksak hingga satuan atau desimal tertentu.</p>
-  <h4>Keterkaitan</h4><p>Mengembangkan teknik estimasi dari Bab 5.G berdasarkan prinsip sense-making Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning.</p>
+  <h4>Keterkaitan</h4><p>Mengembangkan teknik estimasi dari Bab 5.G berdasarkan prinsip sense-making Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning).</p>
   <h4>Kesalahan umum</h4><p>Membulatkan pembilang ke atas dan penyebut ke bawah secara ekstrem sehingga galat taksiran menjadi terlalu besar.</p>
   </details>
 
@@ -1415,8 +1415,8 @@
   <h4>Definisi &amp; notasi</h4><p>Pengapitan interval (*bracketing*) adalah penentuan batas bawah $L$ dan batas atas $U$ yang terjamin mengurung solusi sejati $L &lt; y_2 &lt; U$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Senilai: $L = m y_1, U = (m+1)y_1$; Berbalik nilai: $L = \frac{y_1}{m+1}, U = \frac{y_1}{m}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $12\text{ pekerja}$ butuh $18\text{ hari}$, berapa hari untuk $28\text{ pekerja}$? Karena $2 &lt; \frac{28}{12} &lt; 3$, waktu pasti berada di antara $\frac{18}{3} = 6\text{ hari}$ dan $\frac{18}{2} = 9\text{ hari}$ (eksak $7{,}71\text{ hari}$). Latihan: Tentukan interval $[L, U]$ untuk $19\text{ liter}$ cat jika $5\text{ liter}$ menutup $42\text{ m}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk perbandingan murni senilai atau berbalik nilai bervariabel positif.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat akurasi pengawasan jawaban terhadap jebakan di Bab 18 (Susan J. Lamon (2025), Teaching Fractions and Ratios for Understanding (Ed. ke-5), Bab 1 &amp; 4).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk perbandingan murni senilai atau berbalik nilai bervariabel positif; memperluas pengapitan senilai dasar pada Bab 5.G menjadi perbandingan silang senilai versus berbalik nilai.</p>
+  <h4>Keterkaitan</h4><p>Memperluas fondasi pengapitan Bab 5.G ke perbandingan berbalik nilai serta memperkuat pengawasan jawaban terhadap jebakan di Bab 18 (Susan J. Lamon (2025), Teaching Fractions and Ratios for Understanding (Ed. ke-5), Bab 1 &amp; 4).</p>
   <h4>Kesalahan umum</h4><p>Membalik urutan batas bawah dan batas atas saat mengaplikasikan pengapitan pada perbandingan berbalik nilai.</p>
   </details>
 
@@ -1429,8 +1429,8 @@
   <h4>Definisi &amp; notasi</h4><p>Pembulatan ke atas (*ceiling*) $\lceil z \rceil$ memilih bilangan bulat terkecil $\ge z$ guna menjamin kapasitas $\ge$ kebutuhan.</p>
   <h4>Rumus &amp; prosedur</h4><p>$n_{\text{pakai}} = \lceil n_{\text{hitung}} \rceil$; sisa kapasitas $= n_{\text{pakai}} \cdot \text{kapasitas} - \text{kebutuhan}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu kotak keramik menutup $1{,}44\text{ m}^2$. Untuk lantai $25\text{ m}^2$, dibutuhkan $\frac{25}{1{,}44} \approx 17{,}36$ kotak. Karena tidak bisa membeli pecahan kotak dan $17$ kotak hanya menutup $24{,}48\text{ m}^2$, wajib membeli $18$ kotak. Latihan: Jika $18\text{ pekerja}$ selesai dalam $10\text{ hari}$, berapa pekerja minimum yang harus disewa agar selesai tidak lebih dari $7\text{ hari}$?</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan satuan kemasan atau tenaga tidak dapat dipecah.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan aplikasi pekerja diskret dari Bab 8.E ke cakupan luas (OpenStax Prealgebra 2e (Marecek dkk., 2020), §6.5 Solve Proportions and their Applications).</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan satuan kemasan atau tenaga tidak dapat dipecah; berfokus pada perbandingan pembulatan ceiling (17.C) versus floor beserta sisa kapasitas (17.D).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan fondasi pekerja diskret dari Bab 8.E untuk membandingkan pembulatan ceiling dan floor bersama perhitungan sisa kapasitas (OpenStax Prealgebra 2e (Marecek dkk., 2020), §6.5 Solve Proportions and their Applications).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan aturan pembulatan terdekat ($17{,}36 \to 17$) yang menyebabkan proyek atau lantai kurang bahan.</p>
   </details>
 
@@ -1442,7 +1442,7 @@
   <h4>Poin bahasan</h4><ul><li>Konteks batas stok/anggaran: jumlah kue yang bisa dibuat dari stok bahan, jumlah peserta maksimum untuk persediaan ransum, jumlah barang yang dapat dibeli dengan uang tunai.</li><li>Mengapa $12{,}8$ kue dari stok tepung hanya menghasilkan $12$ kue utuh.</li><li>Menghitung sisa bahan atau sisa anggaran.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Pembulatan ke bawah (*floor*) $\lfloor z \rfloor$ memilih bilangan bulat terbesar $\le z$ guna menjamin pemakaian $\le$ ketersediaan.</p>
   <h4>Rumus &amp; prosedur</h4><p>$n_{\text{maks}} = \lfloor n_{\text{hitung}} \rfloor$; sisa stok $= \text{stok} - n_{\text{maks}} \cdot \text{kebutuhan per unit}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pita sepanjang $15\text{ m}$ dipotong menjadi potongan masing-masing $1{,}2\text{ m}$ atau $1{,}4\text{ m}$: $\frac{15}{1{,}4} \approx 10{,}71$. Hanya diperoleh $10$ potongan utuh ($14\text{ m}$) dengan sisa $1\text{ m}$ (tidak cukup untuk potongan ke-11). Latihan: Persediaan makanan cukup untuk $20\text{ orang}$ selama $14\text{ hari}$; berapa orang maksimum yang dapat ditampung jika perkemahan berlangsung $18\text{ hari}$?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pita sepanjang $15\text{ m}$ dipotong menjadi potongan masing-masing $1{,}4\text{ m}$: $\frac{15}{1{,}4} \approx 10{,}71$. Hanya diperoleh $10$ potongan utuh ($14\text{ m}$) dengan sisa $1\text{ m}$ (tidak cukup untuk potongan ke-11). Latihan: Persediaan makanan cukup untuk $20\text{ orang}$ selama $14\text{ hari}$; berapa orang maksimum yang dapat ditampung jika perkemahan berlangsung $18\text{ hari}$?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengizinkan utang bahan atau penambahan stok di tengah hitungan.</p>
   <h4>Keterkaitan</h4><p>Menjadi pasangan pelengkap dari Subbab 17.C dan berkaitan langsung dengan Bab 13.C (Kemendikbudristek (Susanto dkk., 2022), Matematika untuk SMP/MTs Kelas VII, Bab Rasio).</p>
   <h4>Kesalahan umum</h4><p>Membulatkan $10{,}71$ menjadi $11$ sehingga melampaui panjang pita atau daya tampung persediaan yang ada.</p>
@@ -1478,7 +1478,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Keliru: $y_2 = y_1 + (x_2 - x_1)$. Benar (senilai): $y_2 = y_1 \cdot \frac{x_2}{x_1}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Foto berukuran $4\text{ cm} \times 6\text{ cm}$ diperbesar sehingga lebarnya menjadi $10\text{ cm}$. Jawaban keliru: $6 + (10 - 4) = 12\text{ cm}$ (rasio berubah dari $2:3$ menjadi $5:6$, gambar gepeng!). Jawaban benar: $6 \times \frac{10}{4} = 15\text{ cm}$. Latihan: Perbaiki kesalahan aditif pada soal perbandingan campuran cat $3 : 5$ ketika kaleng pertama ditambah menjadi $9\text{ L}$.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada miskonsepsi di dalam soal proporsional sejati; kasus aditif sejati sudah dibahas di Bab 10.D.</p>
-  <h4>Keterkaitan</h4><p>Merujuk pada riset penalaran aditif vs multiplikatif oleh Susan J. Lamon (2025), Teaching Fractions and Ratios for Understanding (Ed. ke-5), Bab 1 &amp; 4 dan Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning.</p>
+  <h4>Keterkaitan</h4><p>Merujuk pada riset penalaran aditif vs multiplikatif oleh Susan J. Lamon (2025), Teaching Fractions and Ratios for Understanding (Ed. ke-5), Bab 1 &amp; 4 dan Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning).</p>
   <h4>Kesalahan umum</h4><p>Tetap memakai selisih tetap saat angka $x_2$ bukan kelipatan bulat dari $x_1$ (misalnya dari $4$ ke $10$).</p>
   </details>
 
@@ -1582,7 +1582,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Konsistensi tri-representasi: setiap baris $(x_i, y_i)$ tabel wajib memenuhi persamaan $y_i = f(x_i)$ dan terplot pada kurva.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kasus menyewa minibus berbiaya tetap Rp1.200.000 yang dibagi rata oleh $n$ peserta ($b = \frac{1.200.000}{n}$): buat tabel $n \in \{10, 12, 15, 20, 24\}$, tuliskan $b = 1.200.000/n$, dan sketsakan kurva hiperbola menurunnya. Latihan: Sajikan masalah pengisian bahan bakar senilai Rp10.000/liter dalam tabel, persamaan, dan grafik.</p>
   <h4>Batas Cakupan</h4><p>Sketsa grafik cukup memakai skala terbaca rapi tanpa memerlukan perangkat lunak khusus.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan materi Bab 2, 4, 6, 7, dan 9 berdasarkan prinsip representasi ganda Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan materi Bab 2, 4, 6, 7, dan 9 berdasarkan prinsip representasi ganda Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning).</p>
   <h4>Kesalahan umum</h4><p>Menulis persamaan $y = kx$ pada soal sementara grafik yang digambar melengkung seperti $y = k/x$.</p>
   </details>
 
@@ -1624,7 +1624,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Syarat soal sah: (1) invarian $k$ valid secara fisik; (2) semua satuan dinyatakan jelas; (3) solusi unik dan terverifikasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dari template $x_1 = 8, y_1 = 15, x_2 = 12$, penulis dapat merancang soal berbalik nilai sahih: &#x27;8 pompa menguras kolam dalam 15 jam; berapa jam untuk 12 pompa?&#x27; ($t = 10\text{ jam}$). Latihan: Rancanglah masing-masing satu soal cerita orisinal untuk perbandingan senilai, berbalik nilai, dan variasi campuran lengkap dengan kunci langkah penyelesaiannya.</p>
   <h4>Batas Cakupan</h4><p>Soal cerita yang dirancang tetap berada dalam ruang lingkup aritmatika proporsional dan variasi gabungan dasar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi siklus pemahaman dari memecahkan ke mencipta soal sesuai pendekatan konstruktivis Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi siklus pemahaman dari memecahkan ke mencipta soal sesuai pendekatan konstruktivis Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning).</p>
   <h4>Kesalahan umum</h4><p>Membuat soal berbalik nilai dengan konteks yang tidak dapat dibagi paralel atau memilih angka yang menghasilkan pekerja pecahan tanpa maksud menguji pembulatan.</p>
   </details>
 
@@ -1686,7 +1686,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Persentase simpangan relatif sederhana: $\delta_i = \frac{|y_{\text{ukur}} - \hat{y}_i|}{\hat{y}_i} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $10$ lembar kertas ($y_{\text{ukur}} = 49\text{ g}$, $\hat{y} = 50\text{ g}$), simpangannya $\frac{1}{50} \times 100\% = 2\%$, yang masih berada dalam batas toleransi pembulatan timbangan $1\text{ g}$. Latihan: Tulis satu paragraf kesimpulan yang menjelaskan mengapa stopwatch manual sering memberi simpangan lebih besar pada jarak tempuh sangat pendek.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas uji hipotesis statistik formal ($R^2$, nilai-$p$).</p>
-  <h4>Keterkaitan</h4><p>Menguatkan literasi pemodelan matematika sesuai kerangka De Bock, Van Dooren, Janssens, &amp; Verschaffel (2007), The Illusion of Linearity (Springer).</p>
+  <h4>Keterkaitan</h4><p>Menguatkan literasi pemodelan matematika dan refleksi kewajaran data nyata sesuai Kemendikbudristek (Susanto dkk., 2022), Matematika untuk SMP/MTs Kelas VII, Bab Rasio dan Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning).</p>
   <h4>Kesalahan umum</h4><p>Mengubah angka data pengukuran agar cocok sempurna dengan garis lurus (memanipulasi data).</p>
   </details>
 
@@ -1698,7 +1698,7 @@
   <h4>Poin bahasan</h4><ul><li>Soal tipe 1: proporsi senilai dengan pecahan dan konversi satuan.</li><li>Soal tipe 2: pekerja–waktu dengan jeda proyek dan pembulatan pekerja tambahan.</li><li>Soal tipe 3: kecepatan rata-rata harmonik pergi-pulang dan debit pengisian-pengurasan.</li><li>Soal tipe 4: variasi campuran 4 variabel dan jebakan ilusi linearitas.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Evaluasi komprehensif adalah pengujian penguasaan lintas topik tanpa petunjuk kategori rumus di awal soal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Wajib melewati langkah saring Bab 10.G dan audit 5 titik Bab 18.F pada setiap butir soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh paket evaluasi: (1) Resep $12$ kue butuh $2{,}5$ cangkir tepung, berapa cangkir untuk $30$ kue? ($6{,}25$ cangkir); (2) $15$ pekerja berhenti di tengah proyek; (3) Keran A $4$ jam dan pembuangan $6$ jam; (4) Luas persegi jika sisi jadi $3\times$ lipat ($9\times$, non-linear). Latihan: Selesaikan 8 butir soal campuran berbatas waktu dengan menuliskan jenis variasi masing-masing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh paket evaluasi: (1) Resep $12$ kue butuh $2{,}5$ cangkir tepung, berapa cangkir untuk $30$ kue? ($6{,}25$ cangkir); (2) Proyek $15$ pekerja dijadwalkan $20$ hari, bekerja $8$ hari lalu libur $2$ hari, sehingga butuh $\frac{15 \times 12}{10} - 15 = 3$ pekerja tambahan; (3) Keran A mengisi penuh dalam $4$ jam dan saluran pembuangan mengosongkan dalam $6$ jam dibuka serentak, sehingga penuh dalam $\frac{1}{1/4 - 1/6} = 12$ jam; (4) Luas persegi jika sisi jadi $3\times$ lipat ($9\times$, non-linear). Latihan: Selesaikan 8 butir soal campuran berbatas waktu dengan menuliskan jenis variasi masing-masing.</p>
   <h4>Batas Cakupan</h4><p>Seluruh soal tetap dibatasi pada ruang lingkup aritmatika buku ini tanpa memasuki materi Skala Peta (Buku 23) dan Untung-Rugi (Buku 24).</p>
   <h4>Keterkaitan</h4><p>Menguji seluruh kompetensi inti dari Bab 1 hingga Bab 19 dengan standar OpenStax Prealgebra 2e (Marecek dkk., 2020), §6.5 Solve Proportions and their Applications dan OpenStax Elementary Algebra 2e (Marecek, 2020), §8.9 Use Direct and Inverse Variation.</p>
   <h4>Kesalahan umum</h4><p>Mengerjakan soal berurutan dengan mengasumsikan semua soal memakai rumus yang sama.</p>
@@ -1712,9 +1712,9 @@
   <h4>Poin bahasan</h4><ul><li>Kapan memakai tabel rasio / nilai satuan vs perkalian silang vs hasil kali tetap $xy = k$.</li><li>Ringkasan peta perbedaan antara Buku 22 (Senilai &amp; Berbalik Nilai), Buku 23 (Rasio, Skala, dan Peta), dan Buku 24 (Untung, Rugi, dan Harga Beli).</li><li>Kebiasaan jangka panjang: selalu memeriksa makna konstanta $k$ dan kewajaran jawaban.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Refleksi strategis adalah evaluasi kesesuaian antara karakteristik numerik soal dan metode penyelesaian yang dipilih.</p>
   <h4>Rumus &amp; prosedur</h4><p>Matriks pilih cepat: faktor bulat $\to$ faktor skala; desimal rumit $\to$ perkalian silang/hasil kali tetap; multi-variabel $\to$ faktor bertahap atau dimensi satuan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $6 \to 18$ ($c=3$), faktor skala langsung jauh lebih cepat daripada menghitung nilai $1$ unit; namun untuk $7 \to 11$ dengan angka besar, perkalian silang atau hasil kali tetap $x_1 y_1 / x_2$ lebih ringkas. Latihan: Tinjau kembali dua soal dari Bab 5 dan Bab 8, lalu selesaikan masing-masing dengan dua metode berbeda untuk membandingkan langkahnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $6$ kotak pensil berharga $\text{Rp}42.000$ dan ditanya harga $18$ kotak ($c = \frac{18}{6} = 3$), faktor skala langsung memberi $3 \times \text{Rp}42.000 = \text{Rp}126.000$ jauh lebih cepat daripada menghitung harga $1$ kotak; namun untuk $7$ pekerja menyelesaikan tugas dalam $22$ hari lalu ditanya waktu bagi $11$ pekerja, hasil kali tetap $t_2 = \frac{7 \times 22}{11} = 14$ hari lebih ringkas daripada mencari laju per pekerja. Latihan: Tinjau kembali dua soal dari Bab 5 dan Bab 8, lalu selesaikan masing-masing dengan dua metode berbeda untuk membandingkan langkahnya.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas materi lanjutan persamaan garis, fungsi rasional aljabar, atau skala peta.</p>
-  <h4>Keterkaitan</h4><p>Menutup Buku 22 secara utuh dan menyerahkan estafet ke Buku 23 (Rasio, Skala, dan Peta) serta Buku 24 (Untung, Rugi, dan Harga Beli) (Van de Walle dkk. (2014), Elementary and Middle School Mathematics, Bab Proportional Reasoning).</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 22 secara utuh dan menyerahkan estafet ke Buku 23 (Rasio, Skala, dan Peta) serta Buku 24 (Untung, Rugi, dan Harga Beli) (Van de Walle dkk. (2014), Elementary and Middle School Mathematics (Ed. ke-8, Bab 18: Proportional Reasoning)).</p>
   <h4>Kesalahan umum</h4><p>Hanya mengandalkan satu metode tunggal secara kaku untuk semua bentuk angka dan konteks soal.</p>
   </details>
 
@@ -1728,6 +1728,6 @@
   <li>Marecek, L. (2020). <em>Elementary Algebra 2e</em> (§8.9 Use Direct and Inverse Variation). OpenStax. https://openstax.org/books/elementary-algebra-2e/pages/8-9-use-direct-and-inverse-variation</li>
   <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em> (§6.5 Solve Proportions and their Applications). OpenStax. https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications</li>
   <li>Susanto, D., Sihombing, S., Radjawane, M. M., dkk. (2022). <em>Matematika untuk SMP/MTs Kelas VII</em>. Jakarta: Kemendikbudristek. https://repositori.kemendikdasmen.go.id/35882/1/Matematika-BG-KLS-VII.pdf</li>
-  <li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2014). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em>. Pearson.</li>
+  <li>Van de Walle, J. A., Karp, K. S., &amp; Bay-Williams, J. M. (2014). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (Ed. ke-8, Bab 18: Proportional Reasoning). Pearson.</li>
   <li>Van Dooren, W., De Bock, D., Janssens, D., &amp; Verschaffel, L. (2003). The Illusion of Linearity: Expanding the Evidence Towards Probabilistic Reasoning. <em>Educational Studies in Mathematics</em>, 53(2), 113–138. https://www.researchgate.net/publication/227230872_The_Illusion_of_Linearity_Expanding_the_evidence_towards_probabilistic_reasoning</li>
 </ul>
