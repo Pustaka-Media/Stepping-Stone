@@ -578,10 +578,10 @@
   <p>Rezim sub-threshold terjadi ketika V_DD &lt; V_tn + |V_tp| (atau V_DD &lt; max(V_tn, |V_tp|)), di mana transistor tidak pernah masuk inversi kuat saat beralih dan arus kendali berasal dari arus difusi eksponensial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gain subambang maksimum inverter simetris: |g_max| ~ (V_DD / (2 * n * V_T)) * (1 - exp(-V_DD / (2 * V_T))) atau batas bawah V_DD,min ~ 2 * n * V_T * ln(2) ~ 40–100 mV pada suhu ruang secara ideal (praktis ~250–350 mV karena variasi proses).</p>
+  <p>Gain subambang maksimum inverter simetris (mengabaikan DIBL): |g_max| ~ (1 / n) * (exp(V_DD / (2 * V_T)) - 1), sehingga syarat regenerasi |g_max| &gt; 1 memberikan batas bawah teoretis Swanson–Meindl V_DD,min = 2 * V_T * ln(1 + n) ~ 40–100 mV pada suhu ruang secara ideal (praktis ~250–350 mV karena variasi proses).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada T = 300 K (V_T = 25,85 mV) dan faktor idealitas n = 1,4, batas minimum teoretis V_DD agar |g| &gt; 1 berada di sekitar 2 * 1,4 * 25,85 * ln(2) ~ 50 mV, namun untuk menjaga NM &gt; 50 mV di seluruh sudut proses biasanya dibutuhkan V_DD &gt;= 0,30 V. Latihan: Hitung estimasi |g| subambang pada V_DD = 0,25 V, n = 1,4, dan T = 300 K.</p>
+  <p>Contoh: Pada T = 300 K (V_T = 25,85 mV) dan faktor idealitas n = 1,4, batas minimum teoretis V_DD agar |g_max| &gt; 1 adalah 2 * 25,85 * ln(1 + 1,4) ~ 45,3 mV (pada V_DD = 50 mV, |g_max| ~ (1/1,4)*(exp(50/51,7) - 1) ~ 1,16 &gt; 1), namun untuk menjaga NM &gt; 50 mV di seluruh sudut proses biasanya dibutuhkan V_DD &gt;= 0,30 V. Latihan: Hitung estimasi |g_max| subambang pada V_DD = 0,25 V, n = 1,4, dan T = 300 K.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rancangan sistem catu daya DVFS tingkat chip; fokus pada perilaku statik inverter.</p>
@@ -1331,7 +1331,7 @@
   <p>Untuk fungsi PDN berbasis jembatan F_PDN = A.D + B.E + A.C.E + B.C.D (5 transistor nMOS dengan C sebagai jembatan antara simpul tengah A-D dan B-E), graf dual planarnya menghasilkan jembatan PUN berjumlah 5 pMOS untuk F_PUN = A'.B' + D'.E' + A'.C'.E' + B'.C'.D' (ekuivalen bentuk Product-of-Sums (A'+D').(B'+E').(A'+C'+E').(B'+C'+D')) — menghemat 4 transistor dibanding bentuk seri-paralel terfaktor (14 vs 10 transistor!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada jembatan 5-transistor (A atas-kiri, D bawah-kiri, B atas-kanan, E bawah-kanan, C jembatan tengah), ketika (A,B,C,D,E) = (1,0,1,0,1), jalur konduksi PDN mengalir melalui A -&gt; C -&gt; E ke GND (F_PDN = 1). Melalui graf dual planar, di PUN sisi A dan D sejajar dari V_DD menuju simpul tengah M1 dan M2, sisi B dan E sejajar dari M1 dan M2 menuju keluaran Y, serta C menghubungkan M1 dengan M2; saat (1,0,1,0,1), pMOS A=0 (aktif), D=0 (aktif), B=1 (mati), E=1 (mati), dan pMOS C=1 (mati), sehingga baik jalur V_DD-&gt;M1-&gt;B-&gt;Y maupun V_DD-&gt;M2-&gt;E-&gt;Y terputus dan tidak ada jalur dari V_DD ke Y (F_PUN = 0). Latihan: Verifikasi kombinasi (A,B,C,D,E) = (0,0,1,1,1) pada kedua jaringan jembatan tersebut.</p>
+  <p>Contoh: Pada jembatan 5-transistor (A atas-kiri, D bawah-kiri, B atas-kanan, E bawah-kanan, C jembatan tengah), ketika (A,B,C,D,E) = (1,0,1,0,1), jalur konduksi PDN mengalir melalui A -&gt; C -&gt; E ke GND (F_PDN = 1). Melalui graf dual planar, di PUN sisi A dan D sejajar dari V_DD menuju simpul tengah M1 dan M2, sisi B dan E sejajar dari M1 dan M2 menuju keluaran Y, serta C menghubungkan M1 dengan M2; saat (1,0,1,0,1), pMOS A=1 (mati), D=0 (aktif), B=0 (aktif), E=1 (mati), dan pMOS C=1 (mati), sehingga jalur V_DD-&gt;A-&gt;M1 terputus, jalur M2-&gt;C-&gt;M1 terputus, dan jalur M2-&gt;E-&gt;Y juga terputus—akibatnya tidak ada jalur kontinu dari V_DD ke Y (F_PUN = 0). Latihan: Verifikasi kombinasi (A,B,C,D,E) = (0,0,1,1,1) pada kedua jaringan jembatan tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk graf PDN yang planar; untuk graf non-planar, teknik jembatan tidak memiliki dual planar sederhana dan harus difaktorkan.</p>
@@ -3386,7 +3386,7 @@
   <p>Menyempurnakan stick diagram Subbab 17.B dan secara langsung memengaruhi pengurangan kapasitansi C_int pada Subbab 10.B dan 17.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memilih urutan pin sembarangan (misal [A, B, C, D] untuk AOI22) lalu memaksanya tanpa putus difusi; pada AOI22 urutan [A, B, C, D] memutus koneksi PDN di antara B (di GND) dan C (di Y), sehingga memerlukan pemutusan pita atau urutan Euler bersama yang tepat seperti [B, A, C, D] atau [A, B, D, C].</p>
+  <p>Memilih urutan pin sembarangan (misal [A, B, C, D] untuk AOI22) lalu memaksanya tanpa putus difusi; pada AOI22 dengan penempatan cabang standar Y-A-X1-B-GND dan Y-C-X2-D-GND, urutan [A, B, C, D] memutus koneksi PDN di antara B (di GND) dan C (di Y), sehingga memerlukan pemutusan pita atau urutan Euler bersama yang tepat seperti [B, A, C, D] atau [A, B, D, C].</p>
 
   </details>
 
