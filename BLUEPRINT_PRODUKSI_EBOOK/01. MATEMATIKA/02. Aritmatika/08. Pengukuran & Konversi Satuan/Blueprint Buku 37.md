@@ -445,6 +445,9 @@
   </details>
 <details>
 <summary><h3>F. Membaca skala jarum analog bercermin dan alat ber-NST 2 atau 5</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
   <p>Pembaca mampu membaca jarum penunjuk pada alat ukur analog bercermin (seperti voltmeter, amperemeter, atau timbangan jarum) serta menentukan nilai pasti dan taksiran ketika Nilai Skala Terkecil (NST) bernilai kelipatan $2$ atau $5$.</p>
   <h4>Poin bahasan</h4>
@@ -770,6 +773,9 @@
   </details>
 <details>
 <summary><h3>F. Angka penting pada akar kuadrat, pangkat, dan konstanta eksak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan aturan angka penting secara tepat ketika menghitung besaran yang melibatkan kuadrat, pangkat, akar kuadrat, serta bilangan eksak seperti $\pi$ atau faktor hitungan $2$ dalam rumus pengukuran.</p>
   <h4>Poin bahasan</h4>
@@ -2268,6 +2274,9 @@
   </details>
 <details>
 <summary><h3>F. Soal cerita ketidakpastian gabungan pada pembagian (massa jenis dan kelajuan)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyelesaikan soal cerita multi-tahap yang melibatkan pembagian dua besaran terukur—seperti massa jenis ($\rho = \frac{m}{V}$) dan kelajuan rata-rata ($v = \frac{s}{t}$)—lengkap dengan konversi satuan, aturan angka penting, dan penaksiran ketidakpastian relatifnya.</p>
   <h4>Poin bahasan</h4>
