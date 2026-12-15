@@ -1080,7 +1080,7 @@
 <li>Peluang salah (Euler pseudoprime) turun menjadi ≤ (1/2)^k setelah k basis acak independen</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Uji Solovay-Strassen (1977) menguji keprimaan bilangan ganjil n lebih dari 2 dengan memilih basis acak a dalam [2, n - 1] dan memeriksa apakah gcd(a, n) = 1 serta a^((n-1)/2) ≡ (a / n) (mod n). Jika gagal, n dipastikan komposit. Sumber: Rosen (2011) Bab 6.2; Shoup (2009) Bab 10.2.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk n = 561 (bilangan Carmichael), uji terhadap a = 2: Simbol Jacobi (2 / 561): 561 ≡ 1 (mod 8) → (2 / 561) = +1. Namun 2^280 mod 561 = 166 != 1 (mod 561), sehingga 2 adalah saksi Euler yang langsung menggugurkan 561!</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk n = 561 (bilangan Carmichael), uji terhadap a = 5: Simbol Jacobi (5 / 561) = (561 / 5) = (1 / 5) = +1. Namun 5^280 mod 561 = 67 != 1 (mod 561), sehingga 5 adalah saksi Euler yang langsung menggugurkan 561!</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Uji n = 91 dengan a = 3. Hitung Simbol Jacobi (3 / 91) = -(91 / 3) = -(1 / 3) = -1 ≡ 90 (mod 91). Hitung 3^((91-1)/2) = 3^45 mod 91: karena 3^6 ≡ 1 (mod 91), maka 3^45 = (3^6)^7 * 3^3 ≡ 27 (mod 91). Karena 27 != 90, 91 terbukti komposit meskipun lolos uji Fermat basis 3! Latihan: Uji apakah n = 1.729 (bilangan Carmichael) lolos atau gagal uji Solovay-Strassen dengan basis a = 2 dan a = 3.</p>
 <h4>Batas Cakupan</h4><p>Dalam praktik modern, Solovay-Strassen telah digantikan oleh Miller-Rabin yang lebih cepat dan memiliki batas galat lebih ketat (1/4 vs 1/2).</p>
 <h4>Keterkaitan</h4><p>Menghubungkan Simbol Jacobi (Bab 11.D) dengan perbaikan kelemahan uji Fermat (Bab 8.E).</p>
