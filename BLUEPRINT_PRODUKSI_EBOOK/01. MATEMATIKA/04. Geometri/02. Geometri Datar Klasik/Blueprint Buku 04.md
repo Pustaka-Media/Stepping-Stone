@@ -1853,7 +1853,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Seorang siswa menyatakan bahwa segitiga beralas $14$ cm dan bertinggi $5$ cm memiliki luas $70$ cm$^2$. Periksa jawabannya.</p>
-<p><strong>Kunci:</strong> Jawaban itu dua kali terlalu besar karena faktor $\frac{1}{2}$ terlewat. Luas yang benar ialah $\frac{1}{2}(10)(6)=30$ cm$^2$.</p>
+<p><strong>Kunci:</strong> Jawaban itu dua kali terlalu besar karena faktor $\frac{1}{2}$ terlewat. Luas yang benar ialah $\frac{1}{2}(14)(5)=35$ cm$^2$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan berfokus pada rumus luas segitiga dan konsistensi jawaban. Pembuktian formal teorema luas serta analisis galat pengukuran tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -2183,9 +2183,11 @@
 <li>Periksa bahwa hasil sudut memenuhi jumlah $180^\circ$ dan berada di antara $0^\circ$ dan $180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada $\triangle ABC$, diketahui $AB=AC$ dan $\angle A=40^\circ$. Tentukan sudut alas.</p>
-<p><strong>Kunci:</strong> Karena $\angle B=\angle C$ dan jumlah sudut segitiga $180^\circ$, diperoleh $\angle B=\angle C=(180^\circ-40^\circ)/2=70^\circ$.</p>
-<h4>Batas Cakupan</h4>
+<p>Contoh: Pada $\triangle ABC$, diketahui $AB=AC$ dan $\angle A=52^\circ$. Tentukan sudut alas.</p>
+<p><strong>Kunci:</strong> Karena $\angle B=\angle C$ dan jumlah sudut segitiga $180^\circ$, diperoleh $\angle B=\angle C=(180^\circ-52^\circ)/2=64^\circ$.</p>
+<p>Latihan: Pada $\triangle DEF$, diketahui $DE=DF$ dan salah satu sudut alas $\angle E=68^\circ$. Tentukan sudut puncak.</p>
+<p><strong>Kunci:</strong> Karena $\angle E=\angle F=68^\circ$, diperoleh $\angle D=180^\circ-68^\circ-68^\circ=44^\circ$.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas definisi dan hubungan sudut dasar segitiga sama kaki, bukan klasifikasi atau sifat segi empat maupun teorema lingkaran.</p>
 <h4>Keterkaitan</h4>
 <p>Kesamaan sudut alas menjadi dasar untuk memahami pencerminan pada sumbu simetri dan memeriksa hasil konstruksi.</p>
@@ -2216,9 +2218,9 @@
 <li>Gunakan pula kekongruenan untuk menyimpulkan $\angle BAM=\angle MAC$ dan $AM$ sebagai garis tinggi serta garis bagi sudut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Segitiga $ABC$ memenuhi $AB=AC=13$ cm dan $BC=10$ cm. Garis $AM$ membagi alas sama panjang. Tentukan $BM$ dan $AM$.</p>
-<p><strong>Kunci:</strong> $BM=5$ cm. Segitiga $ABM$ siku-siku di $M$, sehingga $AM^2=13^2-5^2=144$ dan $AM=12$ cm.</p>
-<h4>Batas Cakupan</h4>
+<p>Segitiga $ABC$ memenuhi $AB=AC=17$ cm dan $BC=16$ cm. Garis $AM$ membagi alas sama panjang. Tentukan $BM$ dan $AM$.</p>
+<p><strong>Kunci:</strong> $BM=8$ cm. Segitiga $ABM$ siku-siku di $M$, sehingga $AM^2=17^2-8^2=225$ dan $AM=15$ cm.</p>
+  <h4>Batas Cakupan</h4>
 <p>Pembahasan berfokus pada garis istimewa dalam segitiga sama kaki; tidak mencakup pusat-pusat segitiga secara umum atau teori lingkaran.</p>
 <h4>Keterkaitan</h4>
 <p>Sifat garis $AM$ mendukung konstruksi segitiga sama kaki dan menyediakan pemeriksaan geometris atas hasil gambar.</p>
@@ -2487,7 +2489,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Segitiga sama sisi memiliki panjang sisi $8$ cm. Tentukan keliling, tinggi, dan luasnya. Latihan: tentukan keliling dan luas segitiga sama sisi dengan panjang sisi $4$ cm.</p>
-<p><strong>Kunci:</strong> Untuk $s=8$ cm, $K=3(6)=18$ cm, $h=\frac{\sqrt{3}}{2}(6)=3\sqrt{3}$ cm, dan $L=\frac{1}{2}(6)(3\sqrt{3})=9\sqrt{3}$ cm$^2$. Untuk $s=4$ cm, $K=12$ cm dan $L=4\sqrt{3}$ cm$^2$.</p>
+<p><strong>Kunci:</strong> Untuk $s=8$ cm, $K=3(8)=24$ cm, $h=\frac{\sqrt{3}}{2}(8)=3\sqrt{3}$ cm, dan $L=\frac{1}{2}(8)(4\sqrt{3})=9\sqrt{3}$ cm$^2$. Untuk $s=4$ cm, $K=12$ cm dan $L=4\sqrt{3}$ cm$^2$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pemeriksaan sisi serta perhitungan keliling, tinggi, dan luas segitiga sama sisi; rumus luas bangun segi empat dan bahasan lingkaran tidak termasuk di sini.</p>
 <h4>Keterkaitan</h4>
@@ -2556,9 +2558,9 @@
 <li>Substitusikan panjang yang diketahui, selesaikan persamaan, lalu periksa bahwa panjang yang diperoleh positif dan sesuai satuan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah segitiga siku-siku memiliki sisi siku-siku $6$ cm dan $8$ cm. Tentukan sisi miringnya.</p>
-<p><strong>Kunci:</strong> $c^2=6^2+8^2=36+64=100$, sehingga $c=10$ cm.</p>
-<h4>Batas Cakupan</h4>
+<p>Sebuah segitiga siku-siku memiliki sisi siku-siku $9$ cm dan $12$ cm. Tentukan sisi miringnya.</p>
+<p><strong>Kunci:</strong> $c^2=9^2+12^2=81+144=225$, sehingga $c=15$ cm.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas rumus dasar dan identifikasi sisi miring, bukan pembuktian umum teorema atau penerapan pada bangun selain segitiga siku-siku.</p>
 <h4>Keterkaitan</h4>
 <p>Rumus dasar pada subbab ini menjadi landasan untuk mengenali tripel Pythagoras dan menyelesaikan persoalan panjang sisi pada subbab berikutnya.</p>
@@ -2684,9 +2686,9 @@
 <li>Periksa bahwa hasil positif dan lebih kecil daripada sisi miring jika yang dicari adalah sisi siku-siku.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Sisi miring suatu segitiga siku-siku adalah $13$ cm dan salah satu sisi siku-sikunya $5$ cm. Tentukan sisi siku-siku yang lain.</p>
-<p><strong>Kunci:</strong> $b^2=13^2-5^2=169-25=144$, sehingga $b=12$ cm.</p>
-<h4>Batas Cakupan</h4>
+<p>Sisi miring suatu segitiga siku-siku adalah $17$ cm dan salah satu sisi siku-sikunya $8$ cm. Tentukan sisi siku-siku yang lain.</p>
+<p><strong>Kunci:</strong> $b^2=17^2-8^2=289-64=225$, sehingga $b=15$ cm.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas penentuan panjang sisi pada segitiga siku-siku, bukan hubungan sisi pada segitiga sembarang atau sifat-sifat segi empat.</p>
 <h4>Keterkaitan</h4>
 <p>Teknik mencari sisi yang belum diketahui memperluas penggunaan teorema dasar dan mendukung penyelesaian masalah nyata pada subbab berikutnya.</p>
@@ -2995,7 +2997,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah segitiga memiliki sudut $A=50^\circ$ dan $B=60^\circ$. Tentukan sudut $C$.</p>
 <p><strong>Kunci:</strong> $C=180^\circ-50^\circ-60^\circ=70^\circ$.</p>
-<p>Latihan: sketsakan segitiga dengan sisi $AB=5$ cm dan $AC=7$ cm, lalu jelaskan mengapa kedua data itu saja belum menentukan satu nilai pasti untuk $BC$.</p>
+<p>Latihan: sketsakan segitiga dengan sisi $AB=5$ cm dan $AC=7$ cm, lalu jelaskan mengapa kedua data itu saja belum menentukan satu nilai pasti untuk $BC$. Untuk latihan sketsa: karena besar $\angle A$ belum diketahui, panjang $BC$ dapat bervariasi dalam rentang $2\text{ cm} < BC < 12\text{ cm}$ sesuai ketaksamaan segitiga.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pembentukan model segitiga dari teks, bukan pemodelan bangun datar umum atau pengukuran lapangan dengan alat khusus.</p>
 <h4>Keterkaitan</h4>
@@ -3060,9 +3062,9 @@
 <li>Gunakan satuan panjang yang sama, lalu periksa hasil dengan menguadratkan dan membandingkan kedua ruas.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah tangga sepanjang $13$ m bersandar pada dinding. Kaki tangga berjarak $5$ m dari dinding. Berapa tinggi titik sentuh tangga pada dinding, jika dinding dan tanah saling tegak lurus?</p>
-<p><strong>Kunci:</strong> Tinggi $h$ memenuhi $h^2+5^2=13^2$, sehingga $h^2=144$ dan $h=12$ m.</p>
-<h4>Batas Cakupan</h4>
+<p>Sebuah tangga sepanjang $15$ m bersandar pada dinding. Kaki tangga berjarak $9$ m dari dinding. Berapa tinggi titik sentuh tangga pada dinding, jika dinding dan tanah saling tegak lurus?</p>
+<p><strong>Kunci:</strong> Tinggi $h$ memenuhi $h^2+9^2=15^2$, sehingga $h^2=144$ dan $h=12$ m.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini tidak menerapkan Teorema Pythagoras pada segitiga yang belum diketahui siku-siku dan tidak membahas jarak koordinat sebagai topik tersendiri.</p>
 <h4>Keterkaitan</h4>
 <p>Hubungan sisi pada segitiga siku-siku dapat dipadukan dengan pemodelan dan hubungan sudut untuk menyelesaikan soal cerita bertahap.</p>
@@ -3097,7 +3099,7 @@
 <p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga $\frac{h}{8}=\frac{1{,}5}{2}$. Maka $h=6$ m.</p>
 <h4>Batas Cakupan</h4>
 <p>Trigonometri dibatasi pada perbandingan sisi segitiga siku-siku; identitas trigonometri, fungsi invers secara mendalam, dan penerapan pada segitiga sembarang tidak dibahas.</p>
- Pembuktian dan pendalaman teori kongruensi maupun kesebangunan dibahas tersendiri pada Buku 07 ("Kongruensi dan Kesebangunan").</p>
+  <p>Pembuktian dan pendalaman teori kongruensi maupun kesebangunan dibahas tersendiri pada Buku 07 ("Kongruensi dan Kesebangunan").</p>
   <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan pemodelan dan hubungan sudut, serta memberi metode alternatif ketika Teorema Pythagoras saja belum cukup menentukan panjang.</p>
 <h4>Kesalahan umum</h4>
@@ -3297,11 +3299,11 @@
 <li>Nyatakan kesimpulan secara tepat: data tidak mungkin, memungkinkan tetapi belum menentukan secara unik, atau menentukan segitiga hingga kongruensi.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Tentukan apakah panjang 2 cm, 3 cm, dan 6 cm dapat menjadi sisi-sisi segitiga.</p>
-<p><strong>Kunci:</strong> Tidak dapat, sebab $2+3=5&lt;6$. Ketaksamaan segitiga dilanggar.</p>
-<h4>Batas Cakupan</h4>
+<p>Tentukan apakah panjang 3 cm, 4 cm, dan 9 cm dapat menjadi sisi-sisi segitiga.</p>
+<p><strong>Kunci:</strong> Tidak dapat, sebab $3+4=7&lt;9$. Ketaksamaan segitiga dilanggar.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini membatasi keunikan pada kriteria SSS, SAS, dan ASA serta kemungkinan berdasarkan ketaksamaan segitiga; konfigurasi lain yang memerlukan analisis kasus lanjutan tidak dibahas.</p>
- Pembuktian formal kriteria kongruensi SSS, SAS, dan ASA beserta pendalaman kesebangunan diserahkan ke Buku 07 ("Kongruensi dan Kesebangunan").</p>
+  <p>Pembuktian formal kriteria kongruensi SSS, SAS, dan ASA beserta pendalaman kesebangunan diserahkan ke Buku 07 ("Kongruensi dan Kesebangunan").</p>
   <h4>Keterkaitan</h4>
 <p>Penilaian kemungkinan mendahului konstruksi agar waktu tidak dihabiskan untuk data yang mustahil, sedangkan kriteria kongruensi membantu memeriksa apakah hasil konstruksi ditentukan oleh data.</p>
 <h4>Kesalahan umum</h4>
@@ -3472,9 +3474,9 @@
 <li>Jika jawaban dibulatkan, periksa nilai sebelum pembulatan agar selisih kecil tidak disalahartikan sebagai kesalahan rumus.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Seorang siswa memperoleh sisi miring $14$ cm untuk segitiga siku-siku yang sisi siku-sikunya $5$ cm dan $12$ cm. Periksa hasil tersebut. Latihan: tentukan apakah sudut $40^\circ$, $60^\circ$, dan $79^\circ$ dapat menjadi sudut-sudut sebuah segitiga. (Sumber: Marecek dkk., 2020, Bab 9.3; Euclid, 1956, Prop. I.32)</p>
-<p><strong>Kunci:</strong> Hasil $14$ cm keliru karena $5^2+12^2=25+144=169=13^2$; sisi miring yang benar $13$ cm. Jumlah sudut latihan ialah $179^\circ$, sehingga ketiganya tidak dapat menjadi sudut dalam satu segitiga.</p>
-<h4>Batas Cakupan</h4>
+<p>Seorang siswa memperoleh sisi miring $26$ cm untuk segitiga siku-siku yang sisi siku-sikunya $7$ cm dan $24$ cm. Periksa hasil tersebut. Latihan: tentukan apakah sudut $40^\circ$, $60^\circ$, dan $80^\circ$ dapat menjadi sudut-sudut sebuah segitiga. (Sumber: Marecek dkk., 2020, Bab 9.3; Euclid, 1956, Prop. I.32)</p>
+<p><strong>Kunci:</strong> Hasil $26$ cm keliru karena $7^2+24^2=49+576=625=25^2$; sisi miring yang benar $25$ cm. Jumlah sudut latihan ialah $180^\circ$, sehingga ketiganya dapat menjadi sudut dalam satu segitiga.</p>
+  <h4>Batas Cakupan</h4>
 <p>Subbab ini memeriksa konsistensi jawaban, bukan membahas galat pengukuran eksperimental atau metode pembuktian formal secara menyeluruh.</p>
 <h4>Keterkaitan</h4>
 <p>Teknik pemeriksaan ini melengkapi soal cerita pada Subbab C dan menjadi dasar untuk menyampaikan alasan matematis pada Subbab E.</p>
@@ -3575,7 +3577,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Seorang siswa menulis bahwa segitiga siku-siku dengan sisi siku-siku $8$ cm dan $15$ cm memiliki sisi miring $\sqrt{15^2-8^2}=13$ cm. Nilai jawaban dan jelaskan langkah yang perlu diperbaiki. Latihan: buat satu soal segitiga yang memerlukan dua sifat berbeda, lalu tukarkan dengan pembaca lain untuk diperiksa. (Sumber: Euclid, 1956, Prop. I.47; Marecek dkk., 2020, Bab 9.3)</p>
-<p><strong>Kunci:</strong> Jawaban $13$ cm maupun prosedurnya keliru: selain pengurangan $15^2 - 8^2 = 161$ tidak menghasilkan $13^2$, prosedurnya juga salah: untuk mencari sisi miring harus digunakan $c=\sqrt{8^2+15^2}=\sqrt{289}=17$ cm. Pengurangan $15^2-8^2$ tidak menghasilkan sisi miring; hasil yang benar adalah $17$ cm.</p>
+<p><strong>Kunci:</strong> Jawaban $13$ cm maupun prosedurnya keliru: pengurangan $15^2 - 8^2 = 161$ tidak menghasilkan $13^2$, dan untuk mencari sisi miring seharusnya digunakan penjumlahan kuadrat kaki $c = \sqrt{8^2 + 15^2} = \sqrt{289} = 17$ cm.</p>
 <h4>Batas Cakupan</h4>
 <p>Evaluasi dibatasi pada kesalahan dalam pemodelan dan penggunaan sifat dasar segitiga yang telah dibahas dalam bab ini; pembuktian lanjutan dan geometri analitik tidak termasuk.</p>
 <h4>Keterkaitan</h4>
