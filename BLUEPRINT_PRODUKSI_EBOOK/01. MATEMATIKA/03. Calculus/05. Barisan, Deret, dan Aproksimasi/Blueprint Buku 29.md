@@ -29,7 +29,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan adalah fungsi yang memetakan setiap bilangan asli n ke sebuah bilangan real a_n. Karena domainnya terpisah-pisah, grafiknya berupa titik, bukan kurva bersambung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tuliskan rumus suku ke-n, tentukan domain indeksnya, lalu gambarkan beberapa titik pertama pada bidang n-a_n.</p>
+  <ol>
+    <li>Tuliskan rumus suku ke-n, tentukan domain indeksnya.</li>
+    <li>Gambarkan beberapa titik pertama pada bidang n-a_n.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 1/n memberi titik (1,1), (2,0,5), (3,0,33), dan seterusnya. Latihan: gambarkan lima titik pertama a_n = n/(n+1).</p>
   <h4>Batas Cakupan</h4>
@@ -57,7 +60,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Suku umum ditulis a_n, sedangkan barisan seluruhnya ditulis {a_n} atau (a_n). Indeks awal boleh n = 1, n = 0, atau bilangan lain asalkan rumus suku umumnya menyesuaikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan aturan pembentukan suku, pilih indeks awal, lalu tuliskan rumusnya dan periksa dua suku pertama.</p>
+  <ol>
+    <li>Tetapkan aturan pembentukan suku, pilih indeks awal.</li>
+    <li>Tuliskan rumusnya dan periksa dua suku pertama.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1/2, 2/3, 3/4, ... dapat ditulis a_n = n/(n+1) dengan n mulai 1, atau b_k = (k+1)/(k+2) dengan k mulai 0. Latihan: tulis 2, 4, 8, 16, ... dengan dua indeks awal berbeda.</p>
   <h4>Batas Cakupan</h4>
@@ -85,13 +91,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menebak suku umum berarti mencari bentuk tertutup yang menghasilkan suku-suku awal yang diberikan. Tebakan wajib diuji, sebab satu pola awal dapat dilanjutkan dengan banyak rumus berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung beda atau rasio antar suku, kenali pembilang dan penyebutnya, susun rumus, lalu uji pada suku ke-5.</p>
+  <ol>
+    <li>Hitung beda atau rasio antar suku, kenali pembilang dan penyebutnya, susun rumus.</li>
+    <li>Uji pada suku ke-5.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 3, 7, 11, 15, ... memiliki beda 4 sehingga a_n = 4n − 1. Contoh lain: 1/2, 2/5, 3/10, 4/17, ... memberi a_n = n/(n² + 1). Latihan: tebak suku umum 1, 4, 9, 16, ... dan 2, 6, 12, 20, ...</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menjamin keunikan rumus; yang dituntut hanya tebakan yang lolos uji suku berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan menyiapkan bahan latihan pada Bab 19 serta pola rekursif pada Bab 9. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian notasi dan daftar suku.</p>
+  <p>Subbab ini melanjutkan Subbab B dan menyiapkan bahan latihan pada Bab 19 serta pola rekursif pada Bab 9. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian notasi dan daftar suku.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan suku umum dari dua suku saja lalu mengabaikan uji pada suku keempat.</p>
 
@@ -113,7 +122,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan hingga hanya memiliki suku 1 sampai N, sedangkan barisan tak hingga memiliki suku untuk setiap bilangan asli. Elipsis pada penulisan hanya boleh dipakai bila rumus suku umumnya sudah jelas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung atau sebutkan batas indeksnya, tentukan apakah ada suku terakhir, lalu pilih penulisan yang tepat.</p>
+  <ol>
+    <li>Hitung atau sebutkan batas indeksnya, tentukan apakah ada suku terakhir.</li>
+    <li>Pilih penulisan yang tepat.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 2, 4, 6, 8, 10 adalah barisan hingga dengan lima suku, sedangkan 2, 4, 6, 8, ... adalah barisan tak hingga. Latihan: tentukan banyak suku barisan a_n = 3n − 1 untuk 1 ≤ n ≤ 40.</p>
   <h4>Batas Cakupan</h4>
@@ -141,7 +153,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tabel nilai dan rumus suku umum adalah dua wujud data yang sama. Konsistensi keduanya diperiksa dengan substitusi beberapa nilai n yang berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun kolom n dan a_n, hitung tiap entri dari rumus, lalu periksa apakah selisih antar entri masuk akal.</p>
+  <ol>
+    <li>Susun kolom n dan a_n, hitung tiap entri dari rumus.</li>
+    <li>Periksa apakah selisih antar entri masuk akal.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = (2n + 1)/(n + 3) memberi a_1 = 0,75; a_2 = 1; a_3 = 7/6 ≈ 1,167. Latihan: lengkapi tabel untuk n = 4 dan n = 5 lalu bandingkan dengan rumus.</p>
   <h4>Batas Cakupan</h4>
@@ -178,7 +193,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan {a_n} konvergen ke L bila untuk indeks yang cukup besar, suku a_n berada sedekat apa pun yang diinginkan ke L. Yang menentukan bukan suku awal, melainkan perilaku pada indeks besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung beberapa suku jauh, periksa jaraknya ke calon limit, lalu simpulkan arah perilakunya.</p>
+  <ol>
+    <li>Hitung beberapa suku jauh, periksa jaraknya ke calon limit.</li>
+    <li>Simpulkan arah perilakunya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 1/n memberi a_10 = 0,1; a_100 = 0,01; a_1000 = 0,001 sehingga arahnya ke 0. Latihan: ulangi untuk a_n = 1/n² dan a_n = 3 + 1/n.</p>
   <h4>Batas Cakupan</h4>
@@ -206,13 +224,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>a_n → L berarti untuk setiap epsilon > 0 ada bilangan asli N sehingga |a_n − L| < epsilon untuk semua n ≥ N. Epsilon mengatur ketelitian, N menyatakan seberapa jauh suku harus dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan epsilon, selesaikan |a_n − L| < epsilon menjadi n > sesuatu, lalu ambil N sebagai pembulatan ke atas.</p>
+  <ol>
+    <li>Tetapkan epsilon, selesaikan |a_n − L| < epsilon menjadi n > sesuatu.</li>
+    <li>Ambil N sebagai pembulatan ke atas.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk a_n = 1/n dan L = 0, syarat 1/n < 0,01 memberi n > 100 sehingga N = 101. Latihan: tentukan N untuk epsilon = 0,001 pada barisan yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukti formal lengkap dengan penyusunan kuantor menjadi isi Buku 39; di sini definisi hanya dipakai memeriksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memperjelas gagasan Subbab A dan menjadi acuan pembuktian pada Bab 15 serta barisan Cauchy pada Bab 12. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian definisi kerja limit barisan.</p>
+  <p>Subbab ini memperjelas gagasan Subbab A dan menjadi acuan pembuktian pada Bab 15 serta barisan Cauchy pada Bab 12. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian definisi kerja limit barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik peran epsilon dan N sehingga ambang indeks ditetapkan lebih dahulu daripada toleransi.</p>
 
@@ -234,7 +255,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan konstan a_n = c konvergen ke c karena jaraknya nol sejak suku pertama. Barisan 1/n^p konvergen ke 0 untuk setiap p > 0, dan makin besar p makin cepat penurunannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali bentuk barisan, tentukan pangkat penyebutnya, lalu tuliskan limitnya beserta alasan singkatnya.</p>
+  <ol>
+    <li>Kenali bentuk barisan, tentukan pangkat penyebutnya.</li>
+    <li>Tuliskan limitnya beserta alasan singkatnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 1/√n → 0 karena p = 1/2 > 0, sedangkan 1/n³ → 0 lebih cepat sehingga a_10 = 0,001. Latihan: tentukan limit 5, 5, 5, ... dan limit 1/n^0,5.</p>
   <h4>Batas Cakupan</h4>
@@ -262,7 +286,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan (−1)^n menghasilkan 1 pada indeks genap dan −1 pada indeks ganjil sehingga tidak dapat mendekati satu nilai tunggal. Barisan seperti ini divergen, tetapi tetap terbatas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan suku berindeks genap dan ganjil, tentukan nilai tujuan masing-masing, lalu bandingkan keduanya.</p>
+  <ol>
+    <li>Pisahkan suku berindeks genap dan ganjil, tentukan nilai tujuan masing-masing.</li>
+    <li>Bandingkan keduanya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = (−1)^n + 1/n memberi suku genap menuju 1 dan suku ganjil menuju −1. Latihan: selidiki b_n = (−1)^n · n/(n+1) dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -290,13 +317,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Uji dasar bekerja dengan tiga langkah: tebak nilai limit, sederhanakan bentuk suku umum, lalu periksa apakah sisa suku menuju nol. Untuk bentuk rasional, pangkat tertinggi pembilang dan penyebut menentukan hasil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tebak dari koefisien pangkat tertinggi, bagi pembilang dan penyebut dengan pangkat tertinggi, lalu hitung limit setiap bagian.</p>
+  <ol>
+    <li>Tebak dari koefisien pangkat tertinggi, bagi pembilang dan penyebut dengan pangkat tertinggi.</li>
+    <li>Hitung limit setiap bagian.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (3n² − 1)/(10 + 5n²) → 3/5 karena pangkat tertinggi kedua pihak sama. Contoh lain: (2n)/(n + 3) → 2. Latihan: tentukan limit (n + 5)/(n² + 1) dan (√n)/(√n + 4).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai aturan L'Hôpital; cara itu disiapkan pada Bab 10 setelah kaitan limit fungsi dibuka.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Subbab A sampai D dan menjadi bekal teorema aritmetika limit pada Bab 6. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian definisi kerja limit barisan.</p>
+  <p>Subbab ini merangkum Subbab A sampai D dan menjadi bekal teorema aritmetika limit pada Bab 6. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian definisi kerja limit barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi hanya pembilang atau hanya penyebut sehingga bentuk barunya tidak setara.</p>
 
@@ -327,7 +357,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kelengkapan menyatakan setiap himpunan tak kosong yang terbatas di atas memiliki batas atas terkecil di dalam bilangan real. Tanpa sifat ini, barisan naik yang terbatas dapat menuju celah yang tidak terisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil barisan rasional naik yang terbatas, tunjukkan batasnya bukan bilangan rasional, lalu tunjukkan bilangan real mengisinya.</p>
+  <ol>
+    <li>Ambil barisan rasional naik yang terbatas, tunjukkan batasnya bukan bilangan rasional.</li>
+    <li>Tunjukkan bilangan real mengisinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 1; 1,4; 1,41; 1,414; ... naik dan terbatas oleh 2, tetapi batasnya √2 bukan bilangan rasional. Latihan: susun lima suku pendekatan √3 dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -355,7 +388,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Supremum adalah batas atas terkecil, infimum adalah batas bawah terbesar. Keduanya belum tentu anggota himpunan, berbeda dengan maksimum dan minimum yang harus menjadi anggota.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kumpulkan nilai barisan, tentukan batas atas dan bawahnya, lalu periksa apakah batas itu tercapai sebagai suku.</p>
+  <ol>
+    <li>Kumpulkan nilai barisan, tentukan batas atas dan bawahnya.</li>
+    <li>Periksa apakah batas itu tercapai sebagai suku.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1/n memiliki supremum 1 karena a_1 = 1, dan infimum 0 yang tidak pernah dicapai. Latihan: tentukan supremum dan infimum barisan n/(n+1) dan barisan (−1)^n/n.</p>
   <h4>Batas Cakupan</h4>
@@ -383,7 +419,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat Archimedes menyatakan untuk setiap bilangan real positif x ada bilangan asli n dengan 1/n < x. Akibatnya barisan 1/n menuju 0 dan tidak ada bilangan positif terkecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil toleransi positif, gunakan sifat Archimedes untuk mendapat n, lalu simpulkan posisi suku setelah n.</p>
+  <ol>
+    <li>Ambil toleransi positif, gunakan sifat Archimedes untuk mendapat n.</li>
+    <li>Simpulkan posisi suku setelah n.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk toleransi 10⁻⁶ cukup ambil n > 10⁶ sehingga 1/n < 10⁻⁶. Latihan: tentukan n agar 1/n < 0,0004.</p>
   <h4>Batas Cakupan</h4>
@@ -411,7 +450,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila selang tertutup I_1 ⊇ I_2 ⊇ I_3 ⊇ ... dengan panjang menuju nol, maka ada tepat satu titik yang menjadi anggota semua selang. Sifat ini adalah wujud lain kelengkapan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan kedua ujung setiap selang, periksa sarangnya, hitung panjangnya, lalu tunjukkan ujung-ujungnya mengarah ke satu titik.</p>
+  <ol>
+    <li>Tentukan kedua ujung setiap selang, periksa sarangnya, hitung panjangnya.</li>
+    <li>Tunjukkan ujung-ujungnya mengarah ke satu titik.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: selang [0,1], [0;0,5], [0;0,25], ... memiliki titik temu 0 dan panjangnya menuju 0. Latihan: tentukan titik temu selang [1;2], [1,5;2], [1,5;1,75], ...</p>
   <h4>Batas Cakupan</h4>
@@ -439,13 +481,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kelengkapan menjamin supremum, supremum memberi calon limit, dan sifat Archimedes memastikan calon itu benar-benar didekati. Hasil akhirnya: barisan naik yang terbatas selalu konvergen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kenaikan barisan, periksa keterbatasannya, ambil supremum himpunan nilainya, lalu tunjukkan suku-suku mendekati supremum itu.</p>
+  <ol>
+    <li>Periksa kenaikan barisan, periksa keterbatasannya, ambil supremum himpunan nilainya.</li>
+    <li>Tunjukkan suku-suku mendekati supremum itu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan a_n = 1 − 1/n naik dan terbatas oleh 1 sehingga konvergen ke 1 tanpa perlu rumus limit. Latihan: jelaskan jaminan limit untuk barisan 2 − 1/n².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut penentuan nilai limit lewat jaminan ini; jaminan hanya menyatakan limitnya ada.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 3 dan langsung dipakai pada teorema barisan monoton terbatas di Bab 4 Subbab A. Sumber: Paul's Online Math Notes, *Calculus II — More on Sequences*, bagian barisan monoton dan terbatas.</p>
+  <p>Subbab ini merangkum Bab 3 dan langsung dipakai pada teorema barisan monoton terbatas di Bab 4 Subbab A. Sumber: Paul's Online Math Notes, *Calculus II - More on Sequences*, bagian barisan monoton dan terbatas.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai jaminan eksistensi untuk menyimpulkan nilai limit tertentu tanpa bukti tambahan.</p>
 
@@ -476,7 +521,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan yang naik dan terbatas di atas selalu konvergen, dan limitnya adalah supremum himpunan nilainya. Sebaliknya barisan turun yang terbatas di bawah konvergen ke infimumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan kenaikan lewat a_{n+1} − a_n > 0 atau rasio lebih dari 1, tunjukkan batasnya, lalu simpulkan konvergen.</p>
+  <ol>
+    <li>Tunjukkan kenaikan lewat a_{n+1} − a_n > 0 atau rasio lebih dari 1, tunjukkan batasnya.</li>
+    <li>Simpulkan konvergen.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 3 − 1/n naik karena a_{n+1} − a_n = 1/(n(n+1)) > 0, dan terbatas oleh 3 sehingga konvergen. Latihan: periksa barisan b_n = 2 + 1/n terhadap teorema.</p>
   <h4>Batas Cakupan</h4>
@@ -504,13 +552,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan naik bila a_{n+1} ≥ a_n untuk semua n, dan turun bila sebaliknya. Uji selisih cocok untuk bentuk tambahan, uji rasio cocok untuk bentuk perkalian dan pangkat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun a_{n+1}, hitung selisih atau rasio, sederhanakan tandanya, lalu simpulkan arahnya untuk n yang cukup besar.</p>
+  <ol>
+    <li>Susun a_{n+1}, hitung selisih atau rasio, sederhanakan tandanya.</li>
+    <li>Simpulkan arahnya untuk n yang cukup besar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = n/(n+1) memberi rasio (n+1)²/(n(n+2)) > 1 sehingga naik. Latihan: tentukan arah barisan c_n = 2^n/n! lewat uji rasio.</p>
   <h4>Batas Cakupan</h4>
   <p>Kemonotonan hanya perlu berlaku akhirnya, bukan sejak suku pertama; contoh dengan penurunan awal diizinkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan dipakai pada uji deret di Buku 30 Bab 6 serta deret berganti Bab 13. Sumber: Paul's Online Math Notes, *Calculus II — More on Sequences*, bagian barisan monoton dan terbatas.</p>
+  <p>Subbab ini melanjutkan Subbab A dan dipakai pada uji deret di Buku 30 Bab 6 serta deret berganti Bab 13. Sumber: Paul's Online Math Notes, *Calculus II - More on Sequences*, bagian barisan monoton dan terbatas.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan kenaikan dari dua suku pertama saja tanpa memeriksa bentuk umumnya.</p>
 
@@ -532,7 +583,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Terbatas di atas berarti ada bilangan M dengan a_n ≤ M untuk semua n. Batas atas tidak harus ketat dan tidak harus menjadi limit, tetapi harus sah untuk seluruh indeks.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari bentuk yang lebih besar dari suku umum, sederhanakan dengan ketaksamaan, lalu pastikan hasilnya konstan.</p>
+  <ol>
+    <li>Cari bentuk yang lebih besar dari suku umum, sederhanakan dengan ketaksamaan.</li>
+    <li>Pastikan hasilnya konstan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = n/(n² + 1) < 1/n ≤ 1 sehingga terbatas oleh 1. Latihan: tunjukkan barisan (3n + 2)/(n + 7) terbatas di atas oleh 3.</p>
   <h4>Batas Cakupan</h4>
@@ -560,7 +614,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan a_n = (1 + 1/n)^n naik dan terbatas di atas oleh 3. Limitnya didefinisikan sebagai bilangan e yang nilainya sekitar 2,71828.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung beberapa suku untuk melihat arahnya, tunjukkan kenaikan lewat ekspansi binomial, tunjukkan batas atas, lalu sebut limitnya e.</p>
+  <ol>
+    <li>Hitung beberapa suku untuk melihat arahnya, tunjukkan kenaikan lewat ekspansi binomial, tunjukkan batas atas.</li>
+    <li>Sebut limitnya e.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_1 = 2; a_2 = 2,25; a_10 ≈ 2,5937; a_100 ≈ 2,7048; a_1000 ≈ 2,7169. Latihan: hitung a_5 dan a_20 lalu bandingkan dengan e.</p>
   <h4>Batas Cakupan</h4>
@@ -588,13 +645,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan substitusi u = n/k, bentuk (1 + k/n)^n menjadi ((1 + 1/u)^{u})^k sehingga limitnya e^k. Bentuk (1 − 1/n)^n menuju e^(−1) lewat substitusi serupa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah variabel agar berbentuk baku, hitung limit bagian dalamnya, lalu naikkan ke pangkat yang tersisa.</p>
+  <ol>
+    <li>Ubah variabel agar berbentuk baku, hitung limit bagian dalamnya.</li>
+    <li>Naikkan ke pangkat yang tersisa.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (1 + 2/n)^n → e² dan (1 − 1/n)^n → 1/e ≈ 0,3679. Latihan: tentukan limit (1 + 3/n)^{2n}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya untuk k konstan; bila k bergantung pada n, bentuknya masuk kategori tak tentu pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab D dan menyiapkan pengenalan bentuk 1^∞ pada Bab 14 serta penerapan pada Bab 20. Sumber: Paul's Online Math Notes, *Calculus II — More on Sequences*, bagian barisan monoton dan terbatas.</p>
+  <p>Subbab ini melanjutkan Subbab D dan menyiapkan pengenalan bentuk 1^∞ pada Bab 14 serta penerapan pada Bab 20. Sumber: Paul's Online Math Notes, *Calculus II - More on Sequences*, bagian barisan monoton dan terbatas.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti (1 + k/n)^n dengan e^{k/n} sehingga pangkatnya hilang.</p>
 
@@ -616,7 +676,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema barisan monoton terbatas hanya menjamin keberadaan limit, bukan nilainya. Untuk memperoleh nilai, diperlukan tebakan yang diverifikasi atau aturan aritmetika limit pada Bab 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Simpulkan dulu keberadaan limit lewat teorema, tetapkan L sebagai nilainya, lalu gunakan hubungan rekursif atau aritmetika limit untuk menentukan L.</p>
+  <ol>
+    <li>Simpulkan dulu keberadaan limit lewat teorema, tetapkan L sebagai nilainya.</li>
+    <li>Gunakan hubungan rekursif atau aritmetika limit untuk menentukan L.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan a_1 = 1 dan a_{n+1} = √(2 + a_n) naik dan terbatas oleh 2; dengan L = √(2 + L) diperoleh L = 2. Latihan: tentukan nilai limit barisan serupa dengan a_{n+1} = √(6 + a_n).</p>
   <h4>Batas Cakupan</h4>
@@ -653,7 +716,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila b_n ≤ a_n ≤ c_n untuk semua n besar dan kedua pengapit menuju L, maka a_n juga menuju L. Barisan yang diapit tidak punya pilihan lain selain mengikuti pengapitnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari batas bawah dan batas atas, periksa keduanya menuju nilai sama, lalu simpulkan limit barisan di tengah.</p>
+  <ol>
+    <li>Cari batas bawah dan batas atas, periksa keduanya menuju nilai sama.</li>
+    <li>Simpulkan limit barisan di tengah.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: −1/n ≤ (−1)^n/n ≤ 1/n dengan kedua pengapit menuju 0 sehingga (−1)^n/n → 0. Latihan: apit barisan sin(n)/n dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -681,13 +747,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan yang berayun karena faktor (−1)^n atau trigonometri dapat diapit dengan mengganti faktor itu oleh batas nilainya. Penyebut positif menjaga arah ketaksamaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan faktor yang berayun, ganti dengan batas nilainya, susun pengapit, lalu hitung limit kedua pengapit.</p>
+  <ol>
+    <li>Pisahkan faktor yang berayun, ganti dengan batas nilainya, susun pengapit.</li>
+    <li>Hitung limit kedua pengapit.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: |cos(n)/n²| ≤ 1/n² sehingga cos(n)/n² → 0. Latihan: tentukan limit (−1)^n · n/(n² + 3).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai deret untuk menyimpulkan limit; seluruhnya lewat ketaksamaan langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menopang penanganan barisan berayun pada Bab 2 Subbab D serta Bab 11. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian squeeze theorem pada barisan.</p>
+  <p>Subbab ini melanjutkan Subbab A dan menopang penanganan barisan berayun pada Bab 2 Subbab D serta Bab 11. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian squeeze theorem pada barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik arah ketaksamaan karena penyebut yang dipakai negatif untuk sebagian indeks.</p>
 
@@ -709,7 +778,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih akar √(n + a) − √n dapat dirasionalkan menjadi a/(√(n + a) + √n) yang jelas menuju 0. Pengapitan dipakai bila rasionalisasi belum cukup sederhana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan dengan bentuk sekawan, sederhanakan penyebutnya, lalu apit dengan barisan yang limitnya diketahui.</p>
+  <ol>
+    <li>Kalikan dengan bentuk sekawan, sederhanakan penyebutnya.</li>
+    <li>Apit dengan barisan yang limitnya diketahui.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: √(n + 1) − √n = 1/(√(n + 1) + √n) < 1/(2√n) sehingga menuju 0. Latihan: tentukan limit √(n² + n) − n.</p>
   <h4>Batas Cakupan</h4>
@@ -737,7 +809,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah yang banyak sukunya dapat diapit dengan mengganti setiap suku oleh suku terbesar atau terkecilnya. Pecahan bersusun dapat disederhanakan lebih dahulu agar bentuknya setara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan suku terbesar dalam jumlah, ganti semua suku dengan batas itu, hitung batas jumlah, lalu apit.</p>
+  <ol>
+    <li>Tentukan suku terbesar dalam jumlah, ganti semua suku dengan batas itu, hitung batas jumlah.</li>
+    <li>Apit.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan a_n = (1 + 2 + ... + n)/n² = (n+1)/(2n) menuju 1/2. Latihan: tentukan limit (1² + 2² + ... + n²)/n³ dengan rumus jumlah yang sesuai.</p>
   <h4>Batas Cakupan</h4>
@@ -765,13 +840,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Metode apit gagal bila kedua pengapit menuju nilai berbeda atau bila batas bawah dan atasnya tidak dapat dibuat rapat. Pada kasus itu perlu aritmetika limit, uji rasio, atau kaitan dengan limit fungsi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa nilai limit kedua pengapit, bila berbeda hentikan apitan, lalu pilih alat lain yang sesuai bentuk barisan.</p>
+  <ol>
+    <li>Periksa nilai limit kedua pengapit, bila berbeda hentikan apitan.</li>
+    <li>Pilih alat lain yang sesuai bentuk barisan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan (−1)^n · (1 + 1/n) tidak dapat diapit rapat karena nilai tujuannya dua. Latihan: jelaskan mengapa n²/(n² + (−1)^n) lebih baik diselesaikan dengan aritmetika limit.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memaksa apitan pada semua barisan; pemilihan alat menjadi bagian penilaian.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menyambung ke aritmetika limit Bab 6 serta pemilihan alat pada Bab 17. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian squeeze theorem pada barisan.</p>
+  <p>Subbab ini menutup Bab 5 dan menyambung ke aritmetika limit Bab 6 serta pemilihan alat pada Bab 17. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian squeeze theorem pada barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pengapit yang limitnya berbeda lalu tetap menyimpulkan satu nilai limit.</p>
 
@@ -802,7 +880,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila a_n → A dan b_n → B maka a_n + b_n → A + B dan a_n − b_n → A − B. Aturan ini berlaku untuk jumlah berhingga banyak barisan, bukan jumlah tak berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan limit tiap barisan, pastikan keduanya ada, lalu jumlahkan atau kurangkan hasilnya.</p>
+  <ol>
+    <li>Tentukan limit tiap barisan, pastikan keduanya ada.</li>
+    <li>Jumlahkan atau kurangkan hasilnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (1/n + 3) → 0 + 3 = 3 dan (2 − 1/n²) → 2. Latihan: hitung limit (5/n + 7/n²).</p>
   <h4>Batas Cakupan</h4>
@@ -830,13 +911,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila a_n → A dan b_n → B maka a_n b_n → AB, c a_n → cA, dan (a_n)^k → A^k untuk bilangan asli k. Aturan pangkat ini yang membuat polinomial dapat dihitung limitnya suku demi suku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pecah bentuk menjadi hasil kali atau pangkat barisan sederhana, hitung limit masing-masing, lalu gabungkan.</p>
+  <ol>
+    <li>Pecah bentuk menjadi hasil kali atau pangkat barisan sederhana, hitung limit masing-masing.</li>
+    <li>Gabungkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (3 + 1/n)(2 − 1/n) → 3 · 2 = 6 dan (1 + 2/n)³ → 1. Latihan: hitung limit (n/(n+1))⁴ · (2 + 1/n).</p>
   <h4>Batas Cakupan</h4>
   <p>Pangkat yang dibahas hanya bilangan asli; pangkat real memerlukan kaitan dengan fungsi kontinu pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan dipakai pada perhitungan limit bentuk rasional serta barisan e pada Bab 4. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian limit properties.</p>
+  <p>Subbab ini melanjutkan Subbab A dan dipakai pada perhitungan limit bentuk rasional serta barisan e pada Bab 4. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian limit properties.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan aturan pangkat pada pangkat yang bergantung pada n sehingga bentuknya menjadi tak tentu.</p>
 
@@ -858,7 +942,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila a_n → A dan b_n → B dengan B ≠ 0 maka a_n/b_n → A/B. Bila B = 0, aturan ini tidak boleh dipakai dan bentuknya harus diperiksa ulang, misalnya lewat penyederhanaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung limit pembilang dan penyebut, periksa penyebutnya, bila nol sederhanakan dulu, lalu hitung ulang.</p>
+  <ol>
+    <li>Hitung limit pembilang dan penyebut, periksa penyebutnya, bila nol sederhanakan dulu.</li>
+    <li>Hitung ulang.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (2n + 1)/(n + 4) → 2/1 = 2 karena penyebut menuju 1. Latihan: hitung limit (n² − 1)/(n² + n) dengan menyederhanakan lebih dahulu.</p>
   <h4>Batas Cakupan</h4>
@@ -886,7 +973,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada barisan rasional, bila pangkat penyebut lebih besar limitnya 0, bila sama limitnya rasio koefisien terdepan, dan bila pangkat pembilang lebih besar barisannya divergen menuju tak hingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi pembilang dan penyebut dengan pangkat tertinggi, hitung limit setiap suku, lalu simpulkan menurut kasusnya.</p>
+  <ol>
+    <li>Bagi pembilang dan penyebut dengan pangkat tertinggi, hitung limit setiap suku.</li>
+    <li>Simpulkan menurut kasusnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (4n³ + n)/(2n³ − 5) → 2; (n + 1)/(n² + 3) → 0; (n² + 1)/(n + 1) → ∞. Latihan: tentukan limit (7n² − 3n)/(2n² + n + 1).</p>
   <h4>Batas Cakupan</h4>
@@ -914,7 +1004,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap pemakaian aturan aritmetika menuntut limit bagian-bagiannya sudah ada dan berhingga. Bila muncul bentuk ∞ − ∞ atau 0 · ∞, aturan tidak berlaku dan barisan harus ditulis ulang lebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa limit setiap bagian, tandai bentuk yang tidak sah, tulis ulang bentuknya, lalu hitung kembali.</p>
+  <ol>
+    <li>Periksa limit setiap bagian, tandai bentuk yang tidak sah, tulis ulang bentuknya.</li>
+    <li>Hitung kembali.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (n + 1) − n → 1, bukan ∞ − ∞ = 0. Latihan: jelaskan mengapa (√n)(1/√n − 1/n) harus disederhanakan lebih dahulu.</p>
   <h4>Batas Cakupan</h4>
@@ -951,7 +1044,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan aritmetika memiliki beda tetap: a_{n+1} − a_n = d. Suku umumnya a_n = a_1 + (n − 1)d sehingga barisannya divergen untuk d ≠ 0 dan konstan untuk d = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung selisih dua suku berurutan, tentukan d, tulis suku umum, lalu simpulkan perilakunya untuk n besar.</p>
+  <ol>
+    <li>Hitung selisih dua suku berurutan, tentukan d, tulis suku umum.</li>
+    <li>Simpulkan perilakunya untuk n besar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 3, 8, 13, 18, ... memiliki d = 5 sehingga a_n = 5n − 2 dan menuju ∞. Latihan: tentukan suku ke-20 barisan 7, 11, 15, ...</p>
   <h4>Batas Cakupan</h4>
@@ -979,7 +1075,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan geometri memiliki rasio tetap: a_{n+1}/a_n = r. Suku umumnya a_n = a_1 r^{n−1}, dan perilakunya untuk n besar sepenuhnya ditentukan oleh nilai r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi dua suku berurutan, tentukan r, tulis suku umum, lalu bandingkan |r| dengan 1.</p>
+  <ol>
+    <li>Bagi dua suku berurutan, tentukan r, tulis suku umum.</li>
+    <li>Bandingkan |r| dengan 1.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 5, 15, 45, ... memiliki r = 3 sehingga menuju ∞; 8; 4; 2; 1; ... memiliki r = 1/2 sehingga menuju 0. Latihan: tentukan suku ke-8 barisan 3; 1,5; 0,75; ...</p>
   <h4>Batas Cakupan</h4>
@@ -1007,13 +1106,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan r^n menuju 0 bila |r| < 1, tetap 1 bila r = 1, berayun tanpa limit bila r = −1, dan membesar tanpa batas bila |r| > 1. Khusus r = 0 barisannya nol sejak suku kedua.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan nilai mutlak r, bandingkan dengan 1, periksa tanda negatifnya, lalu tetapkan perilakunya.</p>
+  <ol>
+    <li>Tentukan nilai mutlak r, bandingkan dengan 1, periksa tanda negatifnya.</li>
+    <li>Tetapkan perilakunya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (0,9)^n → 0; (−0,5)^n → 0; (−1)^n divergen; (1,1)^n → ∞. Latihan: tentukan limit (2/3)^n dan (−4/3)^n.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memakai konvensi bahwa r^n untuk n bilangan asli tidak menimbulkan kasus 0^0.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab B dan dipakai pada deret geometri Buku 30 Bab 2 serta deret pangkat Buku 31 Bab 2. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian barisan geometri dan tujuh kasus r^n.</p>
+  <p>Subbab ini melanjutkan Subbab B dan dipakai pada deret geometri Buku 30 Bab 2 serta deret pangkat Buku 31 Bab 2. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian barisan geometri dan tujuh kasus r^n.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan (−1)^n menuju 0 hanya karena nilai mutlaknya tidak membesar.</p>
 
@@ -1035,7 +1137,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada barisan polinomial, suku berderajat tertinggi menentukan perilaku untuk n besar. Derajat positif memberi divergensi menuju ±∞ sesuai tanda koefisien terdepannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan derajat dan koefisien terdepan, abaikan suku berderajat rendah, lalu simpulkan arah divergensinya.</p>
+  <ol>
+    <li>Tentukan derajat dan koefisien terdepan, abaikan suku berderajat rendah.</li>
+    <li>Simpulkan arah divergensinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = −2n³ + 100n menuju −∞ karena suku −2n³ mendominasi. Latihan: tentukan perilaku b_n = 5n² − 1000n + 7 untuk n besar.</p>
   <h4>Batas Cakupan</h4>
@@ -1063,7 +1168,12 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketiga jenis barisan dibedakan oleh cara memperoleh suku berikutnya: penambahan tetap, perkalian tetap, atau rumus polinomial. Pengenalan jenis ini menentukan uji mana yang dipakai lebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa selisih, lalu rasio, lalu bentuk rumus, kemudian pilih uji yang sesuai dan tuliskan kesimpulannya.</p>
+  <ol>
+    <li>Periksa selisih.</li>
+    <li>Rasio.</li>
+    <li>Bentuk rumus.</li>
+    <li>Pilih uji yang sesuai dan tuliskan kesimpulannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 2, 6, 18, 54, ... bergaris r = 3 sehingga divergen, bukan aritmetika. Latihan: klasifikasikan 1, 4, 9, 16, ... dan 1, 3, 5, 7, ...</p>
   <h4>Batas Cakupan</h4>
@@ -1100,7 +1210,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk n besar berlaku log n ≪ n^p ≪ a^n ≪ n! dengan p > 0 dan a > 1. Jenis yang lebih kanan menang bila keduanya muncul dalam satu nisbah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali jenis pembilang dan penyebut, tentukan pemenangnya menurut tangga, lalu simpulkan limit nisbahnya.</p>
+  <ol>
+    <li>Kenali jenis pembilang dan penyebut, tentukan pemenangnya menurut tangga.</li>
+    <li>Simpulkan limit nisbahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n²/2^n → 0, sedangkan 2^n/n² → ∞ dan n!/2^n → ∞. Latihan: tentukan limit n^10/1,1^n.</p>
   <h4>Batas Cakupan</h4>
@@ -1128,13 +1241,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk p > 0 dan a > 1, n^p/a^n selalu menuju 0. Mendekatnya a ke 1 memperlambat penurunan, tetapi limit tetap 0 selama a > 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis sebagai (n/a^{n/p})^p, periksa perilaku bagian dalamnya, lalu simpulkan limit keseluruhannya.</p>
+  <ol>
+    <li>Tulis sebagai (n/a^{n/p})^p, periksa perilaku bagian dalamnya.</li>
+    <li>Simpulkan limit keseluruhannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n³/2^n → 0 dengan a_10 = 1000/1024 ≈ 0,977 dan a_20 ≈ 0,0076. Latihan: hitung n²/1,5^n untuk n = 10 dan n = 20.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai turunan; cara itu baru muncul setelah kaitan limit fungsi dibuka pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan tangga Subbab A dan dipakai pada uji rasio serta uji akar di Buku 30 Bab 10 dan 11. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian factorial dan exponential growth.</p>
+  <p>Subbab ini melanjutkan tangga Subbab A dan dipakai pada uji rasio serta uji akar di Buku 30 Bab 10 dan 11. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian factorial dan exponential growth.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan limit 0 padahal a < 1 sehingga nisbahnya justru membesar.</p>
 
@@ -1156,7 +1272,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Faktorial tumbuh lebih cepat daripada eksponen mana pun. Nisbah n!/n^n menuju 0 karena setiap faktor pembilang paling besar sama dengan faktor penyebut yang bersesuaian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis nisbah sebagai hasil kali faktor, apit setiap faktor dengan 1/n, lalu gunakan metode apit.</p>
+  <ol>
+    <li>Tulis nisbah sebagai hasil kali faktor, apit setiap faktor dengan 1/n.</li>
+    <li>Gunakan metode apit.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n!/n^n = (1/n)(2/n)···(n/n) ≤ 1/n sehingga menuju 0. Latihan: tentukan limit 3^n/n! dengan uji rasio.</p>
   <h4>Batas Cakupan</h4>
@@ -1184,7 +1303,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan n^{1/n} menuju 1, meskipun tampak seperti pangkat yang membesar. Hal ini terjadi karena pertumbuhan pangkat kalah cepat dibanding akar ke-n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil logaritma suku umumnya, hitung limit logaritma itu, lalu kembalikan lewat eksponensial.</p>
+  <ol>
+    <li>Ambil logaritma suku umumnya, hitung limit logaritma itu.</li>
+    <li>Kembalikan lewat eksponensial.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n^{1/n} memberi 1; 2^{1/2} ≈ 1,414; 100^{1/100} ≈ 1,047; 10000^{1/10000} ≈ 1,0009. Latihan: tentukan limit (3n)^{1/n}.</p>
   <h4>Batas Cakupan</h4>
@@ -1212,13 +1334,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada nisbah campuran, pemenangnya adalah jenis paling kanan pada tangga pertumbuhan yang muncul di pembilang atau penyebut. Alasannya wajib disebut, bukan hanya hasilnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar jenis yang muncul, urutkan menurut tangga, tentukan sisi pemenang, lalu tuliskan limit beserta alasannya.</p>
+  <ol>
+    <li>Daftar jenis yang muncul, urutkan menurut tangga, tentukan sisi pemenang.</li>
+    <li>Tuliskan limit beserta alasannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (n! + 3^n)/(n^5 + 2^n) → ∞ karena faktorial di pembilang mengalahkan semua penyebut. Latihan: tentukan limit (n^3 + 2^n)/(n! + 5).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut perhitungan eksak; yang dinilai ketepatan alasan dan arah hasil.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 8 dan menjadi bekal peta keputusan uji deret pada Buku 30 Bab 12. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian factorial dan exponential growth.</p>
+  <p>Subbab ini merangkum Bab 8 dan menjadi bekal peta keputusan uji deret pada Buku 30 Bab 12. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian factorial dan exponential growth.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih pemenang dari suku yang angkanya kebetulan besar pada n kecil.</p>
 
@@ -1249,7 +1374,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan rekursif menyatakan suku berikutnya sebagai fungsi suku sebelumnya. Tanpa syarat awal, barisan seperti ini tidak menentukan nilai apa pun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan syarat awal, tulis rumus peralihannya, lalu hitung suku-suku berikut satu per satu.</p>
+  <ol>
+    <li>Tetapkan syarat awal, tulis rumus peralihannya.</li>
+    <li>Hitung suku-suku berikut satu per satu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_1 = 2 dan a_{n+1} = 3a_n − 1 memberi 2; 5; 14; 41; ... Latihan: hitung empat suku pertama untuk b_1 = 1 dan b_{n+1} = b_n/2 + 1.</p>
   <h4>Batas Cakupan</h4>
@@ -1277,7 +1405,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Iterasi adalah pemakaian rumus peralihan berulang. Ketelitian pada setiap langkah penting karena galat satu langkah terbawa ke semua suku berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel n dan a_n, hitung satu suku per baris, lalu periksa hasilnya dengan substitusi balik.</p>
+  <ol>
+    <li>Susun tabel n dan a_n, hitung satu suku per baris.</li>
+    <li>Periksa hasilnya dengan substitusi balik.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_1 = 1 dan a_{n+1} = (a_n + 2)/2 memberi 1; 1,5; 1,75; 1,875; ... Latihan: iterasi lima langkah untuk c_1 = 4 dan c_{n+1} = √c_n.</p>
   <h4>Batas Cakupan</h4>
@@ -1305,7 +1436,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik tetap adalah nilai L yang memenuhi L = f(L), yaitu calon limit barisan rekursif a_{n+1} = f(a_n). Titik tetap baru menjadi limit bila barisannya memang konvergen ke sana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis persamaan L = f(L), selesaikan, lalu periksa apakah barisannya mendekati titik tetap yang dipilih.</p>
+  <ol>
+    <li>Tulis persamaan L = f(L), selesaikan.</li>
+    <li>Periksa apakah barisannya mendekati titik tetap yang dipilih.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_{n+1} = (a_n + 2)/2 memberi L = (L + 2)/2 sehingga L = 2, dan barisannya memang menuju 2. Latihan: cari titik tetap d_{n+1} = 0,5 d_n + 3.</p>
   <h4>Batas Cakupan</h4>
@@ -1333,7 +1467,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk menentukan nilai limit, keberadaan limit harus dijamin lebih dahulu, misalnya lewat teorema barisan monoton terbatas. Setelah itu nilai L dicari dari persamaan titik tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan kenaikan dan keterbatasan, tulis L = f(L), selesaikan, lalu buang akar yang tidak sesuai rentang suku.</p>
+  <ol>
+    <li>Tunjukkan kenaikan dan keterbatasan, tulis L = f(L), selesaikan.</li>
+    <li>Buang akar yang tidak sesuai rentang suku.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_1 = 1 dan a_{n+1} = √(2 + a_n) memberi L² = 2 + L sehingga L = 2 atau L = −1, dan yang sah L = 2. Latihan: tentukan limit b_1 = 2 dan b_{n+1} = √(6 + b_n).</p>
   <h4>Batas Cakupan</h4>
@@ -1361,13 +1498,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan Fibonacci a_1 = a_2 = 1 dan a_{n+1} = a_n + a_{n−1} tumbuh mengikuti pola geometri dengan rasio mendekati 1,618. Rasio suku berdekatan itulah yang konvergen, bukan suku-sukunya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung beberapa suku, hitung rasio berdekatan, lalu amati arah rasio itu untuk n besar.</p>
+  <ol>
+    <li>Hitung beberapa suku, hitung rasio berdekatan.</li>
+    <li>Amati arah rasio itu untuk n besar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 1; 1; 2; 3; 5; 8; 13; 21 dengan rasio 1; 2; 1,5; 1,667; 1,6; 1,625; 1,615; ... Latihan: hitung lima rasio berikutnya dan bandingkan dengan 1,618.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan rumus Binet; cukup ditunjukkan pola rasionya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melengkapi Bab 9 dan menyiapkan pemeriksaan kekonvergenan pada Bab 12 serta studi kasus Bab 24. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian recursively defined sequences.</p>
+  <p>Subbab ini melengkapi Bab 9 dan menyiapkan pemeriksaan kekonvergenan pada Bab 12 serta studi kasus Bab 24. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian recursively defined sequences.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan barisan Fibonacci konvergen padahal sukunya membesar tanpa batas.</p>
 
@@ -1398,13 +1538,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila f terdefinisi untuk x ≥ 1 dan f(n) = a_n, maka limit f(x) untuk x menuju tak hingga sama dengan limit barisannya. Dengan demikian aturan limit fungsi dapat dipinjam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cari fungsi yang cocok, hitung limit fungsinya, lalu pindahkan hasilnya ke barisan.</p>
+  <ol>
+    <li>Cari fungsi yang cocok, hitung limit fungsinya.</li>
+    <li>Pindahkan hasilnya ke barisan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk a_n = (3n² − 1)/(5n² + 10), fungsi f(x) = (3x² − 1)/(5x² + 10) memberi limit 3/5. Latihan: tentukan limit (1 + 4/n)^n lewat fungsi (1 + 4/x)^x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan teoremanya; teorema dipakai sebagai jembatan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan uji dasar Bab 2 dan membuka pemakaian alat diferensial pada Subbab B sampai D. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, Teorema 1 limit fungsi memberi limit barisan.</p>
+  <p>Subbab ini melanjutkan uji dasar Bab 2 dan membuka pemakaian alat diferensial pada Subbab B sampai D. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, Teorema 1 limit fungsi memberi limit barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai fungsi yang tidak memenuhi f(n) = a_n sehingga hasilnya tidak berlaku bagi barisan.</p>
 
@@ -1426,7 +1569,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan L'Hôpital menyatakan limit nisbah dua fungsi sama dengan limit nisbah turunannya bila bentuknya 0/0 atau ∞/∞. Aturan ini hanya dipakai pada limit fungsi, bukan langsung pada barisan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah barisan menjadi fungsi, pastikan bentuknya tak tentu, turunkan pembilang dan penyebut, lalu hitung limitnya.</p>
+  <ol>
+    <li>Ubah barisan menjadi fungsi, pastikan bentuknya tak tentu, turunkan pembilang dan penyebut.</li>
+    <li>Hitung limitnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: limit (ln n)/n adalah 0 karena turunan 1/x dibagi 1 menuju 0. Latihan: tentukan limit n²/e^n lewat dua kali L'Hôpital.</p>
   <h4>Batas Cakupan</h4>
@@ -1454,7 +1600,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk barisan berbentuk a_n = b_n^{c_n}, ambil logaritmanya sehingga menjadi c_n ln b_n. Setelah limit logaritmanya diperoleh, nilai limit aslinya adalah eksponensial dari hasil itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil logaritma, sederhanakan, hitung limitnya, lalu kembalikan dengan e^{hasil}.</p>
+  <ol>
+    <li>Ambil logaritma, sederhanakan, hitung limitnya.</li>
+    <li>Kembalikan dengan e^{hasil}.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = (1 + 1/n)^n memberi ln a_n = n ln(1 + 1/n) → 1 sehingga a_n → e. Latihan: tentukan limit (1 + 2/n)^{3n} dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -1482,7 +1631,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan sin(nπ) bernilai 0 untuk semua n sehingga konvergen ke 0, sedangkan fungsi sin(πx) tidak memiliki limit untuk x menuju tak hingga. Jadi limit fungsi yang tidak ada tidak menghalangi limit barisan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan nilai barisan pada indeks bilangan asli, periksa perilaku fungsinya, lalu bandingkan kedua hasilnya.</p>
+  <ol>
+    <li>Tentukan nilai barisan pada indeks bilangan asli, periksa perilaku fungsinya.</li>
+    <li>Bandingkan kedua hasilnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = cos(2πn) = 1 untuk semua n, sedangkan cos(2πx) berayun. Latihan: berikan contoh serupa dengan fungsi sinus dan jelaskan bedanya.</p>
   <h4>Batas Cakupan</h4>
@@ -1510,13 +1662,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jembatan hanya sah bila fungsi terdefinisi pada seluruh x yang dibutuhkan dan nilainya pada bilangan asli sama dengan suku barisan. Fungsi yang hanya cocok pada beberapa titik tidak memenuhi syarat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan fungsi, periksa domainnya untuk x ≥ 1, periksa kesamaan f(n) = a_n, lalu hitung limit fungsinya.</p>
+  <ol>
+    <li>Tentukan fungsi, periksa domainnya untuk x ≥ 1, periksa kesamaan f(n) = a_n.</li>
+    <li>Hitung limit fungsinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk a_n = n^{1/n} dipakai f(x) = x^{1/x} yang terdefinisi untuk x ≥ 1. Latihan: pilih fungsi untuk b_n = (1 + 3/n)^n dan periksa syaratnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak masuk ke kasus fungsi yang terdefinisi hanya pada bilangan bulat; kasus itu dihindari.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 10 dan menyiapkan pemilihan alat pada Bab 14 serta bukti pada Bab 15. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, Teorema 1 limit fungsi memberi limit barisan.</p>
+  <p>Subbab ini merangkum Bab 10 dan menyiapkan pemilihan alat pada Bab 14 serta bukti pada Bab 15. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, Teorema 1 limit fungsi memberi limit barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih fungsi yang pada bilangan asli tidak sama dengan suku barisan sehingga hasilnya tidak dapat dipindahkan.</p>
 
@@ -1547,7 +1702,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila a_n ≤ b_n untuk semua n besar dan kedua barisan konvergen, maka limitnya memenuhi A ≤ B. Tanda sama dengan tetap dipertahankan; tanda tegas belum tentu bertahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa ketaksamaan sukunya, pastikan kedua limit ada, lalu tuliskan kesimpulan dengan tanda tidak tegas.</p>
+  <ol>
+    <li>Periksa ketaksamaan sukunya, pastikan kedua limit ada.</li>
+    <li>Tuliskan kesimpulan dengan tanda tidak tegas.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 1 − 1/n < 1 + 1/n memberi limit 1 ≤ 1, bukan 1 < 1. Latihan: tentukan perbandingan limit 2 − 1/n² dan 2 + 1/n.</p>
   <h4>Batas Cakupan</h4>
@@ -1575,7 +1733,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila m ≤ a_n ≤ M untuk semua n besar, maka limit barisan (bila ada) juga berada dalam [m, M]. Sifat ini dipakai untuk menolak calon limit yang berada di luar batas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan batas bawah dan atas suku, periksa calon limitnya, lalu simpulkan apakah calon itu mungkin.</p>
+  <ol>
+    <li>Tentukan batas bawah dan atas suku, periksa calon limitnya.</li>
+    <li>Simpulkan apakah calon itu mungkin.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1/n² selalu di antara 0 dan 1 sehingga limitnya tidak mungkin 2. Latihan: tentukan batas yang sah untuk (n + 3)/(n + 1) dan periksa calon limit 1.</p>
   <h4>Batas Cakupan</h4>
@@ -1603,7 +1764,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketaksamaan tegas pada suku tidak menjamin ketegasan pada limit. Selisih b_n − a_n dapat menuju 0 sehingga kedua limit bertemu di satu nilai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung selisih kedua barisan, tunjukkan selisih itu menuju 0, lalu simpulkan limitnya sama.</p>
+  <ol>
+    <li>Hitung selisih kedua barisan, tunjukkan selisih itu menuju 0.</li>
+    <li>Simpulkan limitnya sama.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 1/n > 0 untuk semua n, tetapi limitnya 0 sehingga ketegasan hilang. Latihan: tunjukkan 1 + 1/n > 1 tetapi limitnya 1.</p>
   <h4>Batas Cakupan</h4>
@@ -1631,13 +1795,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila a_n → A dan b_n → B dengan A < B, maka untuk n besar berlaku a_n < b_n. Sebaliknya a_n ≤ b_n tidak menjamin A < B. Arah pemakaian sifat ini penting.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung kedua limit, bandingkan nilainya, lalu simpulkan perbandingan suku hanya bila limitnya benar-benar berbeda.</p>
+  <ol>
+    <li>Hitung kedua limit, bandingkan nilainya.</li>
+    <li>Simpulkan perbandingan suku hanya bila limitnya benar-benar berbeda.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 2 + 1/n dan b_n = 3 − 1/n memberi A = 2 < 3 = B sehingga a_n < b_n untuk n besar. Latihan: bandingkan c_n = 1 − 1/n dan d_n = 1 + 1/n².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menyebut ambang N secara eksplisit; cukup dinyatakan berlaku untuk n besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan C serta menyiapkan pembuktian pada Bab 15 Subbab D. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian limit barisan dan ketaksamaan.</p>
+  <p>Subbab ini melanjutkan Subbab A dan C serta menyiapkan pembuktian pada Bab 15 Subbab D. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian limit barisan dan ketaksamaan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan perbandingan limit untuk menyimpulkan perbandingan yang berlaku untuk semua indeks.</p>
 
@@ -1659,7 +1826,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila |a_n| menuju 0 maka a_n juga menuju 0. Namun bila |a_n| menuju L ≠ 0, barisan aslinya belum tentu konvergen karena tandanya dapat berayun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung limit nilai mutlaknya, periksa apakah hasilnya nol, lalu simpulkan hanya pada kasus nol.</p>
+  <ol>
+    <li>Hitung limit nilai mutlaknya, periksa apakah hasilnya nol.</li>
+    <li>Simpulkan hanya pada kasus nol.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: |(−1)^n/n| = 1/n → 0 sehingga (−1)^n/n → 0. Latihan: jelaskan mengapa |(−1)^n| = 1 tidak memberi limit bagi (−1)^n.</p>
   <h4>Batas Cakupan</h4>
@@ -1696,7 +1866,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sub-barisan dibentuk dengan memilih indeks yang naik dan mengambil suku pada indeks itu. Bila barisan aslinya konvergen ke L, setiap sub-barisannya juga konvergen ke L.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih aturan indeks, tulis suku sub-barisannya, lalu hitung limitnya dengan aturan yang sama.</p>
+  <ol>
+    <li>Pilih aturan indeks, tulis suku sub-barisannya.</li>
+    <li>Hitung limitnya dengan aturan yang sama.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dari a_n = 1/n diambil indeks n_k = 2k sehingga sub-barisannya 1/(2k) → 0. Latihan: bentuk sub-barisan dari a_n = n/(n+1) dengan indeks n_k = k².</p>
   <h4>Batas Cakupan</h4>
@@ -1724,13 +1897,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila dua sub-barisan dari satu barisan menuju nilai berbeda, barisan aslinya tidak konvergen. Cara ini lebih ringkas daripada memeriksa definisi epsilon secara langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih dua aturan indeks, hitung limit masing-masing sub-barisan, bandingkan hasilnya, lalu simpulkan.</p>
+  <ol>
+    <li>Pilih dua aturan indeks, hitung limit masing-masing sub-barisan, bandingkan hasilnya.</li>
+    <li>Simpulkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dari a_n = (−1)^n diperoleh a_{2k} = 1 dan a_{2k−1} = −1 sehingga barisannya divergen. Latihan: selidiki b_n = cos(nπ/2) dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai sub-barisan yang lebih rumit daripada pemisahan ganjil-genap.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan dipakai pada pemeriksaan deret berganti di Buku 30 Bab 13. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh sub-barisan dengan limit berbeda.</p>
+  <p>Subbab ini melanjutkan Subbab A dan dipakai pada pemeriksaan deret berganti di Buku 30 Bab 13. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh sub-barisan dengan limit berbeda.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan divergensi dari satu sub-barisan yang divergen padahal barisan aslinya bisa konvergen.</p>
 
@@ -1752,7 +1928,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap barisan terbatas memiliki paling sedikit satu sub-barisan yang konvergen. Limit sub-barisan itu berada di dalam batas barisan aslinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa keterbatasan barisan, gunakan teorema untuk menjamin sub-barisan, lalu tentukan arah limitnya dari batas.</p>
+  <ol>
+    <li>Periksa keterbatasan barisan, gunakan teorema untuk menjamin sub-barisan.</li>
+    <li>Tentukan arah limitnya dari batas.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = sin(n) terbatas antara −1 dan 1 sehingga memiliki sub-barisan konvergen. Latihan: jelaskan mengapa b_n = n/(n+1) memenuhi syarat teorema ini.</p>
   <h4>Batas Cakupan</h4>
@@ -1780,7 +1959,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan disebut Cauchy bila untuk setiap toleransi positif, suku-suku setelah indeks tertentu saling berjarak kurang dari toleransi itu. Ciri ini tidak menyebut nilai limit, tetapi tetap menjamin kekonvergenan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil dua indeks besar, tulis jarak antar sukunya, tunjukkan jarak itu menuju nol, lalu simpulkan ciri Cauchy.</p>
+  <ol>
+    <li>Ambil dua indeks besar, tulis jarak antar sukunya, tunjukkan jarak itu menuju nol.</li>
+    <li>Simpulkan ciri Cauchy.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 1/n memenuhi |a_m − a_n| ≤ 1/min(m,n) sehingga Cauchy. Latihan: tunjukkan b_n = 1/n² juga memenuhi ciri itu.</p>
   <h4>Batas Cakupan</h4>
@@ -1808,7 +1990,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sub-barisan dipakai untuk membuktikan ketidakkonvergenan atau menghitung limit bagian, Bolzano-Weierstrass untuk menjamin keberadaan sub-barisan, dan ciri Cauchy untuk memeriksa kedekatan suku tanpa nilai limit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca pertanyaannya, pilih alat yang sesuai, jalankan langkahnya, lalu nyatakan kesimpulan yang benar-benar diperoleh.</p>
+  <ol>
+    <li>Baca pertanyaannya, pilih alat yang sesuai, jalankan langkahnya.</li>
+    <li>Nyatakan kesimpulan yang benar-benar diperoleh.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk menolak kekonvergenan (−1)^n dipakai dua sub-barisan, bukan ciri Cauchy. Latihan: pilih alat untuk menunjukkan bahwa barisan terbatas selalu punya titik kumpul.</p>
   <h4>Batas Cakupan</h4>
@@ -1845,7 +2030,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Limit barisan, bila ada, tunggal. Andaikan ada dua nilai A dan B dengan A ≠ B, maka suku-suku jauh harus berada dekat keduanya sekaligus, dan itu mustahil bila jaraknya melebihi |A − B|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Andaikan dua limit berbeda, ambil toleransi lebih kecil dari setengah jaraknya, lalu tunjukkan pertentangannya.</p>
+  <ol>
+    <li>Andaikan dua limit berbeda, ambil toleransi lebih kecil dari setengah jaraknya.</li>
+    <li>Tunjukkan pertentangannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1/n tidak mungkin menuju 0 dan 0,001 sekaligus. Latihan: jelaskan pertentangannya untuk calon limit 2 dan 3.</p>
   <h4>Batas Cakupan</h4>
@@ -1873,13 +2061,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kelima sifat aljabar limit barisan (jumlah, selisih, kelipatan, hasil kali, hasil bagi) menuntut limit bagian-bagiannya ada dan, untuk hasil bagi, penyebutnya tidak menuju nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uraikan barisan menjadi bagian-bagian, periksa syarat tiap sifat, lalu gabungkan hasilnya.</p>
+  <ol>
+    <li>Uraikan barisan menjadi bagian-bagian, periksa syarat tiap sifat.</li>
+    <li>Gabungkan hasilnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (3 + 1/n)(2 − 1/n²)/(1 + 1/n) → 3 · 2/1 = 6. Latihan: hitung limit (n² + 1)/(n² + n) · (1 − 1/n).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang bukti sifat-sifat ini; rujukannya ada pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 6 dan menjadi bekal perhitungan pada Subbab C serta Bab 14. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, daftar sifat dan contoh penerapannya.</p>
+  <p>Subbab ini merangkum Bab 6 dan menjadi bekal perhitungan pada Subbab C serta Bab 14. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, daftar sifat dan contoh penerapannya.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat hasil bagi padahal penyebutnya menuju nol.</p>
 
@@ -1901,7 +2092,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat urutan memindahkan ketaksamaan suku ke limit, sedangkan teorema apit menetapkan nilai limit dari dua pengapit. Keduanya berbeda fungsi: yang satu membandingkan, yang lain menetapkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah bentuknya dapat dibandingkan atau perlu diapit, pilih sifatnya, lalu jalankan langkah yang sesuai.</p>
+  <ol>
+    <li>Periksa apakah bentuknya dapat dibandingkan atau perlu diapit, pilih sifatnya.</li>
+    <li>Jalankan langkah yang sesuai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan (−1)^n/n butuh apitan, sedangkan 1 − 1/n cukup dengan sifat urutan. Latihan: tentukan metode untuk sin(n)/n².</p>
   <h4>Batas Cakupan</h4>
@@ -1929,7 +2123,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ada tiga alat yang menjamin keberadaan limit tanpa memberi nilainya: teorema barisan monoton terbatas, Bolzano-Weierstrass untuk sub-barisan, dan ciri Cauchy. Nilai limitnya dicari dengan alat lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan pertanyaannya: keberadaan atau nilai. Bila keberadaan, pilih salah satu dari tiga alat; bila nilai, pakai aritmetika limit atau titik tetap.</p>
+  <ol>
+    <li>Tentukan pertanyaannya: keberadaan atau nilai. Bila keberadaan, pilih salah satu dari tiga alat.</li>
+    <li>Bila nilai, pakai aritmetika limit atau titik tetap.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1 − 1/n dijamin konvergen oleh teorema monoton terbatas, sedangkan nilainya 1 diperoleh dari aritmetika limit. Latihan: tentukan alat untuk menjamin keberadaan limit barisan a_{n+1} = (a_n + 3)/2.</p>
   <h4>Batas Cakupan</h4>
@@ -1957,13 +2154,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Daftar kerja memuat bentuk barisan, sifat yang dipakai, dan syaratnya. Pemakaian daftar ini mengurangi kekeliruan memilih alat dan membuat alasan tiap langkah dapat diperiksa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali bentuk barisan, cari barisnya pada tabel, penuhi syaratnya, lalu tuliskan langkah beserta sifat yang dipakai.</p>
+  <ol>
+    <li>Kenali bentuk barisan, cari barisnya pada tabel, penuhi syaratnya.</li>
+    <li>Tuliskan langkah beserta sifat yang dipakai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bentuk rasional memakai sifat hasil bagi dengan syarat penyebut tidak nol; bentuk berayun memakai apitan. Latihan: susun tabel kecil untuk lima barisan pilihan sendiri.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memuat kasus bentuk tak tentu; kasus itu dibahas tersendiri pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menjadi bekal langsung bagi Bab 14 serta Bab 19. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, daftar sifat dan contoh penerapannya.</p>
+  <p>Subbab ini menutup Bab 13 dan menjadi bekal langsung bagi Bab 14 serta Bab 19. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, daftar sifat dan contoh penerapannya.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat tanpa menuliskan syaratnya sehingga kesalahan tidak terlihat saat diperiksa.</p>
 
@@ -1994,7 +2194,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk tak tentu muncul bila aturan aritmetika limit tidak langsung berlaku karena bagian-bagiannya tidak memiliki limit berhingga. Bentuknya harus ditulis ulang sebelum dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung limit tiap bagian, kenali bentuk yang muncul, catat bentuknya, lalu pilih cara penulisan ulang yang sesuai.</p>
+  <ol>
+    <li>Hitung limit tiap bagian, kenali bentuk yang muncul, catat bentuknya.</li>
+    <li>Pilih cara penulisan ulang yang sesuai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (n + 1)/(n²) bukan bentuk tak tentu karena penyebutnya jelas lebih cepat menuju tak hingga. Latihan: kenali bentuk limit n(√(n+1) − √n).</p>
   <h4>Batas Cakupan</h4>
@@ -2022,13 +2225,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk ∞/∞ pada barisan rasional diselesaikan dengan membagi pangkat tertinggi. Untuk bentuk yang memuat logaritma atau eksponen, L'Hôpital lewat jembatan fungsi lebih tepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah ke fungsi bila perlu, pilih pembagian atau L'Hôpital, hitung limitnya, lalu periksa apakah hasilnya masuk akal.</p>
+  <ol>
+    <li>Ubah ke fungsi bila perlu, pilih pembagian atau L'Hôpital, hitung limitnya.</li>
+    <li>Periksa apakah hasilnya masuk akal.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (ln n)/n → 0 lewat L'Hôpital dan (3n² + n)/(n² − 4) → 3 lewat pembagian. Latihan: tentukan limit (n − √n)/(2n + 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai L'Hôpital pada bentuk yang bukan 0/0 atau ∞/∞; syarat itu wajib diperiksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan memakai jembatan limit fungsi Bab 10. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh bentuk ∞/∞ dan 1^∞ pada barisan.</p>
+  <p>Subbab ini melanjutkan Subbab A dan memakai jembatan limit fungsi Bab 10. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh bentuk ∞/∞ dan 1^∞ pada barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi pangkat tertinggi pada bentuk yang memuat faktorial sehingga hasilnya tidak sah.</p>
 
@@ -2050,7 +2256,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk ∞ − ∞ diselesaikan dengan menyatukan kedua bagian menjadi satu pecahan. Untuk selisih akar dipakai bentuk sekawan, untuk selisih pecahan dipakai penyamaan penyebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ulang sebagai satu pecahan, sederhanakan, lalu hitung limitnya dengan aturan biasa.</p>
+  <ol>
+    <li>Tulis ulang sebagai satu pecahan, sederhanakan.</li>
+    <li>Hitung limitnya dengan aturan biasa.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: √(n² + n) − n = n/(√(n² + n) + n) → 1/2. Latihan: tentukan limit √(4n² + 3n) − 2n.</p>
   <h4>Batas Cakupan</h4>
@@ -2078,7 +2287,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk 1^∞ muncul pada barisan seperti (1 + k/n)^n. Penyelesaiannya lewat logaritma: limit logaritmanya berhingga, lalu hasil akhirnya adalah eksponensial dari nilai itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil logaritma suku umum, sederhanakan menjadi bentuk 0/0, hitung limitnya, lalu kembalikan lewat eksponen.</p>
+  <ol>
+    <li>Ambil logaritma suku umum, sederhanakan menjadi bentuk 0/0, hitung limitnya.</li>
+    <li>Kembalikan lewat eksponen.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (1 + 3/n)^n → e³ ≈ 20,09 dan (1 − 2/n)^n → e^(−2) ≈ 0,135. Latihan: tentukan limit (1 + 1/(2n))^{n}.</p>
   <h4>Batas Cakupan</h4>
@@ -2106,7 +2318,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk 0·∞ diubah menjadi 0/0 atau ∞/∞ dengan memindahkan salah satu faktor ke penyebut. Pemilihan arah didasarkan pada bentuk mana yang lebih mudah diturunkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis hasil kali sebagai pecahan, periksa bentuk barunya, hitung dengan L'Hôpital atau pembagian, lalu simpulkan.</p>
+  <ol>
+    <li>Tulis hasil kali sebagai pecahan, periksa bentuk barunya, hitung dengan L'Hôpital atau pembagian.</li>
+    <li>Simpulkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (ln n)/n = (1/n)·ln n dibaca sebagai 0·∞ tetapi ditulis sebagai ln n / n sehingga limitnya 0. Latihan: tentukan limit n · sin(1/n).</p>
   <h4>Batas Cakupan</h4>
@@ -2134,13 +2349,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keberhasilan penyelesaian bentuk tak tentu bergantung pada pengenalan bentuk dan pemilihan penulisan ulang. Langkah yang salah membuka bentuk tak tentu baru yang lebih rumit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali bentuknya, pilih penulisan ulang yang menghasilkan pecahan sederhana, jalankan, lalu periksa apakah bentuk tak tentunya hilang.</p>
+  <ol>
+    <li>Kenali bentuknya, pilih penulisan ulang yang menghasilkan pecahan sederhana, jalankan.</li>
+    <li>Periksa apakah bentuk tak tentunya hilang.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk √(n² + 3n) − n dipilih bentuk sekawan, bukan L'Hôpital. Latihan: pilih langkah pembuka untuk n²(1 − cos(1/n)).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut jalur tercepat; yang dinilai kesahihan dan kejelasan alasannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menjadi bekal latihan bukti pada Bab 15 serta kesalahan umum pada Bab 17. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh bentuk ∞/∞ dan 1^∞ pada barisan.</p>
+  <p>Subbab ini menutup Bab 14 dan menjadi bekal latihan bukti pada Bab 15 serta kesalahan umum pada Bab 17. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh bentuk ∞/∞ dan 1^∞ pada barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan L'Hôpital berulang pada bentuk yang sebenarnya dapat diselesaikan dengan satu penyederhanaan.</p>
 
@@ -2171,7 +2389,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti nilai limit berjalan dari tebakan, penyederhanaan, lalu penutup dengan sifat aritmetika atau apitan. Setiap langkah harus menyebut sifat yang dipakai agar tidak tampak sebagai manipulasi bebas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis calon nilai, sederhanakan suku umum, sebut sifat yang dipakai, lalu tutup dengan kesimpulan.</p>
+  <ol>
+    <li>Tulis calon nilai, sederhanakan suku umum, sebut sifat yang dipakai.</li>
+    <li>Tutup dengan kesimpulan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk (2n + 1)/(n + 3) bukti ditutup dengan sifat hasil bagi setelah penyebut dibagi n. Latihan: susun kerangka bukti untuk (5n² − 1)/(n² + 2).</p>
   <h4>Batas Cakupan</h4>
@@ -2199,7 +2420,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti keberadaan limit menuntut dua pemeriksaan, yaitu arah barisan dan batasnya, lalu penyebutan teorema yang menjamin kekonvergenan. Nilai limit tidak perlu dicari pada tahap ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan a_{n+1} − a_n bertanda tetap, tunjukkan batas eksplisit, sebut teorema, lalu simpulkan konvergen.</p>
+  <ol>
+    <li>Tunjukkan a_{n+1} − a_n bertanda tetap, tunjukkan batas eksplisit, sebut teorema.</li>
+    <li>Simpulkan konvergen.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 2 − 1/n naik karena selisihnya positif dan terbatas oleh 2 sehingga konvergen. Latihan: susun bukti untuk b_n = 3 − 1/√n.</p>
   <h4>Batas Cakupan</h4>
@@ -2227,7 +2451,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kekonvergenan ditolak dengan menunjukkan dua sub-barisan berbeda limit, atau dengan menunjukkan suku-sukunya melewati setiap batas. Kedua cara sah, tetapi tidak boleh dicampur dalam satu langkah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih cara, susun dua sub-barisan atau tunjukkan ketakterbatasan, lalu simpulkan divergensinya.</p>
+  <ol>
+    <li>Pilih cara, susun dua sub-barisan atau tunjukkan ketakterbatasan.</li>
+    <li>Simpulkan divergensinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (−1)^n ditolak lewat sub-barisan genap dan ganjil; n² ditolak lewat ketakterbatasan. Latihan: tolak kekonvergenan n/(n + (−1)^n).</p>
   <h4>Batas Cakupan</h4>
@@ -2255,13 +2482,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti lewat ketaksamaan menuntut ketaksamaan yang berlaku untuk semua n besar dan kedua limit yang berhingga. Kesimpulan yang diperoleh selalu berbentuk tidak tegas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ketaksamaan, sebutkan berlakunya untuk n besar, hitung kedua limit, lalu simpulkan perbandingannya.</p>
+  <ol>
+    <li>Tulis ketaksamaan, sebutkan berlakunya untuk n besar, hitung kedua limit.</li>
+    <li>Simpulkan perbandingannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: karena 1 − 1/n < 1 + 1/n maka limitnya memenuhi 1 ≤ 1. Latihan: susun bukti perbandingan untuk 2 − 1/n² dan 2 + 1/n.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut penentuan ambang N; cukup dinyatakan berlaku untuk n besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan memakai sifat urutan Bab 11. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh penyusunan bukti epsilon-N sederhana.</p>
+  <p>Subbab ini melanjutkan Subbab A dan memakai sifat urutan Bab 11. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh penyusunan bukti epsilon-N sederhana.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan kesimpulan dengan tanda tegas sehingga buktinya melampaui apa yang dibuktikan.</p>
 
@@ -2283,7 +2513,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti diperiksa dengan tiga pertanyaan: apakah syarat tiap sifat dipenuhi, apakah arah kesimpulannya sesuai, dan apakah semua yang diklaim benar-benar sudah ditunjukkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bukti baris demi baris, tandai sifat yang dipakai, periksa syaratnya, lalu perbaiki langkah yang tidak sah.</p>
+  <ol>
+    <li>Baca bukti baris demi baris, tandai sifat yang dipakai, periksa syaratnya.</li>
+    <li>Perbaiki langkah yang tidak sah.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bukti yang memakai hasil bagi padahal penyebutnya menuju nol perlu diganti dengan penyederhanaan. Latihan: periksa bukti buatan sendiri pada Subbab A sampai D.</p>
   <h4>Batas Cakupan</h4>
@@ -2320,13 +2553,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah parsial S_n adalah jumlah n suku pertama. Deret tak hingga dinyatakan konvergen bila barisan S_n konvergen, dan jumlah deretnya adalah limit barisan itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis suku umum, bentuk S_n untuk beberapa n, susun barisannya, lalu periksa apakah barisannya menuju nilai tertentu.</p>
+  <ol>
+    <li>Tulis suku umum, bentuk S_n untuk beberapa n, susun barisannya.</li>
+    <li>Periksa apakah barisannya menuju nilai tertentu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret 1/2 + 1/4 + 1/8 + ... memberi S_1 = 0,5; S_2 = 0,75; S_3 = 0,875 sehingga menuju 1. Latihan: susun S_1 sampai S_4 untuk deret 1/3 + 1/9 + 1/27 + ...</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai rumus jumlah deret geometri; rumus itu dibahas pada Buku 30 Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan barisan pada Bab 1 dan menjadi dasar seluruh pembahasan deret berikutnya. Sumber: Paul's Online Math Notes, *Calculus II — Series Intro*, definisi jumlah parsial dan deret konvergen.</p>
+  <p>Subbab ini melanjutkan barisan pada Bab 1 dan menjadi dasar seluruh pembahasan deret berikutnya. Sumber: Paul's Online Math Notes, *Calculus II - Series Intro*, definisi jumlah parsial dan deret konvergen.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan suku-suku deret secara langsung tanpa membentuk barisan jumlah parsial.</p>
 
@@ -2348,7 +2584,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret konvergen bila barisan jumlah parsialnya konvergen, dan jumlahnya adalah limit barisan itu. Dengan demikian seluruh alat limit barisan dari bab sebelumnya langsung berlaku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bentuk S_n, hitung limitnya dengan alat barisan, lalu tafsirkan hasilnya sebagai jumlah deret.</p>
+  <ol>
+    <li>Bentuk S_n, hitung limitnya dengan alat barisan.</li>
+    <li>Tafsirkan hasilnya sebagai jumlah deret.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret 1/(1·2) + 1/(2·3) + ... memiliki S_n = 1 − 1/(n+1) sehingga jumlahnya 1. Latihan: tentukan jumlah deret dengan S_n = 2 − 1/2^n.</p>
   <h4>Batas Cakupan</h4>
@@ -2376,7 +2615,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada deret teleskopik, suku-sukunya saling menghapus sehingga S_n menyusut menjadi selisih dua suku saja. Jumlah deretnya adalah limit dari selisih itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pecah suku umum menjadi selisih dua pecahan, tulis S_n, coret suku yang berpasangan, lalu hitung limit sisanya.</p>
+  <ol>
+    <li>Pecah suku umum menjadi selisih dua pecahan, tulis S_n, coret suku yang berpasangan.</li>
+    <li>Hitung limit sisanya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 1/(n(n+1)) = 1/n − 1/(n+1) memberi S_n = 1 − 1/(n+1) sehingga jumlahnya 1. Latihan: tentukan jumlah deret dengan suku 1/(n(n+2)).</p>
   <h4>Batas Cakupan</h4>
@@ -2404,7 +2646,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret geometri memiliki rasio tetap antar suku. Jumlah parsialnya mendekati nilai berhingga bila |r| < 1 dan membesar tanpa batas bila |r| ≥ 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan rasio, hitung beberapa jumlah parsial, amati arahnya, lalu simpulkan kecenderungan jumlahnya.</p>
+  <ol>
+    <li>Tentukan rasio, hitung beberapa jumlah parsial, amati arahnya.</li>
+    <li>Simpulkan kecenderungan jumlahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: deret 1 + 1/2 + 1/4 + ... memiliki S_1 = 1; S_2 = 1,5; S_3 = 1,75; S_4 = 1,875 sehingga menuju 2. Latihan: amati jumlah parsial deret 1 + 3 + 9 + 27 + ...</p>
   <h4>Batas Cakupan</h4>
@@ -2432,7 +2677,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret harmonik 1 + 1/2 + 1/3 + ... memiliki suku yang menuju nol, tetapi jumlah parsialnya membesar tanpa batas. Jadi suku menuju nol tidak cukup untuk menjamin konvergensi deret.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan suku-sukunya, tunjukkan setiap kelompok menyumbang paling sedikit 1/2, lalu simpulkan divergensinya.</p>
+  <ol>
+    <li>Kelompokkan suku-sukunya, tunjukkan setiap kelompok menyumbang paling sedikit 1/2.</li>
+    <li>Simpulkan divergensinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: kelompok (1/3 + 1/4) > 1/2 dan (1/5 + ... + 1/8) > 1/2 sehingga S_n melewati setiap batas. Latihan: tunjukkan kelompok berikutnya juga melebihi 1/2.</p>
   <h4>Batas Cakupan</h4>
@@ -2460,13 +2708,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan menanyakan tujuan suku-sukunya, sedangkan deret menanyakan tujuan jumlah parsialnya. Barisan yang konvergen dapat menghasilkan deret yang divergen, seperti pada deret harmonik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan objek yang ditanyakan, pilih barisan yang sesuai, lalu gunakan kriteria kekonvergenan yang tepat.</p>
+  <ol>
+    <li>Tentukan objek yang ditanyakan, pilih barisan yang sesuai.</li>
+    <li>Gunakan kriteria kekonvergenan yang tepat.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1/n konvergen ke 0, tetapi deret 1 + 1/2 + 1/3 + ... divergen. Latihan: bandingkan barisan 1/n² dengan deretnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan kriteria deret selain lewat jumlah parsial; uji khusus ada pada Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 16 dan menjadi bekal penting bagi Bab 17 serta Buku 30 Bab 3. Sumber: Paul's Online Math Notes, *Calculus II — Series Intro*, definisi jumlah parsial dan deret konvergen.</p>
+  <p>Subbab ini menutup Bab 16 dan menjadi bekal penting bagi Bab 17 serta Buku 30 Bab 3. Sumber: Paul's Online Math Notes, *Calculus II - Series Intro*, definisi jumlah parsial dan deret konvergen.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjawab pertanyaan deret dengan memeriksa limit suku umumnya saja.</p>
 
@@ -2497,13 +2748,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai beberapa suku awal tidak menentukan limit barisan. Barisan dapat tampak menuju satu nilai pada suku-suku kecil lalu berbelok karena bentuk suku umumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung suku pada indeks yang jauh lebih besar, periksa bentuk suku umumnya, lalu simpulkan dari bentuk itu.</p>
+  <ol>
+    <li>Hitung suku pada indeks yang jauh lebih besar, periksa bentuk suku umumnya.</li>
+    <li>Simpulkan dari bentuk itu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada a_n = (1 + 1/n)^n suku awal 2; 2,25; 2,49 tampak lambat, tetapi limitnya e ≈ 2,718. Latihan: hitung suku ke-100 barisan itu.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas barisan yang suku awalnya dirancang khusus menipu; contoh diambil dari barisan baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merujuk pada Bab 2 Subbab A dan menjadi peringatan bagi latihan pada Bab 19. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian common mistakes pada barisan.</p>
+  <p>Subbab ini merujuk pada Bab 2 Subbab A dan menjadi peringatan bagi latihan pada Bab 19. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian common mistakes pada barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan limit sama dengan nilai suku ke-5 karena angkanya sudah dekat.</p>
 
@@ -2525,7 +2779,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan terbatas belum tentu konvergen; (−1)^n terbatas tetapi berayun. Keterbatasan baru memberi kekonvergenan bila disertai kemonotonan seperti pada teorema Bab 4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa keterbatasan, periksa kemonotonan atau sub-barisannya, lalu simpulkan hanya bila syaratnya lengkap.</p>
+  <ol>
+    <li>Periksa keterbatasan, periksa kemonotonan atau sub-barisannya.</li>
+    <li>Simpulkan hanya bila syaratnya lengkap.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (−1)^n terbatas dan divergen, sedangkan 1 − 1/n terbatas dan konvergen. Latihan: klasifikasikan sin(n) terhadap kedua sifat itu.</p>
   <h4>Batas Cakupan</h4>
@@ -2553,7 +2810,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Membagi pangkat tertinggi harus dilakukan pada seluruh suku pembilang dan penyebut. Pada bentuk akar, membagi di dalam akar menuntut penyesuaian pangkat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan pangkat tertinggi, bagi setiap suku, sederhanakan termasuk akarnya, lalu hitung limit tiap bagian.</p>
+  <ol>
+    <li>Tentukan pangkat tertinggi, bagi setiap suku, sederhanakan termasuk akarnya.</li>
+    <li>Hitung limit tiap bagian.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (√(n² + 1))/(3n) dibagi n menjadi √(1 + 1/n²)/3 sehingga limitnya 1/3. Latihan: hitung limit (√(4n² + n))/(2n + 1).</p>
   <h4>Batas Cakupan</h4>
@@ -2581,7 +2841,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan L'Hôpital hanya berlaku pada bentuk 0/0 dan ∞/∞, dan pemakaian logaritma harus diakhiri dengan pengembalian lewat eksponensial. Melupakan salah satu syarat membuat hasilnya salah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bentuknya, catat aturan yang dipakai, jalankan, lalu periksa apakah ada langkah pengembalian yang terlewat.</p>
+  <ol>
+    <li>Periksa bentuknya, catat aturan yang dipakai, jalankan.</li>
+    <li>Periksa apakah ada langkah pengembalian yang terlewat.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (n + 1)/n bukan ∞/∞ yang perlu L'Hôpital karena langsung menuju 1. Latihan: periksa apakah n^{1/n} dapat diselesaikan tanpa logaritma.</p>
   <h4>Batas Cakupan</h4>
@@ -2609,13 +2872,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti menjadi tidak sah bila memakai nilai limit sebelum keberadaannya dijamin, tidak menyebut syarat, atau menyimpulkan lebih dari yang ditunjukkan. Ketiga kekeliruan ini paling sering muncul pada barisan rekursif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa urutan klaim, tandai tempat nilai limit dipakai, pastikan keberadaannya sudah dijamin, lalu periksa cakupan kesimpulannya.</p>
+  <ol>
+    <li>Periksa urutan klaim, tandai tempat nilai limit dipakai, pastikan keberadaannya sudah dijamin.</li>
+    <li>Periksa cakupan kesimpulannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: menulis L = √(2 + L) tanpa lebih dahulu menunjukkan barisannya konvergen adalah penalaran melingkar. Latihan: perbaiki urutan bukti itu.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak masuk ke pemeriksaan formal kuantor; cukup pemeriksaan urutan dan syarat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merujuk pada Bab 9 Subbab D dan Bab 15 Subbab A sampai E. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, bagian common mistakes pada barisan.</p>
+  <p>Subbab ini merujuk pada Bab 9 Subbab D dan Bab 15 Subbab A sampai E. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, bagian common mistakes pada barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai limit sebagai alasan keberadaan limit itu sendiri.</p>
 
@@ -2637,7 +2903,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pertanyaan deret tidak dijawab oleh limit suku umumnya. Deret harmonik memiliki suku menuju nol tetapi jumlahnya divergen, sehingga batas antara kedua pertanyaan harus dijaga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan objek pertanyaannya, tulis objek yang dihitung, lalu gunakan kriteria yang sesuai dengan objek itu.</p>
+  <ol>
+    <li>Tentukan objek pertanyaannya, tulis objek yang dihitung.</li>
+    <li>Gunakan kriteria yang sesuai dengan objek itu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pernyataan '1/n → 0' benar, sedangkan 'jumlah 1/n berhingga' salah. Latihan: tandai pernyataan yang keliru pada satu daftar soal campuran.</p>
   <h4>Batas Cakupan</h4>
@@ -2674,13 +2943,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tabel nilai membantu melihat arah barisan, tetapi hanya pada indeks yang dipilih. Ketelitian angka harus cukup agar arahnya terlihat, tanpa dibanjiri angka yang tidak bermakna.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih indeks berlipat, hitung suku dengan ketelitian tetap, susun tabelnya, lalu baca arah nilai akhirnya.</p>
+  <ol>
+    <li>Pilih indeks berlipat, hitung suku dengan ketelitian tetap, susun tabelnya.</li>
+    <li>Baca arah nilai akhirnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_n = 1 − 1/n memberi 0,9; 0,99; 0,999; 0,9999 pada n = 10; 100; 1000; 10000 sehingga arahnya ke 1. Latihan: susun tabel serupa untuk (2n + 1)/(n + 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai perangkat lunak; perhitungan dilakukan manual atau dengan kalkulator sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pembacaan tabel Bab 1 dan menjadi bekal verifikasi pada Bab 24. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh pembuatan tabel nilai untuk menduga limit.</p>
+  <p>Subbab ini melanjutkan pembacaan tabel Bab 1 dan menjadi bekal verifikasi pada Bab 24. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh pembuatan tabel nilai untuk menduga limit.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghentikan tabel pada indeks kecil sehingga arah barisan belum tampak.</p>
 
@@ -2702,7 +2974,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Grafik barisan memperlihatkan arah dan penyebaran suku. Kesimpulan dari grafik bersifat sementara dan harus dikuatkan dengan perhitungan atau alasan bentuk suku umumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gambarkan titik, tambahkan garis bantu calon limit, amati penyebarannya, lalu tuliskan kesimpulan sementara.</p>
+  <ol>
+    <li>Gambarkan titik, tambahkan garis bantu calon limit, amati penyebarannya.</li>
+    <li>Tuliskan kesimpulan sementara.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: grafik a_n = 3 + (−1)^n/n memperlihatkan penyebaran yang menyempit ke garis 3. Latihan: tafsirkan grafik b_n = 2 − 1/n².</p>
   <h4>Batas Cakupan</h4>
@@ -2730,7 +3005,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Galat pendekatan adalah selisih antara suku ke-n dan calon limit. Galat ini dapat dihitung bila calon limit sudah ditetapkan, dan dapat dipakai untuk menaksir indeks yang diperlukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan calon limit, hitung selisihnya, periksa penurunannya saat n berlipat, lalu taksir indeks yang dibutuhkan.</p>
+  <ol>
+    <li>Tetapkan calon limit, hitung selisihnya, periksa penurunannya saat n berlipat.</li>
+    <li>Taksir indeks yang dibutuhkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk a_n = 1 − 1/n galatnya 1/n sehingga n = 1000 memberi galat 0,001. Latihan: taksir indeks agar galat b_n = 1/n² kurang dari 10⁻⁶.</p>
   <h4>Batas Cakupan</h4>
@@ -2758,7 +3036,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembulatan terlalu awal menutupi selisih kecil antar suku sehingga barisan tampak berhenti bergerak. Ketelitian harus dipilih sesuai besar selisih yang ingin diamati.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung dengan angka secukupnya, bandingkan hasil pada dua ketelitian berbeda, lalu putuskan ketelitian yang dipakai.</p>
+  <ol>
+    <li>Hitung dengan angka secukupnya, bandingkan hasil pada dua ketelitian berbeda.</li>
+    <li>Putuskan ketelitian yang dipakai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (1 + 1/n)^n pada n = 1000 bernilai 2,7169; dibulatkan ke dua desimal menjadi 2,72 sehingga selisih dengan e hilang. Latihan: hitung dengan empat desimal dan bandingkan.</p>
   <h4>Batas Cakupan</h4>
@@ -2786,7 +3067,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dugaan numerik tidak meyakinkan bila penurunan barisan sangat lambat atau bila indeks yang dihitung masih kecil. Pada kasus itu nilai limit harus ditetapkan lewat bentuk suku umumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kecepatan penurunan, tentukan apakah tabel sudah cukup, bila belum kembali ke bentuk suku umum, lalu tetapkan limit secara analitis.</p>
+  <ol>
+    <li>Periksa kecepatan penurunan, tentukan apakah tabel sudah cukup, bila belum kembali ke bentuk suku umum.</li>
+    <li>Tetapkan limit secara analitis.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (ln n)/n menurun sangat lambat sehingga tabel pada n = 100 belum meyakinkan. Latihan: jelaskan mengapa 1/n^{0,1} sulit dibaca secara numerik.</p>
   <h4>Batas Cakupan</h4>
@@ -2823,13 +3107,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan rasional diselesaikan dengan pembagian pangkat tertinggi, sedangkan barisan berselisih akar memerlukan rasionalisasi. Pemilihan langkah bergantung pada bentuk sukunya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali bentuknya, pilih pembagian atau rasionalisasi, sederhanakan, lalu hitung limit beserta alasannya.</p>
+  <ol>
+    <li>Kenali bentuknya, pilih pembagian atau rasionalisasi, sederhanakan.</li>
+    <li>Hitung limit beserta alasannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (√(n² + 2n))/(n + 1) → 1 karena masing-masing bagian dibagi n. Latihan: hitung limit (3n² − 2√n)/(n² + 5).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai L'Hôpital untuk bentuk akar; cara itu hanya dipakai bila diperlukan pada bentuk lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 6 dan Bab 8 dalam bentuk soal. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, himpunan latihan limit barisan.</p>
+  <p>Subbab ini merangkum Bab 6 dan Bab 8 dalam bentuk soal. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, himpunan latihan limit barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rasionalisasi pada bentuk yang cukup diselesaikan dengan pembagian sehingga langkahnya berlebih.</p>
 
@@ -2851,7 +3138,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan yang memuat pangkat dengan basis tetap lebih mudah dibaca lewat uji rasio, sedangkan nisbah campuran lebih cepat dibaca lewat tangga pertumbuhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio atau bandingkan jenis pertumbuhannya, tentukan arahnya, lalu tuliskan limit beserta alasannya.</p>
+  <ol>
+    <li>Hitung rasio atau bandingkan jenis pertumbuhannya, tentukan arahnya.</li>
+    <li>Tuliskan limit beserta alasannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 3^n/n³ → ∞ karena eksponen mengalahkan pangkat. Latihan: tentukan limit (n! + 2^n)/(n^n + 3^n).</p>
   <h4>Batas Cakupan</h4>
@@ -2879,7 +3169,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap soal bentuk tak tentu dimulai dengan penamaan bentuknya. Penamaan ini menentukan penulisan ulang yang dipakai, dan pada bentuk berpangkatan menuntut pengembalian lewat eksponensial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sebut bentuknya, tulis ulang, hitung limit, periksa langkah pengembalian, lalu simpulkan.</p>
+  <ol>
+    <li>Sebut bentuknya, tulis ulang, hitung limit, periksa langkah pengembalian.</li>
+    <li>Simpulkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n(1 − cos(1/n)) berbentuk 0·∞ dan setelah ditulis ulang menuju 0. Latihan: tentukan limit (1 + 2/n)^{n/3}.</p>
   <h4>Batas Cakupan</h4>
@@ -2907,7 +3200,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bukti singkat tetap menuntut pemilihan alat yang tepat, urutan langkah yang runtut, dan penyebutan syarat. Panjang bukti bukan ukuran kesahihannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan apa yang hendak ditunjukkan, pilih alat, tulis langkahnya, sebut syaratnya, lalu tutup kesimpulannya.</p>
+  <ol>
+    <li>Tentukan apa yang hendak ditunjukkan, pilih alat, tulis langkahnya, sebut syaratnya.</li>
+    <li>Tutup kesimpulannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bukti bahwa (1 + (−1)^n)/n → 0 cukup lewat apitan dengan 2/n. Latihan: buktikan bahwa n/(n² + 1) konvergen dan tentukan limitnya.</p>
   <h4>Batas Cakupan</h4>
@@ -2935,13 +3231,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Verifikasi numerik dipakai untuk memeriksa kewajaran hasil analitis, bukan untuk menggantikannya. Bila keduanya berbeda, kesalahannya harus dicari pada langkah analitis lebih dahulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung secara analitis, susun tabel pembanding, bandingkan hasilnya, lalu telusuri bila ada ketidaksesuaian.</p>
+  <ol>
+    <li>Hitung secara analitis, susun tabel pembanding, bandingkan hasilnya.</li>
+    <li>Telusuri bila ada ketidaksesuaian.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: limit (1 + 1/n)^n ditetapkan e ≈ 2,718 dan tabel pada n = 1000 memberi 2,7169 sehingga hasilnya wajar. Latihan: verifikasi limit (1 − 1/n)^n dengan tabel.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut ketelitian lebih dari empat angka di belakang koma.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 18 dan menutup rangkaian latihan inti Buku 29. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, himpunan latihan limit barisan.</p>
+  <p>Subbab ini merangkum Bab 18 dan menutup rangkaian latihan inti Buku 29. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, himpunan latihan limit barisan.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah hasil analitis agar cocok dengan tabel, bukan memeriksa ulang langkah analitisnya.</p>
 
@@ -2972,7 +3271,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai akhir tabungan dengan modal A, bunga r, dan m periode per tahun adalah A(1 + r/m)^{mt}. Bila m diperbesar tanpa batas, nilainya menuju A e^{rt}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan modal, bunga, dan banyak periode, hitung nilainya, lalu ambil limit untuk m menuju tak hingga.</p>
+  <ol>
+    <li>Tetapkan modal, bunga, dan banyak periode, hitung nilainya.</li>
+    <li>Ambil limit untuk m menuju tak hingga.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: modal 1000 dengan bunga 6% selama 1 tahun memberi 1060 pada m = 1; 1061,36 pada m = 4; dan 1061,84 pada batas kontinunya. Latihan: hitung untuk bunga 5% dan modal 2000.</p>
   <h4>Batas Cakupan</h4>
@@ -3000,13 +3302,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Model populasi diskret seperti p_{n+1} = p_n + k p_n(1 − p_n/M) memiliki titik tetap di 0 dan M. Populasi yang berawal di antara keduanya menuju M, yang disebut daya dukung lingkungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis modelnya, cari titik tetapnya, hitung beberapa langkah awal, lalu simpulkan arah populasinya.</p>
+  <ol>
+    <li>Tulis modelnya, cari titik tetapnya, hitung beberapa langkah awal.</li>
+    <li>Simpulkan arah populasinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: p_{n+1} = p_n + 0,5 p_n(1 − p_n/100) dengan p_1 = 10 memberi 14,5; 20,7; 28,9; 39,1 sehingga menuju 100. Latihan: hitung tiga langkah berikutnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas osilasi atau kekacauan pada konstanta besar; hanya kestabilan sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai titik tetap Bab 9 dan menjadi bekal kestabilan iterasi di Buku 33 Bab 13. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh penerapan barisan pada pertumbuhan populasi.</p>
+  <p>Subbab ini memakai titik tetap Bab 9 dan menjadi bekal kestabilan iterasi di Buku 33 Bab 13. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh penerapan barisan pada pertumbuhan populasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan populasi tumbuh tanpa batas karena kenaikan awalnya besar.</p>
 
@@ -3028,7 +3333,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai sekarang pembayaran tetap tiap periode adalah jumlah dari pembayaran yang didiskon. Taksirannya diperoleh dari jumlah parsial, sedangkan nilai lengkapnya dari limit jumlah parsial itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Diskon setiap pembayaran, susun jumlah parsialnya, hitung beberapa suku, lalu taksir batasnya.</p>
+  <ol>
+    <li>Diskon setiap pembayaran, susun jumlah parsialnya, hitung beberapa suku.</li>
+    <li>Taksir batasnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pembayaran 1000 tiap tahun dengan diskonto 10% memberi 909,09 + 826,45 + 751,31 = 2486,85 untuk tiga tahun. Latihan: hitung nilai sekarang untuk empat tahun.</p>
   <h4>Batas Cakupan</h4>
@@ -3056,7 +3364,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pendekatan akar dilakukan dengan rumus berulang, misalnya rata-rata antara tebakan dan hasil bagi. Iterasi dihentikan ketika selisih dua tebakan berurutan lebih kecil dari toleransi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih tebakan awal, jalankan rumus, hitung selisih antar tebakan, lalu hentikan saat toleransi tercapai.</p>
+  <ol>
+    <li>Pilih tebakan awal, jalankan rumus, hitung selisih antar tebakan.</li>
+    <li>Hentikan saat toleransi tercapai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk √2 dengan t_1 = 1 dan t_{n+1} = (t_n + 2/t_n)/2 diperoleh 1,5; 1,4167; 1,41422; 1,4142136. Latihan: hampiri √10 dengan cara yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -3084,7 +3395,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Limit barisan pada model pertumbuhan biasanya ditafsirkan sebagai keadaan mantap jangka panjang. Penafsiran ini hanya sah selama model dan konstantanya masih menggambarkan keadaan nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung limit, tafsirkan sebagai keadaan akhir, lalu sebutkan asumsi yang mendasarinya.</p>
+  <ol>
+    <li>Hitung limit, tafsirkan sebagai keadaan akhir.</li>
+    <li>Sebutkan asumsi yang mendasarinya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada model populasi dengan daya dukung 100, nilai 100 berarti populasi berhenti tumbuh. Latihan: tafsirkan limit 1061,84 pada contoh bunga majemuk.</p>
   <h4>Batas Cakupan</h4>
@@ -3121,7 +3435,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan fungsi {f_n} memuat fungsi untuk setiap indeks n. Bila titik x ditahan tetap, nilai f_n(x) membentuk barisan bilangan biasa yang dapat diperiksa limitnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih titik x, hitung nilai tiap fungsi pada titik itu, susun barisan bilangannya, lalu tentukan limitnya.</p>
+  <ol>
+    <li>Pilih titik x, hitung nilai tiap fungsi pada titik itu, susun barisan bilangannya.</li>
+    <li>Tentukan limitnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f_n(x) = x^n pada x = 0,5 memberi 0,5; 0,25; 0,125; ... menuju 0. Latihan: hitung barisan nilai pada x = 0,9.</p>
   <h4>Batas Cakupan</h4>
@@ -3149,13 +3466,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi limit f didefinisikan dengan f(x) sama dengan limit barisan f_n(x) pada setiap titik x yang limitnya ada. Himpunan titik itu disebut daerah kekonvergenan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil x sembarang, tentukan syarat agar limitnya ada, tulis fungsi limitnya, lalu sebutkan daerah kekonvergenannya.</p>
+  <ol>
+    <li>Ambil x sembarang, tentukan syarat agar limitnya ada, tulis fungsi limitnya.</li>
+    <li>Sebutkan daerah kekonvergenannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f_n(x) = x^n pada [0,1] memberi fungsi limit 0 untuk x < 1 dan 1 untuk x = 1. Latihan: tentukan fungsi limit g_n(x) = x^n pada [0,2].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut bukti keseragaman; daerah kekonvergenan cukup ditentukan per titik.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Subbab A dan menjadi bekal contoh titik ketidakseragaman pada Subbab D. Sumber: Paul's Online Math Notes, *Calculus II — Power Series*, bagian fungsi sebagai limit barisan fungsi.</p>
+  <p>Subbab ini melanjutkan Subbab A dan menjadi bekal contoh titik ketidakseragaman pada Subbab D. Sumber: Paul's Online Math Notes, *Calculus II - Power Series*, bagian fungsi sebagai limit barisan fungsi.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi limit dari beberapa titik contoh tanpa memeriksa batas daerahnya.</p>
 
@@ -3177,7 +3497,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan fungsi konvergen titik per titik bila pada setiap titik x, barisan bilangannya konvergen. Ambang indeks N boleh bergantung pada titik x yang dipilih dan pada toleransinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil titik x, tetapkan toleransi, cari ambang N untuk titik itu, lalu tunjukkan hal yang sama berlaku untuk setiap titik di daerahnya.</p>
+  <ol>
+    <li>Ambil titik x, tetapkan toleransi, cari ambang N untuk titik itu.</li>
+    <li>Tunjukkan hal yang sama berlaku untuk setiap titik di daerahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f_n(x) = x/n konvergen titik per titik ke 0 pada seluruh garis real. Latihan: tunjukkan h_n(x) = x/n² juga konvergen titik per titik.</p>
   <h4>Batas Cakupan</h4>
@@ -3205,7 +3528,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap f_n(x) = x^n kontinu pada [0,1], tetapi fungsi limitnya tidak kontinu di x = 1. Jadi kekonvergenan titik per titik tidak mempertahankan kesinambungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan kekontinuan tiap suku, tentukan fungsi limitnya, periksa kesinambungannya, lalu jelaskan penyebabnya.</p>
+  <ol>
+    <li>Tunjukkan kekontinuan tiap suku, tentukan fungsi limitnya, periksa kesinambungannya.</li>
+    <li>Jelaskan penyebabnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f_n(x) = x^n memberi limit 0 pada [0,1) dan 1 di x = 1 sehingga melompat di ujung selang. Latihan: periksa kesinambungan fungsi limit g_n(x) = x^n pada [0;0,5].</p>
   <h4>Batas Cakupan</h4>
@@ -3233,13 +3559,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Deret fungsi dibaca sebagai limit barisan jumlah parsial fungsinya. Karena itu seluruh pengertian pada bab ini berlaku juga bagi deret fungsi, termasuk peringatan tentang ketidakseragaman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bentuk jumlah parsial fungsinya, tentukan limitnya per titik, lalu tafsirkan hasilnya sebagai fungsi jumlah.</p>
+  <ol>
+    <li>Bentuk jumlah parsial fungsinya, tentukan limitnya per titik.</li>
+    <li>Tafsirkan hasilnya sebagai fungsi jumlah.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: jumlah parsial 1 + x + x² + ... adalah (1 − x^{n+1})/(1 − x) yang menuju 1/(1 − x) untuk |x| < 1. Latihan: tentukan fungsi jumlah untuk 1 + x² + x⁴ + ...</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus jumlah deret geometri dipakai sebagai contoh; penurunannya ada pada Buku 30 Bab 2 dan Buku 31 Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 21 dan menyambung ke deret fungsi Buku 30 Bab 18 serta deret pangkat Buku 31. Sumber: Paul's Online Math Notes, *Calculus II — Power Series*, bagian fungsi sebagai limit barisan fungsi.</p>
+  <p>Subbab ini menutup Bab 21 dan menyambung ke deret fungsi Buku 30 Bab 18 serta deret pangkat Buku 31. Sumber: Paul's Online Math Notes, *Calculus II - Power Series*, bagian fungsi sebagai limit barisan fungsi.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan deret fungsi dengan rumus deret bilangan tanpa memeriksa daerah kekonvergenannya.</p>
 
@@ -3270,13 +3599,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Skala grafik menentukan kesan pembaca. Skala yang terlalu lebar menyembunyikan selisih kecil, sedangkan skala yang terlalu sempit membuat barisan tampak berayun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan rentang nilai barisan, pilih skala yang memuatnya, tandai beberapa titik kunci, lalu baca arahnya.</p>
+  <ol>
+    <li>Tentukan rentang nilai barisan, pilih skala yang memuatnya, tandai beberapa titik kunci.</li>
+    <li>Baca arahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 3 + 1/n pada skala 0 sampai 10 tampak datar, tetapi pada skala 2,9 sampai 4,5 arahnya jelas. Latihan: pilih skala untuk barisan 100 − 1/n.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai perangkat lunak grafik; skala dipilih manual dan dicatat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan pembacaan grafik Bab 18 dan menjadi dasar Subbab B serta C. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh tabel nilai dan grafik untuk menduga limit.</p>
+  <p>Subbab ini melanjutkan pembacaan grafik Bab 18 dan menjadi dasar Subbab B serta C. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh tabel nilai dan grafik untuk menduga limit.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan barisan konvergen dari grafik berskala terlalu lebar.</p>
 
@@ -3298,7 +3630,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ayunan tetap menandakan ketiadaan limit, ayunan menyempit menandakan limit yang mungkin ada, dan ayunan melebar menandakan divergensi. Pembedaan ini dibaca dari lebar sebaran titik pada indeks besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Amati lebar sebaran pada indeks kecil dan besar, bandingkan, lalu klasifikasikan arah ayunannya.</p>
+  <ol>
+    <li>Amati lebar sebaran pada indeks kecil dan besar, bandingkan.</li>
+    <li>Klasifikasikan arah ayunannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (−1)^n berayun tetap; (−1)^n/n menyempit; (−1)^n n melebar. Latihan: klasifikasikan (−1)^n (1 + 1/n).</p>
   <h4>Batas Cakupan</h4>
@@ -3326,7 +3661,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tabel bertingkat memakai indeks yang berlipat, misalnya 10, 100, 1000, sehingga arah nilai terlihat dari selisih antar baris. Selisih yang mengecil menandakan pendekatan ke suatu nilai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun indeks berlipat, hitung nilai dengan ketelitian tetap, hitung selisih antar baris, lalu tafsirkan arahnya.</p>
+  <ol>
+    <li>Susun indeks berlipat, hitung nilai dengan ketelitian tetap, hitung selisih antar baris.</li>
+    <li>Tafsirkan arahnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk 1 − 1/n selisihnya 0,09; 0,009; 0,0009 sehingga nilai mendekati 1 makin rapat. Latihan: susun tabel serupa untuk 2 − 1/n².</p>
   <h4>Batas Cakupan</h4>
@@ -3354,7 +3692,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Data hanya mendukung dugaan, bukan kepastian. Penulisan yang jujur menyebut dugaan sebagai dugaan dan menyertakan alasan bentuk suku umum sebagai penopangnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tuliskan dulu dugaan dari data, lalu tambahkan alasan bentuk, lalu nyatakan kesimpulan dengan tingkat keyakinan yang sesuai.</p>
+  <ol>
+    <li>Tuliskan dulu dugaan dari data.</li>
+    <li>Tambahkan alasan bentuk.</li>
+    <li>Nyatakan kesimpulan dengan tingkat keyakinan yang sesuai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 'tabel menunjukkan nilai mendekati 1, dan bentuk 1 − 1/n memastikan limitnya 1' adalah penulisan yang jujur. Latihan: perbaiki penulisan kesimpulan pada satu soal pilihan sendiri.</p>
   <h4>Batas Cakupan</h4>
@@ -3382,13 +3724,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah dugaan diperoleh, langkah berikutnya adalah memilih alat bukti: aritmetika limit untuk bentuk rasional, apitan untuk bentuk berayun, atau teorema keberadaan untuk barisan monoton.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan dugaan, klasifikasikan bentuk barisan, pilih alat bukti, jalankan, lalu periksa kesesuaiannya dengan data.</p>
+  <ol>
+    <li>Tetapkan dugaan, klasifikasikan bentuk barisan, pilih alat bukti, jalankan.</li>
+    <li>Periksa kesesuaiannya dengan data.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dugaan bahwa (−1)^n/n menuju 0 dibuktikan lewat apitan dengan 1/n. Latihan: pilih alat bukti untuk barisan n/(n² + 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut bukti formal panjang; cukup alat yang tepat beserta syaratnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 22 dan menjadi rangkuman praktis sebelum tinjauan pada Bab 23. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, contoh tabel nilai dan grafik untuk menduga limit.</p>
+  <p>Subbab ini menutup Bab 22 dan menjadi rangkuman praktis sebelum tinjauan pada Bab 23. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, contoh tabel nilai dan grafik untuk menduga limit.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih alat bukti tanpa memeriksa apakah syaratnya terpenuhi oleh barisan yang dihadapi.</p>
 
@@ -3419,7 +3764,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Teori barisan dibangun bertahap: notasi suku umum, lalu barisan sebagai fungsi, lalu limit sebagai tujuan suku, dan akhirnya jumlah parsial untuk deret.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun urutan definisi, hubungkan satu ke berikutnya, lalu tandai definisi yang dipakai paling sering.</p>
+  <ol>
+    <li>Susun urutan definisi, hubungkan satu ke berikutnya.</li>
+    <li>Tandai definisi yang dipakai paling sering.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: notasi a_n dari Bab 1 menjadi bahan definisi limit pada Bab 2 dan bahan jumlah parsial pada Bab 16. Latihan: susun peta serupa untuk istilah monoton dan terbatas.</p>
   <h4>Batas Cakupan</h4>
@@ -3447,13 +3795,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat limit terbagi tiga kelompok: aljabar (jumlah, kali, bagi), urutan (ketaksamaan), dan nilai mutlak. Masing-masing memiliki syarat sendiri yang wajib disebut saat dipakai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan sifat, tuliskan syaratnya, lalu hubungkan ke bentuk barisan yang biasa ditangani sifat itu.</p>
+  <ol>
+    <li>Kelompokkan sifat, tuliskan syaratnya.</li>
+    <li>Hubungkan ke bentuk barisan yang biasa ditangani sifat itu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: sifat hasil bagi dipakai pada bentuk rasional dengan syarat penyebut bukan nol. Latihan: sebutkan syarat sifat urutan dan beri satu contoh pemakaiannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang bukti sifat; semuanya dirujuk ke Bab 6 dan Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 6 dan Bab 11 dalam bentuk peta. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, ringkasan uji dan sifat limit.</p>
+  <p>Subbab ini merangkum Bab 6 dan Bab 11 dalam bentuk peta. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, ringkasan uji dan sifat limit.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat tanpa memeriksa syarat, terutama pada sifat hasil bagi.</p>
 
@@ -3475,7 +3826,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Alat keberadaan menjamin limit tanpa memberi nilainya, sedangkan alat penolakan menunjukkan limit tidak mungkin ada. Keduanya berbeda tujuan dan tidak dapat saling menggantikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan tujuan pemeriksaan, pilih alatnya, periksa syaratnya, lalu tuliskan kesimpulan yang sesuai tujuan itu.</p>
+  <ol>
+    <li>Tentukan tujuan pemeriksaan, pilih alatnya, periksa syaratnya.</li>
+    <li>Tuliskan kesimpulan yang sesuai tujuan itu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 1 − 1/n dijamin konvergen oleh Bab 4, sedangkan (−1)^n ditolak lewat dua sub-barisan Bab 12. Latihan: pilih alat untuk barisan a_{n+1} = (a_n + 4)/2.</p>
   <h4>Batas Cakupan</h4>
@@ -3503,13 +3857,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Lima bentuk baku pada barisan adalah ∞/∞, 0/0, ∞ − ∞, 1^∞, dan 0·∞. Setiap bentuk memiliki langkah pembuka yang sesuai, dan hasilnya selalu diperiksa kewajarannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sebut bentuknya, pilih langkah pembuka, jalankan, lalu periksa apakah bentuk tak tentunya benar-benar hilang.</p>
+  <ol>
+    <li>Sebut bentuknya, pilih langkah pembuka, jalankan.</li>
+    <li>Periksa apakah bentuk tak tentunya benar-benar hilang.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bentuk ∞ − ∞ pada selisih akar dibuka dengan bentuk sekawan. Latihan: susun daftar lima bentuk beserta satu contoh masing-masing.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah bentuk lain; hanya lima bentuk yang muncul pada barisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 14 dalam bentuk daftar periksa. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, ringkasan uji dan sifat limit.</p>
+  <p>Subbab ini merangkum Bab 14 dalam bentuk daftar periksa. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, ringkasan uji dan sifat limit.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan langkah pembuka tanpa memastikan bentuknya memang tak tentu.</p>
 
@@ -3531,7 +3888,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penguasaan teori barisan diukur dari kemampuan memilih alat sesuai pertanyaan dan menyebut syaratnya. Jawaban yang benar dengan alat yang salah tetap tidak sahih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil satu barisan, ajukan tiga pertanyaan, pilih alat untuk masing-masing, lalu periksa kelengkapan syaratnya.</p>
+  <ol>
+    <li>Ambil satu barisan, ajukan tiga pertanyaan, pilih alat untuk masing-masing.</li>
+    <li>Periksa kelengkapan syaratnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk barisan n/(n² + 1) pertanyaan nilai dijawab sifat hasil bagi, keberadaan dijamin aritmetika limit. Latihan: lakukan hal yang sama untuk barisan (1 + 1/n)^n.</p>
   <h4>Batas Cakupan</h4>
@@ -3568,7 +3928,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada barisan rasional berderajat sama, limitnya adalah nisbah koefisien terdepan. Bukti singkatnya memakai pembagian pangkat tertinggi, dan hasilnya diperiksa dengan tabel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tebak dari koefisien, bagi pangkat tertinggi, hitung limit tiap suku, lalu periksa dengan tabel pada dua indeks.</p>
+  <ol>
+    <li>Tebak dari koefisien, bagi pangkat tertinggi, hitung limit tiap suku.</li>
+    <li>Periksa dengan tabel pada dua indeks.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (6n² − 5n + 2)/(3n² + n − 7) → 2; pada n = 10 nilainya 1,77 dan pada n = 100 nilainya 1,977. Latihan: kerjakan hal yang sama untuk (4n² + n)/(2n² − 3n).</p>
   <h4>Batas Cakupan</h4>
@@ -3596,13 +3959,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih akar berderajat dua diselesaikan dengan mengalikan bentuk sekawan, sehingga penyebutnya memuat jumlah akar yang tumbuh seperti n. Limitnya adalah nisbah koefisien yang tersisa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan bentuk sekawan, sederhanakan, bagi pangkat tertinggi, lalu hitung limit serta periksa dengan tabel.</p>
+  <ol>
+    <li>Kalikan bentuk sekawan, sederhanakan, bagi pangkat tertinggi.</li>
+    <li>Hitung limit serta periksa dengan tabel.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: √(n² + 5n) − n = 5n/(√(n² + 5n) + n) → 5/2 = 2,5. Latihan: hitung limit √(9n² + 4n) − 3n.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai ekspansi binomial untuk akar; pendekatan itu masuk Buku 32 Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggabungkan Bab 5 Subbab C dan Bab 14 Subbab C. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, himpunan soal pembuktian kekonvergenan.</p>
+  <p>Subbab ini menggabungkan Bab 5 Subbab C dan Bab 14 Subbab C. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, himpunan soal pembuktian kekonvergenan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghapus akar dengan menjumlahkan sehingga bentuk sekawannya tidak terbentuk.</p>
 
@@ -3624,7 +3990,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Analisis barisan rekursif berjalan berurutan: tentukan arah barisan, tunjukkan keterbatasannya, jamin keberadaan limit, lalu selesaikan titik tetapnya dan pilih akar yang sah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung beberapa suku, tentukan arahnya, tunjukkan batas, sebut teorema, lalu selesaikan L = f(L).</p>
+  <ol>
+    <li>Hitung beberapa suku, tentukan arahnya, tunjukkan batas, sebut teorema.</li>
+    <li>Selesaikan L = f(L).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: a_1 = 3 dan a_{n+1} = (a_n + 6)/2 memberi 3; 4,5; 5,25; 5,625 sehingga menuju 6 karena L = (L + 6)/2. Latihan: selesaikan b_1 = 1 dan b_{n+1} = (b_n + 8)/3.</p>
   <h4>Batas Cakupan</h4>
@@ -3652,7 +4021,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Barisan (1 + k/n)^{cn} berbentuk 1^∞ dan diselesaikan lewat logaritma, sehingga hasilnya e^{kc}. Analisis lengkapnya memuat pemeriksaan bentuk, perhitungan limit logaritma, dan pengembalian lewat eksponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sebut bentuknya, ambil logaritma, sederhanakan, hitung limitnya, lalu kembalikan hasilnya lewat eksponen.</p>
+  <ol>
+    <li>Sebut bentuknya, ambil logaritma, sederhanakan, hitung limitnya.</li>
+    <li>Kembalikan hasilnya lewat eksponen.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: (1 + 2/n)^{3n} → e⁶ ≈ 403,4; pada n = 1000 nilainya 402,6. Latihan: tentukan limit (1 + 1/(2n))^{4n}.</p>
   <h4>Batas Cakupan</h4>
@@ -3680,7 +4052,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penolakan kekonvergenan paling ringkas dilakukan dengan dua sub-barisan berbeda limit atau dengan menunjukkan suku yang melewati setiap batas. Pemilihan cara bergantung pada bentuk barisan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bentuknya, pilih cara penolakan, susun dua sub-barisan atau tunjukkan ketakterbatasan, lalu simpulkan.</p>
+  <ol>
+    <li>Periksa bentuknya, pilih cara penolakan, susun dua sub-barisan atau tunjukkan ketakterbatasan.</li>
+    <li>Simpulkan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan (−1)^n (2 + 1/n) ditolak lewat sub-barisan yang menuju 2 dan −2. Latihan: tolak kekonvergenan barisan (−1)^n n/(n + 1).</p>
   <h4>Batas Cakupan</h4>
@@ -3708,13 +4083,16 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada barisan bercampur, pemenang pertumbuhan menentukan limitnya. Uji rasio dipakai untuk memastikan arahnya, dan hasilnya ditafsirkan sebagai dominasi salah satu jenis pertumbuhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kenali jenis yang muncul, bandingkan menurut tangga, bila perlu hitung rasio, lalu simpulkan arahnya beserta alasannya.</p>
+  <ol>
+    <li>Kenali jenis yang muncul, bandingkan menurut tangga, bila perlu hitung rasio.</li>
+    <li>Simpulkan arahnya beserta alasannya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n⁴/2^n → 0 dengan n = 10 memberi 9,77 dan n = 20 memberi 0,0095. Latihan: tentukan arah (1,2)^n/n³ dan jelaskan alasannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai aproksimasi Stirling; tangga pertumbuhan sudah cukup.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggabungkan Bab 7 Subbab C dan Bab 8 Subbab A sampai D. Sumber: Paul's Online Math Notes, *Calculus II — Sequences*, himpunan soal pembuktian kekonvergenan.</p>
+  <p>Subbab ini menggabungkan Bab 7 Subbab C dan Bab 8 Subbab A sampai D. Sumber: Paul's Online Math Notes, *Calculus II - Sequences*, himpunan soal pembuktian kekonvergenan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan arah dari satu nilai besar pada n kecil tanpa memeriksa rasio pertumbuhannya.</p>
 
@@ -3736,7 +4114,10 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Laporan analisis memuat bentuk barisan, dugaan, alat yang dipakai beserta syaratnya, hasil, dan pemeriksaan. Struktur ini membuat kesalahan mudah ditemukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis bentuk barisan, dugaan, alat dan syaratnya, hasil, pemeriksaan numerik, lalu kesimpulan yang sesuai.</p>
+  <ol>
+    <li>Tulis bentuk barisan, dugaan, alat dan syaratnya, hasil, pemeriksaan numerik.</li>
+    <li>Kesimpulan yang sesuai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: laporan untuk (3n + 1)/(n + 2) memuat dugaan 3, bukti dengan pembagian, tabel pada n = 100, dan kesimpulan limit 3. Latihan: susun laporan untuk barisan pilihan sendiri.</p>
   <h4>Batas Cakupan</h4>
@@ -3749,3 +4130,13 @@
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li><strong>Abbott, S.</strong> (2015). <em>Understanding Analysis</em> (Edisi ke-2). Springer Undergraduate Texts in Mathematics. ISBN 978-1-4939-2711-1. (Bab 1: The Real Numbers; Bab 2: Sequences and Series, §2.2-§2.6).</li>
+  <li><strong>Bartle, R. G., &amp; Sherbert, D. R.</strong> (2011). <em>Introduction to Real Analysis</em> (Edisi ke-4). John Wiley &amp; Sons. ISBN 978-0-471-43331-6. (Bab 2: The Real Numbers; Bab 3: Sequences and Series, §3.1-§3.7).</li>
+  <li><strong>Dawkins, P.</strong> (Paul's Online Math Notes). <em>Calculus II - Sequences</em>. Lamar University. <a href="https://tutorial.math.lamar.edu/Classes/CalcII/Sequences.aspx">https://tutorial.math.lamar.edu/Classes/CalcII/Sequences.aspx</a></li>
+  <li><strong>Rudin, W.</strong> (1976). <em>Principles of Mathematical Analysis</em> (Edisi ke-3). McGraw-Hill. ISBN 978-0-07-054235-8. (Bab 3: Numerical Sequences and Series).</li>
+  <li><strong>Stewart, J., Clegg, D. K., &amp; Watson, S.</strong> (2021). <em>Calculus: Early Transcendentals</em> (Edisi ke-9). Cengage Learning. ISBN 978-1-337-61392-7. (Bab 11: Infinite Sequences and Series, §11.1).</li>
+  <li><strong>Strang, G., &amp; Herman, E.</strong> (2016). <em>Calculus Volume 2</em>. OpenStax, Rice University. ISBN 978-1-938168-06-2. (Bab 5: Sequences and Series, §5.1 Sequences).</li>
+</ul>
