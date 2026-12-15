@@ -33,8 +33,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: auditor-ai-${{ github.ref }}
-  cancel-in-progress: false
+  group: auditor-ai-${{ github.event.inputs.file_path || github.sha }}
+  cancel-in-progress: true
 
 jobs:
   audit-ai:
