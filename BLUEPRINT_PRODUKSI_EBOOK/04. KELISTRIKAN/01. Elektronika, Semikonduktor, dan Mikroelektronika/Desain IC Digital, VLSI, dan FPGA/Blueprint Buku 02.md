@@ -1331,7 +1331,7 @@
   <p>Untuk fungsi PDN berbasis jembatan F_PDN = A.D + B.E + A.C.E + B.C.D (5 transistor nMOS dengan C sebagai jembatan antara simpul tengah A-D dan B-E), graf dual planarnya menghasilkan jembatan PUN berjumlah 5 pMOS untuk F_PUN = A'.B' + D'.E' + A'.C'.E' + B'.C'.D' (ekuivalen bentuk Product-of-Sums (A'+D').(B'+E').(A'+C'+E').(B'+C'+D')) — menghemat 4 transistor dibanding bentuk seri-paralel terfaktor (14 vs 10 transistor!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada jembatan 5-transistor (A atas-kiri, D bawah-kiri, B atas-kanan, E bawah-kanan, C jembatan tengah), ketika (A,B,C,D,E) = (1,0,1,0,1), jalur konduksi PDN mengalir melalui A -&gt; C -&gt; E ke GND (F_PDN = 1). Melalui graf dual planar, di PUN sisi A dan B sejajar, sisi D dan E sejajar, dan C menghubungkan simpul tengah; saat (1,0,1,0,1), pMOS A=0 (aktif), B=1 (mati), pMOS C menerima masukan C=1 sehingga mati, maka tidak ada jalur dari V_DD ke Y (F_PUN = 0). Latihan: Verifikasi kombinasi (A,B,C,D,E) = (0,0,1,1,1) pada kedua jaringan jembatan tersebut.</p>
+  <p>Contoh: Pada jembatan 5-transistor (A atas-kiri, D bawah-kiri, B atas-kanan, E bawah-kanan, C jembatan tengah), ketika (A,B,C,D,E) = (1,0,1,0,1), jalur konduksi PDN mengalir melalui A -&gt; C -&gt; E ke GND (F_PDN = 1). Melalui graf dual planar, di PUN sisi A dan D sejajar dari V_DD menuju simpul tengah M1 dan M2, sisi B dan E sejajar dari M1 dan M2 menuju keluaran Y, serta C menghubungkan M1 dengan M2; saat (1,0,1,0,1), pMOS A=0 (aktif), D=0 (aktif), B=1 (mati), E=1 (mati), dan pMOS C=1 (mati), sehingga baik jalur V_DD-&gt;M1-&gt;B-&gt;Y maupun V_DD-&gt;M2-&gt;E-&gt;Y terputus dan tidak ada jalur dari V_DD ke Y (F_PUN = 0). Latihan: Verifikasi kombinasi (A,B,C,D,E) = (0,0,1,1,1) pada kedua jaringan jembatan tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk graf PDN yang planar; untuk graf non-planar, teknik jembatan tidak memiliki dual planar sederhana dan harus difaktorkan.</p>
@@ -2154,7 +2154,7 @@
   <p>MUX berbasis Transmission Gate menyeleksi salah satu dari beberapa masukan data dengan mengaktifkan tepat satu TG dan mematikan TG lainnya, sehingga simpul keluaran tidak pernah mengambang maupun mengalami kontensi DC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunda rantai k MUX-TG seri sebelum buffer: t_pd = 0,69 * sum_{i=1}^{k} (R_drv + i * R_TG) * C_int + 0,69 * (R_drv + k * R_TG) * C_L (tumbuh kuadratik O(k^2) terhadap jumlah tingkat seri k!).</p>
+  <p>Tunda rantai k MUX-TG seri sebelum buffer: t_pd = 0,69 * sum_{i=0}^{k-1} (R_drv + i * R_TG) * C_int + 0,69 * (R_drv + k * R_TG) * C_L dengan C_int sebagai kapasitansi simpul di depan tiap tingkat TG dan C_L sebagai total kapasitansi simpul keluaran akhir (tumbuh kuadratik O(k^2) terhadap jumlah tingkat seri k!).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah MUX 4:1 dapat dibangun dalam dua tingkat pohon TG (total 6 buah TG = 12T + 2 inverter selektor 4T = 16T, atau 18T dengan inverter keluaran). Jika R_drv = 2 kOhm, tiap TG memiliki R_TG = 2 kOhm dan C_int = 4 fF, dan C_L = 12 fF: tunda Elmore melalui 2 TG seri adalah 0,69 * [2000*4 + 4000*4 + 6000*12]*1e-15 = 0,69 * 96 ps = 66,2 ps. Jika dirangkai 6 tingkat TG tanpa buffer, tunda melonjak &gt; 400 ps! Latihan: Bandingkan jumlah transistor dan beban masukan selektor S antara MUX 2:1 TG (6T + 2T inv) dan MUX 2:1 AOI22 (8T + 2T inv + 2T inv S').</p>
@@ -3386,7 +3386,7 @@
   <p>Menyempurnakan stick diagram Subbab 17.B dan secara langsung memengaruhi pengurangan kapasitansi C_int pada Subbab 10.B dan 17.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memilih urutan pin sembarangan (misal [A, B, C, D] untuk AOI22) lalu memaksanya tanpa putus difusi; pada AOI22 urutan [A, B, C, D] akan menghasilkan koneksi difusi yang salah sehingga memerlukan pemutusan pita atau urutan Euler yang tepat seperti [B, A, D, C] (cek grafnya).</p>
+  <p>Memilih urutan pin sembarangan (misal [A, B, C, D] untuk AOI22) lalu memaksanya tanpa putus difusi; pada AOI22 urutan [A, B, C, D] memutus koneksi PDN di antara B (di GND) dan C (di Y), sehingga memerlukan pemutusan pita atau urutan Euler bersama yang tepat seperti [B, A, C, D] atau [A, B, D, C].</p>
 
   </details>
 
@@ -3673,6 +3673,7 @@
   <li>Elmore, W. C. (1948). "The Transient Response of Damped Linear Networks with Particular Regard to Wideband Amplifiers." Journal of Applied Physics, Vol. 19, No. 1, pp. 55–63.</li>
   <li>Heller, L. G., Griffin, W. R., Davis, J. W., &amp; Thoma, N. G. (1984). "Cascode Voltage Switch Logic: A Differential CMOS Logic Family." IEEE International Solid-State Circuits Conference (ISSCC) Digest of Technical Papers, pp. 16–17.</li>
   <li>JEDEC Solid State Technology Association. (2006). 1.8 V +/- 0.15 V (Normal Range) and 1.2 V – 1.95 V (Wide Range) Power Supply Voltage and Interface Standard for Nonterminated Digital Integrated Circuits (JESD8-7A).</li>
+  <li>JEDEC Solid State Technology Association. (2007). Interface Standard for Nominal 3 V/3.3 V Supply Digital Integrated Circuits (JESD8C.01).</li>
   <li>Kang, S.-M., Leblebici, Y., &amp; Kim, C. (2015). CMOS Digital Integrated Circuits: Analysis and Design (4th ed.). McGraw-Hill Education. ISBN 978-0-07-338062-9.</li>
   <li>Krambeck, R. H., Lee, C. M., &amp; Law, H.-F. S. (1982). "High-Speed Compact Circuits with CMOS." IEEE Journal of Solid-State Circuits, Vol. SC-17, No. 3, pp. 614–619.</li>
   <li>Mead, C., &amp; Conway, L. (1980). Introduction to VLSI Systems. Addison-Wesley. ISBN 978-0-201-04358-7.</li>
