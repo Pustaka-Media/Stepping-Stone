@@ -6,8 +6,8 @@
 <details>
 <summary><strong>A. Tiga peran utama</strong></summary>
 
-- EKSEKUTOR : Gemini (Akun Penulis) — menulis, memperbaiki, memvalidasi, dan menghasilkan naskah di Google Docs dengan membaca Blueprint di GitHub serta Google Drive.
-- AUDITOR   : AI Pihak Ketiga (via Composio MCP) — memeriksa, mengaudit naskah di Google Docs terhadap Blueprint di GitHub serta verifikasi web, dan melaporkan tanpa mengubah produk.
+- EKSEKUTOR : Arena Agent — menulis, memperbaiki, memvalidasi, dan menghasilkan naskah di Google Docs dengan membaca Blueprint di GitHub serta Google Drive.
+- AUDITOR   : Arena Agent — memeriksa, mengaudit naskah di Google Docs terhadap Blueprint di GitHub serta verifikasi web, dan melaporkan tanpa mengubah produk.
 - OPERATOR  : User (Juragan) — memberikan perintah, meneruskan instruksi dan laporan, keputusan, dan otorisasi.
 
 </details>
