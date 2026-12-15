@@ -352,7 +352,7 @@
 <li>Untuk tiga panjang sisi yang membentuk segitiga, penggunaan perbandingan kuadrat sisi terpanjang dengan jumlah kuadrat dua sisi lainnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika panjang sisi segitiga diurutkan $a\leq b&lt;c$, maka segitiga siku-siku memenuhi $a^2+b^2=c^2$, segitiga lancip memenuhi $a^2+b^2&gt;c^2$, dan segitiga tumpul memenuhi $a^2+b^2&lt;c^2$. Data sisi juga harus memenuhi ketaksamaan segitiga, yaitu jumlah dua sisi terkecil lebih besar daripada sisi terpanjang. (Sumber: OpenStax, 2023, Bab 10.3) (Sumber: OpenStax, 2023, Bab 10.3).</p>
+<p>Jika panjang sisi segitiga diurutkan $a\leq b&lt;c$, maka segitiga siku-siku memenuhi $a^2+b^2=c^2$, segitiga lancip memenuhi $a^2+b^2&gt;c^2$, dan segitiga tumpul memenuhi $a^2+b^2&lt;c^2$. Data sisi juga harus memenuhi ketaksamaan segitiga, yaitu jumlah dua sisi terkecil lebih besar daripada sisi terpanjang. (Sumber: OpenStax, 2023, Bab 10.3).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Jika sudut diketahui, periksa jumlahnya dan klasifikasikan menurut apakah semua sudut lancip atau terdapat sudut $90^\circ$ atau lebih.</li>
@@ -522,7 +522,7 @@
 <li>Membedakan sketsa terukur dari konstruksi geometris.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua segitiga yang mempunyai sudut-sudut bersesuaian sama besar adalah sebangun; panjang sisinya dapat berbeda dengan faktor skala yang sama. Karena itu, data sudut saja menentukan bentuk hingga kesebangunan, bukan ukuran mutlak segitiga. (Sumber: Euclid, 1956, Prop. I.26)</p>
+<p>Dua segitiga yang mempunyai sudut-sudut bersesuaian sama besar adalah sebangun; panjang sisinya dapat berbeda dengan faktor skala yang sama. Karena itu, data sudut saja menentukan bentuk hingga kesebangunan, bukan ukuran mutlak segitiga. (Sumber: OpenStax, 2023, Bab 10.3)</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Pastikan jumlah dua sudut yang diberikan kurang dari $180^\circ$ dan hitung sudut ketiga.</li>
@@ -565,7 +565,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Seorang siswa menulis bahwa dua sudut segitiga berukuran $48^\circ$ dan $76^\circ$, sehingga sudut ketiga adalah $66^\circ$. Periksa hasilnya.</p>
-<p><strong>Kunci:</strong> Hasil benar, sebab $48^\circ+76^\circ+66^\circ=190^\circ$? Jumlah tersebut adalah $190^\circ$, jadi hasil siswa salah. Sudut ketiga yang benar ialah $180^\circ-48^\circ-76^\circ=56^\circ$.</p>
+<p><strong>Kunci:</strong> Hasil siswa salah, sebab $48^\circ + 76^\circ + 66^\circ = 190^\circ \neq 180^\circ$. Sudut ketiga yang benar ialah $180^\circ - 48^\circ - 76^\circ = 56^\circ$. Sudut ketiga yang benar ialah $180^\circ-48^\circ-76^\circ=56^\circ$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan dibatasi pada soal sudut segitiga dan pasangan sudut berpelurus; verifikasi pembuktian geometri yang lebih lanjut tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -829,7 +829,7 @@
 <li>Panjang sisi merupakan besaran positif dan harus dinyatakan dalam satuan yang konsisten.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Nilai mutlak selisih dua panjang menyatakan batas bawah terbuka bagi panjang sisi ketiga. Dengan sisi $a$, $b$, dan $x$, syarat segitiga setara dengan $|a-b|&lt;x&lt;a+b$. Batas-batasnya tidak termasuk karena kesamaan akan membuat ketiga titik segaris. (Sumber: OpenStax, 2023, Bab 10.3) (Sumber: Euclid, 1956, Prop. I.20).</p>
+<p>Nilai mutlak selisih dua panjang menyatakan batas bawah terbuka bagi panjang sisi ketiga. Dengan sisi $a$, $b$, dan $x$, syarat segitiga setara dengan $|a-b|&lt;x&lt;a+b$. Batas-batasnya tidak termasuk karena kesamaan akan membuat ketiga titik segaris. (Sumber: OpenStax, 2023, Bab 10.3; Euclid, 1956, Prop. I.20).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Untuk tiga panjang yang diketahui, samakan satuan lalu urutkan panjangnya.</li>
@@ -861,7 +861,7 @@
 <li>Ketidakmungkinan membentuk segitiga tidak dapat diperbaiki dengan memilih sudut lain.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk $a\leq b\leq c$, data gagal membentuk segitiga apabila $a+b\leq c$. Jika $a+b=c$, terjadi kasus degenerat berupa susunan segaris; jika $a+b&lt;c$, bahkan susunan segaris tidak dapat menghubungkan seluruh ruas dengan ujung yang sesuai. (Sumber: Euclid, 1956, Prop. I.20) (Sumber: Euclid, 1956, Prop. I.20).</p>
+<p>Untuk $a\leq b\leq c$, data gagal membentuk segitiga apabila $a+b\leq c$. Jika $a+b=c$, terjadi kasus degenerat berupa susunan segaris; jika $a+b&lt;c$, bahkan susunan segaris tidak dapat menghubungkan seluruh ruas dengan ujung yang sesuai. (Sumber: Euclid, 1956, Prop. I.20).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Urutkan panjang dari yang terkecil hingga terbesar.</li>
@@ -961,7 +961,7 @@
 <li>Jawaban harus memenuhi batas matematis dan masuk akal dalam konteks soal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika tiga titik tidak segaris membentuk segitiga dengan panjang sisi $a$, $b$, dan $c$, maka jumlah panjang pada dua sisi yang menghubungkan sepasang titik selalu lebih besar daripada jarak langsung antara kedua titik tersebut. Untuk dua sisi $a$ dan $b$, sisi ketiga $x$ memenuhi $|a-b|&lt;x&lt;a+b$. (Sumber: Marecek dkk., 2020, Bab 9.3) (Sumber: Euclid, 1956, Prop. I.20).</p>
+<p>Jika tiga titik tidak segaris membentuk segitiga dengan panjang sisi $a$, $b$, dan $c$, maka jumlah panjang pada dua sisi yang menghubungkan sepasang titik selalu lebih besar daripada jarak langsung antara kedua titik tersebut. Untuk dua sisi $a$ dan $b$, sisi ketiga $x$ memenuhi $|a-b|&lt;x&lt;a+b$. (Sumber: Marecek dkk., 2020, Bab 9.3; Euclid, 1956, Prop. I.20).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Kenali tiga titik dan panjang ruas yang diketahui dalam situasi.</li>
@@ -1852,7 +1852,7 @@
 <li>Bandingkan hasil dengan $bh$; luas segitiga harus sama dengan setengah hasil tersebut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Seorang siswa menyatakan bahwa segitiga beralas $10$ cm dan bertinggi $6$ cm memiliki luas $60$ cm$^2$. Periksa jawabannya.</p>
+<p>Seorang siswa menyatakan bahwa segitiga beralas $14$ cm dan bertinggi $5$ cm memiliki luas $70$ cm$^2$. Periksa jawabannya.</p>
 <p><strong>Kunci:</strong> Jawaban itu dua kali terlalu besar karena faktor $\frac{1}{2}$ terlewat. Luas yang benar ialah $\frac{1}{2}(10)(6)=30$ cm$^2$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan berfokus pada rumus luas segitiga dan konsistensi jawaban. Pembuktian formal teorema luas serta analisis galat pengukuran tidak termasuk cakupan.</p>
@@ -2307,7 +2307,7 @@
 <li>Kesamaan ketaksamaan $b=2\ell$ menghasilkan bentuk degenerat, bukan segitiga.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ketaksamaan segitiga menyatakan bahwa untuk panjang sisi $a,b,c$, berlaku $a&lt;b+c$, $b&lt;a+c$, dan $c&lt;a+b$. Pada segitiga sama kaki dengan kaki $\ell,\ell$ dan alas $b$, syarat-syarat itu setara dengan $0&lt;b&lt;2\ell$ (Sumber: OpenStax, 2023, Bab 10.3) (Sumber: Euclid, 1956, Prop. I.5; Heinold, 2018).</p>
+<p>Ketaksamaan segitiga menyatakan bahwa untuk panjang sisi $a,b,c$, berlaku $a&lt;b+c$, $b&lt;a+c$, dan $c&lt;a+b$. Pada segitiga sama kaki dengan kaki $\ell,\ell$ dan alas $b$, syarat-syarat itu setara dengan $0&lt;b&lt;2\ell$ (Sumber: OpenStax, 2023, Bab 10.3; Euclid, 1956, Prop. I.5; Heinold, 2018).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Tetapkan dua panjang yang sama sebagai kaki, lalu namai panjang alas.</li>
@@ -2486,8 +2486,8 @@
 <li>Periksa satuan: panjang dan keliling menggunakan satuan panjang, sedangkan luas menggunakan satuan luas.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Segitiga sama sisi memiliki panjang sisi $6$ cm. Tentukan keliling, tinggi, dan luasnya. Latihan: tentukan keliling dan luas segitiga sama sisi dengan panjang sisi $4$ cm.</p>
-<p><strong>Kunci:</strong> Untuk $s=6$ cm, $K=3(6)=18$ cm, $h=\frac{\sqrt{3}}{2}(6)=3\sqrt{3}$ cm, dan $L=\frac{1}{2}(6)(3\sqrt{3})=9\sqrt{3}$ cm$^2$. Untuk $s=4$ cm, $K=12$ cm dan $L=4\sqrt{3}$ cm$^2$.</p>
+<p>Segitiga sama sisi memiliki panjang sisi $8$ cm. Tentukan keliling, tinggi, dan luasnya. Latihan: tentukan keliling dan luas segitiga sama sisi dengan panjang sisi $4$ cm.</p>
+<p><strong>Kunci:</strong> Untuk $s=8$ cm, $K=3(6)=18$ cm, $h=\frac{\sqrt{3}}{2}(6)=3\sqrt{3}$ cm, dan $L=\frac{1}{2}(6)(3\sqrt{3})=9\sqrt{3}$ cm$^2$. Untuk $s=4$ cm, $K=12$ cm dan $L=4\sqrt{3}$ cm$^2$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pemeriksaan sisi serta perhitungan keliling, tinggi, dan luas segitiga sama sisi; rumus luas bangun segi empat dan bahasan lingkaran tidak termasuk di sini.</p>
 <h4>Keterkaitan</h4>
@@ -3097,7 +3097,8 @@
 <p><strong>Kunci:</strong> Segitiga-segitiga sebangun, sehingga $\frac{h}{8}=\frac{1{,}5}{2}$. Maka $h=6$ m.</p>
 <h4>Batas Cakupan</h4>
 <p>Trigonometri dibatasi pada perbandingan sisi segitiga siku-siku; identitas trigonometri, fungsi invers secara mendalam, dan penerapan pada segitiga sembarang tidak dibahas.</p>
-<h4>Keterkaitan</h4>
+ Pembuktian dan pendalaman teori kongruensi maupun kesebangunan dibahas tersendiri pada Buku 07 ("Kongruensi dan Kesebangunan").</p>
+  <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan pemodelan dan hubungan sudut, serta memberi metode alternatif ketika Teorema Pythagoras saja belum cukup menentukan panjang.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan memasangkan sisi yang tidak bersesuaian pada proporsi, dan jangan menukar sisi depan dengan sisi samping tanpa merujuk pada sudut $\theta$.</p>
@@ -3300,7 +3301,8 @@
 <p><strong>Kunci:</strong> Tidak dapat, sebab $2+3=5&lt;6$. Ketaksamaan segitiga dilanggar.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membatasi keunikan pada kriteria SSS, SAS, dan ASA serta kemungkinan berdasarkan ketaksamaan segitiga; konfigurasi lain yang memerlukan analisis kasus lanjutan tidak dibahas.</p>
-<h4>Keterkaitan</h4>
+ Pembuktian formal kriteria kongruensi SSS, SAS, dan ASA beserta pendalaman kesebangunan diserahkan ke Buku 07 ("Kongruensi dan Kesebangunan").</p>
+  <h4>Keterkaitan</h4>
 <p>Penilaian kemungkinan mendahului konstruksi agar waktu tidak dihabiskan untuk data yang mustahil, sedangkan kriteria kongruensi membantu memeriksa apakah hasil konstruksi ditentukan oleh data.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menganggap sembarang dua sisi dan satu sudut cukup untuk SAS: sudut harus merupakan sudut apit. Jangan menyatakan segitiga mustahil hanya berdasarkan sketsa yang tampak pipih.</p>
@@ -3368,8 +3370,8 @@
 <li>Pastikan jawaban bersatuan tepat dan memenuhi syarat geometris soal.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada segitiga siku-siku, kedua sisi yang saling tegak lurus panjangnya $6$ cm dan $8$ cm. Tentukan sisi miringnya. Untuk latihan, tentukan sudut ketiga jika dua sudut segitiga adalah $48^\circ$ dan $67^\circ$, lalu uji apakah panjang $4$ cm, $7$ cm, dan $12$ cm dapat membentuk segitiga. (Sumber: OpenStax, 2023, Bab 10.3; Marecek dkk., 2020, Bab 9.3)</p>
-<p><strong>Kunci:</strong> Sisi miring $\sqrt{6^2+8^2}=10$ cm; sudut ketiga $65^\circ$; panjang $4$, $7$, dan $12$ cm tidak membentuk segitiga karena $4+7&lt;12$.</p>
+<p>Pada segitiga siku-siku, kedua sisi yang saling tegak lurus panjangnya $6$ cm dan $8$ cm. Tentukan sisi miringnya. Untuk latihan, tentukan sudut ketiga jika dua sudut segitiga adalah $44^\circ$ dan $79^\circ$, lalu uji apakah panjang $4$ cm, $7$ cm, dan $12$ cm dapat membentuk segitiga. (Sumber: OpenStax, 2023, Bab 10.3; Marecek dkk., 2020, Bab 9.3)</p>
+<p><strong>Kunci:</strong> Sisi miring $\sqrt{6^2+8^2}=10$ cm; sudut ketiga $57^\circ$; panjang $4$, $7$, dan $12$ cm tidak membentuk segitiga karena $4+7&lt;12$.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini hanya menggunakan sifat sudut, ketaksamaan sisi, dan Teorema Pythagoras; pembahasan trigonometri dan klasifikasi segi empat tidak termasuk.</p>
 <h4>Keterkaitan</h4>
@@ -3573,7 +3575,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p>Seorang siswa menulis bahwa segitiga siku-siku dengan sisi siku-siku $8$ cm dan $15$ cm memiliki sisi miring $\sqrt{15^2-8^2}=13$ cm. Nilai jawaban dan jelaskan langkah yang perlu diperbaiki. Latihan: buat satu soal segitiga yang memerlukan dua sifat berbeda, lalu tukarkan dengan pembaca lain untuk diperiksa. (Sumber: Euclid, 1956, Prop. I.47; Marecek dkk., 2020, Bab 9.3)</p>
-<p><strong>Kunci:</strong> Jawaban $13$ cm benar, tetapi prosedurnya keliru: untuk mencari sisi miring harus digunakan $c=\sqrt{8^2+15^2}=\sqrt{289}=17$ cm. Pengurangan $15^2-8^2$ tidak menghasilkan sisi miring; hasil yang benar adalah $17$ cm.</p>
+<p><strong>Kunci:</strong> Jawaban $13$ cm maupun prosedurnya keliru: selain pengurangan $15^2 - 8^2 = 161$ tidak menghasilkan $13^2$, prosedurnya juga salah: untuk mencari sisi miring harus digunakan $c=\sqrt{8^2+15^2}=\sqrt{289}=17$ cm. Pengurangan $15^2-8^2$ tidak menghasilkan sisi miring; hasil yang benar adalah $17$ cm.</p>
 <h4>Batas Cakupan</h4>
 <p>Evaluasi dibatasi pada kesalahan dalam pemodelan dan penggunaan sifat dasar segitiga yang telah dibahas dalam bab ini; pembuktian lanjutan dan geometri analitik tidak termasuk.</p>
 <h4>Keterkaitan</h4>
