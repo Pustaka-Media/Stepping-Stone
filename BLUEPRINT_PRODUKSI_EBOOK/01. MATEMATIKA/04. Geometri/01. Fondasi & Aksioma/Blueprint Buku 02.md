@@ -2,2831 +2,3919 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Sudut dan Hubungannya" menguraikan 18 bab berikut: Bab 1 Ukuran sudut; Bab 2 Sudut siku-siku; Bab 3 Sudut lancip; Bab 4 Sudut tumpul; Bab 5 Sudut lurus dan refleks; Bab 6 Pasangan berpelurus; Bab 7 Pasangan berpenyiku; Bab 8 Sudut bertolak belakang; Bab 9 Dua garis sejajar dipotong garis lain; Bab 10 Sudut dalam segitiga; Bab 11 Sudut pada segi banyak; Bab 12 Sudut pada jarum jam; Bab 13 Sudut elevasi dan depresi; Bab 14 Sudut pada bangun ruang; Bab 15 Menyalin sudut dengan jangka; Bab 16 Kesalahan lazim sudut; Bab 17 Proyek sudut di sekitar kita; Bab 18 Menguji sudut, seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi &amp; Aksioma yang sama, yaitu Buku 01 ("Titik, Garis, dan Bidang") dan Buku 03 ("Aksioma dan Penalaran Geometri"), membahas pokoknya masing-masing dan tidak diulang di sini. Bahasan di luar daftar bab tersebut bukan bagian dari buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Sudut dan Hubungannya" menguraikan 18 bab secara berjenjang: (1) ukuran sudut; (2) sudut siku-siku; (3) sudut lancip; (4) sudut tumpul; (5) sudut lurus dan refleks; (6) pasangan berpelurus; (7) pasangan berpenyiku; (8) sudut bertolak belakang; (9) dua garis sejajar dipotong garis lain; (10) sudut dalam segitiga; (11) sudut pada segi banyak; (12) sudut pada jarum jam; (13) sudut elevasi dan depresi; (14) sudut pada bangun ruang (dengan pengantar perbandingan trigonometri segitiga siku-siku dan vektor untuk komputasi sudut 3D); (15) menyalin sudut dengan jangka; (16) kesalahan lazim sudut; (17) proyek sudut di sekitar kita; dan (18) menguji sudut. Bab 1–13 dan 15–18 menggunakan pendekatan geometri Euklides dan aljabar linear dasar tanpa trigonometri, sedangkan Bab 14 memperkenalkan rasio trigonometri segitiga siku-siku dan hasil kali titik vektor secara terbatas. Buku-buku lain dalam kelompok 01. Fondasi &amp; Aksioma yang sama — Buku 01 ("Titik, Garis, dan Bidang") dan Buku 03 ("Aksioma dan Penalaran Geometri") — membahas pokoknya masing-masing dan tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Ukuran sudut</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas konsep dasar besaran sudut sebagai ukuran putaran dua sinar garis bersekutu pangkal, penggunaan satuan derajat, anatomi serta cara pembacaan busur derajat, teknik menggambar, hingga penaksiran dan konversi pecahan putaran.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengertian ukuran sudut dalam satuan derajat, penggunaan busur derajat, pembacaan skala, penggambaran, dan penaksiran besar sudut, lalu menerapkannya pada situasi sehari-hari. Cakupan dibatasi pada sudut bidang yang diukur dalam derajat; pembahasan radian, konstruksi geometris formal, dan pembuktian hubungan sudut diserahkan kepada bab atau buku lain. Benang merahnya ialah menghubungkan besar sudut sebagai ukuran dengan cara mengukur, membuat, dan menafsirkannya.</p>
 
 <details>
-<summary><h3>A. Pengertian sudut sebagai putaran dan satuan derajat</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan definisi sudut sebagai besaran bukaan rotasi antar dua sinar dan penetapan 1/360 putaran penuh sebagai satu derajat.</p>
+<summary><h3>A. Satuan derajat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan derajat sebagai satuan untuk menyatakan besar sudut dan membedakan ukuran sudut dari bentuk fisiknya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memaknai ukuran sudut sebagai besar rotasi sinar terhadap titik pangkal serta mengonversi putaran penuh ke dalam satuan derajat.</p>
+<p>Peserta didik dapat menjelaskan arti satu derajat, mengenali sudut $0^\circ$, $90^\circ$, $180^\circ$, dan $360^\circ$, serta menyelesaikan perhitungan sederhana menggunakan ukuran sudut dalam derajat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Anatomi sudut: titik sudut (vertex) dan dua kaki sudut berupa sinar garis</li>
-<li>Konsep satu putaran penuh sebesar 360 derajat (360&deg;) dalam sistem seksagesimal</li>
-<li>Ketidakbergantungan besar sudut terhadap panjang gambar kaki sinarnya</li>
+<li>Satu putaran penuh dibagi menjadi 360 bagian sama besar; tiap bagian berukuran $1^\circ$.</li>
+<li>Sudut lurus berukuran $180^\circ$ dan sudut siku-siku berukuran $90^\circ$.</li>
+<li>Ukuran sudut dinyatakan dengan angka dan tanda derajat, misalnya $m\angle ABC=45^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut &ang;ABC dibentuk oleh dua sinar BA dan BC yang bersekutu di titik sudut B. Satu derajat (1&deg;) didefinisikan sebagai 1/360 bagian dari satu putaran penuh pada bidang datar, dengan notasi ukuran m&ang;ABC.</p>
+<p>Sudut terbentuk oleh dua sinar yang memiliki titik pangkal sama. Ukurannya menyatakan besar bukaan antara kedua sinar tersebut. Notasi $m\angle ABC$ menyatakan ukuran sudut dengan titik sudut $B$; satuan derajat ditulis dengan simbol $^\circ$. Satu putaran penuh berukuran $360^\circ$, sehingga setengah putaran berukuran $180^\circ$ dan seperempat putaran berukuran $90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk bagian tertentu dari satu putaran, ukuran sudutnya adalah pecahan bagian tersebut dikalikan $360^\circ$. Hubungan dasar yang digunakan ialah $1/2\times360^\circ=180^\circ$ dan $1/4\times360^\circ=90^\circ$.</p>
 <ol>
-<li>Identifikasi titik pangkal persekutuan sebagai titik sudut di bagian tengah penamaan tiga huruf.</li>
-<li>Tentukan fraksi rotasi p dari satu putaran penuh, lalu hitung besar sudut dengan rumus m&ang; = p &times; 360&deg;.</li>
-<li>Untuk konversi menit busur ke derajat, gunakan 1&deg; = 60' dan 1' = 60''.</li>
+<li>Tentukan bagian putaran yang dinyatakan, misalnya setengah atau sepertiga putaran.</li>
+<li>Kalikan pecahan bagian putaran dengan $360^\circ$.</li>
+<li>Tulis hasil dengan tanda derajat dan periksa apakah nilainya sesuai dengan bagian putaran.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah roda kincir berputar sebesar 1/8 putaran penuh. Besar sudut putarannya adalah (1/8) &times; 360&deg; = 45&deg;. Latihan: Hitunglah besar sudut yang dibentuk oleh rotasi sebesar 3/10 putaran penuh dan nyatakan apakah panjang jari-jari roda memengaruhi hasil tersebut! Kunci: (3/10) &times; 360&deg; = 108&deg;; panjang jari-jari tidak memengaruhi besar sudut.</p>
+<p>Jarum penunjuk berputar sebesar seperempat putaran. Ukurannya adalah $\frac{1}{4}\times360^\circ=90^\circ$. Jadi, besar putarannya $90^\circ$.</p>
+<ul>
+<li>Latihan 1: Berapa besar sudut yang mewakili sepertiga putaran? <strong>Kunci:</strong> $\frac{1}{3}\times360^\circ=120^\circ$.</li>
+<li>Latihan 2: Sebuah sudut berukuran $150^\circ$. Berapa besar sudut yang harus ditambahkan agar menjadi sudut lurus? <strong>Kunci:</strong> $180^\circ-150^\circ=30^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada satuan derajat dan pembagian putaran dasar; ukuran radian dibahas pada modul trigonometri lanjutan dan konsep sinar garis dasar merujuk ke Buku 01.</p>
+<p>Subbab ini menggunakan derajat dan pecahan putaran pada sudut bidang. Pengukuran dalam radian, sudut berarah, dan definisi formal sudut dalam sistem aksiomatik tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan pengenalan pertemuan dua sinar dari Buku 01 Bab 8 sebagai bekal menggunakan alat ukur busur pada Subbab 1.B. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2 Angles (https://openstax.org/books/contemporary-mathematics/pages/10-2-angles).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sudut dengan kaki sinar yang digambar lebih panjang memiliki ukuran derajat yang lebih besar daripada sudut ber-kaki pendek dengan bukaan sama.</p>
+<p>Subbab ini menggunakan gagasan titik, sinar, dan sudut yang diperkenalkan dalam Buku 01, “Titik, Garis, dan Bidang”. Pemahaman satuan derajat menjadi prasyarat untuk memakai busur derajat pada subbab B. Rujukan pendukung: Euclid, <i>Elements</i>, Buku I, Definisi 8–12, untuk istilah geometris terkait sudut; OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, untuk pengukuran sudut.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap $90^\circ$ sebagai satu putaran penuh atau menghilangkan tanda derajat. Hubungkan nilai dengan bagian putaran dan selalu tulis satuannya, misalnya $90^\circ$, bukan hanya $90$.</p>
 </details>
 
 <details>
-<summary><h3>B. Bagian busur derajat dan penempatannya pada titik sudut</h3></summary>
-<p><strong>Catatan:</strong> Mengenalkan komponen fisik busur derajat setengah lingkaran serta langkah penyelarasan titik pusat dan garis alasnya.</p>
+<summary><h3>B. Busur derajat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan bagian busur derajat dan cara menempatkannya untuk mengukur besar sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi pusat busur, garis dasar 0&deg;, dan menempatkannya secara presisi pada titik sudut serta salah satu kaki sudut.</p>
+<p>Peserta didik dapat mengukur sudut pada gambar menggunakan busur derajat dengan menempatkan pusat dan garis dasar secara tepat, lalu mencatat hasil dalam derajat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Fungsi titik pusat busur (center mark) dan garis dasar horizontal (baseline)</li>
-<li>Perbedaan busur setengah lingkaran (0&deg; hingga 180&deg;) dan busur lingkaran penuh</li>
-<li>Prosedur menimpakan garis alas busur tepat di atas salah satu kaki sinar</li>
+<li>Pusat busur derajat harus berimpit dengan titik sudut.</li>
+<li>Garis dasar busur derajat disejajarkan dengan salah satu kaki sudut.</li>
+<li>Skala busur derajat digunakan untuk membaca arah kaki sudut lainnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Busur derajat (protractor) adalah alat ukur sudut berbentuk setengah cakram bergraduasi 0&deg; sampai 180&deg;. Titik pusat busur harus berimpit dengan titik sudut B, sementara garis dasar 0&deg; sejajar dan berimpit dengan sinar kaki pertama.</p>
+<p>Busur derajat adalah alat berskala untuk mengukur besar sudut dalam derajat. Pada busur setengah lingkaran, skala biasanya membentang dari $0^\circ$ sampai $180^\circ$. Jika sudut yang diukur adalah $\angle ABC$, titik $B$ ditempatkan pada pusat busur, sedangkan sinar $BA$ disejajarkan dengan garis dasar.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran dilakukan dengan mencocokkan posisi kaki sudut dengan skala derajat. Hasil dibaca pada skala yang dimulai dari $0^\circ$ pada kaki sudut yang telah disejajarkan dengan garis dasar.</p>
 <ol>
-<li>Letakkan titik pusat busur tepat di atas titik sudut tanpa bergeser.</li>
-<li>Putar badan busur hingga garis alas 0&deg; berimpit sempurna dengan salah satu kaki sudut.</li>
-<li>Pastikan kaki sudut kedua melintasi tepi lengkung skala busur agar angkanya dapat diamati.</li>
+<li>Letakkan pusat busur tepat di titik sudut, lalu sejajarkan garis dasar dengan satu kaki sudut.</li>
+<li>Pastikan kaki sudut yang lain memotong skala busur.</li>
+<li>Baca angka pada skala yang dimulai dari $0^\circ$ di kaki pertama, kemudian tulis hasilnya dalam derajat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Saat mengukur &ang;PQR, titik pusat busur ditaruh pada titik Q dan garis alas kiri ditempelkan pada sinar QP; sinar QR memotong tepi busur di angka 65&deg;. Latihan: Jika seseorang menaruh tepi bawah plastik busur (bukan garis alas 0&deg;) pada kaki sudut QP, bagaimana dampaknya terhadap hasil pembacaan? Kunci: Hasil ukur akan bergeser meleset karena pusat busur tidak berada tepat di titik sudut Q.</p>
+<p>Pada pengukuran $\angle ABC$, pusat busur diletakkan di $B$ dan sinar $BA$ disejajarkan dengan garis dasar. Sinar $BC$ memotong skala pada $65^\circ$. Maka hasil pengukurannya adalah $m\angle ABC=65^\circ$.</p>
+<ul>
+<li>Latihan 1: Pusat busur berada di titik sudut dan salah satu kaki sejajar dengan garis dasar. Kaki lainnya memotong skala pada $38^\circ$. Berapa ukuran sudut itu? <strong>Kunci:</strong> $38^\circ$.</li>
+<li>Latihan 2: Busur menunjukkan pembacaan $112^\circ$ dari garis dasar pada kaki pertama. Berapa ukuran sudut yang diukur? <strong>Kunci:</strong> $112^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada penempatan fisik busur standar setengah lingkaran; pembacaan dua arah skala dibahas pada Subbab 1.C.</p>
+<p>Subbab ini berfokus pada penggunaan busur derajat setengah lingkaran untuk sudut pada bidang datar. Pengukuran sudut refleks yang lebih dari $180^\circ$ dan penggunaan alat digital tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan konsep titik sudut dari Subbab 1.A dan menjadi syarat teknis sebelum membaca skala pada Subbab 1.C. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>, Bab Garis dan Sudut.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyelaraskan tepi paling bawah badan busur dengan kaki sudut, bukan garis bertanda 0&deg; yang melewati titik pusat busur.</p>
+<p>Subbab ini menerapkan ukuran derajat dari subbab A dan konsep titik sudut serta kaki sudut dari Buku 01, “Titik, Garis, dan Bidang”. Keterampilan ini digunakan untuk membaca skala pada subbab C. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, tentang pengukuran dan penggambaran sudut.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menempatkan pusat busur sedikit bergeser dari titik sudut atau membaca skala yang dimulai dari $0^\circ$ pada sisi yang salah. Periksa ketepatan pusat dan garis dasar sebelum membaca angka.</p>
 </details>
 
 <details>
-<summary><h3>C. Membaca skala dalam dan skala luar pada busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Melatih ketelitian memilih jalur skala dalam atau skala luar sesuai arah kaki sudut awal yang menunjuk angka nol.</p>
+<summary><h3>C. Membaca skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pemilihan skala dalam dan skala luar pada busur derajat agar pembacaan ukuran sudut tidak tertukar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan skala yang benar antara skala dalam dan skala luar berdasarkan posisi angka 0&deg; pada kaki sudut acuan.</p>
+<p>Peserta didik dapat menentukan skala yang tepat pada busur derajat berdasarkan kaki awal sudut dan membaca ukuran sudut dengan benar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Skala luar (berjalan searah jarum jam dari 0&deg; di kiri ke 180&deg; di kanan)</li>
-<li>Skala dalam (berjalan berlawanan jarum jam dari 0&deg; di kanan ke 180&deg; di kiri)</li>
-<li>Aturan penentuan skala: selalu mulai menghitung dari garis 0&deg; yang berimpit kaki pertama</li>
+<li>Busur derajat dapat memiliki dua deret angka yang berlawanan arah.</li>
+<li>Skala yang benar dimulai dari $0^\circ$ pada kaki sudut yang sejajar dengan garis dasar.</li>
+<li>Pembacaan harus sesuai dengan arah bukaan sudut, bukan sekadar angka yang paling dekat dengan kaki lainnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap garis strip pada tepi lengkung busur memuat dua angka berjumlah 180&deg;, yaitu angka skala luar &alpha; dan angka skala dalam (180&deg; &minus; &alpha;). Pemilihan skala ditentukan oleh ujung garis dasar yang berimpit dengan kaki pangkal.</p>
+<p>Skala busur derajat adalah deretan tanda dan angka yang menyatakan ukuran sudut. Jika satu kaki sudut berimpit dengan garis dasar, pembacaan dimulai dari angka $0^\circ$ pada sisi tersebut. Ukuran sudut tetap ditulis sebagai $m\angle ABC=\theta^\circ$, dengan $\theta$ menyatakan angka yang terbaca pada skala yang sesuai.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pemilihan skala ditentukan oleh kaki awal yang sejajar dengan garis dasar. Jika kaki lainnya menunjuk ke angka pada skala yang berlawanan arah, gunakan deret angka yang berawal dari $0^\circ$ pada kaki awal, bukan angka pasangannya.</p>
 <ol>
-<li>Periksa apakah kaki pertama mengarah ke kanan (pakai skala dalam mulai 0&deg;) atau ke kiri (pakai skala luar mulai 0&deg;).</li>
-<li>Telusuri kenaikan angka dari 0&deg;, 10&deg;, 20&deg; hingga mencapai kaki kedua.</li>
-<li>Jika kedua kaki tidak berada pada garis 0&deg;, hitung selisih mutlak |&theta;<sub>2</sub> &minus; &theta;<sub>1</sub>| pada skala yang sama.</li>
+<li>Tentukan kaki sudut yang berimpit dengan garis dasar dan temukan tanda $0^\circ$ di sisi tersebut.</li>
+<li>Ikuti deret angka yang dimulai dari tanda $0^\circ$ itu menuju kaki sudut lainnya.</li>
+<li>Catat angka pada titik potong kaki kedua dengan skala, lengkap dengan satuan derajat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kaki OA berimpit dengan 0&deg; di sebelah kanan (skala dalam), sedangkan kaki OB memotong garis bertanda 50&deg; (skala dalam) dan 130&deg; (skala luar); ukuran &ang;AOB adalah 50&deg;. Latihan: Kaki sinar OX berada di tanda 25&deg; dan OY di tanda 110&deg; pada skala luar yang sama; berapakah besar &ang;XOY? Kunci: |110&deg; &minus; 25&deg;| = 85&deg;.</p>
+<p>Kaki awal sebuah sudut sejajar dengan sisi kiri garis dasar. Kaki lainnya memotong skala kiri-ke-kanan pada $48^\circ$; pada skala yang berlawanan, posisi itu berlabel $132^\circ$. Karena pembacaan dimulai dari $0^\circ$ di sisi kiri, ukuran yang benar ialah $m\angle=48^\circ$.</p>
+<ul>
+<li>Latihan 1: Kaki awal sejajar dengan sisi kanan garis dasar. Kaki kedua berada pada posisi yang berlabel $125^\circ$ pada skala kiri-ke-kanan dan $55^\circ$ pada skala kanan-ke-kiri. Berapa ukuran sudutnya? <strong>Kunci:</strong> $55^\circ$.</li>
+<li>Latihan 2: Kaki awal sejajar dengan sisi kiri garis dasar dan kaki kedua terbaca $140^\circ$ pada skala yang dimulai dari kiri. Berapa ukuran sudutnya? <strong>Kunci:</strong> $140^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Membahas pembacaan skala derajat bulat dan setengah derajat pada busur standar; kesalahan terbalik skala dibahas mendalam di Bab 16.</p>
+<p>Subbab ini membahas busur dengan dua skala berlawanan arah dan sudut hingga $180^\circ$. Pembacaan skala nonlinier atau alat ukur khusus tidak termasuk dalam cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan penempatan busur dari Subbab 1.B menuju praktik menggambar sudut pada Subbab 1.D. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian P.3.</p>
-<h4>Kesalahan umum</h4>
-<p>Langsung membaca angka skala luar padahal kaki pangkal sudut menghadap ke kanan pada angka nol skala dalam.</p>
+<p>Subbab ini memerlukan prosedur menempatkan busur dari subbab B. Ketepatan membaca skala menunjang kegiatan menggambar sudut pada subbab D. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, tentang pengukuran sudut; Heinold, <i>Notes for Geometry</i>, bagian pengukuran sudut.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah memilih angka yang benar pada deret skala yang salah. Untuk menghindarinya, mulai membaca dari tanda $0^\circ$ yang berimpit dengan kaki awal, lalu ikuti arah menuju kaki lainnya.</p>
 </details>
 
 <details>
-<summary><h3>D. Melukis sudut dengan ukuran derajat tertentu menggunakan busur</h3></summary>
-<p><strong>Catatan:</strong> Memandu proses menggambar sudut secara akurat memakai penggaris lurus, pensil runcing, dan busur derajat.</p>
+<summary><h3>D. Menggambar sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas prosedur menggambar sudut dengan ukuran tertentu menggunakan busur derajat dan penggaris.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melukis sudut berukuran tertentu mulai dari menggambar sinar pangkal, menandai titik bantu derajat, hingga menarik kaki kedua.</p>
+<p>Peserta didik dapat menggambar sudut berukuran tertentu, misalnya $40^\circ$ atau $125^\circ$, serta memberi label titik dan ukuran sudut dengan konsisten.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menggambar sinar garis awal yang cukup panjang agar melewati tepi busur</li>
-<li>Menandai titik bantu tepat di tepi angka derajat yang diinginkan</li>
-<li>Menghubungkan titik sudut dan titik bantu dengan penggaris lurus</li>
+<li>Gambar satu sinar sebagai kaki awal sudut.</li>
+<li>Gunakan pusat dan garis dasar busur untuk menentukan arah kaki kedua.</li>
+<li>Hubungkan titik sudut dengan tanda ukuran yang telah ditentukan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Melukis sudut berukuran &theta;&deg; berarti mengonstruksi dua sinar bersekutu pangkal yang membentuk bukaan sebesar &theta;&deg; dengan toleransi pembacaan alat ukur &plusmn;1&deg;.</p>
+<p>Menggambar sudut berarti membuat dua sinar dengan titik pangkal sama sehingga besar bukaannya sesuai ukuran yang ditentukan. Sudut yang digambar dapat diberi nama $\angle ABC$, dengan $B$ sebagai titik sudut, serta ukuran $m\angle ABC=40^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk menggambar sudut sebesar $\theta^\circ$, tandai posisi $\theta^\circ$ pada skala yang dimulai dari kaki awal, kemudian buat kaki kedua melalui tanda tersebut. Jika $\theta$ berada di antara $0$ dan $180$, busur setengah lingkaran dapat digunakan.</p>
 <ol>
-<li>Gambar sinar OA sepanjang minimal 6 cm dan tandai titik pangkal O secara jelas.</li>
-<li>Posisikan pusat busur di O dan garis alas 0&deg; berimpit dengan sinar OA.</li>
-<li>Beri noktah tipis B tepat di luar tepi skala pada angka &theta;&deg;, lalu angkat busur dan tarik garis lurus dari O melewati B.</li>
+<li>Gambar sinar awal dan tetapkan titik pangkalnya sebagai titik sudut.</li>
+<li>Letakkan pusat busur di titik sudut, sejajarkan garis dasar dengan sinar awal, lalu tandai ukuran yang diminta pada skala yang tepat.</li>
+<li>Tarik sinar kedua dari titik sudut melalui tanda, kemudian beri nama sudut dan tulis ukurannya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk menggambar &ang;KLM = 125&deg; menghadap ke kanan, gambar sinar LK ke kanan, sejajarkan 0&deg; skala dalam dengan LK, tandai titik M di angka 125&deg; skala dalam, lalu hubungkan L ke M. Latihan: Jelaskan langkah membuat sudut 42&deg; yang kaki pangkalnya mengarah ke kiri! Kunci: Gunakan skala luar mulai 0&deg; di kiri, beri tanda pada 42&deg; skala luar, lalu tarik sinar dari titik sudut ke tanda tersebut.</p>
+<p>Untuk menggambar sudut $70^\circ$, buat sinar $BA$ dan letakkan pusat busur di $B$. Sejajarkan garis dasar dengan $BA$, lalu tandai $70^\circ$ pada skala yang dimulai dari $0^\circ$ di arah $BA$. Tarik sinar $BC$ melalui tanda itu. Hasilnya adalah $\angle ABC$ dengan $m\angle ABC=70^\circ$.</p>
+<ul>
+<li>Latihan 1: Gambar sudut berukuran $35^\circ$ dengan satu kaki mendatar ke kanan. <strong>Kunci:</strong> sudut yang dibuat harus memiliki ukuran $35^\circ$.</li>
+<li>Latihan 2: Gambar sudut berukuran $145^\circ$ dengan titik sudut $P$ dan satu kaki berupa sinar $PQ$. <strong>Kunci:</strong> sudut yang dibuat harus memenuhi $m\angle QPR=145^\circ$ jika kaki kedua dinamai sinar $PR$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Hanya menggunakan busur derajat dan penggaris; metode melukis sudut tanpa busur memakai jangka dibahas di Bab 15.</p>
+<p>Subbab ini membahas penggambaran sudut menggunakan busur derajat, bukan konstruksi dengan jangka dan penggaris tanpa skala. Ketelitian hasil dibatasi oleh ketepatan alat dan gambar.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan keterampilan membaca skala dari Subbab 1.C dan menjadi dasar menggambar sudut khusus pada Bab 2 hingga Bab 5. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggambar sinar pangkal terlalu pendek sehingga garis tidak mencapai tepi skala nol dan sudut miring tak terkendali.</p>
+<p>Subbab ini menggunakan pemahaman derajat dari subbab A serta keterampilan menempatkan dan membaca busur dari subbab B dan C. Hasil gambar dapat ditaksir pada subbab E. Rujukan pendukung: Euclid, <i>Elements</i>, Buku I, Prop. I.23, mengenai pembuatan sudut yang sama dengan sudut tertentu; konstruksi klasik tersebut berbeda dari prosedur pengukuran dengan busur derajat dalam subbab ini.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan dapat timbul karena tanda ukuran dibuat pada skala yang keliru atau sinar kedua tidak melewati tanda. Pastikan skala dimulai dari kaki awal dan gunakan penggaris untuk menarik sinar tepat melalui titik sudut serta tanda ukuran.</p>
 </details>
 
 <details>
-<summary><h3>E. Menaksir besar sudut dan mengonversi pecahan putaran</h3></summary>
-<p><strong>Catatan:</strong> Mengembangkan kepekaan visual menaksir ukuran sudut menggunakan patokan 45&deg;, 90&deg;, dan 180&deg; serta mengonversi pecahan putaran.</p>
+<summary><h3>E. Menaksir besar sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih perkiraan besar sudut melalui perbandingan dengan sudut acuan sebelum atau tanpa melakukan pengukuran langsung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menaksir besar sudut secara cepat dengan sudut patokan serta mengonversi antara bentuk derajat dan pecahan putaran.</p>
+<p>Peserta didik dapat menaksir ukuran sudut dalam derajat dengan membandingkannya dengan sudut siku-siku, sudut lurus, atau sudut acuan lain, kemudian memeriksa taksiran dengan busur derajat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sudut patokan (benchmark angles): 90&deg; (seperempat putaran), 45&deg; (seperdelapan), dan 180&deg; (setengah)</li>
-<li>Teknik membandingkan bukaan sudut dengan sudut siku-siku kertas</li>
-<li>Konversi timbal balik antara ukuran derajat &theta;&deg; dan pecahan &theta;/360 putaran</li>
+<li>Sudut siku-siku $90^\circ$ dan sudut lurus $180^\circ$ menjadi acuan visual.</li>
+<li>Sudut yang lebih kecil atau lebih besar daripada sudut acuan dapat diperkirakan kisaran ukurannya.</li>
+<li>Perkiraan dapat diperiksa melalui pengukuran dan dinilai dari selisih hasilnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Penaksiran sudut adalah perkiraan ukuran bukaan tanpa busur dengan acuan sudut istimewa. Hubungan konversi ke fraksi putaran p dinyatakan sebagai p = &theta;&deg; / 360&deg; dalam bentuk pecahan paling sederhana.</p>
+<p>Taksiran sudut adalah perkiraan ukuran sudut yang dibuat dengan membandingkan bukaan sudut terhadap sudut acuan. Jika taksiran ditulis $\hat{\theta}$ dan ukuran hasil pengukuran ditulis $\theta$, selisih taksiran ialah $|\hat{\theta}-\theta|$ derajat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan sudut acuan untuk menentukan kisaran, lalu pilih nilai yang masuk akal pada kisaran tersebut. Ketepatan taksiran dapat diperiksa dengan menghitung selisih mutlak $|\hat{\theta}-\theta|$.</p>
 <ol>
-<li>Bandingkan bukaan sudut terhadap posisi tegak lurus (90&deg;) dan setengah putaran (180&deg;).</li>
-<li>Taksir apakah sudut berada di dekat separuh siku-siku (45&deg;) atau satu setengah siku-siku (135&deg;).</li>
-<li>Untuk konversi eksak, sederhanakan rasio &theta;/360 menggunakan faktor persekutuan terbesar (FPB).</li>
+<li>Amati bukaan sudut dan bandingkan dengan sudut acuan seperti $90^\circ$ atau $180^\circ$.</li>
+<li>Tentukan apakah sudut lebih kecil atau lebih besar daripada acuan, lalu pilih perkiraan yang sesuai.</li>
+<li>Ukur sudut dengan busur derajat dan hitung selisih antara taksiran dengan hasil ukur.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Suatu sudut terlihat sedikit lebih lebar dari separuh sudut siku-siku (45&deg;), sehingga taksiran wajarnya sekitar 50&deg; hingga 60&deg;. Jika besarnya tepat 72&deg;, pecahannya adalah 72/360 = 1/5 putaran. Latihan: Nyatakan sudut 150&deg; dalam bentuk pecahan putaran paling sederhana! Kunci: 150/360 = 5/12 putaran penuh.</p>
+<p>Sebuah sudut tampak sedikit lebih besar daripada sudut siku-siku. Taksiran yang dipilih ialah $\hat{\theta}=100^\circ$. Setelah diukur, sudut itu ternyata $104^\circ$. Selisihnya $|100^\circ-104^\circ|=4^\circ$, sehingga taksiran awal meleset $4^\circ$.</p>
+<ul>
+<li>Latihan 1: Taksiran sebuah sudut adalah $60^\circ$, sedangkan hasil pengukurannya $67^\circ$. Berapa selisih taksirannya? <strong>Kunci:</strong> $|60^\circ-67^\circ|=7^\circ$.</li>
+<li>Latihan 2: Sudut yang tampak hampir siku-siku ditaksir $85^\circ$, lalu diukur sebesar $82^\circ$. Berapa selisihnya? <strong>Kunci:</strong> $|85^\circ-82^\circ|=3^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada penaksiran visual dasar dan konversi pecahan putaran sederhana pada bidang datar.</p>
+<p>Subbab ini membahas taksiran visual untuk sudut pada bidang datar, bukan analisis galat pengukuran lanjutan. Taksiran tidak menggantikan pengukuran saat nilai yang tepat diperlukan.</p>
 <h4>Keterkaitan</h4>
-<p>Menyempurnakan Bab 1 dan menjadi pengantar penting sebelum klasifikasi sudut siku-siku pada Bab 2. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyatakan hasil taksiran sudut yang jelas lebih sempit dari siku-siku sebagai angka di atas 90&deg; akibat membaca skala keliru.</p>
+<p>Sudut acuan dalam subbab A dan kemampuan mengukur pada subbab B–C menjadi landasan untuk menilai taksiran. Kegiatan menaksir juga membantu memeriksa gambar dari subbab D. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, mengenai pengukuran sudut dan hubungan sudut dengan ukuran derajat.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menetapkan taksiran hanya dari kemiringan gambar pada halaman, tanpa mempertimbangkan sudut acuan. Gunakan perbandingan dengan $90^\circ$ atau $180^\circ$, dan periksa taksiran dengan busur derajat bila alat tersedia.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan Satuan derajat pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan satuan derajat untuk menafsirkan dan menyelesaikan persoalan sederhana yang melibatkan arah, putaran, dan bukaan sudut dalam kehidupan sehari-hari.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta didik dapat memodelkan situasi sehari-hari dengan ukuran sudut dalam derajat dan menghitung sudut yang belum diketahui berdasarkan informasi yang diberikan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Putaran jarum jam atau benda dapat dinyatakan sebagai bagian dari $360^\circ$.</li>
+<li>Perubahan arah dapat dimodelkan sebagai besar sudut antara arah awal dan arah akhir.</li>
+<li>Informasi sudut dalam soal perlu diterjemahkan menjadi operasi hitung yang sesuai.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam soal sehari-hari, ukuran sudut menyatakan besar perubahan arah atau bukaan antara dua arah. Besar putaran penuh adalah $360^\circ$. Jika sebuah benda berputar sebesar pecahan $f$ dari satu putaran, ukuran putarannya ialah $\theta=f\times360^\circ$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk menghitung putaran berdasarkan bagian putaran, gunakan $\theta=f\times360^\circ$. Untuk mencari sudut yang tersisa dari satu putaran penuh, gunakan $\theta_{\text{sisa}}=360^\circ-\theta_{\text{diketahui}}$.</p>
+<ol>
+<li>Identifikasi situasi yang melibatkan putaran, perubahan arah, atau dua arah yang membentuk sudut.</li>
+<li>Terjemahkan informasi soal menjadi pecahan putaran atau hubungan jumlah sudut yang sesuai.</li>
+<li>Hitung ukuran dalam derajat, tulis satuannya, dan periksa apakah hasil sesuai dengan konteks.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah kipas berputar melalui setengah putaran dari posisi awal. Karena satu putaran penuh berukuran $360^\circ$, besar putarannya adalah $\frac{1}{2}\times360^\circ=180^\circ$. Jadi, kipas berputar sebesar $180^\circ$.</p>
+<ul>
+<li>Latihan 1: Jarum penunjuk berputar tiga perempat putaran. Berapa besar putarannya? <strong>Kunci:</strong> $\frac{3}{4}\times360^\circ=270^\circ$.</li>
+<li>Latihan 2: Sebuah penunjuk telah berputar $215^\circ$ dari satu putaran penuh. Berapa derajat lagi agar genap satu putaran? <strong>Kunci:</strong> $360^\circ-215^\circ=145^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi penerapan pada putaran dan perubahan arah yang dapat dimodelkan dengan derajat. Pembahasan navigasi presisi, kecepatan sudut, radian, dan sudut berarah berada di luar cakupan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memadukan satuan derajat dari subbab A dengan keterampilan mengukur, membaca, dan menaksir pada subbab B–E. Pemodelan sudut sebagai objek geometri mengantar peserta didik ke Buku 03, “Aksioma dan Penalaran Geometri”, ketika hubungan antarsudut digunakan dalam penalaran. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, untuk ukuran sudut dalam derajat.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah mengalikan pecahan putaran dengan $180^\circ$, padahal satu putaran penuh berukuran $360^\circ$, atau mengurangkan dari nilai yang bukan satu putaran penuh. Tentukan dahulu apakah soal membahas bagian putaran atau sisa putaran, kemudian gunakan hubungan yang sesuai.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Sudut siku-siku</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas sudut siku-siku sebesar tepat 90 derajat, hubungan ketegaklurusan dua garis, teknik pengujian dengan penggaris siku dan jangka, contoh fisik, hingga verifikasi konstruksi.</p>
+<p><strong>Catatan:</strong> Bab ini membahas ciri, pengukuran, pengenalan pada benda, penggambaran, dan pemeriksaan sudut siku-siku. Cakupan dibatasi pada sudut yang besarnya $90^\circ$ dan penggunaan alat ukur sederhana; hubungan sudut dengan garis sejajar serta penalaran aksiomatis yang lebih luas dibahas pada bagian lain buku ini. Benang merahnya adalah mengenali bahwa sudut siku-siku memiliki ukuran tetap, meskipun orientasi dan panjang kaki sudutnya berubah.</p>
 
 <details>
-<summary><h3>A. Definisi sudut siku-siku dan garis saling tegak lurus</h3></summary>
-<p><strong>Catatan:</strong> Memahami definisi klasik Euclid serta definisi ukuran 90 derajat untuk sudut siku-siku dan notasi tegak lurus.</p>
+<summary><h3>A. Ciri siku-siku</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan ciri sudut siku-siku melalui ukuran dan hubungan tegak lurus antara kedua kakinya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan sudut siku-siku secara tepat dan mengenali hubungan dua garis yang saling berpotongan tegak lurus.</p>
+<p>Siswa dapat mengenali sudut siku-siku dari ukuran $90^\circ$ dan menjelaskan hubungan tegak lurus antara dua sinar pembentuknya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi Euclid: dua sudut berdekatan yang sama besar pada satu garis lurus</li>
-<li>Ukuran tepat sudut siku-siku sebesar 90&deg; (seperempat putaran penuh)</li>
-<li>Simbol kotak kecil pada titik sudut dan notasi tegak lurus (&perp;)</li>
+<li>Sudut terbentuk oleh dua sinar yang memiliki titik pangkal sama.</li>
+<li>Sudut siku-siku mempunyai ukuran $90^\circ$.</li>
+<li>Dua garis yang berpotongan membentuk sudut siku-siku disebut tegak lurus.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut siku-siku adalah sudut yang besarnya tepat 90&deg;. Dua garis g dan h dikatakan saling tegak lurus (ditulis g &perp; h) apabila perpotongan keduanya membentuk empat sudut siku-siku yang masing-masing berukuran 90&deg;.</p>
+<p>Sudut siku-siku adalah sudut yang ukurannya tepat $90^\circ$. Jika $\angle ABC$ siku-siku, maka $m\angle ABC=90^\circ$; titik $B$ adalah titik sudut, sedangkan $BA$ dan $BC$ merupakan kaki sudut. Untuk garis $l$ dan $m$ yang berpotongan tegak lurus, notasinya adalah $l\perp m$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Ukuran sudut siku-siku selalu $90^\circ$. Untuk memeriksa apakah dua garis tegak lurus, periksa apakah sudut yang terbentuk pada perpotongannya berukuran $90^\circ$.</p>
 <ol>
-<li>Periksa apakah dua sinar bersekutu membentuk tepat 1/4 putaran (90&deg;).</li>
-<li>Gunakan tanda persegi kecil di sudut pertemuan sebagai penanda baku siku-siku.</li>
-<li>Tuliskan relasi ketegaklurusan ruas garis AB dan CD sebagai AB &perp; CD.</li>
+<li>Tentukan titik pertemuan kedua kaki sudut sebagai titik sudut.</li>
+<li>Identifikasi kedua kaki sudut dan ukur sudut di antaranya.</li>
+<li>Nyatakan sudut itu siku-siku jika ukurannya tepat $90^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika garis lurus AB dipotong garis CD di titik O sehingga &ang;AOC = &ang;BOC, maka m&ang;AOC = m&ang;BOC = 180&deg; / 2 = 90&deg;, dan CD &perp; AB. Latihan: Dua garis berpotongan membentuk empat sudut di satu titik; jika salah satu sudutnya adalah siku-siku, berapakah ukuran ketiga sudut lainnya? Kunci: Ketiganya juga 90&deg; karena berpelurus dan bertolak belakang.</p>
+<p>Sudut $PQR$ memiliki ukuran $90^\circ$. Karena $m\angle PQR=90^\circ$, sudut $PQR$ adalah sudut siku-siku. Jika garis $PQ$ dan $QR$ merupakan bagian dari garis lurus masing-masing, keduanya berpotongan tegak lurus: $PQ\perp QR$.</p>
+<ul>
+<li>Latihan 1: Sudut $ABC$ berukuran $90^\circ$. Apakah sudut itu siku-siku? <strong>Kunci:</strong> Ya, karena $m\angle ABC=90^\circ$.</li>
+<li>Latihan 2: Dua garis berpotongan dan salah satu sudutnya berukuran $90^\circ$. Berapa ukuran sudut yang bersebelahan dengannya pada satu garis lurus? <strong>Kunci:</strong> $90^\circ$, karena $180^\circ-90^\circ=90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Membahas definisi dan sifat dasar sudut siku-siku pada bidang datar tanpa menyentuh Teorema Pythagoras pada segitiga.</p>
+<p>Subbab ini hanya menetapkan ciri dan notasi sudut siku-siku. Pengukuran dengan alat dibahas pada subbab B, sedangkan hubungan sudut bersebelahan dan sudut bertolak belakang tidak dikembangkan lebih jauh.</p>
 <h4>Keterkaitan</h4>
-<p>Berpijak pada konsep seperempat putaran dari Bab 1 dan mendasari konsep pasangan berpenyiku di Bab 7. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Definisi 10 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sudut siku-siku hanya sah jika salah satu kakinya horizontal dan kaki lainnya vertikal, padahal posisi miring tetap siku-siku selama besarnya 90&deg;.</p>
+<p>Subbab ini menggunakan pengertian titik, garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Ciri $90^\circ$ menjadi dasar pengukuran pada subbab B. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 10, tentang sudut siku-siku.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menganggap sudut siku-siku harus tampak seperti huruf L dengan satu kaki mendatar. Sudut tetap siku-siku meskipun diputar; tentukan jenisnya dari ukuran $90^\circ$, bukan dari arah gambar.</p>
 </details>
 
 <details>
-<summary><h3>B. Menguji kesikuan sudut dengan penggaris siku dan pojok kertas</h3></summary>
-<p><strong>Catatan:</strong> Melatih pengujian cepat apakah suatu sudut benar-benar 90&deg;, kurang dari 90&deg;, atau lebih dari 90&deg; memakai penggaris siku.</p>
+<summary><h3>B. Mengukur dengan siku</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara menggunakan sudut siku-siku pada penggaris siku atau sudut acuan untuk menguji sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan penggaris segitiga siku-siku atau lipatan kertas terstandar untuk menguji ketepatan sudut 90&deg;.</p>
+<p>Siswa dapat mencocokkan sudut pada gambar atau benda dengan sudut acuan $90^\circ$ menggunakan penggaris siku secara tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Identifikasi sudut 90&deg; pada penggaris segitiga siku-siku (set square)</li>
-<li>Teknik lipat kertas dua kali untuk membentuk pojok siku-siku darurat</li>
-<li>Interpretasi celah penyimpangan saat menguji sudut gambar</li>
+<li>Penggaris siku menyediakan sudut acuan yang besarnya $90^\circ$.</li>
+<li>Titik sudut dan satu kaki alat harus disejajarkan dengan sudut yang diuji.</li>
+<li>Kecocokan kedua kaki sudut menunjukkan bahwa sudut yang diuji siku-siku.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pengujian kesikuan adalah metode komparasi langsung antara sudut objek uji &ang;XYZ dengan sudut acuan standar 90&deg; dari penggaris siku atau lipatan tegak lurus.</p>
+<p>Sudut acuan adalah sudut yang ukurannya telah diketahui dan digunakan sebagai pembanding. Pada penggaris siku, sudut acuannya adalah $90^\circ$. Jika sudut yang diuji adalah $\angle ABC$ dan cocok dengan sudut acuan, maka $m\angle ABC=90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengujian dilakukan dengan membandingkan kedua kaki sudut dengan kedua sisi sudut acuan, tanpa mengubah titik sudut. Hasil cocok berarti ukuran sudut yang diuji sama dengan $90^\circ$.</p>
 <ol>
-<li>Tempelkan titik sudut siku penggaris segitiga tepat pada titik sudut yang diuji.</li>
-<li>Impikan satu sisi siku penggaris dengan kaki sudut pertama.</li>
-<li>Amati kaki sudut kedua: jika berimpit tepat berarti 90&deg;, jika masuk ke dalam berarti &lt; 90&deg;, jika di luar berarti &gt; 90&deg;.</li>
+<li>Letakkan titik sudut siku alat tepat pada titik sudut yang diuji.</li>
+<li>Sejajarkan salah satu sisi siku alat dengan salah satu kaki sudut.</li>
+<li>Amati sisi siku alat yang lain; jika sejajar dan berimpit dengan kaki sudut lainnya, sudut itu siku-siku.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Saat pojok siku-siku penggaris ditempelkan pada sudut &ang;DEF, kaki EF terlihat bergeser keluar menjauhi sisi tegak penggaris, menandakan m&ang;DEF &gt; 90&deg;. Latihan: Bagaimana cara membuat alat uji siku-siku hanya dari selembar kertas bekas bertepi tak beraturan? Kunci: Lipat kertas sekali untuk membuat tepi lurus, lalu lipat kembali sedemikian rupa sehingga tepi lurus pertama saling menempel rata.</p>
+<p>Sebuah sudut diuji dengan penggaris siku. Titik sudut alat berimpit dengan titik sudut gambar, dan satu sisi alat berimpit dengan kaki pertama. Sisi alat yang lain juga berimpit dengan kaki kedua. Karena sudut acuan berukuran $90^\circ$, diperoleh $m\angle XYZ=90^\circ$.</p>
+<ul>
+<li>Latihan 1: Penggaris siku menunjukkan bahwa kedua kaki $\angle RST$ berimpit tepat dengan sisi acuannya. Berapa ukuran $\angle RST$? <strong>Kunci:</strong> $m\angle RST=90^\circ$.</li>
+<li>Latihan 2: Saat diuji, sisi kedua penggaris siku berada di dalam $\angle UVW$ dan belum berimpit dengan kaki sudut kedua. Apakah hasil ini membuktikan bahwa sudut tersebut siku-siku? <strong>Kunci:</strong> Tidak; kecocokan belum terjadi, sehingga pengujian belum menunjukkan $m\angle UVW=90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pengujian kualitatif membandingkan terhadap 90&deg; tanpa menentukan selisih derajat eksak (yang memerlukan busur derajat).</p>
+<p>Subbab ini menggunakan penggaris siku sebagai alat pembanding, bukan membahas konstruksi presisi atau kalibrasi alat. Pengukuran sudut dengan busur derajat dan pembacaan ukuran selain $90^\circ$ berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan definisi sudut siku-siku pada Subbab 2.A dengan keterampilan membandingkan sudut lancip (Bab 3) dan tumpul (Bab 4). Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan sudut lancip 30&deg; atau 60&deg; pada penggaris segitiga sebagai patokan siku-siku karena tidak memeriksa pojok mana yang 90&deg;.</p>
+<p>Subbab A menyediakan ukuran acuan $90^\circ$ yang digunakan di sini. Teknik pengujian ini diterapkan pada pengenalan sudut pada benda di subbab C. Rujukan pengantar: OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3, untuk pengenalan dan pengukuran sudut.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang kerap terjadi adalah hanya menempelkan satu sisi alat lalu menyimpulkan sudutnya siku-siku. Selalu tempatkan titik sudut dengan tepat dan cocokkan kedua kaki sudut dengan kedua sisi sudut acuan.</p>
 </details>
 
 <details>
-<summary><h3>C. Penerapan sudut siku-siku pada benda dan tata letak</h3></summary>
-<p><strong>Catatan:</strong> Mengenali fungsi struktural sudut siku-siku pada perabot, bangunan, ubin, dan sistem koordinat ruang kerja.</p>
+<summary><h3>C. Contoh pada benda</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pengenalan sudut siku-siku pada benda sehari-hari dengan menguji sudutnya, bukan sekadar mengandalkan bentuk keseluruhan benda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi sudut siku-siku pada objek nyata serta memahami alasan stabilitas dan efisiensi bentuk siku-siku.</p>
+<p>Siswa dapat menyebutkan sekurang-kurangnya dua sudut pada benda yang dapat diuji sebagai sudut siku-siku dan menjelaskan hasil pengujiannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Contoh sudut siku-siku di lingkungan: kusen pintu, sudut buku, ubin lantai, tiang dan lantai datar</li>
-<li>Mengapa sudut 90&deg; memudahkan penyusunan ubin rapat (tesselasi) dan penopangan beban vertikal</li>
-<li>Pembedaan sudut siku-siku nyata dari sudut yang hanya tampak siku-siku akibat perspektif foto</li>
+<li>Sudut pada pojok buku atau bingkai dapat menjadi calon sudut siku-siku.</li>
+<li>Benda perlu diuji dengan sudut acuan, sebab bentuk atau tampilan saja tidak selalu cukup.</li>
+<li>Orientasi benda tidak mengubah ukuran sudutnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam konstruksi fisik, sudut siku-siku (square corner) menjamin dua elemen bertemu tegak lurus sehingga gaya berat vertikal disalurkan langsung ke bidang tumpuan datar.</p>
+<p>Sudut pada benda adalah sudut yang dibentuk oleh dua sisi atau tepi yang bertemu. Jika kedua sisi itu membentuk sudut $90^\circ$, sudut tersebut dapat dinyatakan sebagai sudut siku-siku, misalnya $m\angle ABC=90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk memeriksa pojok benda, gunakan sudut acuan $90^\circ$ sebagaimana pada subbab B. Kesimpulan hanya berlaku pada pojok yang diuji, bukan otomatis pada semua pojok benda tersebut.</p>
 <ol>
-<li>Amati pertemuan dua tepi lurus pada benda nyata (misalnya kaki meja dan permukaan lantai).</li>
-<li>Uji secara langsung dengan penggaris siku atau penyiku tukang (carpenter's square).</li>
-<li>Bedakan sudut 90&deg; geometris sejati dari sudut yang tampak mengecil atau membesar pada gambar perspektif 2D.</li>
+<li>Pilih satu pojok benda dan tentukan dua tepi yang bertemu di sana.</li>
+<li>Tempatkan sudut acuan pada pojok tersebut dan sejajarkan salah satu sisinya dengan salah satu tepi.</li>
+<li>Periksa kecocokan sisi acuan lainnya dengan tepi kedua, lalu catat apakah sudutnya siku-siku.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Empat buah ubin lantai berbentuk persegi yang bertemu di satu titik sudut membentuk jumlah 4 &times; 90&deg; = 360&deg; tanpa menyisakan celah. Latihan: Mengapa bingkai jendela di dalam foto yang diambil dari samping tidak tampak 90&deg; meskipun aslinya siku-siku? Kunci: Efek proyeksi perspektif mengubah sudut tegak lurus nyata menjadi tampak lancip atau tumpul pada bidang gambar datar.</p>
+<p>Pojok sebuah kartu diuji memakai penggaris siku. Kedua tepi kartu berimpit dengan kedua sisi sudut acuan. Maka ukuran sudut pada pojok itu adalah $90^\circ$, sehingga pojok kartu tersebut membentuk sudut siku-siku.</p>
+<ul>
+<li>Latihan 1: Pojok meja cocok dengan sudut acuan $90^\circ$. Berapa ukuran sudut pada pojok itu? <strong>Kunci:</strong> $90^\circ$.</li>
+<li>Latihan 2: Sudut pada satu pojok sampul buku tidak berimpit dengan sudut acuan $90^\circ$. Apakah pojok lain pada buku itu pasti memiliki ukuran yang sama? <strong>Kunci:</strong> Tidak dapat dipastikan dari satu pengujian; pojok lain harus diuji secara terpisah.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pengenalan objek datar dan pertemuan tegak lurus sederhana; sudut dalam bangun ruang dibahas khusus di Bab 14.</p>
+<p>Contoh dibatasi pada pengenalan dan pengujian pojok benda datar. Subbab ini tidak mengukur sudut pada benda melengkung atau menyimpulkan sifat seluruh benda dari satu pojok yang diuji.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan teknik uji Subbab 2.B ke objek nyata sebelum proyek pengamatan pada Bab 17. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengukur sudut pada foto miring menggunakan busur derajat lalu menyimpulkan benda aslinya tidak siku-siku.</p>
+<p>Subbab B memberikan prosedur penggunaan sudut acuan yang diterapkan pada benda nyata di sini. Pengalaman mengenali pojok siku-siku menjadi persiapan untuk menggambarnya pada subbab D. Rujukan pengantar: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2, sebagai konteks pengenalan geometri dalam lingkungan sehari-hari.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum adalah menyimpulkan bahwa semua pojok suatu benda siku-siku hanya karena benda itu tampak persegi panjang. Uji pojok yang hendak dibahas secara langsung dan batasi kesimpulan pada bagian yang telah diperiksa.</p>
 </details>
 
 <details>
-<summary><h3>D. Melukis sudut siku-siku dan garis tegak lurus secara presisi</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan dua metode konstruksi sudut siku-siku: memakai busur derajat maupun jangka dan penggaris.</p>
+<summary><h3>D. Menggambar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan cara menggambar sudut siku-siku menggunakan penggaris siku, serta cara memberi tanda bahwa sudut tersebut berukuran $90^\circ$.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melukis sudut siku-siku dari satu titik pada garis maupun dari titik di luar garis secara presisi.</p>
+<p>Siswa dapat menggambar satu sudut siku-siku dengan titik sudut dan dua kaki yang jelas, lalu menuliskan notasi ukurannya dengan benar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Melukis sudut 90&deg; memakai busur derajat pada garis dalam berbagai orientasi miring</li>
-<li>Melukis garis tegak lurus dengan jangka dan penggaris (Proposisi Euclid I-11)</li>
-<li>Penandaan simbol kotak siku-siku setelah konstruksi selesai</li>
+<li>Sudut siku-siku digambar dari dua sinar yang berpangkal sama.</li>
+<li>Penggaris siku membantu membentuk bukaan tepat $90^\circ$.</li>
+<li>Label dan tanda sudut siku-siku memperjelas informasi pada gambar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Konstruksi garis tegak lurus melalui titik P pada garis AB menghasilkan garis PC dengan m&ang;CPA = m&ang;CPB = 90&deg;.</p>
+<p>Sudut siku-siku pada gambar dapat dinamai dengan tiga huruf, dengan huruf titik sudut di tengah. Jika titik sudutnya $B$ dan kaki-kakinya menuju $A$ dan $C$, sudut itu ditulis $\angle ABC$ dan ukurannya dinyatakan dengan $m\angle ABC=90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan penggaris siku untuk membentuk dua kaki yang membatasi sudut acuan $90^\circ$. Sesudah menggambar, ukurannya dicatat sebagai $m\angle ABC=90^\circ$.</p>
 <ol>
-<li>Buat dua titik A dan B berjarak sama di kiri dan kanan titik P pada garis dengan jangka.</li>
-<li>Lebarkan jangka melebihi jarak PA, lalu buat dua busur saling berpotongan di titik C dari pusat A dan B.</li>
-<li>Tarik garis lurus melalui P dan C sehingga PC &perp; AB.</li>
+<li>Tandai titik $B$ sebagai titik sudut dan gambar satu sinar dari $B$ menuju $A$.</li>
+<li>Letakkan sudut siku alat di $B$, sejajarkan satu sisinya dengan sinar pertama, lalu gambar sinar kedua menuju $C$ mengikuti sisi alat yang lain.</li>
+<li>Tambahkan tanda siku-siku pada sudut dan tulis $m\angle ABC=90^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk mendirikan garis tegak lurus di titik P pada garis miring 35&deg;, goreskan jangka berjari-jari 3 cm dari P memotong garis di A dan B, lalu dari A dan B berjari-jari 4,5 cm untuk menemukan titik potong C, sehingga &ang;CPB = 90&deg;. Latihan: Mengapa jari-jari langkah kedua saat menggambar busur dari A dan B harus lebih panjang daripada jarak PA? Kunci: Jika jari-jari sama atau lebih kecil dari PA, kedua busur tidak akan berpotongan di luar garis AB.</p>
+<p>Gambar dua sinar $BA$ dan $BC$ dengan penggaris siku sehingga keduanya membentuk sudut acuan. Karena bukaan alat adalah $90^\circ$, hasil gambar memiliki ukuran $m\angle ABC=90^\circ$.</p>
+<ul>
+<li>Latihan 1: Gambarlah $\angle DEF$ menggunakan sudut siku alat. Berapa ukuran sudut yang harus dicatat? <strong>Kunci:</strong> $m\angle DEF=90^\circ$.</li>
+<li>Latihan 2: Sebuah sudut siku-siku diberi nama $\angle KLM$, dengan titik sudut $L$. Huruf manakah yang harus berada di tengah notasi sudut? <strong>Kunci:</strong> Huruf $L$, sehingga notasinya $\angle KLM$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada melukis sudut 90&deg;; teknik menyalin sudut sembarang dan membagi dua sudut diuraikan di Bab 15.</p>
+<p>Subbab ini membahas gambar sudut siku-siku dengan penggaris siku. Konstruksi geometris menggunakan jangka dan penggaris tanpa tanda ukur, serta gambar sudut dengan ukuran selain $90^\circ$, tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas teknik gambar Bab 1 dengan konstruksi geometris tegak lurus sesuai Proposisi I-11 Euclid. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 11 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengubah bukaan lebar jangka di antara saat melukis busur dari titik A dan saat memindahkannya ke titik B sehingga garis miring.</p>
+<p>Subbab A menetapkan ukuran sudut yang akan digambar, sedangkan subbab B menjelaskan penggunaan alat acuannya. Hasil gambar diperiksa menggunakan prosedur pada subbab E. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.11, tentang menggambar garis tegak lurus dari titik pada garis.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah tidak menempatkan sudut siku alat tepat pada titik sudut, sehingga gambar meleset. Pastikan titik sudut alat berimpit dengan titik yang ditandai dan salah satu sisinya mengikuti sinar pertama sebelum menggambar sinar kedua.</p>
 </details>
 
 <details>
-<summary><h3>E. Verifikasi ketepatan ukuran sudut siku-siku</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa hasil lukisan sudut siku-siku melalui pengukuran busur dan pengecekan simetri sudut berdekatan.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyatukan pemeriksaan gambar dan hasil pengukuran sudut siku-siku melalui pencocokan alat serta peninjauan notasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memverifikasi apakah sebuah sudut yang dilukis benar-benar tegak lurus menggunakan pengecekan ganda.</p>
+<p>Siswa dapat memeriksa gambar sudut siku-siku dengan sudut acuan dan mengoreksi ketidaksesuaian antara gambar, nama sudut, serta pernyataan ukurannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemeriksaan ulang dengan busur derajat pada kedua sisi sinar tegak lurus</li>
-<li>Uji kesamaan dua sudut berpelurus di sisi kiri dan kanan garis</li>
-<li>Koreksi penyimpangan 1&deg; hingga 2&deg; akibat ketebalan mata pensil</li>
+<li>Gambar dan ukuran yang tertulis harus konsisten.</li>
+<li>Pencocokan kedua kaki dengan sudut acuan menguji bentuk sudut.</li>
+<li>Urutan huruf pada nama sudut harus menempatkan titik sudut di tengah.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Verifikasi sudut siku-siku terpenuhi apabila sudut di satu sisi garis tegak lurus maupun sudut pelurus di sisi sebelahnya sama-sama menunjukkan ukuran 90&deg;.</p>
+<p>Pemeriksaan sudut adalah proses membandingkan sudut pada gambar dengan sudut acuan atau alat ukur. Jika gambar menunjukkan sudut siku-siku di $B$, notasi yang sesuai adalah $m\angle ABC=90^\circ$ atau $m\angle CBA=90^\circ$; kedua nama itu menyatakan sudut yang sama.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Sudut siku-siku harus memenuhi ukuran $90^\circ$. Pemeriksaan dilakukan pada gambar maupun labelnya; kecocokan gambar saja tidak membetulkan notasi yang salah, dan notasi $90^\circ$ saja tidak memastikan gambar dibuat tepat.</p>
 <ol>
-<li>Perpanjang sinar pangkal melewati titik sudut untuk membentuk garis lurus penuh.</li>
-<li>Ukur kedua sudut bersebelahan dengan busur derajat.</li>
-<li>Pastikan selisih keduanya 0&deg; (keduanya tepat 90&deg;).</li>
+<li>Pastikan huruf tengah pada nama sudut adalah titik sudut yang dimaksud.</li>
+<li>Uji sudut pada gambar dengan sudut acuan $90^\circ$, dengan mencocokkan titik sudut dan kedua kaki.</li>
+<li>Periksa bahwa hasil pengujian sesuai dengan label ukuran; perbaiki gambar atau label jika tidak konsisten.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Setelah melukis garis tegak lurus PC pada AB, pengukuran sisi kanan menunjukkan 89&deg; dan sisi kiri 91&deg;; selisih 2&deg; menandakan garis miring 1&deg; ke kanan dan perlu dilukis ulang. Latihan: Jika sudut di sebelah kanan garis tegak lurus terukur 92&deg;, berapakah sudut di sebelah kirinya pada garis lurus yang sama? Kunci: 180&deg; &minus; 92&deg; = 88&deg;.</p>
+<p>Sebuah gambar menyatakan $m\angle PQR=90^\circ$, dengan titik sudut $Q$. Saat diuji, sudut pada gambar cocok dengan sudut acuan $90^\circ$. Titik sudut dan ukurannya konsisten, sehingga pernyataan $m\angle PQR=90^\circ$ dapat diterima.</p>
+<ul>
+<li>Latihan 1: Gambar menunjukkan sudut siku-siku bertitik sudut $N$, tetapi diberi label $\angle MNO$. Apakah huruf tengahnya sesuai? <strong>Kunci:</strong> Ya, huruf tengahnya $N$, sehingga titik sudut yang dinamai sesuai.</li>
+<li>Latihan 2: Label sebuah sudut menyatakan $m\angle RST=90^\circ$, tetapi pengujian dengan sudut acuan menunjukkan kedua kaki tidak cocok. Apa kesimpulan yang tepat? <strong>Kunci:</strong> Gambar dan label belum konsisten; sudut itu tidak dapat dinyatakan siku-siku berdasarkan hasil pengujian tersebut.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pengecekan hasil lukisan sudut 90&deg; di atas kertas.</p>
+<p>Subbab ini memeriksa sudut siku-siku pada gambar sederhana menggunakan sudut acuan. Analisis kesalahan pengukuran alat, pembuktian formal teorema, dan hubungan sudut dalam konfigurasi garis yang lebih kompleks diserahkan kepada materi lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 2 dengan kendali mutu sebelum melangkah ke sudut lancip di Bab 3. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Hanya mengukur satu sisi dan tidak menyadari garis pangkal belum cukup lurus atau titik sudut kurang tajam.</p>
+<p>Subbab ini menggunakan ciri dari subbab A, alat dari subbab B, contoh benda dari subbab C, dan gambar dari subbab D. Pemeriksaan konsistensi antara objek, notasi, dan ukuran menyiapkan pembaca untuk penalaran geometri di Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 10, tentang sudut siku-siku.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang kerap terjadi adalah menerima ukuran tertulis tanpa memeriksa gambar, atau menamai sudut dengan huruf titik sudut di posisi yang keliru. Periksa gambar menggunakan sudut acuan dan pastikan huruf titik sudut berada di tengah nama sudut.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Sudut lancip</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas definisi sudut lancip antara 0 dan 90 derajat, teknik pengukuran kaki pendek dengan busur, pengurutan sudut, penentuan pelengkap siku-siku, serta pemeriksaan klasifikasi.</p>
+<p><strong>Catatan:</strong> Bab ini berfokus pada ciri sudut lancip, cara mengukur, mengurutkan, menggambar, dan memeriksa sudut lancip, serta penerapannya dalam situasi sehari-hari. Cakupan dibatasi pada sudut dengan ukuran lebih dari $0^\circ$ dan kurang dari $90^\circ$, tanpa membahas pembuktian formal sifat-sifat sudut. Benang merahnya adalah mengenali dan menggunakan ukuran sudut lancip secara cermat dengan bertumpu pada konsep titik, garis, dan sudut dari Buku 01 serta menyiapkan penalaran yang lebih formal dalam Buku 03.</p>
 
 <details>
-<summary><h3>A. Definisi dan batas rentang ukuran sudut lancip</h3></summary>
-<p><strong>Catatan:</strong> Menetapkan batas pertidaksamaan tegas sudut lancip lebih besar dari 0&deg; dan lebih kecil dari 90&deg;.</p>
+<summary><h3>A. Ciri lancip</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan ciri sudut lancip berdasarkan besar ukurannya dan membedakannya dari jenis sudut lain.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali dan mengelompokkan sudut lancip berdasarkan batas ukurannya antara 0&deg; dan 90&deg;.</p>
+<p>Siswa dapat menentukan apakah suatu sudut merupakan sudut lancip dengan membandingkan ukurannya terhadap $0^\circ$ dan $90^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Batas rentang matematis: 0&deg; &lt; &theta; &lt; 90&deg; (bukan 0&deg; dan bukan 90&deg;)</li>
-<li>Perbandingan visual bukaan lancip terhadap sudut siku-siku</li>
-<li>Contoh sudut lancip yang sangat kecil (1&deg;) hingga mendekati siku-siku (89,5&deg;)</li>
+<li>Sudut dibentuk oleh dua sinar yang memiliki titik pangkal sama.</li>
+<li>Sudut lancip memiliki ukuran lebih dari $0^\circ$ dan kurang dari $90^\circ$.</li>
+<li>Sudut siku-siku berukuran $90^\circ$, sehingga tidak termasuk sudut lancip.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut lancip (acute angle) adalah sudut yang ukurannya lebih besar dari 0&deg; dan kurang dari 90&deg;, ditulis dengan pertidaksamaan 0&deg; &lt; m&ang;A &lt; 90&deg;.</p>
+<p>Sudut $\angle ABC$ adalah sudut yang dibentuk oleh sinar $BA$ dan $BC$, dengan titik sudut $B$. Ukuran sudut ditulis $m\angle ABC$. Sudut $\angle ABC$ disebut lancip jika $0^\circ &lt; m\angle ABC &lt; 90^\circ$. Simbol $^\circ$ menyatakan satuan derajat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Kriteria untuk mengenali sudut lancip adalah $0^\circ &lt; m\angle ABC &lt; 90^\circ$.</p>
 <ol>
-<li>Periksa nilai ukuran sudut &theta; hasil pengukuran atau perhitungan.</li>
-<li>Pastikan &theta; memenuhi kedua syarat: &theta; &gt; 0&deg; dan &theta; &lt; 90&deg;.</li>
-<li>Keluarkan nilai 0&deg; (sudut nol) dan 90&deg; (sudut siku-siku) dari kategori sudut lancip.</li>
+<li>Kenali titik sudut dan kedua sinar pembentuk sudut.</li>
+<li>Tentukan atau baca ukuran sudut dalam derajat.</li>
+<li>Bandingkan ukurannya dengan $0^\circ$ dan $90^\circ$; jika berada di antaranya, sudut tersebut lancip.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dari himpunan ukuran sudut {0&deg;, 12&deg;, 45&deg;, 89&deg;, 90&deg;, 91&deg;}, yang termasuk sudut lancip hanyalah 12&deg;, 45&deg;, dan 89&deg;. Latihan: Apakah sudut berukuran 89,9&deg; termasuk sudut lancip atau siku-siku? Kunci: Sudut lancip, karena 89,9&deg; masih kurang dari 90&deg;.</p>
+<p>Sudut $\angle PQR$ berukuran $38^\circ$. Karena $0^\circ &lt; 38^\circ &lt; 90^\circ$, maka $\angle PQR$ adalah sudut lancip.</p>
+<ul>
+<li>Latihan 1: Apakah sudut berukuran $72^\circ$ merupakan sudut lancip? <strong>Kunci:</strong> Ya, karena $0^\circ &lt; 72^\circ &lt; 90^\circ$.</li>
+<li>Latihan 2: Apakah sudut berukuran $90^\circ$ merupakan sudut lancip? <strong>Kunci:</strong> Tidak; sudut itu merupakan sudut siku-siku.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada identifikasi dan definisi rentang sudut lancip tunggal; pasangan sudut lancip berpenyiku dibahas pada Bab 7.</p>
+<p>Subbab ini membahas klasifikasi sudut berdasarkan ukuran dalam derajat, dengan asumsi sudut memiliki ukuran positif. Pengukuran menggunakan busur derajat dibahas pada subbab B, sedangkan pembahasan aksiomatis tentang sudut dirujuk ke Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan sudut siku-siku Bab 2 sebagai batas atas sebelum mempelajari teknik ukur pada Subbab 3.B. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Definisi 12 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap sudut 90&deg; sebagai sudut lancip terbesar atau menyamakan sudut 0&deg; dengan sudut lancip.</p>
+<p>Prasyaratnya adalah mengenali titik, garis, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Kriteria ini digunakan dalam subbab B–G. Untuk rujukan geometri klasik mengenai sudut dan sudut siku-siku, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menganggap sudut $90^\circ$ sebagai sudut lancip. Hindari kekeliruan ini dengan menggunakan pertidaksamaan ketat $m\angle ABC &lt; 90^\circ$; sudut yang tepat berukuran $90^\circ$ adalah sudut siku-siku.</p>
 </details>
 
 <details>
-<summary><h3>B. Mengukur sudut lancip dengan kaki sinar pendek menggunakan busur</h3></summary>
-<p><strong>Catatan:</strong> Mengatasi kendala teknis saat kaki sudut lancip terlalu pendek untuk menjangkau tepi skala busur derajat.</p>
+<summary><h3>B. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan busur derajat untuk mengukur dan mengenali besar sudut lancip.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengukur sudut lancip berkaki pendek secara akurat dengan memperpanjang kaki sinarnya terlebih dahulu.</p>
+<p>Siswa dapat mengukur sudut dengan busur derajat hingga satu derajat terdekat dan menentukan apakah hasil pengukuran menunjukkan sudut lancip.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sifat invariansi besar sudut terhadap perpanjangan sinar garis</li>
-<li>Teknik memperpanjang kaki sudut dengan penggaris lurus sebelum meletakkan busur</li>
-<li>Penggunaan skala awal 0&deg; secara konsisten pada sudut lancip sempit</li>
+<li>Garis dasar busur derajat perlu disejajarkan dengan salah satu kaki sudut.</li>
+<li>Pusat busur harus tepat berimpit dengan titik sudut.</li>
+<li>Skala yang dibaca harus dimulai dari $0^\circ$ pada kaki sudut yang disejajarkan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sinar garis AB memuat semua titik perpanjangan ke arah B. Memperpanjang kaki sinar hanya menambah panjang segmen gambar tanpa mengubah besar m&ang;CAB.</p>
+<p>Busur derajat adalah alat untuk mengukur sudut dalam derajat. Ukuran $\angle ABC$ ditulis $m\angle ABC$; misalnya, $m\angle ABC = 42^\circ$. Sudut hasil pengukuran tergolong lancip jika nilainya memenuhi $0^\circ &lt; m\angle ABC &lt; 90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran dilakukan dengan membaca skala busur yang bermula pada $0^\circ$ di kaki sudut yang dijadikan garis dasar.</p>
 <ol>
-<li>Letakkan penggaris lurus sejajar kaki sudut yang pendek, lalu perpanjang dengan garis tipis putus-putus hingga melampaui radius busur.</li>
-<li>Tempatkan titik pusat busur di titik sudut dan sejajarkan garis alas 0&deg; pada kaki pertama.</li>
-<li>Baca angka skala yang dilalui garis perpanjangan kaki kedua (pastikan angkanya kurang dari 90&deg;).</li>
+<li>Letakkan pusat busur derajat tepat pada titik sudut.</li>
+<li>Sejajarkan garis dasar busur dengan salah satu kaki sudut dan pastikan kaki itu melalui tanda $0^\circ$.</li>
+<li>Baca skala pada titik kaki sudut lainnya, lalu periksa apakah hasilnya kurang dari $90^\circ$ dan lebih dari $0^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kaki &ang;PQR hanya digambar sepanjang 2 cm sehingga tidak menyentuh tepi busur berjari-jari 5 cm; setelah QR dan QP diperpanjang tipis menjadi 6 cm, terbaca m&ang;PQR = 34&deg;. Latihan: Jika sebuah sudut lancip berukuran 28&deg; dengan panjang kaki 3 cm diperpanjang kakinya menjadi 12 cm, berapakah ukuran sudutnya sekarang? Kunci: Tetap 28&deg;, karena besar sudut hanya bergantung pada bukaan rotasi, bukan panjang kaki.</p>
+<p>Pada pengukuran $\angle ABC$, pusat busur telah diletakkan di $B$ dan garis dasar sejajar dengan $BA$. Kaki $BC$ menunjuk pada skala $56^\circ$. Jadi, $m\angle ABC = 56^\circ$. Karena $0^\circ &lt; 56^\circ &lt; 90^\circ$, sudut tersebut lancip.</p>
+<ul>
+<li>Latihan 1: Busur derajat menunjukkan ukuran sudut sebesar $31^\circ$. Tentukan jenis sudutnya. <strong>Kunci:</strong> Sudut lancip, sebab $0^\circ &lt; 31^\circ &lt; 90^\circ$.</li>
+<li>Latihan 2: Hasil pengukuran sebuah sudut adalah $88^\circ$. Apakah sudut itu lancip? <strong>Kunci:</strong> Ya, karena $0^\circ &lt; 88^\circ &lt; 90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada teknik perpanjangan sinar untuk pengukuran sudut lancip di atas kertas.</p>
+<p>Subbab ini menggunakan busur derajat berskala derajat dan membahas pengukuran sudut pada gambar datar. Ketelitian alat, pengukuran dalam radian, dan konstruksi geometri tanpa alat ukur tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan teknik pembacaan busur Bab 1 pada kendala gambar nyata sudut lancip. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Memperkirakan secara asal arah kaki pendek menuju angka busur tanpa menarik garis perpanjangan dengan penggaris.</p>
+<p>Subbab ini menggunakan definisi sudut lancip dari subbab A dan keterampilan mengenali titik sudut serta kaki sudut dari Buku 01. Hasil pengukuran digunakan untuk mengurutkan sudut pada subbab C. Rujukan pengukuran sudut dasar dapat dilihat pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum meliputi tidak meletakkan pusat busur pada titik sudut dan membaca skala yang berawal dari kaki sudut yang keliru. Periksa posisi pusat, keselarasan garis dasar, dan tanda $0^\circ$ sebelum mencatat hasil.</p>
 </details>
 
 <details>
-<summary><h3>C. Membandingkan dan mengurutkan beberapa sudut lancip</h3></summary>
-<p><strong>Catatan:</strong> Mengajarkan cara membandingkan dua atau lebih sudut lancip baik secara visual tumpang-tindih maupun berdasarkan nilai ukuran derajatnya.</p>
+<summary><h3>C. Mengurutkan sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara membandingkan dan mengurutkan sudut lancip berdasarkan ukuran dalam derajat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengurutkan himpunan sudut lancip dari yang terkecil hingga terbesar secara tepat tanpa tertipu panjang kaki sudut.</p>
+<p>Siswa dapat mengurutkan tiga atau lebih sudut lancip berdasarkan ukuran derajatnya dan menyatakan sudut terkecil serta terbesar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Metode penumpukan langsung: mengimpitkan titik sudut dan salah satu kaki pangkal</li>
-<li>Pengurutan kuantitatif sudut lancip dalam bentuk derajat dan pecahan putaran</li>
-<li>Mengatasi ilusi optik panjang kaki sudut yang berbeda</li>
+<li>Sudut dengan ukuran derajat lebih kecil disebut lebih kecil daripada sudut dengan ukuran lebih besar.</li>
+<li>Notasi perbandingan ukuran dapat ditulis dengan tanda $&lt;$, $&gt;$, atau $=$.</li>
+<li>Urutan dapat disusun dari ukuran terkecil ke terbesar atau sebaliknya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika dua sudut &ang;A dan &ang;B dihimpitkan pada titik sudut dan satu kakinya dengan arah sama, &ang;A &lt; &ang;B apabila kaki kedua &ang;A berada di daerah dalam (interior) sudut &ang;B.</p>
+<p>Jika $m\angle ABC &lt; m\angle DEF$, maka $\angle ABC$ lebih kecil daripada $\angle DEF$. Dua sudut sama besar jika ukuran keduanya sama, misalnya $m\angle ABC = m\angle DEF$. Setiap sudut yang dibandingkan pada subbab ini diasumsikan lancip.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengurutan dilakukan dengan membandingkan nilai ukuran sudut: untuk ukuran $a^\circ$, $b^\circ$, dan $c^\circ$, urutan menaik mengikuti nilai terkecil hingga terbesar.</p>
 <ol>
-<li>Ubah semua ukuran sudut yang dibandingkan ke satuan yang seragam (derajat).</li>
-<li>Jika disajikan dalam gambar tanpa angka, ukur masing-masing sudut dengan busur atau jiplak di kertas transparan untuk ditumpuk.</li>
-<li>Urutkan nilai derajat secara naik dari paling kecil ke paling besar.</li>
+<li>Catat ukuran setiap sudut dalam satuan derajat.</li>
+<li>Bandingkan angka ukurannya, bukan panjang kaki sudut pada gambar.</li>
+<li>Tulis nama sudut dalam urutan yang diminta dan sertakan hubungan ukurannya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Diketahui &ang;P = 38&deg;, &ang;Q = 1/6 putaran, dan &ang;R = 52&deg;. Karena &ang;Q = (1/6) &times; 360&deg; = 60&deg;, maka urutan dari terkecil adalah &ang;P (38&deg;), &ang;R (52&deg;), &ang;Q (60&deg;). Latihan: Urutkan dari yang terbesar ke terkecil: 1/9 putaran, 48&deg;, 1/5 putaran! Kunci: 1/5 putaran = 72&deg;, 48&deg;, 1/9 putaran = 40&deg;.</p>
+<p>Diketahui $m\angle A = 24^\circ$, $m\angle B = 67^\circ$, dan $m\angle C = 41^\circ$. Membandingkan angkanya menghasilkan $24 &lt; 41 &lt; 67$. Jadi, urutan dari terkecil ke terbesar adalah $\angle A$, $\angle C$, $\angle B$, atau $m\angle A &lt; m\angle C &lt; m\angle B$.</p>
+<ul>
+<li>Latihan 1: Urutkan sudut berukuran $15^\circ$, $52^\circ$, dan $39^\circ$ dari terkecil ke terbesar. <strong>Kunci:</strong> $15^\circ &lt; 39^\circ &lt; 52^\circ$.</li>
+<li>Latihan 2: Manakah yang lebih besar, sudut berukuran $73^\circ$ atau $68^\circ$? <strong>Kunci:</strong> Sudut $73^\circ$ lebih besar karena $73^\circ &gt; 68^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pengurutan dibatasi pada sudut lancip dengan satuan derajat dan pecahan putaran sederhana.</p>
+<p>Perbandingan pada subbab ini menggunakan ukuran sudut dalam derajat yang diketahui, bukan perkiraan dari gambar. Sudut refleks, sudut berarah, dan perbandingan sudut berdasarkan hubungan geometris yang lebih kompleks tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan konversi putaran Bab 1 dengan pengukuran sudut lancip pada Subbab 3.B. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap sudut 35&deg; berkaki sepanjang 10 cm lebih besar daripada sudut 65&deg; berkaki sepanjang 3 cm.</p>
+<p>Prasyaratnya adalah mengenali sudut lancip pada subbab A dan membaca ukurannya pada subbab B. Pengurutan ukuran menjadi dasar untuk memilih ukuran saat menggambar pada subbab D. Rujukan pengenalan dan perbandingan sudut terdapat pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menganggap sudut dengan kaki lebih panjang pada gambar pasti lebih besar. Ukuran sudut ditentukan oleh bukaan antara kedua kaki, sehingga gunakan nilai derajat yang diketahui atau hasil pengukuran, bukan panjang kaki.</p>
 </details>
 
 <details>
-<summary><h3>D. Menggambar sudut lancip dan menentukan pelengkap siku-sikunya</h3></summary>
-<p><strong>Catatan:</strong> Melatih menggambar sudut lancip pada berbagai arah serta menyisakan ruang komplemen menuju sudut siku-siku 90&deg;.</p>
+<summary><h3>D. Menggambar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan langkah menggambar sudut lancip dengan ukuran tertentu menggunakan busur derajat dan penggaris.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melukis sudut lancip secara akurat dan menghitung sisa bukaan sudut lancip pasangannya agar genap membentuk 90&deg;.</p>
+<p>Siswa dapat menggambar sudut dengan ukuran tertentu antara $0^\circ$ dan $90^\circ$, lalu menandai titik sudut dan ukurannya dengan notasi yang tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menggambar sudut lancip menghadap ke kiri, ke kanan, maupun posisi miring</li>
-<li>Konsep awal penyiku sudut lancip (90&deg; &minus; &theta;)</li>
-<li>Pengecekan visual bahwa sudut hasil gambar lebih sempit dari pojok siku-siku</li>
+<li>Sudut yang diminta harus memenuhi kriteria sudut lancip.</li>
+<li>Tanda ukur pada busur derajat digunakan untuk menentukan arah kaki kedua.</li>
+<li>Label sudut perlu menempatkan titik sudut sebagai huruf tengah pada notasi tiga huruf.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap sudut lancip berukuran &theta; (0&deg; &lt; &theta; &lt; 90&deg;), selalu terdapat pasangan sudut lancip pelengkapnya sebesar (90&deg; &minus; &theta;) yang bersama-sama membentuk sudut siku-siku.</p>
+<p>Untuk menggambar $\angle ABC$ dengan ukuran tertentu, titik $B$ menjadi titik sudut, sedangkan sinar $BA$ dan $BC$ menjadi kaki sudut. Ukuran yang diminta, misalnya $m\angle ABC = 35^\circ$, harus memenuhi $0^\circ &lt; 35^\circ &lt; 90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Busur derajat digunakan untuk menandai bukaan sebesar ukuran yang dituju, yaitu $m\angle ABC = \theta^\circ$, dengan $0^\circ &lt; \theta^\circ &lt; 90^\circ$.</p>
 <ol>
-<li>Tentukan titik sudut dan gambar sinar kaki pertama dalam posisi mendatar atau miring.</li>
-<li>Tandai angka &theta;&deg; pada busur derajat (selalu kurang dari 90&deg;) lalu hubungkan dengan titik sudut.</li>
-<li>Hitung selisih (90&deg; &minus; &theta;) untuk mengetahui lebar bukaan tersisa menuju garis tegak lurus.</li>
+<li>Gambar sinar pertama $BA$ dan tandai titik pangkalnya sebagai $B$.</li>
+<li>Tempatkan pusat busur di $B$, sejajarkan garis dasarnya dengan $BA$, lalu beri tanda pada skala sebesar ukuran yang diminta.</li>
+<li>Tarik sinar kedua dari $B$ melalui tanda tersebut, beri nama titik pada sinar itu, dan tuliskan ukuran sudutnya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Setelah menggambar &ang;ABC = 37&deg;, sisa sudut untuk mencapai garis tegak lurus di titik B adalah 90&deg; &minus; 37&deg; = 53&deg;. Latihan: Jika sudut lancip dilukis sebesar 64&deg;, berapakah besar sudut lancip sisanya agar genap menjadi sudut siku-siku? Kunci: 90&deg; &minus; 64&deg; = 26&deg;.</p>
+<p>Gambarlah sudut $35^\circ$. Buat sinar $BA$, lalu letakkan pusat busur di $B$ dan sejajarkan garis dasar dengan $BA$. Beri tanda pada skala $35^\circ$ dan tarik sinar $BC$ melalui tanda itu. Hasilnya memenuhi $m\angle ABC = 35^\circ$, dan sudut tersebut lancip karena $0^\circ &lt; 35^\circ &lt; 90^\circ$.</p>
+<ul>
+<li>Latihan 1: Gambarlah sudut berukuran $48^\circ$ dengan busur derajat. <strong>Kunci:</strong> Gambar yang benar memenuhi $m\angle ABC = 48^\circ$; sudutnya lancip karena $0^\circ &lt; 48^\circ &lt; 90^\circ$.</li>
+<li>Latihan 2: Gambarlah sudut berukuran $82^\circ$ dengan busur derajat. <strong>Kunci:</strong> Gambar yang benar memenuhi $m\angle DEF = 82^\circ$; sudutnya lancip karena $0^\circ &lt; 82^\circ &lt; 90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Hanya menghitung selisih menuju 90&deg; sebagai bagian lukisan sudut lancip; sifat lengkap pasangan berpenyiku dibahas pada Bab 7.</p>
+<p>Prosedur menggunakan busur derajat dan penggaris pada kertas datar. Konstruksi sudut dengan jangka dan penggaris tanpa skala, termasuk pembagian sudut secara eksak, tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan lukisan sudut Bab 1 dengan pengantar awal pasangan berpenyiku pada Bab 7. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih angka skala yang lebih dari 90&deg; saat menggambar sudut lancip karena salah memilih skala luar/dalam.</p>
+<p>Subbab ini menggunakan kriteria pada subbab A, cara membaca busur dari subbab B, dan pemilihan ukuran dari subbab C. Pemeriksaan gambar dilanjutkan pada subbab E. Konstruksi sudut dalam kerangka geometri Euclid dapat ditelusuri pada Euclid, <em>Elements</em>, Buku I, Proposisi I.23.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menandai skala dari sisi busur yang salah atau menarik kaki kedua dari titik yang bukan titik sudut. Gunakan tanda $0^\circ$ yang berimpit dengan kaki pertama dan tarik sinar kedua tepat dari titik sudut.</p>
 </details>
 
 <details>
-<summary><h3>E. Memeriksa klasifikasi dan hasil pengukuran sudut lancip</h3></summary>
-<p><strong>Catatan:</strong> Membiasakan pemeriksaan kewajaran angka ukur sudut lancip terhadap penampilan gambarnya.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memusatkan perhatian pada pemeriksaan apakah hasil pengukuran atau gambar memenuhi ukuran dan ciri sudut lancip.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendeteksi dan memperbaiki kesalahan klasifikasi atau hasil ukur sudut lancip secara mandiri.</p>
+<p>Siswa dapat memeriksa hasil pengukuran atau gambar sudut dengan membandingkan nilai yang diperoleh terhadap ukuran yang diminta dan batas sudut lancip.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Uji cepat kewajaran: apakah gambar lebih sempit daripada sudut 90&deg;?</li>
-<li>Deteksi kesalahan pembacaan skala pelurus (misal terbaca 145&deg; padahal sudutnya lancip 35&deg;)</li>
-<li>Pengecekan ulang dengan penggaris siku setelah pengukuran</li>
+<li>Hasil gambar dapat diperiksa dengan mengukur ulang menggunakan busur derajat.</li>
+<li>Sudut lancip harus memiliki ukuran lebih dari $0^\circ$ dan kurang dari $90^\circ$.</li>
+<li>Selisih antara ukuran hasil pengukuran dan ukuran sasaran dapat digunakan untuk menilai ketepatan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kewajaran hasil ukur tercapai bila sifat visual bukaan sudut (kurang dari 90&deg;) sejalan dengan rentang angka hasil ukur 0&deg; &lt; &theta; &lt; 90&deg;.</p>
+<p>Jika ukuran sasaran adalah $\theta^\circ$ dan hasil ukur adalah $r^\circ$, selisih ukuran ditulis $|r-\theta|^\circ$. Hasil pengukuran dikatakan sesuai sasaran dalam toleransi $\varepsilon^\circ$ jika $|r-\theta| \leq \varepsilon$. Untuk memastikan sudutnya lancip, periksa pula $0^\circ &lt; r^\circ &lt; 90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pemeriksaan menggunakan dua syarat: ketepatan sasaran, $|r-\theta| \leq \varepsilon$, dan ciri lancip, $0^\circ &lt; r^\circ &lt; 90^\circ$. Jika tugas menetapkan toleransi tertentu, gunakan nilai toleransi tersebut.</p>
 <ol>
-<li>Bandingkan gambar sudut secara sekilas dengan sudut siku-siku kertas.</li>
-<li>Jika gambar tampak lancip namun hasil ukur tertulis &theta; &gt; 90&deg;, hitung nilai pelurusnya (180&deg; &minus; &theta;) lalu ukur ulang dari angka 0&deg; yang benar.</li>
-<li>Pastikan pembulatan ke derajat terdekat tidak melewati batas 90&deg;.</li>
+<li>Ukur kembali sudut dengan menempatkan pusat busur pada titik sudut dan menyelaraskan garis dasar dengan salah satu kaki.</li>
+<li>Hitung selisih antara hasil ukur dan ukuran yang diminta menggunakan $|r-\theta|$.</li>
+<li>Tentukan apakah hasil memenuhi toleransi tugas dan apakah ukurannya tetap berada di antara $0^\circ$ dan $90^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Siswa mencatat sudut lancip pada gambar bernilai 132&deg;. Karena gambar jelas lebih sempit daripada pojok siku-siku, dapat dipastikan siswa membaca skala berlawanan dan ukuran sebenarnya adalah 180&deg; &minus; 132&deg; = 48&deg;. Latihan: Pada pengukuran suatu sudut lancip, tertulis hasil 155&deg;; berapakah kemungkinan ukuran lancip yang sebenarnya? Kunci: 180&deg; &minus; 155&deg; = 25&deg;.</p>
+<p>Sebuah sudut ditargetkan berukuran $40^\circ$ dengan toleransi $2^\circ$. Hasil pengukuran ulang adalah $41^\circ$. Selisihnya $|41-40|^\circ = 1^\circ$. Karena $1^\circ \leq 2^\circ$ dan $0^\circ &lt; 41^\circ &lt; 90^\circ$, hasil tersebut sesuai toleransi dan tetap merupakan sudut lancip.</p>
+<ul>
+<li>Latihan 1: Target sudut adalah $60^\circ$ dengan toleransi $2^\circ$. Hasil ukur $63^\circ$. Apakah hasil sesuai toleransi? <strong>Kunci:</strong> Tidak, karena $|63-60|^\circ = 3^\circ &gt; 2^\circ$.</li>
+<li>Latihan 2: Hasil ukur sebuah sudut adalah $89^\circ$. Apakah hasil itu memenuhi ciri sudut lancip? <strong>Kunci:</strong> Ya, karena $0^\circ &lt; 89^\circ &lt; 90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Khusus pada verifikasi hasil pengukuran dan klasifikasi sudut lancip.</p>
+<p>Pemeriksaan ini mengasumsikan busur derajat terbaca dengan benar dan toleransi pengukuran telah ditentukan jika diperlukan. Analisis ketidakpastian alat ukur secara mendalam dan pembuktian formal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 3 dan mempersiapkan pola pembandingan yang sama untuk sudut tumpul pada Bab 4. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menuliskan angka hasil ukur begitu saja tanpa memeriksa apakah bentuk visual gambar sesuai dengan kategori lancip.</p>
+<p>Subbab ini menyambungkan pengukuran pada subbab B dan gambar pada subbab D dengan pemeriksaan situasi pada subbab F. Untuk dasar hubungan sudut dalam geometri klasik, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang kerap terjadi adalah menyatakan hasil tepat hanya karena mendekati ukuran sasaran, tanpa menghitung selisih atau memeriksa toleransi. Hitung $|r-\theta|$ terlebih dahulu dan cek secara terpisah apakah sudut tetap kurang dari $90^\circ$.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan ciri lancip pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kriteria sudut lancip pada bentuk dan situasi sehari-hari yang dapat dimodelkan sebagai sudut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Siswa dapat mengenali sudut lancip dalam gambar atau situasi sehari-hari, memodelkannya sebagai sudut, dan mendukung klasifikasinya dengan ukuran atau batas derajat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sudut dapat ditemukan pada pertemuan dua sisi benda atau dua arah gerak.</li>
+<li>Gambar benda sehari-hari dapat disederhanakan menjadi dua sinar yang bertemu di satu titik.</li>
+<li>Klasifikasi sudut harus mengacu pada bukaan sudut, bukan ukuran benda atau panjang sisi yang tampak.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Model sudut dari suatu situasi terdiri atas titik pertemuan dan dua sinar yang menunjukkan arah atau sisi. Jika bukaan model dinyatakan sebagai $\angle ABC$ dan hasil ukurnya $m\angle ABC$, model tersebut menunjukkan sudut lancip apabila $0^\circ &lt; m\angle ABC &lt; 90^\circ$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan kriteria $0^\circ &lt; m\angle ABC &lt; 90^\circ$ untuk mengklasifikasikan sudut yang telah dimodelkan dari situasi sehari-hari.</p>
+<ol>
+<li>Tentukan dua sisi atau arah yang bertemu dan titik pertemuannya.</li>
+<li>Representasikan sisi atau arah tersebut sebagai dua sinar, lalu perkirakan atau ukur bukaannya.</li>
+<li>Bandingkan ukuran sudut dengan $0^\circ$ dan $90^\circ$, kemudian nyatakan klasifikasinya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua sisi bingkai dekorasi bertemu dengan bukaan terukur $47^\circ$. Titik pertemuan sisi menjadi titik sudut, sedangkan kedua sisi menjadi kaki sudut. Karena $0^\circ &lt; 47^\circ &lt; 90^\circ$, sudut pada pertemuan sisi bingkai itu merupakan sudut lancip.</p>
+<ul>
+<li>Latihan 1: Dua arah jalan pada peta membentuk sudut $28^\circ$. Apakah sudut pada model peta itu lancip? <strong>Kunci:</strong> Ya, karena $0^\circ &lt; 28^\circ &lt; 90^\circ$.</li>
+<li>Latihan 2: Bukaan antara dua batang pada sebuah penyangga diukur sebesar $95^\circ$. Apakah sudut tersebut lancip? <strong>Kunci:</strong> Tidak, karena $95^\circ &gt; 90^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Contoh sehari-hari pada subbab ini diperlakukan sebagai model bidang datar dengan ukuran sudut yang dapat ditentukan. Bentuk tiga dimensi, sudut ruang, dan analisis teknis benda nyata di luar pengukuran sudut sederhana tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan ciri pada subbab A, pengukuran pada subbab B, serta pemeriksaan pada subbab E. Selanjutnya, subbab G menerapkan pemeriksaan pada pekerjaan yang telah dibuat. Pengantar hubungan sudut dalam konteks matematika dapat dirujuk ke OpenStax <em>Contemporary Mathematics</em>, Subbab 10.2.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menyamakan sudut dengan panjang sisi benda atau menyimpulkan besar sudut dari bentuk gambar yang tidak berskala. Tentukan dua arah pembentuk sudut dan ukur bukaannya sebelum mengklasifikasikan.</p>
+</details>
+
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang ciri lancip</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum pemeriksaan pekerjaan tentang sudut lancip dengan menilai ketepatan definisi, pengukuran, gambar, dan kesimpulan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Siswa dapat menilai pekerjaan tentang sudut lancip menggunakan daftar pemeriksaan yang mencakup notasi, prosedur pengukuran, perhitungan, dan kesimpulan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Label titik sudut harus konsisten dengan nama sudut tiga huruf.</li>
+<li>Hasil perhitungan dan pengukuran harus mendukung kesimpulan yang ditulis.</li>
+<li>Klasifikasi lancip harus dibuktikan dengan ketaksamaan $0^\circ &lt; m\angle ABC &lt; 90^\circ$.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk sudut $\angle ABC$, huruf tengah $B$ menyatakan titik sudut dan ukurannya ditulis $m\angle ABC$. Pemeriksaan klasifikasi lancip menggunakan $0^\circ &lt; m\angle ABC &lt; 90^\circ$. Jika suatu jawaban menghitung nilai yang belum diketahui, substitusi dan operasi hitung harus dicatat agar kesimpulannya dapat diperiksa.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan kriteria lancip bersama pemeriksaan aritmetika: verifikasi nilai yang diketahui, hitung nilai yang diminta, lalu uji apakah ukuran hasil berada di antara $0^\circ$ dan $90^\circ$.</p>
+<ol>
+<li>Periksa nama sudut, posisi titik sudut, satuan derajat, dan data yang digunakan.</li>
+<li>Ulangi pengukuran atau perhitungan, lalu cocokkan hasilnya dengan prosedur yang ditulis.</li>
+<li>Periksa apakah kesimpulan sesuai dengan hasil dan memenuhi kriteria sudut lancip.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam sebuah pekerjaan, ukuran sudut dihitung dengan $m\angle ABC = 25^\circ + 34^\circ = 59^\circ$. Pemeriksa mengulang penjumlahan dan memperoleh $59^\circ$. Karena $0^\circ &lt; 59^\circ &lt; 90^\circ$, perhitungan dan kesimpulan bahwa $\angle ABC$ lancip benar, selama label titik sudut pada gambar memang $B$.</p>
+<ul>
+<li>Latihan 1: Sebuah pekerjaan menyatakan $m\angle PQR = 42^\circ + 19^\circ = 61^\circ$ dan menyimpulkan sudutnya lancip. Periksa kesimpulan tersebut. <strong>Kunci:</strong> Benar, karena $42^\circ + 19^\circ = 61^\circ$ dan $0^\circ &lt; 61^\circ &lt; 90^\circ$.</li>
+<li>Latihan 2: Sebuah pekerjaan menyatakan ukuran sudut adalah $100^\circ - 15^\circ = 85^\circ$ dan menyimpulkan sudutnya lancip. Periksa perhitungan dan kesimpulan. <strong>Kunci:</strong> Keduanya benar, sebab $100^\circ - 15^\circ = 85^\circ$ dan $0^\circ &lt; 85^\circ &lt; 90^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini memeriksa pekerjaan yang menggunakan definisi, pengukuran, gambar, dan operasi hitung dasar pada sudut lancip. Pembuktian aksiomatis, validitas sistem deduksi, dan hubungan antarteorema dipelajari pada Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merangkum keterampilan pada subbab A–F dan menjadi penutup bab. Prasyarat konseptualnya adalah titik, garis, sinar, dan sudut dari Buku 01. Untuk rujukan hubungan sudut dalam geometri Euclid, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12; pengembangan penalarannya dilanjutkan dalam Buku 03.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum adalah memeriksa hasil akhir tanpa memeriksa kecocokan label gambar, satuan, dan langkah perhitungan. Gunakan daftar pemeriksaan secara berurutan dan pastikan kesimpulan klasifikasi didukung oleh pertidaksamaan ukuran sudut.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Sudut tumpul</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas definisi sudut tumpul antara 90 dan 180 derajat, teknik membaca skala busur di atas 90 derajat, perbandingan terhadap sudut siku-siku dan lurus, cara menggambar, serta pemeriksaan kesalahan ukur.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan sudut tumpul melalui ukuran dan perbandingannya dengan sudut siku-siku, lalu melatih cara mengukur, menggambar, dan memeriksa sudut tersebut. Cakupannya terbatas pada sudut berukuran lebih dari $90^\circ$ dan kurang dari $180^\circ$; penalaran aksiomatis lebih lanjut diserahkan kepada Buku 03, sedangkan istilah titik, garis, dan sinar mengikuti Buku 01.</p>
 
 <details>
-<summary><h3>A. Definisi dan batas rentang ukuran sudut tumpul</h3></summary>
-<p><strong>Catatan:</strong> Menetapkan syarat pertidaksamaan sudut tumpul yaitu lebih dari 90&deg; dan kurang dari 180&deg;.</p>
+<summary><h3>A. Ciri tumpul</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan ciri sudut tumpul berdasarkan besar sudut dan hubungannya dengan sudut siku-siku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan sudut tumpul serta membedakannya secara tegas dari sudut siku-siku maupun sudut lurus.</p>
+<p>Peserta dapat menentukan apakah sudut yang dinyatakan dengan ukuran derajat merupakan sudut tumpul, serta membedakannya dari sudut lancip, siku-siku, dan lurus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Batas rentang matematis sudut tumpul: 90&deg; &lt; &theta; &lt; 180&deg;</li>
-<li>Pengecualian titik batas 90&deg; (siku-siku) dan 180&deg; (sudut lurus)</li>
-<li>Ciri visual bukaan lebar yang melampaui garis tegak lurus tetapi belum mendatar rata</li>
+<li>Sudut dibentuk oleh dua sinar yang memiliki titik pangkal sama.</li>
+<li>Sudut tumpul lebih besar daripada sudut siku-siku dan lebih kecil daripada sudut lurus.</li>
+<li>Klasifikasi sudut ditentukan oleh besar sudut yang sedang dibahas, bukan panjang sinarnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut tumpul (obtuse angle) adalah sudut yang besarnya lebih dari sudut siku-siku dan kurang dari sudut lurus, dinyatakan sebagai 90&deg; &lt; m&ang;P &lt; 180&deg;.</p>
+<p>Sudut $\angle ABC$ memiliki titik sudut $B$ dan sisi berupa sinar $BA$ serta $BC$. Ukuran sudut ditulis $m\angle ABC$ dan biasanya dinyatakan dalam derajat, dengan lambang $^\circ$. Sudut tumpul memenuhi $90^\circ &lt; m\angle ABC &lt; 180^\circ$. Sebagai pembanding, sudut siku-siku berukuran $90^\circ$ dan sudut lurus berukuran $180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Klasifikasi dapat dilakukan dengan membandingkan ukuran sudut terhadap $90^\circ$ dan $180^\circ$.</p>
 <ol>
-<li>Periksa nilai ukuran sudut &theta; dari data atau pengukuran.</li>
-<li>Verifikasi apakah &theta; &gt; 90&deg; sekaligus &theta; &lt; 180&deg;.</li>
-<li>Klasifikasikan sudut 181&deg; ke atas sebagai sudut refleks, bukan sudut tumpul.</li>
+<li>Catat atau tentukan ukuran sudut dalam derajat.</li>
+<li>Periksa apakah ukurannya lebih besar dari $90^\circ$.</li>
+<li>Periksa apakah ukurannya lebih kecil dari $180^\circ$; jika kedua syarat terpenuhi, sudut tersebut tumpul.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sudut berukuran 95&deg;, 120&deg;, dan 178&deg; semuanya termasuk sudut tumpul karena berada di antara 90&deg; dan 180&deg;. Latihan: Mengapa sudut 180&deg; dan 195&deg; tidak dapat digolongkan sebagai sudut tumpul? Kunci: 180&deg; tepat membentuk garis lurus (sudut lurus), sedangkan 195&deg; melampaui 180&deg; sehingga masuk kategori sudut refleks.</p>
+<p>Sudut $\angle PQR$ berukuran $128^\circ$. Karena $90^\circ &lt; 128^\circ &lt; 180^\circ$, maka $\angle PQR$ adalah sudut tumpul.</p>
+<ul>
+<li>Latihan 1: Tentukan jenis sudut berukuran $94^\circ$. <strong>Kunci:</strong> Sudut tumpul karena $90^\circ &lt; 94^\circ &lt; 180^\circ$.</li>
+<li>Latihan 2: Tentukan jenis sudut berukuran $180^\circ$. <strong>Kunci:</strong> Sudut lurus, bukan sudut tumpul.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Membahas sudut tumpul tunggal; sudut di atas 180&deg; dibahas pada Bab 5.</p>
+<p>Subbab ini membahas klasifikasi sudut berdasarkan ukuran dalam derajat. Sudut refleks, ukuran sudut dalam radian, dan pembuktian formal sifat sudut tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan spektrum klasifikasi sudut setelah Bab 2 (90&deg;) dan Bab 3 (lancip) menuju pengukuran tumpul di Subbab 4.B. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Definisi 11 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap setiap sudut yang berukuran di atas 180&deg; masih disebut sudut tumpul.</p>
+<p>Peserta menggunakan pemahaman tentang titik, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Klasifikasi ini menjadi dasar untuk mengukur dan membandingkan sudut pada subbab berikutnya. Definisi sudut tumpul dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 10.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap sudut berukuran tepat $90^\circ$ sebagai sudut tumpul. Hindari kesalahan itu dengan menggunakan pertidaksamaan ketat: sudut tumpul harus lebih besar dari $90^\circ$ dan lebih kecil dari $180^\circ$.</p>
 </details>
 
 <details>
-<summary><h3>B. Membaca skala busur dengan benar saat mengukur sudut tumpul</h3></summary>
-<p><strong>Catatan:</strong> Melatih pembacaan angka di atas 90&deg; melewati tanda tengah 90&deg; pada busur derajat agar tidak tertukar dengan sudut lancip pelurusnya.</p>
+<summary><h3>B. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan busur derajat untuk mengukur sudut tumpul secara teliti.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengukur sudut tumpul dalam berbagai orientasi dan menuliskan angka di atas 90&deg; secara konsisten.</p>
+<p>Peserta dapat menggunakan busur derajat untuk mengukur sudut tumpul dan mencatat hasilnya dalam derajat dengan ketelitian sesuai skala alat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menelusuri skala melewati angka puncak 90&deg; menuju rentang 91&deg;&ndash;179&deg;</li>
-<li>Menjaga titik nol tetap pada kaki pertama sebelum melewati angka 90&deg;</li>
-<li>Menghindari jebakan membaca angka di bawah 90&deg; pada skala pasangan</li>
+<li>Titik pusat busur harus berimpit dengan titik sudut.</li>
+<li>Salah satu sisi sudut disejajarkan dengan garis dasar busur.</li>
+<li>Skala yang dipilih harus dimulai dari $0^\circ$ pada sisi yang disejajarkan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Saat mengukur sudut tumpul menggunakan busur setengah lingkaran, kaki kedua selalu melewati garis tegak 90&deg; sehingga berada pada sisi berseberangan dari titik nol pangkal.</p>
+<p>Busur derajat adalah alat berskala untuk mengukur besar sudut. Ukuran $\angle ABC$ ditulis $m\angle ABC$; jika hasil pengukuran adalah $137^\circ$, maka $m\angle ABC=137^\circ$. Sudut yang terukur termasuk tumpul apabila $90^\circ &lt; m\angle ABC &lt; 180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran dilakukan dengan membaca skala busur pada titik tempat sisi kedua sudut memotong skala, setelah sisi pertama disejajarkan dengan garis dasar alat.</p>
 <ol>
-<li>Impikan garis dasar 0&deg; busur dengan kaki pertama (misalnya di sebelah kanan pada skala dalam).</li>
-<li>Telusuri angka skala dalam menaik melewati 90&deg;, 100&deg;, 110&deg;, dan seterusnya hingga mencapai kaki kedua.</li>
-<li>Catat angka yang bernilai lebih besar dari 90&deg; sesuai dengan lebar bukaan sudut.</li>
+<li>Letakkan pusat busur tepat pada titik sudut dan sejajarkan garis dasar busur dengan salah satu sisi sudut.</li>
+<li>Pilih skala yang angka nolnya berada pada sisi yang telah disejajarkan, lalu baca angka pada sisi sudut lainnya.</li>
+<li>Catat hasil beserta satuan derajat dan periksa apakah nilainya berada di antara $90^\circ$ dan $180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kaki kanan sejajar 0&deg; skala dalam, sementara kaki kiri melintasi tanda yang bertuliskan 40&deg; (skala luar) dan 140&deg; (skala dalam). Karena bukaan tumpul melewati 90&deg;, ukuran sudutnya adalah 140&deg;. Latihan: Jika kaki kiri sejajar 0&deg; skala luar dan kaki kanan jatuh di garis bertanda 115&deg; (skala luar) dan 65&deg; (skala dalam), berapakah ukuran sudutnya? Kunci: 115&deg;.</p>
+<p>Pada gambar, sisi pertama $\angle ABC$ disejajarkan dengan angka $0^\circ$ pada skala dalam busur. Sisi kedua memotong skala pada $142^\circ$. Jadi, $m\angle ABC=142^\circ$. Karena $90^\circ &lt; 142^\circ &lt; 180^\circ$, sudut itu tumpul.</p>
+<ul>
+<li>Latihan 1: Setelah titik pusat busur diletakkan di titik sudut dan salah satu sisi disejajarkan dengan $0^\circ$, sisi lainnya terbaca pada $116^\circ$. Tentukan ukuran sudutnya dan jenisnya. <strong>Kunci:</strong> $116^\circ$, sudut tumpul.</li>
+<li>Latihan 2: Sisi kedua suatu sudut terbaca pada $168^\circ$ pada skala yang dimulai dari sisi yang telah disejajarkan dengan nol. Tentukan ukuran sudutnya dan jenisnya. <strong>Kunci:</strong> $168^\circ$, sudut tumpul.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada penggunaan busur 180&deg; untuk mengukur sudut tumpul pada bidang kertas.</p>
+<p>Subbab ini menganggap busur derajat memiliki skala dalam derajat yang terbaca jelas dan sudut digambar pada bidang datar. Pengukuran sudut dalam radian serta analisis ketidakpastian alat ukur tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan aturan pemilihan skala Bab 1 secara khusus untuk rentang sudut 90&deg; hingga 180&deg;. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Membaca angka lancip (misalnya 40&deg; alih-alih 140&deg;) karena mengambil angka yang lebih kecil pada tanda garis busur.</p>
+<p>Prasyaratnya ialah mengenali titik sudut dan kedua sisi sudut sebagaimana dibahas dalam Buku 01. Hasil pengukuran akan digunakan untuk membandingkan sudut dengan sudut siku-siku pada subbab C dan untuk memeriksa gambar pada subbab E. Prosedur pengukuran sudut dengan busur derajat juga sejalan dengan materi ukuran sudut pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah membaca skala yang salah sehingga hasilnya menjadi sudut pelengkap, misalnya membaca $40^\circ$ alih-alih $140^\circ$. Untuk menghindarinya, pastikan skala yang dipilih dimulai dari $0^\circ$ pada sisi yang berimpit dengan garis dasar busur.</p>
 </details>
 
 <details>
-<summary><h3>C. Membandingkan sudut tumpul terhadap patokan siku-siku dan lurus</h3></summary>
-<p><strong>Catatan:</strong> Melatih penaksiran sudut tumpul dengan melihat selisih kelebihannya di atas 90&deg; maupun kekurangannya terhadap 180&deg;.</p>
+<summary><h3>C. Membandingkan dengan siku</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan sudut tumpul dengan sudut siku-siku sebagai acuan visual dan numerik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membandingkan ukuran sudut tumpul terhadap sudut siku-siku (90&deg;) dan sudut lurus (180&deg;) tanpa alat ukur.</p>
+<p>Peserta dapat membandingkan besar sudut dengan sudut siku-siku dan menjelaskan mengapa sudut tertentu lebih besar dari $90^\circ$ tetapi tetap kurang dari $180^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menaksir sudut tumpul sebagai jumlah 90&deg; + sudut lancip tambahan</li>
-<li>Menaksir sudut tumpul sebagai sudut lurus 180&deg; dikurangi sudut lancip pelurus</li>
-<li>Mengenali sudut tumpul tengah (135&deg;) yang merupakan 90&deg; + 45&deg;</li>
+<li>Sudut siku-siku menjadi acuan berukuran $90^\circ$.</li>
+<li>Sudut tumpul membuka lebih lebar daripada sudut siku-siku, tetapi tidak membentuk garis lurus.</li>
+<li>Perbandingan dapat dilakukan melalui pengukuran atau dengan menyamakan titik sudut dan salah satu sisi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap sudut tumpul &theta; dapat diuraikan sebagai &theta; = 90&deg; + &alpha; (dengan 0&deg; &lt; &alpha; &lt; 90&deg;) atau &theta; = 180&deg; &minus; &beta; (dengan 0&deg; &lt; &beta; &lt; 90&deg;).</p>
+<p>Sudut siku-siku memiliki ukuran $90^\circ$. Jika $m\angle XYZ &gt; 90^\circ$ dan $m\angle XYZ &lt; 180^\circ$, maka $\angle XYZ$ tumpul. Simbol $\perp$ menyatakan tegak lurus; dua garis yang saling tegak lurus membentuk sudut siku-siku.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk membandingkan ukuran sudut $a$ dengan sudut siku-siku, gunakan selisih $a-90^\circ$. Jika $90^\circ &lt; a &lt; 180^\circ$, sudut itu tumpul.</p>
 <ol>
-<li>Bayangkan garis tegak lurus (90&deg;) dari titik sudut terhadap kaki pertama.</li>
-<li>Taksir besar bukaan tambahan &alpha; di luar garis 90&deg; tersebut.</li>
-<li>Jumlahkan 90&deg; + &alpha; untuk memperoleh taksiran besar sudut tumpul.</li>
+<li>Tentukan ukuran sudut yang hendak dibandingkan, melalui gambar acuan atau pengukuran.</li>
+<li>Bandingkan ukurannya dengan $90^\circ$ untuk mengetahui apakah sudut lebih besar daripada sudut siku-siku.</li>
+<li>Pastikan ukurannya masih kurang dari $180^\circ$ agar sudut tersebut bukan sudut lurus.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah sudut tumpul terbuka selebar garis siku-siku ditambah kira-kira separuh siku-siku lagi; taksiran sudutnya adalah 90&deg; + 45&deg; = 135&deg;. Latihan: Jika sebuah sudut tampak terbuka 15&deg; lebih sempit daripada garis lurus 180&deg;, berapakah perkiraan besar sudut tumpul tersebut? Kunci: 180&deg; &minus; 15&deg; = 165&deg;.</p>
+<p>Sudut $124^\circ$ dibandingkan dengan sudut siku-siku. Selisihnya adalah $124^\circ-90^\circ=34^\circ$, sehingga sudut tersebut lebih besar $34^\circ$ daripada sudut siku-siku. Karena $124^\circ &lt; 180^\circ$, sudut itu tumpul.</p>
+<ul>
+<li>Latihan 1: Sebuah sudut berukuran $101^\circ$. Berapa derajat lebih besar sudut itu daripada sudut siku-siku, dan apa jenisnya? <strong>Kunci:</strong> $101^\circ-90^\circ=11^\circ$ lebih besar; sudut tumpul.</li>
+<li>Latihan 2: Sebuah sudut berukuran $87^\circ$. Apakah sudut itu lebih besar daripada sudut siku-siku? <strong>Kunci:</strong> Tidak; $87^\circ &lt; 90^\circ$, sehingga sudut itu lancip.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada taksiran dan dekomposisi sederhana terhadap patokan 90&deg; dan 180&deg;; analisis lengkap pasangan berpelurus dibahas pada Bab 6.</p>
+<p>Perbandingan dalam subbab ini menggunakan sudut siku-siku sebagai acuan dan ukuran dalam derajat. Hubungan sudut yang terbentuk oleh garis sejajar dan garis potong dibahas pada materi geometri yang lebih lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Memperkuat pemahaman posisi sudut tumpul di antara Bab 2 (90&deg;) dan Bab 5 (180&deg;). Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menjumlahkan taksiran kelebihan dari arah garis lurus padahal seharusnya dikurangkan dari 180&deg;.</p>
+<p>Subbab ini menggunakan definisi sudut tumpul dari subbab A dan dapat memanfaatkan hasil pengukuran pada subbab B. Pemahaman tentang garis tegak lurus $\perp$ merujuk pada pembahasan garis di Buku 01. Untuk dasar klasik sudut yang berdekatan dan sudut siku-siku, lihat Euclid, <em>Elements</em>, Buku I, Definisi 10–12 dan Proposisi I.13.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menentukan jenis sudut hanya dari panjang garis pada gambar. Panjang sisi tidak menentukan besar sudut; gunakan ukuran derajat atau bandingkan bukaan sudut dengan acuan $90^\circ$.</p>
 </details>
 
 <details>
-<summary><h3>D. Menggambar sudut tumpul dari arah kiri maupun kanan</h3></summary>
-<p><strong>Catatan:</strong> Memandu menggambar sudut tumpul ketika ruang kertas di kanan atau kiri titik sudut terbatas.</p>
+<summary><h3>D. Menggambar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyajikan prosedur menggambar sudut tumpul dengan ukuran sasaran tertentu menggunakan busur derajat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggambar sudut tumpul secara rapi baik dengan kaki pangkal menghadap kanan maupun menghadap kiri atau miring.</p>
+<p>Peserta dapat menggambar sudut tumpul dengan ukuran yang ditentukan dan memberi label titik serta ukuran sudut secara tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perencanaan ruang kertas sebelum menggambar sudut tumpul agar kaki kedua tidak keluar halaman</li>
-<li>Penggunaan skala dalam untuk sudut tumpul terbuka ke kiri dari pangkal kanan</li>
-<li>Penggunaan skala luar untuk sudut tumpul terbuka ke kanan dari pangkal kiri</li>
+<li>Gambar sudut dimulai dengan menetapkan titik sudut dan satu sinar awal.</li>
+<li>Tanda ukuran pada busur menentukan arah sinar kedua.</li>
+<li>Ukuran sasaran sudut tumpul harus berada di antara $90^\circ$ dan $180^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam menggambar sudut tumpul sebesar &theta;&deg; (90&deg; &lt; &theta; &lt; 180&deg;), kedua kaki sinar membentuk bukaan lebar sehingga posisi titik sudut sebaiknya diletakkan agak ke tengah kertas.</p>
+<p>Sinar $BA$ dan $BC$ dengan titik pangkal bersama $B$ membentuk $\angle ABC$. Jika sudut yang dikehendaki berukuran $x^\circ$ dengan $90^\circ &lt; x &lt; 180^\circ$, maka hasil gambar harus memenuhi $m\angle ABC=x^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Busur derajat digunakan untuk menandai arah sisi kedua pada ukuran sasaran $x^\circ$ dari sisi awal. Setelah sinar kedua digambar, besar sudut diperiksa dengan pengukuran.</p>
 <ol>
-<li>Sisakan ruang kosong di sisi yang berlawanan dengan arah sinar pangkal sepanjang minimal jari-jari busur.</li>
-<li>Sejajarkan garis alas 0&deg; busur dengan sinar pangkal, lalu lacak skala hingga menemukan tanda &theta;&deg; (melewati 90&deg;).</li>
-<li>Beri noktah penanda dan tarik sinar kedua dari titik sudut ke noktah tersebut.</li>
+<li>Tetapkan titik $B$ dan gambar sinar awal $BA$.</li>
+<li>Letakkan pusat busur di $B$, sejajarkan garis dasar dengan $BA$, lalu tandai posisi $x^\circ$ pada skala yang dimulai dari nol di sisi $BA$.</li>
+<li>Gambar sinar $BC$ dari $B$ melalui tanda tersebut dan tulis label $\angle ABC=x^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk menggambar &ang;XYZ = 148&deg; dengan sinar YX mendatar ke kanan, titik Y ditaruh di tengah kertas agar tanda 148&deg; pada skala dalam (di sisi kiri atas Y) muat digambar menjadi sinar YZ. Latihan: Mengapa titik sudut tidak boleh diletakkan terlalu dekat dengan tepi kiri kertas jika ingin menggambar sudut 155&deg; dengan kaki pangkal ke kanan? Kunci: Kaki kedua pada angka 155&deg; akan menjulur ke kiri dan keluar dari tepi kertas.</p>
+<p>Gambarlah sudut berukuran $135^\circ$. Buat sinar awal $BA$, letakkan pusat busur di titik pangkalnya, lalu tandai $135^\circ$ pada skala yang dimulai dari $0^\circ$ di sisi $BA$. Gambar sinar kedua $BC$ melalui tanda tersebut. Hasilnya adalah $\angle ABC$ dengan $m\angle ABC=135^\circ$.</p>
+<ul>
+<li>Latihan 1: Gambar sudut berukuran $108^\circ$ menggunakan busur derajat. <strong>Kunci:</strong> Gambar sudut $\angle ABC$ dengan $m\angle ABC=108^\circ$.</li>
+<li>Latihan 2: Gambar sudut berukuran $162^\circ$ menggunakan busur derajat. <strong>Kunci:</strong> Gambar sudut $\angle DEF$ dengan $m\angle DEF=162^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Menggunakan busur derajat dan penggaris untuk sudut antara 90&deg; dan 180&deg;.</p>
+<p>Prosedur ini menggunakan busur derajat dan gambar pada bidang datar. Konstruksi sudut hanya dengan jangka dan penggaris tanpa skala, serta pembagian sudut menjadi bagian-bagian sama besar, berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan prosedur menggambar Bab 1 secara khusus untuk menangani bukaan lebar sudut tumpul. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menandai angka yang kurang dari 90&deg; di sisi yang salah sehingga gambar yang tercipta justru sudut lancip pelurusnya.</p>
+<p>Prasyaratnya ialah mengenali sisi sudut dan menggunakan busur derajat seperti pada subbab B. Sudut hasil gambar akan diperiksa menggunakan langkah pada subbab E. Pengertian dasar sudut dan sinar mengacu pada Buku 01, “Titik, Garis, dan Bidang”.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menandai ukuran pada skala yang salah atau menempatkan titik pusat busur tidak tepat di titik sudut. Sejajarkan garis dasar dengan sinar awal, periksa letak angka nol, dan pastikan pusat busur berimpit dengan titik sudut sebelum membuat tanda.</p>
 </details>
 
 <details>
-<summary><h3>E. Memeriksa selisih hasil ukur sudut tumpul dari kesalahan skala</h3></summary>
-<p><strong>Catatan:</strong> Menyajikan cara mengaudit catatan ukuran sudut tumpul dan mengoreksi tertukarnya skala dalam serta skala luar.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberi cara memeriksa klasifikasi, pengukuran, dan gambar sudut tumpul secara konsisten.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memeriksa dan memperbaiki catatan ukuran sudut tumpul agar selaras dengan bentuk visual gambarnya.</p>
+<p>Peserta dapat memverifikasi hasil pengukuran atau gambar sudut tumpul dengan memeriksa letak busur, skala, label, serta batas ukuran sudut.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Verifikasi bentuk visual: kaki sudut kedua harus berada di seberang garis tegak 90&deg;</li>
-<li>Koreksi angka lancip &alpha; yang keliru tercatat menjadi (180&deg; &minus; &alpha;)</li>
-<li>Pengecekan kesalahan geser titik pusat busur saat menggambar maupun mengukur</li>
+<li>Hasil harus sesuai dengan rentang $90^\circ &lt; m\angle ABC &lt; 180^\circ$.</li>
+<li>Posisi pusat busur, garis dasar, dan skala yang dibaca perlu diperiksa ulang.</li>
+<li>Label titik sudut dan penulisan ukuran harus sesuai dengan gambar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kesalahan skala pada sudut tumpul menghasilkan angka &alpha; &lt; 90&deg; yang merupakan suplemen (pelurus) dari ukuran tumpul sebenarnya &theta; = 180&deg; &minus; &alpha;.</p>
+<p>Verifikasi adalah pemeriksaan bahwa hasil ukur atau gambar sesuai dengan syarat yang ditetapkan. Untuk sudut tumpul, syarat ukurannya adalah $90^\circ &lt; m\angle ABC &lt; 180^\circ$. Jika gambar diminta berukuran $x^\circ$, pemeriksaan juga mencakup kesesuaian $m\angle ABC$ dengan $x^\circ$ sesuai ketelitian alat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pemeriksaan sudut tumpul menggabungkan syarat klasifikasi dan pembacaan ulang alat ukur. Untuk gambar dengan ukuran sasaran, bandingkan hasil ukur dengan nilai sasaran.</p>
 <ol>
-<li>Uji gambar sudut memakai pojok siku-siku penggaris; pastikan sudut jelas lebih lebar daripada 90&deg;.</li>
-<li>Cocokkan catatan angka pengukuran: jika tertulis &lt; 90&deg;, ulangi pembacaan busur dari angka 0&deg; kaki pertama.</li>
-<li>Pastikan hasil koreksi memenuhi 90&deg; &lt; &theta; &lt; 180&deg;.</li>
+<li>Pastikan pusat busur tepat di titik sudut dan garis dasarnya sejajar dengan salah satu sisi.</li>
+<li>Baca ulang skala yang angka nolnya berada pada sisi yang disejajarkan, lalu catat ukuran sudutnya.</li>
+<li>Periksa bahwa ukurannya lebih dari $90^\circ$ dan kurang dari $180^\circ$, serta cocok dengan ukuran sasaran jika ada.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengukuran sudut tumpul pada suatu segi lima tercatat 72&deg;. Setelah diuji dengan penggaris siku ternyata sudut tersebut melebihi 90&deg;, sehingga ukuran sebenarnya dari skala pasangan adalah 180&deg; &minus; 72&deg; = 108&deg;. Latihan: Pada pengukuran suatu sudut tumpul tertulis angka 43&deg;; berapakah ukuran sudut tumpul sebenarnya dan mengapa kesalahan itu terjadi? Kunci: 180&deg; &minus; 43&deg; = 137&deg;; kesalahan terjadi karena membaca skala yang berawal 0&deg; dari arah berlawanan.</p>
+<p>Sebuah gambar diminta menunjukkan sudut $132^\circ$. Pengukuran ulang dengan busur menunjukkan $131^\circ$. Selisihnya adalah $|132^\circ-131^\circ|=1^\circ$. Hasil tersebut mendekati ukuran sasaran sebesar $1^\circ$; sudut yang terukur tetap tumpul karena $90^\circ &lt; 131^\circ &lt; 180^\circ$.</p>
+<ul>
+<li>Latihan 1: Gambar bersasaran $145^\circ$ terbaca $146^\circ$ saat diperiksa. Berapa selisihnya dan apakah sudut terukur tumpul? <strong>Kunci:</strong> Selisih $|145^\circ-146^\circ|=1^\circ$; ya, karena $90^\circ &lt; 146^\circ &lt; 180^\circ$.</li>
+<li>Latihan 2: Sebuah sudut terbaca $89^\circ$ pada pengukuran ulang. Apakah hasil itu memenuhi syarat sudut tumpul? <strong>Kunci:</strong> Tidak, karena $89^\circ &lt; 90^\circ$; sudut tersebut lancip.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pengecekan hasil ukur sudut tumpul tunggal.</p>
+<p>Pemeriksaan ini berfokus pada kesesuaian ukuran dengan klasifikasi tumpul dan ukuran sasaran, dengan toleransi yang dinyatakan secara eksplisit jika diperlukan. Analisis kesalahan eksperimen secara statistik dan pembuktian teorema lanjutan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi teknik verifikasi Bab 3 dan menyiapkan transisi ke sudut lurus dan refleks pada Bab 5. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Tidak melakukan uji visual sederhana terhadap patokan 90&deg; sebelum mencatat hasil akhir pengukuran.</p>
+<p>Subbab ini merangkum klasifikasi pada subbab A, pengukuran pada subbab B, perbandingan dengan sudut siku-siku pada subbab C, dan gambar pada subbab D. Pembahasan tentang penggunaan definisi dan alasan dalam penalaran geometri diteruskan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menyatakan gambar sudah tepat hanya karena tampak tumpul. Penampilan visual tidak menjamin ukuran yang diminta; ukur kembali dengan posisi busur yang benar dan bandingkan hasilnya dengan rentang sudut tumpul serta ukuran sasaran.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Sudut lurus dan refleks</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas sudut lurus tepat 180 derajat, sudut refleks di antara 180 dan 360 derajat, perhitungan sudut refleks dari pasangannya, teknik melukis dengan busur 180 derajat, serta sifat sudut penuh mengelilingi satu titik.</p>
+<p><strong>Catatan:</strong> Bab ini membahas makna, pengukuran, penggambaran, dan pemeriksaan sudut lurus serta sudut refleks, lalu menerapkannya pada situasi sehari-hari. Cakupannya terbatas pada sudut dalam derajat dan hubungan jumlah sudut mengelilingi satu titik; penalaran aksiomatis yang lebih luas dibahas dalam Buku 03. Benang merahnya ialah membedakan besar sudut berdasarkan putaran dan menggunakan hubungan sudut untuk menentukan ukuran yang belum diketahui.</p>
 
 <details>
-<summary><h3>A. Pengertian sudut lurus sebesar setengah putaran penuh</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan terbentuknya sudut lurus 180&deg; oleh dua sinar bertolak belakang yang membentuk satu garis lurus.</p>
+<summary><h3>A. Arti sudut lurus</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan pengertian sudut lurus melalui dua sinar berlawanan dan ukuran sudutnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali sudut lurus sebagai dua sinar bertolak belakang berukuran 180&deg; atau setengah putaran penuh.</p>
+<p>Peserta didik dapat mengidentifikasi sudut lurus pada gambar, menjelaskan hubungannya dengan garis lurus, dan menggunakan ukurannya, yaitu $180^\circ$, untuk menentukan sudut yang berpelurus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi sudut lurus sebagai dua sinar bersekutu pangkal yang mengarah berlawanan 180&deg;</li>
-<li>Kesetaraan sudut lurus dengan dua buah sudut siku-siku (2 &times; 90&deg; = 180&deg;)</li>
-<li>Perbedaan antara garis lurus (tanpa titik sudut yang ditandai) dan sudut lurus (berpangkal pada satu titik sudut)</li>
+<li>Sudut lurus terbentuk oleh dua sinar berlawanan yang memiliki titik pangkal sama.</li>
+<li>Besar sudut lurus adalah $180^\circ$, setara dengan setengah putaran penuh.</li>
+<li>Dua sudut berpelurus memiliki jumlah ukuran $180^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut lurus (straight angle) adalah sudut yang kedua kaki sinarnya membentuk satu garis lurus dengan arah berlawanan dari titik sudutnya, memiliki ukuran tepat 180&deg; (setengah putaran penuh).</p>
+<p>Sudut lurus adalah sudut yang kedua sisinya berupa dua sinar berlawanan dengan titik pangkal yang sama. Jika titik $A$, $B$, dan $C$ segaris, dengan $B$ berada di antara $A$ dan $C$, maka $\angle ABC$ adalah sudut lurus dan $m\angle ABC=180^\circ$. Dua sudut yang sisi-sisi luarnya membentuk satu garis lurus disebut berpelurus; jumlah ukurannya $180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk dua sudut berpelurus, berlaku $x+y=180^\circ$. Jika salah satu ukuran diketahui, ukuran sudut lainnya diperoleh dengan mengurangkannya dari $180^\circ$.</p>
 <ol>
-<li>Periksa apakah titik pangkal O terletak di antara titik A dan titik B pada satu garis lurus yang sama (sinar OA dan OB berlawanan arah).</li>
-<li>Tetapkan m&ang;AOB = 180&deg;.</li>
-<li>Tandai busur lengkung setengah lingkaran di titik sudut O untuk menunjukkan arah rotasi yang dimaksud.</li>
+<li>Pastikan kedua sudut bersebelahan dan sisi luar keduanya membentuk satu garis lurus.</li>
+<li>Tuliskan hubungan jumlah sudut sebagai $x+y=180^\circ$.</li>
+<li>Substitusikan ukuran yang diketahui, lalu hitung ukuran sudut yang belum diketahui.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jarum jam pada pukul 06.00 tepat menunjuk ke angka 12 dan angka 6 secara berlawanan pada satu garis lurus, membentuk sudut lurus sebesar 180&deg;. Latihan: Jika suatu sudut lurus dibagi menjadi dua sudut sama besar oleh sinar OC, berapakah besar masing-masing sudut? Kunci: 180&deg; / 2 = 90&deg; (dua sudut siku-siku).</p>
+<p>Sudut $P$ dan $Q$ berpelurus. Jika $m\angle P=68^\circ$, maka $m\angle Q=180^\circ-68^\circ=112^\circ$. Jadi, ukuran sudut $Q$ adalah $112^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut $A$ dan $B$ berpelurus. Jika $m\angle A=125^\circ$, tentukan $m\angle B$. <strong>Kunci:</strong> $m\angle B=180^\circ-125^\circ=55^\circ$.</li>
+<li>Latihan 2: Sudut $C$ dan $D$ berpelurus. Jika $m\angle C=3x^\circ$ dan $m\angle D=2x^\circ$, tentukan $x$ dan kedua ukuran sudut. <strong>Kunci:</strong> $3x+2x=180$, sehingga $x=36$; $m\angle C=108^\circ$ dan $m\angle D=72^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Membahas sudut lurus tunggal sebesar 180&deg;; kombinasi dua atau lebih sudut pembentuk garis lurus dibahas di Bab 6.</p>
+<p>Subbab ini membahas sudut lurus dan pasangan sudut berpelurus pada bidang datar, dengan ukuran dalam derajat. Pembahasan tentang hubungan sudut yang terbentuk oleh garis sejajar dan garis potong diserahkan kepada materi geometri yang lebih lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi landasan langsung bagi definisi sudut refleks di Subbab 5.B dan pasangan berpelurus pada Bab 6. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sudut lurus bukan merupakan sebuah sudut karena kedua kakinya terlihat menyatu menjadi garis lurus biasa.</p>
+<p>Prasyaratnya adalah pemahaman tentang titik, sinar, garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Pengertian sudut lurus menjadi landasan bagi subbab B tentang sudut refleks dan subbab C tentang perhitungan sudut. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 10 dan Proposisi I.13.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap setiap dua sudut yang bersebelahan berjumlah $180^\circ$. Jumlah tersebut hanya berlaku jika keduanya berpelurus, yakni sisi luar sudut-sudut itu membentuk garis lurus; periksa susunan sinar sebelum menggunakan persamaan.</p>
 </details>
 
 <details>
-<summary><h3>B. Pengertian sudut refleks di antara 180 dan 360 derajat</h3></summary>
-<p><strong>Catatan:</strong> Memperkenalkan sudut refleks sebagai sudut yang melampaui garis lurus tetapi belum mencapai satu putaran penuh.</p>
+<summary><h3>B. Arti sudut refleks</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan sudut refleks dari sudut kecil yang dibentuk oleh dua sinar yang sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi sudut refleks berdasarkan tanda busur lengkung luar serta rentang ukurannya antara 180&deg; dan 360&deg;.</p>
+<p>Peserta didik dapat menentukan sudut refleks dari dua sinar, membedakannya dari sudut kurang dari $180^\circ$, dan menghitung ukurannya sebagai selisih dari satu putaran penuh.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Batas rentang sudut refleks: 180&deg; &lt; &theta; &lt; 360&deg;</li>
-<li>Pentingnya lengkungan busur penanda arah rotasi untuk membedakan sudut dalam (&lt; 180&deg;) dan sudut refleks (&gt; 180&deg;)</li>
-<li>Pengecualian sudut 180&deg; (lurus) dan 360&deg; (satu putaran penuh)</li>
+<li>Sudut refleks berukuran lebih dari $180^\circ$ dan kurang dari $360^\circ$.</li>
+<li>Dua sinar dengan titik pangkal sama membatasi sudut kecil dan sudut refleks yang jumlahnya $360^\circ$.</li>
+<li>Ukuran sudut refleks bergantung pada arah putaran yang dipilih.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut refleks (reflex angle) adalah sudut yang besarnya lebih dari 180&deg; dan kurang dari 360&deg;. Dalam gambar geometri, daerah sudut refleks wajib ditandai dengan lengkungan busur di sisi luar yang lebih lebar.</p>
+<p>Sudut refleks adalah sudut yang ukurannya lebih dari $180^\circ$ tetapi kurang dari $360^\circ$. Jika dua sinar membentuk sudut kecil berukuran $\theta^\circ$, sudut refleks yang dibentuk oleh kedua sinar itu berukuran $360^\circ-\theta^\circ$. Notasi $m\angle ABC$ menyatakan ukuran sudut yang ditentukan oleh sinar $BA$ dan $BC$; arah atau busur yang dimaksud sebaiknya ditandai pada gambar apabila terdapat kemungkinan tafsir ganda.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Sudut kecil dan sudut refleks yang mengelilingi titik yang sama memenuhi $\theta+r=360^\circ$, sehingga $r=360^\circ-\theta$.</p>
 <ol>
-<li>Amati posisi lengkungan busur penanda sudut pada titik sudut.</li>
-<li>Pastikan lengkungan busur berputar melewati garis lurus perpanjangan salah satu kaki (&gt; 180&deg;).</li>
-<li>Golongkan sudut dengan ukuran 180&deg; &lt; &theta; &lt; 360&deg; ke dalam sudut refleks.</li>
+<li>Identifikasi sudut kecil yang dibentuk oleh kedua sinar.</li>
+<li>Pastikan sudut yang diminta adalah sudut refleks, bukan sudut kecil.</li>
+<li>Kurangkan ukuran sudut kecil dari $360^\circ$ untuk memperoleh ukuran sudut refleks.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua sinar membentuk sudut dalam lancip 50&deg;; daerah putaran di sisi luarnya membentuk sudut refleks sebesar 360&deg; &minus; 50&deg; = 310&deg;. Latihan: Dari ukuran {179&deg;, 180&deg;, 185&deg;, 270&deg;, 359&deg;, 360&deg;}, manakah yang tergolong sudut refleks? Kunci: 185&deg;, 270&deg;, dan 359&deg;.</p>
+<p>Dua sinar membentuk sudut kecil $74^\circ$. Sudut refleksnya adalah $360^\circ-74^\circ=286^\circ$. Jadi, ukuran sudut refleks tersebut adalah $286^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut kecil antara dua sinar berukuran $135^\circ$. Tentukan sudut refleksnya. <strong>Kunci:</strong> $360^\circ-135^\circ=225^\circ$.</li>
+<li>Latihan 2: Sebuah sudut refleks berukuran $248^\circ$. Tentukan sudut kecil yang dibentuk oleh sinar-sinar yang sama. <strong>Kunci:</strong> $360^\circ-248^\circ=112^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pengenalan dan rentang sudut refleks pada putaran pertama (0&deg;&ndash;360&deg;); sudut di atas 360&deg; masuk kajian trigonometri.</p>
+<p>Subbab ini membahas pengertian sudut refleks pada satu titik dalam satu bidang dan pengukurannya dalam derajat. Sudut berarah, ukuran dalam radian, serta trigonometri tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi jenis sudut setelah sudut lurus Subbab 5.A dan mendasari perhitungan pada Subbab 5.C. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengukur sudut bagian dalam yang sempit ketika soal memberi tanda lengkung di sisi luar untuk sudut refleks.</p>
+<p>Subbab ini menggunakan pengertian sudut dan sinar dari Buku 01 serta ukuran sudut lurus dari subbab A. Hubungan satu putaran penuh menjadi dasar untuk perhitungan pada subbab C dan penggambaran pada subbab D. Rujukan: Euclid, <em>Elements</em>, Buku I, Definisi 8–10, sebagai landasan istilah sudut; pembagian sudut refleks menjadi bagian dari pengukuran sudut dalam konvensi geometri modern.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menyebut sudut $180^\circ$ sebagai sudut refleks atau menghitung sudut refleks dengan mengurangkan dari $180^\circ$. Periksa rentangnya: sudut refleks harus lebih dari $180^\circ$ dan dihitung sebagai selisih dari $360^\circ$.</p>
 </details>
 
 <details>
-<summary><h3>C. Menghitung besar sudut refleks dari sudut pasangannya</h3></summary>
-<p><strong>Catatan:</strong> Menggunakan sifat satu putaran penuh 360&deg; untuk menghitung besar sudut refleks melalui sudut lancip, siku-siku, atau tumpul pasangannya.</p>
+<summary><h3>C. Menghitung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan jumlah sudut pada garis lurus dan satu putaran penuh untuk menemukan ukuran sudut yang belum diketahui.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung ukuran sudut refleks secara tidak langsung melalui pengurangan dari 360&deg; atau penjumlahan terhadap 180&deg;.</p>
+<p>Peserta didik dapat membentuk persamaan dan menghitung ukuran sudut lurus atau refleks yang belum diketahui dari hubungan jumlah sudut pada garis dan di sekitar satu titik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Hubungan saling melengkapi dalam satu putaran: &theta;<sub>refleks</sub> + &theta;<sub>dalam</sub> = 360&deg;</li>
-<li>Dekomposisi sudut refleks menjadi sudut lurus 180&deg; + sudut sisa &alpha;</li>
-<li>Penentuan sudut refleks saat hanya sudut lancip atau tumpul bagian dalam yang diketahui</li>
+<li>Sudut-sudut berpelurus berjumlah $180^\circ$.</li>
+<li>Jumlah seluruh sudut yang mengelilingi satu titik adalah $360^\circ$.</li>
+<li>Variabel dapat digunakan untuk menyatakan ukuran sudut yang belum diketahui.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap sudut non-refleks &theta;<sub>dalam</sub> (0&deg; &lt; &theta;<sub>dalam</sub> &lt; 180&deg;) berpasangan secara eksak dengan satu sudut refleks &theta;<sub>refleks</sub> = 360&deg; &minus; &theta;<sub>dalam</sub>.</p>
+<p>Ukuran sudut dinyatakan dengan notasi seperti $m\angle A$. Untuk sudut-sudut berpelurus berlaku $m\angle A+m\angle B=180^\circ$. Untuk sudut-sudut yang mengelilingi satu titik berlaku $\sum_i m\angle_i=360^\circ$. Jika sebuah sudut refleks dan sudut kecilnya dibentuk oleh dua sinar yang sama, jumlah ukurannya juga $360^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan hubungan $180^\circ$ untuk sudut pada garis lurus dan $360^\circ$ untuk sudut yang mengelilingi satu titik. Persamaan harus sesuai dengan susunan sudut pada gambar atau informasi soal.</p>
 <ol>
-<li>Ukur atau tentukan besar sudut bagian dalam &theta;<sub>dalam</sub> (&lt; 180&deg;).</li>
-<li>Hitung sudut refleks dengan rumus &theta;<sub>refleks</sub> = 360&deg; &minus; &theta;<sub>dalam</sub>.</li>
-<li>Atau ukur sudut kelebihan &alpha; di luar garis lurus perpanjangan kaki pertama, lalu hitung 180&deg; + &alpha;.</li>
+<li>Tentukan apakah situasinya melibatkan garis lurus, satu putaran penuh, atau sudut refleks dan sudut kecil.</li>
+<li>Nyatakan setiap ukuran yang belum diketahui dengan variabel, lalu susun persamaan jumlah sudut.</li>
+<li>Selesaikan persamaan dan periksa apakah hasilnya sesuai dengan rentang sudut yang dimaksud.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika sudut bagian dalam suatu bentuk huruf V terukur sebesar 68&deg;, maka sudut refleks di sisi luarnya adalah 360&deg; &minus; 68&deg; = 292&deg;. Latihan: Suatu sudut refleks memiliki sudut dalam berupa sudut tumpul 125&deg;. Berapakah besar sudut refleksnya? Kunci: 360&deg; &minus; 125&deg; = 235&deg;.</p>
+<p>Tiga sudut di sekitar satu titik masing-masing berukuran $x^\circ$, $2x^\circ$, dan $90^\circ$. Karena jumlahnya $360^\circ$, diperoleh $x+2x+90=360$. Maka $3x=270$ dan $x=90$. Ketiga sudut itu berukuran $90^\circ$, $180^\circ$, dan $90^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut berpelurus berukuran $(x+20)^\circ$ dan $2x^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $(x+20)+2x=180$, sehingga $x=\frac{160}{3}$; ukuran sudutnya $\frac{220}{3}^\circ$ dan $\frac{320}{3}^\circ$.</li>
+<li>Latihan 2: Tiga sudut yang mengelilingi satu titik berukuran $110^\circ$, $95^\circ$, dan $x^\circ$. Tentukan $x$. <strong>Kunci:</strong> $110+95+x=360$, sehingga $x=155^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk satu pasang sudut yang mengisi satu putaran penuh mengelilingi titik sudut yang sama.</p>
+<p>Subbab ini menggunakan persamaan linear sederhana serta hubungan jumlah sudut $180^\circ$ dan $360^\circ$. Pembuktian formal teorema sudut dan persoalan yang melibatkan garis sejajar diserahkan ke pembelajaran geometri berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi strategi utama sebelum mempraktikkan cara menggambar sudut refleks dengan busur biasa di Subbab 5.D. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengurangkan sudut dalam dari 180&deg; alih-alih dari 360&deg; saat mencari besar sudut refleks.</p>
+<p>Subbab ini menggunakan definisi sudut lurus pada subbab A dan sudut refleks pada subbab B. Hasil perhitungan menjadi dasar untuk menggambar sudut pada subbab D dan memeriksa kelogisan jawaban pada subbab E. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.32; Heinold, <em>Notes for Geometry</em>, bagian tentang sudut dan ukuran sudut.</p>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan dapat terjadi ketika memilih jumlah $180^\circ$ untuk sudut-sudut yang mengelilingi titik, atau jumlah $360^\circ$ untuk pasangan berpelurus. Tentukan terlebih dahulu hubungan geometris sudut-sudutnya, lalu cek hasil dengan menjumlahkan kembali ukuran yang diperoleh.</p>
 </details>
 
 <details>
-<summary><h3>D. Melukis sudut refleks menggunakan busur setengah lingkaran</h3></summary>
-<p><strong>Catatan:</strong> Mengajarkan teknik menggambar sudut lebih dari 180&deg; meskipun busur standar hanya berskala maksimal 180&deg;.</p>
+<summary><h3>D. Menggambar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara menggambar dan menandai sudut lurus serta sudut refleks agar arah dan ukuran yang dimaksud terbaca jelas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melukis sudut refleks secara akurat menggunakan busur setengah lingkaran melalui dua metode standar.</p>
+<p>Peserta didik dapat menggunakan busur derajat dan penggaris untuk menggambar sudut lurus serta sudut kecil yang bersesuaian dengan sudut refleks, kemudian memberi tanda yang tidak menimbulkan tafsir ganda.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Metode pengurangan putaran: menggambar sudut dalam (360&deg; &minus; &theta;) lalu menandai sisi luarnya</li>
-<li>Metode perpanjangan garis lurus: menggambar 180&deg; ditambah sisa (&theta; &minus; 180&deg;)</li>
-<li>Pemberian tanda lengkung busur refleks yang jelas pada hasil gambar</li>
+<li>Sudut lurus digambarkan dengan dua sinar berlawanan pada satu garis.</li>
+<li>Sudut refleks ditunjukkan dengan menandai busur pada bagian yang lebih besar dari setengah putaran.</li>
+<li>Label ukuran dan titik sudut harus ditempatkan dengan jelas.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Karena busur setengah lingkaran hanya memuat skala 0&deg; sampai 180&deg;, sudut refleks &theta; dilukis menggunakan nilai komplemen putaran (360&deg; &minus; &theta;) atau kelebihan lurus (&theta; &minus; 180&deg;).</p>
+<p>Penggambaran sudut menggunakan titik pangkal bersama sebagai titik sudut dan dua sinar sebagai sisi sudut. Sudut lurus dapat diberi label $180^\circ$. Untuk sudut refleks, busur penanda harus menunjukkan bagian yang lebih besar dari $180^\circ$ dan kurang dari $360^\circ$; jika kedua sinar juga membatasi sudut kecil, busur membantu membedakan sudut yang dimaksud.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Sudut refleks sebesar $r^\circ$ mempunyai sudut kecil pendamping sebesar $360^\circ-r^\circ$. Dengan busur derajat, gambarkan sudut kecil pendamping, kemudian tandai busur luar sebagai sudut refleks.</p>
 <ol>
-<li>Gambar sinar pangkal OA dan tentukan sisi putaran refleks (misalnya searah jarum jam).</li>
-<li>Hitung sudut sisa putaran &beta; = 360&deg; &minus; &theta;.</li>
-<li>Ukur sudut &beta; ke arah berlawanan dari arah refleks, gambar sinar OB, lalu beri lengkungan busur pada sisi refleks.</li>
+<li>Gambar sinar pertama dan tetapkan titik pangkal sebagai titik sudut.</li>
+<li>Untuk sudut lurus, perpanjang sinar pertama ke arah berlawanan melalui titik sudut; untuk sudut refleks, ukur sudut kecil pendamping sesuai kebutuhan.</li>
+<li>Beri tanda busur pada bagian sudut yang dimaksud, lalu tulis ukuran dan nama sudut secara jelas.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk melukis sudut refleks 245&deg; berputar searah jarum jam dari sinar mendatar OA, hitung 360&deg; &minus; 245&deg; = 115&deg;, lalu gambar sudut 115&deg; ke arah berlawanan jarum jam dari OA; sisi sebaliknya otomatis berukuran 245&deg;. Latihan: Jelaskan langkah melukis sudut refleks 210&deg; memakai metode perpanjangan garis lurus 180&deg;! Kunci: Perpanjang OA ke kiri menjadi garis lurus (180&deg;), lalu tambah sudut 210&deg; &minus; 180&deg; = 30&deg; di sisi lanjutan garis tersebut.</p>
+<p>Untuk menggambar sudut refleks $240^\circ$, hitung sudut kecil pendampingnya: $360^\circ-240^\circ=120^\circ$. Gambar satu sinar, ukur $120^\circ$ untuk sinar kedua, lalu tandai busur pada bagian luar yang besarnya $240^\circ$ dan beri label $240^\circ$.</p>
+<ul>
+<li>Latihan 1: Gambarkan sudut lurus $\angle ABC$ dengan titik $A$, $B$, dan $C$ segaris serta $B$ sebagai titik sudut. <strong>Kunci:</strong> Gambar dua sinar berlawanan $BA$ dan $BC$; $m\angle ABC=180^\circ$.</li>
+<li>Latihan 2: Untuk menggambar sudut refleks $225^\circ$, tentukan ukuran sudut kecil pendamping yang perlu dibuat terlebih dahulu. <strong>Kunci:</strong> $360^\circ-225^\circ=135^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Khusus pelukisan sudut 180&deg; &lt; &theta; &lt; 360&deg; dengan busur setengah lingkaran standar.</p>
+<p>Subbab ini berfokus pada konstruksi dan penandaan menggunakan penggaris serta busur derajat, bukan konstruksi geometri klasik dengan jangka dan penggaris tanpa skala. Ketelitian gambar bergantung pada ketelitian alat dan tidak menggantikan alasan matematis.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan perhitungan Subbab 5.C ke dalam keterampilan menggambar sudut. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Lupa menggambar tanda lengkung di sisi luar refleks sehingga orang lain mengira gambar itu mewakili sudut lancip atau tumpul di sisi dalam.</p>
+<p>Prasyaratnya adalah mengenali sudut lurus dan sudut refleks pada subbab A dan B serta menghitung sudut pendamping pada subbab C. Gambar yang dibuat dapat digunakan untuk pemeriksaan pada subbab E. Rujukan: OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3, tentang pengukuran dan penggambaran sudut.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum saat menggambar sudut refleks ialah menandai busur sudut kecil tetapi menuliskan ukuran refleks. Tentukan bagian yang diminta terlebih dahulu, lalu arahkan busur penanda ke bagian tersebut dan pastikan ukuran yang ditulis sesuai.</p>
 </details>
 
 <details>
-<summary><h3>E. Memeriksa jumlah sudut mengelilingi satu titik sebesar 360 derajat</h3></summary>
-<p><strong>Catatan:</strong> Memanfaatkan prinsip bahwa jumlah seluruh sudut berdekatan di sekeliling satu titik pusat harus tepat 360&deg;.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyediakan cara memeriksa jawaban dan gambar sudut dengan menggunakan rentang ukuran serta jumlah sudut yang sesuai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan sifat jumlah 360&deg; di satu titik untuk menghitung sudut yang belum diketahui serta memeriksa hasil ukur.</p>
+<p>Peserta didik dapat memeriksa hasil perhitungan atau gambar sudut lurus dan refleks dengan menguji rentang ukuran, jumlah sudut, serta kesesuaian label dan busur.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Teorema sudut mengelilingi satu titik: &Sigma; &theta;<sub>i</sub> = 360&deg;</li>
-<li>Menentukan satu sudut hilang ketika beberapa sudut lain di titik yang sama diketahui</li>
-<li>Audit kesalahan pengukuran gabungan pada titik pertemuan sinar</li>
+<li>Ukuran sudut lurus harus tepat $180^\circ$.</li>
+<li>Ukuran sudut refleks harus lebih dari $180^\circ$ dan kurang dari $360^\circ$.</li>
+<li>Jumlah sudut pada satu garis atau di sekitar satu titik dapat digunakan sebagai pemeriksaan hitungan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika n buah sinar memancar dari titik pusat O yang sama dan membagi bidang menjadi n sudut tak tumpang tindih &theta;<sub>1</sub>, &theta;<sub>2</sub>, ..., &theta;<sub>n</sub>, maka &theta;<sub>1</sub> + &theta;<sub>2</sub> + ... + &theta;<sub>n</sub> = 360&deg;.</p>
+<p>Pemeriksaan hasil adalah pengujian apakah ukuran dan representasi sudut konsisten dengan definisi serta hubungan sudut yang digunakan. Untuk sudut lurus, uji $m\angle=180^\circ$; untuk sudut refleks, uji $180^\circ&lt;m\angle&lt;360^\circ$. Untuk pasangan berpelurus, uji jumlah $180^\circ$, sedangkan sudut-sudut yang mengelilingi satu titik berjumlah $360^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan pemeriksaan balik: masukkan kembali nilai yang diperoleh ke persamaan awal. Untuk pasangan berpelurus periksa $x+y=180^\circ$; untuk sudut mengelilingi satu titik periksa $\sum_i m\angle_i=360^\circ$.</p>
 <ol>
-<li>Pastikan semua sudut yang dijumlahkan berbagi titik sudut yang sama dan mengisi putaran penuh tanpa celah maupun tumpang tindih.</li>
-<li>Jumlahkan seluruh sudut yang sudah diketahui nilainya.</li>
-<li>Kurangkan jumlah tersebut dari 360&deg; untuk memperoleh sudut yang tersisa atau mengecek galat ukur.</li>
+<li>Periksa apakah hasil berada dalam rentang yang sesuai dengan jenis sudut.</li>
+<li>Substitusikan hasil ke persamaan hubungan sudut dan hitung kembali jumlahnya.</li>
+<li>Bandingkan label pada gambar dengan sudut yang ditandai; pastikan busur menunjukkan bagian yang benar.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Empat sinar dari titik O membentuk sudut 75&deg;, 110&deg;, 85&deg;, dan sudut refleks atau sudut ke-4 sebesar x. Maka x = 360&deg; &minus; (75&deg; + 110&deg; + 85&deg;) = 360&deg; &minus; 270&deg; = 90&deg;. Latihan: Tiga sudut di sekitar titik P berturut-turut terukur 122&deg;, 138&deg;, dan 104&deg;. Apakah pengukuran ini konsisten? Kunci: Jumlahnya 122&deg; + 138&deg; + 104&deg; = 364&deg; (kelebihan 4&deg; dari 360&deg;), sehingga terdapat kesalahan pengukuran yang harus diulang.</p>
+<p>Hasil perhitungan menyatakan bahwa dua sudut berpelurus berukuran $127^\circ$ dan $53^\circ$. Pemeriksaan jumlah memberi $127^\circ+53^\circ=180^\circ$, sehingga pasangan itu memenuhi syarat sudut berpelurus. Keduanya juga berada antara $0^\circ$ dan $180^\circ$.</p>
+<ul>
+<li>Latihan 1: Seorang siswa menyatakan sudut refleks berukuran $174^\circ$. Apakah hasil tersebut mungkin? <strong>Kunci:</strong> Tidak; $174^\circ&lt;180^\circ$, sehingga bukan sudut refleks.</li>
+<li>Latihan 2: Tiga sudut di sekitar titik berukuran $120^\circ$, $105^\circ$, dan $135^\circ$. Periksa apakah jumlahnya sesuai. <strong>Kunci:</strong> $120^\circ+105^\circ+135^\circ=360^\circ$, sehingga jumlahnya sesuai.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk sudut-sudut bersekutu pada satu bidang datar di sekitar satu titik pusat.</p>
+<p>Subbab ini memeriksa konsistensi hasil berdasarkan definisi dan hubungan jumlah sudut, bukan membuktikan seluruh teorema geometri. Perkiraan visual hanya menjadi pemeriksaan tambahan karena gambar tidak selalu dibuat menurut skala.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 5 dan menjadi jembatan menuju aturan berpelurus 180&deg; pada Bab 6 serta sudut bertolak belakang pada Bab 8. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Korolari Proposisi 15 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan total 180&deg; alih-alih 360&deg; saat menjumlahkan sudut-sudut yang melingkari penuh satu titik pusat.</p>
+<p>Subbab ini menggabungkan definisi pada subbab A dan B, perhitungan pada subbab C, serta penandaan gambar pada subbab D. Kebiasaan memeriksa alasan dan hasil mendukung penalaran yang akan diperdalam dalam Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.13; Heinold, <em>Notes for Geometry</em>, bagian pengukuran sudut.</p>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menerima hasil hanya karena tampak cocok pada gambar. Gambar dapat tidak berskala, jadi periksa dengan persamaan dan rentang sudut. Perhatikan pula bahwa $180^\circ$ bukan sudut refleks, sedangkan $360^\circ$ adalah satu putaran penuh, bukan sudut refleks.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan arti sudut lurus pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan hubungan sudut berpelurus untuk menafsirkan dan menyelesaikan situasi sehari-hari yang membentuk garis lurus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta didik dapat mengenali dua arah yang membentuk garis lurus dalam situasi sehari-hari, memodelkannya sebagai sudut berpelurus, dan menghitung sudut yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Garis lurus dapat dimodelkan oleh dua arah berlawanan dari satu titik.</li>
+<li>Sudut antara arah baru dan salah satu arah garis dapat dicari dari hubungan $180^\circ$.</li>
+<li>Model geometri harus sesuai dengan informasi dan kondisi dalam soal.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam model sehari-hari, dua arah yang berlawanan pada satu garis dapat dinyatakan sebagai dua sinar berlawanan. Sudut-sudut yang terbentuk di sisi yang sama oleh garis tersebut berpelurus, sehingga jika ukurannya $a^\circ$ dan $b^\circ$, berlaku $a+b=180$. Notasi $m\angle A$ menyatakan besar sudut dalam derajat.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika suatu arah membagi sudut lurus menjadi dua sudut, gunakan $a+b=180^\circ$. Model ini berlaku apabila situasi memang menggambarkan satu garis lurus dan kedua sudut berada berdampingan pada sisi yang sama.</p>
+<ol>
+<li>Identifikasi garis lurus dan titik tempat arah atau objek bertemu.</li>
+<li>Tandai dua sudut yang berdampingan dan nyatakan hubungan berpelurusnya.</li>
+<li>Gunakan persamaan $a+b=180^\circ$, lalu tafsirkan hasil sesuai konteks soal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah jalan lurus melewati persimpangan. Sebuah jalan kecil membentuk sudut $42^\circ$ dengan salah satu arah jalan lurus. Sudut antara jalan kecil dan arah jalan lurus yang berlawanan adalah $180^\circ-42^\circ=138^\circ$. Jadi, sudut yang dicari adalah $138^\circ$.</p>
+<ul>
+<li>Latihan 1: Sebuah papan penunjuk membentuk sudut $67^\circ$ terhadap arah ke barat pada garis timur–barat. Tentukan sudut yang bersebelahan antara papan dan arah ke timur. <strong>Kunci:</strong> $180^\circ-67^\circ=113^\circ$.</li>
+<li>Latihan 2: Sebuah garis pembatas membentuk dua sudut bersebelahan pada garis lurus. Salah satunya $124^\circ$. Tentukan sudut lainnya. <strong>Kunci:</strong> $180^\circ-124^\circ=56^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini menggunakan model ideal berupa garis lurus dan sudut dalam derajat. Bentuk objek nyata dapat tidak benar-benar lurus, sehingga hasil model merupakan ukuran berdasarkan informasi soal; pembahasan sudut dalam bangun atau struktur yang lebih kompleks berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan definisi sudut lurus dan sudut berpelurus dari subbab A, serta prosedur perhitungan dari subbab C dan pemeriksaan dari subbab E. Pemodelan situasi menjadi objek geometri memanfaatkan konsep titik, sinar, dan garis dari Buku 01. Rujukan: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2 dan 10.4, sebagai pengantar penerapan geometri dan pengukuran; Euclid, <em>Elements</em>, Buku I, Proposisi I.13.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menganggap dua arah pada gambar selalu membentuk sudut berpelurus tanpa memastikan keduanya berada pada satu garis lurus. Periksa keterangan soal dan posisi arah; jika garisnya tidak lurus atau sudutnya tidak berdampingan, hubungan $a+b=180^\circ$ belum tentu berlaku.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Pasangan berpelurus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji pasangan sudut berpelurus yang berjumlah 180 derajat, perhitungan aljabar sudut hilang, verifikasi dengan busur derajat, serta evaluasi jenis sudut dalam pasangan berpelurus.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pasangan sudut berpelurus sebagai dua sudut berdekatan yang membentuk garis lurus, dengan fokus pada jumlah ukurannya, cara menghitung dan mengukurnya, serta pemeriksaan dan penggolongan sudut penyusunnya. Pembahasan menggunakan konsep titik, garis, sinar, dan sudut dari Buku 01, lalu menyiapkan penalaran geometris yang lebih formal untuk Buku 03; hubungan sudut lain yang tidak membentuk garis lurus berada di luar cakupan bab ini.</p>
 
 <details>
-<summary><h3>A. Definisi sudut berpelurus dan pasangan linear</h3></summary>
-<p><strong>Catatan:</strong> Membedakan konsep umum dua sudut berpelurus (suplemen) dan kasus khusus pasangan linear pada satu garis lurus.</p>
+<summary><h3>A. Jumlah seratus delapan puluh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan hubungan ukuran dua sudut berdekatan yang sisi luarnya membentuk garis lurus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan pasangan sudut berpelurus dan membedakan pasangan berpelurus berdekatan (linear) dengan yang terpisah posisi.</p>
+<p>Peserta dapat mengidentifikasi pasangan sudut berpelurus pada dua sinar yang membentuk garis lurus dan menjelaskan mengapa jumlah ukuran kedua sudut tersebut adalah $180^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi dua sudut berpelurus (supplementary angles): m&ang;A + m&ang;B = 180&deg;</li>
-<li>Konsep pasangan linear (linear pair): dua sudut berpelurus yang berbagi titik sudut dan satu kaki sekutu</li>
-<li>Pasangan sudut berpelurus yang tidak berdekatan namun tetap berjumlah 180&deg;</li>
+<li>Dua sudut berdekatan memiliki titik sudut dan satu sisi yang sama.</li>
+<li>Sisi luar pasangan berpelurus berada pada dua sinar berlawanan.</li>
+<li>Jumlah ukuran sudut berpelurus adalah $180^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua sudut dikatakan saling berpelurus (suplemen) apabila jumlah ukuran kedua sudut tersebut tepat sama dengan 180&deg;. Jika kaki luar keduanya membentuk satu garis lurus, keduanya disebut pasangan linear (Proposisi Euclid I-13).</p>
+<p>Sudut $\angle ABC$ memiliki titik sudut $B$ dan sisi $BA$ serta $BC$. Jika $A$, $B$, dan $C$ segaris, maka $BA$ dan $BC$ merupakan sinar berlawanan. Untuk titik $D$ pada salah satu sisi garis tersebut, $\angle ABD$ dan $\angle DBC$ berdekatan dan berpelurus, sehingga $m\angle ABD+m\angle DBC=180^\circ$. Simbol $m\angle ABC$ menyatakan ukuran sudut dalam derajat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Postulat pasangan berpelurus menyatakan bahwa dua sudut berdekatan yang sisi luarnya merupakan sinar berlawanan memiliki jumlah ukuran $180^\circ$.</p>
 <ol>
-<li>Periksa apakah dua sudut memenuhi m&ang;1 + m&ang;2 = 180&deg;.</li>
-<li>Untuk pasangan pada garis lurus, pastikan dua sinar terluar berada segaris berlawanan arah.</li>
-<li>Bedakan pasangan berpelurus dari sudut berjumlah 180&deg; yang terdiri atas tiga sudut (tiga sudut bukan pasangan berpelurus, melainkan tiga sudut berjumlah lurus).</li>
+<li>Periksa apakah kedua sudut memiliki titik sudut dan satu sisi yang sama.</li>
+<li>Periksa apakah sisi luar kedua sudut merupakan sinar berlawanan pada satu garis lurus.</li>
+<li>Jika kedua syarat terpenuhi, tuliskan persamaan jumlahnya sebagai $m\angle 1+m\angle 2=180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sudut 65&deg; dan sudut 115&deg; meskipun digambar terpisah pada dua tempat berbeda tetap merupakan pasangan berpelurus karena 65&deg; + 115&deg; = 180&deg;. Latihan: Tiga sudut berturut-turut berukuran 40&deg;, 60&deg;, dan 80&deg; terletak di atas satu garis lurus; apakah ketiganya disebut sudut berpelurus? Kunci: Bukan, istilah berpelurus berlaku tepat untuk pasangan dua sudut.</p>
+<p>Pada garis lurus $AOC$, sinar $OD$ membentuk pasangan sudut berpelurus $\angle AOD$ dan $\angle DOC$. Jika $m\angle AOD=68^\circ$, maka $m\angle DOC=180^\circ-68^\circ=112^\circ$. Jadi, $m\angle DOC=112^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut berpelurus memiliki ukuran $43^\circ$ dan $x^\circ$. Tentukan $x$. <strong>Kunci:</strong> $x=180^\circ-43^\circ=137^\circ$.</li>
+<li>Latihan 2: Ukuran dua sudut berpelurus berturut-turut adalah $(3x+10)^\circ$ dan $(2x-5)^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $5x+5=180$, sehingga $x=35$; ukurannya $115^\circ$ dan $65^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada definisi dua sudut berjumlah 180&deg;; pasangan berpenyiku (90&deg;) dibahas di Bab 7.</p>
+<p>Subbab ini membahas pasangan berdekatan yang benar-benar membentuk garis lurus pada geometri bidang Euclid. Sudut berjumlah $180^\circ$ yang tidak berdekatan tidak otomatis disebut pasangan berpelurus. Pembuktian formal aksioma dan teorema geometri dibahas dalam Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan konsep sudut lurus 180&deg; dari Bab 5 dan menjadi dasar pembuktian sudut bertolak belakang di Bab 8. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 13 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira dua sudut baru bisa disebut berpelurus apabila keduanya menempel bersebelahan pada satu garis.</p>
+<p>Prasyaratnya adalah pengertian titik, garis, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Hubungan $180^\circ$ digunakan pada subbab B untuk menghitung ukuran yang belum diketahui dan pada subbab berikutnya untuk mengukur serta memeriksa hasil. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.13.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap setiap dua sudut dengan jumlah $180^\circ$ pasti berpelurus. Periksa juga bahwa sudut-sudut itu berdekatan dan sisi luarnya merupakan sinar berlawanan.</p>
 </details>
 
 <details>
-<summary><h3>B. Menghitung pasangan sudut berpelurus yang belum diketahui</h3></summary>
-<p><strong>Catatan:</strong> Melatih perhitungan cepat besar sudut pelurus dari sudut yang diketahui, baik dalam bentuk bilangan bulat maupun desimal.</p>
+<summary><h3>B. Menghitung pasangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan persamaan jumlah $180^\circ$ untuk menemukan ukuran sudut yang belum diketahui.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung ukuran sudut pelurus secara akurat ketika ukuran sudut pasangannya diketahui.</p>
+<p>Peserta dapat menyusun dan menyelesaikan persamaan satu variabel untuk menentukan ukuran sudut yang belum diketahui dalam pasangan berpelurus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rumus pelurus suatu sudut &theta;: pelurus = 180&deg; &minus; &theta;</li>
-<li>Perhitungan pelurus yang melibatkan bilangan desimal atau menit busur</li>
-<li>Kasus dua sudut berpelurus yang sama besar (90&deg; dan 90&deg;)</li>
+<li>Mengubah informasi ukuran sudut menjadi persamaan berjumlah $180^\circ$.</li>
+<li>Menyelesaikan persamaan untuk ukuran sudut yang tidak diketahui.</li>
+<li>Menguji hasil dengan menjumlahkan kembali kedua ukuran sudut.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika &ang;A dan &ang;B saling berpelurus dan m&ang;A = &theta;, maka besar sudut pelurusnya adalah m&ang;B = 180&deg; &minus; &theta;.</p>
+<p>Jika $\angle 1$ dan $\angle 2$ berpelurus, maka $m\angle 1+m\angle 2=180^\circ$. Variabel seperti $x$ menyatakan bilangan, sedangkan ukuran sudut yang dinyatakan dalam derajat ditulis, misalnya, $(2x+15)^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika satu sudut berukuran $a^\circ$, sudut pelurusnya berukuran $(180-a)^\circ$. Untuk ukuran yang dinyatakan dengan bentuk aljabar, gunakan persamaan $m\angle 1+m\angle 2=180^\circ$.</p>
 <ol>
-<li>Catat nilai sudut &theta; yang telah diketahui.</li>
-<li>Lakukan pengurangan 180&deg; &minus; &theta; secara teliti (untuk menit busur, ubah 180&deg; menjadi 179&deg;60').</li>
-<li>Jumlahkan kembali hasil dengan &theta; untuk memastikan totalnya tepat 180&deg;.</li>
+<li>Tetapkan ekspresi ukuran untuk setiap sudut berdasarkan informasi soal.</li>
+<li>Jumlahkan kedua ekspresi dan samakan dengan $180$.</li>
+<li>Selesaikan persamaan, lalu substitusikan nilai variabel untuk memperoleh ukuran sudut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tentukan pelurus dari sudut 54,5&deg;. Jawab: 180&deg; &minus; 54,5&deg; = 125,5&deg;. Latihan: Hitunglah besar sudut pelurus dari 112&deg; 25'! Kunci: 179&deg;60' &minus; 112&deg;25' = 67&deg;35'.</p>
+<p>Misalkan dua sudut berpelurus berukuran $(2x+15)^\circ$ dan $(x+30)^\circ$. Persamaannya adalah $(2x+15)+(x+30)=180$, sehingga $3x+45=180$, $3x=135$, dan $x=45$. Ukuran sudutnya adalah $2(45)+15=105^\circ$ dan $45+30=75^\circ$. Pemeriksaan: $105^\circ+75^\circ=180^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut-sudut berpelurus berukuran $(4x-10)^\circ$ dan $(2x+10)^\circ$. Tentukan $x$ dan kedua ukuran sudut. <strong>Kunci:</strong> $6x=180$, sehingga $x=30$; ukurannya $110^\circ$ dan $70^\circ$.</li>
+<li>Latihan 2: Satu sudut berukuran $(x+20)^\circ$ dan sudut pelurusnya berukuran $(2x+10)^\circ$. Tentukan $x$ dan kedua ukuran sudut. <strong>Kunci:</strong> $3x+30=180$, sehingga $x=50$; ukurannya $70^\circ$ dan $110^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan aritmetika langsung satu langkah tanpa variabel aljabar x (persamaan aljabar dibahas di Subbab 6.D).</p>
+<p>Soal pada subbab ini menggunakan persamaan linear sederhana dan ukuran sudut dalam derajat. Persamaan nonlinear, sistem persamaan, serta hubungan sudut yang memerlukan garis sejajar dibahas di materi lain.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan definisi Subbab 6.A ke dalam keterampilan berhitung dasar. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Tertukar antara rumus pelurus (180&deg; &minus; &theta;) dan rumus penyiku (90&deg; &minus; &theta;).</p>
+<p>Subbab ini menggunakan postulat jumlah sudut berpelurus dari subbab A. Hasil hitung dapat dibandingkan dengan pengukuran busur derajat pada subbab C dan diperiksa dengan prosedur subbab D. Rujukan pendukung: OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3, untuk penggunaan persamaan dalam menyelesaikan masalah; hubungan sudut pada garis lurus dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.13.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menuliskan jumlah sudut sebagai $90^\circ$ atau hanya mengurangi satu bagian ekspresi. Samakan jumlah kedua ukuran dengan $180^\circ$, selesaikan persamaan dengan operasi yang sama pada kedua ruas, lalu substitusikan nilai variabel.</p>
 </details>
 
 <details>
-<summary><h3>C. Mengukur dan menguji pasangan berpelurus dengan busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Mempraktikkan pengukuran dua sudut berdekatan di atas garis lurus dan menguji apakah jumlahnya memenuhi 180&deg;.</p>
+<summary><h3>C. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan busur derajat untuk mengukur sudut pada gambar pasangan berpelurus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengukur pasangan sudut linear sekaligus memakai satu kali penempatan busur untuk membaca kedua sudut.</p>
+<p>Peserta dapat mengukur sudut pada gambar hingga ketelitian yang ditandai pada busur derajat dan menggunakan hasilnya untuk memperkirakan ukuran sudut pelurus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembacaan serentak skala luar dan skala dalam pada sinar pembagi pasangan linear</li>
-<li>Menguji apakah dua sudut yang terlihat membentuk garis lurus benar-benar segaris (Konvers Proposisi I-14)</li>
-<li>Menangani toleransi alat ukur sebesar &plusmn;1&deg; pada pengukuran fisik</li>
+<li>Mencocokkan pusat busur derajat dengan titik sudut.</li>
+<li>Menyelaraskan garis dasar busur dengan salah satu sisi sudut.</li>
+<li>Membaca skala yang dimulai dari $0^\circ$ pada sisi yang diselaraskan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada busur derajat, bila sinar pembagi OC memotong satu garis skala di angka &alpha; pada skala dalam, maka di garis yang persis sama pada skala luar akan tertulis (180&deg; &minus; &alpha;), yang langsung menunjukkan pelurusnya.</p>
+<p>Busur derajat adalah alat untuk mengukur sudut dalam derajat. Ukuran sudut ditulis $m\angle ABC$, dengan $B$ sebagai titik sudut. Pada gambar pasangan berpelurus, hasil ukur kedua sudut diperkirakan berjumlah $180^\circ$, dengan kemungkinan selisih kecil akibat ketebalan garis atau ketelitian alat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran dilakukan dengan membaca skala yang sesuai pada busur derajat. Setelah satu sudut terukur sebesar $a^\circ$, ukuran sudut pelurusnya berdasarkan hubungan ideal adalah $(180-a)^\circ$.</p>
 <ol>
-<li>Letakkan titik pusat busur di titik sudut persekutuan O dan sejajarkan garis 0&deg; dengan garis lurus dasar AB.</li>
-<li>Baca ukuran &ang;AOC dari satu sisi nol (misal skala dalam) dan &ang;BOC dari sisi nol berlawanan (skala luar).</li>
-<li>Verifikasi bahwa m&ang;AOC + m&ang;BOC = 180&deg;.</li>
-</ol>
+    <li>Identifikasi titik puncak persekutuan dua sinar yang membentuk garis lurus dan terapkan teknik penjajaran dasar busur derajat dari Bab 1B pada salah satu sinar lurus tersebut.</li>
+    <li>Baca ukuran sudut pertama dari garis batas bersama menuju sinar pertama, lalu catat selisihnya terhadap skala $180^\circ$ untuk sudut pelurus di sebelahnya.</li>
+    <li>Verifikasi hasil pengukuran fisik dengan menjumlahkan kedua bacaan ($m\angle 1 + m\angle 2$) dan memastikan totalnya berada dalam toleransi $\pm 1^\circ$ dari $180^\circ$.</li>
+  </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ketika mengukur garis AB yang dipotong sinar OC di O, garis OC menunjuk 62&deg; di skala dalam dan 118&deg; di skala luar. Karena 62&deg; + 118&deg; = 180&deg;, garis AB terkonfirmasi lurus. Latihan: Dua sudut berdekatan diukur masing-masing 74&deg; dan 103&deg;. Apakah kedua kaki luarnya membentuk satu garis lurus? Kunci: Tidak, karena 74&deg; + 103&deg; = 177&deg; (&ne; 180&deg;), garis luarnya membengkok sebesar 3&deg;.</p>
+<p>Pada gambar, sudut pertama terbaca $57^\circ$ pada busur derajat. Jika sudut kedua berpelurus dengannya, maka ukuran ideal sudut kedua adalah $180^\circ-57^\circ=123^\circ$. Jadi, hasil yang diharapkan ialah $123^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut pada gambar berpelurus terbaca $124^\circ$. Berapa ukuran sudut pasangannya berdasarkan hubungan ideal? <strong>Kunci:</strong> $180^\circ-124^\circ=56^\circ$.</li>
+<li>Latihan 2: Sudut pertama pada pasangan berpelurus terbaca $38^\circ$. Tentukan ukuran sudut kedua berdasarkan hubungan ideal. <strong>Kunci:</strong> $180^\circ-38^\circ=142^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pengukuran pasangan berpelurus yang berbagi titik sudut pada bidang gambar.</p>
+<p>Latihan pengukuran mengandaikan gambar dicetak dengan ukuran yang memadai dan busur derajat terbaca. Hasil ukur gambar dapat berbeda sedikit dari ukuran ideal akibat pembulatan atau ketidaktepatan alat; konstruksi geometris dan pengukuran dengan perangkat digital berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan fungsi ganda skala busur dari Bab 1 dan membuktikan secara empiris Proposisi Euclid I-14. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 14 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Membaca kedua sudut pada satu skala yang sama sehingga menghasilkan angka kembar atau jumlah yang bukan 180&deg;.</p>
+<p>Prasyaratnya adalah pengertian sudut dan pasangan berpelurus dari subbab A. Pengukuran memberi perkiraan yang dapat dibandingkan dengan hasil perhitungan pada subbab B, sedangkan subbab D membahas pemeriksaan hubungan dan kewajaran hasil. Rujukan pendukung: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2, untuk pengenalan sudut dan pengukuran; Heinold, <em>Notes for Geometry</em>, untuk materi sudut.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah membaca skala yang dimulai dari $0^\circ$ pada sisi berlawanan, atau menempatkan pusat busur tidak tepat di titik sudut. Tandai sisi awal, periksa letak angka nol, lalu baca skala pada sisi akhir sudut.</p>
 </details>
 
 <details>
-<summary><h3>D. Menyelesaikan persamaan aljabar linear pada pasangan berpelurus</h3></summary>
-<p><strong>Catatan:</strong> Memadukan aljabar linear satu variabel dan perbandingan rasio ke dalam permasalahan pasangan sudut berpelurus.</p>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membangun kebiasaan memeriksa hasil hitung dan ukur dengan syarat geometris serta jumlah $180^\circ$.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memodelkan hubungan aljabar atau perbandingan pada dua sudut berpelurus untuk menemukan nilai variabel dan besar masing-masing sudut.</p>
+<p>Peserta dapat memeriksa apakah dua sudut memenuhi hubungan berpelurus dengan menilai letak sisi dan menjumlahkan ukuran sudutnya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menyusun persamaan (ax + b) + (cx + d) = 180</li>
-<li>Menyelesaikan soal perbandingan rasio p : q pada pasangan berpelurus</li>
-<li>Substitusi balik nilai x untuk memperoleh ukuran sudut sebenarnya</li>
+<li>Memeriksa kedekatan sudut dan kesamaan titik sudut.</li>
+<li>Memeriksa apakah sisi luar membentuk satu garis lurus.</li>
+<li>Menggunakan jumlah ukuran $180^\circ$ sebagai pemeriksaan hasil.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika dua sudut berpelurus dinyatakan dalam bentuk aljabar &ang;1 = (ax + b)&deg; dan &ang;2 = (cx + d)&deg;, atau rasio p : q, maka hubungannya dimodelkan sebagai (a + c)x + (b + d) = 180 atau (p + q)k = 180.</p>
+<p>Dua sudut disebut berpelurus jika keduanya berdekatan dan sisi luar keduanya adalah sinar berlawanan. Untuk sudut tersebut berlaku $m\angle 1+m\angle 2=180^\circ$. Kesamaan jumlah ukuran saja tidak membuktikan bahwa dua sudut yang tidak berdekatan merupakan pasangan berpelurus.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pemeriksaan hasil menggabungkan syarat gambar dengan persamaan $m\angle 1+m\angle 2=180^\circ$. Jika ukuran dihitung dari data eksak, jumlahnya harus tepat $180^\circ$; jika berasal dari pengukuran gambar, selisih kecil dapat muncul karena keterbatasan alat.</p>
 <ol>
-<li>Tuliskan persamaan jumlah kedua ekspresi sudut sama dengan 180.</li>
-<li>Sederhanakan suku sejenis dan selesaikan untuk memperoleh nilai variabel x atau pengali rasio k.</li>
-<li>Masukkan kembali nilai x ke ekspresi masing-masing sudut, lalu uji bahwa jumlah akhirnya 180&deg;.</li>
+<li>Periksa pada gambar apakah kedua sudut berdekatan serta memiliki sisi luar berupa sinar berlawanan.</li>
+<li>Jumlahkan ukuran kedua sudut dan bandingkan hasilnya dengan $180^\circ$.</li>
+<li>Jika syarat gambar atau jumlah tidak sesuai, periksa kembali pembacaan, operasi hitung, dan informasi soal.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua sudut berpelurus besarnya (3x + 15)&deg; dan (2x + 25)&deg;. Maka (3x + 15) + (2x + 25) = 180 &rArr; 5x + 40 = 180 &rArr; 5x = 140 &rArr; x = 28. Besar sudutnya adalah 3(28) + 15 = 99&deg; dan 2(28) + 25 = 81&deg; (jumlah 180&deg;). Latihan: Perbandingan dua sudut berpelurus adalah 4 : 5. Tentukan besar kedua sudut tersebut! Kunci: (4 + 5)k = 180 &rArr; 9k = 180 &rArr; k = 20, sehingga sudutnya 80&deg; dan 100&deg;.</p>
+<p>Diketahui dua sudut berdekatan memiliki ukuran $72^\circ$ dan $108^\circ$, dan sisi luarnya terletak pada satu garis lurus. Jumlahnya adalah $72^\circ+108^\circ=180^\circ$. Karena syarat letak dan jumlah terpenuhi, keduanya merupakan pasangan berpelurus.</p>
+<ul>
+<li>Latihan 1: Dua sudut berdekatan memiliki ukuran $81^\circ$ dan $99^\circ$, serta sisi luarnya merupakan sinar berlawanan. Apakah keduanya berpelurus? <strong>Kunci:</strong> Ya, karena $81^\circ+99^\circ=180^\circ$ dan syarat letaknya terpenuhi.</li>
+<li>Latihan 2: Dua sudut tidak berdekatan masing-masing berukuran $125^\circ$ dan $55^\circ$. Apakah keduanya merupakan pasangan berpelurus? <strong>Kunci:</strong> Tidak; jumlahnya $180^\circ$, tetapi keduanya tidak berdekatan.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada persamaan linear satu variabel dan perbandingan dua bilangan bulat positif.</p>
+<p>Pemeriksaan dibatasi pada pasangan sudut yang digambarkan atau dinyatakan secara jelas. Subbab ini tidak mengembangkan pembuktian formal konvers atau teorema garis sejajar, yang dibahas dalam penalaran geometri lebih lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan perhitungan pelurus Subbab 6.B dengan aljabar dasar sebelum pola serupa diulang pada berpenyiku (Bab 7). Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Berhenti setelah menemukan nilai variabel x (misal x = 28) padahal pertanyaan meminta besar sudut (99&deg; dan 81&deg;).</p>
+<p>Subbab ini memadukan postulat pada subbab A, perhitungan pada subbab B, dan hasil pengukuran pada subbab C. Pemeriksaan kondisi geometris menjadi pengantar menuju penalaran berbasis definisi dan aksioma di Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.14.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menerima jumlah $180^\circ$ sebagai satu-satunya syarat. Periksa juga apakah sudut berdekatan dan sisi luarnya benar-benar membentuk garis lurus; untuk data pengukuran, bedakan pembulatan dari kesalahan konsep.</p>
 </details>
 
 <details>
-<summary><h3>E. Menyoroti jenis sudut dalam pasangan berpelurus</h3></summary>
-<p><strong>Catatan:</strong> Menganalisis kombinasi jenis sudut yang mungkin dan mustahil muncul pada pasangan berjumlah 180&deg;.</p>
+<summary><h3>E. Menyoroti jenis sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggolongkan sudut penyusun pasangan berpelurus berdasarkan besar ukurannya dan menghubungkan klasifikasi tersebut dengan jumlah $180^\circ$.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan kombinasi jenis sudut (lancip, siku-siku, tumpul) yang sah untuk pasangan berpelurus sebagai alat cek logika.</p>
+<p>Peserta dapat menggolongkan masing-masing sudut dalam pasangan berpelurus sebagai lancip, siku-siku, tumpul, atau lurus berdasarkan ukuran dalam derajat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kombinasi 1: satu sudut lancip + satu sudut tumpul (misal 40&deg; + 140&deg;)</li>
-<li>Kombinasi 2: dua sudut siku-siku (90&deg; + 90&deg;)</li>
-<li>Ketidakmungkinan dua sudut lancip sekaligus atau dua sudut tumpul sekaligus saling berpelurus</li>
+<li>Sudut lancip memiliki ukuran lebih dari $0^\circ$ dan kurang dari $90^\circ$.</li>
+<li>Sudut siku-siku berukuran $90^\circ$, sedangkan sudut tumpul lebih dari $90^\circ$ dan kurang dari $180^\circ$.</li>
+<li>Sudut lurus berukuran $180^\circ$; pasangan berpelurus yang terdiri atas dua sudut positif dapat berupa satu sudut lancip dan satu sudut tumpul, atau dua sudut siku-siku.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Karena jika &alpha; &lt; 90&deg; dan &beta; &lt; 90&deg; maka &alpha; + &beta; &lt; 180&deg;, serta jika &alpha; &gt; 90&deg; dan &beta; &gt; 90&deg; maka &alpha; + &beta; &gt; 180&deg;, pasangan berpelurus hanya mungkin berpasangan siku-siku dengan siku-siku, atau lancip dengan tumpul.</p>
+<p>Sudut lancip memenuhi $0^\circ&lt;m\angle&lt;90^\circ$; sudut siku-siku memenuhi $m\angle=90^\circ$; sudut tumpul memenuhi $90^\circ&lt;m\angle&lt;180^\circ$; dan sudut lurus memenuhi $m\angle=180^\circ$. Jika kedua sudut berpelurus memiliki ukuran positif, masing-masing kurang dari $180^\circ$ dan jumlahnya $180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk pasangan berpelurus dengan ukuran positif, gunakan $m\angle 2=180^\circ-m\angle 1$, lalu tentukan jenis setiap sudut dengan membandingkan ukurannya terhadap $90^\circ$ dan $180^\circ$.</p>
 <ol>
-<li>Identifikasi jenis sudut pertama yang diketahui (lancip, siku-siku, atau tumpul).</li>
-<li>Tentukan jenis sudut pelurusnya secara logis: pelurus lancip pasti tumpul, pelurus tumpul pasti lancip, dan pelurus siku-siku pasti siku-siku.</li>
-<li>Gunakan aturan ini untuk menolak jawaban yang tidak masuk akal.</li>
+<li>Tentukan atau hitung ukuran kedua sudut dengan hubungan jumlah $180^\circ$.</li>
+<li>Bandingkan setiap ukuran dengan batas $90^\circ$ dan $180^\circ$.</li>
+<li>Berikan klasifikasi untuk masing-masing sudut, bukan hanya untuk keseluruhan pasangan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika seorang siswa menyatakan bahwa dua sudut tumpul 105&deg; dan 95&deg; saling berpelurus, klaim itu langsung tertolak karena dua sudut tumpul selalu berjumlah lebih dari 180&deg; (105&deg; + 95&deg; = 200&deg;). Latihan: Apakah pelurus dari sudut lancip mungkin berupa sudut siku-siku? Jelaskan! Kunci: Tidak mungkin, karena jika salah satu sudut kurang dari 90&deg; dan lainnya 90&deg;, jumlahnya kurang dari 180&deg;.</p>
+<p>Satu sudut berpelurus berukuran $64^\circ$. Sudut pasangannya berukuran $180^\circ-64^\circ=116^\circ$. Karena $64^\circ&lt;90^\circ$, sudut pertama lancip; karena $90^\circ&lt;116^\circ&lt;180^\circ$, sudut kedua tumpul.</p>
+<ul>
+<li>Latihan 1: Sudut pertama dalam pasangan berpelurus berukuran $90^\circ$. Tentukan ukuran dan jenis sudut kedua. <strong>Kunci:</strong> Sudut kedua berukuran $180^\circ-90^\circ=90^\circ$ dan merupakan sudut siku-siku.</li>
+<li>Latihan 2: Sudut pertama berukuran $37^\circ$ dan berpelurus dengan sudut kedua. Tentukan ukuran dan jenis kedua sudut. <strong>Kunci:</strong> Sudut kedua berukuran $180^\circ-37^\circ=143^\circ$; sudut pertama lancip dan sudut kedua tumpul.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Analisis logika jenis sudut untuk pasangan sudut positif (0&deg; &lt; &theta; &lt; 180&deg;).</p>
+<p>Subbab ini menggolongkan sudut berdasarkan ukuran dan membatasi pasangan pada sudut-sudut berukuran positif yang membentuk garis lurus. Sudut nol, sudut refleks, serta klasifikasi berdasarkan hubungan selain ukuran tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 6 dengan verifikasi logika klasifikasi sebelum membandingkannya dengan pasangan berpenyiku di Bab 7. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira dua sudut lancip yang besar (misalnya 80&deg; dan 85&deg;) dapat saling berpelurus.</p>
+<p>Subbab ini menggunakan jumlah $180^\circ$ dari subbab A serta keterampilan menghitung dan memeriksa dari subbab B dan D. Klasifikasi sudut juga membantu menilai kewajaran hasil pengukuran pada subbab C. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12; rujukan pendukung: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menyebut sudut $90^\circ$ sebagai sudut lancip atau mengira sudut tumpul dapat berukuran $180^\circ$. Gunakan batas yang tepat: sudut siku-siku sama dengan $90^\circ$, sudut tumpul berada di antara $90^\circ$ dan $180^\circ$, sedangkan sudut lurus tepat $180^\circ$.</p>
 </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Pasangan berpenyiku</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pasangan sudut berpenyiku yang berjumlah tepat 90 derajat, penghitungan penyiku, pembuktian geometris pada sudut siku-siku yang terbagi, pemodelan aljabar, serta pembedaan pasangan berdekatan dan terpisah.</p>
+<summary><h2>Bab 7: Pasangan Berpenyiku</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pasangan sudut yang jumlah ukurannya $90^\circ$, cara mengenali, menghitung, mengukur, dan memeriksa pasangan tersebut, serta penerapannya pada situasi sehari-hari. Cakupan dibatasi pada sudut dalam derajat dan hubungan penyiku; pembahasan hubungan sudut lain dan pembuktian aksiomatis dirujuk ke bab atau buku yang sesuai. Benang merahnya adalah menggunakan jumlah $90^\circ$ sebagai dasar untuk menentukan dan menilai ukuran sudut.</p>
 
 <details>
-<summary><h3>A. Definisi sudut berpenyiku dengan jumlah sembilan puluh derajat</h3></summary>
-<p><strong>Catatan:</strong> Menetapkan syarat pasangan berpenyiku (komplemen) dan mengenali bahwa kedua sudutnya selalu harus lancip.</p>
+<summary><h3>A. Jumlah sembilan puluh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan definisi sudut berpenyiku melalui jumlah ukuran kedua sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan pasangan sudut berpenyiku dan memastikan keduanya berada pada rentang lancip positif.</p>
+<p>Siswa dapat menentukan apakah dua sudut merupakan pasangan berpenyiku dengan menjumlahkan ukuran sudut dalam derajat dan membandingkannya dengan $90^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi dua sudut berpenyiku (complementary angles): m&ang;P + m&ang;Q = 90&deg;</li>
-<li>Konsekuensi logis: kedua sudut dalam pasangan berpenyiku pasti merupakan sudut lancip (&lt; 90&deg;)</li>
-<li>Pembentukan pasangan berpenyiku dari pembagian sudut siku-siku oleh satu sinar</li>
+<li>Jumlah ukuran sudut pada pasangan berpenyiku adalah $90^\circ$.</li>
+<li>Dua sudut berpenyiku tidak harus berdekatan atau memiliki titik sudut yang sama.</li>
+<li>Sudut siku-siku dapat dibagi menjadi dua sudut yang saling berpenyiku.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua sudut dikatakan saling berpenyiku (komplemen) apabila jumlah ukurannya tepat 90&deg;. Karena setiap sudut positif memenuhi m&ang;P &gt; 0&deg; dan m&ang;Q &gt; 0&deg;, maka keduanya memenuhi 0&deg; &lt; m&ang;P &lt; 90&deg; dan 0&deg; &lt; m&ang;Q &lt; 90&deg;.</p>
+<p>Dua sudut disebut berpenyiku jika jumlah ukurannya $90^\circ$. Jika sudut-sudut itu adalah $\angle A$ dan $\angle B$, hubungan tersebut ditulis $m\angle A + m\angle B = 90^\circ$. Simbol $m\angle A$ menyatakan ukuran sudut $A$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Kaidah penyiku menyatakan bahwa untuk sudut berukuran $x^\circ$ dan $y^\circ$, berlaku $x+y=90$.</p>
 <ol>
-<li>Periksa apakah dua sudut positif memiliki jumlah tepat 90&deg;.</li>
-<li>Pastikan masing-masing sudut berukuran lebih kecil daripada 90&deg;.</li>
-<li>Bedakan pasangan berpenyiku (90&deg;) dari pasangan berpelurus (180&deg;).</li>
+<li>Identifikasi ukuran kedua sudut dalam derajat.</li>
+<li>Jumlahkan kedua ukuran tersebut.</li>
+<li>Nyatakan keduanya berpenyiku jika dan hanya jika jumlahnya $90^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sudut 32&deg; dan sudut 58&deg; merupakan pasangan berpenyiku karena 32&deg; + 58&deg; = 90&deg;. Latihan: Dapatkah sudut tumpul memiliki sudut penyiku positif? Kunci: Tidak dapat, karena sudut tumpul sudah lebih besar daripada 90&deg;.</p>
+<p>Apakah sudut berukuran $35^\circ$ dan $55^\circ$ berpenyiku? Jumlahnya $35^\circ+55^\circ=90^\circ$. Jadi, kedua sudut tersebut berpenyiku.</p>
+<ul>
+<li>Latihan 1: Apakah sudut $28^\circ$ dan $62^\circ$ berpenyiku? <strong>Kunci:</strong> Ya, sebab $28^\circ+62^\circ=90^\circ$.</li>
+<li>Latihan 2: Apakah sudut $41^\circ$ dan $48^\circ$ berpenyiku? <strong>Kunci:</strong> Tidak, sebab $41^\circ+48^\circ=89^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada dua sudut positif; tiga sudut yang berjumlah 90&deg; tidak disebut pasangan berpenyiku.</p>
+<p>Subbab ini hanya menetapkan hubungan berdasarkan jumlah ukuran sudut. Pengukuran dengan alat dan penentuan sudut yang belum diketahui dibahas pada subbab berikutnya; satuan yang digunakan adalah derajat.</p>
 <h4>Keterkaitan</h4>
-<p>Berpijak pada konsep sudut siku-siku Bab 2 dan dikontraskan dengan pasangan berpelurus Bab 6. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira jumlah sudut berpenyiku adalah 180&deg; akibat tertukar istilah penyiku dan pelurus.</p>
+<p>Prasyaratnya adalah pengenalan sudut, titik sudut, dan ukuran sudut dari Buku 01, “Titik, Garis, dan Bidang”. Subbab ini menjadi landasan bagi perhitungan pada Subbab B. Definisi sudut dan sudut siku-siku dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–11.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menganggap sudut berpenyiku harus berdekatan. Syaratnya adalah jumlah ukuran $90^\circ$; kedekatan bukan syarat definisi. Periksa jumlah ukurannya, bukan posisi gambar saja.</p>
 </details>
 
 <details>
-<summary><h3>B. Menghitung pasangan sudut berpenyiku</h3></summary>
-<p><strong>Catatan:</strong> Melatih perhitungan langsung ukuran penyiku melalui pengurangan dari 90&deg;, termasuk kasus dua sudut penyiku sama besar.</p>
+<summary><h3>B. Menghitung pasangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan persamaan jumlah $90^\circ$ untuk mencari ukuran sudut yang belum diketahui.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan besar sudut penyiku secara cepat untuk sudut lancip dalam bentuk bulat, desimal, maupun menit busur.</p>
+<p>Siswa dapat menyusun dan menyelesaikan persamaan untuk menentukan ukuran sudut yang menjadi penyiku sudut tertentu, termasuk ketika ukuran sudut dinyatakan dengan variabel.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rumus penyiku sudut &theta;: penyiku = 90&deg; &minus; &theta;</li>
-<li>Pasangan berpenyiku yang kongruen: 45&deg; dan 45&deg;</li>
-<li>Pengurangan pada satuan derajat dan menit busur (89&deg;60' &minus; &theta;)</li>
+<li>Ukuran penyiku sudut $x^\circ$ adalah $(90-x)^\circ$.</li>
+<li>Persamaan pasangan berpenyiku berbentuk $x+y=90$.</li>
+<li>Ukuran sudut yang dicari harus berada di antara $0^\circ$ dan $90^\circ$ jika kedua sudutnya positif.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Apabila &ang;X dan &ang;Y saling berpenyiku dengan m&ang;X = &theta; (0&deg; &lt; &theta; &lt; 90&deg;), maka ukuran sudut penyikunya dirumuskan sebagai m&ang;Y = 90&deg; &minus; &theta;.</p>
+<p>Jika $m\angle A=x^\circ$ dan $\angle A$ berpenyiku dengan $\angle B$, maka $m\angle B=(90-x)^\circ$. Untuk dua sudut yang belum diketahui, persamaannya dapat ditulis $x+y=90$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan hubungan $x+y=90$ dan susun ulang menjadi $y=90-x$. Jika sudut dinyatakan dengan bentuk aljabar, selesaikan persamaan jumlahnya.</p>
 <ol>
-<li>Pastikan sudut awal &theta; bernilai kurang dari 90&deg;.</li>
-<li>Hitung 90&deg; &minus; &theta; (pinjam 1&deg; = 60' menjadi 89&deg;60' jika ada satuan menit).</li>
-<li>Verifikasi dengan menjumlahkan kembali kedua nilai hingga tepat 90&deg;.</li>
+<li>Tetapkan variabel untuk ukuran sudut yang belum diketahui.</li>
+<li>Masukkan ukuran sudut yang diketahui ke persamaan jumlah $90^\circ$.</li>
+<li>Selesaikan persamaan dan periksa bahwa jumlah kedua ukuran kembali menjadi $90^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Penyiku dari sudut 27&deg;40' adalah 89&deg;60' &minus; 27&deg;40' = 62&deg;20'. Latihan: Berapakah ukuran sudut yang besarnya tepat sama dengan sudut penyikunya sendiri? Kunci: 90&deg; / 2 = 45&deg;.</p>
+<p>Sudut $A$ berukuran $34^\circ$ dan berpenyiku dengan sudut $B$. Maka $m\angle B=90^\circ-34^\circ=56^\circ$. Pemeriksaan: $34^\circ+56^\circ=90^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut $P$ berukuran $17^\circ$. Tentukan ukuran penyikunya. <strong>Kunci:</strong> $90^\circ-17^\circ=73^\circ$.</li>
+<li>Latihan 2: Dua sudut berpenyiku berukuran $x^\circ$ dan $(2x)^\circ$. Tentukan kedua ukuran sudut. <strong>Kunci:</strong> $x+2x=90$, sehingga $x=30$; ukurannya $30^\circ$ dan $60^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan numerik satu langkah sebelum masuk ke persamaan aljabar pada Subbab 7.D.</p>
+<p>Perhitungan dibatasi pada persamaan linear sederhana yang berasal dari hubungan penyiku. Persamaan yang menghasilkan ukuran sudut negatif atau lebih dari $90^\circ$ tidak memenuhi asumsi bahwa kedua sudut positif dan berpenyiku.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan definisi Subbab 7.A dan memperdalam hitungan komplemen dari Bab 3. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Melakukan pengurangan 90&deg; &minus; 27&deg;40' menjadi 63&deg;60' karena lupa meminjam 1&deg; dari 90&deg; menjadi 89&deg;.</p>
+<p>Subbab ini menerapkan definisi pada Subbab A dan menjadi bekal untuk pengukuran langsung pada Subbab C. Hubungan penyiku dan latihan mencari ukuran sudut juga dibahas dalam OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang kerap muncul adalah menjumlahkan sudut yang diketahui dengan $90^\circ$. Untuk mencari penyiku, kurangkan ukuran yang diketahui dari $90^\circ$, lalu substitusikan hasilnya ke persamaan untuk memastikan jumlahnya tepat.</p>
 </details>
 
 <details>
-<summary><h3>C. Menguji dan membuktikan keterkaitan sudut berpenyiku dengan busur</h3></summary>
-<p><strong>Catatan:</strong> Menggunakan busur derajat dan sifat garis tegak lurus untuk menguji dua sudut yang membagi sudut siku-siku.</p>
+<summary><h3>C. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan busur derajat untuk mengukur sudut dan menguji apakah dua sudut berpenyiku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengukur dua sudut berpenyiku berdekatan dan menjelaskan kesamaan dua sudut yang menyikui sudut yang sama.</p>
+<p>Siswa dapat mengukur dua sudut pada gambar dengan busur derajat, mencatat hasil dalam derajat, lalu menilai apakah jumlah ukurannya mendekati atau sama dengan $90^\circ$ sesuai ketelitian alat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembacaan dua bagian sudut pada satu pojok siku-siku dengan busur derajat</li>
-<li>Teorema Komplemen Kongruen: dua sudut yang berpenyiku dengan sudut yang sama pasti sama besar</li>
-<li>Pengecekan garis tepi luar untuk memastikan ketegaklurusan 90&deg;</li>
+<li>Sejajarkan pusat busur derajat dengan titik sudut.</li>
+<li>Sejajarkan garis dasar busur dengan salah satu kaki sudut.</li>
+<li>Gunakan skala yang dimulai dari $0^\circ$ pada kaki yang menjadi garis dasar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika m&ang;1 + m&ang;2 = 90&deg; dan m&ang;3 + m&ang;2 = 90&deg;, maka m&ang;1 = m&ang;3 (keduanya memiliki komplemen yang sama).</p>
+<p>Busur derajat adalah alat untuk mengukur sudut dalam derajat. Ukuran sudut ditulis, misalnya, $m\angle ABC=42^\circ$, dengan $B$ sebagai titik sudut. Dua hasil pengukuran membentuk pasangan berpenyiku apabila jumlahnya $90^\circ$, dengan memperhatikan ketelitian alat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Setelah memperoleh ukuran $a^\circ$ dan $b^\circ$, uji hubungan dengan menghitung $a+b$ dan membandingkannya dengan $90$.</p>
 <ol>
-<li>Letakkan pusat busur di titik sudut siku-siku dan garis 0&deg; pada salah satu kaki terluar.</li>
-<li>Baca sudut pertama pada sinar pembagi (&alpha;), lalu pastikan kaki terluar kedua berada tepat di tanda 90&deg;.</li>
-<li>Hitung bagian kedua sebagai 90&deg; &minus; &alpha; dan cocokkan dengan selisih skala busur.</li>
-</ol>
+    <li>Pastikan kedua kaki terluar membentuk sudut siku-siku ($90^\circ$) menggunakan penggaris siku atau bacaan $90^\circ$ pada busur, merujuk teknik dasar Bab 1B.</li>
+    <li>Ukur sudut bagian pertama dari kaki horizontal menuju sinar pembagi di dalam daerah siku-siku, lalu ukur sudut bagian kedua dari sinar pembagi ke kaki vertikal.</li>
+    <li>Jumlahkan kedua hasil bacaan untuk memverifikasi syarat berpenyiku $m\angle 1 + m\angle 2 = 90^\circ$ dalam batas ketelitian alat.</li>
+  </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sudut siku-siku &ang;PQR dibagi sinar QS; pembacaan menunjukkan &ang;PQS = 38&deg; dan kaki QR berada di 90&deg;, sehingga &ang;SQR = 90&deg; &minus; 38&deg; = 52&deg;. Latihan: Jika &ang;A berpenyiku dengan &ang;B (m&ang;B = 35&deg;) dan &ang;C juga berpenyiku dengan &ang;B, berapakah m&ang;A dan m&ang;C? Kunci: Keduanya sama besar yaitu 90&deg; &minus; 35&deg; = 55&deg;.</p>
+<p>Hasil pengukuran dua sudut adalah $38^\circ$ dan $52^\circ$. Jumlahnya $38^\circ+52^\circ=90^\circ$, sehingga berdasarkan hasil ukur, keduanya berpenyiku.</p>
+<ul>
+<li>Latihan 1: Dua sudut terukur masing-masing $27^\circ$ dan $63^\circ$. Apakah hasil ukur menunjukkan pasangan berpenyiku? <strong>Kunci:</strong> Ya, $27^\circ+63^\circ=90^\circ$.</li>
+<li>Latihan 2: Dua sudut terukur masing-masing $46^\circ$ dan $43^\circ$. Apakah hasil ukur menunjukkan pasangan berpenyiku? <strong>Kunci:</strong> Tidak tepat, sebab jumlahnya $46^\circ+43^\circ=89^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pengukuran empiris di kertas dan bukti aljabar sederhana dua langkah.</p>
+<p>Pengukuran dalam subbab ini menggunakan busur derajat dan gambar datar. Hasil pengukuran dapat memiliki selisih kecil akibat ketelitian alat atau penempatan; nilai gambar bukan pengganti informasi eksak yang diberikan dalam soal.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan sifat tegak lurus Bab 2 dengan penalaran deduktif awal yang akan diperdalam pada Buku 03. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.6.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sudut luar pasangan adalah 180&deg; padahal tanda kotak siku-siku menunjukkan 90&deg;.</p>
+<p>Subbab ini menggunakan definisi pada Subbab A dan perhitungan pada Subbab B. Keterampilan membaca ukuran sudut dengan alat ukur mendukung pemeriksaan pada Subbab D. Untuk pengantar pengukuran dan sudut, lihat OpenStax <em>Contemporary Mathematics</em>, Subbab 10.2.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah membaca skala dari arah yang salah atau meletakkan pusat busur tidak tepat pada titik sudut. Pastikan garis dasar berimpit dengan salah satu kaki sudut dan baca skala yang bermula dari $0^\circ$ pada kaki tersebut.</p>
 </details>
 
 <details>
-<summary><h3>D. Menyelesaikan soal perbandingan dan aljabar pada sudut berpenyiku</h3></summary>
-<p><strong>Catatan:</strong> Memecahkan persoalan dua sudut berpenyiku yang dinyatakan dalam bentuk variabel linear atau rasio perbandingan.</p>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menekankan pemeriksaan aritmetika dan kesesuaian hasil terhadap definisi pasangan berpenyiku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyelesaikan persamaan linear dan rasio pada pasangan sudut berpenyiku serta mengaitkannya dengan pelurus.</p>
+<p>Siswa dapat memeriksa jawaban tentang pasangan berpenyiku dengan substitusi, penjumlahan ulang, dan penilaian kewajaran ukuran sudut.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Persamaan linear (ax + b) + (cx + d) = 90</li>
-<li>Soal gabungan penyiku dan pelurus dari satu sudut yang sama</li>
-<li>Pembagian sudut siku-siku berdasarkan rasio m : n</li>
+<li>Substitusi jawaban ke persamaan jumlah $90^\circ$.</li>
+<li>Periksa satuan dan operasi hitung.</li>
+<li>Nilai kedua sudut harus positif dan jumlahnya sesuai syarat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk sudut &theta;, hubungan antara pelurus (S) dan penyiku (C) selalu memenuhi selisih konstan S &minus; C = (180&deg; &minus; &theta;) &minus; (90&deg; &minus; &theta;) = 90&deg;.</p>
+<p>Untuk sudut berukuran $x^\circ$ dan $y^\circ$, pemeriksaan utama adalah memastikan $x+y=90$. Jika hasil ukur digunakan, periksa pula apakah selisih dari $90^\circ$ dapat dijelaskan oleh ketelitian pengukuran.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Persamaan pemeriksaan adalah $m\angle A+m\angle B=90^\circ$. Untuk jawaban $y=90-x$, substitusi memberikan $x+(90-x)=90$.</p>
 <ol>
-<li>Susun persamaan jumlah kedua ekspresi sudut sama dengan 90.</li>
-<li>Selesaikan untuk x atau faktor rasio k, lalu substitusi kembali ke ukuran tiap sudut.</li>
-<li>Untuk soal selisih pelurus dan penyiku, gunakan hubungan S = C + 90&deg;.</li>
+<li>Tulis kembali ukuran kedua sudut beserta satuannya.</li>
+<li>Jumlahkan ukuran tersebut atau substitusikan nilai ke persamaan yang digunakan.</li>
+<li>Pastikan hasilnya $90^\circ$ dan tidak bertentangan dengan syarat ukuran sudut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua sudut berpenyiku berukuran (4x &minus; 6)&deg; dan (2x + 12)&deg;. Maka 6x + 6 = 90 &rArr; 6x = 84 &rArr; x = 14. Kedua sudut itu adalah 4(14) &minus; 6 = 50&deg; dan 2(14) + 12 = 40&deg;. Latihan: Besar suatu sudut sama dengan dua kali penyikunya. Tentukan besar sudut tersebut! Kunci: &theta; = 2(90&deg; &minus; &theta;) &rArr; 3&theta; = 180&deg; &rArr; &theta; = 60&deg;.</p>
+<p>Seorang siswa menyatakan bahwa penyiku dari $64^\circ$ adalah $36^\circ$. Periksa: $64^\circ+36^\circ=100^\circ$, bukan $90^\circ$. Jadi jawaban itu salah. Penyiku yang benar adalah $90^\circ-64^\circ=26^\circ$, dan $64^\circ+26^\circ=90^\circ$.</p>
+<ul>
+<li>Latihan 1: Periksa apakah $72^\circ$ dan $18^\circ$ berpenyiku. <strong>Kunci:</strong> Ya, karena $72^\circ+18^\circ=90^\circ$.</li>
+<li>Latihan 2: Seorang siswa menghitung penyiku $39^\circ$ sebagai $61^\circ$. Periksa dan berikan jawaban benar. <strong>Kunci:</strong> Salah, sebab $39^\circ+61^\circ=100^\circ$; penyiku yang benar adalah $51^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada persamaan linear satu variabel dengan solusi sudut lancip positif.</p>
+<p>Subbab ini memeriksa jawaban pada soal hubungan penyiku, bukan membahas pembuktian formal seluruh teorema geometri. Pembulatan pengukuran hanya diterima jika ketelitian alat atau instruksi soal mendukungnya.</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan keterampilan aljabar Subbab 6.D dengan sifat komplemen Bab 7. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyamakan total ekspresi aljabar ke 180 alih-alih 90 saat soal menyebut kata berpenyiku.</p>
+<p>Subbab ini merangkum metode pada Subbab A–C dan menyiapkan siswa untuk membedakan jenis sudut pada Subbab E. Cara memeriksa hasil melalui substitusi sejalan dengan penalaran geometris yang akan dikembangkan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menerima hasil karena tampak masuk akal tanpa menjumlahkannya kembali. Lakukan pemeriksaan substitusi secara eksplisit dan pastikan satuan kedua ukuran sama.</p>
 </details>
 
 <details>
-<summary><h3>E. Membedakan sudut berpenyiku berdekatan dan tidak berdekatan</h3></summary>
-<p><strong>Catatan:</strong> Meluruskan pemahaman bahwa syarat berpenyiku adalah jumlahnya 90&deg;, terlepas dari apakah kedua sudut menempel atau terpisah.</p>
+<summary><h3>E. Menyoroti jenis sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan pasangan berpenyiku dengan klasifikasi sudut lancip, siku-siku, dan tumpul.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali pasangan sudut berpenyiku pada posisi berpisah, seperti kedua sudut lancip di dalam sebuah segitiga siku-siku.</p>
+<p>Siswa dapat mengklasifikasikan sudut berdasarkan ukurannya dan menjelaskan jenis sudut yang dapat membentuk pasangan berpenyiku.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pasangan berpenyiku berdekatan (adjacent complementary): berbagi satu kaki dan titik sudut</li>
-<li>Pasangan berpenyiku tidak berdekatan (non-adjacent): terpisah ruang, misalnya dua sudut lancip pada segitiga siku-siku</li>
-<li>Pengujian numerik untuk mengidentifikasi pasangan berpenyiku di antara beberapa sudut terpisah</li>
+<li>Sudut lancip berukuran lebih dari $0^\circ$ dan kurang dari $90^\circ$.</li>
+<li>Sudut siku-siku berukuran $90^\circ$.</li>
+<li>Dua sudut positif yang berpenyiku masing-masing lancip, kecuali jika salah satunya bernilai $0^\circ$ dalam konvensi ukuran sudut tak negatif.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Status saling berpenyiku merupakan sifat ukuran (m&ang;A + m&ang;B = 90&deg;), bukan syarat letak bersebelahan. Pada segitiga siku-siku ABC dengan &ang;C = 90&deg;, sudut &ang;A dan &ang;B selalu saling berpenyiku tidak berdekatan.</p>
+<p>Sudut lancip memenuhi $0^\circ&lt;m\angle A&lt;90^\circ$, sudut siku-siku memenuhi $m\angle A=90^\circ$, dan sudut tumpul memenuhi $90^\circ&lt;m\angle A&lt;180^\circ$. Untuk dua sudut positif berpenyiku, $m\angle A+m\angle B=90^\circ$, sehingga masing-masing berukuran kurang dari $90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan batas ukuran sudut untuk mengklasifikasikan masing-masing sudut, kemudian gunakan persamaan $a+b=90$ untuk menguji penyiku.</p>
 <ol>
-<li>Ukur atau catat besar semua sudut yang tersedia pada gambar meskipun letaknya terpisah.</li>
-<li>Cari dua sudut yang jumlah ukurannya tepat 90&deg;.</li>
-<li>Nyatakan pasangan tersebut berpenyiku tanpa mensyaratkan keduanya harus menempel.</li>
+<li>Catat ukuran setiap sudut dalam derajat.</li>
+<li>Bandingkan tiap ukuran dengan $90^\circ$ untuk menentukan jenis sudutnya.</li>
+<li>Jumlahkan ukuran kedua sudut dan tentukan apakah keduanya berpenyiku.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada segitiga siku-siku PQR dengan &ang;Q = 90&deg;, diketahui &ang;P = 37&deg; dan &ang;R = 53&deg;. Walaupun berjauhan, &ang;P dan &ang;R berpenyiku karena 37&deg; + 53&deg; = 90&deg;. Latihan: Diberikan empat sudut terpisah berukuran 24&deg;, 56&deg;, 66&deg;, dan 34&deg;. Pasangkan sudut yang saling berpenyiku! Kunci: (24&deg; dengan 66&deg;) dan (56&deg; dengan 34&deg;).</p>
+<p>Sudut berukuran $24^\circ$ dan $66^\circ$ masing-masing merupakan sudut lancip karena keduanya kurang dari $90^\circ$. Jumlahnya $24^\circ+66^\circ=90^\circ$, jadi keduanya berpenyiku.</p>
+<ul>
+<li>Latihan 1: Klasifikasikan sudut $89^\circ$ dan tentukan apakah sudut itu dapat menjadi salah satu sudut dalam pasangan berpenyiku dengan sudut positif. <strong>Kunci:</strong> $89^\circ$ adalah sudut lancip; dapat, dengan penyiku $1^\circ$.</li>
+<li>Latihan 2: Apakah sudut $95^\circ$ dapat menjadi salah satu sudut dalam pasangan berpenyiku yang kedua sudutnya positif? <strong>Kunci:</strong> Tidak; $95^\circ$ adalah sudut tumpul dan sudah lebih besar dari $90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada identifikasi posisi berdekatan vs terpisah; pembahasan umum jumlah sudut segitiga ada di Bab 10.</p>
+<p>Klasifikasi dalam subbab ini dibatasi pada sudut lancip, siku-siku, dan tumpul dalam rentang $0^\circ$ sampai $180^\circ$. Sudut nol dan sudut refleks tidak menjadi fokus, kecuali disebutkan untuk memperjelas syarat ukuran positif.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 7 dan menjadi pengantar penting sebelum membahas sudut bertolak belakang yang berhadapan di Bab 8. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menolak menyebut dua sudut lancip dalam segitiga siku-siku sebagai berpenyiku hanya karena titik sudutnya berbeda.</p>
+<p>Subbab ini menggunakan definisi penyiku dari Subbab A dan hasil pemeriksaan dari Subbab D. Klasifikasi sudut menjadi bekal untuk menerapkan hubungan $90^\circ$ pada situasi nyata di Subbab F. Istilah dan hubungan sudut dapat ditelusuri dalam Euclid, <em>Elements</em>, Buku I, Definisi 10–11.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering muncul adalah mengira setiap sudut lancip pasti memiliki pasangan penyiku yang disebutkan dalam gambar. Sudut lancip memiliki ukuran penyiku, tetapi pasangan tertentu hanya dapat dipastikan jika hubungan atau ukuran kedua sudut diketahui.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan Jumlah sembilan puluh pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan hubungan penyiku pada arah, kemiringan, dan pembagian sudut dalam konteks sederhana.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Siswa dapat menerjemahkan situasi sehari-hari yang melibatkan sudut siku-siku menjadi persamaan jumlah $90^\circ$ dan menentukan ukuran sudut yang belum diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gambar sudut siku-siku dapat mewakili sudut pada pojok, lantai, atau dinding.</li>
+<li>Pembagian sudut siku-siku menghasilkan dua bagian yang jumlah ukurannya $90^\circ$.</li>
+<li>Model matematika harus sesuai dengan informasi dan satuan pada konteks.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika sebuah sudut siku-siku dibagi menjadi dua sudut berukuran $x^\circ$ dan $y^\circ$, maka $x+y=90$. Sudut-sudut pembagi itu berpenyiku karena jumlah ukurannya sama dengan ukuran sudut siku-siku.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Modelkan sudut siku-siku dengan persamaan $x+y=90$, lalu gunakan informasi konteks untuk menentukan nilai yang belum diketahui.</p>
+<ol>
+<li>Tentukan sudut siku-siku yang menjadi acuan dalam situasi.</li>
+<li>Nyatakan bagian sudut yang diketahui dan yang belum diketahui dengan ukuran atau variabel.</li>
+<li>Gunakan jumlah $90^\circ$, selesaikan, lalu periksa hasil terhadap konteks.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah penyangga membentuk sudut siku-siku yang terbagi menjadi dua bagian. Salah satu bagian berukuran $37^\circ$. Bagian lainnya adalah $90^\circ-37^\circ=53^\circ$. Pemeriksaan: $37^\circ+53^\circ=90^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut pada pojok siku-siku terbagi menjadi bagian $42^\circ$ dan bagian yang belum diketahui. Tentukan ukuran bagian kedua. <strong>Kunci:</strong> $90^\circ-42^\circ=48^\circ$.</li>
+<li>Latihan 2: Sebuah garis penanda membagi sudut siku-siku menjadi dua sudut, masing-masing $x^\circ$ dan $(x+10)^\circ$. Tentukan ukurannya. <strong>Kunci:</strong> $x+(x+10)=90$, sehingga $x=40$; ukurannya $40^\circ$ dan $50^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Situasi sehari-hari pada subbab ini dimodelkan sebagai sudut datar dan menggunakan nilai yang dinyatakan dalam derajat. Pembahasan arah mata angin secara rinci, pengukuran lapangan, dan sudut dalam ruang diserahkan ke materi lain.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggabungkan perhitungan pada Subbab B, pengukuran pada Subbab C, dan klasifikasi pada Subbab E. Untuk pemakaian hubungan sudut dalam konteks pengukuran, bandingkan dengan OpenStax <em>Contemporary Mathematics</em>, Subbab 10.2 dan 10.4.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah memakai jumlah $180^\circ$ hanya karena dua sudut digambar bersebelahan. Tentukan dahulu apakah sudut acuan merupakan sudut siku-siku; gunakan jumlah $90^\circ$ hanya jika informasi atau gambar menyatakan demikian.</p>
+</details>
+
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang Jumlah sembilan puluh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyediakan pemeriksaan sistematis untuk menilai ketepatan jawaban tentang pasangan berpenyiku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Siswa dapat menilai pekerjaan penyelesaian soal dengan memeriksa model, operasi, satuan, hasil, dan verifikasi jumlah $90^\circ$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Periksa apakah hubungan yang digunakan memang hubungan penyiku.</li>
+<li>Telusuri operasi aljabar dan aritmetika pada tiap langkah.</li>
+<li>Verifikasi jawaban dengan memasukkan hasil ke persamaan awal.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pekerjaan untuk pasangan berpenyiku benar jika ukuran sudut memenuhi $m\angle A+m\angle B=90^\circ$ serta sesuai dengan informasi soal. Ukuran sudut ditulis dalam derajat, misalnya $m\angle A=32^\circ$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan daftar pemeriksaan matematis: model yang tepat, penyelesaian persamaan yang benar, dan substitusi yang menghasilkan $90^\circ$.</p>
+<ol>
+<li>Cocokkan persamaan yang dibuat dengan informasi sudut siku-siku atau pasangan penyiku pada soal.</li>
+<li>Periksa setiap operasi dan pastikan ukuran sudut disertai satuan derajat.</li>
+<li>Jumlahkan jawaban akhir dengan sudut yang diketahui dan pastikan hasilnya $90^\circ$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Periksa pekerjaan berikut: “Penyiku $32^\circ$ adalah $90^\circ+32^\circ=122^\circ$.” Operasi yang benar ialah pengurangan: $90^\circ-32^\circ=58^\circ$. Verifikasi: $32^\circ+58^\circ=90^\circ$, jadi jawaban yang benar adalah $58^\circ$.</p>
+<ul>
+<li>Latihan 1: Periksa klaim bahwa penyiku $15^\circ$ adalah $75^\circ$. <strong>Kunci:</strong> Benar, karena $15^\circ+75^\circ=90^\circ$.</li>
+<li>Latihan 2: Periksa pekerjaan untuk dua sudut berpenyiku: $x=47^\circ$ dan $y=45^\circ$. <strong>Kunci:</strong> Tidak benar, sebab $47^\circ+45^\circ=92^\circ$; jika $x=47^\circ$, maka $y=43^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan difokuskan pada jawaban dan langkah penyelesaian soal pasangan berpenyiku. Penilaian ketelitian alat ukur perlu mempertimbangkan skala dan pembulatan yang ditetapkan dalam soal.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menutup rangkaian Bab 7 dengan menggabungkan definisi pada Subbab A, perhitungan pada Subbab B, dan pemeriksaan hasil ukur pada Subbab C–D. Penekanan pada alasan dan pemeriksaan jawaban menjadi jembatan menuju Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah hanya memeriksa hasil akhir tanpa menilai apakah persamaan awal sesuai dengan situasi. Periksa model, operasi, satuan, dan substitusi secara berurutan agar sumber kekeliruan dapat ditemukan.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Sudut bertolak belakang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan terbentuknya pasangan sudut bertolak belakang dari perpotongan dua garis lurus, pembuktian kesamaannya lewat pasangan berpelurus, perhitungan empat sudut, pengujian ukur, dan perpotongan banyak garis.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pasangan sudut bertolak belakang yang terbentuk ketika dua garis berpotongan, sifat kesamaan ukurannya, dan cara menggunakan serta memeriksa sifat tersebut. Cakupan dibatasi pada sudut dalam derajat dan perhitungan dasar; pembuktian formal yang lebih luas tentang aksioma dan teorema geometri dilanjutkan dalam Buku 03, “Aksioma dan Penalaran Geometri”. Benang merah bab ini ialah menghubungkan pengenalan pasangan sudut dengan alasan matematis, pengukuran, pemeriksaan, dan penerapannya dalam situasi sehari-hari.</p>
 
 <details>
-<summary><h3>A. Terbentuknya sudut bertolak belakang dari perpotongan dua garis lurus</h3></summary>
-<p><strong>Catatan:</strong> Mengenali pasangan sudut yang saling membelakangi pada perpotongan berbentuk huruf X dari dua garis lurus.</p>
+<summary><h3>A. Sifat sama besar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan sudut bertolak belakang dan menetapkan bahwa kedua sudut dalam setiap pasangan tersebut sama besar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi dua pasang sudut bertolak belakang dan membedakannya dari sudut yang terbentuk oleh garis patah.</p>
+<p>Siswa dapat mengenali dua pasang sudut bertolak belakang pada dua garis yang berpotongan dan menyatakan hubungan ukuran sudutnya menggunakan notasi yang tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perpotongan dua garis lurus di satu titik menghasilkan tepat empat sudut dan dua pasang sudut bertolak belakang</li>
-<li>Ciri kaki sudut bertolak belakang: merupakan sinar berlawanan arah dari kedua garis lurus yang sama</li>
-<li>Beda sudut bertolak belakang sejati dengan dua sudut berhadapan yang kakinya tidak segaris lurus</li>
+<li>Dua garis berpotongan membentuk empat sudut dengan titik sudut yang sama.</li>
+<li>Sudut bertolak belakang terletak saling berhadapan dan sisi-sisinya merupakan sinar berlawanan.</li>
+<li>Setiap pasangan sudut bertolak belakang memiliki ukuran yang sama.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua sudut dikatakan bertolak belakang (vertical angles) apabila kaki-kaki salah satu sudut merupakan perpanjangan sinar berlawanan arah dari kaki-kaki sudut lainnya (terbentuk dari dua garis lurus yang berpotongan).</p>
+<p>Jika garis $AC$ dan $BD$ berpotongan di titik $O$, maka pasangan sudut bertolak belakangnya adalah $\angle AOB$ dengan $\angle COD$, serta $\angle BOC$ dengan $\angle DOA$. Ukuran sudut dinyatakan dengan notasi $m\angle AOB$ dan dapat diukur dalam derajat, ditulis $^\circ$. Sifat sudut bertolak belakang menyatakan $m\angle AOB=m\angle COD$ dan $m\angle BOC=m\angle DOA$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk mengenali pasangan sudut bertolak belakang, periksa apakah kedua sudut berhadapan pada titik potong yang sama dan masing-masing sisi satu sudut merupakan perpanjangan sisi sudut pasangannya. Jika syarat ini terpenuhi, gunakan kesamaan ukuran sudut.</p>
 <ol>
-<li>Pastikan kedua pasang kaki sudut membentuk tepat dua garis lurus menerus, bukan ruas garis yang bengkok di titik potong.</li>
-<li>Tandai dua sudut yang saling berhadapan di seberang titik potong sebagai pasangan bertolak belakang.</li>
-<li>Kelompokkan empat sudut di titik potong menjadi dua pasang sudut bertolak belakang dan empat pasang sudut berpelurus.</li>
+<li>Tentukan titik perpotongan kedua garis.</li>
+<li>Identifikasi dua sudut yang saling berhadapan, bukan dua sudut yang berdampingan.</li>
+<li>Tuliskan kesamaan ukurannya, misalnya $m\angle AOB=m\angle COD$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Garis AB dan garis CD berpotongan di O. Pasangan sudut bertolak belakangnya adalah &ang;AOC dengan &ang;BOD, serta &ang;AOD dengan &ang;BOC. Latihan: Mengapa dua sudut berhadapan pada persimpangan berbentuk huruf Y dengan dua cabang melengkung bukan sudut bertolak belakang? Kunci: Karena kaki-kakinya tidak membentuk dua garis lurus yang berpotongan.</p>
+<p>Garis $AC$ dan $BD$ berpotongan di $O$. Jika $m\angle AOB=68^\circ$, tentukan $m\angle COD$. Kedua sudut itu bertolak belakang, sehingga $m\angle COD=m\angle AOB=68^\circ$. Jadi, $m\angle COD=68^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua garis berpotongan membentuk pasangan sudut bertolak belakang. Jika salah satu sudut berukuran $47^\circ$, berapa ukuran sudut yang berhadapan dengannya? <strong>Kunci:</strong> $47^\circ$.</li>
+<li>Latihan 2: Pada dua garis yang berpotongan di $O$, diketahui $m\angle XOY=123^\circ$ dan $\angle XOY$ bertolak belakang dengan $\angle ZOW$. Tentukan $m\angle ZOW$. <strong>Kunci:</strong> $123^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Identifikasi geometris posisi sudut bertolak belakang; pembuktian besar sudutnya dibahas di Subbab 8.B.</p>
+<p>Subbab ini membahas definisi dan sifat kesamaan ukuran untuk pasangan sudut bertolak belakang yang terbentuk oleh dua garis berpotongan. Pembuktian sifat tersebut dijabarkan pada subbab B; hubungan sudut berdampingan dan perhitungan lebih lanjut dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan kedudukan dua garis berpotongan dari Buku 01 Bab 5 dan memanfaatkan pasangan berpelurus Bab 6. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 15 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Menyebut sudut yang saling bersebelahan di titik potong (padahal berpelurus) sebagai sudut bertolak belakang.</p>
+<p>Prasyaratnya ialah mengenali titik, garis, sinar, dan sudut sebagaimana diperkenalkan dalam Buku 01, “Titik, Garis, dan Bidang”. Sifat ini menjadi dasar alasan pada subbab B dan penghitungan pada subbab C. Rujukan primer yang sesuai ialah Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.15, yang membahas sudut berhadapan ketika dua garis berpotongan.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menyebut dua sudut berdampingan sebagai sudut bertolak belakang. Periksa posisi sudut: sudut bertolak belakang saling berhadapan dan tidak berbagi sisi. Jangan menyimpulkan kesamaan ukuran hanya karena kedua sudut memiliki titik sudut yang sama.</p>
 </details>
 
 <details>
-<summary><h3>B. Pembuktian kesamaan besar sudut bertolak belakang</h3></summary>
-<p><strong>Catatan:</strong> Membuktikan secara deduktif melalui pasangan berpelurus bahwa dua sudut bertolak belakang selalu sama besar.</p>
+<summary><h3>B. Alasan sederhana</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa sudut bertolak belakang sama besar dengan menggunakan pasangan sudut berpelurus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan dan menjelaskan alasan matematis mengapa sudut bertolak belakang berukuran sama besar.</p>
+<p>Siswa dapat menyusun alasan singkat bahwa dua sudut bertolak belakang sama besar dengan menggunakan jumlah sudut berpelurus sebesar $180^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Teorema Sudut Bertolak Belakang (Euclid I-15): sudut bertolak belakang sama besar</li>
-<li>Langkah aljabar pembuktian: menggunakan satu sudut sekutu berpelurus di antara keduanya</li>
-<li>Pernyataan kesamaan: m&ang;1 + m&ang;2 = 180&deg; dan m&ang;3 + m&ang;2 = 180&deg; mengakibatkan m&ang;1 = m&ang;3</li>
+<li>Dua sudut berdampingan yang sisi luarnya membentuk garis lurus merupakan pasangan sudut berpelurus.</li>
+<li>Ukuran sudut berpelurus berjumlah $180^\circ$.</li>
+<li>Kesamaan dua sudut bertolak belakang dapat diturunkan dari persamaan jumlah sudut berpelurus.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika &ang;1 dan &ang;3 bertolak belakang dan &ang;2 adalah sudut di antara keduanya yang berpelurus dengan masing-masing, maka m&ang;1 = 180&deg; &minus; m&ang;2 = m&ang;3.</p>
+<p>Sudut berpelurus adalah dua sudut berdampingan yang sisi-sisi luarnya membentuk garis lurus, sehingga jumlah ukurannya $180^\circ$. Jika $AC$ dan $BD$ berpotongan di $O$, maka $\angle AOB$ dan $\angle BOC$ berpelurus, begitu pula $\angle BOC$ dan $\angle COD$. Dengan demikian, $m\angle AOB+m\angle BOC=180^\circ$ dan $m\angle BOC+m\angle COD=180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Karena kedua jumlah sudut berpelurus sama dengan $180^\circ$, maka $m\angle AOB+m\angle BOC=m\angle BOC+m\angle COD$. Kurangi kedua ruas dengan $m\angle BOC$ untuk memperoleh $m\angle AOB=m\angle COD$.</p>
 <ol>
-<li>Pilih salah satu garis lurus untuk menulis persamaan pasangan berpelurus: m&ang;1 + m&ang;2 = 180&deg;.</li>
-<li>Pilih garis lurus kedua untuk menulis persamaan pasangan berpelurus: m&ang;3 + m&ang;2 = 180&deg;.</li>
-<li>Kurangkan kedua persamaan atau samakan ruas kanan sehingga diperoleh m&ang;1 = m&ang;3.</li>
+<li>Tuliskan persamaan jumlah sudut berpelurus pada satu sisi titik potong.</li>
+<li>Tuliskan persamaan jumlah sudut berpelurus pada sisi lainnya.</li>
+<li>Samakan kedua persamaan dan kurangi ukuran sudut yang sama untuk memperoleh kesamaan sudut bertolak belakang.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Diketahui m&ang;1 = 48&deg;. Sudut &ang;2 yang berpelurus dengan &ang;1 bernilai 180&deg; &minus; 48&deg; = 132&deg;. Karena &ang;3 juga berpelurus dengan &ang;2 pada garis lurus kedua, maka m&ang;3 = 180&deg; &minus; 132&deg; = 48&deg; = m&ang;1. Latihan: Buktikan dengan satu langkah pengurangan bahwa jika &ang;AOD dan &ang;BOC bertolak belakang dan keduanya berpelurus dengan &ang;AOC, maka m&ang;AOD = m&ang;BOC! Kunci: m&ang;AOD = 180&deg; &minus; m&ang;AOC = m&ang;BOC.</p>
+<p>Dua garis berpotongan di $O$. Misalkan $m\angle AOB=3x+10^\circ$ dan $m\angle COD=5x-30^\circ$. Karena kedua sudut bertolak belakang, $3x+10=5x-30$. Maka $40=2x$, sehingga $x=20$. Substitusi menghasilkan $m\angle AOB=3(20)+10=70^\circ$ dan $m\angle COD=5(20)-30=70^\circ$. Jadi, kedua sudut sama besar, yaitu $70^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut bertolak belakang berukuran $2x+15^\circ$ dan $4x-25^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $x=20$ dan kedua sudut berukuran $55^\circ$.</li>
+<li>Latihan 2: Pada dua garis berpotongan, dua sudut bertolak belakang berukuran $7x-12^\circ$ dan $5x+18^\circ$. Tentukan $x$ dan ukuran sudutnya. <strong>Kunci:</strong> $x=15$ dan kedua sudut berukuran $93^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pembuktian berbasis sifat pasangan berpelurus pada geometri bidang Euclid.</p>
+<p>Alasan yang digunakan hanya melibatkan sudut berpelurus dan pengurangan persamaan sederhana. Pembuktian dengan sistem aksioma yang lebih luas tidak dibahas di sini dan menjadi bagian dari Buku 03. Persamaan ukuran sudut diasumsikan menghasilkan nilai yang sesuai dengan geometri soal.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan teorema pelurus Bab 6 sebagai alat bukti dan mendasari perhitungan aljabar pada Subbab 8.C. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap sudut bertolak belakang berjumlah 180&deg; alih-alih sama besar.</p>
+<p>Subbab ini menggunakan definisi sudut berhadapan dari subbab A dan sifat sudut berpelurus. Hasilnya dipakai untuk menyelesaikan soal aljabar pada subbab C. Rujukan primernya ialah Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.15; hubungan sudut berpelurus juga berkaitan dengan Proposisi I.13. Untuk pengembangan penalaran formal, lihat Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan menyatakan bahwa sudut bertolak belakang sama besar hanya karena “terlihat sama” pada gambar. Alasan yang sah ialah kedua sudut masing-masing berpelurus dengan sudut yang sama, sehingga ukurannya sama. Pastikan pula persamaan dibentuk antara sudut yang memang berpelurus, bukan antara sembarang sudut di sekitar titik potong.</p>
 </details>
 
 <details>
-<summary><h3>C. Menghitung keempat sudut dari satu sudut yang diketahui</h3></summary>
-<p><strong>Catatan:</strong> Menentukan seluruh ukuran sudut pada perpotongan dua garis maupun menyelesaikan persamaan variabel pada sudut bertolak belakang.</p>
+<summary><h3>C. Menghitung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan kesamaan sudut bertolak belakang untuk menghitung ukuran sudut yang belum diketahui.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung ketiga sudut lainnya pada perpotongan dua garis serta memecahkan soal aljabar sudut bertolak belakang.</p>
+<p>Siswa dapat menentukan nilai variabel dan ukuran sudut bertolak belakang dari persamaan linear sederhana, lalu memeriksa bahwa hasilnya memenuhi hubungan geometri yang diketahui.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menentukan ketiga sudut tersisa hanya dari satu sudut diketahui pada persimpangan garis</li>
-<li>Menyelesaikan persamaan sudut bertolak belakang: ax + b = cx + d</li>
-<li>Pengecekan jumlah total keempat sudut sebesar 360&deg;</li>
+<li>Ukuran sudut bertolak belakang dapat disamakan dalam bentuk ekspresi aljabar.</li>
+<li>Nilai variabel diperoleh dengan menyelesaikan persamaan linear satu variabel.</li>
+<li>Hasil perhitungan perlu disubstitusikan kembali ke ekspresi sudut.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika satu sudut pada perpotongan dua garis berukuran &theta;, maka pasangan bertolak belakangnya juga &theta;, dan kedua sudut sisanya masing-masing berukuran (180&deg; &minus; &theta;).</p>
+<p>Jika dua sudut $\angle P$ dan $\angle R$ bertolak belakang, maka $m\angle P=m\angle R$. Jika ukurannya dinyatakan dengan ekspresi, misalnya $m\angle P=ax+b$ dan $m\angle R=cx+d$, persamaan yang digunakan ialah $ax+b=cx+d$. Ukuran sudut harus dinyatakan dalam derajat, $^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan persamaan ukuran sudut bertolak belakang, $m\angle P=m\angle R$, kemudian selesaikan persamaan aljabarnya. Jika ukuran sudut lain dicari melalui pasangan berpelurus, gunakan hubungan jumlah $180^\circ$.</p>
 <ol>
-<li>Salin nilai &theta; ke sudut yang bertolak belakang dengannya.</li>
-<li>Hitung sudut di sebelahnya dengan 180&deg; &minus; &theta;, lalu salin ke pasangan bertolak belakangnya.</li>
-<li>Untuk bentuk aljabar, samakan ekspresi dua sudut bertolak belakang (ax + b = cx + d) sebelum mencari pelurusnya.</li>
+<li>Pasangkan ekspresi yang mewakili dua sudut bertolak belakang dan samakan keduanya.</li>
+<li>Selesaikan persamaan untuk menemukan nilai variabel.</li>
+<li>Substitusikan nilai variabel untuk mendapatkan ukuran sudut dan periksa hasilnya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua sudut bertolak belakang berukuran (5x &minus; 18)&deg; dan (3x + 14)&deg;. Karena sama besar: 5x &minus; 18 = 3x + 14 &rArr; 2x = 32 &rArr; x = 16. Besar sudut tersebut 5(16) &minus; 18 = 62&deg;, sedangkan pelurusnya 180&deg; &minus; 62&deg; = 118&deg;. Latihan: Pada perpotongan dua garis lurus, satu sudut berukuran 134&deg;; tentukan ukuran ketiga sudut lainnya! Kunci: 134&deg;, 46&deg;, dan 46&deg;.</p>
+<p>Dua sudut bertolak belakang memiliki ukuran $4x+8^\circ$ dan $6x-32^\circ$. Karena ukurannya sama, $4x+8=6x-32$. Tambahkan $32$ pada kedua ruas dan kurangi $4x$ dari kedua ruas: $40=2x$, sehingga $x=20$. Ukuran sudut pertama ialah $4(20)+8=88^\circ$, sedangkan sudut kedua ialah $6(20)-32=88^\circ$. Jadi, $x=20$ dan kedua sudut berukuran $88^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut bertolak belakang berukuran $3x+12^\circ$ dan $5x-28^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $x=20$ dan kedua sudut berukuran $72^\circ$.</li>
+<li>Latihan 2: Dua sudut bertolak belakang berukuran $7x-5^\circ$ dan $4x+40^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $x=15$ dan kedua sudut berukuran $100^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk perpotongan dua garis lurus pada satu titik.</p>
+<p>Perhitungan dibatasi pada persamaan linear sederhana dengan sudut dalam derajat. Soal yang memerlukan sistem persamaan, bentuk aljabar tingkat lanjut, atau hubungan sudut pada garis sejajar diserahkan ke materi lain yang sesuai.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan pembuktian Subbab 8.B dan menyiapkan teknik hitung untuk garis sejajar di Bab 9. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menjumlahkan dua ekspresi sudut bertolak belakang menjadi 180&deg; padahal seharusnya disamakan (kiri = kanan).</p>
+<p>Prasyaratnya ialah sifat kesamaan sudut bertolak belakang pada subbab A serta alasan sudut berpelurus pada subbab B. Pengukuran langsung dengan alat dibahas pada subbab D. Konteks sudut dan hubungan dasarnya sejalan dengan Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15; topik garis sejajar dibahas lebih lanjut dalam Proposisi I.29.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menjumlahkan sudut bertolak belakang menjadi $180^\circ$. Hubungan yang benar adalah ukurannya sama; jumlah $180^\circ$ berlaku untuk pasangan sudut berpelurus. Setelah memperoleh nilai variabel, substitusikan kembali agar kesalahan tanda atau operasi hitung dapat diketahui.</p>
 </details>
 
 <details>
-<summary><h3>D. Menguji kesamaan sudut bertolak belakang dengan busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Melakukan verifikasi empiris kesamaan sudut bertolak belakang sekaligus menguji apakah dua ruas garis benar-benar lurus.</p>
+<summary><h3>D. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara mengukur pasangan sudut bertolak belakang dengan busur derajat dan membandingkan hasil pengukuran dengan sifat geometrinya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggunakan pengukuran busur derajat untuk menguji kelurusan garis perpotongan melalui kesamaan sudut bertolak belakang.</p>
+<p>Siswa dapat menggunakan busur derajat untuk mengukur sudut pada dua garis berpotongan, membaca skala yang tepat, dan membandingkan ukuran sudut bertolak belakang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengukuran keempat sudut di sekitar titik potong secara berurutan</li>
-<li>Menilai kelurusan persilangan dua garis dari selisih sudut berseberangan</li>
-<li>Identifikasi garis bengkok ketika dua sudut berhadapan tidak sama besar</li>
+<li>Menempatkan pusat busur derajat tepat pada titik sudut.</li>
+<li>Mensejajarkan garis dasar busur dengan salah satu sisi sudut.</li>
+<li>Membaca skala yang dimulai dari nol pada sisi yang disejajarkan dan membandingkan hasil pengukuran.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Apabila dua pasangan sudut berseberangan di titik potong masing-masing bernilai sama dan jumlah bersebelahannya 180&deg;, maka kedua jalur persimpangan terkonfirmasi lurus sempurna.</p>
+<p>Busur derajat adalah alat untuk mengukur sudut, biasanya dengan skala dalam derajat. Ukuran sudut ditulis, misalnya, $m\angle AOB=64^\circ$. Pada dua garis berpotongan, sifat yang diuji ialah kesamaan ukuran sudut bertolak belakang, seperti $m\angle AOB=m\angle COD$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran memakai busur derajat menghasilkan nilai perkiraan sesuai ketelitian alat. Secara geometri, sudut bertolak belakang memenuhi $m\angle AOB=m\angle COD$; selisih kecil pada pembacaan dapat muncul karena ketidaktepatan penempatan atau pembacaan skala.</p>
 <ol>
-<li>Ukur keempat sudut &ang;1, &ang;2, &ang;3, dan &ang;4 di titik potong dengan busur derajat.</li>
-<li>Bandingkan m&ang;1 dengan m&ang;3 serta m&ang;2 dengan m&ang;4 (toleransi alat &plusmn;1&deg;).</li>
-<li>Jika selisih melebihi toleransi, periksa kelurusan garis dengan penggaris panjang.</li>
-</ol>
+    <li>Letakkan titik pusat busur tepat pada titik potong dua garis lurus (dengan penjajaran dasar merujuk Bab 1B) dan baca pasangan sudut berseberangan pertama.</li>
+    <li>Putar busur $180^\circ$ atau balik orientasi skala untuk mengukur sudut yang bertolak belakang langsung dengannya tanpa menggeser titik pusat.</li>
+    <li>Bandingkan kedua nilai terukur dan periksa pula sudut bersisiannya untuk memastikan keempat sudut di titik potong berjumlah $360^\circ$.</li>
+  </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Hasil pengukuran sudut berlawanan pada persimpangan dua bilah kayu menunjukkan 55&deg; di satu sisi dan 63&deg; di seberangnya. Selisih 8&deg; membuktikan setidaknya satu bilah bengkok di titik sambungan. Latihan: Keempat sudut hasil ukur di satu titik potong adalah 72&deg;, 108&deg;, 72&deg;, dan 108&deg;. Apa kesimpulannya? Kunci: Sudut bertolak belakang sama besar dan berpelurus tepat 180&deg;, sehingga persimpangan dibentuk oleh dua garis lurus.</p>
+<p>Pada gambar dua garis berpotongan, sudut $\angle AOB$ diukur dengan busur derajat dan terbaca $58^\circ$. Sudut $\angle COD$ berhadapan dengannya. Berdasarkan sifat sudut bertolak belakang, ukuran tepatnya sama, sehingga $m\angle COD=58^\circ$. Jika pengukuran langsung pada gambar terbaca $59^\circ$, selisih $1^\circ$ dapat disebabkan oleh ketelitian pengukuran; hubungan geometrinya tetap $m\angle AOB=m\angle COD$.</p>
+<ul>
+<li>Latihan 1: Hasil pengukuran $\angle P$ pada sepasang sudut bertolak belakang ialah $73^\circ$. Berapa ukuran sudut yang berhadapan dengannya menurut sifat geometri? <strong>Kunci:</strong> $73^\circ$.</li>
+<li>Latihan 2: Saat mengukur sudut bertolak belakang, siswa mendapat $112^\circ$ dan $109^\circ$. Berapa selisih pembacaan dan apa ukuran yang seharusnya dimiliki kedua sudut menurut sifatnya? <strong>Kunci:</strong> Selisih pembacaan $3^\circ$; kedua sudut seharusnya sama besar, dengan ukuran yang mengikuti nilai sebenarnya pada gambar.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Uji empiris pengukuran kertas dan objek persilangan sederhana.</p>
+<p>Subbab ini membahas pengukuran sudut dengan busur derajat dan ketelitian pembacaan. Hasil ukur gambar bukan pengganti alasan geometris; penentuan nilai tepat dari informasi lain menggunakan metode pada subbab C. Pengukuran sudut dalam radian tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi pembuktian teoretis Subbab 8.B dengan pembuktian praktis. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan selisih besar antar sudut berhadapan dan menganggapnya sekadar galat ketebalan pensil.</p>
+<p>Subbab ini menerapkan definisi sudut dan sifat sudut bertolak belakang dari subbab A serta melengkapi penghitungan pada subbab C. Keterampilan mengukur sudut dengan busur derajat juga dibahas dalam OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3. Sifat geometris pasangan sudut bertolak belakang dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.15.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan dapat terjadi saat pusat busur tidak tepat di titik sudut, garis dasar tidak sejajar dengan sisi sudut, atau skala yang dibaca dimulai dari angka yang salah. Ulangi pengukuran dengan posisi alat yang tepat. Jangan menyimpulkan bahwa sifat kesamaan sudut gagal hanya karena dua pembacaan pada gambar berbeda sedikit.</p>
 </details>
 
 <details>
-<summary><h3>E. Sudut bertolak belakang pada perpotongan tiga garis atau lebih</h3></summary>
-<p><strong>Catatan:</strong> Memperluas identifikasi pasangan sudut bertolak belakang ketika tiga garis atau lebih berpotongan di satu titik yang sama (konkuren).</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberikan cara memeriksa jawaban sudut bertolak belakang melalui substitusi dan konsistensi dengan hubungan sudut pada titik potong.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memasangkan sudut bertolak belakang secara cermat pada titik perpotongan tiga garis serta menghitung sudut yang belum diketahui.</p>
+<p>Siswa dapat memeriksa nilai variabel dan ukuran sudut yang diperoleh dengan mensubstitusikannya ke persamaan awal serta memastikan hasilnya konsisten dengan sifat sudut bertolak belakang dan sudut berpelurus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Enam sudut yang terbentuk oleh tiga garis konkuren di satu titik</li>
-<li>Cara memilah dua garis pembentuk pasangan bertolak belakang dengan menutup garis ketiga</li>
-<li>Kombinasi sifat bertolak belakang dan jumlah sudut 180&deg; pada salah satu garis lurus</li>
+<li>Pemeriksaan persamaan dengan substitusi nilai variabel ke kedua ruas.</li>
+<li>Pemeriksaan kesamaan ukuran untuk pasangan sudut bertolak belakang.</li>
+<li>Pemeriksaan jumlah $180^\circ$ jika ukuran sudut berdampingan juga diketahui.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Tiga garis lurus yang berpotongan di titik O membagi putaran menjadi 6 sudut berurutan &theta;<sub>1</sub>, &theta;<sub>2</sub>, &theta;<sub>3</sub>, &theta;<sub>4</sub>, &theta;<sub>5</sub>, &theta;<sub>6</sub>, dengan pasangan bertolak belakang &theta;<sub>1</sub> = &theta;<sub>4</sub>, &theta;<sub>2</sub> = &theta;<sub>5</sub>, &theta;<sub>3</sub> = &theta;<sub>6</sub>, dan &theta;<sub>1</sub> + &theta;<sub>2</sub> + &theta;<sub>3</sub> = 180&deg;.</p>
+<p>Pemeriksaan hasil adalah pengujian kembali jawaban terhadap syarat soal. Jika $\angle P$ dan $\angle R$ bertolak belakang, jawaban harus memenuhi $m\angle P=m\angle R$. Jika $\angle P$ dan $\angle Q$ berpelurus, jawaban juga harus memenuhi $m\angle P+m\angle Q=180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Misalkan nilai variabel yang ditemukan adalah $x_0$. Substitusi $x_0$ ke ekspresi kedua sudut dan periksa apakah menghasilkan nilai sama, yaitu $m\angle P=m\angle R$. Jika sebuah sudut berpelurus dengan sudut tersebut, periksa pula jumlahnya terhadap $180^\circ$.</p>
 <ol>
-<li>Beri nomor urut keenam sudut mengelilingi titik potong O.</li>
-<li>Pasangkan sudut yang berseberangan tepat melompati tiga sektor (misal 1 dengan 4, 2 dengan 5, 3 dengan 6).</li>
-<li>Jumlahkan tiga sudut berurutan di satu sisi garis lurus mana pun menjadi 180&deg; untuk mencari nilai variabel.</li>
+<li>Substitusikan nilai variabel ke setiap ekspresi sudut pada soal.</li>
+<li>Bandingkan ukuran dua sudut yang dinyatakan bertolak belakang.</li>
+<li>Jika tersedia sudut berpelurus, jumlahkan ukurannya dan pastikan hasilnya $180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tiga garis berpotongan di O membentuk sudut berurutan &ang;1 = 42&deg;, &ang;2 = x, dan &ang;3 = 68&deg; di atas satu garis lurus. Maka x = 180&deg; &minus; (42&deg; + 68&deg;) = 70&deg;, dan sudut bertolak belakangnya (&ang;5) juga 70&deg;. Latihan: Tiga garis konkuren membentuk sudut berturut-turut 2x, 3x, dan 4x di satu sisi garis lurus; tentukan besar sudut keenamnya! Kunci: 2x + 3x + 4x = 180&deg; &rArr; 9x = 180&deg; &rArr; x = 20&deg;; sudutnya adalah 40&deg;, 60&deg;, 80&deg;, 40&deg;, 60&deg;, 80&deg;.</p>
+<p>Diketahui dua sudut bertolak belakang berukuran $2x+14^\circ$ dan $4x-30^\circ$. Persamaannya $2x+14=4x-30$, sehingga $44=2x$ dan $x=22$. Substitusi memberi ukuran pertama $2(22)+14=58^\circ$ dan ukuran kedua $4(22)-30=58^\circ$. Keduanya sama, sehingga hasil memenuhi sifat sudut bertolak belakang. Sudut yang berdampingan dengan salah satunya berukuran $180^\circ-58^\circ=122^\circ$, dan $58^\circ+122^\circ=180^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut bertolak belakang dinyatakan dengan $3x+9^\circ$ dan $5x-31^\circ$. Tentukan $x$, lalu periksa ukuran kedua sudut. <strong>Kunci:</strong> $x=20$; masing-masing sudut berukuran $69^\circ$.</li>
+<li>Latihan 2: Sepasang sudut bertolak belakang masing-masing berukuran $84^\circ$. Berapa ukuran sudut yang berdampingan dan berpelurus dengan salah satunya? Periksa jumlahnya. <strong>Kunci:</strong> $96^\circ$; pemeriksaan: $84^\circ+96^\circ=180^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada garis-garis lurus yang semuanya berpotongan di satu titik yang sama.</p>
+<p>Pemeriksaan dibatasi pada substitusi, kesamaan sudut bertolak belakang, dan jumlah sudut berpelurus. Pemeriksaan ini menguji konsistensi jawaban terhadap informasi soal, bukan menggantikan pembuktian formal suatu teorema.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 8 dan mempersiapkan analisis perpotongan garis oleh transversal di Bab 9. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Salah memasangkan sudut yang melompati hanya satu atau dua sektor alih-alih tepat berseberangan pada dua garis lurus pembentuknya.</p>
+<p>Subbab ini menggunakan sifat pada subbab A, alasan pada subbab B, dan prosedur hitung pada subbab C. Pemeriksaan dengan busur derajat pada gambar dapat menjadi pemeriksaan perkiraan tambahan, sebagaimana dibahas pada subbab D. Dasar hubungan sudutnya ialah Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan hanya memeriksa nilai variabel tanpa menghitung kembali ukuran sudut. Nilai variabel yang benar harus menghasilkan ukuran sudut yang memenuhi hubungan pada soal. Hindari pula menyamakan sudut bertolak belakang dengan sudut berdampingan; yang terakhir berjumlah $180^\circ$, bukan selalu sama besar.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan sifat sama besar pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan kesamaan sudut bertolak belakang pada gambar dan situasi sehari-hari yang dapat dimodelkan sebagai dua garis berpotongan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Siswa dapat mengenali dua garis berpotongan dalam konteks sehari-hari, memodelkannya sebagai pasangan sudut bertolak belakang, dan menentukan ukuran sudut yang belum diketahui berdasarkan informasi numerik.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Persilangan dua batang atau garis pada gambar membentuk pasangan sudut berhadapan.</li>
+<li>Model matematika membantu membedakan sudut bertolak belakang dari sudut yang berdampingan.</li>
+<li>Kesamaan ukuran dapat digunakan untuk menghitung sudut yang tidak diukur langsung.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Model geometris adalah gambar atau skema yang mewakili hubungan bentuk dalam suatu situasi. Jika dua ruas lurus diperpanjang menjadi garis dan berpotongan di $O$, sudut berhadapan seperti $\angle AOB$ dan $\angle COD$ memenuhi $m\angle AOB=m\angle COD$. Besaran sudut dinyatakan dalam derajat, $^\circ$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Dalam model dua garis yang berpotongan, gunakan $m\angle P=m\angle R$ untuk pasangan bertolak belakang. Jika sudut yang diketahui berdampingan dengan sudut yang dicari, gunakan hubungan berpelurus $m\angle P+m\angle Q=180^\circ$.</p>
+<ol>
+<li>Gambarkan situasi sebagai dua garis lurus yang berpotongan dan tandai titik potongnya.</li>
+<li>Tentukan apakah sudut yang diketahui dan sudut yang dicari bertolak belakang atau berdampingan.</li>
+<li>Terapkan kesamaan sudut atau jumlah sudut berpelurus, lalu nyatakan jawaban dengan satuan derajat.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dua batang penyangga lurus saling menyilang pada sebuah rangka. Pada skema, sudut di bagian atas titik perpotongan berukuran $76^\circ$. Sudut di bagian bawah berhadapan dengan sudut atas, sehingga keduanya bertolak belakang. Maka ukuran sudut bawah adalah $m\angle bawah=76^\circ$. Sudut yang berada tepat di samping sudut atas berukuran $180^\circ-76^\circ=104^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua garis pada pola ubin berpotongan. Salah satu sudut berukuran $41^\circ$. Tentukan ukuran sudut yang tepat berhadapan dengannya. <strong>Kunci:</strong> $41^\circ$.</li>
+<li>Latihan 2: Dua bilah lurus pada rangka berpotongan. Sudut yang diketahui berukuran $128^\circ$. Tentukan ukuran sudut bertolak belakang dan salah satu sudut yang berdampingan dengannya. <strong>Kunci:</strong> Sudut bertolak belakang $128^\circ$; sudut berdampingan $52^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Penerapan dibatasi pada situasi yang dapat dimodelkan sebagai dua garis lurus berpotongan dengan ukuran sudut yang diketahui. Bentuk fisik mungkin berupa ruas batang; model menganggap ruas tersebut terletak pada garis lurus. Pengukuran teknik, toleransi konstruksi, dan analisis bentuk kompleks tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan pengenalan pasangan sudut pada subbab A, alasan kesamaan pada subbab B, perhitungan pada subbab C, pengukuran pada subbab D, dan pemeriksaan pada subbab E. Untuk pengembangan hubungan sudut dalam geometri, rujuk Euclid, <em>Elements</em>, Buku I, Proposisi I.15 dan I.23; materi ini juga menjadi bekal bagi penalaran lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menerapkan sifat sudut bertolak belakang pada sudut yang hanya berdampingan dalam gambar. Tandai titik perpotongan dan periksa apakah dua sudut saling berhadapan. Dalam situasi nyata, pastikan kedua batang atau garis memang dimodelkan sebagai garis lurus sebelum menggunakan hubungan sudut tersebut.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Dua garis sejajar dipotong garis lain</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji hubungan delapan sudut yang terbentuk saat dua garis sejajar dipotong sebuah garis transversal, meliputi sudut sehadap, dalam dan luar berseberangan, sepihak, hingga uji kesejajaran garis.</p>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan sudut yang terbentuk ketika sebuah garis memotong dua garis sejajar, terutama sudut sehadap, sudut dalam berseberangan, dan sudut dalam sepihak. Cakupan dibatasi pada penamaan sudut, penggunaan hubungan sudut untuk menghitung ukuran yang belum diketahui, dan pemeriksaan hasil; pembuktian formal serta pengembangan aksioma geometri dibahas lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”. Benang merahnya adalah menggunakan kesejajaran sebagai alasan matematis untuk menentukan dan memeriksa ukuran sudut.</p>
 
 <details>
-<summary><h3>A. Identifikasi garis transversal dan pasangan sudut sehadap</h3></summary>
-<p><strong>Catatan:</strong> Memperkenalkan garis transversal dan aksioma sudut sehadap sama besar pada dua garis sejajar.</p>
+<summary><h3>A. Sudut sehadap</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengidentifikasi sudut sehadap dan menggunakan kesamaan ukurannya ketika dua garis sejajar dipotong sebuah garis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali garis transversal serta keempat pasang sudut sehadap yang sama besar ketika garis utamanya sejajar.</p>
+<p>Peserta dapat mengenali pasangan sudut sehadap pada dua garis sejajar yang dipotong sebuah garis dan menentukan ukuran sudut yang belum diketahui dengan menerapkan kesamaan ukuran sudut sehadap.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengertian garis transversal yang memotong dua garis berbeda pada dua titik berlainan</li>
-<li>Empat pasang sudut sehadap (corresponding angles) yang menghadap arah sama terhadap transversal dan garis sejajar</li>
-<li>Postulat sudut sehadap pada garis sejajar: jika g // h, maka pasangan sudut sehadap sama besar</li>
+<li>Susunan dua garis sejajar dan satu garis transversal yang memotong keduanya.</li>
+<li>Letak pasangan sudut sehadap: berada pada posisi relatif yang sama di kedua titik potong.</li>
+<li>Kesamaan ukuran sudut sehadap pada dua garis sejajar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Garis t adalah transversal bagi garis g dan h bila t memotong g dan h di dua titik berbeda. Sudut sehadap adalah pasangan sudut di sisi transversal yang sama dan posisi relatif sama (misal sama-sama di kanan atas titik potong). Bila g // h, sudut sehadap kongruen.</p>
+<p>Garis yang memotong dua garis lain disebut garis transversal. Misalkan garis $l$ dan $m$ sejajar, yaitu $l \parallel m$, dan garis $t$ memotong keduanya. Sudut sehadap adalah dua sudut yang menempati posisi relatif sama pada kedua titik potong. Jika $\angle 1$ dan $\angle 2$ merupakan pasangan sudut sehadap, maka $m\angle 1=m\angle 2$. Notasi $m\angle A$ menyatakan ukuran sudut $A$, biasanya dalam derajat ($^\circ$).</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk dua garis sejajar yang dipotong sebuah transversal, sudut sehadap memiliki ukuran sama: $l \parallel m \Rightarrow m\angle 1=m\angle 2$.</p>
 <ol>
-<li>Periksa tanda panah sejajar (&parallel;) pada kedua garis utama g dan h.</li>
-<li>Tandai empat pasang sudut berposisi identik (kiri atas, kanan atas, kiri bawah, kanan bawah) pada kedua persimpangan.</li>
-<li>Samakan ukuran besar pasangan sehadap tersebut.</li>
+<li>Pastikan kedua garis yang dipotong transversal dinyatakan sejajar.</li>
+<li>Tentukan sudut yang menempati posisi relatif sama pada kedua titik potong.</li>
+<li>Samakan ukuran kedua sudut, lalu hitung nilai yang belum diketahui.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Garis g // h dipotong transversal t. Jika sudut di kanan atas perpotongan g dan t berukuran 64&deg;, maka sudut sehadapnya di kanan atas perpotongan h dan t juga berukuran 64&deg;. Latihan: Berapa banyak pasang sudut sehadap yang terbentuk ketika satu garis transversal memotong dua garis sejajar? Kunci: Empat pasang sudut sehadap.</p>
+<p>Garis $l \parallel m$ dipotong garis $t$. Sudut $\angle 1$ dan $\angle 2$ adalah sudut sehadap. Jika $m\angle 1=68^\circ$, maka $m\angle 2=m\angle 1=68^\circ$. Jadi, ukuran $\angle 2$ adalah $68^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua garis sejajar dipotong sebuah transversal. Jika satu sudut sehadap berukuran $113^\circ$, tentukan ukuran sudut pasangannya. <strong>Kunci:</strong> $113^\circ$.</li>
+<li>Latihan 2: Sudut sehadap $\angle A$ dan $\angle B$ terbentuk pada dua garis sejajar. Jika $m\angle A=4x+7^\circ$ dan $m\angle B=79^\circ$, tentukan $x$. <strong>Kunci:</strong> $4x+7=79$, sehingga $x=18$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada pengenalan transversal dan sifat sudut sehadap; sudut berseberangan dan sepihak dibahas di Subbab 9.B dan 9.C.</p>
+<p>Subbab ini mengasumsikan dua garis benar-benar sejajar dan membahas kesamaan sudut sehadap, bukan pembuktian formal kesejajaran atau klasifikasi semua pasangan sudut di sekitar titik potong. Ukuran sudut dinyatakan dalam derajat.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan kedudukan garis sejajar dari Buku 01 Bab 5 ke dalam relasi sudut. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 2.1.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap sudut sehadap selalu sama besar meskipun kedua garis yang dipotong tidak sejajar.</p>
+<p>Prasyaratnya adalah pemahaman tentang garis sejajar, garis transversal, sudut, dan ukuran sudut dari Buku 01, “Titik, Garis, dan Bidang”, serta bagian sebelumnya dalam buku ini. Hubungan ini menjadi bekal untuk sudut dalam berseberangan dan perhitungan gabungan pada subbab berikutnya. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.29.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menyamakan dua sudut hanya karena tampak berada pada sisi yang sama di gambar. Periksa posisi relatifnya pada kedua titik potong: sudut sehadap harus berada pada posisi yang sama. Jangan mengandalkan gambar saja untuk menyimpulkan bahwa garis sejajar; gunakan informasi yang diberikan.</p>
 </details>
 
 <details>
-<summary><h3>B. Sifat sudut dalam berseberangan dan luar berseberangan</h3></summary>
-<p><strong>Catatan:</strong> Menurunkan dan menerapkan kesamaan besar sudut dalam berseberangan (pola huruf Z) serta luar berseberangan pada garis sejajar.</p>
+<summary><h3>B. Sudut dalam berseberangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pasangan sudut di antara dua garis sejajar yang berada pada sisi berlawanan terhadap transversal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi dan menghitung ukuran sudut dalam berseberangan maupun luar berseberangan pada dua garis sejajar.</p>
+<p>Peserta dapat mengidentifikasi sudut dalam berseberangan serta menghitung ukuran salah satu sudut dalam pasangan tersebut berdasarkan kesejajaran kedua garis.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Daerah dalam (interior) di antara dua garis sejajar dan daerah luar (exterior) di luar keduanya</li>
-<li>Sudut dalam berseberangan (alternate interior angles): sama besar, membentuk pola huruf Z</li>
-<li>Sudut luar berseberangan (alternate exterior angles): sama besar, di sisi seberang transversal</li>
+<li>Daerah dalam yang terletak di antara dua garis.</li>
+<li>Posisi berseberangan terhadap transversal.</li>
+<li>Kesamaan ukuran sudut dalam berseberangan pada garis-garis sejajar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pasangan sudut dalam berseberangan terletak di antara dua garis sejajar dan di sisi berlawanan dari transversal. Pasangan sudut luar berseberangan terletak di luar kedua garis dan di sisi berlawanan transversal. Pada g // h, kedua jenis pasangan ini memiliki ukuran sama besar (Euclid I-29).</p>
+<p>Jika transversal memotong dua garis, sudut dalam adalah sudut yang berada di daerah antara kedua garis. Sepasang sudut dalam berseberangan berada di daerah dalam dan terletak pada sisi berlawanan dari transversal. Untuk $l \parallel m$, jika $\angle 1$ dan $\angle 2$ merupakan sudut dalam berseberangan, maka $m\angle 1=m\angle 2$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Hubungan sudut dalam berseberangan pada dua garis sejajar adalah $l \parallel m \Rightarrow m\angle 1=m\angle 2$.</p>
 <ol>
-<li>Bedakan wilayah dalam (antara g dan h) dan wilayah luar.</li>
-<li>Pilih dua sudut di sisi berlawanan garis transversal pada persimpangan yang berbeda (satu di garis g, satu di garis h).</li>
-<li>Tetapkan m&ang;A = m&ang;B untuk menghitung nilai sudut atau variabel aljabar.</li>
+<li>Tandai daerah di antara kedua garis untuk menemukan sudut dalam.</li>
+<li>Periksa bahwa kedua sudut berada pada sisi berlawanan terhadap transversal.</li>
+<li>Samakan ukuran kedua sudut dan selesaikan persamaan jika ukurannya dinyatakan dengan variabel.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua garis sejajar dipotong transversal sehingga sepasang sudut dalam berseberangan berukuran (4x &minus; 10)&deg; dan (2x + 36)&deg;. Karena sama besar: 4x &minus; 10 = 2x + 36 &rArr; 2x = 46 &rArr; x = 23, dan besar sudutnya 4(23) &minus; 10 = 82&deg;. Latihan: Jika sebuah sudut luar di kiri atas berukuran 128&deg;, berapakah sudut luar berseberangannya di kanan bawah? Kunci: 128&deg; (karena luar berseberangan pada garis sejajar sama besar).</p>
+<p>Diketahui $l \parallel m$, dan $\angle A$ serta $\angle B$ adalah sudut dalam berseberangan. Jika $m\angle A=5x-12^\circ$ dan $m\angle B=63^\circ$, maka $5x-12=63$, sehingga $5x=75$ dan $x=15$. Ukuran kedua sudut adalah $63^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua garis sejajar dipotong sebuah transversal. Salah satu sudut dalam berseberangan berukuran $47^\circ$. Tentukan ukuran pasangannya. <strong>Kunci:</strong> $47^\circ$.</li>
+<li>Latihan 2: Ukuran pasangan sudut dalam berseberangan adalah $3x+8^\circ$ dan $5x-22^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $3x+8=5x-22$, sehingga $x=15$ dan masing-masing sudut berukuran $53^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada garis sejajar berpasangan satu transversal pada bidang datar Euclid.</p>
+<p>Subbab ini mencakup pasangan sudut dalam berseberangan pada dua garis sejajar dan transversal, termasuk persamaan linear sederhana. Sudut luar berseberangan dan kebalikan teorema kesejajaran tidak dibahas sebagai fokus utama.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan sifat bertolak belakang Bab 8 dan sudut sehadap Subbab 9.A; menjadi dasar bukti jumlah sudut segitiga di Bab 10. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 29 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Tertukar antara sudut dalam berseberangan (yang sama besar) dengan sudut dalam sepihak (yang berjumlah 180&deg;).</p>
+<p>Prasyaratnya adalah mengenali garis sejajar, transversal, daerah dalam, dan kesamaan sudut sehadap. Materi ini menguatkan pengelompokan sudut sebelum pembahasan sudut dalam sepihak. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.29; lihat juga OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3 untuk hubungan sudut pada garis sejajar.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Sudut dalam berseberangan kerap tertukar dengan sudut sehadap. Pastikan kedua sudut berada di antara garis, lalu pastikan keduanya berada pada sisi berlawanan dari transversal. Kesamaan ukurannya berlaku karena garis-garis tersebut sejajar.</p>
 </details>
 
 <details>
-<summary><h3>C. Sifat jumlah 180 derajat pada sudut dalam dan luar sepihak</h3></summary>
-<p><strong>Catatan:</strong> Mempelajari bahwa sudut dalam sepihak (pola huruf U/C) maupun luar sepihak pada garis sejajar saling berpelurus 180&deg;.</p>
+<summary><h3>C. Sudut dalam sepihak</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan sifat jumlah sudut dalam sepihak untuk menentukan ukuran sudut pada dua garis sejajar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali sudut dalam sepihak dan luar sepihak serta menggunakan sifat jumlah 180&deg; untuk menyelesaikan soal.</p>
+<p>Peserta dapat menemukan pasangan sudut dalam sepihak dan menghitung ukuran sudut yang belum diketahui dengan menggunakan jumlah $180^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sudut dalam sepihak (same-side interior angles): berada di sisi transversal yang sama di antara garis sejajar</li>
-<li>Sudut luar sepihak (same-side exterior angles): di sisi transversal yang sama di bagian luar</li>
-<li>Hubungan saling berpelurus: m&ang;1 + m&ang;2 = 180&deg; (Postulat ke-5 Euclid)</li>
+<li>Pasangan sudut yang terletak di antara dua garis dan pada sisi yang sama terhadap transversal.</li>
+<li>Sifat berpelurus atau suplementer: jumlah ukuran pasangan adalah $180^\circ$.</li>
+<li>Penyelesaian persamaan sederhana yang mewakili jumlah sudut dalam sepihak.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika garis g // h dipotong transversal t, maka setiap pasang sudut dalam sepihak dan setiap pasang sudut luar sepihak saling berpelurus, yaitu berjumlah tepat 180&deg;.</p>
+<p>Sudut dalam sepihak adalah dua sudut yang berada di antara dua garis dan pada sisi yang sama terhadap transversal. Jika $l \parallel m$ dan $\angle 1$ serta $\angle 2$ merupakan sudut dalam sepihak, maka keduanya suplementer: $m\angle 1+m\angle 2=180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan hubungan $l \parallel m \Rightarrow m\angle 1+m\angle 2=180^\circ$. Setelah menentukan pasangannya, substitusikan ukuran yang diketahui dan selesaikan persamaan.</p>
 <ol>
-<li>Pastikan kedua sudut berada di sisi yang sama terhadap garis transversal (keduanya kiri atau keduanya kanan) pada dua titik potong berbeda.</li>
-<li>Pastikan keduanya sama-sama di dalam (dalam sepihak) atau sama-sama di luar (luar sepihak).</li>
-<li>Susun persamaan m&ang;1 + m&ang;2 = 180&deg; untuk menemukan sudut yang belum diketahui.</li>
+<li>Pastikan kedua sudut berada di antara garis sejajar.</li>
+<li>Pastikan kedua sudut berada pada sisi yang sama terhadap transversal.</li>
+<li>Jumlahkan bentuk ukuran kedua sudut, samakan dengan $180^\circ$, lalu cari nilai yang belum diketahui.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sepasang sudut dalam sepihak pada dua garis sejajar memiliki perbandingan 2 : 7. Maka (2 + 7)k = 180&deg; &rArr; 9k = 180&deg; &rArr; k = 20&deg;, sehingga ukuran kedua sudut tersebut adalah 40&deg; dan 140&deg;. Latihan: Diketahui dua sudut luar sepihak berukuran (3x + 20)&deg; dan (x + 40)&deg;. Tentukan nilai x! Kunci: 4x + 60 = 180 &rArr; 4x = 120 &rArr; x = 30.</p>
+<p>Diketahui $l \parallel m$. Ukuran dua sudut dalam sepihak adalah $(2x+10)^\circ$ dan $(3x+20)^\circ$. Maka $(2x+10)+(3x+20)=180$, sehingga $5x+30=180$, $5x=150$, dan $x=30$. Ukuran sudut-sudut itu adalah $70^\circ$ dan $110^\circ$, dengan jumlah $180^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut dalam sepihak berukuran $72^\circ$ dan $y^\circ$. Tentukan $y$. <strong>Kunci:</strong> $72+y=180$, sehingga $y=108^\circ$.</li>
+<li>Latihan 2: Ukuran sudut dalam sepihak adalah $(4x-5)^\circ$ dan $(2x+17)^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $(4x-5)+(2x+17)=180$, sehingga $x=28$; ukurannya $107^\circ$ dan $73^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada sifat berjumlah 180&deg; bagi garis sejajar; pembahasan garis sejajar miring oleh dua transversal berbeda berada di luar cakupan bab.</p>
+<p>Subbab ini membatasi pembahasan pada sudut dalam sepihak ketika kedua garis sejajar dan pada persamaan yang dapat diselesaikan dengan operasi aritmetika dasar. Bukti formal sifat suplementer dan penerapan pada bangun kompleks berada di luar cakupan subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan konsep berpelurus Bab 6 ke dalam konfigurasi transversal garis sejajar. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyamakan ukuran dua sudut dalam sepihak (padahal keduanya berjumlah 180&deg;, dan hanya sama besar jika keduanya 90&deg;).</p>
+<p>Prasyaratnya adalah mengenali sudut dalam, transversal, dan garis sejajar. Sifat jumlah $180^\circ$ akan digunakan lagi pada subbab Menghitung dan diperiksa melalui konsistensi hasil pada subbab Memeriksa hasil. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.29 dan I.13.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum adalah menyamakan ukuran sudut dalam sepihak, padahal hubungannya adalah jumlah $180^\circ$. Hindari pula menjumlahkan sudut yang tidak berada di daerah dalam atau yang berada pada sisi berlawanan dari transversal; tentukan letak kedua sudut sebelum memilih hubungan.</p>
 </details>
 
 <details>
-<summary><h3>D. Menentukan seluruh delapan sudut dari satu sudut yang diketahui</h3></summary>
-<p><strong>Catatan:</strong> Memadukan seluruh sifat sudut bertolak belakang, berpelurus, sehadap, dan berseberangan untuk mengisi semua delapan sudut secara cepat.</p>
+<summary><h3>D. Menghitung</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkai hubungan sudut sehadap, sudut dalam berseberangan, dan sudut dalam sepihak untuk menyelesaikan soal hitung bertahap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melengkapi ukuran ketujuh sudut lainnya pada konfigurasi dua garis sejajar yang dipotong satu transversal.</p>
+<p>Peserta dapat menyusun persamaan dan menghitung ukuran sudut yang belum diketahui pada konfigurasi dua garis sejajar yang dipotong transversal, termasuk soal dengan ukuran berbentuk ekspresi aljabar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pola dua kelompok nilai: empat sudut lancip kongruen dan empat sudut tumpul kongruen (atau delapan sudut 90&deg;)</li>
-<li>Alur cek cepat menggunakan hubungan berpelurus dan sehadap</li>
-<li>Penanganan soal dengan garis sejajar bercabang atau segitiga yang disisipkan</li>
+<li>Memilih hubungan kesamaan atau jumlah sudut berdasarkan posisi pasangan.</li>
+<li>Mengubah hubungan sudut menjadi persamaan satu variabel.</li>
+<li>Menghitung ukuran sudut lain dengan menerapkan hubungan sudut pada konfigurasi yang sama.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada perpotongan garis sejajar g // h oleh transversal t yang tidak tegak lurus, seluruh delapan sudut terdiri atas tepat dua nilai: &theta; (muncul empat kali) dan 180&deg; &minus; &theta; (muncul empat kali).</p>
+<p>Untuk dua garis sejajar $l \parallel m$ yang dipotong transversal $t$, sudut sehadap dan sudut dalam berseberangan sama besar, sedangkan sudut dalam sepihak berjumlah $180^\circ$. Ukuran sudut dinotasikan dengan $m\angle A$ dan dapat dinyatakan sebagai bentuk aljabar, misalnya $(ax+b)^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pilih hubungan yang sesuai: sudut sehadap atau dalam berseberangan memenuhi $m\angle A=m\angle B$; sudut dalam sepihak memenuhi $m\angle A+m\angle B=180^\circ$.</p>
 <ol>
-<li>Dari satu sudut &theta; yang diketahui pada garis g, tentukan sudut bertolak belakangnya (&theta;) dan dua sudut pelurusnya (180&deg; &minus; &theta;).</li>
-<li>Salin keempat ukuran tersebut ke posisi sehadapnya pada garis h.</li>
-<li>Periksa bahwa semua pasangan dalam sepihak berjumlah 180&deg; dan dalam berseberangan sama besar.</li>
+<li>Identifikasi posisi setiap sudut dan tentukan jenis hubungan yang berlaku.</li>
+<li>Bentuk persamaan menggunakan ukuran yang diketahui atau bentuk aljabar, lalu selesaikan variabelnya.</li>
+<li>Substitusikan nilai variabel untuk mendapatkan ukuran sudut dan periksa apakah hubungan sudut terpenuhi.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika &ang;3 = 40&deg; pada garis sejajar, maka sudut bertolak belakangnya (&ang;2), sehadapnya (&ang;7), dan dalam berseberangannya (&ang;6) juga 40&deg;; sementara keempat sudut lainnya (&ang;1, &ang;4, &ang;5, &ang;8) semuanya berukuran 180&deg; &minus; 40&deg; = 140&deg;. Latihan: Pada dua garis sejajar dipotong transversal, salah satu sudut berukuran 112&deg;. Berapakah ukuran keempat sudut lancip yang terbentuk? Kunci: Masing-masing 180&deg; &minus; 112&deg; = 68&deg;.</p>
+<p>Dua garis sejajar dipotong sebuah transversal. Sudut $A$ dan $B$ merupakan sudut dalam sepihak dengan ukuran $m\angle A=(3x+15)^\circ$ dan $m\angle B=(2x+5)^\circ$. Karena jumlahnya $180^\circ$, diperoleh $(3x+15)+(2x+5)=180$, sehingga $5x+20=180$, $x=32$. Maka $m\angle A=3(32)+15=111^\circ$ dan $m\angle B=2(32)+5=69^\circ$. Pemeriksaan: $111^\circ+69^\circ=180^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut sehadap berukuran $(4x-6)^\circ$ dan $70^\circ$. Tentukan $x$ dan ukuran sudut tersebut. <strong>Kunci:</strong> $4x-6=70$, sehingga $x=19$ dan ukuran sudutnya $70^\circ$.</li>
+<li>Latihan 2: Sudut dalam sepihak berukuran $(x+25)^\circ$ dan $(2x+5)^\circ$. Tentukan $x$ dan ukuran kedua sudut. <strong>Kunci:</strong> $(x+25)+(2x+5)=180$, sehingga $x=50$; ukuran sudutnya $75^\circ$ dan $105^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk tepat dua garis sejajar dipotong satu garis transversal lurus.</p>
+<p>Subbab ini menggunakan persamaan linear sederhana dalam derajat dan konfigurasi dua garis sejajar yang dipotong satu transversal. Perhitungan sudut pada poligon, sistem persamaan yang lebih rumit, dan pembuktian formal ditunda ke materi geometri lanjutan atau Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Mengonsolidasikan Subbab 9.A sampai 9.C sebelum menggunakannya untuk menguji kesejajaran garis pada Subbab 9.E. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Contoh 10.12.</p>
-<h4>Kesalahan umum</h4>
-<p>Tertukar menempatkan nilai sudut lancip dan tumpul pada posisi yang berbeda di garis sejajar kedua.</p>
+<p>Prasyaratnya adalah tiga hubungan sudut pada subbab A–C dan keterampilan menyelesaikan persamaan sederhana. Subbab berikutnya menggunakan perhitungan ini untuk memeriksa konsistensi hasil. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.29 dan I.13; OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan dapat muncul ketika menggunakan hubungan yang salah, menghilangkan tanda kurung, atau menghitung nilai variabel tanpa menghitung kembali ukuran sudut. Tuliskan jenis pasangan dan persamaannya terlebih dahulu, kemudian substitusikan hasil untuk memeriksa hubungan sudut.</p>
 </details>
 
 <details>
-<summary><h3>E. Menguji kesejajaran dua garis melalui hubungan sudut transversal</h3></summary>
-<p><strong>Catatan:</strong> Menggunakan konvers teorema transversal (Euclid I-27 dan I-28) untuk membuktikan apakah dua garis benar-benar sejajar atau akan berpotongan.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membangun kebiasaan memeriksa hasil hitung dengan menguji kembali hubungan sudut dan kelayakan ukuran yang diperoleh.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan apakah dua garis sejajar atau saling memotong berdasarkan nilai sudut-sudut transversal yang diberikan.</p>
+<p>Peserta dapat memeriksa hasil perhitungan sudut pada dua garis sejajar yang dipotong transversal dengan substitusi, pemeriksaan jumlah atau kesamaan ukuran, dan penilaian rentang ukuran sudut.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kriteria kesejajaran: sehadap sama besar, dalam berseberangan sama besar, atau dalam sepihak berjumlah 180&deg;</li>
-<li>Menentukan ke arah mana dua garis tak sejajar akan berpotongan (Postulat 5 Euclid: sisi yang jumlah sudut dalam sepihaknya &lt; 180&deg;)</li>
-<li>Uji pengukuran empiris kesejajaran dua tepi dengan penggaris dan busur</li>
+<li>Memeriksa kembali nilai variabel dan ukuran sudut melalui substitusi.</li>
+<li>Menguji kesamaan sudut sehadap atau dalam berseberangan serta jumlah sudut dalam sepihak.</li>
+<li>Memastikan ukuran sudut berada dalam rentang yang sesuai dan sesuai dengan informasi soal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Konvers teorema transversal menyatakan bahwa dua garis g dan h sejajar jika dan hanya jika salah satu syarat terpenuhi: pasangan sehadap sama besar, pasangan dalam berseberangan sama besar, atau pasangan dalam sepihak berjumlah 180&deg;.</p>
+<p>Pemeriksaan hasil adalah pengujian apakah nilai yang diperoleh memenuhi persamaan dan hubungan geometri yang digunakan. Untuk dua garis sejajar $l \parallel m$, pasangan sudut sehadap atau dalam berseberangan harus memenuhi $m\angle A=m\angle B$, sedangkan pasangan sudut dalam sepihak harus memenuhi $m\angle A+m\angle B=180^\circ$. Ukuran sudut biasa berada antara $0^\circ$ dan $180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan pemeriksaan substitusi ke persamaan awal, lalu uji sifat geometri pasangan sudut. Contohnya, jika sudut dalam sepihak diperoleh sebesar $a^\circ$ dan $b^\circ$, periksa bahwa $a+b=180$.</p>
 <ol>
-<li>Identifikasi jenis pasangan sudut yang diketahui di antara garis g dan h.</li>
-<li>Uji kesamaan (untuk sehadap/berseberangan) atau uji jumlah 180&deg; (untuk sepihak).</li>
-<li>Jika jumlah sudut dalam sepihak di satu sisi &lt; 180&deg;, simpulkan garis tidak sejajar dan akan berpotongan di sisi tersebut.</li>
+<li>Substitusikan nilai variabel yang ditemukan ke bentuk ukuran sudut semula.</li>
+<li>Periksa kesamaan atau jumlah ukuran berdasarkan jenis pasangan sudutnya.</li>
+<li>Pastikan semua ukuran masuk akal, memenuhi informasi soal, dan menggunakan satuan yang sama.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Garis p dan q dipotong garis r sehingga sudut dalam sepihak di sebelah kanan berukuran 78&deg; dan 99&deg;. Karena 78&deg; + 99&deg; = 177&deg; (&lt; 180&deg;), garis p dan q tidak sejajar dan akan bertemu jika diperpanjang ke kanan. Latihan: Jika sudut dalam berseberangan antara dua garis masing-masing 67&deg; dan 67&deg;, apakah kedua garis sejajar? Kunci: Ya, karena pasangan dalam berseberangan sama besar (Euclid I-27).</p>
+<p>Dua sudut dalam sepihak dinyatakan sebagai $(2x+20)^\circ$ dan $(4x-8)^\circ$. Perhitungan awal memberikan $(2x+20)+(4x-8)=180$, sehingga $6x+12=180$ dan $x=28$. Substitusi menghasilkan sudut $2(28)+20=76^\circ$ dan $4(28)-8=104^\circ$. Pemeriksaan: $76^\circ+104^\circ=180^\circ$, sehingga hasil memenuhi sifat sudut dalam sepihak.</p>
+<ul>
+<li>Latihan 1: Diperoleh $x=12$ untuk dua sudut sehadap yang ukurannya $(5x+3)^\circ$ dan $63^\circ$. Periksa apakah hasilnya konsisten. <strong>Kunci:</strong> Sudut pertama $5(12)+3=63^\circ$, sama dengan sudut kedua; hasil konsisten.</li>
+<li>Latihan 2: Seseorang menyatakan bahwa dua sudut dalam sepihak berukuran $88^\circ$ dan $102^\circ$. Periksa pernyataan tersebut. <strong>Kunci:</strong> $88^\circ+102^\circ=190^\circ$, bukan $180^\circ$; pernyataan tidak konsisten.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pengujian kesejajaran dua garis pada bidang datar tanpa menggunakan gradien koordinat.</p>
+<p>Subbab ini memeriksa hasil hitung menggunakan sifat sudut yang telah dipelajari, bukan membuktikan kesejajaran dari awal atau menguji ketepatan konstruksi alat gambar. Pemeriksaan numerik tidak menggantikan alasan geometri yang menyatakan mengapa suatu hubungan berlaku.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 9 dengan penalaran balik (konvers) yang langsung digunakan dalam pembuktian sudut segitiga di Bab 10. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 27 dan 28 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap dua garis sejajar karena sudut berpelurus di salah satu garis berjumlah 180&deg;, padahal garis lurus selalu berpelurus 180&deg; tanpa bergantung pada garis kedua.</p>
+<p>Prasyaratnya adalah hubungan sudut sehadap, dalam berseberangan, dan dalam sepihak serta prosedur menghitung pada subbab sebelumnya. Kebiasaan memeriksa konsistensi ini mendukung penalaran dan pembuktian yang akan dikembangkan dalam Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.29.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menganggap nilai variabel yang benar otomatis membuat semua ukuran sudut benar. Hitung kembali setiap sudut melalui substitusi, lalu uji jumlah atau kesamaannya. Jangan menerima ukuran di luar rentang sudut yang sedang dibahas atau hasil yang bertentangan dengan informasi soal.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Sudut dalam segitiga</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan pembuktian jumlah sudut dalam segitiga sebesar 180 derajat, penghitungan sudut hilang, teorema sudut luar segitiga, klasifikasi segitiga menurut sudutnya, dan verifikasi konsistensi hasil.</p>
+<p><strong>Catatan:</strong> Bab ini membahas jumlah sudut dalam segitiga, cara menentukan sudut yang belum diketahui, hubungan sudut luar dengan sudut dalam, serta cara mengukur dan memeriksa hasil. Cakupan dibatasi pada geometri Euclid bidang dan segitiga biasa; pembahasan ini menghubungkan pengukuran sudut dari bab sebelumnya dengan penalaran geometris yang akan dikembangkan pada buku berikutnya.</p>
 
 <details>
-<summary><h3>A. Pembuktian jumlah sudut dalam segitiga sebesar 180 derajat</h3></summary>
-<p><strong>Catatan:</strong> Menurunkan hukum jumlah sudut dalam segitiga dengan bantuan garis sejajar dan sudut dalam berseberangan.</p>
+<summary><h3>A. Jumlah seratus delapan puluh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan teorema bahwa jumlah ukuran tiga sudut dalam setiap segitiga Euclid adalah $180^\circ$.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membuktikan secara logis maupun peragaan gunting kertas mengapa jumlah tiga sudut dalam segitiga selalu 180&deg;.</p>
+<p>Peserta dapat menyatakan teorema jumlah sudut segitiga dan menggunakannya untuk memeriksa jumlah tiga ukuran sudut yang diberikan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembuktian dengan menarik garis sejajar alas melalui titik puncak segitiga</li>
-<li>Penggunaan sifat sudut dalam berseberangan dan sudut lurus 180&deg; (Euclid I-32)</li>
-<li>Demonstrasi empiris dengan merobek dan menyatukan ketiga pojok sudut segitiga</li>
+<li>Sudut dalam pada tiga titik sudut segitiga.</li>
+<li>Jumlah ukuran sudut dalam segitiga pada geometri Euclid.</li>
+<li>Pemeriksaan jumlah tiga ukuran sudut dengan penjumlahan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk setiap segitiga ABC pada bidang datar Euclid, berlaku m&ang;A + m&ang;B + m&ang;C = 180&deg;.</p>
+<p>Untuk segitiga $ABC$, sudut dalamnya adalah $\angle BAC$, $\angle ABC$, dan $\angle ACB$. Ukuran sudut ditulis $m\angle BAC$, misalnya dalam derajat $^\circ$. Teorema jumlah sudut segitiga menyatakan $m\angle BAC+m\angle ABC+m\angle ACB=180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Dalam geometri Euclid, ketiga sudut dalam segitiga selalu berjumlah $180^\circ$. Untuk memeriksa tiga ukuran yang diketahui, hitung jumlahnya dan bandingkan hasilnya dengan $180^\circ$.</p>
 <ol>
-<li>Gambar segitiga ABC, lalu buat garis bantu DE melalui puncak C yang sejajar dengan sisi alas AB.</li>
-<li>Tunjukkan bahwa &ang;DCA = &ang;A dan &ang;ECB = &ang;B karena sudut dalam berseberangan.</li>
-<li>Karena D, C, E segaris lurus, maka m&ang;DCA + m&ang;ACB + m&ang;ECB = 180&deg;, sehingga m&ang;A + m&ang;C + m&ang;B = 180&deg;.</li>
+<li>Identifikasi tiga sudut dalam pada segitiga yang dimaksud.</li>
+<li>Jumlahkan ukuran ketiga sudut dalam dengan satuan yang sama.</li>
+<li>Periksa apakah jumlahnya sama dengan $180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam segitiga PQR, garis sejajar PQ melalui R membentuk sudut kiri 45&deg; (= &ang;P) dan sudut kanan 65&deg; (= &ang;Q), sehingga &ang;R = 180&deg; &minus; (45&deg; + 65&deg;) = 70&deg;. Latihan: Apakah mungkin sebuah segitiga bidang datar memiliki dua sudut siku-siku? Jelaskan memakai teorema jumlah sudut! Kunci: Tidak mungkin, karena 90&deg; + 90&deg; = 180&deg; tidak menyisakan ukuran positif bagi sudut ketiga.</p>
+<p>Pada segitiga $ABC$, diketahui $m\angle A=50^\circ$, $m\angle B=60^\circ$, dan $m\angle C=70^\circ$. Jumlahnya adalah $50^\circ+60^\circ+70^\circ=180^\circ$. Jadi, ukuran tersebut memenuhi teorema jumlah sudut segitiga.</p>
+<ul>
+<li>Latihan 1: Ukuran sudut sebuah segitiga adalah $35^\circ$, $65^\circ$, dan $80^\circ$. Apakah jumlahnya sesuai dengan teorema? <strong>Kunci:</strong> $35^\circ+65^\circ+80^\circ=180^\circ$; sesuai.</li>
+<li>Latihan 2: Dua sudut segitiga masing-masing berukuran $48^\circ$ dan $72^\circ$, sedangkan sudut ketiga berukuran $60^\circ$. Tentukan jumlahnya. <strong>Kunci:</strong> $48^\circ+72^\circ+60^\circ=180^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Khusus segitiga pada bidang datar Euclid; segitiga pada permukaan lengkung berada di luar cakupan buku ini.</p>
+<p>Pembahasan menggunakan segitiga pada bidang Euclid dan ukuran sudut dalam derajat. Geometri pada permukaan lengkung serta pembuktian formal terperinci ditunda; pengembangan penalaran aksiomatik dilanjutkan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan langsung sifat sudut dalam berseberangan Bab 9 untuk membuktikan sifat dasar segitiga. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 32 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira segitiga yang ukurannya jauh lebih besar (misalnya sisi 10 meter) memiliki jumlah sudut lebih dari 180&deg;.</p>
+<p>Subbab ini menggunakan pengertian sudut, garis, dan bidang dari Buku 01, “Titik, Garis, dan Bidang”. Teorema jumlah sudut segitiga berkaitan dengan Euclid, <em>Elements</em>, Buku I, Prop. I.32, yang membahas jumlah sudut dalam segitiga. Gagasan ini menjadi prasyarat untuk subbab B dan C.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menjumlahkan sudut luar sebagai bagian dari tiga sudut dalam, atau mencampurkan satuan derajat dan radian. Tandai dahulu tiga sudut yang berada di dalam segitiga dan pastikan semua ukuran memakai satuan yang sama.</p>
 </details>
 
 <details>
-<summary><h3>B. Menghitung sudut yang belum diketahui dalam segitiga</h3></summary>
-<p><strong>Catatan:</strong> Melatih perhitungan sudut hilang pada segitiga sembarang, segitiga siku-siku, segitiga sama kaki, dan soal aljabar.</p>
+<summary><h3>B. Menghitung sudut hilang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan jumlah sudut segitiga untuk menentukan satu ukuran sudut yang belum diketahui.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan besar sudut yang hilang pada berbagai jenis segitiga dengan sifat jumlah 180&deg;.</p>
+<p>Peserta dapat menyusun persamaan dan menghitung sudut yang belum diketahui pada segitiga ketika dua sudut lainnya diketahui.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menghitung sudut ketiga dari dua sudut diketahui: &ang;C = 180&deg; &minus; (&ang;A + &ang;B)</li>
-<li>Sifat khusus segitiga sama kaki (dua sudut alas sama besar) dan sama sisi (masing-masing 60&deg;)</li>
-<li>Penyelesaian persamaan linear dan perbandingan rasio sudut dalam segitiga</li>
+<li>Representasi sudut yang belum diketahui dengan variabel.</li>
+<li>Pengurangan jumlah sudut diketahui dari $180^\circ$.</li>
+<li>Penilaian kewajaran hasil berdasarkan rentang sudut segitiga.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada segitiga sama kaki dengan dua sisi sama panjang, sudut di hadapan sisi tersebut sama besar (Euclid I-5). Pada segitiga sama sisi, ketiga sudutnya masing-masing 180&deg; / 3 = 60&deg;.</p>
+<p>Jika sudut segitiga berukuran $a^\circ$, $b^\circ$, dan $x^\circ$, teorema jumlah sudut segitiga memberi persamaan $a^\circ+b^\circ+x^\circ=180^\circ$. Dengan demikian, sudut yang belum diketahui memenuhi $x^\circ=180^\circ-a^\circ-b^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan $x=180^\circ-a-b$ apabila dua ukuran sudut dalam diketahui. Persamaan ini berlaku untuk sudut-sudut dalam segitiga Euclid.</p>
 <ol>
-<li>Identifikasi sifat simetri segitiga bila ada (siku-siku = satu sudut 90&deg;, sama kaki = dua sudut sama besar).</li>
-<li>Susun persamaan m&ang;1 + m&ang;2 + m&ang;3 = 180&deg;.</li>
-<li>Selesaikan untuk sudut yang dicari atau nilai variabel x, lalu jumlahkan ketiganya untuk cek.</li>
+<li>Tentukan dua sudut dalam yang ukurannya diketahui dan tuliskan ukuran sudut yang dicari sebagai $x$.</li>
+<li>Susun persamaan $a+b+x=180^\circ$.</li>
+<li>Kurangi jumlah sudut yang diketahui dari $180^\circ$, lalu periksa bahwa hasilnya positif.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Segitiga sama kaki memiliki sudut puncak 44&deg;. Kedua sudut alasnya sama besar, yaitu (180&deg; &minus; 44&deg;) / 2 = 136&deg; / 2 = 68&deg;. Latihan: Rasio ketiga sudut segitiga adalah 2 : 3 : 5. Hitunglah besar sudut terbesarnya! Kunci: (2 + 3 + 5)k = 180&deg; &rArr; 10k = 180&deg; &rArr; k = 18&deg;, sehingga sudut terbesar 5 &times; 18&deg; = 90&deg;.</p>
+<p>Pada segitiga $PQR$, diketahui $m\angle P=42^\circ$ dan $m\angle Q=67^\circ$. Misalkan $m\angle R=x$. Maka $42^\circ+67^\circ+x=180^\circ$, sehingga $x=180^\circ-109^\circ=71^\circ$. Jadi, $m\angle R=71^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut dalam segitiga berukuran $38^\circ$ dan $79^\circ$. Tentukan sudut ketiga. <strong>Kunci:</strong> $180^\circ-38^\circ-79^\circ=63^\circ$.</li>
+<li>Latihan 2: Dua sudut dalam segitiga berukuran $90^\circ$ dan $34^\circ$. Tentukan sudut ketiga. <strong>Kunci:</strong> $180^\circ-90^\circ-34^\circ=56^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada penentuan sudut dalam tanpa menghitung panjang sisi dengan aturan sinus atau kosinus.</p>
+<p>Subbab ini menentukan satu sudut dalam yang belum diketahui ketika dua sudut lain diketahui. Persamaan yang melibatkan sudut luar dibahas pada subbab C, sedangkan pengukuran fisik dengan busur derajat dibahas pada subbab D.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan teorema Subbab 10.A dan memperdalam hubungan berpenyiku pada segitiga siku-siku dari Bab 7. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 2.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sudut alas segitiga sama kaki selalu sama dengan sudut puncaknya, atau membagi 180&deg; dengan 2 alih-alih 3 untuk segitiga sama sisi.</p>
+<p>Subbab ini menerapkan teorema pada subbab A dan memerlukan keterampilan operasi pengurangan bilangan bersatuan derajat. Rujukan teorema yang digunakan ialah Euclid, <em>Elements</em>, Buku I, Prop. I.32. Hasil perhitungan sudut juga akan diperiksa menggunakan pendekatan pengukuran pada subbab D dan E.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menjumlahkan dua sudut yang diketahui dengan $180^\circ$ alih-alih mengurangkannya, atau lupa menuliskan satuan derajat. Susun persamaan jumlah terlebih dahulu, kemudian lakukan pengurangan dan periksa hasilnya dengan menjumlahkan kembali ketiga sudut.</p>
 </details>
 
 <details>
-<summary><h3>C. Teorema sudut luar segitiga dan dua sudut dalam berjauhan</h3></summary>
-<p><strong>Catatan:</strong> Memahami terbentuknya sudut luar dari perpanjangan satu sisi segitiga serta kesamaannya dengan jumlah dua sudut dalam yang berjauhan.</p>
+<summary><h3>C. Sudut luar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan sudut luar segitiga dan teorema bahwa ukurannya sama dengan jumlah dua sudut dalam yang tidak berdekatan dengannya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali sudut luar segitiga dan menggunakannya untuk menghitung sudut dalam atau sudut luar secara langsung.</p>
+<p>Peserta dapat membedakan sudut luar dari sudut dalam yang berdekatan serta menghitung ukuran sudut luar atau sudut dalam yang terkait.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Cara membentuk sudut luar: memperpanjang satu sisi segitiga melewati titik sudutnya</li>
-<li>Teorema Sudut Luar: besar sudut luar sama dengan jumlah dua sudut dalam yang tidak berpelurus dengannya</li>
-<li>Hubungan berpelurus antara sudut luar dan sudut dalam di sebelahnya</li>
+<li>Pembentukan sudut luar dengan memperpanjang salah satu sisi segitiga.</li>
+<li>Pasangan sudut dalam dan sudut luar yang berdekatan pada garis lurus.</li>
+<li>Teorema sudut luar: kesamaan dengan jumlah dua sudut dalam tak berdekatan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika sisi BC pada &triangle;ABC diperpanjang ke D, maka &ang;ACD adalah sudut luar di titik C. Berlaku m&ang;ACD = m&ang;A + m&ang;B (Euclid I-32) dan m&ang;ACD + m&ang;ACB = 180&deg;.</p>
+<p>Jika sisi $BC$ pada segitiga $ABC$ diperpanjang melewati $C$ hingga titik $D$, maka $\angle ACD$ adalah sudut luar di $C$. Sudut ini berpasangan lurus dengan $\angle ACB$, sehingga jumlah ukurannya $180^\circ$. Teorema sudut luar menyatakan $m\angle ACD=m\angle CAB+m\angle ABC$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan hubungan pasangan lurus $m\angle ACD+m\angle ACB=180^\circ$ atau teorema sudut luar $m\angle ACD=m\angle CAB+m\angle ABC$. Kedua hubungan tersebut konsisten dengan jumlah sudut segitiga.</p>
 <ol>
-<li>Identifikasi sudut luar yang dibentuk oleh satu sisi segitiga dan perpanjangan sisi di sebelahnya.</li>
-<li>Gunakan rumus &theta;<sub>luar</sub> = &ang;dalam<sub>1</sub> + &ang;dalam<sub>2</sub> (dua sudut yang tidak menempel pada sudut luar).</li>
-<li>Atau hitung 180&deg; &minus; &ang;dalam<sub>bersebelahan</sub> bila sudut dalam di titik yang sama diketahui.</li>
+<li>Tentukan titik sudut dan sisi yang diperpanjang untuk mengidentifikasi sudut luar.</li>
+<li>Pilih hubungan yang sesuai: pasangan lurus atau jumlah dua sudut dalam tak berdekatan.</li>
+<li>Substitusikan ukuran yang diketahui dan hitung ukuran sudut yang dicari.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada &triangle;ABC, &ang;A = 47&deg; dan &ang;B = 63&deg;. Perpanjangan BC ke D membentuk sudut luar &ang;ACD = 47&deg; + 63&deg; = 110&deg;. Latihan: Jika sudut luar di puncak C berukuran (5x + 10)&deg; sedangkan dua sudut dalam berjauhan berukuran (2x + 15)&deg; dan (x + 35)&deg;, tentukan nilai x! Kunci: 5x + 10 = (2x + 15) + (x + 35) = 3x + 50 &rArr; 2x = 40 &rArr; x = 20.</p>
+<p>Pada segitiga $ABC$, diketahui $m\angle A=48^\circ$ dan $m\angle B=67^\circ$. Sisi $BC$ diperpanjang melewati $C$ ke $D$. Maka $m\angle ACD=48^\circ+67^\circ=115^\circ$. Sudut dalam yang berdekatan adalah $180^\circ-115^\circ=65^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut dalam tak berdekatan terhadap suatu sudut luar berukuran $39^\circ$ dan $71^\circ$. Tentukan sudut luar tersebut. <strong>Kunci:</strong> $39^\circ+71^\circ=110^\circ$.</li>
+<li>Latihan 2: Sudut luar segitiga berukuran $128^\circ$ dan salah satu sudut dalam tak berdekatan berukuran $53^\circ$. Tentukan sudut dalam tak berdekatan lainnya. <strong>Kunci:</strong> $128^\circ-53^\circ=75^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada sudut luar tunggal di titik sudut segitiga (bukan sudut bertolak belakangnya).</p>
+<p>Pembahasan terbatas pada satu sudut luar yang terbentuk dengan memperpanjang satu sisi segitiga pada bidang Euclid. Hubungan banyak sudut luar pada poligon lain tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan pasangan berpelurus Bab 6 dengan jumlah sudut segitiga Subbab 10.A. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 32 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap dua garis perpanjangan sekaligus di satu titik sudut membentuk sudut luar (padahal sudut di antara kedua perpanjangan adalah sudut bertolak belakang yang sama besar dengan sudut dalam).</p>
+<p>Subbab ini menggunakan jumlah sudut segitiga dari subbab A dan konsep pasangan sudut pada garis lurus. Euclid, <em>Elements</em>, Buku I, Prop. I.32, menjadi rujukan bagi hubungan sudut luar dengan dua sudut dalam tak berdekatan. Pengukuran sudut-sudut tersebut secara langsung dibahas pada subbab D.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menjumlahkan sudut luar dengan sudut dalam yang berdekatan untuk menerapkan teorema sudut luar. Teorema tersebut menjumlahkan dua sudut dalam yang tidak berdekatan; sudut dalam yang berdekatan membentuk pasangan lurus dengan sudut luar.</p>
 </details>
 
 <details>
-<summary><h3>D. Klasifikasi segitiga berdasarkan sudut dan uji pengukuran busur</h3></summary>
-<p><strong>Catatan:</strong> Mengelompokkan segitiga menjadi lancip, siku-siku, atau tumpul serta mengukur ketiga sudut gambar segitiga memakai busur.</p>
+<summary><h3>D. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu penggunaan busur derajat untuk mengukur sudut segitiga dan membandingkan hasil pengukuran dengan teorema jumlah sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengklasifikasikan segitiga berdasarkan ukuran ketiga sudutnya dan memverifikasi hasil ukur dengan menjumlahkan ketiganya.</p>
+<p>Peserta dapat mengukur ketiga sudut dalam segitiga dengan busur derajat, membaca skala yang tepat, dan membandingkan jumlah hasil ukur dengan $180^\circ$.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Segitiga lancip (ketiga sudut &lt; 90&deg;), siku-siku (satu sudut = 90&deg;), dan tumpul (satu sudut &gt; 90&deg;)</li>
-<li>Teknik mengukur ketiga sudut segitiga kecil dengan memperpanjang sisi-sisinya</li>
-<li>Batas maksimum satu sudut siku-siku atau satu sudut tumpul per segitiga</li>
+<li>Penempatan pusat dan garis dasar busur derajat.</li>
+<li>Pembacaan skala yang sesuai dengan arah salah satu sisi sudut.</li>
+<li>Pengaruh ketelitian alat dan gambar terhadap hasil ukur.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Klasifikasi sudut segitiga ditentukan oleh sudut terbesarnya: jika sudut terbesar &lt; 90&deg; disebut segitiga lancip; jika = 90&deg; disebut segitiga siku-siku; jika &gt; 90&deg; disebut segitiga tumpul.</p>
+<p>Busur derajat adalah alat untuk mengukur besar sudut, biasanya dalam derajat $^\circ$. Ukuran sudut ditulis, misalnya, $m\angle ABC=52^\circ$. Untuk segitiga $ABC$, jumlah hasil ukur sudut dalam yang ideal memenuhi $m\angle A+m\angle B+m\angle C=180^\circ$; hasil pengukuran nyata dapat sedikit berbeda karena keterbatasan ketelitian.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Ukur setiap sudut dengan menempatkan pusat busur pada titik sudut dan garis dasar busur sejajar dengan salah satu sinar pembentuk sudut. Setelah semua ukuran dicatat, hitung jumlahnya dan bandingkan dengan $180^\circ$, dengan mempertimbangkan ketelitian alat.</p>
 <ol>
-<li>Perpanjang tipis ketiga sisi segitiga bila terlalu pendek untuk tepi busur.</li>
-<li>Ukur masing-masing sudut &ang;A, &ang;B, dan &ang;C dengan busur derajat.</li>
-<li>Jumlahkan ketiga hasil ukur; jika menyimpang lebih dari &plusmn;2&deg; dari 180&deg;, ukur ulang sudut yang meragukan.</li>
-</ol>
+    <li>Ukur ketiga sudut dalam segitiga secara bergantian pada masing-masing titik sudutnya menggunakan teknik penjajaran busur derajat dari Bab 1B.</li>
+    <li>Catat jenis masing-masing sudut (lancip, siku-siku, atau tumpul) sambil memilih skala dalam atau skala luar yang berawal dari $0^\circ$ pada sisi segitiga.</li>
+    <li>Jumlahkan ketiga hasil bacaan ($\alpha + \beta + \gamma$) dan pastikan selisihnya terhadap $180^\circ$ tidak melebihi toleransi pengukuran $\pm 2^\circ$.</li>
+  </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengukuran &triangle;PQR menghasilkan 48&deg;, 92&deg;, dan 40&deg;. Karena jumlahnya 180&deg; dan sudut terbesar 92&deg; (&gt; 90&deg;), &triangle;PQR adalah segitiga tumpul. Latihan: Jika dua sudut segitiga adalah 38&deg; dan 52&deg;, termasuk jenis apakah segitiga itu? Kunci: Sudut ketiga = 180&deg; &minus; (38&deg; + 52&deg;) = 90&deg;, jadi segitiga siku-siku.</p>
+<p>Hasil pengukuran sebuah segitiga dengan busur derajat adalah $52^\circ$, $61^\circ$, dan $66^\circ$. Jumlah hasil ukur ialah $52^\circ+61^\circ+66^\circ=179^\circ$. Selisihnya dari $180^\circ$ adalah $1^\circ$, sehingga hasil tersebut dapat konsisten dengan teorema jika ketelitian pengukuran sekitar satu derajat.</p>
+<ul>
+<li>Latihan 1: Hasil ukur dua sudut segitiga adalah $47^\circ$ dan $73^\circ$. Berdasarkan teorema, berapa ukuran sudut ketiga yang diharapkan? <strong>Kunci:</strong> $180^\circ-47^\circ-73^\circ=60^\circ$.</li>
+<li>Latihan 2: Tiga hasil ukur sudut adalah $44^\circ$, $58^\circ$, dan $77^\circ$. Berapa jumlah hasil ukur dan selisihnya dari $180^\circ$? <strong>Kunci:</strong> Jumlah $179^\circ$; selisih $1^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Klasifikasi hanya menurut sudutnya; pembahasan kesebangunan dan kekongruenan segitiga dibahas pada modul segitiga tersendiri.</p>
+<p>Prosedur ini mengukur sudut pada gambar datar menggunakan busur derajat berskala derajat. Pengukuran tidak menggantikan pembuktian teorema, dan akurasi hasil bergantung pada kualitas gambar, ketepatan penempatan alat, serta skala busur.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan klasifikasi Bab 2, 3, dan 4 ke dalam bangun segitiga sebelum melangkah ke segi banyak di Bab 11. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.3.</p>
-<h4>Kesalahan umum</h4>
-<p>Menilai jenis segitiga hanya dari satu sudut lancip yang terlihat tanpa mencari sudut terbesarnya terlebih dahulu.</p>
+<p>Subbab ini menerapkan notasi sudut dari Buku 01, “Titik, Garis, dan Bidang”, serta teorema pada subbab A. Pengantar pengukuran sudut dengan busur derajat dapat dirujuk pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3. Pemeriksaan kesesuaian hasil ukur dilanjutkan pada subbab E.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menempatkan pusat busur tidak tepat pada titik sudut atau membaca skala dari arah $0^\circ$ yang salah. Pastikan kedua sisi sudut berimpit dengan garis yang sesuai pada busur dan periksa apakah besar sudut masuk akal berdasarkan bentuknya.</p>
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi penyelesaian soal sudut segitiga</h3></summary>
-<p><strong>Catatan:</strong> Menyusun langkah audit mandiri pada soal segitiga bertingkat atau bersambung agar tidak terjadi kesalahan berantai.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengajarkan pemeriksaan hasil hitung maupun hasil ukur sudut segitiga melalui substitusi, estimasi, dan konsistensi hubungan sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memverifikasi solusi pada soal gambar beberapa segitiga yang saling menempel atau berbagi sudut bertolak belakang.</p>
+<p>Peserta dapat mengaudit hasil perhitungan sudut segitiga dengan menjumlahkan kembali sudut, memeriksa satuan, dan membandingkan nilai dengan batas geometris yang sesuai.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Cek silang jumlah 180&deg; pada setiap sub-segitiga yang terbentuk</li>
-<li>Pengecekan kesesuaian sudut bertolak belakang dan berpelurus di titik sambungan antar segitiga</li>
-<li>Menolak solusi aljabar yang menghasilkan sudut &le; 0&deg; atau &ge; 180&deg;</li>
+<li>Pemeriksaan balik terhadap persamaan jumlah sudut.</li>
+<li>Pemeriksaan kewajaran sudut dalam yang harus lebih besar dari $0^\circ$ dan kurang dari $180^\circ$.</li>
+<li>Pembedaan selisih pembulatan pengukuran dari kesalahan hitung.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Solusi sudut pada diagram gabungan segitiga sah apabila setiap segitiga memenuhi &Sigma; sudut = 180&deg;, setiap pasangan linear berjumlah 180&deg;, dan seluruh sudut bernilai positif (0&deg; &lt; &theta; &lt; 180&deg;).</p>
+<p>Pemeriksaan hasil adalah pengujian apakah nilai yang diperoleh memenuhi hubungan yang mendasari soal. Untuk sudut dalam segitiga, setiap ukuran memenuhi $0^\circ&lt;m\angle A&lt;180^\circ$ dan jumlah ketiganya sama dengan $180^\circ$. Selisih hasil ukur dari $180^\circ$ dapat dinyatakan sebagai nilai mutlak $|S-180^\circ|$, dengan $S$ jumlah hasil ukur.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika sudut ketiga dihitung dengan $x=180^\circ-a-b$, substitusikan kembali nilai itu ke $a+b+x$ dan pastikan jumlahnya $180^\circ$. Untuk data ukur, hitung selisih $|S-180^\circ|$ dan pertimbangkan ketelitian alat sebelum menyimpulkan adanya kesalahan.</p>
 <ol>
-<li>Substitusikan kembali semua sudut hasil hitungan ke masing-masing segitiga pada gambar.</li>
-<li>Periksa apakah sudut berseberangan di titik silang bernilai sama dan sudut pada garis lurus berjumlah 180&deg;.</li>
-<li>Pastikan tidak ada sudut bernilai negatif atau melebihi batas jenis sudut pada sketsa.</li>
+<li>Periksa kembali operasi hitung dan pastikan setiap ukuran memakai satuan derajat.</li>
+<li>Jumlahkan ketiga sudut atau substitusikan nilai yang dicari ke persamaan awal.</li>
+<li>Nilai kewajaran hasil dan, untuk pengukuran, bandingkan selisih dengan ketelitian alat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dua segitiga &triangle;ABE dan &triangle;CDE bertemu di titik E membentuk jam pasir. Jika &ang;A = 50&deg;, &ang;B = 65&deg;, maka &ang;AEB = 65&deg; sehingga &ang;CED = 65&deg;. Bila &ang;D = 75&deg;, maka &ang;C = 180&deg; &minus; (65&deg; + 75&deg;) = 40&deg;. Cek: 50+65+65=180 dan 65+75+40=180. Latihan: Pada suatu segitiga ditemukan sudut-sudut 2x, 3x, dan (x &minus; 60)&deg; dengan x = 40. Mengapa solusi x = 40 menghasilkan segitiga mustahil? Kunci: Sudut ketiga menjadi 40 &minus; 60 = &minus;20&deg; (negatif, tidak sah secara geometris).</p>
+<p>Diketahui dua sudut segitiga masing-masing $56^\circ$ dan $73^\circ$, dan hasil perhitungan sudut ketiga adalah $51^\circ$. Pemeriksaan memberi $56^\circ+73^\circ+51^\circ=180^\circ$. Karena $0^\circ&lt;51^\circ&lt;180^\circ$, nilai tersebut memenuhi pemeriksaan jumlah dan rentang sudut.</p>
+<ul>
+<li>Latihan 1: Hasil perhitungan sudut segitiga adalah $42^\circ$, $68^\circ$, dan $71^\circ$. Apakah hasil tersebut memenuhi teorema? <strong>Kunci:</strong> Jumlahnya $42^\circ+68^\circ+71^\circ=181^\circ$; tidak memenuhi, sehingga setidaknya satu nilai atau operasi perlu diperiksa.</li>
+<li>Latihan 2: Hasil ukur tiga sudut adalah $35^\circ$, $85^\circ$, dan $59^\circ$. Tentukan selisih jumlah hasil ukur dari $180^\circ$. <strong>Kunci:</strong> Jumlah $179^\circ$, sehingga selisihnya $|179^\circ-180^\circ|=1^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Audit konsistensi sudut pada gambar gabungan segitiga sederhana.</p>
+<p>Pemeriksaan ini berlaku bagi sudut dalam segitiga Euclid dan tidak menentukan secara otomatis sudut mana yang keliru jika jumlahnya tidak cocok. Toleransi hasil ukur harus ditetapkan berdasarkan ketelitian alat dan konteks tugas.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 10 dan menyiapkan prinsip triangulasi untuk rumus segi banyak di Bab 11. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan sudut yang berbeda pada titik pertemuan bertolak belakang antar dua segitiga yang bersentuhan.</p>
+<p>Subbab ini merangkum teorema pada subbab A, perhitungan pada subbab B, dan pengukuran pada subbab D. Rujukan matematisnya adalah Euclid, <em>Elements</em>, Buku I, Prop. I.32; prinsip meninjau kembali asumsi dan langkah pembuktian dikembangkan lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap jumlah hasil ukur $179^\circ$ pasti membuktikan teorema salah, atau menerima hasil hitung tanpa substitusi balik. Pisahkan pemeriksaan pengukuran dari pemeriksaan aljabar dan gunakan toleransi yang sesuai dengan ketelitian alat.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan jumlah seratus delapan puluh pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan jumlah sudut segitiga pada situasi sehari-hari yang dapat dimodelkan sebagai segitiga datar, tanpa menganggap semua bentuk nyata tepat berupa segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta dapat membuat model segitiga sederhana dari konteks sehari-hari, menentukan sudut yang belum diketahui, dan menjelaskan asumsi yang digunakan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Representasi rangka, atap, atau penanda sebagai segitiga datar.</li>
+<li>Penerjemahan ukuran sudut dalam konteks menjadi persamaan.</li>
+<li>Penafsiran hasil dengan memperhatikan pendekatan model.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Model segitiga adalah penyederhanaan suatu situasi dengan merepresentasikan tiga ruas yang bertemu sebagai sisi segitiga pada bidang. Jika ukuran sudut dalam model adalah $a^\circ$, $b^\circ$, dan $x^\circ$, maka $a+b+x=180^\circ$. Hasil berlaku pada model Euclid dan bergantung pada ketepatan representasi situasi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk konteks yang dapat dimodelkan sebagai segitiga datar, gunakan $x=180^\circ-a-b$. Nyatakan sudut dan sisi yang diwakili, lalu periksa apakah asumsi bentuk datar dan ukuran yang diberikan sesuai dengan masalah.</p>
+<ol>
+<li>Gambarkan atau jelaskan tiga ruas yang membentuk segitiga pada situasi tersebut.</li>
+<li>Tandai dua sudut yang diketahui dan nyatakan sudut yang dicari sebagai $x$.</li>
+<li>Hitung $x=180^\circ-a-b$, kemudian tafsirkan hasil sesuai konteks dan asumsi model.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah penyangga dekoratif berbentuk segitiga datar memiliki dua sudut dalam yang dirancang sebesar $55^\circ$ dan $65^\circ$. Sudut ketiga adalah $x=180^\circ-55^\circ-65^\circ=60^\circ$. Jadi, sudut ketiga pada model penyangga itu berukuran $60^\circ$.</p>
+<ul>
+<li>Latihan 1: Sebuah rangka segitiga datar memiliki dua sudut dalam sebesar $42^\circ$ dan $78^\circ$. Tentukan sudut ketiganya. <strong>Kunci:</strong> $180^\circ-42^\circ-78^\circ=60^\circ$.</li>
+<li>Latihan 2: Dua sisi penanda jalan membentuk model segitiga datar dengan dua sudut dalam $35^\circ$ dan $95^\circ$. Tentukan sudut dalam yang tersisa. <strong>Kunci:</strong> $180^\circ-35^\circ-95^\circ=50^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Contoh hanya menggunakan situasi yang dapat didekati sebagai segitiga datar dengan sisi lurus. Bentuk tiga dimensi, permukaan melengkung, dan pengukuran lapangan yang memerlukan alat khusus berada di luar cakupan subbab ini; hasil model dapat berbeda dari ukuran benda nyata.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan rumus subbab B dan prinsip pemodelan dari konteks ke bentuk geometris. Teorema yang mendasarinya merujuk pada Euclid, <em>Elements</em>, Buku I, Prop. I.32. Pemeriksaan hasil kontekstual dapat menggunakan langkah pada subbab E.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah langsung menerapkan rumus tanpa memastikan bahwa bentuk yang dimaksud benar-benar dapat dimodelkan sebagai segitiga datar. Buat sketsa, tandai sudut dalam yang relevan, dan nyatakan bahwa hasil merupakan nilai berdasarkan model.</p>
+</details>
+
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang jumlah seratus delapan puluh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyediakan cara sistematis untuk menilai dan memperbaiki pekerjaan tentang jumlah sudut segitiga, baik yang melibatkan hitungan maupun pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta dapat memeriksa langkah penyelesaian soal jumlah sudut segitiga, menemukan jenis kesalahan, dan menyajikan perbaikan yang memenuhi teorema.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemeriksaan kesesuaian diagram, label, dan data soal.</li>
+<li>Pemeriksaan persamaan, operasi aritmetika, dan satuan.</li>
+<li>Penyusunan alasan koreksi berdasarkan jumlah sudut segitiga.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemeriksaan pekerjaan adalah peninjauan terhadap data, model, persamaan, operasi, dan kesimpulan. Untuk segitiga $ABC$, dasar pemeriksaan ialah $m\angle A+m\angle B+m\angle C=180^\circ$. Jika pekerjaan menyatakan $m\angle C=x$, persamaan yang benar adalah $m\angle A+m\angle B+x=180^\circ$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan persamaan jumlah sudut untuk menguji nilai akhir serta setiap langkah aljabar. Jika sudut dicari dari dua sudut lain, periksa kembali dengan $x=180^\circ-a-b$ dan substitusi nilai yang diperoleh ke persamaan awal.</p>
+<ol>
+<li>Cocokkan label sudut pada gambar dengan informasi yang tertulis dalam soal.</li>
+<li>Periksa persamaan dan hitungan, termasuk tanda operasi dan satuan derajat.</li>
+<li>Substitusikan hasil ke jumlah tiga sudut dan tulis koreksi beserta alasannya jika jumlahnya bukan $180^\circ$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Seorang siswa menulis bahwa dua sudut segitiga berukuran $46^\circ$ dan $72^\circ$, sehingga sudut ketiga adalah $180^\circ-46^\circ+72^\circ=206^\circ$. Tanda operasi pada langkah tersebut keliru. Perhitungan yang benar ialah $180^\circ-(46^\circ+72^\circ)=180^\circ-118^\circ=62^\circ$. Pemeriksaan memberi $46^\circ+72^\circ+62^\circ=180^\circ$.</p>
+<ul>
+<li>Latihan 1: Sebuah pekerjaan menyatakan sudut ketiga adalah $180^\circ-51^\circ-69^\circ=70^\circ$. Periksa hasilnya dengan penjumlahan kembali. <strong>Kunci:</strong> $51^\circ+69^\circ+70^\circ=190^\circ$; hasil tidak konsisten. Perhitungan yang benar: $180^\circ-51^\circ-69^\circ=60^\circ$.</li>
+<li>Latihan 2: Sebuah pekerjaan menyatakan sudut ketiga dari $44^\circ$ dan $81^\circ$ adalah $55^\circ$. Apakah hasilnya benar? <strong>Kunci:</strong> $44^\circ+81^\circ+55^\circ=180^\circ$; benar.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan berfokus pada pekerjaan yang memakai jumlah sudut dalam segitiga pada geometri Euclid. Penilaian pembuktian aksiomatik secara mendalam dan kriteria penulisan argumen formal dibahas dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini mengintegrasikan teorema subbab A, perhitungan subbab B, hubungan sudut luar pada subbab C, dan pemeriksaan hasil ukur pada subbab D–E. Rujukan utamanya ialah Euclid, <em>Elements</em>, Buku I, Prop. I.32. Buku 03 melanjutkan pembahasan tentang cara menyusun dan menguji penalaran geometris.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah hanya memeriksa angka akhir tanpa meninjau persamaan yang digunakan, atau mengabaikan ketidaksesuaian label pada diagram. Audit setiap langkah dari data hingga kesimpulan, kemudian gunakan jumlah $180^\circ$ sebagai pemeriksaan akhir.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Sudut pada segi banyak</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penurunan rumus jumlah sudut dalam segi banyak cembung melalui triangulasi, sifat segi banyak beraturan, perhitungan sudut dalam serta sudut luar, pengukuran dengan busur, dan penentuan jumlah sisi.</p>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan antara banyak sisi segi banyak dan ukuran sudut-sudutnya, mulai dari jumlah sudut dalam hingga cara mengukur serta memeriksa hasil. Cakupan dibatasi pada segi banyak sederhana, dengan perhatian khusus pada segi banyak beraturan; hubungan ini meneruskan pembahasan sudut dan garis dari buku sebelumnya serta menjadi landasan untuk penalaran geometri pada buku berikutnya.</p>
 
 <details>
-<summary><h3>A. Penurunan rumus jumlah sudut dalam segi banyak cembung</h3></summary>
-<p><strong>Catatan:</strong> Menurunkan rumus (n &minus; 2) &times; 180&deg; dengan membagi segi-n cembung menjadi (n &minus; 2) segitiga dari satu titik sudut.</p>
+<summary><h3>A. Jumlah sudut dalam</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menurunkan dan menggunakan rumus jumlah sudut dalam segi banyak sederhana dengan membaginya menjadi segitiga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan serta menerapkan rumus jumlah sudut dalam segi banyak cembung untuk sembarang jumlah sisi n &ge; 3.</p>
+<p>Peserta dapat menentukan jumlah sudut dalam segi banyak sederhana beraturan atau tidak beraturan ketika banyak sisinya diketahui.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembagian segi-n cembung menjadi segitiga tidak tumpang tindih dengan diagonal dari satu titik sudut</li>
-<li>Pola jumlah segitiga: segiempat (2), segilima (3), segienam (4), secara umum (n &minus; 2)</li>
-<li>Rumus jumlah sudut dalam: S = (n &minus; 2) &times; 180&deg;</li>
+<li>Segi banyak bersisi $n$ dapat dibagi dari satu titik sudut menjadi $n-2$ segitiga.</li>
+<li>Jumlah sudut dalam satu segitiga adalah $180^\circ$.</li>
+<li>Jumlah sudut dalam segi banyak sederhana adalah $(n-2)\times 180^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada segi banyak cembung bersisi n (n &ge; 3), semua sudut dalamnya kurang dari 180&deg;. Menarik semua diagonal dari satu titik sudut menghasilkan tepat (n &minus; 2) segitiga, sehingga jumlah seluruh sudut dalamnya S = (n &minus; 2) &times; 180&deg;.</p>
+<p>Segi banyak sederhana adalah bangun tertutup yang dibentuk oleh ruas-ruas garis dan sisi-sisinya tidak berpotongan selain pada titik ujung yang berurutan. Banyak sisinya dinyatakan dengan $n$, dengan $n\geq 3$. Sudut dalam pada titik sudut $A$ dapat ditulis $\angle A$, sedangkan jumlah semua sudut dalam dinyatakan dengan $S$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Dengan menarik diagonal dari satu titik sudut ke semua titik sudut tak berdekatan, segi banyak sederhana terbagi menjadi $n-2$ segitiga. Karena setiap segitiga memiliki jumlah sudut $180^\circ$, diperoleh $S=(n-2)\times 180^\circ$.</p>
 <ol>
-<li>Hitung jumlah sisi atau titik sudut n pada segi banyak.</li>
-<li>Kurangkan n dengan 2 untuk memperoleh banyaknya segitiga pembentuk.</li>
-<li>Kalikan (n &minus; 2) dengan 180&deg; untuk mendapatkan total seluruh sudut dalam.</li>
+<li>Tentukan banyak sisi segi banyak, yaitu $n$.</li>
+<li>Hitung banyak segitiga pembagi dengan $n-2$.</li>
+<li>Kalikan hasilnya dengan $180^\circ$ untuk memperoleh $S$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jumlah sudut dalam segi tujuh (heptagon, n = 7) adalah (7 &minus; 2) &times; 180&deg; = 5 &times; 180&deg; = 900&deg;. Latihan: Sebuah segi lima memiliki empat sudut masing-masing 100&deg;, 110&deg;, 115&deg;, dan 95&deg;. Tentukan besar sudut kelimanya! Kunci: Total = (5 &minus; 2) &times; 180&deg; = 540&deg;; sudut kelima = 540&deg; &minus; (100&deg; + 110&deg; + 115&deg; + 95&deg;) = 540&deg; &minus; 420&deg; = 120&deg;.</p>
+<p>Sebuah segi tujuh memiliki $n=7$ sisi. Jumlah sudut dalamnya adalah $S=(7-2)\times 180^\circ=5\times 180^\circ=900^\circ$.</p>
+<ul>
+<li>Latihan 1: Tentukan jumlah sudut dalam segi enam. <strong>Kunci:</strong> $S=(6-2)\times 180^\circ=720^\circ$.</li>
+<li>Latihan 2: Tentukan jumlah sudut dalam segi sembilan. <strong>Kunci:</strong> $S=(9-2)\times 180^\circ=1260^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada segi banyak sederhana (tidak menyilang sendiri) dengan penekanan pada segi banyak cembung.</p>
+<p>Rumus ini digunakan untuk segi banyak sederhana dengan sisi lurus dan sudut dalam yang ditafsirkan secara konsisten. Pembahasan segi banyak berpotongan sendiri dan pembuktian formal melalui aksioma tidak termasuk dalam subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan hukum jumlah sudut segitiga dari Bab 10 sebagai dasar triangulasi segi banyak. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengalikan n langsung dengan 180&deg; alih-alih (n &minus; 2) &times; 180&deg;, atau salah menghitung jumlah sisi segi banyak.</p>
+<p>Subbab ini menggunakan pengertian titik, garis, ruas garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Hasilnya menjadi prasyarat untuk membahas sudut pada segi banyak beraturan di Subbab B. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.32.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan $n$ segitiga, bukan $n-2$, sehingga hasil jumlah sudut terlalu besar. Periksa pembagian pada contoh segi empat: diagonal dari satu titik membentuk dua segitiga, sesuai dengan $4-2=2$.</p>
 </details>
 
 <details>
-<summary><h3>B. Sifat simetri sudut pada segi banyak beraturan</h3></summary>
-<p><strong>Catatan:</strong> Membedakan segi banyak beraturan (semua sisi dan semua sudut dalam sama besar) dari segi banyak tak beraturan.</p>
+<summary><h3>B. Segi banyak beraturan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan kesamaan panjang sisi dan kesamaan besar sudut dalam segi banyak beraturan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali syarat ganda segi banyak beraturan dan dampak kesamaan sudutnya pada perhitungan simetri.</p>
+<p>Peserta dapat menjelaskan ciri segi banyak beraturan dan menentukan besar setiap sudut dalamnya jika banyak sisi diketahui.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dua syarat mutlak segi banyak beraturan: sama sisi (equilateral) dan sama sudut (equiangular)</li>
-<li>Contoh kontra: belah ketupat (sama sisi tetapi tidak selalu sama sudut) dan persegi panjang (sama sudut tetapi tidak selalu sama sisi)</li>
-<li>Sudut pusat pada segi-n beraturan sebesar 360&deg; / n</li>
+<li>Segi banyak beraturan memiliki semua sisi sama panjang dan semua sudut dalam sama besar.</li>
+<li>Jumlah sudut dalamnya tetap mengikuti rumus $(n-2)\times 180^\circ$.</li>
+<li>Setiap sudut dalam diperoleh dengan membagi jumlah sudut dalam dengan $n$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Segi-n beraturan adalah segi banyak cembung yang seluruh n sisinya sama panjang dan seluruh n sudut dalamnya kongruen. Setiap sudut pusat dari pusat simetri ke dua titik sudut berurutan berukuran 360&deg; / n.</p>
+<p>Segi banyak beraturan adalah segi banyak sederhana yang semua sisinya sama panjang dan semua sudut dalamnya sama besar. Jika banyak sisinya $n$, besar setiap sudut dalam dinyatakan dengan $\alpha$ dan memenuhi $\alpha=S/n$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Karena semua sudut dalam segi banyak beraturan sama besar, berlaku $\alpha=((n-2)\times 180^\circ)/n$. Rumus ini menentukan besar satu sudut dalam, bukan jumlah sudutnya.</p>
 <ol>
-<li>Periksa apakah kedua syarat (semua sisi sama panjang dan semua sudut sama besar) terpenuhi.</li>
-<li>Untuk menentukan sudut pusat antar titik sudut berurutan, hitung 360&deg; / n.</li>
-<li>Gunakan kesamaan seluruh sudut untuk membagi total sudut (n &minus; 2) &times; 180&deg; secara merata.</li>
+<li>Tentukan banyak sisi segi banyak beraturan, yaitu $n$.</li>
+<li>Hitung jumlah sudut dalam dengan $S=(n-2)\times 180^\circ$.</li>
+<li>Bagikan $S$ dengan $n$ untuk memperoleh besar setiap sudut dalam, $\alpha=S/n$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Segienam beraturan (heksagon) memiliki 6 sudut pusat masing-masing 360&deg; / 6 = 60&deg;, sehingga terbentuk 6 segitiga sama sisi kongruen di dalamnya. Latihan: Mengapa belah ketupat bersudut 60&deg; dan 120&deg; bukan merupakan segiempat beraturan? Kunci: Meskipun keempat sisinya sama panjang, keempat sudutnya tidak sama besar (hanya persegi yang merupakan segiempat beraturan).</p>
+<p>Sebuah segi delapan beraturan memiliki jumlah sudut dalam $S=(8-2)\times 180^\circ=1080^\circ$. Karena kedelapan sudutnya sama besar, $\alpha=1080^\circ/8=135^\circ$. Jadi, setiap sudut dalamnya berukuran $135^\circ$.</p>
+<ul>
+<li>Latihan 1: Tentukan besar setiap sudut dalam segi lima beraturan. <strong>Kunci:</strong> $\alpha=((5-2)\times 180^\circ)/5=108^\circ$.</li>
+<li>Latihan 2: Tentukan besar setiap sudut dalam segi dua belas beraturan. <strong>Kunci:</strong> $\alpha=((12-2)\times 180^\circ)/12=150^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Khusus segi banyak cembung beraturan; segi banyak bintang (star polygon) tidak dibahas.</p>
+<p>Rumus sudut sama besar hanya berlaku untuk segi banyak beraturan. Segi banyak yang hanya memiliki sisi sama panjang belum tentu memiliki sudut yang sama besar; pembahasan sifat khusus bangun seperti belah ketupat berada di luar cakupan subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan total sudut Subbab 11.A dengan pembagian sudut satu titik Bab 5 untuk menuju perhitungan satu sudut di Subbab 11.C. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 2.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap setiap bangun yang seluruh sisinya sama panjang otomatis memiliki seluruh sudut yang sama besar.</p>
+<p>Subbab ini menggunakan rumus jumlah sudut dalam dari Subbab A dan konsep sudut dari Buku 01. Hasilnya dipakai pada Subbab C untuk mencari satu sudut atau menentukan banyak sisi. Rujukan: Euclid, <em>Elements</em>, Buku I, Definisi 20 dan Proposisi I.32; Heinold, <em>Notes for Geometry</em>, pembahasan segi banyak beraturan.</p>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan membagi $180^\circ$ langsung dengan banyak sisi. Nilai $180^\circ$ adalah jumlah sudut satu segitiga; jumlah sudut segi banyak harus dihitung dahulu dengan $(n-2)\times 180^\circ$, lalu dibagi dengan $n$.</p>
 </details>
 
 <details>
-<summary><h3>C. Menghitung satu sudut dalam dan jumlah sudut luar segi banyak</h3></summary>
-<p><strong>Catatan:</strong> Menghitung ukuran satu sudut dalam dan satu sudut luar segi-n beraturan serta memahami konstan jumlah sudut luar 360&deg;.</p>
+<summary><h3>C. Menghitung satu sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan jumlah sudut dalam untuk mencari sudut yang belum diketahui pada segi banyak, terutama ketika sudut-sudut lain telah diberikan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung ukuran satu sudut dalam dan sudut luar segi banyak beraturan dengan dua cara yang saling menguji.</p>
+<p>Peserta dapat menghitung sudut yang belum diketahui pada segi banyak sederhana serta menentukan besar setiap sudut pada segi banyak beraturan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Rumus satu sudut dalam segi-n beraturan: a = ((n &minus; 2) &times; 180&deg;) / n</li>
-<li>Jumlah sudut luar (satu per titik sudut) pada setiap segi banyak cembung selalu tepat 360&deg;</li>
-<li>Rumus satu sudut luar segi-n beraturan: b = 360&deg; / n, dengan a + b = 180&deg;</li>
+<li>Jumlah seluruh sudut dalam segi banyak ditentukan oleh banyak sisinya.</li>
+<li>Sudut yang belum diketahui diperoleh dengan mengurangkan jumlah sudut yang diketahui dari jumlah keseluruhan.</li>
+<li>Pada segi banyak beraturan, satu sudut diperoleh dengan membagi jumlah sudut dalam dengan banyak sisi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada setiap titik sudut segi banyak cembung, sudut dalam a dan sudut luar b membentuk pasangan berpelurus (a + b = 180&deg;). Jumlah seluruh sudut luar segi-n cembung selalu konstan sebesar 360&deg;.</p>
+<p>Untuk segi banyak bersisi $n$, jumlah sudut dalam adalah $S=(n-2)\times 180^\circ$. Jika sudut-sudutnya berturut-turut $\alpha_1,\alpha_2,\ldots,\alpha_n$, maka $\alpha_1+\alpha_2+\cdots+\alpha_n=S$. Pada segi banyak beraturan, semua sudut sama besar.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika satu sudut belum diketahui, gunakan $\alpha_k=S-(\alpha_1+\cdots+\alpha_{k-1}+\alpha_{k+1}+\cdots+\alpha_n)$. Untuk segi banyak beraturan, gunakan $\alpha=S/n$.</p>
 <ol>
-<li>Hitung satu sudut luar dengan cara cepat b = 360&deg; / n.</li>
-<li>Hitung satu sudut dalam dengan a = 180&deg; &minus; b, atau langsung memakai a = ((n &minus; 2) &times; 180&deg;) / n.</li>
-<li>Bandingkan hasil kedua metode untuk memastikan konsistensi perhitungan.</li>
+<li>Tentukan jenis segi banyak dan banyak sisinya, lalu hitung $S=(n-2)\times 180^\circ$.</li>
+<li>Jumlahkan semua sudut yang diketahui dengan satuan yang sama.</li>
+<li>Kurangkan jumlah tersebut dari $S$; jika segi banyak beraturan, bagikan $S$ dengan $n$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada segidelapan beraturan (oktagon, n = 8), satu sudut luar b = 360&deg; / 8 = 45&deg;, sehingga satu sudut dalam a = 180&deg; &minus; 45&deg; = 135&deg;. Cek rumus langsung: ((8 &minus; 2) &times; 180&deg;) / 8 = 1080&deg; / 8 = 135&deg;. Latihan: Hitunglah besar satu sudut dalam dan satu sudut luar dari segisepuluh beraturan (dekagon)! Kunci: Sudut luar = 360&deg; / 10 = 36&deg;; sudut dalam = 180&deg; &minus; 36&deg; = 144&deg;.</p>
+<p>Sebuah segi lima memiliki empat sudut dalam sebesar $100^\circ$, $110^\circ$, $95^\circ$, dan $105^\circ$. Jumlah semua sudutnya adalah $S=(5-2)\times 180^\circ=540^\circ$. Jumlah sudut yang diketahui ialah $100^\circ+110^\circ+95^\circ+105^\circ=410^\circ$. Maka sudut kelima adalah $540^\circ-410^\circ=130^\circ$.</p>
+<ul>
+<li>Latihan 1: Tiga sudut dalam sebuah segi empat berukuran $80^\circ$, $95^\circ$, dan $110^\circ$. Tentukan sudut keempat. <strong>Kunci:</strong> $360^\circ-(80^\circ+95^\circ+110^\circ)=75^\circ$.</li>
+<li>Latihan 2: Sebuah segi enam beraturan memiliki sudut dalam yang sama besar. Tentukan besar setiap sudut. <strong>Kunci:</strong> $((6-2)\times 180^\circ)/6=120^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Berlaku tepat satu sudut luar per titik sudut yang diambil dengan arah putaran konsisten (searah atau berlawanan jarum jam).</p>
+<p>Perhitungan mengasumsikan sudut-sudut yang diberikan adalah sudut dalam segi banyak sederhana. Persamaan sudut yang melibatkan garis sejajar, sudut luar, atau pembuktian deduktif dibahas dalam materi lain.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan pasangan berpelurus Bab 6 dan menjadi alat utama untuk menentukan jumlah sisi di Subbab 11.E. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Menjumlahkan kedua sudut luar yang terbentuk di satu titik sudut sehingga memperoleh total 720&deg; alih-alih 360&deg;.</p>
+<p>Subbab ini menerapkan rumus pada Subbab A dan kesamaan sudut pada Subbab B. Sesudahnya, Subbab D beralih dari perhitungan ke pengukuran langsung. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.32; OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Pastikan jumlah sudut yang diketahui tidak tertukar dengan jumlah sudut seluruh segi banyak. Periksa hasil dengan menjumlahkan kembali semua sudut; hasilnya harus sama dengan $(n-2)\times 180^\circ$.</p>
 </details>
 
 <details>
-<summary><h3>D. Mengukur sudut dalam segi empat dan segi lima dengan busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Mempraktikkan pengukuran setiap sudut dalam bangun segi empat serta segi lima dan mengaudit hasil ukurnya terhadap total teoretis.</p>
+<summary><h3>D. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan busur derajat untuk mengukur sudut dalam pada gambar segi banyak dan membandingkannya dengan hasil perhitungan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengukur seluruh sudut dalam poligon dengan busur dan mengecek kesalahan pengukuran menggunakan batas total teoretis.</p>
+<p>Peserta dapat mengukur sudut dalam segi banyak menggunakan busur derajat dengan menempatkan pusat dan garis dasar alat secara tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengukuran keempat sudut trapesium, jajaran genjang, atau segiempat sembarang (total 360&deg;)</li>
-<li>Pengukuran kelima sudut segilima (total 540&deg;) dengan memperpanjang sisi bila perlu</li>
-<li>Evaluasi galat kumulatif pengukuran busur</li>
+<li>Pusat busur derajat harus berimpit dengan titik sudut yang diukur.</li>
+<li>Garis dasar busur disejajarkan dengan salah satu sisi sudut.</li>
+<li>Skala dibaca dari $0^\circ$ pada sisi yang dijadikan garis dasar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk segiempat jumlah teoretis S<sub>4</sub> = 360&deg;, sedangkan untuk segilima S<sub>5</sub> = 540&deg;. Selisih antara jumlah hasil ukur dan S<sub>n</sub> menunjukkan akumulasi galat pengukuran.</p>
+<p>Busur derajat adalah alat untuk mengukur besar sudut, biasanya dalam satuan derajat. Besar sudut di titik $B$ dapat ditulis $m\angle ABC$, dengan $B$ sebagai titik sudut dan $A$ serta $C$ berada pada kedua sinar pembentuk sudut. Pengukuran gambar dapat memiliki ketelitian terbatas.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran dengan busur derajat tidak menggantikan hubungan jumlah sudut dalam. Untuk memeriksa beberapa hasil ukur, bandingkan jumlahnya dengan $S=(n-2)\times 180^\circ$, dengan mempertimbangkan pembulatan alat.</p>
 <ol>
-<li>Beri label huruf pada semua titik sudut poligon secara berurutan.</li>
-<li>Ukur setiap sudut dalam satu per satu dengan memperhatikan kaki sudut dan skala yang benar.</li>
-<li>Jumlahkan seluruh hasil pengukuran dan bandingkan dengan 360&deg; (segiempat) atau 540&deg; (segilima); ukur ulang sudut dengan posisi kaki terpendek bila selisih &gt; 3&deg;.</li>
-</ol>
+    <li>Tandai seluruh $n$ titik sudut segi banyak dan ukur tiap sudut dalam secara berurutan (teknik penjajaran dasar merujuk Bab 1B), terutama memperhatikan apakah ada sudut refleks pada segi banyak cekung.</li>
+    <li>Untuk sudut cekung ($> 180^\circ$), ukur sudut lancip/tumpul pelengkapnya di luar poligon lalu kurangkan dari $360^\circ$.</li>
+    <li>Jumlahkan seluruh $n$ bacaan dan bandingkan dengan nilai teoretis $(n - 2)\cdot 180^\circ$ untuk mengevaluasi ketelitian pengukuran.</li>
+  </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Hasil pengukuran keempat sudut trapesium adalah 62&deg;, 118&deg;, 105&deg;, dan 75&deg;. Jumlahnya 62 + 118 + 105 + 75 = 360&deg;, menandakan pengukuran sangat akurat. Latihan: Pengukuran kelima sudut sebuah segilima menghasilkan 108&deg;, 112&deg;, 98&deg;, 105&deg;, dan 109&deg;. Apakah pengukuran sudah tepat? Kunci: Jumlahnya 532&deg; (kurang 8&deg; dari 540&deg;), sehingga pengukuran perlu diulang.</p>
+<p>Pada gambar segitiga $ABC$, busur derajat diletakkan dengan pusat di $B$ dan garis dasar pada $BA$. Sisi $BC$ memotong skala pada $65^\circ$. Dengan demikian, hasil pembacaan adalah $m\angle ABC=65^\circ$.</p>
+<ul>
+<li>Latihan 1: Pusat busur berada di $Q$, garis dasar sejajar dengan $QP$, dan sisi $QR$ terbaca pada $118^\circ$. Berapa hasil ukur $m\angle PQR$? <strong>Kunci:</strong> $m\angle PQR=118^\circ$.</li>
+<li>Latihan 2: Pada gambar segi empat, empat sudut terbaca $88^\circ$, $92^\circ$, $101^\circ$, dan $79^\circ$. Berapa jumlah hasil pengukurannya? <strong>Kunci:</strong> $88^\circ+92^\circ+101^\circ+79^\circ=360^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pengukuran poligon cembung bersisi 4 dan 5 di atas bidang kertas.</p>
+<p>Subbab ini membahas pengukuran sudut pada gambar datar menggunakan busur derajat dan tidak mencakup ketidakpastian pengukuran secara formal. Gambar yang tidak dibuat menurut skala tidak boleh dijadikan dasar untuk menyimpulkan ukuran sudut tanpa pengukuran atau informasi matematis lain.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan teknik pengukuran Bab 1 hingga Bab 4 secara terintegrasi untuk poligon. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengukur sudut luar di salah satu pojok karena salah menempatkan garis alas busur pada sisi poligon.</p>
+<p>Subbab ini menggunakan notasi sudut dan pemahaman titik sudut dari Buku 01 serta hasil tentang jumlah sudut dari Subbab A. Subbab E menggunakan pengukuran untuk memeriksa kewajaran hasil. Rujukan: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2; OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah membaca skala yang berlawanan dengan arah garis dasar sehingga sudut $65^\circ$ terbaca sebagai $115^\circ$. Untuk menghindarinya, pastikan angka nol yang digunakan berada pada sisi yang sejajar dengan garis dasar.</p>
 </details>
 
 <details>
-<summary><h3>E. Menentukan jumlah sisi segi banyak beraturan dari ukuran satu sudut</h3></summary>
-<p><strong>Catatan:</strong> Membalik rumus sudut dalam atau sudut luar untuk mengidentifikasi jenis segi-n beraturan.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyajikan pemeriksaan aritmetis dan geometris untuk memastikan hasil hitung atau pengukuran sudut segi banyak konsisten.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menemukan jumlah sisi n suatu segi banyak beraturan apabila besar satu sudut dalam atau satu sudut luarnya diketahui.</p>
+<p>Peserta dapat memeriksa jumlah sudut, sudut yang belum diketahui, dan hasil pengukuran pada segi banyak menggunakan rumus jumlah sudut dalam.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Metode cepat lewat sudut luar: n = 360&deg; / b</li>
-<li>Mengubah sudut dalam a menjadi sudut luar b = 180&deg; &minus; a terlebih dahulu</li>
-<li>Uji kelayakan: n harus berupa bilangan bulat &ge; 3</li>
+<li>Jumlah seluruh sudut dalam segi banyak sederhana bersisi $n$ harus sama dengan $(n-2)\times 180^\circ$.</li>
+<li>Jumlah sudut yang diketahui dan sudut yang dicari harus menghasilkan jumlah tersebut.</li>
+<li>Pada segi banyak beraturan, setiap sudut hasil pembagian harus sama dan jumlahnya tetap sesuai rumus.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Suatu sudut dalam a dapat membentuk segi banyak beraturan hanya jika 360&deg; / (180&deg; &minus; a) menghasilkan bilangan bulat n &ge; 3.</p>
+<p>Pemeriksaan hasil adalah pengujian konsistensi nilai sudut terhadap hubungan matematis yang berlaku. Untuk sudut dalam $\alpha_1,\ldots,\alpha_n$, pemeriksaan utamanya ialah $\sum_{i=1}^{n}\alpha_i=(n-2)\times 180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk memeriksa hasil hitung atau ukur, hitung kembali jumlah semua sudut dan bandingkan dengan $S=(n-2)\times 180^\circ$. Pada pengukuran, perbedaan kecil dapat muncul akibat ketelitian alat dan pembulatan; perbedaan besar menandakan kemungkinan kesalahan pembacaan atau pencatatan.</p>
 <ol>
-<li>Jika diketahui sudut dalam a, hitung sudut luar b = 180&deg; &minus; a.</li>
-<li>Bagi 360&deg; dengan b untuk memperoleh nilai n = 360&deg; / b.</li>
-<li>Jika hasil n bukan bilangan bulat atau n &lt; 3, simpulkan bahwa bangun beraturan tersebut mustahil ada.</li>
+<li>Tentukan banyak sisi $n$ dan hitung nilai acuan $S=(n-2)\times 180^\circ$.</li>
+<li>Jumlahkan sudut hasil hitung atau ukur, termasuk sudut yang telah dicari.</li>
+<li>Bandingkan jumlah tersebut dengan $S$; jika tidak cocok, periksa ulang rumus, operasi hitung, dan pembacaan alat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah segi banyak beraturan memiliki satu sudut dalam 150&deg;. Sudut luarnya b = 180&deg; &minus; 150&deg; = 30&deg;, maka jumlah sisinya n = 360&deg; / 30&deg; = 12 (dodekagon beraturan). Latihan: Mungkinkah terdapat segi banyak beraturan dengan satu sudut dalam sebesar 130&deg;? Kunci: b = 180&deg; &minus; 130&deg; = 50&deg;; n = 360 / 50 = 7,2 (bukan bilangan bulat), sehingga tidak mungkin ada.</p>
+<p>Hasil pengukuran sudut sebuah segi lima adalah $105^\circ$, $110^\circ$, $95^\circ$, $100^\circ$, dan $130^\circ$. Jumlah hasil ukur ialah $105^\circ+110^\circ+95^\circ+100^\circ+130^\circ=540^\circ$. Nilai acuan untuk segi lima adalah $(5-2)\times 180^\circ=540^\circ$. Jadi, jumlah hasil ukur konsisten dengan rumus jumlah sudut dalam.</p>
+<ul>
+<li>Latihan 1: Hasil pengukuran sudut segi empat ialah $90^\circ$, $85^\circ$, $95^\circ$, dan $90^\circ$. Periksa jumlahnya terhadap nilai acuan. <strong>Kunci:</strong> Jumlahnya $360^\circ$, sama dengan $(4-2)\times 180^\circ=360^\circ$.</li>
+<li>Latihan 2: Tiga sudut dalam segi lima adalah $100^\circ$, $110^\circ$, dan $120^\circ$. Dua sudut lainnya masing-masing $95^\circ$ dan $105^\circ$. Apakah jumlahnya sesuai? <strong>Kunci:</strong> Jumlahnya $100^\circ+110^\circ+120^\circ+95^\circ+105^\circ=530^\circ$, tidak sesuai dengan nilai acuan $540^\circ$; terdapat selisih $10^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada segi banyak cembung beraturan.</p>
+<p>Pemeriksaan menggunakan rumus jumlah sudut dalam untuk segi banyak sederhana. Pada data hasil ukur, toleransi pembulatan perlu dipertimbangkan; subbab ini tidak menetapkan standar toleransi alat ukur atau membuktikan teorema melalui sistem aksioma.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 11 dan memperlihatkan efisiensi konsep sudut luar sebelum masuk ke aplikasi dinamis pada jarum jam di Bab 12. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 2.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Langsung membagi 360&deg; dengan sudut dalam a alih-alih dengan sudut luar (180&deg; &minus; a).</p>
+<p>Subbab ini menyatukan rumus pada Subbab A, B, dan C dengan keterampilan pengukuran pada Subbab D. Buku 01, “Titik, Garis, dan Bidang”, menyediakan prasyarat notasi dan sudut, sedangkan Buku 03, “Aksioma dan Penalaran Geometri”, dapat memperluas pemeriksaan menjadi argumen deduktif. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.32; OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.4.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan menyimpulkan bahwa satu sudut pasti salah hanya karena jumlah pengukuran berbeda sedikit dari nilai acuan; selisih kecil dapat berasal dari pembulatan. Jika selisihnya besar, hitung kembali jumlah sisi, gunakan satuan derajat secara konsisten, lalu periksa tiap operasi dan pembacaan busur.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Sudut pada jarum jam</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pemodelan sudut antara jarum pendek (jam) dan jarum panjang (menit) pada jam analog, mencakup kecepatan sudut masing-masing jarum, rumus sudut terkecil, perhitungan berbagai waktu, serta penentuan sudut refleks.</p>
+<p><strong>Catatan:</strong> Bab ini membahas sudut yang dibentuk jarum pendek dan jarum panjang pada permukaan jam analog, termasuk cara menentukan besar sudut dari waktu yang diketahui dan memeriksa kewajaran hasil. Cakupannya terbatas pada model jam dengan gerak jarum beraturan dan pengukuran sudut dalam derajat; hubungan sudut ini menghubungkan pengertian sudut dan pengukuran yang dipelajari dalam buku ini dengan penerapannya sehari-hari.</p>
 
 <details>
-<summary><h3>A. Laju sudut putaran jarum pendek per jam dan per menit</h3></summary>
-<p><strong>Catatan:</strong> Menurunkan kecepatan sudut jarum jam sebesar 30&deg; per jam atau 0,5&deg; per menit dari putaran 12 jam.</p>
+<summary><h3>A. Jarum pendek</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memodelkan jarum pendek sebagai sinar yang berputar beraturan dan menentukan posisinya berdasarkan waktu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung posisi sudut jarum pendek dihitung searah jarum jam dari angka 12 untuk sembarang waktu jam dan menit.</p>
+<p>Peserta dapat menentukan besar putaran jarum pendek dari pukul 12.00 serta posisi sudutnya pada waktu yang dinyatakan dalam jam dan menit.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Satu putaran penuh jarum pendek menempuh 360&deg; dalam 12 jam (360&deg; / 12 = 30&deg; tiap jam)</li>
-<li>Pergeseran kontinyu jarum pendek sebesar 30&deg; / 60 = 0,5&deg; tiap menit</li>
-<li>Rumus posisi sudut jarum pendek: &theta;<sub>jam</sub> = 30J + 0,5M (dengan J mod 12)</li>
+<li>Jarum pendek menunjuk penanda jam dan berputar satu putaran penuh dalam 12 jam.</li>
+<li>Jarak sudut antara dua angka jam yang berurutan adalah $360^\circ \div 12 = 30^\circ$.</li>
+<li>Jarum pendek tetap bergerak di antara angka jam, termasuk ketika jarum panjang bergerak.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika J menyatakan angka jam (0 sampai 11) dan M menyatakan menit (0 sampai 59), maka sudut jarum pendek diukur searah jarum jam dari angka 12 adalah &theta;<sub>jam</sub> = (30J + 0,5M)&deg;.</p>
+<p>Sudut posisi jarum pendek diukur searah jarum jam dari arah pukul 12. Jika waktu menunjukkan pukul $h$ lewat $m$ menit, dengan $h$ bilangan jam pada siklus 12 jam dan $0 \leq m &lt; 60$, posisi sudutnya adalah $\theta_p = 30h + 0{,}5m$ derajat. Simbol $\theta_p$ menyatakan sudut posisi jarum pendek, bukan selalu sudut terkecil antara kedua jarum.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Karena jarum pendek menempuh $360^\circ$ dalam 12 jam, kecepatannya $30^\circ$ per jam atau $0{,}5^\circ$ per menit. Rumus posisi jarum pendek ialah $\theta_p = 30h + 0{,}5m$.</p>
 <ol>
-<li>Ubah jam 12 menjadi J = 0 (dan format 24 jam dikurangi 12).</li>
-<li>Kalikan J dengan 30&deg; untuk posisi dasar angka jam.</li>
-<li>Tambahkan 0,5&deg; &times; M untuk pergeseran tambahan jarum pendek selama M menit berjalan.</li>
+<li>Ambil angka jam pada siklus 12 jam sebagai $h$; untuk pukul 12, gunakan $h=0$.</li>
+<li>Kalikan $h$ dengan $30^\circ$ dan $m$ dengan $0{,}5^\circ$.</li>
+<li>Jumlahkan kedua hasil untuk memperoleh posisi jarum pendek dari arah pukul 12.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pukul 04.20, jarum pendek berada pada sudut &theta;<sub>jam</sub> = 30(4) + 0,5(20) = 120&deg; + 10&deg; = 130&deg; dari angka 12. Latihan: Pada pukul 12.40, berapakah sudut posisi jarum pendek diukur dari angka 12? Kunci: Untuk J = 0 dan M = 40, &theta;<sub>jam</sub> = 30(0) + 0,5(40) = 20&deg;.</p>
+<p>Pada pukul 4.20, $h=4$ dan $m=20$. Posisi jarum pendek adalah $\theta_p = 30(4) + 0{,}5(20) = 120 + 10 = 130^\circ$. Jadi, jarum pendek berada $130^\circ$ searah jarum jam dari arah pukul 12.</p>
+<ul>
+<li>Latihan 1: Tentukan posisi jarum pendek pada pukul 2.30. <strong>Kunci:</strong> $\theta_p = 30(2) + 0{,}5(30) = 75^\circ$.</li>
+<li>Latihan 2: Tentukan posisi jarum pendek pada pukul 7.10. <strong>Kunci:</strong> $\theta_p = 30(7) + 0{,}5(10) = 215^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Hanya menghitung posisi jarum pendek pada jam analog 12-angka standar tanpa jarum detik.</p>
+<p>Perhitungan mengasumsikan jam analog 12 jam dengan jarum pendek yang bergerak beraturan dan tidak membahas mekanisme internal jam. Penentuan sudut antara jarum pendek dan jarum panjang dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan pembagian putaran 360&deg; dari Bab 1 ke gerak berputar beraturan sebelum menghitung laju jarum panjang di Subbab 12.B. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menganggap jarum pendek diam tepat di angka jam (misalnya tetap di angka 4 pada pukul 04.30) dan melupakan pergeseran 0,5&deg; per menit.</p>
+<p>Subbab ini menggunakan pengertian sudut, sinar, dan derajat dari Buku 01, “Titik, Garis, dan Bidang”. Rumus posisi menjadi salah satu masukan dalam subbab C. Landasan istilah sudut dapat dirujuk ke Euclid, <em>Elements</em>, Buku I, Definisi 8–12; gerak jarum merupakan model terapan, bukan proposisi Euclid.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menempatkan jarum pendek tepat pada angka jam tanpa memperhitungkan menit yang telah berlalu. Kalikan jumlah menit dengan $0{,}5^\circ$ agar perpindahan jarum di antara angka jam ikut dihitung.</p>
 </details>
 
 <details>
-<summary><h3>B. Laju sudut putaran jarum panjang per menit</h3></summary>
-<p><strong>Catatan:</strong> Menetapkan laju jarum menit sebesar 6&deg; per menit dan kecepatan relatifnya terhadap jarum pendek.</p>
+<summary><h3>B. Jarum panjang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menentukan posisi jarum panjang dari arah pukul 12 dengan menggunakan laju putarannya yang tetap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan posisi sudut jarum panjang dari angka 12 serta menghitung selisih laju relatif kedua jarum setiap menit.</p>
+<p>Peserta dapat menghitung sudut posisi jarum panjang untuk waktu yang dinyatakan dalam menit, termasuk waktu yang melewati satu putaran penuh.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Satu putaran penuh jarum panjang (360&deg;) ditempuh dalam 60 menit</li>
-<li>Kecepatan sudut jarum panjang: 360&deg; / 60 = 6&deg; per menit</li>
-<li>Laju relatif jarum panjang mengejar jarum pendek: 6&deg; &minus; 0,5&deg; = 5,5&deg; per menit</li>
+<li>Jarum panjang menempuh satu putaran penuh, yaitu $360^\circ$, dalam 60 menit.</li>
+<li>Setiap menit jarum panjang bergerak sebesar $6^\circ$.</li>
+<li>Posisi jarum panjang dapat dinyatakan sebagai sudut dari arah pukul 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Posisi sudut jarum panjang dihitung searah jarum jam dari angka 12 pada menit ke-M adalah &theta;<sub>menit</sub> = 6M&deg;.</p>
+<p>Posisi sudut jarum panjang diukur searah jarum jam dari arah pukul 12. Untuk menit $m$ dengan $0 \leq m &lt; 60$, posisinya dinyatakan dengan $\theta_l = 6m$ derajat. Simbol $\theta_l$ menyatakan posisi jarum panjang pada satu siklus 60 menit.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Karena jarum panjang berputar $360^\circ$ dalam 60 menit, kecepatan sudutnya adalah $360^\circ \div 60 = 6^\circ$ per menit. Dengan demikian, $\theta_l = 6m$.</p>
 <ol>
-<li>Ambil nilai menit M dari penunjuk waktu.</li>
-<li>Hitung &theta;<sub>menit</sub> = 6 &times; M dalam derajat.</li>
-<li>Gunakan laju relatif 5,5&deg;/menit bila menghitung perubahan jarak sudut antara kedua jarum dalam selang waktu tertentu.</li>
+<li>Catat angka menit yang ditunjukkan jam.</li>
+<li>Kalikan angka menit dengan $6^\circ$.</li>
+<li>Nyatakan hasil sebagai posisi jarum panjang dari arah pukul 12.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pukul 03.25, posisi jarum panjang adalah 6 &times; 25 = 150&deg; dari angka 12 (tepat di angka 5). Latihan: Dalam waktu 10 menit, berapa derajat jarum panjang menyusul jarak sudut terhadap jarum pendek? Kunci: 10 &times; (6&deg; &minus; 0,5&deg;) = 55&deg;.</p>
+<p>Pada pukul 4.20, jarum panjang menunjukkan 20 menit. Posisi sudutnya ialah $\theta_l = 6(20) = 120^\circ$. Jadi, jarum panjang berada $120^\circ$ searah jarum jam dari arah pukul 12.</p>
+<ul>
+<li>Latihan 1: Tentukan posisi jarum panjang pada pukul 2.15. <strong>Kunci:</strong> $\theta_l = 6(15) = 90^\circ$.</li>
+<li>Latihan 2: Tentukan posisi jarum panjang pada pukul 7.40. <strong>Kunci:</strong> $\theta_l = 6(40) = 240^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pergerakan jarum menit dengan ketelitian menit bulat.</p>
+<p>Subbab ini menghitung posisi jarum panjang dalam satu siklus menit dan mengasumsikan putaran berlangsung beraturan. Perbandingan posisi kedua jarum dan pemilihan sudut terkecil dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi laju jarum pendek Subbab 12.A untuk digabungkan ke dalam rumus selisih sudut pada Subbab 12.C. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira satu strip angka pada jam (jarak antar angka berurutan) bernilai 5&deg; alih-alih 30&deg; (5 menit &times; 6&deg;/menit = 30&deg;).</p>
+<p>Subbab ini melanjutkan penggunaan sudut dan satuan derajat dari Buku 01, “Titik, Garis, dan Bidang”, serta melengkapi model jarum pendek pada subbab A. Konsep sudut dan ukuran sudut dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–12; laju putar jarum merupakan asumsi model jam.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah mengalikan menit dengan $0{,}5^\circ$, padahal nilai tersebut adalah laju jarum pendek. Untuk jarum panjang, gunakan $6^\circ$ per menit.</p>
 </details>
 
 <details>
-<summary><h3>C. Rumus selisih sudut terkecil antara jarum pendek dan jarum panjang</h3></summary>
-<p><strong>Catatan:</strong> Merumuskan persamaan umum |30J &minus; 5,5M| dan aturan mengambil sudut terkecil (&le; 180&deg;) dari dua sudut yang terbentuk.</p>
+<summary><h3>C. Menghitung sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggabungkan posisi kedua jarum untuk menghitung sudut terkecil yang terbentuk pada waktu tertentu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan dan menggunakan rumus sudut terkecil antara jarum jam dan jarum menit pada waktu apa pun.</p>
+<p>Peserta dapat menghitung selisih posisi jarum pendek dan jarum panjang serta menentukan sudut terkecil di antara keduanya dalam derajat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penurunan rumus dari selisih mutlak |&theta;<sub>jam</sub> &minus; &theta;<sub>menit</sub>| = |30J + 0,5M &minus; 6M| = |30J &minus; 5,5M|</li>
-<li>Aturan sudut terkecil: jika |30J &minus; 5,5M| &gt; 180&deg;, maka sudut terkecilnya = 360&deg; &minus; |30J &minus; 5,5M|</li>
-<li>Makna tanda nilai mutlak agar hasil sudut selalu non-negatif</li>
+<li>Posisi jarum pendek pada pukul $h$ lewat $m$ menit ialah $30h+0{,}5m$ derajat.</li>
+<li>Posisi jarum panjang pada menit ke-$m$ ialah $6m$ derajat.</li>
+<li>Sudut terkecil diperoleh dengan membandingkan selisih posisi dengan pelengkapnya terhadap $360^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut terkecil &alpha; (0&deg; &le; &alpha; &le; 180&deg;) pada pukul J:M adalah &Delta; = |30J &minus; 5,5M|&deg; jika &Delta; &le; 180&deg;, atau (360 &minus; &Delta;)&deg; jika &Delta; &gt; 180&deg;.</p>
+<p>Misalkan $\theta_p=30h+0{,}5m$ dan $\theta_l=6m$. Selisih mutlak posisi kedua jarum adalah $\Delta = |\theta_p-\theta_l|$. Sudut terkecil antara jarum adalah $\alpha=\min(\Delta,360^\circ-\Delta)$, dengan $0^\circ \leq \alpha \leq 180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan $\Delta = |30h-5{,}5m|$, lalu tentukan $\alpha=\min(\Delta,360^\circ-\Delta)$. Rumus ini mengasumsikan posisi dihitung searah jarum jam dari arah pukul 12.</p>
 <ol>
-<li>Hitung selisih mutlak &Delta; = |30J &minus; 5,5M| dengan J &isin; {0, 1, ..., 11}.</li>
-<li>Periksa apakah &Delta; &le; 180&deg;.</li>
-<li>Jika &Delta; &gt; 180&deg;, kurangkan dari 360&deg; untuk memperoleh sudut terkecil.</li>
+<li>Hitung posisi jarum pendek dengan $\theta_p=30h+0{,}5m$ dan posisi jarum panjang dengan $\theta_l=6m$.</li>
+<li>Hitung selisih mutlak $\Delta=|\theta_p-\theta_l|$.</li>
+<li>Jika $\Delta \leq 180^\circ$, gunakan $\alpha=\Delta$; jika $\Delta &gt; 180^\circ$, gunakan $\alpha=360^\circ-\Delta$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pukul 10.10, &Delta; = |30(10) &minus; 5,5(10)| = |300 &minus; 55| = 245&deg;. Karena 245&deg; &gt; 180&deg;, sudut terkecilnya adalah 360&deg; &minus; 245&deg; = 115&deg;. Latihan: Hitung sudut terkecil antara kedua jarum pada pukul 02.40! Kunci: &Delta; = |30(2) &minus; 5,5(40)| = |60 &minus; 220| = 160&deg; (&le; 180&deg;, jadi langsung 160&deg;).</p>
+<p>Pada pukul 4.20, posisi jarum pendek ialah $\theta_p=30(4)+0{,}5(20)=130^\circ$, sedangkan posisi jarum panjang ialah $\theta_l=6(20)=120^\circ$. Maka $\Delta=|130-120|=10^\circ$. Karena $10^\circ \leq 180^\circ$, sudut terkecilnya adalah $\alpha=10^\circ$.</p>
+<ul>
+<li>Latihan 1: Tentukan sudut terkecil antara jarum pada pukul 3.00. <strong>Kunci:</strong> $\theta_p=90^\circ$, $\theta_l=0^\circ$, sehingga $\alpha=90^\circ$.</li>
+<li>Latihan 2: Tentukan sudut terkecil antara jarum pada pukul 8.20. <strong>Kunci:</strong> $\theta_p=250^\circ$, $\theta_l=120^\circ$, sehingga $\alpha=130^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Berlaku untuk menentukan sudut terkecil (&le; 180&deg;) dari pukul 00.00 sampai 11.59.</p>
+<p>Perhitungan berfokus pada sudut terkecil antara dua jarum pada jam analog 12 jam. Sudut berarah, kecepatan yang berubah, dan pembuktian aksiomatis tidak dibahas di sini; dasar penalarannya dapat dilanjutkan pada Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Subbab 12.A dan 12.B serta mengaitkan sudut refleks dari Bab 5. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menuliskan hasil 245&deg; sebagai sudut terkecil tanpa mengurangkannya dari 360&deg;.</p>
+<p>Subbab A dan B menyediakan rumus posisi masing-masing jarum yang menjadi prasyarat perhitungan ini. Hasilnya dipakai dalam contoh waktu pada subbab D. Untuk sudut bertolak belakang dan hubungan sudut pada garis, rujuk Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15; keduanya mendukung penalaran geometri, sedangkan rumus laju jarum berasal dari model jam.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menerima selisih posisi begitu saja meskipun lebih dari $180^\circ$. Selalu bandingkan $\Delta$ dengan $180^\circ$ dan kurangi dari $360^\circ$ jika yang dicari sudut terkecil.</p>
 </details>
 
 <details>
-<summary><h3>D. Menghitung sudut pada berbagai variasi waktu tepat dan bertanda menit</h3></summary>
-<p><strong>Catatan:</strong> Berlatih soal beragam mulai dari waktu tepat (pukul 03.00, 06.00) hingga waktu menit ganjil dan sudut lancip/siku-siku/tumpul.</p>
+<summary><h3>D. Contoh waktu</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan rumus sudut jarum pada beberapa waktu dan menekankan bahwa jarum pendek bergerak di antara angka jam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menerapkan rumus dan metode hitung manual secara lancar pada variasi waktu bulat, setengah jam, seperempat jam, dan menit acak.</p>
+<p>Peserta dapat menyelesaikan soal sudut jarum pada waktu tertentu dengan menyubstitusikan jam dan menit secara tepat ke dalam rumus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Waktu tepat (M = 0): kelipatan 30&deg; seperti 03.00 (90&deg;) dan 05.00 (150&deg;)</li>
-<li>Waktu setengah jam dan seperempat jam: 01.30, 07.15, 09.45</li>
-<li>Waktu menit ganjil yang menghasilkan sudut desimal setengah derajat (0,5&deg;)</li>
+<li>Waktu harus dipisahkan menjadi komponen jam $h$ dan menit $m$.</li>
+<li>Gerak jarum pendek selama menit yang berlalu memengaruhi sudut hasil.</li>
+<li>Sudut terkecil ditentukan setelah posisi kedua jarum dihitung.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap kali menit M bernilai ganjil, pergeseran 0,5M menghasilkan bagian pecahan 0,5&deg;, sehingga ukuran sudut terkecil berakhir dengan koma lima derajat.</p>
+<p>Untuk waktu pukul $h$ lewat $m$ menit, gunakan $\theta_p=30h+0{,}5m$ untuk posisi jarum pendek dan $\theta_l=6m$ untuk posisi jarum panjang. Sudut terkecil di antara keduanya adalah $\alpha=\min(|\theta_p-\theta_l|,360^\circ-|\theta_p-\theta_l|)$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Rumus utama menggabungkan dua laju berbeda, yaitu $0{,}5^\circ$ per menit untuk jarum pendek dan $6^\circ$ per menit untuk jarum panjang. Substitusi dilakukan sebelum menentukan sudut terkecil.</p>
 <ol>
-<li>Ubah waktu ke format (J, M) dengan J dalam 0&ndash;11.</li>
-<li>Terapkan |30J &minus; 5,5M| dan pastikan pengurangan 360&deg; jika melebihi 180&deg;.</li>
-<li>Klasifikasikan hasilnya menjadi lancip, siku-siku, tumpul, atau lurus.</li>
+<li>Tuliskan nilai $h$ dan $m$ dari waktu yang diberikan.</li>
+<li>Hitung $\theta_p$ dan $\theta_l$ secara terpisah.</li>
+<li>Hitung selisih mutlak, lalu pilih selisih yang tidak melebihi $180^\circ$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pukul 08.15, &Delta; = |30(8) &minus; 5,5(15)| = |240 &minus; 82,5| = 157,5&deg; (sudut tumpul). Pada pukul 03.30, &Delta; = |90 &minus; 165| = 75&deg; (sudut lancip). Latihan: Tentukan sudut terkecil dan jenisnya pada pukul 05.22! Kunci: |30(5) &minus; 5,5(22)| = |150 &minus; 121| = 29&deg; (sudut lancip).</p>
+<p>Pada pukul 5.24, $\theta_p=30(5)+0{,}5(24)=150+12=162^\circ$ dan $\theta_l=6(24)=144^\circ$. Selisihnya $\Delta=|162-144|=18^\circ$, sehingga sudut terkecil antara kedua jarum adalah $\alpha=18^\circ$.</p>
+<ul>
+<li>Latihan 1: Hitung sudut terkecil antara jarum pada pukul 1.20. <strong>Kunci:</strong> $\theta_p=40^\circ$, $\theta_l=120^\circ$, sehingga $\alpha=80^\circ$.</li>
+<li>Latihan 2: Hitung sudut terkecil antara jarum pada pukul 9.30. <strong>Kunci:</strong> $\theta_p=285^\circ$, $\theta_l=180^\circ$, sehingga $\alpha=105^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan sudut pada waktu yang diberikan; soal balik mencari waktu saat sudut 90&deg; berada di tingkat pengayaan.</p>
+<p>Contoh dan latihan dibatasi pada waktu yang dinyatakan dalam jam dan menit pada jam analog 12 jam. Kasus mencari waktu ketika sudut tertentu terbentuk tidak dibahas; fokusnya adalah mencari sudut dari waktu yang sudah diketahui.</p>
 <h4>Keterkaitan</h4>
-<p>Menguatkan kelancaran komputasi Subbab 12.C sebelum memeriksa refleks dan kewajaran di Subbab 12.E. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira pukul 09.45 membentuk sudut 0&deg; karena kedua jarum menunjuk angka 9, padahal jarum pendek sudah bergerak 22,5&deg; melewati angka 9.</p>
+<p>Subbab ini menerapkan rumus pada subbab A, B, dan C. Pemeriksaan nilai dan satuan dalam setiap perhitungan menjadi fokus subbab E. Dasar sudut dan pengukurannya selaras dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–12; sumber tersebut mendasari istilah geometri, bukan model kecepatan jarum.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan posisi jarum pendek $30h$ saja dan mengabaikan tambahan $0{,}5m$. Sertakan komponen menit pada posisi jarum pendek sebelum menghitung selisih.</p>
 </details>
 
 <details>
-<summary><h3>E. Menentukan sudut refleks dan memeriksa kewajaran posisi jarum jam</h3></summary>
-<p><strong>Catatan:</strong> Melatih cara memverifikasi jawaban sudut jam dengan menggambar sketsa jam kasar dan menentukan sudut refleks di sisi sebaliknya.</p>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberikan cara memeriksa perhitungan sudut jarum melalui rentang nilai, satuan, dan kewajaran posisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan sudut refleks pada jarum jam dan mendeteksi kekeliruan hitung memakai taksiran visual posisi jarum.</p>
+<p>Peserta dapat memeriksa jawaban sudut jarum dengan menguji rentang sudut, konsistensi satuan, dan kesesuaian posisi jarum terhadap waktu.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Menghitung sudut refleks: 360&deg; &minus; sudut terkecil (untuk sudut terkecil &lt; 180&deg;)</li>
-<li>Taksiran kasar berdasarkan jumlah interval 30&deg; di antara angka jam terdekat</li>
-<li>Menolak hasil hitung yang melanggar posisi relatif kedua jarum</li>
+<li>Posisi setiap jarum dalam satu putaran harus berada pada rentang $0^\circ$ sampai kurang dari $360^\circ$.</li>
+<li>Sudut terkecil antara dua jarum harus berada pada rentang $0^\circ$ sampai $180^\circ$.</li>
+<li>Hasil dapat diuji dengan membandingkan laju jarum dan posisi pada waktu khusus, seperti pukul 12.00 atau 3.00.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap waktu yang sudut terkecilnya &alpha; &lt; 180&deg; (bukan pukul 06.00 atau 12.00) juga membentuk sudut refleks pada sisi berlawanan sebesar &alpha;<sub>refleks</sub> = 360&deg; &minus; &alpha;.</p>
+<p>Posisi jarum dinyatakan dalam derajat dan dihitung dari arah pukul 12. Sudut terkecil $\alpha$ memenuhi $0^\circ \leq \alpha \leq 180^\circ$. Jika kedua jarum berimpit, $\alpha=0^\circ$; jika saling berlawanan arah, $\alpha=180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan pemeriksaan rentang pada $\theta_p$, $\theta_l$, dan $\alpha$. Pastikan pula rumus yang digunakan konsisten: $\theta_p=30h+0{,}5m$, $\theta_l=6m$, dan $\alpha=\min(\Delta,360^\circ-\Delta)$.</p>
 <ol>
-<li>Sketsa kasar posisi jarum pendek (di antara angka J dan J + 1 sesuai M) serta jarum panjang.</li>
-<li>Hitung jumlah celah 30&deg; sebagai batas taksiran cepat untuk memeriksa hasil rumus.</li>
-<li>Hitung sudut refleks dengan 360&deg; &minus; &alpha; jika pertanyaan meminta sudut refleks.</li>
+<li>Periksa bahwa $h$ berada pada siklus 12 jam dan $m$ memenuhi $0 \leq m &lt; 60$.</li>
+<li>Periksa bahwa posisi jarum dan sudut akhir menggunakan satuan derajat.</li>
+<li>Uji hasil dengan rentang sudut dan, bila perlu, hitung ulang selisih posisi kedua jarum.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada pukul 02.00, sudut terkecilnya 60&deg;, sedangkan sudut refleks di sisi lainnya adalah 360&deg; &minus; 60&deg; = 300&deg;. Latihan: Seorang siswa menghitung sudut terkecil pukul 07.00 dan menjawab 120&deg;. Tunjukkan kesalahan jawaban itu memakai taksiran celah 30&deg;! Kunci: Jarak dari angka 12 ke angka 7 berlawanan jarum jam adalah 5 celah &times; 30&deg; = 150&deg;, bukan 120&deg;.</p>
+<p>Seorang peserta memperoleh sudut terkecil $210^\circ$ pada pukul 6.00. Pemeriksaan menunjukkan bahwa sudut terkecil tidak boleh melebihi $180^\circ$. Pada pukul 6.00, $\theta_p=30(6)=180^\circ$ dan $\theta_l=6(0)=0^\circ$, sehingga $\Delta=180^\circ$ dan $\alpha=\min(180^\circ,180^\circ)=180^\circ$. Jawaban yang benar ialah $180^\circ$, bukan $210^\circ$.</p>
+<ul>
+<li>Latihan 1: Periksa klaim bahwa sudut terkecil pada pukul 12.00 adalah $360^\circ$. <strong>Kunci:</strong> $\theta_p=\theta_l=0^\circ$, sehingga sudut terkecilnya $\alpha=0^\circ$.</li>
+<li>Latihan 2: Periksa klaim bahwa sudut terkecil pada pukul 3.30 adalah $75^\circ$. <strong>Kunci:</strong> $\theta_p=105^\circ$ dan $\theta_l=180^\circ$, sehingga $\alpha=75^\circ$; klaim benar.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Verifikasi visual dan penentuan sudut refleks pada jam analog 12 jam.</p>
+<p>Pemeriksaan dibatasi pada hasil hitung sudut dalam model jam analog berkecepatan tetap. Subbab ini tidak membahas galat alat ukur, ketepatan mekanis jam, atau pembuktian formal sifat-sifat sudut.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 12 dan menjadi bekal pemodelan sudut nyata menuju sudut elevasi dan depresi di Bab 13. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Menjawab sudut terkecil ketika soal secara eksplisit meminta sudut refleks pada jarum jam.</p>
+<p>Subbab ini memeriksa hasil dari prosedur dan contoh pada subbab C dan D. Kebiasaan memeriksa kesimpulan dengan alasan yang jelas menjadi jembatan menuju Buku 03, “Aksioma dan Penalaran Geometri”. Hubungan sudut pada garis dan sudut bertolak belakang dapat ditelusuri pada Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menganggap semua selisih posisi sebagai sudut terkecil atau menerima hasil di luar rentang yang mungkin. Periksa apakah nilai berada di antara $0^\circ$ dan $180^\circ$, lalu verifikasi lagi posisi kedua jarum.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan jarum pendek pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan laju jarum pendek untuk menafsirkan perpindahan sudut dalam situasi waktu sehari-hari tanpa memperluasnya menjadi pembahasan gerak jam secara mekanis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta dapat menghitung perpindahan sudut jarum pendek selama selang waktu tertentu dan menerapkan hasilnya pada soal kontekstual sederhana.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Jarum pendek bergerak $30^\circ$ setiap jam atau $0{,}5^\circ$ setiap menit.</li>
+<li>Perpindahan sudut selama selang waktu dapat dihitung dari lama waktu, bukan hanya angka jam awal dan akhir.</li>
+<li>Jika melewati pukul 12, perpindahan selama selang waktu tetap dapat dihitung tanpa mengubah laju jarum.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk selang waktu $t$ menit, besar perpindahan sudut jarum pendek adalah $\delta_p=0{,}5t$ derajat. Besaran ini menyatakan perubahan posisi sudut selama selang waktu, bukan sudut terkecil antara jarum pendek dan jarum panjang.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Karena laju sudut jarum pendek adalah $0{,}5^\circ$ per menit, gunakan $\delta_p=0{,}5t$. Jika diperlukan posisi akhir, tambahkan perpindahan pada posisi awal dan sesuaikan terhadap satu putaran penuh $360^\circ$.</p>
+<ol>
+<li>Tentukan lama waktu $t$ dalam menit.</li>
+<li>Kalikan $t$ dengan $0{,}5^\circ$ untuk memperoleh perpindahan sudut jarum pendek.</li>
+<li>Jika soal menanyakan posisi akhir, tambahkan perpindahan pada posisi awal dan gunakan posisi dalam satu siklus $360^\circ$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah acara dimulai pukul 10.00 dan berlangsung selama 40 menit. Perpindahan sudut jarum pendek selama acara adalah $\delta_p=0{,}5(40)=20^\circ$. Jadi, selama 40 menit jarum pendek bergerak $20^\circ$ searah jarum jam.</p>
+<ul>
+<li>Latihan 1: Berapa besar perpindahan sudut jarum pendek selama perjalanan yang berlangsung 90 menit? <strong>Kunci:</strong> $\delta_p=0{,}5(90)=45^\circ$.</li>
+<li>Latihan 2: Jarum pendek berada pada posisi $60^\circ$ dari arah pukul 12. Berapa posisinya 30 menit kemudian? <strong>Kunci:</strong> Perpindahannya $0{,}5(30)=15^\circ$, sehingga posisi akhirnya $60^\circ+15^\circ=75^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Soal sehari-hari pada subbab ini hanya menggunakan laju tetap jarum pendek dan selang waktu yang diketahui. Subbab ini tidak membahas penentuan waktu dari sudut yang diberikan atau masalah jadwal yang melibatkan banyak kejadian.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan laju jarum pendek dari subbab A serta rumus posisi yang digunakan dalam subbab C dan D. Konteks kehidupan sehari-hari membantu menafsirkan besar sudut, sedangkan dasar pengertian sudut tetap merujuk pada Buku 01, “Titik, Garis, dan Bidang”. Untuk istilah dan ukuran sudut, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan laju jarum panjang, yaitu $6^\circ$ per menit, untuk jarum pendek. Cocokkan laju dengan jarum yang ditanyakan: jarum pendek bergerak $0{,}5^\circ$ per menit.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Sudut elevasi dan depresi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas konsep garis pandang mendatar (horizontal), sudut elevasi ke atas, sudut depresi ke bawah beserta kesamaannya melalui sudut dalam berseberangan, pemodelan sketsa, pengukuran dengan klinometer, dan verifikasi garis acuan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas sudut elevasi dan depresi sebagai sudut pandang terhadap garis horizontal, lalu mengembangkan keterampilan menaksir, mengukur, dan mengelompokkan sudut. Cakupannya berfokus pada pengenalan serta pengukuran sudut dalam derajat, bukan penyelesaian trigonometri untuk menentukan jarak atau tinggi. Benang merahnya adalah menghubungkan posisi pengamat, garis pandang, dan ukuran sudut dengan konsep sudut yang telah dipelajari dalam buku ini.</p>
 
 <details>
-<summary><h3>A. Konsep garis pandang mendatar dan sudut elevasi ke arah atas</h3></summary>
-<p><strong>Catatan:</strong> Mendefinisikan sudut elevasi sebagai sudut antara garis horizontal setinggi mata pengamat dan garis pandang ke objek yang lebih tinggi.</p>
+<summary><h3>A. Arti elevasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan sudut elevasi sebagai sudut antara garis horizontal dari pengamat dan garis pandang yang mengarah ke objek lebih tinggi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggambar garis acuan mendatar dan menandai sudut elevasi secara tepat pada situasi pengamatan benda tinggi.</p>
+<p>Siswa dapat mengidentifikasi garis horizontal, garis pandang, dan sudut elevasi dalam diagram, serta menentukan ukuran sudut elevasi dari informasi yang diberikan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Definisi garis horizontal pengamatan (mendatar sejajar permukaan tanah rata)</li>
-<li>Pembentukan sudut elevasi (sudut naik) dari garis horizontal ke arah sinar pandang atas</li>
-<li>Posisi sudut elevasi dalam segitiga siku-siku vertikal pengamatan</li>
+<li>Posisi pengamat, objek yang diamati, dan arah garis pandang.</li>
+<li>Garis horizontal melalui posisi mata pengamat sebagai acuan sudut.</li>
+<li>Penentuan letak dan ukuran sudut elevasi pada diagram.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut elevasi (angle of elevation) &alpha; adalah sudut lancip (0&deg; &lt; &alpha; &lt; 90&deg;) yang terbentuk antara sinar pandang mendatar dari mata pengamat dan sinar pandang yang mengarah naik menuju objek di atas garis mata.</p>
+<p>Sudut elevasi adalah sudut yang dibentuk oleh garis horizontal dari mata pengamat dan garis pandang yang mengarah ke objek di atas garis horizontal tersebut. Jika titik $O$ adalah mata pengamat, sinar $OA$ mendatar, dan sinar $OT$ mengarah ke objek di atasnya, sudut elevasi dinyatakan dengan $\angle AOT$ atau ukurannya $m\angle AOT$. Ukuran sudut dapat dinyatakan dalam derajat, misalnya $35^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Sudut elevasi diukur dari arah horizontal ke atas menuju garis pandang; sudutnya bukan sudut antara garis pandang dan garis vertikal.</p>
 <ol>
-<li>Tentukan titik mata pengamat dan tarik garis horizontal putus-putus lurus ke depan.</li>
-<li>Tarik sinar garis pandang dari mata menuju puncak objek yang diamati.</li>
-<li>Tandai sudut elevasi tepat di antara kedua sinar tersebut pada titik mata.</li>
+<li>Tandai posisi mata pengamat sebagai titik sudut.</li>
+<li>Gambarkan atau identifikasi sinar horizontal dari pengamat dan sinar garis pandang menuju objek.</li>
+<li>Tentukan sudut di antara kedua sinar tersebut dan catat ukurannya dalam derajat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Seseorang berdiri memandang puncak tiang bendera dengan sudut elevasi 35&deg;. Pada sketsa, sudut 35&deg; diletakkan di titik mata antara garis mendatar dan garis ke puncak tiang. Latihan: Jika jarak pengamat semakin mendekati dasar tiang bendera, apakah sudut elevasinya membesar atau mengecil? Kunci: Membesar, karena arah pandang ke puncak menjadi lebih menengadah.</p>
+<p>Seorang pengamat melihat puncak pohon dengan sudut elevasi $38^\circ$. Jika $OA$ adalah sinar horizontal dan $OT$ adalah garis pandang ke puncak, maka $m\angle AOT=38^\circ$. Jadi, sudut elevasi pengamat adalah $38^\circ$.</p>
+<ul>
+<li>Latihan 1: Garis pandang seseorang ke puncak tiang membentuk sudut $27^\circ$ terhadap garis horizontal. Berapa sudut elevasinya? <strong>Kunci:</strong> $27^\circ$.</li>
+<li>Latihan 2: Sudut antara arah horizontal dan garis pandang ke atap adalah $46^\circ$. Nyatakan ukuran sudut elevasi tersebut. <strong>Kunci:</strong> $46^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada pemodelan sudut dan garis pandang tanpa memakai perbandingan trigonometri (sin, cos, tan).</p>
+<p>Subbab ini membahas pengertian dan pengenalan sudut elevasi pada situasi dengan acuan horizontal. Perhitungan tinggi atau jarak objek menggunakan trigonometri tidak dibahas dan dapat dipelajari pada materi trigonometri.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan sudut lancip Bab 3 dalam konteks pengamatan ruang sebelum membahas sudut depresi pada Subbab 13.B. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 11.1.</p>
-<h4>Kesalahan umum</h4>
-<p>Meletakkan sudut elevasi di antara garis pandang dan garis tiang vertikal alih-alih terhadap garis mendatar.</p>
+<p>Subbab ini menggunakan konsep titik, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Pemahaman sudut elevasi menjadi prasyarat untuk subbab berikutnya tentang sudut depresi. Rujukan pengayaan: OpenStax Contemporary Mathematics, Subbab 10.4, untuk penerapan sudut pada pengukuran.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah mengukur sudut elevasi dari garis vertikal atau dari tanah yang tidak sejajar dengan garis horizontal pengamat. Hindari hal ini dengan terlebih dahulu menandai garis horizontal melalui mata pengamat, kemudian mengukur sudut ke atas menuju garis pandang.</p>
 </details>
 
 <details>
-<summary><h3>B. Konsep sudut depresi dan kesamaannya dengan sudut dalam berseberangan</h3></summary>
-<p><strong>Catatan:</strong> Memahami sudut depresi dari pengamat di tempat tinggi serta membuktikan kesamaannya dengan sudut elevasi dari titik bawah.</p>
+<summary><h3>B. Arti depresi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan sudut depresi sebagai sudut antara garis horizontal dari pengamat dan garis pandang yang mengarah ke objek lebih rendah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menandai sudut depresi terhadap garis mendatar atas dan menghubungkannya dengan sudut elevasi di bawah melalui garis sejajar.</p>
+<p>Siswa dapat mengenali sudut depresi pada diagram dan menentukan ukurannya dengan mengacu pada garis horizontal di posisi pengamat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sudut depresi (sudut turun) antara garis horizontal atas dan garis pandang ke objek bawah</li>
-<li>Kesejajaran garis horizontal atas (di titik pengamat tinggi) dan garis mendatar bawah (di objek)</li>
-<li>Kesamaan sudut depresi dan sudut elevasi melalui sifat sudut dalam berseberangan</li>
+<li>Garis horizontal melalui posisi mata pengamat.</li>
+<li>Garis pandang yang mengarah ke objek di bawah garis horizontal.</li>
+<li>Pembedaan sudut depresi dari sudut elevasi berdasarkan arah garis pandang.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut depresi (angle of depression) &beta; adalah sudut antara garis horizontal di ketinggian pengamat dan garis pandang ke bawah. Karena garis horizontal atas sejajar garis horizontal bawah, berlaku &beta;<sub>depresi</sub> = &alpha;<sub>elevasi</sub>.</p>
+<p>Sudut depresi adalah sudut antara garis horizontal dari mata pengamat dan garis pandang yang menurun menuju objek di bawah garis horizontal. Jika titik $O$ adalah mata pengamat, sinar $OA$ mendatar, dan sinar $OB$ mengarah ke objek di bawahnya, sudut depresi dapat dinyatakan dengan $\angle AOB$ dan ukurannya dengan $m\angle AOB$. Sudut tersebut diukur dalam derajat, misalnya $22^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Sudut depresi diukur dari sinar horizontal ke bawah menuju garis pandang. Jika garis horizontal pengamat sejajar dengan garis mendatar melalui objek, sudut depresi sama besar dengan sudut elevasi dari objek menuju pengamat karena merupakan sudut dalam berseberangan.</p>
 <ol>
-<li>Dari titik pengamat di atas (misal menara), gambar garis horizontal ke arah depan terlebih dahulu.</li>
-<li>Tandai sudut depresi &beta; di antara garis horizontal atas dan sinar pandang miring ke objek bawah.</li>
-<li>Gunakan sifat sudut dalam berseberangan untuk menyamakan &beta; dengan sudut elevasi dari objek ke menara.</li>
+<li>Tandai titik mata pengamat dan garis horizontal yang melaluinya.</li>
+<li>Gambarkan atau identifikasi garis pandang menurun menuju objek.</li>
+<li>Ukur sudut antara garis horizontal dan garis pandang tersebut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Penjaga mercusuar melihat kapal di laut dengan sudut depresi 28&deg;. Maka sudut elevasi dari kapal melihat ke puncak mercusuar juga 28&deg;. Latihan: Jika sudut depresi dari atap gedung ke mobil di jalan adalah 42&deg;, berapakah besar sudut antara garis pandang dan dinding vertikal gedung? Kunci: 90&deg; &minus; 42&deg; = 48&deg; (berpenyiku).</p>
+<p>Dari balkon, seseorang melihat sebuah mobil dengan sudut depresi $24^\circ$. Jika $OA$ adalah sinar horizontal dari mata pengamat dan $OB$ adalah garis pandang ke mobil, maka $m\angle AOB=24^\circ$. Jadi, sudut depresinya adalah $24^\circ$.</p>
+<ul>
+<li>Latihan 1: Dari menara, seorang pengamat melihat perahu dengan sudut $31^\circ$ di bawah garis horizontal. Berapa sudut depresinya? <strong>Kunci:</strong> $31^\circ$.</li>
+<li>Latihan 2: Sudut antara garis horizontal dari jendela dan garis pandang menuju orang di bawahnya adalah $18^\circ$. Tentukan sudut depresi. <strong>Kunci:</strong> $18^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada pengamatan dua titik dalam satu bidang vertikal dan hubungan sudut berpenyiku serta berseberangan.</p>
+<p>Subbab ini terbatas pada definisi, representasi, dan pengenalan sudut depresi. Penggunaan kesebangunan atau trigonometri untuk menghitung tinggi dan jarak tidak termasuk dalam cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan sifat sudut dalam berseberangan Bab 9 dan berpenyiku Bab 7 secara langsung. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 11.1.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggambar sudut depresi menempel pada dinding vertikal menara sehingga nilainya tertukar dengan penyikunya (90&deg; &minus; &beta;).</p>
+<p>Subbab ini menerapkan konsep sudut dan garis sejajar yang diperkenalkan dalam Buku 01, “Titik, Garis, dan Bidang”. Subbab A menjadi pasangan konsepnya, sedangkan subbab C akan melatih penaksiran ukuran sudut. Rujukan terkait sudut pada garis sejajar: Euclid, <em>Elements</em>, Buku I, Proposisi I.29.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Sudut depresi sering keliru ditempatkan di dekat objek, padahal definisinya merujuk pada sudut di posisi pengamat. Tandai dahulu titik pengamat dan garis horizontal yang melaluinya agar letak sudut tidak tertukar.</p>
 </details>
 
 <details>
-<summary><h3>C. Menaksir dan memodelkan sudut elevasi serta depresi dalam sketsa</h3></summary>
-<p><strong>Catatan:</strong> Melatih menerjemahkan narasi masalah jarak dan ketinggian menjadi diagram segitiga siku-siku berlabel sudut yang benar.</p>
+<summary><h3>C. Menaksir sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih perkiraan ukuran sudut berdasarkan bentuk, arah, dan pembanding sudut yang telah diketahui sebelum menggunakan alat ukur.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyusun sketsa geometri berlabel lengkap dari cerita pengamatan elevasi atau depresi serta menaksir besar sudutnya.</p>
+<p>Siswa dapat menaksir ukuran sudut dalam derajat dengan membandingkannya terhadap sudut siku-siku, sudut lurus, dan sudut acuan lain, lalu menjelaskan alasan taksirannya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Unsur wajib sketsa: tinggi mata pengamat, jarak mendatar, garis horizontal, dan sudut pandang</li>
-<li>Taksiran besar sudut 45&deg; ketika jarak mendatar sama dengan beda ketinggian objek</li>
-<li>Menaksir sudut &lt; 45&deg; (jarak jauh) dan &gt; 45&deg; (jarak dekat ke objek tinggi)</li>
+<li>Penggunaan sudut $90^\circ$ dan $180^\circ$ sebagai pembanding visual.</li>
+<li>Perkiraan apakah sudut lancip, siku-siku, tumpul, atau lurus.</li>
+<li>Pemeriksaan kewajaran taksiran dengan membandingkan arah kedua sinar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam segitiga siku-siku sama kaki (sudut 45&deg;, 45&deg;, 90&deg;), jarak mendatar d tepat sama dengan selisih tinggi h. Jika h &lt; d maka sudut elevasi &lt; 45&deg;; jika h &gt; d maka sudut elevasi &gt; 45&deg;.</p>
+<p>Taksiran sudut adalah perkiraan ukuran sudut tanpa pengukuran langsung menggunakan alat. Ukuran sudut dinyatakan dengan $m\angle ABC$, dengan $B$ sebagai titik sudut. Sudut siku-siku berukuran $90^\circ$, sedangkan sudut lurus berukuran $180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Penaksiran menggunakan pembanding yang sudah diketahui. Jika sudut tampak kurang dari sudut siku-siku, taksirannya berada di antara $0^\circ$ dan $90^\circ$; jika tampak lebih besar dari $90^\circ$ tetapi kurang dari $180^\circ$, sudut itu tumpul.</p>
 <ol>
-<li>Gambar garis tanah mendatar dan tiang vertikal tegak lurus di satu ujungnya.</li>
-<li>Hubungkan titik pengamat dan puncak objek, lalu gambarkan garis horizontal sejajar tanah dari mata pengamat.</li>
-<li>Bandingkan perbandingan h dan d terhadap patokan 45&deg; untuk menaksir kisaran sudut.</li>
+<li>Identifikasi dua sinar pembentuk sudut dan tentukan arah bukaan sudut.</li>
+<li>Bandingkan bukaan dengan sudut acuan, seperti $90^\circ$ atau $180^\circ$.</li>
+<li>Pilih taksiran dalam derajat dan periksa apakah nilainya sesuai dengan besar bukaan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamat berdiri 20 m dari pohon yang tingginya 20 m di atas garis mata. Karena jarak mendatar sama dengan selisih tinggi, sudut elevasinya tepat 45&deg;. Latihan: Jika jarak ke gedung adalah 50 m dan tinggi gedung di atas garis mata hanya 15 m, taksirlah apakah sudut elevasinya di bawah atau di atas 45&deg;! Kunci: Di bawah 45&deg; (sudut lancip kecil), karena selisih tinggi jauh lebih kecil daripada jarak mendatar.</p>
+<p>Sebuah sudut tampak sedikit lebih kecil daripada sudut siku-siku. Taksir ukurannya sebagai $80^\circ$. Karena $80^\circ&lt;90^\circ$, taksiran tersebut menunjukkan sudut lancip dan masuk akal untuk sudut yang sedikit lebih kecil daripada sudut siku-siku.</p>
+<ul>
+<li>Latihan 1: Suatu sudut tampak kira-kira setengah sudut siku-siku. Taksir ukurannya. <strong>Kunci:</strong> Sekitar $45^\circ$.</li>
+<li>Latihan 2: Suatu sudut tampak sedikit lebih besar daripada sudut siku-siku, kira-kira $20^\circ$ lebih besar. Taksir ukurannya. <strong>Kunci:</strong> Sekitar $110^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Penaksiran kualitatif dan pemodelan sketsa bidang datar tanpa kalkulator trigonometri.</p>
+<p>Subbab ini berfokus pada taksiran visual dan penalaran menggunakan sudut acuan, bukan pada pengukuran presisi. Hasil taksiran dapat berbeda antarpengamat; pengukuran dengan busur derajat dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan segitiga siku-siku Bab 10 dengan konsep elevasi-depresi Subbab 13.A dan 13.B. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan tinggi mata pengamat dari permukaan tanah saat memodelkan pengamatan berdiri.</p>
+<p>Subbab A dan B menyediakan konteks sudut elevasi dan depresi yang dapat ditaksir. Konsep sudut siku-siku dan sudut lurus menjadi prasyarat, sedangkan subbab D melanjutkan kegiatan dengan pengukuran memakai busur derajat. Rujukan pengukuran sudut dasar: OpenStax Prealgebra 2e, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum adalah menaksir berdasarkan panjang garis atau ukuran gambar, bukan besar bukaan sudut. Bandingkan arah kedua sinar dengan sudut acuan dan jangan menganggap panjang sinar mengubah ukuran sudut.</p>
 </details>
 
 <details>
-<summary><h3>D. Mengukur sudut elevasi menggunakan klinometer sederhana dan busur</h3></summary>
-<p><strong>Catatan:</strong> Memahami prinsip kerja klinometer benang-pemberat buatan tangan dan konversi pembacaan skalanya menjadi sudut elevasi.</p>
+<summary><h3>D. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan prosedur menggunakan busur derajat untuk mengukur dan menggambar sudut dalam derajat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu membaca skala klinometer sederhana dan menghitung besar sudut elevasi memakai hubungan berpenyiku 90&deg;.</p>
+<p>Siswa dapat menggunakan busur derajat untuk mengukur sudut yang digambar dan membuat sudut dengan ukuran tertentu, dengan menempatkan titik pusat dan garis dasar secara tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Komponen klinometer sederhana: busur derajat, sedotan pembidik di garis lurus 0&deg;&ndash;180&deg;, dan benang berbandul di pusat busur</li>
-<li>Posisi benang vertikal pada 90&deg; saat sedotan mendatar sejajar lantai</li>
-<li>Konversi angka tunjuk bandul &phi; menjadi sudut elevasi &alpha; = |90&deg; &minus; &phi;|</li>
+<li>Bagian busur derajat: titik pusat, garis dasar, dan skala derajat.</li>
+<li>Penempatan busur derajat saat mengukur sudut.</li>
+<li>Pemilihan skala yang dimulai dari $0^\circ$ pada sisi yang sesuai.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Saat membidik mendatar, benang pemberat menunjuk tepat garis 90&deg; pada busur. Ketika sedotan diarahkan naik sebesar &alpha;, benang tetap vertikal menuju pusat bumi sehingga bergeser &alpha; derajat dari angka 90&deg;.</p>
+<p>Busur derajat adalah alat untuk mengukur atau menggambar sudut dalam derajat. Untuk sudut $\angle ABC$, titik $B$ adalah titik sudut; titik pusat busur ditempatkan di $B$, dan garis dasar busur disejajarkan dengan salah satu sisi sudut. Ukuran sudut dicatat sebagai $m\angle ABC$, misalnya $m\angle ABC=64^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Ukuran sudut dibaca pada skala busur yang titik nolnya sejajar dengan sisi awal sudut. Untuk menggambar sudut berukuran $\theta^\circ$, tandai nilai $\theta^\circ$ pada busur lalu buat sinar kedua dari titik sudut melalui tanda itu.</p>
 <ol>
-<li>Arahkan sedotan klinometer ke puncak objek sampai target terlihat di lubang bidik.</li>
-<li>Tahan benang pemberat pada tepi skala busur dan baca angka sudut &phi;.</li>
-<li>Hitung sudut elevasi dengan &alpha; = |90&deg; &minus; &phi;|.</li>
-</ol>
+    <li>Gunakan busur derajat yang dilengkapi benang pemberat (klinometer sederhana) dan bidik puncak atau dasar objek sepanjang sisi lurus busur.</li>
+    <li>Baca sudut simpangan antara garis mendatar acuan (tegak lurus benang pemberat) dan garis pandang, merujuk pembacaan skala Bab 1B.</li>
+    <li>Klasifikasikan bacaan sebagai sudut elevasi (arah pandang ke atas) atau sudut depresi (arah pandang ke bawah) dan pastikan nilainya berada di antara $0^\circ$ dan $90^\circ$.</li>
+  </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ketika membidik puncak menara, benang pemberat klinometer berhenti di tanda 58&deg;. Maka sudut elevasinya adalah 90&deg; &minus; 58&deg; = 32&deg;. Latihan: Mengapa angka pada benang klinometer saat membidik lurus ke atas (tegak lurus langit) akan menunjuk 0&deg; atau 180&deg;? Kunci: Karena garis alas busur ikut berputar 90&deg; sehingga benang vertikal membentuk 90&deg; &minus; 90&deg; = 0&deg; terhadap garis alas.</p>
+<p>Sebuah sudut diukur dengan busur derajat. Titik pusat busur diletakkan di titik sudut, garis dasar sejajar dengan salah satu sisi, dan sisi lainnya menunjuk $64^\circ$ pada skala yang bermula dari nol di sisi dasar. Maka $m\angle ABC=64^\circ$.</p>
+<ul>
+<li>Latihan 1: Busur derajat menunjukkan $42^\circ$ dari skala yang dimulai pada sisi dasar. Berapa ukuran sudut tersebut? <strong>Kunci:</strong> $42^\circ$.</li>
+<li>Latihan 2: Gambarkan sudut $\angle PQR$ dengan titik sudut $Q$ dan ukuran $115^\circ$. Berapa ukuran sudut yang harus ditandai pada busur? <strong>Kunci:</strong> $m\angle PQR=115^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan alat ukur klinometer busur sederhana untuk pengamatan pendidikan dasar.</p>
+<p>Subbab ini membahas pengukuran dan penggambaran sudut menggunakan busur derajat berskala derajat. Pengukuran sudut dalam radian dan penggunaan alat digital tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan konsep sudut berpenyiku Bab 7 secara nyata pada alat ukur lapangan. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Langsung mencatat angka tunjuk bandul 58&deg; sebagai sudut elevasi tanpa mengurangkannya dari 90&deg;.</p>
+<p>Subbab C menjadi prasyarat karena taksiran sudut membantu memeriksa kewajaran hasil pengukuran. Subbab E menggunakan ukuran yang diperoleh untuk mengelompokkan jenis sudut. Rujukan pengukuran sudut: OpenStax Prealgebra 2e, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah titik pusat busur tidak tepat berada pada titik sudut atau skala yang dibaca dimulai dari sisi yang salah. Pastikan posisi titik pusat dan garis dasar sebelum membaca angka, lalu gunakan skala dengan nilai nol yang sesuai.</p>
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kesesuaian letak garis acuan mendatar</h3></summary>
-<p><strong>Catatan:</strong> Memastikan tidak ada sudut elevasi atau depresi yang tertukar dengan sudut terhadap dinding atau tanah miring.</p>
+<summary><h3>E. Menyoroti jenis sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengelompokkan sudut berdasarkan ukurannya dan menerapkan pengelompokan tersebut pada sudut elevasi serta depresi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengaudit sketsa pengamatan sudut elevasi dan depresi agar garis acuannya benar-benar horizontal.</p>
+<p>Siswa dapat mengklasifikasikan sudut berukuran antara $0^\circ$ dan $360^\circ$ sebagai lancip, siku-siku, tumpul, lurus, refleks, atau penuh, serta mengenali sudut elevasi dan depresi berdasarkan arah garis pandang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Uji kesejajaran garis acuan terhadap permukaan air tenang atau lantai rata</li>
-<li>Mengoreksi kesalahan memposisikan sudut depresi terhadap bidang miring lereng bukit</li>
-<li>Verifikasi hubungan berpenyiku antara sudut depresi dan sudut terhadap garis vertikal</li>
+<li>Rentang ukuran sudut lancip, siku-siku, tumpul, dan lurus.</li>
+<li>Sudut refleks dan sudut penuh berdasarkan besar putaran.</li>
+<li>Hubungan klasifikasi ukuran sudut dengan arah garis pandang elevasi atau depresi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap sudut elevasi maupun sudut depresi selalu diukur dari garis mendatar sejati (horizontal), bukan dari permukaan lereng atau tiang vertikal.</p>
+<p>Untuk ukuran sudut dari $0^\circ$ sampai kurang dari $360^\circ$, sudut lancip memenuhi $0^\circ&lt;\theta&lt;90^\circ$, sudut siku-siku berukuran $\theta=90^\circ$, sudut tumpul memenuhi $90^\circ&lt;\theta&lt;180^\circ$, sudut lurus berukuran $\theta=180^\circ$, sudut refleks memenuhi $180^\circ&lt;\theta&lt;360^\circ$, dan sudut penuh berukuran $\theta=360^\circ$. Simbol $\theta$ menyatakan ukuran sudut, biasanya dalam derajat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Klasifikasi sudut ditentukan dengan membandingkan ukurannya terhadap $90^\circ$, $180^\circ$, dan $360^\circ$. Arah garis pandang menentukan apakah suatu sudut terhadap garis horizontal merupakan sudut elevasi atau depresi, sedangkan ukurannya menentukan jenis sudutnya.</p>
 <ol>
-<li>Periksa apakah kedua kaki sudut yang ditandai pada gambar terdiri atas satu garis horizontal dan satu garis pandang.</li>
-<li>Jika soal memberi sudut terhadap garis vertikal (misal 55&deg; dari dinding), ubah ke sudut elevasi/depresi dengan 90&deg; &minus; 55&deg; = 35&deg;.</li>
-<li>Pastikan sudut depresi dan sudut elevasi di dua ujung garis pandang bernilai sama besar.</li>
+<li>Catat ukuran sudut $\theta$ dalam derajat.</li>
+<li>Bandingkan $\theta$ dengan batas $90^\circ$, $180^\circ$, dan $360^\circ$ untuk menentukan jenisnya.</li>
+<li>Jika sudut berasal dari garis pandang, periksa apakah garis pandang mengarah ke atas atau ke bawah dari garis horizontal pengamat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamat di bukit mencatat sudut antara tali pengukur ke lembah dan tiang tegak lurus adalah 62&deg;, lalu menuliskannya sebagai sudut depresi. Koreksinya: sudut depresi diukur dari garis mendatar, yaitu 90&deg; &minus; 62&deg; = 28&deg;. Latihan: Pada satu sketsa tercatat sudut depresi dari puncak gedung 34&deg;, namun sudut elevasi dari mobil di jalan ditulis 56&deg;. Temukan kesalahannya! Kunci: Keduanya harus sama besar (34&deg;) karena dalam berseberangan; nilai 56&deg; adalah penyikunya yang keliru ditempatkan.</p>
+<p>Sebuah garis pandang ke objek di atas pengamat membentuk sudut elevasi $112^\circ$ menurut ukuran sudut yang ditandai pada diagram. Karena $90^\circ&lt;112^\circ&lt;180^\circ$, sudut tersebut tergolong tumpul. Perhatikan bahwa besar sudut elevasi dalam situasi biasa antara garis horizontal ke arah objek dan garis pandang berada di bawah $90^\circ$; ukuran $112^\circ$ hanya dapat menjadi sudut tumpul jika diagram menandai sudut yang lebih besar di antara sinar-sinar itu.</p>
+<ul>
+<li>Latihan 1: Klasifikasikan sudut berukuran $73^\circ$. <strong>Kunci:</strong> Sudut lancip, karena $0^\circ&lt;73^\circ&lt;90^\circ$.</li>
+<li>Latihan 2: Klasifikasikan sudut berukuran $205^\circ$. <strong>Kunci:</strong> Sudut refleks, karena $180^\circ&lt;205^\circ&lt;360^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Audit sketsa 2D pada bidang vertikal pengamatan.</p>
+<p>Subbab ini membatasi klasifikasi pada sudut dengan ukuran dari $0^\circ$ hingga $360^\circ$. Sudut berarah dan pengukuran putaran berulang tidak dibahas. Sudut elevasi dan depresi tetap dibedakan berdasarkan arah garis pandang dari garis horizontal, bukan semata-mata berdasarkan nama jenis sudut.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 13 dan mempersiapkan pemikiran tiga dimensi pada bangun ruang di Bab 14. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 11.1.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengukur sudut dari tanah yang menanjak seolah-olah tanah miring tersebut merupakan garis horizontal.</p>
+<p>Subbab D menyediakan keterampilan mengukur sudut yang diperlukan untuk klasifikasi. Konsep sinar, sudut, dan garis horizontal menghubungkan bab ini dengan Buku 01, “Titik, Garis, dan Bidang”; penalaran mengenai hubungan antarsudut dapat dikembangkan lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan klasifikasi sudut: OpenStax Prealgebra 2e, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menganggap sudut siku-siku mencakup ukuran di atas atau di bawah $90^\circ$, atau menyebut setiap garis pandang ke atas sebagai sudut lancip tanpa memeriksa sudut yang ditandai. Bandingkan ukuran tepat dengan batas klasifikasi dan perhatikan pasangan sinar yang membentuk sudut tersebut.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Sudut pada bangun ruang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengenalkan sudut pada geometri ruang tiga dimensi, mencakup sudut antara dua garis bersilangan, sudut antara garis dan bidang melalui proyeksi, sudut dihedral dua bidang, contoh pada kubus dan balok, serta pemeriksaan garis wakil.</p>
+<p><strong>Catatan:</strong> Berbeda dengan Bab 1–13 yang murni memakai geometri tanpa trigonometri, Bab 14 menggunakan perbandingan trigonometri segitiga siku-siku dan vektor pengantar sebagai alat bantu hitung sudut pada bangun ruang.  Bab ini membahas cara mengenali, menentukan, dan memeriksa sudut yang terbentuk oleh garis dengan bidang maupun oleh dua bidang dalam ruang tiga dimensi. Cakupan dibatasi pada sudut geometris yang dapat dimodelkan dengan proyeksi, penampang tegak lurus, dan perhitungan sederhana; pembahasan menghubungkan konsep sudut dari bab sebelumnya dengan penerapan serta pemeriksaan hasil tanpa mengulang seluruh teori bangun ruang.</p>
 
 <details>
-<summary><h3>A. Pengertian sudut antara dua garis berpotongan dan bersilangan</h3></summary>
-<p><strong>Catatan:</strong> Memperluas pengertian sudut ke ruang 3D dengan menggeser sejajar salah satu garis bersilangan agar berpotongan di satu titik.</p>
+<summary><h3>A. Sudut garis dan bidang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan pengertian sudut antara garis dan bidang melalui proyeksi ortogonal garis pada bidang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mendefinisikan dan menentukan besar sudut antara dua garis bersilangan pada bangun ruang melalui pergeseran sejajar.</p>
+<p>Peserta dapat menentukan sudut antara sebuah garis dan bidang dengan mengenali proyeksi garis pada bidang serta menggunakan perbandingan trigonometri pada segitiga siku-siku yang terbentuk.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan dua garis berpotongan (sebidang) dan dua garis bersilangan (tidak sebidang dan tidak sejajar)</li>
-<li>Metode translasi sejajar untuk memindahkan satu garis hingga memotong garis kedua</li>
-<li>Konvensi pengambilan sudut lancip atau siku-siku (&le; 90&deg;) sebagai ukuran sudut antargaris</li>
+<li>Sudut antara garis dan bidang ditentukan oleh garis tersebut dan proyeksi ortogonalnya pada bidang.</li>
+<li>Proyeksi ortogonal diperoleh dengan menjatuhkan garis tegak lurus dari titik-titik pada garis ke bidang.</li>
+<li>Sudut garis dengan bidang berada antara $0^\circ$ dan $90^\circ$, termasuk batasnya untuk garis sejajar atau tegak lurus bidang.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut antara dua garis bersilangan g dan h adalah sudut terkecil (&le; 90&deg;) yang dibentuk oleh g dan garis h' (bayangan hasil pergeseran sejajar h yang memotong g pada satu titik).</p>
+<p>Misalkan garis $g$ memotong bidang $\alpha$ di titik $A$, dan proyeksi ortogonal garis $g$ pada $\alpha$ adalah garis $p$ melalui $A$. Sudut antara $g$ dan $\alpha$ adalah sudut lancip atau siku-siku antara $g$ dan $p$, ditulis $\angle(g,\alpha)$. Jika arah garis $g$ dinyatakan oleh vektor tak nol $\mathbf{v}$ dan vektor normal bidang $\alpha$ adalah $\mathbf{n}$, besar sudut lancip antara garis dan bidang, yaitu $\theta$, memenuhi $\sin\theta=\dfrac{|\mathbf{v}\cdot\mathbf{n}|}{\|\mathbf{v}\|\|\mathbf{n}\|}$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika sebuah segitiga siku-siku terbentuk oleh garis miring, tinggi tegak lurus ke bidang, dan proyeksi pada bidang, sudut $\theta$ memenuhi $\tan\theta=\dfrac{\text{tinggi}}{\text{panjang proyeksi}}$.</p>
 <ol>
-<li>Periksa apakah dua garis sudah berpotongan di satu titik atau masih bersilangan.</li>
-<li>Jika bersilangan, pilih ruas garis lain yang sejajar dengan garis kedua dan memotong garis pertama.</li>
-<li>Tentukan sudut terkecil (&le; 90&deg;) di antara kedua garis berpotongan tersebut.</li>
+<li>Tentukan titik potong garis dengan bidang atau titik kaki proyeksi yang diperlukan.</li>
+<li>Gambarkan proyeksi ortogonal garis pada bidang, lalu tandai sudut antara garis dan proyeksi itu.</li>
+<li>Pilih perbandingan trigonometri yang sesuai dengan sisi yang diketahui dan hitung sudutnya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada kubus ABCD.EFGH, rusuk AB dan rusuk CG bersilangan. Karena BF sejajar CG dan BF memotong AB di B, sudut antara AB dan CG sama dengan &ang;ABF = 90&deg;. Latihan: Pada kubus ABCD.EFGH, tentukan besar sudut antara diagonal bidang AC dan rusuk CG! Kunci: CG sejajar AE yang memotong AC di A dan tegak lurus alas ABCD, jadi sudutnya &ang;EAC = 90&deg;.</p>
+<p>Sebuah ruas garis menghubungkan titik yang berjarak tegak lurus $3$ cm dari bidang dengan titik pada bidang. Panjang proyeksi ruas garis pada bidang adalah $4$ cm. Jika $\theta$ adalah sudut ruas garis dengan bidang, maka $\tan\theta=\dfrac{3}{4}$, sehingga $\theta=\arctan\left(\dfrac{3}{4}\right)\approx 36{,}87^\circ$.</p>
+<ul>
+<li>Latihan 1: Jarak tegak lurus titik ujung sebuah ruas garis ke bidang adalah $5$ cm dan panjang proyeksinya $12$ cm. Tentukan sudut ruas garis dengan bidang. <strong>Kunci:</strong> $\theta=\arctan\left(\dfrac{5}{12}\right)\approx 22{,}62^\circ$.</li>
+<li>Latihan 2: Sebuah ruas garis memiliki panjang $10$ cm dan jarak tegak lurus antara salah satu ujungnya dengan bidang adalah $6$ cm. Tentukan sudut ruas garis dengan bidang. <strong>Kunci:</strong> Panjang proyeksi $=\sqrt{10^2-6^2}=8$ cm, sehingga $\theta=\arcsin\left(\dfrac{6}{10}\right)\approx 36{,}87^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Dibatasi pada identifikasi visual dan sudut istimewa (0&deg;, 45&deg;, 60&deg;, 90&deg;) pada bangun ruang kubus atau balok tanpa vektor dot product.</p>
+<p>Pembahasan mengasumsikan bidang dan garis berada dalam geometri Euclid serta proyeksi yang digunakan adalah proyeksi ortogonal. Perhitungan dibatasi pada segitiga siku-siku dan pengenalan rumus vektor; pembuktian teorema ruang yang lebih lanjut diserahkan kepada buku tentang aksioma dan penalaran geometri.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan konsep garis bersilangan dari Buku 01 Bab 10 untuk diukur sudutnya pada Bab 14. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMA/MA</i> (Materi Dimensi Tiga Dasar).</p>
-<h4>Kesalahan umum</h4>
-<p>Menyimpulkan dua garis bersilangan tidak memiliki sudut hanya karena tidak bertemu secara langsung.</p>
+<p>Subbab ini menggunakan pengertian garis, bidang, dan tegak lurus dari Buku 01, “Titik, Garis, dan Bidang”. Konsep proyeksi menjadi prasyarat untuk subbab B tentang sudut dua bidang. Rujukan pengantar sudut dan garis sejajar dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.29; penerapan trigonometri segitiga siku-siku dapat ditinjau melalui OpenStax Algebra and Trigonometry 2e, Subbab 7.2.</p>
+<p>Sumber: Abramson, Algebra and Trigonometry 2e, Subbab 7.2, OpenStax (2021).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah mengukur sudut garis terhadap sembarang garis yang terletak pada bidang, bukan terhadap proyeksi ortogonalnya. Hindari hal ini dengan menandai kaki proyeksi dan memastikan segitiga yang digunakan siku-siku. Jangan pula menukar tinggi dan panjang proyeksi ketika menggunakan $\tan\theta$.</p>
 </details>
 
 <details>
-<summary><h3>B. Pengertian sudut antara garis dan bidang melalui proyeksi</h3></summary>
-<p><strong>Catatan:</strong> Mendefinisikan sudut antara garis miring dan sebuah bidang sebagai sudut lancip antara garis tersebut dan proyeksi tegak lurusnya.</p>
+<summary><h3>B. Sudut dua bidang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mendefinisikan sudut antara dua bidang yang berpotongan melalui penampang tegak lurus terhadap garis perpotongannya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan proyeksi tegak lurus sebuah garis pada bidang dan mengenali sudut antara garis dan bidang tersebut.</p>
+<p>Peserta dapat menentukan sudut antara dua bidang yang berpotongan dengan membentuk penampang tegak lurus dan, pada contoh koordinat sederhana, menggunakan vektor normal bidang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Titik tembus garis pada bidang dan proyeksi tegak lurus titik ujung garis ke bidang</li>
-<li>Garis proyeksi pada bidang sebagai kaki kedua sudut</li>
-<li>Sifat sudut antara garis dan bidang sebagai sudut minimum terhadap semua garis pada bidang</li>
+<li>Garis perpotongan dua bidang disebut rusuk atau garis persekutuan kedua bidang.</li>
+<li>Sudut dua bidang diukur pada dua garis yang masing-masing terletak pada bidang dan tegak lurus terhadap garis perpotongan.</li>
+<li>Vektor normal membantu menghitung sudut terkecil antara dua bidang melalui hasil kali titik.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika garis g menembus bidang &alpha; di titik T dan P' adalah proyeksi tegak lurus titik P (pada g) ke bidang &alpha;, maka sudut antara garis g dan bidang &alpha; adalah sudut lancip &ang;PTP'.</p>
+<p>Jika bidang $\alpha$ dan $\beta$ berpotongan pada garis $r$, ambil satu titik pada $r$ dan buat dua garis yang masing-masing terletak pada $\alpha$ dan $\beta$, serta tegak lurus terhadap $r$. Sudut terkecil antara kedua garis itu disebut sudut antara $\alpha$ dan $\beta$, ditulis $\angle(\alpha,\beta)$, dengan nilai antara $0^\circ$ dan $90^\circ$. Jika vektor normal kedua bidang adalah $\mathbf{n}_1$ dan $\mathbf{n}_2$, sudut terkecil $\theta$ memenuhi $\cos\theta=\dfrac{|\mathbf{n}_1\cdot\mathbf{n}_2|}{\|\mathbf{n}_1\|\|\mathbf{n}_2\|}$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk dua bidang yang diberikan dalam bentuk persamaan, koefisien $x,y,z$ menjadi komponen vektor normal. Nilai mutlak pada hasil kali titik menghasilkan sudut terkecil antara bidang.</p>
 <ol>
-<li>Temukan titik potong (titik tembus) T antara garis g dan bidang &alpha;.</li>
-<li>Pilih satu titik lain P pada garis g dan jatuhkan garis tegak lurus ke bidang &alpha; hingga mengenai titik P'.</li>
-<li>Hubungkan T dengan P' untuk membentuk sudut &ang;PTP'.</li>
+<li>Tentukan garis perpotongan kedua bidang atau vektor normal masing-masing bidang.</li>
+<li>Jika menggunakan gambar, buat penampang yang tegak lurus terhadap garis perpotongan dan tandai sudut di dalam penampang.</li>
+<li>Jika menggunakan vektor normal, substitusikan komponen vektor ke rumus kosinus dan tentukan $\theta$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada kubus ABCD.EFGH, sudut antara diagonal bidang BG dan bidang alas ABCD dicari lewat titik tembus B dan proyeksi G ke alas yaitu C, membentuk &ang;GBC. Karena BCGF persegi, diagonal BG membagi siku-siku menjadi &ang;GBC = 45&deg;. Latihan: Pada kubus yang sama, berapakah sudut antara rusuk CG dan bidang tutup EFGH? Kunci: CG tegak lurus terhadap EFGH sehingga sudutnya 90&deg;.</p>
+<p>Dua bidang memiliki vektor normal $\mathbf{n}_1=(1,0,0)$ dan $\mathbf{n}_2=(1,1,0)$. Hasil kali titiknya $1$, sedangkan panjang kedua vektor adalah $1$ dan $\sqrt{2}$. Jadi, $\cos\theta=\dfrac{1}{\sqrt{2}}$ dan $\theta=45^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua bidang memiliki vektor normal $(0,0,1)$ dan $(0,1,1)$. Tentukan sudut terkecil antara kedua bidang. <strong>Kunci:</strong> $\cos\theta=\dfrac{1}{\sqrt{2}}$, sehingga $\theta=45^\circ$.</li>
+<li>Latihan 2: Dua bidang memiliki vektor normal $(1,0,0)$ dan $(0,1,0)$. Tentukan sudut antara kedua bidang. <strong>Kunci:</strong> Hasil kali titiknya $0$, sehingga $\cos\theta=0$ dan $\theta=90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pengenalan konseptual dan sudut istimewa pada prisma tegak atau kubus tanpa perhitungan trigonometri.</p>
+<p>Subbab ini membahas sudut terkecil antara dua bidang yang berpotongan dalam ruang Euclid. Bidang sejajar tidak memiliki garis perpotongan; sudut arah antara dua bidang sejajar dipahami sebagai $0^\circ$, tetapi konstruksi penampang di atas tidak diterapkan langsung. Persamaan bidang dan operasi vektor digunakan pada tingkat pengantar.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan konsep proyeksi tegak lurus dari Buku 01 Bab 11 dan mendasari sudut dua bidang di Subbab 14.C. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 9.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengambil sembarang titik di bidang untuk dihubungkan ke garis miring tanpa memastikan garis jatuhnya tegak lurus bidang.</p>
+<p>Subbab A memperkenalkan proyeksi dan sudut garis terhadap bidang, yang mendukung pemahaman sudut pada penampang. Materi ini menjadi dasar bagi contoh gabungan pada subbab C. Konstruksi sudut dan hubungan garis sejajar dapat dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.13, I.15, I.23, dan I.29; pengenalan sudut dihedral juga dibahas dalam Heinold, <em>Notes for Geometry</em>.</p>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah mengukur sudut pada gambar perspektif tanpa memastikan penampangnya tegak lurus terhadap garis perpotongan. Pada perhitungan vektor, jangan memakai arah bidang sebagai pengganti vektor normal. Periksa bahwa hasil sudut terkecil berada pada rentang $0^\circ$ hingga $90^\circ$.</p>
 </details>
 
 <details>
-<summary><h3>C. Pengertian sudut dihedral antara dua bidang</h3></summary>
-<p><strong>Catatan:</strong> Mengenalkan sudut antara dua bidang berpotongan yang diwakili oleh dua garis tegak lurus garis potong kedua bidang.</p>
+<summary><h3>C. Contoh sederhana</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan definisi sudut garis-bidang dan sudut dua bidang pada model ruang sederhana dengan data numerik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengidentifikasi garis potong dua bidang serta memilih dua garis wakil yang tegak lurus garis potong untuk mengukur sudut dihedral.</p>
+<p>Peserta dapat menghitung sudut garis-bidang dan sudut dua bidang pada dua situasi sederhana, serta menunjukkan hubungan setiap perhitungan dengan gambar atau vektor yang digunakan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Garis potong (engsel) tempat dua bidang bertemu</li>
-<li>Syarat garis wakil: satu pada bidang pertama, satu pada bidang kedua, keduanya tegak lurus garis potong di titik yang sama</li>
-<li>Contoh sudut dihedral 90&deg; pada dinding dan lantai serta sudut 45&deg; pada bidang diagonal</li>
+<li>Menentukan sudut garis terhadap lantai dari tinggi dan jarak proyeksi.</li>
+<li>Menghitung sudut dua bidang dari vektor normalnya.</li>
+<li>Membedakan sisi segitiga siku-siku yang menjadi tinggi, proyeksi, dan garis miring.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sudut dihedral antara bidang &alpha; dan bidang &beta; yang berpotongan pada garis k adalah sudut bidang datar yang dibentuk oleh garis a &sub; &alpha; dan garis b &sub; &beta; yang berpotongan di satu titik pada k dengan syarat a &perp; k dan b &perp; k.</p>
+<p>Sudut antara garis $g$ dan bidang $\alpha$ ditulis $\angle(g,\alpha)$ dan diukur antara $g$ dengan proyeksinya pada $\alpha$. Sudut terkecil antara bidang $\alpha$ dan $\beta$ ditulis $\angle(\alpha,\beta)$. Panjang sisi dinyatakan dalam satuan panjang yang sama, sedangkan besar sudut dinyatakan dalam derajat, misalnya $30^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk garis yang membentuk segitiga siku-siku dengan bidang, gunakan $\tan\theta=\dfrac{\text{tinggi}}{\text{jarak proyeksi}}$. Untuk dua bidang dengan normal $\mathbf{n}_1$ dan $\mathbf{n}_2$, gunakan $\cos\theta=\dfrac{|\mathbf{n}_1\cdot\mathbf{n}_2|}{\|\mathbf{n}_1\|\|\mathbf{n}_2\|}$.</p>
 <ol>
-<li>Tentukan garis perpotongan k antara bidang &alpha; dan bidang &beta;.</li>
-<li>Pilih satu titik T pada garis k, lalu gambar garis a pada &alpha; dan garis b pada &beta; yang keduanya tegak lurus k di titik T.</li>
-<li>Tentukan atau ukur besar sudut &ang;(a, b).</li>
+<li>Gambarkan atau tentukan objek ruang dan identifikasi garis atau bidang yang membentuk sudut.</li>
+<li>Pilih model segitiga siku-siku untuk garis-bidang atau model vektor normal untuk dua bidang.</li>
+<li>Substitusikan data, hitung besar sudut, lalu periksa satuan dan rentang hasil.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada kubus ABCD.EFGH, bidang alas ABCD dan bidang tegak BCGF bertemu di garis potong BC. Di titik B, AB &perp; BC dan FB &perp; BC, sehingga sudut dihedralnya adalah &ang;ABF = 90&deg;. Latihan: Pada kubus ABCD.EFGH, tentukan sudut antara bidang diagonal BCHE dan bidang alas ABCD! Kunci: Garis potongnya BC; AB &perp; BC dan EB &perp; BC, sehingga sudutnya &ang;ABE = 45&deg;.</p>
+<p>Sebuah penyangga menghubungkan lantai dengan titik yang berada $6$ m secara mendatar dari pangkalnya dan $8$ m di atas lantai. Sudut penyangga dengan lantai adalah $\theta$. Maka $\tan\theta=\dfrac{8}{6}=\dfrac{4}{3}$, sehingga $\theta=\arctan\left(\dfrac{4}{3}\right)\approx 53{,}13^\circ$. Panjang penyangga adalah $\sqrt{6^2+8^2}=10$ m.</p>
+<ul>
+<li>Latihan 1: Ujung sebuah tiang penyangga berada $3$ m di atas lantai dan pangkal proyeksinya berjarak $4$ m mendatar. Tentukan sudut penyangga dengan lantai. <strong>Kunci:</strong> $\theta=\arctan\left(\dfrac{3}{4}\right)\approx 36{,}87^\circ$.</li>
+<li>Latihan 2: Dua bidang mempunyai normal $(1,0,0)$ dan $(1,1,1)$. Tentukan sudut terkecil antara kedua bidang. <strong>Kunci:</strong> $\cos\theta=\dfrac{1}{\sqrt{3}}$, sehingga $\theta\approx 54{,}74^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Terbatas pada pemahaman konsep sudut dihedral dan kasus kubus/balok atau buku terbuka.</p>
+<p>Contoh hanya menggunakan data ideal tanpa ketebalan bahan, ketidakrataan permukaan, atau galat pengukuran. Model nyata yang melibatkan gaya, kestabilan, dan toleransi konstruksi berada di luar cakupan dan dapat dipelajari pada bidang terkait.</p>
 <h4>Keterkaitan</h4>
-<p>Mengembangkan sudut antar garis Subbab 14.A dan garis-bidang Subbab 14.B ke tingkat antarbidang. Sumber: Euclid (terj. Joyce), <i>Elements Book XI</i>, Definisi 6 (Sudut Inklinasi Bidang).</p>
-<h4>Kesalahan umum</h4>
-<p>Memilih dua garis pada kedua bidang yang bertemu di garis potong tetapi tidak tegak lurus terhadap garis potong tersebut.</p>
+<p>Subbab A dan B menyediakan definisi serta rumus yang diterapkan di sini. Subbab D melanjutkan dengan cara memeriksa perhitungan. Rujukan untuk penggunaan trigonometri segitiga siku-siku dapat dibandingkan dengan OpenStax Algebra and Trigonometry 2e, Subbab 7.2, sedangkan sudut antarbidang dapat ditinjau melalui Heinold, <em>Notes for Geometry</em>.</p>
+<p>Sumber: Abramson, Algebra and Trigonometry 2e, Subbab 7.2, OpenStax (2021).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah memakai panjang penyangga sebagai jarak mendatar pada rumus tangen. Jarak mendatar merupakan proyeksi pada bidang, sedangkan penyangga adalah garis miring. Pada contoh dua bidang, pastikan hasil kali titik dan panjang normal dihitung dari komponen yang sama.</p>
 </details>
 
 <details>
-<summary><h3>D. Contoh sederhana sudut pada kubus, balok, dan prisma tegak</h3></summary>
-<p><strong>Catatan:</strong> Mengidentifikasi sudut 45&deg;, 60&deg;, dan 90&deg; yang muncul secara alami dari diagonal bidang dan bidang sisi kubus.</p>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyajikan pemeriksaan kewajaran hasil sudut melalui definisi, perhitungan balik, batas nilai, dan konsistensi satuan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan besar sudut istimewa pada rangka kubus dan prisma tegak dengan memanfaatkan sifat persegi dan segitiga sama sisi.</p>
+<p>Peserta dapat memeriksa hasil perhitungan sudut garis-bidang dan sudut dua bidang dengan sedikitnya dua cara, yaitu memeriksa rentang sudut dan menghitung balik hubungan trigonometri atau vektor.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sudut 90&deg; antar rusuk bersekutu dan antar bidang sisi tegak</li>
-<li>Sudut 45&deg; antara diagonal sisi persegi dan rusuk kubus</li>
-<li>Sudut 60&deg; antara dua diagonal bidang kubus yang membentuk segitiga sama sisi (misal &triangle;ACH)</li>
+<li>Hasil sudut garis-bidang dan sudut terkecil dua bidang harus berada pada rentang $0^\circ$ sampai $90^\circ$.</li>
+<li>Perhitungan balik menguji apakah hasil sudut menghasilkan kembali rasio atau nilai kosinus yang sesuai.</li>
+<li>Gambar dan satuan membantu mendeteksi kekeliruan memilih sisi atau objek sudut.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada kubus berusuk sama s, semua diagonal bidang memiliki panjang identik s&radic;2. Tiga diagonal bidang yang ujung-ujungnya saling bertemu membentuk segitiga sama sisi bersudut dalam masing-masing 60&deg;.</p>
+<p>Jika hasil hitung sudut adalah $\theta$, pemeriksaan balik berarti memasukkan $\theta$ ke hubungan yang digunakan semula. Misalnya, untuk garis-bidang dengan tinggi $h$ dan proyeksi $p$, periksa apakah $\tan\theta=\dfrac{h}{p}$. Untuk dua bidang dengan normal $\mathbf{n}_1$ dan $\mathbf{n}_2$, periksa apakah $\cos\theta=\dfrac{|\mathbf{n}_1\cdot\mathbf{n}_2|}{\|\mathbf{n}_1\|\|\mathbf{n}_2\|}$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pemeriksaan hasil bukan rumus sudut baru, melainkan pengujian konsistensi terhadap hubungan yang digunakan. Gunakan nilai sudut dalam satuan derajat atau radian secara konsisten saat menghitung balik.</p>
 <ol>
-<li>Gambar rangka kubus atau prisma dan hubungkan titik-titik pembentuk sudut yang ditanyakan.</li>
-<li>Jika ketiga sisi segitiga yang terbentuk berupa diagonal bidang kubus identik, tetapkan ketiga sudutnya 60&deg;.</li>
-<li>Jika berada dalam satu bidang sisi persegi dengan satu diagonal, tetapkan sudut terhadap sisi sebesar 45&deg;.</li>
+<li>Periksa apakah sudut menjawab objek yang diminta dan berada pada rentang yang sesuai.</li>
+<li>Substitusikan hasil sudut ke rumus awal dan bandingkan nilai ruas kiri serta ruas kanan.</li>
+<li>Periksa kembali sisi segitiga, komponen vektor, pembulatan, dan satuan yang digunakan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada kubus ABCD.EFGH, ruas AC, CH, dan AH semuanya adalah diagonal bidang yang sama panjang, sehingga &triangle;ACH sama sisi dan m&ang;ACH = 60&deg;. Jadi sudut antara diagonal AC dan CH adalah 60&deg;. Latihan: Berapakah besar sudut antara diagonal bidang AF dan BG yang bersilangan pada kubus ABCD.EFGH? Kunci: BG sejajar AH; segitiga AFH dibentuk oleh tiga diagonal bidang sama panjang, sehingga sudut antara AF dan AH adalah 60&deg;.</p>
+<p>Sebuah garis memiliki tinggi $5$ cm dan proyeksi pada bidang sepanjang $12$ cm. Perhitungan memberi $\theta=\arctan\left(\dfrac{5}{12}\right)\approx22{,}62^\circ$. Pemeriksaan balik menghasilkan $\tan(22{,}62^\circ)\approx0{,}4167$, sedangkan $\dfrac{5}{12}\approx0{,}4167$. Nilainya cocok, dan sudut berada dalam rentang yang benar.</p>
+<ul>
+<li>Latihan 1: Hasil perhitungan sudut garis-bidang adalah $30^\circ$, dengan tinggi $6$ cm dan proyeksi $6\sqrt{3}$ cm. Periksa kesesuaiannya. <strong>Kunci:</strong> $\tan30^\circ=\dfrac{1}{\sqrt{3}}$ dan $\dfrac{6}{6\sqrt{3}}=\dfrac{1}{\sqrt{3}}$; hasil sesuai.</li>
+<li>Latihan 2: Dua bidang memiliki normal $(1,0,0)$ dan $(1,1,0)$; seseorang memperoleh sudut $60^\circ$. Periksa hasil itu. <strong>Kunci:</strong> $\cos\theta=\dfrac{1}{\sqrt{2}}$, sehingga $\theta=45^\circ$; hasil $60^\circ$ tidak sesuai.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Khusus sudut istimewa berbasis simetri persegi dan segitiga sama sisi pada kubus.</p>
+<p>Pemeriksaan menggunakan nilai eksak jika tersedia dan nilai pendekatan dengan pembulatan yang wajar. Subbab ini tidak membahas analisis galat numerik secara mendalam atau pembuktian formal semua teorema yang digunakan.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan teori sudut ruang Subbab 14.A&ndash;C pada bangun ruang konkret. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VIII &amp; SMA</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira sudut antara dua diagonal bidang kubus yang bertemu di satu titik (seperti AC dan CH) berukuran 90&deg; karena terkelabui gambar perspektif 2D.</p>
+<p>Subbab C menyediakan contoh hitung yang dapat diperiksa dengan prosedur ini. Hasil pemeriksaan akan digunakan saat menilai penerapan pada subbab F dan pekerjaan pada subbab G. Prinsip penalaran dan pembuktian yang lebih formal dilanjutkan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menganggap angka desimal yang mirip sebagai bukti cukup tanpa memeriksa objek dan rumus. Gunakan nilai taksiran untuk memeriksa perhitungan, tetapi tetap pastikan definisi sudutnya tepat, tanda mutlak pada rumus normal digunakan, dan pembulatan tidak mengubah kesimpulan.</p>
 </details>
 
 <details>
-<summary><h3>E. Memeriksa ketepatan pemilihan garis wakil pada sudut bidang ruang</h3></summary>
-<p><strong>Catatan:</strong> Melatih audit langkah pemilihan proyeksi dan garis tegak lurus agar tidak tertipu ilusi gambar tiga dimensi di kertas datar.</p>
+<summary><h3>E. Menyoroti jenis sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengelompokkan sudut garis-bidang dan sudut dua bidang berdasarkan hubungan geometrisnya serta rentang besar sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memverifikasi apakah garis wakil sudut pada bangun ruang benar-benar memenuhi syarat ketegaklurusan dan kesejajaran.</p>
+<p>Peserta dapat mengidentifikasi apakah sudut garis-bidang atau sudut dua bidang bernilai lancip, siku-siku, atau nol berdasarkan kedudukan objek dan hasil pengukuran.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bahaya mengukur langsung gambar perspektif bangun ruang dengan busur derajat</li>
-<li>Daftar cek garis wakil dihedral: harus sebidang masing-masing dan keduanya &perp; garis potong</li>
-<li>Daftar cek proyeksi garis ke bidang: garis bantu jatuh wajib tegak lurus dua garis pada bidang</li>
+<li>Garis yang sejajar dengan bidang memiliki sudut $0^\circ$ terhadap bidang.</li>
+<li>Garis yang tegak lurus bidang memiliki sudut $90^\circ$ terhadap bidang.</li>
+<li>Dua bidang tegak lurus membentuk sudut dihedral $90^\circ$, sedangkan dua bidang sejajar memiliki sudut arah $0^\circ$.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Proyeksi bangun ruang ke kertas datar (proyeksi miring/kavaleri) mendistorsi sudut nyata (misal sudut 90&deg; tergambar sebagai 45&deg; atau 135&deg;), sehingga penentuan sudut ruang harus mengandalkan sifat geometri, bukan pengukuran busur pada sketsa 3D.</p>
+<p>Sudut lancip memenuhi $0^\circ&lt;\theta&lt;90^\circ$, sudut siku-siku memenuhi $\theta=90^\circ$, dan sudut nol memenuhi $\theta=0^\circ$. Untuk garis $g$ dan bidang $\alpha$, $g\parallel\alpha$ berarti arah garis sejajar dengan bidang dan tidak memotongnya; pada keadaan ini $\angle(g,\alpha)=0^\circ$. Jika $g\perp\alpha$, maka $\angle(g,\alpha)=90^\circ$. Notasi $\alpha\perp\beta$ menyatakan kedua bidang saling tegak lurus.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Dalam perhitungan, gunakan $\sin\theta=\dfrac{|\mathbf{v}\cdot\mathbf{n}|}{\|\mathbf{v}\|\|\mathbf{n}\|}$ untuk sudut garis-bidang dan $\cos\theta=\dfrac{|\mathbf{n}_1\cdot\mathbf{n}_2|}{\|\mathbf{n}_1\|\|\mathbf{n}_2\|}$ untuk sudut terkecil dua bidang.</p>
 <ol>
-<li>Tolak pengukuran langsung dengan busur derajat pada gambar sketsa kubus 3D.</li>
-<li>Periksa apakah dua garis wakil yang dipilih benar-benar membentuk sudut 90&deg; dengan garis engsel perpotongan kedua bidang.</li>
-<li>Periksa apakah segitiga pembentuk sudut berada dalam satu bidang datar yang diketahui ukurannya.</li>
+<li>Tentukan objek yang dibandingkan: garis dengan bidang atau bidang dengan bidang.</li>
+<li>Periksa kedudukan khusus, seperti sejajar atau tegak lurus, sebelum melakukan perhitungan.</li>
+<li>Jika kedudukan khusus tidak tampak, hitung sudut dan klasifikasikan berdasarkan nilainya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada gambar kubus ABCD.EFGH, &ang;DAB tampak pada kertas sebagai sudut tumpul sekitar 135&deg;, padahal alas ABCD adalah persegi sehingga m&ang;DAB sebenarnya tepat 90&deg;. Latihan: Untuk mencari sudut antara bidang BCHE dan ABCD, seseorang mengambil sudut &ang;ECA pada kubus. Apakah pemilihan ini sah? Kunci: Tidak sah, karena garis potong kedua bidang adalah BC, sedangkan AC tidak tegak lurus terhadap BC (membentuk 45&deg;).</p>
+<p>Sebuah garis memiliki vektor arah $\mathbf{v}=(0,0,1)$ dan sebuah bidang memiliki vektor normal $\mathbf{n}=(0,0,1)$. Karena arah garis sama dengan arah normal bidang, garis tegak lurus bidang. Rumus memberi $\sin\theta=\dfrac{|1|}{1\cdot1}=1$, sehingga $\theta=90^\circ$ dan sudutnya siku-siku.</p>
+<ul>
+<li>Latihan 1: Sebuah garis memiliki vektor arah $(1,0,0)$ dan bidang memiliki normal $(0,0,1)$. Klasifikasikan sudut garis dengan bidang. <strong>Kunci:</strong> $\sin\theta=0$, sehingga $\theta=0^\circ$; garis sejajar dengan bidang.</li>
+<li>Latihan 2: Dua bidang memiliki normal $(1,0,0)$ dan $(1,1,0)$. Klasifikasikan sudut terkecil antara kedua bidang. <strong>Kunci:</strong> $\cos\theta=\dfrac{1}{\sqrt{2}}$, sehingga $\theta=45^\circ$; sudutnya lancip.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Verifikasi konseptual pemilihan garis wakil pada gambar kubus/balok.</p>
+<p>Klasifikasi dibatasi pada sudut terkecil antara garis dan bidang atau antara dua bidang, bukan sudut refleks yang mungkin tampak pada gambar ruang. Istilah sejajar dan tegak lurus merujuk pada hubungan geometris Euclid.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 14 dan mengalihkan fokus ke keterampilan konstruksi klasik jangka-penggaris pada Bab 15. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 9.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengukur sudut kubus di atas kertas menggunakan busur derajat lalu menganggap hasilnya sebagai ukuran sudut ruang sebenarnya.</p>
+<p>Subbab A dan B memberikan definisi serta rumus yang dipakai untuk mengklasifikasikan sudut. Klasifikasi ini membantu pembaca menyaring jawaban pada subbab F dan memeriksa hasil pada subbab G. Hubungan sudut pada garis sejajar dapat dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.29.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah menyebut sudut garis-bidang nol karena garis berada pada bidang, padahal kasus garis yang terkandung dalam bidang perlu dibedakan dari garis sejajar yang tidak memotong bidang. Periksa definisi dan posisi garis. Jangan pula memakai sudut tumpul dari gambar jika yang diminta adalah sudut terkecil.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan sudut garis dan bidang pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan sudut garis-bidang untuk memodelkan kemiringan benda terhadap permukaan datar dengan asumsi ukuran yang diberikan ideal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta dapat mengubah situasi sederhana seperti tangga, penyangga, atau ramp menjadi model segitiga siku-siku, lalu menghitung sudut benda terhadap lantai atau permukaan lain.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Permukaan datar dimodelkan sebagai bidang dan benda lurus dimodelkan sebagai ruas garis.</li>
+<li>Jarak mendatar benda dari titik tumpu merupakan panjang proyeksi pada bidang.</li>
+<li>Tinggi tegak lurus dan panjang proyeksi menentukan sudut kemiringan melalui perbandingan trigonometri.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam model, lantai adalah bidang $\alpha$ dan benda lurus adalah ruas garis $g$. Sudut kemiringan benda terhadap lantai ditulis $\theta=\angle(g,\alpha)$. Jika tinggi ujung benda adalah $h$ dan jarak mendatar atau proyeksinya adalah $p$, maka $\tan\theta=\dfrac{h}{p}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan model segitiga siku-siku dengan tinggi $h$, alas mendatar $p$, dan benda sebagai sisi miring. Panjang benda memenuhi $L=\sqrt{h^2+p^2}$, sedangkan sudutnya memenuhi $\theta=\arctan\left(\dfrac{h}{p}\right)$.</p>
+<ol>
+<li>Tetapkan permukaan datar sebagai bidang acuan dan benda lurus sebagai garis atau ruas garis.</li>
+<li>Tentukan tinggi tegak lurus dan jarak mendatar yang merupakan proyeksi benda.</li>
+<li>Hitung sudut dengan tangen, lalu nyatakan hasil dengan satuan derajat dan pembulatan yang sesuai.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah ramp memiliki kenaikan vertikal $0{,}9$ m dan panjang mendatar $3{,}6$ m. Sudut ramp terhadap tanah adalah $\theta$. Maka $\tan\theta=\dfrac{0{,}9}{3{,}6}=0{,}25$, sehingga $\theta=\arctan(0{,}25)\approx14{,}04^\circ$.</p>
+<ul>
+<li>Latihan 1: Sebuah tangga mencapai ketinggian $2{,}4$ m pada dinding dan kaki tangga berjarak mendatar $1{,}8$ m dari dinding. Tentukan sudut tangga terhadap lantai. <strong>Kunci:</strong> $\theta=\arctan\left(\dfrac{2{,}4}{1{,}8}\right)\approx53{,}13^\circ$.</li>
+<li>Latihan 2: Sebuah penyangga memiliki panjang $5$ m dan ujung atasnya berada $3$ m di atas lantai. Tentukan sudut penyangga terhadap lantai. <strong>Kunci:</strong> Proyeksi $=\sqrt{5^2-3^2}=4$ m, sehingga $\theta=\arctan\left(\dfrac{3}{4}\right)\approx36{,}87^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Model menganggap lantai datar, benda lurus, dan semua ukuran diketahui dengan tepat. Pembahasan tidak menilai keamanan tangga atau ramp, standar aksesibilitas, kekuatan bahan, maupun pengaruh permukaan tidak rata; hal-hal itu memerlukan acuan teknis lain.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A memperkenalkan sudut garis-bidang dan proyeksi, sedangkan subbab C memberi contoh numerik serupa. Subbab D dan G membantu memeriksa hasil penerapan. Penggunaan perbandingan segitiga siku-siku dapat dibandingkan dengan OpenStax Algebra and Trigonometry 2e, Subbab 7.2.</p>
+<p>Sumber: Abramson, Algebra and Trigonometry 2e, Subbab 7.2, OpenStax (2021).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah memakai panjang benda sebagai jarak mendatar, padahal panjang benda adalah sisi miring. Pastikan data yang dimasukkan ke pembilang dan penyebut tangen masing-masing adalah tinggi dan proyeksi. Nyatakan pula dengan jelas bidang acuan sudut yang diminta.</p>
+</details>
+
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang sudut garis dan bidang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyediakan langkah audit sederhana untuk menilai apakah jawaban tentang sudut garis-bidang disusun dengan definisi, model, operasi, dan satuan yang konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta dapat memeriksa pekerjaan hitung sudut garis-bidang dengan daftar langkah yang mencakup identifikasi proyeksi, pemilihan rumus, substitusi, pembulatan, dan pengujian balik.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pastikan sudut yang dihitung adalah sudut garis terhadap proyeksinya pada bidang.</li>
+<li>Periksa bahwa data yang digunakan membentuk segitiga siku-siku dan ditempatkan pada sisi yang tepat.</li>
+<li>Uji hasil melalui hubungan trigonometri dan nilai batas sudut yang mungkin.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk garis $g$ dan bidang $\alpha$, sudut yang diperiksa adalah $\theta=\angle(g,\alpha)$. Jika tinggi tegak lurus adalah $h$ dan panjang proyeksi adalah $p$, pemeriksaan memakai $\tan\theta=\dfrac{h}{p}$. Jika panjang garis miring $L$ diketahui, hubungan lain yang dapat digunakan adalah $\sin\theta=\dfrac{h}{L}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Pekerjaan dinilai konsisten apabila rumus sesuai dengan sisi yang diketahui dan hasil akhir memenuhi hubungan geometri. Dalam model segitiga siku-siku berlaku $L^2=h^2+p^2$, selain hubungan $\tan\theta=\dfrac{h}{p}$.</p>
+<ol>
+<li>Tandai garis, bidang, sudut yang diminta, tinggi tegak lurus, dan proyeksi pada gambar atau keterangan.</li>
+<li>Periksa rumus, substitusi angka, operasi hitung, serta penggunaan satuan dan mode derajat pada kalkulator.</li>
+<li>Hitung balik hasil sudut dan pastikan konsisten dengan data serta rentang $0^\circ$ hingga $90^\circ$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah pekerjaan menyatakan bahwa garis dengan tinggi $7$ cm dan proyeksi $24$ cm membentuk sudut $16{,}26^\circ$ terhadap bidang. Periksa: $\tan(16{,}26^\circ)\approx0{,}2917$, sedangkan $\dfrac{7}{24}\approx0{,}2917$. Karena nilainya cocok dan sudut berada dalam rentang yang sesuai, hasil tersebut benar hingga pembulatan yang ditampilkan.</p>
+<ul>
+<li>Latihan 1: Pekerjaan menyatakan bahwa tinggi $8$ cm dan proyeksi $15$ cm menghasilkan sudut $28{,}07^\circ$. Periksa kebenarannya. <strong>Kunci:</strong> $\arctan\left(\dfrac{8}{15}\right)\approx28{,}07^\circ$; hasil benar.</li>
+<li>Latihan 2: Pekerjaan menyatakan bahwa tinggi $9$ cm dan proyeksi $12$ cm menghasilkan sudut $53{,}13^\circ$. Periksa kebenarannya. <strong>Kunci:</strong> $\arctan\left(\dfrac{9}{12}\right)\approx36{,}87^\circ$; hasil $53{,}13^\circ$ tidak benar untuk sudut terhadap bidang.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Daftar pemeriksaan berlaku untuk soal sudut garis-bidang yang dapat dimodelkan dengan proyeksi dan segitiga siku-siku. Penilaian ini tidak mencakup pembuktian formal, galat pengukuran alat, atau penggunaan perangkat lunak geometri secara mendalam.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab A menyediakan definisi dan rumus dasar, sedangkan subbab D menjelaskan pemeriksaan hasil melalui perhitungan balik. Subbab ini menutup rangkaian penerapan setelah subbab F. Untuk mempelajari alasan pembuktian dan susunan argumen geometri, lanjutkan ke Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi adalah mengonfirmasi jawaban hanya karena sudut tampak masuk akal. Periksa kembali apakah rasio yang digunakan adalah tinggi dibagi proyeksi, bukan sebaliknya. Pada latihan kedua, nilai $53{,}13^\circ$ berasal dari pertukaran tinggi dan proyeksi; menghitung $\tan\theta$ kembali akan mengungkap kekeliruan tersebut.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Menyalin sudut dengan jangka</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan konstruksi geometri klasik Euclid memakai jangka dan penggaris tak berskala, meliputi prinsip kongruensi penyalinan sudut, prosedur menyalin sudut, membagi dua sudut, melukis sudut istimewa 60 dan 30 derajat, serta uji akurasi dengan busur.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menyalin dan membagi dua sudut menggunakan jangka dan penggaris tanpa skala, lalu memeriksa serta menilai hasil konstruksi dan membandingkannya dengan pengukuran menggunakan busur derajat. Cakupannya terbatas pada konstruksi dan penerapan dasar; penalaran aksiomatis yang lebih luas dibahas dalam Buku 03, sedangkan konsep titik, garis, dan bidang menjadi prasyarat dari Buku 01. Benang merah bab ini ialah menjaga kesetaraan sudut melalui langkah konstruksi yang dapat diperiksa.</p>
 
 <details>
-<summary><h3>A. Prinsip kongruensi segitiga sebagai dasar penyalinan sudut</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan mengapa meniru panjang dua jari-jari dan satu tali busur menjamin dua sudut berukuran sama persis (SSS).</p>
+<summary><h3>A. Langkah menyalin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan konstruksi salinan sudut menggunakan jangka dan penggaris tanpa skala.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjelaskan alasan logis mengapa konstruksi jangka menyalin sudut tanpa busur selalu menghasilkan ukuran yang kongruen.</p>
+<p>Siswa dapat menyalin sudut $\angle ABC$ ke titik pangkal baru $P$ dengan membentuk sudut yang besarnya sama menggunakan jangka dan penggaris tanpa skala.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Alat konstruksi klasik Euclid: jangka (compass) dan penggaris lurus tanpa angka (straightedge)</li>
-<li>Pemindahan jarak sama memakai bukaan jangka tetap</li>
-<li>Prinsip Sisi-Sisi-Sisi (SSS, Euclid I-8): dua segitiga bersisi sama panjang memiliki sudut bersesuaian sama besar</li>
+<li>Menentukan dua sinar pembentuk sudut sumber dan titik pangkal sudut salinan.</li>
+<li>Memindahkan jarak dari busur pada sudut sumber ke busur pada sudut salinan.</li>
+<li>Menghubungkan titik pangkal salinan dengan titik hasil pemindahan untuk membentuk sinar kedua.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika pada &ang;A dibuat busur berjari-jari r memotong kedua kaki di B dan C, lalu disalin dengan jari-jari r dan jarak tali busur BC yang sama ke sinar baru membentuk titik B' dan C', maka &triangle;ABC &cong; &triangle;A'B'C' (SSS) sehingga m&ang;A' = m&ang;A.</p>
+<p>Salinan sudut $\angle ABC$ pada titik pangkal $P$ adalah sudut $\angle QPR$ yang memiliki besar sama, yaitu $m\angle QPR=m\angle ABC$. Besar sudut dinyatakan dalam derajat, dengan satuan $^\circ$. Jangka digunakan untuk memindahkan jarak, bukan untuk membaca ukuran sudut.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Konstruksi mempertahankan panjang jari-jari busur dan panjang tali busur yang menghubungkan dua titik potongnya. Jika jarak pada sudut sumber dan salinan sama, sudut yang dibentuk kedua sinar bersesuaian sama besar.</p>
 <ol>
-<li>Pertahankan jari-jari r<sub>1</sub> tetap sama saat memindahkan busur dari sudut asal ke sinar tujuan.</li>
-<li>Ukur jarak lurus antara dua titik potong kaki sudut asal dengan jangka (r<sub>2</sub> = BC).</li>
-<li>Pindahkan jarak r<sub>2</sub> tersebut untuk mengunci posisi titik potong kedua pada busur tujuan.</li>
+<li>Gambar sinar $PQ$ sebagai salah satu sisi sudut salinan. Dengan pusat jangka di $B$, buat busur yang memotong kedua sisi $\angle ABC$ di $X$ dan $Y$.</li>
+<li>Tanpa mengubah bukaan jangka, buat busur berpusat di $P$ yang memotong sinar $PQ$ di $X'$.</li>
+<li>Atur jangka pada jarak $XY$, lalu dari $X'$ tandai titik $Y'$ pada busur salinan. Tarik sinar $PY'$; sudut hasilnya ialah $\angle QPY'$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dengan menjaga panjang AB = A'B' = 4 cm, AC = A'C' = 4 cm, dan BC = B'C' = 2,5 cm, ketiga sisi kedua segitiga sama panjang sehingga &ang;BAC otomatis kongruen dengan &ang;B'A'C'. Latihan: Apa yang terjadi jika jari-jari busur pertama pada sudut tujuan sengaja diperbesar menjadi dua kali jari-jari sudut asal tanpa mengubah jarak tali busurnya? Kunci: Segitiga tidak lagi kongruen, sehingga sudut salinan akan menjadi lebih sempit daripada sudut asal.</p>
+<p>Sudut sumber memiliki besar $68^\circ$. Setelah disalin, titik $X$ dan $Y$ pada busur sumber dipindahkan sebagai pasangan jarak yang sama ke busur baru. Karena konstruksi mempertahankan sudut, diperoleh $m\angle QPY'=m\angle ABC=68^\circ$.</p>
+<ul>
+<li>Latihan 1: Salin sudut sebesar $42^\circ$. Berapakah besar sudut hasil konstruksi yang ideal? <strong>Kunci:</strong> $42^\circ$.</li>
+<li>Latihan 2: Sudut sumber berukuran $117^\circ$. Tentukan besar salinannya. <strong>Kunci:</strong> $117^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Menjelaskan landasan kongruensi konstruksi; pembuktian aksiomatik penuh kongruensi dibahas di Buku 03 dan modul segitiga.</p>
+<p>Prosedur ini mengasumsikan jangka dan penggaris tanpa skala digunakan dengan tepat serta titik dan sinar dapat digambar. Pembahasan formal tentang pembuktian konstruksi diserahkan kepada Buku 03; pengukuran dengan busur derajat dibahas pada subbab D.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan pengenalan jangka dari Buku 01 Bab 15 dan menjadi dasar langkah praktis Subbab 15.B. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 8 dan 23 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengira panjang jari-jari r<sub>1</sub> awal harus memiliki ukuran sentimeter tertentu, padahal sembarang r<sub>1</sub> yang cukup lebar dapat digunakan selama sama di kedua tempat.</p>
+<p>Prasyaratnya ialah mengenali titik, sinar, dan sudut dari Buku 01 serta memahami notasi sudut pada bagian sebelumnya. Konstruksi ini menjadi dasar pembagian sudut pada subbab B dan pemeriksaan pada subbab C. Rujukan konstruksi sudut sama besar terdapat pada Euclid, <i>Elements</i>, Book I, Proposition I.23.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah mengubah bukaan jangka ketika memindahkan busur, mengukur jarak $XY$ dari titik yang keliru, atau menggambar sinar melalui titik yang bukan $Y'$. Tandai setiap titik potong dan pastikan jarak jangka tetap saat memindahkan busur pertama.</p>
 </details>
 
 <details>
-<summary><h3>B. Prosedur langkah demi langkah menyalin sudut tanpa busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Memandu urutan lengkap empat langkah menyalin sudut lancip maupun tumpul hanya dengan jangka dan penggaris.</p>
+<summary><h3>B. Membagi dua sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan konstruksi garis bagi sudut yang menghasilkan dua sudut berukuran sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menyalin sembarang sudut &ang;ABC menjadi sudut kongruen &ang;DEF pada sinar pangkal baru memakai jangka.</p>
+<p>Siswa dapat mengonstruksi garis bagi $\angle ABC$ dan menentukan besar masing-masing sudut hasil pembagian jika besar sudut semula diketahui.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Langkah 1: Menarik sinar pangkal DE di tempat tujuan</li>
-<li>Langkah 2: Melukis busur berjari-jari sama dari B dan dari D</li>
-<li>Langkah 3&ndash;4: Mengambil jarak bukaan tali busur dan memotong busur tujuan untuk menemukan titik F</li>
+<li>Menandai dua titik pada sisi sudut dengan busur yang berpusat di titik sudut.</li>
+<li>Mencari titik perpotongan busur dari kedua tanda tersebut.</li>
+<li>Menghubungkan titik sudut dengan titik perpotongan untuk memperoleh dua sudut kongruen.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Konstruksi penyalinan sudut (Euclid I-23) memindahkan besar sudut &ang;ABC secara utuh ke pangkal sinar DE sehingga terbentuk &ang;FDE dengan m&ang;FDE = m&ang;ABC.</p>
+<p>Garis bagi sudut adalah sinar yang berawal di titik sudut dan membagi sudut tersebut menjadi dua sudut sama besar. Jika sinar $BD$ membagi $\angle ABC$, maka $m\angle ABD=m\angle DBC=\frac{1}{2}m\angle ABC$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk sudut berukuran $\theta$, setiap bagian hasil pembagian dua sama besar berukuran $\frac{\theta}{2}$. Konstruksi dilakukan dengan busur dan jangka, bukan dengan membagi jarak secara kasatmata.</p>
 <ol>
-<li>Dari titik sudut B asal, buat busur berjari-jari r memotong BA di P dan BC di Q; tanpa mengubah jangka, buat busur berjari-jari r dari titik D memotong sinar DE di R.</li>
-<li>Ukur jarak tepat dari P ke Q memakai ujung jarum dan pensil jangka.</li>
-<li>Pindahkan jarum jangka ke R, buat busur kecil memotong busur pertama di F, lalu hubungkan D ke F.</li>
+<li>Dengan pusat jangka di $B$, gambar busur yang memotong sisi $BA$ dan $BC$ di $X$ dan $Y$.</li>
+<li>Dengan bukaan jangka yang sama, buat busur berpusat di $X$ dan busur berpusat di $Y$ hingga keduanya berpotongan di bagian dalam sudut, pada titik $D$.</li>
+<li>Tarik sinar $BD$. Sinar ini membagi $\angle ABC$ menjadi $\angle ABD$ dan $\angle DBC$.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk menyalin sudut tumpul 120&deg;, gunakan jari-jari r = 4 cm memotong kedua kaki, lalu rentangkan jangka cukup lebar untuk mengukur jarak tali busur antara kedua titik potong dan memindahkannya ke sinar tujuan. Latihan: Mengapa langkah mengambil jarak tali busur P ke Q tidak boleh menggunakan garis lengkung, melainkan jarak lurus antara ujung jarum dan pensil jangka? Kunci: Jangka mengukur jarak lurus (tali busur) guna menjamin tiga sisi segitiga SSS sama panjang.</p>
+<p>Sudut $\angle ABC$ berukuran $86^\circ$. Garis bagi membentuk dua sudut dengan besar masing-masing $\frac{86^\circ}{2}=43^\circ$. Jadi, $m\angle ABD=m\angle DBC=43^\circ$.</p>
+<ul>
+<li>Latihan 1: Garis bagi membagi sudut $124^\circ$. Tentukan besar tiap bagian. <strong>Kunci:</strong> $\frac{124^\circ}{2}=62^\circ$ untuk tiap bagian.</li>
+<li>Latihan 2: Sebuah sudut dibagi dua sama besar dan tiap bagiannya $37^\circ$. Tentukan besar sudut semula. <strong>Kunci:</strong> $2\times37^\circ=74^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Konstruksi menyalin satu sudut tunggal pada bidang kertas datar.</p>
+<p>Subbab ini membahas pembagian menjadi dua bagian sama besar dengan konstruksi klasik. Pembagian menjadi tiga atau lebih bagian sama besar tidak dibahas. Angka hasil perhitungan mengasumsikan konstruksi ideal.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan langsung prinsip Subbab 15.A dan mendasari teknik membagi dua sudut pada Subbab 15.C. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 3.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Lupa menancapkan jarum jangka pada titik potong R (malah menancapkannya kembali di titik pangkal D) saat memindahkan jarak tali busur.</p>
+<p>Subbab A menyediakan keterampilan memindahkan bukaan jangka dan menandai busur. Hasil konstruksi dapat diperiksa dengan cara pada subbab C dan diukur pada subbab D. Rujukan terkait sudut berdekatan pada garis lurus ialah Euclid, <i>Elements</i>, Book I, Proposition I.13; uraian konstruksi garis bagi sudut juga tersedia dalam Heinold, <i>Notes for Geometry</i>.</p>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan memilih titik perpotongan busur di luar sudut ketika yang diperlukan adalah titik di bagian dalamnya. Pastikan kedua busur dibuat dengan bukaan jangka yang sama, lalu tarik sinar dari titik sudut melalui perpotongan busur.</p>
 </details>
 
 <details>
-<summary><h3>C. Membagi dua sama besar sebuah sudut menggunakan garis bagi jangka</h3></summary>
-<p><strong>Catatan:</strong> Melukis sinar garis bagi sudut (angle bisector) untuk membelah sembarang sudut menjadi dua bagian kongruen (Euclid I-9).</p>
+<summary><h3>C. Memeriksa salinan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara memeriksa kesamaan sudut hasil salinan melalui korespondensi titik dan perbandingan ukuran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melukis garis bagi sudut memakai jangka untuk membagi sudut lancip, siku-siku, maupun tumpul menjadi dua sama besar.</p>
+<p>Siswa dapat memeriksa salinan sudut dengan mengidentifikasi sisi yang bersesuaian, menggunakan pengukuran pembanding, dan menyatakan apakah hasilnya sesuai dalam batas ketelitian alat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengertian garis bagi sudut (angle bisector) sebagai sinar dari titik sudut yang membelah sudut menjadi &theta;/2 dan &theta;/2</li>
-<li>Langkah busur awal dari titik sudut dan dua busur berpotongan di bagian dalam sudut</li>
-<li>Pembuktian singkat kongruensi SSS dari dua segitiga pembentuk garis bagi</li>
+<li>Mencocokkan titik pangkal serta sisi-sisi sudut sumber dan salinan.</li>
+<li>Menguji kesamaan dengan menumpangtindihkan atau mengukur kedua sudut.</li>
+<li>Membedakan kesamaan matematis ideal dari selisih pengukuran akibat ketelitian alat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sinar BD adalah garis bagi &ang;ABC jika D berada di dalam &ang;ABC dan m&ang;ABD = m&ang;CBD = (1/2) m&ang;ABC (Proposisi Euclid I-9).</p>
+<p>Dua sudut kongruen jika besarnya sama. Notasinya dapat ditulis $\angle ABC\cong\angle QPR$, yang menyatakan $m\angle ABC=m\angle QPR$. Jika pengukuran menunjukkan selisih kecil, hasil itu merupakan kesesuaian dalam batas ketelitian, bukan bukti bahwa sudut secara matematis tidak mungkin berbeda.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Selisih ukuran dua sudut dapat dihitung dengan $d=|m\angle ABC-m\angle QPR|$. Jika alat memiliki ketelitian yang dinyatakan sebesar $\varepsilon$, hasil dapat dinilai sesuai pengukuran apabila $d\leq\varepsilon$.</p>
 <ol>
-<li>Dari titik sudut B, buat busur berjari-jari r memotong BA di P dan BC di Q.</li>
-<li>Dari P dan Q dengan jari-jari sama s (syarat s &gt; PQ/2), lukis dua busur di daerah dalam sudut hingga berpotongan di D.</li>
-<li>Tarik sinar lurus dari B melalui titik potong D sebagai garis bagi sudut.</li>
+<li>Pastikan titik pangkal dan sisi yang bersesuaian pada kedua sudut telah dikenali.</li>
+<li>Bandingkan sudut dengan menumpangtindihkan gambar pada kertas transparan, atau ukur keduanya menggunakan busur derajat.</li>
+<li>Hitung selisih ukuran dan bandingkan dengan ketelitian alat; catat apakah hasil sama tepat atau hanya sesuai dalam toleransi pengukuran.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika &ang;ABC = 90&deg; dibagi dua dengan jangka menggunakan jari-jari r = 4 cm dan s = 4 cm, sinar BD membelah sudut siku-siku menjadi dua sudut tepat 45&deg; dan 45&deg;. Latihan: Apa akibatnya bila pada langkah kedua jari-jari s dipilih terlalu kecil (kurang dari setengah jarak PQ)? Kunci: Kedua busur dari P dan Q tidak akan pernah berpotongan sehingga titik D gagal ditemukan.</p>
+<p>Sudut sumber terukur $73^\circ$, sedangkan salinannya terukur $74^\circ$. Selisihnya $d=|73^\circ-74^\circ|=1^\circ$. Jika ketelitian pembacaan yang ditetapkan adalah $\varepsilon=2^\circ$, maka $1^\circ\leq2^\circ$ dan hasil sesuai dalam batas ketelitian tersebut.</p>
+<ul>
+<li>Latihan 1: Sudut sumber terukur $58^\circ$ dan salinan terukur $60^\circ$. Berapakah selisihnya? <strong>Kunci:</strong> $|58^\circ-60^\circ|=2^\circ$.</li>
+<li>Latihan 2: Sudut sumber $91^\circ$ dan salinannya $89^\circ$. Jika toleransi $1^\circ$, apakah hasil sesuai toleransi? <strong>Kunci:</strong> Tidak; selisihnya $2^\circ$, sehingga $2^\circ>1^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pembagian sudut menjadi dua bagian sama besar (dan pengulangannya menjadi 4 atau 8 bagian); pembagian menjadi tiga bagian sama besar (triseksi) tidak masuk konstruksi jangka-penggaris umum.</p>
+<p>Pemeriksaan ini mencakup korespondensi sudut dan penilaian selisih terukur, bukan pembuktian formal bahwa setiap tahap konstruksi sah. Nilai toleransi harus ditentukan berdasarkan ketelitian alat atau instruksi kegiatan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan keterampilan jangka Subbab 15.B dan menjadi alat melukis sudut 30&deg; pada Subbab 15.D. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 9 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Mengubah bukaan jari-jari s di antara penggoresan busur dari P dan penggoresan busur dari Q sehingga sinar bagi melenceng tidak simetris.</p>
+<p>Subbab A dan B menghasilkan salinan serta garis bagi yang perlu diperiksa. Subbab D menjelaskan pembacaan busur derajat, sedangkan subbab E menggunakan hasil pemeriksaan untuk menilai mutu pekerjaan. Rujukan pengukuran sudut dan toleransi praktis dapat dibandingkan dengan OpenStax, <i>Prealgebra 2e</i>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan menyamakan hasil pengukuran yang berbeda tipis dengan bukti bahwa konstruksi pasti salah; periksa dahulu ketelitian alat dan ketepatan pembacaan. Hindari pula membandingkan sudut yang sisi-sisi bersesuaiannya tertukar.</p>
 </details>
 
 <details>
-<summary><h3>D. Melukis sudut istimewa 60 derajat dan 30 derajat dengan jangka</h3></summary>
-<p><strong>Catatan:</strong> Menggunakan konstruksi segitiga sama sisi (Euclid I-1) untuk membuat sudut 60&deg; murni tanpa busur, lalu membelahnya menjadi 30&deg;.</p>
+<summary><h3>D. Mengukur dengan busur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih penggunaan busur derajat untuk membaca dan memeriksa besar sudut dalam satuan derajat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu melukis sudut tepat 60&deg;, 30&deg;, dan 120&deg; hanya menggunakan jangka dan penggaris tak berskala.</p>
+<p>Siswa dapat menempatkan busur derajat dengan benar, memilih skala yang tepat, serta membaca besar sudut sampai ketelitian yang tersedia pada alat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Konstruksi segitiga sama sisi berjari-jari tetap r untuk memperoleh sudut tepat 60&deg;</li>
-<li>Membagi dua sudut 60&deg; menggunakan garis bagi jangka untuk menghasilkan sudut 30&deg;</li>
-<li>Membentuk sudut 120&deg; sebagai pelurus sudut 60&deg; di atas garis lurus</li>
+<li>Meletakkan pusat busur tepat pada titik sudut.</li>
+<li>Mensejajarkan garis dasar busur dengan salah satu sisi sudut.</li>
+<li>Memilih skala yang dimulai dari $0^\circ$ pada sisi yang disejajarkan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dengan menggambar busur berpusat A berjari-jari AB = r dan busur berpusat B berjari-jari AB = r yang berpotongan di C, terbentuk &triangle;ABC sama sisi dengan m&ang;CAB = 60&deg; (Euclid I-1).</p>
+<p>Busur derajat adalah alat untuk mengukur sudut, umumnya dalam derajat $^\circ$. Besar sudut $\angle ABC$ ditulis $m\angle ABC$. Pengukuran dengan alat berskala memberikan hasil sesuai ketelitian skala dan cara pembacaan.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Selisih dua bacaan dihitung dengan $d=|a-b|$, dengan $a$ dan $b$ menyatakan ukuran sudut dalam derajat. Untuk mengukur, pusat busur harus berimpit dengan titik sudut dan garis dasar alat sejajar dengan salah satu sisi.</p>
 <ol>
-<li>Gambar sinar AB dan tandai titik B pada jarak r dari A.</li>
-<li>Dengan jari-jari tetap sama r = AB, buat busur dari pusat A dan pusat B hingga berpotongan di C.</li>
-<li>Hubungkan A ke C untuk memperoleh sudut 60&deg;; belah sudut 60&deg; dengan cara Subbab 15.C untuk mendapat 30&deg;.</li>
+<li>Letakkan pusat busur derajat tepat di titik sudut dan sejajarkan garis dasarnya dengan salah satu sisi.</li>
+<li>Amati titik tempat sisi lainnya memotong skala, lalu gunakan skala yang bermula pada $0^\circ$ di sisi yang sejajar.</li>
+<li>Catat hasil dengan satuan derajat dan ulangi pembacaan jika posisi alat atau skala awal meragukan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Setelah melukis &ang;CAB = 60&deg; dengan jari-jari 5 cm, sudut pelurusnya di sebelah kiri titik A pada perpanjangan garis BA otomatis berukuran 180&deg; &minus; 60&deg; = 120&deg;. Latihan: Bagaimana cara melukis sudut 15&deg; dan 75&deg; hanya dengan jangka? Kunci: Belah sudut 30&deg; sekali lagi untuk mendapat 15&deg;, atau jumlahkan sudut 60&deg; dengan 15&deg; (setengah dari sisa 30&deg; menuju 90&deg;) untuk 75&deg;.</p>
+<p>Sebuah sudut dibaca pada busur derajat dengan garis dasar sejajar sisi awal. Sisi lainnya memotong skala yang benar pada $126^\circ$. Maka hasil pengukuran ialah $m\angle ABC=126^\circ$.</p>
+<ul>
+<li>Latihan 1: Sisi akhir sudut memotong skala yang benar pada $48^\circ$. Berapa hasil pengukurannya? <strong>Kunci:</strong> $48^\circ$.</li>
+<li>Latihan 2: Pembacaan sudut menunjukkan $135^\circ$. Berapa selisihnya dari sudut lurus $180^\circ$? <strong>Kunci:</strong> $180^\circ-135^\circ=45^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Konstruksi sudut kelipatan 15&deg; dan 30&deg; berbasis segitiga sama sisi dan garis bagi.</p>
+<p>Subbab ini memakai busur derajat untuk pengukuran dan pemeriksaan, bukan sebagai pengganti konstruksi jangka-penggaris. Pembacaan dibatasi oleh skala alat; satuan radian dan pengukuran sudut tingkat lanjut tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan Proposisi I-1 dan I-9 Euclid dari Subbab 15.C. Sumber: Euclid (terj. Joyce), <i>Elements Book I</i>, Proposisi 1 (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html).</p>
-<h4>Kesalahan umum</h4>
-<p>Tidak menjaga jari-jari tetap sama dengan jarak AB saat menggambar busur dari B ke A sehingga segitiga bukan sama sisi.</p>
+<p>Pengukuran ini menjadi cara praktis untuk memeriksa salinan pada subbab C dan mendukung penilaian pada subbab E. Pengukuran sudut dengan alat berskala juga dibahas dalam OpenStax, <i>Prealgebra 2e</i>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan sering muncul ketika pusat busur tidak tepat di titik sudut atau skala yang salah dibaca. Periksa posisi titik pusat dan pastikan skala yang dipilih dimulai dari $0^\circ$ pada sisi yang menjadi garis dasar.</p>
 </details>
 
 <details>
-<summary><h3>E. Menguji keakuratan hasil lukisan jangka menggunakan busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Melakukan kontrol kualitas hasil salinan, garis bagi, dan sudut 60&deg;/30&deg; buatan jangka menggunakan busur derajat.</p>
+<summary><h3>E. Menilai hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyediakan kriteria untuk menilai ketepatan konstruksi dan kelengkapan pencatatan hasil.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengecek ketepatan konstruksi jangka serta mengidentifikasi penyebab penyimpangan mekanis alat.</p>
+<p>Siswa dapat menilai hasil salinan atau pembagian sudut berdasarkan ketepatan langkah, kesesuaian ukuran, dan dokumentasi, lalu menyebutkan perbaikan yang diperlukan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengukuran pembanding sudut asal dan sudut hasil salinan dengan busur derajat</li>
-<li>Pemeriksaan kedua belahan hasil garis bagi apakah bernilai tepat sama</li>
-<li>Penyebab galat mekanis: engsel jangka longgar, ujung jarum bergeser, atau mata pensil tumpul</li>
+<li>Memeriksa letak titik pangkal, busur, titik potong, dan sinar hasil konstruksi.</li>
+<li>Membandingkan besar sudut sumber dan hasil berdasarkan batas ketelitian yang ditetapkan.</li>
+<li>Mencatat alat, langkah, hasil ukur, selisih, dan kemungkinan sumber kesalahan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Konstruksi jangka dianggap akurat secara praktik apabila selisih ukuran antara sudut target dan hasil ukur busur tidak melampaui toleransi ketebalan garis &plusmn;1&deg;.</p>
+<p>Penilaian hasil konstruksi adalah pemeriksaan terhadap ketepatan prosedur dan kesesuaian hasil dengan sasaran. Selisih ukuran ditulis $d=|m\angle_{\text{sumber}}-m\angle_{\text{hasil}}|$. Untuk garis bagi yang ideal, kedua bagian memenuhi $m\angle_1=m\angle_2$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan kriteria yang ditentukan sebelum menilai. Jika toleransi pengukuran adalah $\varepsilon$, hasil dinilai sesuai pengukuran apabila $d\leq\varepsilon$; selain itu, periksa kembali penempatan alat dan langkah konstruksi.</p>
 <ol>
-<li>Ukur sudut asal dan sudut salinan dengan busur derajat yang sama.</li>
-<li>Untuk garis bagi, ukur kedua bagian sudut &theta;<sub>1</sub> dan &theta;<sub>2</sub> dan hitung |&theta;<sub>1</sub> &minus; &theta;<sub>2</sub>|.</li>
-<li>Jika selisih &gt; 1&deg;, kencangkan baut jangka, runcingkan pensil, dan ulangi konstruksi dengan jari-jari r lebih besar.</li>
+<li>Periksa apakah prosedur diikuti, termasuk bukaan jangka yang tidak berubah saat memindahkan jarak yang harus sama.</li>
+<li>Ukur sudut sumber dan hasil dengan cara yang konsisten, lalu hitung selisihnya menggunakan $d=|a-b|$.</li>
+<li>Bandingkan selisih dengan toleransi yang ditetapkan dan tuliskan keputusan beserta satu kemungkinan perbaikan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Setelah membagi sudut 76&deg; dengan jangka, pengukuran busur menghasilkan 38&deg; dan 38&deg;, membuktikan garis bagi sangat presisi. Latihan: Mengapa menggunakan jari-jari busur r yang agak besar (misal 5&ndash;6 cm) membuat hasil penyalinan jangka lebih akurat daripada jari-jari sangat kecil (1 cm)? Kunci: Kesalahan geser titik 0,5 mm pada jarak 5 cm menghasilkan penyimpangan sudut jauh lebih kecil daripada di jarak 1 cm.</p>
+<p>Sudut sumber diukur $64^\circ$ dan hasil salinan $65^\circ$. Toleransi kegiatan ialah $2^\circ$. Selisihnya $d=|64^\circ-65^\circ|=1^\circ$. Karena $1^\circ\leq2^\circ$, hasil sesuai kriteria pengukuran; catatan penilaian tetap menyebutkan adanya selisih baca $1^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut sumber $82^\circ$, hasil $79^\circ$, dan toleransi $2^\circ$. Apakah hasil memenuhi kriteria? <strong>Kunci:</strong> Tidak; $d=|82^\circ-79^\circ|=3^\circ$, dan $3^\circ>2^\circ$.</li>
+<li>Latihan 2: Sudut $100^\circ$ dibagi dua; hasil ukur bagian pertama $50^\circ$ dan bagian kedua $51^\circ$. Berapa selisih ukuran kedua bagian? <strong>Kunci:</strong> $|50^\circ-51^\circ|=1^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Evaluasi akurasi konstruksi kertas menggunakan alat ukur busur.</p>
+<p>Penilaian menggunakan kriteria ketelitian yang dinyatakan dan tidak menganggap hasil pengukuran sebagai nilai eksak. Penilaian ini tidak menggantikan pembuktian geometri atau rubrik penilaian umum yang digunakan di luar kegiatan konstruksi sudut.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 15 dan menjadi bekal daftar kesalahan mekanis pada Bab 16. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 3.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Menggunakan jangka yang engselnya mudah bergeser saat diangkat sehingga ukuran tali busur berubah di tengah jalan.</p>
+<p>Subbab C dan D memberi cara memeriksa serta mengukur hasil. Kriteria pada subbab ini diterapkan pada soal kontekstual di subbab F. Untuk hubungan sudut dalam penalaran geometri, lihat Euclid, <i>Elements</i>, Book I, Proposition I.13 dan I.15.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan menilai hanya berdasarkan tampilan gambar; gambar yang tampak tepat belum tentu sesuai ukuran. Jangan pula mengabaikan toleransi yang sudah ditetapkan. Catat angka hasil, selisih, dan alasan keputusan secara terpisah.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan langkah menyalin pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan konstruksi salinan sudut pada situasi sederhana yang memerlukan arah atau kemiringan yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Siswa dapat mengenali sudut acuan dalam situasi sehari-hari, menyalinnya ke titik atau garis pangkal baru, serta memeriksa apakah hasilnya memenuhi ukuran yang ditentukan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengidentifikasi sudut acuan dan titik pangkal untuk salinan pada gambar situasi.</li>
+<li>Menerapkan prosedur jangka untuk mempertahankan besar sudut tanpa bergantung pada panjang sisi.</li>
+<li>Memeriksa hasil dengan busur derajat dan menjelaskan arti selisih pengukuran.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam soal kontekstual, sudut acuan adalah sudut yang besar atau arah kemiringannya hendak dipertahankan. Jika sudut acuan $\angle ABC$ disalin menjadi $\angle QPR$, sasaran matematisnya ialah $m\angle QPR=m\angle ABC$. Panjang sisi sudut boleh berbeda; yang dipertahankan adalah besar sudutnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Jika sudut acuan berukuran $\theta$, salinannya juga berukuran $\theta$. Apabila salinan dibandingkan dengan acuan melalui pengukuran, selisihnya dihitung dengan $d=|m\angle_{\text{acuan}}-m\angle_{\text{salinan}}|$.</p>
+<ol>
+<li>Tentukan sudut acuan pada situasi, lalu gambarkan sinar pangkal baru pada lokasi yang diminta.</li>
+<li>Salin sudut dengan prosedur jangka pada subbab A, sambil mempertahankan bukaan busur dan jarak antara titik-titik potong.</li>
+<li>Ukur hasil jika diminta, hitung selisihnya dari sudut acuan, dan nilai berdasarkan toleransi yang diberikan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Seorang siswa ingin menandai arah garis dekorasi yang membentuk sudut $35^\circ$ terhadap sisi meja. Ia menyalin sudut acuan $35^\circ$ ke titik baru pada tepi meja. Sasaran konstruksinya ialah $m\angle_{\text{baru}}=35^\circ$. Jika pengukuran hasilnya $36^\circ$, selisihnya $|35^\circ-36^\circ|=1^\circ$.</p>
+<ul>
+<li>Latihan 1: Pada gambar rencana, sudut acuan jalur adalah $52^\circ$. Sudut itu disalin ke titik awal jalur baru. Berapa besar sudut sasaran? <strong>Kunci:</strong> $52^\circ$.</li>
+<li>Latihan 2: Sudut acuan untuk kemiringan penanda adalah $68^\circ$, sedangkan hasil salinan terukur $66^\circ$. Tentukan selisih pengukurannya. <strong>Kunci:</strong> $|68^\circ-66^\circ|=2^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Contoh sehari-hari pada subbab ini merupakan pemodelan geometri sederhana pada permukaan datar. Konstruksi tidak menjamin ketepatan untuk pekerjaan teknik atau keselamatan yang memerlukan alat ukur khusus dan standar profesional. Perhitungan trigonometri dan rancangan teknis tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan langkah menyalin pada subbab A serta pemeriksaan, pengukuran, dan penilaian dari subbab C sampai E. Dasar hubungan sudut berdekatan dan sudut pada garis lurus dapat dirujuk pada Euclid, <i>Elements</i>, Book I, Propositions I.13, I.15, dan I.23; pengukuran praktis dapat dibandingkan dengan OpenStax, <i>Prealgebra 2e</i>, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang lazim ialah mengira sudut tetap sama hanya karena panjang garisnya sama, padahal besar sudut ditentukan oleh bukaan antara kedua sinar. Identifikasi sisi acuan dengan jelas dan salin bukaan sudut, bukan panjang garis pada gambar.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Kesalahan lazim sudut</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menginventarisasi dan mengoreksi lima kesalahan konseptual serta teknis yang paling sering muncul saat mengukur, mengklasifikasi, menghitung, dan melukis sudut.</p>
+<p><strong>Catatan:</strong> Bab ini membahas sumber kekeliruan saat membaca, menghitung, mengelompokkan, memeriksa, dan melukis sudut. Cakupannya terbatas pada sudut dalam derajat yang dibentuk oleh sinar dan garis pada bidang; penalaran formal yang lebih luas diserahkan kepada Buku 03, sedangkan pengenalan titik, garis, dan bidang mengacu pada Buku 01. Benang merah bab ini adalah menggunakan definisi, notasi, dan pemeriksaan yang konsisten agar hasil pengukuran maupun perhitungan dapat dipertanggungjawabkan.</p>
 
 <details>
-<summary><h3>A. Kesalahan membaca skala terbalik pada busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Menganalisis kasus tertukarnya skala dalam dan skala luar serta menyusun langkah cepat mendeteksinya.</p>
+<summary><h3>A. Salah membaca skala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembacaan busur derajat dengan memilih skala yang sesuai dan memeriksa posisi awal serta arah sudut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali gejala kesalahan pembacaan skala terbalik dan memperbaikinya dalam satu langkah pengecekan visual.</p>
+<p>Peserta didik dapat membaca besar sudut dari busur derajat berskala ganda, menentukan skala yang tepat berdasarkan sinar awal, dan menjelaskan cara memeriksa hasil pembacaan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ciri khas kesalahan skala terbalik: sudut lancip terbaca &gt; 90&deg; atau sudut tumpul terbaca &lt; 90&deg;</li>
-<li>Pentingnya selalu memeriksa lokasi angka 0&deg; sebelum membaca kaki kedua</li>
-<li>Koreksi konversi pelurus 180&deg; &minus; angka keliru dan kewajiban ukur ulang</li>
+<li>Menempatkan pusat busur derajat tepat pada titik sudut.</li>
+<li>Menyelaraskan garis dasar busur derajat dengan sinar awal.</li>
+<li>Memilih skala yang dimulai dari $0^\circ$ pada sinar awal dan membaca tanda tempat sinar akhir memotong skala.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kesalahan skala terbalik terjadi ketika pembaca memakai angka dari skala berlawanan di garis skala yang sama, menghasilkan nilai komplemen lurus (180&deg; &minus; &theta;) sebagai pengganti nilai sebenarnya &theta;.</p>
+<p>Sudut $\angle ABC$ memiliki titik sudut $B$ dan dibentuk oleh sinar $\overrightarrow{BA}$ serta $\overrightarrow{BC}$. Ukuran sudut ditulis $m\angle ABC$ dan dinyatakan dalam derajat, dengan simbol $^\circ$. Pada busur derajat berskala ganda, dua skala berlawanan arah; skala yang digunakan adalah skala yang bernilai $0^\circ$ pada sinar awal.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pembacaan busur derajat mengikuti posisi sinar awal dan sinar akhir. Sudut yang terbaca adalah selisih arah kedua sinar pada skala yang dipilih, bukan angka yang tampak paling dekat tanpa memeriksa titik nol.</p>
 <ol>
-<li>Klasifikasikan bentuk sudut terlebih dahulu secara visual (lancip &lt; 90&deg; atau tumpul &gt; 90&deg;).</li>
-<li>Bandingkan kategori visual tersebut dengan angka busur yang terbaca.</li>
-<li>Jika bertentangan (misal lancip tetapi terbaca 135&deg;), ulangi pembacaan dari titik nol kaki pangkal.</li>
+<li>Letakkan pusat busur derajat tepat di titik sudut, lalu sejajarkan garis dasar dengan sinar awal.</li>
+<li>Periksa sisi skala yang menunjukkan $0^\circ$ pada sinar awal, lalu ikuti skala itu hingga sinar akhir.</li>
+<li>Baca angka pada perpotongan sinar akhir dan skala; periksa kewajarannya dengan memperkirakan apakah sudut itu lancip, siku-siku, atau tumpul.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Suatu sudut terlihat jelas lancip (lebih sempit dari siku-siku), namun tertulis hasil ukur 142&deg;. Karena bertentangan dengan kategori lancip, pembacaan diulang dari nol yang benar dan didapat 38&deg; (= 180&deg; &minus; 142&deg;). Latihan: Seorang siswa mengukur sudut tumpul dan mencatat 55&deg;; berapa ukuran sebenarnya yang paling mungkin? Kunci: 180&deg; &minus; 55&deg; = 125&deg;.</p>
+<p>Sebuah sudut dibaca pada busur derajat berskala ganda. Sinar awal mengarah ke tanda $0^\circ$ pada skala dalam, sedangkan sinar akhir memotong skala dalam pada $128^\circ$ dan skala luar pada $52^\circ$. Karena sinar awal berimpit dengan nol skala dalam, pembacaan yang benar ialah $m\angle ABC=128^\circ$. Angka $52^\circ$ berasal dari skala yang titik nolnya berada di sisi berlawanan.</p>
+<ul>
+<li>Latihan 1: Sinar awal berimpit dengan $0^\circ$ pada skala luar. Sinar akhir memotong skala luar pada $63^\circ$ dan skala dalam pada $117^\circ$. Tentukan ukuran sudut. <strong>Kunci:</strong> $63^\circ$.</li>
+<li>Latihan 2: Sinar awal berimpit dengan $0^\circ$ pada skala dalam. Sinar akhir memotong skala dalam pada $142^\circ$ dan skala luar pada $38^\circ$. Tentukan ukuran sudut. <strong>Kunci:</strong> $142^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Khusus kesalahan membaca dua baris angka pada busur setengah lingkaran.</p>
+<p>Subbab ini mengasumsikan busur derajat terbaca jelas dan ukuran sudut dinyatakan dalam derajat. Ketelitian alat, pengukuran sudut dalam radian, serta pembuktian sifat sudut tidak dibahas di sini; pembahasan hubungan dan alasan geometris formal dilanjutkan dalam Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum pelajaran ketelitian busur dari Bab 1, 3, dan 4. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Hanya menghafal "skala luar selalu benar" tanpa melihat arah hadap kaki sudut pertama.</p>
+<p>Peserta didik memerlukan pengenalan titik, sinar, dan sudut dari Buku 01, terutama notasi titik sudut dan kaki sudut. Keterampilan membaca ukuran ini digunakan pada subbab B saat menjumlahkan sudut dan subbab E saat melukis sudut. Rujukan primer untuk istilah sudut dan hubungan sudut ialah Euclid, <em>Elements</em>, Buku I, Definisi 8–12 serta Proposisi I.13 dan I.15.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah membaca angka pada skala yang salah, menempatkan pusat alat sedikit bergeser dari titik sudut, atau menganggap garis dasar alat sebagai sinar akhir. Untuk menghindarinya, pastikan pusat berada di titik sudut, identifikasi sinar awal terlebih dahulu, lalu pilih skala yang angka nolnya berimpit dengan sinar tersebut.</p>
 </details>
 
 <details>
-<summary><h3>B. Kesalahan menjumlahkan atau mengurangkan pasangan berpenyiku dan berpelurus</h3></summary>
-<p><strong>Catatan:</strong> Memperbaiki kekeliruan tertukarnya angka total 90&deg; dan 180&deg;, serta kesalahan hitung satuan derajat-menit.</p>
+<summary><h3>B. Salah menjumlah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan penjumlahan sudut yang bersebelahan dari pasangan sudut yang jumlahnya membentuk sudut lurus atau sudut siku-siku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghindari tertukarnya syarat jumlah 90&deg; (berpenyiku) dan 180&deg; (berpelurus) dalam soal hitungan maupun aljabar.</p>
+<p>Peserta didik dapat menghitung ukuran sudut gabungan dan sudut yang belum diketahui ketika beberapa sudut bersebelahan membentuk sudut siku-siku atau sudut lurus.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jebakan kata "penyiku" (siku = 90&deg;) versus "pelurus" (lurus = 180&deg;)</li>
-<li>Kesalahan aljabar mengira sudut bertolak belakang berjumlah 180&deg; padahal sama besar</li>
-<li>Kesalahan peminjaman basis 100 (bukan 60) saat mengurangkan menit busur</li>
+<li>Menjumlahkan sudut-sudut bersebelahan yang tidak saling bertumpang tindih.</li>
+<li>Menggunakan jumlah $90^\circ$ untuk sudut yang bersama-sama membentuk sudut siku-siku.</li>
+<li>Menggunakan jumlah $180^\circ$ untuk sudut bersebelahan yang membentuk sudut lurus.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Penyiku mengacu pada kuadran siku-siku 90&deg;, pelurus mengacu pada garis lurus 180&deg;, sedangkan 1&deg; = 60' (basis seksagesimal, bukan basis 100).</p>
+<p>Sudut-sudut bersebelahan memiliki titik sudut dan satu kaki yang sama serta bagian dalam yang tidak bertumpang tindih. Jika sinar $\overrightarrow{OB}$ berada di bagian dalam $\angle AOC$, maka $m\angle AOB+m\angle BOC=m\angle AOC$. Sudut lurus berukuran $180^\circ$, sedangkan sudut siku-siku berukuran $90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika sudut-sudut bersebelahan membagi sudut siku-siku, jumlah ukurannya $90^\circ$; jika membagi sudut lurus, jumlahnya $180^\circ$. Pastikan sudut yang dijumlahkan tidak bertumpang tindih dan seluruhnya membentuk sudut yang ditanyakan.</p>
 <ol>
-<li>Lingkari kata kunci pada soal: "siku/penyiku" (tulis = 90&deg;), "lurus/pelurus" (tulis = 180&deg;), atau "bertolak belakang" (tulis kiri = kanan).</li>
-<li>Saat mengurangkan menit busur dari 90&deg; atau 180&deg;, ubah menjadi 89&deg;60' atau 179&deg;60'.</li>
-<li>Uji kembali hasil akhir dengan penjumlahan balik.</li>
+<li>Tentukan sudut gabungan yang dibentuk oleh sinar-sinar dan pastikan sudut-sudut bagiannya bersebelahan.</li>
+<li>Tulis persamaan jumlah yang sesuai, misalnya $x+34^\circ=90^\circ$ atau $x+72^\circ=180^\circ$.</li>
+<li>Selesaikan persamaan, lalu periksa bahwa ukuran sudut yang diperoleh masuk akal dan jumlahnya sesuai ukuran sudut gabungan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kesalahan umum saat menghitung 90&deg; &minus; 35&deg;25' adalah menulis 55&deg;75' (menganggap 1&deg; = 100'). Perhitungan benarnya: 89&deg;60' &minus; 35&deg;25' = 54&deg;35'. Latihan: Dua sudut saling berpelurus dan besar sudut pertama 48&deg;; jika seseorang menjawab 42&deg;, kesalahan konsep apakah yang terjadi? Kunci: Tertukar menggunakan rumus penyiku (90&deg; &minus; 48&deg;) alih-alih pelurus (180&deg; &minus; 48&deg; = 132&deg;).</p>
+<p>Dua sudut bersebelahan membentuk sudut lurus. Salah satunya berukuran $68^\circ$ dan sudut lainnya berukuran $x$. Maka $x+68^\circ=180^\circ$, sehingga $x=180^\circ-68^\circ=112^\circ$. Pemeriksaan: $68^\circ+112^\circ=180^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut bersebelahan membentuk sudut siku-siku. Salah satunya berukuran $37^\circ$. Tentukan ukuran sudut lainnya. <strong>Kunci:</strong> $90^\circ-37^\circ=53^\circ$.</li>
+<li>Latihan 2: Dua sudut bersebelahan membentuk sudut lurus. Salah satunya berukuran $124^\circ$. Tentukan ukuran sudut lainnya. <strong>Kunci:</strong> $180^\circ-124^\circ=56^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada aritmetika pasangan sudut dan aljabar dasar.</p>
+<p>Subbab ini membahas penjumlahan sudut bersebelahan pada bidang dan mengasumsikan bahwa diagram atau informasi soal memastikan sudut-sudut tersebut membentuk sudut siku-siku atau sudut lurus. Penjumlahan sudut yang tidak bersebelahan dan pembuktian teorema sudut menjadi materi lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengonsolidasikan materi Bab 6, 7, dan 8 dalam satu daftar cek diagnostik. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Langsung mengurangkan dari 180&deg; pada semua soal tanpa membaca apakah tanda pada gambar berupa pojok siku-siku atau garis lurus.</p>
+<p>Prasyaratnya ialah mengenali sudut, sinar, dan ukuran sudut dari Buku 01 serta membaca busur derajat pada subbab A. Keterampilan ini mendukung klasifikasi sudut pada subbab C dan pemeriksaan hasil pada subbab D. Rujukan primer yang berkaitan ialah Euclid, <em>Elements</em>, Buku I, Definisi 10–12 dan Proposisi I.13.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan lazim ialah menjumlahkan ukuran sudut tanpa memastikan bahwa sudut-sudut itu bersebelahan dan membentuk sudut gabungan yang dimaksud, atau mengurangkan dari $90^\circ$ padahal sudut gabungannya lurus. Tandai sinar-sinar pada diagram dan tentukan terlebih dahulu apakah sudut gabungan bernilai $90^\circ$, $180^\circ$, atau nilai lain yang diberikan.</p>
 </details>
 
 <details>
-<summary><h3>C. Kekeliruan membedakan jenis sudut pada posisi miring</h3></summary>
-<p><strong>Catatan:</strong> Melatih kepekaan mengenali sudut siku-siku, lancip, dan tumpul meskipun tidak ada kaki sudut yang horizontal atau vertikal.</p>
+<summary><h3>C. Salah jenis sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menegaskan klasifikasi sudut berdasarkan ukurannya agar nama jenis sudut tidak tertukar dengan bentuk gambar atau kemiringan halaman.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengklasifikasikan dan mengukur sudut dalam orientasi miring atau terbalik tanpa bingung mencari garis alas mendatar.</p>
+<p>Peserta didik dapat mengelompokkan sudut berdasarkan ukuran dalam derajat dan mengoreksi klasifikasi yang bertentangan dengan batas definisinya.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Bias orientasi standar (mengira sudut siku-siku harus berbentuk huruf L tegak)</li>
-<li>Teknik memutar kertas atau memutar busur derajat agar sejajar salah satu kaki miring</li>
-<li>Penggunaan pojok penggaris siku pada posisi sembarang</li>
+<li>Membedakan sudut lancip, siku-siku, tumpul, lurus, dan refleks berdasarkan ukuran.</li>
+<li>Menentukan jenis sudut dengan membandingkan ukurannya terhadap $90^\circ$, $180^\circ$, dan $360^\circ$.</li>
+<li>Menghindari klasifikasi berdasarkan tampilan gambar yang tidak digambar dengan skala.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ukuran dan jenis sudut bersifat invarian terhadap rotasi (perputaran) di bidang datar; memutar gambar sudut tidak mengubah besar bukaan antar kedua sinarnya.</p>
+<p>Untuk ukuran sudut positif kurang dari satu putaran: sudut lancip memenuhi $0^\circ&lt;m\angle A&lt;90^\circ$; sudut siku-siku berukuran $90^\circ$; sudut tumpul memenuhi $90^\circ&lt;m\angle A&lt;180^\circ$; sudut lurus berukuran $180^\circ$; dan sudut refleks memenuhi $180^\circ&lt;m\angle A&lt;360^\circ$. Notasi $m\angle A$ menyatakan ukuran sudut $A$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Klasifikasi ditentukan dengan membandingkan nilai $m\angle A$ terhadap batas-batas sudut, bukan dengan memperkirakan bentuk gambar. Setiap nilai harus masuk ke kategori yang intervalnya memuat nilai tersebut.</p>
 <ol>
-<li>Putar lembar kertas atau putar busur derajat hingga salah satu kaki sudut terasa nyaman sebagai garis alas 0&deg;.</li>
-<li>Uji dengan pojok penggaris siku yang diputar mengikuti arah kaki pertama.</li>
-<li>Tentukan jenis dan ukurannya berdasarkan lebar bukaan, bukan arah hadapnya.</li>
+<li>Baca atau hitung nilai ukuran sudut dalam derajat.</li>
+<li>Bandingkan nilai itu dengan $90^\circ$, $180^\circ$, dan $360^\circ$.</li>
+<li>Pilih nama jenis sudut yang memenuhi batas definisinya, lalu pastikan nilai batas seperti $90^\circ$ dan $180^\circ$ ditempatkan pada kategori yang tepat.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sebuah belah ketupat diposisikan seperti layang-layang miring; sudut atas dan bawahnya tampak sempit bila salah satu sisinya miring, namun setelah busur disejajarkan dengan salah satu sisi, sudut puncaknya terukur tepat 90&deg; (persegi yang diputar 45&deg;). Latihan: Mengapa gambar persegi yang diputar 45&deg; sering disangka bukan persegi oleh anak-anak? Kunci: Karena bias orientasi visual membuat mereka hanya mengenali sudut siku-siku jika sisi-sisinya horizontal dan vertikal.</p>
+<p>Sudut berukuran $146^\circ$. Karena $90^\circ&lt;146^\circ&lt;180^\circ$, sudut tersebut adalah sudut tumpul. Kesimpulan ini berasal dari perbandingan ukuran, bukan dari kemiringan gambar.</p>
+<ul>
+<li>Latihan 1: Klasifikasikan sudut yang berukuran $89^\circ$. <strong>Kunci:</strong> sudut lancip, karena $0^\circ&lt;89^\circ&lt;90^\circ$.</li>
+<li>Latihan 2: Klasifikasikan sudut yang berukuran $225^\circ$. <strong>Kunci:</strong> sudut refleks, karena $180^\circ&lt;225^\circ&lt;360^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Klasifikasi dan teknik posisi alat ukur pada orientasi miring di bidang 2D.</p>
+<p>Subbab ini menggunakan ukuran sudut positif dalam satuan derajat dan membahas sudut hingga satu putaran penuh. Sudut berarah, ukuran negatif, radian, serta klasifikasi berdasarkan hubungan khusus antarsudut tidak menjadi fokus; hubungan formal dibahas lebih lanjut dalam Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Memperkuat pemahaman invariansi rotasi untuk semua bab klasifikasi sudut (Bab 2&ndash;5). Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Memaksa busur tetap dalam posisi horizontal datar di meja sehingga garis alas 0&deg; tidak sejajar dengan kaki sudut yang miring.</p>
+<p>Prasyaratnya ialah memahami notasi dan pengukuran sudut pada Buku 01 serta mampu membaca skala busur derajat seperti pada subbab A. Klasifikasi ini digunakan untuk memeriksa kewajaran hasil pada subbab D. Rujukan istilah sudut terdapat dalam Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering muncul ialah menyebut sudut $90^\circ$ sebagai lancip atau tumpul, menganggap $180^\circ$ sebagai sudut refleks, atau menamai sudut hanya berdasarkan bentuk gambar. Gunakan pertidaksamaan definisi dan bedakan nilai tepat pada batas dari nilai yang berada di antara batas.</p>
 </details>
 
 <details>
-<summary><h3>D. Kesalahan menganggap ukuran sudut bergantung pada panjang kaki sinar</h3></summary>
-<p><strong>Catatan:</strong> Membantah miskonsepsi bahwa sudut berkaki lebih panjang memiliki derajat lebih besar melalui uji tumpuk dan busur.</p>
+<summary><h3>D. Cara memeriksa</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyajikan pemeriksaan hasil pengukuran dan perhitungan melalui estimasi, konsistensi jumlah sudut, dan substitusi balik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjelaskan dan membuktikan secara visual bahwa panjang gambar kaki sinar sama sekali tidak memengaruhi besar sudut.</p>
+<p>Peserta didik dapat memeriksa jawaban ukuran sudut menggunakan perkiraan jenis sudut, jumlah sudut bersebelahan, dan penggantian nilai ke persamaan semula.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Konsep kaki sudut sebagai sinar garis yang sejatinya panjang tak berhingga</li>
-<li>Perbedaan antara panjang busur lingkaran (bergantung jari-jari) dan besar sudut pusat (tetap)</li>
-<li>Uji penumpukan kertas jiplak untuk membuktikan dua sudut berbeda panjang kaki tetap kongruen</li>
+<li>Memperkirakan apakah sudut seharusnya lancip, siku-siku, tumpul, atau lurus.</li>
+<li>Memeriksa jumlah sudut bagian terhadap sudut siku-siku atau sudut lurus yang dibentuk.</li>
+<li>Melakukan substitusi balik untuk memastikan persamaan sudut terpenuhi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ukuran sudut mengukur proporsi rotasi (&theta;/360&deg;), bukan panjang ruas garis kaki atau panjang lengkung busur gambarnya.</p>
+<p>Pemeriksaan jawaban adalah pengujian hasil menggunakan informasi dan definisi yang sama dengan yang dipakai untuk memperoleh hasil. Untuk sudut bersebelahan yang membentuk sudut lurus, syaratnya $m\angle AOB+m\angle BOC=180^\circ$; jika membentuk sudut siku-siku, jumlahnya $90^\circ$. Tanda perkiraan $\approx$ menyatakan nilai yang mendekati.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Hasil dapat diperiksa melalui tiga uji: perkiraan ukuran, kesesuaian jumlah sudut, dan substitusi ke persamaan. Jika salah satu uji gagal, tinjau kembali pembacaan skala, operasi aritmetika, atau asumsi tentang sudut gabungan.</p>
 <ol>
-<li>Jiplak sudut berkaki pendek di kertas tipis, lalu tempelkan tepat di atas sudut berkaki panjang.</li>
-<li>Amati bahwa kedua kaki sudut berimpit di jalur arah yang sama.</li>
-<li>Perpanjang kaki sudut pendek bila diperlukan untuk pengukuran busur tanpa khawatir mengubah nilainya.</li>
+<li>Perkirakan jenis dan kisaran ukuran sudut dari diagram atau konteks, tanpa mengganti pengukuran eksak dengan perkiraan.</li>
+<li>Uji hubungan jumlah yang berlaku, misalnya apakah dua sudut membentuk $90^\circ$ atau $180^\circ$.</li>
+<li>Substitusikan jawaban ke persamaan awal dan pastikan kedua ruas bernilai sama.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jam dinding besar di aula dan jam tangan kecil di pergelangan sama-sama menunjukkan pukul 03.00. Meskipun panjang jarum jam dinding 10 kali lipat jam tangan, sudut di antara kedua jarumnya sama persis yaitu 90&deg;. Latihan: Dua sudut masing-masing berukuran 40&deg;, tetapi yang pertama kakinya 2 cm dan yang kedua kakinya 15 cm. Mana yang lebih besar sudutnya? Kunci: Sama besar (40&deg;), karena panjang gambar kaki tidak mengubah bukaan sudut.</p>
+<p>Dua sudut bersebelahan membentuk sudut lurus. Jika sudut pertama $73^\circ$ dan sudut kedua yang dicari adalah $x$, persamaannya $73^\circ+x=180^\circ$. Diperoleh $x=107^\circ$. Pemeriksaan substitusi memberi $73^\circ+107^\circ=180^\circ$, sehingga hasil sesuai. Nilai $107^\circ$ juga masuk akal karena sudut kedua tumpul dan lebih besar daripada $90^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut bersebelahan membentuk sudut siku-siku. Seorang siswa memperoleh $x=48^\circ$ jika sudut lainnya $42^\circ$. Periksa jawabannya. <strong>Kunci:</strong> benar, karena $42^\circ+48^\circ=90^\circ$.</li>
+<li>Latihan 2: Dua sudut bersebelahan membentuk sudut lurus. Sudut pertama $119^\circ$ dan jawaban untuk sudut kedua adalah $71^\circ$. Periksa jawabannya. <strong>Kunci:</strong> benar, karena $119^\circ+71^\circ=190^\circ$? Tidak; jumlahnya $190^\circ$, jadi jawaban tidak benar. Ukuran yang benar adalah $180^\circ-119^\circ=61^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Meluruskan miskonsepsi dasar panjang kaki vs besar sudut pada geometri bidang.</p>
+<p>Pemeriksaan dalam subbab ini hanya menguji konsistensi berdasarkan informasi soal dan sifat jumlah sudut yang telah dinyatakan. Pemeriksaan bukan pengganti pembuktian formal, dan tidak dapat membenarkan asumsi yang tidak diberikan, seperti menganggap suatu sudut siku-siku hanya karena diagram tampak demikian.</p>
 <h4>Keterkaitan</h4>
-<p>Menguatkan kembali prinsip dasar Bab 1 Subbab 1.A dan teknik perpanjangan kaki pada Bab 3 Subbab 3.B. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyimpulkan sudut pada gambar yang diperbesar (zoom in) menjadi bertambah besar ukurannya.</p>
+<p>Subbab ini menggunakan keterampilan membaca ukuran dari subbab A, menjumlahkan sudut dari subbab B, serta mengklasifikasikan sudut dari subbab C. Strategi pemeriksaan ini diterapkan dalam latihan melukis pada subbab E. Untuk hubungan sudut pada garis berpotongan dan garis sejajar, rujuk Euclid, <em>Elements</em>, Buku I, Proposisi I.13, I.15, dan I.29.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah menerima jawaban hanya karena tampak cocok dengan gambar, menganggap perkiraan sebagai bukti, atau melakukan substitusi dengan nilai yang berbeda dari jawaban akhir. Periksa angka pada persamaan semula dan gunakan sifat sudut yang dinyatakan secara eksplisit dalam soal.</p>
 </details>
 
 <details>
-<summary><h3>E. Daftar periksa mandiri untuk mengoreksi lukisan dan perhitungan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun protokol lima langkah pengecekan sebelum mengumpulkan atau menyatakan selesai pekerjaan pengukuran maupun perhitungan sudut.</p>
+<summary><h3>E. Latihan melukis sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembuatan sudut dengan busur derajat serta pemeriksaan hasil gambar terhadap ukuran yang ditargetkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menerapkan daftar periksa sistematis untuk menemukan dan memperbaiki sendiri kesalahan teknis maupun konseptual.</p>
+<p>Peserta didik dapat melukis sudut dengan ukuran tertentu menggunakan busur derajat, memberi label titik dan sinar secara konsisten, serta memeriksa hasil pengukuran gambar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Cek 1: Kesesuaian bentuk visual (lancip/siku/tumpul/refleks) dengan angka hasil</li>
-<li>Cek 2: Ketepatan letak pusat busur dan angka nol pada kaki acuan</li>
-<li>Cek 3&ndash;5: Jumlah total (90&deg;, 180&deg;, 360&deg;), tanda satuan derajat (&deg;), dan substitusi balik aljabar</li>
+<li>Menetapkan titik sudut dan menggambar sinar awal dengan penggaris.</li>
+<li>Menggunakan skala busur derajat yang titik nolnya berimpit dengan sinar awal.</li>
+<li>Menggambar sinar akhir melalui tanda ukuran yang dituju dan mengukur ulang hasilnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Daftar periksa mandiri (self-audit checklist) adalah rangkaian verifikasi berurutan yang memastikan konsistensi antara gambar visual, alat ukur, dan perhitungan matematis.</p>
+<p>Melukis $\angle ABC$ berarti membuat dua sinar $\overrightarrow{BA}$ dan $\overrightarrow{BC}$ yang bertemu di titik sudut $B$ sehingga ukurannya sesuai sasaran. Pada notasi tersebut, huruf tengah $B$ menyatakan titik sudut. Ukuran sasaran dapat ditulis, misalnya, $m\angle ABC=65^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk melukis sudut berukuran $\theta$, tempatkan titik pusat busur derajat pada titik sudut dan sejajarkan garis dasarnya dengan sinar awal. Tandai angka $\theta$ pada skala yang berawal dari $0^\circ$ di sinar awal, lalu tarik sinar akhir melalui tanda itu.</p>
 <ol>
-<li>Cocokkan angka jawaban dengan jenis sudut pada gambar.</li>
-<li>Periksa apakah satuan derajat (&deg;) sudah ditulis lengkap dan tidak tertukar dengan nilai variabel x.</li>
-<li>Verifikasi jumlah keseluruhan sudut dalam bangun tertutup (180&deg; segitiga, 360&deg; segiempat/satu titik).</li>
+<li>Tentukan titik sudut $B$ dan gambar sinar awal $\overrightarrow{BC}$; tempatkan pusat busur derajat tepat di $B$.</li>
+<li>Sejajarkan garis dasar dengan $\overrightarrow{BC}$, pilih skala yang nolnya berimpit dengan sinar awal, lalu tandai ukuran sasaran.</li>
+<li>Tarik sinar akhir $\overrightarrow{BA}$ melalui tanda tersebut, tulis label sudut, kemudian ukur ulang untuk memeriksa hasil.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Setelah menghitung sudut-sudut segitiga memperoleh 55&deg;, 75&deg;, dan 60&deg;, cek jumlah 55 + 75 + 60 = 190&deg; (&ne; 180&deg;) langsung memberi sinyal adanya kesalahan hitung 10&deg; yang harus ditelusuri. Latihan: Seorang siswa menyelesaikan 3x + 15 = 90 menjadi x = 25 dan menulis "sudut = 25&deg;" padahal sudut yang ditanya adalah (2x + 5)&deg;. Di langkah cek manakah kesalahan ini tertangkap? Kunci: Pada cek substitusi balik ke ekspresi sudut yang ditanyakan: 2(25) + 5 = 55&deg;.</p>
+<p>Untuk melukis sudut $65^\circ$, tetapkan titik $B$ dan gambar sinar awal $\overrightarrow{BC}$. Letakkan pusat busur derajat di $B$, sejajarkan garis dasar dengan $\overrightarrow{BC}$, lalu tandai $65^\circ$ pada skala yang dimulai dari nol di sinar awal. Tarik sinar $\overrightarrow{BA}$ melalui tanda tersebut. Pengukuran ulang yang tepat menghasilkan $m\angle ABC=65^\circ$; pada gambar tangan, hasil dapat sedikit berbeda karena ketelitian alat dan garis.</p>
+<ul>
+<li>Latihan 1: Lukis sudut berukuran $40^\circ$ dengan busur derajat. Berapa ukuran sasaran hasil lukisan? <strong>Kunci:</strong> $40^\circ$.</li>
+<li>Latihan 2: Lukis sudut berukuran $125^\circ$ dengan busur derajat. Berapa ukuran sasaran hasil lukisan dan apa jenis sudutnya? <strong>Kunci:</strong> $125^\circ$; sudut tumpul.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Protokol pemeriksaan kualitas untuk pekerjaan konstruksi dan hitungan sudut tingkat dasar hingga menengah.</p>
+<p>Subbab ini membahas konstruksi praktis menggunakan penggaris dan busur derajat, bukan konstruksi geometris eksak dengan jangka dan penggaris tanpa skala. Ketelitian bergantung pada alat dan keterampilan menggambar; pembuktian bahwa suatu konstruksi memenuhi sifat tertentu berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 16 sebagai bekal kendali mutu langsung untuk proyek pengamatan nyata di Bab 17. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.2&ndash;1.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Langsung mengakhiri pengerjaan tanpa melakukan satu kali pengecekan penjumlahan total atau uji kewajaran visual.</p>
+<p>Prasyaratnya ialah mengenali titik, garis, dan sinar dari Buku 01, membaca skala busur derajat pada subbab A, serta memeriksa hasil menurut subbab D. Latihan ini menerapkan klasifikasi sudut dari subbab C untuk mengenali, misalnya, bahwa $125^\circ$ adalah sudut tumpul. Untuk konstruksi dan penalaran geometri yang lebih lanjut, lihat Buku 03; istilah sudut dapat dirujuk pada Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggeser pusat busur derajat dari titik sudut, memilih skala yang salah, menandai angka tetapi menarik sinar tidak melalui tanda, atau menempatkan huruf titik sudut bukan di tengah notasi. Periksa kembali posisi pusat, titik nol, tanda sasaran, dan urutan huruf sebelum mengukur ulang sudut.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Proyek sudut di sekitar kita</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memandu proyek observasi dan pengukuran sudut pada benda nyata di lingkungan sekolah atau rumah, mencakup perancangan objek ukur, pencatatan sistematis, penyajian tabel serta diagram, verifikasi jumlah sudut tertutup, dan analisis fungsi struktural.</p>
+<p><strong>Catatan:</strong> Bab ini memandu pembaca melakukan proyek sederhana untuk mengukur sudut pada benda di lingkungan sekitar, mencatat dan menyajikan hasilnya, memeriksa ketepatan data, lalu menilai hasil pengukuran. Cakupannya terbatas pada pengamatan dan pengukuran sudut dalam derajat dengan alat sederhana; penalaran aksiomatis dan pembuktian geometri dirujuk ke Buku 03. Benang merahnya ialah menghubungkan pengertian sudut dalam buku ini dengan kegiatan pengukuran yang dapat dilakukan dan diperiksa.</p>
 
 <details>
-<summary><h3>A. Merancang daftar objek dan prosedur pengukuran sudut di lingkungan</h3></summary>
-<p><strong>Catatan:</strong> Menentukan sasaran benda nyata (kusen, tangga lipat, atap, jam, ubin) dan alat ukur yang sesuai sebelum turun ke lapangan.</p>
+<summary><h3>A. Mengukur benda</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara memilih benda dan mengukur sudut yang tampak pada benda tersebut menggunakan busur derajat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu merancang rencana pengamatan proyek sudut yang terstruktur mencakup target objek, jenis alat ukur, dan langkah keselamatan.</p>
+<p>Peserta didik dapat menentukan dua sinar pembentuk sudut pada sebuah benda, menempatkan busur derajat dengan benar, dan membaca besar sudut dalam derajat.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemilihan minimal 6 objek berbeda yang mewakili sudut siku-siku, lancip, dan tumpul</li>
-<li>Pemilihan alat ukur: busur derajat, penggaris siku tukang, atau klinometer sederhana</li>
-<li>Penetapan aturan pengukuran langsung (bukan dari foto perspektif) untuk menjaga akurasi</li>
+<li>Memilih sudut yang jelas pada benda, misalnya sudut pada buku, bingkai, atau bukaan gunting.</li>
+<li>Menentukan titik sudut dan kedua sisi sudut sebelum mengukur.</li>
+<li>Menggunakan titik pusat dan garis dasar busur derajat untuk memperoleh pembacaan yang tepat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Proyek lapangan sudut adalah kegiatan pengumpulan data primer ukuran sudut fisik secara langsung pada bidang permukaan benda nyata dengan pencatatan toleransi alat &plusmn;1&deg;.</p>
+<p>Sudut terbentuk oleh dua sinar yang memiliki titik pangkal sama. Jika sinar $BA$ dan $BC$ bertemu di titik $B$, sudutnya ditulis $\angle ABC$ dan titik $B$ adalah titik sudut. Besar sudut ditulis $m\angle ABC$ dan dinyatakan dalam derajat, dengan simbol $^\circ$. Pada pengukuran, busur derajat diletakkan sehingga pusatnya berimpit dengan titik sudut dan garis dasarnya sejajar dengan salah satu sisi sudut.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Pengukuran langsung dilakukan dengan membaca skala busur derajat yang dilalui sisi kedua setelah sisi pertama diletakkan pada garis dasar. Pembacaan harus dimulai dari angka $0^\circ$ pada sisi yang dipilih.</p>
 <ol>
-<li>Susun daftar target objek (misal sudut bingkai pintu, kemiringan tangga, sudut daun meja, bukaan gunting, dan jarum jam).</li>
-<li>Siapkan alat ukur sesuai ukuran benda (busur untuk benda kecil, penggaris siku atau jangka lipat transfer untuk benda besar).</li>
-<li>Pastikan pengukuran dilakukan menempel rata pada bidang tempat sudut berada.</li>
+<li>Pilih sudut pada benda dan tandai titik pertemuan kedua sisinya sebagai titik sudut.</li>
+<li>Letakkan pusat busur derajat tepat pada titik sudut, lalu sejajarkan garis dasar busur dengan salah satu sisi sudut.</li>
+<li>Baca angka pada skala yang dimulai dari $0^\circ$ di sisi dasar, lalu catat hasilnya beserta nama benda dan sudut yang diukur.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk mengukur sudut kemiringan penyangga buku yang terlalu besar bagi busur kecil, sudut disalin memakai penggaris lipat atau dua bilah karton yang ditempelkan di sudut benda, lalu diukur dengan busur di atas meja. Latihan: Mengapa tidak disarankan mengukur sudut kemiringan atap rumah menggunakan foto yang diambil dari sudut samping halaman? Kunci: Distorsi perspektif kamera akan mengubah sudut asli atap pada gambar datar.</p>
+<p>Sebuah buku terbuka membentuk sudut yang dibaca pada busur derajat sebesar $65^\circ$. Jika sudut itu dinamai $\angle ABC$, dengan $B$ sebagai titik pertemuan kedua sampul, maka hasil pengukurannya adalah $m\angle ABC=65^\circ$.</p>
+<ul>
+<li>Latihan 1: Bukaan sebuah gunting terbaca $42^\circ$ pada busur derajat. Berapa besar sudut bukaannya? <strong>Kunci:</strong> $42^\circ$.</li>
+<li>Latihan 2: Sudut pada sebuah bingkai terbaca $90^\circ$. Tentukan besar sudut tersebut. <strong>Kunci:</strong> $90^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Proyek pengamatan di lingkungan sekitar dengan alat ukur geometri sederhana tanpa instrumen survei optik profesional.</p>
+<p>Subbab ini membahas pengukuran sudut yang dapat dijangkau dan dibaca dengan busur derajat, dengan satuan derajat. Pengukuran menggunakan alat digital, ketidakpastian alat secara mendalam, serta pembuktian sifat sudut tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan teknik ukur Bab 1 hingga Bab 13 ke dunia nyata dan mendasari pencatatan pada Subbab 17.B. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>, Proyek Profil Pelajar.</p>
-<h4>Kesalahan umum</h4>
-<p>Hanya memilih benda-benda berbentuk persegi sehingga seluruh data proyek hanya berisi sudut 90&deg;.</p>
+<p>Prasyaratnya ialah mengenali titik, garis, sinar, dan sudut dari Buku 01 serta notasi sudut pada subbab sebelumnya dalam buku ini. Hasil pengukuran menjadi bahan untuk subbab B dan diperiksa lebih lanjut pada subbab D. Rujukan pengantar pengukuran dan jenis sudut dapat dibandingkan dengan OpenStax Prealgebra 2e, Subbab 9.3, serta Euclid, <em>Elements</em>, Definisi 8–12.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menempatkan pusat busur tidak tepat pada titik sudut atau membaca skala yang dimulai dari sisi berlawanan. Hindari kesalahan itu dengan memeriksa titik pusat dan memastikan skala yang dipilih bermula dari $0^\circ$ pada sisi dasar.</p>
 </details>
 
 <details>
-<summary><h3>B. Mencatat data hasil pengukuran sudut berpasangan secara sistematis</h3></summary>
-<p><strong>Catatan:</strong> Membuat lembar kerja pencatatan lapangan yang merekam ukuran sudut, jenisnya, dan sudut pasangannya (pelurus atau penyiku).</p>
+<summary><h3>B. Mencatat sudut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pencatatan hasil ukur agar setiap nilai sudut memiliki identitas benda, lokasi, satuan, dan keterangan pengukuran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu merekam hasil pengukuran sudut proyek dalam tabel log yang rapi beserta identifikasi hubungan pasangannya.</p>
+<p>Peserta didik dapat membuat tabel pengamatan yang memuat sekurang-kurangnya nama benda, lokasi sudut, besar sudut, satuan, dan satu catatan kondisi pengukuran.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kolom tabel pencatatan: Nama Objek, Sketsa Posisi, Ukuran Terukur (&deg;), Klasifikasi, dan Pasangan Terkait</li>
-<li>Pencatatan dua sudut berdekatan (misal sudut atas dan bawah pada persilangan rangka pagar)</li>
-<li>Penulisan satuan derajat dan catatan kendala fisik pengukuran</li>
+<li>Membedakan nama benda dari nama atau lokasi sudut pada benda.</li>
+<li>Menulis hasil ukur dengan satuan derajat secara konsisten.</li>
+<li>Mencatat pengulangan pengukuran dan kondisi yang dapat memengaruhi pembacaan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Log pengukuran terstruktur mencatat setiap sudut dengan identitas unik, nilai ukuran dalam derajat, klasifikasi (lancip, siku-siku, tumpul, lurus), dan relasi sudut pasangannya di titik yang sama.</p>
+<p>Catatan pengukuran adalah rekaman sistematis mengenai objek yang diukur dan hasil pengukurannya. Besar sudut ditulis, misalnya, $m\angle ABC=65^\circ$. Dalam tabel, kolom hasil sebaiknya diberi judul “Besar sudut ($^\circ$)” agar angka dan satuannya tidak tertukar dengan jumlah benda atau ukuran lain.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk membandingkan hasil, setiap baris tabel perlu menggunakan satuan dan cara pencatatan yang sama. Jika suatu sudut diukur dua kali, selisih pembacaan dapat dicatat sebagai $|x_1-x_2|$, dengan $x_1$ dan $x_2$ menyatakan hasil pertama dan kedua dalam derajat.</p>
 <ol>
-<li>Buat tabel pencatatan dengan lima kolom standar sebelum melakukan pengukuran.</li>
-<li>Ukur setiap sudut minimal dua kali untuk memastikan konsistensi pembacaan.</li>
-<li>Catat pula sudut bersebelahan atau bertolak belakang pada benda yang sama sebagai data pembanding.</li>
+<li>Buat kolom untuk nomor, nama benda, lokasi sudut, hasil ukur, satuan, dan catatan.</li>
+<li>Catat hasil pembacaan sesuai skala busur derajat tanpa mengubah nilainya.</li>
+<li>Jika pengukuran diulang, tulis setiap hasil pada kolom atau baris yang dapat dibedakan dengan jelas.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada palang silang pagar kayu berbentuk huruf X, tercatat: Sudut A = 64&deg; (lancip), Sudut B di sebelahnya = 116&deg; (tumpul, berpelurus dengan A), Sudut C bertolak belakang A = 64&deg;. Latihan: Jika sebuah tangga bersandar pada lantai datar membentuk sudut 70&deg; dengan lantai, catatlah jenis sudut tersebut beserta pelurusnya di sisi lain kaki tangga! Kunci: 70&deg; (lancip) dan pelurusnya di sisi luar kaki tangga adalah 110&deg; (tumpul).</p>
+<p>Sudut pada buku terbuka diukur dua kali: $64^\circ$ dan $66^\circ$. Selisih pembacaannya adalah $|64^\circ-66^\circ|=2^\circ$. Catatan yang sesuai dapat ditulis: benda “buku”, lokasi “sudut antara kedua sampul”, hasil pertama $64^\circ$, hasil kedua $66^\circ$, dan selisih $2^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut pada pintu terbaca $78^\circ$. Tuliskan hasil itu dengan notasi besar sudut dan satuan. <strong>Kunci:</strong> $m\angle ABC=78^\circ$ (nama titik dapat disesuaikan dengan penamaan sudut pada gambar).</li>
+<li>Latihan 2: Dua pengukuran sudut menghasilkan $51^\circ$ dan $54^\circ$. Tentukan selisihnya. <strong>Kunci:</strong> $|51^\circ-54^\circ|=3^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Pencatatan data kuantitatif dasar tanpa analisis statistik inferensial.</p>
+<p>Subbab ini berfokus pada pencatatan data pengukuran sudut dalam tabel sederhana. Analisis statistik lanjutan dan penggunaan perangkat lunak pengolah data tidak menjadi sasaran.</p>
 <h4>Keterkaitan</h4>
-<p>Meneruskan rencana Subbab 17.A untuk diolah menjadi sajian ringkasan pada Subbab 17.C. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Mencatat angka ukuran tanpa menyertakan keterangan bagian sudut mana pada benda yang diukur.</p>
+<p>Subbab ini menggunakan hasil pengukuran langsung dari subbab A dan menyiapkan data untuk disajikan pada subbab C. Konvensi penamaan sudut mengikuti notasi $\angle ABC$ dan $m\angle ABC$ yang digunakan dalam buku ini. Rujukan pendukung untuk pengukuran sudut ialah OpenStax Prealgebra 2e, Subbab 9.3.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menulis angka tanpa satuan, mencampur hasil ukur dari benda berbeda dalam satu baris, atau menghapus hasil pengukuran ulang yang tidak sama. Gunakan judul kolom yang jelas dan pertahankan semua pembacaan agar perbedaan dapat diperiksa.</p>
 </details>
 
 <details>
-<summary><h3>C. Menyajikan perbandingan distribusi jenis sudut dalam tabel dan diagram</h3></summary>
-<p><strong>Catatan:</strong> Mengelompokkan data proyek berdasarkan kategori sudut dan memvisualisasikan proporsinya dalam tabel frekuensi serta diagram batang.</p>
+<summary><h3>C. Menyajikan data</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penyajian catatan pengukuran sudut dalam tabel dan diagram sederhana agar pola data mudah dibaca.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengolah data mentah proyek pengukuran menjadi tabel frekuensi kategori sudut dan diagram batang yang informatif.</p>
+<p>Peserta didik dapat menyusun data besar sudut dari beberapa benda ke dalam tabel dan diagram batang dengan label, skala, serta satuan yang sesuai.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pengelompokan data ke dalam empat kelas: lancip, siku-siku, tumpul, dan lurus/refleks</li>
-<li>Penghitungan frekuensi dan persentase kemunculan tiap jenis sudut</li>
-<li>Pembuatan diagram batang sederhana dengan skala sumbu yang seragam</li>
+<li>Mengurutkan data berdasarkan nama benda atau besar sudut.</li>
+<li>Membuat diagram batang dengan sumbu, skala, dan satuan derajat yang jelas.</li>
+<li>Membaca nilai terbesar, terkecil, dan perbandingan sederhana dari sajian data.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Persentase kemunculan kategori sudut ke-i dihitung sebagai P<sub>i</sub> = (f<sub>i</sub> / N) &times; 100%, dengan f<sub>i</sub> jumlah objek kategori i dan N total sudut yang diamati.</p>
+<p>Tabel menyusun data dalam baris dan kolom, sedangkan diagram batang menyajikan nilai dengan panjang batang yang sebanding dengan besar nilai. Untuk data sudut, sumbu nilai diberi keterangan besar sudut dalam derajat, misalnya $m\angle ABC$ atau “Besar sudut ($^\circ$)”. Panjang batang tidak menyatakan jenis sudut, melainkan nilai pengukuran yang dicatat.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Dalam diagram batang, tinggi atau panjang batang mengikuti skala yang dipilih. Jika satu satuan pada sumbu mewakili $10^\circ$, maka data $40^\circ$ ditampilkan dengan panjang empat satuan skala.</p>
 <ol>
-<li>Hitung banyaknya sudut pada masing-masing kategori (lancip, siku-siku, tumpul, lurus/refleks).</li>
-<li>Hitung persentase setiap kategori terhadap total N sudut terukur.</li>
-<li>Gambarkan diagram batang dengan sumbu datar berisi kategori sudut dan sumbu tegak berisi jumlah temuan.</li>
+<li>Salin nama benda dan besar sudut dari catatan pengukuran ke dalam tabel ringkas.</li>
+<li>Tentukan skala yang mencakup nilai terkecil hingga terbesar dan tulis satuan $^\circ$ pada sumbu nilai.</li>
+<li>Gambar satu batang untuk setiap benda, lalu periksa bahwa panjangnya sesuai dengan nilai pada tabel.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dari 20 sudut yang diukur di ruang kelas, ditemukan 11 sudut siku-siku (55%), 5 sudut lancip (25%), dan 4 sudut tumpul (20%). Diagram batang menunjukkan dominasi sudut siku-siku pada perabot ruangan. Latihan: Jika dari 25 pengukuran ditemukan 10 sudut lancip, berapa persen proporsi sudut lancip pada sampel tersebut? Kunci: (10 / 25) &times; 100% = 40%.</p>
+<p>Data tiga benda ialah sudut pada buku $40^\circ$, pintu $70^\circ$, dan bingkai $90^\circ$. Dengan skala diagram satu satuan mewakili $10^\circ$, panjang batang yang bersesuaian adalah $4$, $7$, dan $9$ satuan. Sudut terbesar adalah sudut bingkai, yaitu $90^\circ$, sedangkan sudut terkecil adalah sudut buku, yaitu $40^\circ$.</p>
+<ul>
+<li>Latihan 1: Data sudut pada tiga benda adalah $30^\circ$, $60^\circ$, dan $80^\circ$. Tentukan nilai terbesar dan terkecil. <strong>Kunci:</strong> Terbesar $80^\circ$; terkecil $30^\circ$.</li>
+<li>Latihan 2: Pada diagram dengan skala satu satuan mewakili $5^\circ$, sebuah batang memiliki panjang 6 satuan. Berapa nilai sudutnya? <strong>Kunci:</strong> $6\times5^\circ=30^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Visualisasi data deskriptif sederhana (tabel frekuensi dan diagram batang/lingkaran).</p>
+<p>Penyajian dibatasi pada tabel dan diagram batang sederhana yang menampilkan data sudut hasil pengukuran. Diagram lingkaran, ukuran pemusatan data, dan pemodelan statistik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Mengolah catatan Subbab 17.B dan menjadi bahan pemeriksaan konsistensi pada Subbab 17.D. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Membuat batang diagram dengan tinggi tidak proporsional terhadap angka frekuensi atau lupa menyertakan judul sumbu.</p>
+<p>Data yang disajikan berasal dari catatan pada subbab B. Sajian tersebut menjadi bahan pemeriksaan pada subbab D dan penilaian proyek pada subbab E. Untuk membandingkan cara mengorganisasi data, pembaca dapat merujuk OpenStax Contemporary Mathematics, Subbab 10.2.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah memakai skala yang tidak konsisten, tidak memberi label satuan, atau menggambar batang yang tidak sebanding dengan nilainya. Tetapkan skala sebelum menggambar dan cocokkan setiap batang dengan tabel sumber.</p>
 </details>
 
 <details>
-<summary><h3>D. Memverifikasi konsistensi jumlah sudut tertutup pada objek ukur</h3></summary>
-<p><strong>Catatan:</strong> Menguji kualitas data lapangan proyek dengan memeriksa apakah sudut-sudut dalam satu bangun tertutup memenuhi total teoretisnya.</p>
+<summary><h3>D. Memeriksa data</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pemeriksaan kewajaran dan konsistensi data sudut sebelum hasil proyek ditafsirkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memvalidasi keakuratan data lapangan menggunakan teorema jumlah sudut (180&deg; untuk segitiga, 360&deg; untuk segiempat atau satu titik).</p>
+<p>Peserta didik dapat menemukan ketidaksesuaian antara catatan dan diagram, memeriksa pengulangan pengukuran, serta menandai data yang perlu diukur kembali.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemeriksaan jumlah sudut pasangan linear pada sambungan garis lurus (target 180&deg;)</li>
-<li>Pemeriksaan jumlah sudut rangka segitiga atau segiempat (target 180&deg; atau 360&deg;)</li>
-<li>Identifikasi galat pengukuran fisik (selisih di atas 3&deg; harus diukur ulang)</li>
+<li>Mencocokkan setiap nilai dalam tabel dengan batang pada diagram.</li>
+<li>Membandingkan hasil pengukuran berulang dan menghitung selisihnya.</li>
+<li>Memeriksa apakah pembacaan busur derajat dan satuan telah ditulis dengan benar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Galat tertutup e adalah selisih mutlak antara jumlah sudut hasil pengukuran lapangan dan jumlah teoretis bangun tersebut, misalnya e = |(&theta;<sub>1</sub> + &theta;<sub>2</sub> + &theta;<sub>3</sub>) &minus; 180&deg;| untuk segitiga.</p>
+<p>Pemeriksaan data adalah langkah untuk memastikan bahwa angka yang dicatat dan disajikan sesuai dengan hasil pengukuran. Untuk dua hasil ukur $x_1$ dan $x_2$, selisih mutlaknya adalah $|x_1-x_2|$. Selisih ini menyatakan jarak antara dua pembacaan dalam derajat, bukan besar sudut baru pada benda.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika toleransi pemeriksaan ditetapkan sebesar $2^\circ$, dua pembacaan dianggap memenuhi batas pemeriksaan apabila $|x_1-x_2|\leq2^\circ$. Toleransi tersebut merupakan aturan kerja proyek, bukan sifat geometri yang berlaku untuk semua alat.</p>
 <ol>
-<li>Kelompokkan data sudut yang berasal dari satu segitiga, satu segiempat, atau satu garis lurus yang sama.</li>
-<li>Jumlahkan nilai hasil pengukuran pada kelompok tersebut dan hitung galat tertutup e.</li>
-<li>Jika e &gt; 3&deg;, tandai data sebagai tidak valid dan lakukan pengukuran ulang pada objek tersebut.</li>
+<li>Bandingkan nama benda, nilai sudut, dan satuan pada tabel dengan informasi pada diagram.</li>
+<li>Untuk hasil berulang, hitung selisih mutlak menggunakan $|x_1-x_2|$.</li>
+<li>Jika ada perbedaan yang melewati batas pemeriksaan atau kesalahan pencatatan, tandai data dan ulangi pengukuran bila memungkinkan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengukuran tiga sudut rangka segitiga siku-siku rak buku menghasilkan 90&deg;, 52&deg;, dan 39&deg;. Totalnya 181&deg; (galat e = 1&deg;), masih dalam batas toleransi pengukuran alat sederhana. Latihan: Pengukuran empat sudut permukaan meja segiempat menghasilkan 90&deg;, 89&deg;, 90&deg;, dan 84&deg;. Apakah data tersebut lolos verifikasi? Kunci: Total 353&deg; (galat e = 7&deg; &gt; 3&deg;), sehingga sudut keempat (84&deg;) wajib diukur ulang.</p>
+<p>Sudut yang sama terbaca $72^\circ$ dan $75^\circ$ dalam dua pengukuran. Selisihnya ialah $|72^\circ-75^\circ|=3^\circ$. Jika batas pemeriksaan proyek adalah $2^\circ$, maka $3^\circ&gt;2^\circ$, sehingga pengukuran perlu diperiksa atau diulang.</p>
+<ul>
+<li>Latihan 1: Dua pembacaan menghasilkan $48^\circ$ dan $49^\circ$. Dengan batas pemeriksaan $2^\circ$, apakah data memenuhi batas? <strong>Kunci:</strong> Selisih $|48^\circ-49^\circ|=1^\circ$; ya, karena $1^\circ\leq2^\circ$.</li>
+<li>Latihan 2: Tabel mencatat $65^\circ$, sedangkan batang pada diagram menunjukkan $60^\circ$. Berapa selisih nilai tersebut dan tindakan apa yang tepat? <strong>Kunci:</strong> Selisih $|65^\circ-60^\circ|=5^\circ$; cocokkan kembali diagram dengan tabel sumber dan perbaiki sajian yang keliru.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Audit data proyek sederhana memakai batas toleransi alat ukur sekolah.</p>
+<p>Subbab ini menggunakan pemeriksaan aritmetis dan pencocokan visual sederhana. Pembahasan ketidakpastian pengukuran secara formal, propagasi galat, dan analisis instrumen presisi tidak termasuk dalam cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan hukum segitiga Bab 10, segi banyak Bab 11, dan protokol koreksi Bab 16 ke data nyata. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 2.4&ndash;2.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengabaikan ketidakkonsistenan angka ukuran dengan menganggap benda nyata memang selalu cacat bentuk.</p>
+<p>Subbab ini menggunakan tabel dari subbab B dan diagram dari subbab C. Data yang sudah diperiksa dapat dinilai pada subbab E. Pengukuran sudut dengan busur derajat mengikuti prosedur pada subbab A; sifat hubungan sudut yang memerlukan penalaran geometri dirujuk ke Buku 03 dan Euclid, <em>Elements</em>, Proposisi I.13 dan I.15.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Jangan menganggap dua hasil berbeda sebagai bukti bahwa salah satunya pasti salah sebelum memeriksa penempatan busur dan cara membaca skala. Periksa prosedur, hitung selisih secara benar, dan ulangi pengukuran bila hasilnya melampaui batas proyek.</p>
 </details>
 
 <details>
-<summary><h3>E. Menarik kesimpulan fungsi struktural besar sudut pada benda nyata</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan hubungan antara besar sudut yang dipilih perancang benda (siku-siku, lancip, tumpul) dan fungsi mekanis atau ergonomisnya.</p>
+<summary><h3>E. Menilai hasil</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara menilai mutu dan keterbatasan hasil proyek berdasarkan ketepatan prosedur, kelengkapan catatan, konsistensi data, dan penyajian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menafsirkan temuan data proyek dengan menjelaskan alasan praktis pemilihan jenis sudut pada benda-benda di sekitar.</p>
+<p>Peserta didik dapat menilai satu kumpulan hasil pengukuran sudut dengan menggunakan kriteria yang dinyatakan secara jelas dan menyusun kesimpulan yang sesuai dengan data.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dominasi sudut 90&deg; pada bangunan dan perabot untuk efisiensi penumpukan dan penopangan beban tegak</li>
-<li>Peran sudut lancip pada penyangga segitiga (kekakuan struktur) dan ujung alat potong/pahat</li>
-<li>Peran sudut tumpul pada sandaran kursi ergonomis, kemiringan atap landai, dan sudut buka pintu lebar</li>
+<li>Menilai kelengkapan identitas objek, lokasi sudut, nilai, dan satuan.</li>
+<li>Menilai konsistensi pengukuran berulang serta kecocokan tabel dengan diagram.</li>
+<li>Membedakan kesimpulan yang didukung data dari dugaan yang belum diuji.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Analisis fungsi struktural menghubungkan ukuran sudut &theta; hasil pengukuran dengan tujuan fungsional benda, seperti stabilitas gravitasi (90&deg;), kekakuan rangka segitiga (&lt; 90&deg;), atau kenyamanan sandaran (&gt; 90&deg;).</p>
+<p>Penilaian hasil adalah pembandingan data dan prosedur dengan kriteria proyek yang telah ditetapkan. Rata-rata dua pembacaan $x_1$ dan $x_2$ dapat dihitung sebagai $\frac{x_1+x_2}{2}$ jika tugas meminta satu nilai ringkas dan kedua pengukuran dilakukan pada sudut yang sama. Nilai rata-rata tidak menggantikan catatan pembacaan asli.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Penilaian dapat menggunakan daftar cek: data memiliki satuan, objek dan lokasi sudut teridentifikasi, hasil berulang memenuhi toleransi yang ditetapkan, serta diagram sesuai dengan tabel. Jika diperlukan ringkasan dua hasil ukur, gunakan $\bar{x}=\frac{x_1+x_2}{2}$.</p>
 <ol>
-<li>Pilih masing-masing satu contoh temuan sudut siku-siku, lancip, dan tumpul dari data proyek.</li>
-<li>Analisis apa yang terjadi jika sudut tersebut diubah drastis (misal sandaran kursi diubah dari 105&deg; menjadi 70&deg;).</li>
-<li>Tuliskan kesimpulan proyek dalam paragraf ringkas yang didukung angka pengukuran nyata.</li>
+<li>Periksa setiap kriteria proyek dan tandai terpenuhi atau belum terpenuhi berdasarkan bukti dalam catatan.</li>
+<li>Hitung ringkasan yang diminta, misalnya rata-rata dua pembacaan pada sudut yang sama.</li>
+<li>Tulis kesimpulan yang menyebutkan data pendukung dan keterbatasan pengukurannya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Sandaran kursi belajar terukur membentuk sudut tumpul 102&deg; terhadap dudukan. Sudut tumpul lebih dari 90&deg; dipilih agar punggung pengguna dapat bersandar nyaman tanpa terdorong ke depan. Latihan: Mengapa rangka penyangga jembatan atau rak dinding sering menggunakan penopang bersudut lancip membentuk segitiga, bukan hanya sambungan 90&deg;? Kunci: Bentuk segitiga mengunci panjang sisi sehingga sudut-sudutnya tidak mudah berubah atau roboh saat menahan beban samping.</p>
+<p>Sudut pada bukaan sebuah kotak diukur dua kali dan menghasilkan $84^\circ$ serta $86^\circ$. Rata-ratanya adalah $\bar{x}=\frac{84^\circ+86^\circ}{2}=\frac{170^\circ}{2}=85^\circ$. Kesimpulan yang sesuai ialah pembacaan rata-rata sudut tersebut $85^\circ$, dengan selisih pembacaan $2^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua pembacaan sudut adalah $30^\circ$ dan $34^\circ$. Tentukan rata-ratanya. <strong>Kunci:</strong> $\frac{30^\circ+34^\circ}{2}=32^\circ$.</li>
+<li>Latihan 2: Hasil pengukuran sebuah sudut adalah $57^\circ$ dan $59^\circ$. Tentukan selisih pembacaan dan rata-ratanya. <strong>Kunci:</strong> Selisih $2^\circ$ dan rata-rata $\frac{57^\circ+59^\circ}{2}=58^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Interpretasi fungsional sederhana dari data proyek sudut tanpa perhitungan gaya fisika mekanika.</p>
+<p>Penilaian dibatasi pada kriteria mutu kerja proyek dan ringkasan sederhana dari dua pembacaan. Penetapan ketidakpastian baku, pembandingan dengan standar kalibrasi, dan penarikan kesimpulan statistik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup proyek Bab 17 sebelum memasuki evaluasi akhir seluruh buku pada Bab 18. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Menyimpulkan proyek hanya dengan mengulang angka persentase tanpa menjelaskan makna fungsional jenis sudut tersebut.</p>
+<p>Penilaian menggunakan data yang telah dicatat, disajikan, dan diperiksa pada subbab B–D. Subbab F menerapkan rangkaian kegiatan ini pada soal kontekstual. Untuk hubungan dan sifat sudut yang digunakan dalam pembahasan formal, lihat Buku 03 serta Euclid, <em>Elements</em>, Proposisi I.13, I.15, dan I.23.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah menyimpulkan bahwa semua benda dengan bentuk serupa pasti memiliki sudut yang sama hanya dari satu pengukuran. Batasi kesimpulan pada benda dan data yang benar-benar diamati, serta nyatakan jika pengukuran berulang menunjukkan selisih.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan mengukur benda pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan pengukuran, pencatatan, dan pemeriksaan sudut untuk menyelesaikan soal sehari-hari dengan konteks benda yang dapat diamati.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Peserta didik dapat mengidentifikasi sudut yang ditanyakan dalam situasi sehari-hari, memilih informasi yang diperlukan, menghitung nilai yang belum diketahui jika hubungan sudut dinyatakan, dan menyampaikan jawaban beserta satuannya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menerjemahkan deskripsi situasi menjadi gambar sederhana dengan titik sudut dan sisi yang jelas.</li>
+<li>Menggunakan pengukuran langsung atau hubungan sudut yang dinyatakan dalam soal.</li>
+<li>Memeriksa apakah hasil hitung masuk akal untuk konteks dan satuan yang digunakan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam soal kontekstual, sudut pada benda dimodelkan sebagai $\angle ABC$, dengan $B$ sebagai titik pertemuan dua sisi yang dipilih. Besarnya ditulis $m\angle ABC$ dan dinyatakan dalam derajat. Jika dua sudut berpelurus membentuk garis lurus, jumlah besarnya $180^\circ$; hubungan ini hanya digunakan jika kondisi garis lurus dinyatakan atau tampak pada model.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk sudut berpelurus, jika salah satu sudut besarnya $x^\circ$ dan sudut lainnya $y^\circ$, berlaku $x+y=180$. Untuk pengukuran langsung, gunakan pembacaan busur derajat dan tuliskan hasil dengan satuan $^\circ$.</p>
+<ol>
+<li>Tentukan benda, titik pertemuan sisi, dan sudut yang diminta; buat sketsa bila membantu.</li>
+<li>Pilih pengukuran langsung atau hubungan sudut yang sesuai dengan informasi soal.</li>
+<li>Hitung atau baca nilai sudut, sertakan satuan derajat, lalu periksa kesesuaiannya dengan situasi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Sebuah papan penunjuk membentuk garis lurus dengan dua bagian sudut. Bagian pertama besarnya $125^\circ$. Karena kedua sudut berpelurus, misalkan bagian kedua $x^\circ$, sehingga $125+x=180$. Maka $x=180-125=55$, jadi besar sudut bagian kedua adalah $55^\circ$.</p>
+<ul>
+<li>Latihan 1: Sebuah pintu terbuka membentuk sudut $68^\circ$ terhadap dinding. Jika sudut yang berpelurus dengannya ditanyakan pada model garis lurus, berapa besarnya? <strong>Kunci:</strong> $180^\circ-68^\circ=112^\circ$.</li>
+<li>Latihan 2: Sudut antara dua sisi meja terbaca $37^\circ$ pada busur derajat. Catat besar sudutnya dalam notasi. <strong>Kunci:</strong> $m\angle ABC=37^\circ$ (huruf titik mengikuti sketsa yang dibuat).</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membahas model sederhana dan data sudut yang tersedia atau dapat diukur langsung. Situasi yang memerlukan trigonometri, koordinat, atau pembuktian panjang tidak dibahas; hubungan sudut yang lebih formal dipelajari pada Buku 03.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merangkum prosedur mengukur dari subbab A, pencatatan dari subbab B, penyajian dari subbab C, pemeriksaan dari subbab D, dan penilaian dari subbab E. Untuk hubungan sudut berpelurus dan sifat sudut lainnya, rujuk Euclid, <em>Elements</em>, Definisi 10–12 dan Proposisi I.13; pembahasan penalarannya dilanjutkan dalam Buku 03.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah menggunakan jumlah $180^\circ$ tanpa memastikan kedua sudut benar-benar berpelurus atau tertukar antara sudut yang diketahui dan sudut yang ditanyakan. Gambarkan hubungan kedua sisi terlebih dahulu, lalu pilih rumus yang cocok dengan sketsa dan keterangan soal.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Menguji sudut</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menyediakan evaluasi komprehensif penguasaan materi Buku 02 melalui latihan identifikasi cepat, soal campuran hubungan sudut, soal cerita terpadu, strategi pemeriksaan ulang jawaban, serta penyusunan argumen penalaran tertulis.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menguji pemahaman tentang ukuran dan hubungan sudut melalui soal cepat, soal campuran, soal cerita, pemeriksaan jawaban, dan penjelasan alasan. Cakupan dibatasi pada sudut dalam derajat serta hubungan sudut yang telah dipelajari, seperti sudut berpenyiku, berpelurus, bertolak belakang, dan sudut pada garis sejajar; benang merahnya adalah menyelesaikan soal, memeriksa kewajaran hasil, lalu menyampaikan alasan matematisnya. Bab ini menjadi latihan penerapan setelah pembahasan sudut dan hubungannya, bukan pengantar aksioma atau pembuktian formal.</p>
 
 <details>
-<summary><h3>A. Latihan cepat identifikasi jenis dan besar sudut</h3></summary>
-<p><strong>Catatan:</strong> Mengasah kecepatan dan ketepatan menentukan jenis sudut, penyiku, pelurus, serta konversi putaran secara mental.</p>
+<summary><h3>A. Soal cepat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih perhitungan singkat ukuran sudut dengan menggunakan hubungan dasar yang sudah dikenal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjawab soal dasar klasifikasi, pelurus, penyiku, dan pecahan putaran dalam waktu singkat dengan tingkat akurasi tinggi.</p>
+<p>Setelah mengerjakan subbab ini, pembaca dapat menentukan ukuran sudut yang belum diketahui dari hubungan penyiku, pelurus, atau bertolak belakang dengan benar.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Klasifikasi kilat nilai sudut pada rentang 0&deg;&ndash;360&deg;</li>
-<li>Perhitungan mental pelurus (180&deg; &minus; &theta;) dan penyiku (90&deg; &minus; &theta;)</li>
-<li>Konversi cepat pecahan putaran istimewa (1/2, 1/3, 1/4, 1/6, 1/8, 1/12)</li>
+<li>Menentukan sudut penyiku dari jumlah $90^\circ$.</li>
+<li>Menentukan sudut pelurus dari jumlah $180^\circ$.</li>
+<li>Menggunakan kesamaan sudut bertolak belakang.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kefasihan dasar sudut ditandai oleh kemampuan menentukan kategori sudut dan pasangannya (90&deg; &minus; &theta;, 180&deg; &minus; &theta;, 360&deg; &minus; &theta;) secara cepat tanpa salah memilih konstanta patokan.</p>
+<p>Ukuran sudut $\angle ABC$ ditulis $m\angle ABC$. Dua sudut saling berpenyiku jika jumlah ukurannya $90^\circ$, saling berpelurus jika jumlahnya $180^\circ$, dan sudut bertolak belakang memiliki ukuran yang sama.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Gunakan $x+ y=90^\circ$ untuk sudut penyiku, $x+y=180^\circ$ untuk sudut pelurus, serta $x=y$ untuk sudut bertolak belakang.</p>
 <ol>
-<li>Kelompokkan sudut ke dalam lima kategori: lancip, siku-siku, tumpul, lurus, atau refleks.</li>
-<li>Gunakan komplemen terhadap 9 (untuk puluhan) dan 10 (untuk satuan) saat menghitung cepat 90&deg; &minus; &theta; dan 180&deg; &minus; &theta;.</li>
-<li>Kalikan penyebut pecahan putaran dengan pembagian 360&deg; (misal 360&deg;/12 = 30&deg;).</li>
+<li>Tentukan hubungan sudut yang sesuai dari informasi atau gambar.</li>
+<li>Substitusikan ukuran sudut yang diketahui ke persamaan hubungan tersebut.</li>
+<li>Selesaikan persamaan dan periksa apakah hasilnya sesuai dengan hubungan sudutnya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tentukan cepat untuk sudut 63&deg;: jenis = lancip; penyiku = 90&deg; &minus; 63&deg; = 27&deg;; pelurus = 180&deg; &minus; 63&deg; = 117&deg;; refleks pasangannya = 360&deg; &minus; 63&deg; = 297&deg;. Latihan: Lakukan identifikasi cepat untuk 5/12 putaran penuh (besar sudut, jenis, dan pelurusnya jika ada)! Kunci: (5/12) &times; 360&deg; = 150&deg;; jenis = tumpul; pelurus = 180&deg; &minus; 150&deg; = 30&deg;.</p>
-<h4>Batas Cakupan</h4>
-<p>Soal kilat satu langkah tanpa variabel aljabar majemuk.</p>
-<h4>Keterkaitan</h4>
-<p>Menguji refleks konseptual dari Bab 1 sampai Bab 7 sebelum masuk soal campuran pada Subbab 18.B. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2.</p>
-<h4>Kesalahan umum</h4>
-<p>Terburu-buru sehingga tertukar menghitung pelurus ketika pertanyaan meminta penyiku.</p>
-</details>
-
-<details>
-<summary><h3>B. Soal campuran hubungan berpenyiku, berpelurus, bertolak belakang, dan transversal</h3></summary>
-<p><strong>Catatan:</strong> Memadukan berbagai aturan sudut dalam satu diagram garis berpotongan, garis sejajar, dan segitiga atau poligon.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Pembaca mampu memilih dan merangkai teorema sudut yang tepat untuk memecahkan diagram geometri gabungan multi-langkah.</p>
-<h4>Poin bahasan</h4>
+<p>Sudut $P$ dan $Q$ saling berpelurus. Jika $m\angle P=128^\circ$, maka $m\angle Q=180^\circ-128^\circ=52^\circ$. Jadi, $m\angle Q=52^\circ$.</p>
 <ul>
-<li>Strategi merambat dari sudut yang diketahui ke sudut target melalui garis sejajar dan segitiga</li>
-<li>Penggunaan garis bantu sejajar pada konfigurasi garis patah (pola zig-zag / huruf M) di antara dua garis sejajar</li>
-<li>Penyelesaian sistem persamaan linear sederhana yang melibatkan dua atau lebih sifat sudut</li>
+<li>Latihan 1: Sudut $A$ dan $B$ saling berpenyiku. Jika $m\angle A=37^\circ$, tentukan $m\angle B$. <strong>Kunci:</strong> $m\angle B=90^\circ-37^\circ=53^\circ$.</li>
+<li>Latihan 2: Dua sudut bertolak belakang memiliki ukuran masing-masing $4x+8^\circ$ dan $6x-22^\circ$. Tentukan ukuran kedua sudut. <strong>Kunci:</strong> $4x+8=6x-22$, sehingga $x=15$ dan ukuran kedua sudut $68^\circ$.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Soal campuran memadukan minimal dua hubungan sudut berbeda (misalnya sudut dalam berseberangan bersama jumlah sudut segitiga 180&deg; atau pasangan linear) dalam satu gambar terpadu.</p>
-<h4>Rumus &amp; prosedur</h4>
-<ol>
-<li>Salin semua angka dan tanda panah sejajar atau kotak siku-siku yang diketahui pada gambar.</li>
-<li>Jika ada titik belok di antara dua garis sejajar, tarik satu garis bantu sejajar melewati titik belok tersebut.</li>
-<li>Hitung sudut perantara satu per satu secara berantai hingga mencapai sudut yang ditanyakan.</li>
-</ol>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di antara dua garis sejajar g // h terdapat garis patah membentuk sudut 38&deg; terhadap g di atas dan 47&deg; terhadap h di bawah, mengarah ke kiri membentuk sudut x di titik belok. Dengan menarik garis bantu sejajar melalui titik belok, sudut x terbagi menjadi dua sudut dalam berseberangan 38&deg; dan 47&deg;, sehingga x = 38&deg; + 47&deg; = 85&deg;. Latihan: Pada suatu segitiga ABC, garis DE sejajar BC memotong AB di D dan AC di E. Jika &ang;ADE = 52&deg; dan &ang;AED = 64&deg;, tentukan besar &ang;A dan &ang;B! Kunci: &ang;B = &ang;ADE = 52&deg; (sehadap); &ang;A = 180&deg; &minus; (52&deg; + 64&deg;) = 64&deg;.</p>
 <h4>Batas Cakupan</h4>
-<p>Soal diagram datar yang dapat diselesaikan memakai sifat Bab 6 hingga Bab 11.</p>
+<p>Soal dibatasi pada hubungan sudut dasar dengan ukuran dalam derajat; sudut radian, trigonometri, dan pembuktian formal tidak dibahas di sini. Semua ukuran sudut dianggap berada pada konteks geometri bidang datar.</p>
 <h4>Keterkaitan</h4>
-<p>Mengintegrasikan seluruh teori relasi sudut Bab 6&ndash;11 sebagai jembatan ke soal cerita kontekstual di Subbab 18.C. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bab 2 Review.</p>
-<h4>Kesalahan umum</h4>
-<p>Mengasumsikan dua garis sejajar tanpa melihat adanya tanda sejajar atau bukti sudut sehadap/berseberangan pada soal.</p>
+<p>Subbab ini menggunakan pengertian titik, garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”, serta hubungan sudut yang diperkenalkan dalam buku ini. Latihan hitung sudut sejalan dengan OpenStax Prealgebra 2e, Subbab 9.3; pembaca dapat melanjutkan ke soal campuran pada subbab B.</p>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering terjadi ialah memakai $90^\circ$ untuk sudut pelurus atau menganggap semua sudut berdekatan sama besar. Tentukan dahulu jenis hubungan sudutnya, lalu pilih persamaan yang sesuai.</p>
 </details>
 
 <details>
-<summary><h3>C. Soal cerita terpadu penentuan sudut pada konstruksi, navigasi, dan jam</h3></summary>
-<p><strong>Catatan:</strong> Menerapkan seluruh konsep sudut pada masalah naratif dunia nyata seperti sudut jalan, layang-layang, pengamatan, dan waktu.</p>
+<summary><h3>B. Soal campuran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggabungkan beberapa hubungan sudut dalam satu soal agar pembaca berlatih memilih urutan penyelesaian yang tepat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memodelkan narasi soal cerita kontekstual menjadi sketsa sudut dan menyelesaikannya hingga kesimpulan akhir.</p>
+<p>Pembaca dapat menyusun dan menyelesaikan persamaan untuk menemukan ukuran sudut yang melibatkan sedikitnya dua hubungan sudut.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemodelan arah mata angin (Utara = 0&deg; searah jarum jam) sebagai sudut putaran</li>
-<li>Pemodelan sudut rangka atap (segitiga sama kaki), sudut elevasi/depresi, dan sudut jam</li>
-<li>Penafsiran hasil matematis kembali ke konteks pertanyaan cerita</li>
+<li>Mengenali pasangan sudut yang berpelurus dan bertolak belakang.</li>
+<li>Menyelesaikan ukuran sudut yang dinyatakan dengan bentuk aljabar sederhana.</li>
+<li>Memeriksa hasil terhadap seluruh informasi dalam soal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam navigasi sederhana (azimuth/bearing), arah diukur searah jarum jam dari Utara (0&deg;), dengan Timur = 90&deg;, Selatan = 180&deg;, dan Barat = 270&deg;.</p>
+<p>Jika dua garis berpotongan, sudut bertolak belakang sama besar. Sudut berdekatan yang membentuk garis lurus berjumlah $180^\circ$. Ukuran sudut dinyatakan dengan notasi $m\angle ABC$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk dua sudut berpelurus, gunakan $x+y=180^\circ$; untuk sudut bertolak belakang, gunakan $x=y$. Jika ukuran dinyatakan dengan variabel, hubungan tersebut menjadi persamaan aljabar.</p>
 <ol>
-<li>Ekstrak seluruh informasi besaran dan posisi arah dari kalimat cerita ke dalam sketsa berlabel.</li>
-<li>Identifikasi sifat sudut yang berlaku (jumlah segitiga, berpelurus, arah kompas, atau rumus jam).</li>
-<li>Hitung nilai yang diminta dan tuliskan jawaban lengkap beserta satuan dan konteksnya.</li>
+<li>Catat ukuran sudut yang diberikan dan hubungan geometrisnya.</li>
+<li>Buat persamaan dari hubungan sudut yang diperlukan, lalu selesaikan variabelnya.</li>
+<li>Substitusikan nilai variabel ke setiap ekspresi sudut dan uji jumlah atau kesamaannya.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Kuda-kuda atap berbentuk segitiga sama kaki memiliki sudut kemiringan di kedua tepi alas sebesar 32&deg;. Sudut puncak atap di bagian atas adalah 180&deg; &minus; (32&deg; + 32&deg;) = 116&deg; (sudut tumpul). Latihan: Sebuah kapal berlayar menghadap arah Timur (90&deg;), lalu berbelok searah jarum jam sebesar 135&deg;. Ke arah mata angin manakah kapal kini menghadap dan berapa sudut refleks putaran sisanya untuk kembali ke Timur? Kunci: 90&deg; + 135&deg; = 225&deg; (Barat Daya); sudut sisa untuk satu putaran penuh adalah 360&deg; &minus; 135&deg; = 225&deg;.</p>
+<p>Dua sudut berpelurus berukuran $3x+15^\circ$ dan $2x+40^\circ$. Maka $(3x+15)+(2x+40)=180$, sehingga $5x+55=180$, $x=25$. Ukuran sudutnya ialah $3(25)+15=90^\circ$ dan $2(25)+40=90^\circ$. Jadi, kedua sudut masing-masing $90^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut bertolak belakang berukuran $5x-12^\circ$ dan $3x+24^\circ$. Tentukan ukuran masing-masing. <strong>Kunci:</strong> $5x-12=3x+24$, sehingga $x=18$ dan kedua sudut berukuran $78^\circ$.</li>
+<li>Latihan 2: Dua sudut berpelurus berukuran $x+35^\circ$ dan $2x+10^\circ$. Tentukan kedua ukurannya. <strong>Kunci:</strong> $x+35+2x+10=180$, sehingga $x=45$; ukurannya $80^\circ$ dan $100^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Soal cerita bidang datar tanpa perhitungan vektor atau trigonometri.</p>
+<p>Soal menggabungkan paling banyak beberapa hubungan sudut dasar dan persamaan linear sederhana. Sistem persamaan yang lebih rumit serta pembuktian formal diserahkan ke pembelajaran aljabar dan Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan materi Bab 10, 12, 13, dan 17 ke dalam latihan pemecahan masalah terpadu. Sumber: Kemendikbudristek (2022), <i>Matematika untuk SMP/MTs Kelas VII</i>.</p>
-<h4>Kesalahan umum</h4>
-<p>Salah menentukan arah putaran kompas (berputar berlawanan jarum jam padahal konvensi bearing searah jarum jam dari Utara).</p>
+<p>Prasyaratnya ialah soal cepat pada subbab A dan pemahaman hubungan sudut dari subbab sebelumnya. Hubungan sudut pada garis berpotongan juga dibahas dalam Euclid, Elements, Buku I, Proposisi I.15; selanjutnya, subbab C menerapkan hubungan tersebut pada situasi sehari-hari.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Pembaca dapat menyamakan sudut yang berpelurus, padahal jumlahnya $180^\circ$, bukan ukurannya yang selalu sama. Tuliskan persamaan hubungan terlebih dahulu sebelum melakukan operasi aljabar.</p>
 </details>
 
 <details>
-<summary><h3>D. Strategi memeriksa ulang jawaban menggunakan sifat penjumlahan sudut</h3></summary>
-<p><strong>Catatan:</strong> Membiasakan verifikasi silang solusi evaluasi dengan cara menghitung lewat jalur teorema alternatif.</p>
+<summary><h3>C. Soal cerita</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengubah informasi dalam situasi sehari-hari menjadi hubungan dan persamaan sudut yang dapat dihitung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memeriksa keabsahan jawaban soal sudut dengan mengujinya memakai rute perhitungan kedua yang independen.</p>
+<p>Pembaca dapat mengidentifikasi sudut dalam situasi nyata, menyatakan hubungannya dengan persamaan, dan menentukan ukuran sudut yang ditanyakan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Prinsip verifikasi dua jalur (misal mencari sudut segitiga via jumlah 180&deg;, lalu mengujinya via sudut luar)</li>
-<li>Substitusi nilai akhir ke seluruh persamaan kendala pada gambar</li>
-<li>Pemeriksaan kewajaran nilai terhadap batas rentang jenis sudut</li>
+<li>Menerjemahkan frasa “membentuk garis lurus” menjadi jumlah $180^\circ$.</li>
+<li>Menggunakan hubungan penyiku pada dua arah yang tegak lurus.</li>
+<li>Menyertakan satuan derajat dalam jawaban akhir.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Verifikasi jalur ganda mengonfirmasi hasil perhitungan apabila dua teorema yang berbeda secara independen menghasilkan angka derajat yang persis sama.</p>
+<p>Sudut terbentuk oleh dua sinar dengan titik pangkal yang sama. Dua arah yang saling tegak lurus membentuk sudut $90^\circ$, sedangkan dua sinar berlawanan pada satu garis membentuk sudut lurus $180^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Untuk bagian sudut pada garis lurus, jumlah ukurannya $180^\circ$. Untuk dua bagian yang membentuk sudut siku-siku, jumlahnya $90^\circ$.</p>
 <ol>
-<li>Setelah menemukan sudut target, masukkan nilainya langsung ke gambar soal.</li>
-<li>Hitung ulang sudut lain di sekitarnya menggunakan aturan berbeda (misal cek sudut dalam sepihak = 180&deg; atau jumlah sudut segi-n).</li>
-<li>Jika muncul pertentangan, lacak kembali langkah aljabar mulai dari persamaan awal.</li>
+<li>Tentukan objek atau arah yang membentuk sudut dalam cerita.</li>
+<li>Tulis hubungan sudut berdasarkan keterangan, misalnya $x+y=180^\circ$.</li>
+<li>Hitung ukuran yang ditanyakan dan cocokkan hasilnya dengan situasi.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Untuk mencari satu sudut dalam segienam beraturan, jalur pertama menghitung ((6 &minus; 2) &times; 180&deg;) / 6 = 120&deg;. Jalur verifikasi kedua menghitung 180&deg; &minus; (360&deg; / 6) = 180&deg; &minus; 60&deg; = 120&deg;. Hasil identik membuktikan jawaban sah. Latihan: Pada &triangle;PQR dengan &ang;P = 48&deg; dan &ang;Q = 72&deg;, seseorang menghitung sudut luar di titik R sebesar 110&deg;. Gunakan jalur kedua untuk membuktikan jawaban itu salah! Kunci: Jalur 1 (teorema sudut luar) = 48&deg; + 72&deg; = 120&deg;; Jalur 2 (&ang;R dalam = 180&deg; &minus; 120&deg; = 60&deg;, pelurusnya = 180&deg; &minus; 60&deg; = 120&deg;), jadi 110&deg; pasti salah.</p>
+<p>Sebuah papan penunjuk membentuk sudut lurus. Satu bagiannya membentuk sudut $67^\circ$ terhadap garis lurus itu. Sudut bagian lainnya adalah $180^\circ-67^\circ=113^\circ$. Jadi, ukuran sudut bagian lainnya $113^\circ$.</p>
+<ul>
+<li>Latihan 1: Sebuah penyangga membagi sudut siku-siku menjadi sudut $28^\circ$ dan sudut $x$. Tentukan $x$. <strong>Kunci:</strong> $x=90^\circ-28^\circ=62^\circ$.</li>
+<li>Latihan 2: Dua arah jalan membentuk garis lurus. Sudut di satu sisi berukuran $124^\circ$. Berapa ukuran sudut di sisi lainnya yang berdekatan? <strong>Kunci:</strong> $180^\circ-124^\circ=56^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Strategi uji ulang mandiri pada seluruh jenis soal hitung sudut Buku 02.</p>
+<p>Situasi cerita dimodelkan sebagai geometri bidang datar dan menggunakan sudut dalam derajat. Pengukuran lapangan, toleransi alat, serta model tiga dimensi tidak dibahas dalam subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Menyempurnakan prosedur audit Bab 16 menjadi kebiasaan evaluasi akhir pada Bab 18. Sumber: OpenStax (2023), <i>Contemporary Mathematics</i>, Bagian 10.2&ndash;10.4.</p>
-<h4>Kesalahan umum</h4>
-<p>Memeriksa ulang hanya dengan membaca langkah yang sama dari atas ke bawah sehingga kesalahan awal ikut terlewat dua kali.</p>
+<p>Subbab ini memakai hubungan sudut pada subbab A dan B serta istilah garis dan sinar dari Buku 01, “Titik, Garis, dan Bidang”. Penerapan pengukuran sudut dalam konteks kuantitatif dapat dibandingkan dengan OpenStax Contemporary Mathematics, Subbab 10.2; berikutnya, subbab D berfokus pada pemeriksaan jawaban.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang sering muncul ialah memilih hubungan sudut hanya berdasarkan angka pada cerita tanpa membaca keterangan bentuknya. Tandai apakah sudut membentuk garis lurus, sudut siku-siku, atau hubungan lain sebelum menghitung.</p>
 </details>
 
 <details>
-<summary><h3>E. Menyusun argumen penalaran tertulis untuk membenarkan langkah hitung sudut</h3></summary>
-<p><strong>Catatan:</strong> Melatih penulisan alasan formal di samping setiap langkah perhitungan sudut sebagai persiapan transisi ke Buku 03 tentang Aksioma dan Penalaran Geometri.</p>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengembangkan kebiasaan memeriksa hasil hitungan dengan substitusi, hubungan sudut, satuan, dan perkiraan kewajaran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menuliskan alasan geometris yang tepat (definisi, sifat berpelurus, bertolak belakang, atau teorema transversal) di setiap baris penyelesaian.</p>
+<p>Pembaca dapat menguji hasil ukuran sudut dengan substitusi ke persamaan asal dan memastikan hasil memenuhi batas serta hubungan geometris yang diberikan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Format dua kolom sederhana: Pernyataan ukuran sudut di kiri dan Alasan geometris di kanan</li>
-<li>Pemilihan alasan yang spesifik (misal menyebut "sudut dalam berseberangan pada garis sejajar", bukan sekadar "karena gambarnya sama")</li>
-<li>Jembatan dari keterampilan hitung sudut (Buku 02) menuju pembuktian aksiomatik (Buku 03)</li>
+<li>Menguji jawaban pada persamaan yang digunakan.</li>
+<li>Memastikan ukuran sudut positif dan sesuai dengan konteks.</li>
+<li>Menggunakan jumlah sudut sebagai pemeriksaan independen.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Argumen penalaran tertulis adalah rangkaian pernyataan matematis berurutan di mana setiap kesimpulan ukuran sudut didukung secara eksplisit oleh definisi, postulat, atau teorema yang telah ditetapkan.</p>
+<p>Pemeriksaan jawaban adalah pengujian apakah nilai yang diperoleh memenuhi informasi soal. Untuk sudut berpelurus, jumlah ukuran harus $180^\circ$; untuk sudut berpenyiku, jumlahnya $90^\circ$.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Jika hasil perhitungan memberikan sudut $x$ dan $y$, uji kembali $x+y=180^\circ$ atau $x+y=90^\circ$ sesuai hubungan yang diketahui. Untuk sudut bertolak belakang, uji $x=y$.</p>
 <ol>
-<li>Tuliskan apa yang diketahui beserta alasannya ("Diketahui").</li>
-<li>Setiap kali menuliskan persamaan sudut baru, sertakan nama sifat yang membenarkannya (misal "Pasangan berpelurus" atau "Jumlah sudut dalam segitiga = 180&deg;").</li>
-<li>Akhiri dengan kesimpulan nilai sudut yang ditanyakan.</li>
+<li>Tulis kembali hubungan sudut dari soal.</li>
+<li>Substitusikan hasil perhitungan ke hubungan tersebut.</li>
+<li>Periksa satuan, tanda, dan kewajaran ukuran sudut terhadap diagram atau keterangan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Diketahui garis g // h, &ang;1 = 65&deg;. Langkah 1: m&ang;2 = 65&deg; (Alasan: bertolak belakang dengan &ang;1). Langkah 2: m&ang;3 = 65&deg; (Alasan: sehadap dengan &ang;1 karena g // h). Langkah 3: m&ang;4 = 180&deg; &minus; 65&deg; = 115&deg; (Alasan: berpelurus dengan &ang;3). Latihan: Lengkapilah alasan dari langkah berikut pada &triangle;ABC yang sisi BC-nya diperpanjang ke D: "m&ang;A + m&ang;B + m&ang;ACB = 180&deg; (...), dan m&ang;ACD + m&ang;ACB = 180&deg; (...), maka m&ang;ACD = m&ang;A + m&ang;B (...)." Kunci: (1) Jumlah sudut dalam segitiga; (2) Pasangan linear berpelurus; (3) Sifat substitusi/pengurangan sudut sekutu m&ang;ACB.</p>
+<p>Dua sudut berpelurus dihitung sebagai $118^\circ$ dan $62^\circ$. Pemeriksaan memberi $118^\circ+62^\circ=180^\circ$, sehingga hasil memenuhi hubungan sudut berpelurus. Jadi, kedua ukuran tersebut konsisten.</p>
+<ul>
+<li>Latihan 1: Seorang siswa memperoleh sudut penyiku $41^\circ$ dan $49^\circ$. Periksa hasilnya. <strong>Kunci:</strong> $41^\circ+49^\circ=90^\circ$; hasil benar.</li>
+<li>Latihan 2: Dua sudut bertolak belakang diklaim berukuran $73^\circ$ dan $107^\circ$. Apakah klaim itu benar? <strong>Kunci:</strong> Tidak; sudut bertolak belakang harus sama besar, sedangkan $73^\circ\ne107^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Penalaran deduktif tingkat pengantar; struktur formal bukti langsung, kontraposisi, dan kontradiksi dibahas tuntas pada Buku 03 ("Aksioma dan Penalaran Geometri").</p>
+<p>Pemeriksaan berfokus pada ketepatan hitungan dan konsistensi dengan hubungan sudut yang dinyatakan. Penilaian ketidakpastian hasil ukur eksperimen dan pembuktian formal tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup seluruh rangkaian 18 bab Buku 02 sekaligus menjadi pintu masuk langsung ke Buku 03 dalam kelompok 01. Fondasi &amp; Aksioma. Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bagian 1.3 dan 1.5.</p>
-<h4>Kesalahan umum</h4>
-<p>Menulis angka hasil tanpa menyertakan nama sifat geometri, atau menyebut alasan "tampak sama besar pada gambar".</p>
+<p>Subbab ini menggunakan hasil dari subbab A–C dan menyiapkan pembaca untuk menjelaskan alasan pada subbab E. Prosedur memeriksa hubungan garis dan sudut dapat dirujuk pada Euclid, Elements, Buku I, Proposisi I.13 dan I.15.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah menganggap hasil benar hanya karena perhitungannya tampak rapi. Substitusikan jawaban ke hubungan awal dan pastikan jenis sudut serta satuannya tepat.</p>
 </details>
+
 <details>
-<summary><h3>F. Rencana perbaikan mandiri dan peta kesiapan menuju aksioma</h3></summary>
-<p><strong>Catatan:</strong> Menyusun tindak lanjut hasil uji mandiri Bab 18 untuk menutup celah penguasaan sudut sebelum mempelajari sistem aksioma di Buku 03.</p>
+<summary><h3>E. Menjelaskan alasan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melatih pembaca menyampaikan alasan untuk setiap langkah penyelesaian, bukan hanya menuliskan hasil akhir.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu memetakan skor uji Bab 18 ke bab perbaikan spesifik dan memastikan seluruh prasyarat konsep sudut siap dipakai pada penalaran deduktif.</p>
+<p>Pembaca dapat menjelaskan penyelesaian soal sudut dengan menyebut hubungan yang digunakan dan alasan matematis bagi setiap persamaan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemetaan skor subtes (ukuran, relasi berpelurus/berpenyiku, transversal, poligon, dan konstruksi)</li>
-<li>Penentuan target latihan ulang untuk topik dengan akurasi di bawah 80%</li>
-<li>Kesiapan istilah dan teorema sudut sebagai premis bukti di Buku 03</li>
+<li>Membedakan pernyataan ukuran sudut dari alasan yang mendukungnya.</li>
+<li>Menyebut teorema atau hubungan sudut yang tepat.</li>
+<li>Menyusun argumen berurutan dari informasi menuju kesimpulan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peta kesiapan adalah matriks evaluasi diri yang menghubungkan kesalahan uji akhir dengan bab rujukan (Bab 1 sampai Bab 17) beserta target latihan ulangnya.</p>
+<p>Alasan matematis adalah aturan atau fakta yang membenarkan suatu langkah. Misalnya, jika dua sudut berpelurus, jumlah ukurannya $180^\circ$; jika bertolak belakang, ukurannya sama.</p>
 <h4>Rumus &amp; prosedur</h4>
+<p>Nyatakan informasi yang diketahui, tulis hubungan yang berlaku, lalu simpulkan ukuran yang dicari. Contohnya, dari $m\angle A+m\angle B=180^\circ$ dan $m\angle A=124^\circ$, diperoleh $m\angle B=56^\circ$ karena sudut tersebut berpelurus.</p>
 <ol>
-<li>Kelompokkan butir salah pada evaluasi Subbab 18.A&ndash;18.E menurut bab asalnya.</li>
-<li>Kerjakan ulang minimal tiga soal dari subbab terkait dengan menuliskan alasan geometris lengkap.</li>
-<li>Ulangi uji verifikasi jalur ganda hingga tingkat ketepatan minimal 80% di setiap kelompok topik.</li>
+<li>Catat fakta yang diberikan dalam soal.</li>
+<li>Pasangkan setiap persamaan dengan alasan geometris yang sesuai.</li>
+<li>Tutup penjelasan dengan kesimpulan yang menyebut ukuran dan satuan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika dari 5 soal garis sejajar transversal hanya 2 yang benar (40%), pembaca menandai Bab 9 sebagai prioritas ulang dan mengerjakan ulang latihan sudut dalam berseberangan serta dalam sepihak. Latihan: Seorang pembaca sudah lancar menghitung sudut berpelurus dan segitiga, tetapi selalu gagal membagi sudut dengan jangka; bab manakah yang harus diulang? Kunci: Bab 15 (Menyalin sudut dengan jangka, khususnya Subbab 15.C tentang garis bagi sudut).</p>
+<p>Sudut $A$ dan $B$ berpelurus, dengan $m\angle A=124^\circ$. Karena sudut berpelurus berjumlah $180^\circ$, maka $m\angle B=180^\circ-124^\circ=56^\circ$. Jadi, $m\angle B=56^\circ$.</p>
+<ul>
+<li>Latihan 1: Sudut $C$ dan $D$ bertolak belakang. Jika $m\angle C=83^\circ$, tulis alasan dan ukuran $m\angle D$. <strong>Kunci:</strong> Sudut bertolak belakang sama besar, sehingga $m\angle D=83^\circ$.</li>
+<li>Latihan 2: Sudut $E$ dan $F$ berpenyiku. Jika $m\angle E=29^\circ$, tulis alasan dan ukuran $m\angle F$. <strong>Kunci:</strong> Sudut berpenyiku berjumlah $90^\circ$, sehingga $m\angle F=90^\circ-29^\circ=61^\circ$.</li>
+</ul>
 <h4>Batas Cakupan</h4>
-<p>Panduan refleksi penutup Buku 02; materi pembuktian formal dua kolom penuh dilanjutkan pada Buku 03.</p>
+<p>Penjelasan menggunakan fakta dan hubungan sudut yang telah dipelajari, tanpa menuntut pembuktian aksiomatik lengkap. Struktur pembuktian deduktif formal menjadi materi Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan hasil evaluasi Bab 18 dengan prasyarat awal Buku 03 ("Aksioma dan Penalaran Geometri"). Sumber: Alexander &amp; Koeberlein (2020), <i>Elementary Geometry for College Students</i>, Ed. 7, Bab 1.</p>
-<h4>Kesalahan umum</h4>
-<p>Melanjutkan ke materi pembuktian geometri formal sementara masih sering tertukar antara sudut berpenyiku, berpelurus, dan bertolak belakang.</p>
+<p>Subbab ini bertumpu pada hubungan sudut dari subbab sebelumnya dan hasil pemeriksaan pada subbab D. Untuk penalaran tentang sudut pada garis sejajar, rujuk Euclid, Elements, Buku I, Proposisi I.29; pembahasan lanjutan mengenai alasan formal tersedia dalam Buku 03.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan umum ialah menuliskan operasi hitung tanpa menjelaskan mengapa hubungan itu berlaku. Tambahkan alasan seperti “sudut berpelurus” atau “sudut bertolak belakang” pada langkah yang relevan.</p>
+</details>
+
+<details>
+<summary><h3>F. Penerapan soal cepat pada soal sehari-hari</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan pola soal cepat pada benda dan situasi sehari-hari dengan menyederhanakan bentuknya menjadi model sudut bidang datar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat membuat model sederhana dari situasi sehari-hari dan menghitung sudut yang belum diketahui menggunakan hubungan dasar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengidentifikasi dua arah atau sisi benda yang membentuk sudut.</li>
+<li>Memilih hubungan penyiku atau pelurus berdasarkan bentuk situasi.</li>
+<li>Mengecek apakah hasil sesuai dengan model yang dibuat.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Model sudut adalah representasi sederhana dua arah sebagai sinar yang bertemu pada satu titik. Sudut siku-siku berukuran $90^\circ$, sedangkan sudut lurus berukuran $180^\circ$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan $x=90^\circ-a$ jika sudut $x$ dan $a$ membagi sudut siku-siku, atau $x=180^\circ-a$ jika keduanya berpelurus.</p>
+<ol>
+<li>Tentukan titik pertemuan dan arah yang membentuk sudut pada situasi.</li>
+<li>Sederhanakan situasi menjadi diagram sudut dan tentukan hubungan yang tepat.</li>
+<li>Hitung sudut yang dicari, lalu cocokkan dengan konteks sebenarnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Pintu yang terbuka membentuk sudut $72^\circ$ terhadap posisi tertutup yang dianggap sebagai garis acuan lurus. Sudut pada sisi berdekatan adalah $180^\circ-72^\circ=108^\circ$. Jadi, sudut berdekatan itu $108^\circ$.</p>
+<ul>
+<li>Latihan 1: Jarum penunjuk membagi sudut siku-siku pada sudut $35^\circ$ dari salah satu sisi. Berapa sudut terhadap sisi lainnya? <strong>Kunci:</strong> $90^\circ-35^\circ=55^\circ$.</li>
+<li>Latihan 2: Dua bilah pada engsel membentuk garis lurus dan salah satu sudut berdekatan berukuran $146^\circ$. Tentukan sudut lainnya. <strong>Kunci:</strong> $180^\circ-146^\circ=34^\circ$.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Model menganggap benda rata dan garis acuan ideal; bentuk fisik, perspektif, serta ketelitian alat ukur tidak dianalisis. Soal tetap menggunakan sudut dalam derajat dan hubungan dasar yang telah dipelajari.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan strategi soal cepat pada subbab A dan pemodelan cerita pada subbab C. Aplikasi pengukuran sudut dalam konteks kuantitatif dapat dibandingkan dengan OpenStax Contemporary Mathematics, Subbab 10.4; subbab berikutnya mengarahkan pembaca memeriksa hasil pekerjaan secara sistematis.</p>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
+<p>Pembaca dapat keliru menganggap posisi tertutup atau garis acuan membentuk sudut siku-siku tanpa keterangan. Nyatakan asumsi model dengan jelas dan gunakan hanya hubungan yang benar-benar didukung situasi.</p>
+</details>
+
+<details>
+<summary><h3>G. Pemeriksaan hasil pekerjaan tentang soal cepat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyediakan cara meninjau pekerjaan soal cepat, menemukan kesalahan hubungan atau hitungan, dan memperbaikinya dengan bukti yang dapat diperiksa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat mengaudit penyelesaian soal cepat dengan memeriksa hubungan sudut, operasi hitung, substitusi, dan penulisan satuan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Memeriksa apakah jenis hubungan sudut sudah dikenali dengan benar.</li>
+<li>Menelusuri ulang operasi pengurangan atau penyelesaian persamaan.</li>
+<li>Mencatat koreksi beserta alasan dan hasil akhirnya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemeriksaan pekerjaan adalah peninjauan setiap langkah penyelesaian untuk memastikan kesesuaiannya dengan informasi soal. Notasi $m\angle A$ menyatakan ukuran sudut $A$, dan satuan yang digunakan di sini adalah derajat ($^\circ$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan hubungan yang sesuai untuk menguji pekerjaan: $x+y=90^\circ$ untuk sudut berpenyiku, $x+y=180^\circ$ untuk sudut berpelurus, dan $x=y$ untuk sudut bertolak belakang.</p>
+<ol>
+<li>Tandai informasi soal dan hubungan sudut yang seharusnya digunakan.</li>
+<li>Periksa satu per satu substitusi, operasi, dan nilai yang diperoleh.</li>
+<li>Uji hasil dengan hubungan semula dan tuliskan koreksi jika diperlukan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p>Dalam soal sudut berpelurus, diketahui satu sudut $137^\circ$. Pekerjaan siswa memberi sudut lain $53^\circ$. Pemeriksaan menunjukkan $137^\circ+53^\circ=190^\circ$, bukan $180^\circ$. Koreksinya ialah $180^\circ-137^\circ=43^\circ$, sehingga jawaban benar $43^\circ$.</p>
+<ul>
+<li>Latihan 1: Dua sudut berpenyiku adalah $64^\circ$ dan $36^\circ$ menurut hasil pekerjaan. Periksa dan koreksi jika perlu. <strong>Kunci:</strong> $64^\circ+36^\circ=100^\circ$, jadi hasil tidak benar; sudut penyiku $64^\circ$ adalah $26^\circ$.</li>
+<li>Latihan 2: Dua sudut bertolak belakang ditulis $91^\circ$ dan $91^\circ$. Apakah hasil memenuhi hubungan sudut? <strong>Kunci:</strong> Ya; sudut bertolak belakang sama besar, sehingga keduanya konsisten.</li>
+</ul>
+<h4>Batas Cakupan</h4>
+<p>Pemeriksaan dibatasi pada soal cepat yang memakai hubungan sudut dasar, operasi aritmetika, dan satuan derajat. Pemeriksaan pembuktian formal atau hasil pengukuran eksperimen tidak termasuk.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merangkum keterampilan dari subbab A dan D serta menerapkannya pada pekerjaan yang sudah diselesaikan. Prinsip hubungan sudut dapat ditelusuri ke Euclid, Elements, Buku I, Definisi 8–12 dan Proposisi I.13 serta I.15; penalaran formal lebih lanjut dibahas dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
+<p>Kesalahan yang perlu dihindari ialah hanya memeriksa angka akhir tanpa memeriksa hubungan yang digunakan. Cocokkan setiap hasil dengan aturan sudut, hitung ulang operasi, dan cantumkan satuan derajat.</p>
 </details>
 </details>
 
-<h2>Daftar Pustaka Utama</h2>
+<h2>Daftar Pustaka</h2>
 <ul>
-<li>Alexander, D. C., &amp; Koeberlein, G. M. (2020). <i>Elementary Geometry for College Students</i> (7th ed.). Cengage Learning. (https://faculty.cengage.com/works/9781337614085)</li>
-<li>Euclid. (ca. 300 BCE / terj. D. E. Joyce). <i>Euclid's Elements, Book I &amp; XI</i>. Clark University. (http://aleph0.clarku.edu/~djoyce/elements/bookI/bookI.html)</li>
-<li>Kemendikbudristek. (2022). <i>Matematika untuk SMP/MTs Kelas VII</i>. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia.</li>
-<li>OpenStax. (2023). <i>Contemporary Mathematics</i> (Section 10.2 Angles, 10.3 Triangles, 10.4 Polygons). OpenStax Rice University. (https://openstax.org/books/contemporary-mathematics/pages/10-2-angles)</li>
+  <li>Euclid (terj. T. L. Heath, 1956). <em>The Thirteen Books of Euclid's Elements, Vol. 1 (Book I: Definitions 8–12, Postulates 1–5, Propositions I.13, I.14, I.15, I.23, I.29, I.32)</em>. Dover Publications.</li>
+  <li>Heinold, B. (2018). <em>Notes for Geometry</em>. Department of Mathematics and Computer Science, Mount St. Mary's University: <a href="https://www.brianheinold.net/geometry/geometry_book.html">https://www.brianheinold.net/geometry/geometry_book.html</a></li>
+  <li>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020). <em>Prealgebra 2e</em> (Bab 9.3: Use Properties of Angles, Triangles, and the Pythagorean Theorem). OpenStax: <a href="https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem">https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem</a></li>
+  <li>OpenStax (2023). <em>Contemporary Mathematics</em> (Bab 10.2: Angles &amp; Bab 10.4: Polygons, Perimeter, and Circumference). OpenStax: <a href="https://openstax.org/books/contemporary-mathematics/pages/10-2-angles">https://openstax.org/books/contemporary-mathematics/pages/10-2-angles</a></li>
+  <li>Mathematics LibreTexts (2026). <em>5.1.2: Polygons and Angle Measurements</em>. LibreTexts: <a href="https://math.libretexts.org/Courses/Arkansas_State_University-Beebe/MATH_10103_Technical_Mathematics/05%3A_Geometry/5.01%3A_Angles_and_Geometric_Relationships/5.1.02%3A_Polygons_and_Angle_Measurements">https://math.libretexts.org/Courses/Arkansas_State_University-Beebe/MATH_10103_Technical_Mathematics/05%3A_Geometry/5.01%3A_Angles_and_Geometric_Relationships/5.1.02%3A_Polygons_and_Angle_Measurements</a></li>
 </ul>
