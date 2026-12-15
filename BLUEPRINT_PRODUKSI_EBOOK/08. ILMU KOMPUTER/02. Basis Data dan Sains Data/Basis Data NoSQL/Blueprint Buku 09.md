@@ -380,7 +380,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Primary replica = node pemilik rentang token tempat hash kunci jatuh; Secondary replicas = RF - 1 node berikutnya searah jarum jam yang memenuhi kendala topologi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Urutan penempatan untuk RF=3: (1) Hitung t = Murmur3(pk), (2) Cari node pertama dengan token &gt;= t, (3) Lanjutkan searah jarum jam memilih 2 node berbeda secara fisik dan berbeda rak bila memungkinkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus: Misalkan ring memiliki node A (rak 1, token 0), B (rak 1, token 100), C (rak 2, token 200), D (rak 3, token 300). Untuk kunci dengan token 50 dan RF=3, replika primer adalah B (rak 1), C (rak 2), dan D (rak 3)—node A dilewati/berikutnya sesuai urutan ring dan aturan rak. Uji pemahaman: Apa yang terjadi jika jumlah rak lebih sedikit dari RF? -> Cassandra tetap menempatkan replika ke node berbeda di rak sama setelah satu putaran ring gagal menemukan rak unik).</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: Misalkan ring memiliki node A (rak 1, token 0), B (rak 1, token 100), C (rak 2, token 200), D (rak 3, token 300). Untuk kunci dengan token 350 dan RF=3, replika primer jatuh di A (rak 1, token 0); node B (rak 1, token 100) dilewati karena satu rak dengan A, hingga replika ke-2 dan ke-3 jatuh di C (rak 2) dan D (rak 3). Uji pemahaman: Apa yang terjadi jika jumlah rak lebih sedikit dari RF? -> Cassandra tetap menempatkan replika ke node berbeda di rak sama setelah satu putaran ring gagal menemukan rak unik).</p>
 <h4>Batas Cakupan</h4><p>Cakupan: penempatan replika dalam 1 DC; penempatan lintas DC dibahas di Bab 5.</p>
 <h4>Keterkaitan</h4><p>Menjelaskan bagaimana token-aware driver dan Read/Write Path memilih target node (Bab 9-10).</p>
 <h4>Kesalahan umum</h4><p>Mengasumsikan replika ke-2 dan ke-3 selalu berada di node berdekatan secara IP alih-alih mengikuti posisi token dan aturan rak.</p>
@@ -1063,7 +1063,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>STCS = strategi default yang memicu compaction ketika terkumpul `min_threshold` (default 4) SSTable dalam rentang ukuran sebanding; Bucket = kelompok SSTable berukuran mirip.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pertumbuhan ukuran tingkat SSTable pada STCS: tiap tingkat membesar sekitar faktor 4x (`S, 4S, 16S, 64S`), dan selama compaction puncak, salinan lama + baru berdampingan di disk.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus: Node berkapasitas 2 TB dengan satu SSTable STCS 600 GB dan tiga SSTable lain masing-masing 500 GB. Ketika compaction tier besar terpicu, dibutuhkan ~2,1 TB ruang tambahan sementara jika semuanya unik—node langsung kehabisan disk. Uji pemahaman: Untuk workload apa STCS paling cocok? -> Beban tulis sangat tinggi dengan sedikit update/delete dan pembacaan yang jarang memindai banyak versi).</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: Node berkapasitas 3 TB sudah terisi 2,1 TB oleh satu SSTable STCS 600 GB dan tiga SSTable lain masing-masing 500 GB. Ketika compaction tier besar terpicu, dibutuhkan ~2,1 TB ruang tambahan sementara (total ~4,2 TB)—node berkapasitas 3 TB langsung kehabisan disk. Uji pemahaman: Untuk workload apa STCS paling cocok? -> Beban tulis sangat tinggi dengan sedikit update/delete dan pembacaan yang jarang memindai banyak versi).</p>
 <h4>Batas Cakupan</h4><p>Cakupan: STCS; tidak direkomendasikan untuk data time-series ber-TTL (gunakan TWCS di Subbab D).</p>
 <h4>Keterkaitan</h4><p>Dibandingkan langsung dengan LCS (Subbab C) dan UCS (Subbab E).</p>
 <h4>Kesalahan umum</h4><p>Memakai STCS pada tabel yang sering meng-update atau menghapus baris lama, memicu data lama terjebak di SSTable raksasa bertahun-tahun.</p>
@@ -1465,7 +1465,7 @@
 <h4>Batas Cakupan</h4><p>Cakupan: Paxos v1; peningkatan di Paxos v2 dibahas di Subbab C.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan teori sistem terdistribusi (Lamport) dengan implementasi praktis Cassandra.</p>
 <h4>Kesalahan umum</h4><p>Memakai LWT di setiap operasi tulis rutin (misal log IoT) hingga throughput klaster jatuh 75%.</p>
-  <p><strong>Sumber:</strong> Lamport, L. (2001). Paxos Made Simple. ACM SIGACT News, 32(4), 18-25; Carpenter &amp; Hewitt (2022).</p>
+  <p><strong>Sumber:</strong> Lamport, L. (2001). Paxos Made Simple. ACM SIGACT News, 32(4), 18-25; Carpenter &amp; Hewitt (2022), Cassandra: The Definitive Guide (3rd ed.).</p>
 </details>
 <details>
 <summary><h3>C. Optimasi Paxos v2 di Cassandra 4.1+ dan Performa LWT Modern</h3></summary>
@@ -1786,7 +1786,7 @@
 <h4>Batas Cakupan</h4><p>Cakupan: aspek teknis arsitektur data; bukan nasihat hukum formal.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan siklus hidup SSTable/tombstone (Bab 12) dan snapshot (Bab 17D) dengan regulasi nyata.</p>
 <h4>Kesalahan umum</h4><p>Mengklaim data pengguna sudah terhapus permanen padahal masih tersimpan utuh di SSTable yang belum terkompaksi dan di arsip snapshot lama.</p>
-  <p><strong>Sumber:</strong> Republik Indonesia. (2022). Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi; Carpenter &amp; Hewitt (2022).</p>
+  <p><strong>Sumber:</strong> Republik Indonesia. (2022). Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi; Carpenter &amp; Hewitt (2022), Cassandra: The Definitive Guide (3rd ed.).</p>
 </details>
 <details>
 <summary><h3>E. Isolasi Jaringan, Firewall Port, dan Hardening Produksi</h3></summary>
@@ -1823,7 +1823,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Ingest Pipeline = aliran data dari perangkat IoT -&gt; MQTT/Kafka -&gt; Consumer -&gt; Cassandra; Zero-tombstone expiration = penghapusan SSTable utuh oleh TWCS tanpa pemindaian tombstone.</p>
 <h4>Rumus &amp; prosedur</h4><p>Perhitungan kapasitas: 500.000 sensor mengirim 100 byte tiap 10 detik = 50.000 baris/detik = 5 MB/detik logis (~432 GB/hari mentah; ~170 GB/hari terkompresi LZ4; ~510 GB/hari dengan RF=3).</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus: Platform armada kendaraan memantau 500.000 truk di seluruh Indonesia. Dengan bucket harian, tiap partisi berisi 8.640 baris (~864 KB), TWCS membuang SSTable hari ke-91 seketika, dan klaster 18 node NVMe (masing-masing 2 TB) menampung retensi 90 hari dengan headroom 40%. Uji pemahaman: Apa yang terjadi jika satu perangkat mengirim data terlambat 5 hari dengan TTL 90 hari? -> Data mendarat di jendela TWCS hari ini namun kedaluwarsa lebih cepat/berbeda dari mayoritas isi SSTable hingga menunda penghapusan utuh SSTable tersebut).</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: Platform armada kendaraan memantau 500.000 truk di seluruh Indonesia. Dengan bucket harian, tiap partisi berisi 8.640 baris (~864 KB), TWCS membuang SSTable hari ke-91 seketika, dan klaster 39 node NVMe (masing-masing 2 TB, total 78 TB) menampung data 90 hari (45,9 TB terkompresi RF=3) dengan headroom 40% (butuh 76,5 TB). Uji pemahaman: Apa yang terjadi jika satu perangkat mengirim data terlambat 5 hari dengan TTL 90 hari? -> Data mendarat di jendela TWCS hari ini namun kedaluwarsa lebih cepat/berbeda dari mayoritas isi SSTable hingga menunda penghapusan utuh SSTable tersebut).</p>
 <h4>Batas Cakupan</h4><p>Fokus: lapisan penyimpanan Cassandra; arsitektur broker Kafka di luar cakupan mendalam.</p>
 <h4>Keterkaitan</h4><p>Menyatukan teknik bucketing (Bab 7B), TTL (Bab 8C), dan TWCS (Bab 11D).</p>
 <h4>Kesalahan umum</h4><p>Memakai `device_id` tanpa `day_bucket` hingga seluruh riwayat sensor selama bertahun-tahun menumpuk dalam satu partisi raksasa.</p>
