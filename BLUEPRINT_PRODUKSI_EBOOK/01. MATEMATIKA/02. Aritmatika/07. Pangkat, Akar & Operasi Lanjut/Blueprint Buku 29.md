@@ -2048,7 +2048,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Kenali tipe bilangan dan operasi dominan. 2. Pilih satu metode kedua yang bebas dari jalur langkah pertama. 3. Jalankan dalam waktu kurang dari 20% waktu pengerjaan utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk mengecek (2/3 + 1/5)/(4/5 − 1/3) = 13/7, metode paritas tidak berlaku; metode terbaik adalah jalur alternatif (metode KPK 15): (10 + 3)/(12 − 5) = 13/7 (cocok). Latihan: Tentukan metode cek tercepat untuk: (a) 49 × 51 = 2.499; (b) 3.456 × 78 = 26.9568. Kunci: (a) selisih kuadrat 50^2 − 1^2 = 2.499 (atau digit satuan 9×1=9); (b) taksiran 3.500 × 80 = 280.000 (6 digit -&gt; 269.568 wajar).</p>
+  <p>Contoh: Untuk mengecek (2/3 + 1/5)/(4/5 − 1/3) = 13/7, metode paritas tidak berlaku; metode terbaik adalah jalur alternatif (metode KPK 15): (10 + 3)/(12 − 5) = 13/7 (cocok). Latihan: Tentukan metode cek tercepat untuk: (a) 49 × 51 = 2.499; (b) 3.456 × 78 = 269.568. Kunci: (a) selisih kuadrat 50^2 − 1^2 = 2.499 (atau digit satuan 9×1=9); (b) taksiran 3.500 × 80 = 280.000 (6 digit -&gt; 269.568 wajar).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada strategi pemilihan alat audit; tidak mengulang detail tiap rumus dari bab sebelumnya.</p>
   <h4>Keterkaitan</h4>
@@ -2801,7 +2801,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Analisis peran tiap operasi dalam ekspresi. 2. Tentukan konteks nyata yang cocok (luas, harga, paket, kapasitas). 3. Tulis soal, selesaikan, dan cek konsistensi satuannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Buat soal cerita untuk (10 − 2)^2 × 25.000 + 100.000. Cerita: 'Sebuah halaman persegi bersisi 10 m dikurangi 2 m di setiap sisinya untuk jalan setapak. Bagian tengah yang tersisa dipasangi rumput seharga Rp25.000/m^2 ditambah biaya kirim Rp100.000. Hitung total biaya.' Jawaban: 64 × 25.000 + 100.000 = Rp1.700.000. Latihan: Buat skenario singkat untuk 3 × √144 + 2 × 5^2 dan tentukan hasilnya. Kunci: misal 3 sisi persegi berluas 144 m^2 ditambah 2 papan persegi bersisi 5 m (atau konteks panjang/nilai); hasil numerik = 3(12) + 2(25) = 36 + 50 = 86.</p>
+  <p>Contoh: Buat soal cerita untuk (10 − 2)^2 × 25.000 + 100.000. Cerita: 'Sebuah halaman persegi bersisi 10 m dikurangi 2 m di setiap sisinya untuk jalan setapak. Bagian tengah yang tersisa dipasangi rumput seharga Rp25.000/m^2 ditambah biaya kirim Rp100.000. Hitung total biaya.' Jawaban: 64 × 25.000 + 100.000 = Rp1.700.000. Latihan: Buat skenario singkat untuk 3 × √144 + 2 × 5^2 dan tentukan hasilnya. Kunci: misal panjang 3 sisi taman persegi berluas 144 m^2 ditambah 2 lintasan lurus masing-masing sepanjang 5^2 m; total panjang = 3(12) + 2(25) = 36 + 50 = 86 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 16 sebelum masuk ke proyek berhitung mandiri tanpa kalkulator di Bab 17.</p>
   <h4>Keterkaitan</h4>
