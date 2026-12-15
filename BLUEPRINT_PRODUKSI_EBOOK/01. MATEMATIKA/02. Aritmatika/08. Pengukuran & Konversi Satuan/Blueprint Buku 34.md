@@ -2,3760 +2,2973 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Luas dan Volume" menguraikan rangkaian bab berikut: arti luas; luas persegi dan persegi panjang; luas segitiga; luas jajar genjang dan trapesium; pengenalan luas lingkaran; luas bangun gabungan; satuan luas dan konversi; arti volume — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan yang sama — Buku 31 ("Panjang dan Jarak"); Buku 32 ("Massa dan Berat") — membahas pokoknya masing-masing dan tidak diulang di sini. Sisanya sengaja tidak dimasukkan ke dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Luas dan Volume" menguraikan 18 bab terstruktur: Bab 1 Arti luas; Bab 2 Luas persegi dan persegi panjang; Bab 3 Luas segitiga; Bab 4 Luas jajar genjang dan trapesium; Bab 5 Pengenalan luas lingkaran; Bab 6 Luas bangun gabungan; Bab 7 Satuan luas dan konversi; Bab 8 Arti volume; Bab 9 Volume balok dan kubus; Bab 10 Pengenalan volume prisma dan tabung; Bab 11 Liter dan mililiter; Bab 12 Volume gabungan; Bab 13 Debit sederhana; Bab 14 Pengenalan luas permukaan; Bab 15 Taksiran luas dan volume; Bab 16 Kesalahan lazim luas dan volume; Bab 17 Proyek mengukur wadah; dan Bab 18 Menguji luas dan volume. Buku-buku lain dalam rumpun 08. Pengukuran &amp; Konversi Satuan (Buku 31 Panjang dan Jarak, Buku 32 Massa dan Berat, Buku 33 Waktu dan Kalender, Buku 35 Suhu dan Satuan Lain, Buku 36 Konversi Satuan dalam Soal, serta Buku 37 Pengukuran dan Ketelitian) dibahas pada berkasnya masing-masing dan tidak diulang di sini.</p>
+
 
 <details>
 <summary><h2>Bab 1: Arti luas</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui satuan persegi; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti luas sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun konsep dasar luas sebagai ukuran daerah dua dimensi yang tertutup tepi bangun datar sebelum masuk ke rumus segiempat di Bab 2.</p>
   <details>
-  <summary><h3>A. Satuan persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa satuan persegi dengan tepat, sebagai bagian dari penguasaan arti luas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama arti luas dibedah dari sisi satuan persegi</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami satuan persegi, pengertian pokok arti luas perlu ditegaskan lebih dulu. Luas adalah besar daerah yang tertutup tepi bangun datar, dinyatakan dalam satuan persegi. Ilustrasinya, kertas A4 menutupi daerah yang lebih besar daripada kartu nama. Pembeda nyatanya terletak pada keadaan berikut: kertas A4 menutupi daerah yang lebih besar daripada kartu nama. Keadaan itu dipakai untuk menunjukkan maksud satuan persegi secara khusus. Catatan pembeda subbab ini: kertas A4 menutupi daerah yang lebih besar daripada kartu nama; gambaran itu menegaskan sisi satuan persegi yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada satuan persegi dapat dibaca dari contoh: pertama 6 × 100 = 600 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Persegi sisi 1 m memiliki luas 1 m persegi = (100 cm) pangkat dua = 10.000 cm persegi. Latihan: Persegi sisi 2 m: berapa m persegi? Kunci: 4 m persegi. Wujud lain persoalan yang sama dialami Rina di perpustakaan kecil: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang satuan persegi tanpa bantuan lambang contoh utama. Di perpustakaan kecil, Maya menjumpai persoalan berikut: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya satuan persegi. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Memahami daerah tertutup dan makna luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan besaran luas sebagai isi daerah dua dimensi dari besaran panjang garis tepi dengan membandingkan dua permukaan secara langsung.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna daerah tertutup pada bidang datar dan perbedaan antara garis batas dan isi permukaan</li>
+<li>Pembandingan luas dua benda datar dengan teknik tumpang tindih (menutupkan satu bidang ke bidang lain)</li>
+<li>Notasi simbol luas $L$ dalam satuan persegi sebagai besaran dua dimensi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas ($L$) adalah ukuran banyaknya permukaan dua dimensi yang berada di dalam batas tertutup suatu bangun datar. Dua bangun datar dapat dibandingkan luasnya dengan menumpuk salah satu di atas yang lain: jika bangun $A$ menutupi seluruh bangun $B$ dan masih bersisa, maka $L_A > L_B$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi garis batas tertutup bangun datar yang akan diukur.</li>
+<li>Tumpuk bangun pertama di atas bangun kedua dengan menyelaraskan salah satu sudut dan tepinya.</li>
+<li>Amati sisa daerah yang tidak tertutup; bangun yang menyisakan permukaan lebih luas memiliki luas lebih besar.</li>
+<li>Jika bentuk berbeda sehingga tidak saling menutup utuh, potong bagian berlebih dan pindahkan ke ruang kosong tanpa tumpang tindih maupun celah.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sampul buku tulis berukuran $21\text{ cm} \times 16\text{ cm}$ diletakkan di atas kertas HVS A4 berukuran $29{,}7\text{ cm} \times 21\text{ cm}$. Seluruh sampul buku tertutup penuh dan kertas A4 masih menyisakan bagian selebar $8{,}7\text{ cm} \times 21\text{ cm}$. Jadi, luas kertas A4 lebih besar daripada luas sampul buku tulis. <strong>Latihan:</strong> Selembar kartu pelajar berukuran $8{,}5\text{ cm} \times 5{,}4\text{ cm}$ diletakkan di atas kartu pos berukuran $15\text{ cm} \times 10\text{ cm}$. Apakah luas kartu pelajar lebih kecil atau lebih besar? <strong>Kunci:</strong> Lebih kecil, karena kartu pos masih menyisakan daerah di sekeliling kartu pelajar.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya membahas perbandingan langsung dua bidang datar tanpa menggunakan rumus perkalian sisi; perhitungan numerik persegi panjang dibahas di Bab 2.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: pengukuran panjang sisi (Buku 31). Rujukan: Van de Walle, Karp, &amp; Bay-Williams (2019), Bab 18 (Comparison of Area); Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyangka bangun yang lebih panjang tepinya selalu memiliki luas lebih besar, padahal bentuk yang sangat pipih bisa berluas kecil.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti arti luas yang menjadi perhatian di sini ialah contoh</li>
-    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok arti luas perlu ditegaskan lebih dulu. Luas diukur dengan menutupi daerah memakai satuan persegi tanpa celah dan tanpa tumpuk. Ilustrasinya, kertas A4 menutupi daerah yang lebih besar daripada kartu nama. Catatan pembeda subbab ini: kertas A4 menutupi daerah yang lebih besar daripada kartu nama; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 5 × 100 = 500 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Menghitung ulang dengan rumus lain" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Satuan persegi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung ulang dengan rumus lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>B. Mengukur luas dengan satuan persegi tak baku</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan luas permukaan meja atau papan menggunakan pengubinan satuan persegi tak baku yang seragam tanpa celah dan tanpa tumpang tindih.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Syarat satuan tak baku yang baik: bentuk seragam, menutup rapat tanpa celah, dan tidak bertumpuk</li>
+<li>Menghitung cacah satuan ubin pada bidang berbentuk persegi panjang atau bentuk tangga</li>
+<li>Mengapa hasil ukur berbeda jika ukuran ubin pengukurnya diubah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pengubinan (<em>tiling</em>) adalah menutup seluruh daerah bangun datar memakai salinan satuan luas identik $u$ sehingga $L = n \text{ satuan } u$, dengan $n$ menyatakan banyaknya satuan pengubin yang diperlukan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih satu benda pengubin yang bentuk dan ukurannya seragam, misalnya kertas origami $10\text{ cm} \times 10\text{ cm}$.</li>
+<li>Susun pengubin mulai dari satu sudut tepi bidang secara rapat berjajar tanpa celah.</li>
+<li>Lanjutkan baris demi baris hingga seluruh daerah tertutup; jangan menumpuk dua pengubin.</li>
+<li>Hitung total pengubin $n$ untuk menyatakan luas sebagai $n$ satuan kertas origami.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Permukaan meja belajar ditutup rapat oleh $4$ baris kertas origami, setiap baris berisi $6$ lembar tanpa celah. Banyak pengubin adalah $n = 4 \times 6 = 24$, sehingga luas meja adalah $24$ satuan kertas origami. Jika dipakai ubin lebih besar berukuran $20\text{ cm} \times 20\text{ cm}$, dibutuhkan $2 \times 3 = 6$ satuan ubin. <strong>Latihan:</strong> Sebuah alas baki ditutup tepat oleh $3$ baris kartu identik, masing-masing $5$ kartu. Berapa luas alas baki dalam satuan kartu? <strong>Kunci:</strong> $3 \times 5 = 15$ satuan kartu.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada satuan tak baku yang membentuk susunan utuh tanpa pecahan pengubin; kisi baku $1\text{ cm}^2$ dibahas pada Subbab 1C.</p>
+<h4>Keterkaitan</h4>
+<p>Mengembangkan konsep pengubinan menuju satuan baku di Subbab 1C. Rujukan: Van de Walle dkk. (2019), Bab 18 (Tiling and Area Units); Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Membiarkan celah antar-ubin atau menumpuk ubin di tepi bidang sehingga cacah satuan tidak mencerminkan luas sebenarnya.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ulang dengan rumus lain sebagai bekal menguasai arti luas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menghitung ulang dengan rumus lain terhadap subbab sebelum dan sesudahnya dalam arti luas</li>
-    <li>Keterampilan menuntaskan "9 meter ke sentimeter." sampai memperoleh kunci 900 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — artiluas dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas diukur dengan menutupi daerah memakai satuan persegi tanpa celah dan tanpa tumpuk. Subbab menghitung ulang dengan rumus lain menerapkan pengertian arti luas itu pada keadaan khasnya sendiri: kertas A4 menutupi daerah yang lebih besar daripada kartu nama. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok artiluas dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menghitung ulang dengan rumus lain dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 7 × 100 = 700 cm dijalankan, dan hasilnya diperiksa balik. Latihan "9 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 900 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rina di pasar pagi selagi menyusun data untuk mading menghadapi nyatakan 7 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 7 × 100 = 700 cm. Soal sejajar untuk latihan ialah 9 meter ke sentimeter. Kunci: 900 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menghitung ulang dengan rumus lain dalam bingkai arti luas; kelanjutan berupa menulis catatan hitungan dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan arti luas berlanjut ke menghitung ulang dengan rumus lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ulang dengan rumus lain ialah mengabaikan kekhasan pokok artiluas dan menyamakannya dengan pokok tetangga. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 900 cm dengan pengerjaan balik.</p>
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Mengenal kisi satuan persegi baku 1 cm2</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas bangun datar pada kertas berpetak baku dengan membilang petak berukuran $1\text{ cm} \times 1\text{ cm}$ secara teliti.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Definisi $1\text{ cm}^2$ sebagai luas persegi dengan panjang sisi $1\text{ cm}$</li>
+<li>Membaca skala kisi berpetak $1\text{ cm}^2$ dan menandai petak yang sudah dihitung</li>
+<li>Menghitung luas bangun datar bersisi lurus pada kisi satuan persegi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Satu sentimeter persegi ($1\text{ cm}^2$) adalah luas daerah yang dibatasi persegi berukuran sisi $1\text{ cm}$ kali $1\text{ cm}$. Pada kisi berpetak, setiap petak utuh bernilai $1\text{ cm}^2$, dan dua setengah petak segitiga siku-siku yang simetris bernilai $2 \times 0{,}5\text{ cm}^2 = 1\text{ cm}^2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan skala satu petak kisi yang digunakan bernilai $1\text{ cm} \times 1\text{ cm} = 1\text{ cm}^2$.</li>
+<li>Tandai setiap petak utuh di dalam bangun dan catat jumlahnya $N_{\text{utuh}}$.</li>
+<li>Pasangkan setiap dua setengah petak diagonal yang membentuk satu petak penuh menjadi $N_{\text{setengah}} \div 2$.</li>
+<li>Jumlahkan $L = N_{\text{utuh}} + 0{,}5 \times N_{\text{setengah}}$ dalam satuan $\text{cm}^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah bangun berbentuk huruf L pada kertas berpetak $1\text{ cm}^2$ terdiri atas batang tegak $4 \times 2$ petak dan kaki mendatar tambahan $3 \times 1$ petak. Jumlah petak utuh adalah $8 + 3 = 11$, sehingga luasnya $11\text{ cm}^2$. Jika terdapat $4$ petak terbelah diagonal tepat setengahnya di tepi atas, luas bertambah $4 \times 0{,}5 = 2\text{ cm}^2$ menjadi $13\text{ cm}^2$. <strong>Latihan:</strong> Bangun pada kertas berpetak $1\text{ cm}^2$ memuat $14$ petak utuh dan $6$ petak setengah diagonal. Hitung luasnya. <strong>Kunci:</strong> $14 + 6 \times 0{,}5 = 17\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Membatasi kisi pada ukuran $1\text{ cm}^2$ dengan bagian terpotong tepat setengah petak; penaksiran bentuk melengkung sembarang dibahas pada Subbab 1D.</p>
+<h4>Keterkaitan</h4>
+<p>Jembatan langsung ke rumus luas persegi panjang (Bab 2) dan segitiga siku-siku (Bab 3). Rujukan: Fitrianawati dkk. (2022), Bab 5 (Eksplorasi Satuan Persegi); Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung garis tepi petak sebagai satuan luas atau melupakan bahwa dua setengah petak hanya bernilai $1\text{ cm}^2$, bukan $2\text{ cm}^2$.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan hitungan sebagai bekal menguasai arti luas.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menulis catatan hitungan terhadap subbab sebelum dan sesudahnya dalam arti luas</li>
-    <li>Keterampilan menuntaskan "10 meter ke sentimeter." sampai memperoleh kunci 1000 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menulis catatan hitungan wajib dihindari — artiluas dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam arti luas, kedudukan menulis catatan hitungan bertumpu pada pengertian berikut. Luas adalah besar daerah yang tertutup tepi bangun datar, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, dinyatakan dalam satuan persegi. Wujud nyatanya tampak ketika kertas A4 menutupi daerah yang lebih besar daripada kartu nama; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok artiluas dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama menulis catatan hitungan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan hitungan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "10 meter ke sentimeter." yang jawabannya 1000 cm. Pemeriksaan balik menutup rangkaian menulis catatan hitungan ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas merapikan catatan pelajaran di kelas seusai pelajaran dan memperoleh soal nyatakan 8 meter dalam sentimeter. Ia menulis langkahnya dengan teliti: 8 × 100 = 800 cm. Latihan penutup untuknya: 10 meter ke sentimeter. Kunci: 1000 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan hitungan saja. Begitu pembahasan menyentuh menggambar sketsa dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam arti luas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menghitung ulang dengan rumus lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan hitungan sebagai tekanan baru pada arti luas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena mengabaikan kekhasan pokok artiluas dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1000 cm terbukti kembali.</p>
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Menaksir luas bentuk tak beraturan pada kisi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menaksir luas bidang melengkung tak beraturan pada kertas berpetak dengan menerapkan aturan pembulatan petak lebih dari atau sama dengan setengah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengelompokkan petak menjadi tiga kategori: utuh, $\ge \frac{1}{2}$ petak, dan $< \frac{1}{2}$ petak</li>
+<li>Aturan taksiran standar: petak $\ge \frac{1}{2}$ dihitung $1$, petak $< \frac{1}{2}$ diabaikan</li>
+<li>Membandingkan ketelitian kisi $1\text{ cm}^2$ terhadap kisi yang lebih rapat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk bidang bertepi lengkung pada kisi persegi bersatuan $u$, taksiran luas dinyatakan oleh $L \approx N_{\text{utuh}} + N_{\ge 1/2}$, di mana $N_{\text{utuh}}$ adalah banyaknya petak penuh di dalam kurva dan $N_{\ge 1/2}$ adalah banyaknya petak terpotong yang terisi paling sedikit setengah bagian.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Jiplak bentuk tak beraturan di atas kertas berpetak bersatuan $1\text{ cm}^2$.</li>
+<li>Beri tanda centang pada seluruh petak utuh di bagian dalam dan hitung $N_{\text{utuh}}$.</li>
+<li>Beri tanda silang pada petak tepi yang terisi setengah atau lebih ($\ge 50\%$), lalu hitung $N_{\ge 1/2}$.</li>
+<li>Abaikan petak tepi yang terisi kurang dari setengah ($< 50\%$), kemudian hitung taksiran $L \approx (N_{\text{utuh}} + N_{\ge 1/2})\text{ cm}^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Jiplakan sehelai daun pada kisi $1\text{ cm}^2$ memuat $9$ petak utuh, $7$ petak terisi setengah atau lebih, dan $5$ petak terisi kurang dari setengah. Taksiran luas daun adalah $9 + 7 = 16\text{ cm}^2$ (ke-$5$ petak kecil diabaikan). <strong>Latihan:</strong> Pola tapak sepatu pada kisi $1\text{ cm}^2$ menutup $28$ petak utuh, $12$ petak $\ge \frac{1}{2}$, dan $9$ petak $< \frac{1}{2}$. Berapa taksiran luas tapak sepatu itu? <strong>Kunci:</strong> $28 + 12 = 40\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku untuk taksiran kisi sederhana; taksiran dimensi bilangan desimal dibahas di Bab 15.</p>
+<h4>Keterkaitan</h4>
+<p>Mendukung taksiran luas peta dan bentuk organik di Bab 15. Rujukan: Van de Walle dkk. (2019), Bab 18 (Estimating Area); Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung semua petak yang tersentuh garis tepi sebagai $1$ petak utuh sehingga taksiran selalu membengkak jauh di atas luas asli.</p>
+</details>
   <details>
-  <summary><h3>E. Menggambar sketsa dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menggambar sketsa dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok arti luas ditinjau khusus lewat menggambar sketsa dengan teliti</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Luas adalah besar daerah yang tertutup tepi bangun datar, dinyatakan dalam satuan persegi. Tekanan subbab ini ada pada menggambar sketsa dengan teliti: Ilustrasinya, kertas A4 menutupi daerah yang lebih besar daripada kartu nama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menggambar sketsa dengan teliti mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 100 = 600 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menggambar sketsa dengan teliti; kelanjutannya pada "penerapan Satuan persegi pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan hitungan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Satuan persegi pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menggambar sketsa dengan teliti adalah mengabaikan kekhasan pokok artiluas dan menyamakannya dengan pokok tetangga. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>E. Sifat kekekalan dan penjumlahan luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membuktikan secara visual dan numerik bahwa memotong bangun datar menjadi beberapa bagian lalu menyusunnya kembali tidak mengubah total luasnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Prinsip konservasi (kekekalan) luas pada pemotongan dan penyusunan ulang (tangram)</li>
+<li>Sifat aditif luas: jika bangun $B$ tersusun dari bagian saling lepas $B_1$ dan $B_2$, maka $L_B = L_{B_1} + L_{B_2}$</li>
+<li>Penerapan prinsip potong-geser untuk menyederhanakan bentuk miring menjadi persegi panjang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Sifat aditif dan kekekalan luas menyatakan bahwa apabila sebuah daerah $R$ dipartisi menjadi sub-daerah $R_1, R_2, \dots, R_k$ yang hanya bertemu di garis batasnya, maka $L(R) = \sum_{i=1}^{k} L(R_i)$, dan nilai $L(R)$ invarian terhadap translasi maupun rotasi tiap keping.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung luas setiap potongan keping pembentuk bangun asal pada kisi satuan.</li>
+<li>Pindahkan atau putar satu atau lebih keping tanpa membuang atau menumpuk bagian apa pun.</li>
+<li>Jumlahkan luas seluruh keping pada susunan baru untuk memastikan totalnya tetap sama.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah persegi berukuran $4\text{ cm} \times 4\text{ cm}$ ($L = 16\text{ cm}^2$) dipotong melalui satu diagonalnya menjadi dua segitiga identik masing-masing berluas $8\text{ cm}^2$. Kedua segitiga lalu disusun berdampingan membentuk segitiga besar beralas $8\text{ cm}$ dan tinggi $4\text{ cm}$. Luas total susunan baru tetap $8 + 8 = 16\text{ cm}^2$. <strong>Latihan:</strong> Tiga keping tangram berluas $4\text{ cm}^2$, $6\text{ cm}^2$, dan $10\text{ cm}^2$ disusun menjadi bentuk perahu tanpa celah maupun tumpang tindih. Berapa luas bentuk perahu? <strong>Kunci:</strong> $4 + 6 + 10 = 20\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Membatasi pada potongan poligonal sederhana; penerapan formal dekomposisi gabungan dibahas di Bab 6.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar pembuktian rumus luas segitiga (Bab 3) dan jajar genjang (Bab 4). Rujukan: Van de Walle dkk. (2019), Bab 18 (Conservation of Area).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira bahwa mengubah bentuk susunan keping (yang mengubah kelilingnya) otomatis juga mengubah luas totalnya.</p>
+</details>
   <details>
-  <summary><h3>F. penerapan Satuan persegi pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Satuan persegi pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok arti luas ditinjau khusus lewat penerapan Satuan persegi pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Luas diukur dengan menutupi daerah memakai satuan persegi tanpa celah dan tanpa tumpuk. Tekanan subbab ini ada pada penerapan Satuan persegi pada soal sehari-hari: Ilustrasinya, kertas A4 menutupi daerah yang lebih besar daripada kartu nama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Satuan persegi pada soal sehari-hari berjalan runtut: diawali 5 × 100 = 500 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Satuan persegi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Luas persegi dan persegi panjang".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menggambar sketsa dengan teliti", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Luas persegi dan persegi panjang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Satuan persegi pada soal sehari-hari ialah mengabaikan kekhasan pokok artiluas dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<summary><h3>F. Membedakan keliling dan luas secara tepat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan definisi, satuan, dan perilaku keliling terhadap luas melalui contoh dua persegi panjang berluas sama tetapi berkeliling berbeda.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbandingan definisi: keliling sebagai panjang lintasan tepi ($\text{cm}, \text{m}$) vs luas sebagai isi daerah ($\text{cm}^2, \text{m}^2$)</li>
+<li>Kasus luas tetap ($L$ konstan) dengan keliling yang berubah-ubah</li>
+<li>Kasus keliling tetap ($K$ konstan) dengan luas yang berubah-ubah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Keliling $K$ mengukur panjang batas satu dimensi (satuan panjang seperti $\text{cm}$), sedangkan luas $L$ mengukur isi daerah dua dimensi (satuan persegi seperti $\text{cm}^2$). Dua bangun dengan $L_1 = L_2$ tidak harus memiliki $K_1 = K_2$, dan sebaliknya $K_1 = K_2$ tidak menjamin $L_1 = L_2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan pertanyaan soal: apakah meminta panjang pagar/bingkai (keliling) atau bahan penutup lantai/cat (luas).</li>
+<li>Hitung $K$ dengan menjumlahkan seluruh panjang sisi tepi dalam satuan panjang.</li>
+<li>Hitung $L$ dengan membilang petak atau rumus luas dalam satuan persegi.</li>
+<li>Periksa kesesuaian satuan pada jawaban akhir ($\text{cm}$ untuk $K$, $\text{cm}^2$ untuk $L$).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Dua persegi panjang sama-sama berluas $12\text{ cm}^2$: bangun $A$ berukuran $6\text{ cm} \times 2\text{ cm}$ memiliki keliling $K_A = 2(6+2) = 16\text{ cm}$, sedangkan bangun $B$ berukuran $4\text{ cm} \times 3\text{ cm}$ memiliki keliling $K_B = 2(4+3) = 14\text{ cm}$. Luasnya sama, tetapi $K_A \ne K_B$. <strong>Latihan:</strong> Dua bidang masing-masing berukuran $8\text{ cm} \times 2\text{ cm}$ dan $5\text{ cm} \times 5\text{ cm}$. Bandingkan keliling dan luas keduanya. <strong>Kunci:</strong> Keliling keduanya sama-sama $20\text{ cm}$, tetapi luasnya berbeda ($16\text{ cm}^2$ dan $25\text{ cm}^2$).</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada pemahaman konseptual pembedaan $K$ dan $L$; daftar kesalahan perhitungan lanjutan dibahas di Bab 16.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat keliling dari Buku 31 (Bab 4-6) dan jembatan ke Bab 2. Rujukan: Van de Walle dkk. (2019), Bab 18 (Perimeter and Area Comparison); Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menuliskan satuan luas tanpa pangkat dua (misalnya menulis $12\text{ cm}$ untuk luas) atau menghitung $2(p + \ell)$ saat ditanya luas.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Luas persegi dan persegi panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas persegi dan persegi panjang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini merumuskan dan menerapkan perhitungan luas persegi panjang serta persegi, termasuk mencari sisi yang tidak diketahui dan dampak penskalaan.</p>
   <details>
-  <summary><h3>A. Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa rumus dengan tepat, sebagai bagian dari penguasaan luas persegi dan persegi panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama luas persegi dan persegi panjang dibedah dari sisi rumus</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 9 m" sampai memperoleh kunci 81 m persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Luas persegi adalah sisi kali sisi dan luas persegi panjang adalah panjang kali lebar, dalam satuan persegi. Tekanan subbab ini ada pada rumus: Ilustrasinya, lantai 4 m × 3 m luasnya 12 m persegi, bukan 7. Sisi khas rumus tampak ketika lantai 4 m × 3 m luasnya 12 m persegi, bukan 7. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada rumus dapat dibaca dari contoh: pertama luas 9×5 = 45 m persegi = 450.000 cm persegi; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 9 m × 5 m; berapa luasnya dalam m persegi dan cm persegi? Pengerjaan: luas 9×5 = 45 m persegi = 450.000 cm persegi. Latihan: persegi bersisi 9 m. Kunci: 81 m persegi. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas rumus; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab rumus adalah menjumlahkan panjang dan lebar untuk luas persegi panjang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>A. Menemukan dan memakai rumus luas persegi panjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menurunkan dan menggunakan rumus $L = p \times \ell$ untuk menghitung luas persegi panjang dengan panjang $p$ dan lebar $\ell$ bersatuan sama.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Asal rumus luas dari susunan array $p$ kolom kali $\ell$ baris pada kisi satuan</li>
+<li>Syarat kesamaan satuan antara panjang $p$ dan lebar $\ell$ sebelum dikalikan</li>
+<li>Penerapan perkalian bilangan cacah dan desimal sederhana untuk luas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Persegi panjang dengan panjang $p > 0$ dan lebar $\ell > 0$ pada satuan panjang yang sama memiliki luas $L = p \times \ell$ dalam satuan luas persegi yang bersesuaian.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan nilai panjang $p$ dan lebar $\ell$ sudah dinyatakan dalam satuan panjang yang sama.</li>
+<li>Kalikan $p$ dengan $\ell$ secara langsung.</li>
+<li>Tuliskan hasil akhir dengan satuan persegi yang sesuai, misalnya $\text{cm}^2$ atau $\text{m}^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah papan tulis berukuran panjang $2{,}4\text{ m}$ dan lebar $1{,}2\text{ m}$. Luasnya adalah $L = 2{,}4 \times 1{,}2 = 2{,}88\text{ m}^2$. Jika dinyatakan dalam sentimeter: $240\text{ cm} \times 120\text{ cm} = 28.800\text{ cm}^2$. <strong>Latihan:</strong> Hitung luas selembar karton berukuran panjang $35\text{ cm}$ dan lebar $18\text{ cm}$. <strong>Kunci:</strong> $35 \times 18 = 630\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku untuk persegi panjang utuh dengan sisi bersudut siku-siku; bangun berlubang atau gabungan L dibahas di Bab 6.</p>
+<h4>Keterkaitan</h4>
+<p>Kelanjutan dari kisi satuan Subbab 1C. Rujukan: Marecek dkk. (2020), §9.4 (Area of a Rectangle); Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan $p$ dalam meter dengan $\ell$ dalam sentimeter tanpa menyamakan satuan terlebih dahulu.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok luas persegi dan persegi panjang ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 8 m" sampai memperoleh kunci 64 m persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Luas persegi adalah sisi kali sisi dan luas persegi panjang adalah panjang kali lebar, dalam satuan persegi. Tekanan subbab ini ada pada contoh: Ilustrasinya, lantai 4 m × 3 m luasnya 12 m persegi, bukan 7.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan contoh berjalan runtut: diawali luas 8×7 = 56 m persegi = 560.000 cm persegi; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 8 m × 7 m; berapa luasnya dalam m persegi dan cm persegi? Pengerjaan: luas 8×7 = 56 m persegi = 560.000 cm persegi. Latihan: persegi bersisi 8 m. Kunci: 64 m persegi. Latihan memakai bilangan lain, antara lain 6 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Menghitung ulang dengan rumus lain" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Rumus" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menghitung ulang dengan rumus lain". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena menjumlahkan panjang dan lebar untuk luas persegi panjang. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>B. Menghitung luas persegi sebagai kasus khusus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas persegi menggunakan rumus $L = s \times s = s^2$ dan menuliskan hasilnya dalam notasi kuadrat yang benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hubungan persegi dengan persegi panjang saat $p = \ell = s$</li>
+<li>Penulisan $s^2$ dan maknanya sebagai $s \times s$, bukan $2 \times s$</li>
+<li>Perhitungan luas persegi untuk sisi bilangan bulat dan pecahan/desimal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Persegi dengan panjang sisi $s > 0$ adalah kasus khusus persegi panjang dengan $p = \ell = s$, sehingga luasnya $L = s \times s = s^2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat panjang satu sisi persegi $s$.</li>
+<li>Kalikan $s$ dengan dirinya sendiri ($s \times s$).</li>
+<li>Sertakan satuan kuadrat (misalnya $\text{cm}^2$) pada hasil akhir.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah keramik berbentuk persegi memiliki sisi $s = 40\text{ cm}$. Luas satu keramik adalah $L = 40^2 = 40 \times 40 = 1.600\text{ cm}^2$. Untuk ubin kecil bersisi $s = 12{,}5\text{ cm}$, luasnya $12{,}5 \times 12{,}5 = 156{,}25\text{ cm}^2$. <strong>Latihan:</strong> Sebuah taman berbentuk persegi memiliki panjang sisi $14\text{ m}$. Hitung luas taman tersebut. <strong>Kunci:</strong> $14^2 = 196\text{ m}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya menghitung luas persegi apabila panjang sisinya diketahui langsung; pencarian sisi dari luas dibahas pada Subbab 2C.</p>
+<h4>Keterkaitan</h4>
+<p>Memperkuat konsep kuadrat bilangan yang juga digunakan pada luas lingkaran (Bab 5). Rujukan: Fitrianawati dkk. (2022), Bab 5; Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung luas persegi sebagai $4 \times s$ (yang sebenarnya adalah keliling) atau $2 \times s$.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menghitung ulang dengan rumus lain sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menghitung ulang dengan rumus lain di antara subbab-subbab luas persegi dan persegi panjang beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "persegi bersisi 11 m." sampai memperoleh kunci 121 m persegi</li>
-    <li>Kewaspadaan terhadap menjumlahkan panjang dan — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — lebar untuk luas persegi panjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam luas persegi dan persegi panjang, kedudukan menghitung ulang dengan rumus lain bertumpu pada pengertian berikut. Luas persegi adalah sisi kali sisi dan luas persegi panjang adalah panjang kali lebar, yang di dalam subbab menghitung ulang dengan rumus lain ditekankan secara khusus, dalam satuan persegi. Wujud nyatanya tampak ketika lantai 4 m × 3 m luasnya 12 m persegi, bukan 7; dari wujud itu pula terlihat mengapa menjumlahkan panjang dan lebar untuk luas persegi panjang harus dicegah sejak langkah pertama menghitung ulang dengan rumus lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung ulang dengan rumus lain bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "persegi bersisi 11 m.", dan diakhiri pencocokan dengan kunci 121 m persegi serta pengerjaan balik khas luas persegi dan persegi panjang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Putri di lapangan kampung selagi mengukur keperluan lomba kelas menghadapi persegi panjang 11 m × 6 m; berapa luasnya dalam m persegi dan cm persegi? Penyelesaiannya berjalan sebagai berikut: luas 11×6 = 66 m persegi = 660.000 cm persegi. Soal sejajar untuk latihan ialah persegi bersisi 11 m. Kunci: 121 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menghitung ulang dengan rumus lain dalam bingkai luas persegi dan persegi panjang; kelanjutan berupa menulis catatan hitungan dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan luas persegi dan persegi panjang berlanjut ke menghitung ulang dengan rumus lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung ulang dengan rumus lain karena menjumlahkan panjang dan lebar untuk luas persegi panjang. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 121 m persegi terbukti kembali.</p>
-  
-  
-
-  </details>
-
+<summary><h3>C. Mencari panjang sisi yang belum diketahui dari luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan panjang sisi yang belum diketahui pada persegi panjang maupun persegi apabila nilai luas telah diberikan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menentukan panjang $p = L / \ell$ atau lebar $\ell = L / p$ dengan syarat $\ell, p > 0$</li>
+<li>Menentukan sisi persegi $s = \sqrt{L}$ untuk bilangan kuadrat sempurna</li>
+<li>Memeriksa kembali hasil sisi dengan mengalikan ulang ke rumus luas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dari $L = p \times \ell$ diperoleh hubungan balik $p = \frac{L}{\ell}$ (untuk $\ell > 0$) dan $\ell = \frac{L}{p}$ (untuk $p > 0$). Pada persegi, dari $L = s^2$ dengan $s > 0$ diperoleh $s = \sqrt{L}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi nilai luas $L$ dan satu sisi yang diketahui (pada persegi panjang).</li>
+<li>Bagi $L$ dengan sisi yang diketahui untuk memperoleh sisi pasangannya.</li>
+<li>Untuk persegi, cari bilangan positif $s$ yang apabila dikuadratkan menghasilkan $L$.</li>
+<li>Uji kebenaran jawaban dengan mengalikan kembali sisi-sisi tersebut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah ruang tamu berbentuk persegi panjang berluas $42\text{ m}^2$ dan lebarnya $6\text{ m}$. Panjangnya adalah $p = \frac{42}{6} = 7\text{ m}$ (uji: $7 \times 6 = 42$). Sebuah papan catur persegi berluas $1.225\text{ cm}^2$, maka panjang sisinya $s = \sqrt{1.225} = 35\text{ cm}$ (uji: $35 \times 35 = 1.225$). <strong>Latihan:</strong> Kebun persegi panjang berluas $108\text{ m}^2$ memiliki panjang $12\text{ m}$. Berapa lebarnya? <strong>Kunci:</strong> $\ell = 108 \div 12 = 9\text{ m}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Dibatasi pada luas yang menghasilkan panjang sisi bilangan rasional sederhana; penaksiran akar tak bulat dibahas di luar buku ini (Buku 27).</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat pembagian dan akar kuadrat dari Buku 27. Rujukan: Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi luas persegi dengan $4$ (mengira rumus luas adalah $4s$) alih-alih menarik akar kuadratnya.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan hitungan sebagai bekal menguasai luas persegi dan persegi panjang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti luas persegi dan persegi panjang yang menjadi perhatian di sini ialah menulis catatan hitungan</li>
-    <li>Keterampilan menyelesaikan soal "persegi bersisi 5 m" sampai memperoleh kunci 25 m persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi jarak antara dua titik agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menulis catatan hitungan: Ilustrasinya, lantai 4 m × 3 m luasnya 12 m persegi, bukan 7. Satu gambaran yang hanya dibahas di sini: lantai 4 m × 3 m luasnya 12 m persegi, bukan 7. Dari gambaran itu pembaca melihat wujud nyata menulis catatan hitungan dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan hitungan, langkah yang dilatih ialah: luas 5×5 = 25 m persegi = 250.000 cm persegi; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi panjang 5 m × 5 m; berapa luasnya dalam m persegi dan cm persegi? Pengerjaan: luas 5×5 = 25 m persegi = 250.000 cm persegi. Latihan: persegi bersisi 5 m. Kunci: 25 m persegi. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Andi di kelas seusai pelajaran: persegi panjang 9 m × 4 m; berapa luasnya dalam m persegi dan cm persegi? Pengerjaan: luas 9×4 = 36 m persegi = 360.000 cm persegi. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis catatan hitungan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis catatan hitungan; kelanjutannya pada "Bentuk lain yang setara" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung ulang dengan rumus lain" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Bentuk lain yang setara". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menulis catatan hitungan adalah menjumlahkan panjang dan lebar untuk luas persegi panjang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>D. Pengaruh perubahan ukuran sisi terhadap luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung perubahan luas persegi dan persegi panjang saat ukuran sisinya dikalikan faktor skala $k > 0$ atau diubah secara tidak seragam.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penskalaan satu sisi sebesar $k$: luas baru menjadi $k \cdot L$</li>
+<li>Penskalaan kedua sisi (panjang dan lebar) sebesar $k$: luas baru menjadi $k^2 \cdot L$</li>
+<li>Perbandingan rasio luas lama terhadap luas baru tanpa harus mengulang dari nol</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika panjang diubah menjadi $k_1 p$ dan lebar menjadi $k_2 \ell$ (dengan $k_1, k_2 > 0$), maka luas baru adalah $L_{\text{baru}} = (k_1 p)(k_2 \ell) = k_1 k_2 L_{\text{lama}}$. Khusus penskalaan seragam $k_1 = k_2 = k$, berlaku $L_{\text{baru}} = k^2 L_{\text{lama}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat faktor pengali pada panjang ($k_1$) dan pada lebar ($k_2$).</li>
+<li>Kalikan kedua faktor tersebut untuk memperoleh faktor perubahan luas ($k_1 \times k_2$).</li>
+<li>Kalikan luas awal dengan faktor perubahan luas untuk mendapatkan luas baru.</li>
+<li>Jika hanya diketahui sisi awal, hitung langsung luas awal dan luas akhir untuk memverifikasi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah foto berukuran $4\text{ cm} \times 6\text{ cm}$ ($L_{\text{lama}} = 24\text{ cm}^2$) diperbesar $3$ kali lipat pada kedua sisinya ($k = 3$) menjadi $12\text{ cm} \times 18\text{ cm}$. Luas barunya bukan $3 \times 24$, melainkan $3^2 \times 24 = 9 \times 24 = 216\text{ cm}^2$ (uji: $12 \times 18 = 216$). <strong>Latihan:</strong> Sisi sebuah persegi diperbesar $2$ kali lipat dari semula. Jika luas awal $25\text{ cm}^2$, berapa luas barunya? <strong>Kunci:</strong> $2^2 \times 25 = 4 \times 25 = 100\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada penskalaan dimensi segiempat; dampak penskalaan rusuk terhadap volume dibahas di Bab 9.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi dasar pemahaman faktor kuadrat ($10^2 = 100$) pada konversi satuan luas di Bab 7. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira jika sisi persegi dikali $3$, luasnya juga hanya ikut dikali $3$, padahal harus dikali $3^2 = 9$.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil bentuk lain yang setara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan bentuk lain yang setara terhadap subbab sebelum dan sesudahnya dalam luas persegi dan persegi panjang</li>
-    <li>Keterampilan menuntaskan "persegi bersisi 8 m." sampai memperoleh kunci 64 m persegi</li>
-    <li>Kewaspadaan terhadap menjumlahkan panjang dan — kekeliruan yang pada bentuk lain yang setara wajib dihindari — lebar untuk luas persegi panjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada bentuk lain yang setara ialah ini: Luas persegi adalah sisi kali sisi dan luas persegi panjang adalah panjang kali lebar, yang di dalam subbab bentuk lain yang setara ditekankan secara khusus, dalam satuan persegi. Keadaan yang memperlihatkannya ialah lantai 4 m × 3 m luasnya 12 m persegi, bukan 7. Karena itu pembahasan bentuk lain yang setara tidak dapat ditukar dengan subbab lain dalam luas persegi dan persegi panjang, apalagi bila sampai menjumlahkan panjang dan lebar untuk luas persegi panjang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja bentuk lain yang setara dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah luas 8×5 = 40 m persegi = 400 dijalankan, dan hasilnya diperiksa balik. Latihan "persegi bersisi 8 m." menjadi bukti penguasaan karena kuncinya 64 m persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas menimbang bahan prakarya di pos ronda dan memperoleh soal persegi panjang 8 m × 5 m; berapa luasnya dalam m persegi dan cm persegi? Ia menulis langkahnya dengan teliti: luas 8×5 = 40 m persegi = 400.000 cm persegi. Latihan penutup untuknya: persegi bersisi 8 m. Kunci: 64 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah bentuk lain yang setara dalam bingkai luas persegi dan persegi panjang; kelanjutan berupa rumus dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan hitungan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju bentuk lain yang setara sebagai tekanan baru pada luas persegi dan persegi panjang. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat bentuk lain yang setara karena menjumlahkan panjang dan lebar untuk luas persegi panjang. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 64 m persegi terbukti kembali.</p>
-  
-  
-
-  </details>
-
+<summary><h3>E. Penerapan luas pada pemasangan ubin dan pengecatan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyelesaikan masalah nyata pemasangan ubin lantai, wallpaper dinding, atau pemotongan kain menggunakan pembagian luas total dengan luas satuan bahan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menyamakan satuan luas bidang utama dan luas satu keping ubin</li>
+<li>Menghitung jumlah keping minimum dengan $N = L_{\text{bidang}} \div L_{\text{ubin}}$</li>
+<li>Memeriksa apakah sisi bidang habis dibagi sisi ubin agar tidak tersisa potongan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Banyaknya bahan penutup berukuran identik yang diperlukan untuk menutup bidang rata tanpa celah adalah $N = \frac{L_{\text{bidang}}}{L_{\text{satuan}}}$, dengan syarat kedua luas berada pada satuan yang sama dan pembulatan ke atas diterapkan jika hasilnya tidak bulat.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung luas total bidang yang akan ditutup dalam satuan yang seragam (misalnya $\text{cm}^2$).</li>
+<li>Hitung luas satu lembar bahan penutup atau satu keping ubin dalam satuan yang sama.</li>
+<li>Periksa apakah panjang dan lebar bidang kelipatan sisi ubin (jika pemasangan utuh tanpa memotong).</li>
+<li>Bagi luas bidang dengan luas satu ubin; bulatkan ke atas jika bersisa.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Lantai kamar berukuran $4\text{ m} \times 3\text{ m}$ ($400\text{ cm} \times 300\text{ cm}$, $L = 120.000\text{ cm}^2$) akan dipasangi ubin persegi $50\text{ cm} \times 50\text{ cm}$ ($L_{\text{ubin}} = 2.500\text{ cm}^2$). Jumlah ubin yang dibutuhkan adalah $N = \frac{120.000}{2.500} = 48$ buah ubin (cek sisi: $400 \div 50 = 8$ dan $300 \div 50 = 6$; $8 \times 6 = 48$ pas tanpa potong). <strong>Latihan:</strong> Dinding berukuran $3\text{ m} \times 2{,}5\text{ m}$ dicat menggunakan kaleng cat yang masing-masing cukup untuk $2{,}5\text{ m}^2$. Berapa kaleng cat yang dibutuhkan? <strong>Kunci:</strong> $L = 7{,}5\text{ m}^2$, perlu $7{,}5 \div 2{,}5 = 3$ kaleng.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya untuk bidang persegi panjang sederhana; tata letak dengan sudut melengkung atau ruang 3D dibahas di Bab 14.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan luas persegi panjang (Subbab 2A-2B) dengan konversi $\text{m}^2 \leftrightarrow \text{cm}^2$ di Bab 7. Rujukan: Fitrianawati dkk. (2022), Bab 5; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung membagi $12\text{ m}^2$ dengan $2.500\text{ cm}^2$ tanpa menyamakan satuannya terlebih dahulu.</p>
+</details>
+  <details>
+<summary><h3>F. Soal terapan keliling dan luas persegi panjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan luas persegi panjang apabila diketahui keliling dan salah satu sisinya, serta menentukan keliling apabila diketahui luas dan salah satu sisinya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mencari pasangan sisi dari rumus keliling $K = 2(p + \ell)$ sebelum menghitung luas</li>
+<li>Mencari keliling setelah menemukan sisi kedua dari luas $L = p \times \ell$</li>
+<li>Memverifikasi hasil melalui substitusi kembali ke informasi soal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada persegi panjang, berlaku sistem dua persamaan: $K = 2(p + \ell)$ sehingga $p + \ell = \frac{K}{2}$, dan $L = p \times \ell$. Mengetahui salah satu sisi beserta $K$ atau $L$ cukup untuk menentukan sisi lainnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tuliskan besaran yang diketahui ($K$ atau $L$, serta satu sisi $p$ atau $\ell$).</li>
+<li>Gunakan $\ell = \frac{K}{2} - p$ jika diketahui $K$, atau $\ell = \frac{L}{p}$ jika diketahui $L$.</li>
+<li>Hitung besaran target yang ditanyakan ($L$ atau $K$).</li>
+<li>Periksa ulang kedua nilai $p$ dan $\ell$ terhadap keliling maupun luasnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kawat sepanjang $36\text{ cm}$ dibentuk menjadi persegi panjang berlebar $7\text{ cm}$. Setengah kelilingnya adalah $\frac{36}{2} = 18\text{ cm}$, sehingga panjangnya $p = 18 - 7 = 11\text{ cm}$. Luas persegi panjang itu adalah $L = 11 \times 7 = 77\text{ cm}^2$. <strong>Latihan:</strong> Lapangan persegi panjang memiliki luas $135\text{ m}^2$ dan lebar $9\text{ m}$. Berapa keliling lapangan tersebut? <strong>Kunci:</strong> $p = 135 \div 9 = 15\text{ m}$, maka $K = 2(15 + 9) = 48\text{ m}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Dibatasi pada kasus satu sisi sudah diketahui atau rasio bilangan bulat sederhana; persamaan kuadrat dibahas di cabang Aljabar.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 2 dengan integrasi konsep keliling (Subbab 1F) dan luas (Subbab 2A-2C). Rujukan: Marecek dkk. (2020), §9.4; Polya (2004), Bagian II.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa membagi keliling dengan $2$ sebelum mengurangkan panjang sisi yang diketahui ($36 - 7 = 29$ alih-alih $18 - 7 = 11$).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Luas segitiga</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas segitiga sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun rumus luas segitiga dari separuh persegi panjang/jajar genjang, mengenali alas dan tinggi tegak lurus, serta menerapkannya pada berbagai jenis segitiga.</p>
   <details>
-  <summary><h3>A. Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup rumus sebagai bekal menguasai luas segitiga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada rumus: pengertian pokoknya dalam luas segitiga</li>
-    <li>Keterampilan menuntaskan "alas 8 cm tinggi 10 cm." dalam konteks luas segitiga sampai memperoleh kunci 40 cm persegi</li>
-    <li>Kewaspadaan terhadap lupa membagi dua — kekeliruan yang pada rumus wajib dihindari — pada luas segitiga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam luas segitiga, kedudukan rumus bertumpu pada pengertian berikut. Luas segitiga adalah setengah alas kali tinggi, yang di dalam subbab rumus ditekankan secara khusus, dengan tinggi tegak lurus terhadap alas yang dipilih. Wujud nyatanya tampak ketika dalam rumus, besaran pada luas segitiga dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa lupa membagi dua pada luas segitiga harus dicegah sejak langkah pertama rumus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur rumus pada rangkaian luas segitiga bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "alas 8 cm tinggi 10 cm.", dan diakhiri pencocokan dengan kunci 40 cm persegi serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di lapangan kampung selagi merapikan catatan pelajaran menghadapi segitiga beralas 8 cm dan tinggi 9 cm; berapa luasnya? Penyelesaiannya berjalan sebagai berikut: setengah × 8 × 9 = 36 cm persegi. Soal sejajar untuk latihan ialah alas 8 cm tinggi 10 cm. Kunci: 40 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan rumus saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam luas segitiga. Penanda batasnya pada luas segitiga ialah besaran, satuan, dan alat yang menjadi ciri subbab rumus ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari bentuk lain yang setara dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju rumus sebagai tekanan baru pada luas segitiga. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus ialah lupa membagi dua pada luas segitiga. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 40 cm persegi dengan pengerjaan balik.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Menurunkan rumus luas segitiga dari persegi panjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan penurunan rumus $L = \frac{1}{2} \times a \times t$ melalui pembelahan diagonal persegi panjang dan melukisnya pada kisi satuan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pembelahan persegi panjang berukuran $a \times t$ menjadi dua segitiga siku-siku kongruen</li>
+<li>Perluasan ke segitiga lancip melalui garis tinggi yang membelah persegi panjang menjadi dua pasangan segitiga kongruen</li>
+<li>Penulisan rumus $L = \frac{1}{2} a t$ dengan $a > 0$ dan $t > 0$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Setiap segitiga dengan panjang alas $a > 0$ dan tinggi tegak lurus $t > 0$ tepat menempati setengah daerah persegi panjang berukuran $a \times t$, sehingga luasnya $L = \frac{1}{2} \times a \times t = \frac{a \cdot t}{2}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Bentuk persegi panjang pembungkus dengan lebar $a$ (alas segitiga) dan tinggi $t$ (tinggi segitiga).</li>
+<li>Tarik garis tinggi dari puncak segitiga tegak lurus ke alas sehingga membagi persegi panjang menjadi dua bagian.</li>
+<li>Amati bahwa tiap bagian segitiga menempati tepat setengah dari kotak bagiannya.</li>
+<li>Simpulkan bahwa luas total segitiga adalah setengah dari $a \times t$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah persegi panjang berukuran alas $a = 10\text{ cm}$ dan tinggi $t = 6\text{ cm}$ memiliki luas $60\text{ cm}^2$. Jika dibelah menurut diagonalnya, setiap segitiga siku-siku memiliki luas $L = \frac{1}{2} \times 10 \times 6 = 30\text{ cm}^2$. <strong>Latihan:</strong> Kertas berbentuk persegi panjang berukuran $14\text{ cm} \times 9\text{ cm}$ dipotong diagonal menjadi dua segitiga identik. Berapa luas satu potongan segitiga? <strong>Kunci:</strong> $\frac{1}{2} \times 14 \times 9 = 63\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada bukti visual untuk segitiga siku-siku dan lancip; kasus tinggi di luar alas pada segitiga tumpul dibahas di Subbab 3B.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat dari luas persegi panjang (Subbab 2A) dan kekekalan luas (Subbab 1E). Rujukan: Van de Walle dkk. (2019), Bab 18 (Area of Triangles); Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa mengalikan dengan faktor $\frac{1}{2}$ sehingga menuliskan luas segitiga sama dengan luas persegi panjang ($a \times t$).</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan luas segitiga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "alas 16 cm tinggi 6 cm." sampai memperoleh kunci 48 cm persegi</li>
-    <li>Kewaspadaan terhadap lupa membagi dua — kekeliruan yang pada contoh wajib dihindari — pada luas segitiga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas segitiga adalah setengah alas kali tinggi, yang di dalam subbab contoh ditekankan secara khusus, dengan tinggi tegak lurus terhadap alas yang dipilih. Subbab contoh menerapkan pengertian luas segitiga itu pada keadaan khasnya sendiri: dalam contoh, besaran pada luas segitiga dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan lupa membagi dua pada luas segitiga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "alas 16 cm tinggi 6 cm.", dan diakhiri pencocokan dengan kunci 48 cm persegi serta pengerjaan balik khas luas segitiga.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di taman dekat rumah selagi menyusun data untuk mading menghadapi segitiga beralas 16 cm dan tinggi 5 cm; berapa luasnya? Penyelesaiannya berjalan sebagai berikut: setengah × 16 × 5 = 40 cm persegi. Soal sejajar untuk latihan ialah alas 16 cm tinggi 6 cm. Kunci: 48 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menghitung ulang dengan rumus lain, wilayahnya sudah berpindah ke subbab berikutnya dalam luas segitiga.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung rumus yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian luas segitiga. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Mengidentifikasi alas dan tinggi tegak lurus segitiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan pasangan alas $a$ dan tinggi $t$ yang saling tegak lurus ($90^\circ$) pada segitiga lancip, siku-siku, maupun segitiga tumpul.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Syarat mutlak pasangan alas-tinggi: garis tinggi harus tegak lurus terhadap alas atau perpanjangannya</li>
+<li>Posisi garis tinggi pada segitiga siku-siku (salah satu sisi siku-siku) dan segitiga lancip (di dalam segitiga)</li>
+<li>Posisi garis tinggi di luar bangun pada perpanjangan alas segitiga tumpul</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Alas $a$ adalah salah satu sisi segitiga yang dipilih sebagai dasar, sedangkan tinggi $t$ adalah jarak tegak lurus dari titik sudut di hadapan alas ke garis yang memuat alas tersebut. Pada segitiga tumpul, proyeksi titik sudut dapat jatuh pada perpanjangan alas di luar segitiga.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih salah satu sisi segitiga sebagai alas $a$.</li>
+<li>Temukan titik sudut yang berhadapan langsung dengan alas tersebut.</li>
+<li>Tarik garis tegak lurus ($90^\circ$) dari titik sudut itu menuju alas (perpanjang garis alas bila perlu untuk segitiga tumpul).</li>
+<li>Ukur panjang ruas tegak lurus tersebut sebagai tinggi $t$, abaikan panjang sisi miring lainnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah segitiga tumpul memiliki sisi alas $a = 8\text{ cm}$, sisi miring kiri $7\text{ cm}$, sisi miring kanan $13\text{ cm}$, dan tinggi tegak lurus terhadap perpanjangan alas adalah $t = 5\text{ cm}$. Panjang sisi $7\text{ cm}$ dan $13\text{ cm}$ tidak dipakai untuk luas; luasnya adalah $L = \frac{1}{2} \times 8 \times 5 = 20\text{ cm}^2$. <strong>Latihan:</strong> Segitiga siku-siku memiliki dua sisi siku-siku $9\text{ cm}$ dan $12\text{ cm}$ serta sisi miring $15\text{ cm}$. Pasangan mana yang menjadi alas dan tinggi, dan berapa luasnya? <strong>Kunci:</strong> Alas $9\text{ cm}$ dan tinggi $12\text{ cm}$ (saling tegak lurus); $L = \frac{1}{2} \times 9 \times 12 = 54\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya identifikasi alas dan tinggi secara geometris tanpa teorema Pythagoras; relasi sudut lanjut dibahas di Geometri.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat garis tegak lurus dan meluas ke jajar genjang/trapesium (Bab 4). Rujukan: Fitrianawati dkk. (2022), Bab 5; Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengambil sisi miring sebagai tinggi segitiga hanya karena angkanya terletak di sebelah kanan atau kiri alas.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ulang dengan rumus lain sebagai bekal menguasai luas segitiga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada menghitung ulang dengan rumus lain: pengertian pokoknya dalam luas segitiga</li>
-    <li>Keterampilan menuntaskan "alas 16 cm tinggi 9 cm." sampai memperoleh kunci 72 cm persegi</li>
-    <li>Kewaspadaan terhadap lupa membagi dua — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — pada luas segitiga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menghitung ulang dengan rumus lain ialah ini: Luas segitiga adalah setengah alas kali tinggi, yang di dalam subbab menghitung ulang dengan rumus lain ditekankan secara khusus, dengan tinggi tegak lurus terhadap alas yang dipilih. Keadaan yang memperlihatkannya ialah dalam menghitung ulang dengan rumus lain, besaran pada luas segitiga dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menghitung ulang dengan rumus lain tidak dapat ditukar dengan subbab lain dalam luas segitiga, apalagi bila sampai lupa membagi dua pada luas segitiga.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menghitung ulang dengan rumus lain dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah setengah × 16 × 8 = 64 cm persegi dijalankan, dan hasilnya diperiksa balik. Latihan "alas 16 cm tinggi 9 cm." menjadi bukti penguasaan karena kuncinya 72 cm persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nina sedang mengatur jadwal piket di balai warga ketika menjumpai persoalan segitiga beralas 16 cm dan tinggi 8 cm; berapa luasnya? Ia menanganinya begini: setengah × 16 × 8 = 64 cm persegi. Sesudah itu ia berlatih dengan alas 16 cm tinggi 9 cm. Kunci: 72 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menghitung ulang dengan rumus lain pada luas segitiga berhenti sebelum pokok menulis catatan hitungan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan luas segitiga berlanjut ke menghitung ulang dengan rumus lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung ulang dengan rumus lain karena lupa membagi dua pada luas segitiga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 72 cm persegi terbukti kembali.</p>
-  
-  
-
-  </details>
-
+<summary><h3>C. Menghitung luas segitiga dari berbagai ukuran</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas berbagai segitiga menggunakan strategi penyederhanaan faktor $\frac{1}{2}$ dengan bilangan genap pada alas atau tinggi secara akurat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Strategi hitung efisien: membagi $2$ bilangan yang genap terlebih dahulu sebelum mengalikan</li>
+<li>Menghitung luas segitiga dengan ukuran bilangan bulat, pecahan, maupun desimal</li>
+<li>Menggunakan dua pasangan alas-tinggi berbeda pada segitiga yang sama untuk cek silang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Karena perkalian bersifat komutatif dan asosiatif, $L = \frac{1}{2} \times a \times t = (\frac{a}{2}) \times t = a \times (\frac{t}{2})$ untuk $a, t > 0$. Strategi memilih faktor genap menghindari bilangan desimal sementara sebelum perkalian akhir.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah $a$ dan $t$ bersatuan sama; konversi terlebih dahulu jika berbeda.</li>
+<li>Jika $a$ genap, hitung $(a \div 2) \times t$; jika $t$ genap, hitung $a \times (t \div 2)$.</li>
+<li>Jika keduanya ganjil atau desimal, kalikan $a \times t$ dahulu lalu bagi hasilnya dengan $2$.</li>
+<li>Sertakan satuan luas persegi pada jawaban akhir.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Segitiga dengan alas $a = 17\text{ cm}$ dan tinggi $t = 14\text{ cm}$: karena $14$ genap, hitung $17 \times (14 \div 2) = 17 \times 7 = 119\text{ cm}^2$. Untuk segitiga dengan $a = 7{,}5\text{ m}$ dan $t = 4\text{ m}$, hitung $7{,}5 \times (4 \div 2) = 7{,}5 \times 2 = 15\text{ m}^2$. <strong>Latihan:</strong> Hitung luas segitiga dengan alas $23\text{ cm}$ dan tinggi $16\text{ cm}$. <strong>Kunci:</strong> $23 \times (16 \div 2) = 23 \times 8 = 184\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya menghitung luas apabila alas dan tinggi diketahui langsung; pencarian alas atau tinggi dari luas dibahas di Subbab 3D.</p>
+<h4>Keterkaitan</h4>
+<p>Melanjutkan Subbab 3A-3B. Rujukan: Marecek dkk. (2020), §9.4 (Area of a Triangle).</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi kedua bilangan $a$ dan $t$ dengan $2$ sekaligus (sehingga hasilnya menjadi $\frac{1}{4} a t$, bukan $\frac{1}{2} a t$).</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan hitungan dengan tepat, sebagai bagian dari penguasaan luas segitiga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menulis catatan hitungan ditempatkan pada rangkaian luas segitiga dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "alas 12 cm tinggi 9 cm." dalam konteks luas segitiga sampai memperoleh kunci 54 cm persegi</li>
-    <li>Kewaspadaan terhadap lupa membagi dua — kekeliruan yang pada menulis catatan hitungan wajib dihindari — pada luas segitiga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas segitiga adalah setengah alas kali tinggi, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, dengan tinggi tegak lurus terhadap alas yang dipilih. Subbab menulis catatan hitungan menerapkan pengertian luas segitiga itu pada keadaan khasnya sendiri: dalam menulis catatan hitungan, besaran pada luas segitiga dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan lupa membagi dua pada luas segitiga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan hitungan pada rangkaian luas segitiga bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "alas 12 cm tinggi 9 cm.", dan diakhiri pencocokan dengan kunci 54 cm persegi serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas mengatur jadwal piket di pasar pagi dan memperoleh soal segitiga beralas 12 cm dan tinggi 8 cm; berapa luasnya? Ia menulis langkahnya dengan teliti: setengah × 12 × 8 = 48 cm persegi. Catatan menulis catatan hitungan membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan luas segitiga tidak tercampur aduk. Latihan penutup untuknya: alas 12 cm tinggi 9 cm. Kunci: 54 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan hitungan dalam bingkai luas segitiga; kelanjutan berupa bentuk lain yang setara dibiarkan untuk subbab sesudahnya. Penanda batasnya pada luas segitiga ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menghitung ulang dengan rumus lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan hitungan sebagai tekanan baru pada luas segitiga. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena lupa membagi dua pada luas segitiga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 54 cm persegi terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Mencari alas atau tinggi segitiga jika luas diketahui</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan panjang alas atau tinggi segitiga ketika nilai luas dan salah satu unsurnya diketahui dengan mengalikan luas terhadap $2$ terlebih dahulu.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penurunan aljabar sederhana dari $L = \frac{1}{2} a t$ menjadi $2L = a \cdot t$</li>
+<li>Rumus balik $a = \frac{2L}{t}$ (syarat $t > 0$) dan $t = \frac{2L}{a}$ (syarat $a > 0$)</li>
+<li>Verifikasi dengan mensubstitusikan hasil kembali ke rumus luas segitiga</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dari $L = \frac{1}{2} a t$, kalikan kedua ruas dengan $2$ untuk mendapatkan $a \cdot t = 2L$. Oleh karena itu, $a = \frac{2L}{t}$ (untuk $t > 0$) dan $t = \frac{2L}{a}$ (untuk $a > 0$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Kalikan luas yang diketahui dengan $2$ untuk memperoleh luas persegi panjang pembungkus ($2L$).</li>
+<li>Bagi nilai $2L$ dengan unsur yang diketahui (alas $a$ atau tinggi $t$).</li>
+<li>Pastikan satuan panjang hasil akhir konsisten dengan satuan luas.</li>
+<li>Uji hasil dengan rumus $\frac{1}{2} \times a \times t$ dan pastikan cocok dengan $L$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah segitiga memiliki luas $L = 72\text{ cm}^2$ dan alas $a = 16\text{ cm}$. Luas persegi panjang pembungkusnya adalah $2L = 144\text{ cm}^2$, maka tingginya $t = \frac{144}{16} = 9\text{ cm}$ (uji: $\frac{1}{2} \times 16 \times 9 = 72$). <strong>Latihan:</strong> Layar perahu segitiga berluas $45\text{ m}^2$ memiliki tinggi $10\text{ m}$. Berapa panjang alas layar tersebut? <strong>Kunci:</strong> $a = \frac{2 \times 45}{10} = \frac{90}{10} = 9\text{ m}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku bila satu di antara alas atau tinggi diketahui; penentuan kedua sisi sekaligus tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan pencarian sisi persegi panjang di Subbab 2C. Rujukan: Marecek dkk. (2020), §9.4 &amp; §9.7.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa mengalikan luas dengan $2$ sebelum membagi (menghitung $72 \div 16 = 4{,}5\text{ cm}$ yang menghasilkan luas setengahnya).</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa bentuk lain yang setara dengan tepat, sebagai bagian dari penguasaan luas segitiga.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan bentuk lain yang setara terhadap subbab sebelum dan sesudahnya dalam luas segitiga</li>
-    <li>Keterampilan menuntaskan "alas 18 cm tinggi 10 cm." sampai memperoleh kunci 90 cm persegi</li>
-    <li>Kewaspadaan terhadap lupa membagi dua — kekeliruan yang pada bentuk lain yang setara wajib dihindari — pada luas segitiga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas segitiga adalah setengah alas kali tinggi, yang di dalam subbab bentuk lain yang setara ditekankan secara khusus, dengan tinggi tegak lurus terhadap alas yang dipilih. Subbab bentuk lain yang setara menerapkan pengertian luas segitiga itu pada keadaan khasnya sendiri: dalam bentuk lain yang setara, besaran pada luas segitiga dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan lupa membagi dua pada luas segitiga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk bentuk lain yang setara, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "alas 18 cm tinggi 10 cm." yang jawabannya 90 cm persegi. Pemeriksaan balik menutup rangkaian bentuk lain yang setara ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di toko kelontong, Tuti yang tengah membantu pekerjaan rumah diminta menuntaskan segitiga beralas 18 cm dan tinggi 9 cm; berapa luasnya? Cara menyelesaikannya: setengah × 18 × 9 = 81 cm persegi. Latihan lanjutannya berbunyi alas 18 cm tinggi 10 cm. Kunci: 90 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup bentuk lain yang setara pada luas segitiga berhenti sebelum pokok penerapan Rumus pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan hitungan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju bentuk lain yang setara sebagai tekanan baru pada luas segitiga. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Segitiga berbeda bentuk dengan luas sama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menunjukkan bahwa dua segitiga dengan panjang alas dan tinggi yang sama selalu berluas sama walaupun letak titik puncaknya digeser sejajar alas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Sifat garis sejajar: titik puncak yang bergerak sejajar alas mempertahankan jarak tegak lurus $t$</li>
+<li>Membandingkan luas segitiga siku-siku, sama kaki, dan tumpul pada dua garis sejajar</li>
+<li>Membagi segitiga menjadi dua bagian berluas sama melalui garis berat ke titik tengah alas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua segitiga dengan panjang alas $a_1 = a_2$ dan tinggi $t_1 = t_2$ memiliki luas identik $L_1 = L_2 = \frac{1}{2} a t$, tidak bergantung pada pergeseran horizontal titik puncaknya sepanjang garis yang sejajar alas.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah kedua segitiga berdiri pada garis alas yang sama atau sama panjang.</li>
+<li>Pastikan titik puncak kedua segitiga berada pada garis yang sejajar dengan alas sehingga tingginya sama.</li>
+<li>Bandingkan hasil hitung $\frac{1}{2} a t$ untuk mengonfirmasi kesamaan luasnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Segitiga $PQR$ siku-siku di $P$ dengan alas $PQ = 10\text{ cm}$ dan tinggi $PR = 6\text{ cm}$ berluas $30\text{ cm}^2$. Titik puncak $R$ digeser $8\text{ cm}$ ke kanan sejajar $PQ$ menjadi segitiga tumpul $PQR'$. Karena alas tetap $10\text{ cm}$ dan tinggi tegak lurus tetap $6\text{ cm}$, luas $PQR'$ tetap $\frac{1}{2} \times 10 \times 6 = 30\text{ cm}^2$. <strong>Latihan:</strong> Sebuah segitiga berluas $48\text{ cm}^2$ dibagi oleh garis dari puncak tepat ke titik tengah alasnya. Berapa luas masing-masing dari kedua segitiga kecil yang terbentuk? <strong>Kunci:</strong> Masing-masing berluas $24\text{ cm}^2$ karena alasnya setengah alas awal dengan tinggi yang sama.</p>
+<h4>Batas Cakupan</h4>
+<p>Membatasi pada perbandingan visual-numerik dua segitiga pada garis sejajar tanpa bukti kesebangunan lanjut.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas konsep kekekalan luas (Subbab 1E) dan menjadi dasar trapesium/jajar genjang (Bab 4). Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira segitiga tumpul yang miring jauh memiliki luas lebih besar daripada segitiga siku-siku pada alas dan tinggi yang sama.</p>
+</details>
   <details>
-  <summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Rumus pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti luas segitiga yang menjadi perhatian di sini ialah penerapan Rumus pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "alas 20 cm tinggi 8 cm" sampai memperoleh kunci 80 cm persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada penerapan Rumus pada soal sehari-hari: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Rumus pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula setengah × 20 × 7 = 70 cm persegi; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga beralas 20 cm dan tinggi 7 cm; berapa luasnya? Pengerjaan: setengah × 20 × 7 = 70 cm persegi. Latihan: alas 20 cm tinggi 8 cm. Kunci: 80 cm persegi. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Rumus pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Rumus" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Bentuk lain yang setara", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Rumus". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Rumus pada soal sehari-hari karena lupa membagi dua pada luas segitiga. Pada pengerjaan 20 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Rumus secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama luas segitiga dibedah dari sisi pemeriksaan hasil pekerjaan tentang Rumus</li>
-    <li>Keterampilan menyelesaikan soal "alas 8 cm tinggi 8 cm" sampai memperoleh kunci 32 cm persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Rumus: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Rumus mengikuti alur pengerjaan contohnya sendiri: mula-mula setengah × 8 × 7 = 28 cm persegi; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga beralas 8 cm dan tinggi 7 cm; berapa luasnya? Pengerjaan: setengah × 8 × 7 = 28 cm persegi. Latihan: alas 8 cm tinggi 8 cm. Kunci: 32 cm persegi. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Rumus; sambungan materinya diteruskan pada bab berikutnya, "Luas jajar genjang dan trapesium".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Rumus pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Luas jajar genjang dan trapesium". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Rumus ialah lupa membagi dua pada luas segitiga. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<summary><h3>F. Soal terapan luas segitiga dalam kehidupan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memodelkan masalah nyata berbentuk segitiga, menghitung luasnya dengan satuan tepat, serta menentukan kebutuhan bahan atau biaya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menerjemahkan deskripsi benda nyata (taman sudut, layar, atap pelana) ke model alas dan tinggi</li>
+<li>Menggabungkan beberapa segitiga identik (misalnya 4 sisi atap limas atau 2 sisi spanduk)</li>
+<li>Menghitung total biaya bahan dari luas dikalikan harga per satuan luas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dalam masalah terapan, total luas permukaan segitiga berjumlah $n$ buah identik adalah $L_{\text{total}} = n \times \frac{1}{2} a t$, dan total biaya adalah $\text{Biaya} = L_{\text{total}} \times \text{harga per satuan luas}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Ekstrak panjang alas $a$, tinggi $t$, dan banyaknya bidang segitiga $n$ dari soal cerita.</li>
+<li>Samakan satuan $a$ dan $t$ sesuai satuan harga atau bahan yang diminta.</li>
+<li>Hitung luas satu segitiga lalu kalikan dengan $n$ jika ada beberapa bidang.</li>
+<li>Kalikan luas total dengan tarif harga atau bagi dengan daya tutup satu kemasan bahan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah tenda pramuka memiliki $2$ penutup depan dan belakang berbentuk segitiga dengan alas $2{,}4\text{ m}$ dan tinggi $1{,}8\text{ m}$. Luas satu segitiga adalah $\frac{1}{2} \times 2{,}4 \times 1{,}8 = 2{,}16\text{ m}^2$. Luas kain untuk kedua sisi adalah $2 \times 2{,}16 = 4{,}32\text{ m}^2$. Jika harga kain Rp35.000 per $\text{m}^2$, biayanya $4{,}32 \times 35.000 = \text{Rp}151.200$. <strong>Latihan:</strong> Taman sudut berbentuk segitiga memiliki alas $12\text{ m}$ dan tinggi $8\text{ m}$. Jika biaya tanam rumput Rp25.000 per $\text{m}^2$, berapa total biayanya? <strong>Kunci:</strong> $L = \frac{1}{2} \times 12 \times 8 = 48\text{ m}^2$; biaya $= 48 \times 25.000 = \text{Rp}1.200.000$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada bidang datar segitiga; volume prisma segitiga dibahas pada Bab 10.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 3 dan menjembatani ke jajar genjang (Bab 4) serta bangun gabungan (Bab 6). Rujukan: Polya (2004), Bagian I-II; Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa mengalikan $n$ saat soal menyebut dua sisi (depan-belakang) atau menggunakan panjang sisi miring atap sebagai tinggi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Luas jajar genjang dan trapesium</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas jajar genjang dan trapesium sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperluas konsep potong-geser dan penjumlahan luas segitiga untuk menurunkan serta menerapkan rumus jajar genjang, trapesium, belah ketupat, dan layang-layang.</p>
   <details>
-  <summary><h3>A. Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil rumus tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian luas jajar genjang dan trapesium sebagaimana dipakai khusus oleh rumus</li>
-    <li>Keterampilan menuntaskan "trapesium sisi sejajar 12 dan 10 cm, tinggi 5 cm." dalam konteks luas jajar genjang dan trapesium sampai memperoleh kunci 55 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai sisi miring — kekeliruan yang pada rumus wajib dihindari — sebagai tinggi jajar genjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada rumus ialah ini: Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam rumus, besaran pada luas jajar genjang dan trapesium dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan rumus tidak dapat ditukar dengan subbab lain dalam luas jajar genjang dan trapesium, apalagi bila sampai memakai sisi miring sebagai tinggi jajar genjang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk rumus dalam luas jajar genjang dan trapesium, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari alas × tinggi = 60 cm persegi (tinggi tegak lurus, bukan sisi miring) — kemudian menguji diri pada "trapesium sisi sejajar 12 dan 10 cm, tinggi 5 cm." yang jawabannya 55 cm persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Lala yang tengah menyiapkan laporan kelompok diminta menuntaskan jajar genjang beralas 12 cm dan tinggi 5 cm; berapa luasnya? Cara menyelesaikannya: alas × tinggi = 60 cm persegi (tinggi tegak lurus, bukan sisi miring). Latihan lanjutannya berbunyi trapesium sisi sejajar 12 dan 10 cm, tinggi 5 cm. Kunci: 55 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah rumus dalam bingkai luas jajar genjang dan trapesium; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada luas jajar genjang dan trapesium ialah besaran, satuan, dan alat yang menjadi ciri subbab rumus ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Rumus dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju rumus sebagai tekanan baru pada luas jajar genjang dan trapesium. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat rumus karena memakai sisi miring sebagai tinggi jajar genjang. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 55 cm persegi terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Menurunkan dan menghitung luas jajar genjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menurunkan dan menggunakan rumus luas jajar genjang $L = a \times t$ dengan alas $a$ dan tinggi tegak lurus $t$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Transformasi potong-geser segitiga ujung jajar genjang membentuk persegi panjang berukuran $a \times t$</li>
+<li>Mengapa rumus luas jajar genjang tidak memiliki faktor $\frac{1}{2}$</li>
+<li>Menghitung luas jajar genjang pada berbagai orientasi alas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jajar genjang dengan panjang alas $a > 0$ dan tinggi tegak lurus $t > 0$ ekuivalen luasnya dengan persegi panjang berukuran $a \times t$, sehingga $L = a \times t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan panjang salah satu sisi sebagai alas $a$.</li>
+<li>Identifikasi tinggi $t$ yang tegak lurus terhadap alas $a$ menuju sisi sejajar di hadapannya.</li>
+<li>Kalikan $a$ dengan $t$ untuk memperoleh luas dalam satuan persegi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah ubin berbentuk jajar genjang memiliki alas $a = 18\text{ cm}$ dan tinggi tegak lurus $t = 11\text{ cm}$. Dengan memotong segitiga di sisi kiri dan memindahkannya ke sisi kanan, terbentuk persegi panjang $18\text{ cm} \times 11\text{ cm}$, sehingga $L = 18 \times 11 = 198\text{ cm}^2$. <strong>Latihan:</strong> Hitung luas jajar genjang yang memiliki alas $24\text{ cm}$ dan tinggi $15\text{ cm}$. <strong>Kunci:</strong> $24 \times 15 = 360\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya untuk jajar genjang dasar ketika alas dan tinggi tegak lurus diketahui; pembedaan sisi miring dibahas di Subbab 4B.</p>
+<h4>Keterkaitan</h4>
+<p>Menggunakan sifat kekekalan luas (Subbab 1E) dan luas persegi panjang (Subbab 2A). Rujukan: Van de Walle dkk. (2019), Bab 18 (Parallelograms); Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan dengan $\frac{1}{2}$ (tertukar dengan segitiga) atau memakai panjang sisi miring sebagai tinggi.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa contoh ditempatkan pada rangkaian luas jajar genjang dan trapesium dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "trapesium sisi sejajar 12 dan 10 cm, tinggi 8 cm." dalam konteks luas jajar genjang dan trapesium sampai memperoleh kunci 88 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai sisi miring — kekeliruan yang pada contoh wajib dihindari — sebagai tinggi jajar genjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud contoh pada luas jajar genjang dan trapesium? Jawabannya bertumpu pada pengertian ini: Luas jajar genjang adalah alas kali tinggi, yang di dalam subbab contoh ditekankan secara khusus, dan luas trapesium adalah setengah jumlah sisi sejajar kali tinggi. Contoh keadaannya ialah dalam contoh, besaran pada luas jajar genjang dan trapesium dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda contoh dari subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada luas jajar genjang dan trapesium dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah alas × tinggi = 96 cm persegi (tinggi tegak lurus, bukan sisi miring) dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di bengkel sepeda, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan jajar genjang beralas 12 cm dan tinggi 8 cm; berapa luasnya? Cara menyelesaikannya: alas × tinggi = 96 cm persegi (tinggi tegak lurus, bukan sisi miring). Kedudukan contoh di sini ialah jembatan: sesudah contoh luas jajar genjang dan trapesium ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan lanjutannya berbunyi trapesium sisi sejajar 12 dan 10 cm, tinggi 8 cm. Kunci: 88 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai luas jajar genjang dan trapesium; kelanjutan berupa menghitung ulang dengan rumus lain dibiarkan untuk subbab sesudahnya. Penanda batasnya pada luas jajar genjang dan trapesium ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari rumus dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada luas jajar genjang dan trapesium. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Membedakan tinggi tegak lurus dan sisi miring jajar genjang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih nilai tinggi tegak lurus dengan benar saat soal menyajikan panjang alas, sisi miring, dan tinggi secara bersamaan, serta mencari tinggi dari luas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Peran sisi miring $b$ dalam keliling $K = 2(a + b)$ versus peran tinggi $t$ dalam luas $L = a \times t$</li>
+<li>Fakta geometri bahwa tinggi selalu lebih pendek atau sama dengan sisi miring ($t \le b$)</li>
+<li>Mencari tinggi $t = L / a$ atau alas $a = L / t$ bila luas diketahui</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada jajar genjang bersisi alas $a$, sisi miring $b$, dan tinggi tegak lurus $t$ terhadap alas $a$, berlaku $t \le b$, $K = 2(a + b)$, dan $L = a \times t$. Jika luas diketahui, $t = \frac{L}{a}$ ($a > 0$) dan $a = \frac{L}{t}$ ($t > 0$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pisahkan informasi panjang sisi miring (untuk keliling) dan jarak tegak lurus antar-sisi sejajar (untuk luas).</li>
+<li>Hitung luas memakai pasangan alas dan tinggi tegak lurus saja.</li>
+<li>Jika luas dan alas diketahui, bagi $L$ dengan $a$ untuk menemukan tinggi $t$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Jajar genjang memiliki alas $a = 20\text{ cm}$, sisi miring $b = 13\text{ cm}$, dan tinggi $t = 12\text{ cm}$. Kelilingnya $K = 2(20 + 13) = 66\text{ cm}$, sedangkan luasnya memakai tinggi $12\text{ cm}$: $L = 20 \times 12 = 240\text{ cm}^2$. Jika tingginya diukur terhadap sisi $13\text{ cm}$ sebagai alas baru, tinggi tersebut adalah $t_2 = \frac{240}{13} \approx 18{,}46\text{ cm}$. <strong>Latihan:</strong> Jajar genjang berluas $168\text{ cm}^2$ memiliki sisi alas $14\text{ cm}$ dan sisi miring $15\text{ cm}$. Berapa tinggi terhadap alas $14\text{ cm}$? <strong>Kunci:</strong> $t = 168 \div 14 = 12\text{ cm}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada pengukuran langsung tanpa fungsi trigonometri $\sin\theta$.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan identifikasi tinggi segitiga (Subbab 3B). Rujukan: Fitrianawati dkk. (2022), Bab 5; Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan $20 \times 13 = 260\text{ cm}^2$ karena terkecoh oleh informasi sisi miring.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menghitung ulang dengan rumus lain sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok luas jajar genjang dan trapesium ditinjau khusus lewat menghitung ulang dengan rumus lain</li>
-    <li>Keterampilan menyelesaikan soal "trapesium sisi sejajar 8 dan 6 cm, tinggi 6 cm" sampai memperoleh kunci 42 cm persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menghitung ulang dengan rumus lain, pengertian pokok luas jajar genjang dan trapesium perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud menghitung ulang dengan rumus lain secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung ulang dengan rumus lain, langkah yang dilatih ialah: alas × tinggi = 48 cm persegi (tinggi tegak lurus, bukan sisi miring); dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jajar genjang beralas 8 cm dan tinggi 6 cm; berapa luasnya? Pengerjaan: alas × tinggi = 48 cm persegi (tinggi tegak lurus, bukan sisi miring). Latihan: trapesium sisi sejajar 8 dan 6 cm, tinggi 6 cm. Kunci: 42 cm persegi. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Fajar: jajar genjang beralas 7 cm dan tinggi 8 cm; berapa luasnya? Pengerjaan: alas × tinggi = 56 cm persegi (tinggi tegak lurus, bukan sisi miring). Keadaan tambahan ini memperlihatkan bahwa menghitung ulang dengan rumus lain bekerja juga di luar soal bersimbol. Di dapur rumah, Bagas menjumpai persoalan berikut: jajar genjang beralas 7 cm dan tinggi 8 cm; berapa luasnya? Pengerjaan: alas × tinggi = 56 cm persegi (tinggi tegak lurus, bukan sisi miring). Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menghitung ulang dengan rumus lain; kelanjutannya pada "Menulis catatan hitungan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis catatan hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menghitung ulang dengan rumus lain ialah memakai sisi miring sebagai tinggi jajar genjang. Karena itu hasil pengerjaan 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<summary><h3>C. Menurunkan dan memakai rumus luas trapesium</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menurunkan rumus luas trapesium $L = \frac{1}{2}(a + b) \times t$ dan menghitung luas trapesium siku-siku, sama kaki, maupun sembarang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penggabungan dua trapesium kongruen menjadi jajar genjang beralas $(a + b)$ dan tinggi $t$</li>
+<li>Penafsiran rata-rata dua sisi sejajar $\frac{a + b}{2}$ dikalikan tinggi $t$</li>
+<li>Mengenali sisi sejajar $a$ dan $b$ serta jarak tegak lurus $t$ pada trapesium miring</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Trapesium dengan panjang dua sisi sejajar $a > 0$ dan $b > 0$ serta jarak tegak lurus (tinggi) $t > 0$ memiliki luas $L = \frac{a + b}{2} \times t = \frac{1}{2}(a + b)t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi dua sisi yang saling sejajar ($a$ dan $b$) serta tinggi tegak lurus di antara keduanya ($t$).</li>
+<li>Jumlahkan kedua sisi sejajar $(a + b)$.</li>
+<li>Kalikan jumlah tersebut dengan tinggi $t$, lalu bagi hasilnya dengan $2$ (atau bagi $2$ terlebih dahulu jika genap).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah meja berbentuk trapesium memiliki sisi sejajar $a = 120\text{ cm}$ dan $b = 80\text{ cm}$ dengan tinggi tegak lurus $t = 55\text{ cm}$. Jumlah sisi sejajar adalah $120 + 80 = 200\text{ cm}$. Luasnya adalah $L = \frac{200}{2} \times 55 = 100 \times 55 = 5.500\text{ cm}^2$. <strong>Latihan:</strong> Hitung luas trapesium dengan sisi sejajar $11\text{ cm}$ dan $19\text{ cm}$ serta tinggi $8\text{ cm}$. <strong>Kunci:</strong> $\frac{1}{2}(11 + 19) \times 8 = 15 \times 8 = 120\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada menghitung luas apabila $a, b, t$ diketahui; pencarian unsur hilang dibahas di Subbab 4D.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas rumus jajar genjang (Subbab 4A) dan segitiga (Bab 3). Rujukan: Marecek dkk. (2020), §9.4 (Area of a Trapezoid); Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan $a \times b \times t$ atau lupa menjumlahkan kedua sisi sejajar sebelum membagi dua.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan hitungan sebagai bekal menguasai luas jajar genjang dan trapesium.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menulis catatan hitungan di antara subbab-subbab luas jajar genjang dan trapesium beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "trapesium sisi sejajar 9 dan 7 cm, tinggi 5 cm." dalam konteks luas jajar genjang dan trapesium sampai memperoleh kunci 40 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai sisi miring — kekeliruan yang pada menulis catatan hitungan wajib dihindari — sebagai tinggi jajar genjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud menulis catatan hitungan pada luas jajar genjang dan trapesium? Jawabannya bertumpu pada pengertian ini: Luas jajar genjang adalah alas kali tinggi, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, dan luas trapesium adalah setengah jumlah sisi sejajar kali tinggi. Contoh keadaannya ialah dalam menulis catatan hitungan, besaran pada luas jajar genjang dan trapesium dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda menulis catatan hitungan dari subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan hitungan pada rangkaian luas jajar genjang dan trapesium bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "trapesium sisi sejajar 9 dan 7 cm, tinggi 5 cm.", dan diakhiri pencocokan dengan kunci 40 cm persegi serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Sinta di gudang kecil sekolah tentang jajar genjang beralas 9 cm dan tinggi 5 cm; berapa luasnya? Sinta menjawab sambil menulis: alas × tinggi = 45 cm persegi (tinggi tegak lurus, bukan sisi miring). Catatan pada menulis catatan hitungan ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan luas jajar genjang dan trapesium ini. Guru menutup dengan latihan trapesium sisi sejajar 9 dan 7 cm, tinggi 5 cm. Kunci: 40 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan hitungan pada luas jajar genjang dan trapesium berhenti sebelum pokok bentuk lain yang setara; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada luas jajar genjang dan trapesium ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menghitung ulang dengan rumus lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan hitungan dalam rangkaian luas jajar genjang dan trapesium. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menulis catatan hitungan adalah memakai sisi miring sebagai tinggi jajar genjang. Karena itu latihan "trapesium sisi sejajar 9 dan 7 cm, tinggi 5 cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 40 cm persegi melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Mencari tinggi atau sisi sejajar trapesium dari luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan tinggi trapesium atau salah satu sisi sejajarnya apabila luas dan unsur-unsur lainnya diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menentukan tinggi $t = \frac{2L}{a + b}$ ketika luas $L$ dan kedua sisi sejajar diketahui</li>
+<li>Menentukan jumlah sisi sejajar $a + b = \frac{2L}{t}$, lalu mencari $b = \frac{2L}{t} - a$</li>
+<li>Memeriksa kelayakan geometris jawaban ($b > 0$ dan $t > 0$)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dari $L = \frac{1}{2}(a + b)t$ diperoleh $(a + b)t = 2L$. Jika $a, b, L$ diketahui, maka $t = \frac{2L}{a + b}$ (syarat $a + b > 0$). Jika $a, t, L$ diketahui, maka $b = \frac{2L}{t} - a$ (syarat hasil $> 0$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Kalikan luas $L$ dengan $2$ untuk memperoleh $2L$.</li>
+<li>Jika mencari tinggi $t$, bagi $2L$ dengan jumlah $(a + b)$.</li>
+<li>Jika mencari salah satu sisi sejajar $b$, bagi $2L$ dengan $t$, lalu kurangi dengan sisi sejajar $a$.</li>
+<li>Substitusikan kembali nilai $a, b, t$ ke rumus luas untuk verifikasi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Trapesium berluas $135\text{ cm}^2$ memiliki sisi sejajar $a = 12\text{ cm}$ dan $b = 18\text{ cm}$. Maka $2L = 270\text{ cm}^2$ dan $a + b = 30\text{ cm}$, sehingga tingginya $t = \frac{270}{30} = 9\text{ cm}$. Contoh lain: jika $L = 96\text{ m}^2$, $t = 8\text{ m}$, dan $a = 10\text{ m}$, maka $a + b = \frac{192}{8} = 24\text{ m}$, sehingga $b = 24 - 10 = 14\text{ m}$. <strong>Latihan:</strong> Trapesium berluas $110\text{ cm}^2$ memiliki tinggi $10\text{ cm}$ dan salah satu sisi sejajar $9\text{ cm}$. Berapa panjang sisi sejajar lainnya? <strong>Kunci:</strong> $\frac{2 \times 110}{10} - 9 = 22 - 9 = 13\text{ cm}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Dibatasi pada trapesium dengan tepat satu unsur linear yang tidak diketahui.</p>
+<h4>Keterkaitan</h4>
+<p>Mengikuti pola aljabar balik dari Subbab 3D. Rujukan: Marecek dkk. (2020), §9.4 &amp; §9.7.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa mengalikan $L$ dengan $2$ atau lupa mengurangkan $a$ setelah membagi $2L$ dengan $t$.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil bentuk lain yang setara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan bentuk lain yang setara dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "trapesium sisi sejajar 10 dan 8 cm, tinggi 8 cm." dalam konteks luas jajar genjang dan trapesium sampai memperoleh kunci 72 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai sisi miring — kekeliruan yang pada bentuk lain yang setara wajib dihindari — sebagai tinggi jajar genjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam luas jajar genjang dan trapesium, kedudukan bentuk lain yang setara bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam bentuk lain yang setara, besaran pada luas jajar genjang dan trapesium dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa memakai sisi miring sebagai tinggi jajar genjang harus dicegah sejak langkah pertama bentuk lain yang setara.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja bentuk lain yang setara pada luas jajar genjang dan trapesium dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah alas × tinggi = 80 cm persegi (tinggi tegak lurus, bukan sisi miring) dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Nina di warung ibu selagi mengatur jadwal piket: persoalannya ialah jajar genjang beralas 10 cm dan tinggi 8 cm; berapa luasnya? Tulisannya berbunyi: alas × tinggi = 80 cm persegi (tinggi tegak lurus, bukan sisi miring). Pada bentuk lain yang setara, hasil luas jajar genjang dan trapesium dinyatakan kembali dalam satuan setara untuk memeriksa apakah besarnya tetap sama. Di bawah catatan itu ia menambahkan latihan trapesium sisi sejajar 10 dan 8 cm, tinggi 8 cm. Kunci: 72 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah bentuk lain yang setara dalam bingkai luas jajar genjang dan trapesium; kelanjutan berupa rumus dibiarkan untuk subbab sesudahnya. Penanda batasnya pada luas jajar genjang dan trapesium ialah besaran, satuan, dan alat yang menjadi ciri subbab bentuk lain yang setara ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan hitungan, urutan luas jajar genjang dan trapesium berlanjut ke bentuk lain yang setara; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Luas belah ketupat dan layang-layang</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menurunkan dan menggunakan rumus $L = \frac{1}{2} \times d_1 \times d_2$ untuk belah ketupat dan layang-layang serta mencari salah satu diagonal dari luasnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pembentukan persegi panjang pembungkus berukuran $d_1 \times d_2$ dari dua diagonal saling tegak lurus</li>
+<li>Rumus luas $L = \frac{1}{2} d_1 d_2$ untuk belah ketupat dan layang-layang</li>
+<li>Rumus balik mencari diagonal kedua: $d_2 = \frac{2L}{d_1}$ ($d_1 > 0$)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Belah ketupat dan layang-layang memiliki dua diagonal $d_1 > 0$ dan $d_2 > 0$ yang berpotongan tegak lurus. Kedua bangun menempati tepat setengah dari persegi panjang pembungkus $d_1 \times d_2$, sehingga $L = \frac{1}{2} \times d_1 \times d_2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi panjang utuh kedua diagonal $d_1$ dan $d_2$ (bukan setengah diagonal).</li>
+<li>Kalikan $d_1$ dengan $d_2$, lalu bagi hasilnya dengan $2$.</li>
+<li>Jika luas dan satu diagonal diketahui, hitung $d_2 = \frac{2L}{d_1}$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah layang-layang memiliki rangka bambu diagonal $d_1 = 42\text{ cm}$ dan $d_2 = 30\text{ cm}$. Luas kertas yang menutupi layang-layang adalah $L = \frac{1}{2} \times 42 \times 30 = 21 \times 30 = 630\text{ cm}^2$. Untuk belah ketupat berluas $96\text{ cm}^2$ dengan $d_1 = 12\text{ cm}$, diagonal lainnya $d_2 = \frac{2 \times 96}{12} = 16\text{ cm}$. <strong>Latihan:</strong> Hitung luas belah ketupat dengan panjang diagonal $16\text{ cm}$ dan $24\text{ cm}$. <strong>Kunci:</strong> $\frac{1}{2} \times 16 \times 24 = 192\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada pendekatan diagonal; perhitungan luas belah ketupat lewat alas dan tinggi mengikuti rumus jajar genjang di Subbab 4A.</p>
+<h4>Keterkaitan</h4>
+<p>Kelanjutan langsung dari konsep pembelahan segitiga (Bab 3). Rujukan: Fitrianawati dkk. (2022), Bab 5 (Luas Belah Ketupat dan Layang-Layang).</p>
+<h4>Kesalahan umum</h4>
+<p>Memasukkan panjang setengah diagonal ke rumus atau mengira semua segiempat berlaku rumus $\frac{1}{2} d_1 d_2$.</p>
+</details>
+  <details>
+<summary><h3>F. Soal terapan segiempat pada bidang miring dan lahan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih rumus segiempat yang sesuai dari bentuk lahan atau motif lantai, menghitung luasnya, dan menentukan kebutuhan bahan atau nilai jual lahan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Klasifikasi bentuk bidang nyata ke jajar genjang, trapesium, belah ketupat, atau layang-layang</li>
+<li>Ekstraksi dimensi relevan (sisi sejajar, tinggi tegak lurus, atau diagonal) dari denah</li>
+<li>Perhitungan nilai total dan pemeriksaan kewajaran hasil</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pemodelan terapan segiempat menghubungkan karakteristik sisi sejajar atau diagonal tegak lurus pada soal ke satu dari empat rumus dasar Bab 2-4 sebelum mengalikan hasil luas dengan tarif satuan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambar ulang sketsa lahan atau ubin beserta ukuran tiap sisi dan tinggi/diagonalnya.</li>
+<li>Tentukan jenis segiempat berdasarkan sifat kesejajaran sisi atau ketegaklurusan diagonal.</li>
+<li>Hitung luas menggunakan rumus yang tepat dengan satuan seragam.</li>
+<li>Kalikan luas dengan harga atau kebutuhan per $\text{m}^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebidang tanah berbentuk trapesium siku-siku memiliki panjang sisi sejajar $18\text{ m}$ dan $26\text{ m}$ serta lebar tegak lurus $15\text{ m}$. Luas tanah adalah $L = \frac{18 + 26}{2} \times 15 = 22 \times 15 = 330\text{ m}^2$. Jika harga tanah Rp1.200.000 per $\text{m}^2$, harga totalnya adalah $330 \times 1.200.000 = \text{Rp}396.000.000$. <strong>Latihan:</strong> Lantai selasar dihiasi $20$ buah motif ubin belah ketupat identik berdiagonal $30\text{ cm}$ dan $20\text{ cm}$. Hitung total luas seluruh motif dalam $\text{cm}^2$. <strong>Kunci:</strong> Luas $1$ ubin $= \frac{1}{2} \times 30 \times 20 = 300\text{ cm}^2$; total $20 \times 300 = 6.000\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada segiempat tunggal atau pengulangan motif identik; gabungan bentuk campuran dibahas di Bab 6.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup rangkaian segiempat (Bab 2-4) sebelum masuk ke lingkaran (Bab 5). Rujukan: Fitrianawati dkk. (2022), Bab 5; Polya (2004), Bagian II.</p>
+<h4>Kesalahan umum</h4>
+<p>Tertukar antara rumus trapesium dan rumus jajar genjang saat sisi atas dan bawah berbeda panjangnya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Pengenalan luas lingkaran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan luas lingkaran sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan konsep luas lingkaran melalui taksiran kisi, penataan juring menjadi persegi panjang, pemilihan hampiran pi, dan pemakaian diameter.</p>
   <details>
-  <summary><h3>A. Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil rumus tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rumus luas lingkaran bertumpu pada jari-jari dan nilai pi</li>
-    <li>Keterampilan menuntaskan "jari-jari 10 cm dengan pi 3,14" sampai memperoleh kunci 314 cm persegi</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rumus luas lingkaran adalah pi dikali kuadrat jari-jari, ditulis L sama dengan pi r pangkat dua. Jari-jari adalah jarak dari titik pusat ke tepi lingkaran, setengah dari garis tengahnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kuadratkan jari-jari, kalikan dengan pi 3,14 atau 22 per 7 bila jari-jari kelipatan tujuh, dan tuliskan hasil dalam satuan persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkaran berjari-jari 7 cm; berapa luasnya? Pengerjaan: 22/7 dikali 49 sama dengan 154 cm persegi. Latihan: jari-jari 10 cm dengan pi 3,14. Kunci: 314 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan rumus berhenti di sini; rumus berhenti di sini; pemakaiannya pada benda nyata menyusul pada subbab penerapan. Pokok "Contoh" menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Bentuk lain yang setara"; pengenalan luas bangun datar sebelumnya bermuara pada bangun lengkung ini. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada rumus ialah memakai garis tengah sebagai jari-jari sehingga luas menjadi empat kali terlalu besar. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci 314 cm persegi melalui pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Menaksir luas lingkaran dengan kisi dan konsep pi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menaksir luas lingkaran menggunakan kisi satuan dan memahami bahwa rasio luas lingkaran terhadap persegi berjari-jari $r$ bernilai sekitar $3{,}14$ ($\pi$).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Membandingkan luas lingkaran berjari-jari $r$ dengan luas persegi ber sisi $r$ ($r^2$)</li>
+<li>Mengapa luas lingkaran selalu sedikit lebih besar dari $3r^2$ dan kurang dari $4r^2$</li>
+<li>Pengenalan konstanta $\pi \approx 3{,}14$ atau $\frac{22}{7}$ sebagai pengali pada $r^2$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Lingkaran berjari-jari $r > 0$ selalu termuat di dalam persegi bersisi $2r$ (luas $4r^2$) dan memuat belah ketupat berdiagonal $2r$ (luas $2r^2$), sehingga $2r^2 < L_{\text{lingkaran}} < 4r^2$. Secara eksak, perbandingan $L_{\text{lingkaran}} / r^2$ sama dengan konstanta $\pi \approx 3{,}14159$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambar lingkaran berjari-jari $r$ pada kertas berpetak dan hitung luas persegi kecil $r^2$ di salah satu kuadran.</li>
+<li>Taksir banyak petak di dalam satu kuadran lingkaran (sekitar $0{,}785$ kali luas persegi $r^2$).</li>
+<li>Kalikan hasil satu kuadran dengan $4$ untuk melihat bahwa $4 \times 0{,}785 r^2 \approx 3{,}14 r^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk lingkaran berjari-jari $r = 10\text{ cm}$, luas persegi $r^2 = 100\text{ cm}^2$ dan luas persegi pembungkus $4r^2 = 400\text{ cm}^2$. Taksiran pada kisi menunjukkan satu kuadran memuat sekitar $78{,}5$ petak dari $100$ petak, sehingga luas lingkaran sekitar $4 \times 78{,}5 = 314\text{ cm}^2$, yaitu $\approx 3{,}14 \times 100\text{ cm}^2$. <strong>Latihan:</strong> Tanpa menghitung rinci, tentukan batas bawah ($2r^2$) dan batas atas ($4r^2$) untuk luas lingkaran berjari-jari $5\text{ cm}$. <strong>Kunci:</strong> Antara $2(25) = 50\text{ cm}^2$ dan $4(25) = 100\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada intuisi geometris sebelum menggunakan rumus $L = \pi r^2$ secara formal di Subbab 5B.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat keliling lingkaran (Buku 31) dan taksiran kisi (Subbab 1D). Rujukan: Van de Walle dkk. (2019), Bab 18 (Area of a Circle).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira luas lingkaran mendekati $4r^2$ atau menyamakan $\pi$ dengan bilangan bulat $3$ pada hitungan presisi.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai pengenalan luas lingkaran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contoh luas lingkaran menekankan kuadrat jari-jari sebelum kali pi</li>
-    <li>Keterampilan menuntaskan "jari-jari 5 m" sampai memperoleh kunci 78,5 m persegi</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contoh luas lingkaran memperlihatkan rumus bekerja pada bilangan tertentu dari jari-jari sampai luas. Contoh ini menekankan pengkuadratan jari-jari sebelum dikalikan pi, bukan mengalikan pi dengan jari-jari biasa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis rumus, masukkan jari-jari, kuadratkan lebih dulu, kalikan pi, dan akhiri dengan satuan persegi pada hasil akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taman bundar berjari-jari 10 m; berapa luasnya? Pengerjaan: 3,14 dikali 100 sama dengan 314 m persegi. Latihan: jari-jari 5 m. Kunci: 78,5 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan contoh berhenti di sini; contoh tunggal ini tidak membahas lingkaran gabungan. Pokok "Menghitung ulang dengan rumus lain" menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Rumus"; rumus yang baru ditegaskan subbab sebelumnya langsung dibuktikan di sini. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada contoh ialah mengalikan pi dengan jari-jari tanpa mengkuadratkan lebih dulu. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci 78,5 m persegi melalui pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Menurunkan dan memakai rumus luas lingkaran L = pi r^2</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan asal rumus $L = \pi r^2$ dari susunan juring lingkaran dan menghitung luas lingkaran jika jari-jari $r$ diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemotongan lingkaran menjadi $16$ atau $32$ juring identik lalu disusun berselang-seling</li>
+<li>Penentuan panjang susunan ($\frac{1}{2} K = \pi r$) dan lebar susunan ($r$)</li>
+<li>Penggunaan rumus $L = \pi r^2$ dengan urutan kuadratkan $r$ sebelum dikali $\pi$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dengan membagi lingkaran berjari-jari $r > 0$ dan keliling $2\pi r$ menjadi juring-juring sangat tipis yang disusun bolak-balik, terbentuk bangun mendekati persegi panjang berpanjang $\pi r$ dan lebar $r$. Oleh karena itu, $L = (\pi r) \times r = \pi r^2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat panjang jari-jari $r$ dari pusat ke tepi lingkaran.</li>
+<li>Kuadratkan jari-jari terlebih dahulu ($r^2 = r \times r$).</li>
+<li>Kalikan $r^2$ dengan nilai hampiran $\pi$ yang sesuai.</li>
+<li>Sertakan satuan kuadrat dan tanda $\approx$ bila memakai hampiran desimal atau pecahan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah piring bundar memiliki jari-jari $r = 10\text{ cm}$. Dengan $\pi \approx 3{,}14$, luasnya adalah $L \approx 3{,}14 \times 10^2 = 3{,}14 \times 100 = 314\text{ cm}^2$. <strong>Latihan:</strong> Hitung hampiran luas lingkaran berjari-jari $r = 20\text{ cm}$ dengan $\pi \approx 3{,}14$. <strong>Kunci:</strong> $3{,}14 \times 20^2 = 3{,}14 \times 400 = 1.256\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada lingkaran penuh dengan jari-jari diketahui langsung; penggunaan diameter dibahas di Subbab 5D.</p>
+<h4>Keterkaitan</h4>
+<p>Mengikuti urutan operasi pangkat sebelum kali. Rujukan: Marecek dkk. (2020), §9.5 (Circles); Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung $2 \times \pi \times r$ (rumus keliling) alih-alih $\pi \times r^2$, atau mengalikan $\pi \times r$ lalu mengkuadratkan seluruhnya.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menghitung ulang dengan rumus lain tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan menghitung ulang dengan rumus lain; sesudahnya barulah menulis catatan hitungan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "jari-jari 7 cm dengan pi 22/7." dalam konteks pengenalan luas lingkaran sampai memperoleh kunci 154 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai diameter sebagai — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — jari-jari pada luas lingkaran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menghitung ulang luas lingkaran dengan rumus lain memakai garis tengah: luas sama dengan pi dikali kuadrat garis tengah dibagi empat. Kedua rumus wajib memberi luas yang sama untuk lingkaran yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil garis tengah, kuadratkan, kalikan pi, bagi empat; cocokkan hasilnya dengan hitungan pi r pangkat dua dari jari-jari setengahnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: garis tengah 14 cm; hitunglah dengan rumus garis tengah. Pengerjaan: 22/7 dikali 196 dibagi 4 sama dengan 154 cm persegi, sama seperti jari-jari 7 cm. Latihan: garis tengah 10 cm. Kunci: 78,5 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menghitung ulang dengan rumus lain dalam bingkai pengenalan luas lingkaran; kelanjutan berupa menulis catatan hitungan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pengenalan luas lingkaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menghitung ulang dengan rumus lain ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan pengenalan luas lingkaran berlanjut ke menghitung ulang dengan rumus lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menghitung ulang dengan rumus lain adalah memakai diameter sebagai jari-jari pada luas lingkaran. Karena itu latihan "jari-jari 7 cm dengan pi 22/7." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 154 cm persegi melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Memilih nilai hampiran pi 22/7 atau 3,14</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih nilai hampiran $\pi \approx \frac{22}{7}$ atau $\pi \approx 3{,}14$ secara strategis untuk mempermudah perhitungan tanpa kehilangan ketelitian.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kriteria memilih $\pi \approx \frac{22}{7}$ ketika $r$ merupakan kelipatan $7$ atau $3{,}5$</li>
+<li>Kriteria memilih $\pi \approx 3{,}14$ ketika $r$ kelipatan $5$, $10$, atau bukan kelipatan $7$</li>
+<li>Menyatakan hasil eksak dalam bentuk $\pi$ (misalnya $25\pi\text{ cm}^2$) sebelum menghampirkannya</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Nilai $\pi$ adalah bilangan irasional ($3{,}14159265\dots$). Untuk perhitungan praktis, gunakan $\pi \approx \frac{22}{7}$ apabila $r$ (atau $r^2$) memiliki faktor $7$, dan gunakan $\pi \approx 3{,}14$ untuk bilangan lain (atau ikuti ketentuan soal).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah jari-jari $r$ habis dibagi $7$ (seperti $7, 14, 21, 35$) atau merupakan kelipatan $3{,}5$ ($3{,}5 = 7/2$).</li>
+<li>Jika ya, gunakan $\frac{22}{7} \times r \times r$ dan coret faktor $7$ terhadap salah satu $r$.</li>
+<li>Jika tidak, gunakan $3{,}14 \times r^2$ atau pertahankan dalam bentuk eksak $r^2\pi$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk $r = 14\text{ cm}$, pakai $\pi \approx \frac{22}{7}$: $L \approx \frac{22}{7} \times 14 \times 14 = 22 \times 2 \times 14 = 616\text{ cm}^2$. Untuk $r = 3{,}5\text{ m}$ ($\frac{7}{2}\text{ m}$), pakai $\frac{22}{7}$: $L \approx \frac{22}{7} \times \frac{7}{2} \times \frac{7}{2} = \frac{77}{2} = 38{,}5\text{ m}^2$. <strong>Latihan:</strong> Pilih hampiran $\pi$ yang tepat dan hitung luas lingkaran berjari-jari $21\text{ cm}$. <strong>Kunci:</strong> Pakai $\frac{22}{7}$; $L \approx \frac{22}{7} \times 21 \times 21 = 22 \times 3 \times 21 = 1.386\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Membatasi pada lingkaran penuh; penggunaan $\pi$ pada setengah lingkaran dibahas di Bab 6 dan volume tabung di Bab 10.</p>
+<h4>Keterkaitan</h4>
+<p>Menghindari kesalahan pembulatan berlebih pada soal aritmetika. Rujukan: Marecek dkk. (2020), §9.5; NIST SP 811 (2008), §7.</p>
+<h4>Kesalahan umum</h4>
+<p>Memaksakan $3{,}14$ pada $r = 7$ atau mencoret penyebut $7$ dengan kedua faktor $r$ sekaligus.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan hitungan sebagai bekal menguasai pengenalan luas lingkaran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menulis catatan hitungan terhadap subbab sebelum dan sesudahnya dalam pengenalan luas lingkaran</li>
-    <li>Keterampilan menuntaskan "jari-jari 7 cm dengan pi 22/7." dalam konteks pengenalan luas lingkaran sampai memperoleh kunci 154 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai diameter sebagai — kekeliruan yang pada menulis catatan hitungan wajib dihindari — jari-jari pada luas lingkaran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud menulis catatan hitungan pada pengenalan luas lingkaran? Jawabannya bertumpu pada pengertian ini: Luas lingkaran adalah pi kali jari-jari kuadrat, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, dengan pi kira-kira 3,14 atau 22/7. Contoh keadaannya ialah keadaan khas menulis catatan hitungan di dalam rangkaian pengenalan luas lingkaran yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda menulis catatan hitungan dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menghitung ulang dengan rumus lain dan sebelum bentuk lain yang setara, dan tekanan menulis catatan hitungan tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan hitungan pada rangkaian pengenalan luas lingkaran bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "jari-jari 7 cm dengan pi 22/7.", dan diakhiri pencocokan dengan kunci 154 cm persegi serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sari beraktivitas membantu pekerjaan rumah di gudang kecil sekolah dan memperoleh soal lingkaran berjari-jari 14 cm; berapa luasnya memakai pi 22/7? Ia menulis langkahnya dengan teliti: 22/7 × 14 × 14 = 616 cm persegi. Menulis catatan dalam menulis catatan hitungan berarti membiarkan jejak hitungan pengenalan luas lingkaran dapat diperiksa orang lain langkah demi langkah. Latihan penutup untuknya: jari-jari 7 cm dengan pi 22/7. Kunci: 154 cm persegi. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki bentuk lain yang setara.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan hitungan dalam bingkai pengenalan luas lingkaran; kelanjutan berupa bentuk lain yang setara dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pengenalan luas lingkaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menghitung ulang dengan rumus lain, urutan pengenalan luas lingkaran berlanjut ke menulis catatan hitungan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena memakai diameter sebagai jari-jari pada luas lingkaran. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 154 cm persegi terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Menghitung luas lingkaran jika diameter diketahui</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas lingkaran apabila diketahui diameternya dengan mengubah diameter ke jari-jari ($r = d/2$) atau memakai rumus $L = \frac{1}{4}\pi d^2$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Hubungan diameter $d$ dan jari-jari $r$: $r = \frac{d}{2}$ ($d > 0$)</li>
+<li>Substitusi $r = \frac{d}{2}$ ke $L = \pi r^2$ menghasilkan $L = \frac{1}{4} \pi d^2$</li>
+<li>Memeriksa bahwa luas berbanding terbalik $4$ kali lipat lebih kecil daripada $\pi d^2$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Karena diameter $d = 2r$, maka jari-jari adalah $r = \frac{d}{2}$. Substitusi ke rumus luas menghasilkan $L = \pi \left(\frac{d}{2}\right)^2 = \frac{1}{4} \pi d^2$ untuk $d > 0$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi bahwa ukuran yang diberikan soal adalah diameter $d$ (jarak tepi ke tepi melalui pusat).</li>
+<li>Bagi diameter dengan $2$ untuk memperoleh jari-jari $r = \frac{d}{2}$.</li>
+<li>Pilih hampiran $\pi$ sesuai nilai $r$, lalu hitung $L = \pi r^2$.</li>
+<li>Periksa apakah $L$ kurang dari $d^2$ (luas persegi pembungkus).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah meja bundar berdiameter $d = 28\text{ cm}$. Jari-jarinya adalah $r = \frac{28}{2} = 14\text{ cm}$. Luasnya $L \approx \frac{22}{7} \times 14 \times 14 = 616\text{ cm}^2$. Jika memakai rumus diameter: $\frac{1}{4} \times \frac{22}{7} \times 28 \times 28 = 22 \times 28 = 616\text{ cm}^2$. <strong>Latihan:</strong> Tutup kaleng berbentuk lingkaran memiliki diameter $20\text{ cm}$. Hitung luasnya dengan $\pi \approx 3{,}14$. <strong>Kunci:</strong> $r = 10\text{ cm}$; $L \approx 3{,}14 \times 10^2 = 314\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya untuk lingkaran penuh; setengah dan seperempat lingkaran dibahas pada Subbab 6D.</p>
+<h4>Keterkaitan</h4>
+<p>Memperkuat Subbab 5B-5C dan menjadi prasyarat luas alas tabung di Bab 10. Rujukan: Marecek dkk. (2020), §9.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung memasukkan nilai diameter $d$ sebagai $r$ ke rumus $\pi r^2$, sehingga hasil luas menjadi $4$ kali lipat terlalu besar.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu bentuk lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis catatan hitungan dan sebelum penerapan Rumus pada soal sehari-hari, dan tekanan bentuk lain yang setara tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "jari-jari 7 cm dengan pi 22/7." dalam konteks pengenalan luas lingkaran sampai memperoleh kunci 154 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai diameter sebagai — kekeliruan yang pada bentuk lain yang setara wajib dihindari — jari-jari pada luas lingkaran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk lain yang setara untuk luas lingkaran menyatakan luas yang sama dalam satuan persegi yang berbeda. Luas 314 cm persegi dan 0,0314 m persegi adalah daerah yang sama besar dinyatakan dua cara.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi luas dalam cm persegi dengan 10.000 untuk memperoleh m persegi, atau kalikan dengan 10.000 untuk arah sebaliknya, dan periksa besarnya tetap masuk akal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 314 cm persegi dalam m persegi. Pengerjaan: 314 dibagi 10.000 sama dengan 0,0314 m persegi. Latihan: 154 cm persegi dalam m persegi. Kunci: 0,0154 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup bentuk lain yang setara pada pengenalan luas lingkaran berhenti sebelum pokok penerapan Rumus pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pengenalan luas lingkaran ialah besaran, satuan, dan alat yang menjadi ciri subbab bentuk lain yang setara ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan hitungan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju bentuk lain yang setara sebagai tekanan baru pada pengenalan luas lingkaran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Rumus pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pengenalan luas lingkaran.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah bentuk lain yang setara dan sebelum memecah bangun, dan tekanan penerapan Rumus pada soal sehari-hari tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "jari-jari 7 cm dengan pi 22/7." dalam konteks pengenalan luas lingkaran sampai memperoleh kunci 154 cm persegi</li>
-    <li>Kewaspadaan terhadap memakai diameter sebagai — kekeliruan yang pada penerapan Rumus pada soal sehari-hari wajib dihindari — jari-jari pada luas lingkaran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menerapkan rumus luas lingkaran pada soal sehari-hari berarti mengenali benda bundar dan mengambil jari-jarinya dari cerita. Tutup panci, roda, dan taman bundar semuanya memakai rumus yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan jari-jari dari benda dalam cerita, pilih pi yang sesuai, hitung luasnya, dan tafsirkan hasil itu kembali ke benda cerita.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tutup panci berjari-jari 14 cm; berapa luas tutupnya? Pengerjaan: 22/7 dikali 196 sama dengan 616 cm persegi. Latihan: roda berjari-jari 7 cm. Kunci: 154 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan penerapan Rumus pada soal sehari-hari saja. Begitu pembahasan menyentuh memecah bangun, wilayahnya sudah berpindah ke subbab berikutnya dalam pengenalan luas lingkaran. Penanda batasnya pada pengenalan luas lingkaran ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Rumus pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung bentuk lain yang setara yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Rumus pada soal sehari-hari dalam rangkaian pengenalan luas lingkaran. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Rumus pada soal sehari-hari karena memakai diameter sebagai jari-jari pada luas lingkaran. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 154 cm persegi terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Soal terapan luas lingkaran sederhana</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerapkan rumus luas lingkaran pada soal cerita praktis termasuk membandingkan dua ukuran lingkaran (seperti piza atau loyang kue).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemodelan jangkauan pancaran air, taman bundar, dan cermin lingkaran</li>
+<li>Membandingkan luas dua lingkaran berbeda ukuran (misalnya diameter $20\text{ cm}$ vs $30\text{ cm}$)</li>
+<li>Menghitung kebutuhan bahan atau biaya penutup bidang melingkar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada pembandingan dua lingkaran berdiameter $d_1$ dan $d_2$, rasio luasnya adalah $\frac{L_2}{L_1} = \left(\frac{d_2}{d_1}\right)^2 = \left(\frac{r_2}{r_1}\right)^2$, sehingga kenaikan diameter $1{,}5$ kali lipat meningkatkan luas $2{,}25$ kali lipat.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan apakah ukuran yang diketahui dalam soal merupakan jari-jari (jarak pancaran/pusat ke tepi) atau diameter (lebar penuh).</li>
+<li>Hitung luas lingkaran dalam satuan yang diminta soal.</li>
+<li>Jika membandingkan dua lingkaran, hitung masing-masing luas atau gunakan kuadrat rasio jari-jarinya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Alat penyiram taman berputar memancarkan air sejauh $r = 7\text{ m}$ ke segala arah. Luas area rumput yang tersiram adalah $L \approx \frac{22}{7} \times 7^2 = 154\text{ m}^2$. Contoh perbandingan: loyang berdiameter $30\text{ cm}$ ($r=15\text{ cm}, L \approx 706{,}5\text{ cm}^2$) memiliki luas $2{,}25$ kali lipat lebih besar daripada loyang berdiameter $20\text{ cm}$ ($r=10\text{ cm}, L \approx 314\text{ cm}^2$). <strong>Latihan:</strong> Kolam ikan berbentuk lingkaran memiliki diameter $14\text{ m}$. Jika permukaan kolam ditutup terpal seharga Rp20.000 per $\text{m}^2$, berapa perkiraan biaya terpal? <strong>Kunci:</strong> $r = 7\text{ m}$, $L \approx 154\text{ m}^2$; biaya $\approx 154 \times 20.000 = \text{Rp}3.080.000$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada lingkaran penuh tunggal; cincin atau bangun gabungan melingkar dibahas pada Bab 6.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 5 dan menyiapkan ke bangun gabungan di Bab 6 serta tabung di Bab 10. Rujukan: Marecek dkk. (2020), §9.5; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap dua piza berdiameter $15\text{ cm}$ sama luasnya dengan satu piza berdiameter $30\text{ cm}$, padahal luas $2$ piza kecil ($\approx 353\text{ cm}^2$) hanya setengah dari $1$ piza besar ($\approx 706{,}5\text{ cm}^2$).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Luas bangun gabungan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui memecah bangun; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas bangun gabungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih dua strategi utama (penjumlahan partisi dan pengurangan daerah berlubang) untuk menghitung luas bangun datar majemuk.</p>
   <details>
-  <summary><h3>A. Memecah bangun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memecah bangun sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama luas bangun gabungan dibedah dari sisi memecah bangun</li>
-    <li>Keterampilan menyelesaikan soal "10 m persegi ke cm persegi" sampai memperoleh kunci 100</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memecah bangun, pengertian pokok luas bangun gabungan perlu ditegaskan lebih dulu. Luas bangun gabungan adalah jumlah (atau selisih) luas bagian-bagian sederhananya. Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata memecah bangun dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memecah bangun berjalan runtut: diawali luas 81 m persegi; diteruskan 1 m persegi = 10.000 cm persegi, jadi 810.000 cm persegi; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi bersisi 9 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 81 m persegi; 1 m persegi = 10.000 cm persegi, jadi 810.000 cm persegi. Latihan: 10 m persegi ke cm persegi. Kunci: 100.000. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari taman dekat rumah yang melibatkan Joko: persegi bersisi 4 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 16 m persegi; 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi. Keadaan tambahan ini memperlihatkan bahwa memecah bangun bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memecah bangun; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Strategi dekomposisi dengan menjumlahkan bagian</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membagi bangun datar majemuk (bentuk L, T, U, atau rumah) menjadi bagian-bagian dasar yang saling lepas dan menjumlahkan luasnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Membuat garis bantu pemisah bangun majemuk secara mendatar atau tegak</li>
+<li>Memastikan partisi tidak saling tumpang tindih dan tidak menyisakan celah</li>
+<li>Memverifikasi bahwa dua cara pemotongan berbeda menghasilkan total luas yang sama</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Apabila bangun majemuk $G$ dipartisi menjadi $k$ bangun dasar saling lepas $B_1, B_2, \dots, B_k$, maka $L_G = L_{B_1} + L_{B_2} + \dots + L_{B_k}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tarik garis bantu putus-putus untuk memecah bangun menjadi persegi panjang, persegi, atau segitiga.</li>
+<li>Beri label tiap bagian ($B_1, B_2, \dots$) dan catat panjang serta lebar masing-masing.</li>
+<li>Hitung luas setiap bagian secara terpisah.</li>
+<li>Jumlahkan seluruh luas bagian untuk memperoleh $L_G$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bangun huruf L terdiri atas bagian tegak berukuran $10\text{ cm} \times 3\text{ cm}$ (jika dipotong mendatar di batas siku) dan kaki mendatar di kanan berukuran $7\text{ cm} \times 4\text{ cm}$ (lebar total $10\text{ cm} - 3\text{ cm} = 7\text{ cm}$, tinggi $4\text{ cm}$). Maka $L_1 = 10 \times 3 = 30\text{ cm}^2$ dan $L_2 = 7 \times 4 = 28\text{ cm}^2$, sehingga $L_{\text{total}} = 30 + 28 = 58\text{ cm}^2$. <strong>Latihan:</strong> Tampak depan rumah terdiri atas persegi panjang berukuran $8\text{ m} \times 5\text{ m}$ dan atap segitiga beralas $8\text{ m}$ dengan tinggi $3\text{ m}$. Hitung luas totalnya. <strong>Kunci:</strong> $40 + \frac{1}{2}(8)(3) = 40 + 12 = 52\text{ m}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada strategi penjumlahan bagian; strategi pengurangan lubang dibahas di Subbab 6B.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan kekekalan luas (Subbab 1E) dengan rumus Bab 2-4. Rujukan: Fitrianawati dkk. (2022), Bab 5 (Luas Bangun Gabungan); Marecek dkk. (2020), §9.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai lebar penuh $10\text{ cm}$ untuk kedua potongan L sehingga daerah sudut berukuran $3\text{ cm} \times 4\text{ cm}$ terhitung dua kali.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "10 m persegi ke cm persegi." sampai memperoleh kunci 100.000</li>
-    <li>Kewaspadaan terhadap menjumlahkan seluruh sisi — kekeliruan yang pada contoh wajib dihindari — gabungan seolah satu persegi panjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas bangun gabungan adalah jumlah (atau selisih) luas bagian-bagian sederhananya. Subbab contoh menerapkan pengertian luas bangun gabungan itu pada keadaan khasnya sendiri: dalam contoh, besaran pada luas bangun gabungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menjumlahkan seluruh sisi gabungan seolah satu persegi panjang, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "10 m persegi ke cm persegi." yang jawabannya 100.000. Pemeriksaan balik menutup rangkaian contoh ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di serambi masjid, Bima yang tengah menimbang bahan prakarya diminta menuntaskan persegi bersisi 9 m; nyatakan luasnya dalam cm persegi. Cara menyelesaikannya: luas 81 m persegi; Bagi subbab contoh, bagian inilah yang paling menentukan dan Bima mengerjakannya paling hati-hati. 1 m persegi = 10.000 cm persegi, jadi 810.000 cm persegi. Latihan lanjutannya berbunyi 10 m persegi ke cm persegi. Kunci: 100.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada luas bangun gabungan berhenti sebelum pokok menghitung ulang dengan rumus lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari memecah bangun dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada luas bangun gabungan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Strategi pengurangan untuk bangun berlubang atau bingkai</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas bangun berlubang, bingkai foto, atau jalan setapak di sekeliling taman dengan strategi pengurangan $L_{\text{luar}} - L_{\text{lubang}}$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengidentifikasi bangun luar pembungkus utuh dan daerah lubang di dalamnya</li>
+<li>Menghitung lebar bingkai pada kedua sisi (penambahan $2 \times \text{lebar bingkai}$)</li>
+<li>Menerapkan rumus $L_{\text{arsir}} = L_{\text{luar}} - L_{\text{dalam}}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk daerah yang terbentuk dari bangun luar $R_{\text{luar}}$ yang dikurangi lubang di dalamnya $R_{\text{dalam}} \subset R_{\text{luar}}$, luas daerah tersisa adalah $L = L_{\text{luar}} - L_{\text{dalam}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung luas bangun pembungkus luar seandainya utuh tanpa lubang ($L_{\text{luar}}$).</li>
+<li>Tentukan dimensi tepat bagian lubang (perhatikan jika lebar bingkai ada di kiri-kanan dan atas-bawah).</li>
+<li>Hitung luas bagian lubang atau potongan sudut ($L_{\text{dalam}}$).</li>
+<li>Kurangkan $L_{\text{luar}} - L_{\text{dalam}}$ untuk memperoleh luas daerah yang diarsir.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Taman persegi panjang berukuran $12\text{ m} \times 8\text{ m}$ ($L_{\text{dalam}} = 96\text{ m}^2$) dikelilingi jalan setapak selebar $1\text{ m}$ di semua sisinya. Ukuran luar beserta jalan menjadi $(12 + 2) \times (8 + 2) = 14\text{ m} \times 10\text{ m}$ ($L_{\text{luar}} = 140\text{ m}^2$). Luas jalan setapak adalah $140 - 96 = 44\text{ m}^2$. <strong>Latihan:</strong> Karton berukuran $20\text{ cm} \times 15\text{ cm}$ dilubangi di tengahnya berbentuk persegi bersisi $6\text{ cm}$. Berapa luas karton yang tersisa? <strong>Kunci:</strong> $(20 \times 15) - 6^2 = 300 - 36 = 264\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada lubang bersisi lurus atau bentuk terpusat; pengurangan dengan daerah lingkaran dibahas di Subbab 6D-6E.</p>
+<h4>Keterkaitan</h4>
+<p>Alternatif efisien untuk kasus huruf L, U, atau bingkai dari Subbab 6A. Rujukan: Marecek dkk. (2020), §9.5; Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya menambah lebar jalan $1\text{ m}$ satu kali ($12+1=13\text{ m}$) alih-alih dua kali ($12+2=14\text{ m}$) di kiri dan kanan.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menghitung ulang dengan rumus lain sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menghitung ulang dengan rumus lain di antara subbab-subbab luas bangun gabungan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "8 m persegi ke cm persegi." sampai memperoleh kunci 80.000</li>
-    <li>Kewaspadaan terhadap menjumlahkan seluruh sisi — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — gabungan seolah satu persegi panjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam luas bangun gabungan, kedudukan menghitung ulang dengan rumus lain bertumpu pada pengertian berikut. Luas bangun gabungan adalah jumlah (atau selisih) luas bagian-bagian sederhananya. Wujud nyatanya tampak ketika dalam menghitung ulang dengan rumus lain, besaran pada luas bangun gabungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menjumlahkan seluruh sisi gabungan seolah satu persegi panjang harus dicegah sejak langkah pertama menghitung ulang dengan rumus lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menghitung ulang dengan rumus lain dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah luas 49 m persegi; bagi subbab menghitung ulang dengan rumus lain, bagian inilah yang paling menentukan dan andi mengerjakannya paling hati-hati dijalankan, dan hasilnya diperiksa balik. Latihan "8 m persegi ke cm persegi." menjadi bukti penguasaan karena kuncinya 80.000.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Andi beraktivitas memeriksa ukuran peralatan di dapur rumah dan memperoleh soal persegi bersisi 7 m; nyatakan luasnya dalam cm persegi. Ia menulis langkahnya dengan teliti: luas 49 m persegi; Bagi subbab menghitung ulang dengan rumus lain, bagian inilah yang paling menentukan dan Andi mengerjakannya paling hati-hati. 1 m persegi = 10.000 cm persegi, jadi 490.000 cm persegi. Latihan penutup untuknya: 8 m persegi ke cm persegi. Kunci: 80.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menghitung ulang dengan rumus lain pada luas bangun gabungan berhenti sebelum pokok menulis catatan hitungan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menghitung ulang dengan rumus lain sebagai tekanan baru pada luas bangun gabungan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menghitung ulang dengan rumus lain adalah menjumlahkan seluruh sisi gabungan seolah satu persegi panjang. Karena itu latihan "8 m persegi ke cm persegi." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 80.000 melalui cara kedua.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Menentukan dimensi yang tidak tertulis pada bangun majemuk</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung panjang sisi tersembunyi pada bangun poligonal siku-siku sebelum memecahnya menjadi bagian-bagian dasar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Prinsip proyeksi mendatar: jumlah panjang segmen atas sama dengan panjang sisi bawah</li>
+<li>Prinsip proyeksi tegak: jumlah panjang segmen kiri sama dengan jumlah segmen kanan</li>
+<li>Memastikan seluruh bagian memiliki panjang dan lebar lengkap sebelum menghitung luas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada poligon ortogonal (semua sudut $90^\circ$), jumlah panjang sisi-sisi horizontal yang menghadap ke atas selalu sama dengan jumlah panjang sisi horizontal yang menghadap ke bawah; hal yang sama berlaku untuk arah vertikal.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Kelompokkan semua ukuran horizontal (atas dan bawah) pada gambar.</li>
+<li>Kurangkan sisi total dengan segmen yang diketahui untuk menemukan panjang segmen mendatar yang hilang.</li>
+<li>Ulangi langkah yang sama untuk semua ukuran vertikal (kiri dan kanan).</li>
+<li>Setelah semua ukuran lengkap, hitung luas memakai strategi penjumlahan atau pengurangan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bangun tangga memiliki alas bawah $15\text{ cm}$, tinggi kiri $12\text{ cm}$, bagian datar atas $6\text{ cm}$, dan bagian turun vertikal kanan $5\text{ cm}$. Panjang datar kanan yang tidak tertulis adalah $15 - 6 = 9\text{ cm}$, dan tinggi bagian kanan adalah $12 - 5 = 7\text{ cm}$. Dengan memotong vertikal, luasnya adalah $(6 \times 12) + (9 \times 7) = 72 + 63 = 135\text{ cm}^2$. <strong>Latihan:</strong> Bangun huruf U berlebar total $14\text{ cm}$ dan tinggi $10\text{ cm}$ memiliki dua kaki tegak masing-masing selebar $3\text{ cm}$ dengan kedalaman celah tengah $6\text{ cm}$. Berapa lebar celah tengah dan luas huruf U tersebut? <strong>Kunci:</strong> Lebar celah $= 14 - 3 - 3 = 8\text{ cm}$; luas $= (14 \times 10) - (8 \times 6) = 140 - 48 = 92\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada sudut siku-siku $90^\circ$; sisi miring dengan sudut sembarang bukan bagian bab ini.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat pengurangan panjang dari Buku 31 dan pelengkap Subbab 6A-6B. Rujukan: Fitrianawati dkk. (2022), Bab 5; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Menebak panjang segmen hilang dari proporsi gambar yang tidak berskala alih-alih menghitung selisih sisi sejajar.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan hitungan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menulis catatan hitungan di antara subbab-subbab luas bangun gabungan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "5 m persegi ke cm persegi." sampai memperoleh kunci 50.000</li>
-    <li>Kewaspadaan terhadap menjumlahkan seluruh sisi — kekeliruan yang pada menulis catatan hitungan wajib dihindari — gabungan seolah satu persegi panjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menulis catatan hitungan menerapkan pengertian luas bangun gabungan itu pada keadaan khasnya sendiri: dalam menulis catatan hitungan, besaran pada luas bangun gabungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menjumlahkan seluruh sisi gabungan seolah satu persegi panjang, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menulis catatan hitungan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah luas 16 m persegi; langkah tersebut memang inti menulis catatan hitungan di dalam luas bangun gabungan, jadi maya tidak melompatinya dijalankan, dan hasilnya diperiksa balik. Latihan "5 m persegi ke cm persegi." menjadi bukti penguasaan karena kuncinya 50.000.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di pos ronda selagi menimbang bahan prakarya menghadapi persegi bersisi 4 m; nyatakan luasnya dalam cm persegi. Penyelesaiannya berjalan sebagai berikut: luas 16 m persegi; Langkah tersebut memang inti menulis catatan hitungan di dalam luas bangun gabungan, jadi Maya tidak melompatinya. 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi. Soal sejajar untuk latihan ialah 5 m persegi ke cm persegi. Kunci: 50.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan hitungan pada luas bangun gabungan berhenti sebelum pokok bentuk lain yang setara; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menghitung ulang dengan rumus lain, urutan luas bangun gabungan berlanjut ke menulis catatan hitungan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena menjumlahkan seluruh sisi gabungan seolah satu persegi panjang. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 50.000 terbukti kembali.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Bangun gabungan memuat setengah dan seperempat lingkaran</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas bangun gabungan yang memuat setengah lingkaran ($\frac{1}{2}\pi r^2$) atau seperempat lingkaran ($\frac{1}{4}\pi r^2$) dengan penentuan jari-jari yang benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengenali diameter setengah lingkaran dari lebar sisi persegi panjang atau persegi di sebelahnya</li>
+<li>Rumus luas setengah lingkaran $\frac{1}{2}\pi r^2$ dan seperempat lingkaran $\frac{1}{4}\pi r^2$</li>
+<li>Menggabungkan dua setengah lingkaran identik menjadi satu lingkaran penuh</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Setengah lingkaran berjari-jari $r$ memiliki luas $L_{1/2} = \frac{1}{2} \pi r^2$, dan seperempat lingkaran memiliki luas $L_{1/4} = \frac{1}{4} \pi r^2$. Dua setengah lingkaran identik pada dua sisi berhadapan persegi panjang membentuk tepat satu lingkaran penuh berluas $\pi r^2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pisahkan bagian lengkung dari bagian lurus (persegi, persegi panjang, atau segitiga).</li>
+<li>Perhatikan apakah ukuran pada tepi lurus merupakan diameter ($d$) atau jari-jari ($r$) lingkaran.</li>
+<li>Hitung luas bagian lurus dan luas bagian lengkung dengan faktor pecahan lingkaran yang sesuai.</li>
+<li>Jumlahkan atau kurangkan sesuai posisi bangun lengkung.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Lapangan stadion terdiri atas persegi panjang tengah berukuran $100\text{ m} \times 70\text{ m}$ dan dua setengah lingkaran berdiameter $70\text{ m}$ ($r = 35\text{ m}$) di ujung kiri dan kanan. Luas persegi panjang $100 \times 70 = 7.000\text{ m}^2$. Kedua setengah lingkaran bergabung menjadi $1$ lingkaran penuh berluas $\approx \frac{22}{7} \times 35 \times 35 = 3.850\text{ m}^2$. Luas total lapangan $\approx 7.000 + 3.850 = 10.850\text{ m}^2$. <strong>Latihan:</strong> Jendela terdiri atas persegi bersisi $14\text{ dm}$ dengan setengah lingkaran di sisi atasnya (diameter $14\text{ dm}$). Hitung luas jendela memakai $\pi \approx \frac{22}{7}$. <strong>Kunci:</strong> $14^2 + \frac{1}{2} \cdot \frac{22}{7} \cdot 7^2 = 196 + 77 = 273\text{ dm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada pecahan lingkaran baku ($\frac{1}{2}, \frac{1}{4}, \frac{3}{4}$); juring sudut sembarang dibahas di Geometri.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan Bab 2 dan Bab 5. Rujukan: Marecek dkk. (2020), §9.5 (Circles and Irregular Figures).</p>
+<h4>Kesalahan umum</h4>
+<p>Menggunakan diameter $70\text{ m}$ langsung sebagai jari-jari pada $\pi r^2$, atau lupa mengalikan faktor $\frac{1}{2}$ ketika hanya ada satu setengah lingkaran.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu bentuk lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan bentuk lain yang setara dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "6 m persegi ke cm persegi." sampai memperoleh kunci 60.000</li>
-    <li>Kewaspadaan terhadap menjumlahkan seluruh sisi — kekeliruan yang pada bentuk lain yang setara wajib dihindari — gabungan seolah satu persegi panjang</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada bentuk lain yang setara ialah ini: Luas bangun gabungan adalah jumlah (atau selisih) luas bagian-bagian sederhananya. Keadaan yang memperlihatkannya ialah dalam bentuk lain yang setara, besaran pada luas bangun gabungan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan bentuk lain yang setara tidak dapat ditukar dengan subbab lain dalam luas bangun gabungan, apalagi bila sampai menjumlahkan seluruh sisi gabungan seolah satu persegi panjang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bentuk lain yang setara bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "6 m persegi ke cm persegi.", dan diakhiri pencocokan dengan kunci 60.000 serta pengerjaan balik khas luas bangun gabungan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang mengukur keperluan lomba kelas di lapangan kampung ketika menjumpai persoalan persegi bersisi 5 m; nyatakan luasnya dalam cm persegi. Ia menanganinya begini: luas 25 m persegi; Pada titik ini Bagas menegaskan kembali maksud bentuk lain yang setara sebelum melangkah, sebab di situlah letak tekanan subbab ini. 1 m persegi = 10.000 cm persegi, jadi 250.000 cm persegi. Sesudah itu ia berlatih dengan 6 m persegi ke cm persegi. Kunci: 60.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah bentuk lain yang setara dalam bingkai luas bangun gabungan; kelanjutan berupa sentimeter persegi dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan hitungan, urutan luas bangun gabungan berlanjut ke bentuk lain yang setara; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat bentuk lain yang setara karena menjumlahkan seluruh sisi gabungan seolah satu persegi panjang. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 60.000 terbukti kembali.</p>
-  
-  
-
-  </details>
-
+<summary><h3>E. Menghitung luas daerah terarsir di antara dua bangun</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan luas daerah terarsir yang berada di antara persegi dan lingkaran atau di antara dua lingkaran sepusat (cincin).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Lingkaran di dalam persegi: diameter lingkaran sama dengan sisi persegi ($d = s$)</li>
+<li>Cincin datar (anulus): pengurangan dua lingkaran sepusat $L = \pi R^2 - \pi r^2 = \pi(R^2 - r^2)$</li>
+<li>Memfaktorkan $\pi$ terlebih dahulu untuk mengurangi galat pembulatan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika lingkaran berdiameter $s$ termuat tepat di dalam persegi bersisi $s$, luas daerah sudut di luar lingkaran adalah $L_{\text{sisa}} = s^2 - \pi\left(\frac{s}{2}\right)^2$. Untuk cincin sepusat berjari-jari luar $R > r$, berlaku $L_{\text{cincin}} = \pi(R^2 - r^2)$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan hubungan ukuran antara bangun luar dan bangun dalam ($d = s$, atau selisih $R$ dan $r$).</li>
+<li>Hitung luas bangun luar dan luas bangun dalam (atau faktorkan $\pi$ untuk cincin).</li>
+<li>Kurangkan luas luar dengan luas dalam untuk mendapatkan luas daerah terarsir.</li>
+<li>Periksa bahwa hasil selalu bernilai positif dan lebih kecil dari bangun luar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah persegi bersisi $20\text{ cm}$ memuat lingkaran terbesar di dalamnya ($d = 20\text{ cm}$, $r = 10\text{ cm}$). Luas persegi $400\text{ cm}^2$ dan luas lingkaran $\approx 3{,}14 \times 100 = 314\text{ cm}^2$, sehingga luas $4$ daerah sudut terarsir adalah $400 - 314 = 86\text{ cm}^2$. Contoh cincin: jalan melingkar berjari-jari luar $R = 10\text{ m}$ dan dalam $r = 7\text{ m}$ berluas $\approx 3{,}14 \times (100 - 49) = 3{,}14 \times 51 = 160{,}14\text{ m}^2$. <strong>Latihan:</strong> Hitung luas cincin dengan jari-jari luar $14\text{ cm}$ dan jari-jari dalam $7\text{ cm}$ memakai $\pi \approx \frac{22}{7}$. <strong>Kunci:</strong> $\frac{22}{7}(14^2 - 7^2) = \frac{22}{7}(196 - 49) = \frac{22}{7} \times 147 = 462\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya membahas bangun konsentris atau menyinggung sisi persegi secara simetris.</p>
+<h4>Keterkaitan</h4>
+<p>Memperkuat Subbab 6B dan Bab 5. Rujukan: Marecek dkk. (2020), §9.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung luas cincin sebagai $\pi(R - r)^2$ alih-alih $\pi(R^2 - r^2)$.</p>
+</details>
+  <details>
+<summary><h3>F. Verifikasi hasil luas gabungan lewat batas atas dan bawah</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mendeteksi kesalahan hitung pada bangun gabungan dengan memeriksa apakah hasilnya berada di antara luas bagian terbesar dan luas kotak pembungkus.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menentukan batas atas luas gabungan dari persegi panjang pembungkus terluar</li>
+<li>Menentukan batas bawah dari komponen terbesar di dalam bangun gabungan</li>
+<li>Mendeteksi kelebihan hitung akibat bagian sudut terhitung ganda</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk setiap bangun gabungan $G$ yang memuat komponen $B_{\max}$ dan termuat di dalam kotak pembungkus $K_{\text{luar}}$, selalu berlaku syarat batas $L(B_{\max}) \le L(G) \le L(K_{\text{luar}})$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan lebar maksimum dan tinggi maksimum bangun gabungan untuk mendapat luas kotak pembungkus $L_{\text{maks}}$.</li>
+<li>Identifikasi satu komponen penuh terbesar yang jelas berada di dalam bangun untuk mendapat $L_{\text{min}}$.</li>
+<li>Bandingkan hasil hitungan $L_G$ dengan rentang $[L_{\text{min}}, L_{\text{maks}}]$.</li>
+<li>Jika $L_G > L_{\text{maks}}$, periksa ulang adanya bagian yang terhitung ganda; jika $L_G < L_{\text{min}}$, periksa ada bagian yang tertinggal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bangun huruf T memiliki palang atas $12\text{ cm} \times 3\text{ cm}$ ($36\text{ cm}^2$) dan tiang tengah $4\text{ cm} \times 7\text{ cm}$ ($28\text{ cm}^2$), sehingga total tingginya $10\text{ cm}$. Luas kotak pembungkus adalah $12 \times 10 = 120\text{ cm}^2$ dan komponen terbesar $36\text{ cm}^2$. Hasil benar $36 + 28 = 64\text{ cm}^2$ memenuhi $36 \le 64 \le 120$. Jika ada siswa menghitung $12 \times 10 + 36 = 156\text{ cm}^2$, langsung ketahuan salah karena melebihi $120\text{ cm}^2$. <strong>Latihan:</strong> Persegi bersisi $10\text{ cm}$ dipotong dua sudutnya masing-masing seluas $8\text{ cm}^2$. Seorang teman menjawab luas sisanya $116\text{ cm}^2$. Mengapa jawaban itu mustahil, dan berapa yang benar? <strong>Kunci:</strong> Mustahil karena melebihi kotak pembungkus $100\text{ cm}^2$; yang benar $100 - 16 = 84\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada audit kewajaran hasil sebelum beralih ke konversi satuan luas di Bab 7.</p>
+<h4>Keterkaitan</h4>
+<p>Mengakhiri Bab 6 dengan langkah keempat Polya (looking back). Rujukan: Polya (2004), Bagian II; Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung menerima hasil kalkulator tanpa membandingkannya dengan luas kotak pembungkus bangun.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Satuan luas dan konversi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui sentimeter persegi; Meter persegi; Contoh; Menghitung ulang dengan rumus lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan luas dan konversi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan tangga satuan luas metrik dengan faktor 100 per anak tangga, satuan agraria (hektare dan are), serta operasi campuran satuan luas.</p>
   <details>
-  <summary><h3>A. Sentimeter persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu sentimeter persegi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama satuan luas dan konversi dibedah dari sisi sentimeter persegi</li>
-    <li>Keterampilan menyelesaikan soal "5 m persegi ke cm persegi" sampai memperoleh kunci 50</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami sentimeter persegi, pengertian pokok satuan luas dan konversi perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas sentimeter persegi tampak ketika pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur sentimeter persegi mengikuti alur pengerjaan contohnya sendiri: mula-mula luas 16 m persegi; sesudah itu 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi bersisi 4 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 16 m persegi; 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi. Latihan: 5 m persegi ke cm persegi. Kunci: 50.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Nina di pasar pagi menghadapi keadaan ini: persegi bersisi 6 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 36 m persegi; 1 m persegi = 10.000 cm persegi, jadi 360.000 cm persegi. Keadaan keseharian semacam itu sengaja dipilih agar sentimeter persegi terasa dekat dengan pengalaman pembaca. Di kelas seusai pelajaran, Eko menjumpai persoalan berikut: persegi bersisi 9 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 81 m persegi; 1 m persegi = 10.000 cm persegi, jadi 810.000 cm persegi. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada sentimeter persegi; pokok "Meter persegi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Meter persegi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Mengapa faktor konversi satuan luas bernilai 100 tiap tangga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menurunkan faktor pengali $10^2 = 100$ per anak tangga satuan luas dari pengubahan satuan panjang pada kedua sisi persegi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Persegi bersisi $1\text{ dm} = 10\text{ cm}$ memuat $10 \times 10 = 100$ persegi berukuran $1\text{ cm}^2$</li>
+<li>Persegi bersisi $1\text{ m} = 100\text{ cm}$ memuat $100 \times 100 = 10.000\text{ cm}^2$</li>
+<li>Alasan matematis pengkuadratan faktor tangga panjang: $(10)^2 = 100$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Karena luas melibatkan perkalian dua dimensi panjang, setiap perubahan faktor skala $k$ pada panjang menghasilkan perubahan faktor $k^2$ pada luas. Dengan $1\text{ m} = 10\text{ dm}$, diperoleh $1\text{ m}^2 = (10\text{ dm})^2 = 100\text{ dm}^2$, dan $1\text{ dm}^2 = (10\text{ cm})^2 = 100\text{ cm}^2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Nyatakan sisi persegi $1$ satuan besar ke satuan satu tingkat di bawahnya ($1 \times 10$).</li>
+<li>Kuadratkan kedua sisinya: $(10)^2 = 100$.</li>
+<li>Gunakan pengali $100$ untuk setiap turun $1$ anak tangga pada tangga satuan luas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah persegi berukuran $1\text{ m} \times 1\text{ m}$ memiliki sisi $10\text{ dm} \times 10\text{ dm}$. Luasnya adalah $10 \times 10 = 100\text{ dm}^2$. Dalam sentimeter, sisinya $100\text{ cm} \times 100\text{ cm}$, sehingga $1\text{ m}^2 = 100 \times 100 = 10.000\text{ cm}^2$. <strong>Latihan:</strong> Buktikan berapa $\text{mm}^2$ dalam $1\text{ cm}^2$ dengan mengubah kedua sisi $1\text{ cm}$ menjadi milimeter. <strong>Kunci:</strong> $1\text{ cm} = 10\text{ mm}$, maka $1\text{ cm}^2 = 10\text{ mm} \times 10\text{ mm} = 100\text{ mm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada pembuktian asal faktor $100$; daftar lengkap konversi tujuh anak tangga dibahas di Subbab 7B.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan penskalaan luas (Subbab 2D) dengan sistem metrik (Buku 31). Rujukan: Marecek dkk. (2020), §7.5; NIST SP 811 (2008), §5.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira $1\text{ m}^2 = 100\text{ cm}^2$ karena hanya mengalikan faktor panjang $1\text{ m} = 100\text{ cm}$ tanpa mengkuadratkannya.</p>
+</details>
   <details>
-  <summary><h3>B. Meter persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil meter persegi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak meter persegi di antara subbab-subbab satuan luas dan konversi beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "5 m persegi ke cm persegi." sampai memperoleh kunci 50.000</li>
-    <li>Kewaspadaan terhadap mengubah meter persegi — kekeliruan yang pada meter persegi wajib dihindari — ke sentimeter persegi dengan faktor 100, bukan 10.000</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam satuan luas dan konversi, kedudukan meter persegi bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam meter persegi, besaran pada satuan luas dan konversi dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000 harus dicegah sejak langkah pertama meter persegi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk meter persegi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "5 m persegi ke cm persegi." yang jawabannya 50.000. Pemeriksaan balik menutup rangkaian meter persegi ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Eko sedang menyusun data untuk mading di serambi masjid ketika menjumpai persoalan persegi bersisi 4 m; nyatakan luasnya dalam cm persegi. Ia menanganinya begini: luas 16 m persegi; Eko berhenti sejenak di sini untuk mencocokkan hasil sementara dengan tuntutan meter persegi. 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi. Sesudah itu ia berlatih dengan 5 m persegi ke cm persegi. Kunci: 50.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah meter persegi dalam bingkai satuan luas dan konversi; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung sentimeter persegi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke meter persegi dalam rangkaian satuan luas dan konversi. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Tangga satuan luas metrik dari km2 hingga mm2</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengonversi satuan luas di sepanjang tangga $\text{km}^2, \text{hm}^2, \text{dam}^2, \text{m}^2, \text{dm}^2, \text{cm}^2, \text{mm}^2$ menggunakan aturan kali $100^n$ atau bagi $100^n$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Urutan tujuh tingkat tangga satuan luas: $\text{km}^2 > \text{hm}^2 > \text{dam}^2 > \text{m}^2 > \text{dm}^2 > \text{cm}^2 > \text{mm}^2$</li>
+<li>Aturan turun $n$ tangga: kali $100^n = 10^{2n}$ (geser koma $2n$ digit ke kanan)</li>
+<li>Aturan naik $n$ tangga: bagi $100^n = 10^{2n}$ (geser koma $2n$ digit ke kiri)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk selisih $n \ge 1$ anak tangga pada sistem metrik luas, berlaku $1\text{ satuan atas} = 10^{2n}\text{ satuan bawah}$. Turun $n$ tingkat mengalikan nilai dengan $100^n$, sedangkan naik $n$ tingkat membagi nilai dengan $100^n$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan posisi satuan asal dan satuan tujuan pada tangga tujuh tingkat.</li>
+<li>Hitung selisih jumlah langkah tangga $n$ serta arahnya (turun atau naik).</li>
+<li>Jika turun $n$ tangga, kalikan dengan $10^{2n}$ (tambah $2n$ nol atau geser koma $2n$ langkah ke kanan).</li>
+<li>Jika naik $n$ tangga, bagi dengan $10^{2n}$ (geser koma $2n$ langkah ke kiri).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Mengubah $3{,}5\text{ m}^2$ ke $\text{cm}^2$: dari $\text{m}^2$ ke $\text{cm}^2$ turun $n = 2$ tangga ($\text{m}^2 \to \text{dm}^2 \to \text{cm}^2$), maka kalikan $100^2 = 10.000$: $3{,}5 \times 10.000 = 35.000\text{ cm}^2$. Mengubah $45.000\text{ mm}^2$ ke $\text{dm}^2$: naik $n = 2$ tangga, bagi $10.000$: $45.000 \div 10.000 = 4{,}5\text{ dm}^2$. <strong>Latihan:</strong> Ubah $0{,}04\text{ km}^2$ menjadi $\text{m}^2$. <strong>Kunci:</strong> Turun $3$ tangga ($10^6$), maka $0{,}04 \times 1.000.000 = 40.000\text{ m}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada tujuh satuan SI baku; satuan agraria (hektare, are) dibahas khusus di Subbab 7D.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat tangga panjang (Buku 31) dan Subbab 7A. Rujukan: NIST SP 811 (2008), §5; Marecek dkk. (2020), §7.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menggeser koma desimal hanya $1$ digit per anak tangga alih-alih $2$ digit per anak tangga.</p>
+</details>
   <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam satuan luas dan konversi</li>
-    <li>Keterampilan menuntaskan "4 m persegi ke cm persegi." sampai memperoleh kunci 40.000</li>
-    <li>Kewaspadaan terhadap mengubah meter persegi — kekeliruan yang pada contoh wajib dihindari — ke sentimeter persegi dengan faktor 100, bukan 10.000</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada satuan luas dan konversi dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam satuan luas dan konversi, apalagi bila sampai mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "4 m persegi ke cm persegi." yang jawabannya 40.000. Pemeriksaan balik menutup rangkaian contoh ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Lala di taman dekat rumah selagi menyusun data untuk mading menghadapi persegi bersisi 3 m; nyatakan luasnya dalam cm persegi. Penyelesaiannya berjalan sebagai berikut: luas 9 m persegi; Bagi subbab contoh, bagian inilah yang paling menentukan dan Lala mengerjakannya paling hati-hati. 1 m persegi = 10.000 cm persegi, jadi 90.000 cm persegi. Soal sejajar untuk latihan ialah 4 m persegi ke cm persegi. Kunci: 40.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai satuan luas dan konversi; kelanjutan berupa menghitung ulang dengan rumus lain dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari meter persegi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada satuan luas dan konversi. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Konversi cepat m2 ke cm2 dan km2 ke m2 dalam soal</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengonversi langsung antara $\text{m}^2$ dan $\text{cm}^2$ ($10^4$) serta antara $\text{km}^2$ dan $\text{m}^2$ ($10^6$) dengan dua cara: konversi sebelum atau sesudah menghitung luas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Faktor langsung $1\text{ m}^2 = 10.000\text{ cm}^2$ dan $1\text{ km}^2 = 1.000.000\text{ m}^2$</li>
+<li>Membandingkan strategi konversi panjang dulu vs konversi luas di akhir</li>
+<li>Menjaga ketepatan angka nol dan koma desimal pada bilangan besar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk pasangan yang sering dipakai, berlaku $1\text{ m}^2 = 10^4\text{ cm}^2$ dan $1\text{ km}^2 = 10^6\text{ m}^2$. Mengonversi dimensi panjang terlebih dahulu atau mengonversi hasil luas di akhir harus menghasilkan nilai yang identik.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih metode yang menghasilkan angka lebih mudah dihitung: ubah sisi ke satuan tujuan dulu, atau hitung luas lalu konversi.</li>
+<li>Jika menghitung dalam $\text{m}^2$ dan ingin ke $\text{cm}^2$, kalikan $10.000$; jika sebaliknya, bagi $10.000$.</li>
+<li>Jika mengubah $\text{km}^2$ ke $\text{m}^2$, kalikan $1.000.000$ ($10^6$).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Taman berukuran $0{,}5\text{ km} \times 0{,}2\text{ km}$. Cara 1 (luas dulu): $L = 0{,}5 \times 0{,}2 = 0{,}1\text{ km}^2 = 0{,}1 \times 1.000.000 = 100.000\text{ m}^2$. Cara 2 (sisi dulu): $500\text{ m} \times 200\text{ m} = 100.000\text{ m}^2$. Keduanya sama persis. <strong>Latihan:</strong> Ubah $75.000\text{ cm}^2$ menjadi $\text{m}^2$. <strong>Kunci:</strong> $75.000 \div 10.000 = 7{,}5\text{ m}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya fokus pada dua pasangan konversi terpenting ini untuk kelancaran soal ubin dan peta.</p>
+<h4>Keterkaitan</h4>
+<p>Mendukung perhitungan ubin (Subbab 2E) dan persiapan konversi soal (Buku 36). Rujukan: Marecek dkk. (2020), §7.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa dua angka nol tambahan saat mengubah $\text{km}^2$ ke $\text{m}^2$ (menulis $1\text{ km}^2 = 1.000\text{ m}^2$).</p>
+</details>
   <details>
-  <summary><h3>D. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menghitung ulang dengan rumus lain tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menghitung ulang dengan rumus lain di antara subbab-subbab satuan luas dan konversi beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "9 m persegi ke cm persegi." sampai memperoleh kunci 90.000</li>
-    <li>Kewaspadaan terhadap mengubah meter persegi — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — ke sentimeter persegi dengan faktor 100, bukan 10.000</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satuan luas mengikuti kuadrat faktor panjang: 1 m persegi = 10.000 cm persegi dan 1 km persegi = 1.000.000 m persegi, yang di dalam subbab menghitung ulang dengan rumus lain ditekankan secara khusus, 1 hektar = 10.000 m persegi. Subbab menghitung ulang dengan rumus lain menerapkan pengertian satuan luas dan konversi itu pada keadaan khasnya sendiri: dalam menghitung ulang dengan rumus lain, besaran pada satuan luas dan konversi dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menghitung ulang dengan rumus lain dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah luas 64 m persegi; langkah tersebut memang inti menghitung ulang dengan rumus lain di dalam satuan luas dan konversi, jadi dedi tidak melompatinya dijalankan, dan hasilnya diperiksa balik. Latihan "9 m persegi ke cm persegi." menjadi bukti penguasaan karena kuncinya 90.000.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Dedi di pos ronda selagi menyiapkan laporan kelompok menghadapi persegi bersisi 8 m; nyatakan luasnya dalam cm persegi. Penyelesaiannya berjalan sebagai berikut: luas 64 m persegi; Langkah tersebut memang inti menghitung ulang dengan rumus lain di dalam satuan luas dan konversi, jadi Dedi tidak melompatinya. 1 m persegi = 10.000 cm persegi, jadi 640.000 cm persegi. Soal sejajar untuk latihan ialah 9 m persegi ke cm persegi. Kunci: 90.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menghitung ulang dengan rumus lain saja. Begitu pembahasan menyentuh menggambar sketsa dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan luas dan konversi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menghitung ulang dengan rumus lain dalam rangkaian satuan luas dan konversi. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menghitung ulang dengan rumus lain adalah mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000. Karena itu latihan "9 m persegi ke cm persegi." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 90.000 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Satuan agraria hektare dan are untuk luas lahan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengonversi satuan agraria hektare ($	ext{ha}$), are ($	ext{a}$), dan sentiare ($	ext{ca}$) ke dalam $\text{m}^2$ dan $\text{km}^2$ dengan tepat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kesetaraan baku: $1\text{ ha} = 1\text{ hm}^2 = 10.000\text{ m}^2$</li>
+<li>Kesetaraan baku: $1\text{ are} = 1\text{ dam}^2 = 100\text{ m}^2$ dan $1\text{ ca} = 1\text{ m}^2$</li>
+<li>Hubungan internal agraria: $1\text{ ha} = 100\text{ are}$ dan $1\text{ km}^2 = 100\text{ ha}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Satuan agraria memetakan langsung ke tangga luas metrik: $1\text{ hektare (ha)} = 1\text{ hm}^2 = 10.000\text{ m}^2$, $1\text{ are (a)} = 1\text{ dam}^2 = 100\text{ m}^2$, dan $1\text{ sentiare (ca)} = 1\text{ m}^2$. Dengan demikian $1\text{ ha} = 100\text{ are}$ dan $1\text{ km}^2 = 100\text{ ha}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Petakan satuan agraria ke padanan metriknya ($	ext{ha} \to \text{hm}^2$, $\text{are} \to \text{dam}^2$, $\text{ca} \to \text{m}^2$).</li>
+<li>Kalikan nilai $\text{ha}$ dengan $10.000$ untuk memperoleh $\text{m}^2$, atau bagi nilai $\text{m}^2$ dengan $10.000$ untuk memperoleh $\text{ha}$.</li>
+<li>Kalikan nilai $\text{are}$ dengan $100$ untuk memperoleh $\text{m}^2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kebun sawit memiliki luas $2{,}5\text{ ha}$ ditambah $40\text{ are}$. Dalam meter persegi: $2{,}5\text{ ha} = 2{,}5 \times 10.000 = 25.000\text{ m}^2$ dan $40\text{ are} = 40 \times 100 = 4.000\text{ m}^2$, sehingga totalnya $29.000\text{ m}^2$ (atau $2{,}9\text{ ha}$). <strong>Latihan:</strong> Sawah berukuran $250\text{ m} \times 160\text{ m}$. Nyatakan luas sawah tersebut dalam hektare. <strong>Kunci:</strong> $L = 40.000\text{ m}^2 = 40.000 \div 10.000 = 4\text{ ha}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada satuan agraria metrik resmi ($	ext{ha}, \text{are}, \text{ca}$); satuan adat/lokal tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Perluasan tangga metrik dari Subbab 7B. Rujukan: NIST SP 811 (2008), §5 (Hectare sebagai satuan non-SI yang diterima bersama SI).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira $1\text{ ha} = 1.000\text{ m}^2$ atau menyamakan $1\text{ are}$ dengan $10\text{ m}^2$.</p>
+</details>
   <details>
-  <summary><h3>E. Menggambar sketsa dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menggambar sketsa dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada menggambar sketsa dengan teliti: pengertian pokoknya dalam satuan luas dan konversi</li>
-    <li>Keterampilan menuntaskan "8 m persegi ke cm persegi." sampai memperoleh kunci 80.000</li>
-    <li>Kewaspadaan terhadap mengubah meter persegi — kekeliruan yang pada menggambar sketsa dengan teliti wajib dihindari — ke sentimeter persegi dengan faktor 100, bukan 10.000</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satuan luas mengikuti kuadrat faktor panjang: 1 m persegi = 10.000 cm persegi dan 1 km persegi = 1.000.000 m persegi, yang di dalam subbab menggambar sketsa dengan teliti ditekankan secara khusus, 1 hektar = 10.000 m persegi. Subbab menggambar sketsa dengan teliti menerapkan pengertian satuan luas dan konversi itu pada keadaan khasnya sendiri: dalam menggambar sketsa dengan teliti, besaran pada satuan luas dan konversi dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar sketsa dengan teliti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "8 m persegi ke cm persegi.", dan diakhiri pencocokan dengan kunci 80.000 serta pengerjaan balik khas satuan luas dan konversi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang merapikan catatan pelajaran di kios fotokopi ketika menjumpai persoalan persegi bersisi 7 m; nyatakan luasnya dalam cm persegi. Ia menanganinya begini: luas 49 m persegi; Joko berhenti sejenak di sini untuk mencocokkan hasil sementara dengan tuntutan menggambar sketsa dengan teliti. 1 m persegi = 10.000 cm persegi, jadi 490.000 cm persegi. Sesudah itu ia berlatih dengan 8 m persegi ke cm persegi. Kunci: 80.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menggambar sketsa dengan teliti dalam bingkai satuan luas dan konversi; kelanjutan berupa penerapan Sentimeter persegi pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menghitung ulang dengan rumus lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menggambar sketsa dengan teliti sebagai tekanan baru pada satuan luas dan konversi. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar sketsa dengan teliti ialah mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 80.000 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Operasi hitung campuran berbagai satuan luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjumlahkan dan mengurangkan luas dari satuan yang berbeda-beda setelah menyamakan seluruh sukunya ke satu satuan target.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Aturan wajib: samakan semua suku ke satuan target sebelum menjumlah atau mengurang</li>
+<li>Menata penyamaan satuan pada tabel konversi agar tidak ada suku yang terlewat</li>
+<li>Menyelesaikan soal pembagian luas lahan ke beberapa petak</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Operasi $L_1 \pm L_2$ hanya sah apabila $L_1$ dan $L_2$ berada pada satuan luas yang identik. Jika $L_1$ dan $L_2$ bersatuan berbeda, ubah keduanya ke satuan yang diminta soal terlebih dahulu sebelum dijumlahkan atau dikurangkan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi satuan akhir yang diminta oleh pertanyaan.</li>
+<li>Konversi setiap suku luas satu per satu ke satuan target.</li>
+<li>Lakukan operasi penjumlahan, pengurangan, atau pembagian setelah seluruh angka bersatuan sama.</li>
+<li>Periksa ulang dengan taksiran kasar apakah hasil akhir masuk akal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Lahan seluas $1{,}2\text{ ha}$ akan dibagi menjadi perumahan $4.500\text{ m}^2$, taman $25\text{ are}$, dan sisanya untuk jalan. Ubah ke $\text{m}^2$: lahan $= 1{,}2 \times 10.000 = 12.000\text{ m}^2$, perumahan $= 4.500\text{ m}^2$, taman $= 25 \times 100 = 2.500\text{ m}^2$. Sisa untuk jalan adalah $12.000 - (4.500 + 2.500) = 12.000 - 7.000 = 5.000\text{ m}^2$. <strong>Latihan:</strong> Hitung hasil dari $0{,}8\text{ m}^2 + 35\text{ dm}^2 - 500\text{ cm}^2$ dalam $\text{dm}^2$. <strong>Kunci:</strong> $80 + 35 - 5 = 110\text{ dm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada operasi campuran satuan luas; konversi lintas besaran atau laju dibahas pada Buku 36.</p>
+<h4>Keterkaitan</h4>
+<p>Memadukan Subbab 7B dan 7D. Rujukan: Marecek dkk. (2020), §7.5; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Menjumlahkan langsung angka yang berbeda satuan (misalnya $1{,}2 + 4.500 + 25$) sebelum dikonversi.</p>
+</details>
   <details>
-  <summary><h3>F. penerapan Sentimeter persegi pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Sentimeter persegi pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti satuan luas dan konversi yang menjadi perhatian di sini ialah penerapan Sentimeter persegi pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "5 m persegi ke cm persegi" sampai memperoleh kunci 50</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada penerapan Sentimeter persegi pada soal sehari-hari: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Sentimeter persegi pada soal sehari-hari secara khusus. Catatan pembeda subbab ini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi penerapan Sentimeter persegi pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Sentimeter persegi pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula luas 16 m persegi; sesudah itu 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: persegi bersisi 4 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 16 m persegi; 1 m persegi = 10.000 cm persegi, jadi 160.000 cm persegi. Latihan: 5 m persegi ke cm persegi. Kunci: 50.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Rudi: persegi bersisi 7 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 49 m persegi; 1 m persegi = 10.000 cm persegi, jadi 490.000 cm persegi. Keadaan tambahan ini memperlihatkan bahwa penerapan Sentimeter persegi pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari dapur rumah yang melibatkan Rina: persegi bersisi 5 m; nyatakan luasnya dalam cm persegi. Pengerjaan: luas 25 m persegi; 1 m persegi = 10.000 cm persegi, jadi 250.000 cm persegi. Keadaan tambahan ini memperlihatkan bahwa penerapan Sentimeter persegi pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Sentimeter persegi pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Sentimeter persegi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menggambar sketsa dengan teliti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Sentimeter persegi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Sentimeter persegi pada soal sehari-hari ialah mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000. Obatnya, pengerjaan 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Sentimeter persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Sentimeter persegi dengan tepat, sebagai bagian dari penguasaan satuan luas dan konversi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Sentimeter persegi terhadap subbab sebelum dan sesudahnya dalam satuan luas dan konversi</li>
-    <li>Keterampilan menuntaskan "9 m persegi ke cm persegi." sampai memperoleh kunci 90.000</li>
-    <li>Kewaspadaan terhadap mengubah meter persegi — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Sentimeter persegi wajib dihindari — ke sentimeter persegi dengan faktor 100, bukan 10.000</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam satuan luas dan konversi, kedudukan pemeriksaan hasil pekerjaan tentang Sentimeter persegi bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam pemeriksaan hasil pekerjaan tentang Sentimeter persegi, besaran pada satuan luas dan konversi dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa mengubah meter persegi ke sentimeter persegi dengan faktor 100, bukan 10.000 harus dicegah sejak langkah pertama pemeriksaan hasil pekerjaan tentang Sentimeter persegi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Sentimeter persegi bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "9 m persegi ke cm persegi.", dan diakhiri pencocokan dengan kunci 90.000 serta pengerjaan balik khas satuan luas dan konversi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Joko di pasar pagi selagi mengukur keperluan lomba kelas menghadapi persegi bersisi 8 m; nyatakan luasnya dalam cm persegi. Penyelesaiannya berjalan sebagai berikut: luas 64 m persegi; Langkah tersebut memang inti pemeriksaan hasil pekerjaan tentang Sentimeter persegi di dalam satuan luas dan konversi, jadi Joko tidak melompatinya. 1 m persegi = 10.000 cm persegi, jadi 640.000 cm persegi. Soal sejajar untuk latihan ialah 9 m persegi ke cm persegi. Kunci: 90.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Sentimeter persegi saja. Begitu pembahasan menyentuh satuan kubik, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan luas dan konversi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Sentimeter persegi pada soal sehari-hari, urutan satuan luas dan konversi berlanjut ke pemeriksaan hasil pekerjaan tentang Sentimeter persegi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>F. Audit kesalahan konversi faktor 10 versus 100 pada luas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengaudit hasil konversi luas yang keliru dengan memeriksa faktor pangkat dua dan menguji ulang lewat perkalian panjang sisi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengenali ciri khas galat faktor $10$: hasil meleset kelipatan $10^n$ dari nilai sebenarnya</li>
+<li>Teknik audit dua jalur: mengonversi dimensi panjang sebelum dikalikan sebagai pembanding</li>
+<li>Menyusun daftar periksa satuan persegi sebelum menyerahkan jawaban</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Audit konversi luas menguji apakah rasio hasil konversi terhadap nilai awal sama dengan $100^n$ (untuk $n$ anak tangga), bukan $10^n$. Jika sebuah persegi panjang $a \times b$ dihitung ulang setelah $a$ dan $b$ diubah ke satuan tujuan, hasilnya wajib sama dengan hasil konversi langsung luasnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Ambil hasil konversi luas yang ingin diperiksa.</li>
+<li>Hitung selisih tangga $n$ antara satuan asal dan tujuan, lalu pastikan pengali/pembaginya adalah $100^n$.</li>
+<li>Untuk contoh berbentuk persegi panjang, ubah kedua sisi ke satuan baru dan kalikan ulang sebagai cek silang.</li>
+<li>Koreksi setiap kesalahan yang hanya menggunakan pengali $10^n$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah ruangan $5\text{ m} \times 4\text{ m} = 20\text{ m}^2$ ditulis oleh seorang siswa sebagai $2.000\text{ cm}^2$. Audit: dari $\text{m}^2$ ke $\text{cm}^2$ turun $2$ tangga, faktor harus $100^2 = 10.000$, bukan $100$. Cek sisi: $500\text{ cm} \times 400\text{ cm} = 200.000\text{ cm}^2$. Jadi $2.000\text{ cm}^2$ salah $100$ kali lebih kecil; yang benar adalah $200.000\text{ cm}^2$. <strong>Latihan:</strong> Seorang siswa mengubah $3\text{ ha}$ menjadi $3.000\text{ m}^2$. Temukan kesalahannya dan berikan nilai yang benar. <strong>Kunci:</strong> Salah faktor ($1.000$ alih-alih $10.000$); $3\text{ ha} = 3 \times 10.000 = 30.000\text{ m}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada audit konversi luas; audit konversi volume dibahas di Bab 11 dan 16.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 7 sebelum memasuki konsep tiga dimensi (volume) di Bab 8. Rujukan: Van de Walle dkk. (2019), Bab 18; NIST SP 811 (2008), §5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap konversi satuan persegi cukup memakai jembatan satuan panjang biasa tanpa pengkuadratan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Arti volume</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui satuan kubik; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti volume sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun konsep volume sebagai ukuran isi ruang tiga dimensi menggunakan kubus satuan sebelum memakai rumus balok dan kubus di Bab 9.</p>
   <details>
-  <summary><h3>A. Satuan kubik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil satuan kubik tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian arti volume sebagaimana dipakai khusus oleh satuan kubik</li>
-    <li>Keterampilan menuntaskan "volume balok 5 kali 3 kali 2 cm." sampai memperoleh kunci 30 cm kubik</li>
-    <li>Kewaspadaan terhadap menyatakan volume dalam — kekeliruan yang pada satuan kubik wajib dihindari — satuan persegi, tertukar dengan luas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam arti volume, kedudukan satuan kubik bertumpu pada pengertian berikut. Volume adalah besar ruang yang ditempati benda, yang di dalam subbab satuan kubik ditekankan secara khusus, dinyatakan dalam satuan kubik atau liter. Wujud nyatanya tampak ketika dalam satuan kubik, besaran pada arti volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menyatakan volume dalam satuan persegi, tertukar dengan luas harus dicegah sejak langkah pertama satuan kubik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada satuan kubik bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "volume balok 5 kali 3 kali 2 cm.", dan diakhiri pencocokan dengan kunci 30 cm kubik serta pengerjaan balik khas arti volume.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Maya beraktivitas merapikan catatan pelajaran di gudang kecil sekolah dan memperoleh soal balok 9 cm kali 3 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Ia menulis langkahnya dengan teliti: 9 × 3 × 2 = 54 cm kubik. Latihan penutup untuknya: volume balok 5 kali 3 kali 2 cm. Kunci: 30 cm kubik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup satuan kubik pada arti volume berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Sentimeter persegi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke satuan kubik dalam rangkaian arti volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Memahami isi ruang 3D dan kubus satuan 1 cm3</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan makna volume sebagai banyaknya ruang tiga dimensi yang ditempati suatu benda dan mengenal kubus satuan baku $1\text{ cm}^3$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbandingan tiga besaran: panjang (1D, $\text{cm}$), luas (2D, $\text{cm}^2$), dan volume (3D, $\text{cm}^3$)</li>
+<li>Definisi $1\text{ cm}^3$ sebagai volume kubus dengan panjang, lebar, dan tinggi masing-masing $1\text{ cm}$</li>
+<li>Membandingkan kapasitas dua wadah secara langsung dengan menuang isi atau mengisi kubus satuan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume ($V$) adalah ukuran banyaknya ruang tiga dimensi di dalam bangun ruang tertutup. Satu sentimeter kubik ($1\text{ cm}^3$) adalah volume kubus yang setiap rusuknya berukuran $1\text{ cm}$ ($1\text{ cm} \times 1\text{ cm} \times 1\text{ cm}$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi tiga arah ukuran bangun ruang: panjang, lebar, dan tinggi.</li>
+<li>Isi ruang bagian dalam menggunakan kubus satuan berukuran $1\text{ cm} \times 1\text{ cm} \times 1\text{ cm}$ secara rapat tanpa celah.</li>
+<li>Hitung total kubus satuan yang termuat sebagai volume dalam $\text{cm}^3$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah kotak korek api diisi penuh oleh kubus satuan $1\text{ cm}^3$ yang tersusun dalam $1$ lapis berisi $5$ baris dan $3$ kolom. Banyak kubus satuan adalah $5 \times 3 = 15$, sehingga volumenya $15\text{ cm}^3$. <strong>Latihan:</strong> Sebuah kotak kecil memuat tepat $2$ baris kubus satuan $1\text{ cm}^3$, tiap baris berisi $4$ kubus (tinggi $1$ lapis). Berapa volume kotak tersebut? <strong>Kunci:</strong> $2 \times 4 \times 1 = 8\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada pengenalan kubus satuan $1\text{ cm}^3$ dan pengisian tanpa celah; susunan berlapis tinggi diuraikan di Subbab 8B.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan pengenalan satuan persegi $1\text{ cm}^2$ pada Bab 1. Rujukan: Van de Walle dkk. (2019), Bab 18 (Developing Volume Concepts); Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung hanya sisi luar kubus yang terlihat di gambar dan melupakan kubus yang tersembunyi di bagian belakang atau bawah.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan arti volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "volume balok 5 kali 3 kali 2 cm." dalam konteks arti volume sampai memperoleh kunci 30 cm kubik</li>
-    <li>Kewaspadaan terhadap menyatakan volume dalam — kekeliruan yang pada contoh wajib dihindari — satuan persegi, tertukar dengan luas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Volume adalah besar ruang yang ditempati benda, yang di dalam subbab contoh ditekankan secara khusus, dinyatakan dalam satuan kubik atau liter. Subbab contoh menerapkan pengertian arti volume itu pada keadaan khasnya sendiri: dalam contoh, besaran pada arti volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyatakan volume dalam satuan persegi, tertukar dengan luas, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada arti volume dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 6 × 6 × 2 = 72 cm kubik dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Eko sedang memeriksa ukuran peralatan di kios fotokopi ketika menjumpai persoalan balok 6 cm kali 6 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Ia menanganinya begini: 6 × 6 × 2 = 72 cm kubik. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari arti volume sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan volume balok 5 kali 3 kali 2 cm. Kunci: 30 cm kubik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada arti volume berhenti sebelum pokok menghitung ulang dengan rumus lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada arti volume ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari satuan kubik dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada arti volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh ialah menyatakan volume dalam satuan persegi, tertukar dengan luas. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 30 cm kubik dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Menghitung kubus satuan berlapis (alas kali tinggi)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume susunan balok dari kubus satuan dengan mengalikan jumlah kubus pada satu lapisan alas terhadap banyaknya lapisan tinggi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menghitung cacah kubus pada lapisan paling bawah ($p \times \ell$)</li>
+<li>Mengalikan jumlah kubus per lapisan dengan banyaknya tumpukan lapisan ($t$)</li>
+<li>Menghitung susunan bertingkat tidak penuh dengan menjumlahkan isi tiap lapisan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada susunan kubus satuan yang terisi penuh sebanyak $t$ lapisan identik dengan $n_{\text{alas}} = p \times \ell$ kubus pada tiap lapisan, total kubus satuan adalah $V = n_{\text{alas}} \times t = p \times \ell \times t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung banyaknya kubus pada satu lapisan alas (panjang kali lebar).</li>
+<li>Hitung banyaknya lapisan vertikal dari bawah sampai puncak.</li>
+<li>Kalikan jumlah kubus pada satu lapisan dengan jumlah lapisan.</li>
+<li>Jika lapisan atas tidak penuh, hitung isi tiap lapisan secara terpisah lalu jumlahkan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Susunan kubus satuan $1\text{ cm}^3$ memiliki alas $4 \times 3 = 12$ kubus dan terdiri atas $5$ lapisan ke atas. Banyaknya kubus seluruhnya adalah $12 \times 5 = 60$, sehingga volumenya $60\text{ cm}^3$. Jika lapisan ke-$6$ ditambahkan hanya sebanyak $4$ kubus di salah satu sisi, volume totalnya $60 + 4 = 64\text{ cm}^3$. <strong>Latihan:</strong> Lapisan dasar kotak memuat $6 \times 4 = 24$ kubus satuan $1\text{ cm}^3$. Jika kotak menampung $3$ lapisan penuh, berapa volumenya? <strong>Kunci:</strong> $24 \times 3 = 72\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada cacah kubus satuan diskret sebelum memakai rumus kontinu untuk ukuran pecahan/desimal di Bab 9.</p>
+<h4>Keterkaitan</h4>
+<p>Jembatan konseptual langsung menuju $V = p \times \ell \times t$ di Bab 9. Rujukan: Van de Walle dkk. (2019), Bab 18 (Layers of Cubes); Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung kubus di pojok susunan lebih dari satu kali saat membilang secara manual.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menghitung ulang dengan rumus lain dengan tepat, sebagai bagian dari penguasaan arti volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti arti volume yang menjadi perhatian di sini ialah menghitung ulang dengan rumus lain</li>
-    <li>Keterampilan menyelesaikan soal "volume balok 5 kali 3 kali 2 cm" sampai memperoleh kunci 30 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Volume diukur dengan mengisi ruang memakai kubus satuan tanpa celah. Tekanan subbab ini ada pada menghitung ulang dengan rumus lain: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menghitung ulang dengan rumus lain yang tidak ditekankan subbab lain. Sisi khas menghitung ulang dengan rumus lain tampak ketika pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menghitung ulang dengan rumus lain dapat dibaca dari contoh: pertama 7 × 3 × 2 = 42 cm kubik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 7 cm kali 3 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Pengerjaan: 7 × 3 × 2 = 42 cm kubik. Latihan: volume balok 5 kali 3 kali 2 cm. Kunci: 30 cm kubik. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari pasar pagi yang melibatkan Sari: balok 8 cm kali 3 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Pengerjaan: 8 × 3 × 2 = 48 cm kubik. Keadaan tambahan ini memperlihatkan bahwa menghitung ulang dengan rumus lain bekerja juga di luar soal bersimbol. Di perpustakaan kecil, Tuti menjumpai persoalan berikut: balok 6 cm kali 7 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Pengerjaan: 6 × 7 × 2 = 84 cm kubik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menghitung ulang dengan rumus lain; kelanjutannya pada "Menulis catatan hitungan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis catatan hitungan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menghitung ulang dengan rumus lain adalah menyatakan volume dalam satuan persegi, tertukar dengan luas. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>C. Menghitung kubus satuan dari gambar tampak isometrik</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung total kubus satuan pada gambar isometrik susunan tak beraturan dengan teknik membilang per kolom vertikal atau per lapisan mendatar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Teknik kolom vertikal: mencatat tinggi tumpukan tiap petak pada denah alas</li>
+<li>Teknik lapisan horizontal: menghitung dari lapisan terbawah hingga teratas</li>
+<li>Memeriksa kubus penyangga tersembunyi di bawah menara kubus yang lebih tinggi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada gambar isometrik susunan kubus tanpa rongga melayang, setiap kolom pada posisi $(i, j)$ di alas memiliki tinggi $h_{i,j}$ kubus, sehingga volume total adalah $V = \sum_{i,j} h_{i,j}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Gambarlah denah alas tampak atas berbentuk petak-petak persegi.</li>
+<li>Tuliskan angka ketinggian (jumlah kubus bertumpuk) di dalam setiap petak alas.</li>
+<li>Pastikan kolom yang lebih tinggi selalu memiliki kubus penyangga di bawahnya.</li>
+<li>Jumlahkan seluruh angka ketinggian pada denah alas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Susunan sudut terdiri atas alas $2 \times 2$ petak. Dari gambar tampak kolom kiri-belakang setinggi $3$ kubus, kolom kanan-belakang setinggi $2$ kubus, kolom kiri-depan setinggi $2$ kubus, dan kolom kanan-depan setinggi $1$ kubus. Total kubus satuan adalah $3 + 2 + 2 + 1 = 8\text{ cm}^3$ (termasuk $3$ kubus tersembunyi di bagian bawah belakang). <strong>Latihan:</strong> Denah alas $2 \times 3$ memiliki tinggi tumpukan baris belakang $(3, 2, 2)$ dan baris depan $(2, 1, 1)$. Berapa total kubus satuannya? <strong>Kunci:</strong> $(3+2+2) + (2+1+1) = 7 + 4 = 11$ kubus satuan.</p>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan struktur bertumpu dari dasar tanpa rongga menggantung di bawah.</p>
+<h4>Keterkaitan</h4>
+<p>Memperkuat penalaran spasial dari Subbab 8B. Rujukan: Van de Walle dkk. (2019), Bab 18 &amp; Bab 19.</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya menjumlahkan kubus yang wajahnya terlihat di gambar ($5$ atau $6$ kubus pada contoh di atas) dan melupakan penyangga bawah.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan hitungan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada menulis catatan hitungan: pengertian pokoknya dalam arti volume</li>
-    <li>Keterampilan menuntaskan "volume balok 5 kali 3 kali 2 cm." sampai memperoleh kunci 30 cm kubik</li>
-    <li>Kewaspadaan terhadap menyatakan volume dalam — kekeliruan yang pada menulis catatan hitungan wajib dihindari — satuan persegi, tertukar dengan luas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Volume diukur dengan mengisi ruang memakai kubus satuan tanpa celah. Subbab menulis catatan hitungan menerapkan pengertian arti volume itu pada keadaan khasnya sendiri: dalam menulis catatan hitungan, besaran pada arti volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyatakan volume dalam satuan persegi, tertukar dengan luas, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan hitungan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "volume balok 5 kali 3 kali 2 cm.", dan diakhiri pencocokan dengan kunci 30 cm kubik serta pengerjaan balik khas arti volume.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di gudang kecil sekolah, Bagas yang tengah membantu pekerjaan rumah diminta menuntaskan balok 9 cm kali 3 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Cara menyelesaikannya: 9 × 3 × 2 = 54 cm kubik. Latihan lanjutannya berbunyi volume balok 5 kali 3 kali 2 cm. Kunci: 30 cm kubik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan hitungan dalam bingkai arti volume; kelanjutan berupa menggambar sketsa dengan teliti dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menghitung ulang dengan rumus lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan hitungan sebagai tekanan baru pada arti volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena menyatakan volume dalam satuan persegi, tertukar dengan luas. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 30 cm kubik terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Membedakan volume (isi) dan luas permukaan (kulit)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan besaran volume ($\text{cm}^3$) dari luas permukaan ($\text{cm}^2$) pada bangun yang tersusun dari kubus satuan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna volume sebagai ruang yang diisi air/pasir vs luas permukaan sebagai kertas pembungkus luar</li>
+<li>Perbandingan satuan: kubik ($\text{cm}^3$) untuk volume vs persegi ($\text{cm}^2$) untuk luas permukaan</li>
+<li>Mengapa susunan kubus bervolume sama dapat memiliki luas permukaan yang berbeda</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua susunan yang dibentuk dari jumlah kubus satuan identik ($N$ kubus) memiliki volume sama $V = N\text{ cm}^3$, tetapi luas permukaannya $L_p$ (jumlah wajah persegi $1\text{ cm}^2$ yang terbuka di luar) bergantung pada seberapa rapat kubus-kubus itu saling menempel.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung volume dengan membilang seluruh kubus satuan penyusunnya ($\text{cm}^3$).</li>
+<li>Hitung luas permukaan dengan membilang wajah persegi luar yang tidak menempel pada kubus lain ($\text{cm}^2$).</li>
+<li>Bandingkan kedua nilai dan pastikan satuannya tidak tertukar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Empat kubus satuan $1\text{ cm}^3$ disusun memanjang $4 \times 1 \times 1$: volumenya $4\text{ cm}^3$, sedangkan wajah terbukanya adalah $4(\text{atas}) + 4(\text{bawah}) + 4(\text{depan}) + 4(\text{belakang}) + 1(\text{kiri}) + 1(\text{kanan}) = 18\text{ cm}^2$. Jika disusun kompak $2 \times 2 \times 1$, volumenya tetap $4\text{ cm}^3$, tetapi wajah terbukanya turun menjadi $4 + 4 + 2 + 2 + 2 + 2 = 16\text{ cm}^2$. <strong>Latihan:</strong> Dua kubus $1\text{ cm}^3$ ditempelkan bersebelahan membentuk balok $2 \times 1 \times 1$. Berapa volume dan luas permukaannya? <strong>Kunci:</strong> Volume $= 2\text{ cm}^3$; luas permukaan $= 2(6) - 2 = 10\text{ cm}^2$ (karena $2$ sisi tempelan tertutup).</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya pengenalan konseptual menggunakan kubus satuan; rumus umum luas permukaan dibahas lengkap di Bab 14.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan pembedaan keliling vs luas di Subbab 1F. Rujukan: Van de Walle dkk. (2019), Bab 18 (Volume vs. Surface Area).</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira luas permukaan susunan kubus selalu sama dengan $6 \times N$ tanpa mengurangi sisi-sisi yang saling menempel.</p>
+</details>
   <details>
-  <summary><h3>E. Menggambar sketsa dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menggambar sketsa dengan teliti sebagai bekal menguasai arti volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menggambar sketsa dengan teliti ditempatkan pada rangkaian arti volume dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "volume balok 5 kali 3 kali 2 cm." dalam konteks arti volume sampai memperoleh kunci 30 cm kubik</li>
-    <li>Kewaspadaan terhadap menyatakan volume dalam — kekeliruan yang pada menggambar sketsa dengan teliti wajib dihindari — satuan persegi, tertukar dengan luas</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam arti volume, kedudukan menggambar sketsa dengan teliti bertumpu pada pengertian berikut. Volume adalah besar ruang yang ditempati benda, yang di dalam subbab menggambar sketsa dengan teliti ditekankan secara khusus, dinyatakan dalam satuan kubik atau liter. Wujud nyatanya tampak ketika dalam menggambar sketsa dengan teliti, besaran pada arti volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menyatakan volume dalam satuan persegi, tertukar dengan luas harus dicegah sejak langkah pertama menggambar sketsa dengan teliti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menggambar sketsa dengan teliti dalam arti volume, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 10 × 9 × 2 = 180 cm kubik — kemudian menguji diri pada "volume balok 5 kali 3 kali 2 cm." yang jawabannya 30 cm kubik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Fajar di gudang kecil sekolah selagi merapikan catatan pelajaran menghadapi balok 10 cm kali 9 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Penyelesaiannya berjalan sebagai berikut: 10 × 9 × 2 = 180 cm kubik. Pada menggambar sketsa dengan teliti, bacaan arti volume diambil perlahan dengan posisi mata tegak lurus skala, lalu diucapkan satuannya dengan lantang. Soal sejajar untuk latihan ialah volume balok 5 kali 3 kali 2 cm. Kunci: 30 cm kubik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menggambar sketsa dengan teliti dalam bingkai arti volume; kelanjutan berupa penerapan Satuan kubik pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada arti volume ialah besaran, satuan, dan alat yang menjadi ciri subbab menggambar sketsa dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan hitungan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menggambar sketsa dengan teliti sebagai tekanan baru pada arti volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menggambar sketsa dengan teliti adalah menyatakan volume dalam satuan persegi, tertukar dengan luas. Karena itu latihan "volume balok 5 kali 3 kali 2 cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 30 cm kubik melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Satuan kubik pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Satuan kubik pada soal sehari-hari sebagai bekal menguasai arti volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti arti volume yang menjadi perhatian di sini ialah penerapan Satuan kubik pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "volume balok 5 kali 3 kali 2 cm" sampai memperoleh kunci 30 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Volume adalah besar ruang yang ditempati benda, dinyatakan dalam satuan kubik atau liter. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Satuan kubik pada soal sehari-hari: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri penerapan Satuan kubik pada soal sehari-hari pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Satuan kubik pada soal sehari-hari, langkah yang dilatih ialah: 6 × 6 × 2 = 72 cm kubik; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 6 cm kali 6 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Pengerjaan: 6 × 6 × 2 = 72 cm kubik. Latihan: volume balok 5 kali 3 kali 2 cm. Kunci: 30 cm kubik. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Dedi di halaman sekolah: balok 8 cm kali 6 cm kali 2 cm diisi kubus satuan 1 cm kubik; berapa volumenya? Pengerjaan: 8 × 6 × 2 = 96 cm kubik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Satuan kubik pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Satuan kubik pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Volume balok dan kubus".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menggambar sketsa dengan teliti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Volume balok dan kubus". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Satuan kubik pada soal sehari-hari karena menyatakan volume dalam satuan persegi, tertukar dengan luas. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>E. Sifat kekekalan volume pada penyusunan ulang balok</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerapkan sifat kekekalan volume bahwa memutar orientasi balok atau menyusun ulang keping balok tanpa menambah/membuang bagian mempertahankan total volumenya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Invariansi volume terhadap rotasi balok (panjang, lebar, tinggi bertukar peran)</li>
+<li>Sifat aditif volume: volume gabungan bagian saling lepas sama dengan jumlah volumenya</li>
+<li>Contoh penyusunan ulang $24$ kubus satuan ke berbagai ukuran balok</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume bersifat invarian terhadap orientasi ruang (rotasi) dan bersifat aditif: jika bangun ruang $W$ tersusun dari bagian-bagian saling lepas $W_1, W_2, \dots, W_k$, maka $V(W) = \sum_{i=1}^k V(W_i)$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung total kubus satuan atau volume awal dari bangun ruang.</li>
+<li>Ubah posisi (berdiri tegak vs rebah) atau susun ulang kepingan menjadi bentuk baru.</li>
+<li>Verifikasi bahwa perkalian $p \times \ell \times t$ pada susunan baru menghasilkan nilai volume yang tetap sama.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebanyak $24$ kubus satuan $1\text{ cm}^3$ disusun menjadi balok $4 \times 3 \times 2$ ($V = 24\text{ cm}^3$). Jika balok itu direbahkan menjadi posisi $2 \times 4 \times 3$ atau disusun ulang menjadi menara $2 \times 2 \times 6$, volumenya tetap $2 \times 4 \times 3 = 24\text{ cm}^3$ dan $2 \times 2 \times 6 = 24\text{ cm}^3$. <strong>Latihan:</strong> Tiga balok identik masing-masing bervolume $18\text{ cm}^3$ ditumpuk menjadi satu menara. Berapa volume total menara tersebut? <strong>Kunci:</strong> $3 \times 18 = 54\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada konservasi bangun ruang padat; pemecahan volume gabungan kompleks dibahas di Bab 12.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas sifat kekekalan luas (Subbab 1E) ke ruang 3D dan menutup Bab 8. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira balok yang berdiri lebih tinggi otomatis memiliki volume lebih besar daripada balok yang sama saat direbahkan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Volume balok dan kubus</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan volume balok dan kubus sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini merumuskan dan menerapkan perhitungan volume balok serta kubus, mencari rusuk hilang, dampak penskalaan, dan pengepakan kotak.</p>
   <details>
-  <summary><h3>A. Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat rumus secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti volume balok dan kubus yang menjadi perhatian di sini ialah rumus</li>
-    <li>Keterampilan menyelesaikan soal "kubus berrusuk 7 cm" sampai memperoleh kunci 343 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami rumus, pengertian pokok volume balok dan kubus perlu ditegaskan lebih dulu. Volume balok adalah panjang kali lebar kali tinggi, dan volume kubus adalah rusuk pangkat tiga, dalam satuan kubik. Ilustrasinya, akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Catatan pembeda subbab ini: akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter; gambaran itu menegaskan sisi rumus yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur rumus mengikuti alur pengerjaan contohnya sendiri: mula-mula 7×7×8 = 392 cm kubik = 0,392 liter; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 7 cm × 7 cm × 8 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 7×7×8 = 392 cm kubik = 0,392 liter. Latihan: kubus berrusuk 7 cm. Kunci: 343 cm kubik. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya rumus. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat rumus ialah menjumlahkan ketiga rusuk balok untuk volumenya. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<summary><h3>A. Menghitung volume balok dengan V = p x l x t</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume balok menggunakan rumus $V = p \times \ell \times t$ (atau $V = L_{\text{alas}} \times t$) untuk ukuran bilangan bulat maupun desimal.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna rumus $V = p \times \ell \times t$ dengan syarat $p, \ell, t > 0$ bersatuan sama</li>
+<li>Hubungan $V = L_{\text{alas}} \times t$ ketika luas alas balok sudah diketahui</li>
+<li>Penggunaan satuan kubik ($\text{cm}^3, \text{m}^3$) yang benar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Balok dengan panjang $p > 0$, lebar $\ell > 0$, dan tinggi $t > 0$ pada satuan panjang yang sama memiliki volume $V = p \times \ell \times t = L_{\text{alas}} \times t$ dalam satuan kubik.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa apakah $p$, $\ell$, dan $t$ memakai satuan panjang yang sama; konversi dulu jika berbeda.</li>
+<li>Kalikan $p \times \ell$ untuk memperoleh luas alas (atau gunakan $L_{\text{alas}}$ jika sudah diketahui).</li>
+<li>Kalikan hasilnya dengan tinggi $t$.</li>
+<li>Tuliskan satuan kubik (misalnya $\text{cm}^3$ atau $\text{m}^3$) pada hasil akhir.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah kardus balok berukuran $p = 30\text{ cm}$, $\ell = 20\text{ cm}$, dan $t = 15\text{ cm}$. Luas alasnya $30 \times 20 = 600\text{ cm}^2$, sehingga volumenya $V = 600 \times 15 = 9.000\text{ cm}^3$. Jika diketahui balok memiliki $L_{\text{alas}} = 45\text{ cm}^2$ dan $t = 8\text{ cm}$, maka $V = 45 \times 8 = 360\text{ cm}^3$. <strong>Latihan:</strong> Hitung volume peti kayu berukuran panjang $1{,}5\text{ m}$, lebar $0{,}8\text{ m}$, dan tinggi $0{,}5\text{ m}$. <strong>Kunci:</strong> $1{,}5 \times 0{,}8 \times 0{,}5 = 0{,}6\text{ m}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada balok utuh; balok berlubang atau gabungan dibahas di Bab 12.</p>
+<h4>Keterkaitan</h4>
+<p>Kelanjutan dari susunan lapisan kubus di Subbab 8B. Rujukan: Marecek dkk. (2020), §9.6 (Volume of Rectangular Solids); Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan dimensi bersatuan campuran (misalnya $2\text{ m} \times 50\text{ cm} \times 40\text{ cm}$) tanpa menyamakan satuan terlebih dahulu.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai volume balok dan kubus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama volume balok dan kubus dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "kubus berrusuk 4 cm" sampai memperoleh kunci 64 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi besar ruang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada contoh: Ilustrasinya, akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Pembeda nyatanya terletak pada keadaan berikut: akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 4×6×10 = 240 cm kubik = 0,24 liter; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 4 cm × 6 cm × 10 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 4×6×10 = 240 cm kubik = 0,24 liter. Latihan: kubus berrusuk 4 cm. Kunci: 64 cm kubik. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di perpustakaan kecil, Lala menjumpai persoalan berikut: balok 9 cm × 6 cm × 3 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 9×6×3 = 162 cm kubik = 0,162 liter. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Menghitung ulang dengan rumus lain" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Rumus" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menghitung ulang dengan rumus lain". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena menjumlahkan ketiga rusuk balok untuk volumenya. Pada pengerjaan 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>B. Menghitung volume kubus dengan V = s^3</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume kubus menggunakan rumus $V = s \times s \times s = s^3$ dan membedakannya dari $3 \times s$ atau $6s^2$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Kubus sebagai balok khusus dengan $p = \ell = t = s$</li>
+<li>Makna notasi $s^3 = s \times s \times s$ (pangkat tiga), bukan $3 \times s$</li>
+<li>Penghitungan volume kubus pada rusuk bilangan bulat dan desimal</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kubus dengan panjang rusuk $s > 0$ memiliki volume $V = s \times s \times s = s^3$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat panjang satu rusuk kubus $s$.</li>
+<li>Hitung $s^2 = s \times s$, lalu kalikan lagi dengan $s$ untuk mendapat $s^3$.</li>
+<li>Cantumkan satuan kubik pada jawaban akhir.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah rubik kubus memiliki panjang rusuk $s = 6\text{ cm}$. Volumenya adalah $V = 6^3 = 6 \times 6 \times 6 = 216\text{ cm}^3$. Untuk bak mandi kubus bersisi $s = 0{,}8\text{ m}$, volumenya $0{,}8^3 = 0{,}512\text{ m}^3$. <strong>Latihan:</strong> Hitung volume kotak kado berbentuk kubus dengan panjang rusuk $12\text{ cm}$. <strong>Kunci:</strong> $12^3 = 12 \times 12 \times 12 = 1.728\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya untuk menghitung volume dari rusuk yang diketahui; mencari rusuk dari volume dibahas di Subbab 9C.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat pangkat tiga dari Buku 27. Rujukan: Marecek dkk. (2020), §9.6 (Volume of a Cube); Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung $3 \times s$ (seperti $3 \times 6 = 18$) atau $6 \times s^2$ (luas permukaan) saat diminta volume kubus.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menghitung ulang dengan rumus lain tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama volume balok dan kubus dibedah dari sisi menghitung ulang dengan rumus lain</li>
-    <li>Keterampilan menyelesaikan soal "kubus berrusuk 9 cm" sampai memperoleh kunci 729 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Volume balok adalah panjang kali lebar kali tinggi, dan volume kubus adalah rusuk pangkat tiga, dalam satuan kubik. Tekanan subbab ini ada pada menghitung ulang dengan rumus lain: Ilustrasinya, akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Satu gambaran yang hanya dibahas di sini: akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Dari gambaran itu pembaca melihat wujud nyata menghitung ulang dengan rumus lain dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menghitung ulang dengan rumus lain dapat dibaca dari contoh: pertama 9×7×8 = 504 cm kubik = 0,504 liter; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 9 cm × 7 cm × 8 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 9×7×8 = 504 cm kubik = 0,504 liter. Latihan: kubus berrusuk 9 cm. Kunci: 729 cm kubik. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menghitung ulang dengan rumus lain; pokok "Menulis catatan hitungan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan hitungan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menghitung ulang dengan rumus lain adalah menjumlahkan ketiga rusuk balok untuk volumenya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>C. Mencari rusuk atau tinggi balok jika volume diketahui</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mencari salah satu dimensi balok ($p, \ell$, atau $t$) maupun panjang rusuk kubus ($s$) apabila volume telah diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mencari tinggi balok $t = \frac{V}{p \times \ell}$ dengan syarat $p, \ell > 0$</li>
+<li>Mencari panjang atau lebar balok: $p = \frac{V}{\ell \times t}$ atau $\ell = \frac{V}{p \times t}$</li>
+<li>Mencari panjang rusuk kubus $s = \sqrt[3]{V}$ untuk bilangan kubik sempurna</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dari $V = p \times \ell \times t$ diperoleh $t = \frac{V}{p \cdot \ell}$ (syarat $p\ell > 0$). Untuk kubus bervolume $V$, panjang rusuknya adalah $s = \sqrt[3]{V}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Untuk balok, kalikan dua dimensi yang diketahui untuk memperoleh luas alas (atau luas sisi).</li>
+<li>Bagi volume $V$ dengan hasil kali dua dimensi tersebut untuk mendapat dimensi ketiga.</li>
+<li>Untuk kubus, cari bilangan positif $s$ yang bila dipangkatkan tiga menghasilkan $V$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah balok bervolume $1.440\text{ cm}^3$ memiliki panjang $15\text{ cm}$ dan lebar $12\text{ cm}$. Luas alasnya $15 \times 12 = 180\text{ cm}^2$, maka tingginya $t = \frac{1.440}{180} = 8\text{ cm}$ (uji: $15 \times 12 \times 8 = 1.440$). Untuk kubus bervolume $729\text{ cm}^3$, rusuknya adalah $s = \sqrt[3]{729} = 9\text{ cm}$ (karena $9^3 = 729$). <strong>Latihan:</strong> Akuarium balok bervolume $4.800\text{ cm}^3$ memiliki lebar $15\text{ cm}$ dan tinggi $16\text{ cm}$. Berapa panjangnya? <strong>Kunci:</strong> $p = \frac{4.800}{15 \times 16} = \frac{4.800}{240} = 20\text{ cm}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Dibatasi pada bilangan kubik sempurna dan pembagian eksak sederhana.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan pencarian sisi luas di Subbab 2C dan akar pangkat tiga di Buku 27. Rujukan: Marecek dkk. (2020), §9.6 &amp; §9.7.</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi volume kubus dengan $3$ ($729 \div 3 = 243$) atau menarik akar kuadrat alih-alih akar pangkat tiga.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan hitungan sebagai bekal menguasai volume balok dan kubus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok volume balok dan kubus ditinjau khusus lewat menulis catatan hitungan</li>
-    <li>Keterampilan menyelesaikan soal "kubus berrusuk 7 cm" sampai memperoleh kunci 343 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar ruang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menulis catatan hitungan: Ilustrasinya, akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis catatan hitungan dapat dibaca dari contoh: pertama 7×8×4 = 224 cm kubik = 0,224 liter; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 7 cm × 8 cm × 4 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 7×8×4 = 224 cm kubik = 0,224 liter. Latihan: kubus berrusuk 7 cm. Kunci: 343 cm kubik. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Tuti di lapangan kampung menghadapi keadaan ini: balok 6 cm × 4 cm × 6 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 6×4×6 = 144 cm kubik = 0,144 liter. Keadaan keseharian semacam itu sengaja dipilih agar menulis catatan hitungan terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis catatan hitungan. Materi "Bentuk lain yang setara" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menghitung ulang dengan rumus lain" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Bentuk lain yang setara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis catatan hitungan ialah menjumlahkan ketiga rusuk balok untuk volumenya. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<summary><h3>D. Pengaruh perubahan ukuran rusuk terhadap volume</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan rasio perubahan volume akibat penskalaan satu rusuk ($kV$) maupun seluruh rusuk secara seragam ($k^3 V$).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengubah satu dimensi (misalnya tinggi menjadi $k \cdot t$): volume menjadi $k \cdot V$</li>
+<li>Mengubah semua tiga dimensi dengan faktor $k$: volume menjadi $k^3 \cdot V$</li>
+<li>Menggabungkan perubahan berbeda pada panjang, lebar, dan tinggi ($k_1 k_2 k_3 V$)</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika dimensi balok diubah menjadi $k_1 p$, $k_2 \ell$, dan $k_3 t$ ($k_1, k_2, k_3 > 0$), maka $V_{\text{baru}} = (k_1 k_2 k_3) V_{\text{lama}}$. Untuk penskalaan seragam $k_1 = k_2 = k_3 = k$, berlaku $V_{\text{baru}} = k^3 V_{\text{lama}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat faktor pengali masing-masing rusuk ($k_1, k_2, k_3$; bernilai $1$ jika tidak berubah).</li>
+<li>Kalikan ketiga faktor pengali ($k_1 \times k_2 \times k_3$).</li>
+<li>Kalikan volume awal dengan hasil kali faktor tersebut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah kotak kubus bervolume $100\text{ cm}^3$ diperbesar rusuknya menjadi $2$ kali lipat ($k = 2$). Volume barunya adalah $2^3 \times 100 = 8 \times 100 = 800\text{ cm}^3$. Jika pada balok bervolume $120\text{ cm}^3$ hanya panjangnya dikali $3$ dan lebarnya dibagi $2$ ($k_1 = 3, k_2 = 0{,}5, k_3 = 1$), volume barunya $3 \times 0{,}5 \times 1 \times 120 = 180\text{ cm}^3$. <strong>Latihan:</strong> Rusuk sebuah kubus diperbesar $3$ kali lipat. Berapa kali lipat volume kubus baru dibandingkan volume semula? <strong>Kunci:</strong> $3^3 = 27$ kali lipat.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada penskalaan balok dan kubus; dampak pada prisma/tabung mengikuti prinsip serupa ($k^2$ di alas dan $k$ di tinggi).</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan penskalaan luas $k^2$ di Subbab 2D dan dasar faktor $1.000$ di Bab 11. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira jika rusuk kubus digandakan $2$ kali, volumenya hanya menjadi $2$ kali lipat (atau $4$ kali lipat), padahal $2^3 = 8$ kali lipat.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa bentuk lain yang setara dengan tepat, sebagai bagian dari penguasaan volume balok dan kubus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok volume balok dan kubus ditinjau khusus lewat bentuk lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "kubus berrusuk 7 cm" sampai memperoleh kunci 343 cm kubik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi besar ruang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada bentuk lain yang setara: Ilustrasinya, akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Sisi khas bentuk lain yang setara tampak ketika akuarium 50 × 30 × 40 cm memuat 60.000 cm kubik atau 60 liter. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur bentuk lain yang setara mengikuti alur pengerjaan contohnya sendiri: mula-mula 7×7×9 = 441 cm kubik = 0,441 liter; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: balok 7 cm × 7 cm × 9 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 7×7×9 = 441 cm kubik = 0,441 liter. Latihan: kubus berrusuk 7 cm. Kunci: 343 cm kubik. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Andi di perpustakaan kecil: balok 7 cm × 5 cm × 9 cm; berapa volumenya dalam cm kubik dan liter? Pengerjaan: 7×5×9 = 315 cm kubik = 0,315 liter. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang bentuk lain yang setara tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada bentuk lain yang setara; sambungan materinya diteruskan pada bab berikutnya, "Pengenalan volume prisma dan tabung".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis catatan hitungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pengenalan volume prisma dan tabung". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bentuk lain yang setara ialah menjumlahkan ketiga rusuk balok untuk volumenya. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<summary><h3>E. Menghitung banyak kubus kecil yang muat dalam kotak</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung jumlah maksimum kubus atau kotak kecil yang dapat dimasukkan ke dalam kardus besar dengan membagi tiap dimensi secara terpisah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengapa pembagian volume langsung ($V_{\text{besar}} \div V_{\text{kecil}}$) bisa salah jika ada sisa ruang</li>
+<li>Rumus aman pengepakan tegak lurus: $N = \lfloor p/s \rfloor \times \lfloor \ell/s \rfloor \times \lfloor t/s \rfloor$</li>
+<li>Menghitung sisa ruang yang tidak terisi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Banyaknya kubus kecil bersisi $s$ yang dapat disusun rapi sejajar dinding di dalam balok berukuran $p \times \ell \times t$ adalah $N = \lfloor \frac{p}{s} \rfloor \times \lfloor \frac{\ell}{s} \rfloor \times \lfloor \frac{t}{s} \rfloor$, di mana $\lfloor x \rfloor$ adalah pembulatan ke bawah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Bagi panjang kardus dengan sisi kubus kecil lalu bulatkan ke bawah: $n_p = \lfloor p \div s \rfloor$.</li>
+<li>Lakukan hal sama untuk lebar ($n_\ell = \lfloor \ell \div s \rfloor$) dan tinggi ($n_t = \lfloor t \div s \rfloor$).</li>
+<li>Kalikan $N = n_p \times n_\ell \times n_t$ untuk mendapatkan jumlah maksimum kubus utuh.</li>
+<li>Jika perlu, hitung volume sisa $= V_{\text{kardus}} - (N \times s^3)$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kardus berukuran $10\text{ cm} \times 8\text{ cm} \times 5\text{ cm}$ ($V = 400\text{ cm}^3$) diisi kubus kecil bersisi $s = 3\text{ cm}$ ($V_{\text{kubus}} = 27\text{ cm}^3$). Jika membagi volume langsung: $400 \div 27 = 14{,}8$ (salah!). Cara benar per sisi: $n_p = \lfloor 10/3 \rfloor = 3$, $n_\ell = \lfloor 8/3 \rfloor = 2$, $n_t = \lfloor 5/3 \rfloor = 1$. Jumlah kubus utuh yang muat adalah $3 \times 2 \times 1 = 6$ buah (hanya $6 \times 27 = 162\text{ cm}^3$ terisi). <strong>Latihan:</strong> Berapa banyak kubus bersisi $4\text{ cm}$ yang muat di dalam kotak berukuran $20\text{ cm} \times 14\text{ cm} \times 9\text{ cm}$? <strong>Kunci:</strong> $\lfloor 20/4 \rfloor \times \lfloor 14/4 \rfloor \times \lfloor 9/4 \rfloor = 5 \times 3 \times 2 = 30$ kubus.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada pengepakan sejajar sumbu tanpa pemutaran miring.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan pengecekan kelipatan ubin pada Subbab 2E. Rujukan: Polya (2004), Bagian I; Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung membagi $V_{\text{kardus}} \div V_{\text{kubus}}$ tanpa mengecek apakah kubus-kubus itu benar-benar muat di tiap arah.</p>
+</details>
+  <details>
+<summary><h3>F. Soal cerita volume wadah dan tinggi air dalam balok</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume air pada ketinggian tertentu, mencari ketinggian air dari volume yang dituangkan, serta memindahkan air antar-wadah balok.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Membedakan tinggi wadah ($t_{\text{wadah}}$) dan tinggi permukaan air ($t_{\text{air}}$)</li>
+<li>Menghitung tinggi air $t_{\text{air}} = \frac{V_{\text{air}}}{p \times \ell}$ dengan syarat $t_{\text{air}} \le t_{\text{wadah}}$</li>
+<li>Menghitung kenaikan tinggi air ketika volume air tambahan dituangkan ke wadah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada wadah balok beralas $p \times \ell$, air bervolume $V_{\text{air}}$ mengisi wadah hingga ketinggian $t_{\text{air}} = \frac{V_{\text{air}}}{p \cdot \ell}$ selama $t_{\text{air}} \le t_{\text{wadah}}$. Jika melampaui $t_{\text{wadah}}$, selisih volumenya tumpah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pisahkan ukuran tinggi fisik wadah dari tinggi air saat ini.</li>
+<li>Hitung luas alas wadah $L_{\text{alas}} = p \times \ell$.</li>
+<li>Jika air diisi fraksi (misalnya $\frac{3}{4}$ penuh), kalikan volume total dengan fraksi tersebut atau kalikan tinggi wadah dengan fraksinya.</li>
+<li>Jika air dipindah ke wadah baru, bagi $V_{\text{air}}$ dengan luas alas wadah baru.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Akuarium berukuran $p = 50\text{ cm}$, $\ell = 30\text{ cm}$, $t = 40\text{ cm}$ diisi air hingga ketinggian $25\text{ cm}$. Volume airnya $V = 50 \times 30 \times 25 = 37.500\text{ cm}^3$. Jika seluruh air dipindahkan ke wadah balok lain beralas $60\text{ cm} \times 25\text{ cm}$ ($L_{\text{alas}} = 1.500\text{ cm}^2$), tinggi air di wadah baru adalah $t = \frac{37.500}{1.500} = 25\text{ cm}$. <strong>Latihan:</strong> Bak balok berukuran $80\text{ cm} \times 50\text{ cm} \times 60\text{ cm}$ berisi air $\frac{2}{3}$ bagian. Berapa $\text{cm}^3$ volume airnya dan berapa cm tingginya? <strong>Kunci:</strong> Tinggi air $= \frac{2}{3} \times 60 = 40\text{ cm}$; volume $= 80 \times 50 \times 40 = 160.000\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada satuan $\text{cm}^3$ dan $\text{m}^3$; konversi ke liter/mililiter dibahas khusus di Bab 11.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 9 dan menyiapkan ke prisma/tabung di Bab 10. Rujukan: Hobri dkk. (2018), Bab 4; Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai tinggi penuh akuarium ($40\text{ cm}$) padahal soal menyatakan wadah hanya terisi hingga ketinggian tertentu.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Pengenalan volume prisma dan tabung</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan volume prisma dan tabung sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperluas prinsip volume luas alas kali tinggi ke bangun ruang sisi tegak lainnya, yaitu prisma segitiga dan tabung.</p>
   <details>
-  <summary><h3>A. Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu rumus sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah bentuk lain yang setara dan sebelum contoh, dan tekanan rumus tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "tabung r = 7 cm, t = 10 cm." dalam konteks pengenalan volume prisma dan tabung sampai memperoleh kunci 1.540 cm kubik</li>
-    <li>Kewaspadaan terhadap memakai tinggi miring — kekeliruan yang pada rumus wajib dihindari — pada volume tabung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Volume tabung adalah luas alas lingkaran kali tinggi, yang di dalam subbab rumus ditekankan secara khusus, dan volume prisma adalah luas alas kali tingginya. Subbab rumus menerapkan pengertian pengenalan volume prisma dan tabung itu pada keadaan khasnya sendiri: keadaan khas rumus di dalam rangkaian pengenalan volume prisma dan tabung yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan memakai tinggi miring pada volume tabung, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah bentuk lain yang setara dan sebelum contoh, dan tekanan rumus tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah rumus dapat ditulis bernomor: (1) baca persoalan pengenalan volume prisma dan tabung dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 22/7 × 7² × 6 = 924 cm kubik; (3) uji pada latihan "tabung r = 7 cm, t = 10 cm."; (4) cocokkan dengan kunci 1.540 cm kubik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di gudang kecil sekolah, Sari yang tengah menimbang bahan prakarya diminta menuntaskan tabung berjari-jari 7 cm dan tinggi 6 cm; berapa volumenya? Cara menyelesaikannya: 22/7 × 7² × 6 = 924 cm kubik. Latihan lanjutannya berbunyi tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup rumus pada pengenalan volume prisma dan tabung berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pengenalan volume prisma dan tabung ialah besaran, satuan, dan alat yang menjadi ciri subbab rumus ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah bentuk lain yang setara, urutan pengenalan volume prisma dan tabung berlanjut ke rumus; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus ialah memakai tinggi miring pada volume tabung. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 1.540 cm kubik dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Prinsip umum volume bangun bersisi tegak V = Luas alas x tinggi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengenali bangun ruang bersisi tegak berpenampang seragam dan menerapkan prinsip $V = L_{\text{alas}} \times t_{\text{bangun}}$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Ciri bangun bersisi tegak: alas dan tutup kongruen sejajar dengan penampang konstan</li>
+<li>Generalisasi rumus $V = L_{\text{alas}} \times t$</li>
+<li>Membedakan tinggi bangun ruang ($t$) dengan tinggi yang ada di dalam bentuk alasnya</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Setiap prisma tegak maupun tabung yang memiliki penampang melintang seragam dengan luas alas $L_{\text{alas}} > 0$ dan jarak tegak lurus antar-alas (tinggi bangun) $t > 0$ memenuhi $V = L_{\text{alas}} \times t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi pasangan sisi sejajar yang kongruen sebagai alas dan tutup.</li>
+<li>Hitung luas alas $L_{\text{alas}}$ sesuai bentuk bidang datarnya.</li>
+<li>Ukur jarak tegak lurus antar-alas tersebut sebagai tinggi bangun $t$.</li>
+<li>Kalikan $L_{\text{alas}} \times t$ dengan satuan kubik.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah batang logam berpenampang segilima memiliki luas alas $L_{\text{alas}} = 42\text{ cm}^2$ dan panjang batang (tinggi prisma) $t = 15\text{ cm}$. Tanpa perlu tahu bentuk detail segilimanya, volumenya langsung diperoleh: $V = 42 \times 15 = 630\text{ cm}^3$. <strong>Latihan:</strong> Sebuah prisma tegak memiliki luas alas $85\text{ cm}^2$ dan tinggi $12\text{ cm}$. Hitung volumenya. <strong>Kunci:</strong> $85 \times 12 = 1.020\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya berlaku untuk prisma tegak dan tabung dengan penampang konstan; bangun meruncing (limas, kerucut) tidak dibahas di buku ini.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan Bab 9 dengan Bab 10. Rujukan: Van de Walle dkk. (2019), Bab 18 (Volume of Cylinders and Prisms); Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Menganggap sisi yang menyentuh meja selalu sebagai alas, padahal prisma bisa diletakkan rebah pada sisi tegaknya.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara rumus dan menghitung ulang dengan rumus lain, hanya subbab inilah yang menuntaskan contoh dalam rangkaian pengenalan volume prisma dan tabung.</li>
-    <li>Keterampilan menuntaskan "tabung r = 7 cm, t = 10 cm." dalam konteks pengenalan volume prisma dan tabung sampai memperoleh kunci 1.540 cm kubik</li>
-    <li>Kewaspadaan terhadap memakai tinggi miring — kekeliruan yang pada contoh wajib dihindari — pada volume tabung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam pengenalan volume prisma dan tabung. Pokok ini ditegaskan lagi dari sisi besar ruang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas contoh di dalam rangkaian pengenalan volume prisma dan tabung yang tidak dibahas subbab lain. Di antara rumus dan menghitung ulang dengan rumus lain, hanya subbab inilah yang menuntaskan contoh dalam rangkaian pengenalan volume prisma dan tabung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada pengenalan volume prisma dan tabung dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 22/7 × 7² × 6 = 924 cm kubik dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Lala di serambi masjid selagi memeriksa ukuran peralatan: persoalannya ialah tabung berjari-jari 7 cm dan tinggi 6 cm; berapa volumenya? Tulisannya berbunyi: 22/7 × 7² × 6 = 924 cm kubik. Kedudukan contoh di sini ialah jembatan: sesudah contoh pengenalan volume prisma dan tabung ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menghitung ulang dengan rumus lain.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menghitung ulang dengan rumus lain, wilayahnya sudah berpindah ke subbab berikutnya dalam pengenalan volume prisma dan tabung. Penanda batasnya pada pengenalan volume prisma dan tabung ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung rumus yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian pengenalan volume prisma dan tabung. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Menghitung volume prisma segitiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume prisma segitiga dengan rumus $V = \left(\frac{1}{2} \times a \times t_{\triangle}\right) \times t_{\text{prisma}}$ baik dalam posisi berdiri maupun rebah.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Membedakan tinggi segitiga alas ($t_{\triangle}$) dari tinggi/panjang prisma ($t_{\text{prisma}}$)</li>
+<li>Rumus volume prisma segitiga $V = \frac{1}{2} \cdot a \cdot t_{\triangle} \cdot t_{\text{prisma}}$</li>
+<li>Membuktikan bahwa volume prisma segitiga sama dengan setengah volume balok pembungkusnya</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Prisma segitiga memiliki alas segitiga beralas $a > 0$ dan tinggi segitiga $t_{\triangle} > 0$, serta jarak antar-dua segitiga kongruen sebesar $t_{\text{prisma}} > 0$. Volumenya adalah $V = \left(\frac{1}{2} \cdot a \cdot t_{\triangle}\right) \cdot t_{\text{prisma}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Temukan dua sisi berbentuk segitiga yang sejajar dan kongruen sebagai alas prisma (meski prisma sedang rebah).</li>
+<li>Hitung luas alas segitiga: $L_{\text{alas}} = \frac{1}{2} \times a \times t_{\triangle}$.</li>
+<li>Kalikan $L_{\text{alas}}$ dengan panjang rusuk penghubung kedua segitiga ($t_{\text{prisma}}$).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah tenda berbentuk prisma segitiga rebah memiliki lebar lantai $a = 2\text{ m}$, tinggi tenda $t_{\triangle} = 1{,}5\text{ m}$, dan panjang tenda $t_{\text{prisma}} = 3\text{ m}$. Luas alas segitiganya $L_{\text{alas}} = \frac{1}{2} \times 2 \times 1{,}5 = 1{,}5\text{ m}^2$, maka volume ruang tenda $V = 1{,}5 \times 3 = 4{,}5\text{ m}^3$. <strong>Latihan:</strong> Prisma tegak beralas segitiga siku-siku dengan sisi siku-siku $6\text{ cm}$ dan $8\text{ cm}$ memiliki tinggi prisma $14\text{ cm}$. Hitung volumenya. <strong>Kunci:</strong> $L_{\text{alas}} = \frac{1}{2} \times 6 \times 8 = 24\text{ cm}^2$; $V = 24 \times 14 = 336\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada prisma segitiga; prisma segiempat (trapesium/jajar genjang) mengikuti prinsip sama pada Subbab 10A.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan luas segitiga (Bab 3) dan prinsip umum (Subbab 10A). Rujukan: Hobri dkk. (2018), Bab 4; Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengambil sisi persegi panjang bawah sebagai alas saat prisma rebah, lalu lupa faktor $\frac{1}{2}$.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ulang dengan rumus lain sebagai bekal menguasai pengenalan volume prisma dan tabung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menghitung ulang dengan rumus lain terhadap subbab sebelum dan sesudahnya dalam pengenalan volume prisma dan tabung</li>
-    <li>Keterampilan menuntaskan "tabung r = 7 cm, t = 10 cm." dalam konteks pengenalan volume prisma dan tabung sampai memperoleh kunci 1.540 cm kubik</li>
-    <li>Kewaspadaan terhadap memakai tinggi miring — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — pada volume tabung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menghitung ulang dengan rumus lain ialah ini: Volume tabung adalah luas alas lingkaran kali tinggi, yang di dalam subbab menghitung ulang dengan rumus lain ditekankan secara khusus, dan volume prisma adalah luas alas kali tingginya. Keadaan yang memperlihatkannya ialah dalam menghitung ulang dengan rumus lain, besaran pada pengenalan volume prisma dan tabung dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menghitung ulang dengan rumus lain tidak dapat ditukar dengan subbab lain dalam pengenalan volume prisma dan tabung, apalagi bila sampai memakai tinggi miring pada volume tabung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menghitung ulang dengan rumus lain pada rangkaian pengenalan volume prisma dan tabung bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "tabung r = 7 cm, t = 10 cm.", dan diakhiri pencocokan dengan kunci 1.540 cm kubik serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Eko di halaman sekolah selagi mengatur jadwal piket menghadapi tabung berjari-jari 7 cm dan tinggi 11 cm; berapa volumenya? Penyelesaiannya berjalan sebagai berikut: 22/7 × 7² × 11 = 1694 cm kubik. Pada menghitung ulang dengan rumus lain, hasil pengenalan volume prisma dan tabung diuji dengan pengerjaan kedua yang jalurnya berbeda dari pengerjaan pertama. Soal sejajar untuk latihan ialah tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menghitung ulang dengan rumus lain saja. Begitu pembahasan menyentuh menulis catatan hitungan, wilayahnya sudah berpindah ke subbab berikutnya dalam pengenalan volume prisma dan tabung. Penanda batasnya pada pengenalan volume prisma dan tabung ialah besaran, satuan, dan alat yang menjadi ciri subbab menghitung ulang dengan rumus lain ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menghitung ulang dengan rumus lain sebagai tekanan baru pada pengenalan volume prisma dan tabung. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung ulang dengan rumus lain karena memakai tinggi miring pada volume tabung. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1.540 cm kubik terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Menghitung volume tabung dengan V = pi r^2 t</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume tabung memakai rumus $V = \pi r^2 t$ ketika diketahui jari-jari atau diameter serta tinggi tabung.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penerapan $V = L_{\text{alas}} \times t$ pada alas lingkaran ($L_{\text{alas}} = \pi r^2$)</li>
+<li>Mengubah diameter menjadi jari-jari ($r = d/2$) sebelum menghitung volume tabung</li>
+<li>Memilih hampiran $\pi \approx \frac{22}{7}$ atau $3{,}14$ sesuai faktor $7$ pada $r$ atau $t$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Tabung berjari-jari $r > 0$ (atau diameter $d = 2r$) dan tinggi $t > 0$ memiliki volume $V = \pi r^2 t = \frac{1}{4}\pi d^2 t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan diketahui jari-jari $r$; jika diketahui diameter $d$, hitung $r = \frac{d}{2}$ lebih dahulu.</li>
+<li>Pilih $\pi \approx \frac{22}{7}$ apabila $r$ atau $t$ kelipatan $7$, atau $\pi \approx 3{,}14$ untuk bilangan lainnya.</li>
+<li>Hitung luas alas lingkaran $\pi r^2$ terlebih dahulu, lalu kalikan dengan tinggi tabung $t$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah kaleng tabung berdiameter $d = 14\text{ cm}$ ($r = 7\text{ cm}$) dan tinggi $t = 20\text{ cm}$. Luas alasnya $L_{\text{alas}} \approx \frac{22}{7} \times 7^2 = 154\text{ cm}^2$. Volume tabung adalah $V \approx 154 \times 20 = 3.080\text{ cm}^3$. <strong>Latihan:</strong> Hitung volume tabung berjari-jari $r = 10\text{ cm}$ dan tinggi $15\text{ cm}$ memakai $\pi \approx 3{,}14$. <strong>Kunci:</strong> $L_{\text{alas}} \approx 3{,}14 \times 100 = 314\text{ cm}^2$; $V \approx 314 \times 15 = 4.710\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya menghitung volume tabung penuh; variasi mencari tinggi atau terapan tangki dibahas di Subbab 10D-10F.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan luas lingkaran (Bab 5) dengan Subbab 10A. Rujukan: Marecek dkk. (2020), §9.6 (Volume of Cylinders); Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung keliling alas $2\pi r$ dikali tinggi $t$ (yang justru menghasilkan luas selimut tabung, bukan volumenya).</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan hitungan dengan tepat, sebagai bagian dari penguasaan pengenalan volume prisma dan tabung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menulis catatan hitungan terhadap subbab sebelum dan sesudahnya dalam pengenalan volume prisma dan tabung</li>
-    <li>Keterampilan menuntaskan "tabung r = 7 cm, t = 10 cm." dalam konteks pengenalan volume prisma dan tabung sampai memperoleh kunci 1.540 cm kubik</li>
-    <li>Kewaspadaan terhadap memakai tinggi miring — kekeliruan yang pada menulis catatan hitungan wajib dihindari — pada volume tabung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum menulis catatan hitungan dikerjakan, pengertian pengenalan volume prisma dan tabung berikut perlu dipegang: Volume tabung adalah luas alas lingkaran kali tinggi, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, dan volume prisma adalah luas alas kali tingginya. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas menulis catatan hitungan di dalam rangkaian pengenalan volume prisma dan tabung yang tidak dibahas subbab lain; di situlah letak khas menulis catatan hitungan. Kedudukannya khas: subbab ini berdiri sesudah menghitung ulang dengan rumus lain dan sebelum bentuk lain yang setara, dan tekanan menulis catatan hitungan tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada pengenalan volume prisma dan tabung, pengerjaan menulis catatan hitungan mengikuti alur contohnya sendiri: 22/7 × 7² × 10 = 1540 cm kubik; sesudah itu latihan "tabung r = 7 cm, t = 10 cm." dikerjakan dan dicocokkan dengan kunci 1.540 cm kubik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Putri di perpustakaan kecil selagi menyiapkan laporan kelompok: persoalannya ialah tabung berjari-jari 7 cm dan tinggi 10 cm; berapa volumenya? Tulisannya berbunyi: 22/7 × 7² × 10 = 1540 cm kubik. Menulis catatan dalam menulis catatan hitungan berarti membiarkan jejak hitungan pengenalan volume prisma dan tabung dapat diperiksa orang lain langkah demi langkah. Di bawah catatan itu ia menambahkan latihan tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki bentuk lain yang setara.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan hitungan saja. Begitu pembahasan menyentuh bentuk lain yang setara, wilayahnya sudah berpindah ke subbab berikutnya dalam pengenalan volume prisma dan tabung. Penanda batasnya pada pengenalan volume prisma dan tabung ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menghitung ulang dengan rumus lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan hitungan dalam rangkaian pengenalan volume prisma dan tabung. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menulis catatan hitungan adalah memakai tinggi miring pada volume tabung. Karena itu latihan "tabung r = 7 cm, t = 10 cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1.540 cm kubik melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Mencari tinggi prisma atau tabung jika volume diketahui</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan tinggi prisma segitiga maupun tinggi tabung apabila volume dan ukuran alasnya diketahui.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rumus balik tinggi bangun: $t = \frac{V}{L_{\text{alas}}}$ (syarat $L_{\text{alas}} > 0$)</li>
+<li>Mencari jari-jari tabung $r = \sqrt{\frac{V}{\pi t}}$ untuk bilangan kuadrat sederhana</li>
+<li>Verifikasi dengan mengalikan ulang $L_{\text{alas}} \times t$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dari $V = L_{\text{alas}} \times t$ diperoleh $t = \frac{V}{L_{\text{alas}}}$ dengan $L_{\text{alas}} > 0$. Khusus pada tabung, jika $V$ dan $t$ diketahui, maka $r^2 = \frac{V}{\pi t}$ sehingga $r = \sqrt{\frac{V}{\pi t}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung luas alas $L_{\text{alas}}$ dari unsur alas yang diketahui.</li>
+<li>Bagi volume $V$ dengan $L_{\text{alas}}$ untuk mendapatkan tinggi bangun $t$.</li>
+<li>Jika mencari jari-jari tabung, bagi $V$ dengan $\pi \cdot t$, lalu tarik akar kuadratnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah drum tabung berjari-jari $7\text{ cm}$ memiliki volume $2.310\text{ cm}^3$. Luas alasnya $L_{\text{alas}} \approx \frac{22}{7} \times 7^2 = 154\text{ cm}^2$. Maka tingginya adalah $t = \frac{2.310}{154} = 15\text{ cm}$ (uji: $154 \times 15 = 2.310$). Contoh kedua: tabung bervolume $628\text{ cm}^3$ dan tinggi $8\text{ cm}$ ($\pi \approx 3{,}14$) memiliki $r^2 \approx \frac{628}{3{,}14 \times 8} = \frac{628}{25{,}12} = 25$, sehingga $r = 5\text{ cm}$. <strong>Latihan:</strong> Prisma segitiga memiliki volume $420\text{ cm}^3$ dan luas alas $35\text{ cm}^2$. Berapa tinggi prisma itu? <strong>Kunci:</strong> $t = 420 \div 35 = 12\text{ cm}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada nilai yang menghasilkan angka rasional bersih tanpa kalkulator ilmiah.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan Subbab 9C pada balok. Rujukan: Marecek dkk. (2020), §9.6 &amp; §9.7.</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi $V$ hanya dengan jari-jari $r$ alih-alih luas alas $\pi r^2$ saat mencari tinggi tabung.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil bentuk lain yang setara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan bentuk lain yang setara terhadap subbab sebelum dan sesudahnya dalam pengenalan volume prisma dan tabung</li>
-    <li>Keterampilan menuntaskan "tabung r = 7 cm, t = 10 cm." dalam konteks pengenalan volume prisma dan tabung sampai memperoleh kunci 1.540 cm kubik</li>
-    <li>Kewaspadaan terhadap memakai tinggi miring — kekeliruan yang pada bentuk lain yang setara wajib dihindari — pada volume tabung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum bentuk lain yang setara dikerjakan, pengertian pengenalan volume prisma dan tabung berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi besar ruang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti dalam bentuk lain yang setara, besaran pada pengenalan volume prisma dan tabung dicatat beserta satuannya agar tidak tertukar dengan besaran lain; di situlah letak khas bentuk lain yang setara.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada pengenalan volume prisma dan tabung, pengerjaan bentuk lain yang setara mengikuti alur contohnya sendiri: 22/7 × 7² × 6 = 924 cm kubik; sesudah itu latihan "tabung r = 7 cm, t = 10 cm." dikerjakan dan dicocokkan dengan kunci 1.540 cm kubik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Tuti di gudang kecil sekolah selagi mengatur jadwal piket: persoalannya ialah tabung berjari-jari 7 cm dan tinggi 6 cm; berapa volumenya? Tulisannya berbunyi: 22/7 × 7² × 6 = 924 cm kubik. Pada bentuk lain yang setara, hasil pengenalan volume prisma dan tabung dinyatakan kembali dalam satuan setara untuk memeriksa apakah besarnya tetap sama. Di bawah catatan itu ia menambahkan latihan tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah bentuk lain yang setara dalam bingkai pengenalan volume prisma dan tabung; kelanjutan berupa penerapan Rumus pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pengenalan volume prisma dan tabung ialah besaran, satuan, dan alat yang menjadi ciri subbab bentuk lain yang setara ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan hitungan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju bentuk lain yang setara sebagai tekanan baru pada pengenalan volume prisma dan tabung. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Membandingkan kapasitas wadah balok, prisma, dan tabung</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membandingkan volume dua wadah berbeda bentuk (misalnya kotak persegi vs tabung di dalamnya) untuk menentukan mana yang berkapasitas lebih besar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbandingan tabung berdiameter $d$ di dalam kotak persegi beralas $d \times d$ ($\frac{\pi}{4} \approx 78{,}5\%$)</li>
+<li>Perbandingan dua tabung dengan menukar ukuran jari-jari dan tinggi ($r_1 = t_2$ dan $t_1 = r_2$)</li>
+<li>Menjelaskan mengapa perubahan jari-jari berdampak kuadratik terhadap volume tabung</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Tabung berdiameter $d$ dan tinggi $t$ yang muat persis di dalam balok beralas persegi $d \times d$ dan tinggi $t$ memiliki rasio volume $\frac{V_{\text{tabung}}}{V_{\text{balok}}} = \frac{\frac{1}{4}\pi d^2 t}{d^2 t} = \frac{\pi}{4} \approx 0{,}785$. Pada dua tabung dengan ukuran $r$ dan $t$ ditukar, tabung berjari-jari lebih besar memiliki volume lebih besar.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung volume masing-masing wadah secara terpisah menggunakan rumus bentuknya.</li>
+<li>Samakan satuan sebelum membandingkan atau membagi kedua volume.</li>
+<li>Tentukan selisih volume maupun rasio persentasenya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Dua kaleng dibuat dari ukuran kertas persegi panjang $20\text{ cm} \times 10\text{ cm}$ atau dibandingkan dua tabung: Tabung A ($r = 10\text{ cm}, t = 7\text{ cm}$) memiliki $V_A \approx 3{,}14 \times 100 \times 7 = 2.198\text{ cm}^3$, sedangkan Tabung B ($r = 7\text{ cm}, t = 10\text{ cm}$) memiliki $V_B \approx \frac{22}{7} \times 49 \times 10 = 1.540\text{ cm}^3$. Tabung A lebih besar karena $r$ dikuadratkan. <strong>Latihan:</strong> Kotak balok berukuran $14\text{ cm} \times 14\text{ cm} \times 10\text{ cm}$ memuat kaleng tabung berdiameter $14\text{ cm}$ dan tinggi $10\text{ cm}$. Berapa $\text{cm}^3$ ruang kosong di luar kaleng? <strong>Kunci:</strong> $V_{\text{balok}} = 1.960\text{ cm}^3$, $V_{\text{tabung}} \approx \frac{22}{7} \times 49 \times 10 = 1.540\text{ cm}^3$; ruang kosong $\approx 1.960 - 1.540 = 420\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Membatasi perbandingan pada bangun berpenampang seragam dari Bab 9 dan 10.</p>
+<h4>Keterkaitan</h4>
+<p>Memperkuat penalaran proporsional dari Subbab 6E dan 9D. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira dua tabung dengan $r$ dan $t$ yang ditukar memiliki volume yang sama.</p>
+</details>
   <details>
-  <summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Rumus pada soal sehari-hari sebagai bekal menguasai pengenalan volume prisma dan tabung.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pengenalan volume prisma dan tabung ditinjau khusus lewat penerapan Rumus pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "tabung r = 7 cm, t = 10 cm" sampai memperoleh kunci 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar ruang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada penerapan Rumus pada soal sehari-hari: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata penerapan Rumus pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Rumus pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 22/7 × 7² × 12 = 1848 cm kubik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 7 cm dan tinggi 12 cm; berapa volumenya? Pengerjaan: 22/7 × 7² × 12 = 1848 cm kubik. Latihan: tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Putri: tabung berjari-jari 7 cm dan tinggi 13 cm; berapa volumenya? Pengerjaan: 22/7 × 7² × 13 = 2002 cm kubik. Keadaan tambahan ini memperlihatkan bahwa penerapan Rumus pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Rumus pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Rumus" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Bentuk lain yang setara", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Rumus". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Rumus pada soal sehari-hari ialah memakai tinggi miring pada volume tabung. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Rumus tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pengenalan volume prisma dan tabung dibedah dari sisi pemeriksaan hasil pekerjaan tentang Rumus</li>
-    <li>Keterampilan menyelesaikan soal "tabung r = 7 cm, t = 10 cm" sampai memperoleh kunci 1</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Volume tabung adalah luas alas lingkaran kali tinggi, dan volume prisma adalah luas alas kali tingginya. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Rumus: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri pemeriksaan hasil pekerjaan tentang Rumus pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Rumus berjalan runtut: diawali 22/7 × 7² × 9 = 1386 cm kubik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tabung berjari-jari 7 cm dan tinggi 9 cm; berapa volumenya? Pengerjaan: 22/7 × 7² × 9 = 1386 cm kubik. Latihan: tabung r = 7 cm, t = 10 cm. Kunci: 1.540 cm kubik. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di taman dekat rumah, Bagas menjumpai persoalan berikut: tabung berjari-jari 7 cm dan tinggi 6 cm; berapa volumenya? Pengerjaan: 22/7 × 7² × 6 = 924 cm kubik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Rumus; sambungan materinya diteruskan pada bab berikutnya, "Liter dan mililiter".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Rumus pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Liter dan mililiter". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Rumus ialah memakai tinggi miring pada volume tabung. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<summary><h3>F. Soal terapan tangki tabung dan kemasan prisma</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menerapkan rumus volume prisma dan tabung pada masalah tangki, pipa, dan pengemasan dengan satuan terstandar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemodelan pipa atau tiang silinder panjang sebagai tabung rebah berjari-jari $r$ dan panjang $t$</li>
+<li>Menghitung volume sisa bagian tangki yang terisi sebagian atau berbentuk setengah tabung</li>
+<li>Menghubungkan volume hasil hitung dengan kapasitas wadah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pipa pejal atau berongga sepanjang $L$ berpenampang lingkaran berjari-jari $r$ dimodelkan sebagai tabung dengan tinggi $t = L$, sehingga $V = \pi r^2 L$. Untuk tangki terisi pecahan $f$ dari tingginya dalam posisi tegak, $V_{\text{isi}} = f \cdot \pi r^2 t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bentuk bangun ruang dari narasi benda nyata (tangki tegak, drum, pipa, atau kemasan segitiga).</li>
+<li>Konversi semua ukuran (diameter ke jari-jari, panjang meter ke sentimeter) ke satu satuan seragam.</li>
+<li>Hitung volume penuh atau fraksi terisinya sesuai permintaan soal.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah drum minyak berbentuk tabung tegak memiliki diameter $d = 70\text{ cm}$ ($r = 35\text{ cm}$) dan tinggi $t = 100\text{ cm}$. Drum tersebut baru terisi $\frac{3}{5}$ bagian. Volume penuh drum adalah $\frac{22}{7} \times 35 \times 35 \times 100 = 385.000\text{ cm}^3$, sehingga volume minyak saat ini adalah $\frac{3}{5} \times 385.000 = 231.000\text{ cm}^3$. <strong>Latihan:</strong> Sebuah potongan kayu berbentuk prisma segitiga memiliki luas alas $25\text{ cm}^2$ dan panjang $2\text{ m}$ ($200\text{ cm}$). Berapa $\text{cm}^3$ volume kayu tersebut? <strong>Kunci:</strong> $25 \times 200 = 5.000\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menyatakan hasil dalam $\text{cm}^3$ atau $\text{m}^3$; konversi ke liter/mililiter menjadi fokus Bab 11.</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 10 sebelum menghubungkan volume ruang ke kapasitas liter di Bab 11. Rujukan: Marecek dkk. (2020), §9.6; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Mencampurkan satuan panjang pipa dalam meter dengan diameter penampang dalam sentimeter tanpa konversi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Liter dan mililiter</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui hubungan; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan liter dan mililiter sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas tangga satuan volume metrik (faktor 1.000), tangga satuan liter (faktor 10), dan jembatan konversi antara satuan kubik dan kapasitas cair.</p>
   <details>
-  <summary><h3>A. Hubungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup hubungan sebagai bekal menguasai liter dan mililiter.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa hubungan ditempatkan pada rangkaian liter dan mililiter dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "5 liter ke mililiter." dalam konteks liter dan mililiter sampai memperoleh kunci 5.000 mL</li>
-    <li>Kewaspadaan terhadap menyatakan 1 liter — kekeliruan yang pada hubungan wajib dihindari — sama dengan 100 mililiter, kurang satu nol</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud hubungan pada liter dan mililiter? Jawabannya bertumpu pada pengertian ini: Satu liter sama dengan 1.000 mililiter dan sama dengan 1.000 sentimeter kubik, yang di dalam subbab hubungan ditekankan secara khusus, 1 meter kubik sama dengan 1.000 liter. Contoh keadaannya ialah dalam hubungan, besaran pada liter dan mililiter dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda hubungan dari subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, hubungan dikerjakan dengan membaca soal liter dan mililiter, meniru alur contoh dari langkah 3 × 1, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyiapkan laporan kelompok di teras rumah tetangga, Maya menerima tantangan ubah 3 liter menjadi mililiter dan sentimeter kubik. Ia menjawab tantangan itu langkah demi langkah: 3 × 1.000 = 3.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik. Tantangan penutupnya: 5 liter ke mililiter. Kunci: 5.000 mL.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup hubungan pada liter dan mililiter berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada liter dan mililiter ialah besaran, satuan, dan alat yang menjadi ciri subbab hubungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah pemeriksaan hasil pekerjaan tentang Rumus, urutan liter dan mililiter berlanjut ke hubungan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Tangga satuan volume metrik faktor 1.000 tiap tangga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan asal faktor pengali $10^3 = 1.000$ tiap tangga volume metrik serta mengonversi antar-satuan dari $\text{km}^3$ hingga $\text{mm}^3$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pembuktian geometris: kubus bersisi $1\text{ dm} = 10\text{ cm}$ memuat $10 \times 10 \times 10 = 1.000\text{ cm}^3$</li>
+<li>Urutan tujuh anak tangga volume: $\text{km}^3, \text{hm}^3, \text{dam}^3, \text{m}^3, \text{dm}^3, \text{cm}^3, \text{mm}^3$</li>
+<li>Aturan konversi $n$ tangga: kali $10^{3n}$ saat turun dan bagi $10^{3n}$ saat naik</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Karena volume adalah hasil kali tiga dimensi panjang, turun $1$ anak tangga panjang (faktor $10$) menghasilkan faktor $10^3 = 1.000$ pada volume. Untuk selisih $n$ tingkat tangga volume, berlaku $1\text{ satuan atas} = 10^{3n}\text{ satuan bawah}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan posisi satuan asal dan satuan tujuan pada tangga volume tujuh tingkat.</li>
+<li>Hitung selisih langkah tangga $n$ beserta arahnya (turun atau naik).</li>
+<li>Turun $n$ tangga: kalikan $1.000^n = 10^{3n}$; naik $n$ tangga: bagi $1.000^n = 10^{3n}$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Mengubah $2{,}4\text{ m}^3$ ke $\text{cm}^3$: turun $2$ tangga ($\text{m}^3 \to \text{dm}^3 \to \text{cm}^3$), maka kalikan $1.000^2 = 1.000.000$: $2{,}4 \times 1.000.000 = 2.400.000\text{ cm}^3$. Mengubah $850.000\text{ cm}^3$ ke $\text{m}^3$: bagi $1.000.000$, hasilnya $0{,}85\text{ m}^3$. <strong>Latihan:</strong> Ubah $3{,}5\text{ dm}^3$ menjadi $\text{mm}^3$. <strong>Kunci:</strong> Turun $2$ tangga ($10^6$), maka $3{,}5 \times 1.000.000 = 3.500.000\text{ mm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada satuan kubik SI; hubungan dengan liter dibahas di Subbab 11B-11C.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan faktor $10^2$ satuan luas pada Bab 7. Rujukan: NIST SP 811 (2008), §5; Marecek dkk. (2020), §7.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai faktor $10$ atau $100$ alih-alih $1.000$ per anak tangga pada satuan kubik.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok liter dan mililiter ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "9 liter ke mililiter" sampai memperoleh kunci 9</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok liter dan mililiter perlu ditegaskan lebih dulu. Satu liter sama dengan 1.000 mililiter dan sama dengan 1.000 sentimeter kubik; 1 meter kubik sama dengan 1.000 liter. Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × 1.000 = 7.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 liter menjadi mililiter dan sentimeter kubik. Pengerjaan: 7 × 1.000 = 7.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik. Latihan: 9 liter ke mililiter. Kunci: 9.000 mL. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari warung ibu yang melibatkan Tuti: ubah 8 liter menjadi mililiter dan sentimeter kubik. Pengerjaan: 8 × 1.000 = 8.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh. Materi "Menghitung ulang dengan rumus lain" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Hubungan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menghitung ulang dengan rumus lain". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>B. Mengenal satuan kapasitas liter dan tangganya (faktor 10)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menggunakan tangga satuan liter ($	ext{kL}, \text{hL}, \text{daL}, \text{L}, \text{dL}, \text{cL}, \text{mL}$) dengan faktor $10$ per anak tangga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna liter ($\text{L}$) sebagai satuan kapasitas zat cair tanpa pangkat tiga pada simbolnya</li>
+<li>Mengapa tangga liter berfaktor $10$ (bukan $1.000$) per anak tangga</li>
+<li>Konversi harian terpenting: $1\text{ L} = 1.000\text{ mL}$ dan $1\text{ kL} = 1.000\text{ L}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada tangga satuan liter ($	ext{kL} > \text{hL} > \text{daL} > \text{L} > \text{dL} > \text{cL} > \text{mL}$), setiap turun $1$ tangga dikalikan $10$ dan setiap naik $1$ tangga dibagi $10$. Khususnya, $1\text{ L} = 10\text{ dL} = 100\text{ cL} = 1.000\text{ mL}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa bahwa satuan liter memakai awalan metrik standar tanpa pangkat tiga.</li>
+<li>Hitung selisih tangga $n$ antara satuan asal dan tujuan pada tangga liter.</li>
+<li>Kalikan $10^n$ jika turun, atau bagi $10^n$ jika naik.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah botol sirup berisi $250\text{ mL}$ dan botol lain berisi $0{,}75\text{ L}$. Dalam mililiter, $0{,}75\text{ L} = 0{,}75 \times 1.000 = 750\text{ mL}$, sehingga jumlah keduanya $250 + 750 = 1.000\text{ mL} = 1\text{ L}$. <strong>Latihan:</strong> Ubah $4{,}2\text{ L}$ menjadi $\text{mL}$ dan ubah $3.600\text{ mL}$ menjadi $\text{L}$. <strong>Kunci:</strong> $4{,}2\text{ L} = 4.200\text{ mL}$; $3.600\text{ mL} = 3{,}6\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada konversi di dalam tangga liter; penyambungan ke $\text{cm}^3$ dan $\text{m}^3$ dibahas di Subbab 11C.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan awalan metrik (Buku 31) ke besaran kapasitas cair. Rujukan: NIST SP 811 (2008), §5 &amp; §8 (Liter); Marecek dkk. (2020), §7.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira $1\text{ L} = 100\text{ mL}$ atau justru mengalikan $1.000$ untuk setiap langkah dari $\text{L}$ ke $\text{dL}$.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menghitung ulang dengan rumus lain dengan tepat, sebagai bagian dari penguasaan liter dan mililiter.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan menghitung ulang dengan rumus lain terhadap subbab sebelum dan sesudahnya dalam liter dan mililiter</li>
-    <li>Keterampilan menuntaskan "5 liter ke mililiter." dalam konteks liter dan mililiter sampai memperoleh kunci 5.000 mL</li>
-    <li>Kewaspadaan terhadap menyatakan 1 liter — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — sama dengan 100 mililiter, kurang satu nol</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi liter agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menghitung ulang dengan rumus lain menerapkan pengertian liter dan mililiter itu pada keadaan khasnya sendiri: dalam menghitung ulang dengan rumus lain, besaran pada liter dan mililiter dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyatakan 1 liter sama dengan 100 mililiter, kurang satu nol, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada liter dan mililiter, pengerjaan menghitung ulang dengan rumus lain mengikuti alur contohnya sendiri: 3 × 1; sesudah itu latihan "5 liter ke mililiter." dikerjakan dan dicocokkan dengan kunci 5.000 mL.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rudi beraktivitas merapikan catatan pelajaran di bengkel sepeda dan memperoleh soal ubah 3 liter menjadi mililiter dan sentimeter kubik. Ia menulis langkahnya dengan teliti: 3 × 1.000 = 3.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik. Hitung ulang pada menghitung ulang dengan rumus lain memakai rumus atau urutan lain pada liter dan mililiter untuk memastikan hasil pertama bukan kebetulan. Latihan penutup untuknya: 5 liter ke mililiter. Kunci: 5.000 mL.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menghitung ulang dengan rumus lain dalam bingkai liter dan mililiter; kelanjutan berupa menulis catatan hitungan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada liter dan mililiter ialah besaran, satuan, dan alat yang menjadi ciri subbab menghitung ulang dengan rumus lain ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menghitung ulang dengan rumus lain dalam rangkaian liter dan mililiter. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ulang dengan rumus lain ialah menyatakan 1 liter sama dengan 100 mililiter, kurang satu nol. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 5.000 mL dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Jembatan konversi 1 L = 1 dm3 dan 1 mL = 1 cm3</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu berpindah mulus antara satuan volume kubik ($\text{m}^3, \text{dm}^3, \text{cm}^3$) dan satuan kapasitas liter ($\text{kL}, \text{L}, \text{mL}$) menggunakan tiga jembatan baku.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tiga jembatan utama: $1\text{ L} = 1\text{ dm}^3$, $1\text{ mL} = 1\text{ cm}^3$ ($1\text{ cc}$), dan $1\text{ m}^3 = 1.000\text{ L}$</li>
+<li>Mengonversi $\text{cm}^3$ ke liter dengan membagi $1.000$</li>
+<li>Mengonversi $\text{m}^3$ ke liter dengan mengali $1.000$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Secara definisi SI, $1\text{ L} = 1\text{ dm}^3 = 10^{-3}\text{ m}^3$. Akibatnya berlaku tepat tiga jembatan: $1\text{ m}^3 = 1.000\text{ L}$, $1\text{ dm}^3 = 1\text{ L}$, dan $1\text{ cm}^3 = 1\text{ mL} = 1\text{ cc}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Ubah satuan kubik yang ada ke jembatan terdekat ($\text{m}^3$, $\text{dm}^3$, atau $\text{cm}^3$).</li>
+<li>Ganti langsung: $\text{dm}^3 \leftrightarrow \text{L}$, $\text{cm}^3 \leftrightarrow \text{mL}$, atau $\text{m}^3 \leftrightarrow 1.000\text{ L}$.</li>
+<li>Lanjutkan konversi di tangga liter jika satuan tujuan belum tercapai.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Untuk mengubah $45.000\text{ cm}^3$ ke liter: karena $1\text{ cm}^3 = 1\text{ mL}$, maka $45.000\text{ cm}^3 = 45.000\text{ mL} = 45.000 \div 1.000 = 45\text{ L}$. Sebaliknya, $2{,}5\text{ m}^3 = 2{,}5 \times 1.000 = 2.500\text{ L}$. <strong>Latihan:</strong> Ubah $0{,}35\text{ m}^3$ menjadi liter dan ubah $7.200\text{ cm}^3$ menjadi liter. <strong>Kunci:</strong> $0{,}35\text{ m}^3 = 350\text{ L}$; $7.200\text{ cm}^3 = 7{,}2\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada ketepatan pemakaian tiga jembatan konversi baku tanpa soal cerita multi-tahap.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan Subbab 11A dan 11B. Rujukan: NIST SP 811 (2008), §5 &amp; §8; Hobri dkk. (2018), Bab 2.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyamakan $1\text{ m}^3$ dengan $1\text{ L}$ atau mengira $1\text{ cm}^3 = 1\text{ L}$.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan hitungan dengan tepat, sebagai bagian dari penguasaan liter dan mililiter.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan hitungan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "10 liter ke mililiter." dalam konteks liter dan mililiter sampai memperoleh kunci 10.000 mL</li>
-    <li>Kewaspadaan terhadap menyatakan 1 liter — kekeliruan yang pada menulis catatan hitungan wajib dihindari — sama dengan 100 mililiter, kurang satu nol</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan hitungan ialah ini: Satu liter sama dengan 1.000 mililiter dan sama dengan 1.000 sentimeter kubik, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, 1 meter kubik sama dengan 1.000 liter. Keadaan yang memperlihatkannya ialah dalam menulis catatan hitungan, besaran pada liter dan mililiter dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan hitungan tidak dapat ditukar dengan subbab lain dalam liter dan mililiter, apalagi bila sampai menyatakan 1 liter sama dengan 100 mililiter, kurang satu nol.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa menulis catatan hitungan: mulai dari kunci 10.000 mL, telusuri kembali langkah contoh pada liter dan mililiter, dan pastikan latihan "10 liter ke mililiter." memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyiapkan laporan kelompok di pos ronda, Eko menerima tantangan ubah 8 liter menjadi mililiter dan sentimeter kubik. Ia menjawab tantangan itu langkah demi langkah: 8 × 1.000 = 8.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik. Catatan pada menulis catatan hitungan ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan liter dan mililiter ini. Tantangan penutupnya: 10 liter ke mililiter. Kunci: 10.000 mL.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan hitungan saja. Begitu pembahasan menyentuh bentuk lain yang setara, wilayahnya sudah berpindah ke subbab berikutnya dalam liter dan mililiter. Penanda batasnya pada liter dan mililiter ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menghitung ulang dengan rumus lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan hitungan dalam rangkaian liter dan mililiter. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena menyatakan 1 liter sama dengan 100 mililiter, kurang satu nol. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 10.000 mL terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Menghitung kapasitas liter dari ukuran panjang dalam cm</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung isi liter sebuah wadah yang ukurannya diberikan dalam sentimeter atau desimeter secara langsung.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Metode 1: hitung volume dalam $\text{cm}^3$ lalu bagi $1.000$ untuk menjadi liter</li>
+<li>Metode 2: ubah semua ukuran $\text{cm}$ ke $\text{dm}$ ($\div 10$) sebelum dikalikan agar langsung menjadi $\text{dm}^3 = \text{L}$</li>
+<li>Membandingkan efisiensi kedua metode untuk angka desimal vs kelipatan $10$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk wadah berukuran sentimeter ($p_{\text{cm}}, \ell_{\text{cm}}, t_{\text{cm}}$), kapasitasnya dalam liter adalah $V_{\text{L}} = \frac{p_{\text{cm}} \cdot \ell_{\text{cm}} \cdot t_{\text{cm}}}{1.000} = \left(\frac{p_{\text{cm}}}{10}\right)\left(\frac{\ell_{\text{cm}}}{10}\right)\left(\frac{t_{\text{cm}}}{10}\right)$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Jika semua dimensi kelipatan $10\text{ cm}$, ubah tiap ukuran ke $\text{dm}$ terlebih dahulu agar perkalian lebih kecil.</li>
+<li>Jika dimensi bukan kelipatan $10\text{ cm}$, hitung volume dalam $\text{cm}^3$ terlebih dahulu lalu bagi $1.000$.</li>
+<li>Nyatakan hasil akhir dalam satuan liter ($\text{L}$) atau mililiter ($\text{mL}$).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah akuarium berukuran $80\text{ cm} \times 40\text{ cm} \times 50\text{ cm}$. Dengan mengubah ke $\text{dm}$: $8\text{ dm} \times 4\text{ dm} \times 5\text{ dm} = 160\text{ dm}^3 = 160\text{ L}$. Untuk kaleng tabung berjari-jari $7\text{ cm}$ dan tinggi $10\text{ cm}$: $V \approx \frac{22}{7} \times 49 \times 10 = 1.540\text{ cm}^3 = 1{,}54\text{ L}$. <strong>Latihan:</strong> Kotak plastik berukuran $25\text{ cm} \times 20\text{ cm} \times 12\text{ cm}$. Berapa liter kapasitas kotak tersebut? <strong>Kunci:</strong> $V = 6.000\text{ cm}^3 = 6\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada konversi kapasitas wadah balok dan tabung; pengukuran wadah fisik nyata dibahas pada Bab 17.</p>
+<h4>Keterkaitan</h4>
+<p>Menerapkan Bab 9-10 dengan jembatan Subbab 11C. Rujukan: Hobri dkk. (2018), Bab 2 &amp; Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi hasil $\text{cm}^3$ dengan $100$ alih-alih $1.000$ saat mengubah ke liter.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil bentuk lain yang setara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan bentuk lain yang setara dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "8 liter ke mililiter." dalam konteks liter dan mililiter sampai memperoleh kunci 8.000 mL</li>
-    <li>Kewaspadaan terhadap menyatakan 1 liter — kekeliruan yang pada bentuk lain yang setara wajib dihindari — sama dengan 100 mililiter, kurang satu nol</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, bentuk lain yang setara dibedakan oleh tekanannya sendiri di dalam liter dan mililiter. Pokok ini ditegaskan lagi dari sisi liter agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: dalam bentuk lain yang setara, besaran pada liter dan mililiter dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa bentuk lain yang setara: mulai dari kunci 8.000 mL, telusuri kembali langkah contoh pada liter dan mililiter, dan pastikan latihan "8 liter ke mililiter." memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Tuti di serambi masjid selagi memeriksa ukuran peralatan: persoalannya ialah ubah 6 liter menjadi mililiter dan sentimeter kubik. Tulisannya berbunyi: 6 × 1.000 = 6.000 untuk keduanya karena 1 liter = 1.000 mL = 1.000 cm kubik. Bentuk setara pada bentuk lain yang setara memperlihatkan jawaban liter dan mililiter yang sama dalam satuan berbeda, dan pembaca memilih bentuk yang paling mudah dibaca. Di bawah catatan itu ia menambahkan latihan 8 liter ke mililiter. Kunci: 8.000 mL.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah bentuk lain yang setara dalam bingkai liter dan mililiter; kelanjutan berupa menjumlah bagian dibiarkan untuk subbab sesudahnya. Penanda batasnya pada liter dan mililiter ialah besaran, satuan, dan alat yang menjadi ciri subbab bentuk lain yang setara ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan hitungan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju bentuk lain yang setara sebagai tekanan baru pada liter dan mililiter. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Operasi hitung campuran liter, mililiter, dan meter kubik</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyelesaikan operasi penjumlahan, pengurangan, dan pembagian kapasitas wadah dengan menyamakan seluruh suku ke $\text{L}$, $\text{mL}$, atau $\text{m}^3$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menyamakan satuan $\text{m}^3$, $\text{L}$, dan $\text{mL}$ sebelum dijumlahkan atau dikurangkan</li>
+<li>Menghitung banyak kemasan kecil (botol/gelas) dari satu tangki besar</li>
+<li>Menentukan sisa cairan yang tidak cukup untuk satu kemasan penuh</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Banyaknya kemasan kecil berkapasitas $v_{\text{kemasan}}$ yang dapat diisi penuh dari wadah bervolume $V_{\text{total}}$ adalah $N = \lfloor \frac{V_{\text{total}}}{v_{\text{kemasan}}} \rfloor$, dengan kedua volume dinyatakan dalam satuan yang sama.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Samakan semua volume yang terlibat ke satuan yang paling mudah (biasanya $\text{L}$ atau $\text{mL}$).</li>
+<li>Lakukan penjumlahan atau pengurangan isi wadah secara bertahap.</li>
+<li>Jika membagi ke botol/gelas kecil, bagi total volume dengan kapasitas satu kemasan dan catat sisanya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Tandon air berisi $1{,}2\text{ m}^3$ air digunakan untuk mengisi $350\text{ L}$ ke bak mandi dan sisa airnya dimasukkan ke galon berkapasitas $19\text{ L}$. Ubah ke liter: $1{,}2\text{ m}^3 = 1.200\text{ L}$. Sisa setelah mengisi bak mandi adalah $1.200 - 350 = 850\text{ L}$. Banyak galon penuh yang terisi adalah $\lfloor 850 \div 19 \rfloor = 44$ galon ($44 \times 19 = 836\text{ L}$) dengan sisa $14\text{ L}$. <strong>Latihan:</strong> Sebuah teko berisi $2{,}4\text{ L}$ jus dituangkan ke gelas-gelas berkapasitas $300\text{ mL}$. Berapa banyak gelas yang terisi penuh? <strong>Kunci:</strong> $2.400\text{ mL} \div 300\text{ mL} = 8$ gelas.</p>
+<h4>Batas Cakupan</h4>
+<p>Hanya membahas volume statis tanpa laju waktu; aliran per satuan waktu (debit) dibahas di Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan operasi campuran luas pada Subbab 7E. Rujukan: Marecek dkk. (2020), §7.5; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi $2{,}4\text{ L}$ langsung dengan $300\text{ mL}$ tanpa mengubah liter ke mililiter.</p>
+</details>
+  <details>
+<summary><h3>F. Audit kesalahan konversi volume antara m3, dm3, dan liter</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengaudit hasil konversi volume dengan menggunakan acuan benda nyata (botol $1\text{ L}$ dan tandon $1\text{ m}^3 = 1.000\text{ L}$).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Acuan kewajaran: kotak susu $1\text{ L}$ berukuran sekitar $10\text{ cm} \times 10\text{ cm} \times 10\text{ cm}$</li>
+<li>Acuan kewajaran: tangki air $1\text{ m}^3$ menampung $1.000\text{ L}$ (sekitar $52$ galon air $19\text{ L}$)</li>
+<li>Menemukan sumber galat ketika hasil liter terlalu besar atau terlalu kecil $1.000$ kali lipat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Audit volume memanfaatkan tolok ukur fisik: $1\text{ L} = 1.000\text{ cm}^3$ dan $1\text{ m}^3 = 1.000\text{ L}$. Apabila ukuran wadah seukuran botol minum menghasilkan ratusan liter atau bak mandi $1\text{ m}^3$ menghasilkan $1\text{ L}$, dipastikan terjadi kesalahan faktor konversi.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Bandingkan hasil hitungan liter dengan ukuran fisik wadah (botol $1\text{ L}$ vs tangki $1.000\text{ L}$).</li>
+<li>Periksa ulang setiap perpindahan anak tangga volume (faktor $1.000$) vs tangga liter (faktor $10$).</li>
+<li>Uji ulang dengan mengubah panjang rusuk ke $\text{dm}$ lalu mengalikan $p \times \ell \times t$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah bak mandi berukuran $1\text{ m} \times 1\text{ m} \times 0{,}8\text{ m}$ ($0{,}8\text{ m}^3$) dilaporkan berkapasitas $8\text{ L}$. Audit: secara fisik bak mandi tentu menampung ratusan liter, bukan seukuran $8$ botol air mineral. Kesalahan terjadi karena $0{,}8\text{ m}^3$ dikali $10$ alih-alih $1.000$. Nilai yang benar adalah $0{,}8 \times 1.000 = 800\text{ L}$. <strong>Latihan:</strong> Botol minum berukuran $7\text{ cm} \times 7\text{ cm} \times 20\text{ cm}$ ($980\text{ cm}^3$) ditulis berkapasitas $98\text{ L}$. Koreksi kesalahan konversinya! <strong>Kunci:</strong> Salah bagi $10$ bukan $1.000$; kapasitas benar adalah $980 \div 1.000 = 0{,}98\text{ L}$ ($980\text{ mL}$).</p>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada audit konversi sebelum melanjutkan ke bangun ruang gabungan (Bab 12).</p>
+<h4>Keterkaitan</h4>
+<p>Menutup Bab 11 dengan verifikasi kewajaran ala Polya (2004), Bagian II, dan Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Percaya mentah-mentah pada angka hasil hitung tanpa membayangkan apakah isi wadah itu masuk akal di dunia nyata.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Volume gabungan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menjumlah bagian; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan volume gabungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih perhitungan volume bangun ruang majemuk melalui strategi dekomposisi penjumlahan, pengurangan rongga, dan pemakaian gabungan prisma/tabung.</p>
   <details>
-  <summary><h3>A. Menjumlah bagian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menjumlah bagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti volume gabungan yang menjadi perhatian di sini ialah menjumlah bagian</li>
-    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Volume gabungan adalah jumlah volume bangun-bangun ruang penyusunnya. Tekanan subbab ini ada pada menjumlah bagian: Ilustrasinya, volume dua balok ditambahkan untuk memperoleh volume gabungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menjumlah bagian berjalan runtut: diawali 6 × 100 = 600 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menjumlah bagian; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menjumlah bagian karena mengabaikan kekhasan pokok volumegabungan dan menyamakannya dengan pokok tetangga. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>A. Dekomposisi bangun ruang gabungan berbentuk L atau bertingkat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume bangun ruang gabungan balok bertingkat atau bentuk L dengan memotongnya menjadi balok-balok terpisah dan menjumlahkan volumenya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Membuat bidang potong khayal mendatar atau tegak pada gambar 3D</li>
+<li>Memastikan panjang, lebar, dan tinggi tiap bagian balok terbaca tepat tanpa irisan ganda</li>
+<li>Menjumlahkan volume seluruh bagian untuk memperoleh volume total</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Apabila bangun ruang $W$ dipecah menjadi balok-balok saling lepas $B_1, B_2, \dots, B_k$, maka $V_W = \sum_{i=1}^k V_{B_i}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan bidang pemotong yang membagi bangun ruang menjadi balok-balok utuh.</li>
+<li>Tentukan panjang, lebar, dan tinggi setiap balok bagian (kurangkan dimensi total bila perlu).</li>
+<li>Hitung volume setiap balok bagian dengan $p \times \ell \times t$.</li>
+<li>Jumlahkan seluruh volume bagian untuk mendapat volume total.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Podium juara berbentuk dua balok bertingkat: bagian bawah berukuran $120\text{ cm} \times 50\text{ cm} \times 30\text{ cm}$ ($V_1 = 180.000\text{ cm}^3$) dan bagian atas di tengahnya berukuran $40\text{ cm} \times 50\text{ cm} \times 20\text{ cm}$ ($V_2 = 40.000\text{ cm}^3$). Volume total podium adalah $180.000 + 40.000 = 220.000\text{ cm}^3$. <strong>Latihan:</strong> Tangga beton selebar $100\text{ cm}$ terdiri atas $2$ anak tangga: balok bawah $80\text{ cm} \times 100\text{ cm} \times 20\text{ cm}$ dan balok atas $40\text{ cm} \times 100\text{ cm} \times 20\text{ cm}$. Berapa volume total beton? <strong>Kunci:</strong> $160.000 + 80.000 = 240.000\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada gabungan balok utuh dengan sudut siku-siku; strategi pengurangan dibahas di Subbab 12B.</p>
+<h4>Keterkaitan</h4>
+<p>Perluasan ke 3D dari strategi dekomposisi luas di Subbab 6A. Rujukan: Marecek dkk. (2020), §9.6; Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai panjang penuh bangun untuk kedua potongan balok sehingga daerah sudut terhitung dua kali.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti volume gabungan yang menjadi perhatian di sini ialah contoh</li>
-    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bangun gabungan dipecah menjadi balok-balok yang volumenya dikenal sebelum dijumlahkan. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, volume dua balok ditambahkan untuk memperoleh volume gabungannya. Sisi khas contoh tampak ketika volume dua balok ditambahkan untuk memperoleh volume gabungannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × 100 = 700 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Sari di dapur rumah menghadapi keadaan ini: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Keadaan keseharian semacam itu sengaja dipilih agar contoh terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Menghitung ulang dengan rumus lain" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjumlah bagian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menghitung ulang dengan rumus lain". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat contoh ialah mengabaikan kekhasan pokok volumegabungan dan menyamakannya dengan pokok tetangga. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<summary><h3>B. Strategi pengurangan untuk balok berlubang dan wadah berdinding</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume balok berlubang dan volume bahan pembuat kotak berdinding tebal menggunakan rumus $V = V_{\text{luar}} - V_{\text{rongga}}$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menghitung dimensi rongga dalam dengan mengurangkan dua kali ketebalan dinding ($2d$)</li>
+<li>Membedakan wadah terbuka atas (ketebalan alas hanya dikurangkan $1d$ pada tinggi) vs kotak tertutup ($2d$)</li>
+<li>Menerapkan rumus $V_{\text{bahan}} = V_{\text{luar}} - V_{\text{dalam}}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk benda pejal berbentuk balok luar berukuran $p \times \ell \times t$ yang memiliki rongga dalam bervolume $V_{\text{dalam}}$, volume bahan padatnya adalah $V = (p \cdot \ell \cdot t) - V_{\text{dalam}}$. Pada bak terbuka berdinding tebal $d$, ukuran dalamnya adalah $(p - 2d) \times (\ell - 2d) \times (t - d)$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung volume luar seolah-olah bangun itu padat utuh ($V_{\text{luar}}$).</li>
+<li>Tentukan panjang, lebar, dan tinggi rongga dalam (perhatikan dinding kiri-kanan dikurangi $2d$, sedangkan tinggi bak tanpa tutup hanya dikurangi $1d$).</li>
+<li>Hitung volume rongga dalam ($V_{\text{dalam}}$).</li>
+<li>Kurangkan $V_{\text{luar}} - V_{\text{dalam}}$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah bak semen terbuka tanpa tutup berukuran luar $120\text{ cm} \times 80\text{ cm} \times 60\text{ cm}$ ($V_{\text{luar}} = 576.000\text{ cm}^3$) memiliki dinding dan alas setebal $10\text{ cm}$. Ukuran ruang dalamnya adalah $(120 - 20) \times (80 - 20) \times (60 - 10) = 100 \times 60 \times 50 = 300.000\text{ cm}^3$ ($300\text{ L}$ air). Volume beton bak adalah $576.000 - 300.000 = 276.000\text{ cm}^3$. <strong>Latihan:</strong> Balok kayu berukuran $20\text{ cm} \times 10\text{ cm} \times 10\text{ cm}$ dilubangi tembus di tengahnya berbentuk balok $6\text{ cm} \times 6\text{ cm} \times 10\text{ cm}$. Hitung volume kayu yang tersisa. <strong>Kunci:</strong> $2.000 - 360 = 1.640\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada rongga berbentuk balok atau kubus; pipa silinder berongga dibahas di Subbab 12E.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel dengan strategi pengurangan luas di Subbab 6B. Rujukan: Marecek dkk. (2020), §9.6; Polya (2004), Bagian I.</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya mengurangi ketebalan dinding $1$ kali ($120 - 10$) pada panjang dan lebar, atau justru mengurangi $2$ kali ($60 - 20$) pada tinggi bak tanpa tutup.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ulang dengan rumus lain sebagai bekal menguasai volume gabungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menghitung ulang dengan rumus lain ditempatkan pada rangkaian volume gabungan dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "6 meter ke sentimeter." sampai memperoleh kunci 600 cm</li>
-    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — volumegabungan dan menyamakannya dengan pokok tetangga</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bangun gabungan dipecah menjadi balok-balok yang volumenya dikenal sebelum dijumlahkan. Subbab menghitung ulang dengan rumus lain menerapkan pengertian volume gabungan itu pada keadaan khasnya sendiri: volume dua balok ditambahkan untuk memperoleh volume gabungannya. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok volumegabungan dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung ulang dengan rumus lain, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "6 meter ke sentimeter." yang jawabannya 600 cm. Pemeriksaan balik menutup rangkaian menghitung ulang dengan rumus lain ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di toko kelontong selagi menyiapkan laporan kelompok menghadapi nyatakan 4 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 4 × 100 = 400 cm. Soal sejajar untuk latihan ialah 6 meter ke sentimeter. Kunci: 600 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menghitung ulang dengan rumus lain pada volume gabungan berhenti sebelum pokok menulis catatan hitungan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menghitung ulang dengan rumus lain sebagai tekanan baru pada volume gabungan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung ulang dengan rumus lain karena mengabaikan kekhasan pokok volumegabungan dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 600 cm terbukti kembali.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Menemukan dimensi bagian yang hilang pada volume gabungan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu melengkapi ukuran rusuk yang tidak tertulis pada gambar bangun ruang gabungan sebelum menghitung total volumenya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menentukan dimensi yang hilang dengan menyamakan total panjang sumbu X, Y, dan Z</li>
+<li>Memastikan tinggi atau lebar bagian atas diperoleh dari tinggi total dikurangi tinggi alas</li>
+<li>Menghitung volume dengan cara alternatif (penjumlahan vs pengurangan) untuk cek silang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada bangun ruang ortogonal, jumlah rusuk sejajar di arah sumbu panjang, lebar, dan tinggi di sisi depan/atas harus konsisten dengan total bentang di sisi belakang/bawah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi tiga arah ukuran pada gambar: kanan-kiri (panjang), depan-belakang (lebar), dan atas-bawah (tinggi).</li>
+<li>Temukan ukuran yang hilang dengan mengurangkan ukuran total terhadap segmen yang diketahui di arah yang sama.</li>
+<li>Hitung volume tiap bagian setelah seluruh ukuran terisi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bangun huruf L 3D memiliki lebar depan-belakang seragam $5\text{ cm}$, tinggi total sisi kiri $12\text{ cm}$, panjang alas bawah $14\text{ cm}$, panjang atas kiri $6\text{ cm}$, dan tinggi kaki kanan $4\text{ cm}$. Lebar sisi kanan yang hilang adalah $14 - 6 = 8\text{ cm}$. Volume potongan kiri ($6 \times 5 \times 12 = 360\text{ cm}^3$) ditambah potongan kanan ($8 \times 5 \times 4 = 160\text{ cm}^3$) berjumlah $520\text{ cm}^3$. Cek lewat pengurangan: kotak penuh $(14 \times 5 \times 12 = 840\text{ cm}^3)$ dikurangi rongga kanan atas $(8 \times 5 \times 8 = 320\text{ cm}^3)$ sama dengan $520\text{ cm}^3$. <strong>Latihan:</strong> Balok alas $10\text{ cm} \times 6\text{ cm} \times 4\text{ cm}$ ditumpangi kubus di atasnya sehingga tinggi total bangunan $9\text{ cm}$. Berapa rusuk kubus dan total volumenya? <strong>Kunci:</strong> Rusuk kubus $= 9 - 4 = 5\text{ cm}$; total volume $= 240 + 125 = 365\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada gabungan ortogonal balok dan kubus.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel 3D dari Subbab 6C. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai tinggi total bangunan ($9\text{ cm}$) sebagai tinggi bagian atas, padahal tinggi bagian atas hanyalah selisihnya ($5\text{ cm}$).</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan hitungan sebagai bekal menguasai volume gabungan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama volume gabungan dibedah dari sisi menulis catatan hitungan</li>
-    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bangun gabungan dipecah menjadi balok-balok yang volumenya dikenal sebelum dijumlahkan. Pada subbab ini tekanan diberikan pada menulis catatan hitungan: Ilustrasinya, volume dua balok ditambahkan untuk memperoleh volume gabungannya. Catatan pembeda subbab ini: volume dua balok ditambahkan untuk memperoleh volume gabungannya; gambaran itu menegaskan sisi menulis catatan hitungan yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis catatan hitungan dapat dibaca dari contoh: pertama 9 × 100 = 900 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari lapangan kampung yang melibatkan Lala: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Keadaan tambahan ini memperlihatkan bahwa menulis catatan hitungan bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis catatan hitungan; kelanjutannya pada "Bentuk lain yang setara" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung ulang dengan rumus lain" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Bentuk lain yang setara". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menulis catatan hitungan adalah mengabaikan kekhasan pokok volumegabungan dan menyamakannya dengan pokok tetangga. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>D. Gabungan balok dan prisma segitiga (model rumah)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume bangun ruang gabungan antara balok dan prisma segitiga dengan memisahkan tinggi badan balok dan tinggi atap segitiga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Mengidentifikasi bidang temu antara tutup balok dan sisi persegi panjang prisma segitiga</li>
+<li>Menghitung tinggi segitiga atap sebagai $t_{\text{total}} - t_{\text{balok}}$</li>
+<li>Memakai rumus gabungan $V = (p \ell t_{\text{balok}}) + (\frac{1}{2} \ell t_{\text{atap}} \cdot p)$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada model rumah berbadan balok ($p \times \ell \times t_b$) dan atap prisma segitiga dengan alas segitiga selebar $\ell$, tinggi segitiga $t_a = t_{\text{total}} - t_b$, serta panjang atap $p$, volumenya adalah $V = p\ell t_b + \left(\frac{1}{2}\ell t_a\right)p$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pisahkan bagian badan (balok) dan bagian atap (prisma segitiga).</li>
+<li>Hitung tinggi segitiga atap dari selisih tinggi puncak dikurangi tinggi dinding balok.</li>
+<li>Hitung volume balok dan volume prisma segitiga secara terpisah.</li>
+<li>Jumlahkan kedua volume untuk mendapat volume total bangunan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah gudang berbentuk balok berpanjang $p = 10\text{ m}$, lebar $\ell = 6\text{ m}$, tinggi dinding $t_b = 4\text{ m}$, dan puncak atap setinggi $6{,}5\text{ m}$ dari lantai. Tinggi segitiga atap adalah $t_a = 6{,}5 - 4 = 2{,}5\text{ m}$. Volume badan balok $= 10 \times 6 \times 4 = 240\text{ m}^3$. Volume atap prisma segitiga $= \left(\frac{1}{2} \times 6 \times 2{,}5\right) \times 10 = 7{,}5 \times 10 = 75\text{ m}^3$. Volume total gudang adalah $240 + 75 = 315\text{ m}^3$. <strong>Latihan:</strong> Tenda mini berbentuk badan balok $3\text{ m} \times 2\text{ m} \times 1\text{ m}$ dengan atap prisma segitiga setinggi tambahan $1{,}2\text{ m}$. Hitung volume totalnya. <strong>Kunci:</strong> $6 + (\frac{1}{2} \times 2 \times 1{,}2) \times 3 = 6 + 3{,}6 = 9{,}6\text{ m}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada prisma segitiga sama kaki atau siku-siku sederhana di atas balok; limas segiempat tidak dibahas.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan Bab 9 dan Subbab 10B. Rujukan: Hobri dkk. (2018), Bab 4; Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan tinggi total puncak ($6{,}5\text{ m}$) untuk balok sekaligus prisma sehingga bagian badan terhitung dua kali.</p>
+</details>
   <details>
-  <summary><h3>E. Bentuk lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu bentuk lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti volume gabungan yang menjadi perhatian di sini ialah bentuk lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bangun gabungan dipecah menjadi balok-balok yang volumenya dikenal sebelum dijumlahkan. Tekanan subbab ini ada pada bentuk lain yang setara: Ilustrasinya, volume dua balok ditambahkan untuk memperoleh volume gabungannya. Catatan pembeda subbab ini: volume dua balok ditambahkan untuk memperoleh volume gabungannya; gambaran itu menegaskan sisi bentuk lain yang setara yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada bentuk lain yang setara dapat dibaca dari contoh: pertama 7 × 100 = 700 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Latihan memakai bilangan lain, antara lain 6 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya bentuk lain yang setara. Materi "penerapan Menjumlah bagian pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan hitungan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Menjumlah bagian pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>E. Gabungan tabung bertingkat dan pipa berongga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume bangun gabungan tabung bertingkat dan volume dinding pipa berongga ($V = \pi(R^2 - r^2)t$).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Gabungan dua tabung bertingkat atau balok dengan setengah tabung di atasnya</li>
+<li>Rumus volume dinding pipa silinder: $V = \pi R^2 t - \pi r^2 t = \pi (R^2 - r^2) t$</li>
+<li>Memfaktorkan $\pi t$ untuk mempermudah perhitungan selisih kuadrat jari-jari</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Dua tabung bertingkat berjari-jari $r_1, r_2$ dan tinggi $t_1, t_2$ memiliki volume $V = \pi r_1^2 t_1 + \pi r_2^2 t_2$. Untuk pipa berongga dengan jari-jari luar $R$, jari-jari dalam $r$ ($R > r$), dan panjang $t$, volume bahan pipanya adalah $V = \pi(R^2 - r^2)t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pisahkan bagian silinder besar dan silinder kecil (atau luar dan dalam).</li>
+<li>Pastikan semua ukuran jari-jari diperoleh dengan membagi dua jika soal memberi diameter.</li>
+<li>Untuk pipa berongga, hitung $R^2 - r^2$ terlebih dahulu sebelum dikali $\pi$ dan panjang pipa $t$.</li>
+<li>Jumlahkan (untuk bertingkat) atau kurangkan (untuk berongga).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sebuah pipa beton panjang $t = 100\text{ cm}$ memiliki jari-jari luar $R = 14\text{ cm}$ dan jari-jari lubang dalam $r = 7\text{ cm}$. Volume betonnya adalah $V \approx \frac{22}{7} \times (14^2 - 7^2) \times 100 = \frac{22}{7} \times (196 - 49) \times 100 = \frac{22}{7} \times 147 \times 100 = 46.200\text{ cm}^3$. <strong>Latihan:</strong> Dua tabung bertumpuk: tabung bawah berjari-jari $10\text{ cm}$ tinggi $8\text{ cm}$, tabung atas berjari-jari $5\text{ cm}$ tinggi $6\text{ cm}$. Hitung volume totalnya memakai $\pi \approx 3{,}14$. <strong>Kunci:</strong> $3{,}14(100 \times 8 + 25 \times 6) = 3{,}14(800 + 150) = 3{,}14 \times 950 = 2.983\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada gabungan tabung atau setengah tabung tanpa bagian kerucut ataupun bola.</p>
+<h4>Keterkaitan</h4>
+<p>Menggabungkan prinsip cincin (Subbab 6E) dengan tabung (Subbab 10C). Rujukan: Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung volume pipa berongga dengan $\pi (R - r)^2 t$ alih-alih $\pi (R^2 - r^2) t$.</p>
+</details>
   <details>
-  <summary><h3>F. penerapan Menjumlah bagian pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Menjumlah bagian pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama volume gabungan dibedah dari sisi penerapan Menjumlah bagian pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bangun gabungan dipecah menjadi balok-balok yang volumenya dikenal sebelum dijumlahkan. Pada subbab ini tekanan diberikan pada penerapan Menjumlah bagian pada soal sehari-hari: Ilustrasinya, volume dua balok ditambahkan untuk memperoleh volume gabungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Menjumlah bagian pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × 100 = 800 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menjumlah bagian pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Debit sederhana".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Bentuk lain yang setara" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Debit sederhana". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menjumlah bagian pada soal sehari-hari karena mengabaikan kekhasan pokok volumegabungan dan menyamakannya dengan pokok tetangga. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>F. Verifikasi hasil volume gabungan dengan balok pembungkus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memverifikasi hasil hitung volume gabungan dengan membandingkannya terhadap volume balok pembungkus terluar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menghitung batas atas dari balok pembungkus $p_{\text{maks}} \times \ell_{\text{maks}} \times t_{\text{maks}}$</li>
+<li>Menghitung batas bawah dari komponen terbesar di dalam bangun</li>
+<li>Mendeteksi kesalahan irisan ganda atau lubang yang justru dijumlahkan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk setiap bangun ruang gabungan $W$ dengan komponen terbesar $B_{\max}$ yang termuat di dalam balok pembungkus $K_{\text{maks}}$, harus dipenuhi $V(B_{\max}) \le V(W) \le V(K_{\text{maks}})$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Cari dimensi terpanjang, terlebar, dan tertinggi dari keseluruhan bangun untuk mendapat $V_{\text{maks}}$.</li>
+<li>Tentukan volume satu bagian padat utuh terbesar sebagai $V_{\text{min}}$.</li>
+<li>Periksa apakah hasil hitung $V_W$ terletak di antara $V_{\text{min}}$ dan $V_{\text{maks}}$.</li>
+<li>Jika keluar dari rentang tersebut, tinjau ulang langkah pemotongan atau pengurangan lubang.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bangun tangga 3D memiliki panjang total $10\text{ cm}$, lebar $4\text{ cm}$, dan tinggi total $6\text{ cm}$, sehingga batas atasnya $V_{\text{maks}} = 10 \times 4 \times 6 = 240\text{ cm}^3$. Jika terdiri atas balok bawah $10 \times 4 \times 3 = 120\text{ cm}^3$ dan balok atas $5 \times 4 \times 3 = 60\text{ cm}^3$, hasil $180\text{ cm}^3$ lolos uji ($120 \le 180 \le 240$). Apabila ada yang menjawab $260\text{ cm}^3$, otomatis salah karena melampaui $240\text{ cm}^3$. <strong>Latihan:</strong> Kubus bersisi $10\text{ cm}$ ($1.000\text{ cm}^3$) dilubangi balok $4\text{ cm} \times 4\text{ cm} \times 10\text{ cm}$. Seorang teman menjawab sisa volumenya $1.160\text{ cm}^3$. Apa kesalahannya dan berapa nilai yang benar? <strong>Kunci:</strong> Ia menjumlahkan volume lubang bukan mengurangkannya (melebihi batas $1.000\text{ cm}^3$); yang benar $1.000 - 160 = 840\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menutup Bab 12 dengan uji kewajaran hasil sebelum memasuki laju aliran (debit) di Bab 13.</p>
+<h4>Keterkaitan</h4>
+<p>Paralel 3D dari Subbab 6F. Rujukan: Polya (2004), Bagian II; Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Tidak memeriksa bahwa volume benda berlubang tidak mungkin lebih besar daripada volume benda utuhnya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Debit sederhana</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti debit; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan debit sederhana sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menghubungkan volume dan liter (Bab 11) dengan laju aliran terhadap waktu.</p>
   <details>
-  <summary><h3>A. Arti debit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu arti debit sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama debit sederhana dibedah dari sisi arti debit</li>
-    <li>Keterampilan menyelesaikan soal "60 liter dalam 16 detik" sampai memperoleh kunci 3,75 liter/detik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi debit agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada arti debit: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri arti debit pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan arti debit berjalan runtut: diawali debit = 60 ÷ 8 = 7,5 liter/detik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 60 liter mengalir dalam 8 detik; berapa debitnya? Pengerjaan: debit = 60 ÷ 8 = 7,5 liter/detik. Latihan: 60 liter dalam 16 detik. Kunci: 3,75 liter/detik. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Eko di lapangan kampung menghadapi keadaan ini: 90 liter mengalir dalam 4 detik; berapa debitnya? Pengerjaan: debit = 90 ÷ 4 = 22,5 liter/detik. Keadaan keseharian semacam itu sengaja dipilih agar arti debit terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya arti debit. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Memahami arti debit aliran</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjelaskan makna debit sebagai laju volume per waktu dengan satuan baku.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengertian debit aliran pada keran atau selang</li>
+<li>Hubungan volume $V$, waktu $t$, dan debit $Q$</li>
+<li>Satuan debit $\text{L/detik}$, $\text{L/menit}$, dan $\text{m}^3/\text{jam}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Debit ($Q$) adalah volume zat cair ($V$) yang mengalir tiap selang waktu ($t$), ditulis $Q = \frac{V}{t}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Catat volume zat cair yang tertampung ($V$).</li>
+<li>Catat lama waktu aliran ($t$).</li>
+<li>Nyatakan debit sebagai perbandingan $V$ per satuan $t$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Keran mengalirkan $24\text{ L}$ dalam $4\text{ menit}$, sehingga $Q = \frac{24}{4} = 6\text{ L/menit}$. <strong>Latihan:</strong> Selang mengisi $18\text{ L}$ dalam $3\text{ menit}$. Berapa debitnya? <strong>Kunci:</strong> $6\text{ L/menit}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada aliran berkecepatan tetap.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: liter (Bab 11). Rujukan: Hobri dkk. (2018), Bab 2.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengira debit sama dengan volume total tanpa membagi waktu.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam debit sederhana</li>
-    <li>Keterampilan menuntaskan "50 liter dalam 12 detik." sampai memperoleh kunci 4,17 liter/detik</li>
-    <li>Kewaspadaan terhadap mengalikan volume dengan — kekeliruan yang pada contoh wajib dihindari — waktu untuk debit</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Debit adalah volume aliran per satuan waktu, yang di dalam subbab contoh ditekankan secara khusus, misalnya liter per detik; debit sama dengan volume dibagi waktu. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada debit sederhana dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam debit sederhana, apalagi bila sampai mengalikan volume dengan waktu untuk debit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "50 liter dalam 12 detik.", dan diakhiri pencocokan dengan kunci 4,17 liter/detik serta pengerjaan balik khas debit sederhana.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di taman dekat rumah, Dedi yang tengah membantu pekerjaan rumah diminta menuntaskan 50 liter mengalir dalam 6 detik; berapa debitnya? Cara menyelesaikannya: debit = 50 ÷ 6 kira-kira 8,33 liter/detik. Latihan lanjutannya berbunyi 50 liter dalam 12 detik. Kunci: 4,17 liter/detik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai debit sederhana; kelanjutan berupa menghitung ulang dengan rumus lain dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung arti debit yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian debit sederhana. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Menghitung debit dari volume dan waktu</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung debit dengan menyamakan satuan volume dan waktu.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rumus $Q = V \div t$ untuk aliran seragam</li>
+<li>Penyesuaian satuan volume ($\text{dm}^3$ ke liter)</li>
+<li>Penafsiran angka debit pada pengisian bak</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika volume $V$ dan waktu $t > 0$ diketahui, debit dihitung dengan $Q = \frac{V}{t}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Samakan satuan volume ke satuan target.</li>
+<li>Samakan satuan waktu (detik, menit, atau jam).</li>
+<li>Bagi $V$ dengan $t$ untuk memperoleh $Q$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bak $360\text{ L}$ terisi penuh dalam $15\text{ menit}$. Maka $Q = \frac{360}{15} = 24\text{ L/menit}$. <strong>Latihan:</strong> Tangki $450\text{ dm}^3$ terisi dalam $9\text{ menit}$. Hitung debitnya dalam $\text{L/menit}$. <strong>Kunci:</strong> $50\text{ L/menit}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada aliran tunggal berdebit konstan.</p>
+<h4>Keterkaitan</h4>
+<p>Memperluas Subbab 13A ke Subbab 13C. Rujukan: Hobri dkk. (2018), Bab 2.</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung membagi tanpa menyamakan satuan liter dan $\text{cm}^3$.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ulang dengan rumus lain sebagai bekal menguasai debit sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti debit sederhana yang menjadi perhatian di sini ialah menghitung ulang dengan rumus lain</li>
-    <li>Keterampilan menyelesaikan soal "60 liter dalam 14 detik" sampai memperoleh kunci 4,29 liter/detik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Debit adalah volume aliran per satuan waktu, misalnya liter per detik; debit sama dengan volume dibagi waktu. Dalam subbab ini pengertian tersebut difokuskan pada menghitung ulang dengan rumus lain: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menghitung ulang dengan rumus lain yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud menghitung ulang dengan rumus lain secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menghitung ulang dengan rumus lain berjalan runtut: diawali debit = 60 ÷ 7 kira-kira 8,57 liter/detik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 60 liter mengalir dalam 7 detik; berapa debitnya? Pengerjaan: debit = 60 ÷ 7 kira-kira 8,57 liter/detik. Latihan: 60 liter dalam 14 detik. Kunci: 4,29 liter/detik. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal. Di taman dekat rumah, Tuti menjumpai persoalan berikut: 60 liter mengalir dalam 8 detik; berapa debitnya? Pengerjaan: debit = 60 ÷ 8 = 7,5 liter/detik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menghitung ulang dengan rumus lain; kelanjutannya pada "Menulis catatan hitungan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ulang dengan rumus lain ialah mengalikan volume dengan waktu untuk debit. Obatnya, pengerjaan 60 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<summary><h3>C. Menghitung volume dari debit dan waktu</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume air memakai perkalian debit dan waktu.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rumus $V = Q \times t$ dari definisi debit</li>
+<li>Penyamaaan satuan waktu pada $Q$ dan $t$</li>
+<li>Menghitung tambahan volume pada wadah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume air yang mengalir selama waktu $t$ dengan debit konstan $Q$ adalah $V = Q \times t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa penyebut waktu pada debit $Q$.</li>
+<li>Konversi durasi $t$ agar sesuai satuan waktu $Q$.</li>
+<li>Kalikan $Q$ dengan $t$ untuk memperoleh $V$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Keran $12\text{ L/menit}$ dibuka $8\text{ menit}$ menghasilkan $V = 12 \times 8 = 96\text{ L}$. <strong>Latihan:</strong> Pompa $15\text{ L/detik}$ bekerja $2\text{ menit}$. Berapa liter mengalir? <strong>Kunci:</strong> $15 \times 120 = 1.800\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Mengasumsikan wadah cukup menampung seluruh volume.</p>
+<h4>Keterkaitan</h4>
+<p>Terkait konversi waktu (Buku 33). Rujukan: Hobri dkk. (2018), Bab 2.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan $\text{L/detik}$ dengan menit tanpa konversi ke detik.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan hitungan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian debit sederhana sebagaimana dipakai khusus oleh menulis catatan hitungan</li>
-    <li>Keterampilan menuntaskan "80 liter dalam 16 detik." dalam konteks debit sederhana sampai memperoleh kunci 5 liter/detik</li>
-    <li>Kewaspadaan terhadap mengalikan volume dengan — kekeliruan yang pada menulis catatan hitungan wajib dihindari — waktu untuk debit</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan hitungan ialah ini: Debit adalah volume aliran per satuan waktu, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, misalnya liter per detik; debit sama dengan volume dibagi waktu. Keadaan yang memperlihatkannya ialah dalam menulis catatan hitungan, besaran pada debit sederhana dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan hitungan tidak dapat ditukar dengan subbab lain dalam debit sederhana, apalagi bila sampai mengalikan volume dengan waktu untuk debit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menulis catatan hitungan dikerjakan dengan membaca soal debit sederhana, meniru alur contoh dari langkah debit = 80 ÷ 8 = 10 liter/detik, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang menyusun data untuk mading di kelas seusai pelajaran ketika menjumpai persoalan 80 liter mengalir dalam 8 detik; berapa debitnya? Ia menanganinya begini: debit = 80 ÷ 8 = 10 liter/detik. Catatan menulis catatan hitungan membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan debit sederhana tidak tercampur aduk. Sesudah itu ia berlatih dengan 80 liter dalam 16 detik. Kunci: 5 liter/detik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan hitungan dalam bingkai debit sederhana; kelanjutan berupa menggambar sketsa dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada debit sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menghitung ulang dengan rumus lain, urutan debit sederhana berlanjut ke menulis catatan hitungan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan hitungan karena mengalikan volume dengan waktu untuk debit. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 5 liter/detik terbukti kembali.</p>
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Menghitung waktu pengisian atau pengosongan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung waktu pengisian atau pengosongan dari volume dan debit.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Rumus $t = V \div Q$ dan konversi satuan waktu</li>
+<li>Menghitung sisa volume jika wadah sudah terisi sebagian</li>
+<li>Menentukan waktu selesai pengisian</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Waktu pengaliran volume $V$ pada debit $Q$ adalah $t = \frac{V}{Q}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung volume yang diisi: $V_{\text{isi}} = V_{\text{penuh}} - V_{\text{awal}}$.</li>
+<li>Samakan satuan volume $V_{\text{isi}}$ dan debit $Q$.</li>
+<li>Bagi $V_{\text{isi}}$ dengan $Q$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Akuarium $120\text{ L}$ sudah terisi $30\text{ L}$. Sisa $90\text{ L}$ diisi keran $6\text{ L/menit}$ butuh $t = \frac{90}{6} = 15\text{ menit}$. <strong>Latihan:</strong> Kolam $2.400\text{ L}$ dikuras $40\text{ L/menit}$. Berapa menit hingga kosong? <strong>Kunci:</strong> $60\text{ menit}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Tidak membahas kebocoran bersamaan pengisian.</p>
+<h4>Keterkaitan</h4>
+<p>Terkait volume balok (Bab 9). Rujukan: Hobri dkk. (2018), Bab 2.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai kapasitas total padahal wadah sudah terisi sebagian.</p>
+</details>
   <details>
-  <summary><h3>E. Menggambar sketsa dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menggambar sketsa dengan teliti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok debit sederhana ditinjau khusus lewat menggambar sketsa dengan teliti</li>
-    <li>Keterampilan menyelesaikan soal "90 liter dalam 12 detik" sampai memperoleh kunci 7,5 liter/detik</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Debit adalah volume aliran per satuan waktu, misalnya liter per detik; debit sama dengan volume dibagi waktu. Pada subbab ini tekanan diberikan pada menggambar sketsa dengan teliti: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menggambar sketsa dengan teliti mengikuti alur pengerjaan contohnya sendiri: mula-mula debit = 90 ÷ 6 = 15 liter/detik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 90 liter mengalir dalam 6 detik; berapa debitnya? Pengerjaan: debit = 90 ÷ 6 = 15 liter/detik. Latihan: 90 liter dalam 12 detik. Kunci: 7,5 liter/detik. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menggambar sketsa dengan teliti; sambungan materinya diteruskan pada bab berikutnya, "Pengenalan luas permukaan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis catatan hitungan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengenalan luas permukaan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menggambar sketsa dengan teliti karena mengalikan volume dengan waktu untuk debit. Pada pengerjaan 90 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>E. Mengonversi satuan debit</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengonversi satuan debit pada pembilang volume dan penyebut waktu.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Konversi pembilang volume ($\text{L}$, $\text{mL}$, $\text{m}^3$)</li>
+<li>Konversi penyebut waktu (jam, menit, detik)</li>
+<li>Metode faktor konversi pecahan</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Konversi debit mengubah satuan volume dan waktu terpisah: $Q_{\text{baru}} = Q_{\text{lama}} \times \frac{\text{faktor volume}}{\text{faktor waktu}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tulis debit sebagai pecahan volume per $1$ satuan waktu.</li>
+<li>Ubah pembilang ke satuan volume baru.</li>
+<li>Ubah penyebut ke satuan waktu baru lalu bagi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> $3\text{ L/menit} = \frac{3.000\text{ cm}^3}{60\text{ detik}} = 50\text{ cm}^3/\text{detik}$. <strong>Latihan:</strong> Ubah $72\text{ m}^3/\text{jam}$ ke $\text{L/detik}$. <strong>Kunci:</strong> $\frac{72.000}{3.600} = 20\text{ L/detik}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Mencakup satuan metrik standar dan jam/menit/detik.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: NIST (2008), §8; Hobri dkk. (2018), Bab 2.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan penyebut waktu alih-alih membagi saat konversi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Pengenalan luas permukaan</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti luas permukaan; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan luas permukaan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedakan volume (isi ruang) dengan luas permukaan (luas sisi luar).</p>
   <details>
-  <summary><h3>A. Arti luas permukaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat arti luas permukaan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pengenalan luas permukaan dibedah dari sisi arti luas permukaan</li>
-    <li>Keterampilan menyelesaikan soal "kubus rusuk 9 cm" sampai memperoleh kunci 486 cm persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas permukaan bangun ruang adalah jumlah luas seluruh sisinya, diperoleh dari jaring-jaring bangun itu. Dalam subbab ini pengertian tersebut difokuskan pada arti luas permukaan: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur arti luas permukaan mengikuti alur pengerjaan contohnya sendiri: mula-mula enam muka masing-masing 64 cm persegi, total 6 × 64 = 384 cm persegi; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kubus berrusuk 8 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 64 cm persegi, total 6 × 64 = 384 cm persegi. Latihan: kubus rusuk 9 cm. Kunci: 486 cm persegi. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Eko di lapangan kampung: kubus berrusuk 8 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 64 cm persegi, total 6 × 64 = 384 cm persegi. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang arti luas permukaan tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Sinta di dapur rumah menghadapi keadaan ini: kubus berrusuk 6 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 36 cm persegi, total 6 × 36 = 216 cm persegi. Keadaan keseharian semacam itu sengaja dipilih agar arti luas permukaan terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya arti luas permukaan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Memahami jaring-jaring dan luas permukaan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membedakan luas permukaan dari volume lewat jaring-jaring.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Jaring-jaring sebagai bentangan sisi luar bangun ruang</li>
+<li>Perbedaan satuan luas ($\text{cm}^2$) dan volume ($\text{cm}^3$)</li>
+<li>Penerapan untuk menghitung bahan pembungkus atau cat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas permukaan ($L_p$) adalah jumlah luas seluruh bidang sisi yang membatasi bagian luar bangun ruang.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi seluruh sisi luar (alas, tutup, sisi tegak).</li>
+<li>Bentangkan sisi menjadi jaring-jaring datar.</li>
+<li>Hitung luas tiap sisi lalu jumlahkan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kotak tanpa tutup $10 \times 8 \times 5\text{ cm}$ hanya punya $5$ sisi: $L_p = 80 + 2(50) + 2(40) = 260\text{ cm}^2$. <strong>Latihan:</strong> Apa satuan luas permukaan kotak bersisi dalam $\text{cm}$? <strong>Kunci:</strong> $\text{cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Konsep dasar jaring-jaring sebelum rumus spesifik di Subbab 14B-14E.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan Bab 2-5 dengan Bab 8-10. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Tetap menghitung sisi tutup pada wadah tanpa tutup.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam pengenalan luas permukaan</li>
-    <li>Keterampilan menuntaskan "kubus rusuk 7 cm." dalam konteks pengenalan luas permukaan sampai memperoleh kunci 294 cm persegi</li>
-    <li>Kewaspadaan terhadap menghitung luas permukaan — kekeliruan yang pada contoh wajib dihindari — kubus dari satu muka saja</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas permukaan bangun ruang adalah jumlah luas seluruh sisinya, yang di dalam subbab contoh ditekankan secara khusus, diperoleh dari jaring-jaring bangun itu. Subbab contoh menerapkan pengertian pengenalan luas permukaan itu pada keadaan khasnya sendiri: dalam contoh, besaran pada pengenalan luas permukaan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menghitung luas permukaan kubus dari satu muka saja, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh pada rangkaian pengenalan luas permukaan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "kubus rusuk 7 cm.", dan diakhiri pencocokan dengan kunci 294 cm persegi serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sari di taman dekat rumah selagi mengatur jadwal piket menghadapi kubus berrusuk 6 cm; berapa luas permukaannya? Penyelesaiannya berjalan sebagai berikut: enam muka masing-masing 36 cm persegi, total 6 × 36 = 216 cm persegi. Kedudukan contoh di sini ialah jembatan: sesudah contoh pengenalan luas permukaan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah kubus rusuk 7 cm. Kunci: 294 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada pengenalan luas permukaan berhenti sebelum pokok menghitung ulang dengan rumus lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pengenalan luas permukaan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung arti luas permukaan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian pengenalan luas permukaan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>B. Menghitung luas permukaan kubus</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas permukaan kubus penuh maupun tanpa tutup.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Jaring-jaring kubus: $6$ persegi kongruen</li>
+<li>Rumus $L_p = 6s^2$ untuk kubus tertutup</li>
+<li>Rumus $5s^2$ untuk kubus tanpa tutup</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas permukaan kubus tertutup berusuk $s$ adalah $L_p = 6s^2$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan panjang rusuk $s$.</li>
+<li>Hitung luas satu sisi ($s^2$).</li>
+<li>Kalikan $6$ untuk kubus penuh, atau $5$ jika tanpa tutup.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kubus berusuk $s = 7\text{ cm}$ memiliki $L_p = 6 \times 7^2 = 294\text{ cm}^2$. <strong>Latihan:</strong> Hitung luas permukaan akuarium kubus tanpa tutup berusuk $30\text{ cm}$. <strong>Kunci:</strong> $5 \times 30^2 = 4.500\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Mencari $L_p$ dari $s$ atau $s$ dari bilangan kuadrat sederhana.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Marecek dkk. (2020), §9.5; Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Tertukar antara $6s^2$ dan volume $s^3$.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menghitung ulang dengan rumus lain secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pengenalan luas permukaan sebagaimana dipakai khusus oleh menghitung ulang dengan rumus lain</li>
-    <li>Keterampilan menuntaskan "kubus rusuk 11 cm." dalam konteks pengenalan luas permukaan sampai memperoleh kunci 726 cm persegi</li>
-    <li>Kewaspadaan terhadap menghitung luas permukaan — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — kubus dari satu muka saja</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menghitung ulang dengan rumus lain ialah ini: Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam menghitung ulang dengan rumus lain, besaran pada pengenalan luas permukaan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menghitung ulang dengan rumus lain tidak dapat ditukar dengan subbab lain dalam pengenalan luas permukaan, apalagi bila sampai menghitung luas permukaan kubus dari satu muka saja.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menghitung ulang dengan rumus lain dikerjakan dengan membaca soal pengenalan luas permukaan, meniru alur contoh dari langkah enam muka masing-masing 100 cm persegi, total 6 × 100 = 600 cm persegi, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Fajar beraktivitas menimbang bahan prakarya di warung ibu dan memperoleh soal kubus berrusuk 10 cm; berapa luas permukaannya? Ia menulis langkahnya dengan teliti: enam muka masing-masing 100 cm persegi, total 6 × 100 = 600 cm persegi. Hitung ulang pada menghitung ulang dengan rumus lain memakai rumus atau urutan lain pada pengenalan luas permukaan untuk memastikan hasil pertama bukan kebetulan. Latihan penutup untuknya: kubus rusuk 11 cm. Kunci: 726 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menghitung ulang dengan rumus lain saja. Begitu pembahasan menyentuh menulis catatan hitungan, wilayahnya sudah berpindah ke subbab berikutnya dalam pengenalan luas permukaan. Penanda batasnya pada pengenalan luas permukaan ialah besaran, satuan, dan alat yang menjadi ciri subbab menghitung ulang dengan rumus lain ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan pengenalan luas permukaan berlanjut ke menghitung ulang dengan rumus lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ulang dengan rumus lain ialah menghitung luas permukaan kubus dari satu muka saja. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 726 cm persegi dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>C. Menghitung luas permukaan balok</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas permukaan balok dari $p$, $l$, dan $t$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tiga pasang sisi kongruen: $pl$, $pt$, dan $lt$</li>
+<li>Rumus $L_p = 2(pl + pt + lt)$</li>
+<li>Aplikasi menghitung kertas pembungkus kotak</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas permukaan balok tertutup berukuran $p, l, t$ adalah $L_p = 2(pl + pt + lt)$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pastikan $p$, $l$, dan $t$ bersatuan sama.</li>
+<li>Hitung $pl$, $pt$, dan $lt$.</li>
+<li>Jumlahkan ketiganya lalu kalikan $2$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Balok $10 \times 6 \times 4\text{ cm}$ memiliki $L_p = 2(60 + 40 + 24) = 248\text{ cm}^2$. <strong>Latihan:</strong> Hitung $L_p$ balok $8 \times 5 \times 3\text{ cm}$. <strong>Kunci:</strong> $2(40 + 24 + 15) = 158\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Balok tertutup dan balok terbuka pada sisi atas.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: Bab 2 dan Bab 9. Rujukan: Marecek dkk. (2020), §9.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan $p \times l \times t$ saat diminta luas permukaan.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan hitungan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menulis catatan hitungan di antara subbab-subbab pengenalan luas permukaan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "kubus rusuk 5 cm." dalam konteks pengenalan luas permukaan sampai memperoleh kunci 150 cm persegi</li>
-    <li>Kewaspadaan terhadap menghitung luas permukaan — kekeliruan yang pada menulis catatan hitungan wajib dihindari — kubus dari satu muka saja</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum menulis catatan hitungan dikerjakan, pengertian pengenalan luas permukaan berikut perlu dipegang: Luas permukaan bangun ruang adalah jumlah luas seluruh sisinya, yang di dalam subbab menulis catatan hitungan ditekankan secara khusus, diperoleh dari jaring-jaring bangun itu. Bila pengertian itu diterapkan, muncullah keadaan seperti dalam menulis catatan hitungan, besaran pada pengenalan luas permukaan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; di situlah letak khas menulis catatan hitungan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menulis catatan hitungan pada pengenalan luas permukaan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah enam muka masing-masing 16 cm persegi, total 6 × 16 = 96 cm persegi dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Bagas di lapangan kampung selagi merapikan catatan pelajaran: persoalannya ialah kubus berrusuk 4 cm; berapa luas permukaannya? Tulisannya berbunyi: enam muka masing-masing 16 cm persegi, total 6 × 16 = 96 cm persegi. Menulis catatan dalam menulis catatan hitungan berarti membiarkan jejak hitungan pengenalan luas permukaan dapat diperiksa orang lain langkah demi langkah. Di bawah catatan itu ia menambahkan latihan kubus rusuk 5 cm. Kunci: 150 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan hitungan pada pengenalan luas permukaan berhenti sebelum pokok menggambar sketsa dengan teliti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pengenalan luas permukaan ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan hitungan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menghitung ulang dengan rumus lain yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan hitungan dalam rangkaian pengenalan luas permukaan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis catatan hitungan ialah menghitung luas permukaan kubus dari satu muka saja. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 150 cm persegi dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>D. Mengenal luas permukaan prisma tegak segitiga</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas permukaan prisma tegak segitiga.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Unsur prisma segitiga: $2$ segitiga dan $3$ persegi panjang</li>
+<li>Rumus $L_p = 2L_{\text{alas}} + K_{\text{alas}} \times t_{\text{prisma}}$</li>
+<li>Beda tinggi segitiga alas dengan tinggi prisma</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas permukaan prisma tegak adalah $L_p = 2L_{\text{alas}} + K_{\text{alas}} \times t_{\text{prisma}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung $2 \times L_{\text{alas}}$ dari segitiga alas.</li>
+<li>Hitung keliling alas ($K_{\text{alas}}$) dari ketiga sisinya.</li>
+<li>Tambahkan $K_{\text{alas}} \times t_{\text{prisma}}$.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Prisma segitiga siku-siku sisi $3, 4, 5\text{ cm}$ dan tinggi $10\text{ cm}$: $L_{\text{alas}} = 6\text{ cm}^2$, $K_{\text{alas}} = 12\text{ cm}$, jadi $L_p = 2(6) + 12(10) = 132\text{ cm}^2$. <strong>Latihan:</strong> Jika tinggi prisma $15\text{ cm}$, berapa $L_p$-nya? <strong>Kunci:</strong> $12 + 180 = 192\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Prisma tegak dengan panjang seluruh sisi alas diketahui.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: Bab 3 dan Bab 10. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya menghitung satu sisi selimut dan melupakan dua sisi lainnya.</p>
+</details>
   <details>
-  <summary><h3>E. Menggambar sketsa dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menggambar sketsa dengan teliti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pengenalan luas permukaan yang menjadi perhatian di sini ialah menggambar sketsa dengan teliti</li>
-    <li>Keterampilan menyelesaikan soal "kubus rusuk 6 cm" sampai memperoleh kunci 216 cm persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menggambar sketsa dengan teliti: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri menggambar sketsa dengan teliti pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menggambar sketsa dengan teliti dapat dibaca dari contoh: pertama enam muka masing-masing 25 cm persegi, total 6 × 25 = 150 cm persegi; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kubus berrusuk 5 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 25 cm persegi, total 6 × 25 = 150 cm persegi. Latihan: kubus rusuk 6 cm. Kunci: 216 cm persegi. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: kubus berrusuk 8 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 64 cm persegi, total 6 × 64 = 384 cm persegi. Keadaan keseharian semacam itu sengaja dipilih agar menggambar sketsa dengan teliti terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari halaman sekolah yang melibatkan Maya: kubus berrusuk 4 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 16 cm persegi, total 6 × 16 = 96 cm persegi. Keadaan tambahan ini memperlihatkan bahwa menggambar sketsa dengan teliti bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menggambar sketsa dengan teliti; kelanjutannya pada "penerapan Arti luas permukaan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis catatan hitungan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Arti luas permukaan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menggambar sketsa dengan teliti ialah menghitung luas permukaan kubus dari satu muka saja. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Arti luas permukaan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Arti luas permukaan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pengenalan luas permukaan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pengenalan luas permukaan dibedah dari sisi penerapan Arti luas permukaan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "kubus rusuk 8 cm" sampai memperoleh kunci 384 cm persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Arti luas permukaan pada soal sehari-hari: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata penerapan Arti luas permukaan pada soal sehari-hari dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Arti luas permukaan pada soal sehari-hari, langkah yang dilatih ialah: enam muka masing-masing 49 cm persegi, total 6 × 49 = 294 cm persegi; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kubus berrusuk 7 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 49 cm persegi, total 6 × 49 = 294 cm persegi. Latihan: kubus rusuk 8 cm. Kunci: 384 cm persegi. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 7, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Lala di pasar pagi: kubus berrusuk 5 cm; berapa luas permukaannya? Pengerjaan: enam muka masing-masing 25 cm persegi, total 6 × 25 = 150 cm persegi. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Arti luas permukaan pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Arti luas permukaan pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Arti luas permukaan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menggambar sketsa dengan teliti" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Arti luas permukaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Arti luas permukaan pada soal sehari-hari ialah menghitung luas permukaan kubus dari satu muka saja. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti luas permukaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Arti luas permukaan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa pemeriksaan hasil pekerjaan tentang Arti luas permukaan ditempatkan pada rangkaian pengenalan luas permukaan dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "kubus rusuk 9 cm." dalam konteks pengenalan luas permukaan sampai memperoleh kunci 486 cm persegi</li>
-    <li>Kewaspadaan terhadap menghitung luas permukaan — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Arti luas permukaan wajib dihindari — kubus dari satu muka saja</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi besar bidang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab pemeriksaan hasil pekerjaan tentang Arti luas permukaan menerapkan pengertian pengenalan luas permukaan itu pada keadaan khasnya sendiri: dalam pemeriksaan hasil pekerjaan tentang Arti luas permukaan, besaran pada pengenalan luas permukaan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menghitung luas permukaan kubus dari satu muka saja, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan hasil pekerjaan tentang Arti luas permukaan dapat ditulis bernomor: (1) baca persoalan pengenalan luas permukaan dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu enam muka masing-masing 64 cm persegi, total 6 × 64 = 384 cm persegi; (3) uji pada latihan "kubus rusuk 9 cm."; (4) cocokkan dengan kunci 486 cm persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang menyiapkan laporan kelompok di bengkel sepeda ketika menjumpai persoalan kubus berrusuk 8 cm; berapa luas permukaannya? Ia menanganinya begini: enam muka masing-masing 64 cm persegi, total 6 × 64 = 384 cm persegi. Subbab pemeriksaan hasil pekerjaan tentang Arti luas permukaan menutup rangkaian pengenalan luas permukaan dengan memeriksa pekerjaan memakai cara kedua yang berbeda dari cara pertama. Sesudah itu ia berlatih dengan kubus rusuk 9 cm. Kunci: 486 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang Arti luas permukaan dalam bingkai pengenalan luas permukaan; kelanjutan berupa menaksir dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pengenalan luas permukaan ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Arti luas permukaan ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Arti luas permukaan pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Arti luas permukaan dalam rangkaian pengenalan luas permukaan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
+<summary><h3>E. Mengenal luas permukaan tabung</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas permukaan tabung tertutup dari $r$ dan $t$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Jaring-jaring tabung: $2$ lingkaran dan $1$ selimut</li>
+<li>Panjang selimut sama dengan keliling alas ($2\pi r$)</li>
+<li>Rumus $L_p = 2\pi r^2 + 2\pi r t$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas permukaan tabung tertutup berjari-jari $r$ dan tinggi $t$ adalah $L_p = 2\pi r^2 + 2\pi r t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan $r$, $t$, dan nilai $\pi$ ($\frac{22}{7}$ atau $3{,}14$).</li>
+<li>Hitung luas dua tutup lingkaran ($2\pi r^2$).</li>
+<li>Tambahkan luas selimut ($2\pi r t$).</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Tabung $r = 7\text{ cm}, t = 10\text{ cm}$ ($\pi = \frac{22}{7}$): $2\pi r^2 = 308\text{ cm}^2$, selimut $= 440\text{ cm}^2$, total $L_p = 748\text{ cm}^2$. <strong>Latihan:</strong> Hitung luas selimut kaleng $r = 10\text{ cm}, t = 12\text{ cm}$ ($\pi = 3{,}14$). <strong>Kunci:</strong> $753{,}6\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Tabung tegak dengan $r$ atau $d$ dan $t$ diketahui.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: Bab 5 dan Bab 10. Rujukan: Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai $\pi r^2$ sebagai keliling alas pada rumus selimut.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Taksiran luas dan volume</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menaksir; Contoh; Menghitung ulang dengan rumus lain; Menulis catatan hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran luas dan volume sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih taksiran luas dan volume sebelum atau sesudah hitung eksak.</p>
   <details>
-  <summary><h3>A. Menaksir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menaksir sebagai bekal menguasai taksiran luas dan volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian taksiran luas dan volume sebagaimana dipakai khusus oleh menaksir</li>
-    <li>Keterampilan menuntaskan "taksir luas 6 m kali 4 m." sampai memperoleh kunci kira-kira 24 m persegi</li>
-    <li>Kewaspadaan terhadap menaksir luas dengan — kekeliruan yang pada menaksir wajib dihindari — membulatkan semua ukuran ke bawah sehingga jauh meleset</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam taksiran luas dan volume, kedudukan menaksir bertumpu pada pengertian berikut. Taksiran luas membulatkan tiap ukuran secara wajar agar hasil kali tidak meleset jauh. Wujud nyatanya tampak ketika dalam menaksir, besaran pada taksiran luas dan volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset harus dicegah sejak langkah pertama menaksir.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "taksir luas 6 m kali 4 m.", dan diakhiri pencocokan dengan kunci kira-kira 24 m persegi serta pengerjaan balik khas taksiran luas dan volume.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rudi sedang menyiapkan laporan kelompok di kelas seusai pelajaran ketika menjumpai persoalan lantai 9 m kali 11 m ditaksir luasnya dengan membulatkan ke 9 kali 11. Ia menanganinya begini: taksirannya 99 m persegi sebelum dihitung teliti. Sesudah itu ia berlatih dengan taksir luas 6 m kali 4 m. Kunci: kira-kira 24 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menaksir dalam bingkai taksiran luas dan volume; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Arti luas permukaan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menaksir dalam rangkaian taksiran luas dan volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menaksir karena menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 24 m persegi terbukti kembali.</p>
-  
-  
-  
-
-  </details>
-
+<summary><h3>A. Menaksir luas dengan pembulatan ukuran</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menaksir luas dengan pembulatan kompensasi secara wajar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pembulatan atas-bawah berimbang (kompensasi)</li>
+<li>Nilai $\pi \approx 3$ untuk taksiran cepat lingkaran</li>
+<li>Pengecekan cepat hasil kalkulator</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Taksiran luas mengganti ukuran $p, l$ menjadi nilai bulat terdekat $\tilde{p}, \tilde{l}$ sehingga $\tilde{L} = \tilde{p} \times \tilde{l}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Amati angka desimal atau pecahan pada ukuran.</li>
+<li>Bulatkan satu sisi ke atas dan sisi lain ke bawah bila mirip.</li>
+<li>Kalikan angka bulat tersebut.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Lantai $4{,}8\text{ m} \times 3{,}1\text{ m}$ ditaksir $5 \times 3 = 15\text{ m}^2$ (eksak $14{,}88\text{ m}^2$). <strong>Latihan:</strong> Taksir luas lingkaran $r = 10\text{ cm}$ dengan $\pi \approx 3$. <strong>Kunci:</strong> $3 \times 10^2 = 300\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Pembulatan sederhana untuk taksiran cepat.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Membulatkan semua faktor ke atas ekstrem sehingga meleset jauh.</p>
+</details>
   <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan taksiran luas dan volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama taksiran luas dan volume dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "taksir luas 6 m kali 4 m" sampai memperoleh kunci kira-kira 24 m persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Taksiran luas membulatkan tiap ukuran secara wajar agar hasil kali tidak meleset jauh. Tekanan subbab ini ada pada contoh: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata contoh dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan contoh berjalan runtut: diawali taksirannya 56 m persegi sebelum dihitung teliti; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lantai 8 m kali 7 m ditaksir luasnya dengan membulatkan ke 8 kali 7. Pengerjaan: taksirannya 56 m persegi sebelum dihitung teliti. Latihan: taksir luas 6 m kali 4 m. Kunci: kira-kira 24 m persegi. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sari di warung ibu: lantai 5 m kali 11 m ditaksir luasnya dengan membulatkan ke 5 kali 11. Pengerjaan: taksirannya 55 m persegi sebelum dihitung teliti. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Menghitung ulang dengan rumus lain" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menaksir", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung ulang dengan rumus lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>B. Menaksir luas daerah melengkung dengan persegi penyusun</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menaksir luas daerah melengkung dengan persegi panjang rata-rata.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pendekatan bentuk alami ke persegi panjang rata-rata</li>
+<li>Menyeimbangkan bagian terpotong dan ruang kosong</li>
+<li>Membandingkan taksiran model dengan kisi petak</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas daerah melengkung dihampiri oleh $\tilde{L} = p_{\text{rata}} \times l_{\text{rata}}$ yang menyeimbangkan bagian berlebih dan kurang.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tarik garis pembentuk persegi panjang yang memotong tepi lengkung secara adil.</li>
+<li>Pastikan bagian keluar sebanding dengan ruang kosong di dalam.</li>
+<li>Kalikan panjang dan lebar model.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kolam panjang $8\text{ m}$ dan lebar rata-rata $4\text{ m}$ ditaksir berluas $8 \times 4 = 32\text{ m}^2$. <strong>Latihan:</strong> Taksir luas daun dalam kotak rata-rata $6\text{ cm} \times 2{,}5\text{ cm}$. <strong>Kunci:</strong> $15\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Taksiran geometri dasar tanpa metode integral.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi metode kisi (Bab 1D). Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan panjang maksimum dan lebar maksimum sehingga terlalu besar.</p>
+</details>
   <details>
-  <summary><h3>C. Menghitung ulang dengan rumus lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ulang dengan rumus lain sebagai bekal menguasai taksiran luas dan volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menghitung ulang dengan rumus lain dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "taksir luas 6 m kali 4 m." sampai memperoleh kunci kira-kira 24 m persegi</li>
-    <li>Kewaspadaan terhadap menaksir luas dengan — kekeliruan yang pada menghitung ulang dengan rumus lain wajib dihindari — membulatkan semua ukuran ke bawah sehingga jauh meleset</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran luas dan volume membulatkan ukuran ke bilangan mudah dan mengalikannya, yang di dalam subbab menghitung ulang dengan rumus lain ditekankan secara khusus, memberi perkiraan sebelum hitungan teliti. Subbab menghitung ulang dengan rumus lain menerapkan pengertian taksiran luas dan volume itu pada keadaan khasnya sendiri: dalam menghitung ulang dengan rumus lain, besaran pada taksiran luas dan volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menghitung ulang dengan rumus lain dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah taksirannya 110 m persegi sebelum dihitung teliti dijalankan, dan hasilnya diperiksa balik. Latihan "taksir luas 6 m kali 4 m." menjadi bukti penguasaan karena kuncinya kira-kira 24 m persegi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan lantai 10 m kali 11 m ditaksir luasnya dengan membulatkan ke 10 kali 11. Ia menanganinya begini: taksirannya 110 m persegi sebelum dihitung teliti. Sesudah itu ia berlatih dengan taksir luas 6 m kali 4 m. Kunci: kira-kira 24 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menghitung ulang dengan rumus lain saja. Begitu pembahasan menyentuh menulis catatan hitungan, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran luas dan volume.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menghitung ulang dengan rumus lain sebagai tekanan baru pada taksiran luas dan volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menghitung ulang dengan rumus lain adalah menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset. Karena itu latihan "taksir luas 6 m kali 4 m." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci kira-kira 24 m persegi melalui cara kedua.</p>
-  
-  
-
-  </details>
-
+<summary><h3>C. Menaksir volume wadah dengan balok atau tabung</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menaksir kapasitas wadah rumah tangga dalam liter.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemilihan model balok atau tabung terdekat</li>
+<li>Penggunaan $\pi \approx 3$ untuk wadah silinder</li>
+<li>Konversi taksiran $\text{cm}^3$ ke liter</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume wadah mirip tabung berdiameter rata-rata $d$ dan tinggi $t$ ditaksir dengan $\tilde{V} = 3 \times (\frac{d}{2})^2 \times t$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih model balok atau tabung terdekat.</li>
+<li>Ukur diameter atau lebar rata-rata serta tinggi efektif.</li>
+<li>Hitung $\tilde{V}$ dengan $\pi \approx 3$ lalu bagi $1.000$ untuk liter.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Gelas berdiameter rata-rata $8\text{ cm}$ ($r \approx 4$) dan tinggi $10\text{ cm}$ bervolume $\approx 3 \times 16 \times 10 = 480\text{ cm}^3 \approx 0{,}5\text{ L}$. <strong>Latihan:</strong> Taksir volume panci $d = 20\text{ cm}, t = 15\text{ cm}$ ($\pi \approx 3$). <strong>Kunci:</strong> $3 \times 100 \times 15 = 4.500\text{ cm}^3 = 4{,}5\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada bentuk mendekati balok atau tabung.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: Bab 10 dan Bab 11. Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai diameter sebagai jari-jari sehingga hasil meleset 4 kali.</p>
+</details>
   <details>
-  <summary><h3>D. Menulis catatan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan hitungan dengan tepat, sebagai bagian dari penguasaan taksiran luas dan volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti taksiran luas dan volume yang menjadi perhatian di sini ialah menulis catatan hitungan</li>
-    <li>Keterampilan menyelesaikan soal "taksir luas 6 m kali 4 m" sampai memperoleh kunci kira-kira 24 m persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran luas membulatkan tiap ukuran secara wajar agar hasil kali tidak meleset jauh. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan hitungan: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri menulis catatan hitungan pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis catatan hitungan dapat dibaca dari contoh: pertama taksirannya 77 m persegi sebelum dihitung teliti; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lantai 7 m kali 11 m ditaksir luasnya dengan membulatkan ke 7 kali 11. Pengerjaan: taksirannya 77 m persegi sebelum dihitung teliti. Latihan: taksir luas 6 m kali 4 m. Kunci: kira-kira 24 m persegi. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Andi di perpustakaan kecil menghadapi keadaan ini: lantai 8 m kali 10 m ditaksir luasnya dengan membulatkan ke 8 kali 10. Pengerjaan: taksirannya 80 m persegi sebelum dihitung teliti. Keadaan keseharian semacam itu sengaja dipilih agar menulis catatan hitungan terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Sinta di perpustakaan kecil menghadapi keadaan ini: lantai 5 m kali 5 m ditaksir luasnya dengan membulatkan ke 5 kali 5. Pengerjaan: taksirannya 25 m persegi sebelum dihitung teliti. Keadaan keseharian semacam itu sengaja dipilih agar menulis catatan hitungan terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan hitungan; pokok "Menggambar sketsa dengan teliti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menghitung ulang dengan rumus lain", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menggambar sketsa dengan teliti". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menulis catatan hitungan adalah menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>D. Menggunakan tolok ukur benda nyata</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memakai tolok ukur (benchmark) untuk menaksir ukuran sekitar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Tolok ukur luas: kuku ($1\text{ cm}^2$), kertas A4 ($600\text{ cm}^2$)</li>
+<li>Tolok ukur volume: dadu ($1\text{ cm}^3$), botol $1\text{ L}$, galon $19\text{ L}$</li>
+<li>Melipatgandakan tolok ukur untuk objek besar</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Tolok ukur (<em>benchmark</em>) adalah objek dikenal yang nilainya menjadi acuan pembanding tanpa alat ukur langsung.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pilih tolok ukur yang dekat dengan objek.</li>
+<li>Perkirakan cacah salinan tolok ukur yang muat.</li>
+<li>Kalikan cacah salinan dengan nilai tolok ukur.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Meja kerja setara $12$ lembar A4 memiliki luas $\approx 12 \times 0{,}06 = 0{,}72\text{ m}^2$. <strong>Latihan:</strong> Jika ember muat $10$ botol $1\text{ L}$, berapa taksiran volumenya dalam $\text{dm}^3$? <strong>Kunci:</strong> $10\text{ dm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Pengembangan kepekaan ukuran sehari-hari.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai tolok ukur terlalu kecil untuk benda sangat besar.</p>
+</details>
   <details>
-  <summary><h3>E. Menggambar sketsa dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menggambar sketsa dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan menggambar sketsa dengan teliti dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "taksir luas 6 m kali 4 m." sampai memperoleh kunci kira-kira 24 m persegi</li>
-    <li>Kewaspadaan terhadap menaksir luas dengan — kekeliruan yang pada menggambar sketsa dengan teliti wajib dihindari — membulatkan semua ukuran ke bawah sehingga jauh meleset</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menggambar sketsa dengan teliti ialah ini: Taksiran luas dan volume membulatkan ukuran ke bilangan mudah dan mengalikannya, yang di dalam subbab menggambar sketsa dengan teliti ditekankan secara khusus, memberi perkiraan sebelum hitungan teliti. Keadaan yang memperlihatkannya ialah dalam menggambar sketsa dengan teliti, besaran pada taksiran luas dan volume dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menggambar sketsa dengan teliti tidak dapat ditukar dengan subbab lain dalam taksiran luas dan volume, apalagi bila sampai menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menggambar sketsa dengan teliti, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "taksir luas 6 m kali 4 m." yang jawabannya kira-kira 24 m persegi. Pemeriksaan balik menutup rangkaian menggambar sketsa dengan teliti ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas menyusun data untuk mading di taman dekat rumah dan memperoleh soal lantai 5 m kali 4 m ditaksir luasnya dengan membulatkan ke 5 kali 4. Ia menulis langkahnya dengan teliti: taksirannya 20 m persegi sebelum dihitung teliti. Latihan penutup untuknya: taksir luas 6 m kali 4 m. Kunci: kira-kira 24 m persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menggambar sketsa dengan teliti pada taksiran luas dan volume berhenti sebelum pokok penerapan Menaksir pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan hitungan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menggambar sketsa dengan teliti dalam rangkaian taksiran luas dan volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menggambar sketsa dengan teliti adalah menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset. Karena itu latihan "taksir luas 6 m kali 4 m." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci kira-kira 24 m persegi melalui cara kedua.</p>
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menaksir pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menaksir pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama taksiran luas dan volume dibedah dari sisi penerapan Menaksir pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "taksir luas 6 m kali 4 m" sampai memperoleh kunci kira-kira 24 m persegi</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Taksiran luas dan volume membulatkan ukuran ke bilangan mudah dan mengalikannya, memberi perkiraan sebelum hitungan teliti. Tekanan subbab ini ada pada penerapan Menaksir pada soal sehari-hari: Ilustrasinya, pada pokok luas dan volume besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menaksir pada soal sehari-hari berjalan runtut: diawali taksirannya 25 m persegi sebelum dihitung teliti; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lantai 5 m kali 5 m ditaksir luasnya dengan membulatkan ke 5 kali 5. Pengerjaan: taksirannya 25 m persegi sebelum dihitung teliti. Latihan: taksir luas 6 m kali 4 m. Kunci: kira-kira 24 m persegi. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menaksir pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim luas dan volume".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menggambar sketsa dengan teliti", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim luas dan volume". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menaksir pada soal sehari-hari ialah menaksir luas dengan membulatkan semua ukuran ke bawah sehingga jauh meleset. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
+<summary><h3>E. Mengevaluasi kewajaran hasil dengan batas bawah dan atas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mendeteksi salah hitung atau salah koma lewat rentang batas.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Batas bawah dari pembulatan ke bawah</li>
+<li>Batas atas dari pembulatan ke atas</li>
+<li>Pemeriksaan interval kewajaran $[X_{\text{bawah}}, X_{\text{atas}}]$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Setiap hasil ukur eksak $X$ wajib memenuhi $X_{\text{bawah}} \le X \le X_{\text{atas}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Bulatkan semua ukuran ke bawah untuk batas bawah.</li>
+<li>Bulatkan semua ukuran ke atas untuk batas atas.</li>
+<li>Pastikan jawaban berada di antara kedua batas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Luas $5{,}4 \times 3{,}7\text{ m}$ harus di antara $5 \times 3 = 15$ dan $6 \times 4 = 24\text{ m}^2$. Nilai $199{,}8\text{ m}^2$ pasti salah koma; yang benar $19{,}98\text{ m}^2$. <strong>Latihan:</strong> Tentukan rentang batas volume $2{,}5 \times 1{,}8 \times 1{,}2\text{ m}$. <strong>Kunci:</strong> Antara $2\text{ m}^3$ dan $12\text{ m}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Verifikasi kewajaran aritmetika, bukan analisis galat statistik.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Polya (2004), Bagian II.</p>
+<h4>Kesalahan umum</h4>
+<p>Menerima hasil kalkulator tanpa mengecek kewajaran angka.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Kesalahan lazim luas dan volume</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah satuan; Salah rumus; Lupa memangkatkan; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim luas dan volume sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedah lima sumber kesalahan paling sering dalam soal luas, volume, dan debit.</p>
   <details>
-  <summary><h3>A. Salah satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat salah satuan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim luas dan volume ditinjau khusus lewat salah satuan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami salah satuan, pengertian pokok kesalahan lazim luas dan volume perlu ditegaskan lebih dulu. Bab kesalahan lazim luas dan volume mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah satuan, langkah yang dilatih ialah: 1030 cm, dan dibagi 100 kembali 10 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1030 cm, dan dibagi 100 kembali 10 m lebih 30 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Lala: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Keadaan tambahan ini memperlihatkan bahwa salah satuan bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah satuan. Materi "Salah rumus" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Salah rumus". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Membedakan keliling, luas, dan volume dalam soal cerita</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memetakan konteks soal ke keliling, luas, atau volume.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Konteks 1D: pagar, pita tepi, bingkai</li>
+<li>Konteks 2D: karpet, ubin, cat, kertas kado</li>
+<li>Konteks 3D: air bak, pasir, kapasitas kardus</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Keliling mengukur garis batas ($\text{cm}$), luas mengukur permukaan ($\text{cm}^2$), dan volume mengukur ruang ($\text{cm}^3$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi tindakan pada soal (memagari, melapisi, atau mengisi).</li>
+<li>Tentukan dimensi besaran (1D, 2D, atau 3D).</li>
+<li>Pilih rumus dengan pangkat satuan yang cocok.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Memasang renda tepi taplak $120 \times 80\text{ cm}$ memakai keliling $2(120+80) = 400\text{ cm}$, bukan luas. <strong>Latihan:</strong> Besaran apa yang dipakai untuk mengecat dinding dan mengisi kolam? <strong>Kunci:</strong> Luas untuk dinding, volume untuk kolam.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada pemilihan besaran dan rumus.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Menghitung luas untuk soal pagar atau keliling untuk soal cat.</p>
+</details>
   <details>
-  <summary><h3>B. Salah rumus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat salah rumus secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim luas dan volume yang menjadi perhatian di sini ialah salah rumus</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada salah rumus: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Keadaan itu dipakai untuk menunjukkan maksud salah rumus secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur salah rumus mengikuti alur pengerjaan contohnya sendiri: mula-mula 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji. Di pasar pagi, Andi menjumpai persoalan berikut: ubah 5 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 520 cm, dan dibagi 100 kembali 5 m lebih 20 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari warung ibu yang melibatkan Fajar: ubah 10 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1090 cm, dan dibagi 100 kembali 10 m lebih 90 cm. Keadaan tambahan ini memperlihatkan bahwa salah rumus bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah rumus; kelanjutannya pada "Lupa memangkatkan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah satuan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Lupa memangkatkan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah rumus ialah mengulangi kesalahan luas dan volume yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Obatnya, pengerjaan 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
+<summary><h3>B. Menghindari kekeliruan pangkat satuan konversi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memperbaiki kesalahan konversi persegi dan kubik.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>$1\text{ m}^2 = 10.000\text{ cm}^2$, bukan $100\text{ cm}^2$</li>
+<li>$1\text{ m}^3 = 1.000.000\text{ cm}^3$, bukan $100\text{ cm}^3$</li>
+<li>Pemeriksaan pangkat dua dan pangkat tiga</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Faktor konversi panjang $k$ menjadi $k^2$ pada luas dan $k^3$ pada volume.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Tentukan faktor konversi panjang $k$.</li>
+<li>Kuadratkan ($k^2$) untuk satuan luas.</li>
+<li>Pangkat tigakan ($k^3$) untuk satuan volume.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Pernyataan $2\text{ m}^2 = 200\text{ cm}^2$ keliru; yang benar $2 \times 100^2 = 20.000\text{ cm}^2$. <strong>Latihan:</strong> Perbaiki: $3\text{ dm}^3 = 30\text{ cm}^3$. <strong>Kunci:</strong> $3 \times 10^3 = 3.000\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Khusus konversi metrik berpangkat dua dan tiga.</p>
+<h4>Keterkaitan</h4>
+<p>Menguatkan Bab 7 dan Bab 8. Rujukan: NIST (2008), §5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menggeser koma memakai tangga panjang pada satuan luas atau volume.</p>
+</details>
   <details>
-  <summary><h3>C. Lupa memangkatkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat lupa memangkatkan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan lupa memangkatkan terhadap subbab sebelum dan sesudahnya dalam kesalahan lazim luas dan volume</li>
-    <li>Keterampilan menuntaskan "ubah 8 m 25 cm ke cm." sampai memperoleh kunci 825 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan luas — kekeliruan yang pada lupa memangkatkan wajib dihindari — dan volume yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim luas dan volume mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Subbab lupa memangkatkan menerapkan pengertian kesalahan lazim luas dan volume itu pada keadaan khasnya sendiri: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penerapan tersebut dijaga dari kekeliruan mengulangi kesalahan luas dan volume yang sudah dibahas karena tidak memeriksa satuan dan cara kedua, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk lupa memangkatkan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 8 m 25 cm ke cm." yang jawabannya 825 cm. Pemeriksaan balik menutup rangkaian lupa memangkatkan ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sari sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan ubah 7 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 780 cm, dan dibagi 100 kembali 7 m lebih 80 cm. Sesudah itu ia berlatih dengan ubah 8 m 25 cm ke cm. Kunci: 825 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan lupa memangkatkan saja. Begitu pembahasan menyentuh cara memeriksa, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim luas dan volume.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung salah rumus yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke lupa memangkatkan dalam rangkaian kesalahan lazim luas dan volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-
-  </details>
-
+<summary><h3>C. Memastikan keseragaman satuan panjang sebelum mengalikan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mencegah kesalahan akibat mencampur $\text{m}$ dan $\text{cm}$.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Bahaya mengalikan $\text{m}$ langsung dengan $\text{cm}$</li>
+<li>Pemilihan satuan seragam sebelum operasi</li>
+<li>Pencantuman satuan di tiap langkah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Perkalian $p \times l$ atau $p \times l \times t$ hanya sah bila seluruh faktor bersatuan panjang sama.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa satuan setiap dimensi yang diketahui.</li>
+<li>Konversi seluruh dimensi ke satu satuan yang sama.</li>
+<li>Lakukan perkalian setelah seragam.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Balok $2\text{ m} \times 50\text{ cm} \times 40\text{ cm}$ harus diubah ke $200 \times 50 \times 40 = 400.000\text{ cm}^3 = 400\text{ L}$. <strong>Latihan:</strong> Hitung luas $1{,}5\text{ m} \times 60\text{ cm}$ dalam $\text{cm}^2$. <strong>Kunci:</strong> $150 \times 60 = 9.000\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Berlaku pada seluruh rumus geometri dasar.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Marecek dkk. (2020), §9.4.</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung mengalikan angka mentah tanpa mengecek satuan.</p>
+</details>
   <details>
-  <summary><h3>D. Cara memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil cara memeriksa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian kesalahan lazim luas dan volume sebagaimana dipakai khusus oleh cara memeriksa</li>
-    <li>Keterampilan menuntaskan "ubah 10 m 25 cm ke cm." sampai memperoleh kunci 1025 cm</li>
-    <li>Kewaspadaan terhadap mengulangi kesalahan luas — kekeliruan yang pada cara memeriksa wajib dihindari — dan volume yang sudah dibahas karena tidak memeriksa satuan dan cara kedua</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan lazim luas dan volume, kedudukan cara memeriksa bertumpu pada pengertian berikut. Bab kesalahan lazim luas dan volume mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Wujud nyatanya tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; dari wujud itu pula terlihat mengapa mengulangi kesalahan luas dan volume yang sudah dibahas karena tidak memeriksa satuan dan cara kedua harus dicegah sejak langkah pertama cara memeriksa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja cara memeriksa dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 930 cm, dan dibagi 100 kembali 9 m lebih 30 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 10 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 1025 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Lala di halaman sekolah selagi menyusun data untuk mading menghadapi ubah 9 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 930 cm, dan dibagi 100 kembali 9 m lebih 30 cm. Soal sejajar untuk latihan ialah ubah 10 m 25 cm ke cm. Kunci: 1025 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup cara memeriksa pada kesalahan lazim luas dan volume berhenti sebelum pokok latihan bertingkat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah lupa memangkatkan, urutan kesalahan lazim luas dan volume berlanjut ke cara memeriksa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-  
-
-  </details>
-
+<summary><h3>D. Memilih tinggi tegak lurus yang tepat</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memilih pasangan alas dan tinggi saling tegak lurus ($90^\circ$).</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Syarat sudut siku-siku antara alas dan tinggi</li>
+<li>Sisi miring bukan tinggi pada jajar genjang dan trapesium</li>
+<li>Tinggi segitiga tumpul di luar alas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Tinggi ($t$) adalah jarak tegak lurus ($90^\circ$) terhadap alas ($a$), bukan panjang sisi miring.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Cari tanda siku-siku ($90^\circ$) pada gambar.</li>
+<li>Tetapkan sisi tumpuan siku-siku sebagai alas.</li>
+<li>Pakai panjang garis tegak lurus sebagai tinggi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Jajar genjang beralas $12\text{ cm}$, sisi miring $8\text{ cm}$, dan tinggi $6\text{ cm}$ berluas $12 \times 6 = 72\text{ cm}^2$, bukan $12 \times 8$. <strong>Latihan:</strong> Trapesium sejajar $10\text{ cm}$ dan $14\text{ cm}$, kaki $5\text{ cm}$, tinggi $4\text{ cm}$. Hitung luasnya. <strong>Kunci:</strong> $\frac{10+14}{2} \times 4 = 48\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Tanpa perhitungan tinggi lewat teorema Pythagoras.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18; Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai sisi miring sebagai tinggi saat menghitung luas.</p>
+</details>
   <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa latihan bertingkat dengan tepat, sebagai bagian dari penguasaan kesalahan lazim luas dan volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim luas dan volume yang menjadi perhatian di sini ialah latihan bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami latihan bertingkat, pengertian pokok kesalahan lazim luas dan volume perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; keadaan tersebut menjadi ciri latihan bertingkat pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur latihan bertingkat mengikuti alur pengerjaan contohnya sendiri: mula-mula 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sari di warung ibu: ubah 6 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 650 cm, dan dibagi 100 kembali 6 m lebih 50 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang latihan bertingkat tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada latihan bertingkat; sambungan materinya diteruskan pada bab berikutnya, "Proyek mengukur wadah".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cara memeriksa" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek mengukur wadah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>E. Membedakan jari-jari dan diameter serta tinggi air</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu membagi diameter dengan dua dan memakai tinggi air untuk isi.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Konversi $r = \frac{d}{2}$ sebelum $\pi r^2$</li>
+<li>Kapasitas wadah ($t_{\text{wadah}}$) vs volume isi ($t_{\text{air}}$)</li>
+<li>Menghitung sisa ruang kosong wadah</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika diameter $d$ diketahui, hitung $r = \frac{d}{2}$ dahulu. Untuk isi air, pakai $t_{\text{air}}$, bukan $t_{\text{wadah}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Cek apakah soal memberi $r$ atau $d$; jika $d$, bagi $2$.</li>
+<li>Cek apakah soal menanyakan kapasitas penuh atau isi sebagian.</li>
+<li>Substitusi $r$ dan tinggi sesuai pertanyaan.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Tabung $d = 14\text{ cm}, t_{\text{wadah}} = 20\text{ cm}$ berisi air setinggi $15\text{ cm}$: $r = 7\text{ cm}$, $V_{\text{air}} = \frac{22}{7} \times 49 \times 15 = 2.310\text{ cm}^3$. <strong>Latihan:</strong> Kaleng $d = 20\text{ cm}, t = 12\text{ cm}$ terisi separuh. Hitung volume isi ($\pi = 3{,}14$). <strong>Kunci:</strong> $3{,}14 \times 10^2 \times 6 = 1.884\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Terbatas pada tabung tegak dan lingkaran penuh.</p>
+<h4>Keterkaitan</h4>
+<p>Menguatkan Bab 5 dan Bab 10. Rujukan: Marecek dkk. (2020), §9.6.</p>
+<h4>Kesalahan umum</h4>
+<p>Memasukkan diameter langsung ke tempat $r$ pada $\pi r^2 t$.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Proyek mengukur wadah</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui mengukur; Menghitung; Menyajikan hasil; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek mengukur wadah sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memandu praktik pengukuran wadah nyata serta uji banding dengan tuangan.</p>
   <details>
-  <summary><h3>A. Mengukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengukur tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian proyek mengukur wadah sebagaimana dipakai khusus oleh mengukur</li>
-    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." sampai memperoleh kunci 625 cm</li>
-    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada mengukur wajib dihindari — luas dan volume tanpa tabel data yang mendasarinya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam proyek mengukur wadah, kedudukan mengukur bertumpu pada pengertian berikut. Proyek luas dan volume meminta kelompok mengukur atau mencatat benda nyata, yang di dalam subbab mengukur ditekankan secara khusus, mengolah hasilnya, dan menyajikannya untuk dinilai. Wujud nyatanya tampak ketika hasil proyek diumumkan bersama tabel ukurannya; dari wujud itu pula terlihat mengapa menyajikan hasil proyek luas dan volume tanpa tabel data yang mendasarinya harus dicegah sejak langkah pertama mengukur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 6 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 625 cm serta pengerjaan balik khas proyek mengukur wadah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di teras rumah tetangga, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan ubah 5 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm. Latihan lanjutannya berbunyi ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur dalam bingkai proyek mengukur wadah; kelanjutan berupa menghitung dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung latihan bertingkat yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengukur dalam rangkaian proyek mengukur wadah. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur karena menyajikan hasil proyek luas dan volume tanpa tabel data yang mendasarinya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 625 cm terbukti kembali.</p>
-  
-  
-
-  </details>
-
+<summary><h3>A. Mengukur dimensi dalam wadah kotak dan silinder</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengukur dimensi ruang dalam wadah secara teliti.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Perbedaan ukuran luar dan ruang dalam wadah</li>
+<li>Pengurangan tebal dinding ($p_{\text{dalam}} = p_{\text{luar}} - 2e$)</li>
+<li>Pembacaan skala alat ukur dari titik nol</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk wadah berdinding tebal $e$, dimensi dalam adalah $p_{\text{dalam}} = p_{\text{luar}} - 2e$, $l_{\text{dalam}} = l_{\text{luar}} - 2e$, dan wadah terbuka $t_{\text{dalam}} = t_{\text{luar}} - e$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Ukur panjang, lebar, dan tinggi luar wadah.</li>
+<li>Ukur ketebalan dinding dan alas ($e$).</li>
+<li>Kurangi ukuran luar untuk memperoleh dimensi ruang dalam.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kotak kayu terbuka ukuran luar $22 \times 14 \times 11\text{ cm}$ dengan tebal $e = 1\text{ cm}$ memiliki ruang dalam $20 \times 12 \times 10\text{ cm}$, sehingga kapasitasnya $2.400\text{ cm}^3 = 2{,}4\text{ L}$. <strong>Latihan:</strong> Kotak tipis ukuran dalam $15 \times 10 \times 8\text{ cm}$. Berapa liter kapasitasnya? <strong>Kunci:</strong> $1{,}2\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Wadah balok atau silinder berdinding seragam.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyarat: alat ukur panjang (Buku 31). Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai ukuran luar kotak tebal sebagai kapasitas isi.</p>
+</details>
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung sebagai bekal menguasai proyek mengukur wadah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menghitung ditempatkan pada rangkaian proyek mengukur wadah dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "ubah 9 m 25 cm ke cm." sampai memperoleh kunci 925 cm</li>
-    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada menghitung wajib dihindari — luas dan volume tanpa tabel data yang mendasarinya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menghitung menerapkan pengertian proyek mengukur wadah itu pada keadaan khasnya sendiri: hasil proyek diumumkan bersama tabel ukurannya. Penerapan tersebut dijaga dari kekeliruan menyajikan hasil proyek luas dan volume tanpa tabel data yang mendasarinya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 9 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 925 cm serta pengerjaan balik khas proyek mengukur wadah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Fajar di warung ibu selagi menyusun data untuk mading menghadapi ubah 8 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 850 cm, dan dibagi 100 kembali 8 m lebih 50 cm. Soal sejajar untuk latihan ialah ubah 9 m 25 cm ke cm. Kunci: 925 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menghitung dalam bingkai proyek mengukur wadah; kelanjutan berupa menyajikan hasil dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari mengukur dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menghitung sebagai tekanan baru pada proyek mengukur wadah. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah menyajikan hasil proyek luas dan volume tanpa tabel data yang mendasarinya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 925 cm dengan pengerjaan balik.</p>
-  
-  
-
-  </details>
-
+<summary><h3>B. Mengukur volume benda tak beraturan dengan perpindahan air</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menentukan volume benda tak beraturan dengan metode selisih air.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Volume benda tercelup sama dengan volume air terdesak</li>
+<li>Rumus $V_{\text{benda}} = V_{\text{akhir}} - V_{\text{awal}}$</li>
+<li>Rumus $V_{\text{benda}} = L_{\text{alas}} \times \Delta t$ pada wadah tegak</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume benda padat yang tenggelam penuh adalah $V_{\text{benda}} = V_{\text{akhir}} - V_{\text{awal}}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Isi gelas ukur dengan air dan catat $V_{\text{awal}}$.</li>
+<li>Masukkan benda hingga tenggelam penuh tanpa tumpah.</li>
+<li>Catat $V_{\text{akhir}}$ lalu hitung selisihnya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Gelas ukur berisi $150\text{ mL}$ naik ke $215\text{ mL}$ setelah batu dicelupkan. Volume batu $= 215 - 150 = 65\text{ cm}^3$. <strong>Latihan:</strong> Akuarium berluas alas $200\text{ cm}^2$ naik $3\text{ cm}$ saat batu hias dicelupkan. Berapa volume batu tersebut? <strong>Kunci:</strong> $200 \times 3 = 600\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Untuk benda padat yang tenggelam penuh dan tidak menyerap air.</p>
+<h4>Keterkaitan</h4>
+<p>Mengaitkan $\text{mL}$ dan $\text{cm}^3$ (Bab 11). Rujukan: Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Mencatat $V_{\text{akhir}}$ sebagai volume benda tanpa mengurangkan $V_{\text{awal}}$.</p>
+</details>
   <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyajikan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti proyek mengukur wadah yang menjadi perhatian di sini ialah menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proyek luas dan volume meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyajikan hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menyajikan hasil; kelanjutannya pada "Memeriksa hitungan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menghitung" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>C. Membandingkan kapasitas hitung dengan hasil tuang gelas ukur</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu memvalidasi hitungan geometris dengan pengukuran tuang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengisian wadah memakai gelas ukur $\text{mL}$</li>
+<li>Menghitung selisih $V_{\text{hitung}}$ dan $V_{\text{ukur}}$</li>
+<li>Mengenali penyebab selisih seperti sudut membulat</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kapasitas teoretis $V_{\text{hitung}}$ ($\text{cm}^3$) dibandingkan dengan $V_{\text{ukur}}$ ($\text{mL}$) memiliki selisih $\Delta V = |V_{\text{ukur}} - V_{\text{hitung}}|$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung kapasitas wadah dalam $\text{cm}^3$.</li>
+<li>Tuang air bertahap memakai gelas ukur hingga batas penuh.</li>
+<li>Catat selisih dan persen perbedaannya.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kotak $12 \times 10 \times 5\text{ cm}$ ($V_{\text{hitung}} = 600\text{ cm}^3$) menampung $585\text{ mL}$ karena sudut membulat; selisihnya $15\text{ mL}$ ($2{,}5\%$). <strong>Latihan:</strong> Jika kotak $500\text{ cm}^3$ menampung $475\text{ mL}$, berapa selisihnya? <strong>Kunci:</strong> $25\text{ mL}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Eksperimen sederhana dengan gelas ukur rumah tangga.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Membaca skala gelas ukur dari sudut miring sehingga terjadi paralaks.</p>
+</details>
   <details>
-  <summary><h3>D. Memeriksa hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa hitungan dengan tepat, sebagai bagian dari penguasaan proyek mengukur wadah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti proyek mengukur wadah yang menjadi perhatian di sini ialah memeriksa hitungan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada memeriksa hitungan: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hitungan berjalan runtut: diawali 1040 cm, dan dibagi 100 kembali 10 m lebih 40 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1040 cm, dan dibagi 100 kembali 10 m lebih 40 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hitungan; pokok "Menilai hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyajikan hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menilai hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab memeriksa hitungan adalah menyajikan hasil proyek luas dan volume tanpa tabel data yang mendasarinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
+<summary><h3>D. Menghitung kebutuhan cat atau kertas pembungkus kemasan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung bahan pelapis beserta cadangan lipatan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Luas permukaan bersih bidang yang dilapisi</li>
+<li>Tambahan toleransi lipatan atau tumpang tindih</li>
+<li>Banyak kaleng cat dari daya sebar per $\text{m}^2$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Kebutuhan total adalah $L_{\text{total}} = L_p + L_{\text{cadangan}}$, dan banyak kemasan $= \lceil \frac{L_{\text{total}}}{\text{daya sebar}} \rceil$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung luas permukaan sisi yang dilapisi.</li>
+<li>Tambahkan persentase cadangan lipatan bila diminta.</li>
+<li>Bagi daya sebar kemasan dan bulatkan ke atas.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kotak $30 \times 20 \times 10\text{ cm}$ ($L_p = 2.200\text{ cm}^2$) ditambah $10\%$ lipatan membutuhkan minimal $2.420\text{ cm}^2$ kertas. <strong>Latihan:</strong> Dinding $32\text{ m}^2$ dicat 1 lapis, daya sebar 1 kaleng $10\text{ m}^2$. Berapa kaleng minimal? <strong>Kunci:</strong> $4$ kaleng.</p>
+<h4>Batas Cakupan</h4>
+<p>Aplikasi langsung luas permukaan (Bab 14).</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Marecek dkk. (2020), §9.5.</p>
+<h4>Kesalahan umum</h4>
+<p>Membulatkan ke bawah jumlah kaleng cat sehingga kurang.</p>
+</details>
   <details>
-  <summary><h3>E. Menilai hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menilai hasil dengan tepat, sebagai bagian dari penguasaan proyek mengukur wadah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok proyek mengukur wadah ditinjau khusus lewat menilai hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menilai hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu hasil proyek diumumkan bersama tabel ukurannya; keadaan tersebut menjadi ciri menilai hasil pada bab ini. Satu gambaran yang hanya dibahas di sini: hasil proyek diumumkan bersama tabel ukurannya. Dari gambaran itu pembaca melihat wujud nyata menilai hasil dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menilai hasil dapat dibaca dari contoh: pertama 530 cm, dan dibagi 100 kembali 5 m lebih 30 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 530 cm, dan dibagi 100 kembali 5 m lebih 30 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Angka 4 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di lapangan kampung, Rudi menjumpai persoalan berikut: ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menilai hasil tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menilai hasil; kelanjutannya pada "penerapan Mengukur pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hitungan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Mengukur pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Mengukur pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Mengukur pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama proyek mengukur wadah dibedah dari sisi penerapan Mengukur pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proyek luas dan volume meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Mengukur pada soal sehari-hari: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Mengukur pada soal sehari-hari berjalan runtut: diawali 840 cm, dan dibagi 100 kembali 8 m lebih 40 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 840 cm, dan dibagi 100 kembali 8 m lebih 40 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 2, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Mengukur pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji luas dan volume".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menilai hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji luas dan volume". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Mengukur pada soal sehari-hari karena menyajikan hasil proyek luas dan volume tanpa tabel data yang mendasarinya. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
+<summary><h3>E. Menyusun laporan pengukuran wadah</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyusun laporan pengukuran wadah yang sistematis.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Komponen laporan: objek, alat ukur, dimensi bersih, $L_p$, dan $V$</li>
+<li>Pencantuman satuan baku pada seluruh tabel</li>
+<li>Evaluasi selisih relatif hasil hitung dan uji tuang</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Laporan valid mencantumkan besaran terukur, langkah hitung, serta selisih relatif $\frac{|V_{\text{ukur}} - V_{\text{hitung}}|}{V_{\text{hitung}}} \times 100\%$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Susun tabel berisi nama wadah, ukuran dalam, $L_p$, dan $V$.</li>
+<li>Tuliskan perhitungan dengan satuan konsisten.</li>
+<li>Simpulkan kesesuaian hasil hitung dan uji tuang.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Kaleng $r=5\text{ cm}, t=10\text{ cm}$ mencatat $V_{\text{hitung}} = 785\text{ cm}^3$, $V_{\text{ukur}} = 780\text{ mL}$, selisih relatif $\frac{5}{785} \times 100\% \approx 0{,}64\%$. <strong>Latihan:</strong> Mengapa tebal dinding perlu dicatat pada kotak kayu? <strong>Kunci:</strong> Karena volume isi memakai dimensi ruang dalam.</p>
+<h4>Batas Cakupan</h4>
+<p>Dokumentasi proyek sederhana, bukan laporan statistik lanjut.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: NIST (2008), §5; Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Menulis angka hasil ukur di tabel tanpa satuan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Menguji luas dan volume</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Luas dan Volume" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji luas dan volume sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab penutup ini menguji penguasaan luas, volume, konversi satuan, dan debit.</p>
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat soal cepat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji luas dan volume dibedah dari sisi soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal cepat ujian luas dan volume mencampur satu hitungan luas dan satu hitungan volume dalam waktu singkat. Pembaca harus membedakan satuan persegi untuk luas dan satuan kubik untuk volume sejak membaca soal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca soal, tentukan luas atau volume yang diminta, hitung dengan rumus pendeknya, dan tuliskan satuan pangkat yang sesuai sebelum lanjut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal cepat: luas persegi sisi 6 cm dan volume kubus rusuk 3 cm. Pengerjaan: luasnya 36 cm persegi dan volumenya 27 cm kubik. Latihan cepat: luas persegi sisi 8 cm. Kunci: 64 cm persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu soal campuran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji luas dan volume dibedah dari sisi soal campuran</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada soal campuran: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Satu gambaran yang hanya dibahas di sini: soal ujian dikerjakan dari konversi yang paling dikuasai. Dari gambaran itu pembaca melihat wujud nyata soal campuran dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal campuran mengikuti alur pengerjaan contohnya sendiri: mula-mula 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Lala di perpustakaan kecil: ubah 7 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 720 cm, dan dibagi 100 kembali 7 m lebih 20 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang soal campuran tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah menghabiskan waktu pada satu soal ujian luas dan volume dan melewatkan soal lain. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil soal cerita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa soal cerita ditempatkan pada rangkaian menguji luas dan volume dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "ubah 7 m 25 cm ke cm." sampai memperoleh kunci 725 cm</li>
-    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada soal cerita wajib dihindari — satu soal ujian luas dan volume dan melewatkan soal lain</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian luas dan volume mencampur soal cepat konversi, yang di dalam subbab soal cerita ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Subbab soal cerita menerapkan pengertian menguji luas dan volume itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari konversi yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan menghabiskan waktu pada satu soal ujian luas dan volume dan melewatkan soal lain, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja soal cerita dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 680 cm, dan dibagi 100 kembali 6 m lebih 80 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 7 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 725 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang menyusun data untuk mading di warung ibu ketika menjumpai persoalan ubah 6 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 680 cm, dan dibagi 100 kembali 6 m lebih 80 cm. Sesudah itu ia berlatih dengan ubah 7 m 25 cm ke cm. Kunci: 725 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah soal cerita dalam bingkai menguji luas dan volume; kelanjutan berupa memeriksa jawaban dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung soal campuran yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke soal cerita dalam rangkaian menguji luas dan volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal cerita ialah menghabiskan waktu pada satu soal ujian luas dan volume dan melewatkan soal lain. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 725 cm dengan pengerjaan balik.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa jawaban dengan tepat, sebagai bagian dari penguasaan menguji luas dan volume.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji luas dan volume yang menjadi perhatian di sini ialah memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ujian luas dan volume mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Tekanan subbab ini ada pada memeriksa jawaban: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa jawaban, langkah yang dilatih ialah: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa jawaban; pokok "Menjelaskan strategi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab memeriksa jawaban adalah menghabiskan waktu pada satu soal ujian luas dan volume dan melewatkan soal lain. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menjelaskan strategi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menjelaskan strategi secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji luas dan volume yang menjadi perhatian di sini ialah menjelaskan strategi</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menjelaskan strategi, pengertian pokok menguji luas dan volume perlu ditegaskan lebih dulu. Ujian luas dan volume mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menjelaskan strategi dapat dibaca dari contoh: pertama 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Soal cepat pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Soal cepat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian menguji luas dan volume sebagaimana dipakai khusus oleh penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "ubah 5 m 25 cm ke cm." sampai memperoleh kunci 525 cm</li>
-    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada penerapan Soal cepat pada soal sehari-hari wajib dihindari — satu soal ujian luas dan volume dan melewatkan soal lain</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada penerapan Soal cepat pada soal sehari-hari ialah ini: Pokok ini ditegaskan lagi dari sisi ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari konversi yang paling dikuasai. Karena itu pembahasan penerapan Soal cepat pada soal sehari-hari tidak dapat ditukar dengan subbab lain dalam menguji luas dan volume, apalagi bila sampai menghabiskan waktu pada satu soal ujian luas dan volume dan melewatkan soal lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Soal cepat pada soal sehari-hari bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 5 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 525 cm serta pengerjaan balik khas menguji luas dan volume.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang membantu pekerjaan rumah di kios fotokopi ketika menjumpai persoalan ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Sesudah itu ia berlatih dengan ubah 5 m 25 cm ke cm. Kunci: 525 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan Soal cepat pada soal sehari-hari dalam bingkai menguji luas dan volume; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Soal cepat dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menjelaskan strategi, urutan menguji luas dan volume berlanjut ke penerapan Soal cepat pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah menghabiskan waktu pada satu soal ujian luas dan volume dan melewatkan soal lain. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 525 cm dengan pengerjaan balik.</p>
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Soal cepat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji luas dan volume yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil soal cepat berarti menguji jawaban luas dan volume dengan hitungan kasar kedua. Pemeriksaan terutama memburu tertukarnya satuan persegi dan kubik pada jawaban akhir.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung ulang dengan urutan berbeda, periksa pangkat satuannya, dan bandingkan besar jawaban dengan taksiran kasar dari ukuran benda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa klaim volume balok 5 kali 3 kali 2 adalah 30 cm kubik. Pengerjaan: 5 kali 3 adalah 15, dikali 2 menjadi 30, dan satuannya kubik, jadi klaim benar. Latihan: periksa luas 7 kali 4 adalah 28 cm persegi. Kunci: benar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2 & §9.4.</p>
-  
-
-  </details>
-
+<summary><h3>A. Uji konsep luas, volume, dan satuan persegi/kubik</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menjawab soal konsep pengubinan, kubus satuan, dan pemilihan satuan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Makna pengubinan $1\text{ cm}^2$ dan pengisian $1\text{ cm}^3$</li>
+<li>Pengaruh ukuran pengukur terhadap cacah satuan</li>
+<li>Pemilihan satuan tepat untuk objek nyata</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas menyatakan banyaknya persegi satuan ($\text{satuan}^2$), sedangkan volume menyatakan banyaknya kubus satuan ($\text{satuan}^3$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Bedakan konteks penutupan bidang dan pengisian ruang.</li>
+<li>Periksa dimensi satuan jawaban ($\text{cm}^2$, $\text{cm}^3$, atau $\text{L}$).</li>
+<li>Sertakan alasan berbasis definisi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Lantai ditutup $40$ ubin $50 \times 50\text{ cm}$ ($0{,}25\text{ m}^2$ tiap ubin) berluas $40 \times 0{,}25 = 10\text{ m}^2$. <strong>Latihan:</strong> Kotak memuat $24$ kubus satuan berusuk $2\text{ cm}$. Berapa volumenya? <strong>Kunci:</strong> $24 \times 8 = 192\text{ cm}^3$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menguji Bab 1, Bab 7, dan Bab 8.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18; Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengalikan cacah kubus $2\text{ cm}$ dengan $2$ alih-alih $2^3 = 8$.</p>
 </details>
+  <details>
+<summary><h3>B. Uji hitung luas bangun datar dan gabungan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyelesaikan soal luas bangun datar dan bangun gabungan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Luas segitiga, jajar genjang, trapesium, dan lingkaran</li>
+<li>Dekomposisi bangun gabungan dan pengurangan lubang</li>
+<li>Konversi hasil ke $\text{cm}^2$, $\text{m}^2$, atau $\text{ha}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Luas bangun gabungan dihitung lewat penjumlahan bagian ($\sum L_i$) atau pengurangan lubang ($L_{\text{utuh}} - L_{\text{lubang}}$).</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Pecah bangun gabungan dengan garis bantu.</li>
+<li>Cari panjang sisi tersirat dari sisi sejajar.</li>
+<li>Jumlahkan atau kurangkan luas bagian.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Taman $12 \times 8\text{ m}$ berkolam lingkaran $d = 4\text{ m}$ ($r = 2\text{ m}$) memiliki luas rumput $96 - 3{,}14(4) = 83{,}44\text{ m}^2$. <strong>Latihan:</strong> Hitung luas persegi bersisi $10\text{ cm}$ ditempeli segitiga alas $10\text{ cm}$, tinggi $6\text{ cm}$. <strong>Kunci:</strong> $100 + 30 = 130\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menguji materi Bab 2 sampai Bab 7.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Marecek dkk. (2020), §9.4; Fitrianawati dkk. (2022), Bab 5.</p>
+<h4>Kesalahan umum</h4>
+<p>Menjumlahkan sisi luar sebagai keliling saat diminta luas.</p>
+</details>
+  <details>
+<summary><h3>C. Uji hitung volume bangun ruang dan liter</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung volume bangun ruang serta konversi ke liter.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Volume balok, kubus, prisma segitiga, dan tabung</li>
+<li>Volume bangun ruang gabungan bertumpuk</li>
+<li>Konversi $1\text{ dm}^3 = 1\text{ L}$ dan $1\text{ cm}^3 = 1\text{ mL}$</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume prisma tegak dan tabung memenuhi $V = L_{\text{alas}} \times t$, dan $1\text{ L} = 1.000\text{ cm}^3$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Identifikasi bentuk alas dan tinggi tegak.</li>
+<li>Hitung volume tiap bagian dalam $\text{cm}^3$ atau $\text{dm}^3$.</li>
+<li>Konversi ke liter bila diminta.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Tabung $r = 35\text{ cm}, t = 100\text{ cm}$ ($\pi = \frac{22}{7}$) bervolume $\frac{22}{7} \times 35^2 \times 100 = 385.000\text{ cm}^3 = 385\text{ L}$. <strong>Latihan:</strong> Hitung kapasitas bak $1{,}2 \times 0{,}5 \times 0{,}8\text{ m}$ dalam liter. <strong>Kunci:</strong> $0{,}48\text{ m}^3 = 480\text{ L}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menguji materi Bab 9 sampai Bab 12.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Marecek dkk. (2020), §9.5-§9.6; Hobri dkk. (2018), Bab 4.</p>
+<h4>Kesalahan umum</h4>
+<p>Lupa mengonversi $\text{m}^3$ ke liter dengan faktor $1.000$.</p>
+</details>
+  <details>
+<summary><h3>D. Uji pemecahan masalah debit dan pengisian wadah</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menyelesaikan soal pengisian wadah berbasis debit.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Menghitung volume wadah lalu waktu pengisian</li>
+<li>Menghitung tinggi air setelah pengisian $t$ menit</li>
+<li>Konversi satuan debit sebelum membagi</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Volume wadah ($V = L_{\text{alas}} \times t$) dihubungkan ke waktu pengisian melalui $t_{\text{isi}} = \frac{V}{Q}$.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Hitung volume wadah atau sisa volume dalam liter.</li>
+<li>Samakan satuan volume pada $V$ dan $Q$.</li>
+<li>Hitung waktu $t = \frac{V}{Q}$ atau tinggi air.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Bak $100 \times 60 \times 50\text{ cm}$ ($300\text{ L}$) diisi keran $15\text{ L/menit}$ penuh dalam $\frac{300}{15} = 20\text{ menit}$. <strong>Latihan:</strong> Keran $12\text{ L/menit}$ mengisi bak alas $60 \times 50\text{ cm}$ selama $5\text{ menit}$. Berapa tinggi air? <strong>Kunci:</strong> $V = 60.000\text{ cm}^3$, tinggi $= \frac{60.000}{3.000} = 20\text{ cm}$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menguji Bab 13 bersama Bab 9-11.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Hobri dkk. (2018), Bab 2; Polya (2004).</p>
+<h4>Kesalahan umum</h4>
+<p>Membagi $\text{cm}^3$ langsung dengan $\text{L/menit}$ tanpa konversi.</p>
+</details>
+  <details>
+<summary><h3>E. Uji identifikasi kesalahan dan luas permukaan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu menghitung luas permukaan dan mengoreksi kesalahan umum.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Luas permukaan wadah terbuka dan tertutup</li>
+<li>Menemukan letak kesalahan pada contoh pengerjaan</li>
+<li>Menguji kewajaran hasil dengan batas bawah dan atas</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Audit jawaban memeriksa keseragaman satuan, ketepatan dimensi ($r$ vs $d$, tinggi tegak lurus), serta pangkat satuan.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Periksa langkah pengerjaan dari awal hingga akhir.</li>
+<li>Tandai kesalahan rumus, satuan, atau dimensi.</li>
+<li>Tuliskan perbaikan perhitungan yang benar.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Menghitung $L_p$ kotak tanpa tutup $10 \times 8 \times 5\text{ cm}$ dengan $2(80+50+40) = 340\text{ cm}^2$ keliru karena ikut menghitung tutup ($80\text{ cm}^2$); benarnya $260\text{ cm}^2$. <strong>Latihan:</strong> Perbaiki hitungan luas jajar genjang alas $10\text{ cm}$, sisi miring $6\text{ cm}$, tinggi $5\text{ cm}$ yang ditulis $10 \times 6 = 60\text{ cm}^2$. <strong>Kunci:</strong> Salah memakai sisi miring; benarnya $10 \times 5 = 50\text{ cm}^2$.</p>
+<h4>Batas Cakupan</h4>
+<p>Menguji Bab 14, Bab 15, dan Bab 16.</p>
+<h4>Keterkaitan</h4>
+<p>Rujukan: Van de Walle dkk. (2019), Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Mengabaikan syarat wadah terbuka pada soal cerita.</p>
+</details>
+  <details>
+<summary><h3>F. Refleksi kesiapan dan transisi ke suhu serta ketelitian ukur</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Pembaca mampu mengevaluasi penguasaan 17 bab dan kesiapan menuju materi lanjutan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Daftar cek konsep 2D/3D, rumus, konversi, debit, dan proyek</li>
+<li>Strategi mengulang topik lemah memakai tolok ukur</li>
+<li>Transisi menuju suhu dan ketelitian ukur</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Penguasaan tuntas bila pembaca konsisten menjaga keseragaman satuan, ketepatan pangkat satuan, dan batas kewajaran.</p>
+<h4>Rumus &amp; prosedur</h4>
+<ol>
+<li>Cocokkan hasil latihan 18A-18E dengan target.</li>
+<li>Ulangi bab terkait jika masih ada kesalahan satuan atau tinggi.</li>
+<li>Lanjutkan ke topik suhu setelah indikator terpenuhi.</li>
+</ol>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Jika kekeliruan hanya di konversi $\text{m}^3/\text{jam}$ ke $\text{L/detik}$, ulangi Subbab 13E dan 16B sebelum lanjut. <strong>Latihan:</strong> Sebutkan tiga pemeriksaan wajib sebelum mengunci jawaban volume tabung! <strong>Kunci:</strong> Cek keseragaman satuan, ubah diameter ke jari-jari, dan periksa satuan hasil.</p>
+<h4>Batas Cakupan</h4>
+<p>Evaluasi akhir buku ini; suhu dibahas di Buku 35 dan ketelitian di Buku 37.</p>
+<h4>Keterkaitan</h4>
+<p>Transisi ke Buku 35 dan Buku 37. Rujukan: Polya (2004), Bagian II.</p>
+<h4>Kesalahan umum</h4>
+<p>Melangkah ke topik baru tanpa memperbaiki miskonsepsi konversi pangkat satuan.</p>
+</details>
+</details>
+
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Fitrianawati, M., Surtiani, I., &amp; Istiandaru, A. (2022). <em>Matematika untuk SD/MI Kelas V</em>. Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (Bab 5: Luas Daerah Bangun Datar).</li>
+  <li>Hobri, dkk. (2018). <em>Senang Belajar Matematika untuk SD/MI Kelas V</em>. Jakarta: Kementerian Pendidikan dan Kebudayaan. (Bab 2: Kecepatan dan Debit; Bab 4: Bangun Ruang).</li>
+  <li>Marecek, L., Anthony-Smith, M., &amp; Honeycutt Mathis, A. (2020). <em>Prealgebra 2e</em>. Houston: OpenStax. (§7.5 Systems of Measurement; §9.4 Rectangles, Triangles, and Trapezoids; §9.5 Circles and Irregular Figures; §9.6 Volume and Surface Area).</li>
+  <li>National Institute of Standards and Technology [NIST]. (2008). <em>Guide for the Use of the International System of Units (SI)</em> (NIST Special Publication 811). Gaithersburg, MD: U.S. Department of Commerce. (§5 &amp; §8: Satuan turunan luas, volume, dan liter).</li>
+  <li>Polya, G. (2004). <em>How to Solve It: A New Aspect of Mathematical Method</em>. Princeton, NJ: Princeton University Press. (Bagian I-II: Perencanaan dan pemeriksaan kembali pemecahan masalah).</li>
+  <li>Van de Walle, K. S., Karp, K. S., &amp; Bay-Williams, J. M. (2019). <em>Elementary and Middle School Mathematics: Teaching Developmentally</em> (10th ed.). New York: Pearson. (Bab 18: Developing Measurement Concepts).</li>
+</ul>
+
