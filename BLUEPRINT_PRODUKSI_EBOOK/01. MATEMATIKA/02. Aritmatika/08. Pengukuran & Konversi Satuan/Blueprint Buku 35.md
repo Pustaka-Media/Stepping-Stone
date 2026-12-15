@@ -2,268 +2,178 @@
 
 <h2>Daftar Bab Buku 35</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Suhu dan Satuan Lain" menguraikan rangkaian bab berikut: arti suhu; skala Celcius; skala Reamur; skala Fahrenheit; mengubah Celcius ke Reamur; mengubah Celcius ke Fahrenheit; mengubah Reamur ke Fahrenheit; suhu pada soal cerita — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan yang sama — Buku 31 ("Panjang dan Jarak"); Buku 32 ("Massa dan Berat") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &quot;Suhu dan Satuan Lain&quot; menguraikan 18 bab secara berurutan: arti suhu; skala Celcius; skala Reamur; skala Fahrenheit; mengubah Celcius ke Reamur; mengubah Celcius ke Fahrenheit; mengubah Reamur ke Fahrenheit; suhu pada soal cerita; satuan sudut; satuan kuat arus; satuan pada label produk; satuan energi sederhana; satuan data digital; taksiran satuan; kesalahan lazim satuan lain; soal cerita suhu; proyek catatan suhu harian; serta menguji suhu dan satuan lain. Buku-buku lain dalam rumpun 08. Pengukuran &amp; Konversi Satuan yang sama — Buku 31 (&quot;Panjang dan Jarak&quot;), Buku 32 (&quot;Massa dan Berat&quot;), Buku 33 (&quot;Waktu dan Kecepatan&quot;), Buku 34 (&quot;Luas dan Volume&quot;), dan Buku 36 (&quot;Konversi Satuan dalam Soal&quot;) — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian tersebut tetap berada di luar cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Arti suhu</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui derajat sebagai satuan; Alat ukur suhu; Contoh; Mengukur ulang suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti suhu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan suhu sebagai besaran derajat panas atau dingin suatu benda, cara membacanya pada termometer, serta pembedaan tegas antara suhu dan kalor sebelum masuk ke skala tertentu. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
 
   <details>
-  <summary><h3>A. Derajat sebagai satuan</h3></summary>
+  <summary><h3>A. Derajat panas dan dingin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup derajat sebagai satuan sebagai bekal menguasai arti suhu.</p>
+  <p>Pembaca mampu membedakan sensasi panas-dingin indra peraba dengan pengukuran suhu yang objektif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok arti suhu ditinjau khusus lewat derajat sebagai satuan</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 derajat Celcius" sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Mengapa indra peraba tidak dapat dijadikan alat ukur suhu yang baku</li>
+    <li>Konsep suhu sebagai ukuran tingkat energi gerak rata-rata partikel</li>
+    <li>Penggunaan simbol derajat dan satuan suhu dalam kehidupan sehari-hari</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Suhu menyatakan derajat panas benda; derajat adalah satuan pada skala termometer, dengan titik beku air 0 derajat Celcius. Dalam subbab ini pengertian tersebut difokuskan pada derajat sebagai satuan: Ilustrasinya, pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata derajat sebagai satuan dalam bab ini.</p>
+  <p>Suhu ($T$) menyatakan derajat panas atau dinginnya suatu benda. Benda yang terasa hangat belum tentu memiliki suhu lebih tinggi jika kapasitas hantar bahan berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada derajat sebagai satuan dapat dibaca dari contoh: pertama 50 × 9/5 + 32 = 122 derajat Fahrenheit; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Celupkan tangan kiri ke air hangat dan tangan kanan ke air es selama 20 detik. 2. Pindahkan kedua tangan ke air keran bersuhu ruang. 3. Bandingkan persepsi kedua tangan untuk membuktikan perlunya termometer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 20 derajat Celcius menunjukkan suhu pada skala Celcius; jika dikonversi menjadi 20×9/5 + 32 = 68 derajat Fahrenheit. Latihan: Ubah 10 derajat Celcius ke Fahrenheit. Kunci: 10×9/5 + 32 = 50 derajat Fahrenheit. Sebagai variasi, bayangkan Bagas di pasar pagi menghadapi keadaan ini: nyatakan 20 derajat Celcius ke Fahrenheit dengan rumus latihan. Pengerjaan: 20 × 9/5 + 32 = 68 derajat Fahrenheit. Keadaan keseharian semacam itu sengaja dipilih agar derajat sebagai satuan terasa dekat dengan pengalaman pembaca. Di warung ibu, Tuti menjumpai persoalan berikut: nyatakan 80 derajat Celcius ke Fahrenheit dengan rumus latihan. Pengerjaan: 80 × 9/5 + 32 = 176 derajat Fahrenheit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Air keran bersuhu $26\,^\circ\text{C}$ terasa sejuk oleh tangan dari air hangat, tetapi terasa hangat oleh tangan dari air es. Latihan: Jika termometer menunjukkan ruang kelas $28\,^\circ\text{C}$ dan kulkas $4\,^\circ\text{C}$, tentukan selisih suhunya. Kunci: $28 - 4 = 24\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya derajat sebagai satuan. Materi "Alat ukur suhu" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Terbatas pada pengertian suhu secara kualitatif dan selisih suhu sederhana; belum membahas konversi antar skala.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Alat ukur suhu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Alat ukur suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil alat ukur suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian yang menjadi tumpuan alat ukur suhu dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "termometer menunjukkan 37 derajat; bagaimana membacanya" dalam konteks arti suhu sampai memperoleh kunci tiga puluh tujuh derajat Celcius</li>
-    <li>Kewaspadaan terhadap membaca termometer dari — kekeliruan yang pada alat ukur suhu wajib dihindari — skala yang salah pada termometer dua skala</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Alat ukur suhu adalah termometer; jenisnya beragam dari termometer cairan sampai termometer digital ruangan dan badan. Dalam arti suhu, kedudukan alat ukur suhu bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi derajat panas agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam alat ukur suhu, besaran pada arti suhu dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa membaca termometer dari skala yang salah pada termometer dua skala harus dicegah sejak langkah pertama alat ukur suhu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada arti suhu, pengerjaan alat ukur suhu mengikuti alur contohnya sendiri: angka 33 dibaca sebagai tiga puluh 3 derajat Celcius dengan mata sejajar ujung cairan; sesudah itu latihan "termometer menunjukkan 37 derajat; bagaimana membacanya" dikerjakan dan dicocokkan dengan kunci tiga puluh tujuh derajat Celcius.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di balai warga, Sari yang tengah mengatur jadwal piket diminta menuntaskan termometer badan menunjukkan 33 derajat Celcius; bagaimana membacanya dengan benar Cara menyelesaikannya: angka 33 dibaca sebagai tiga puluh 3 derajat Celcius dengan mata sejajar ujung cairan Latihan lanjutannya berbunyi termometer menunjukkan 37 derajat; bagaimana membacanya Kunci: tiga puluh tujuh derajat Celcius.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah alat ukur suhu dalam bingkai arti suhu; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada arti suhu ialah besaran, satuan, dan alat yang menjadi ciri subbab alat ukur suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari derajat sebagai satuan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju alat ukur suhu sebagai tekanan baru pada arti suhu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan arti suhu.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian arti suhu sebagaimana dipakai khusus oleh contoh</li>
-    <li>Keterampilan menuntaskan "ubah 10 derajat Celcius." dalam konteks arti suhu sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap membaca termometer dari — kekeliruan yang pada contoh wajib dihindari — skala yang salah pada termometer dua skala</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suhu menyatakan derajat panas benda, yang di dalam subbab contoh ditekankan secara khusus, derajat adalah satuan pada skala termometer, dengan titik beku air 0 derajat Celcius. Subbab contoh menerapkan pengertian arti suhu itu pada keadaan khasnya sendiri: dalam contoh, besaran pada arti suhu dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan membaca termometer dari skala yang salah pada termometer dua skala, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal arti suhu, meniru alur contoh dari langkah 20 × 9/5 + 32 = 68 derajat fahrenheit, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di kios fotokopi, Lala yang tengah menyusun data untuk mading diminta menuntaskan nyatakan 20 derajat Celcius ke Fahrenheit dengan rumus latihan. Cara menyelesaikannya: 20 × 9/5 + 32 = 68 derajat Fahrenheit. Kedudukan contoh di sini ialah jembatan: sesudah contoh arti suhu ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan lanjutannya berbunyi ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai arti suhu; kelanjutan berupa mengukur ulang suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada arti suhu ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari alat ukur suhu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada arti suhu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang suhu dengan tepat, sebagai bagian dari penguasaan arti suhu.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa mengukur ulang suhu ditempatkan pada rangkaian arti suhu dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "ubah 10 derajat Celcius." dalam konteks arti suhu sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap membaca termometer dari — kekeliruan yang pada mengukur ulang suhu wajib dihindari — skala yang salah pada termometer dua skala</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam arti suhu, kedudukan mengukur ulang suhu bertumpu pada pengertian berikut. Suhu menyatakan derajat panas benda, yang di dalam subbab mengukur ulang suhu ditekankan secara khusus, derajat adalah satuan pada skala termometer, dengan titik beku air 0 derajat Celcius. Wujud nyatanya tampak ketika dalam mengukur ulang suhu, besaran pada arti suhu dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa membaca termometer dari skala yang salah pada termometer dua skala harus dicegah sejak langkah pertama mengukur ulang suhu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang suhu dalam arti suhu, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 30 × 9/5 + 32 = 86 derajat fahrenheit — kemudian menguji diri pada "ubah 10 derajat Celcius." yang jawabannya 50 derajat Fahrenheit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di kios fotokopi, Joko yang tengah merapikan catatan pelajaran diminta menuntaskan nyatakan 30 derajat Celcius ke Fahrenheit dengan rumus latihan. Cara menyelesaikannya: 30 × 9/5 + 32 = 86 derajat Fahrenheit. Selisih dua bacaan pada mengukur ulang suhu dibahas terang-terangan sebagai bagian dari pelajaran arti suhu, bukan disembunyikan. Latihan lanjutannya berbunyi ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengukur ulang suhu saja. Begitu pembahasan menyentuh membaca termometer dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam arti suhu. Penanda batasnya pada arti suhu ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan arti suhu berlanjut ke mengukur ulang suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi dasar seluruh pengukuran suhu pada Bab 2 sampai Bab 8. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas mengukur ulang suhu adalah membaca termometer dari skala yang salah pada termometer dua skala. Karena itu latihan "ubah 10 derajat Celcius." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 50 derajat Fahrenheit melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyamakan rasa dingin logam dengan suhu lebih rendah padahal suhu ruangannya sama dengan kayu di sebelahnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>B. Bagian dan jenis termometer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca termometer dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mengenal bagian utama termometer zat cair serta jenis termometer klinis, laboratorium, dan digital.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bacaan termometer pertama dikenalkan lewat suhu ruangan sehari-hari</li>
-    <li>Keterampilan menuntaskan "ujung cairan pada garis 27" sampai memperoleh kunci 27 derajat Celcius</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
+    <li>Fungsi tandon (reservoir), pipa kapiler, dan skala angka pada termometer raksa atau alkohol</li>
+    <li>Rentang ukur termometer klinis ($35\,^\circ\text{C}$–$42\,^\circ\text{C}$) dibanding laboratorium ($-10\,^\circ\text{C}$–$110\,^\circ\text{C}$)</li>
+    <li>Cara kerja ringkas termometer digital dan inframerah tanpa kontak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca termometer dengan teliti pada pengenalan suhu berarti melihat ujung cairan termometer dengan mata sejajar garis skala. Bacaan suhu ruangan sekitar 30 derajat Celcius menjadi pengalaman pertama membaca alat ini.</p>
+  <p>Termometer adalah alat ukur suhu yang memanfaatkan sifat termometrik zat, seperti pemuaian cairan atau perubahan hambatan listrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pegang termometer tegak, tunggu cairan berhenti, sejajarkan mata dengan ujung cairan, dan baca garis terdekat sambil menyebutkan skala Celcius-nya.</p>
+  <p>1. Pilih jenis termometer sesuai rentang suhu target. 2. Pastikan cairan atau layar berada pada posisi siap ukur. 3. Tempelkan bagian sensor atau tandon pada objek hingga angka berhenti bergerak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: termometer ruangan menunjukkan ujung cairan pada garis 30; berapa suhu ruangan? Pengerjaan: garis 30 pada skala Celcius terbaca 30 derajat Celcius. Latihan: ujung cairan pada garis 27. Kunci: 27 derajat Celcius.</p>
+  <p>Contoh: Mengukur suhu tubuh anak $37{,}8\,^\circ\text{C}$ memakai termometer klinis, bukan termometer dinding yang skalanya kasar. Latihan: Mengapa air mendidih $100\,^\circ\text{C}$ tidak boleh diukur dengan termometer badan? Kunci: Karena batas atas termometer badan hanya $42\,^\circ\text{C}$ sehingga dapat pecah atau rusak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan membaca termometer dengan teliti berhenti di sini; pembacaan alat berhenti di sini; skala lain pada termometer dibahas bab berikutnya. Pokok "penerapan Derajat sebagai satuan pada soal sehari-hari" menjadi urusan subbab sesudahnya.</p>
+  <p>Hanya membahas pengenalan fungsi dan rentang ukur alat; tidak membahas konstruksi elektronika sensor.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengukur ulang suhu"; pengertian suhu yang baru dikenalkan menuntut alat bacanya diperkenalkan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Derajat sebagai satuan pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Derajat sebagai satuan pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan penerapan Derajat sebagai satuan pada soal sehari-hari terhadap subbab sebelum dan sesudahnya dalam arti suhu</li>
-    <li>Keterampilan menuntaskan "ubah 10 derajat Celcius." dalam konteks arti suhu sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap membaca termometer dari — kekeliruan yang pada penerapan Derajat sebagai satuan pada soal sehari-hari wajib dihindari — skala yang salah pada termometer dua skala</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada penerapan Derajat sebagai satuan pada soal sehari-hari ialah ini: Suhu menyatakan derajat panas benda, yang di dalam subbab penerapan Derajat sebagai satuan pada soal sehari-hari ditekankan secara khusus, derajat adalah satuan pada skala termometer, dengan titik beku air 0 derajat Celcius. Keadaan yang memperlihatkannya ialah dalam penerapan Derajat sebagai satuan pada soal sehari-hari, besaran pada arti suhu dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan penerapan Derajat sebagai satuan pada soal sehari-hari tidak dapat ditukar dengan subbab lain dalam arti suhu, apalagi bila sampai membaca termometer dari skala yang salah pada termometer dua skala.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja penerapan Derajat sebagai satuan pada soal sehari-hari pada arti suhu dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 80 × 9/5 + 32 = 176 derajat fahrenheit dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Bagas di toko kelontong selagi menimbang bahan prakarya menghadapi nyatakan 80 derajat Celcius ke Fahrenheit dengan rumus latihan. Penyelesaiannya berjalan sebagai berikut: 80 × 9/5 + 32 = 176 derajat Fahrenheit. penerapan penerapan Derajat sebagai satuan pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai arti suhu tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Soal sejajar untuk latihan ialah ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah penerapan Derajat sebagai satuan pada soal sehari-hari dalam bingkai arti suhu; kelanjutan berupa titik beku dan didih dibiarkan untuk subbab sesudahnya. Penanda batasnya pada arti suhu ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Derajat sebagai satuan pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca termometer dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Derajat sebagai satuan pada soal sehari-hari sebagai tekanan baru pada arti suhu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Berkaitan dengan pembacaan skala pada subbab berikutnya dan proyek pencatatan suhu pada Bab 17. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan Derajat sebagai satuan pada soal sehari-hari adalah membaca termometer dari skala yang salah pada termometer dua skala. Karena itu latihan "ubah 10 derajat Celcius." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 50 derajat Fahrenheit melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan termometer klinis untuk mengukur suhu air panas atau minyak goreng.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca skala termometer dengan teliti</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menentukan nilai satu garis skala terkecil dan membaca suhu secara tegak lurus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung nilai setiap garis strip di antara dua angka utama</li>
+    <li>Posisi mata sejajar permukaan meniskus untuk menghindari kesalahan paralaks</li>
+    <li>Menentukan nilai suhu saat cairan berhenti di antara dua garis skala</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai satu skala terkecil diperoleh dari selisih dua angka berurutan dibagi jumlah bagian interval di antaranya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Amati dua angka utama terdekat, misalnya $20$ dan $30$. 2. Hitung jumlah ruas di antara keduanya, misalnya $10$ ruas sehingga $1\text{ ruas} = (30 - 20)/10 = 1\,^\circ\text{C}$. 3. Arahkan pandangan tegak lurus ke ujung kolom cairan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Antara $30$ dan $40$ terdapat $5$ ruas sama lebar; tiap ruas bernilai $2\,^\circ\text{C}$. Jika cairan berhenti $2$ ruas di atas $30$, suhunya $34\,^\circ\text{C}$. Latihan: Jika antara $10$ dan $20$ ada $10$ ruas dan kolom cairan berada $3$ ruas di atas $10$, berapa suhunya? Kunci: $13\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pembacaan skala garis lurus termometer analog dan pembacaan angka desimal sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih ketelitian membaca skala sebelum mempelajari skala Celcius, Reamur, dan Fahrenheit. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap satu garis kecil selalu bernilai $1\,^\circ\text{C}$ tanpa memeriksa pembagian ruas terlebih dahulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Suhu negatif di bawah nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami makna tanda minus pada suhu serta mampu mengurutkan dan menghitung selisih suhu negatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti angka negatif sebagai suhu di bawah titik nol skala</li>
+    <li>Cara membaca arah skala ke bawah pada termometer untuk suhu di bawah $0\,^\circ\text{C}$</li>
+    <li>Menghitung selisih antara suhu negatif dan suhu positif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suhu $-8\,^\circ\text{C}$ berarti $8\,^\circ\text{C}$ di bawah titik nol; makin besar angka setelah tanda minus, makin dingin suhunya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Letakkan bilangan suhu pada garis bilangan vertikal. 2. Untuk mencari selisih dari $-a$ ke $+b$, jumlahkan jarak ke nol ($a$) dengan jarak dari nol ($b$), yaitu $a + b$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Suhu di dalam pembeku $-18\,^\circ\text{C}$ dan di dapur $27\,^\circ\text{C}$. Selisihnya $18 + 27 = 45\,^\circ\text{C}$. Latihan: Urutkan dari yang paling dingin: $2\,^\circ\text{C}$, $-5\,^\circ\text{C}$, $-12\,^\circ\text{C}$, $0\,^\circ\text{C}$. Kunci: $-12\,^\circ\text{C}, -5\,^\circ\text{C}, 0\,^\circ\text{C}, 2\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan operasi penjumlahan dan pengurangan bilangan bulat pada garis suhu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan siswa menghadapi soal selisih suhu dan konversi suhu di bawah $0\,^\circ\text{C}$ pada Bab 4–8. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $-5\,^\circ\text{C}$ lebih dingin daripada $-12\,^\circ\text{C}$ karena $5 &lt; 12$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbedaan suhu dan perubahan suhu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan nilai suhu sesaat dengan besar kenaikan atau penurunan suhu ($\Delta T$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti suhu awal ($T_1$), suhu akhir ($T_2$), dan perubahan suhu ($\Delta T = T_2 - T_1$)</li>
+    <li>Menandai kenaikan suhu dengan tanda positif dan penurunan dengan tanda negatif</li>
+    <li>Menghitung suhu akhir jika suhu awal dan besar perubahan diketahui</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suhu menyatakan keadaan pada satu waktu tertentu, sedangkan perubahan suhu ($\Delta T$) menyatakan selisih antara suhu akhir dan suhu awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat suhu awal $T_1$. 2. Jika naik sebesar $k$, hitung $T_2 = T_1 + k$; jika turun sebesar $k$, hitung $T_2 = T_1 - k$. 3. Untuk mencari perubahan, hitung $\Delta T = T_2 - T_1$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pukul 06.00 suhu udara $21\,^\circ\text{C}$, lalu pukul 12.00 menjadi $33\,^\circ\text{C}$. Kenaikan suhunya $33 - 21 = 12\,^\circ\text{C}$. Latihan: Suhu daging beku $-6\,^\circ\text{C}$ dipanaskan hingga naik $19\,^\circ\text{C}$. Berapa suhu akhirnya? Kunci: $-6 + 19 = 13\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada satu skala yang sama ($^\circ\text{C}$) tanpa mencampur konversi antar skala.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penting untuk membedakan suhu titik dan selisih suhu saat mengonversi Fahrenheit pada Bab 6. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara suhu akhir dan besar kenaikan suhu saat menjawab soal cerita.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Membedakan suhu dan kalor secara ringkas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami bahwa suhu adalah derajat panas, sedangkan kalor adalah energi panas yang berpindah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan definisi dan satuan: suhu ($^\circ\text{C}$ atau $\text{K}$) dan kalor (kalori atau joule)</li>
+    <li>Dua benda bersuhu sama bisa memiliki jumlah kalor yang berbeda jika massanya berbeda</li>
+    <li>Arah perpindahan kalor alami dari benda bersuhu tinggi ke benda bersuhu rendah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suhu mengukur tingkat panas (intensif), sedangkan kalor adalah energi yang berpindah akibat perbedaan suhu (ekstensif).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi apakah besaran yang ditanyakan menyatakan keadaan panas (suhu) atau energi berpindah (kalor). 2. Periksa satuannya: derajat untuk suhu, joule atau kalori untuk kalor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Segelas air $80\,^\circ\text{C}$ dan sepanci air $80\,^\circ\text{C}$ bersuhu sama, tetapi sepanci air menyimpan lebih banyak energi panas karena massanya lebih besar. Latihan: Mengapa es mencair saat diletakkan di meja $28\,^\circ\text{C}$? Kunci: Karena kalor mengalir dari udara meja yang lebih hangat ke es.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rumus kalor jenis $Q = mc\Delta T$; hanya pengantar konseptual sebelum satuan energi di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 1 dengan pembahasan satuan energi kalori dan joule pada Bab 12. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatakan benda bersuhu $60\,^\circ\text{C}$ pasti mengandung kalor lebih banyak daripada $40\,^\circ\text{C}$ tanpa memperhatikan massa.</p>
 
   </details>
 
@@ -272,210 +182,145 @@
 <details>
 <summary><h2>Bab 2: Skala Celcius</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui titik beku dan didih; Contoh; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skala Celcius sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan pembahasan pada skala Celcius sebagai skala paling umum di Indonesia, mencakup titik acuan es melebur dan air mendidih serta nilai suhu acuan sehari-hari. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.1.</p>
 
   <details>
-  <summary><h3>A. Titik beku dan didih</h3></summary>
+  <summary><h3>A. Titik tetap bawah dan titik tetap atas Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat titik beku dan didih secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca memahami penetapan $0\,^\circ\text{C}$ dan $100\,^\circ\text{C}$ pada tekanan udara 1 atmosfer.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti skala Celcius yang menjadi perhatian di sini ialah titik beku dan didih</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 derajat Celcius" sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Titik lebur es murni sebagai titik tetap bawah ($0\,^\circ\text{C}$)</li>
+    <li>Titik didih air murni pada tekanan 1 atm sebagai titik tetap atas ($100\,^\circ\text{C}$)</li>
+    <li>Rentang skala $100$ bagian yang sama besar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami titik beku dan didih, pengertian pokok skala Celcius perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi celcius agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, air membeku pada 0 derajat Celcius dan mendidih pada 100 derajat. Catatan pembeda subbab ini: air membeku pada 0 derajat Celcius dan mendidih pada 100 derajat; gambaran itu menegaskan sisi titik beku dan didih yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu air membeku pada 0 derajat Celcius dan mendidih pada 100 derajat; keadaan tersebut menjadi ciri titik beku dan didih pada bab ini.</p>
+  <p>Skala Celcius membagi jarak antara titik beku air ($0\,^\circ\text{C}$) dan titik didih air ($100\,^\circ\text{C}$) menjadi $100$ skala derajat yang seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada titik beku dan didih dapat dibaca dari contoh: pertama 80 × 9/5 + 32 = 176 derajat Fahrenheit; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Tandai tinggi kolom cairan saat termometer dicelupkan ke campuran es dan air murni sebagai $0\,^\circ\text{C}$. 2. Tandai tinggi kolom saat terkena uap air mendidih pada 1 atm sebagai $100\,^\circ\text{C}$. 3. Bagi jarak keduanya menjadi $100$ interval.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 80 derajat Celcius ke Fahrenheit dengan rumus latihan. Pengerjaan: 80 × 9/5 + 32 = 176 derajat Fahrenheit. Latihan: ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit. Angka 9 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari halaman sekolah yang melibatkan Bima: nyatakan 70 derajat Celcius ke Fahrenheit dengan rumus latihan. Pengerjaan: 70 × 9/5 + 32 = 158 derajat Fahrenheit. Keadaan tambahan ini memperlihatkan bahwa titik beku dan didih bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Maya di taman dekat rumah: nyatakan 80 derajat Celcius ke Fahrenheit dengan rumus latihan. Pengerjaan: 80 × 9/5 + 32 = 176 derajat Fahrenheit. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang titik beku dan didih tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Rentang skala Celcius dari titik beku hingga titik didih air adalah $100 - 0 = 100$ satuan derajat. Latihan: Jika tinggi kolom raksa di $0\,^\circ\text{C}$ adalah $2\text{ cm}$ dan di $100\,^\circ\text{C}$ adalah $22\text{ cm}$, berapa kenaikan panjang tiap $1\,^\circ\text{C}$? Kunci: $(22 - 2)/100 = 0{,}2\text{ cm}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas titik beku dan didih; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Membahas kalibrasi dasar termometer skala Celcius pada tekanan normal 1 atm.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi patokan perbandingan rentang $100$ terhadap $80$ (Reamur) dan $180$ (Fahrenheit). Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titik beku dan didih ialah menganggap nol Celcius adalah ketiadaan suhu sama sekali. Obatnya, pengerjaan 80 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Mengira air selalu mendidih pada $100\,^\circ\text{C}$ di puncak gunung tinggi yang tekanannya lebih rendah.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Penulisan lambang dan ejaan derajat Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan skala Celcius.</p>
+  <p>Pembaca mampu menulis notasi angka dan simbol $^\circ\text{C}$ sesuai kaidah ilmiah yang benar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian skala Celcius sebagaimana dipakai khusus oleh contoh</li>
-    <li>Keterampilan menuntaskan "ubah 10 derajat Celcius." dalam konteks skala Celcius sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menganggap nol Celcius — kekeliruan yang pada contoh wajib dihindari — adalah ketiadaan suhu sama sekali</li>
+    <li>Penempatan spasi sebelum simbol derajat: $25\,^\circ\text{C}$, bukan $25^\circ \text{C}$</li>
+    <li>Penulisan huruf kapital C setelah tanda derajat</li>
+    <li>Perbedaan penulisan kata 'Celcius' dalam bahasa Indonesia dan simbol internasional '$^\circ\text{C}$'</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum contoh dikerjakan, pengertian skala Celcius berikut perlu dipegang: Skala Celcius membagi rentang beku ke didih air menjadi 100 derajat, yang di dalam subbab contoh ditekankan secara khusus, air membeku pada 0 dan mendidih pada 100 derajat Celcius pada tekanan udara normal. Bila pengertian itu diterapkan, muncullah keadaan seperti air membeku pada 0 derajat Celcius dan mendidih pada 100 derajat; di situlah letak khas contoh.</p>
+  <p>Dalam penulisan SI, angka dan satuan dipisahkan spasi tipis, sedangkan simbol derajat dan huruf C ditulis menyatu sebagai $^\circ\text{C}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada skala Celcius dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 30 × 9/5 + 32 = 86 derajat fahrenheit dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Tulis nilai numerik terlebih dahulu. 2. Beri spasi sebelum tanda derajat. 3. Gabungkan tanda $^\circ$ dengan huruf $\text{C}$ kapital tanpa spasi di antaranya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di kelas seusai pelajaran selagi membantu pekerjaan rumah menghadapi nyatakan 30 derajat Celcius ke Fahrenheit dengan rumus latihan. Penyelesaiannya berjalan sebagai berikut: 30 × 9/5 + 32 = 86 derajat Fahrenheit. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari skala Celcius sebelum kegiatan lain dikerjakan. Soal sejajar untuk latihan ialah ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit.</p>
+  <p>Contoh: Suhu kamar ditulis $25\,^\circ\text{C}$, bukan $25\,^\circ\text{c}$ atau $25\text{ C}$. Latihan: Perbaiki penulisan suhu berikut: '36.5 oC' dan '-4 C'. Kunci: $36{,}5\,^\circ\text{C}$ dan $-4\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada skala Celcius berhenti sebelum pokok mengukur ulang suhu; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada skala Celcius ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Berfokus pada tata tulis baku angka, tanda koma desimal Indonesia, dan simbol $^\circ\text{C}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari titik beku dan didih dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada skala Celcius. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengukur ulang suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak mengukur ulang suhu di antara subbab-subbab skala Celcius beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 10 derajat Celcius." dalam konteks skala Celcius sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menganggap nol Celcius — kekeliruan yang pada mengukur ulang suhu wajib dihindari — adalah ketiadaan suhu sama sekali</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, mengukur ulang suhu dibedakan oleh tekanannya sendiri di dalam skala Celcius. Pokok ini ditegaskan lagi dari sisi celcius agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: air membeku pada 0 derajat Celcius dan mendidih pada 100 derajat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada skala Celcius, pengerjaan mengukur ulang suhu mengikuti alur contohnya sendiri: 40 × 9/5 + 32 = 104 derajat Fahrenheit; sesudah itu latihan "ubah 10 derajat Celcius." dikerjakan dan dicocokkan dengan kunci 50 derajat Fahrenheit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu membantu pekerjaan rumah di toko kelontong, Dedi menerima tantangan nyatakan 40 derajat Celcius ke Fahrenheit dengan rumus latihan. Ia menjawab tantangan itu langkah demi langkah: 40 × 9/5 + 32 = 104 derajat Fahrenheit. Pengukuran ulang pada mengukur ulang suhu membandingkan bacaan kedua dengan bacaan pertama pada skala Celcius; bila keduanya berbeda jauh, bacaan ketiga menjadi penengah. Tantangan penutupnya: ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengukur ulang suhu saja. Begitu pembahasan menyentuh menulis catatan suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam skala Celcius. Penanda batasnya pada skala Celcius ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengukur ulang suhu dalam rangkaian skala Celcius. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Diterapkan konsisten pada seluruh soal dan tabel proyek di Bab 17. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang suhu ialah menganggap nol Celcius adalah ketiadaan suhu sama sekali. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 50 derajat Fahrenheit dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menulis suhu tanpa tanda derajat atau menggunakan titik desimal bahasa Inggris dalam teks Indonesia.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>C. Patokan suhu penting dalam skala Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan suhu sebagai bekal menguasai skala Celcius.</p>
+  <p>Pembaca hafal dan mampu memperkirakan suhu wajar tubuh manusia, ruang, lemari es, dan air mendidih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan suhu dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "ubah 10 derajat Celcius." dalam konteks skala Celcius sampai memperoleh kunci 50 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menganggap nol Celcius — kekeliruan yang pada menulis catatan suhu wajib dihindari — adalah ketiadaan suhu sama sekali</li>
+    <li>Suhu pembeku rumah tangga sekitar $-18\,^\circ\text{C}$ dan lemari pendingin $2\,^\circ\text{C}$–$5\,^\circ\text{C}$</li>
+    <li>Suhu ruang nyaman sekitar $24\,^\circ\text{C}$–$27\,^\circ\text{C}$ dan suhu tubuh normal sekitar $36{,}5\,^\circ\text{C}$–$37{,}2\,^\circ\text{C}$</li>
+    <li>Suhu demam ($\ge 38\,^\circ\text{C}$) dan suhu air mendidih ($100\,^\circ\text{C}$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skala Celcius membagi rentang beku ke didih air menjadi 100 derajat, yang di dalam subbab menulis catatan suhu ditekankan secara khusus, air membeku pada 0 dan mendidih pada 100 derajat Celcius pada tekanan udara normal. Subbab menulis catatan suhu menerapkan pengertian skala Celcius itu pada keadaan khasnya sendiri: air membeku pada 0 derajat Celcius dan mendidih pada 100 derajat. Penerapan tersebut dijaga dari kekeliruan menganggap nol Celcius adalah ketiadaan suhu sama sekali, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Menguasai patokan suhu membuat pembaca mampu menilai kewajaran hasil hitungan dan menghindari jawaban yang mustahil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan suhu pada rangkaian skala Celcius bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 10 derajat Celcius.", dan diakhiri pencocokan dengan kunci 50 derajat Fahrenheit serta pengerjaan balik.</p>
+  <p>1. Cocokkan objek dengan patokan: es beku $\le 0\,^\circ\text{C}$, ruang $\approx 25\,^\circ\text{C}$, tubuh $\approx 37\,^\circ\text{C}$, air mendidih $100\,^\circ\text{C}$. 2. Gunakan patokan untuk memeriksa kewajaran angka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sinta beraktivitas mengukur keperluan lomba kelas di warung ibu dan memperoleh soal nyatakan 40 derajat Celcius ke Fahrenheit dengan rumus latihan. Ia menulis langkahnya dengan teliti: 40 × 9/5 + 32 = 104 derajat Fahrenheit. Catatan menulis catatan suhu membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan skala Celcius tidak tercampur aduk. Latihan penutup untuknya: ubah 10 derajat Celcius. Kunci: 50 derajat Fahrenheit.</p>
+  <p>Contoh: Jika hasil hitung suhu tubuh manusia adalah $98\,^\circ\text{C}$, angka itu pasti keliru untuk skala Celcius karena hampir mendidih (itu angka Fahrenheit). Latihan: Manakah suhu yang wajar untuk minuman es teh: $-40\,^\circ\text{C}$, $6\,^\circ\text{C}$, atau $36\,^\circ\text{C}$? Kunci: $6\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan suhu saja. Begitu pembahasan menyentuh membaca termometer dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam skala Celcius. Penanda batasnya pada skala Celcius ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Berfokus pada suhu benda sehari-hari dalam skala Celcius.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang suhu, urutan skala Celcius berlanjut ke menulis catatan suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Membantu proses taksiran kewajaran pada Bab 14 dan deteksi kesalahan skala pada Bab 15. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak membandingkan hasil konversi dengan suhu wajar objek nyata.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>D. Perbandingan termometer Celcius dan Kelvin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca termometer dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mengenal Kelvin sebagai satuan suhu SI dan hubungannya dengan skala Celcius.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara menulis catatan suhu dan hubungan dengan Celcius, hanya subbab inilah yang menuntaskan membaca termometer dengan teliti dalam rangkaian skala Celcius.</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks skala Celcius sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menganggap nol Celcius — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — adalah ketiadaan suhu sama sekali</li>
+    <li>Mengapa skala Kelvin disebut skala suhu mutlak tanpa angka negatif</li>
+    <li>Titik nol mutlak $-273{,}15\,^\circ\text{C} = 0\text{ K}$ (dibulatkan $273$ untuk tingkat dasar)</li>
+    <li>Ukuran 1 skala kelvin sama persis dengan 1 derajat Celcius</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada skala Celcius, membaca termometer dengan teliti bertumpu pada dua titik tetap: es mencair pada 0 dan air mendidih pada 100. Di antara kedua titik itu terdapat seratus garis derajat yang sama lebar.</p>
+  <p>Hubungan Celcius dan Kelvin adalah $T_{\text{K}} = T_{\text{C}} + 273{,}15$ (atau $+ 273$ pada perhitungan dasar), tanpa memakai simbol derajat pada K.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan ujung cairan berada di antara dua garis besar mana, hitung garis kecilnya, dan nyatakan bacaan dalam derajat Celcius.</p>
+  <p>1. Dari Celcius ke Kelvin: tambahkan $273$ (atau $273{,}15$). 2. Dari Kelvin ke Celcius: kurangkan $273$ (atau $273{,}15$). 3. Tulis satuan sebagai $\text{K}$, bukan $^\circ\text{K}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ujung cairan berhenti tepat pada garis 25 skala Celcius; berapa suhunya? Pengerjaan: garis itu menunjukkan 25 derajat Celcius. Latihan: bacaan pada garis 36. Kunci: 36 derajat Celcius.</p>
+  <p>Contoh: Suhu ruang $25\,^\circ\text{C}$ setara dengan $25 + 273{,}15 = 298{,}15\text{ K}$ (atau $298\text{ K}$). Latihan: Ubah $310\text{ K}$ ke $^\circ\text{C}$ memakai pembulatan $273$. Kunci: $310 - 273 = 37\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca termometer dengan teliti dalam bingkai skala Celcius; kelanjutan berupa hubungan dengan Celcius dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala Celcius ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Dibatasi pada konversi penjumlahan/pengurangan langsung antara $^\circ\text{C}$ dan $\text{K}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca termometer dengan teliti dalam rangkaian skala Celcius. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Melengkapi pengetahuan satuan SI sebelum masuk ke skala Reamur dan Fahrenheit. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan simbol derajat di depan K ($^\circ\text{K}$) atau mengalikan dengan pecahan $5/9$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan membaca dan membandingkan suhu Celcius</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengurutkan data suhu Celcius dari berbagai situasi dan menghitung rentangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan suhu tertinggi, terendah, dan jangkauan (rentang) dari sekumpulan data suhu</li>
+    <li>Menghitung rata-rata sederhana suhu Celcius harian</li>
+    <li>Menafsirkan kenaikan atau penurunan suhu antarwaktu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jangkauan suhu adalah selisih antara suhu tertinggi dan suhu terendah: $\text{Jangkauan} = T_{\text{maks}} - T_{\text{min}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Urutkan seluruh data suhu dari terkecil ke terbesar. 2. Kurangkan nilai terkecil dari nilai terbesar untuk jangkauan. 3. Jumlahkan seluruh data lalu bagi banyaknya data untuk rata-rata.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Suhu lima hari berturut-turut: $29\,^\circ\text{C}, 31\,^\circ\text{C}, 28\,^\circ\text{C}, 32\,^\circ\text{C}, 30\,^\circ\text{C}$. Jangkauannya $32 - 28 = 4\,^\circ\text{C}$ dan rata-ratanya $150/5 = 30\,^\circ\text{C}$. Latihan: Hitung jangkauan suhu kota dingin: $-3\,^\circ\text{C}, 4\,^\circ\text{C}, 1\,^\circ\text{C}, -7\,^\circ\text{C}$. Kunci: $4 - (-7) = 11\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan data bilangan bulat atau desimal satu angka di belakang koma dalam skala Celcius.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi latihan awal pengolahan data suhu sebelum Bab 17. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghitung selisih ketika nilai terendahnya bertanda negatif.</p>
 
   </details>
 
@@ -484,296 +329,145 @@
 <details>
 <summary><h2>Bab 3: Skala Reamur</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui hubungan dengan Celcius; Contoh; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skala Reamur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas skala Reamur ($^\circ\text{R}$) dengan titik tetap $0\,^\circ\text{R}$ hingga $80\,^\circ\text{R}$ serta perbandingan langsungnya terhadap skala Celcius. Sumber acuan utama bab ini: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5 (konsep rasio skala).</p>
 
   <details>
-  <summary><h3>A. Hubungan dengan Celcius</h3></summary>
+  <summary><h3>A. Mengenal titik tetap skala Reamur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil hubungan dengan Celcius tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mengetahui penetapan $0\,^\circ\text{R}$ sebagai titik beku air dan $80\,^\circ\text{R}$ sebagai titik didih air.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa hubungan dengan Celcius ditempatkan pada rangkaian skala Reamur dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "25 derajat Celcius ke Reamur." dalam konteks skala Reamur sampai memperoleh kunci 20 derajat Reamur</li>
-    <li>Kewaspadaan terhadap memakai perbandingan 5 — kekeliruan yang pada hubungan dengan Celcius wajib dihindari — banding 4 terbalik saat mengubah Reamur</li>
+    <li>Sejarah singkat dan penggunaan historis skala Reamur dalam kurikulum Indonesia</li>
+    <li>Titik tetap bawah $0\,^\circ\text{R}$ dan titik tetap atas $80\,^\circ\text{R}$</li>
+    <li>Rentang skala $80$ bagian sehingga 1 derajat Reamur lebih lebar daripada 1 derajat Celcius</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi reamur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab hubungan dengan Celcius menerapkan pengertian skala Reamur itu pada keadaan khasnya sendiri: dalam hubungan dengan Celcius, besaran pada skala Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Skala Reamur membagi jarak antara titik beku air ($0\,^\circ\text{R}$) dan titik didih air ($80\,^\circ\text{R}$) menjadi $80$ bagian sama besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja hubungan dengan Celcius pada skala Reamur dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 30 × 4/5 = 24 derajat reamur dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Identifikasi titik beku air $= 0\,^\circ\text{R}$. 2. Identifikasi titik didih air $= 80\,^\circ\text{R}$. 3. Bandingkan lebar 1 skala: $100/80 = 1{,}25\,^\circ\text{C}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas menimbang bahan prakarya di kelas seusai pelajaran dan memperoleh soal suhu 30 derajat Celcius sama dengan berapa Reamur? Ia menulis langkahnya dengan teliti: 30 × 4/5 = 24 derajat Reamur. Latihan penutup untuknya: 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur.</p>
+  <p>Contoh: Setengah jalan antara titik beku dan titik didih air pada skala Reamur adalah $40\,^\circ\text{R}$ (setara $50\,^\circ\text{C}$). Latihan: Seperempat rentang beku-didih air pada skala Reamur adalah berapa derajat? Kunci: $\frac{1}{4} \times 80 = 20\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup hubungan dengan Celcius pada skala Reamur berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada skala Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab hubungan dengan Celcius ini.</p>
+  <p>Membahas dasar skala Reamur tanpa rumus konversi formal yang akan dibahas di Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung membaca termometer dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke hubungan dengan Celcius dalam rangkaian skala Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Memberi landasan rasio $80 : 100$ yang disederhanakan menjadi $4 : 5$. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5 (konsep rasio skala).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas hubungan dengan Celcius adalah memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur. Karena itu latihan "25 derajat Celcius ke Reamur." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 20 derajat Reamur melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira titik didih air pada skala Reamur adalah $100\,^\circ\text{R}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Rasio skala Reamur dan Celcius (4 : 5)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca memahami penyederhanaan perbandingan rentang $80 : 100$ menjadi $4 : 5$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam skala Reamur</li>
-    <li>Keterampilan menuntaskan "25 derajat Celcius ke Reamur." dalam konteks skala Reamur sampai memperoleh kunci 20 derajat Reamur</li>
-    <li>Kewaspadaan terhadap memakai perbandingan 5 — kekeliruan yang pada contoh wajib dihindari — banding 4 terbalik saat mengubah Reamur</li>
+    <li>Alasan kedua skala sama-sama berawal dari titik nol di suhu es melebur</li>
+    <li>Menyederhanakan pecahan $80/100$ dengan membagi pembilang dan penyebut oleh 20</li>
+    <li>Makna angka 4 untuk Reamur dan angka 5 untuk Celcius pada suhu yang sama</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi reamur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada skala Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam skala Reamur, apalagi bila sampai memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur.</p>
+  <p>Karena titik nolnya berimpit, rasio suhu Reamur terhadap Celcius selalu $\frac{T_{\text{R}}}{T_{\text{C}}} = \frac{80}{100} = \frac{4}{5}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam skala Reamur, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 10 × 4/5 = 8 derajat reamur — kemudian menguji diri pada "25 derajat Celcius ke Reamur." yang jawabannya 20 derajat Reamur.</p>
+  <p>1. Tuliskan perbandingan rentang $R : C = 80 : 100$. 2. Bagi kedua sisi dengan FPB $20$ sehingga menjadi $4 : 5$. 3. Ingat bahwa nilai Reamur selalu lebih kecil daripada nilai Celcius untuk suhu positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di bengkel sepeda selagi membantu pekerjaan rumah menghadapi suhu 10 derajat Celcius sama dengan berapa Reamur? Penyelesaiannya berjalan sebagai berikut: 10 × 4/5 = 8 derajat Reamur. Kedudukan contoh di sini ialah jembatan: sesudah contoh skala Reamur ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur.</p>
+  <p>Contoh: Pada suhu $20\,^\circ\text{R}$, nilai Celcius lebih besar dengan rasio $5/4$, yaitu $25\,^\circ\text{C}$. Latihan: Sederhanakan perbandingan $80 : 100$ dan jelaskan mana angka suhunya yang lebih besar untuk air hangat. Kunci: $4 : 5$; angka Celcius lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai skala Reamur; kelanjutan berupa mengukur ulang suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Fokus pada penurunan rasio $4 : 5$ dan pemeriksaan logika lebih besar/lebih kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung hubungan dengan Celcius yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian skala Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengukur ulang suhu sebagai bekal menguasai skala Reamur.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak mengukur ulang suhu di antara subbab-subbab skala Reamur beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "25 derajat Celcius ke Reamur." dalam konteks skala Reamur sampai memperoleh kunci 20 derajat Reamur</li>
-    <li>Kewaspadaan terhadap memakai perbandingan 5 — kekeliruan yang pada mengukur ulang suhu wajib dihindari — banding 4 terbalik saat mengubah Reamur</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengukur ulang suhu ialah ini: Skala Reamur membagi rentang beku ke didih air menjadi 80 derajat, yang di dalam subbab mengukur ulang suhu ditekankan secara khusus, perbandingannya terhadap Celcius adalah 4 banding 5. Keadaan yang memperlihatkannya ialah dalam mengukur ulang suhu, besaran pada skala Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan mengukur ulang suhu tidak dapat ditukar dengan subbab lain dalam skala Reamur, apalagi bila sampai memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja mengukur ulang suhu pada skala Reamur dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 30 × 4/5 = 24 derajat reamur dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sinta sedang merapikan catatan pelajaran di toko kelontong ketika menjumpai persoalan suhu 30 derajat Celcius sama dengan berapa Reamur? Ia menanganinya begini: 30 × 4/5 = 24 derajat Reamur. Mengukur ulang dalam mengukur ulang suhu bukan mengulang asal-asalan: alat dinolkan kembali dan posisi benda diatur ulang sebelum bacaan kedua diambil. Sesudah itu ia berlatih dengan 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengukur ulang suhu saja. Begitu pembahasan menyentuh menulis catatan suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam skala Reamur. Penanda batasnya pada skala Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang suhu sebagai tekanan baru pada skala Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi landasan bagi rumus konversi Bab 5 dan pengisian tabel perbandingan. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5 (konsep rasio skala).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang suhu ialah memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 20 derajat Reamur dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Tertukar meletakkan angka $4$ untuk Celcius dan $5$ untuk Reamur.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>C. Mengubah Reamur ke Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan suhu sebagai bekal menguasai skala Reamur.</p>
+  <p>Pembaca mampu menghitung suhu Celcius dari nilai Reamur menggunakan pengali $5/4$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan menulis catatan suhu terhadap subbab sebelum dan sesudahnya dalam skala Reamur</li>
-    <li>Keterampilan menuntaskan "25 derajat Celcius ke Reamur." dalam konteks skala Reamur sampai memperoleh kunci 20 derajat Reamur</li>
-    <li>Kewaspadaan terhadap memakai perbandingan 5 — kekeliruan yang pada menulis catatan suhu wajib dihindari — banding 4 terbalik saat mengubah Reamur</li>
+    <li>Rumus $T_{\text{C}} = \frac{5}{4} \times T_{\text{R}}$</li>
+    <li>Strategi menghitung cepat: bagi $T_{\text{R}}$ dengan $4$ terlebih dahulu, lalu kalikan $5$</li>
+    <li>Penerapan pada bilangan kelipatan 4 dan bilangan bukan kelipatan 4</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam skala Reamur, kedudukan menulis catatan suhu bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi reamur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam menulis catatan suhu, besaran pada skala Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur harus dicegah sejak langkah pertama menulis catatan suhu.</p>
+  <p>Untuk mengubah skala Reamur ke Celcius, kalikan suhu Reamur dengan $\frac{5}{4}$ (atau $1{,}25$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan suhu pada rangkaian skala Reamur bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "25 derajat Celcius ke Reamur.", dan diakhiri pencocokan dengan kunci 20 derajat Reamur serta pengerjaan balik.</p>
+  <p>1. Ambil nilai suhu Reamur $T_{\text{R}}$. 2. Bagi dengan $4$. 3. Kalikan hasilnya dengan $5$ dan beri satuan $^\circ\text{C}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas merapikan catatan pelajaran di halaman sekolah dan memperoleh soal suhu 40 derajat Celcius sama dengan berapa Reamur? Ia menulis langkahnya dengan teliti: 40 × 4/5 = 32 derajat Reamur. Catatan pada menulis catatan suhu ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan skala Reamur ini. Latihan penutup untuknya: 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur.</p>
+  <p>Contoh: $36\,^\circ\text{R} = \frac{5}{4} \times 36 = 5 \times 9 = 45\,^\circ\text{C}$. Latihan: Ubah $28\,^\circ\text{R}$ dan $18\,^\circ\text{R}$ ke $^\circ\text{C}$. Kunci: $35\,^\circ\text{C}$ dan $22{,}5\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan suhu dalam bingkai skala Reamur; kelanjutan berupa membaca termometer dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Hanya arah Reamur ke Celcius; arah sebaliknya dibahas lengkap pada Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan suhu dalam rangkaian skala Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Melatih keterampilan pecahan pengali $5/4$ sebelum arah balik $4/5$. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5 (konsep rasio skala).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan suhu karena memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 20 derajat Reamur terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengalikan dengan $4/5$ sehingga hasil Celcius justru lebih kecil daripada Reamur.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>D. Skala Reamur untuk suhu negatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca termometer dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu menerapkan skala Reamur pada suhu di bawah $0\,^\circ\text{R}$ dengan tanda negatif yang tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa membaca termometer dengan teliti ditempatkan pada rangkaian skala Reamur dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks skala Reamur sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap memakai perbandingan 5 — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — banding 4 terbalik saat mengubah Reamur</li>
+    <li>Posisi suhu di bawah titik beku pada skala Reamur</li>
+    <li>Tanda negatif ikut dipertahankan saat dikalikan faktor $5/4$</li>
+    <li>Contoh suhu lemari pembeku dalam skala Reamur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Termometer Reamur membagi rentang es mencair ke air mendidih menjadi 80 derajat, sehingga garisnya lebih renggang daripada Celcius. Membacanya dengan teliti berarti sadar bahwa satu derajat Reamur lebih besar daripada satu derajat Celcius.</p>
+  <p>Untuk suhu di bawah titik beku air, skala Reamur juga bernilai negatif dan tetap memenuhi $T_{\text{C}} = \frac{5}{4} T_{\text{R}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca garis Reamur yang ditunjuk ujung cairan, lalu bila perlu ubah ke Celcius dengan mengalikan lima per empat untuk memeriksa kewajarannya.</p>
+  <p>1. Tulis tanda minus di depan hasil sementara. 2. Hitung $\frac{5}{4} \times |T_{\text{R}}|$. 3. Gabungkan kembali tanda minus dengan hasil hitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: termometer Reamur menunjukkan 24 derajat; berapa itu dalam Celcius? Pengerjaan: 24 dikali 5/4 sama dengan 30 derajat Celcius. Latihan: 16 derajat Reamur dalam Celcius. Kunci: 20 derajat Celcius.</p>
+  <p>Contoh: Suhu $-12\,^\circ\text{R} = \frac{5}{4} \times (-12) = -15\,^\circ\text{C}$. Latihan: Ubah $-16\,^\circ\text{R}$ ke skala Celcius. Kunci: $-20\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca termometer dengan teliti saja. Begitu pembahasan menyentuh penerapan Hubungan dengan Celcius pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam skala Reamur. Penanda batasnya pada skala Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Terbatas pada suhu negatif bilangan bulat sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca termometer dengan teliti dalam rangkaian skala Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Hubungan dengan Celcius pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Hubungan dengan Celcius pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama skala Reamur dibedah dari sisi penerapan Hubungan dengan Celcius pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "25 derajat Celcius ke Reamur" sampai memperoleh kunci 20 derajat Reamur</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Skala Reamur membagi rentang beku ke didih air menjadi 80 derajat; perbandingannya terhadap Celcius adalah 4 banding 5. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Hubungan dengan Celcius pada soal sehari-hari: Ilustrasinya, pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri penerapan Hubungan dengan Celcius pada soal sehari-hari pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Hubungan dengan Celcius pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 15 × 4/5 = 12 derajat Reamur; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu 15 derajat Celcius sama dengan berapa Reamur? Pengerjaan: 15 × 4/5 = 12 derajat Reamur. Latihan: 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Hubungan dengan Celcius pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca termometer dengan teliti", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menguatkan pemahaman bilangan negatif dari Bab 1 pada skala Reamur. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5 (konsep rasio skala).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Hubungan dengan Celcius pada soal sehari-hari adalah memakai perbandingan 5 banding 4 terbalik saat mengubah Reamur. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 15 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menghilangkan tanda negatif atau menambahkan $32$ secara keliru.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius</h3></summary>
+  <summary><h3>E. Membandingkan dua suhu dalam skala Reamur dan Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius sebagai bekal menguasai skala Reamur.</p>
+  <p>Pembaca dapat menentukan benda mana yang lebih panas ketika satu suhu memakai $^\circ\text{R}$ dan lainnya memakai $^\circ\text{C}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti skala Reamur yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius</li>
-    <li>Keterampilan menyelesaikan soal "25 derajat Celcius ke Reamur" sampai memperoleh kunci 20 derajat Reamur</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Mengapa dua angka suhu berbeda skala tidak boleh langsung dibandingkan angkanya</li>
+    <li>Menyamakan kedua suhu ke satu skala (misalnya Celcius) sebelum membandingkan</li>
+    <li>Menghitung selisih suhu dalam skala yang telah disamakan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius, pengertian pokok skala Reamur perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi reamur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Untuk membandingkan suhu berbeda satuan, samakan terlebih dahulu kedua nilai ke skala yang sama sebelum menyimpulkan lebih panas atau lebih dingin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius, langkah yang dilatih ialah: 15 × 4/5 = 12 derajat Reamur; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Pilih skala acuan, misalnya $^\circ\text{C}$. 2. Ubah suhu Reamur ke $^\circ\text{C}$ dengan pengali $5/4$. 3. Bandingkan atau kurangkan kedua nilai Celcius tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suhu 15 derajat Celcius sama dengan berapa Reamur? Pengerjaan: 15 × 4/5 = 12 derajat Reamur. Latihan: 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Mana lebih panas, air $44\,^\circ\text{R}$ atau $52\,^\circ\text{C}$? Karena $44\,^\circ\text{R} = \frac{5}{4} \times 44 = 55\,^\circ\text{C}$, maka $44\,^\circ\text{R}$ lebih panas $3\,^\circ\text{C}$. Latihan: Bandingkan $32\,^\circ\text{R}$ dan $38\,^\circ\text{C}$. Kunci: $32\,^\circ\text{R} = 40\,^\circ\text{C}$, jadi $32\,^\circ\text{R}$ lebih panas $2\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius; sambungan materinya diteruskan pada bab berikutnya, "Skala Fahrenheit".</p>
+  <p>Hanya membandingkan pasangan skala Reamur dan Celcius.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Hubungan dengan Celcius pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Skala Fahrenheit". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
+  <p>Menyiapkan siswa menghadapi soal perbandingan multi-skala pada Bab 8. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5 (konsep rasio skala).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyebut $52\,^\circ\text{C}$ lebih panas daripada $44\,^\circ\text{R}$ hanya karena $52 &gt; 44$.</p>
 
   </details>
 
@@ -782,234 +476,145 @@
 <details>
 <summary><h2>Bab 4: Skala Fahrenheit</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui hubungan dengan Celcius; Contoh; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skala Fahrenheit sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengenalkan skala Fahrenheit ($^\circ\text{F}$) yang titik bekunya tidak dimulai dari nol ($32\,^\circ\text{F}$ sampai $212\,^\circ\text{F}$) serta cara mengubahnya ke Celcius. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
 
   <details>
-  <summary><h3>A. Hubungan dengan Celcius</h3></summary>
+  <summary><h3>A. Mengenal titik beku 32 °F dan titik didih 212 °F</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil hubungan dengan Celcius tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca memahami mengapa skala Fahrenheit dimulai dari $32\,^\circ\text{F}$ dan berakhir di $212\,^\circ\text{F}$ dengan rentang $180$ derajat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada hubungan dengan Celcius: pengertian pokoknya dalam skala Fahrenheit</li>
-    <li>Keterampilan menuntaskan "212 derajat Fahrenheit." dalam konteks skala Fahrenheit sampai memperoleh kunci 100 derajat Celcius</li>
-    <li>Kewaspadaan terhadap lupa menambah 32 — kekeliruan yang pada hubungan dengan Celcius wajib dihindari — saat kembali dari Celcius ke Fahrenheit</li>
+    <li>Titik beku air $32\,^\circ\text{F}$ dan titik didih air $212\,^\circ\text{F}$</li>
+    <li>Menghitung rentang skala: $212 - 32 = 180$ bagian</li>
+    <li>Mengapa $0\,^\circ\text{F}$ jauh lebih dingin daripada titik beku air</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud hubungan dengan Celcius pada skala Fahrenheit? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi fahrenheit agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah dalam hubungan dengan Celcius, besaran pada skala Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda hubungan dengan Celcius dari subbab tetangganya.</p>
+  <p>Pada skala Fahrenheit, air membeku pada $32\,^\circ\text{F}$ dan mendidih pada $212\,^\circ\text{F}$, sehingga rentangnya adalah $180$ satuan derajat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hubungan dengan Celcius pada rangkaian skala Fahrenheit bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "212 derajat Fahrenheit.", dan diakhiri pencocokan dengan kunci 100 derajat Celcius serta pengerjaan balik.</p>
+  <p>1. Catat titik beku $= 32\,^\circ\text{F}$. 2. Catat titik didih $= 212\,^\circ\text{F}$. 3. Hitung selisihnya: $212 - 32 = 180$ derajat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di taman dekat rumah, Sinta menerima tantangan ubah 132 derajat Fahrenheit ke Celcius. Ia menjawab tantangan itu langkah demi langkah: kurangkan 32 menjadi 100, kalikan 5/9, hasilnya 55 derajat Celcius. Tantangan penutupnya: 212 derajat Fahrenheit. Kunci: 100 derajat Celcius.</p>
+  <p>Contoh: Kenaikan dari titik beku air ke suhu ruang $77\,^\circ\text{F}$ adalah $77 - 32 = 45$ derajat Fahrenheit di atas titik beku. Latihan: Berapa selisih derajat Fahrenheit antara air mendidih dan suhu $68\,^\circ\text{F}$? Kunci: $212 - 68 = 144$ derajat Fahrenheit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah hubungan dengan Celcius dalam bingkai skala Fahrenheit; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab hubungan dengan Celcius ini.</p>
+  <p>Membahas struktur titik tetap skala Fahrenheit secara mandiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Hubungan dengan Celcius yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke hubungan dengan Celcius dalam rangkaian skala Fahrenheit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi syarat mutlak agar siswa mengerti asal angka $-32$ dan $9/5$ pada Bab 6 dan 7. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat hubungan dengan Celcius karena lupa menambah 32 saat kembali dari Celcius ke Fahrenheit. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 100 derajat Celcius terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira titik beku air adalah $0\,^\circ\text{F}$ sehingga lupa mengurangkan $32$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Rasio skala Fahrenheit dan Celcius (9 : 5)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan skala Fahrenheit.</p>
+  <p>Pembaca memahami penyederhanaan perbandingan rentang $180 : 100$ menjadi $9 : 5$ serta peran pergeseran titik nol $32$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "212 derajat Fahrenheit." dalam konteks skala Fahrenheit sampai memperoleh kunci 100 derajat Celcius</li>
-    <li>Kewaspadaan terhadap lupa menambah 32 — kekeliruan yang pada contoh wajib dihindari — saat kembali dari Celcius ke Fahrenheit</li>
+    <li>Penyederhanaan $180 : 100$ dengan membagi kedua bilangan oleh 20 menjadi $9 : 5$</li>
+    <li>Arti 1 derajat Celcius sama dengan $1{,}8$ derajat Fahrenheit</li>
+    <li>Mengapa perbandingan hanya berlaku untuk jarak dari titik beku ($T_{\text{F}} - 32$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Skala Fahrenheit menaruh beku air pada 32 dan didih pada 212 derajat, yang di dalam subbab contoh ditekankan secara khusus, rentangnya 180 derajat terhadap 100 derajat Celcius. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada skala Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam skala Fahrenheit, apalagi bila sampai lupa menambah 32 saat kembali dari Celcius ke Fahrenheit.</p>
+  <p>Karena rentang beku-didih Fahrenheit $180$ dan Celcius $100$, perbandingan jarak dari titik bekunya adalah $(T_{\text{F}} - 32) : T_{\text{C}} = 9 : 5$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam skala Fahrenheit, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kurangkan 32 menjadi 140, kalikan 5/9, hasilnya 77 derajat celcius — kemudian menguji diri pada "212 derajat Fahrenheit." yang jawabannya 100 derajat Celcius.</p>
+  <p>1. Kurangi suhu Fahrenheit dengan $32$ untuk mengukur jaraknya dari titik beku. 2. Bandingkan jarak tersebut dengan skala Celcius menggunakan rasio $9 : 5$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Bagas di gudang kecil sekolah selagi mengatur jadwal piket: persoalannya ialah ubah 172 derajat Fahrenheit ke Celcius. Tulisannya berbunyi: kurangkan 32 menjadi 140, kalikan 5/9, hasilnya 77 derajat Celcius. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari skala Fahrenheit sebelum kegiatan lain dikerjakan. Di bawah catatan itu ia menambahkan latihan 212 derajat Fahrenheit. Kunci: 100 derajat Celcius.</p>
+  <p>Contoh: Kenaikan suhu sebesar $10\,^\circ\text{C}$ setara dengan kenaikan $\frac{9}{5} \times 10 = 18$ derajat Fahrenheit (bukan $18 + 32$). Latihan: Jika suhu oven naik $25\,^\circ\text{C}$, berapa kenaikan dalam derajat Fahrenheit? Kunci: $\frac{9}{5} \times 25 = 45$ derajat Fahrenheit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengukur ulang suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam skala Fahrenheit. Penanda batasnya pada skala Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Menekankan perbedaan antara suhu titik dan perubahan (selisih) suhu pada skala Fahrenheit.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah hubungan dengan Celcius, urutan skala Fahrenheit berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mencegah kesalahan paling umum saat membahas selisih suhu pada Bab 6 dan 8. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh ialah lupa menambah 32 saat kembali dari Celcius ke Fahrenheit. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 100 derajat Celcius dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menambahkan $+32$ saat menghitung perubahan suhu ($\Delta T$), padahal $+32$ saling meniadakan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
+  <summary><h3>C. Mengubah Fahrenheit ke Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang suhu dengan tepat, sebagai bagian dari penguasaan skala Fahrenheit.</p>
+  <p>Pembaca terampil mengubah suhu Fahrenheit menjadi Celcius dengan urutan kurangi 32 dahulu baru kali $5/9$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa mengukur ulang suhu ditempatkan pada rangkaian skala Fahrenheit dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "212 derajat Fahrenheit." dalam konteks skala Fahrenheit sampai memperoleh kunci 100 derajat Celcius</li>
-    <li>Kewaspadaan terhadap lupa menambah 32 — kekeliruan yang pada mengukur ulang suhu wajib dihindari — saat kembali dari Celcius ke Fahrenheit</li>
+    <li>Rumus $T_{\text{C}} = \frac{5}{9} \times (T_{\text{F}} - 32)$</li>
+    <li>Pentingnya tanda kurung: mengurangkan $32$ sebelum mengalikan $5/9$</li>
+    <li>Penerapan pada suhu tubuh normal $98{,}6\,^\circ\text{F}$ dan suhu harian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skala Fahrenheit menaruh beku air pada 32 dan didih pada 212 derajat, yang di dalam subbab mengukur ulang suhu ditekankan secara khusus, rentangnya 180 derajat terhadap 100 derajat Celcius. Subbab mengukur ulang suhu menerapkan pengertian skala Fahrenheit itu pada keadaan khasnya sendiri: dalam mengukur ulang suhu, besaran pada skala Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan lupa menambah 32 saat kembali dari Celcius ke Fahrenheit, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Konversi dari Fahrenheit ke Celcius mengikuti rumus $T_{\text{C}} = \frac{5}{9}(T_{\text{F}} - 32)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah mengukur ulang suhu dapat ditulis bernomor: (1) baca persoalan skala Fahrenheit dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kurangkan 32 menjadi 160, kalikan 5/9, hasilnya 88 derajat celcius; (3) uji pada latihan "212 derajat Fahrenheit."; (4) cocokkan dengan kunci 100 derajat Celcius.</p>
+  <p>1. Hitung $T_{\text{F}} - 32$ terlebih dahulu. 2. Bagi hasil tersebut dengan $9$. 3. Kalikan hasilnya dengan $5$ untuk memperoleh $^\circ\text{C}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sari di dapur rumah selagi merapikan catatan pelajaran menghadapi ubah 192 derajat Fahrenheit ke Celcius. Penyelesaiannya berjalan sebagai berikut: kurangkan 32 menjadi 160, kalikan 5/9, hasilnya 88 derajat Celcius. Mengukur ulang dalam mengukur ulang suhu bukan mengulang asal-asalan: alat dinolkan kembali dan posisi benda diatur ulang sebelum bacaan kedua diambil. Soal sejajar untuk latihan ialah 212 derajat Fahrenheit. Kunci: 100 derajat Celcius.</p>
+  <p>Contoh: Ubah $77\,^\circ\text{F}$ ke Celcius: $77 - 32 = 45$, lalu $\frac{5}{9} \times 45 = 25\,^\circ\text{C}$. Latihan: Ubah $104\,^\circ\text{F}$ ke Celcius. Kunci: $(104 - 32) \times \frac{5}{9} = 72 \times \frac{5}{9} = 40\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang suhu dalam bingkai skala Fahrenheit; kelanjutan berupa menulis catatan suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
+  <p>Khusus arah Fahrenheit ke Celcius; arah Celcius ke Fahrenheit dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengukur ulang suhu dalam rangkaian skala Fahrenheit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Berpasangan langsung dengan rumus kebalikan di Bab 6 dan konversi ke Reamur di Bab 7. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas mengukur ulang suhu adalah lupa menambah 32 saat kembali dari Celcius ke Fahrenheit. Karena itu latihan "212 derajat Fahrenheit." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 100 derajat Celcius melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengalikan $5/9$ dahulu sebelum mengurangkan $32$, misalnya $\frac{5}{9}(77) - 32$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>D. Suhu Fahrenheit di bawah titik beku dan nilai unik -40</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan suhu dengan tepat, sebagai bagian dari penguasaan skala Fahrenheit.</p>
+  <p>Pembaca mampu menghitung konversi suhu Fahrenheit kurang dari $32\,^\circ\text{F}$ dan mengenal titik temu $-40\,^\circ\text{F} = -40\,^\circ\text{C}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan menulis catatan suhu terhadap subbab sebelum dan sesudahnya dalam skala Fahrenheit</li>
-    <li>Keterampilan menuntaskan "212 derajat Fahrenheit." dalam konteks skala Fahrenheit sampai memperoleh kunci 100 derajat Celcius</li>
-    <li>Kewaspadaan terhadap lupa menambah 32 — kekeliruan yang pada menulis catatan suhu wajib dihindari — saat kembali dari Celcius ke Fahrenheit</li>
+    <li>Hasil negatif pada $(T_{\text{F}} - 32)$ saat $T_{\text{F}} &lt; 32\,^\circ\text{F}$</li>
+    <li>Konversi untuk $T_{\text{F}}$ antara $0\,^\circ\text{F}$ dan $32\,^\circ\text{F}$ maupun negatif</li>
+    <li>Pembuktian titik temu skala Celcius dan Fahrenheit pada $-40$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam skala Fahrenheit, kedudukan menulis catatan suhu bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi fahrenheit agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam menulis catatan suhu, besaran pada skala Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa lupa menambah 32 saat kembali dari Celcius ke Fahrenheit harus dicegah sejak langkah pertama menulis catatan suhu.</p>
+  <p>Saat $T_{\text{F}} &lt; 32$, nilai $(T_{\text{F}} - 32)$ bertanda negatif sehingga suhu Celciusnya berada di bawah $0\,^\circ\text{C}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan suhu pada rangkaian skala Fahrenheit bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "212 derajat Fahrenheit.", dan diakhiri pencocokan dengan kunci 100 derajat Celcius serta pengerjaan balik.</p>
+  <p>1. Kurangkan $32$ dari $T_{\text{F}}$ sambil menjaga tanda negatifnya. 2. Kalikan hasil negatif itu dengan $5/9$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas menyusun data untuk mading di halaman sekolah dan memperoleh soal ubah 112 derajat Fahrenheit ke Celcius. Ia menulis langkahnya dengan teliti: kurangkan 32 menjadi 80, kalikan 5/9, hasilnya 44 derajat Celcius. Catatan menulis catatan suhu membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan skala Fahrenheit tidak tercampur aduk. Latihan penutup untuknya: 212 derajat Fahrenheit. Kunci: 100 derajat Celcius.</p>
+  <p>Contoh: Ubah $14\,^\circ\text{F}$ ke Celcius: $14 - 32 = -18$, lalu $\frac{5}{9} \times (-18) = -10\,^\circ\text{C}$. Latihan: Buktikan bahwa $-40\,^\circ\text{F}$ sama dengan $-40\,^\circ\text{C}$. Kunci: $(-40 - 32) \times \frac{5}{9} = -72 \times \frac{5}{9} = -40\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan suhu saja. Begitu pembahasan menyentuh membaca termometer dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam skala Fahrenheit. Penanda batasnya pada skala Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Dibatasi pada bilangan kelipatan 9 setelah dikurangi 32 agar fokus pada tanda negatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang suhu, urutan skala Fahrenheit berlanjut ke menulis catatan suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memperkuat kemampuan aljabar bilangan negatif dalam konteks termometer. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $32 - 14 = 18$ lalu lupa memberi tanda minus sehingga menghasilkan $+10\,^\circ\text{C}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>E. Patokan suhu umum dalam skala Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca termometer dengan teliti sebagai bekal menguasai skala Fahrenheit.</p>
+  <p>Pembaca mampu memperkirakan arti suhu Fahrenheit dalam berita cuaca luar negeri dan pengaturan oven.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada membaca termometer dengan teliti: pengertian pokoknya dalam skala Fahrenheit</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks skala Fahrenheit sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap lupa menambah 32 — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — saat kembali dari Celcius ke Fahrenheit</li>
+    <li>Patokan $32\,^\circ\text{F}$ (es), $50\,^\circ\text{F}$ ($10\,^\circ\text{C}$ sejuk), $68\,^\circ\text{F}$ ($20\,^\circ\text{C}$ nyaman)</li>
+    <li>Suhu tubuh $98{,}6\,^\circ\text{F}$ ($37\,^\circ\text{C}$) dan suhu panggang $356\,^\circ\text{F}$ ($180\,^\circ\text{C}$)</li>
+    <li>Cara menaksir cepat Fahrenheit ke Celcius untuk keperluan praktis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Termometer mengukur suhu dari naik turunnya cairan atau sensor di dalamnya, dan hasilnya dinyatakan dalam derajat skala yang dipakai. Dalam skala Fahrenheit, kedudukan membaca termometer dengan teliti bertumpu pada pengertian berikut. Skala Fahrenheit menaruh beku air pada 32 dan didih pada 212 derajat, yang di dalam subbab membaca termometer dengan teliti ditekankan secara khusus, rentangnya 180 derajat terhadap 100 derajat Celcius. Wujud nyatanya tampak ketika keadaan khas membaca termometer dengan teliti di dalam rangkaian skala Fahrenheit yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa lupa menambah 32 saat kembali dari Celcius ke Fahrenheit harus dicegah sejak langkah pertama membaca termometer dengan teliti. Kedudukannya khas: subbab ini berdiri sesudah menulis catatan suhu dan sebelum rumus, dan tekanan membaca termometer dengan teliti tidak dibahas oleh keduanya.</p>
+  <p>Mengingat beberapa titik patokan Fahrenheit memudahkan penafsiran resep atau prakiraan cuaca internasional tanpa kalkulator.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membaca termometer dengan teliti dikerjakan dengan membaca soal skala Fahrenheit, meniru alur contoh dari langkah 48 dikali 9/5 memberi 86,4 lalu ditambah 32 menjadi 118,4 derajat fahrenheit pada membaca termometer dengan teliti, bacaan skala fahrenheit diambil perlahan dengan posisi mata tegak lurus skala, lalu diucapkan satuannya dengan lantang, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1. Hafalkan tiga jangkar: $32\,^\circ\text{F} = 0\,^\circ\text{C}$, $68\,^\circ\text{F} = 20\,^\circ\text{C}$, $98{,}6\,^\circ\text{F} = 37\,^\circ\text{C}$. 2. Untuk taksiran kasar, kurangi $30$ lalu bagi $2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Fajar di dapur rumah selagi merapikan catatan pelajaran menghadapi termometer ruangan menunjukkan 48 derajat Celcius; berapa derajat suhunya dalam Fahrenheit Penyelesaiannya berjalan sebagai berikut: 48 dikali 9/5 memberi 86,4 lalu ditambah 32 menjadi 118,4 derajat Fahrenheit Pada membaca termometer dengan teliti, bacaan skala Fahrenheit diambil perlahan dengan posisi mata tegak lurus skala, lalu diucapkan satuannya dengan lantang. Soal sejajar untuk latihan ialah suhu 30 derajat Celcius dalam Fahrenheit Kunci: 86 derajat Fahrenheit. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki rumus.</p>
+  <p>Contoh: Suhu cuaca $86\,^\circ\text{F}$ tepat di atas nyaman ($68\,^\circ\text{F}$); hitungan tepatnya $(86-32)\times 5/9 = 30\,^\circ\text{C}$. Latihan: Sebuah resep kue meminta suhu oven $392\,^\circ\text{F}$. Berapa suhu tepatnya dalam $^\circ\text{C}$? Kunci: $(392 - 32) \times \frac{5}{9} = 360 \times \frac{5}{9} = 200\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca termometer dengan teliti dalam bingkai skala Fahrenheit; kelanjutan berupa rumus dibiarkan untuk subbab sesudahnya. Penanda batasnya pada skala Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Hanya membahas patokan suhu praktis dan konversi tepat Fahrenheit ke Celcius.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menulis catatan suhu, urutan skala Fahrenheit berlanjut ke membaca termometer dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mendukung soal cerita resep dan cuaca pada Bab 8 dan penaksiran pada Bab 14. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap suhu $75\,^\circ\text{F}$ sangat panas seperti $75\,^\circ\text{C}$ padahal itu sekitar $24\,^\circ\text{C}$.</p>
 
   </details>
 
@@ -1018,246 +623,145 @@
 <details>
 <summary><h2>Bab 5: Mengubah Celcius ke Reamur</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Mengukur ulang suhu; Membaca termometer dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah Celcius ke Reamur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan mengubah suhu Celcius ke Reamur secara lancar, baik untuk bilangan kelipatan 5, bilangan desimal, maupun suhu negatif. Sumber acuan utama bab ini: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4 (desimal &amp; pecahan).</p>
 
   <details>
-  <summary><h3>A. Rumus</h3></summary>
+  <summary><h3>A. Rumus mengubah Celcius ke Reamur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup rumus sebagai bekal menguasai mengubah Celcius ke Reamur.</p>
+  <p>Pembaca menguasai rumus $T_{\text{R}} = \frac{4}{5} T_{\text{C}}$ dan alasan mengapa hasilnya lebih kecil daripada angka Celciusnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak rumus di antara subbab-subbab mengubah Celcius ke Reamur beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "35 derajat Celcius." dalam konteks mengubah Celcius ke Reamur sampai memperoleh kunci 28 derajat Reamur</li>
-    <li>Kewaspadaan terhadap mengalikan 5/4 saat — kekeliruan yang pada rumus wajib dihindari — mengubah Celcius ke Reamur, terbalik</li>
+    <li>Penurunan rumus dari perbandingan $R : C = 4 : 5$</li>
+    <li>Strategi hitung dua langkah: bagi 5 lalu kali 4, atau kali $0{,}8$</li>
+    <li>Pemeriksaan cepat: untuk suhu positif, hasil $^\circ\text{R}$ selalu $80\%$ dari $^\circ\text{C}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab rumus menerapkan pengertian mengubah Celcius ke Reamur itu pada keadaan khasnya sendiri: dalam rumus, besaran pada mengubah Celcius ke Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Rumus konversi Celcius ke Reamur adalah $T_{\text{R}} = \frac{4}{5} \times T_{\text{C}} = 0{,}8 \times T_{\text{C}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk rumus dalam mengubah Celcius ke Reamur, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 40 × 4/5 = 32 derajat reamur — kemudian menguji diri pada "35 derajat Celcius." yang jawabannya 28 derajat Reamur.</p>
+  <p>1. Ambil nilai $T_{\text{C}}$. 2. Jika kelipatan 5, bagi $5$ dahulu lalu kalikan $4$. 3. Jika bukan kelipatan 5, kalikan $0{,}8$ atau kalikan $4$ lalu bagi $5$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di taman dekat rumah, Sinta yang tengah memeriksa ukuran peralatan diminta menuntaskan ubah 40 derajat Celcius ke Reamur. Cara menyelesaikannya: 40 × 4/5 = 32 derajat Reamur. Latihan lanjutannya berbunyi 35 derajat Celcius. Kunci: 28 derajat Reamur.</p>
+  <p>Contoh: $45\,^\circ\text{C} = \frac{4}{5} \times 45 = 4 \times 9 = 36\,^\circ\text{R}$. Latihan: Ubah $75\,^\circ\text{C}$ ke skala Reamur. Kunci: $\frac{4}{5} \times 75 = 60\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah rumus dalam bingkai mengubah Celcius ke Reamur; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengubah Celcius ke Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab rumus ini.</p>
+  <p>Berfokus pada penguasaan prosedur hitung dasar Celcius ke Reamur.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah membaca termometer dengan teliti, urutan mengubah Celcius ke Reamur berlanjut ke rumus; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi kebalikan langsung dari materi Bab 3 Subbab C. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4 (desimal &amp; pecahan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat rumus karena mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 28 derajat Reamur terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan pengali $5/4$ sehingga menghasilkan angka Reamur yang lebih besar daripada Celcius.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Konversi bilangan bukan kelipatan lima</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menghitung konversi Celcius ke Reamur yang menghasilkan angka desimal secara tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam mengubah Celcius ke Reamur</li>
-    <li>Keterampilan menuntaskan "35 derajat Celcius." sampai memperoleh kunci 28 derajat Reamur</li>
-    <li>Kewaspadaan terhadap mengalikan 5/4 saat — kekeliruan yang pada contoh wajib dihindari — mengubah Celcius ke Reamur, terbalik</li>
+    <li>Mengalikan bilangan bulat atau desimal dengan $0{,}8$</li>
+    <li>Menuliskan hasil sebagai pecahan campuran atau desimal (misalnya $29{,}6\,^\circ\text{R}$)</li>
+    <li>Aturan pembulatan satu angka di belakang koma bila diperlukan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Celcius ke Reamur: kalikan 4/5, yang di dalam subbab contoh ditekankan secara khusus, sebab 5 derajat Celcius sebanding dengan 4 derajat Reamur. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada mengubah Celcius ke Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam mengubah Celcius ke Reamur, apalagi bila sampai mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik.</p>
+  <p>Bila $T_{\text{C}}$ tidak habis dibagi $5$, hasil Reamur memiliki pecahan perlima ($0{,}2$; $0{,}4$; $0{,}6$; $0{,}8$) atau persepuluh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "35 derajat Celcius." yang jawabannya 28 derajat Reamur. Pemeriksaan balik menutup rangkaian contoh ini.</p>
+  <p>1. Kalikan $T_{\text{C}}$ dengan $4$. 2. Bagi hasil kali dengan $5$ (atau kalikan pembilang dan penyebut pecahan desimal dengan $2$ agar persepuluh).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sari sedang mengukur keperluan lomba kelas di dapur rumah ketika menjumpai persoalan ubah 25 derajat Celcius ke Reamur. Ia menanganinya begini: 25 × 4/5 = 20 derajat Reamur. Sesudah itu ia berlatih dengan 35 derajat Celcius. Kunci: 28 derajat Reamur.</p>
+  <p>Contoh: Ubah $37\,^\circ\text{C}$ ke Reamur: $37 \times 4 = 148$, lalu $148 / 5 = 29{,}6\,^\circ\text{R}$. Latihan: Ubah $24\,^\circ\text{C}$ dan $38\,^\circ\text{C}$ ke $^\circ\text{R}$. Kunci: $19{,}2\,^\circ\text{R}$ dan $30{,}4\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai mengubah Celcius ke Reamur; kelanjutan berupa mengukur ulang suhu dibiarkan untuk subbab sesudahnya.</p>
+  <p>Dibatasi pada bilangan satu atau dua angka dengan ketelitian satu angka desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah rumus, urutan mengubah Celcius ke Reamur berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Melatih ketelitian desimal sebelum diterapkan pada suhu tubuh $37\,^\circ\text{C}$ dan label produk. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4 (desimal &amp; pecahan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh ialah mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 28 derajat Reamur dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
+  <p>Membulatkan paksa ke bilangan bulat tanpa diminta, atau salah meletakkan tanda koma desimal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
+  <summary><h3>C. Mengubah suhu Celcius negatif ke Reamur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengukur ulang suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca tepat mengubah suhu di bawah $0\,^\circ\text{C}$ menjadi skala Reamur bertanda negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan mengukur ulang suhu terhadap subbab sebelum dan sesudahnya dalam mengubah Celcius ke Reamur</li>
-    <li>Keterampilan menuntaskan "35 derajat Celcius." sampai memperoleh kunci 28 derajat Reamur</li>
-    <li>Kewaspadaan terhadap mengalikan 5/4 saat — kekeliruan yang pada mengukur ulang suhu wajib dihindari — mengubah Celcius ke Reamur, terbalik</li>
+    <li>Menjaga tanda minus pada operasi $\frac{4}{5} \times (-T)$</li>
+    <li>Membandingkan besarnya angka negatif: $-16\,^\circ\text{R}$ lebih tinggi atau setara $-20\,^\circ\text{C}$</li>
+    <li>Penerapan pada suhu ruang pendingin dan iklim kutub</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengukur ulang suhu ialah ini: Celcius ke Reamur: kalikan 4/5, yang di dalam subbab mengukur ulang suhu ditekankan secara khusus, sebab 5 derajat Celcius sebanding dengan 4 derajat Reamur. Keadaan yang memperlihatkannya ialah dalam mengukur ulang suhu, besaran pada mengubah Celcius ke Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan mengukur ulang suhu tidak dapat ditukar dengan subbab lain dalam mengubah Celcius ke Reamur, apalagi bila sampai mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik.</p>
+  <p>Untuk $T_{\text{C}} &lt; 0$, hasil konversi $T_{\text{R}} = \frac{4}{5} T_{\text{C}}$ bernilai negatif dengan nilai mutlak lebih kecil daripada $|T_{\text{C}}|$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja mengukur ulang suhu dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 35 × 4/5 = 28 derajat reamur dijalankan, dan hasilnya diperiksa balik. Latihan "35 derajat Celcius." menjadi bukti penguasaan karena kuncinya 28 derajat Reamur.</p>
+  <p>1. Hitung $\frac{4}{5} \times |T_{\text{C}}|$. 2. Bubuhkan kembali tanda minus di depan hasil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rina beraktivitas mengukur keperluan lomba kelas di lapangan kampung dan memperoleh soal ubah 35 derajat Celcius ke Reamur. Ia menulis langkahnya dengan teliti: 35 × 4/5 = 28 derajat Reamur. Latihan penutup untuknya: 35 derajat Celcius. Kunci: 28 derajat Reamur.</p>
+  <p>Contoh: Suhu $-25\,^\circ\text{C}$ setara dengan $\frac{4}{5} \times (-25) = -20\,^\circ\text{R}$. Latihan: Ubah $-15\,^\circ\text{C}$ dan $-40\,^\circ\text{C}$ ke Reamur. Kunci: $-12\,^\circ\text{R}$ dan $-32\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengukur ulang suhu pada mengubah Celcius ke Reamur berhenti sebelum pokok membaca termometer dengan teliti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Berfokus pada ketepatan tanda negatif pada konversi Celcius ke Reamur.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang suhu sebagai tekanan baru pada mengubah Celcius ke Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menguatkan konsistensi operasi bilangan bertanda negatif. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4 (desimal &amp; pecahan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang suhu karena mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 28 derajat Reamur terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
+  <p>Mengira $-20\,^\circ\text{R}$ lebih dingin daripada $-25\,^\circ\text{C}$, padahal keduanya suhu yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>D. Menghitung selisih suhu dari Celcius ke Reamur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca termometer dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu mengonversi besar kenaikan atau penurunan suhu ($\Delta T_{\text{C}}$) langsung ke $\Delta T_{\text{R}}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa membaca termometer dengan teliti ditempatkan pada rangkaian mengubah Celcius ke Reamur dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks mengubah Celcius ke Reamur sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap mengalikan 5/4 saat — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — mengubah Celcius ke Reamur, terbalik</li>
+    <li>Konversi langsung selisih: $\Delta T_{\text{R}} = \frac{4}{5} \Delta T_{\text{C}}$</li>
+    <li>Pembuktian melalui dua cara: ubah masing-masing lalu kurangkan vs kurangkan dulu baru ubah</li>
+    <li>Efisiensi cara kedua untuk soal perubahan suhu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca termometer dengan teliti pada ubahan Celcius ke Reamur berarti bacaan Celcius yang tepat menjadi bahan konversi yang tepat pula. Kesalahan satu garis pada termometer ikut terbawa ke hasil Reamur.</p>
+  <p>Karena titik nol Celcius dan Reamur sama, selisih suhu memenuhi $\Delta T_{\text{R}} = \frac{4}{5} (T_{\text{C2}} - T_{\text{C1}})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca suhu Celcius dengan mata sejajar, kalikan empat per lima, dan tuliskan hasil dalam derajat Reamur beserta pemeriksaan balik kali lima per empat.</p>
+  <p>1. Hitung selisih suhu dalam Celcius: $\Delta T_{\text{C}} = T_{\text{C2}} - T_{\text{C1}}$. 2. Kalikan $\Delta T_{\text{C}}$ dengan $\frac{4}{5}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: termometer Celcius terbaca 40 derajat; ubahlah ke Reamur. Pengerjaan: 40 dikali 4/5 sama dengan 32 derajat Reamur. Latihan: 25 derajat Celcius ke Reamur. Kunci: 20 derajat Reamur.</p>
+  <p>Contoh: Air dipanaskan dari $20\,^\circ\text{C}$ menjadi $85\,^\circ\text{C}$. Kenaikannya $\Delta T_{\text{C}} = 65\,^\circ\text{C}$, sehingga $\Delta T_{\text{R}} = \frac{4}{5} \times 65 = 52\,^\circ\text{R}$. Latihan: Suhu ruangan turun dari $32\,^\circ\text{C}$ ke $17\,^\circ\text{C}$. Berapa penurunannya dalam $^\circ\text{R}$? Kunci: $\frac{4}{5} \times 15 = 12\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca termometer dengan teliti dalam bingkai mengubah Celcius ke Reamur; kelanjutan berupa menulis catatan suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengubah Celcius ke Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Khusus perubahan suhu antara Celcius dan Reamur.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari mengukur ulang suhu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca termometer dengan teliti sebagai tekanan baru pada mengubah Celcius ke Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mempersiapkan perbandingan dengan perubahan suhu Fahrenheit yang berbeda pada Bab 6. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4 (desimal &amp; pecahan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung $T_{\text{R1}}$ dan $T_{\text{R2}}$ secara terpisah dengan pembulatan sehingga selisihnya meleset.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis catatan suhu</h3></summary>
+  <summary><h3>E. Tabel acuan cepat dan pemeriksaan balik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis catatan suhu dengan tepat, sebagai bagian dari penguasaan mengubah Celcius ke Reamur.</p>
+  <p>Pembaca dapat menyusun tabel acuan Celcius-Reamur kelipatan $10$ dan menguji kebenaran jawaban dengan operasi balik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa menulis catatan suhu ditempatkan pada rangkaian mengubah Celcius ke Reamur dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "35 derajat Celcius." dalam konteks mengubah Celcius ke Reamur sampai memperoleh kunci 28 derajat Reamur</li>
-    <li>Kewaspadaan terhadap mengalikan 5/4 saat — kekeliruan yang pada menulis catatan suhu wajib dihindari — mengubah Celcius ke Reamur, terbalik</li>
+    <li>Menyusun tabel dari $0\,^\circ\text{C}$ hingga $100\,^\circ\text{C}$ berselang $10\,^\circ\text{C}$</li>
+    <li>Menguji hasil $T_{\text{R}}$ dengan mengalikannya kembali oleh $5/4$</li>
+    <li>Mendeteksi kesalahan hitung jika hasil uji balik tidak kembali ke $T_{\text{C}}$ semula</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan suhu ialah ini: Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam menulis catatan suhu, besaran pada mengubah Celcius ke Reamur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan suhu tidak dapat ditukar dengan subbab lain dalam mengubah Celcius ke Reamur, apalagi bila sampai mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik.</p>
+  <p>Uji balik konversi $T_{\text{C}} \to T_{\text{R}}$ dilakukan dengan menghitung $\frac{5}{4} \times T_{\text{R}}$ dan memastikan hasilnya sama dengan $T_{\text{C}}$ awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis catatan suhu pada rangkaian mengubah Celcius ke Reamur bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "35 derajat Celcius.", dan diakhiri pencocokan dengan kunci 28 derajat Reamur serta pengerjaan balik.</p>
+  <p>1. Hitung $T_{\text{R}} = \frac{4}{5} T_{\text{C}}$. 2. Kalikan hasil $T_{\text{R}}$ dengan $\frac{5}{4}$. 3. Jika kembali ke $T_{\text{C}}$, hitungan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di bengkel sepeda selagi mengatur jadwal piket menghadapi ubah 45 derajat Celcius ke Reamur. Penyelesaiannya berjalan sebagai berikut: 45 × 4/5 = 36 derajat Reamur. Menulis catatan dalam menulis catatan suhu berarti membiarkan jejak hitungan mengubah Celcius ke Reamur dapat diperiksa orang lain langkah demi langkah. Soal sejajar untuk latihan ialah 35 derajat Celcius. Kunci: 28 derajat Reamur.</p>
+  <p>Contoh: $60\,^\circ\text{C} \to \frac{4}{5} \times 60 = 48\,^\circ\text{R}$; uji balik $\frac{5}{4} \times 48 = 60\,^\circ\text{C}$ (cocok). Latihan: Lengkapi pasangan Celcius-Reamur untuk $30\,^\circ\text{C}$, $50\,^\circ\text{C}$, $90\,^\circ\text{C}$ dan uji balik salah satunya. Kunci: $24\,^\circ\text{R}$, $40\,^\circ\text{R}$, $72\,^\circ\text{R}$; uji balik $\frac{5}{4} \times 24 = 30\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis catatan suhu pada mengubah Celcius ke Reamur berhenti sebelum pokok penerapan Rumus pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengubah Celcius ke Reamur ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Berfokus pada pasangan nilai standar $0$–$100\,^\circ\text{C}$ dan teknik verifikasi mandiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca termometer dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan suhu sebagai tekanan baru pada mengubah Celcius ke Reamur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Melatih kebiasaan verifikasi sebelum masuk ke konversi Fahrenheit yang lebih panjang di Bab 6. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4 (desimal &amp; pecahan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis catatan suhu ialah mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 28 derajat Reamur dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Rumus pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengubah Celcius ke Reamur ditinjau khusus lewat penerapan Rumus pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "35 derajat Celcius" sampai memperoleh kunci 28 derajat Reamur</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Celcius ke Reamur: kalikan 4/5, sebab 5 derajat Celcius sebanding dengan 4 derajat Reamur. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Rumus pada soal sehari-hari: Ilustrasinya, pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Rumus pada soal sehari-hari berjalan runtut: diawali 20 × 4/5 = 16 derajat Reamur; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 20 derajat Celcius ke Reamur. Pengerjaan: 20 × 4/5 = 16 derajat Reamur. Latihan: 35 derajat Celcius. Kunci: 28 derajat Reamur. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Rumus pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Mengubah Celcius ke Fahrenheit".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis catatan suhu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengubah Celcius ke Fahrenheit". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Rumus pada soal sehari-hari ialah mengalikan 5/4 saat mengubah Celcius ke Reamur, terbalik. Obatnya, pengerjaan 20 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menggunakan faktor yang sama ($4/5$) saat melakukan uji balik.</p>
 
   </details>
 
@@ -1266,147 +770,145 @@
 <details>
 <summary><h2>Bab 6: Mengubah Celcius ke Fahrenheit</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Mengukur ulang suhu; Membaca termometer dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah Celcius ke Fahrenheit sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas langkah tepat mengubah suhu Celcius ke Fahrenheit beserta urutan operasi perkalian sebelum penjumlahan 32. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
 
   <details>
-  <summary><h3>A. Rumus</h3></summary>
+  <summary><h3>A. Rumus mengubah Celcius ke Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa rumus dengan tepat, sebagai bagian dari penguasaan mengubah Celcius ke Fahrenheit.</p>
+  <p>Pembaca menguasai rumus $T_{\text{F}} = \frac{9}{5} T_{\text{C}} + 32$ dan alasan perkalian dilakukan sebelum penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak rumus di antara subbab-subbab mengubah Celcius ke Fahrenheit beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "30 derajat Celcius." sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap lupa menggeser 32 — kekeliruan yang pada rumus wajib dihindari — derajat pada konversi Fahrenheit</li>
+    <li>Mengalikan $T_{\text{C}}$ dengan $\frac{9}{5}$ (atau $1{,}8$) terlebih dahulu</li>
+    <li>Menambahkan $32$ setelah hasil perkalian diperoleh</li>
+    <li>Alasan tidak boleh menjumlahkan $32$ terlebih dahulu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada rumus ialah ini: Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Karena itu pembahasan rumus tidak dapat ditukar dengan subbab lain dalam mengubah Celcius ke Fahrenheit, apalagi bila sampai lupa menggeser 32 derajat pada konversi Fahrenheit.</p>
+  <p>Konversi dari Celcius ke Fahrenheit dirumuskan sebagai $T_{\text{F}} = \frac{9}{5} T_{\text{C}} + 32 = 1{,}8 T_{\text{C}} + 32$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk rumus, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "30 derajat Celcius." yang jawabannya 86 derajat Fahrenheit. Pemeriksaan balik menutup rangkaian rumus ini.</p>
+  <p>1. Kalikan $T_{\text{C}}$ dengan $9/5$ (bagi $5$ lalu kali $9$, atau kali $1{,}8$). 2. Tambahkan $32$ pada hasil kali tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di gudang kecil sekolah, Joko yang tengah memeriksa ukuran peralatan diminta menuntaskan ubah 30 derajat Celcius ke Fahrenheit. Cara menyelesaikannya: 30 × 9/5 + 32 = 86 derajat Fahrenheit. Latihan lanjutannya berbunyi 30 derajat Celcius. Kunci: 86 derajat Fahrenheit.</p>
+  <p>Contoh: Ubah $35\,^\circ\text{C}$ ke Fahrenheit: $\frac{9}{5} \times 35 = 63$, lalu $63 + 32 = 95\,^\circ\text{F}$. Latihan: Ubah $45\,^\circ\text{C}$ ke skala Fahrenheit. Kunci: $\frac{9}{5} \times 45 + 32 = 81 + 32 = 113\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup rumus pada mengubah Celcius ke Fahrenheit berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Fokus pada arah Celcius ke Fahrenheit untuk suhu non-negatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Rumus pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke rumus dalam rangkaian mengubah Celcius ke Fahrenheit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Merupakan kebalikan langkah dari Bab 4 Subbab C. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas rumus adalah lupa menggeser 32 derajat pada konversi Fahrenheit. Karena itu latihan "30 derajat Celcius." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 86 derajat Fahrenheit melalui cara kedua.</p>
-  
-  
+  <p>Menghitung $\frac{9}{5} \times (T_{\text{C}} + 32)$ sehingga hasilnya meleset terlalu tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Konversi bilangan desimal dan bukan kelipatan lima</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca terampil menggunakan pengali $1{,}8$ untuk mengubah suhu Celcius sembarang ke Fahrenheit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama mengubah Celcius ke Fahrenheit dibedah dari sisi contoh</li>
-    <li>Keterampilan menyelesaikan soal "30 derajat Celcius" sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Mengubah $\frac{9}{5}$ menjadi $1{,}8$ untuk memudahkan perkalian desimal</li>
+    <li>Menjumlahkan hasil desimal dengan bilangan bulat $32$</li>
+    <li>Contoh suhu tubuh $37{,}5\,^\circ\text{C}$ dan suhu ruangan $26\,^\circ\text{C}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok mengubah Celcius ke Fahrenheit perlu ditegaskan lebih dulu. Celcius ke Fahrenheit: kalikan 9/5 lalu tambah 32, sebab titik bekunya bergeser 32 derajat. Ilustrasinya, 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 0 derajat Celcius sama dengan 32 derajat Fahrenheit; keadaan tersebut menjadi ciri contoh pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
+  <p>Untuk bilangan yang bukan kelipatan 5, bentuk $T_{\text{F}} = 1{,}8 \times T_{\text{C}} + 32$ lebih praktis daripada pecahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 40 × 9/5 + 32 = 104 derajat Fahrenheit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Hitung $1{,}8 \times T_{\text{C}}$ (bisa dipecah menjadi $2 \times T_{\text{C}} - 0{,}2 \times T_{\text{C}}$). 2. Tambahkan $32$ pada hasil tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 40 derajat Celcius ke Fahrenheit. Pengerjaan: 40 × 9/5 + 32 = 104 derajat Fahrenheit. Latihan: 30 derajat Celcius. Kunci: 86 derajat Fahrenheit. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Sari di warung ibu menghadapi keadaan ini: ubah 50 derajat Celcius ke Fahrenheit. Pengerjaan: 50 × 9/5 + 32 = 122 derajat Fahrenheit. Keadaan keseharian semacam itu sengaja dipilih agar contoh terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: Suhu tubuh $37\,^\circ\text{C}$ menjadi $1{,}8 \times 37 + 32 = 66{,}6 + 32 = 98{,}6\,^\circ\text{F}$. Latihan: Ubah $28\,^\circ\text{C}$ ke Fahrenheit. Kunci: $1{,}8 \times 28 + 32 = 50{,}4 + 32 = 82{,}4\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh; pokok "Mengukur ulang suhu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Berfokus pada ketelitian perkalian desimal satu angka di belakang koma.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Rumus" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengukur ulang suhu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang suhu dengan tepat, sebagai bagian dari penguasaan mengubah Celcius ke Fahrenheit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengubah Celcius ke Fahrenheit yang menjadi perhatian di sini ialah mengukur ulang suhu</li>
-    <li>Keterampilan menyelesaikan soal "30 derajat Celcius" sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada mengukur ulang suhu: Ilustrasinya, 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Pembeda nyatanya terletak pada keadaan berikut: 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Keadaan itu dipakai untuk menunjukkan maksud mengukur ulang suhu secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengukur ulang suhu mengikuti alur pengerjaan contohnya sendiri: mula-mula 50 × 9/5 + 32 = 122 derajat Fahrenheit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 50 derajat Celcius ke Fahrenheit. Pengerjaan: 50 × 9/5 + 32 = 122 derajat Fahrenheit. Latihan: 30 derajat Celcius. Kunci: 86 derajat Fahrenheit. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di dapur rumah, Fajar menjumpai persoalan berikut: ubah 80 derajat Celcius ke Fahrenheit. Pengerjaan: 80 × 9/5 + 32 = 176 derajat Fahrenheit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengukur ulang suhu; pokok "Membaca termometer dengan teliti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membaca termometer dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mempersiapkan siswa membaca angka termometer klinis luar negeri yang memakai desimal. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengukur ulang suhu adalah lupa menggeser 32 derajat pada konversi Fahrenheit. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 50 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Salah menjumlahkan $32$ ke angka di belakang koma ($66{,}6 + 32$ ditulis $69{,}8$ bukan $98{,}6$).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>C. Mengubah suhu Celcius negatif ke Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membaca termometer dengan teliti secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu menghitung konversi dari $T_{\text{C}} &lt; 0$ ke Fahrenheit dan menentukan apakah hasilnya masih positif atau sudah negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian mengubah Celcius ke Fahrenheit sebagaimana dipakai khusus oleh membaca termometer dengan teliti</li>
-    <li>Keterampilan menuntaskan "30 derajat Celcius." sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap lupa menggeser 32 — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — derajat pada konversi Fahrenheit</li>
+    <li>Rentang antara $-17{,}78\,^\circ\text{C}$ dan $0\,^\circ\text{C}$ masih menghasilkan Fahrenheit positif</li>
+    <li>Pada $T_{\text{C}} &lt; -17{,}78\,^\circ\text{C}$, hasil Fahrenheit mulai negatif</li>
+    <li>Urutan operasi: kalikan bilangan negatif dengan $9/5$, baru tambah $32$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Celcius ke Fahrenheit: kalikan 9/5 lalu tambah 32, yang di dalam subbab membaca termometer dengan teliti ditekankan secara khusus, sebab titik bekunya bergeser 32 derajat. Subbab membaca termometer dengan teliti menerapkan pengertian mengubah Celcius ke Fahrenheit itu pada keadaan khasnya sendiri: 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Penerapan tersebut dijaga dari kekeliruan lupa menggeser 32 derajat pada konversi Fahrenheit, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Suhu $-15\,^\circ\text{C}$ masih positif dalam Fahrenheit karena $\frac{9}{5}(-15) + 32 = -27 + 32 = 5\,^\circ\text{F}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca termometer dengan teliti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "30 derajat Celcius.", dan diakhiri pencocokan dengan kunci 86 derajat Fahrenheit serta pengerjaan balik khas mengubah Celcius ke Fahrenheit.</p>
+  <p>1. Hitung $\frac{9}{5} \times T_{\text{C}}$ dengan mempertahankan tanda minus. 2. Tambahkan $+32$; jika $|\text{hasil kali}| &lt; 32$, hasil akhirnya positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di pos ronda, Eko yang tengah memeriksa ukuran peralatan diminta menuntaskan ubah 70 derajat Celcius ke Fahrenheit. Cara menyelesaikannya: 70 × 9/5 + 32 = 158 derajat Fahrenheit. Latihan lanjutannya berbunyi 30 derajat Celcius. Kunci: 86 derajat Fahrenheit.</p>
+  <p>Contoh: Ubah $-20\,^\circ\text{C}$ ke Fahrenheit: $\frac{9}{5}(-20) + 32 = -36 + 32 = -4\,^\circ\text{F}$. Latihan: Ubah $-10\,^\circ\text{C}$ dan $-30\,^\circ\text{C}$ ke Fahrenheit. Kunci: $14\,^\circ\text{F}$ dan $-22\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca termometer dengan teliti saja. Begitu pembahasan menyentuh menulis catatan suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam mengubah Celcius ke Fahrenheit.</p>
+  <p>Khusus suhu negatif Celcius ke Fahrenheit.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang suhu, urutan mengubah Celcius ke Fahrenheit berlanjut ke membaca termometer dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
+  <p>Menjelaskan mengapa $0\,^\circ\text{F}$ tidak sama dengan $0\,^\circ\text{C}$. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda minus pada $\frac{9}{5} T_{\text{C}}$ lalu menambahkannya di akhir setelah $+32$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis catatan suhu</h3></summary>
+  <summary><h3>D. Selisih suhu dari Celcius ke Fahrenheit tanpa +32</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan suhu sebagai bekal menguasai mengubah Celcius ke Fahrenheit.</p>
+  <p>Pembaca memahami bahwa konversi perubahan suhu $\Delta T_{\text{C}}$ ke $\Delta T_{\text{F}}$ tidak memakai $+32$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mengubah Celcius ke Fahrenheit yang menjadi perhatian di sini ialah menulis catatan suhu</li>
-    <li>Keterampilan menyelesaikan soal "30 derajat Celcius" sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Alasan matematis: $(\frac{9}{5} T_2 + 32) - (\frac{9}{5} T_1 + 32) = \frac{9}{5}(T_2 - T_1)$</li>
+    <li>Rumus perubahan suhu $\Delta T_{\text{F}} = \frac{9}{5} \Delta T_{\text{C}}$</li>
+    <li>Penerapan pada soal kenaikan dan penurunan suhu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis catatan suhu, pengertian pokok mengubah Celcius ke Fahrenheit perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Sisi khas menulis catatan suhu tampak ketika 0 derajat Celcius sama dengan 32 derajat Fahrenheit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Untuk perubahan suhu (kenaikan atau penurunan), gunakan $\Delta T_{\text{F}} = \frac{9}{5} \Delta T_{\text{C}}$ tanpa menambah $32$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis catatan suhu berjalan runtut: diawali 40 × 9/5 + 32 = 104 derajat Fahrenheit; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Pastikan soal menanyakan perubahan/selisih suhu, bukan suhu akhir. 2. Hitung $\Delta T_{\text{C}}$. 3. Kalikan langsung dengan $\frac{9}{5}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 40 derajat Celcius ke Fahrenheit. Pengerjaan: 40 × 9/5 + 32 = 104 derajat Fahrenheit. Latihan: 30 derajat Celcius. Kunci: 86 derajat Fahrenheit. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Suhu air naik dari $25\,^\circ\text{C}$ ke $65\,^\circ\text{C}$ ($\Delta T_{\text{C}} = 40\,^\circ\text{C}$). Kenaikannya dalam Fahrenheit adalah $\frac{9}{5} \times 40 = 72\,^\circ\text{F}$. Latihan: Jika suhu ruang turun $15\,^\circ\text{C}$, berapa penurunannya dalam skala Fahrenheit? Kunci: $\frac{9}{5} \times 15 = 27\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis catatan suhu; sambungan materinya diteruskan pada bab berikutnya, "Mengubah Reamur ke Fahrenheit".</p>
+  <p>Memisahkan aturan konversi suhu titik dengan konversi selisih suhu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membaca termometer dengan teliti" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Mengubah Reamur ke Fahrenheit". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
+  <p>Menutup celah kesalahan konsep yang sering muncul pada soal cerita Bab 8. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan $32$ pada $\Delta T_{\text{F}}$ sehingga kenaikan $40\,^\circ\text{C}$ dijawab $104\,^\circ\text{F}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Uji balik dan soal penguasaan Celcius-Fahrenheit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memverifikasi hasil konversi Celcius ke Fahrenheit melalui rumus balik dan menafsirkan patokan oven.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah uji balik: kurangi $32$ lalu kalikan $5/9$</li>
+    <li>Penerapan pada suhu memanggang kue dan cuaca ekstrem</li>
+    <li>Mendeteksi salah urutan operasi lewat uji balik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap hasil konversi $T_{\text{F}}$ harus kembali ke $T_{\text{C}}$ semula saat dihitung dengan $\frac{5}{9}(T_{\text{F}} - 32)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung $T_{\text{F}} = \frac{9}{5} T_{\text{C}} + 32$. 2. Uji balik dengan $\frac{5}{9}(T_{\text{F}} - 32)$. 3. Pastikan angkanya kembali tepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $150\,^\circ\text{C} \to \frac{9}{5}(150) + 32 = 270 + 32 = 302\,^\circ\text{F}$; uji balik $\frac{5}{9}(302 - 32) = \frac{5}{9}(270) = 150\,^\circ\text{C}$. Latihan: Ubah $175\,^\circ\text{C}$ ke Fahrenheit lalu uji balik. Kunci: $347\,^\circ\text{F}$; uji balik $\frac{5}{9}(347 - 32) = 175\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada verifikasi silang antara Bab 4 dan Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bekal lengkap sebelum menggabungkan Reamur dan Fahrenheit pada Bab 7. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan uji balik dengan membagi $9/5$ tetapi lupa mengurangkan $32$ lebih dulu.</p>
 
   </details>
 
@@ -1415,362 +917,145 @@
 <details>
 <summary><h2>Bab 7: Mengubah Reamur ke Fahrenheit</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui rumus; Contoh; Mengukur ulang suhu; Membaca termometer dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah Reamur ke Fahrenheit sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan konversi dua arah antara skala Reamur ($80$) dan Fahrenheit ($180$) baik secara langsung lewat rasio $4:9$ maupun melalui jembatan Celcius. Sumber acuan utama bab ini: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
 
   <details>
-  <summary><h3>A. Rumus</h3></summary>
+  <summary><h3>A. Rasio skala Reamur dan Fahrenheit (4 : 9)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat rumus secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca memahami penyederhanaan perbandingan rentang $80 : 180$ menjadi $4 : 9$ dengan titik beku $0\,^\circ\text{R} = 32\,^\circ\text{F}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak rumus di antara subbab-subbab mengubah Reamur ke Fahrenheit beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "16 derajat Reamur." dalam konteks mengubah Reamur ke Fahrenheit sampai memperoleh kunci 68 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap melewatkan penambahan 32 — kekeliruan yang pada rumus wajib dihindari — pada Reamur ke Fahrenheit</li>
+    <li>Membandingkan rentang Reamur ($80$) dengan Fahrenheit ($180$)</li>
+    <li>Menyederhanakan $80 : 180$ dengan membagi keduanya oleh $20$ menjadi $4 : 9$</li>
+    <li>Mengingat pergeseran $+32$ pada skala Fahrenheit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab rumus menerapkan pengertian mengubah Reamur ke Fahrenheit itu pada keadaan khasnya sendiri: keadaan khas rumus di dalam rangkaian mengubah Reamur ke Fahrenheit yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melewatkan penambahan 32 pada Reamur ke Fahrenheit, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menulis catatan suhu dan sebelum contoh, dan tekanan rumus tidak dibahas oleh keduanya.</p>
+  <p>Perbandingan jarak dari titik beku antara Reamur dan Fahrenheit adalah $T_{\text{R}} : (T_{\text{F}} - 32) = 4 : 9$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja rumus pada mengubah Reamur ke Fahrenheit dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 16 × 9/4 + 32 = 68 derajat fahrenheit dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Tulis perbandingan $80 : 180$. 2. Bagi kedua bilangan oleh FPB $20$ sehingga menjadi $4 : 9$. 3. Hubungkan $T_{\text{R}}$ dengan $(T_{\text{F}} - 32)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Rudi di teras rumah tetangga tentang ubah 16 derajat Reamur ke Fahrenheit. Rudi menjawab sambil menulis: 16 × 9/4 + 32 = 68 derajat Fahrenheit. Guru menutup dengan latihan 16 derajat Reamur. Kunci: 68 derajat Fahrenheit. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh.</p>
+  <p>Contoh: Pada titik didih air $80\,^\circ\text{R}$, jarak dari titik beku pada Fahrenheit adalah $\frac{9}{4} \times 80 = 180$, ditambah $32$ menjadi $212\,^\circ\text{F}$. Latihan: Jika $T_{\text{R}} = 24\,^\circ\text{R}$, berapa nilai $(T_{\text{F}} - 32)$? Kunci: $\frac{9}{4} \times 24 = 54$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup rumus pada mengubah Reamur ke Fahrenheit berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengubah Reamur ke Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab rumus ini.</p>
+  <p>Hanya membahas penurunan rasio $4 : 9$ dan pergeseran $32$.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan suhu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju rumus sebagai tekanan baru pada mengubah Reamur ke Fahrenheit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menyambungkan materi rasio Bab 3 dan Bab 4 menjadi rumus langsung. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas rumus adalah melewatkan penambahan 32 pada Reamur ke Fahrenheit. Karena itu latihan "16 derajat Reamur." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 68 derajat Fahrenheit melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyederhanakan $80 : 180$ menjadi $4 : 5$ karena terbiasa dengan Celcius.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Rumus langsung Reamur ke Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu mengubah suhu Reamur ke Fahrenheit menggunakan rumus $T_{\text{F}} = \frac{9}{4} T_{\text{R}} + 32$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Berbeda dari rumus yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah mengukur ulang suhu dikerjakan.</li>
-    <li>Keterampilan menuntaskan "16 derajat Reamur." dalam konteks mengubah Reamur ke Fahrenheit sampai memperoleh kunci 68 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap melewatkan penambahan 32 — kekeliruan yang pada contoh wajib dihindari — pada Reamur ke Fahrenheit</li>
+    <li>Mengalikan $T_{\text{R}}$ dengan $\frac{9}{4}$ (atau $2{,}25$) terlebih dahulu</li>
+    <li>Menambahkan $32$ setelah perkalian selesai</li>
+    <li>Menghitung cepat dengan membagi $T_{\text{R}}$ oleh $4$ lalu mengalikan $9$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam mengubah Reamur ke Fahrenheit. Reamur ke Fahrenheit: kalikan 9/4 lalu tambah 32, yang di dalam subbab contoh ditekankan secara khusus, menggabungkan perbandingan 4:5 dan 5:9 melalui Celcius. Keadaan penandanya: keadaan khas contoh di dalam rangkaian mengubah Reamur ke Fahrenheit yang tidak dibahas subbab lain. Berbeda dari rumus yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah mengukur ulang suhu dikerjakan.</p>
+  <p>Rumus konversi langsung dari Reamur ke Fahrenheit adalah $T_{\text{F}} = \frac{9}{4} T_{\text{R}} + 32 = 2{,}25 T_{\text{R}} + 32$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh pada rangkaian mengubah Reamur ke Fahrenheit bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "16 derajat Reamur.", dan diakhiri pencocokan dengan kunci 68 derajat Fahrenheit serta pengerjaan balik.</p>
+  <p>1. Bagi $T_{\text{R}}$ dengan $4$. 2. Kalikan hasilnya dengan $9$. 3. Tambahkan $32$ pada hasil tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Maya beraktivitas mengukur keperluan lomba kelas di teras rumah tetangga dan memperoleh soal ubah 28 derajat Reamur ke Fahrenheit. Ia menulis langkahnya dengan teliti: 28 × 9/4 + 32 = 95 derajat Fahrenheit. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari mengubah Reamur ke Fahrenheit sebelum kegiatan lain dikerjakan. Latihan penutup untuknya: 16 derajat Reamur. Kunci: 68 derajat Fahrenheit. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki mengukur ulang suhu.</p>
+  <p>Contoh: Ubah $32\,^\circ\text{R}$ ke Fahrenheit: $\frac{9}{4} \times 32 = 9 \times 8 = 72$, lalu $72 + 32 = 104\,^\circ\text{F}$. Latihan: Ubah $48\,^\circ\text{R}$ dan $16\,^\circ\text{R}$ ke skala Fahrenheit. Kunci: $140\,^\circ\text{F}$ dan $68\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai mengubah Reamur ke Fahrenheit; kelanjutan berupa mengukur ulang suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengubah Reamur ke Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Fokus pada arah Reamur ke Fahrenheit untuk bilangan bulat.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari rumus dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada mengubah Reamur ke Fahrenheit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Dapat diverifikasi melalui dua langkah lewat Celcius pada subbab berikutnya. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena melewatkan penambahan 32 pada Reamur ke Fahrenheit. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 68 derajat Fahrenheit terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menggunakan $\frac{9}{5}$ alih-alih $\frac{9}{4}$ ketika mengubah dari Reamur.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
+  <summary><h3>C. Mengubah Fahrenheit ke Reamur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengukur ulang suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu mengubah suhu Fahrenheit kembali ke skala Reamur menggunakan rumus $T_{\text{R}} = \frac{4}{9}(T_{\text{F}} - 32)$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak mengukur ulang suhu di antara subbab-subbab mengubah Reamur ke Fahrenheit beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "16 derajat Reamur." dalam konteks mengubah Reamur ke Fahrenheit sampai memperoleh kunci 68 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap melewatkan penambahan 32 — kekeliruan yang pada mengukur ulang suhu wajib dihindari — pada Reamur ke Fahrenheit</li>
+    <li>Mengurangkan $32$ dari $T_{\text{F}}$ terlebih dahulu</li>
+    <li>Mengalikan selisihnya dengan $\frac{4}{9}$</li>
+    <li>Contoh penggunaan pada suhu tubuh dan cuaca</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum mengukur ulang suhu dikerjakan, pengertian mengubah Reamur ke Fahrenheit berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti dalam mengukur ulang suhu, besaran pada mengubah Reamur ke Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain; di situlah letak khas mengukur ulang suhu.</p>
+  <p>Konversi balik dari Fahrenheit ke Reamur dirumuskan sebagai $T_{\text{R}} = \frac{4}{9}(T_{\text{F}} - 32)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah mengukur ulang suhu dapat ditulis bernomor: (1) baca persoalan mengubah Reamur ke Fahrenheit dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 12 × 9/4 + 32 = 59 derajat fahrenheit; (3) uji pada latihan "16 derajat Reamur."; (4) cocokkan dengan kunci 68 derajat Fahrenheit.</p>
+  <p>1. Hitung $T_{\text{F}} - 32$. 2. Bagi hasil tersebut dengan $9$. 3. Kalikan dengan $4$ dan tuliskan satuan $^\circ\text{R}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di balai warga, Rina menerima tantangan ubah 12 derajat Reamur ke Fahrenheit. Ia menjawab tantangan itu langkah demi langkah: 12 × 9/4 + 32 = 59 derajat Fahrenheit. Pengukuran ulang pada mengukur ulang suhu membandingkan bacaan kedua dengan bacaan pertama pada mengubah Reamur ke Fahrenheit; bila keduanya berbeda jauh, bacaan ketiga menjadi penengah. Tantangan penutupnya: 16 derajat Reamur. Kunci: 68 derajat Fahrenheit.</p>
+  <p>Contoh: Ubah $122\,^\circ\text{F}$ ke Reamur: $122 - 32 = 90$, lalu $\frac{4}{9} \times 90 = 40\,^\circ\text{R}$. Latihan: Ubah $59\,^\circ\text{F}$ dan $149\,^\circ\text{F}$ ke Reamur. Kunci: $12\,^\circ\text{R}$ dan $52\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan mengukur ulang suhu saja. Begitu pembahasan menyentuh membaca termometer dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam mengubah Reamur ke Fahrenheit. Penanda batasnya pada mengubah Reamur ke Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
+  <p>Khusus arah Fahrenheit ke Reamur dengan hasil tepat maupun desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang suhu sebagai tekanan baru pada mengubah Reamur ke Fahrenheit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Melengkapi kemampuan konversi dua arah antara keempat skala utama ($\text{C}, \text{R}, \text{F}, \text{K}$). Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang suhu ialah melewatkan penambahan 32 pada Reamur ke Fahrenheit. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 68 derajat Fahrenheit dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengalikan $\frac{4}{9} \times T_{\text{F}}$ terlebih dahulu sebelum mengurangkan $32$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>D. Jembatan Celcius sebagai cara periksa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membaca termometer dengan teliti secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu mengecek hasil konversi Reamur-Fahrenheit dengan melewati skala Celcius sebagai perantara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian mengubah Reamur ke Fahrenheit sebagaimana dipakai khusus oleh membaca termometer dengan teliti</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks mengubah Reamur ke Fahrenheit sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap melewatkan penambahan 32 — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — pada Reamur ke Fahrenheit</li>
+    <li>Mengubah $T_{\text{R}} \to T_{\text{C}} \to T_{\text{F}}$</li>
+    <li>Membandingkan hasil jalur dua tahap dengan rumus langsung</li>
+    <li>Kapan jalur jembatan Celcius lebih aman dipakai saat ujian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Termometer mengukur suhu dari naik turunnya cairan atau sensor di dalamnya, dan hasilnya dinyatakan dalam derajat skala yang dipakai. Sebelum membaca termometer dengan teliti dikerjakan, pengertian mengubah Reamur ke Fahrenheit berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas membaca termometer dengan teliti di dalam rangkaian mengubah Reamur ke Fahrenheit yang tidak dibahas subbab lain; di situlah letak khas membaca termometer dengan teliti. Di antara mengukur ulang suhu dan menulis catatan suhu, hanya subbab inilah yang menuntaskan membaca termometer dengan teliti dalam rangkaian mengubah Reamur ke Fahrenheit.</p>
+  <p>Jalur jembatan ($T_{\text{R}} \to T_{\text{C}} \to T_{\text{F}}$) selalu memberi hasil identik dengan rumus langsung karena $\frac{9}{5} \times \frac{5}{4} = \frac{9}{4}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja membaca termometer dengan teliti pada mengubah Reamur ke Fahrenheit dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 48 dikali 9/5 memberi 86,4 lalu ditambah 32 menjadi 118,4 derajat fahrenheit ketelitian pada membaca termometer dengan teliti menuntut mata sejajar skala alat pada mengubah reamur ke fahrenheit agar tidak terjadi kesalahan paralaks dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Hitung $T_{\text{C}} = \frac{5}{4} T_{\text{R}}$. 2. Hitung $T_{\text{F}} = \frac{9}{5} T_{\text{C}} + 32$. 3. Cocokkan hasilnya dengan rumus langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas menimbang bahan prakarya di perpustakaan kecil dan memperoleh soal termometer ruangan menunjukkan 48 derajat Celcius; berapa derajat suhunya dalam Fahrenheit Ia menulis langkahnya dengan teliti: 48 dikali 9/5 memberi 86,4 lalu ditambah 32 menjadi 118,4 derajat Fahrenheit Ketelitian pada membaca termometer dengan teliti menuntut mata sejajar skala alat pada mengubah Reamur ke Fahrenheit agar tidak terjadi kesalahan paralaks. Latihan penutup untuknya: suhu 30 derajat Celcius dalam Fahrenheit Kunci: 86 derajat Fahrenheit. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menulis catatan suhu.</p>
+  <p>Contoh: Untuk $20\,^\circ\text{R}$: lewat Celcius $20 \times \frac{5}{4} = 25\,^\circ\text{C}$, lalu $\frac{9}{5}(25) + 32 = 77\,^\circ\text{F}$. Rumus langsung: $\frac{9}{4}(20) + 32 = 45 + 32 = 77\,^\circ\text{F}$. Latihan: Ubah $60\,^\circ\text{R}$ ke Fahrenheit lewat jembatan Celcius dan langsung. Kunci: $60\,^\circ\text{R} = 75\,^\circ\text{C} = 167\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca termometer dengan teliti dalam bingkai mengubah Reamur ke Fahrenheit; kelanjutan berupa menulis catatan suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengubah Reamur ke Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Menghubungkan prosedur Bab 3, 5, dan 6 sebagai alat verifikasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang suhu, urutan mengubah Reamur ke Fahrenheit berlanjut ke membaca termometer dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis catatan suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian mengubah Reamur ke Fahrenheit sebagaimana dipakai khusus oleh menulis catatan suhu</li>
-    <li>Keterampilan menuntaskan "16 derajat Reamur." dalam konteks mengubah Reamur ke Fahrenheit sampai memperoleh kunci 68 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap melewatkan penambahan 32 — kekeliruan yang pada menulis catatan suhu wajib dihindari — pada Reamur ke Fahrenheit</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menulis catatan suhu ialah ini: Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam menulis catatan suhu, besaran pada mengubah Reamur ke Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan suhu tidak dapat ditukar dengan subbab lain dalam mengubah Reamur ke Fahrenheit, apalagi bila sampai melewatkan penambahan 32 pada Reamur ke Fahrenheit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan suhu dalam mengubah Reamur ke Fahrenheit, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 32 × 9/4 + 32 = 104 derajat fahrenheit — kemudian menguji diri pada "16 derajat Reamur." yang jawabannya 68 derajat Fahrenheit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Putri di kelas seusai pelajaran tentang ubah 32 derajat Reamur ke Fahrenheit. Putri menjawab sambil menulis: 32 × 9/4 + 32 = 104 derajat Fahrenheit. Catatan menulis catatan suhu membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan mengubah Reamur ke Fahrenheit tidak tercampur aduk. Guru menutup dengan latihan 16 derajat Reamur. Kunci: 68 derajat Fahrenheit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan suhu saja. Begitu pembahasan menyentuh penerapan Rumus pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam mengubah Reamur ke Fahrenheit. Penanda batasnya pada mengubah Reamur ke Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah membaca termometer dengan teliti, urutan mengubah Reamur ke Fahrenheit berlanjut ke menulis catatan suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Rumus pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan mengubah Reamur ke Fahrenheit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengubah Reamur ke Fahrenheit yang menjadi perhatian di sini ialah penerapan Rumus pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "16 derajat Reamur" sampai memperoleh kunci 68 derajat Fahrenheit</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi pertukaran satuan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada penerapan Rumus pada soal sehari-hari: Ilustrasinya, pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi penerapan Rumus pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Rumus pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 12 × 9/4 + 32 = 59 derajat Fahrenheit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 12 derajat Reamur ke Fahrenheit. Pengerjaan: 12 × 9/4 + 32 = 59 derajat Fahrenheit. Latihan: 16 derajat Reamur. Kunci: 68 derajat Fahrenheit. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari pasar pagi yang melibatkan Rina: ubah 12 derajat Reamur ke Fahrenheit. Pengerjaan: 12 × 9/4 + 32 = 59 derajat Fahrenheit. Keadaan tambahan ini memperlihatkan bahwa penerapan Rumus pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Rumus pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Rumus" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan suhu" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Rumus". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Membantu siswa yang ragu menghafal terlalu banyak pecahan konversi. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Rumus pada soal sehari-hari ialah melewatkan penambahan 32 pada Reamur ke Fahrenheit. Karena itu hasil pengerjaan 12 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Salah arah di tengah jembatan, misalnya mengubah $T_{\text{R}}$ ke $T_{\text{C}}$ dengan pengali $4/5$.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Rumus</h3></summary>
+  <summary><h3>E. Suhu negatif dan bilangan desimal Reamur-Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Rumus sebagai bekal menguasai mengubah Reamur ke Fahrenheit.</p>
+  <p>Pembaca mampu menangani suhu di bawah titik beku serta angka bukan kelipatan 4 atau 9 pada pasangan Reamur-Fahrenheit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa pemeriksaan hasil pekerjaan tentang Rumus ditempatkan pada rangkaian mengubah Reamur ke Fahrenheit dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "16 derajat Reamur." dalam konteks mengubah Reamur ke Fahrenheit sampai memperoleh kunci 68 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap melewatkan penambahan 32 — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Rumus wajib dihindari — pada Reamur ke Fahrenheit</li>
+    <li>Konversi $T_{\text{R}} &lt; 0$ ke Fahrenheit dan $T_{\text{F}} &lt; 32$ ke Reamur</li>
+    <li>Menemukan titik temu skala Reamur dan Fahrenheit ($-25{,}6\,^\circ\text{R} = -25{,}6\,^\circ\text{F}$)</li>
+    <li>Pembulatan satu atau dua angka desimal bila pembagian oleh 9 tidak habis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud pemeriksaan hasil pekerjaan tentang Rumus pada mengubah Reamur ke Fahrenheit? Jawabannya bertumpu pada pengertian ini: Reamur ke Fahrenheit: kalikan 9/4 lalu tambah 32, yang di dalam subbab pemeriksaan hasil pekerjaan tentang Rumus ditekankan secara khusus, menggabungkan perbandingan 4:5 dan 5:9 melalui Celcius. Contoh keadaannya ialah dalam pemeriksaan hasil pekerjaan tentang Rumus, besaran pada mengubah Reamur ke Fahrenheit dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda pemeriksaan hasil pekerjaan tentang Rumus dari subbab tetangganya.</p>
+  <p>Pada suhu negatif, tanda minus pada $T_{\text{R}}$ atau $(T_{\text{F}} - 32)$ tetap dipertahankan sesuai aturan perkalian bilangan bertanda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Rumus dalam mengubah Reamur ke Fahrenheit, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 16 × 9/4 + 32 = 68 derajat fahrenheit — kemudian menguji diri pada "16 derajat Reamur." yang jawabannya 68 derajat Fahrenheit.</p>
+  <p>1. Jika $T_{\text{R}}$ negatif, kalikan dengan $2{,}25$ lalu tambahkan $32$. 2. Jika $T_{\text{F}} &lt; 32$, kurangi $32$ (hasil negatif), kali $4$, lalu bagi $9$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di warung ibu selagi mengatur jadwal piket menghadapi ubah 16 derajat Reamur ke Fahrenheit. Penyelesaiannya berjalan sebagai berikut: 16 × 9/4 + 32 = 68 derajat Fahrenheit. Pemeriksaan pada pemeriksaan hasil pekerjaan tentang Rumus dilakukan dengan mengerjakan balik soal mengubah Reamur ke Fahrenheit dari kunci menuju soal, bukan sekadar membaca ulang jawaban. Soal sejajar untuk latihan ialah 16 derajat Reamur. Kunci: 68 derajat Fahrenheit.</p>
+  <p>Contoh: Ubah $-8\,^\circ\text{R}$ ke Fahrenheit: $\frac{9}{4}(-8) + 32 = -18 + 32 = 14\,^\circ\text{F}$. Latihan: Ubah $-4\,^\circ\text{F}$ ke Reamur. Kunci: $\frac{4}{9}(-4 - 32) = \frac{4}{9}(-36) = -16\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Rumus pada mengubah Reamur ke Fahrenheit berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengubah Reamur ke Fahrenheit ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Rumus ini.</p>
+  <p>Dibatasi pada kasus yang sering muncul di latihan sekolah dan uji kompetensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Rumus pada soal sehari-hari, urutan mengubah Reamur ke Fahrenheit berlanjut ke pemeriksaan hasil pekerjaan tentang Rumus; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menuntaskan seluruh kombinasi konversi suhu sebelum masuk ke soal cerita di Bab 8. Rujukan: Kemendikbudristek, *IPA SMP Kelas VII*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Rumus ialah melewatkan penambahan 32 pada Reamur ke Fahrenheit. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 68 derajat Fahrenheit dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira hasil Fahrenheit untuk $-8\,^\circ\text{R}$ harus negatif padahal masih $+14\,^\circ\text{F}$.</p>
 
   </details>
 
@@ -1779,198 +1064,145 @@
 <details>
 <summary><h2>Bab 8: Suhu pada soal cerita</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Menyusun langkah; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan suhu pada soal cerita sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penerapan seluruh rumus konversi suhu ke dalam soal cerita dapur, kesehatan, cuaca, dan laboratorium. Sumber acuan utama bab ini: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Aritmatika Sosial dan Suhu; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
 
   <details>
-  <summary><h3>A. Contoh</h3></summary>
+  <summary><h3>A. Membaca konteks dan memilih rumus konversi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai suhu pada soal cerita.</p>
+  <p>Pembaca mampu menerjemahkan soal cerita menjadi langkah diketahui, ditanya, pilihan rumus, dan satuan akhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam suhu pada soal cerita</li>
-    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." dalam konteks suhu pada soal cerita sampai memperoleh kunci 625 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada contoh wajib dihindari — hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita</li>
+    <li>Mengidentifikasi skala awal dan skala tujuan dari kalimat cerita</li>
+    <li>Membedakan apakah soal menanyakan suhu akhir atau perubahan suhu</li>
+    <li>Menulis satuan akhir yang diminta oleh pertanyaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi cerita35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab contoh menerapkan pengertian suhu pada soal cerita itu pada keadaan khasnya sendiri: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penerapan tersebut dijaga dari kekeliruan berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Langkah pertama menyelesaikan soal cerita suhu adalah memetakan besaran diketahui beserta satuannya dan menentukan jalur konversi terpendek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada suhu pada soal cerita dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 570 cm, dan dibagi 100 kembali 5 m lebih 70 cm dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>1. Garis bawahi angka dan skala yang diketahui. 2. Tentukan apakah yang dicari suhu titik atau selisih suhu. 3. Pilih rumus yang menghubungkan skala awal dan tujuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di kelas seusai pelajaran, Putri yang tengah menimbang bahan prakarya diminta menuntaskan ubah 5 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 570 cm, dan dibagi 100 kembali 5 m lebih 70 cm. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari suhu pada soal cerita sebelum kegiatan lain dikerjakan. Latihan lanjutannya berbunyi ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
+  <p>Contoh: Termometer dapur menunjukkan $356\,^\circ\text{F}$, sedangkan buku resep memakai $^\circ\text{C}$. Jalur: $\text{F} \to \text{C}$, yaitu $\frac{5}{9}(356 - 32) = 180\,^\circ\text{C}$. Latihan: Termometer klinik menunjukkan demam $102{,}2\,^\circ\text{F}$. Berapa suhunya dalam $^\circ\text{C}$? Kunci: $\frac{5}{9}(102{,}2 - 32) = \frac{5}{9}(70{,}2) = 39\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menyusun langkah, wilayahnya sudah berpindah ke subbab berikutnya dalam suhu pada soal cerita. Penanda batasnya pada suhu pada soal cerita ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Hanya berfokus pada pemilihan strategi dan konversi satu langkah pada konteks nyata.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Rumus dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada suhu pada soal cerita. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun langkah secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menyusun langkah di antara subbab-subbab suhu pada soal cerita beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." dalam konteks suhu pada soal cerita sampai memperoleh kunci 625 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada menyusun langkah wajib dihindari — hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menyusun langkah ialah ini: Pokok ini ditegaskan lagi dari sisi cerita35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Karena itu pembahasan menyusun langkah tidak dapat ditukar dengan subbab lain dalam suhu pada soal cerita, apalagi bila sampai berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada suhu pada soal cerita, pengerjaan menyusun langkah mengikuti alur contohnya sendiri: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm; sesudah itu latihan "ubah 6 m 25 cm ke cm." dikerjakan dan dicocokkan dengan kunci 625 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang mengatur jadwal piket di kelas seusai pelajaran ketika menjumpai persoalan ubah 5 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm. Sesudah itu ia berlatih dengan ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menyusun langkah saja. Begitu pembahasan menyentuh mengukur ulang suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam suhu pada soal cerita. Penanda batasnya pada suhu pada soal cerita ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun langkah ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan suhu pada soal cerita berlanjut ke menyusun langkah; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mengintegrasikan rumus Bab 2–7 dalam situasi sehari-hari. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Aritmatika Sosial dan Suhu; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyusun langkah adalah berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Karena itu latihan "ubah 6 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 625 cm melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Langsung memasukkan angka ke rumus yang dihafal tanpa mengecek skala awal dan skala tujuan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
+  <summary><h3>B. Soal perubahan suhu bertahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengukur ulang suhu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu menghitung suhu akhir setelah mengalami beberapa kali pemanasan atau pendinginan lalu mengonversinya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok suhu pada soal cerita ditinjau khusus lewat mengukur ulang suhu</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menghitung suhu akhir pada skala asal sebelum mengonversi (atau sebaliknya)</li>
+    <li>Menggabungkan kenaikan dan penurunan dalam satu garis waktu</li>
+    <li>Contoh penyimpanan daging beku dan proses memasak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengukur ulang suhu, pengertian pokok suhu pada soal cerita perlu ditegaskan lebih dulu. Soal cerita suhu dan satuan lain menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Menyelesaikan operasi tambah-kurang pada skala yang sama terlebih dahulu sebelum mengonversi ke skala lain lebih ringkas dan minim kesalahan pembulatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengukur ulang suhu, langkah yang dilatih ialah: 440 cm, dan dibagi 100 kembali 4 m lebih 40 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Jumlahkan semua kenaikan dan kurangkan semua penurunan pada skala awal. 2. Konversikan suhu akhir ke skala yang diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 440 cm, dan dibagi 100 kembali 4 m lebih 40 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Joko di lapangan kampung menghadapi keadaan ini: ubah 5 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm. Keadaan keseharian semacam itu sengaja dipilih agar mengukur ulang suhu terasa dekat dengan pengalaman pembaca. Di dapur rumah, Sari menjumpai persoalan berikut: ubah 10 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1020 cm, dan dibagi 100 kembali 10 m lebih 20 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: Sup bersuhu $25\,^\circ\text{C}$ dipanaskan naik $55\,^\circ\text{C}$, lalu didinginkan turun $15\,^\circ\text{C}$. Suhu akhir $= 25 + 55 - 15 = 65\,^\circ\text{C} = \frac{4}{5}(65) = 52\,^\circ\text{R}$. Latihan: Suhu ruang server $18\,^\circ\text{C}$ naik $7\,^\circ\text{C}$ saat AC mati, lalu turun $5\,^\circ\text{C}$. Nyatakan suhu akhir dalam $^\circ\text{F}$. Kunci: $20\,^\circ\text{C} = \frac{9}{5}(20) + 32 = 68\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengukur ulang suhu; pokok "Menulis catatan suhu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Berfokus pada soal multi-tahap perubahan suhu dalam konteks rumah tangga dan teknis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyusun langkah", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis catatan suhu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mengembangkan keterampilan selisih suhu dari Bab 5 dan Bab 6. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Aritmatika Sosial dan Suhu; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ulang suhu ialah berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Obatnya, pengerjaan 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Mengonversi setiap tahap secara terpisah lalu menjumlahkannya dengan $+32$ berkali-kali.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>C. Membandingkan suhu dari dua termometer berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan suhu sebagai bekal menguasai suhu pada soal cerita.</p>
+  <p>Pembaca mampu membandingkan dan mencari selisih dua benda yang diukur dengan skala berbeda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan menulis catatan suhu terhadap subbab sebelum dan sesudahnya dalam suhu pada soal cerita</li>
-    <li>Keterampilan menuntaskan "ubah 10 m 25 cm ke cm." sampai memperoleh kunci 1025 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada menulis catatan suhu wajib dihindari — hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita</li>
+    <li>Menyamakan kedua suhu ke skala yang diminta oleh soal</li>
+    <li>Menentukan mana yang lebih panas atau lebih dingin</li>
+    <li>Menyatakan selisih dalam skala yang diminta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam suhu pada soal cerita, kedudukan menulis catatan suhu bertumpu pada pengertian berikut. Soal cerita suhu dan satuan lain menuntut besaran pada cerita diidentifikasi satuannya, yang di dalam subbab menulis catatan suhu ditekankan secara khusus, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Wujud nyatanya tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; dari wujud itu pula terlihat mengapa berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita harus dicegah sejak langkah pertama menulis catatan suhu.</p>
+  <p>Dua hasil ukur berskala berbeda harus disamakan satuannya terlebih dahulu sebelum dibandingkan atau dicari selisihnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis catatan suhu, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 10 m 25 cm ke cm." yang jawabannya 1025 cm. Pemeriksaan balik menutup rangkaian menulis catatan suhu ini.</p>
+  <p>1. Lihat satuan yang diminta untuk jawaban selisih. 2. Ubah suhu lainnya ke satuan tersebut. 3. Kurangkan nilai kecil dari nilai besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di perpustakaan kecil, Rina yang tengah membantu pekerjaan rumah diminta menuntaskan ubah 9 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm. Latihan lanjutannya berbunyi ubah 10 m 25 cm ke cm. Kunci: 1025 cm.</p>
+  <p>Contoh: Kota A bersuhu $28\,^\circ\text{R}$ dan Kota B bersuhu $86\,^\circ\text{F}$. Kota mana lebih panas dan berapa selisihnya dalam $^\circ\text{C}$? Kota A $= \frac{5}{4}(28) = 35\,^\circ\text{C}$; Kota B $= \frac{5}{9}(86 - 32) = 30\,^\circ\text{C}$. Kota A lebih panas $5\,^\circ\text{C}$. Latihan: Air P bersuhu $60\,^\circ\text{C}$ dan air Q bersuhu $131\,^\circ\text{F}$. Berapa selisihnya dalam $^\circ\text{R}$? Kunci: $60\,^\circ\text{C} = 48\,^\circ\text{R}$; $131\,^\circ\text{F} = 55\,^\circ\text{C} = 44\,^\circ\text{R}$; selisih $4\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan suhu dalam bingkai suhu pada soal cerita; kelanjutan berupa skala lain yang setara dibiarkan untuk subbab sesudahnya.</p>
+  <p>Terbatas pada perbandingan dua atau tiga benda dengan skala berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah mengukur ulang suhu, urutan suhu pada soal cerita berlanjut ke menulis catatan suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Memperluas materi perbandingan Bab 3 Subbab E ke seluruh skala suhu. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Aritmatika Sosial dan Suhu; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis catatan suhu karena berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1025 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
+  <p>Mengurangkan angka $86 - 28 = 58$ tanpa menyamakan satuannya terlebih dahulu.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Skala lain yang setara</h3></summary>
+  <summary><h3>D. Soal laju perubahan suhu terhadap waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat skala lain yang setara secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu menghitung suhu setelah selang waktu tertentu ketika benda dipanaskan atau didinginkan dengan laju tetap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok suhu pada soal cerita ditinjau khusus lewat skala lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menentukan jumlah selang waktu dari total durasi dibagi interval perubahan</li>
+    <li>Mengalikan jumlah selang dengan besar perubahan suhu per selang</li>
+    <li>Mengonversi suhu akhir ke skala lain</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami skala lain yang setara, pengertian pokok suhu pada soal cerita perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi cerita35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Pembeda nyatanya terletak pada keadaan berikut: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Keadaan itu dipakai untuk menunjukkan maksud skala lain yang setara secara khusus.</p>
+  <p>Jika suhu berubah tetap sebesar $\Delta T$ setiap $t$ menit, total perubahannya setelah $n$ menit adalah $\frac{n}{t} \times \Delta T$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur skala lain yang setara mengikuti alur pengerjaan contohnya sendiri: mula-mula 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Hitung banyaknya selang waktu: $n / t$. 2. Kalikan dengan perubahan suhu tiap selang. 3. Tambahkan (jika naik) atau kurangkan (jika turun) dari suhu awal, lalu konversi bila diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Latihan memakai bilangan lain, antara lain 6 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Lala di pasar pagi: ubah 6 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 640 cm, dan dibagi 100 kembali 6 m lebih 40 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang skala lain yang setara tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Es krim bersuhu $-16\,^\circ\text{C}$ di meja mengalami kenaikan suhu $3\,^\circ\text{C}$ setiap $4$ menit. Setelah $20$ menit: $20/4 = 5$ kali naik, total $+15\,^\circ\text{C}$, suhu akhir $-16 + 15 = -1\,^\circ\text{C}$. Latihan: Air $25\,^\circ\text{C}$ dipanaskan sehingga naik $5\,^\circ\text{C}$ tiap $2$ menit. Setelah $14$ menit, berapa suhunya dalam $^\circ\text{R}$? Kunci: $25 + (7 \times 5) = 60\,^\circ\text{C} = 48\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada skala lain yang setara; pokok "penerapan Contoh pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Hanya menggunakan laju perubahan suhu yang konstan (linear).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis catatan suhu" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Contoh pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Contoh pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Contoh pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok suhu pada soal cerita ditinjau khusus lewat penerapan Contoh pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita suhu dan satuan lain menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Contoh pada soal sehari-hari: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Contoh pada soal sehari-hari, langkah yang dilatih ialah: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 540 cm, dan dibagi 100 kembali 5 m lebih 40 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Contoh pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Satuan sudut".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Skala lain yang setara" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Satuan sudut". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjembatani konsep suhu dengan konsep laju waktu sebelum masuk ke bab satuan lain. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Aritmatika Sosial dan Suhu; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Contoh pada soal sehari-hari ialah berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Lupa membagi durasi total dengan interval menit sehingga mengalikan langsung dengan $20$ atau $14$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Termometer skala X buatan sendiri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan perbandingan linear untuk termometer tak bernama yang memiliki titik beku dan titik didih sendiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip kesebandingan garis lurus: $\frac{T_{\text{X}} - T_{\text{X,beku}}}{T_{\text{X,didih}} - T_{\text{X,beku}}} = \frac{T_{\text{C}} - 0}{100 - 0}$</li>
+    <li>Menghitung rentang skala termometer X</li>
+    <li>Mengubah pembacaan termometer X ke skala Celcius atau sebaliknya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua termometer linear memenuhi perbandingan $\frac{T_{\text{X}} - X_{\text{b}}}{X_{\text{a}} - X_{\text{b}}} = \frac{T_{\text{C}}}{100}$, dengan $X_{\text{b}}$ titik bawah dan $X_{\text{a}}$ titik atas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan titik bawah $X_{\text{b}}$ dan titik atas $X_{\text{a}}$. 2. Susun persamaan perbandingan dengan $\frac{T_{\text{C}}}{100}$. 3. Selesaikan perkalian silang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Termometer X memiliki titik beku $10\,^\circ\text{X}$ dan titik didih $130\,^\circ\text{X}$ (rentang $120$). Jika terbaca $40\,^\circ\text{X}$, maka $\frac{40 - 10}{120} = \frac{T_{\text{C}}}{100} \implies \frac{30}{120} = \frac{1}{4}$, jadi $T_{\text{C}} = 25\,^\circ\text{C}$. Latihan: Dengan termometer X yang sama, berapa pembacaannya untuk suhu $75\,^\circ\text{C}$? Kunci: $\frac{T_{\text{X}} - 10}{120} = \frac{75}{100} \implies T_{\text{X}} = 90 + 10 = 100\,^\circ\text{X}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada satu termometer X linear yang sering diujikan pada soal olimpiade dasar/SMP.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman mendalam mengapa rumus Celcius, Reamur, dan Fahrenheit memiliki bentuk seperti di Bab 3–7. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Aritmatika Sosial dan Suhu; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangkan titik bawah $X_{\text{b}}$ dari $T_{\text{X}}$ dan $X_{\text{a}}$.</p>
 
   </details>
 
@@ -1979,273 +1211,145 @@
 <details>
 <summary><h2>Bab 9: Satuan sudut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui derajat; Menit busur; Contoh; Mengukur ulang suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan sudut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memulai bagian satuan non-suhu dalam buku, membahas satuan sudut derajat ($^\circ$), menit busur ($'$), dan detik busur ($''$) beserta operasi hitung dan penggunaannya pada arah dan jam. Sumber acuan utama bab ini: Abramson, *Algebra and Trigonometry 2e*, OpenStax (2021), §7.1; Kemendikbudristek, *Matematika SD/SMP*, Bab Sudut dan Garis.</p>
 
   <details>
-  <summary><h3>A. Derajat</h3></summary>
+  <summary><h3>A. Derajat sebagai satuan sudut putaran penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat derajat secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca memahami pembagian satu putaran penuh menjadi $360^\circ$ serta perbedaan derajat sudut dan derajat suhu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan derajat terhadap subbab sebelum dan sesudahnya dalam satuan sudut</li>
-    <li>Keterampilan menuntaskan "sudut 90 derajat disebut apa?" dalam konteks satuan sudut sampai memperoleh kunci siku-siku</li>
-    <li>Kewaspadaan terhadap menyatakan sudut lurus — kekeliruan yang pada derajat wajib dihindari — 90 derajat, tertukar dengan siku-siku</li>
+    <li>Satu putaran penuh $= 360^\circ$, setengah putaran $= 180^\circ$, seperempat putaran (siku-siku) $= 90^\circ$</li>
+    <li>Mengapa simbol $^\circ$ berdiri sendiri pada sudut, berbeda dari $^\circ\text{C}$ pada suhu</li>
+    <li>Mengukur dan menggolongkan sudut lancip, siku-siku, tumpul, dan lurus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud derajat pada satuan sudut? Jawabannya bertumpu pada pengertian ini: Satuan sudut adalah derajat, yang di dalam subbab derajat ditekankan secara khusus, satu putaran penuh 360 derajat, sudut siku-siku 90 derajat, dan sudut lurus 180 derajat. Contoh keadaannya ialah keadaan khas derajat di dalam rangkaian satuan sudut yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda derajat dari subbab tetangganya. Berbeda dari penerapan Contoh pada soal sehari-hari yang mendahuluinya, subbab ini menekankan derajat; sesudahnya barulah menit busur dikerjakan.</p>
+  <p>Pada pengukuran sudut, satu derajat ($1^\circ$) adalah $\frac{1}{360}$ dari satu putaran penuh lingkaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur derajat pada rangkaian satuan sudut bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "sudut 90 derajat disebut apa?", dan diakhiri pencocokan dengan kunci siku-siku serta pengerjaan balik.</p>
+  <p>1. Tentukan bagian putaran yang ditempuh. 2. Kalikan pecahan putaran dengan $360^\circ$. 3. Tulis satuan $^\circ$ tanpa huruf tambahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengatur jadwal piket di pos ronda, Sinta menerima tantangan sudut 90 derajat termasuk sudut apa? Ia menjawab tantangan itu langkah demi langkah: 90 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); Pada titik ini Sinta menegaskan kembali maksud derajat sebelum melangkah, sebab di situlah letak tekanan subbab ini. 90 derajat tumpul atau lurus menurut besarnya. Tantangan penutupnya: sudut 90 derajat disebut apa? Kunci: siku-siku. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki menit busur.</p>
+  <p>Contoh: $\frac{1}{6}$ putaran penuh bernilai $\frac{1}{6} \times 360^\circ = 60^\circ$. Latihan: Berapa derajatkah $\frac{3}{8}$ putaran penuh? Kunci: $\frac{3}{8} \times 360^\circ = 135^\circ$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup derajat pada satuan sudut berhenti sebelum pokok menit busur; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan sudut ialah besaran, satuan, dan alat yang menjadi ciri subbab derajat ini.</p>
+  <p>Hanya membahas satuan derajat pada bidang datar; satuan radian hanya disinggung sebagai informasi bahwa ada satuan lain di tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Contoh pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke derajat dalam rangkaian satuan sudut. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menit busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menit busur sebagai bekal menguasai satuan sudut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa menit busur ditempatkan pada rangkaian satuan sudut dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "sudut 90 derajat disebut apa?" dalam konteks satuan sudut sampai memperoleh kunci siku-siku</li>
-    <li>Kewaspadaan terhadap menyatakan sudut lurus — kekeliruan yang pada menit busur wajib dihindari — 90 derajat, tertukar dengan siku-siku</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menit busur dibedakan oleh tekanannya sendiri di dalam satuan sudut. Pokok ini ditegaskan lagi dari sisi satuansudut agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas menit busur di dalam rangkaian satuan sudut yang tidak dibahas subbab lain. Di antara derajat dan contoh, hanya subbab inilah yang menuntaskan menit busur dalam rangkaian satuan sudut.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menit busur dalam satuan sudut, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 240 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); pada titik ini rina menegaskan kembali maksud menit busur sebelum melangkah, sebab di situlah letak tekanan subbab ini — kemudian menguji diri pada "sudut 90 derajat disebut apa?" yang jawabannya siku-siku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rina di lapangan kampung selagi menyusun data untuk mading menghadapi sudut 240 derajat termasuk sudut apa? Penyelesaiannya berjalan sebagai berikut: 240 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); Pada titik ini Rina menegaskan kembali maksud menit busur sebelum melangkah, sebab di situlah letak tekanan subbab ini. 240 derajat tumpul atau lurus menurut besarnya. Soal sejajar untuk latihan ialah sudut 90 derajat disebut apa? Kunci: siku-siku. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menit busur pada satuan sudut berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan sudut ialah besaran, satuan, dan alat yang menjadi ciri subbab menit busur ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung derajat yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menit busur dalam rangkaian satuan sudut. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan satuan sudut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menit busur dan sebelum mengukur ulang suhu, dan tekanan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "sudut 90 derajat disebut apa?" dalam konteks satuan sudut sampai memperoleh kunci siku-siku</li>
-    <li>Kewaspadaan terhadap menyatakan sudut lurus — kekeliruan yang pada contoh wajib dihindari — 90 derajat, tertukar dengan siku-siku</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satuan sudut adalah derajat, yang di dalam subbab contoh ditekankan secara khusus, satu putaran penuh 360 derajat, sudut siku-siku 90 derajat, dan sudut lurus 180 derajat. Subbab contoh menerapkan pengertian satuan sudut itu pada keadaan khasnya sendiri: keadaan khas contoh di dalam rangkaian satuan sudut yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan menyatakan sudut lurus 90 derajat, tertukar dengan siku-siku, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menit busur dan sebelum mengukur ulang suhu, dan tekanan contoh tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam satuan sudut, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 180 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); langkah tersebut memang inti contoh di dalam satuan sudut, jadi sari tidak melompatinya — kemudian menguji diri pada "sudut 90 derajat disebut apa?" yang jawabannya siku-siku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sari sedang menimbang bahan prakarya di bengkel sepeda ketika menjumpai persoalan sudut 180 derajat termasuk sudut apa? Ia menanganinya begini: 180 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); Langkah tersebut memang inti contoh di dalam satuan sudut, jadi Sari tidak melompatinya. 180 derajat tumpul atau lurus menurut besarnya. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari satuan sudut sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan sudut 90 derajat disebut apa? Kunci: siku-siku. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki mengukur ulang suhu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengukur ulang suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan sudut. Penanda batasnya pada satuan sudut ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menit busur yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian satuan sudut. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengukur ulang suhu secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama satuan sudut dibedah dari sisi mengukur ulang suhu</li>
-    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satuan sudut adalah derajat; satu putaran penuh 360 derajat, sudut siku-siku 90 derajat, dan sudut lurus 180 derajat. Dalam subbab ini pengertian tersebut difokuskan pada mengukur ulang suhu: Ilustrasinya, pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas mengukur ulang suhu tampak ketika pada pokok suhu dan satuan lain besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengukur ulang suhu mengikuti alur pengerjaan contohnya sendiri: mula-mula 90 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); sesudah itu 90 derajat tumpul atau lurus menurut besarnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sudut 90 derajat termasuk sudut apa? Pengerjaan: 90 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); 90 derajat tumpul atau lurus menurut besarnya. Latihan: sudut 90 derajat disebut apa? Kunci: siku-siku. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Eko di dapur rumah menghadapi keadaan ini: sudut 60 derajat termasuk sudut apa? Pengerjaan: 60 derajat berada di antara 0 dan 90 untuk nilai kecil dan dibandingkan terhadap 90 (siku-siku) dan 180 (lurus); 60 derajat lancip bila di bawah 90. Keadaan keseharian semacam itu sengaja dipilih agar mengukur ulang suhu terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengukur ulang suhu; kelanjutannya pada "Membaca termometer dengan teliti" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca termometer dengan teliti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menghubungkan pemakaian simbol derajat dengan Bab 1–8 agar pembaca tidak mencampuradukkan sudut dan suhu. Rujukan: Abramson, *Algebra and Trigonometry 2e*, OpenStax (2021), §7.1; Kemendikbudristek, *Matematika SD/SMP*, Bab Sudut dan Garis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang suhu karena menyatakan sudut lurus 90 derajat, tertukar dengan siku-siku. Pada pengerjaan 90 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Menyamakan $100^\circ$ sebagai putaran penuh atau bingung membedakan sudut siku-siku $90^\circ$ dengan suhu $90\,^\circ\text{C}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>B. Menit busur dan detik busur (basis 60)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca termometer dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu mengonversi satuan derajat, menit busur ($'$), dan detik busur ($''$) yang berbasis $60$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Berbeda dari mengukur ulang suhu yang mendahuluinya, subbab ini menekankan membaca termometer dengan teliti; sesudahnya barulah ampere dikerjakan.</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks satuan sudut sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menyatakan sudut lurus — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — 90 derajat, tertukar dengan siku-siku</li>
+    <li>Kesetaraan $1^\circ = 60'$ (menit busur) dan $1' = 60''$ (detik busur)</li>
+    <li>Kesetaraan $1^\circ = 3.600''$</li>
+    <li>Mengubah bentuk desimal derajat ke derajat-menit-detik (DMS) dan sebaliknya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Termometer mengukur suhu dari naik turunnya cairan atau sensor di dalamnya, dan hasilnya dinyatakan dalam derajat skala yang dipakai. Pengertian yang bekerja pada membaca termometer dengan teliti ialah ini: Satuan sudut adalah derajat, yang di dalam subbab membaca termometer dengan teliti ditekankan secara khusus, satu putaran penuh 360 derajat, sudut siku-siku 90 derajat, dan sudut lurus 180 derajat. Keadaan yang memperlihatkannya ialah keadaan khas membaca termometer dengan teliti di dalam rangkaian satuan sudut yang tidak dibahas subbab lain. Karena itu pembahasan membaca termometer dengan teliti tidak dapat ditukar dengan subbab lain dalam satuan sudut, apalagi bila sampai menyatakan sudut lurus 90 derajat, tertukar dengan siku-siku. Berbeda dari mengukur ulang suhu yang mendahuluinya, subbab ini menekankan membaca termometer dengan teliti; sesudahnya barulah ampere dikerjakan.</p>
+  <p>Sistem derajat-menit-detik (DMS) membagi $1^\circ$ menjadi $60$ menit busur ($'$) dan $1'$ menjadi $60$ detik busur ($''$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah membaca termometer dengan teliti dapat ditulis bernomor: (1) baca persoalan satuan sudut dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 68 dikali 9/5 memberi 122,4 lalu ditambah 32 menjadi 154,4 derajat fahrenheit membaca dengan teliti dalam membaca termometer dengan teliti berarti menunggu cairan atau jarum alat satuan sudut benar-benar berhenti sebelum angka dicatat; (3) uji pada latihan "suhu 30 derajat Celcius dalam Fahrenheit"; (4) cocokkan dengan kunci 86 derajat Fahrenheit.</p>
+  <p>1. Ke satuan lebih kecil: kalikan bagian desimal derajat dengan $60$ untuk mendapat menit, lalu kalikan sisa desimal menit dengan $60$ untuk detik. 2. Ke derajat desimal: bagi menit dengan $60$ dan detik dengan $3.600$, lalu jumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Lala di gudang kecil sekolah tentang termometer ruangan menunjukkan 68 derajat Celcius; berapa derajat suhunya dalam Fahrenheit Lala menjawab sambil menulis: 68 dikali 9/5 memberi 122,4 lalu ditambah 32 menjadi 154,4 derajat Fahrenheit Membaca dengan teliti dalam membaca termometer dengan teliti berarti menunggu cairan atau jarum alat satuan sudut benar-benar berhenti sebelum angka dicatat. Guru menutup dengan latihan suhu 30 derajat Celcius dalam Fahrenheit Kunci: 86 derajat Fahrenheit. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki ampere.</p>
+  <p>Contoh: Ubah $12{,}5^\circ$ ke derajat dan menit: $0{,}5 \times 60' = 30'$, sehingga menjadi $12^\circ 30'$. Latihan: Ubah $45^\circ 15'$ ke derajat desimal. Kunci: $45 + \frac{15}{60} = 45{,}25^\circ$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca termometer dengan teliti saja. Begitu pembahasan menyentuh ampere, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan sudut. Penanda batasnya pada satuan sudut ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Membatasi konversi hingga dua angka desimal atau angka bulat menit/detik yang bersih.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca termometer dengan teliti dalam rangkaian satuan sudut. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Melatih sistem basis $60$ yang juga dipakai pada koordinat peta dan astronomi dasar. Rujukan: Abramson, *Algebra and Trigonometry 2e*, OpenStax (2021), §7.1; Kemendikbudristek, *Matematika SD/SMP*, Bab Sudut dan Garis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $1^\circ = 100'$ seperti sistem desimal sehingga menulis $12{,}5^\circ = 12^\circ 50'$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penjumlahan dan pengurangan derajat-menit-detik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjumlahkan dan mengurangkan ukuran sudut dalam format $d^\circ m' s''$ dengan teknik simpan dan pinjam basis 60.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjumlahkan kolom detik, menit, dan derajat secara terpisah</li>
+    <li>Menukar setiap $60''$ menjadi $1'$ dan setiap $60'$ menjadi $1^\circ$</li>
+    <li>Teknik meminjam $1^\circ = 60'$ saat pengurangan tidak cukup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada penjumlahan dan pengurangan sudut DMS, batas bawaan (carry) atau pinjaman antarkolom adalah $60$, bukan $10$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jumlahkan atau kurangkan detik dengan detik, menit dengan menit, derajat dengan derajat. 2. Jika hasil detik/menit $\ge 60$, kurangi $60$ dan tambahkan $1$ ke kolom di kirinya. 3. Jika pengurangan kurang, pinjam $1$ dari kolom kiri bernilai $60$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $24^\circ 45' + 13^\circ 35' = 37^\circ 80' = 38^\circ 20'$. Latihan: Hitung $50^\circ 10' - 18^\circ 40'$. Kunci: Pinjam $1^\circ$ menjadi $49^\circ 70' - 18^\circ 40' = 31^\circ 30'$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya sampai penjumlahan dan pengurangan dua sudut pada format derajat-menit-detik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan ketelitian hitung koordinat sudut pada navigasi sederhana. Rujukan: Abramson, *Algebra and Trigonometry 2e*, OpenStax (2021), §7.1; Kemendikbudristek, *Matematika SD/SMP*, Bab Sudut dan Garis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meminjam $1^\circ$ sebagai $100'$ atau menukar $80'$ menjadi $1^\circ$ sisa $0'$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sudut pada jarum jam dan arah kompas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menghitung besar sudut antara dua jarum jam dan sudut arah mata angin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap $1$ angka jam pada piringan berjarak $360^\circ / 12 = 30^\circ$</li>
+    <li>Pergeseran jarum jam pendek sebesar $0{,}5^\circ$ setiap $1$ menit</li>
+    <li>Delapan arah mata angin: utara $0^\circ$, timur $90^\circ$, selatan $180^\circ$, barat $270^\circ$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut terkecil antara jarum jam dan jarum menit dihitung dari selisih posisi sudut masing-masing: jarum menit $6^\circ$/menit dan jarum jam $(30 \times \text{jam} + 0{,}5 \times \text{menit})^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung sudut jarum jam dari angka 12. 2. Hitung sudut jarum menit dari angka 12. 3. Ambil selisihnya; jika $&gt; 180^\circ$, kurangkan dari $360^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pukul 03.00 membentuk sudut $3 \times 30^\circ = 90^\circ$; pukul 04.00 membentuk $120^\circ$. Pada pukul 03.30, jarum jam di $3(30) + 0{,}5(30) = 105^\circ$ dan jarum menit di $180^\circ$, selisihnya $75^\circ$. Latihan: Berapa sudut terkecil jarum jam pada pukul 02.00 dan pukul 08.00? Kunci: $60^\circ$ dan $120^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada sudut jarum jam pada menit bulat atau kelipatan 30 dan arah kompas 8 penjuru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan konsep satuan sudut dengan benda yang sangat akrab di rumah. Rujukan: Abramson, *Algebra and Trigonometry 2e*, OpenStax (2021), §7.1; Kemendikbudristek, *Matematika SD/SMP*, Bab Sudut dan Garis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap jarum jam tetap diam di angka 3 saat pukul 03.30 sehingga menjawab $90^\circ$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca busur derajat tanpa salah skala</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil memilih baris angka dalam atau luar pada busur derajat sesuai letak kaki sudut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi garis pusat dan titik tengah busur derajat</li>
+    <li>Memilih skala dari angka $0^\circ$ di kaki sudut awal, bukan dari $180^\circ$</li>
+    <li>Memeriksa kewajaran sudut: lancip ($&lt; 90^\circ$) atau tumpul ($&gt; 90^\circ$)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada busur derajat berskala ganda, selalu baca dari angka $0^\circ$ yang berimpit dengan kaki sudut pertama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Letakkan titik pusat busur tepat di titik sudut. 2. Impitkan salah satu kaki sudut dengan garis dasar $0^\circ$. 3. Ikuti skala yang berawal dari $0^\circ$ hingga kaki sudut kedua.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sudut lancip yang kaki keduanya menunjuk pasangan angka $40^\circ$ dan $140^\circ$ pasti bernilai $40^\circ$ karena lancip. Latihan: Jika sebuah sudut tampak lebih lebar daripada siku-siku dan kakinya berada di garis $55^\circ / 125^\circ$, berapa besar sudutnya? Kunci: $125^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas pembacaan busur derajat $180^\circ$ standar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menuntaskan penguasaan satuan sudut sebelum beralih ke satuan kelistrikan pada Bab 10. Rujukan: Abramson, *Algebra and Trigonometry 2e*, OpenStax (2021), §7.1; Kemendikbudristek, *Matematika SD/SMP*, Bab Sudut dan Garis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca skala sisi luar yang dimulai dari $180^\circ$ sehingga sudut lancip $40^\circ$ tertulis $140^\circ$.</p>
 
   </details>
 
@@ -2254,413 +1358,173 @@
 <details>
 <summary><h2>Bab 10: Satuan kuat arus</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui ampere; Contoh; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan kuat arus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengenalkan satuan kuat arus listrik ampere (A) dan miliampere (mA) secara aritmetika sederhana untuk membaca pengisi daya, sekring, dan baterai tanpa analisis rangkaian listrik lanjutan. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
 
   <details>
-  <summary><h3>A. Ampere</h3></summary>
+  <summary><h3>A. Mengenal ampere sebagai satuan kuat arus listrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup ampere sebagai bekal menguasai satuan kuat arus.</p>
+  <p>Pembaca memahami arti kuat arus listrik sebagai aliran muatan per detik dengan satuan SI ampere ($\text{A}$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah membaca termometer dengan teliti dan sebelum contoh, dan tekanan ampere tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "arus 2 ampere dalam miliampere" dalam konteks satuan kuat arus sampai memperoleh kunci 2.000 miliampere</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada ampere wajib dihindari — volt pada label alat listrik</li>
+    <li>Analogi sederhana aliran air dalam pipa terhadap aliran muatan dalam kabel</li>
+    <li>Satuan pokok SI ampere ($\text{A}$) dan definisi ringkas $1\text{ A} = 1\text{ C/s}$</li>
+    <li>Contoh nilai arus alat rumah tangga: pengisi daya ponsel $2\text{ A}$, setrika $4\text{ A}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ampere adalah satuan kuat arus listrik; arus satu ampere mengalir ketika muatan satu coulomb melewati penampang tiap detik. Pokok ini ditegaskan lagi dari sisi satuanarus agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab ampere menerapkan pengertian satuan kuat arus itu pada keadaan khasnya sendiri: keadaan khas ampere di dalam rangkaian satuan kuat arus yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan menyamakan ampere dengan volt pada label alat listrik, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah membaca termometer dengan teliti dan sebelum contoh, dan tekanan ampere tidak dibahas oleh keduanya.</p>
+  <p>Kuat arus listrik ($I$) menyatakan banyaknya muatan listrik yang mengalir melalui penampang penghantar tiap detik, bersatuan ampere ($\text{A}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa ampere: mulai dari kunci 2.000 miliampere, telusuri kembali langkah contoh pada satuan kuat arus, dan pastikan latihan "arus 2 ampere dalam miliampere" memang menuntut langkah yang sama.</p>
+  <p>1. Identifikasi simbol $\text{A}$ (ampere) pada spesifikasi alat. 2. Bandingkan besar angka ampere: makin besar angkanya, makin besar arus yang ditarik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di gudang kecil sekolah, Rudi yang tengah memeriksa ukuran peralatan diminta menuntaskan lampu dialiri arus 3 ampere pada alat ukur; berapa kuat arusnya dalam miliampere Cara menyelesaikannya: 3 dikali 1.000 memberi 3.000 miliampere Latihan lanjutannya berbunyi arus 2 ampere dalam miliampere Kunci: 2.000 miliampere. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh.</p>
+  <p>Contoh: Pengisi daya bertuliskan keluaran $2{,}4\text{ A}$ menyalurkan arus lebih besar daripada pengisi daya $1\text{ A}$. Latihan: Jika muatan $18\text{ C}$ mengalir merata selama $6$ detik, berapa kuat arusnya? Kunci: $18 / 6 = 3\text{ A}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup ampere pada satuan kuat arus berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab ampere ini.</p>
+  <p>Hanya membahas pengertian dasar ampere dan pembagian muatan oleh waktu sederhana; tidak membahas hukum Ohm atau rangkaian seri-paralel.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca termometer dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju ampere sebagai tekanan baru pada satuan kuat arus. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam satuan kuat arus</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan kuat arus sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada contoh wajib dihindari — volt pada label alat listrik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam satuan kuat arus, kedudukan contoh bertumpu pada pengertian berikut. Kuat arus listrik dinyatakan dalam ampere, yang di dalam subbab contoh ditekankan secara khusus, alat seperti lampu dan kipas mencantumkan arus atau daya pada labelnya. Wujud nyatanya tampak ketika dalam contoh, besaran pada satuan kuat arus dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menyamakan ampere dengan volt pada label alat listrik harus dicegah sejak langkah pertama contoh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal satuan kuat arus, meniru alur contoh dari langkah 1 gb lazimnya 1, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Eko beraktivitas merapikan catatan pelajaran di gudang kecil sekolah dan memperoleh soal berkas sebesar 9 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Ia menulis langkahnya dengan teliti: 1 GB lazimnya 1.000 MB, jadi 9 × 1.000 = 9.000 MB. Kedudukan contoh di sini ialah jembatan: sesudah contoh satuan kuat arus ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: 2 GB ke MB lazim. Kunci: 2.000 MB.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada satuan kuat arus berhenti sebelum pokok mengukur ulang suhu; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah ampere, urutan satuan kuat arus berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang suhu dengan tepat, sebagai bagian dari penguasaan satuan kuat arus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menulis catatan suhu, dan tekanan mengukur ulang suhu tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan kuat arus sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada mengukur ulang suhu wajib dihindari — volt pada label alat listrik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, mengukur ulang suhu dibedakan oleh tekanannya sendiri di dalam satuan kuat arus. Kuat arus listrik dinyatakan dalam ampere, yang di dalam subbab mengukur ulang suhu ditekankan secara khusus, alat seperti lampu dan kipas mencantumkan arus atau daya pada labelnya. Keadaan penandanya: keadaan khas mengukur ulang suhu di dalam rangkaian satuan kuat arus yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menulis catatan suhu, dan tekanan mengukur ulang suhu tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada satuan kuat arus, pengerjaan mengukur ulang suhu mengikuti alur contohnya sendiri: 1 GB lazimnya 1; sesudah itu latihan "2 GB ke MB lazim." dikerjakan dan dicocokkan dengan kunci 2.000 MB.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyiapkan laporan kelompok di pasar pagi, Sinta menerima tantangan berkas sebesar 6 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Ia menjawab tantangan itu langkah demi langkah: 1 GB lazimnya 1.000 MB, jadi 6 × 1.000 = 6.000 MB. Selisih dua bacaan pada mengukur ulang suhu dibahas terang-terangan sebagai bagian dari pelajaran satuan kuat arus, bukan disembunyikan. Tantangan penutupnya: 2 GB ke MB lazim. Kunci: 2.000 MB. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki menulis catatan suhu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang suhu dalam bingkai satuan kuat arus; kelanjutan berupa menulis catatan suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan satuan kuat arus berlanjut ke mengukur ulang suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menyiapkan pembaca untuk mengonversi ampere ke miliampere pada subbab berikutnya dan membaca label produk di Bab 11. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas mengukur ulang suhu adalah menyamakan ampere dengan volt pada label alat listrik. Karena itu latihan "2 GB ke MB lazim." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 2.000 MB melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menyamakan satuan arus ($\text{A}$) dengan satuan tegangan volt ($\text{V}$) atau daya watt ($\text{W}$).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>B. Konversi ampere dan miliampere (mA)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca terampil mengubah satuan ampere ($\text{A}$) ke miliampere ($\text{mA}$) dan sebaliknya dengan faktor $1.000$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan menulis catatan suhu terhadap subbab sebelum dan sesudahnya dalam satuan kuat arus</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan kuat arus sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada menulis catatan suhu wajib dihindari — volt pada label alat listrik</li>
+    <li>Hubungan $1\text{ A} = 1.000\text{ mA}$ dan $1\text{ mA} = 0{,}001\text{ A}$</li>
+    <li>Menggeser tanda koma $3$ langkah ke kanan ($\text{A} \to \text{mA}$) atau ke kiri ($\text{mA} \to \text{A}$)</li>
+    <li>Menghubungkan prefiks 'mili-' dengan milimeter dan mililiter</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menulis catatan suhu dibedakan oleh tekanannya sendiri di dalam satuan kuat arus. Pokok ini ditegaskan lagi dari sisi satuanarus agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: dalam menulis catatan suhu, besaran pada satuan kuat arus dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
+  <p>Karena prefiks mili berarti seperseribu ($10^{-3}$), maka $1\text{ A} = 1.000\text{ mA}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa menulis catatan suhu: mulai dari kunci 2.000 MB, telusuri kembali langkah contoh pada satuan kuat arus, dan pastikan latihan "2 GB ke MB lazim." memang menuntut langkah yang sama.</p>
+  <p>1. Dari $\text{A}$ ke $\text{mA}$: kalikan dengan $1.000$. 2. Dari $\text{mA}$ ke $\text{A}$: bagi dengan $1.000$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Bima di bengkel sepeda selagi memeriksa ukuran peralatan menghadapi berkas sebesar 3 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Penyelesaiannya berjalan sebagai berikut: 1 GB lazimnya 1.000 MB, jadi 3 × 1.000 = 3.000 MB. Menulis catatan dalam menulis catatan suhu berarti membiarkan jejak hitungan satuan kuat arus dapat diperiksa orang lain langkah demi langkah. Soal sejajar untuk latihan ialah 2 GB ke MB lazim. Kunci: 2.000 MB.</p>
+  <p>Contoh: Arus lampu LED $350\text{ mA}$ sama dengan $350 / 1.000 = 0{,}35\text{ A}$. Latihan: Ubah $1{,}8\text{ A}$ ke $\text{mA}$ dan $2.500\text{ mA}$ ke $\text{A}$. Kunci: $1.800\text{ mA}$ dan $2{,}5\text{ A}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan suhu dalam bingkai satuan kuat arus; kelanjutan berupa membaca termometer dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Dibatasi pada pasangan $\text{A}$ dan $\text{mA}$ (tidak membahas mikroampere atau kiloampere secara mendalam).</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan suhu dalam rangkaian satuan kuat arus. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca termometer dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis catatan suhu dan sebelum penerapan Ampere pada soal sehari-hari, dan tekanan membaca termometer dengan teliti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks satuan kuat arus sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — volt pada label alat listrik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Alat ukur pada bab kuat arus dibaca dengan ketelitian yang sama seperti termometer: jarum atau angka amperemeter dibaca tegak lurus skala. Kuat arus dinyatakan dalam ampere dan bacaan yang miring menimbulkan kesalahan paralaks.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan alat terpasang pada rangkaian yang benar, tunggu jarum berhenti, baca garis ampere yang ditunjuk, dan catat satuannya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: amperemeter menunjukkan jarum pada garis 3; berapa kuat arusnya? Pengerjaan: garis 3 pada skala ampere terbaca 3 ampere. Latihan: jarum pada garis 2,5. Kunci: 2,5 ampere.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca termometer dengan teliti saja. Begitu pembahasan menyentuh penerapan Ampere pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan kuat arus. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari menulis catatan suhu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca termometer dengan teliti sebagai tekanan baru pada satuan kuat arus. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Ampere pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Ampere pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan penerapan Ampere pada soal sehari-hari terhadap subbab sebelum dan sesudahnya dalam satuan kuat arus</li>
-    <li>Keterampilan menuntaskan "arus 2 ampere dalam miliampere" dalam konteks satuan kuat arus sampai memperoleh kunci 2.000 miliampere</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada penerapan Ampere pada soal sehari-hari wajib dihindari — volt pada label alat listrik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ampere adalah satuan kuat arus listrik; arus satu ampere mengalir ketika muatan satu coulomb melewati penampang tiap detik. Apa yang dimaksud penerapan Ampere pada soal sehari-hari pada satuan kuat arus? Jawabannya bertumpu pada pengertian ini: Kuat arus listrik dinyatakan dalam ampere, yang di dalam subbab penerapan Ampere pada soal sehari-hari ditekankan secara khusus, alat seperti lampu dan kipas mencantumkan arus atau daya pada labelnya. Contoh keadaannya ialah dalam penerapan Ampere pada soal sehari-hari, besaran pada satuan kuat arus dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda penerapan Ampere pada soal sehari-hari dari subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan Ampere pada soal sehari-hari dapat ditulis bernomor: (1) baca persoalan satuan kuat arus dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 3 dikali 1; (3) uji pada latihan "arus 2 ampere dalam miliampere"; (4) cocokkan dengan kunci 2.000 miliampere.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang membantu pekerjaan rumah di toko kelontong ketika menjumpai persoalan lampu dialiri arus 3 ampere pada alat ukur; berapa kuat arusnya dalam miliampere Ia menanganinya begini: 3 dikali 1.000 memberi 3.000 miliampere penerapan penerapan Ampere pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai satuan kuat arus tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Sesudah itu ia berlatih dengan arus 2 ampere dalam miliampere Kunci: 2.000 miliampere.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan penerapan Ampere pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Ampere, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan kuat arus. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Ampere pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung membaca termometer dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Ampere pada soal sehari-hari dalam rangkaian satuan kuat arus. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Memanfaatkan pola prefiks metrik $1.000$ yang seragam dengan satuan lain. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Ampere pada soal sehari-hari karena menyamakan ampere dengan volt pada label alat listrik. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2.000 miliampere terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengalikan atau membagi dengan $100$ alih-alih $1.000$.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Ampere</h3></summary>
+  <summary><h3>C. Membaca kapasitas baterai (mAh) dan lama pakai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Ampere sebagai bekal menguasai satuan kuat arus.</p>
+  <p>Pembaca memahami satuan miliampere-jam ($\text{mAh}$) sebagai ukuran kapasitas muatan baterai dan menghitung taksiran lama pakainya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak pemeriksaan hasil pekerjaan tentang Ampere di antara subbab-subbab satuan kuat arus beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "arus 2 ampere dalam miliampere" dalam konteks satuan kuat arus sampai memperoleh kunci 2.000 miliampere</li>
-    <li>Kewaspadaan terhadap menyamakan ampere dengan — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Ampere wajib dihindari — volt pada label alat listrik</li>
+    <li>Arti $\text{mAh}$ (miliampere-jam) dan $\text{Ah}$ (ampere-jam)</li>
+    <li>Rumus praktis waktu pakai: $\text{Waktu (jam)} = \frac{\text{Kapasitas (mAh)}}{\text{Arus pakai (mA)}}$</li>
+    <li>Mengonversi $\text{mAh}$ ke $\text{Ah}$ dengan membagi $1.000$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ampere adalah satuan kuat arus listrik; arus satu ampere mengalir ketika muatan satu coulomb melewati penampang tiap detik. Sebelum pemeriksaan hasil pekerjaan tentang Ampere dikerjakan, pengertian satuan kuat arus berikut perlu dipegang: Kuat arus listrik dinyatakan dalam ampere, yang di dalam subbab pemeriksaan hasil pekerjaan tentang Ampere ditekankan secara khusus, alat seperti lampu dan kipas mencantumkan arus atau daya pada labelnya. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas pemeriksaan hasil pekerjaan tentang Ampere di dalam rangkaian satuan kuat arus yang tidak dibahas subbab lain; di situlah letak khas pemeriksaan hasil pekerjaan tentang Ampere. Di antara penerapan Ampere pada soal sehari-hari dan membaca label, hanya subbab inilah yang menuntaskan pemeriksaan hasil pekerjaan tentang Ampere dalam rangkaian satuan kuat arus.</p>
+  <p>Kapasitas baterai $1\text{ Ah} = 1.000\text{ mAh}$ menunjukkan baterai mampu menyalurkan arus $1.000\text{ mA}$ selama $1$ jam secara teoretis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Ampere pada rangkaian satuan kuat arus bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "arus 2 ampere dalam miliampere", dan diakhiri pencocokan dengan kunci 2.000 miliampere serta pengerjaan balik.</p>
+  <p>1. Pastikan kapasitas baterai dan arus beban sama-sama dalam $\text{mA}$/$	ext{mAh}$ (atau $\text{A}$/$\text{Ah}$). 2. Bagi kapasitas dengan besar arus untuk menaksir durasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di balai warga, Fajar menerima tantangan lampu dialiri arus 2 ampere pada alat ukur; berapa kuat arusnya dalam miliampere Ia menjawab tantangan itu langkah demi langkah: 2 dikali 1.000 memberi 2.000 miliampere Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Ampere ialah kesesuaian satuan dan kewajaran hasil satuan kuat arus; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Tantangan penutupnya: arus 2 ampere dalam miliampere Kunci: 2.000 miliampere. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki membaca label.</p>
+  <p>Contoh: Baterai daya $10.000\text{ mAh}$ yang menyuplai arus tetap $2.000\text{ mA}$ bertahan sekitar $10.000 / 2.000 = 5$ jam secara teoretis. Latihan: Baterai mainan $2.400\text{ mAh}$ dipakai oleh motor berarus $600\text{ mA}$. Berapa jam perkiraan nyalanya? Kunci: $2.400 / 600 = 4$ jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Ampere saja. Begitu pembahasan menyentuh membaca label, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan kuat arus. Penanda batasnya pada satuan kuat arus ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Ampere ini.</p>
+  <p>Menggunakan model arus konstan dan efisiensi ideal sebagai latihan aritmetika satuan.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari penerapan Ampere pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pemeriksaan hasil pekerjaan tentang Ampere sebagai tekanan baru pada satuan kuat arus. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Langsung terpakai saat membaca label gawai pada Bab 11. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur satuan $\text{mAh}$ di pembilang dengan $\text{A}$ di penyebut tanpa menyamakannya lebih dulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menjumlahkan arus pada beberapa peralatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung total arus listrik ketika beberapa perangkat dicolokkan pada satu jalur stopkontak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyamakan satuan semua perangkat ke ampere ($\text{A}$)</li>
+    <li>Membandingkan total arus dengan batas aman sekring atau pemutus arus (MCB)</li>
+    <li>Menentukan apakah rangkaian masih aman atau melebihi batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total arus pada cabang paralel yang menyala bersamaan adalah jumlah arus masing-masing perangkat dalam satuan yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah seluruh arus perangkat ke ampere ($\text{A}$). 2. Jumlahkan seluruhnya. 3. Bandingkan dengan batas arus pengaman (misalnya $6\text{ A}$ atau $10\text{ A}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam satu stopkontak terpasang kipas $0{,}4\text{ A}$, lampu $150\text{ mA}$ ($0{,}15\text{ A}$), dan penanak nasi $2{,}2\text{ A}$. Total arusnya $0{,}4 + 0{,}15 + 2{,}2 = 2{,}75\text{ A}$. Latihan: Jika pemutus arus berbatas $4\text{ A}$ dipasangi pemanas $3{,}2\text{ A}$ dan penyedot debu $1.100\text{ mA}$, apakah masih aman? Kunci: Total $3{,}2 + 1{,}1 = 4{,}3\text{ A} &gt; 4\text{ A}$, melebihi batas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada penjumlahan arus sederhana dan perbandingan batas pengaman rumah tangga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih literasi keselamatan listrik melalui operasi penjumlahan desimal. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan angka $0{,}4 + 150 + 2{,}2$ langsung tanpa mengubah $150\text{ mA}$ menjadi $0{,}15\text{ A}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membandingkan adaptor dan kabel pengisi daya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menilai kecocokan arus adaptor ($\text{A}$ atau $\text{mA}$) dengan kebutuhan perangkat elektronik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti label INPUT dan OUTPUT pada adaptor pengisi daya</li>
+    <li>Membedakan batas arus maksimum adaptor dengan arus yang ditarik perangkat</li>
+    <li>Menghitung selisih kapasitas arus dua adaptor</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Adaptor dengan keluaran arus lebih besar (pada tegangan sama) mampu memasok kebutuhan perangkat yang arusnya lebih kecil tanpa kelebihan beban.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca nilai arus pada baris OUTPUT (bukan INPUT). 2. Samakan satuan $\text{A}$ dan $\text{mA}$. 3. Pastikan arus OUTPUT adaptor $\ge$ kebutuhan perangkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Perangkat butuh $1.500\text{ mA}$ ($1{,}5\text{ A}$). Adaptor berlabel OUTPUT $2\text{ A}$ mencukupi dengan selisih cadangan $2 - 1{,}5 = 0{,}5\text{ A}$. Latihan: Pilih adaptor yang cukup untuk lampu meja $850\text{ mA}$: adaptor X ($0{,}5\text{ A}$) atau adaptor Y ($1{,}2\text{ A}$)? Kunci: Adaptor Y ($1.200\text{ mA} \ge 850\text{ mA}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membandingkan nilai arus pada tegangan yang sudah diasumsikan sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan langsung ke pembahasan beragam satuan pada label produk di Bab 11. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar membaca angka arus INPUT ($0{,}3\text{ A}$) dengan angka arus OUTPUT ($2{,}0\text{ A}$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan campuran konversi dan soal arus listrik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan soal terpadu yang menggabungkan konversi $\text{A}$–$\text{mA}$, total beban, dan kapasitas $\text{mAh}$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengurutkan arus dari yang terkecil hingga terbesar dalam campuran $\text{A}$ dan $\text{mA}$</li>
+    <li>Menghitung selisih dua kuat arus</li>
+    <li>Memeriksa kewajaran angka pada soal arus listrik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap perbandingan arus campuran wajib dimulai dengan menyamakan seluruh besaran ke satu satuan ($\text{A}$ atau $\text{mA}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah seluruh besaran ke satuan target. 2. Kerjakan operasi urut, selisih, atau pembagian waktu. 3. Periksa kembali letak koma desimal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Urutkan dari terkecil: $0{,}45\text{ A}$, $90\text{ mA}$, $1{,}2\text{ A}$. Dalam $\text{mA}$: $90\text{ mA} &lt; 450\text{ mA} &lt; 1.200\text{ mA}$. Latihan: Sebuah power bank $20\text{ Ah}$ mengisi gawai dengan arus rata-rata $2{,}5\text{ A}$. Berapa jam waktu pengisian teoretisnya? Kunci: $20 / 2{,}5 = 8$ jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pemantapan aritmetika satuan kuat arus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan kuat arus sebelum beralih ke label produk di Bab 11. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §20.1; BIPM, *SI Brochure* (9th ed., 2019), §2.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah memindahkan koma desimal saat mengubah $0{,}09\text{ A}$ menjadi $900\text{ mA}$ alih-alih $90\text{ mA}$.</p>
 
   </details>
 
@@ -2669,279 +1533,145 @@
 <details>
 <summary><h2>Bab 11: Satuan pada label produk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca label; Contoh; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan pada label produk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan membaca dan menafsirkan beragam satuan non-panjang/massa pada kemasan makanan, obat, kosmetik, dan perangkat elektronik. Sumber acuan utama bab ini: BPOM RI, *Pedoman Label Pangan Olahan*; NIST, *Special Publication 811* (2008), §7 (penulisan satuan dan nilai).</p>
 
   <details>
-  <summary><h3>A. Membaca label</h3></summary>
+  <summary><h3>A. Membaca satuan suhu penyimpanan pada kemasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca label sebagai bekal menguasai satuan pada label produk.</p>
+  <p>Pembaca memahami instruksi suhu penyimpanan pada kemasan obat, susu, dan bahan pangan beku.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian satuan pada label produk sebagaimana dipakai khusus oleh membaca label</li>
-    <li>Keterampilan menuntaskan "Netto 750 g melawan 1 kg; mana lebih berat" dalam konteks satuan pada label produk sampai memperoleh kunci kemasan 1 kg</li>
-    <li>Kewaspadaan terhadap membandingkan harga produk — kekeliruan yang pada membaca label wajib dihindari — tanpa membaca satuan isi pada label</li>
+    <li>Arti tulisan 'Simpan di bawah $25\,^\circ\text{C}$', 'Simpan pada $2\,^\circ\text{C}$–$8\,^\circ\text{C}$', dan 'Simpan beku $-18\,^\circ\text{C}$'</li>
+    <li>Menentukan apakah ruang penyimpanan saat ini memenuhi syarat rentang suhu label</li>
+    <li>Mengonversi syarat suhu dari kemasan impor berskala $^\circ\text{F}$ ke $^\circ\text{C}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Label produk mencantumkan isi bersih dalam satuan massa atau volume, misalnya Netto 250 g atau isi 600 ml, agar pembeli dapat membandingkan isi antar kemasan. Dalam satuan pada label produk, kedudukan membaca label bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi derajat panas agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam membaca label, besaran pada satuan pada label produk dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa membandingkan harga produk tanpa membaca satuan isi pada label harus dicegah sejak langkah pertama membaca label.</p>
+  <p>Rentang suhu penyimpanan $a\,^\circ\text{C}$–$b\,^\circ\text{C}$ berarti suhu tempat penyimpanan harus memenuhi $a \le T \le b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada satuan pada label produk, pengerjaan membaca label mengikuti alur contohnya sendiri: 1 kg sama dengan 1; sesudah itu latihan "Netto 750 g melawan 1 kg; mana lebih berat" dikerjakan dan dicocokkan dengan kunci kemasan 1 kg.</p>
+  <p>1. Catat batas bawah dan batas atas suhu pada label. 2. Ubah suhu termometer tempat penyimpanan ke skala yang sama jika perlu. 3. Periksa apakah suhu berada di dalam rentang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di kios fotokopi, Fajar yang tengah mengukur keperluan lomba kelas diminta menuntaskan dua kemasan menulis Netto 600 g dan Netto 1 kg; kemasan mana lebih berat Cara menyelesaikannya: 1 kg sama dengan 1.000 g, lebih berat daripada 600 g Latihan lanjutannya berbunyi netto 750 g melawan 1 kg; mana lebih berat Kunci: kemasan 1 kg.</p>
+  <p>Contoh: Vaksin/obat tetes mata mensyaratkan $2\,^\circ\text{C}$–$8\,^\circ\text{C}$. Jika kulkas bersuhu $5\,^\circ\text{C}$, penyimpanan aman; jika $11\,^\circ\text{C}$, tidak memenuhi syarat. Latihan: Produk impor tertulis 'Keep below $41\,^\circ\text{F}$'. Berapa batas maksimumnya dalam $^\circ\text{C}$? Kunci: $\frac{5}{9}(41 - 32) = 5\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca label dalam bingkai satuan pada label produk; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada satuan pada label produk ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca label ini.</p>
+  <p>Berfokus pada penafsiran rentang dan konversi suhu pada label produk.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Ampere yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca label dalam rangkaian satuan pada label produk. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara membaca label dan mengukur ulang suhu, hanya subbab inilah yang menuntaskan contoh dalam rangkaian satuan pada label produk.</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan pada label produk sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap membandingkan harga produk — kekeliruan yang pada contoh wajib dihindari — tanpa membaca satuan isi pada label</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud contoh pada satuan pada label produk? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi derajat panas agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah keadaan khas contoh di dalam rangkaian satuan pada label produk yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda contoh dari subbab tetangganya. Di antara membaca label dan mengukur ulang suhu, hanya subbab inilah yang menuntaskan contoh dalam rangkaian satuan pada label produk.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal satuan pada label produk, meniru alur contoh dari langkah 1 gb lazimnya 1, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Tuti di kelas seusai pelajaran selagi membantu pekerjaan rumah menghadapi berkas sebesar 9 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Penyelesaiannya berjalan sebagai berikut: 1 GB lazimnya 1.000 MB, jadi 9 × 1.000 = 9.000 MB. Kedudukan contoh di sini ialah jembatan: sesudah contoh satuan pada label produk ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah 2 GB ke MB lazim. Kunci: 2.000 MB. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki mengukur ulang suhu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengukur ulang suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan pada label produk. Penanda batasnya pada satuan pada label produk ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah membaca label, urutan satuan pada label produk berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengukur ulang suhu dengan tepat, sebagai bagian dari penguasaan satuan pada label produk.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengukur ulang suhu; sesudahnya barulah menulis catatan suhu dikerjakan.</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan pada label produk sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap membandingkan harga produk — kekeliruan yang pada mengukur ulang suhu wajib dihindari — tanpa membaca satuan isi pada label</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, mengukur ulang suhu dibedakan oleh tekanannya sendiri di dalam satuan pada label produk. Pokok ini ditegaskan lagi dari sisi derajat panas agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas mengukur ulang suhu di dalam rangkaian satuan pada label produk yang tidak dibahas subbab lain. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengukur ulang suhu; sesudahnya barulah menulis catatan suhu dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada satuan pada label produk, pengerjaan mengukur ulang suhu mengikuti alur contohnya sendiri: 1 GB lazimnya 1; sesudah itu latihan "2 GB ke MB lazim." dikerjakan dan dicocokkan dengan kunci 2.000 MB.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Joko beraktivitas mengukur keperluan lomba kelas di perpustakaan kecil dan memperoleh soal berkas sebesar 4 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Ia menulis langkahnya dengan teliti: 1 GB lazimnya 1.000 MB, jadi 4 × 1.000 = 4.000 MB. Pengukuran ulang pada mengukur ulang suhu membandingkan bacaan kedua dengan bacaan pertama pada satuan pada label produk; bila keduanya berbeda jauh, bacaan ketiga menjadi penengah. Latihan penutup untuknya: 2 GB ke MB lazim. Kunci: 2.000 MB. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menulis catatan suhu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengukur ulang suhu pada satuan pada label produk berhenti sebelum pokok menulis catatan suhu; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan pada label produk ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengukur ulang suhu sebagai tekanan baru pada satuan pada label produk. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menerapkan ilmu Bab 2, 4, dan 6 pada aktivitas belanja dan penyimpanan rumah. Rujukan: BPOM RI, *Pedoman Label Pangan Olahan*; NIST, *Special Publication 811* (2008), §7 (penulisan satuan dan nilai).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang suhu karena membandingkan harga produk tanpa membaca satuan isi pada label. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2.000 MB terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menaruh obat yang tertulis 'simpan di bawah $25\,^\circ\text{C}$' di pembeku $-18\,^\circ\text{C}$ hingga membeku dan rusak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>B. Satuan kandungan gizi kkal dan kJ pada label makanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan suhu sebagai bekal menguasai satuan pada label produk.</p>
+  <p>Pembaca mampu membaca kolom Informasi Nilai Gizi dan membedakan satuan energi $\text{kkal}$ (atau $\text{Cal}$) dengan $\text{kJ}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan suhu dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan pada label produk sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap membandingkan harga produk — kekeliruan yang pada menulis catatan suhu wajib dihindari — tanpa membaca satuan isi pada label</li>
+    <li>Arti tulisan 'Energi total 140 kkal' per sajian dibanding per kemasan penuh</li>
+    <li>Mengalikan nilai energi per sajian dengan jumlah sajian per kemasan</li>
+    <li>Hubungan ringkas $\text{kkal}$ dan $\text{kJ}$ pada label makanan ($1\text{ kkal} \approx 4{,}184\text{ kJ}$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi derajat panas agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menulis catatan suhu menerapkan pengertian satuan pada label produk itu pada keadaan khasnya sendiri: dalam menulis catatan suhu, besaran pada satuan pada label produk dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan membandingkan harga produk tanpa membaca satuan isi pada label, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Angka energi pada label gizi umumnya berlaku untuk satu takaran saji, sehingga energi satu kemasan utuh adalah $\text{energi per sajian} \times \text{jumlah sajian}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada satuan pada label produk, pengerjaan menulis catatan suhu mengikuti alur contohnya sendiri: 1 GB lazimnya 1; sesudah itu latihan "2 GB ke MB lazim." dikerjakan dan dicocokkan dengan kunci 2.000 MB.</p>
+  <p>1. Baca baris 'Takaran saji' dan 'Jumlah sajian per kemasan'. 2. Catat energi per sajian dalam $\text{kkal}$ atau $\text{kJ}$. 3. Kalikan keduanya jika seluruh kemasan dikonsumsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sari di teras rumah tetangga selagi merapikan catatan pelajaran menghadapi berkas sebesar 7 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Penyelesaiannya berjalan sebagai berikut: 1 GB lazimnya 1.000 MB, jadi 7 × 1.000 = 7.000 MB. Catatan pada menulis catatan suhu ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan satuan pada label produk ini. Soal sejajar untuk latihan ialah 2 GB ke MB lazim. Kunci: 2.000 MB.</p>
+  <p>Contoh: Sekotak biskuit memuat $4$ sajian dengan energi $130\text{ kkal}$ per sajian. Jika dimakan habis, energinya $4 \times 130 = 520\text{ kkal}$. Latihan: Minuman kaleng berisi $2$ sajian, masing-masing $90\text{ kkal}$ ($377\text{ kJ}$). Berapa total energinya dalam $\text{kkal}$ dan $\text{kJ}$? Kunci: $180\text{ kkal}$ dan $754\text{ kJ}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis catatan suhu saja. Begitu pembahasan menyentuh membaca termometer dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan pada label produk. Penanda batasnya pada satuan pada label produk ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Dibatasi pada pembacaan angka energi pada label kemasan; konversi mendalam antara kalori dan joule dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari mengukur ulang suhu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan suhu sebagai tekanan baru pada satuan pada label produk. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menjadi pengantar nyata sebelum mendalami satuan energi pada Bab 12. Rujukan: BPOM RI, *Pedoman Label Pangan Olahan*; NIST, *Special Publication 811* (2008), §7 (penulisan satuan dan nilai).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira angka $130\text{ kkal}$ berlaku untuk seluruh isi kemasan padahal kemasan berisi $4$ sajian.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>C. Satuan daya (W), tegangan (V), dan arus (A) pada alat listrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membaca termometer dengan teliti secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu membaca pelat spesifikasi alat listrik dan memeriksa kecocokan tegangan serta daya listrik rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada membaca termometer dengan teliti: pengertian pokoknya dalam satuan pada label produk</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks satuan pada label produk sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap membandingkan harga produk — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — tanpa membaca satuan isi pada label</li>
+    <li>Membedakan simbol $\text{V}$ (tegangan), $\text{A}$ (kuat arus), $\text{W}$ (daya), dan $\text{Hz}$ (frekuensi)</li>
+    <li>Mencocokkan label tegangan listrik Indonesia ($220\text{ V}$, $50\text{ Hz}$) dengan perangkat</li>
+    <li>Menghitung perkiraan arus dari daya dan tegangan: $I = P / V$ secara sederhana</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Termometer mengukur suhu dari naik turunnya cairan atau sensor di dalamnya, dan hasilnya dinyatakan dalam derajat skala yang dipakai. Label produk mencantumkan satuan besaran yang dikandungnya (gram, yang di dalam subbab membaca termometer dengan teliti ditekankan secara khusus, mililiter, volt) yang harus dibaca sebelum membandingkan produk. Subbab membaca termometer dengan teliti menerapkan pengertian satuan pada label produk itu pada keadaan khasnya sendiri: keadaan khas membaca termometer dengan teliti di dalam rangkaian satuan pada label produk yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan membandingkan harga produk tanpa membaca satuan isi pada label, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari menulis catatan suhu yang mendahuluinya, subbab ini menekankan membaca termometer dengan teliti; sesudahnya barulah kalori dikerjakan.</p>
+  <p>Pada perangkat listrik rumah tangga, hubungan dasar daya, tegangan, dan arus adalah $P = V \times I$, sehingga $I = \frac{P}{V}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membaca termometer dengan teliti dikerjakan dengan membaca soal satuan pada label produk, meniru alur contoh dari langkah 28 dikali 9/5 memberi 50,4 lalu ditambah 32 menjadi 82,4 derajat fahrenheit membaca dengan teliti dalam membaca termometer dengan teliti berarti menunggu cairan atau jarum alat satuan pada label produk benar-benar berhenti sebelum angka dicatat, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>1. Periksa apakah tegangan tertera cocok dengan jaringan $220\text{ V}$. 2. Baca daya dalam watt ($\text{W}$). 3. Bagi daya dengan $220\text{ V}$ untuk menaksir arus dalam ampere ($\text{A}$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Dedi di perpustakaan kecil selagi mengukur keperluan lomba kelas: persoalannya ialah termometer ruangan menunjukkan 28 derajat Celcius; berapa derajat suhunya dalam Fahrenheit Tulisannya berbunyi: 28 dikali 9/5 memberi 50,4 lalu ditambah 32 menjadi 82,4 derajat Fahrenheit Membaca dengan teliti dalam membaca termometer dengan teliti berarti menunggu cairan atau jarum alat satuan pada label produk benar-benar berhenti sebelum angka dicatat. Di bawah catatan itu ia menambahkan latihan suhu 30 derajat Celcius dalam Fahrenheit Kunci: 86 derajat Fahrenheit. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki kalori.</p>
+  <p>Contoh: Setrika berlabel $220\text{ V} / 440\text{ W}$ menarik arus sekitar $440 / 220 = 2\text{ A}$. Latihan: Penanak nasi bertuliskan $220\text{ V} / 330\text{ W}$. Berapa perkiraan arus listriknya? Kunci: $330 / 220 = 1{,}5\text{ A}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup membaca termometer dengan teliti pada satuan pada label produk berhenti sebelum pokok kalori; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan pada label produk ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Hanya membahas peralatan listrik arus bolak-balik rumah tangga sederhana tanpa faktor daya kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca termometer dengan teliti dalam rangkaian satuan pada label produk. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menghubungkan satuan kuat arus Bab 10 dengan label peralatan listrik sehari-hari. Rujukan: BPOM RI, *Pedoman Label Pangan Olahan*; NIST, *Special Publication 811* (2008), §7 (penulisan satuan dan nilai).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencolokkan peralatan berlabel khusus $110\text{ V}$ langsung ke stopkontak $220\text{ V}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Satuan persentase kadar dan skala pH pada label</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami arti satuan persen volume/massa ($\%$) dan skala $\text{pH}$ pada label pembersih maupun minuman.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti simbol $\%$ (persen) sebagai bagian per seratus pada kadar bahan</li>
+    <li>Mengenal angka $\text{pH}$ $0$–$14$ pada label air minum atau sabun (asam $&lt; 7$, netral $= 7$, basa $&gt; 7$)</li>
+    <li>Membandingkan dua label produk berdasarkan kadar atau nilai $\text{pH}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persen ($\%$) menyatakan bagian per seratus, sedangkan skala $\text{pH}$ ($0$–$14$) adalah indeks tak bersatuan yang menunjukkan tingkat keasaman atau kebasaan larutan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca angka persen untuk mengetahui perbandingan bagian terhadap $100$ bagian total. 2. Bandingkan nilai $\text{pH}$ terhadap titik netral $7$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Larutan antiseptik berlabel $70\%$ alkohol mengandung $70$ bagian alkohol dari setiap $100$ bagian larutan. Air minum ber-pH $7{,}4$ bersifat sedikit basa karena $&gt; 7$. Latihan: Sabun muka ber-pH $5{,}5$ termasuk asam lemah, netral, atau basa? Kunci: Asam lemah karena $5{,}5 &lt; 7$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengenalkan pembacaan angka persen dan posisi nilai $\text{pH}$ terhadap $7$; tidak membahas rumus logaritma kimia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi literasi membaca berbagai satuan tak lazim pada kemasan produk. Rujukan: BPOM RI, *Pedoman Label Pangan Olahan*; NIST, *Special Publication 811* (2008), §7 (penulisan satuan dan nilai).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\text{pH}$ $10$ lebih asam daripada $\text{pH}$ $4$, padahal makin kecil $\text{pH}$ makin asam.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membandingkan dua label produk secara cermat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membandingkan dua produk sejenis dengan satuan berbeda pada labelnya sebelum memilih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyamakan satuan pembanding (misalnya $\text{kkal}$ vs $\text{kJ}$ atau $\text{A}$ vs $\text{mA}$)</li>
+    <li>Memastikan pembandingan dilakukan per takaran yang sama</li>
+    <li>Menyusun kesimpulan pilihan yang lebih hemat energi atau sesuai kebutuhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan dua produk hanya sah jika satuan dan basis takarannya (per sajian atau per $100\text{ g}$) telah disamakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftar spesifikasi kedua produk. 2. Ubah satuan yang berbeda ke satu satuan acuan. 3. Bandingkan nilainya per takaran yang setara.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lampu A berlabel $9\text{ W}$ dan lampu B berlabel arus $0{,}05\text{ A}$ pada $220\text{ V}$ ($220 \times 0{,}05 = 11\text{ W}$). Lampu A lebih hemat daya $2\text{ W}$. Latihan: Camilan P memiliki $120\text{ kkal}$ per $30\text{ g}$, sedangkan camilan Q memiliki $200\text{ kkal}$ per $50\text{ g}$. Mana yang lebih padat energi per $10\text{ g}$? Kunci: Sama, keduanya $40\text{ kkal}$ per $10\text{ g}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada perbandingan dua produk dengan maksimal dua langkah konversi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan keterampilan Bab 10 dan Bab 11 sebelum masuk ke Bab 12. Rujukan: BPOM RI, *Pedoman Label Pangan Olahan*; NIST, *Special Publication 811* (2008), §7 (penulisan satuan dan nilai).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan angka mentah $120$ vs $200$ tanpa memeriksa ukuran takarannya ($30\text{ g}$ vs $50\text{ g}$).</p>
 
   </details>
 
@@ -2950,298 +1680,173 @@
 <details>
 <summary><h2>Bab 12: Satuan energi sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui kalori; Joule; Contoh; Mengukur ulang suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan energi sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas satuan energi kalori (kal), kilokalori (kkal), joule (J), dan kilojoule (kJ) beserta konversi timbal baliknya menggunakan faktor $4{,}184$ atau $4{,}2$. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
 
   <details>
-  <summary><h3>A. Kalori</h3></summary>
+  <summary><h3>A. Mengenal satuan kalori dan kilokalori</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup kalori sebagai bekal menguasai satuan energi sederhana.</p>
+  <p>Pembaca memahami definisi dasar kalori ($\text{kal}$) dan hubungannya dengan kilokalori ($\text{kkal}$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian satuan energi sederhana sebagaimana dipakai khusus oleh kalori</li>
-    <li>Keterampilan menuntaskan "energi 200 kalori dalam joule" dalam konteks satuan energi sederhana sampai memperoleh kunci kira-kira 840 joule</li>
-    <li>Kewaspadaan terhadap menyamakan daya (watt) — kekeliruan yang pada kalori wajib dihindari — dengan energi (kilowatt-jam) pada tagihan</li>
+    <li>Pengertian $1\text{ kal}$ sebagai energi untuk menaikkan suhu $1\text{ g}$ air sebesar $1\,^\circ\text{C}$</li>
+    <li>Hubungan $1\text{ kkal} = 1.000\text{ kal}$</li>
+    <li>Membedakan kalori kecil ($\text{kal}$) dan 'Kalori' gizi pada kemasan makanan ($1\text{ Cal} = 1\text{ kkal}$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kalori adalah satuan energi panas; satu kalori adalah energi untuk menaikkan suhu satu gram air sebesar satu derajat Celcius, dan satu kalori kira-kira 4,2 joule. Energi dinyatakan dalam joule dan dalam kehidupan diukur juga sebagai kilowatt-jam pada tagihan listrik rumah. Subbab kalori menerapkan pengertian satuan energi sederhana itu pada keadaan khasnya sendiri: dalam kalori, besaran pada satuan energi sederhana dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Satu kilokalori ($1\text{ kkal}$) sama dengan $1.000$ kalori ($\text{kal}$); dalam gizi pangan, istilah 'Kalori' (huruf C/K kapital) umumnya berarti kilokalori.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kalori dalam satuan energi sederhana, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 500 dikali 4,2 memberi 2 — kemudian menguji diri pada "energi 200 kalori dalam joule" yang jawabannya kira-kira 840 joule.</p>
+  <p>1. Dari $\text{kkal}$ ke $\text{kal}$: kalikan $1.000$. 2. Dari $\text{kal}$ ke $\text{kkal}$: bagi $1.000$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas mengukur keperluan lomba kelas di pasar pagi dan memperoleh soal sepotong makanan berenergi 500 kalori dinyatakan dalam joule Ia menulis langkahnya dengan teliti: 500 dikali 4,2 memberi 2.100 joule sebagai nilai kira-kira energi makanan itu Latihan penutup untuknya: energi 200 kalori dalam joule Kunci: kira-kira 840 joule.</p>
+  <p>Contoh: Sepiring nasi berisi $250\text{ kkal}$ setara dengan $250 \times 1.000 = 250.000\text{ kal}$. Latihan: Ubah $75.000\text{ kal}$ ke $\text{kkal}$. Kunci: $75.000 / 1.000 = 75\text{ kkal}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup kalori pada satuan energi sederhana berhenti sebelum pokok joule; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan energi sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab kalori ini.</p>
+  <p>Berfokus pada pengenalan dan konversi antara kalori dan kilokalori.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca termometer dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju kalori sebagai tekanan baru pada satuan energi sederhana. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Joule</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil joule tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kedudukan joule terhadap subbab sebelum dan sesudahnya dalam satuan energi sederhana</li>
-    <li>Keterampilan menuntaskan "energi 840 joule dalam kalori" dalam konteks satuan energi sederhana sampai memperoleh kunci kira-kira 200 kalori</li>
-    <li>Kewaspadaan terhadap menyamakan daya (watt) — kekeliruan yang pada joule wajib dihindari — dengan energi (kilowatt-jam) pada tagihan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Joule adalah satuan SI untuk energi; energi satu joule setara dengan kerja gaya satu newton sejauh satu meter. Pengertian yang bekerja pada joule ialah ini: Energi dinyatakan dalam joule dan dalam kehidupan diukur juga sebagai kilowatt-jam pada tagihan listrik rumah. Keadaan yang memperlihatkannya ialah dalam joule, besaran pada satuan energi sederhana dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan joule tidak dapat ditukar dengan subbab lain dalam satuan energi sederhana, apalagi bila sampai menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja joule pada satuan energi sederhana dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 500 dibagi 4,2 memberi kira-kira 125 kalori dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rudi beraktivitas memeriksa ukuran peralatan di warung ibu dan memperoleh soal kerja sebesar 500 joule dinyatakan dalam kalori Ia menulis langkahnya dengan teliti: 500 dibagi 4,2 memberi kira-kira 125 kalori Latihan penutup untuknya: energi 840 joule dalam kalori Kunci: kira-kira 200 kalori.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah joule dalam bingkai satuan energi sederhana; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada satuan energi sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab joule ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung kalori yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke joule dalam rangkaian satuan energi sederhana. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam satuan energi sederhana</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan energi sederhana sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menyamakan daya (watt) — kekeliruan yang pada contoh wajib dihindari — dengan energi (kilowatt-jam) pada tagihan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam satuan energi sederhana, kedudukan contoh bertumpu pada pengertian berikut. Energi dinyatakan dalam joule dan dalam kehidupan diukur juga sebagai kilowatt-jam pada tagihan listrik rumah. Wujud nyatanya tampak ketika dalam contoh, besaran pada satuan energi sederhana dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan harus dicegah sejak langkah pertama contoh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada satuan energi sederhana dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 1 gb lazimnya 1 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Dedi di teras rumah tetangga tentang berkas sebesar 8 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Dedi menjawab sambil menulis: 1 GB lazimnya 1.000 MB, jadi 8 × 1.000 = 8.000 MB. Kedudukan contoh di sini ialah jembatan: sesudah contoh satuan energi sederhana ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Guru menutup dengan latihan 2 GB ke MB lazim. Kunci: 2.000 MB.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mengukur ulang suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan energi sederhana. Penanda batasnya pada satuan energi sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung joule yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian satuan energi sederhana. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengukur ulang suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara contoh dan membaca termometer dengan teliti, hanya subbab inilah yang menuntaskan mengukur ulang suhu dalam rangkaian satuan energi sederhana.</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan energi sederhana sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menyamakan daya (watt) — kekeliruan yang pada mengukur ulang suhu wajib dihindari — dengan energi (kilowatt-jam) pada tagihan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mengukur ulang suhu ialah ini: Energi dinyatakan dalam joule dan dalam kehidupan diukur juga sebagai kilowatt-jam pada tagihan listrik rumah. Keadaan yang memperlihatkannya ialah keadaan khas mengukur ulang suhu di dalam rangkaian satuan energi sederhana yang tidak dibahas subbab lain. Karena itu pembahasan mengukur ulang suhu tidak dapat ditukar dengan subbab lain dalam satuan energi sederhana, apalagi bila sampai menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan. Di antara contoh dan membaca termometer dengan teliti, hanya subbab inilah yang menuntaskan mengukur ulang suhu dalam rangkaian satuan energi sederhana.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengukur ulang suhu pada rangkaian satuan energi sederhana bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "2 GB ke MB lazim.", dan diakhiri pencocokan dengan kunci 2.000 MB serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sinta beraktivitas memeriksa ukuran peralatan di toko kelontong dan memperoleh soal berkas sebesar 6 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Ia menulis langkahnya dengan teliti: 1 GB lazimnya 1.000 MB, jadi 6 × 1.000 = 6.000 MB. Mengukur ulang dalam mengukur ulang suhu bukan mengulang asal-asalan: alat dinolkan kembali dan posisi benda diatur ulang sebelum bacaan kedua diambil. Latihan penutup untuknya: 2 GB ke MB lazim. Kunci: 2.000 MB. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki membaca termometer dengan teliti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang suhu dalam bingkai satuan energi sederhana; kelanjutan berupa membaca termometer dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada satuan energi sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan satuan energi sederhana berlanjut ke mengukur ulang suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjelaskan secara tuntas satuan gizi yang diperkenalkan di Bab 11. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang suhu karena menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2.000 MB terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap $1\text{ kkal}$ sama dengan $100\text{ kal}$ atau mengira label '200 Kalori' hanya $200\text{ kal}$ kecil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>B. Mengenal satuan joule dan kilojoule (SI)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca termometer dengan teliti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mengenal joule ($\text{J}$) sebagai satuan energi internasional (SI) serta kelipatannya kilojoule ($\text{kJ}$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Meteran listrik dibaca digit demi digit untuk memperoleh energi terpakai</li>
-    <li>Keterampilan menuntaskan "awal 200 kWh, akhir 212 kWh" sampai memperoleh kunci 12 kWh</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
+    <li>Joule sebagai satuan resmi energi dan kalor dalam SI</li>
+    <li>Hubungan $1\text{ kJ} = 1.000\text{ J}$ dan $1\text{ MJ} = 1.000\text{ kJ}$</li>
+    <li>Contoh besarnya energi dalam joule dan kilojoule pada aktivitas sehari-hari</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembacaan teliti pada bab energi tampak pada meteran listrik rumah yang mencatat pemakaian dalam kilowatt-jam. Angka meteran dibaca digit demi digit karena selisih dua bacaan menentukan energi yang dipakai.</p>
+  <p>Dalam Sistem Internasional (SI), satuan energi adalah joule ($\text{J}$), dengan $1\text{ kilojoule (kJ)} = 1.000\text{ J}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat angka meteran awal dan akhir dengan teliti, kurangkan keduanya, dan nyatakan selisihnya dalam kilowatt-jam sebagai energi terpakai.</p>
+  <p>1. Dari $\text{kJ}$ ke $\text{J}$: kalikan $1.000$. 2. Dari $\text{J}$ ke $\text{kJ}$: bagi $1.000$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: meteran awal 120,5 kWh dan akhir 125,5 kWh; berapa energi terpakai? Pengerjaan: 125,5 dikurangi 120,5 sama dengan 5 kWh. Latihan: awal 200 kWh, akhir 212 kWh. Kunci: 12 kWh.</p>
+  <p>Contoh: Energi $3{,}6\text{ kJ}$ sama dengan $3{,}6 \times 1.000 = 3.600\text{ J}$. Latihan: Ubah $12.500\text{ J}$ ke $\text{kJ}$ dan $0{,}45\text{ kJ}$ ke $\text{J}$. Kunci: $12{,}5\text{ kJ}$ dan $450\text{ J}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan membaca termometer dengan teliti berhenti di sini; pembacaan meteran berhenti pada selisih dua bacaan; tarif listrik bukan bahasan di sini. Pokok "penerapan Kalori pada soal sehari-hari" menjadi urusan subbab sesudahnya.</p>
+  <p>Terbatas pada konversi tangga satuan joule dan kilojoule.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengukur ulang suhu"; pengertian energi dalam joule dan kalori sebelumnya kini dibaca pada alat rumah tangga. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Kalori pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Kalori pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Hal pertama yang ditegaskan pada penerapan Kalori pada soal sehari-hari: pengertian pokoknya dalam satuan energi sederhana</li>
-    <li>Keterampilan menuntaskan "energi 200 kalori dalam joule" dalam konteks satuan energi sederhana sampai memperoleh kunci kira-kira 840 joule</li>
-    <li>Kewaspadaan terhadap menyamakan daya (watt) — kekeliruan yang pada penerapan Kalori pada soal sehari-hari wajib dihindari — dengan energi (kilowatt-jam) pada tagihan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kalori adalah satuan energi panas; satu kalori adalah energi untuk menaikkan suhu satu gram air sebesar satu derajat Celcius, dan satu kalori kira-kira 4,2 joule. Dalam satuan energi sederhana, kedudukan penerapan Kalori pada soal sehari-hari bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi satuanenergi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam penerapan Kalori pada soal sehari-hari, besaran pada satuan energi sederhana dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan harus dicegah sejak langkah pertama penerapan Kalori pada soal sehari-hari.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada satuan energi sederhana, pengerjaan penerapan Kalori pada soal sehari-hari mengikuti alur contohnya sendiri: 600 dikali 4,2 memberi 2; sesudah itu latihan "energi 200 kalori dalam joule" dikerjakan dan dicocokkan dengan kunci kira-kira 840 joule.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan sepotong makanan berenergi 600 kalori dinyatakan dalam joule Cara menyelesaikannya: 600 dikali 4,2 memberi 2.520 joule sebagai nilai kira-kira energi makanan itu penerapan penerapan Kalori pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai satuan energi sederhana tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Latihan lanjutannya berbunyi energi 200 kalori dalam joule Kunci: kira-kira 840 joule.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan penerapan Kalori pada soal sehari-hari saja. Begitu pembahasan menyentuh bita dan kilobita, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan energi sederhana. Penanda batasnya pada satuan energi sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Kalori pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca termometer dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Kalori pada soal sehari-hari sebagai tekanan baru pada satuan energi sederhana. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mempersiapkan konversi silang antara kalori dan joule pada subbab C dan D. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Kalori pada soal sehari-hari karena menyamakan daya (watt) dengan energi (kilowatt-jam) pada tagihan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 840 joule terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Tertukar antara satuan daya watt ($\text{W}$) dan satuan energi joule ($\text{J}$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengubah kalori ke joule</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah energi dari kalori ke joule (dan $\text{kkal}$ ke $\text{kJ}$) dengan faktor $4{,}184$ atau pembulatan $4{,}2$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesetaraan standar $1\text{ kal} = 4{,}184\text{ J}$ (sering dibulatkan $4{,}2\text{ J}$ pada soal dasar)</li>
+    <li>Kesetaraan yang sama untuk kelipatan ribu: $1\text{ kkal} = 4{,}184\text{ kJ} \approx 4{,}2\text{ kJ}$</li>
+    <li>Memilih faktor $4{,}184$ atau $4{,}2$ sesuai petunjuk soal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk mengubah kalori ke joule, kalikan dengan $4{,}184$ (atau $4{,}2$ bila soal meminta pembulatan): $E_{\text{J}} = 4{,}184 \times E_{\text{kal}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa satuan awal ($\text{kal}$ atau $\text{kkal}$). 2. Kalikan nilai dengan $4{,}184$ (atau $4{,}2$). 3. Tulis satuan hasil yang bersesuaian ($\text{J}$ atau $\text{kJ}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memakai $1\text{ kal} = 4{,}2\text{ J}$, energi $500\text{ kal}$ adalah $500 \times 4{,}2 = 2.100\text{ J} = 2{,}1\text{ kJ}$. Latihan: Ubah $150\text{ kkal}$ ke $\text{kJ}$ memakai $1\text{ kkal} = 4{,}184\text{ kJ}$. Kunci: $150 \times 4{,}184 = 627{,}6\text{ kJ}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada konversi satu arah dari kalori/kilokalori ke joule/kilojoule.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kebalikan dari konversi joule ke kalori pada subbab berikutnya. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi dengan $4{,}2$ alih-alih mengalikan, sehingga angka joule lebih kecil daripada kalori.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengubah joule ke kalori</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah energi dari joule ke kalori menggunakan pembagian oleh $4{,}184$ atau $4{,}2$ (atau pengali $0{,}24$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $E_{\text{kal}} = E_{\text{J}} / 4{,}184$ (atau $E_{\text{J}} / 4{,}2$)</li>
+    <li>Pendekatan cepat dengan pengali $0{,}24$ karena $1/4{,}184 \approx 0{,}239$</li>
+    <li>Menyatakan hasil dalam $\text{kal}$ atau $\text{kkal}$ sesuai permintaan soal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk mengubah joule ke kalori, bagilah nilai joule dengan $4{,}184$ (atau gunakan pembulatan soal $\div 4{,}2$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan satuan awal dalam $\text{J}$ (atau $\text{kJ}$). 2. Bagi dengan $4{,}184$ atau $4{,}2$. 3. Hasilnya bersatuan $\text{kal}$ (atau $\text{kkal}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Energi $8.400\text{ J}$ dengan pembulatan $1\text{ kal} = 4{,}2\text{ J}$ setara dengan $8.400 / 4{,}2 = 2.000\text{ kal} = 2\text{ kkal}$. Latihan: Ubah $1.050\text{ kJ}$ ke $\text{kkal}$ (pakai $4{,}2$). Kunci: $1.050 / 4{,}2 = 250\text{ kkal}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus arah joule/kilojoule ke kalori/kilokalori.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keterampilan konversi dua arah kalori-joule. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan joule dengan $4{,}2$ sehingga nilainya makin membesar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengenal watt-jam (Wh) dan kilowatt-jam (kWh) ringkas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenal satuan energi listrik pada tagihan PLN ($\text{kWh}$) dan hubungannya dengan joule ($1\text{ Wh} = 3.600\text{ J}$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti $1\text{ Wh}$ sebagai daya $1\text{ W}$ dipakai selama $1$ jam ($3.600$ detik)</li>
+    <li>Hubungan $1\text{ kWh} = 1.000\text{ Wh} = 3.600.000\text{ J} = 3{,}6\text{ MJ}$</li>
+    <li>Menghitung pemakaian energi listrik harian sederhana dari daya dan lama nyala</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Energi listrik rumah tangga diukur dalam kilowatt-jam ($\text{kWh}$), di mana $1\text{ Wh} = 3.600\text{ J}$ dan $1\text{ kWh} = 3{,}6\text{ MJ}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kalikan daya alat (watt) dengan lama nyala (jam) untuk memperoleh $\text{Wh}$. 2. Bagi $1.000$ untuk memperoleh $\text{kWh}$. 3. Kalikan $\text{Wh}$ dengan $3.600$ jika diminta dalam joule.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lampu $20\text{ W}$ menyala $5$ jam memakai energi $20 \times 5 = 100\text{ Wh} = 0{,}1\text{ kWh}$, atau $100 \times 3.600 = 360.000\text{ J}$. Latihan: Kipas $50\text{ W}$ menyala $8$ jam. Berapa energi yang terpakai dalam $\text{Wh}$ dan $\text{kWh}$? Kunci: $400\text{ Wh}$ dan $0{,}4\text{ kWh}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengenalan aritmetika satuan $\text{Wh}$ dan $\text{kWh}$; tidak membahas perhitungan tarif listrik progresif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan satuan daya pada label produk Bab 11 dengan satuan energi Bab 12. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\text{kW}$ (daya) sama dengan $\text{kWh}$ (energi).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Soal cerita energi makanan dan aktivitas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan soal perbandingan energi asupan makanan dan pengeluaran energi aktivitas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjumlahkan asupan energi beberapa makanan dalam $\text{kkal}$</li>
+    <li>Menyamakan satuan bila satu data berwujud $\text{kJ}$ dan lainnya $\text{kkal}$</li>
+    <li>Menghitung sisa atau kebutuhan energi harian sederhana</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebelum menjumlahkan atau mengurangkan data energi, seluruh nilai harus berada pada satuan yang seragam ($\text{kkal}$ atau $\text{kJ}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah seluruh angka energi ke satuan yang diminta. 2. Jumlahkan asupan dan kurangkan pemakaian sesuai alur cerita.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sarapan roti $220\text{ kkal}$ dan susu $630\text{ kJ}$ ($630 / 4{,}2 = 150\text{ kkal}$). Total asupan sarapan $= 220 + 150 = 370\text{ kkal}$. Latihan: Pelari membakar $300\text{ kkal}$, lalu minum jus berenergi $504\text{ kJ}$. Berapa selisih energi bersih yang terbakar dalam $\text{kkal}$ (pakai $4{,}2$)? Kunci: $504/4{,}2 = 120\text{ kkal}$; selisih $300 - 120 = 180\text{ kkal}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada operasi hitung dan konversi energi konteks sehari-hari.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan energi sebelum beralih ke satuan data digital pada Bab 13. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §14.1; BIPM, *SI Brochure* (9th ed., 2019), §2.3.4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menjumlahkan $220\text{ kkal} + 630\text{ kJ} = 850$ tanpa konversi satuan.</p>
 
   </details>
 
@@ -3250,243 +1855,145 @@
 <details>
 <summary><h2>Bab 13: Satuan data digital</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui bita dan kilobita; Megabita; Contoh; Mengukur ulang suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan data digital sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas satuan kapasitas penyimpanan dan laju data digital dari bit dan bita (byte) hingga kilobita, megabita, gigabita, serta pembedaan standar desimal (SI) dan biner (IEC). Sumber acuan utama bab ini: NIST, *Definitions of the SI units: The binary prefixes* (2024); ISO/IEC 80000-13 (2025), §4.</p>
 
   <details>
-  <summary><h3>A. Bita dan kilobita</h3></summary>
+  <summary><h3>A. Bit dan bita sebagai dasar data digital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup bita dan kilobita sebagai bekal menguasai satuan data digital.</p>
+  <p>Pembaca memahami perbedaan bit ($\text{b}$) dan bita/byte ($\text{B}$) beserta kesetaraan $1\text{ B} = 8\text{ bit}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian satuan data digital sebagaimana dipakai khusus oleh bita dan kilobita</li>
-    <li>Keterampilan menuntaskan "5 kilobita dalam bita lazim" dalam konteks satuan data digital sampai memperoleh kunci 5.000 bita</li>
-    <li>Kewaspadaan terhadap menganggap 1 gigabyte — kekeliruan yang pada bita dan kilobita wajib dihindari — selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim</li>
+    <li>Arti bit (digit biner $0$ atau $1$) dengan simbol huruf kecil $\text{b}$</li>
+    <li>Arti bita/byte ($8$ bit) dengan simbol huruf kapital $\text{B}$</li>
+    <li>Mengonversi bit ke bita ($\div 8$) dan bita ke bit ($\times 8$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bita adalah satuan data digital; satu bita terdiri atas 8 bit, dan kilobita menyatakan kira-kira seribu bita dalam pemakaian lazim. Sebelum bita dan kilobita dikerjakan, pengertian satuan data digital berikut perlu dipegang: Satuan data digital bertingkat byte, yang di dalam subbab bita dan kilobita ditekankan secara khusus, kilobyte, megabyte, gigabyte; dalam pemakaian lazim 1 gigabyte kira-kira 1.000 megabyte. Bila pengertian itu diterapkan, muncullah keadaan seperti dalam bita dan kilobita, besaran pada satuan data digital dicatat beserta satuannya agar tidak tertukar dengan besaran lain; di situlah letak khas bita dan kilobita.</p>
+  <p>Satu bita ($1\text{ B}$) tersusun atas delapan bit ($8\text{ bit}$), dan huruf kapital membedakan bita ($\text{B}$) dari bit ($\text{b}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur bita dan kilobita pada rangkaian satuan data digital bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "5 kilobita dalam bita lazim", dan diakhiri pencocokan dengan kunci 5.000 bita serta pengerjaan balik.</p>
+  <p>1. Dari bita ($\text{B}$) ke bit ($\text{b}$): kalikan $8$. 2. Dari bit ($\text{b}$) ke bita ($\text{B}$): bagi $8$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di warung ibu, Rudi yang tengah menyiapkan laporan kelompok diminta menuntaskan berkas sebesar 3 kilobita dinyatakan dalam bita pada pemakaian lazim Cara menyelesaikannya: 3 dikali 1.000 memberi 3.000 bita Latihan lanjutannya berbunyi 5 kilobita dalam bita lazim Kunci: 5.000 bita.</p>
+  <p>Contoh: Teks sepanjang $12\text{ B}$ terdiri atas $12 \times 8 = 96\text{ bit}$. Latihan: Berapa bita isi data sebesar $200\text{ bit}$? Kunci: $200 / 8 = 25\text{ B}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan bita dan kilobita saja. Begitu pembahasan menyentuh megabita, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan data digital. Penanda batasnya pada satuan data digital ialah besaran, satuan, dan alat yang menjadi ciri subbab bita dan kilobita ini.</p>
+  <p>Berfokus pada hubungan dasar bit dan bita tanpa membahas pengkodean karakter teknis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Kalori pada soal sehari-hari, urutan satuan data digital berlanjut ke bita dan kilobita; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Megabita</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil megabita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa megabita ditempatkan pada rangkaian satuan data digital dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "7 megabita dalam kilobita lazim" dalam konteks satuan data digital sampai memperoleh kunci 7.000 kilobita</li>
-    <li>Kewaspadaan terhadap menganggap 1 gigabyte — kekeliruan yang pada megabita wajib dihindari — selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Megabita adalah satuan data sebesar kira-kira seribu kilobita, dipakai untuk ukuran berkas gambar dan lagu. Dalam satuan data digital, kedudukan megabita bertumpu pada pengertian berikut. Satuan data digital bertingkat byte, yang di dalam subbab megabita ditekankan secara khusus, kilobyte, megabyte, gigabyte; dalam pemakaian lazim 1 gigabyte kira-kira 1.000 megabyte. Wujud nyatanya tampak ketika dalam megabita, besaran pada satuan data digital dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menganggap 1 gigabyte selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim harus dicegah sejak langkah pertama megabita.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk megabita dalam satuan data digital, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 6 dikali 1 — kemudian menguji diri pada "7 megabita dalam kilobita lazim" yang jawabannya 7.000 kilobita.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas mengatur jadwal piket di pos ronda dan memperoleh soal berkas foto sebesar 6 megabita dinyatakan dalam kilobita pada pemakaian lazim Ia menulis langkahnya dengan teliti: 6 dikali 1.000 memberi 6.000 kilobita Latihan penutup untuknya: 7 megabita dalam kilobita lazim Kunci: 7.000 kilobita.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup megabita pada satuan data digital berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan data digital ialah besaran, satuan, dan alat yang menjadi ciri subbab megabita ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah bita dan kilobita, urutan satuan data digital berlanjut ke megabita; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai satuan data digital.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara megabita dan mengukur ulang suhu, hanya subbab inilah yang menuntaskan contoh dalam rangkaian satuan data digital.</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan data digital sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menganggap 1 gigabyte — kekeliruan yang pada contoh wajib dihindari — selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi satuandata agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas contoh di dalam rangkaian satuan data digital yang tidak dibahas subbab lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam satuan data digital, apalagi bila sampai menganggap 1 gigabyte selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim. Di antara megabita dan mengukur ulang suhu, hanya subbab inilah yang menuntaskan contoh dalam rangkaian satuan data digital.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada satuan data digital, pengerjaan contoh mengikuti alur contohnya sendiri: 1 GB lazimnya 1; sesudah itu latihan "2 GB ke MB lazim." dikerjakan dan dicocokkan dengan kunci 2.000 MB.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Sari di toko kelontong tentang berkas sebesar 9 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Sari menjawab sambil menulis: 1 GB lazimnya 1.000 MB, jadi 9 × 1.000 = 9.000 MB. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari satuan data digital sebelum kegiatan lain dikerjakan. Guru menutup dengan latihan 2 GB ke MB lazim. Kunci: 2.000 MB. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki mengukur ulang suhu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah contoh dalam bingkai satuan data digital; kelanjutan berupa mengukur ulang suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada satuan data digital ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung megabita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian satuan data digital. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengukur ulang suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa mengukur ulang suhu ditempatkan pada rangkaian satuan data digital dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "2 GB ke MB lazim." dalam konteks satuan data digital sampai memperoleh kunci 2.000 MB</li>
-    <li>Kewaspadaan terhadap menganggap 1 gigabyte — kekeliruan yang pada mengukur ulang suhu wajib dihindari — selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam satuan data digital, kedudukan mengukur ulang suhu bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi satuandata agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika keadaan khas mengukur ulang suhu di dalam rangkaian satuan data digital yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa menganggap 1 gigabyte selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim harus dicegah sejak langkah pertama mengukur ulang suhu. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum membaca termometer dengan teliti, dan tekanan mengukur ulang suhu tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, mengukur ulang suhu dikerjakan dengan membaca soal satuan data digital, meniru alur contoh dari langkah 1 gb lazimnya 1, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di toko kelontong, Eko yang tengah mengatur jadwal piket diminta menuntaskan berkas sebesar 8 gigabyte kira-kira berapa megabyte dalam pemakaian lazim? Cara menyelesaikannya: 1 GB lazimnya 1.000 MB, jadi 8 × 1.000 = 8.000 MB. Selisih dua bacaan pada mengukur ulang suhu dibahas terang-terangan sebagai bagian dari pelajaran satuan data digital, bukan disembunyikan. Latihan lanjutannya berbunyi 2 GB ke MB lazim. Kunci: 2.000 MB. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki membaca termometer dengan teliti.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup mengukur ulang suhu pada satuan data digital berhenti sebelum pokok membaca termometer dengan teliti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada satuan data digital ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan satuan data digital berlanjut ke mengukur ulang suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi fondasi penting agar pembaca tidak tertukar Mbps dan MB/s pada subbab D. Rujukan: NIST, *Definitions of the SI units: The binary prefixes* (2024); ISO/IEC 80000-13 (2025), §4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang suhu karena menganggap 1 gigabyte selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2.000 MB terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Menganggap $1\text{ B} = 10\text{ bit}$ atau menyamakan huruf $\text{b}$ kecil dan $\text{B}$ kapital.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
+  <summary><h3>B. Kilobita, megabita, gigabita, dan terabita (skala desimal SI)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca termometer dengan teliti dengan tepat, sebagai bagian dari penguasaan satuan data digital.</p>
+  <p>Pembaca menguasai tangga satuan kapasitas data berbasis $1.000$ ($\text{B} \to \text{kB} \to \text{MB} \to \text{GB} \to \text{TB}$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah mengukur ulang suhu dan sebelum menaksir, dan tekanan membaca termometer dengan teliti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks satuan data digital sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menganggap 1 gigabyte — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — selalu tepat 1.000 megabyte tanpa menyebut pemakaian lazim</li>
+    <li>Urutan prefiks SI: kilo ($10^3$), mega ($10^6$), giga ($10^9$), tera ($10^{12}$)</li>
+    <li>Konversi antar tingkat berurutan dengan faktor $1.000$</li>
+    <li>Penggunaan standar desimal pada kemasan cakram keras dan kartu memori</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca satuan data dengan teliti berarti memperhatikan huruf satuan pada layar: MB dan GB berbeda seribu kali dalam pemakaian lazim. Salah membaca huruf membuat ukuran berkas disangka jauh lebih kecil.</p>
+  <p>Menurut standar SI/NIST, setiap naik satu tingkat pada tangga $\text{B} - \text{kB} - \text{MB} - \text{GB} - \text{TB}$ nilainya dikali atau dibagi $1.000$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bilangan dan huruf satuannya bersama-sama, ubah ke satuan yang diminta dengan kelipatan seribu, dan periksa besarnya terhadap isi perangkat.</p>
+  <p>1. Turun $1$ tingkat (misal $\text{GB} \to \text{MB}$): kali $1.000$. 2. Naik $1$ tingkat (misal $\text{kB} \to \text{MB}$): bagi $1.000$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: berkas tertulis 2 GB pada layar; berapa MB dalam pemakaian lazim? Pengerjaan: 2 dikali 1.000 sama dengan 2.000 MB. Latihan: 5 GB dalam MB lazim. Kunci: 5.000 MB.</p>
+  <p>Contoh: Kartu memori $64\text{ GB}$ dalam skala desimal memuat $64 \times 1.000 = 64.000\text{ MB}$. Latihan: Berapa berkas foto berukuran $2{,}5\text{ MB}$ yang muat di folder berbatas $1\text{ GB}$ ($1.000\text{ MB}$)? Kunci: $1.000 / 2{,}5 = 400$ berkas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membaca termometer dengan teliti saja. Begitu pembahasan menyentuh menaksir, wilayahnya sudah berpindah ke subbab berikutnya dalam satuan data digital. Penanda batasnya pada satuan data digital ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
+  <p>Fokus pada tangga desimal berbasis $1.000$ sesuai definisi prefiks SI.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung mengukur ulang suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca termometer dengan teliti dalam rangkaian satuan data digital. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mempersiapkan perbandingan dengan sistem biner $1.024$ pada subbab C. Rujukan: NIST, *Definitions of the SI units: The binary prefixes* (2024); ISO/IEC 80000-13 (2025), §4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meloncat dua tingkat dari $\text{GB}$ ke $\text{kB}$ tetapi hanya mengalikan $1.000$ sekali, bukan $1.000.000$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengenal selisih sistem desimal 1.000 dan biner 1.024 (KiB, MiB, GiB)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami alasan kapasitas memori $500\text{ GB}$ terbaca sekitar $465\text{ GiB}$ di layar komputer.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan prefiks desimal SI ($\text{kB} = 1.000\text{ B}$) dan prefiks biner IEC ($\text{KiB} = 1.024\text{ B}$)</li>
+    <li>Mengenal simbol $\text{KiB}$ (kibibita), $\text{MiB}$ (mebibita), dan $\text{GiB}$ (gibibita)</li>
+    <li>Menghitung konversi sederhana antara B dan KiB/MiB dengan faktor $1.024$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem biner IEC memakai kelipatan $2^{10} = 1.024$: $1\text{ KiB} = 1.024\text{ B}$, $1\text{ MiB} = 1.024\text{ KiB}$, dan $1\text{ GiB} = 1.024\text{ MiB}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Untuk mencari nilai $\text{KiB}$ dari bita, bagi dengan $1.024$. 2. Untuk membandingkan $\text{GB}$ pabrikan dengan $\text{GiB}$ sistem operasi, ubah ke bita ($\times 10^9$) lalu bagi $1.024^3$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $4\text{ KiB} = 4 \times 1.024 = 4.096\text{ B}$, lebih besar $96\text{ B}$ daripada $4\text{ kB}$ ($4.000\text{ B}$). Latihan: Ubah $2\text{ MiB}$ menjadi $\text{KiB}$ dan bita. Kunci: $2 \times 1.024 = 2.048\text{ KiB} = 2.097.152\text{ B}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas konsep dan hitungan sederhana faktor $1.024$ tanpa perhitungan pangkat besar tanpa alat bantu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab kebingungan sehari-hari tentang kapasitas penyimpan digital yang tampak berkurang. Rujukan: NIST, *Definitions of the SI units: The binary prefixes* (2024); ISO/IEC 80000-13 (2025), §4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira produsen mencurangi kapasitas memori padahal perbedaannya berasal dari penggunaan basis $1.000$ vs $1.024$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kecepatan internet Mbps dibanding MB/s</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah kecepatan unduh dari megabit per detik ($\text{Mbps}$) menjadi megabita per detik ($\text{MB/s}$) dan menghitung lama unduh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan $\text{Mbps}$ (megabit per detik) dan $\text{MB/s}$ (megabita per detik)</li>
+    <li>Membagi angka $\text{Mbps}$ dengan $8$ untuk memperoleh laju unduh $\text{MB/s}$</li>
+    <li>Menghitung waktu unduh berkas: $\text{Waktu (detik)} = \frac{\text{Ukuran berkas (MB)}}{\text{Laju (MB/s)}}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena $1\text{ B} = 8\text{ bit}$, kecepatan $v\text{ Mbps}$ setara dengan laju transfer data maksimum $\frac{v}{8}\text{ MB/s}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah kecepatan internet dari $\text{Mbps}$ ke $\text{MB/s}$ dengan membagi $8$. 2. Pastikan ukuran berkas dalam $\text{MB}$. 3. Bagi ukuran berkas dengan laju $\text{MB/s}$ untuk mendapat waktu dalam detik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Paket internet $40\text{ Mbps}$ memiliki laju maksimum $40 / 8 = 5\text{ MB/s}$. Mengunduh berkas $150\text{ MB}$ memerlukan waktu sekitar $150 / 5 = 30$ detik. Latihan: Dengan kecepatan $24\text{ Mbps}$, berapa detik waktu unduh berkas $90\text{ MB}$? Kunci: Laju $= 24/8 = 3\text{ MB/s}$; waktu $= 90 / 3 = 30$ detik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan laju konstan teoretis sebagai latihan pembagian satuan data.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan subbab A ($1\text{ B} = 8\text{ bit}$) langsung pada kebutuhan pengguna internet. Rujukan: NIST, *Definitions of the SI units: The binary prefixes* (2024); ISO/IEC 80000-13 (2025), §4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira internet $40\text{ Mbps}$ dapat mengunduh $40\text{ MB}$ setiap detik (lupa membagi $8$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menghitung kapasitas total dan sisa ruang penyimpanan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menjumlahkan ukuran berbagai berkas campuran ($\text{kB}, \text{MB}, \text{GB}$) dan menghitung sisa ruang memori.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyamakan satuan seluruh berkas sebelum dijumlahkan</li>
+    <li>Mengurangkan total ukuran berkas dari kapasitas tersedia</li>
+    <li>Menentukan apakah ruang penyimpanan masih cukup untuk berkas tambahan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk mengetahui sisa ruang penyimpanan, samakan semua ukuran berkas ke satu satuan (biasanya $\text{MB}$) sebelum menjumlahkan dan mengurangkannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah seluruh ukuran berkas dan kapasitas memori ke satuan yang sama. 2. Jumlahkan ukuran berkas terpakai. 3. Kurangkan dari kapasitas total.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memori kosong $2\text{ GB}$ ($2.000\text{ MB}$) diisi video $1{,}2\text{ GB}$ ($1.200\text{ MB}$), audio $350\text{ MB}$, dan dokumen $50.000\text{ kB}$ ($50\text{ MB}$). Sisa ruang $= 2.000 - (1.200 + 350 + 50) = 400\text{ MB}$. Latihan: Kapasitas kosong $1\text{ GB}$ diisi arsip $620\text{ MB}$ dan foto $80.000\text{ kB}$. Berapa $\text{MB}$ sisanya? Kunci: $1.000 - (620 + 80) = 300\text{ MB}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan basis desimal $1.000$ untuk keseragaman soal cerita dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian materi satuan baru sebelum masuk ke taksiran (Bab 14) dan kesalahan lazim (Bab 15). Rujukan: NIST, *Definitions of the SI units: The binary prefixes* (2024); ISO/IEC 80000-13 (2025), §4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan angka $\text{MB}$ dan $\text{kB}$ secara langsung tanpa mengubah $\text{kB}$ ke $\text{MB}$.</p>
 
   </details>
 
@@ -3495,488 +2002,173 @@
 <details>
 <summary><h2>Bab 14: Taksiran satuan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menaksir; Contoh; Mengukur ulang suhu; Menulis catatan suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran satuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan menaksir suhu dan satuan lain secara cepat di kepala untuk menilai kewajaran jawaban hitungan. Sumber acuan utama bab ini: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
 
   <details>
-  <summary><h3>A. Menaksir</h3></summary>
+  <summary><h3>A. Aturan taksiran cepat Celcius ke Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menaksir secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu menaksir suhu Celcius ke Fahrenheit di kepala dengan rumus pendekatan $2 T_{\text{C}} + 30$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Taksiran awal selalu ditulis sebelum alat ukur dibuka</li>
-    <li>Keterampilan menuntaskan "taksir panjang meja guru" sampai memperoleh kunci kira-kira 1,5 m</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
+    <li>Alasan pendekatan $1{,}8 \approx 2$ dan $+32 \approx +30$ saling mengimbangi sebagian</li>
+    <li>Menghitung taksiran dalam dua detik: kali $2$ lalu tambah $30$</li>
+    <li>Menentukan rentang selisih taksiran terhadap hasil eksak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menaksir satuan berarti memberi perkiraan kasar besaran dalam satuan yang tepat sebelum alat dipakai: suhu ruangan dalam derajat Celcius, massa tas dalam kilogram, panjang meja dalam meter. Satuan yang tepat membuat taksiran dapat diperiksa alat.</p>
+  <p>Untuk menaksir cepat Celcius ke Fahrenheit di rentang cuaca normal ($0\,^\circ\text{C}$–$40\,^\circ\text{C}$), gunakan $\hat{T}_{\text{F}} \approx 2 T_{\text{C}} + 30$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih satuan yang lazim untuk benda itu, ingat pembanding yang dikenal, lalu nyatakan taksiran beserta satuannya sebagai perkiraan.</p>
+  <p>1. Kalikan suhu Celcius dengan $2$. 2. Tambahkan $30$. 3. Gunakan hasil itu untuk mengecek kewajaran hitungan rumus eksak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah suhu halaman siang ini dan massa tas sekolah. Pengerjaan: suhu ditaksir 31 derajat Celcius dan tas kira-kira 3 kg dari perbandingan kantong gula. Latihan: taksir panjang meja guru. Kunci: kira-kira 1,5 m.</p>
+  <p>Contoh: Suhu $25\,^\circ\text{C}$ ditaksir $2(25) + 30 = 80\,^\circ\text{F}$ (nilai eksak $77\,^\circ\text{F}$, sangat dekat). Latihan: Taksir cepat $18\,^\circ\text{C}$ ke Fahrenheit, lalu bandingkan dengan nilai eksaknya. Kunci: Taksiran $2(18)+30 = 66\,^\circ\text{F}$; eksak $64{,}4\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan menaksir berhenti di sini; menaksir berhenti pada perkiraan; pembuktian dengan termometer dikerjakan subbab pembacaan teliti. Pokok "Contoh" menjadi urusan subbab sesudahnya.</p>
+  <p>Khusus untuk penaksiran cepat dan pemeriksaan kewajaran, bukan pengganti perhitungan eksak pada ujian.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membaca termometer dengan teliti"; satuan-satuan yang dikenalkan bab-bab sebelumnya kini dipakai memperkirakan tanpa alat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Membangun kepekaan angka untuk mendeteksi kesalahan besar pada Bab 15. Rujukan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada menaksir ialah menulis taksiran sesudah melihat bacaan alat sehingga taksiran tidak jujur. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci kira-kira 1,5 m melalui pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Memakai taksiran $2 T_{\text{C}} + 30$ untuk suhu oven sangat tinggi ($200\,^\circ\text{C}$) padahal galatnya membesar di luar suhu cuaca.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Aturan taksiran cepat Fahrenheit ke Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan taksiran satuan.</p>
+  <p>Pembaca mampu menaksir suhu Fahrenheit ke Celcius dengan rumus pendekatan $(T_{\text{F}} - 30) \div 2$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "taksir suhu ruang kelas pagi hari." dalam konteks taksiran satuan sampai memperoleh kunci kira-kira 27 derajat Celcius</li>
-    <li>Kewaspadaan terhadap menaksir suhu dengan — kekeliruan yang pada contoh wajib dihindari — skala Fahrenheit pada lingkungan yang memakai Celcius</li>
+    <li>Membalik rumus taksiran: kurangi $30$ terlebih dahulu baru bagi $2$</li>
+    <li>Mengenali akurasi taksiran pada suhu $50\,^\circ\text{F}$–$100\,^\circ\text{F}$</li>
+    <li>Kapan hasil taksiran perlu dikoreksi naik sedikit untuk suhu tinggi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran satuan memperkirakan besaran dalam satuan yang dikenal, yang di dalam subbab contoh ditekankan secara khusus, misalnya suhu ruangan kira-kira 30 derajat Celcius. Subbab contoh menerapkan pengertian taksiran satuan itu pada keadaan khasnya sendiri: keadaan khas contoh di dalam rangkaian taksiran satuan yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan menaksir suhu dengan skala Fahrenheit pada lingkungan yang memakai Celcius, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Di antara menaksir dan mengukur ulang suhu, hanya subbab inilah yang menuntaskan contoh dalam rangkaian taksiran satuan.</p>
+  <p>Taksiran cepat Fahrenheit ke Celcius di kepala dilakukan dengan $\hat{T}_{\text{C}} \approx \frac{T_{\text{F}} - 30}{2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam taksiran satuan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari suhu tropis siang hari lazimnya 28 sampai 34 derajat, jadi 29 derajat masih dalam rentang wajar bila tidak tepat pukul dua belas — kemudian menguji diri pada "taksir suhu ruang kelas pagi hari." yang jawabannya kira-kira 27 derajat Celcius.</p>
+  <p>1. Kurangkan $30$ dari suhu Fahrenheit. 2. Bagi hasilnya dengan $2$. 3. Bandingkan dengan hasil eksak bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di taman dekat rumah selagi merapikan catatan pelajaran menghadapi suhu siang di halaman ditaksir 29 derajat Celcius; apakah taksiran itu wajar untuk daerah tropis? Penyelesaiannya berjalan sebagai berikut: suhu tropis siang hari lazimnya 28 sampai 34 derajat, jadi 29 derajat masih dalam rentang wajar bila tidak tepat pukul dua belas. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari taksiran satuan sebelum kegiatan lain dikerjakan. Soal sejajar untuk latihan ialah taksir suhu ruang kelas pagi hari. Kunci: kira-kira 27 derajat Celcius. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki mengukur ulang suhu.</p>
+  <p>Contoh: Suhu $86\,^\circ\text{F}$ ditaksir $(86 - 30)/2 = 28\,^\circ\text{C}$ (nilai eksak $30\,^\circ\text{C}$). Latihan: Taksir cepat $74\,^\circ\text{F}$ ke Celcius. Kunci: $(74 - 30)/2 = 22\,^\circ\text{C}$ (eksak $23{,}3\,^\circ\text{C}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup contoh pada taksiran satuan berhenti sebelum pokok mengukur ulang suhu; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada taksiran satuan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
+  <p>Terbatas pada suhu cuaca dan suhu tubuh sebagai alat bantu cek cepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menaksir, urutan taksiran satuan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengukur ulang suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengukur ulang suhu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mengapa mengukur ulang suhu ditempatkan pada rangkaian taksiran satuan dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "taksir suhu ruang kelas pagi hari." dalam konteks taksiran satuan sampai memperoleh kunci kira-kira 27 derajat Celcius</li>
-    <li>Kewaspadaan terhadap menaksir suhu dengan — kekeliruan yang pada mengukur ulang suhu wajib dihindari — skala Fahrenheit pada lingkungan yang memakai Celcius</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, mengukur ulang suhu dibedakan oleh tekanannya sendiri di dalam taksiran satuan. Taksiran satuan bertumpu pada pembanding tubuh dan lingkungan, yang di dalam subbab mengukur ulang suhu ditekankan secara khusus, misalnya suhu badan kira-kira 37 derajat Celcius. Keadaan penandanya: keadaan khas mengukur ulang suhu di dalam rangkaian taksiran satuan yang tidak dibahas subbab lain. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mengukur ulang suhu; sesudahnya barulah menulis catatan suhu dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, mengukur ulang suhu dikerjakan dengan membaca soal taksiran satuan, meniru alur contoh dari langkah suhu tropis siang hari lazimnya 28 sampai 34 derajat, jadi 29 derajat masih dalam rentang wajar bila tidak tepat pukul dua belas, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengatur jadwal piket di halaman sekolah, Maya menerima tantangan suhu siang di halaman ditaksir 29 derajat Celcius; apakah taksiran itu wajar untuk daerah tropis? Ia menjawab tantangan itu langkah demi langkah: suhu tropis siang hari lazimnya 28 sampai 34 derajat, jadi 29 derajat masih dalam rentang wajar bila tidak tepat pukul dua belas. Mengukur ulang dalam mengukur ulang suhu bukan mengulang asal-asalan: alat dinolkan kembali dan posisi benda diatur ulang sebelum bacaan kedua diambil. Tantangan penutupnya: taksir suhu ruang kelas pagi hari. Kunci: kira-kira 27 derajat Celcius. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menulis catatan suhu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah mengukur ulang suhu dalam bingkai taksiran satuan; kelanjutan berupa menulis catatan suhu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran satuan ialah besaran, satuan, dan alat yang menjadi ciri subbab mengukur ulang suhu ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan taksiran satuan berlanjut ke mengukur ulang suhu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Berpasangan dengan taksiran Celcius ke Fahrenheit pada subbab A. Rujukan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat mengukur ulang suhu karena menaksir suhu dengan skala Fahrenheit pada lingkungan yang memakai Celcius. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 27 derajat Celcius terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Membagi $2$ terlebih dahulu sebelum mengurangi $30$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis catatan suhu</h3></summary>
+  <summary><h3>C. Menaksir perbandingan suhu Reamur dan Celcius</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis catatan suhu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca dapat memperkirakan apakah suatu pasangan nilai $^\circ\text{R}$ dan $^\circ\text{C}$ masuk akal tanpa menghitung detail.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian yang menjadi tumpuan menulis catatan suhu dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "taksir suhu ruang kelas pagi hari." dalam konteks taksiran satuan sampai memperoleh kunci kira-kira 27 derajat Celcius</li>
-    <li>Kewaspadaan terhadap menaksir suhu dengan — kekeliruan yang pada menulis catatan suhu wajib dihindari — skala Fahrenheit pada lingkungan yang memakai Celcius</li>
+    <li>Mengingat bahwa $T_{\text{R}}$ adalah $80\%$ dari $T_{\text{C}}$ (lebih kecil seperlimanya)</li>
+    <li>Taksiran cepat: kurangi seperlima dari $T_{\text{C}}$ untuk mendapat $T_{\text{R}}$</li>
+    <li>Memeriksa kewajaran arah: $T_{\text{R}} &lt; T_{\text{C}}$ untuk suhu di atas nol</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum menulis catatan suhu dikerjakan, pengertian taksiran satuan berikut perlu dipegang: Taksiran satuan bertumpu pada pembanding tubuh dan lingkungan, yang di dalam subbab menulis catatan suhu ditekankan secara khusus, misalnya suhu badan kira-kira 37 derajat Celcius. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas menulis catatan suhu di dalam rangkaian taksiran satuan yang tidak dibahas subbab lain; di situlah letak khas menulis catatan suhu. Kedudukannya khas: subbab ini berdiri sesudah mengukur ulang suhu dan sebelum membaca termometer dengan teliti, dan tekanan menulis catatan suhu tidak dibahas oleh keduanya.</p>
+  <p>Karena $\frac{4}{5} = 1 - \frac{1}{5}$, nilai Reamur kira-kira lebih kecil $20\%$ daripada nilai Celciusnya untuk suhu positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada taksiran satuan, pengerjaan menulis catatan suhu mengikuti alur contohnya sendiri: suhu tropis siang hari lazimnya 28 sampai 34 derajat, jadi 30 derajat masih dalam rentang wajar bila tidak tepat pukul dua belas; sesudah itu latihan "taksir suhu ruang kelas pagi hari." dikerjakan dan dicocokkan dengan kunci kira-kira 27 derajat Celcius.</p>
+  <p>1. Hitung $10\%$ dari $T_{\text{C}}$ (geser koma satu langkah), lalu gandakan menjadi $20\%$. 2. Kurangkan $20\%$ itu dari $T_{\text{C}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Maya sedang menyusun data untuk mading di toko kelontong ketika menjumpai persoalan suhu siang di halaman ditaksir 30 derajat Celcius; apakah taksiran itu wajar untuk daerah tropis? Ia menanganinya begini: suhu tropis siang hari lazimnya 28 sampai 34 derajat, jadi 30 derajat masih dalam rentang wajar bila tidak tepat pukul dua belas. Catatan pada menulis catatan suhu ditulis dalam tabel berisi besaran, hasil bacaan, dan satuan, khusus untuk pekerjaan taksiran satuan ini. Sesudah itu ia berlatih dengan taksir suhu ruang kelas pagi hari. Kunci: kira-kira 27 derajat Celcius. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki membaca termometer dengan teliti.</p>
+  <p>Contoh: Untuk $65\,^\circ\text{C}$, $10\%$ adalah $6{,}5$, jadi $20\%$ adalah $13$; $65 - 13 = 52\,^\circ\text{R}$ (tepat!). Latihan: Tanpa rumus pecahan, taksir apakah $40\,^\circ\text{C} = 50\,^\circ\text{R}$ masuk akal. Kunci: Tidak masuk akal, karena angka Reamur harus lebih kecil daripada $40$ (seharusnya $32\,^\circ\text{R}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah menulis catatan suhu dalam bingkai taksiran satuan; kelanjutan berupa membaca termometer dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran satuan ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan suhu ini.</p>
+  <p>Berfokus pada pemeriksaan logika besar-kecil dan hitung mental $20\%$.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari mengukur ulang suhu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan suhu sebagai tekanan baru pada taksiran satuan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca termometer dengan teliti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membaca termometer dengan teliti secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di antara menulis catatan suhu dan penerapan Menaksir pada soal sehari-hari, hanya subbab inilah yang menuntaskan membaca termometer dengan teliti dalam rangkaian taksiran satuan.</li>
-    <li>Keterampilan menuntaskan "suhu 30 derajat Celcius dalam Fahrenheit" dalam konteks taksiran satuan sampai memperoleh kunci 86 derajat Fahrenheit</li>
-    <li>Kewaspadaan terhadap menaksir suhu dengan — kekeliruan yang pada membaca termometer dengan teliti wajib dihindari — skala Fahrenheit pada lingkungan yang memakai Celcius</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketelitian membaca termometer pada bab taksiran berfungsi memeriksa taksiran suhu yang dibuat sebelumnya. Bacaan alat menjadi hakim bagi taksiran: dekat berarti taksiran baik, jauh berarti pembandingnya perlu diganti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis taksiran lebih dulu, baca termometer dengan mata sejajar, lalu hitung selisih taksiran dan bacaan sebagai bahan penilaian.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksiran suhu ruangan 29 derajat dan termometer terbaca 30 derajat; periksalah. Pengerjaan: selisihnya 1 derajat, taksiran itu baik. Latihan: taksiran 33, bacaan 30. Kunci: selisih 3 derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membaca termometer dengan teliti dalam bingkai taksiran satuan; kelanjutan berupa penerapan Menaksir pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran satuan ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca termometer dengan teliti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis catatan suhu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca termometer dengan teliti dalam rangkaian taksiran satuan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menaksir pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Menaksir pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan taksiran satuan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Soal sehari-hari menuntut taksiran suhu, massa, dan panjang dari pengalaman tubuh</li>
-    <li>Keterampilan menuntaskan "taksir massa 2 liter air" sampai memperoleh kunci kira-kira 2 kg</li>
-    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menerapkan taksiran satuan pada soal sehari-hari berarti berani memperkirakan sebelum mengukur: suhu air mandi, massa belanjaan, panjang kain. Taksiran yang dilatih setiap hari menjadi makin dekat dengan bacaan alat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebutkan besaran dan satuan yang akan ditaksir, pakai pembanding tubuh atau benda dikenal, dan nyatakan hasilnya dengan kata kira-kira.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah suhu air untuk mandi bayi dari perabaan. Pengerjaan: air terasa hangat kuku, ditaksir kira-kira 38 derajat Celcius, dekat suhu badan. Latihan: taksir massa 2 liter air. Kunci: kira-kira 2 kg.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan penerapan Menaksir pada soal sehari-hari berhenti di sini; penerapan berhenti pada taksiran cerita; perbandingan dengan bacaan alat dikerjakan subbab pemeriksaan. Pokok "pemeriksaan hasil pekerjaan tentang Menaksir" menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membaca termometer dengan teliti"; pengertian menaksir dari awal bab ini dibawa ke peristiwa harian yang sebenarnya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Membantu mencegah kesalahan tertukar pengali $4/5$ dan $5/4$. Rujukan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada penerapan Menaksir pada soal sehari-hari ialah menaksir dengan satuan yang tidak lazim untuk benda dalam cerita. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci kira-kira 2 kg melalui pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Mengira angka Reamur lebih besar daripada angka Celcius pada suhu air hangat.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menaksir</h3></summary>
+  <summary><h3>D. Menaksir besar sudut secara visual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Menaksir tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu memperkirakan besar sudut di gambar atau benda nyata memakai jangkar $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$, dan $180^\circ$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Menaksir pada soal sehari-hari dan sebelum salah rumus, dan tekanan pemeriksaan hasil pekerjaan tentang Menaksir tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran satuan sampai memperoleh kunci kira-kira 25 kg</li>
-    <li>Kewaspadaan terhadap menaksir suhu dengan — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Menaksir wajib dihindari — skala Fahrenheit pada lingkungan yang memakai Celcius</li>
+    <li>Menggunakan sudut siku-siku ($90^\circ$) dan separuhnya ($45^\circ$) sebagai acuan mata</li>
+    <li>Memperkirakan sudut sepertiga siku-siku ($30^\circ$) dan dua pertiganya ($60^\circ$)</li>
+    <li>Menilai kewajaran pembacaan busur derajat dari taksiran visual</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil taksiran berarti membandingkan taksiran dengan bacaan alat dan mencatat selisihnya. Pemeriksaan berulang mengajarkan pembanding mana yang dapat dipercaya untuk taksiran berikutnya.</p>
+  <p>Taksiran sudut visual membandingkan bukaan sudut dengan jangkar siku-siku $90^\circ$, setengah siku-siku $45^\circ$, dan garis lurus $180^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis taksiran dan bacaan alat berdampingan, kurangkan keduanya, dan simpulkan taksiran itu dekat atau jauh beserta alasannya.</p>
+  <p>1. Tentukan apakah sudut lebih kecil atau lebih besar dari siku-siku $90^\circ$. 2. Bandingkan dengan separuh siku-siku ($45^\circ$) atau sudut lurus ($180^\circ$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksiran panjang meja 120 cm dan penggaris menunjukkan 125 cm; periksalah. Pengerjaan: selisihnya 5 cm, taksiran cukup dekat. Latihan: taksiran 50 cm, bacaan 62 cm. Kunci: selisih 12 cm, taksiran jauh.</p>
+  <p>Contoh: Sudut yang sedikit lebih lebar daripada setengah siku-siku tetapi jelas di bawah siku-siku berada di kisaran $55^\circ$–$65^\circ$. Latihan: Jika taksiran visual menunjukkan sudut tumpul, manakah hasil baca busur yang benar antara $42^\circ$ dan $138^\circ$? Kunci: $138^\circ$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Menaksir pada taksiran satuan berhenti sebelum pokok salah rumus; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada taksiran satuan ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Menaksir ini.</p>
+  <p>Hanya membahas taksiran sudut datar $0^\circ$–$180^\circ$.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung penerapan Menaksir pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Menaksir dalam rangkaian taksiran satuan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Memperkuat kemampuan menghindari salah baca skala busur dari Bab 9 Subbab E. Rujukan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang Menaksir adalah menaksir suhu dengan skala Fahrenheit pada lingkungan yang memakai Celcius. Karena itu latihan "taksir massa 25 liter air" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci kira-kira 25 kg melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+  <p>Langsung percaya angka yang tertulis tanpa melihat apakah sudutnya lancip atau tumpul.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menaksir konversi energi kalori ke kilojoule</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir energi label makanan dari $\text{kkal}$ ke $\text{kJ}$ dengan pengali cepat $4{,}2 \approx 4$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengalikan $\text{kkal}$ dengan $4$ lalu menambah sedikit ($\approx 5\%$) untuk menaksir $\text{kJ}$</li>
+    <li>Membagi $\text{kJ}$ dengan $4$ (lalu kurangi sedikit) untuk menaksir $\text{kkal}$</li>
+    <li>Mendeteksi salah tempat koma pada konversi energi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena $1\text{ kkal} \approx 4{,}184\text{ kJ}$, mengalikan $\text{kkal}$ dengan $4$ memberi taksiran bawah yang sangat cepat untuk $\text{kJ}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kalikan angka $\text{kkal}$ dengan $4$. 2. Tambahkan sekitar $5\%$ (seperduapuluhnya) jika ingin lebih rapat. 3. Sebaliknya, bagi $\text{kJ}$ dengan $4$ untuk taksiran atas $\text{kkal}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Camilan $150\text{ kkal}$ ditaksir $150 \times 4 = 600\text{ kJ}$ (plus $5\%$ jadi $630\text{ kJ}$; nilai eksak $627{,}6\text{ kJ}$). Latihan: Taksir cepat $840\text{ kJ}$ ke dalam $\text{kkal}$. Kunci: $840 / 4 = 210\text{ kkal}$ (eksak $200\text{ kkal}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada taksiran mental konversi energi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan penaksiran pada topik Bab 11 dan Bab 12. Rujukan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membedakan $\text{kal}$ dan $\text{kkal}$ sehingga taksiran meleset seribu kali lipat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menaksir kapasitas dan waktu unduh data digital</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan waktu unduh dan kecukupan ruang penyimpanan secara cepat sebelum menghitung rinci.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membulatkan laju $\text{Mbps} \div 8$ ke bilangan bulat terdekat</li>
+    <li>Menghitung apakah sisa memori cukup untuk sejumlah foto/video dengan pembulatan ke atas</li>
+    <li>Menaksir perbedaan antara kapasitas $\text{GB}$ dan $\text{GiB}$ (sekitar $7\%$ lebih kecil pada $\text{GiB}$)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk menaksir kecukupan memori dengan aman, bulatkan ukuran berkas ke atas dan bulatkan sisa ruang ke bawah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi kecepatan $\text{Mbps}$ dengan $8$ untuk taksiran $\text{MB/s}$. 2. Bagi ukuran berkas yang dibulatkan ke atas dengan laju taksiran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Koneksi $50\text{ Mbps}$ memberi sekitar $50/8 \approx 6\text{ MB/s}$; berkas $300\text{ MB}$ butuh sekitar $300/6 = 50$ detik. Latihan: Cukupkah ruang kosong $500\text{ MB}$ untuk $18$ foto berukuran rata-rata $24{,}7\text{ MB}$? Kunci: Bulatkan ukuran foto ke atas jadi $25\text{ MB}$; $18 \times 25 = 450\text{ MB} \le 500\text{ MB}$, cukup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pembulatan aman untuk perencanaan penyimpanan dan waktu unduh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi materi Bab 13 dan menutup Bab 14 sebelum masuk ke analisis kesalahan di Bab 15. Rujukan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 &amp; §5.4 (pembulatan dan estimasi); Kemendikbudristek, *Matematika SD/SMP*, Bab Penaksiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan ukuran berkas ke bawah sehingga ruang memori ternyata tidak muat.</p>
 
   </details>
 
@@ -3985,173 +2177,145 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim satuan lain</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah rumus; Salah tanda; Salah skala; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim satuan lain sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara khusus jebakan-jebakan paling sering muncul pada konversi suhu, sudut, kuat arus, energi, dan data digital beserta cara cepat mengoreksinya. Sumber acuan utama bab ini: Kemendikbudristek, *Buku Guru IPA SMP*, Miskonsepsi Suhu dan Kalor; NIST, *Special Publication 811* (2008), §7.</p>
 
   <details>
-  <summary><h3>A. Salah rumus</h3></summary>
+  <summary><h3>A. Salah urutan tambah/kurang 32 pada skala Fahrenheit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah rumus sebagai bekal menguasai kesalahan lazim satuan lain.</p>
+  <p>Pembaca mampu mengenali dan memperbaiki kesalahan urutan operasi angka $32$ pada konversi Celcius-Fahrenheit dan Reamur-Fahrenheit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti kesalahan lazim satuan lain yang menjadi perhatian di sini ialah salah rumus</li>
-    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Membandingkan hasil salah $\frac{9}{5}(T_{\text{C}} + 32)$ dengan hasil benar $\frac{9}{5} T_{\text{C}} + 32$</li>
+    <li>Membandingkan hasil salah $\frac{5}{9} T_{\text{F}} - 32$ dengan hasil benar $\frac{5}{9}(T_{\text{F}} - 32)$</li>
+    <li>Kesalahan menyelipkan $+32$ saat menghitung selisih suhu $\Delta T$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami salah rumus, pengertian pokok kesalahan lazim satuan lain perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi kesalahan35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Catatan pembeda subbab ini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; gambaran itu menegaskan sisi salah rumus yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Dari gambaran itu pembaca melihat wujud nyata salah rumus dalam bab ini.</p>
+  <p>Pada konversi menuju Fahrenheit, $+32$ dikerjakan paling akhir; sebaliknya dari Fahrenheit, $-32$ dikerjakan paling awal di dalam tanda kurung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada salah rumus dapat dibaca dari contoh: pertama 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>1. Periksa posisi tanda kurung pada rumus. 2. Uji rumus dengan titik acuan $0\,^\circ\text{C} = 32\,^\circ\text{F}$ dan $100\,^\circ\text{C} = 212\,^\circ\text{F}$. 3. Hapus $+32$ jika yang dicari adalah selisih suhu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 8 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari pasar pagi yang melibatkan Rina: ubah 7 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 750 cm, dan dibagi 100 kembali 7 m lebih 50 cm. Keadaan tambahan ini memperlihatkan bahwa salah rumus bekerja juga di luar soal bersimbol. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Lala: ubah 8 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm. Keadaan tambahan ini memperlihatkan bahwa salah rumus bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: Siswa menulis $50\,^\circ\text{C} = \frac{9}{5}(50 + 32) = 147{,}6\,^\circ\text{F}$. Koreksi: kalikan dulu $\frac{9}{5}(50) = 90$, baru tambah $32$ menjadi $122\,^\circ\text{F}$. Latihan: Temukan kesalahan pada hitungan $68\,^\circ\text{F} = \frac{5}{9}(68) - 32 = 5{,}78\,^\circ\text{C}$ dan perbaiki. Kunci: Lupa mengurangi $32$ di awal; seharusnya $\frac{5}{9}(68 - 32) = 20\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada salah rumus; pokok "Salah tanda" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Khusus kekeliruan angka $32$ pada skala Fahrenheit.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah tanda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mengulas tuntas kesalahan yang diperingatkan sejak Bab 4, 6, dan 7. Rujukan: Kemendikbudristek, *Buku Guru IPA SMP*, Miskonsepsi Suhu dan Kalor; NIST, *Special Publication 811* (2008), §7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah rumus ialah mengulangi kesalahan suhu dan satuan lain yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Menghitung konversi dengan menghafal urutan tanpa mengujinya pada titik $0\,^\circ\text{C}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tanda</h3></summary>
+  <summary><h3>B. Tertukar pecahan pengali skala suhu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah tanda sebagai bekal menguasai kesalahan lazim satuan lain.</p>
+  <p>Pembaca mampu mendeteksi dan memperbaiki kasus tertukarnya pecahan $4/5$ dengan $5/4$, atau $5/9$ dengan $9/5$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama kesalahan lazim satuan lain dibedah dari sisi salah tanda</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Aturan logika besaran untuk suhu di atas nol: $T_{\text{R}} &lt; T_{\text{C}} &lt; T_{\text{F}}$</li>
+    <li>Memeriksa apakah hasil Reamur justru lebih besar dari Celcius</li>
+    <li>Memeriksa kesalahan mencampur $5/9$ saat mengonversi ke Reamur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi kesalahan35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada salah tanda: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Catatan pembeda subbab ini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; gambaran itu menegaskan sisi salah tanda yang tidak ditekankan subbab lain.</p>
+  <p>Untuk suhu di atas titik beku air, urutan nilai angkanya selalu $T_{\text{R}} &lt; T_{\text{C}} &lt; T_{\text{F}}$; jika urutan ini terbalik, pecahan pengalinya pasti tertukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah tanda, langkah yang dilatih ialah: 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Bandingkan angka hasil konversi dengan angka awal. 2. Jika mengubah $\text{C} \to \text{R}$ tetapi angkanya membesar, ganti $5/4$ menjadi $4/5$. 3. Jika mengubah $\text{C} \to \text{F}$ tetapi angkanya mengecil, ganti $5/9$ menjadi $9/5$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Siswa menghitung $40\,^\circ\text{C} = \frac{5}{4} \times 40 = 50\,^\circ\text{R}$. Karena $50 &gt; 40$, pecahan pasti terbalik; yang benar $\frac{4}{5} \times 40 = 32\,^\circ\text{R}$. Latihan: Perbaiki hitungan $24\,^\circ\text{R} = \frac{4}{5} \times 24 = 19{,}2\,^\circ\text{C}$. Kunci: Pecahan terbalik; seharusnya $\frac{5}{4} \times 24 = 30\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah tanda. Materi "Salah skala" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Dibatasi pada deteksi tertukarnya rasio konversi antar skala suhu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah rumus" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Salah skala". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu salah skala sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim satuan lain yang menjadi perhatian di sini ialah salah skala</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi kesalahan35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada salah skala: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Sisi khas salah skala tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas salah skala tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah skala berjalan runtut: diawali 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal. Di lapangan kampung, Bima menjumpai persoalan berikut: ubah 8 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 850 cm, dan dibagi 100 kembali 8 m lebih 50 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Nina di dapur rumah: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang salah skala tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada salah skala; pokok "Cara memeriksa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah tanda" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup cara memeriksa sebagai bekal menguasai kesalahan lazim satuan lain.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim satuan lain yang menjadi perhatian di sini ialah cara memeriksa</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bab kesalahan lazim suhu dan satuan lain mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Tekanan subbab ini ada pada cara memeriksa: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur cara memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula 770 cm, dan dibagi 100 kembali 7 m lebih 70 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 770 cm, dan dibagi 100 kembali 7 m lebih 70 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya cara memeriksa. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah skala" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Latihan bertingkat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat latihan bertingkat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim satuan lain ditinjau khusus lewat latihan bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim suhu dan satuan lain mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Sisi khas latihan bertingkat tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan latihan bertingkat berjalan runtut: diawali 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas latihan bertingkat; kelanjutannya pada "penerapan Salah rumus pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cara memeriksa" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Salah rumus pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menyempurnakan ketepatan perhitungan Bab 3–7. Rujukan: Kemendikbudristek, *Buku Guru IPA SMP*, Miskonsepsi Suhu dan Kalor; NIST, *Special Publication 811* (2008), §7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan bertingkat ialah mengulangi kesalahan suhu dan satuan lain yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Obatnya, pengerjaan 9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Hanya mengecek ulang perkalian tanpa mengecek apakah pecahannya sudah sesuai arah.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Salah rumus pada soal sehari-hari</h3></summary>
+  <summary><h3>C. Salah tanda negatif dan simbol derajat pada Kelvin serta sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Salah rumus pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu memperbaiki kesalahan penulisan dan perhitungan tanda minus suhu, penulisan Kelvin ($\text{K}$), serta pencampuran derajat sudut dan menit busur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti kesalahan lazim satuan lain yang menjadi perhatian di sini ialah penerapan Salah rumus pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <li>Lupa mempertahankan tanda minus pada konversi suhu negatif</li>
+    <li>Menulis $^\circ\text{K}$ alih-alih $\text{K}$ atau meminjam $100$ saat menghitung sudut basis $60$</li>
+    <li>Mengira $-12\,^\circ\text{C}$ lebih hangat daripada $-18\,^\circ\text{C}$ dengan arah terbalik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada penerapan Salah rumus pada soal sehari-hari: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Penulisan Kelvin tidak memakai simbol derajat ($\text{K}$), suhu negatif tetap mempertahankan tanda minus saat dikali faktor skala, dan sudut DMS memakai basis $60$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Salah rumus pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Periksa tanda negatif di setiap langkah perkalian. 2. Hapus simbol $^\circ$ jika satuannya Kelvin. 3. Pastikan pinjaman atau bawaan pada menit/detik busur bernilai $60$, bukan $100$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Nina di pasar pagi: ubah 4 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Salah rumus pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: Hitungan salah $40^\circ 15' - 12^\circ 35' = 27^\circ 80'$ (karena meminjam $100'$). Koreksi: pinjam $1^\circ = 60'$, jadi $39^\circ 75' - 12^\circ 35' = 27^\circ 40'$. Latihan: Temukan dua kesalahan pada kalimat 'Suhu $-10\,^\circ\text{C}$ sama dengan $263\,^\circ\text{K}$ dan lebih dingin daripada $-20\,^\circ\text{C}$'. Kunci: Penulisan seharusnya $263\text{ K}$ (tanpa $^\circ$) dan $-10\,^\circ\text{C}$ lebih hangat daripada $-20\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Salah rumus pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita suhu".</p>
+  <p>Mengumpulkan kesalahan notasi dan tanda pada suhu, Kelvin, dan sudut.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita suhu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menghubungkan materi Bab 1, 2, dan 9. Rujukan: Kemendikbudristek, *Buku Guru IPA SMP*, Miskonsepsi Suhu dan Kalor; NIST, *Special Publication 811* (2008), §7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Salah rumus pada soal sehari-hari ialah mengulangi kesalahan suhu dan satuan lain yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Membiasakan diri meminjam angka $100$ untuk semua satuan tanpa memeriksa basis satuannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah faktor seribu pada miliampere dan kilokalori-joule</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil mengoreksi kesalahan mengali/membagi $100$ pada $\text{A}$–$\text{mA}$ serta salah arah kali/bagi $4{,}2$ pada energi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mendeteksi salah geser koma $2$ langkah ($\times 100$) yang seharusnya $3$ langkah ($\times 1.000$) pada $\text{mA}$ atau $\text{kkal}$</li>
+    <li>Memeriksa arah konversi $\text{kal} \leftrightarrow \text{J}$: angka joule selalu sekitar $4{,}2$ kali lebih besar daripada kalori</li>
+    <li>Mencampur $\text{mA}$ dan $\text{A}$ atau $\text{kal}$ dan $\text{kkal}$ dalam satu penjumlahan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada satuan berawalan mili- atau kilo-, faktor pengali adalah $1.000$; pada konversi energi, nilai dalam joule selalu lebih besar sekitar $4{,}2$ kali daripada nilai dalam kalori.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung pergeseran $3$ tempat desimal untuk mili- dan kilo-. 2. Cek apakah angka $\text{J} &gt; \text{kal}$; jika tidak, operasi $\times 4{,}2$ dan $\div 4{,}2$ tertukar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tertulis '$0{,}5\text{ A} = 50\text{ mA}$' dan '$200\text{ kkal} = 47{,}6\text{ kJ}$'. Koreksi: $0{,}5\text{ A} = 0{,}5 \times 1.000 = 500\text{ mA}$, dan $200\text{ kkal} = 200 \times 4{,}2 = 840\text{ kJ}$. Latihan: Perbaiki '$1.260\text{ J} = 5.292\text{ kal}$'. Kunci: Seharusnya dibagi $4{,}2$, yaitu $1.260 / 4{,}2 = 300\text{ kal}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kesalahan faktor pengali pada kuat arus (Bab 10) dan energi (Bab 12).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi daftar periksa koreksi untuk soal label produk dan energi. Rujukan: Kemendikbudristek, *Buku Guru IPA SMP*, Miskonsepsi Suhu dan Kalor; NIST, *Special Publication 811* (2008), §7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah $4{,}2$ menjadi pembagi saat seharusnya pengali karena terburu-buru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Salah membedakan bit dan bita pada laju data digital</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperbaiki kesalahan mencampur $\text{Mbps}$ dengan $\text{MB/s}$ serta keliru faktor $1.000$ vs $1.024$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan huruf $\text{b}$ kecil (bit) dan $\text{B}$ kapital (bita)</li>
+    <li>Mengoreksi hitungan waktu unduh yang lupa membagi $\text{Mbps}$ dengan $8$</li>
+    <li>Mengoreksi pergeseran tangga $\text{kB} - \text{MB} - \text{GB}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan paling sering pada data digital adalah lupa mengalikan atau membagi $8$ saat berpindah antara satuan bit ($\text{b}$) dan bita ($\text{B}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa huruf $\text{b}$ atau $\text{B}$ pada soal kecepatan dan ukuran berkas. 2. Samakan keduanya ke $\text{MB}$ atau ke $\text{Mb}$ menggunakan faktor $8$. 3. Hitung ulang waktu unduhnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Siswa menghitung berkas $80\text{ MB}$ diunduh pada jaringan $16\text{ Mbps}$ dalam $80 / 16 = 5$ detik. Koreksi: $16\text{ Mbps} = 16 / 8 = 2\text{ MB/s}$, sehingga waktu yang benar adalah $80 / 2 = 40$ detik. Latihan: Perbaiki pernyataan '$0{,}5\text{ GB} = 50\text{ MB}$'. Kunci: $0{,}5 \times 1.000 = 500\text{ MB}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada kesalahan umum materi Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi daftar periksa seluruh bab sebelum masuk ke soal cerita terpadu pada Bab 16. Rujukan: Kemendikbudristek, *Buku Guru IPA SMP*, Miskonsepsi Suhu dan Kalor; NIST, *Special Publication 811* (2008), §7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan huruf kecil 'b' dan huruf kapital 'B' saat membaca soal.</p>
 
   </details>
 
@@ -4160,157 +2324,145 @@
 <details>
 <summary><h2>Bab 16: Soal cerita suhu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Mengukur ulang suhu; Menulis catatan suhu; Skala lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita suhu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berisi kumpulan soal cerita suhu tingkat lanjut yang menggabungkan perbandingan empat skala ($\text{C}, \text{R}, \text{F}, \text{K}$), laju perubahan, dan konteks teknis. Sumber acuan utama bab ini: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
 
   <details>
-  <summary><h3>A. Menyusun langkah</h3></summary>
+  <summary><h3>A. Soal cerita pencampuran suhu dua zat sederhana (rata-rata)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan soal cerita suhu.</p>
+  <p>Pembaca mampu menaksir suhu akhir campuran dua air bermassa sama dengan aturan rata-rata tanpa rumus kalor jenis rumit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian soal cerita suhu sebagaimana dipakai khusus oleh menyusun langkah</li>
-    <li>Keterampilan menuntaskan "ubah 8 m 25 cm ke cm." sampai memperoleh kunci 825 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada menyusun langkah wajib dihindari — hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita</li>
+    <li>Jika dua air bersuhu $T_1$ dan $T_2$ memiliki massa sama, suhu campurannya adalah $\frac{T_1 + T_2}{2}$</li>
+    <li>Menyamakan skala suhu kedua air sebelum mencari rata-rata</li>
+    <li>Mengonversi suhu campuran akhir ke skala yang diminta soal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menyusun langkah ialah ini: Soal cerita suhu dan satuan lain menuntut besaran pada cerita diidentifikasi satuannya, yang di dalam subbab menyusun langkah ditekankan secara khusus, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Karena itu pembahasan menyusun langkah tidak dapat ditukar dengan subbab lain dalam soal cerita suhu, apalagi bila sampai berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita.</p>
+  <p>Untuk dua sampel air murni bermassa sama yang dicampur tanpa kehilangan kalor, suhu setimbangnya adalah rata-rata aritmetika $\frac{T_1 + T_2}{2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menyusun langkah dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 8 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 825 cm.</p>
+  <p>1. Ubah kedua suhu ke skala yang sama (misalnya $^\circ\text{C}$). 2. Jumlahkan lalu bagi $2$. 3. Konversikan hasil ke skala yang diminta jika berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rina beraktivitas menyusun data untuk mading di bengkel sepeda dan memperoleh soal ubah 7 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Ia menulis langkahnya dengan teliti: 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm. Latihan penutup untuknya: ubah 8 m 25 cm ke cm. Kunci: 825 cm.</p>
+  <p>Contoh: Segelas air $20\,^\circ\text{C}$ dicampur segelas air bermassa sama bersuhu $64\,^\circ\text{R}$ ($80\,^\circ\text{C}$). Suhu campurannya $\frac{20 + 80}{2} = 50\,^\circ\text{C} = 122\,^\circ\text{F}$. Latihan: Campuran dua air bermassa sama bersuhu $15\,^\circ\text{C}$ dan $113\,^\circ\text{F}$ menghasilkan suhu berapa $^\circ\text{R}$? Kunci: $113\,^\circ\text{F} = 45\,^\circ\text{C}$; rata-rata $\frac{15 + 45}{2} = 30\,^\circ\text{C} = 24\,^\circ\text{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menyusun langkah saja. Begitu pembahasan menyentuh mengukur ulang suhu, wilayahnya sudah berpindah ke subbab berikutnya dalam soal cerita suhu.</p>
+  <p>Dibatasi pada campuran dua zat sejenis bermassa sama (rasio 1:1); asas Black bermassa berbeda tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari penerapan Salah rumus pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyusun langkah sebagai tekanan baru pada soal cerita suhu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mengaitkan konsep kesetimbangan suhu pada Bab 1 dengan konversi multi-skala. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun langkah karena berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 825 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
+  <p>Mencari rata-rata dari dua angka berbeda skala, misalnya $\frac{20 + 64}{2} = 42$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengukur ulang suhu</h3></summary>
+  <summary><h3>B. Soal cerita suhu kulkas, pengiriman dingin, dan cuaca ekstrem</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengukur ulang suhu secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu menyelesaikan soal cerita suhu yang melibatkan batas rentang dan perubahan suhu di bawah nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita suhu yang menjadi perhatian di sini ialah mengukur ulang suhu</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menghitung selisih suhu antara ruang luar panas dan ruang simpan beku</li>
+    <li>Menghitung waktu yang dibutuhkan untuk mencapai suhu target berdasarkan laju pendinginan</li>
+    <li>Memeriksa apakah suhu akhir memenuhi syarat keamanan penyimpanan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita suhu dan satuan lain menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Dalam subbab ini pengertian tersebut difokuskan pada mengukur ulang suhu: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Catatan pembeda subbab ini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; gambaran itu menegaskan sisi mengukur ulang suhu yang tidak ditekankan subbab lain.</p>
+  <p>Soal batas suhu menuntut dua tahap: menghitung suhu akhir pada suatu waktu lalu membandingkannya dengan ambang batas yang diizinkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengukur ulang suhu mengikuti alur pengerjaan contohnya sendiri: mula-mula 450 cm, dan dibagi 100 kembali 4 m lebih 50 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Ubah seluruh angka ke satu skala. 2. Hitung perubahan suhu dari laju pendinginan/pemanasan. 3. Bandingkan suhu akhir dengan batas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 450 cm, dan dibagi 100 kembali 4 m lebih 50 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Peti berpendingin bersuhu $-16\,^\circ\text{C}$ mengalami gangguan sehingga suhunya naik $2\,^\circ\text{C}$ tiap $15$ menit. Setelah $1$ jam ($4$ interval), suhunya menjadi $-16 + 8 = -8\,^\circ\text{C}$. Jika batas aman makanan $-10\,^\circ\text{C}$, makanan sudah melewati batas aman sebesar $2\,^\circ\text{C}$. Latihan: Udara luar $35\,^\circ\text{C}$ dan lemari es $-5\,^\circ\text{C}$. Berapa selisih suhunya dalam skala Kelvin dan Fahrenheit? Kunci: Selisih $40\,^\circ\text{C}$, sama dengan $40\text{ K}$ dan $\frac{9}{5}(40) = 72\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengukur ulang suhu; kelanjutannya pada "Menulis catatan suhu" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Berfokus pada soal cerita suhu negatif dan selisih suhu tanpa tambahan $+32$.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis catatan suhu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Memperkuat penguasaan soal cerita Bab 8 dengan variasi konteks logistik dan cuaca. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengukur ulang suhu adalah berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menggunakan $40 + 273 = 313\text{ K}$ saat ditanya selisih suhu, padahal selisih $1\,^\circ\text{C} = 1\text{ K}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menulis catatan suhu</h3></summary>
+  <summary><h3>C. Soal perbandingan jumlah dan selisih dua suhu pada skala berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis catatan suhu secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca mampu menyelesaikan soal yang menyatakan jumlah atau selisih pembacaan suhu dalam dua skala untuk satu benda yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama soal cerita suhu dibedah dari sisi menulis catatan suhu</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menyatakan $T_{\text{R}}$ atau $T_{\text{F}}$ dalam variabel $T_{\text{C}}$ menggunakan rasio $5 : 4 : 9$</li>
+    <li>Menyelesaikan persamaan linear satu variabel sederhana untuk mencari $T_{\text{C}}$</li>
+    <li>Menguji kebenaran nilai $T_{\text{C}}$ terhadap syarat jumlah atau selisih soal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita suhu dan satuan lain menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Pada subbab ini tekanan diberikan pada menulis catatan suhu: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Sisi khas menulis catatan suhu tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Jika diketahui hubungan dua pembacaan skala pada suhu yang sama, substitusi ke rasio $C = 5k$, $R = 4k$, $F = 9k + 32$ menyederhanakan perhitungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis catatan suhu berjalan runtut: diawali 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Misalkan $T_{\text{C}} = 5k$, $T_{\text{R}} = 4k$, dan $T_{\text{F}} = 9k + 32$. 2. Masukkan ke syarat jumlah atau selisih dalam soal. 3. Cari $k$ lalu hitung suhu yang ditanyakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: Jumlah pembacaan termometer Celcius dan Reamur pada air hangat adalah $72$. Dengan $5k + 4k = 72 \implies 9k = 72 \implies k = 8$. Jadi $T_{\text{C}} = 40\,^\circ\text{C}$ dan $T_{\text{R}} = 32\,^\circ\text{R}$ ($40 + 32 = 72$). Latihan: Selisih pembacaan termometer Fahrenheit dan Celcius pada suatu benda adalah $56$. Berapa suhu benda itu dalam $^\circ\text{C}$? Kunci: $(9k + 32) - 5k = 56 \implies 4k = 24 \implies k = 6$, jadi $T_{\text{C}} = 30\,^\circ\text{C}$ ($T_{\text{F}} = 86\,^\circ\text{F}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis catatan suhu. Materi "Skala lain yang setara" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Dibatasi pada persamaan satu variabel linear dengan bilangan bulat bersih.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengukur ulang suhu" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Skala lain yang setara". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Skala lain yang setara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa skala lain yang setara dengan tepat, sebagai bagian dari penguasaan soal cerita suhu.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita suhu ditinjau khusus lewat skala lain yang setara</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi cerita35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada skala lain yang setara: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan skala lain yang setara berjalan runtut: diawali 530 cm, dan dibagi 100 kembali 5 m lebih 30 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 530 cm, dan dibagi 100 kembali 5 m lebih 30 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada skala lain yang setara; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis catatan suhu", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menyusun soal serupa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyusun soal serupa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyusun soal serupa secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Letak menyusun soal serupa di antara subbab-subbab soal cerita suhu beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "ubah 7 m 25 cm ke cm." dalam konteks soal cerita suhu sampai memperoleh kunci 725 cm</li>
-    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada menyusun soal serupa wajib dihindari — hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam soal cerita suhu, kedudukan menyusun soal serupa bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi cerita35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; dari wujud itu pula terlihat mengapa berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita harus dicegah sejak langkah pertama menyusun soal serupa.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada soal cerita suhu, pengerjaan menyusun soal serupa mengikuti alur contohnya sendiri: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm; sesudah itu latihan "ubah 7 m 25 cm ke cm." dikerjakan dan dicocokkan dengan kunci 725 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Dedi di warung ibu selagi menimbang bahan prakarya menghadapi ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Soal sejajar untuk latihan ialah ubah 7 m 25 cm ke cm. Kunci: 725 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menyusun soal serupa pada soal cerita suhu berhenti sebelum pokok mengumpulkan data; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal cerita suhu ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun soal serupa ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah skala lain yang setara, urutan soal cerita suhu berlanjut ke menyusun soal serupa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Melatih nalar aljabar ringan dalam konteks konversi suhu. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun soal serupa karena berhenti pada angka hasil suhu dan satuan lain tanpa menafsirkan maknanya dalam cerita. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 725 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
+  <p>Lupa memasukkan $+32$ pada pemodelan $T_{\text{F}} = 9k + 32$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Soal cerita konversi suhu dengan termometer rusak atau bergeser</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung suhu sebenarnya dari termometer yang skalanya bergeser tetap atau tidak dimulai dari nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan besar pergeseran nol atau rentang skala termometer rusak</li>
+    <li>Menggunakan kesebandingan linear seperti pada Bab 8 Subbab E</li>
+    <li>Mengonversi suhu sebenarnya ke skala lain jika diminta</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Termometer yang bergeser tetap atau berskala tak standar diselesaikan dengan rasio jarak pembacaan terhadap rentang total beku-didihnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat titik beku ($B$) dan titik didih ($D$) termometer tersebut. 2. Hitung rasio $\frac{T - B}{D - B}$. 3. Samakan dengan $\frac{T_{\text{C}}}{100}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Termometer Celcius yang skalanya meleset membaca es melebur pada $2\,^\circ\text{C}$ dan air mendidih pada $98\,^\circ\text{C}$ (rentang $96$). Jika benda terbaca $50\,^\circ\text{C}$, suhu sebenarnya adalah $\frac{50 - 2}{98 - 2} \times 100 = \frac{48}{96} \times 100 = 50\,^\circ\text{C}$. Latihan: Pada termometer yang sama ($B=2, D=98$), berapa suhu sebenarnya jika terbaca $26\,^\circ\text{C}$? Kunci: $\frac{26 - 2}{96} \times 100 = \frac{24}{96} \times 100 = 25\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus termometer linear dengan titik tetap bergeser.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam penerapan kesebandingan skala dari Bab 8. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengurangkan $2$ saja dari angka bacaan tanpa memperhatikan bahwa rentang skalanya juga menyusut menjadi $96$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Soal cerita terpadu suhu dan satuan lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengerjakan soal cerita yang menggabungkan suhu dengan energi, daya, atau data digital dalam satu alur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memecah soal gabungan menjadi sub-masalah per jenis besaran</li>
+    <li>Menjaga ketepatan satuan di setiap langkah antara</li>
+    <li>Menuliskan jawaban akhir dengan satuan lengkap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal terpadu lintas besaran dikerjakan dengan menyelesaikan setiap besaran secara berurutan menggunakan satuan yang konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kelompokkan data sesuai jenis besaran (suhu, energi, arus, atau data). 2. Selesaikan besaran pertama untuk memperoleh masukan besaran kedua. 3. Konversikan hasil akhir sesuai permintaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pemanas air menaikkan suhu air dari $25\,^\circ\text{C}$ menjadi $75\,^\circ\text{C}$ menggunakan energi listrik $210\text{ kJ}$. Berapa kenaikan suhu dalam $^\circ\text{R}$ dan berapa energi yang dipakai dalam $\text{kkal}$ (pakai $4{,}2$)? Kunci: Kenaikan suhu $= 50\,^\circ\text{C} = \frac{4}{5}(50) = 40\,^\circ\text{R}$; energi $= 210 / 4{,}2 = 50\text{ kkal}$. Latihan: Sensor suhu ruang mengirim catatan $16\text{ B}$ setiap menit selama $1$ jam. Berapa $\text{bit}$ data terkumpul? Kunci: $16 \times 60 = 960\text{ B} = 960 \times 8 = 7.680\text{ bit}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi penggabungan maksimal dua jenis besaran dalam satu soal cerita.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca untuk proyek pencatatan suhu harian di Bab 17. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SMP*, Bab Suhu dan Kalor; Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan angka besaran suhu dan energi ke dalam satu operasi penjumlahan.</p>
 
   </details>
 
@@ -4319,173 +2471,173 @@
 <details>
 <summary><h2>Bab 17: Proyek catatan suhu harian</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui mengumpulkan data; Menyusun tabel; Menggambar grafik; Menyajikan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek catatan suhu harian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memandu proyek praktis pengumpulan, pencatatan tabel multi-skala, pembuatan grafik garis, dan penyimpulan pola suhu harian selama satu minggu. Sumber acuan utama bab ini: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
 
   <details>
-  <summary><h3>A. Mengumpulkan data</h3></summary>
+  <summary><h3>A. Merancang jadwal dan prosedur pengamatan suhu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengumpulkan data sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pembaca mampu merencanakan pencatatan suhu yang konsisten selama 7 hari pada tiga waktu tetap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek catatan suhu harian dibedah dari sisi mengumpulkan data</li>
-    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menentukan tiga waktu pengamatan tetap: pagi (06.00), siang (13.00), dan malam (20.00)</li>
+    <li>Menempatkan termometer di tempat teduh berventilasi agar tidak terkena sinar matahari langsung</li>
+    <li>Menyiapkan alat tulis atau lembar kerja pencatatan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proyek suhu dan satuan lain meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada mengumpulkan data: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Data pengamatan suhu hanya sah dibandingkan antarhari apabila diukur pada jam yang sama dan di lokasi dengan paparan cahaya yang konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengumpulkan data berjalan runtut: diawali 960 cm, dan dibagi 100 kembali 9 m lebih 60 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Pilih lokasi teduh setinggi sekitar $1{,}5\text{ m}$ dari lantai. 2. Tetapkan jadwal 06.00, 13.00, dan 20.00 selama 7 hari. 3. Tunggu 2 menit sebelum membaca angka termometer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 9 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 960 cm, dan dibagi 100 kembali 9 m lebih 60 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Termometer yang diletakkan di teras teduh mencatat $29\,^\circ\text{C}$ pada pukul 13.00, sedangkan yang terkena matahari langsung bisa terbaca $39\,^\circ\text{C}$ akibat pemanasan kaca. Latihan: Sebutkan dua syarat agar perbandingan suhu hari Senin dan Selasa bersifat adil. Kunci: Jam pengukuran sama dan posisi termometer di tempat teduh yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengumpulkan data; kelanjutannya pada "Menyusun tabel" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Berfokus pada rancangan pengamatan mandiri tanpa alat stasiun cuaca otomatis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyusun tabel". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyusun tabel sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok proyek catatan suhu harian ditinjau khusus lewat menyusun tabel</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proyek suhu dan satuan lain meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada menyusun tabel: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyusun tabel dapat dibaca dari contoh: pertama 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun tabel; pokok "Menggambar grafik" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengumpulkan data" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menggambar grafik". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Mengaplikasikan cara membaca termometer Bab 1 ke proyek nyata. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun tabel karena menyajikan hasil proyek suhu dan satuan lain tanpa tabel data yang mendasarinya. Pada pengerjaan 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
+  <p>Mengukur suhu di dalam ruangan ber-AC pada hari pertama lalu di halaman terbuka pada hari kedua.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menggambar grafik</h3></summary>
+  <summary><h3>B. Menyusun tabel catatan suhu multi-skala</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menggambar grafik tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca mampu membuat tabel pengamatan berisi tanggal, jam, suhu Celcius, serta kolom konversi Reamur dan Fahrenheit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti proyek catatan suhu harian yang menjadi perhatian di sini ialah menggambar grafik</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menentukan kolom wajib: Hari/Tanggal, Jam, Suhu ($^\circ\text{C}$), Suhu ($^\circ\text{R}$), dan Suhu ($^\circ\text{F}$)</li>
+    <li>Mengisi hasil ukur langsung di kolom $^\circ\text{C}$ terlebih dahulu</li>
+    <li>Menghitung kolom $^\circ\text{R}$ dan $^\circ\text{F}$ dengan pembulatan satu angka desimal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Proyek suhu dan satuan lain meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Tekanan subbab ini ada pada menggambar grafik: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Catatan pembeda subbab ini: hasil proyek diumumkan bersama tabel ukurannya; gambaran itu menegaskan sisi menggambar grafik yang tidak ditekankan subbab lain.</p>
+  <p>Tabel pencatatan yang rapi memisahkan data hasil ukur mentah ($^\circ\text{C}$) dari kolom hasil konversi ($^\circ\text{R}$ dan $^\circ\text{F}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menggambar grafik berjalan runtut: diawali 680 cm, dan dibagi 100 kembali 6 m lebih 80 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>1. Buat tabel dengan 5 kolom dan 7 baris hari (atau 21 baris waktu). 2. Catat angka hasil baca termometer ke kolom $^\circ\text{C}$. 3. Hitung $\frac{4}{5} T_{\text{C}}$ untuk kolom $^\circ\text{R}$ dan $1{,}8 T_{\text{C}} + 32$ untuk kolom $^\circ\text{F}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 680 cm, dan dibagi 100 kembali 6 m lebih 80 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Bagas di halaman sekolah menghadapi keadaan ini: ubah 9 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 930 cm, dan dibagi 100 kembali 9 m lebih 30 cm. Keadaan keseharian semacam itu sengaja dipilih agar menggambar grafik terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: Baris Senin pagi $24\,^\circ\text{C}$ diisi kolom Reamur $19{,}2\,^\circ\text{R}$ dan kolom Fahrenheit $75{,}2\,^\circ\text{F}$. Latihan: Lengkapi baris Selasa siang jika terbaca $32\,^\circ\text{C}$. Kunci: $25{,}6\,^\circ\text{R}$ dan $89{,}6\,^\circ\text{F}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menggambar grafik; pokok "Menyajikan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Dibatasi pada format tabel tiga skala utama ($^\circ\text{C}, ^\circ\text{R}, ^\circ\text{F}$).</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun tabel" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyajikan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menjadi sumber data untuk grafik garis pada subbab C dan perhitungan statistik ringkas pada subbab D. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar grafik ialah menyajikan hasil proyek suhu dan satuan lain tanpa tabel data yang mendasarinya. Obatnya, pengerjaan 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <p>Mencatat angka tanpa menulis satuan di tajuk kolom sehingga membingungkan pembaca tabel.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyajikan hasil</h3></summary>
+  <summary><h3>C. Menggambar grafik garis perubahan suhu harian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyajikan hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca terampil memetakan data tabel ke grafik garis dengan sumbu waktu mendatar dan sumbu suhu tegak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek catatan suhu harian dibedah dari sisi menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Menentukan sumbu mendatar (X) untuk hari/waktu dan sumbu tegak (Y) untuk suhu ($^\circ\text{C}$)</li>
+    <li>Memilih skala sumbu Y yang seragam (misal tiap kotak $2\,^\circ\text{C}$)</li>
+    <li>Menghubungkan titik-titik suhu dengan ruas garis lurus untuk melihat pola naik-turun</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi proyek35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Grafik garis menampilkan arah kenaikan dan penurunan suhu dari waktu ke waktu secara visual melalui kemiringan ruas garis penghubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyajikan hasil, langkah yang dilatih ialah: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Gambar sumbu X dan Y beserta label dan satuannya. 2. Plot setiap pasangan (waktu, suhu) sebagai titik koordinat. 3. Hubungkan titik berurutan dengan penggaris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: Jika suhu pagi $23\,^\circ\text{C}$, siang $31\,^\circ\text{C}$, dan malam $26\,^\circ\text{C}$, garis menanjak tajam dari pagi ke siang lalu turun lebih landai ke malam. Latihan: Mengapa skala sumbu Y pada grafik suhu harus berjarak sama, misalnya $20, 22, 24, 26$? Kunci: Agar kemiringan garis mencerminkan besar perubahan suhu secara jujur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyajikan hasil; pokok "Menilai hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Fokus pada grafik garis satu seri (suhu $^\circ\text{C}$) menggunakan kertas berpetak atau buku tulis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menggambar grafik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menilai hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menilai hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti proyek catatan suhu harian yang menjadi perhatian di sini ialah menilai hasil</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi proyek35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menilai hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Sisi khas menilai hasil tampak ketika hasil proyek diumumkan bersama tabel ukurannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: hasil proyek diumumkan bersama tabel ukurannya; gambaran itu menegaskan sisi menilai hasil yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menilai hasil berjalan runtut: diawali 1090 cm, dan dibagi 100 kembali 10 m lebih 90 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1090 cm, dan dibagi 100 kembali 10 m lebih 90 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari warung ibu yang melibatkan Bagas: ubah 8 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 820 cm, dan dibagi 100 kembali 8 m lebih 20 cm. Keadaan tambahan ini memperlihatkan bahwa menilai hasil bekerja juga di luar soal bersimbol. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Rudi: ubah 6 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 650 cm, dan dibagi 100 kembali 6 m lebih 50 cm. Keadaan tambahan ini memperlihatkan bahwa menilai hasil bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menilai hasil. Materi "penerapan Mengumpulkan data pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyajikan hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Mengumpulkan data pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Mengumpulkan data pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Mengumpulkan data pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti proyek catatan suhu harian yang menjadi perhatian di sini ialah penerapan Mengumpulkan data pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi proyek35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada penerapan Mengumpulkan data pada soal sehari-hari: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Catatan pembeda subbab ini: hasil proyek diumumkan bersama tabel ukurannya; gambaran itu menegaskan sisi penerapan Mengumpulkan data pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Mengumpulkan data pada soal sehari-hari dapat dibaca dari contoh: pertama 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Mengumpulkan data pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji suhu dan satuan lain".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menilai hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji suhu dan satuan lain". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Memvisualisasikan data yang dikumpulkan pada subbab B. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Mengumpulkan data pada soal sehari-hari adalah menyajikan hasil proyek suhu dan satuan lain tanpa tabel data yang mendasarinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <p>Menulis angka skala sumbu Y tidak berjarak sama (misal loncat dari $20$ langsung ke $25$ lalu $27$ dengan jarak kotak sama).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung rata-rata, suhu puncak, dan jangkauan mingguan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengolah data 7 hari menjadi nilai rata-rata, suhu maksimum, minimum, dan jangkauan harian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung rata-rata suhu siang selama 7 hari</li>
+    <li>Menentukan hari terpanas, hari tersejuk, dan jangkauan suhu mingguan</li>
+    <li>Menghitung selisih suhu pagi-siang (amplitudo harian) tiap hari</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata suhu mingguan adalah jumlah seluruh pengukuran dibagi banyaknya pengukuran, sedangkan jangkauan harian adalah $T_{\text{siang}} - T_{\text{pagi}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jumlahkan tujuh data suhu siang lalu bagi $7$. 2. Cari nilai maksimum dan minimum dalam seminggu. 3. Hitung $T_{\text{maks}} - T_{\text{min}}$ untuk jangkauan mingguan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Suhu siang Senin–Minggu ($^\circ\text{C}$): $30, 32, 31, 29, 33, 31, 31$. Jumlah $= 217$, rata-rata $= 217/7 = 31\,^\circ\text{C}$, jangkauan $= 33 - 29 = 4\,^\circ\text{C}$. Latihan: Jika suhu pagi hari Rabu $22\,^\circ\text{C}$ dan siangnya $31\,^\circ\text{C}$, berapa jangkauan hari Rabu? Kunci: $31 - 22 = 9\,^\circ\text{C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan aritmetika rata-rata dan selisih tanpa ukuran sebaran statistik lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengembangkan latihan Bab 2 Subbab E menjadi analisis proyek 7 hari. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi jumlah data mingguan dengan $5$ atau $3$ alih-alih $7$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menambahkan catatan satuan lain di lingkungan rumah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melengkapi laporan proyek dengan 3 temuan nyata satuan lain dari rumah (sudut, arus, energi, atau data).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mencatat satu contoh sudut benda di rumah dalam derajat</li>
+    <li>Mencatat spesifikasi arus ($\text{A}$/$\text{mA}$) pada pengisi daya dan energi ($\text{kkal}$/$\text{kJ}$) pada kemasan makanan</li>
+    <li>Mencatat ukuran berkas ($\text{MB}$/$\text{kB}$) dari perangkat belajar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bagian pengayaan proyek menghubungkan pengamatan suhu harian dengan keberadaan satuan non-suhu di sekitar rumah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih minimal 3 benda dari kategori berbeda (listrik, makanan, gawai/sudut). 2. Catat angka dan satuannya persis seperti tertera. 3. Lakukan 1 konversi untuk tiap benda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Adaptor ponsel $2\text{ A} = 2.000\text{ mA}$; susu kotak $120\text{ kkal} = 504\text{ kJ}$ (pakai $4{,}2$); foto tugas $3{,}2\text{ MB} = 3.200\text{ kB}$. Latihan: Jika kabel pengisi daya tertulis $2{,}5\text{ A}$, nyatakan dalam $\text{mA}$. Kunci: $2.500\text{ mA}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pengamatan dan konversi satu langkah untuk benda rumah tangga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan topik Bab 9–13 ke dalam portofolio proyek Bab 17. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin angka tanpa mencantumkan satuan aslinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menulis kesimpulan dan daftar periksa proyek</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun ringkasan hasil pengamatan selama seminggu dan memeriksa kelengkapan proyek sebelum dikumpulkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menulis 3 kalimat kesimpulan: pola jam terpanas, rata-rata mingguan, dan perbandingan hari</li>
+    <li>Menggunakan daftar periksa kelengkapan: tabel 3 skala, grafik berskala rata, dan perhitungan teruji</li>
+    <li>Meninjau ulang penulisan koma desimal dan simbol satuan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesimpulan proyek yang baik selalu merujuk langsung pada angka hasil ukur dan perhitungan yang tercatat dalam tabel serta grafik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca kembali tabel dan grafik untuk merumuskan kesimpulan singkat. 2. Periksa semua kolom satuan dan angka konversi dengan uji balik. 3. Pastikan semua bagian proyek lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kesimpulan: 'Selama 7 hari pengamatan, suhu tertinggi terjadi pukul 13.00 ($33\,^\circ\text{C}$ atau $91{,}4\,^\circ\text{F}$) dan terendah pukul 06.00 ($22\,^\circ\text{C}$ atau $17{,}6\,^\circ\text{R}$), dengan rata-rata suhu siang $31\,^\circ\text{C}$.' Latihan: Sebutkan 3 hal yang wajib diperiksa ulang pada tabel sebelum dikumpulkan. Kunci: Kesesuaian rumus konversi, penulisan simbol satuan, dan ketepatan skala grafik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup panduan proyek Bab 17 agar siap dinilai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca menghadapi evaluasi akhir seluruh buku di Bab 18. Rujukan: Kemendikbudristek, *Matematika &amp; IPA SD/SMP*, Proyek Pengamatan Cuaca; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2 (tabel &amp; grafik).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kesimpulan umum tanpa menyertakan satu pun angka dari data pengamatan sendiri.</p>
 
   </details>
 
@@ -4494,196 +2646,173 @@
 <details>
 <summary><h2>Bab 18: Menguji suhu dan satuan lain</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Suhu dan Satuan Lain" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji suhu dan satuan lain sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan evaluasi menyeluruh berupa latihan cepat, soal campuran antar-skala suhu, soal satuan lain (sudut, arus, energi, data), serta strategi pemeriksaan balik. Sumber acuan utama bab ini: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <summary><h3>A. Uji cepat konversi empat skala suhu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal cepat dengan tepat, sebagai bagian dari penguasaan menguji suhu dan satuan lain.</p>
+  <p>Pembaca menguji kecepatan dan ketepatan konversi langsung antara $^\circ\text{C}$, $^\circ\text{R}$, $^\circ\text{F}$, dan $\text{K}$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok menguji suhu dan satuan lain ditinjau khusus lewat soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
+    <li>Soal latihan cepat kelipatan 5, 4, dan 9</li>
+    <li>Latihan campuran suhu positif dan negatif</li>
+    <li>Target ketepatan penuh tanpa tertukar pecahan pengali</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi ujian35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: soal ujian dikerjakan dari konversi yang paling dikuasai, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Penguasaan konversi suhu ditandai dengan ketepatan memilih pengali ($4/5$, $5/4$, $9/5$, $5/9$, $9/4$, $4/9$) dan posisi angka $32$ maupun $273$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>1. Tentukan skala awal dan skala tujuan. 2. Terapkan rumus tanpa terburu-buru. 3. Cocokkan dengan taksiran kewajaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: $25\,^\circ\text{C} = 20\,^\circ\text{R} = 77\,^\circ\text{F} = 298\text{ K}$ (pembulatan $273$). Latihan: Lengkapi untuk $40\,^\circ\text{R}$ ke skala $^\circ\text{C}$, $^\circ\text{F}$, dan $\text{K}$. Kunci: $50\,^\circ\text{C}$, $122\,^\circ\text{F}$, dan $323\text{ K}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Berfokus pada latihan cepat konversi suhu murni.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal campuran dengan tepat, sebagai bagian dari penguasaan menguji suhu dan satuan lain.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji suhu dan satuan lain dibedah dari sisi soal campuran</li>
-    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi ujian35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada soal campuran: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Catatan pembeda subbab ini: soal ujian dikerjakan dari konversi yang paling dikuasai; gambaran itu menegaskan sisi soal campuran yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal campuran dapat dibaca dari contoh: pertama 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal campuran; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu soal cerita sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji suhu dan satuan lain dibedah dari sisi soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian suhu dan satuan lain mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada soal cerita: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Sisi khas soal cerita tampak ketika soal ujian dikerjakan dari konversi yang paling dikuasai. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal cerita dapat dibaca dari contoh: pertama 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Nina di taman dekat rumah menghadapi keadaan ini: ubah 5 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 570 cm, dan dibagi 100 kembali 5 m lebih 70 cm. Keadaan keseharian semacam itu sengaja dipilih agar soal cerita terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya soal cerita. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa jawaban dengan tepat, sebagai bagian dari penguasaan menguji suhu dan satuan lain.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji suhu dan satuan lain dibedah dari sisi memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian suhu dan satuan lain mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa jawaban: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Satu gambaran yang hanya dibahas di sini: soal ujian dikerjakan dari konversi yang paling dikuasai. Dari gambaran itu pembaca melihat wujud nyata memeriksa jawaban dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa jawaban, langkah yang dilatih ialah: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari dapur rumah yang melibatkan Eko: ubah 4 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm. Keadaan tambahan ini memperlihatkan bahwa memeriksa jawaban bekerja juga di luar soal bersimbol.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menjelaskan strategi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menjelaskan strategi secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji suhu dan satuan lain ditinjau khusus lewat menjelaskan strategi</li>
-    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian suhu dan satuan lain mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Pada subbab ini tekanan diberikan pada menjelaskan strategi: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menjelaskan strategi berjalan runtut: diawali 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 4 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Soal cepat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji suhu dan satuan lain yang menjadi perhatian di sini ialah penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi ujian35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Pembeda nyatanya terletak pada keadaan berikut: soal ujian dikerjakan dari konversi yang paling dikuasai. Keadaan itu dipakai untuk menunjukkan maksud penerapan Soal cepat pada soal sehari-hari secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama 770 cm, dan dibagi 100 kembali 7 m lebih 70 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 7 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 770 cm, dan dibagi 100 kembali 7 m lebih 70 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Soal cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Soal cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Soal cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
+  <p>Menguji kembali seluruh materi Bab 2–7. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Soal cepat pada soal sehari-hari ialah menghabiskan waktu pada satu soal ujian suhu dan satuan lain dan melewatkan soal lain. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <p>Mengubah $\text{R}$ langsung ke $\text{K}$ dengan menambah $273$ tanpa mengubahnya ke $\text{C}$ terlebih dahulu.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <summary><h3>B. Uji kemampuan satuan sudut, arus, dan label</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Soal cepat secara berurutan dan tidak melompat langkah.</p>
+  <p>Pembaca menguji penguasaan satuan sudut basis 60, konversi ampere-miliampere, serta pembacaan spesifikasi label produk.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menguji suhu dan satuan lain dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Operasi hitung derajat-menit-detik dan sudut jarum jam</li>
+    <li>Konversi $\text{A} \leftrightarrow \text{mA}$ dan taksiran lama pakai baterai $\text{mAh}$</li>
+    <li>Menilai kecocokan suhu penyimpanan dan daya label kemasan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi ujian35 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
+  <p>Evaluasi bagian non-suhu menguji ketelitian basis $60$ pada sudut serta faktor $1.000$ pada miliampere dan kapasitas baterai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Soal cepat, langkah yang dilatih ialah: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>1. Untuk sudut DMS, gunakan batas bawaan $60$. 2. Untuk $\text{A}$ dan $\text{mA}$, geser koma $3$ langkah. 3. Pada label, periksa satuan dan takaran sajian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Baterai $3.000\text{ mAh}$ menyuplai arus $0{,}5\text{ A}$ ($500\text{ mA}$) bertahan $3.000 / 500 = 6$ jam; sudut $18^\circ 50' + 7^\circ 25' = 26^\circ 15'$. Latihan: Hitung sudut terkecil jarum jam pukul 05.00 dan ubah $0{,}75\text{ A}$ ke $\text{mA}$. Kunci: $150^\circ$ dan $750\text{ mA}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Mencakup materi Bab 9, 10, dan 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.4.</p>
-  
+  <p>Memastikan tidak ada penguasaan yang tertinggal pada satuan sudut dan kelistrikan dasar. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai basis $100$ saat menjumlahkan menit busur atau faktor $100$ pada miliampere.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji kemampuan satuan energi dan data digital</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menguji konversi kalori-joule serta perhitungan kapasitas penyimpanan dan kecepatan transfer data.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi dua arah $\text{kal} \leftrightarrow \text{J}$ dan $\text{kkal} \leftrightarrow \text{kJ}$</li>
+    <li>Konversi $\text{bit} \leftrightarrow \text{B}$ serta $\text{kB} - \text{MB} - \text{GB}$</li>
+    <li>Menghitung waktu unduh dari $\text{Mbps}$ dan ukuran berkas $\text{MB}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketepatan soal energi dan data bergantung pada faktor $4{,}184$ (atau $4{,}2$) untuk kalori-joule serta faktor $8$ dan $1.000$ (atau $1.024$) untuk data digital.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek satuan awal ($\text{kal}$ vs $\text{kkal}$, $\text{Mb}$ vs $\text{MB}$). 2. Lakukan konversi terlebih dahulu sebelum membagi atau menjumlahkan. 3. Tuliskan satuan akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Koneksi $32\text{ Mbps}$ ($4\text{ MB/s}$) mengunduh berkas $200\text{ MB}$ dalam $50$ detik; energi $50\text{ kkal} = 210\text{ kJ}$ (pakai $4{,}2$). Latihan: Ubah $630\text{ kJ}$ ke $\text{kkal}$ (pakai $4{,}2$) dan hitung berapa $\text{MB}$ dalam $1{,}5\text{ GB}$ (skala desimal). Kunci: $150\text{ kkal}$ dan $1.500\text{ MB}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mencakup evaluasi materi Bab 12 dan Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memastikan kesetaraan satuan energi dan data dikuasai sebelum soal campuran. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi $\text{Mbps}$ dengan $8$ atau salah menulis $\text{kJ}$ sebagai $\text{kkal}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Soal cerita terpadu lintas topik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memecahkan soal cerita kompleks yang memadukan suhu, label kemasan, energi, dan data dalam konteks kehidupan nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca soal cerita panjang dengan memilah informasi penting dan pengalih</li>
+    <li>Menentukan urutan langkah penyelesaian lintas satuan</li>
+    <li>Menjawab semua pertanyaan secara lengkap dengan satuannya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal cerita terpadu dipecahkan dengan mencatat seluruh besaran diketahui, menyamakan satuan per kategori, lalu mengeksekusi operasi bertahap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Garis bawahi setiap angka dan satuannya. 2. Kelompokkan berdasarkan jenis besaran. 3. Kerjakan langkah demi langkah dan cek apakah satuan jawaban sesuai pertanyaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ruang server dijaga pada $68\,^\circ\text{F}$ ($20\,^\circ\text{C}$). Pendingin ruangan menarik arus $4{,}5\text{ A}$ ($4.500\text{ mA}$), sementara komputer server mengunduh pembaruan $480\text{ MB}$ lewat jaringan $64\text{ Mbps}$ ($8\text{ MB/s}$) selama $60$ detik. Latihan: Jika suhu ruang naik menjadi $25\,^\circ\text{C}$, berapa kenaikan suhunya dalam skala Fahrenheit? Kunci: $\Delta T_{\text{C}} = 5\,^\circ\text{C}$, jadi $\Delta T_{\text{F}} = \frac{9}{5}(5) = 9\,^\circ\text{F}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menguji integrasi minimal dua topik dari buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan keterampilan Bab 8, 11, 13, dan 16. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan $+32$ pada perhitungan kenaikan suhu di dalam soal cerita.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan menemukan dan memperbaiki kesalahan hitungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca berlatih mengaudit langkah penyelesaian yang keliru, menandai letak salahnya, dan menuliskan perbaikan yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menganalisis 4 contoh jawaban siswa yang mengandung jebakan khas</li>
+    <li>Menjelaskan alasan mengapa jawaban tersebut salah</li>
+    <li>Menyajikan langkah perbaikan dan jawaban yang benar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemampuan menemukan kesalahan orang lain memastikan pembaca tidak mengulangi kekeliruan yang sama pada pekerjaannya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa rumus atau faktor konversi yang dipakai. 2. Uji dengan taksiran kewajaran. 3. Tulis perbaikan secara runtut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jawaban salah: 'Ubah $100\text{ kkal}$ ke $\text{kJ}$: $100 / 4{,}2 = 23{,}8\text{ kJ}$'. Diagnosis: terbalik antara kali dan bagi; angka joule harus lebih besar dari kalori. Perbaikan: $100 \times 4{,}2 = 420\text{ kJ}$. Latihan: Temukan dan perbaiki kesalahan pada '$30^\circ 15' - 10^\circ 45' = 19^\circ 70'$'. Kunci: Meminjam $100'$ alih-alih $60'$; hasil benar adalah $29^\circ 75' - 10^\circ 45' = 19^\circ 30'$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada analisis kesalahan khas seluruh buku (Bab 15).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kebiasaan pemeriksaan mandiri sebelum melangkah ke uji balik akhir. Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghitung ulang dari nol tanpa mengidentifikasi di mana letak kesalahan sebelumnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Daftar periksa pemeriksaan balik dan kesiapan lanjut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan protokol pemeriksaan balik terhadap setiap jawaban dan bersiap menuju buku konversi terpadu berikutnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji balik hasil konversi suhu dengan rumus kebalikannya</li>
+    <li>Memeriksa konsistensi satuan pada sudut, arus, energi, dan data digital</li>
+    <li>Meninjau kesiapan menuju Buku 36 ('Konversi Satuan dalam Soal')</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap jawaban konversi dinyatakan tuntas hanya setelah lolos dua pemeriksaan: uji balik numerik ke angka awal dan kesesuaian satuan dengan konteks pertanyaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan hitung balik dari jawaban ke nilai awal. 2. Pastikan satuan akhir tidak tertukar ($^\circ\text{C}/^\circ\text{R}/^\circ\text{F}/\text{K}$, $^\circ/'/''$, $\text{A}/\text{mA}$, $\text{kkal}/\text{kJ}$, $\text{Mb}/\text{MB}$). 3. Periksa tanda positif atau negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika hasil hitung $35\,^\circ\text{C} = 95\,^\circ\text{F}$, uji balik $\frac{5}{9}(95 - 32) = \frac{5}{9}(63) = 35\,^\circ\text{C}$ membuktikan jawaban benar. Latihan: Uji balik hasil konversi $120\text{ kkal} = 504\text{ kJ}$ dan $1{,}6\text{ A} = 1.600\text{ mA}$. Kunci: $504 / 4{,}2 = 120\text{ kkal}$ dan $1.600 / 1.000 = 1{,}6\text{ A}$ (keduanya tepat).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup keseluruhan Buku 35; soal konversi bertingkat campuran lintas besaran panjang, massa, waktu, luas, volume, dan suhu dilanjutkan pada Buku 36.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani tuntas Buku 35 ('Suhu dan Satuan Lain') menuju Buku 36 ('Konversi Satuan dalam Soal'). Rujukan: Urone &amp; Hinrichs, *College Physics 2e*, OpenStax (2022), §13.1, §14.1, §20.1; Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §7.5; NIST SP 811.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumpulkan hasil kerja tanpa pernah mengecek ulang satuan dan uji balik angka.</p>
 
   </details>
 
