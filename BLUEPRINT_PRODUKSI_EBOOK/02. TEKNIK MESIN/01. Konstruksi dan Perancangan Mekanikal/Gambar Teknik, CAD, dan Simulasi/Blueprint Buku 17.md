@@ -926,7 +926,7 @@
   <p>Pembaca mampu menentukan batas kelurusan dan kerataan maksimum untuk kelas H, K, dan L.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rentang panjang nominal ISO 2768-2 Tabel 1 (hingga 10.</li>
+    <li>Rentang panjang nominal ISO 2768-2 Tabel 1 (hingga >1000–3000 mm).</li>
     <li>Penentuan dimensi acuan: panjang sisi untuk kelurusan vs sisi terpanjang untuk kerataan</li>
     <li>Perbandingan nilai kelas H, K, dan L</li>
   </ul>
@@ -2295,7 +2295,7 @@
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 16; Sumber: ISO 129-1:2018 §5.8.2 & §7.10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membuat diameter counterbore tepat sama dengan diameter kepala baut (mis.</p>
+  <p>Membuat diameter counterbore tepat sama dengan diameter kepala baut (mis. Ø13 mm untuk kepala baut M8 berdiameter 13 mm) sehingga kepala baut gagal masuk akibat toleransi.</p>
   </details>
 
 </details>
@@ -2376,7 +2376,7 @@
   <h4>Keterkaitan</h4>
   <p>Melengkapi 17.B dan mencegah salah pakai kode ISO 286; Sumber: ISO 14405-1:2016 dan ISO 17450-1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis kode toleransi lubang-poros ISO 286 (mis.</p>
+  <p>Menulis kode toleransi lubang-poros ISO 286 (mis. 25 H7) pada dimensi jarak tepi-ke-sumbu atau panjang bahu sehadap yang bukan merupakan Feature of Size.</p>
   </details>
 
   <details>
