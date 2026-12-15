@@ -1020,7 +1020,7 @@
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 6 sebelum masuk ke konversi desimal berulang ke pecahan di Bab 7. Sejalan dengan Van de Walle dkk., Elementary and Middle School Mathematics (ed. ke-10, 2019), Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek apakah pecahan sudah paling sederhana sehingga menjawab 0,45 = 15/100 atau 9/200 padahal seharusnya 9/20.</p>
+  <p>Lupa mengecek apakah pecahan sudah paling sederhana sehingga berhenti pada 0,45 = 45/100 atau 0,45 = 18/40 padahal seharusnya 9/20 (atau tertukar dengan 0,045 = 9/200).</p>
 
   </details>
 
@@ -2419,7 +2419,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keluarga persepuluh dan perlima membentuk tangga desimal paling rapi karena setiap 1/10 bertambah 0,1 (10%), setiap 1/5 bertambah 0,2 (20%), dan setiap 1/20 bertambah 0,05 (5%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>k/20 = (5k)% = 0,(05k); k/10 = (10k)% = 0,k; k/5 = (20k)% = 0,(2k).</p>
+  <p>k/20 = (5k)/100 = (5k)% = k x 0,05; k/10 = (10k)/100 = (10k)% = k x 0,1; k/5 = (20k)/100 = (20k)% = k x 0,2 (untuk bilangan cacah k).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari 1/20 = 5%, tentukan langsung tiga bentuk untuk 3/20 dan 7/20. Penyelesaian: 3/20 = 3 x 5% = 15% = 0,15; 7/20 = 7 x 5% = 35% = 0,35. Latihan: Tentukan tiga bentuk untuk 9/20 dan 4/5. Kunci: 9/20 = 0,45 = 45%; 4/5 = 0,8 = 80%.</p>
   <h4>Batas Cakupan</h4>
@@ -3326,7 +3326,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Selesaikan 3 contoh butir evaluasi berikut: (a) Ubah 0,16̅ ke pecahan sederhana; (b) Urutkan dari terkecil: 3/8; 35%; 0,36; (c) Hitung nilai eksak 1/3 + 0,5. Penyelesaian: (a) 15/90 = 1/6; (b) 35%; 0,36; 3/8; (c) 1/3 + 1/2 = 5/6. Latihan: Selesaikan 3 butir evaluasi berikut: (a) Ubah 225% ke pecahan campuran sederhana; (b) Bandingkan 7/12 dan 55%; (c) Hitung 3/4 - 0,35 + 10%. Kunci: (a) 2 1/4; (b) 7/12 lebih dari 55% (58,3̅% lebih dari 55%); (c) 0,5 (atau 1/2 atau 50%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Mencakup seluruh cakupan Bab 1 sampai Bab 19 tanpa keluar ke materi Bab 18, 19, atau 21.</p>
+  <p>Mencakup seluruh cakupan Bab 1 sampai Bab 19 tanpa keluar ke materi Buku 18, Buku 19, atau Buku 21.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi puncak pengujian seluruh kompetensi Buku 20 sebelum refleksi akhir di Subbab 20F. Sejalan dengan Marecek dkk., Prealgebra 2e, OpenStax (2020), §5.3 &amp; §6.1.</p>
   <h4>Kesalahan umum</h4>
