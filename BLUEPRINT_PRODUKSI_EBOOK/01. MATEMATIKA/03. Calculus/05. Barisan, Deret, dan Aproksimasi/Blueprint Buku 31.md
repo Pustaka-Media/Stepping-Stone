@@ -113,7 +113,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada kaitan dengan deret geometri: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: bandingkan suku umumnya dengan c_k x^k, tentukan koefisiennya, lalu tentukan daerahnya dengan uji rasio. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∑ (x/2)^k sama dengan deret geometri dengan rasio x/2 sehingga konvergen untuk |x| &lt; 2. Latihan: tentukan daerah kekonvergenan ∑ (3x)^k. Kunci: rasio r = x/3 sehingga deret konvergen bila |x/3| &lt; 1 atau |x| &lt; 3, dan jumlahnya 1/(1 − x/3) = 3/(3 − x).</p>
+  <p>Contoh: ∑ (x/2)^k sama dengan deret geometri dengan rasio x/2 sehingga konvergen untuk |x| &lt; 2. Latihan: tentukan daerah kekonvergenan ∑ (3x)^k. Kunci: rasio r = 3x sehingga deret konvergen bila |3x| &lt; 1 atau |x| &lt; 1/3, dan jumlahnya 1/(1 − 3x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang rumus jumlah geometri; rumus itu sudah dibahas pada Buku 30 Bab 2.</p>
   <h4>Keterkaitan</h4>
@@ -470,7 +470,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada penjumlahan dua deret pangkat: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: samakan indeks, jumlahkan koefisien suku berpangkat sama, tulis hasilnya, lalu tentukan irisan daerahnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∑ x^k + ∑ x^k/2^k = ∑ (1 + 1/2^k) x^k dengan daerah |x| &lt; 1. Latihan: jumlahkan ∑ x^k dan ∑ x^k/3^k. Kunci: ∑ x^k + ∑ x^k/2^k = ∑ (1 + 1/2^k) x^k yang berlaku pada irisan |x| &lt; 1 dan |x| &lt; 2, yaitu |x| &lt; 1.</p>
+  <p>Contoh: ∑ x^k + ∑ x^k/2^k = ∑ (1 + 1/2^k) x^k dengan daerah |x| &lt; 1. Latihan: jumlahkan ∑ x^k dan ∑ x^k/3^k. Kunci: ∑_{k=0}^∞ x^k + ∑_{k=0}^∞ x^k/3^k = ∑_{k=0}^∞ (1 + 1/3^k) x^k, berlaku pada irisan |x| &lt; 1 dan |x| &lt; 3, yaitu |x| &lt; 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penjumlahkan deret dengan pusat berbeda; pusatnya disamakan lebih dahulu.</p>
   <h4>Keterkaitan</h4>
@@ -526,7 +526,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada perkalian dengan konstanta dan pengurangan: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: kalikan koefisien atau kurangkan koefisien sejenis, tulis hasilnya, lalu pastikan daerahnya tetap. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 3∑ x^k − ∑ x^k/2^k = ∑ (3 − 1/2^k) x^k dengan daerah |x| &lt; 1. Latihan: hitung 2∑ x^k − ∑ x^k/4^k. Kunci: 3∑ x^k − ∑ x^k/2^k = ∑ (3 − 1/2^k) x^k pada daerah irisan |x| &lt; 1.</p>
+  <p>Contoh: 3∑ x^k − ∑ x^k/2^k = ∑ (3 − 1/2^k) x^k dengan daerah |x| &lt; 1. Latihan: hitung 2∑ x^k − ∑ x^k/4^k. Kunci: 2∑_{k=0}^∞ x^k − ∑_{k=0}^∞ x^k/4^k = ∑_{k=0}^∞ (2 − 1/4^k) x^k pada daerah irisan |x| &lt; 1 dan |x| &lt; 4, yaitu |x| &lt; 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengurangan deret dengan pusat berbeda; pusat disamakan lebih dahulu.</p>
   <h4>Keterkaitan</h4>
@@ -792,7 +792,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada turunan suku demi suku: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: turunkan suku umumnya, sesuaikan indeks, tulis deret hasilnya, lalu periksa dua suku pertamanya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: turunan ∑ x^k adalah ∑ k x^{k−1} = 1/(1 − x)² untuk |x| &lt; 1. Latihan: turunkan ∑ x^k/k². Kunci: turunan pertama ∑_{k=1}^∞ k x^{k−1} = 1/(1 − x)² diturunkan lagi menghasilkan ∑_{k=2}^∞ k(k − 1) x^{k−2} = 2/(1 − x)³ untuk |x| &lt; 1.</p>
+  <p>Contoh: turunan ∑ x^k adalah ∑ k x^{k−1} = 1/(1 − x)² untuk |x| &lt; 1. Latihan: turunkan ∑ x^k/k². Kunci: d/dx(∑_{k=1}^∞ x^k/k²) = ∑_{k=1}^∞ k x^{k−1}/k² = ∑_{k=1}^∞ x^{k−1}/k = 1 + x/2 + x²/3 + ... untuk |x| &lt; 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan keabsahan penukaran; sifat itu diterima sebagai teorema deret pangkat.</p>
   <h4>Keterkaitan</h4>
@@ -820,7 +820,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada integrasi suku demi suku: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: integrasikan suku umumnya, tentukan konstanta dari nilai di pusat, lalu tulis deret hasilnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: integral ∑ x^k memberi ∑ x^{k+1}/(k+1) = −ln(1 − x) untuk |x| &lt; 1. Latihan: integrasikan ∑ x^k/2^k. Kunci: ∫_0^x (∑_{k=0}^∞ (−1)^k t^k) dt = ∑_{k=0}^∞ (−1)^k x^{k+1}/(k + 1) = ln(1 + x) untuk |x| &lt; 1.</p>
+  <p>Contoh: integral ∑ x^k memberi ∑ x^{k+1}/(k+1) = −ln(1 − x) untuk |x| &lt; 1. Latihan: integrasikan ∑ x^k/2^k. Kunci: ∫_0^x (∑_{k=0}^∞ t^k/2^k) dt = ∑_{k=0}^∞ x^{k+1}/((k + 1)2^k) dengan konstanta integrasi C = 0 di pusat x = 0, berlaku untuk |x| &lt; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integrasi deret yang pusatnya bukan nol; pusat disamakan lebih dahulu.</p>
   <h4>Keterkaitan</h4>
@@ -876,7 +876,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada batas keabsahan penukaran: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: tentukan radius, lakukan penukaran di dalamnya, lalu periksa titik ujung secara terpisah bila diperlukan. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∑ x^k/k memberi −ln(1 − x) untuk |x| &lt; 1, dan di x = −1 nilainya masih dapat diperiksa langsung. Latihan: periksa titik ujung untuk ∑ x^k/k². Kunci: di x = −1 deret menjadi ∑ (−1)^k/k yang konvergen menurut uji kebergantian (dan nilainya −ln 2), sedangkan di x = 1 menjadi ∑ 1/k yang divergen.</p>
+  <p>Contoh: ∑ x^k/k memberi −ln(1 − x) untuk |x| &lt; 1, dan di x = −1 nilainya masih dapat diperiksa langsung. Latihan: periksa titik ujung untuk ∑ x^k/k². Kunci: di x = −1 deret menjadi ∑_{k=1}^∞ (−1)^k/k² yang konvergen mutlak, dan di x = 1 deret menjadi ∑_{k=1}^∞ 1/k² (deret-p dengan p = 2 &gt; 1) yang juga konvergen; sehingga interval konvergensinya tertutup penuh [−1, 1].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat keseragaman secara teknis; syarat di dalam radius dianggap cukup.</p>
   <h4>Keterkaitan</h4>
@@ -939,7 +939,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada fungsi 1/(1 − x) dan deretnya: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: tulis bentuk fungsinya, samakan dengan rumus jumlah geometri, tulis deretnya, lalu sebutkan syaratnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(1 − x) = 1 + x + x² + ... untuk |x| &lt; 1. Latihan: tulis 1/(1 − x) sampai suku x⁴. Kunci: 1/(1 − x) = ∑_{k=0}^∞ x^k = 1 + x + x² + x³ + ... dengan interval (−1, 1); pada x = ±1 rasio |x| = 1 sehingga deret divergen.</p>
+  <p>Contoh: 1/(1 − x) = 1 + x + x² + ... untuk |x| &lt; 1. Latihan: tulis 1/(1 − x) sampai suku x⁴. Kunci: 1/(1 − x) = ∑_{k=0}^∞ x^k = 1 + x + x² + x³ + x⁴ + ... dengan interval (−1, 1); pada x = ±1 rasio |x| = 1 sehingga deret divergen.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai di x = 1; di sana fungsinya tidak terdefinisi dan deretnya divergen.</p>
   <h4>Keterkaitan</h4>
@@ -967,7 +967,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada membawa fungsi rasional ke bentuk baku: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: faktorkan penyebutnya, bagi agar angka pertamanya satu, tentukan u, lalu tulis deret beserta syarat |u| &lt; 1. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(5 − x) = (1/5)/(1 − x/5) sehingga deretnya ∑ x^k/5^{k+1} untuk |x| &lt; 5. Latihan: ubah 1/(2 + x) ke bentuk baku. Kunci: 1/(3 − x) = (1/3)/(1 − x/3) = ∑_{k=0}^∞ x^k/3^{k+1} yang konvergen untuk |x/3| &lt; 1 atau |x| &lt; 3.</p>
+  <p>Contoh: 1/(5 − x) = (1/5)/(1 − x/5) sehingga deretnya ∑ x^k/5^{k+1} untuk |x| &lt; 5. Latihan: ubah 1/(2 + x) ke bentuk baku. Kunci: 1/(2 + x) = (1/2)/(1 − (−x/2)) = ∑_{k=0}^∞ (−1)^k x^k/2^{k+1}, yang konvergen untuk |x/2| &lt; 1 atau |x| &lt; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai fungsi rasional dengan penyebut berderajat dua; kasus itu dibahas lewat faktorisasi sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -995,7 +995,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada fungsi dengan tanda negatif pada variabel: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: tulis penyebutnya sebagai 1 − u dengan u = −x, lalu susun deret dan syaratnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(1 + x) = 1 − x + x² − x³ + ... untuk |x| &lt; 1. Latihan: tulis 1/(1 + 2x) sampai suku x³. Kunci: 1/(4 + x) = (1/4)/(1 − (−x/4)) = ∑_{k=0}^∞ (−1)^k x^k/4^{k+1} untuk |x| &lt; 4.</p>
+  <p>Contoh: 1/(1 + x) = 1 − x + x² − x³ + ... untuk |x| &lt; 1. Latihan: tulis 1/(1 + 2x) sampai suku x³. Kunci: 1/(1 + 2x) = 1/(1 − (−2x)) = ∑_{k=0}^∞ (−1)^k 2^k x^k = 1 − 2x + 4x² − 8x³ + ... untuk |2x| &lt; 1 atau |x| &lt; 1/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk dengan dua suku berpangkat pada penyebut; contoh diambil dari bentuk linear.</p>
   <h4>Keterkaitan</h4>
@@ -1023,7 +1023,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada fungsi dengan pangkat pada variabel: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: tentukan u, tulis deret dalam u, ganti u dengan pangkatnya, lalu tentukan syaratnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1/(1 − x²) = ∑ x^{2k} untuk |x| &lt; 1. Latihan: tulis 1/(1 + x³) sampai suku x⁶. Kunci: 1/(1 + x³) = 1/(1 − (−x³)) = ∑_{k=0}^∞ (−1)^k x^{3k} yang konvergen untuk |x³| &lt; 1 atau |x| &lt; 1.</p>
+  <p>Contoh: 1/(1 − x²) = ∑ x^{2k} untuk |x| &lt; 1. Latihan: tulis 1/(1 + x³) sampai suku x⁶. Kunci: 1/(1 + x³) = 1/(1 − (−x³)) = ∑_{k=0}^∞ (−1)^k x^{3k} = 1 − x³ + x⁶ − ... yang konvergen untuk |x³| &lt; 1 atau |x| &lt; 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai pangkat yang lebih tinggi dari tiga; contoh dibatasi agar tetap sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -1051,7 +1051,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan pada perkalian dengan pangkat x di luar deret: (1) identifikasi bentuk baku deret, pusat a, dan koefisien c_k; (2) jalankan prosedur inti: keluarkan faktor pembilang, tulis deret bagian penyebutnya, kalikan kembali, lalu sesuaikan pangkatnya. (3) nyatakan syarat domain |x − a| &lt; R atau hasil uji titik ujung secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x/(1 − x) = ∑ x^{k+1} untuk |x| &lt; 1. Latihan: tulis x²/(1 + x) sampai suku x⁵. Kunci: x²/(1 + x) = x² ∑_{k=0}^∞ (−1)^k x^k = ∑_{k=0}^∞ (−1)^k x^{k+2} untuk |x| &lt; 1.</p>
+  <p>Contoh: x/(1 − x) = ∑ x^{k+1} untuk |x| &lt; 1. Latihan: tulis x²/(1 + x) sampai suku x⁵. Kunci: x²/(1 + x) = x² ∑_{k=0}^∞ (−1)^k x^k = ∑_{k=0}^∞ (−1)^k x^{k+2} = x² − x³ + x⁴ − x⁵ + ... untuk |x| &lt; 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembilang yang memuat lebih dari satu suku; kasus itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
