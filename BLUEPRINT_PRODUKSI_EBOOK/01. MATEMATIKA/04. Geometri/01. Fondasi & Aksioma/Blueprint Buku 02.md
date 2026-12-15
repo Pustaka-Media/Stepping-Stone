@@ -39,7 +39,8 @@
 <p>Subbab ini menggunakan derajat dan pecahan putaran pada sudut bidang. Pengukuran dalam radian, sudut berarah, dan definisi formal sudut dalam sistem aksiomatik tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan gagasan titik, sinar, dan sudut yang diperkenalkan dalam Buku 01, “Titik, Garis, dan Bidang”. Pemahaman satuan derajat menjadi prasyarat untuk memakai busur derajat pada subbab B. Rujukan pendukung: Euclid, <i>Elements</i>, Buku I, Definisi 8–12, untuk istilah geometris terkait sudut; OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, untuk pengukuran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menganggap $90^\circ$ sebagai satu putaran penuh atau menghilangkan tanda derajat. Hubungkan nilai dengan bagian putaran dan selalu tulis satuannya, misalnya $90^\circ$, bukan hanya $90$.</p>
 </details>
 
@@ -74,7 +75,8 @@
 <p>Subbab ini berfokus pada penggunaan busur derajat setengah lingkaran untuk sudut pada bidang datar. Pengukuran sudut refleks yang lebih dari $180^\circ$ dan penggunaan alat digital tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan ukuran derajat dari subbab A dan konsep titik sudut serta kaki sudut dari Buku 01, “Titik, Garis, dan Bidang”. Keterampilan ini digunakan untuk membaca skala pada subbab C. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, tentang pengukuran dan penggambaran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menempatkan pusat busur sedikit bergeser dari titik sudut atau membaca skala yang dimulai dari $0^\circ$ pada sisi yang salah. Periksa ketepatan pusat dan garis dasar sebelum membaca angka.</p>
 </details>
 
@@ -109,7 +111,8 @@
 <p>Subbab ini membahas busur dengan dua skala berlawanan arah dan sudut hingga $180^\circ$. Pembacaan skala nonlinier atau alat ukur khusus tidak termasuk dalam cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memerlukan prosedur menempatkan busur dari subbab B. Ketepatan membaca skala menunjang kegiatan menggambar sudut pada subbab D. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, tentang pengukuran sudut; Heinold, <i>Notes for Geometry</i>, bagian pengukuran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah memilih angka yang benar pada deret skala yang salah. Untuk menghindarinya, mulai membaca dari tanda $0^\circ$ yang berimpit dengan kaki awal, lalu ikuti arah menuju kaki lainnya.</p>
 </details>
 
@@ -144,7 +147,8 @@
 <p>Subbab ini membahas penggambaran sudut menggunakan busur derajat, bukan konstruksi dengan jangka dan penggaris tanpa skala. Ketelitian hasil dibatasi oleh ketepatan alat dan gambar.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pemahaman derajat dari subbab A serta keterampilan menempatkan dan membaca busur dari subbab B dan C. Hasil gambar dapat ditaksir pada subbab E. Rujukan pendukung: Euclid, <i>Elements</i>, Buku I, Prop. I.23, mengenai pembuatan sudut yang sama dengan sudut tertentu; konstruksi klasik tersebut berbeda dari prosedur pengukuran dengan busur derajat dalam subbab ini.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan dapat timbul karena tanda ukuran dibuat pada skala yang keliru atau sinar kedua tidak melewati tanda. Pastikan skala dimulai dari kaki awal dan gunakan penggaris untuk menarik sinar tepat melalui titik sudut serta tanda ukuran.</p>
 </details>
 
@@ -179,7 +183,8 @@
 <p>Subbab ini membahas taksiran visual untuk sudut pada bidang datar, bukan analisis galat pengukuran lanjutan. Taksiran tidak menggantikan pengukuran saat nilai yang tepat diperlukan.</p>
 <h4>Keterkaitan</h4>
 <p>Sudut acuan dalam subbab A dan kemampuan mengukur pada subbab B–C menjadi landasan untuk menilai taksiran. Kegiatan menaksir juga membantu memeriksa gambar dari subbab D. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, mengenai pengukuran sudut dan hubungan sudut dengan ukuran derajat.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menetapkan taksiran hanya dari kemiringan gambar pada halaman, tanpa mempertimbangkan sudut acuan. Gunakan perbandingan dengan $90^\circ$ atau $180^\circ$, dan periksa taksiran dengan busur derajat bila alat tersedia.</p>
 </details>
 
@@ -214,7 +219,8 @@
 <p>Subbab ini membatasi penerapan pada putaran dan perubahan arah yang dapat dimodelkan dengan derajat. Pembahasan navigasi presisi, kecepatan sudut, radian, dan sudut berarah berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memadukan satuan derajat dari subbab A dengan keterampilan mengukur, membaca, dan menaksir pada subbab B–E. Pemodelan sudut sebagai objek geometri mengantar peserta didik ke Buku 03, “Aksioma dan Penalaran Geometri”, ketika hubungan antarsudut digunakan dalam penalaran. Rujukan pendukung: OpenStax <i>Prealgebra 2e</i>, Subbab 9.3, untuk ukuran sudut dalam derajat.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah mengalikan pecahan putaran dengan $180^\circ$, padahal satu putaran penuh berukuran $360^\circ$, atau mengurangkan dari nilai yang bukan satu putaran penuh. Tentukan dahulu apakah soal membahas bagian putaran atau sisa putaran, kemudian gunakan hubungan yang sesuai.</p>
 </details>
 </details>
@@ -254,7 +260,8 @@
 <p>Subbab ini hanya menetapkan ciri dan notasi sudut siku-siku. Pengukuran dengan alat dibahas pada subbab B, sedangkan hubungan sudut bersebelahan dan sudut bertolak belakang tidak dikembangkan lebih jauh.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian titik, garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Ciri $90^\circ$ menjadi dasar pengukuran pada subbab B. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 10, tentang sudut siku-siku.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menganggap sudut siku-siku harus tampak seperti huruf L dengan satu kaki mendatar. Sudut tetap siku-siku meskipun diputar; tentukan jenisnya dari ukuran $90^\circ$, bukan dari arah gambar.</p>
 </details>
 
@@ -289,7 +296,8 @@
 <p>Subbab ini menggunakan penggaris siku sebagai alat pembanding, bukan membahas konstruksi presisi atau kalibrasi alat. Pengukuran sudut dengan busur derajat dan pembacaan ukuran selain $90^\circ$ berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menyediakan ukuran acuan $90^\circ$ yang digunakan di sini. Teknik pengujian ini diterapkan pada pengenalan sudut pada benda di subbab C. Rujukan pengantar: OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3, untuk pengenalan dan pengukuran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang kerap terjadi adalah hanya menempelkan satu sisi alat lalu menyimpulkan sudutnya siku-siku. Selalu tempatkan titik sudut dengan tepat dan cocokkan kedua kaki sudut dengan kedua sisi sudut acuan.</p>
 </details>
 
@@ -324,7 +332,8 @@
 <p>Contoh dibatasi pada pengenalan dan pengujian pojok benda datar. Subbab ini tidak mengukur sudut pada benda melengkung atau menyimpulkan sifat seluruh benda dari satu pojok yang diuji.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab B memberikan prosedur penggunaan sudut acuan yang diterapkan pada benda nyata di sini. Pengalaman mengenali pojok siku-siku menjadi persiapan untuk menggambarnya pada subbab D. Rujukan pengantar: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2, sebagai konteks pengenalan geometri dalam lingkungan sehari-hari.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menyimpulkan bahwa semua pojok suatu benda siku-siku hanya karena benda itu tampak persegi panjang. Uji pojok yang hendak dibahas secara langsung dan batasi kesimpulan pada bagian yang telah diperiksa.</p>
 </details>
 
@@ -359,7 +368,8 @@
 <p>Subbab ini membahas gambar sudut siku-siku dengan penggaris siku. Konstruksi geometris menggunakan jangka dan penggaris tanpa tanda ukur, serta gambar sudut dengan ukuran selain $90^\circ$, tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menetapkan ukuran sudut yang akan digambar, sedangkan subbab B menjelaskan penggunaan alat acuannya. Hasil gambar diperiksa menggunakan prosedur pada subbab E. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.11, tentang menggambar garis tegak lurus dari titik pada garis.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah tidak menempatkan sudut siku alat tepat pada titik sudut, sehingga gambar meleset. Pastikan titik sudut alat berimpit dengan titik yang ditandai dan salah satu sisinya mengikuti sinar pertama sebelum menggambar sinar kedua.</p>
 </details>
 
@@ -394,7 +404,8 @@
 <p>Subbab ini memeriksa sudut siku-siku pada gambar sederhana menggunakan sudut acuan. Analisis kesalahan pengukuran alat, pembuktian formal teorema, dan hubungan sudut dalam konfigurasi garis yang lebih kompleks diserahkan kepada materi lanjutan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan ciri dari subbab A, alat dari subbab B, contoh benda dari subbab C, dan gambar dari subbab D. Pemeriksaan konsistensi antara objek, notasi, dan ukuran menyiapkan pembaca untuk penalaran geometri di Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 10, tentang sudut siku-siku.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang kerap terjadi adalah menerima ukuran tertulis tanpa memeriksa gambar, atau menamai sudut dengan huruf titik sudut di posisi yang keliru. Periksa gambar menggunakan sudut acuan dan pastikan huruf titik sudut berada di tengah nama sudut.</p>
 </details>
 </details>
@@ -434,7 +445,8 @@
 <p>Subbab ini membahas klasifikasi sudut berdasarkan ukuran dalam derajat, dengan asumsi sudut memiliki ukuran positif. Pengukuran menggunakan busur derajat dibahas pada subbab B, sedangkan pembahasan aksiomatis tentang sudut dirujuk ke Buku 03.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah mengenali titik, garis, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Kriteria ini digunakan dalam subbab B–G. Untuk rujukan geometri klasik mengenai sudut dan sudut siku-siku, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menganggap sudut $90^\circ$ sebagai sudut lancip. Hindari kekeliruan ini dengan menggunakan pertidaksamaan ketat $m\angle ABC &lt; 90^\circ$; sudut yang tepat berukuran $90^\circ$ adalah sudut siku-siku.</p>
 </details>
 
@@ -469,7 +481,8 @@
 <p>Subbab ini menggunakan busur derajat berskala derajat dan membahas pengukuran sudut pada gambar datar. Ketelitian alat, pengukuran dalam radian, dan konstruksi geometri tanpa alat ukur tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi sudut lancip dari subbab A dan keterampilan mengenali titik sudut serta kaki sudut dari Buku 01. Hasil pengukuran digunakan untuk mengurutkan sudut pada subbab C. Rujukan pengukuran sudut dasar dapat dilihat pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum meliputi tidak meletakkan pusat busur pada titik sudut dan membaca skala yang berawal dari kaki sudut yang keliru. Periksa posisi pusat, keselarasan garis dasar, dan tanda $0^\circ$ sebelum mencatat hasil.</p>
 </details>
 
@@ -504,7 +517,8 @@
 <p>Perbandingan pada subbab ini menggunakan ukuran sudut dalam derajat yang diketahui, bukan perkiraan dari gambar. Sudut refleks, sudut berarah, dan perbandingan sudut berdasarkan hubungan geometris yang lebih kompleks tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah mengenali sudut lancip pada subbab A dan membaca ukurannya pada subbab B. Pengurutan ukuran menjadi dasar untuk memilih ukuran saat menggambar pada subbab D. Rujukan pengenalan dan perbandingan sudut terdapat pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menganggap sudut dengan kaki lebih panjang pada gambar pasti lebih besar. Ukuran sudut ditentukan oleh bukaan antara kedua kaki, sehingga gunakan nilai derajat yang diketahui atau hasil pengukuran, bukan panjang kaki.</p>
 </details>
 
@@ -539,7 +553,8 @@
 <p>Prosedur menggunakan busur derajat dan penggaris pada kertas datar. Konstruksi sudut dengan jangka dan penggaris tanpa skala, termasuk pembagian sudut secara eksak, tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan kriteria pada subbab A, cara membaca busur dari subbab B, dan pemilihan ukuran dari subbab C. Pemeriksaan gambar dilanjutkan pada subbab E. Konstruksi sudut dalam kerangka geometri Euclid dapat ditelusuri pada Euclid, <em>Elements</em>, Buku I, Proposisi I.23.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menandai skala dari sisi busur yang salah atau menarik kaki kedua dari titik yang bukan titik sudut. Gunakan tanda $0^\circ$ yang berimpit dengan kaki pertama dan tarik sinar kedua tepat dari titik sudut.</p>
 </details>
 
@@ -574,7 +589,8 @@
 <p>Pemeriksaan ini mengasumsikan busur derajat terbaca dengan benar dan toleransi pengukuran telah ditentukan jika diperlukan. Analisis ketidakpastian alat ukur secara mendalam dan pembuktian formal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menyambungkan pengukuran pada subbab B dan gambar pada subbab D dengan pemeriksaan situasi pada subbab F. Untuk dasar hubungan sudut dalam geometri klasik, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang kerap terjadi adalah menyatakan hasil tepat hanya karena mendekati ukuran sasaran, tanpa menghitung selisih atau memeriksa toleransi. Hitung $|r-\theta|$ terlebih dahulu dan cek secara terpisah apakah sudut tetap kurang dari $90^\circ$.</p>
 </details>
 
@@ -609,7 +625,8 @@
 <p>Contoh sehari-hari pada subbab ini diperlakukan sebagai model bidang datar dengan ukuran sudut yang dapat ditentukan. Bentuk tiga dimensi, sudut ruang, dan analisis teknis benda nyata di luar pengukuran sudut sederhana tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan ciri pada subbab A, pengukuran pada subbab B, serta pemeriksaan pada subbab E. Selanjutnya, subbab G menerapkan pemeriksaan pada pekerjaan yang telah dibuat. Pengantar hubungan sudut dalam konteks matematika dapat dirujuk ke OpenStax <em>Contemporary Mathematics</em>, Subbab 10.2.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menyamakan sudut dengan panjang sisi benda atau menyimpulkan besar sudut dari bentuk gambar yang tidak berskala. Tentukan dua arah pembentuk sudut dan ukur bukaannya sebelum mengklasifikasikan.</p>
 </details>
 
@@ -644,7 +661,8 @@
 <p>Subbab ini memeriksa pekerjaan yang menggunakan definisi, pengukuran, gambar, dan operasi hitung dasar pada sudut lancip. Pembuktian aksiomatis, validitas sistem deduksi, dan hubungan antarteorema dipelajari pada Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum keterampilan pada subbab A–F dan menjadi penutup bab. Prasyarat konseptualnya adalah titik, garis, sinar, dan sudut dari Buku 01. Untuk rujukan hubungan sudut dalam geometri Euclid, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12; pengembangan penalarannya dilanjutkan dalam Buku 03.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah memeriksa hasil akhir tanpa memeriksa kecocokan label gambar, satuan, dan langkah perhitungan. Gunakan daftar pemeriksaan secara berurutan dan pastikan kesimpulan klasifikasi didukung oleh pertidaksamaan ukuran sudut.</p>
 </details>
 </details>
@@ -684,7 +702,8 @@
 <p>Subbab ini membahas klasifikasi sudut berdasarkan ukuran dalam derajat. Sudut refleks, ukuran sudut dalam radian, dan pembuktian formal sifat sudut tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Peserta menggunakan pemahaman tentang titik, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Klasifikasi ini menjadi dasar untuk mengukur dan membandingkan sudut pada subbab berikutnya. Definisi sudut tumpul dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 10.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menganggap sudut berukuran tepat $90^\circ$ sebagai sudut tumpul. Hindari kesalahan itu dengan menggunakan pertidaksamaan ketat: sudut tumpul harus lebih besar dari $90^\circ$ dan lebih kecil dari $180^\circ$.</p>
 </details>
 
@@ -719,7 +738,8 @@
 <p>Subbab ini menganggap busur derajat memiliki skala dalam derajat yang terbaca jelas dan sudut digambar pada bidang datar. Pengukuran sudut dalam radian serta analisis ketidakpastian alat ukur tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali titik sudut dan kedua sisi sudut sebagaimana dibahas dalam Buku 01. Hasil pengukuran akan digunakan untuk membandingkan sudut dengan sudut siku-siku pada subbab C dan untuk memeriksa gambar pada subbab E. Prosedur pengukuran sudut dengan busur derajat juga sejalan dengan materi ukuran sudut pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah membaca skala yang salah sehingga hasilnya menjadi sudut pelengkap, misalnya membaca $40^\circ$ alih-alih $140^\circ$. Untuk menghindarinya, pastikan skala yang dipilih dimulai dari $0^\circ$ pada sisi yang berimpit dengan garis dasar busur.</p>
 </details>
 
@@ -754,7 +774,8 @@
 <p>Perbandingan dalam subbab ini menggunakan sudut siku-siku sebagai acuan dan ukuran dalam derajat. Hubungan sudut yang terbentuk oleh garis sejajar dan garis potong dibahas pada materi geometri yang lebih lanjut.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi sudut tumpul dari subbab A dan dapat memanfaatkan hasil pengukuran pada subbab B. Pemahaman tentang garis tegak lurus $\perp$ merujuk pada pembahasan garis di Buku 01. Untuk dasar klasik sudut yang berdekatan dan sudut siku-siku, lihat Euclid, <em>Elements</em>, Buku I, Definisi 10–12 dan Proposisi I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menentukan jenis sudut hanya dari panjang garis pada gambar. Panjang sisi tidak menentukan besar sudut; gunakan ukuran derajat atau bandingkan bukaan sudut dengan acuan $90^\circ$.</p>
 </details>
 
@@ -789,7 +810,8 @@
 <p>Prosedur ini menggunakan busur derajat dan gambar pada bidang datar. Konstruksi sudut hanya dengan jangka dan penggaris tanpa skala, serta pembagian sudut menjadi bagian-bagian sama besar, berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali sisi sudut dan menggunakan busur derajat seperti pada subbab B. Sudut hasil gambar akan diperiksa menggunakan langkah pada subbab E. Pengertian dasar sudut dan sinar mengacu pada Buku 01, “Titik, Garis, dan Bidang”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menandai ukuran pada skala yang salah atau menempatkan titik pusat busur tidak tepat di titik sudut. Sejajarkan garis dasar dengan sinar awal, periksa letak angka nol, dan pastikan pusat busur berimpit dengan titik sudut sebelum membuat tanda.</p>
 </details>
 
@@ -824,7 +846,8 @@
 <p>Pemeriksaan ini berfokus pada kesesuaian ukuran dengan klasifikasi tumpul dan ukuran sasaran, dengan toleransi yang dinyatakan secara eksplisit jika diperlukan. Analisis kesalahan eksperimen secara statistik dan pembuktian teorema lanjutan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum klasifikasi pada subbab A, pengukuran pada subbab B, perbandingan dengan sudut siku-siku pada subbab C, dan gambar pada subbab D. Pembahasan tentang penggunaan definisi dan alasan dalam penalaran geometri diteruskan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyatakan gambar sudah tepat hanya karena tampak tumpul. Penampilan visual tidak menjamin ukuran yang diminta; ukur kembali dengan posisi busur yang benar dan bandingkan hasilnya dengan rentang sudut tumpul serta ukuran sasaran.</p>
 </details>
 </details>
@@ -864,7 +887,8 @@
 <p>Subbab ini membahas sudut lurus dan pasangan sudut berpelurus pada bidang datar, dengan ukuran dalam derajat. Pembahasan tentang hubungan sudut yang terbentuk oleh garis sejajar dan garis potong diserahkan kepada materi geometri yang lebih lanjut.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah pemahaman tentang titik, sinar, garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Pengertian sudut lurus menjadi landasan bagi subbab B tentang sudut refleks dan subbab C tentang perhitungan sudut. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 10 dan Proposisi I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menganggap setiap dua sudut yang bersebelahan berjumlah $180^\circ$. Jumlah tersebut hanya berlaku jika keduanya berpelurus, yakni sisi luar sudut-sudut itu membentuk garis lurus; periksa susunan sinar sebelum menggunakan persamaan.</p>
 </details>
 
@@ -899,7 +923,8 @@
 <p>Subbab ini membahas pengertian sudut refleks pada satu titik dalam satu bidang dan pengukurannya dalam derajat. Sudut berarah, ukuran dalam radian, serta trigonometri tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian sudut dan sinar dari Buku 01 serta ukuran sudut lurus dari subbab A. Hubungan satu putaran penuh menjadi dasar untuk perhitungan pada subbab C dan penggambaran pada subbab D. Rujukan: Euclid, <em>Elements</em>, Buku I, Definisi 8–10, sebagai landasan istilah sudut; pembagian sudut refleks menjadi bagian dari pengukuran sudut dalam konvensi geometri modern.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyebut sudut $180^\circ$ sebagai sudut refleks atau menghitung sudut refleks dengan mengurangkan dari $180^\circ$. Periksa rentangnya: sudut refleks harus lebih dari $180^\circ$ dan dihitung sebagai selisih dari $360^\circ$.</p>
 </details>
 
@@ -934,7 +959,8 @@
 <p>Subbab ini menggunakan persamaan linear sederhana serta hubungan jumlah sudut $180^\circ$ dan $360^\circ$. Pembuktian formal teorema sudut dan persoalan yang melibatkan garis sejajar diserahkan ke pembelajaran geometri berikutnya.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi sudut lurus pada subbab A dan sudut refleks pada subbab B. Hasil perhitungan menjadi dasar untuk menggambar sudut pada subbab D dan memeriksa kelogisan jawaban pada subbab E. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.32; Heinold, <em>Notes for Geometry</em>, bagian tentang sudut dan ukuran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan dapat terjadi ketika memilih jumlah $180^\circ$ untuk sudut-sudut yang mengelilingi titik, atau jumlah $360^\circ$ untuk pasangan berpelurus. Tentukan terlebih dahulu hubungan geometris sudut-sudutnya, lalu cek hasil dengan menjumlahkan kembali ukuran yang diperoleh.</p>
 </details>
 
@@ -969,7 +995,8 @@
 <p>Subbab ini berfokus pada konstruksi dan penandaan menggunakan penggaris serta busur derajat, bukan konstruksi geometri klasik dengan jangka dan penggaris tanpa skala. Ketelitian gambar bergantung pada ketelitian alat dan tidak menggantikan alasan matematis.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah mengenali sudut lurus dan sudut refleks pada subbab A dan B serta menghitung sudut pendamping pada subbab C. Gambar yang dibuat dapat digunakan untuk pemeriksaan pada subbab E. Rujukan: OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3, tentang pengukuran dan penggambaran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum saat menggambar sudut refleks ialah menandai busur sudut kecil tetapi menuliskan ukuran refleks. Tentukan bagian yang diminta terlebih dahulu, lalu arahkan busur penanda ke bagian tersebut dan pastikan ukuran yang ditulis sesuai.</p>
 </details>
 
@@ -1004,7 +1031,8 @@
 <p>Subbab ini memeriksa konsistensi hasil berdasarkan definisi dan hubungan jumlah sudut, bukan membuktikan seluruh teorema geometri. Perkiraan visual hanya menjadi pemeriksaan tambahan karena gambar tidak selalu dibuat menurut skala.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggabungkan definisi pada subbab A dan B, perhitungan pada subbab C, serta penandaan gambar pada subbab D. Kebiasaan memeriksa alasan dan hasil mendukung penalaran yang akan diperdalam dalam Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.13; Heinold, <em>Notes for Geometry</em>, bagian pengukuran sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menerima hasil hanya karena tampak cocok pada gambar. Gambar dapat tidak berskala, jadi periksa dengan persamaan dan rentang sudut. Perhatikan pula bahwa $180^\circ$ bukan sudut refleks, sedangkan $360^\circ$ adalah satu putaran penuh, bukan sudut refleks.</p>
 </details>
 
@@ -1039,7 +1067,8 @@
 <p>Subbab ini menggunakan model ideal berupa garis lurus dan sudut dalam derajat. Bentuk objek nyata dapat tidak benar-benar lurus, sehingga hasil model merupakan ukuran berdasarkan informasi soal; pembahasan sudut dalam bangun atau struktur yang lebih kompleks berada di luar cakupan bab ini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan definisi sudut lurus dan sudut berpelurus dari subbab A, serta prosedur perhitungan dari subbab C dan pemeriksaan dari subbab E. Pemodelan situasi menjadi objek geometri memanfaatkan konsep titik, sinar, dan garis dari Buku 01. Rujukan: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2 dan 10.4, sebagai pengantar penerapan geometri dan pengukuran; Euclid, <em>Elements</em>, Buku I, Proposisi I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menganggap dua arah pada gambar selalu membentuk sudut berpelurus tanpa memastikan keduanya berada pada satu garis lurus. Periksa keterangan soal dan posisi arah; jika garisnya tidak lurus atau sudutnya tidak berdampingan, hubungan $a+b=180^\circ$ belum tentu berlaku.</p>
 </details>
 </details>
@@ -1079,7 +1108,8 @@
 <p>Subbab ini membahas pasangan berdekatan yang benar-benar membentuk garis lurus pada geometri bidang Euclid. Sudut berjumlah $180^\circ$ yang tidak berdekatan tidak otomatis disebut pasangan berpelurus. Pembuktian formal aksioma dan teorema geometri dibahas dalam Buku 03.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah pengertian titik, garis, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Hubungan $180^\circ$ digunakan pada subbab B untuk menghitung ukuran yang belum diketahui dan pada subbab berikutnya untuk mengukur serta memeriksa hasil. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menganggap setiap dua sudut dengan jumlah $180^\circ$ pasti berpelurus. Periksa juga bahwa sudut-sudut itu berdekatan dan sisi luarnya merupakan sinar berlawanan.</p>
 </details>
 
@@ -1114,7 +1144,8 @@
 <p>Soal pada subbab ini menggunakan persamaan linear sederhana dan ukuran sudut dalam derajat. Persamaan nonlinear, sistem persamaan, serta hubungan sudut yang memerlukan garis sejajar dibahas di materi lain.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan postulat jumlah sudut berpelurus dari subbab A. Hasil hitung dapat dibandingkan dengan pengukuran busur derajat pada subbab C dan diperiksa dengan prosedur subbab D. Rujukan pendukung: OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3, untuk penggunaan persamaan dalam menyelesaikan masalah; hubungan sudut pada garis lurus dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menuliskan jumlah sudut sebagai $90^\circ$ atau hanya mengurangi satu bagian ekspresi. Samakan jumlah kedua ukuran dengan $180^\circ$, selesaikan persamaan dengan operasi yang sama pada kedua ruas, lalu substitusikan nilai variabel.</p>
 </details>
 
@@ -1149,7 +1180,8 @@
 <p>Latihan pengukuran mengandaikan gambar dicetak dengan ukuran yang memadai dan busur derajat terbaca. Hasil ukur gambar dapat berbeda sedikit dari ukuran ideal akibat pembulatan atau ketidaktepatan alat; konstruksi geometris dan pengukuran dengan perangkat digital berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah pengertian sudut dan pasangan berpelurus dari subbab A. Pengukuran memberi perkiraan yang dapat dibandingkan dengan hasil perhitungan pada subbab B, sedangkan subbab D membahas pemeriksaan hubungan dan kewajaran hasil. Rujukan pendukung: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2, untuk pengenalan sudut dan pengukuran; Heinold, <em>Notes for Geometry</em>, untuk materi sudut.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah membaca skala yang dimulai dari $0^\circ$ pada sisi berlawanan, atau menempatkan pusat busur tidak tepat di titik sudut. Tandai sisi awal, periksa letak angka nol, lalu baca skala pada sisi akhir sudut.</p>
 </details>
 
@@ -1184,7 +1216,8 @@
 <p>Pemeriksaan dibatasi pada pasangan sudut yang digambarkan atau dinyatakan secara jelas. Subbab ini tidak mengembangkan pembuktian formal konvers atau teorema garis sejajar, yang dibahas dalam penalaran geometri lebih lanjut.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memadukan postulat pada subbab A, perhitungan pada subbab B, dan hasil pengukuran pada subbab C. Pemeriksaan kondisi geometris menjadi pengantar menuju penalaran berbasis definisi dan aksioma di Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.14.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menerima jumlah $180^\circ$ sebagai satu-satunya syarat. Periksa juga apakah sudut berdekatan dan sisi luarnya benar-benar membentuk garis lurus; untuk data pengukuran, bedakan pembulatan dari kesalahan konsep.</p>
 </details>
 
@@ -1219,7 +1252,8 @@
 <p>Subbab ini menggolongkan sudut berdasarkan ukuran dan membatasi pasangan pada sudut-sudut berukuran positif yang membentuk garis lurus. Sudut nol, sudut refleks, serta klasifikasi berdasarkan hubungan selain ukuran tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan jumlah $180^\circ$ dari subbab A serta keterampilan menghitung dan memeriksa dari subbab B dan D. Klasifikasi sudut juga membantu menilai kewajaran hasil pengukuran pada subbab C. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12; rujukan pendukung: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menyebut sudut $90^\circ$ sebagai sudut lancip atau mengira sudut tumpul dapat berukuran $180^\circ$. Gunakan batas yang tepat: sudut siku-siku sama dengan $90^\circ$, sudut tumpul berada di antara $90^\circ$ dan $180^\circ$, sedangkan sudut lurus tepat $180^\circ$.</p>
 </details>
 </details>
@@ -1259,7 +1293,8 @@
 <p>Subbab ini hanya menetapkan hubungan berdasarkan jumlah ukuran sudut. Pengukuran dengan alat dan penentuan sudut yang belum diketahui dibahas pada subbab berikutnya; satuan yang digunakan adalah derajat.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah pengenalan sudut, titik sudut, dan ukuran sudut dari Buku 01, “Titik, Garis, dan Bidang”. Subbab ini menjadi landasan bagi perhitungan pada Subbab B. Definisi sudut dan sudut siku-siku dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–11.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menganggap sudut berpenyiku harus berdekatan. Syaratnya adalah jumlah ukuran $90^\circ$; kedekatan bukan syarat definisi. Periksa jumlah ukurannya, bukan posisi gambar saja.</p>
 </details>
 
@@ -1294,7 +1329,8 @@
 <p>Perhitungan dibatasi pada persamaan linear sederhana yang berasal dari hubungan penyiku. Persamaan yang menghasilkan ukuran sudut negatif atau lebih dari $90^\circ$ tidak memenuhi asumsi bahwa kedua sudut positif dan berpenyiku.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan definisi pada Subbab A dan menjadi bekal untuk pengukuran langsung pada Subbab C. Hubungan penyiku dan latihan mencari ukuran sudut juga dibahas dalam OpenStax <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang kerap muncul adalah menjumlahkan sudut yang diketahui dengan $90^\circ$. Untuk mencari penyiku, kurangkan ukuran yang diketahui dari $90^\circ$, lalu substitusikan hasilnya ke persamaan untuk memastikan jumlahnya tepat.</p>
 </details>
 
@@ -1329,7 +1365,8 @@
 <p>Pengukuran dalam subbab ini menggunakan busur derajat dan gambar datar. Hasil pengukuran dapat memiliki selisih kecil akibat ketelitian alat atau penempatan; nilai gambar bukan pengganti informasi eksak yang diberikan dalam soal.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi pada Subbab A dan perhitungan pada Subbab B. Keterampilan membaca ukuran sudut dengan alat ukur mendukung pemeriksaan pada Subbab D. Untuk pengantar pengukuran dan sudut, lihat OpenStax <em>Contemporary Mathematics</em>, Subbab 10.2.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah membaca skala dari arah yang salah atau meletakkan pusat busur tidak tepat pada titik sudut. Pastikan garis dasar berimpit dengan salah satu kaki sudut dan baca skala yang bermula dari $0^\circ$ pada kaki tersebut.</p>
 </details>
 
@@ -1364,7 +1401,8 @@
 <p>Subbab ini memeriksa jawaban pada soal hubungan penyiku, bukan membahas pembuktian formal seluruh teorema geometri. Pembulatan pengukuran hanya diterima jika ketelitian alat atau instruksi soal mendukungnya.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum metode pada Subbab A–C dan menyiapkan siswa untuk membedakan jenis sudut pada Subbab E. Cara memeriksa hasil melalui substitusi sejalan dengan penalaran geometris yang akan dikembangkan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menerima hasil karena tampak masuk akal tanpa menjumlahkannya kembali. Lakukan pemeriksaan substitusi secara eksplisit dan pastikan satuan kedua ukuran sama.</p>
 </details>
 
@@ -1399,7 +1437,8 @@
 <p>Klasifikasi dalam subbab ini dibatasi pada sudut lancip, siku-siku, dan tumpul dalam rentang $0^\circ$ sampai $180^\circ$. Sudut nol dan sudut refleks tidak menjadi fokus, kecuali disebutkan untuk memperjelas syarat ukuran positif.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi penyiku dari Subbab A dan hasil pemeriksaan dari Subbab D. Klasifikasi sudut menjadi bekal untuk menerapkan hubungan $90^\circ$ pada situasi nyata di Subbab F. Istilah dan hubungan sudut dapat ditelusuri dalam Euclid, <em>Elements</em>, Buku I, Definisi 10–11.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering muncul adalah mengira setiap sudut lancip pasti memiliki pasangan penyiku yang disebutkan dalam gambar. Sudut lancip memiliki ukuran penyiku, tetapi pasangan tertentu hanya dapat dipastikan jika hubungan atau ukuran kedua sudut diketahui.</p>
 </details>
 
@@ -1434,7 +1473,8 @@
 <p>Situasi sehari-hari pada subbab ini dimodelkan sebagai sudut datar dan menggunakan nilai yang dinyatakan dalam derajat. Pembahasan arah mata angin secara rinci, pengukuran lapangan, dan sudut dalam ruang diserahkan ke materi lain.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggabungkan perhitungan pada Subbab B, pengukuran pada Subbab C, dan klasifikasi pada Subbab E. Untuk pemakaian hubungan sudut dalam konteks pengukuran, bandingkan dengan OpenStax <em>Contemporary Mathematics</em>, Subbab 10.2 dan 10.4.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah memakai jumlah $180^\circ$ hanya karena dua sudut digambar bersebelahan. Tentukan dahulu apakah sudut acuan merupakan sudut siku-siku; gunakan jumlah $90^\circ$ hanya jika informasi atau gambar menyatakan demikian.</p>
 </details>
 
@@ -1469,7 +1509,8 @@
 <p>Pemeriksaan difokuskan pada jawaban dan langkah penyelesaian soal pasangan berpenyiku. Penilaian ketelitian alat ukur perlu mempertimbangkan skala dan pembulatan yang ditetapkan dalam soal.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menutup rangkaian Bab 7 dengan menggabungkan definisi pada Subbab A, perhitungan pada Subbab B, dan pemeriksaan hasil ukur pada Subbab C–D. Penekanan pada alasan dan pemeriksaan jawaban menjadi jembatan menuju Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang perlu dihindari ialah hanya memeriksa hasil akhir tanpa menilai apakah persamaan awal sesuai dengan situasi. Periksa model, operasi, satuan, dan substitusi secara berurutan agar sumber kekeliruan dapat ditemukan.</p>
 </details>
 </details>
@@ -1509,7 +1550,8 @@
 <p>Subbab ini membahas definisi dan sifat kesamaan ukuran untuk pasangan sudut bertolak belakang yang terbentuk oleh dua garis berpotongan. Pembuktian sifat tersebut dijabarkan pada subbab B; hubungan sudut berdampingan dan perhitungan lebih lanjut dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali titik, garis, sinar, dan sudut sebagaimana diperkenalkan dalam Buku 01, “Titik, Garis, dan Bidang”. Sifat ini menjadi dasar alasan pada subbab B dan penghitungan pada subbab C. Rujukan primer yang sesuai ialah Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.15, yang membahas sudut berhadapan ketika dua garis berpotongan.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menyebut dua sudut berdampingan sebagai sudut bertolak belakang. Periksa posisi sudut: sudut bertolak belakang saling berhadapan dan tidak berbagi sisi. Jangan menyimpulkan kesamaan ukuran hanya karena kedua sudut memiliki titik sudut yang sama.</p>
 </details>
 
@@ -1544,7 +1586,8 @@
 <p>Alasan yang digunakan hanya melibatkan sudut berpelurus dan pengurangan persamaan sederhana. Pembuktian dengan sistem aksioma yang lebih luas tidak dibahas di sini dan menjadi bagian dari Buku 03. Persamaan ukuran sudut diasumsikan menghasilkan nilai yang sesuai dengan geometri soal.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan definisi sudut berhadapan dari subbab A dan sifat sudut berpelurus. Hasilnya dipakai untuk menyelesaikan soal aljabar pada subbab C. Rujukan primernya ialah Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.15; hubungan sudut berpelurus juga berkaitan dengan Proposisi I.13. Untuk pengembangan penalaran formal, lihat Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan menyatakan bahwa sudut bertolak belakang sama besar hanya karena “terlihat sama” pada gambar. Alasan yang sah ialah kedua sudut masing-masing berpelurus dengan sudut yang sama, sehingga ukurannya sama. Pastikan pula persamaan dibentuk antara sudut yang memang berpelurus, bukan antara sembarang sudut di sekitar titik potong.</p>
 </details>
 
@@ -1579,7 +1622,8 @@
 <p>Perhitungan dibatasi pada persamaan linear sederhana dengan sudut dalam derajat. Soal yang memerlukan sistem persamaan, bentuk aljabar tingkat lanjut, atau hubungan sudut pada garis sejajar diserahkan ke materi lain yang sesuai.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah sifat kesamaan sudut bertolak belakang pada subbab A serta alasan sudut berpelurus pada subbab B. Pengukuran langsung dengan alat dibahas pada subbab D. Konteks sudut dan hubungan dasarnya sejalan dengan Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15; topik garis sejajar dibahas lebih lanjut dalam Proposisi I.29.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menjumlahkan sudut bertolak belakang menjadi $180^\circ$. Hubungan yang benar adalah ukurannya sama; jumlah $180^\circ$ berlaku untuk pasangan sudut berpelurus. Setelah memperoleh nilai variabel, substitusikan kembali agar kesalahan tanda atau operasi hitung dapat diketahui.</p>
 </details>
 
@@ -1614,7 +1658,8 @@
 <p>Subbab ini membahas pengukuran sudut dengan busur derajat dan ketelitian pembacaan. Hasil ukur gambar bukan pengganti alasan geometris; penentuan nilai tepat dari informasi lain menggunakan metode pada subbab C. Pengukuran sudut dalam radian tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan definisi sudut dan sifat sudut bertolak belakang dari subbab A serta melengkapi penghitungan pada subbab C. Keterampilan mengukur sudut dengan busur derajat juga dibahas dalam OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3. Sifat geometris pasangan sudut bertolak belakang dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan dapat terjadi saat pusat busur tidak tepat di titik sudut, garis dasar tidak sejajar dengan sisi sudut, atau skala yang dibaca dimulai dari angka yang salah. Ulangi pengukuran dengan posisi alat yang tepat. Jangan menyimpulkan bahwa sifat kesamaan sudut gagal hanya karena dua pembacaan pada gambar berbeda sedikit.</p>
 </details>
 
@@ -1649,7 +1694,8 @@
 <p>Pemeriksaan dibatasi pada substitusi, kesamaan sudut bertolak belakang, dan jumlah sudut berpelurus. Pemeriksaan ini menguji konsistensi jawaban terhadap informasi soal, bukan menggantikan pembuktian formal suatu teorema.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan sifat pada subbab A, alasan pada subbab B, dan prosedur hitung pada subbab C. Pemeriksaan dengan busur derajat pada gambar dapat menjadi pemeriksaan perkiraan tambahan, sebagaimana dibahas pada subbab D. Dasar hubungan sudutnya ialah Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan hanya memeriksa nilai variabel tanpa menghitung kembali ukuran sudut. Nilai variabel yang benar harus menghasilkan ukuran sudut yang memenuhi hubungan pada soal. Hindari pula menyamakan sudut bertolak belakang dengan sudut berdampingan; yang terakhir berjumlah $180^\circ$, bukan selalu sama besar.</p>
 </details>
 
@@ -1684,7 +1730,8 @@
 <p>Penerapan dibatasi pada situasi yang dapat dimodelkan sebagai dua garis lurus berpotongan dengan ukuran sudut yang diketahui. Bentuk fisik mungkin berupa ruas batang; model menganggap ruas tersebut terletak pada garis lurus. Pengukuran teknik, toleransi konstruksi, dan analisis bentuk kompleks tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengenalan pasangan sudut pada subbab A, alasan kesamaan pada subbab B, perhitungan pada subbab C, pengukuran pada subbab D, dan pemeriksaan pada subbab E. Untuk pengembangan hubungan sudut dalam geometri, rujuk Euclid, <em>Elements</em>, Buku I, Proposisi I.15 dan I.23; materi ini juga menjadi bekal bagi penalaran lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menerapkan sifat sudut bertolak belakang pada sudut yang hanya berdampingan dalam gambar. Tandai titik perpotongan dan periksa apakah dua sudut saling berhadapan. Dalam situasi nyata, pastikan kedua batang atau garis memang dimodelkan sebagai garis lurus sebelum menggunakan hubungan sudut tersebut.</p>
 </details>
 </details>
@@ -1724,7 +1771,8 @@
 <p>Subbab ini mengasumsikan dua garis benar-benar sejajar dan membahas kesamaan sudut sehadap, bukan pembuktian formal kesejajaran atau klasifikasi semua pasangan sudut di sekitar titik potong. Ukuran sudut dinyatakan dalam derajat.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah pemahaman tentang garis sejajar, garis transversal, sudut, dan ukuran sudut dari Buku 01, “Titik, Garis, dan Bidang”, serta bagian sebelumnya dalam buku ini. Hubungan ini menjadi bekal untuk sudut dalam berseberangan dan perhitungan gabungan pada subbab berikutnya. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.29.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menyamakan dua sudut hanya karena tampak berada pada sisi yang sama di gambar. Periksa posisi relatifnya pada kedua titik potong: sudut sehadap harus berada pada posisi yang sama. Jangan mengandalkan gambar saja untuk menyimpulkan bahwa garis sejajar; gunakan informasi yang diberikan.</p>
 </details>
 
@@ -1759,7 +1807,8 @@
 <p>Subbab ini mencakup pasangan sudut dalam berseberangan pada dua garis sejajar dan transversal, termasuk persamaan linear sederhana. Sudut luar berseberangan dan kebalikan teorema kesejajaran tidak dibahas sebagai fokus utama.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah mengenali garis sejajar, transversal, daerah dalam, dan kesamaan sudut sehadap. Materi ini menguatkan pengelompokan sudut sebelum pembahasan sudut dalam sepihak. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.29; lihat juga OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3 untuk hubungan sudut pada garis sejajar.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Sudut dalam berseberangan kerap tertukar dengan sudut sehadap. Pastikan kedua sudut berada di antara garis, lalu pastikan keduanya berada pada sisi berlawanan dari transversal. Kesamaan ukurannya berlaku karena garis-garis tersebut sejajar.</p>
 </details>
 
@@ -1794,7 +1843,8 @@
 <p>Subbab ini membatasi pembahasan pada sudut dalam sepihak ketika kedua garis sejajar dan pada persamaan yang dapat diselesaikan dengan operasi aritmetika dasar. Bukti formal sifat suplementer dan penerapan pada bangun kompleks berada di luar cakupan subbab ini.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah mengenali sudut dalam, transversal, dan garis sejajar. Sifat jumlah $180^\circ$ akan digunakan lagi pada subbab Menghitung dan diperiksa melalui konsistensi hasil pada subbab Memeriksa hasil. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.29 dan I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menyamakan ukuran sudut dalam sepihak, padahal hubungannya adalah jumlah $180^\circ$. Hindari pula menjumlahkan sudut yang tidak berada di daerah dalam atau yang berada pada sisi berlawanan dari transversal; tentukan letak kedua sudut sebelum memilih hubungan.</p>
 </details>
 
@@ -1829,7 +1879,8 @@
 <p>Subbab ini menggunakan persamaan linear sederhana dalam derajat dan konfigurasi dua garis sejajar yang dipotong satu transversal. Perhitungan sudut pada poligon, sistem persamaan yang lebih rumit, dan pembuktian formal ditunda ke materi geometri lanjutan atau Buku 03.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah tiga hubungan sudut pada subbab A–C dan keterampilan menyelesaikan persamaan sederhana. Subbab berikutnya menggunakan perhitungan ini untuk memeriksa konsistensi hasil. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.29 dan I.13; OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan dapat muncul ketika menggunakan hubungan yang salah, menghilangkan tanda kurung, atau menghitung nilai variabel tanpa menghitung kembali ukuran sudut. Tuliskan jenis pasangan dan persamaannya terlebih dahulu, kemudian substitusikan hasil untuk memeriksa hubungan sudut.</p>
 </details>
 
@@ -1864,7 +1915,8 @@
 <p>Subbab ini memeriksa hasil hitung menggunakan sifat sudut yang telah dipelajari, bukan membuktikan kesejajaran dari awal atau menguji ketepatan konstruksi alat gambar. Pemeriksaan numerik tidak menggantikan alasan geometri yang menyatakan mengapa suatu hubungan berlaku.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya adalah hubungan sudut sehadap, dalam berseberangan, dan dalam sepihak serta prosedur menghitung pada subbab sebelumnya. Kebiasaan memeriksa konsistensi ini mendukung penalaran dan pembuktian yang akan dikembangkan dalam Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.29.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menganggap nilai variabel yang benar otomatis membuat semua ukuran sudut benar. Hitung kembali setiap sudut melalui substitusi, lalu uji jumlah atau kesamaannya. Jangan menerima ukuran di luar rentang sudut yang sedang dibahas atau hasil yang bertentangan dengan informasi soal.</p>
 </details>
 </details>
@@ -1904,7 +1956,8 @@
 <p>Pembahasan menggunakan segitiga pada bidang Euclid dan ukuran sudut dalam derajat. Geometri pada permukaan lengkung serta pembuktian formal terperinci ditunda; pengembangan penalaran aksiomatik dilanjutkan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian sudut, garis, dan bidang dari Buku 01, “Titik, Garis, dan Bidang”. Teorema jumlah sudut segitiga berkaitan dengan Euclid, <em>Elements</em>, Buku I, Prop. I.32, yang membahas jumlah sudut dalam segitiga. Gagasan ini menjadi prasyarat untuk subbab B dan C.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menjumlahkan sudut luar sebagai bagian dari tiga sudut dalam, atau mencampurkan satuan derajat dan radian. Tandai dahulu tiga sudut yang berada di dalam segitiga dan pastikan semua ukuran memakai satuan yang sama.</p>
 </details>
 
@@ -1939,7 +1992,8 @@
 <p>Subbab ini menentukan satu sudut dalam yang belum diketahui ketika dua sudut lain diketahui. Persamaan yang melibatkan sudut luar dibahas pada subbab C, sedangkan pengukuran fisik dengan busur derajat dibahas pada subbab D.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan teorema pada subbab A dan memerlukan keterampilan operasi pengurangan bilangan bersatuan derajat. Rujukan teorema yang digunakan ialah Euclid, <em>Elements</em>, Buku I, Prop. I.32. Hasil perhitungan sudut juga akan diperiksa menggunakan pendekatan pengukuran pada subbab D dan E.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menjumlahkan dua sudut yang diketahui dengan $180^\circ$ alih-alih mengurangkannya, atau lupa menuliskan satuan derajat. Susun persamaan jumlah terlebih dahulu, kemudian lakukan pengurangan dan periksa hasilnya dengan menjumlahkan kembali ketiga sudut.</p>
 </details>
 
@@ -1974,7 +2028,8 @@
 <p>Pembahasan terbatas pada satu sudut luar yang terbentuk dengan memperpanjang satu sisi segitiga pada bidang Euclid. Hubungan banyak sudut luar pada poligon lain tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan jumlah sudut segitiga dari subbab A dan konsep pasangan sudut pada garis lurus. Euclid, <em>Elements</em>, Buku I, Prop. I.32, menjadi rujukan bagi hubungan sudut luar dengan dua sudut dalam tak berdekatan. Pengukuran sudut-sudut tersebut secara langsung dibahas pada subbab D.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menjumlahkan sudut luar dengan sudut dalam yang berdekatan untuk menerapkan teorema sudut luar. Teorema tersebut menjumlahkan dua sudut dalam yang tidak berdekatan; sudut dalam yang berdekatan membentuk pasangan lurus dengan sudut luar.</p>
 </details>
 
@@ -2009,7 +2064,8 @@
 <p>Prosedur ini mengukur sudut pada gambar datar menggunakan busur derajat berskala derajat. Pengukuran tidak menggantikan pembuktian teorema, dan akurasi hasil bergantung pada kualitas gambar, ketepatan penempatan alat, serta skala busur.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan notasi sudut dari Buku 01, “Titik, Garis, dan Bidang”, serta teorema pada subbab A. Pengantar pengukuran sudut dengan busur derajat dapat dirujuk pada OpenStax <em>Prealgebra 2e</em>, Subbab 9.3. Pemeriksaan kesesuaian hasil ukur dilanjutkan pada subbab E.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menempatkan pusat busur tidak tepat pada titik sudut atau membaca skala dari arah $0^\circ$ yang salah. Pastikan kedua sisi sudut berimpit dengan garis yang sesuai pada busur dan periksa apakah besar sudut masuk akal berdasarkan bentuknya.</p>
 </details>
 
@@ -2044,7 +2100,8 @@
 <p>Pemeriksaan ini berlaku bagi sudut dalam segitiga Euclid dan tidak menentukan secara otomatis sudut mana yang keliru jika jumlahnya tidak cocok. Toleransi hasil ukur harus ditetapkan berdasarkan ketelitian alat dan konteks tugas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum teorema pada subbab A, perhitungan pada subbab B, dan pengukuran pada subbab D. Rujukan matematisnya adalah Euclid, <em>Elements</em>, Buku I, Prop. I.32; prinsip meninjau kembali asumsi dan langkah pembuktian dikembangkan lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menganggap jumlah hasil ukur $179^\circ$ pasti membuktikan teorema salah, atau menerima hasil hitung tanpa substitusi balik. Pisahkan pemeriksaan pengukuran dari pemeriksaan aljabar dan gunakan toleransi yang sesuai dengan ketelitian alat.</p>
 </details>
 
@@ -2079,7 +2136,8 @@
 <p>Contoh hanya menggunakan situasi yang dapat didekati sebagai segitiga datar dengan sisi lurus. Bentuk tiga dimensi, permukaan melengkung, dan pengukuran lapangan yang memerlukan alat khusus berada di luar cakupan subbab ini; hasil model dapat berbeda dari ukuran benda nyata.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan rumus subbab B dan prinsip pemodelan dari konteks ke bentuk geometris. Teorema yang mendasarinya merujuk pada Euclid, <em>Elements</em>, Buku I, Prop. I.32. Pemeriksaan hasil kontekstual dapat menggunakan langkah pada subbab E.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah langsung menerapkan rumus tanpa memastikan bahwa bentuk yang dimaksud benar-benar dapat dimodelkan sebagai segitiga datar. Buat sketsa, tandai sudut dalam yang relevan, dan nyatakan bahwa hasil merupakan nilai berdasarkan model.</p>
 </details>
 
@@ -2114,7 +2172,8 @@
 <p>Pemeriksaan berfokus pada pekerjaan yang memakai jumlah sudut dalam segitiga pada geometri Euclid. Penilaian pembuktian aksiomatik secara mendalam dan kriteria penulisan argumen formal dibahas dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini mengintegrasikan teorema subbab A, perhitungan subbab B, hubungan sudut luar pada subbab C, dan pemeriksaan hasil ukur pada subbab D–E. Rujukan utamanya ialah Euclid, <em>Elements</em>, Buku I, Prop. I.32. Buku 03 melanjutkan pembahasan tentang cara menyusun dan menguji penalaran geometris.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah hanya memeriksa angka akhir tanpa meninjau persamaan yang digunakan, atau mengabaikan ketidaksesuaian label pada diagram. Audit setiap langkah dari data hingga kesimpulan, kemudian gunakan jumlah $180^\circ$ sebagai pemeriksaan akhir.</p>
 </details>
 </details>
@@ -2154,7 +2213,8 @@
 <p>Rumus ini digunakan untuk segi banyak sederhana dengan sisi lurus dan sudut dalam yang ditafsirkan secara konsisten. Pembahasan segi banyak berpotongan sendiri dan pembuktian formal melalui aksioma tidak termasuk dalam subbab ini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian titik, garis, ruas garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Hasilnya menjadi prasyarat untuk membahas sudut pada segi banyak beraturan di Subbab B. Rujukan primer: Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.32.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menggunakan $n$ segitiga, bukan $n-2$, sehingga hasil jumlah sudut terlalu besar. Periksa pembagian pada contoh segi empat: diagonal dari satu titik membentuk dua segitiga, sesuai dengan $4-2=2$.</p>
 </details>
 
@@ -2189,7 +2249,8 @@
 <p>Rumus sudut sama besar hanya berlaku untuk segi banyak beraturan. Segi banyak yang hanya memiliki sisi sama panjang belum tentu memiliki sudut yang sama besar; pembahasan sifat khusus bangun seperti belah ketupat berada di luar cakupan subbab ini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan rumus jumlah sudut dalam dari Subbab A dan konsep sudut dari Buku 01. Hasilnya dipakai pada Subbab C untuk mencari satu sudut atau menentukan banyak sisi. Rujukan: Euclid, <em>Elements</em>, Buku I, Definisi 20 dan Proposisi I.32; Heinold, <em>Notes for Geometry</em>, pembahasan segi banyak beraturan.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan membagi $180^\circ$ langsung dengan banyak sisi. Nilai $180^\circ$ adalah jumlah sudut satu segitiga; jumlah sudut segi banyak harus dihitung dahulu dengan $(n-2)\times 180^\circ$, lalu dibagi dengan $n$.</p>
 </details>
 
@@ -2224,7 +2285,8 @@
 <p>Perhitungan mengasumsikan sudut-sudut yang diberikan adalah sudut dalam segi banyak sederhana. Persamaan sudut yang melibatkan garis sejajar, sudut luar, atau pembuktian deduktif dibahas dalam materi lain.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan rumus pada Subbab A dan kesamaan sudut pada Subbab B. Sesudahnya, Subbab D beralih dari perhitungan ke pengukuran langsung. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.32; OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Pastikan jumlah sudut yang diketahui tidak tertukar dengan jumlah sudut seluruh segi banyak. Periksa hasil dengan menjumlahkan kembali semua sudut; hasilnya harus sama dengan $(n-2)\times 180^\circ$.</p>
 </details>
 
@@ -2259,7 +2321,8 @@
 <p>Subbab ini membahas pengukuran sudut pada gambar datar menggunakan busur derajat dan tidak mencakup ketidakpastian pengukuran secara formal. Gambar yang tidak dibuat menurut skala tidak boleh dijadikan dasar untuk menyimpulkan ukuran sudut tanpa pengukuran atau informasi matematis lain.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan notasi sudut dan pemahaman titik sudut dari Buku 01 serta hasil tentang jumlah sudut dari Subbab A. Subbab E menggunakan pengukuran untuk memeriksa kewajaran hasil. Rujukan: OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.2; OpenStax, <em>Prealgebra 2e</em>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah membaca skala yang berlawanan dengan arah garis dasar sehingga sudut $65^\circ$ terbaca sebagai $115^\circ$. Untuk menghindarinya, pastikan angka nol yang digunakan berada pada sisi yang sejajar dengan garis dasar.</p>
 </details>
 
@@ -2294,7 +2357,8 @@
 <p>Pemeriksaan menggunakan rumus jumlah sudut dalam untuk segi banyak sederhana. Pada data hasil ukur, toleransi pembulatan perlu dipertimbangkan; subbab ini tidak menetapkan standar toleransi alat ukur atau membuktikan teorema melalui sistem aksioma.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menyatukan rumus pada Subbab A, B, dan C dengan keterampilan pengukuran pada Subbab D. Buku 01, “Titik, Garis, dan Bidang”, menyediakan prasyarat notasi dan sudut, sedangkan Buku 03, “Aksioma dan Penalaran Geometri”, dapat memperluas pemeriksaan menjadi argumen deduktif. Rujukan: Euclid, <em>Elements</em>, Buku I, Proposisi I.32; OpenStax, <em>Contemporary Mathematics</em>, Subbab 10.4.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan menyimpulkan bahwa satu sudut pasti salah hanya karena jumlah pengukuran berbeda sedikit dari nilai acuan; selisih kecil dapat berasal dari pembulatan. Jika selisihnya besar, hitung kembali jumlah sisi, gunakan satuan derajat secara konsisten, lalu periksa tiap operasi dan pembacaan busur.</p>
 </details>
 </details>
@@ -2334,7 +2398,8 @@
 <p>Perhitungan mengasumsikan jam analog 12 jam dengan jarum pendek yang bergerak beraturan dan tidak membahas mekanisme internal jam. Penentuan sudut antara jarum pendek dan jarum panjang dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian sudut, sinar, dan derajat dari Buku 01, “Titik, Garis, dan Bidang”. Rumus posisi menjadi salah satu masukan dalam subbab C. Landasan istilah sudut dapat dirujuk ke Euclid, <em>Elements</em>, Buku I, Definisi 8–12; gerak jarum merupakan model terapan, bukan proposisi Euclid.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menempatkan jarum pendek tepat pada angka jam tanpa memperhitungkan menit yang telah berlalu. Kalikan jumlah menit dengan $0{,}5^\circ$ agar perpindahan jarum di antara angka jam ikut dihitung.</p>
 </details>
 
@@ -2369,7 +2434,8 @@
 <p>Subbab ini menghitung posisi jarum panjang dalam satu siklus menit dan mengasumsikan putaran berlangsung beraturan. Perbandingan posisi kedua jarum dan pemilihan sudut terkecil dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan penggunaan sudut dan satuan derajat dari Buku 01, “Titik, Garis, dan Bidang”, serta melengkapi model jarum pendek pada subbab A. Konsep sudut dan ukuran sudut dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–12; laju putar jarum merupakan asumsi model jam.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah mengalikan menit dengan $0{,}5^\circ$, padahal nilai tersebut adalah laju jarum pendek. Untuk jarum panjang, gunakan $6^\circ$ per menit.</p>
 </details>
 
@@ -2404,7 +2470,8 @@
 <p>Perhitungan berfokus pada sudut terkecil antara dua jarum pada jam analog 12 jam. Sudut berarah, kecepatan yang berubah, dan pembuktian aksiomatis tidak dibahas di sini; dasar penalarannya dapat dilanjutkan pada Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A dan B menyediakan rumus posisi masing-masing jarum yang menjadi prasyarat perhitungan ini. Hasilnya dipakai dalam contoh waktu pada subbab D. Untuk sudut bertolak belakang dan hubungan sudut pada garis, rujuk Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15; keduanya mendukung penalaran geometri, sedangkan rumus laju jarum berasal dari model jam.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menerima selisih posisi begitu saja meskipun lebih dari $180^\circ$. Selalu bandingkan $\Delta$ dengan $180^\circ$ dan kurangi dari $360^\circ$ jika yang dicari sudut terkecil.</p>
 </details>
 
@@ -2439,7 +2506,8 @@
 <p>Contoh dan latihan dibatasi pada waktu yang dinyatakan dalam jam dan menit pada jam analog 12 jam. Kasus mencari waktu ketika sudut tertentu terbentuk tidak dibahas; fokusnya adalah mencari sudut dari waktu yang sudah diketahui.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan rumus pada subbab A, B, dan C. Pemeriksaan nilai dan satuan dalam setiap perhitungan menjadi fokus subbab E. Dasar sudut dan pengukurannya selaras dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–12; sumber tersebut mendasari istilah geometri, bukan model kecepatan jarum.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menggunakan posisi jarum pendek $30h$ saja dan mengabaikan tambahan $0{,}5m$. Sertakan komponen menit pada posisi jarum pendek sebelum menghitung selisih.</p>
 </details>
 
@@ -2474,7 +2542,8 @@
 <p>Pemeriksaan dibatasi pada hasil hitung sudut dalam model jam analog berkecepatan tetap. Subbab ini tidak membahas galat alat ukur, ketepatan mekanis jam, atau pembuktian formal sifat-sifat sudut.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memeriksa hasil dari prosedur dan contoh pada subbab C dan D. Kebiasaan memeriksa kesimpulan dengan alasan yang jelas menjadi jembatan menuju Buku 03, “Aksioma dan Penalaran Geometri”. Hubungan sudut pada garis dan sudut bertolak belakang dapat ditelusuri pada Euclid, <em>Elements</em>, Buku I, Proposisi I.13 dan I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menganggap semua selisih posisi sebagai sudut terkecil atau menerima hasil di luar rentang yang mungkin. Periksa apakah nilai berada di antara $0^\circ$ dan $180^\circ$, lalu verifikasi lagi posisi kedua jarum.</p>
 </details>
 
@@ -2509,7 +2578,8 @@
 <p>Soal sehari-hari pada subbab ini hanya menggunakan laju tetap jarum pendek dan selang waktu yang diketahui. Subbab ini tidak membahas penentuan waktu dari sudut yang diberikan atau masalah jadwal yang melibatkan banyak kejadian.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan laju jarum pendek dari subbab A serta rumus posisi yang digunakan dalam subbab C dan D. Konteks kehidupan sehari-hari membantu menafsirkan besar sudut, sedangkan dasar pengertian sudut tetap merujuk pada Buku 01, “Titik, Garis, dan Bidang”. Untuk istilah dan ukuran sudut, lihat Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menggunakan laju jarum panjang, yaitu $6^\circ$ per menit, untuk jarum pendek. Cocokkan laju dengan jarum yang ditanyakan: jarum pendek bergerak $0{,}5^\circ$ per menit.</p>
 </details>
 </details>
@@ -2549,7 +2619,8 @@
 <p>Subbab ini membahas pengertian dan pengenalan sudut elevasi pada situasi dengan acuan horizontal. Perhitungan tinggi atau jarak objek menggunakan trigonometri tidak dibahas dan dapat dipelajari pada materi trigonometri.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan konsep titik, sinar, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”. Pemahaman sudut elevasi menjadi prasyarat untuk subbab berikutnya tentang sudut depresi. Rujukan pengayaan: OpenStax Contemporary Mathematics, Subbab 10.4, untuk penerapan sudut pada pengukuran.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah mengukur sudut elevasi dari garis vertikal atau dari tanah yang tidak sejajar dengan garis horizontal pengamat. Hindari hal ini dengan terlebih dahulu menandai garis horizontal melalui mata pengamat, kemudian mengukur sudut ke atas menuju garis pandang.</p>
 </details>
 
@@ -2584,7 +2655,8 @@
 <p>Subbab ini terbatas pada definisi, representasi, dan pengenalan sudut depresi. Penggunaan kesebangunan atau trigonometri untuk menghitung tinggi dan jarak tidak termasuk dalam cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan konsep sudut dan garis sejajar yang diperkenalkan dalam Buku 01, “Titik, Garis, dan Bidang”. Subbab A menjadi pasangan konsepnya, sedangkan subbab C akan melatih penaksiran ukuran sudut. Rujukan terkait sudut pada garis sejajar: Euclid, <em>Elements</em>, Buku I, Proposisi I.29.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Sudut depresi sering keliru ditempatkan di dekat objek, padahal definisinya merujuk pada sudut di posisi pengamat. Tandai dahulu titik pengamat dan garis horizontal yang melaluinya agar letak sudut tidak tertukar.</p>
 </details>
 
@@ -2619,7 +2691,8 @@
 <p>Subbab ini berfokus pada taksiran visual dan penalaran menggunakan sudut acuan, bukan pada pengukuran presisi. Hasil taksiran dapat berbeda antarpengamat; pengukuran dengan busur derajat dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A dan B menyediakan konteks sudut elevasi dan depresi yang dapat ditaksir. Konsep sudut siku-siku dan sudut lurus menjadi prasyarat, sedangkan subbab D melanjutkan kegiatan dengan pengukuran memakai busur derajat. Rujukan pengukuran sudut dasar: OpenStax Prealgebra 2e, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menaksir berdasarkan panjang garis atau ukuran gambar, bukan besar bukaan sudut. Bandingkan arah kedua sinar dengan sudut acuan dan jangan menganggap panjang sinar mengubah ukuran sudut.</p>
 </details>
 
@@ -2654,7 +2727,8 @@
 <p>Subbab ini membahas pengukuran dan penggambaran sudut menggunakan busur derajat berskala derajat. Pengukuran sudut dalam radian dan penggunaan alat digital tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab C menjadi prasyarat karena taksiran sudut membantu memeriksa kewajaran hasil pengukuran. Subbab E menggunakan ukuran yang diperoleh untuk mengelompokkan jenis sudut. Rujukan pengukuran sudut: OpenStax Prealgebra 2e, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah titik pusat busur tidak tepat berada pada titik sudut atau skala yang dibaca dimulai dari sisi yang salah. Pastikan posisi titik pusat dan garis dasar sebelum membaca angka, lalu gunakan skala dengan nilai nol yang sesuai.</p>
 </details>
 
@@ -2689,7 +2763,8 @@
 <p>Subbab ini membatasi klasifikasi pada sudut dengan ukuran dari $0^\circ$ hingga $360^\circ$. Sudut berarah dan pengukuran putaran berulang tidak dibahas. Sudut elevasi dan depresi tetap dibedakan berdasarkan arah garis pandang dari garis horizontal, bukan semata-mata berdasarkan nama jenis sudut.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab D menyediakan keterampilan mengukur sudut yang diperlukan untuk klasifikasi. Konsep sinar, sudut, dan garis horizontal menghubungkan bab ini dengan Buku 01, “Titik, Garis, dan Bidang”; penalaran mengenai hubungan antarsudut dapat dikembangkan lebih lanjut dalam Buku 03, “Aksioma dan Penalaran Geometri”. Rujukan klasifikasi sudut: OpenStax Prealgebra 2e, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menganggap sudut siku-siku mencakup ukuran di atas atau di bawah $90^\circ$, atau menyebut setiap garis pandang ke atas sebagai sudut lancip tanpa memeriksa sudut yang ditandai. Bandingkan ukuran tepat dengan batas klasifikasi dan perhatikan pasangan sinar yang membentuk sudut tersebut.</p>
 </details>
 </details>
@@ -2729,7 +2804,8 @@
 <p>Pembahasan mengasumsikan bidang dan garis berada dalam geometri Euclid serta proyeksi yang digunakan adalah proyeksi ortogonal. Perhitungan dibatasi pada segitiga siku-siku dan pengenalan rumus vektor; pembuktian teorema ruang yang lebih lanjut diserahkan kepada buku tentang aksioma dan penalaran geometri.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian garis, bidang, dan tegak lurus dari Buku 01, “Titik, Garis, dan Bidang”. Konsep proyeksi menjadi prasyarat untuk subbab B tentang sudut dua bidang. Rujukan pengantar sudut dan garis sejajar dapat dibandingkan dengan Euclid, <em>Elements</em>, Buku I, Definisi 8–12 dan Proposisi I.29; penerapan trigonometri segitiga siku-siku dapat ditinjau melalui OpenStax Prealgebra 2e, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah mengukur sudut garis terhadap sembarang garis yang terletak pada bidang, bukan terhadap proyeksi ortogonalnya. Hindari hal ini dengan menandai kaki proyeksi dan memastikan segitiga yang digunakan siku-siku. Jangan pula menukar tinggi dan panjang proyeksi ketika menggunakan $\tan\theta$.</p>
 </details>
 
@@ -2764,7 +2840,8 @@
 <p>Subbab ini membahas sudut terkecil antara dua bidang yang berpotongan dalam ruang Euclid. Bidang sejajar tidak memiliki garis perpotongan; sudut arah antara dua bidang sejajar dipahami sebagai $0^\circ$, tetapi konstruksi penampang di atas tidak diterapkan langsung. Persamaan bidang dan operasi vektor digunakan pada tingkat pengantar.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A memperkenalkan proyeksi dan sudut garis terhadap bidang, yang mendukung pemahaman sudut pada penampang. Materi ini menjadi dasar bagi contoh gabungan pada subbab C. Konstruksi sudut dan hubungan garis sejajar dapat dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.13, I.15, I.23, dan I.29; pengenalan sudut dihedral juga dibahas dalam Heinold, <em>Notes for Geometry</em>.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah mengukur sudut pada gambar perspektif tanpa memastikan penampangnya tegak lurus terhadap garis perpotongan. Pada perhitungan vektor, jangan memakai arah bidang sebagai pengganti vektor normal. Periksa bahwa hasil sudut terkecil berada pada rentang $0^\circ$ hingga $90^\circ$.</p>
 </details>
 
@@ -2799,7 +2876,8 @@
 <p>Contoh hanya menggunakan data ideal tanpa ketebalan bahan, ketidakrataan permukaan, atau galat pengukuran. Model nyata yang melibatkan gaya, kestabilan, dan toleransi konstruksi berada di luar cakupan dan dapat dipelajari pada bidang terkait.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A dan B menyediakan definisi serta rumus yang diterapkan di sini. Subbab D melanjutkan dengan cara memeriksa perhitungan. Rujukan untuk penggunaan trigonometri segitiga siku-siku dapat dibandingkan dengan OpenStax Prealgebra 2e, Subbab 9.3, sedangkan sudut antarbidang dapat ditinjau melalui Heinold, <em>Notes for Geometry</em>.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah memakai panjang penyangga sebagai jarak mendatar pada rumus tangen. Jarak mendatar merupakan proyeksi pada bidang, sedangkan penyangga adalah garis miring. Pada contoh dua bidang, pastikan hasil kali titik dan panjang normal dihitung dari komponen yang sama.</p>
 </details>
 
@@ -2834,7 +2912,8 @@
 <p>Pemeriksaan menggunakan nilai eksak jika tersedia dan nilai pendekatan dengan pembulatan yang wajar. Subbab ini tidak membahas analisis galat numerik secara mendalam atau pembuktian formal semua teorema yang digunakan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab C menyediakan contoh hitung yang dapat diperiksa dengan prosedur ini. Hasil pemeriksaan akan digunakan saat menilai penerapan pada subbab F dan pekerjaan pada subbab G. Prinsip penalaran dan pembuktian yang lebih formal dilanjutkan dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menganggap angka desimal yang mirip sebagai bukti cukup tanpa memeriksa objek dan rumus. Gunakan nilai taksiran untuk memeriksa perhitungan, tetapi tetap pastikan definisi sudutnya tepat, tanda mutlak pada rumus normal digunakan, dan pembulatan tidak mengubah kesimpulan.</p>
 </details>
 
@@ -2869,7 +2948,8 @@
 <p>Klasifikasi dibatasi pada sudut terkecil antara garis dan bidang atau antara dua bidang, bukan sudut refleks yang mungkin tampak pada gambar ruang. Istilah sejajar dan tegak lurus merujuk pada hubungan geometris Euclid.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A dan B memberikan definisi serta rumus yang dipakai untuk mengklasifikasikan sudut. Klasifikasi ini membantu pembaca menyaring jawaban pada subbab F dan memeriksa hasil pada subbab G. Hubungan sudut pada garis sejajar dapat dirujuk pada Euclid, <em>Elements</em>, Buku I, Proposisi I.29.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah menyebut sudut garis-bidang nol karena garis berada pada bidang, padahal kasus garis yang terkandung dalam bidang perlu dibedakan dari garis sejajar yang tidak memotong bidang. Periksa definisi dan posisi garis. Jangan pula memakai sudut tumpul dari gambar jika yang diminta adalah sudut terkecil.</p>
 </details>
 
@@ -2904,7 +2984,8 @@
 <p>Model menganggap lantai datar, benda lurus, dan semua ukuran diketahui dengan tepat. Pembahasan tidak menilai keamanan tangga atau ramp, standar aksesibilitas, kekuatan bahan, maupun pengaruh permukaan tidak rata; hal-hal itu memerlukan acuan teknis lain.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A memperkenalkan sudut garis-bidang dan proyeksi, sedangkan subbab C memberi contoh numerik serupa. Subbab D dan G membantu memeriksa hasil penerapan. Penggunaan perbandingan segitiga siku-siku dapat dibandingkan dengan OpenStax Prealgebra 2e, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah memakai panjang benda sebagai jarak mendatar, padahal panjang benda adalah sisi miring. Pastikan data yang dimasukkan ke pembilang dan penyebut tangen masing-masing adalah tinggi dan proyeksi. Nyatakan pula dengan jelas bidang acuan sudut yang diminta.</p>
 </details>
 
@@ -2939,7 +3020,8 @@
 <p>Daftar pemeriksaan berlaku untuk soal sudut garis-bidang yang dapat dimodelkan dengan proyeksi dan segitiga siku-siku. Penilaian ini tidak mencakup pembuktian formal, galat pengukuran alat, atau penggunaan perangkat lunak geometri secara mendalam.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menyediakan definisi dan rumus dasar, sedangkan subbab D menjelaskan pemeriksaan hasil melalui perhitungan balik. Subbab ini menutup rangkaian penerapan setelah subbab F. Untuk mempelajari alasan pembuktian dan susunan argumen geometri, lanjutkan ke Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023); Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi adalah mengonfirmasi jawaban hanya karena sudut tampak masuk akal. Periksa kembali apakah rasio yang digunakan adalah tinggi dibagi proyeksi, bukan sebaliknya. Pada latihan kedua, nilai $53{,}13^\circ$ berasal dari pertukaran tinggi dan proyeksi; menghitung $\tan\theta$ kembali akan mengungkap kekeliruan tersebut.</p>
 </details>
 </details>
@@ -2979,7 +3061,8 @@
 <p>Prosedur ini mengasumsikan jangka dan penggaris tanpa skala digunakan dengan tepat serta titik dan sinar dapat digambar. Pembahasan formal tentang pembuktian konstruksi diserahkan kepada Buku 03; pengukuran dengan busur derajat dibahas pada subbab D.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali titik, sinar, dan sudut dari Buku 01 serta memahami notasi sudut pada bagian sebelumnya. Konstruksi ini menjadi dasar pembagian sudut pada subbab B dan pemeriksaan pada subbab C. Rujukan konstruksi sudut sama besar terdapat pada Euclid, <i>Elements</i>, Book I, Proposition I.23.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah mengubah bukaan jangka ketika memindahkan busur, mengukur jarak $XY$ dari titik yang keliru, atau menggambar sinar melalui titik yang bukan $Y'$. Tandai setiap titik potong dan pastikan jarak jangka tetap saat memindahkan busur pertama.</p>
 </details>
 
@@ -3014,7 +3097,8 @@
 <p>Subbab ini membahas pembagian menjadi dua bagian sama besar dengan konstruksi klasik. Pembagian menjadi tiga atau lebih bagian sama besar tidak dibahas. Angka hasil perhitungan mengasumsikan konstruksi ideal.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A menyediakan keterampilan memindahkan bukaan jangka dan menandai busur. Hasil konstruksi dapat diperiksa dengan cara pada subbab C dan diukur pada subbab D. Rujukan terkait sudut berdekatan pada garis lurus ialah Euclid, <i>Elements</i>, Book I, Proposition I.13; uraian konstruksi garis bagi sudut juga tersedia dalam Heinold, <i>Notes for Geometry</i>.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Heinold, Notes for Geometry (2018).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan memilih titik perpotongan busur di luar sudut ketika yang diperlukan adalah titik di bagian dalamnya. Pastikan kedua busur dibuat dengan bukaan jangka yang sama, lalu tarik sinar dari titik sudut melalui perpotongan busur.</p>
 </details>
 
@@ -3049,7 +3133,8 @@
 <p>Pemeriksaan ini mencakup korespondensi sudut dan penilaian selisih terukur, bukan pembuktian formal bahwa setiap tahap konstruksi sah. Nilai toleransi harus ditentukan berdasarkan ketelitian alat atau instruksi kegiatan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab A dan B menghasilkan salinan serta garis bagi yang perlu diperiksa. Subbab D menjelaskan pembacaan busur derajat, sedangkan subbab E menggunakan hasil pemeriksaan untuk menilai mutu pekerjaan. Rujukan pengukuran sudut dan toleransi praktis dapat dibandingkan dengan OpenStax, <i>Prealgebra 2e</i>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan menyamakan hasil pengukuran yang berbeda tipis dengan bukti bahwa konstruksi pasti salah; periksa dahulu ketelitian alat dan ketepatan pembacaan. Hindari pula membandingkan sudut yang sisi-sisi bersesuaiannya tertukar.</p>
 </details>
 
@@ -3084,7 +3169,8 @@
 <p>Subbab ini memakai busur derajat untuk pengukuran dan pemeriksaan, bukan sebagai pengganti konstruksi jangka-penggaris. Pembacaan dibatasi oleh skala alat; satuan radian dan pengukuran sudut tingkat lanjut tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Pengukuran ini menjadi cara praktis untuk memeriksa salinan pada subbab C dan mendukung penilaian pada subbab E. Pengukuran sudut dengan alat berskala juga dibahas dalam OpenStax, <i>Prealgebra 2e</i>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan sering muncul ketika pusat busur tidak tepat di titik sudut atau skala yang salah dibaca. Periksa posisi titik pusat dan pastikan skala yang dipilih dimulai dari $0^\circ$ pada sisi yang menjadi garis dasar.</p>
 </details>
 
@@ -3119,7 +3205,8 @@
 <p>Penilaian menggunakan kriteria ketelitian yang dinyatakan dan tidak menganggap hasil pengukuran sebagai nilai eksak. Penilaian ini tidak menggantikan pembuktian geometri atau rubrik penilaian umum yang digunakan di luar kegiatan konstruksi sudut.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab C dan D memberi cara memeriksa serta mengukur hasil. Kriteria pada subbab ini diterapkan pada soal kontekstual di subbab F. Untuk hubungan sudut dalam penalaran geometri, lihat Euclid, <i>Elements</i>, Book I, Proposition I.13 dan I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan menilai hanya berdasarkan tampilan gambar; gambar yang tampak tepat belum tentu sesuai ukuran. Jangan pula mengabaikan toleransi yang sudah ditetapkan. Catat angka hasil, selisih, dan alasan keputusan secara terpisah.</p>
 </details>
 
@@ -3154,7 +3241,8 @@
 <p>Contoh sehari-hari pada subbab ini merupakan pemodelan geometri sederhana pada permukaan datar. Konstruksi tidak menjamin ketepatan untuk pekerjaan teknik atau keselamatan yang memerlukan alat ukur khusus dan standar profesional. Perhitungan trigonometri dan rancangan teknis tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan langkah menyalin pada subbab A serta pemeriksaan, pengukuran, dan penilaian dari subbab C sampai E. Dasar hubungan sudut berdekatan dan sudut pada garis lurus dapat dirujuk pada Euclid, <i>Elements</i>, Book I, Propositions I.13, I.15, dan I.23; pengukuran praktis dapat dibandingkan dengan OpenStax, <i>Prealgebra 2e</i>, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang lazim ialah mengira sudut tetap sama hanya karena panjang garisnya sama, padahal besar sudut ditentukan oleh bukaan antara kedua sinar. Identifikasi sisi acuan dengan jelas dan salin bukaan sudut, bukan panjang garis pada gambar.</p>
 </details>
 </details>
@@ -3194,7 +3282,8 @@
 <p>Subbab ini mengasumsikan busur derajat terbaca jelas dan ukuran sudut dinyatakan dalam derajat. Ketelitian alat, pengukuran sudut dalam radian, serta pembuktian sifat sudut tidak dibahas di sini; pembahasan hubungan dan alasan geometris formal dilanjutkan dalam Buku 03.</p>
 <h4>Keterkaitan</h4>
 <p>Peserta didik memerlukan pengenalan titik, sinar, dan sudut dari Buku 01, terutama notasi titik sudut dan kaki sudut. Keterampilan membaca ukuran ini digunakan pada subbab B saat menjumlahkan sudut dan subbab E saat melukis sudut. Rujukan primer untuk istilah sudut dan hubungan sudut ialah Euclid, <em>Elements</em>, Buku I, Definisi 8–12 serta Proposisi I.13 dan I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah membaca angka pada skala yang salah, menempatkan pusat alat sedikit bergeser dari titik sudut, atau menganggap garis dasar alat sebagai sinar akhir. Untuk menghindarinya, pastikan pusat berada di titik sudut, identifikasi sinar awal terlebih dahulu, lalu pilih skala yang angka nolnya berimpit dengan sinar tersebut.</p>
 </details>
 
@@ -3229,7 +3318,8 @@
 <p>Subbab ini membahas penjumlahan sudut bersebelahan pada bidang dan mengasumsikan bahwa diagram atau informasi soal memastikan sudut-sudut tersebut membentuk sudut siku-siku atau sudut lurus. Penjumlahan sudut yang tidak bersebelahan dan pembuktian teorema sudut menjadi materi lanjutan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali sudut, sinar, dan ukuran sudut dari Buku 01 serta membaca busur derajat pada subbab A. Keterampilan ini mendukung klasifikasi sudut pada subbab C dan pemeriksaan hasil pada subbab D. Rujukan primer yang berkaitan ialah Euclid, <em>Elements</em>, Buku I, Definisi 10–12 dan Proposisi I.13.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan lazim ialah menjumlahkan ukuran sudut tanpa memastikan bahwa sudut-sudut itu bersebelahan dan membentuk sudut gabungan yang dimaksud, atau mengurangkan dari $90^\circ$ padahal sudut gabungannya lurus. Tandai sinar-sinar pada diagram dan tentukan terlebih dahulu apakah sudut gabungan bernilai $90^\circ$, $180^\circ$, atau nilai lain yang diberikan.</p>
 </details>
 
@@ -3264,7 +3354,8 @@
 <p>Subbab ini menggunakan ukuran sudut positif dalam satuan derajat dan membahas sudut hingga satu putaran penuh. Sudut berarah, ukuran negatif, radian, serta klasifikasi berdasarkan hubungan khusus antarsudut tidak menjadi fokus; hubungan formal dibahas lebih lanjut dalam Buku 03.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah memahami notasi dan pengukuran sudut pada Buku 01 serta mampu membaca skala busur derajat seperti pada subbab A. Klasifikasi ini digunakan untuk memeriksa kewajaran hasil pada subbab D. Rujukan istilah sudut terdapat dalam Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering muncul ialah menyebut sudut $90^\circ$ sebagai lancip atau tumpul, menganggap $180^\circ$ sebagai sudut refleks, atau menamai sudut hanya berdasarkan bentuk gambar. Gunakan pertidaksamaan definisi dan bedakan nilai tepat pada batas dari nilai yang berada di antara batas.</p>
 </details>
 
@@ -3299,7 +3390,8 @@
 <p>Pemeriksaan dalam subbab ini hanya menguji konsistensi berdasarkan informasi soal dan sifat jumlah sudut yang telah dinyatakan. Pemeriksaan bukan pengganti pembuktian formal, dan tidak dapat membenarkan asumsi yang tidak diberikan, seperti menganggap suatu sudut siku-siku hanya karena diagram tampak demikian.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan keterampilan membaca ukuran dari subbab A, menjumlahkan sudut dari subbab B, serta mengklasifikasikan sudut dari subbab C. Strategi pemeriksaan ini diterapkan dalam latihan melukis pada subbab E. Untuk hubungan sudut pada garis berpotongan dan garis sejajar, rujuk Euclid, <em>Elements</em>, Buku I, Proposisi I.13, I.15, dan I.29.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang perlu dihindari ialah menerima jawaban hanya karena tampak cocok dengan gambar, menganggap perkiraan sebagai bukti, atau melakukan substitusi dengan nilai yang berbeda dari jawaban akhir. Periksa angka pada persamaan semula dan gunakan sifat sudut yang dinyatakan secara eksplisit dalam soal.</p>
 </details>
 
@@ -3334,7 +3426,8 @@
 <p>Subbab ini membahas konstruksi praktis menggunakan penggaris dan busur derajat, bukan konstruksi geometris eksak dengan jangka dan penggaris tanpa skala. Ketelitian bergantung pada alat dan keterampilan menggambar; pembuktian bahwa suatu konstruksi memenuhi sifat tertentu berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali titik, garis, dan sinar dari Buku 01, membaca skala busur derajat pada subbab A, serta memeriksa hasil menurut subbab D. Latihan ini menerapkan klasifikasi sudut dari subbab C untuk mengenali, misalnya, bahwa $125^\circ$ adalah sudut tumpul. Untuk konstruksi dan penalaran geometri yang lebih lanjut, lihat Buku 03; istilah sudut dapat dirujuk pada Euclid, <em>Elements</em>, Buku I, Definisi 8–12.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menggeser pusat busur derajat dari titik sudut, memilih skala yang salah, menandai angka tetapi menarik sinar tidak melalui tanda, atau menempatkan huruf titik sudut bukan di tengah notasi. Periksa kembali posisi pusat, titik nol, tanda sasaran, dan urutan huruf sebelum mengukur ulang sudut.</p>
 </details>
 </details>
@@ -3374,7 +3467,8 @@
 <p>Subbab ini membahas pengukuran sudut yang dapat dijangkau dan dibaca dengan busur derajat, dengan satuan derajat. Pengukuran menggunakan alat digital, ketidakpastian alat secara mendalam, serta pembuktian sifat sudut tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah mengenali titik, garis, sinar, dan sudut dari Buku 01 serta notasi sudut pada subbab sebelumnya dalam buku ini. Hasil pengukuran menjadi bahan untuk subbab B dan diperiksa lebih lanjut pada subbab D. Rujukan pengantar pengukuran dan jenis sudut dapat dibandingkan dengan OpenStax Prealgebra 2e, Subbab 9.3, serta Euclid, <em>Elements</em>, Definisi 8–12.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menempatkan pusat busur tidak tepat pada titik sudut atau membaca skala yang dimulai dari sisi berlawanan. Hindari kesalahan itu dengan memeriksa titik pusat dan memastikan skala yang dipilih bermula dari $0^\circ$ pada sisi dasar.</p>
 </details>
 
@@ -3409,7 +3503,8 @@
 <p>Subbab ini berfokus pada pencatatan data pengukuran sudut dalam tabel sederhana. Analisis statistik lanjutan dan penggunaan perangkat lunak pengolah data tidak menjadi sasaran.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan hasil pengukuran langsung dari subbab A dan menyiapkan data untuk disajikan pada subbab C. Konvensi penamaan sudut mengikuti notasi $\angle ABC$ dan $m\angle ABC$ yang digunakan dalam buku ini. Rujukan pendukung untuk pengukuran sudut ialah OpenStax Prealgebra 2e, Subbab 9.3.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menulis angka tanpa satuan, mencampur hasil ukur dari benda berbeda dalam satu baris, atau menghapus hasil pengukuran ulang yang tidak sama. Gunakan judul kolom yang jelas dan pertahankan semua pembacaan agar perbedaan dapat diperiksa.</p>
 </details>
 
@@ -3444,7 +3539,8 @@
 <p>Penyajian dibatasi pada tabel dan diagram batang sederhana yang menampilkan data sudut hasil pengukuran. Diagram lingkaran, ukuran pemusatan data, dan pemodelan statistik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Data yang disajikan berasal dari catatan pada subbab B. Sajian tersebut menjadi bahan pemeriksaan pada subbab D dan penilaian proyek pada subbab E. Untuk membandingkan cara mengorganisasi data, pembaca dapat merujuk OpenStax Contemporary Mathematics, Subbab 10.2.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah memakai skala yang tidak konsisten, tidak memberi label satuan, atau menggambar batang yang tidak sebanding dengan nilainya. Tetapkan skala sebelum menggambar dan cocokkan setiap batang dengan tabel sumber.</p>
 </details>
 
@@ -3479,7 +3575,8 @@
 <p>Subbab ini menggunakan pemeriksaan aritmetis dan pencocokan visual sederhana. Pembahasan ketidakpastian pengukuran secara formal, propagasi galat, dan analisis instrumen presisi tidak termasuk dalam cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan tabel dari subbab B dan diagram dari subbab C. Data yang sudah diperiksa dapat dinilai pada subbab E. Pengukuran sudut dengan busur derajat mengikuti prosedur pada subbab A; sifat hubungan sudut yang memerlukan penalaran geometri dirujuk ke Buku 03 dan Euclid, <em>Elements</em>, Proposisi I.13 dan I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Jangan menganggap dua hasil berbeda sebagai bukti bahwa salah satunya pasti salah sebelum memeriksa penempatan busur dan cara membaca skala. Periksa prosedur, hitung selisih secara benar, dan ulangi pengukuran bila hasilnya melampaui batas proyek.</p>
 </details>
 
@@ -3514,7 +3611,8 @@
 <p>Penilaian dibatasi pada kriteria mutu kerja proyek dan ringkasan sederhana dari dua pembacaan. Penetapan ketidakpastian baku, pembandingan dengan standar kalibrasi, dan penarikan kesimpulan statistik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Penilaian menggunakan data yang telah dicatat, disajikan, dan diperiksa pada subbab B–D. Subbab F menerapkan rangkaian kegiatan ini pada soal kontekstual. Untuk hubungan dan sifat sudut yang digunakan dalam pembahasan formal, lihat Buku 03 serta Euclid, <em>Elements</em>, Proposisi I.13, I.15, dan I.23.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang perlu dihindari ialah menyimpulkan bahwa semua benda dengan bentuk serupa pasti memiliki sudut yang sama hanya dari satu pengukuran. Batasi kesimpulan pada benda dan data yang benar-benar diamati, serta nyatakan jika pengukuran berulang menunjukkan selisih.</p>
 </details>
 
@@ -3549,7 +3647,8 @@
 <p>Subbab ini membahas model sederhana dan data sudut yang tersedia atau dapat diukur langsung. Situasi yang memerlukan trigonometri, koordinat, atau pembuktian panjang tidak dibahas; hubungan sudut yang lebih formal dipelajari pada Buku 03.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum prosedur mengukur dari subbab A, pencatatan dari subbab B, penyajian dari subbab C, pemeriksaan dari subbab D, dan penilaian dari subbab E. Untuk hubungan sudut berpelurus dan sifat sudut lainnya, rujuk Euclid, <em>Elements</em>, Definisi 10–12 dan Proposisi I.13; pembahasan penalarannya dilanjutkan dalam Buku 03.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menggunakan jumlah $180^\circ$ tanpa memastikan kedua sudut benar-benar berpelurus atau tertukar antara sudut yang diketahui dan sudut yang ditanyakan. Gambarkan hubungan kedua sisi terlebih dahulu, lalu pilih rumus yang cocok dengan sketsa dan keterangan soal.</p>
 </details>
 </details>
@@ -3589,7 +3688,8 @@
 <p>Soal dibatasi pada hubungan sudut dasar dengan ukuran dalam derajat; sudut radian, trigonometri, dan pembuktian formal tidak dibahas di sini. Semua ukuran sudut dianggap berada pada konteks geometri bidang datar.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan pengertian titik, garis, dan sudut dari Buku 01, “Titik, Garis, dan Bidang”, serta hubungan sudut yang diperkenalkan dalam buku ini. Latihan hitung sudut sejalan dengan OpenStax Prealgebra 2e, Subbab 9.3; pembaca dapat melanjutkan ke soal campuran pada subbab B.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Marecek, Anthony-Smith, &amp; Mathis, Prealgebra 2e, OpenStax (2020).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah memakai $90^\circ$ untuk sudut pelurus atau menganggap semua sudut berdekatan sama besar. Tentukan dahulu jenis hubungan sudutnya, lalu pilih persamaan yang sesuai.</p>
 </details>
 
@@ -3624,7 +3724,8 @@
 <p>Soal menggabungkan paling banyak beberapa hubungan sudut dasar dan persamaan linear sederhana. Sistem persamaan yang lebih rumit serta pembuktian formal diserahkan ke pembelajaran aljabar dan Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyaratnya ialah soal cepat pada subbab A dan pemahaman hubungan sudut dari subbab sebelumnya. Hubungan sudut pada garis berpotongan juga dibahas dalam Euclid, Elements, Buku I, Proposisi I.15; selanjutnya, subbab C menerapkan hubungan tersebut pada situasi sehari-hari.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Pembaca dapat menyamakan sudut yang berpelurus, padahal jumlahnya $180^\circ$, bukan ukurannya yang selalu sama. Tuliskan persamaan hubungan terlebih dahulu sebelum melakukan operasi aljabar.</p>
 </details>
 
@@ -3659,7 +3760,8 @@
 <p>Situasi cerita dimodelkan sebagai geometri bidang datar dan menggunakan sudut dalam derajat. Pengukuran lapangan, toleransi alat, serta model tiga dimensi tidak dibahas dalam subbab ini.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai hubungan sudut pada subbab A dan B serta istilah garis dan sinar dari Buku 01, “Titik, Garis, dan Bidang”. Penerapan pengukuran sudut dalam konteks kuantitatif dapat dibandingkan dengan OpenStax Contemporary Mathematics, Subbab 10.2; berikutnya, subbab D berfokus pada pemeriksaan jawaban.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering muncul ialah memilih hubungan sudut hanya berdasarkan angka pada cerita tanpa membaca keterangan bentuknya. Tandai apakah sudut membentuk garis lurus, sudut siku-siku, atau hubungan lain sebelum menghitung.</p>
 </details>
 
@@ -3694,7 +3796,8 @@
 <p>Pemeriksaan berfokus pada ketepatan hitungan dan konsistensi dengan hubungan sudut yang dinyatakan. Penilaian ketidakpastian hasil ukur eksperimen dan pembuktian formal tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan hasil dari subbab A–C dan menyiapkan pembaca untuk menjelaskan alasan pada subbab E. Prosedur memeriksa hubungan garis dan sudut dapat dirujuk pada Euclid, Elements, Buku I, Proposisi I.13 dan I.15.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang perlu dihindari ialah menganggap hasil benar hanya karena perhitungannya tampak rapi. Substitusikan jawaban ke hubungan awal dan pastikan jenis sudut serta satuannya tepat.</p>
 </details>
 
@@ -3729,7 +3832,8 @@
 <p>Penjelasan menggunakan fakta dan hubungan sudut yang telah dipelajari, tanpa menuntut pembuktian aksiomatik lengkap. Struktur pembuktian deduktif formal menjadi materi Buku 03, “Aksioma dan Penalaran Geometri”.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini bertumpu pada hubungan sudut dari subbab sebelumnya dan hasil pemeriksaan pada subbab D. Untuk penalaran tentang sudut pada garis sejajar, rujuk Euclid, Elements, Buku I, Proposisi I.29; pembahasan lanjutan mengenai alasan formal tersedia dalam Buku 03.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menuliskan operasi hitung tanpa menjelaskan mengapa hubungan itu berlaku. Tambahkan alasan seperti “sudut berpelurus” atau “sudut bertolak belakang” pada langkah yang relevan.</p>
 </details>
 
@@ -3764,7 +3868,8 @@
 <p>Model menganggap benda rata dan garis acuan ideal; bentuk fisik, perspektif, serta ketelitian alat ukur tidak dianalisis. Soal tetap menggunakan sudut dalam derajat dan hubungan dasar yang telah dipelajari.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan strategi soal cepat pada subbab A dan pemodelan cerita pada subbab C. Aplikasi pengukuran sudut dalam konteks kuantitatif dapat dibandingkan dengan OpenStax Contemporary Mathematics, Subbab 10.4; subbab berikutnya mengarahkan pembaca memeriksa hasil pekerjaan secara sistematis.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: OpenStax Contemporary Mathematics (2023).</p>
+  <h4>Kesalahan umum</h4>
 <p>Pembaca dapat keliru menganggap posisi tertutup atau garis acuan membentuk sudut siku-siku tanpa keterangan. Nyatakan asumsi model dengan jelas dan gunakan hanya hubungan yang benar-benar didukung situasi.</p>
 </details>
 
@@ -3799,7 +3904,8 @@
 <p>Pemeriksaan dibatasi pada soal cepat yang memakai hubungan sudut dasar, operasi aritmetika, dan satuan derajat. Pemeriksaan pembuktian formal atau hasil pengukuran eksperimen tidak termasuk.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum keterampilan dari subbab A dan D serta menerapkannya pada pekerjaan yang sudah diselesaikan. Prinsip hubungan sudut dapat ditelusuri ke Euclid, Elements, Buku I, Definisi 8–12 dan Proposisi I.13 serta I.15; penalaran formal lebih lanjut dibahas dalam Buku 03, “Aksioma dan Penalaran Geometri”.</p>
-<h4>Kesalahan umum</h4>
+<p>Sumber: Euclid, Elements Book I (terj. Heath, 1956).</p>
+  <h4>Kesalahan umum</h4>
 <p>Kesalahan yang perlu dihindari ialah hanya memeriksa angka akhir tanpa memeriksa hubungan yang digunakan. Cocokkan setiap hasil dengan aturan sudut, hitung ulang operasi, dan cantumkan satuan derajat.</p>
 </details>
 </details>
