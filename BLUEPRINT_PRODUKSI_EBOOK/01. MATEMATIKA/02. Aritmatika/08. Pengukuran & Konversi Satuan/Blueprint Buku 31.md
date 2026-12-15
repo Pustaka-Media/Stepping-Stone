@@ -6,7 +6,7 @@
 
 <details>
 <summary><h2>Bab 1: Besaran panjang</h2></summary>
-<p>Bab ini mengenalkan makna besaran panjang, satuan baku meter, pemilihan alat ukur, serta pemeriksaan kewajaran hasil pengukuran.</p>
+<p><strong>Catatan:</strong> Bab ini mengenalkan makna besaran panjang, satuan baku meter, pemilihan alat ukur, serta pemeriksaan kewajaran hasil pengukuran.</p>
 <details>
 <summary><h3>A. Arti panjang</h3></summary>
 <p><strong>Catatan:</strong> Panjang menyatakan jarak antara dua titik sepanjang garis lurus atau lintasan tertentu.</p>
@@ -27,7 +27,7 @@
 <h4>Tujuan</h4><p>Membedakan satuan baku dan tak baku serta mengenal kegunaan satuan metrik.</p>
 <h4>Poin bahasan</h4><ul><li>Satuan tak baku seperti jengkal bergantung pada orang yang mengukur.</li><li>Satuan baku seperti $\text{cm}$ dan $\text{m}$ bersifat tetap.</li><li>Satuan metrik tersusun atas kelipatan sepuluh.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Satuan baku adalah satuan yang disepakati secara standar sehingga nilainya seragam, seperti milimeter ($\text{mm}$), sentimeter ($\text{cm}$), dan meter ($\text{m}$).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih satuan baku agar hasil pengukuran dapat dibandingkan: $1\text{ m}=100\text{ cm}$ dan $1\text{ cm}=10\text{{ mm}}$.</p><ol><li>Identifikasi satuan yang digunakan pada alat ukur.</li><li>Pastikan satuan tersebut bersifat baku.</li><li>Catat nilai beserta simbol satuannya.</li></ol>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satuan baku agar hasil pengukuran dapat dibandingkan: $1\text{ m}=100\text{ cm}$ dan $1\text{ cm}=10\text{mm}$.</p><ol><li>Identifikasi satuan yang digunakan pada alat ukur.</li><li>Pastikan satuan tersebut bersifat baku.</li><li>Catat nilai beserta simbol satuannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: panjang buku tulis $21\text{ cm}$ lebih konsisten daripada $1$ jengkal karena $1$ jengkal tiap orang berbeda. Latihan: mana yang termasuk satuan baku, langkah kaki atau sentimeter? Jawaban: sentimeter.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini mengenalkan fungsi satuan baku secara umum; tangga lengkap konversi dibahas pada Bab 2.</p>
 <h4>Keterkaitan</h4><p>Pengertian satuan baku melanjutkan subbab A dan mendasari pemilihan alat pada subbab C, sesuai Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts.</p>
@@ -39,7 +39,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih alat ukur panjang yang sesuai antara penggaris, meteran gulung, dan jangka sorong.</p>
 <h4>Poin bahasan</h4><ul><li>Penggaris cocok untuk benda pendek hingga $30\text{ cm}$.</li><li>Meteran gulung cocok untuk panjang ruangan atau kain.</li><li>Alat berbeda memiliki batas ukur dan ketelitian berbeda.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Alat ukur panjang meliputi penggaris (ketelitian $1\text{{ mm}}$), meteran pita/gulung (jangkauan beberapa meter), dan mikrometer atau jangka sorong untuk benda kecil.</p>
+<h4>Definisi &amp; notasi</h4><p>Alat ukur panjang meliputi penggaris (ketelitian $1\text{mm}$), meteran pita/gulung (jangkauan beberapa meter), dan mikrometer atau jangka sorong untuk benda kecil.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cocokkan perkiraan panjang benda $L$ dengan rentang ukur alat $R$ sehingga $L\le R$.</p><ol><li>Perkirakan panjang benda terlebih dahulu.</li><li>Pilih alat dengan batas ukur lebih besar dari benda.</li><li>Pastikan skala alat masih terbaca jelas.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: mengukur lebar pintu $90\text{ cm}$ lebih praktis memakai meteran gulung daripada penggaris $15\text{ cm}$. Latihan: alat apa yang paling sesuai untuk mengukur panjang garis $12\text{ cm}$ di buku gambar? Jawaban: penggaris.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas pemilihan alat ukur; teknik membaca skala penggaris dan meteran didalami pada Bab 5 dan Bab 6.</p>
@@ -52,7 +52,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memperkirakan dan mencocokkan panjang benda sekitar dengan satuan $\text{mm}$, $\text{cm}$, $\text{m}$, atau $\text{km}$.</p>
 <h4>Poin bahasan</h4><ul><li>Tebal koin sekitar beberapa milimeter.</li><li>Panjang pensil sekitar $15\text{ cm}$ hingga $18\text{ cm}$.</li><li>Tinggi pintu sekitar $2\text{ m}$, sedangkan jarak antarkota memakai $\text{km}$.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Acuan benda nyata membantu menilai kewajaran ukuran: $1\text{{ mm}}$ kira-kira tebal kartu identitas, $1\text{ cm}$ lebar kuku jari, dan $1\text{ m}$ panjang langkah lebar orang dewasa.</p>
+<h4>Definisi &amp; notasi</h4><p>Acuan benda nyata membantu menilai kewajaran ukuran: $1\text{mm}$ kira-kira tebal kartu identitas, $1\text{ cm}$ lebar kuku jari, dan $1\text{ m}$ panjang langkah lebar orang dewasa.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan benda dengan acuan terdekat sebelum mengukur tepat.</p><ol><li>Amati ukuran benda secara visual.</li><li>Pasangkan dengan satuan yang sebanding.</li><li>Nyatakan perkiraan dalam satuan baku.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: panjang penghapus papan tulis sekitar $14\text{ cm}$, sedangkan tinggi tiang bendera sekitar $10\text{ m}$. Latihan: nyatakan satuan paling wajar untuk tebal buku paket $12$ ..., $\text{mm}$ atau $\text{km}$? Jawaban: $\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pengenalan ukuran benda sekitar; teknik taksiran terstruktur dibahas pada Bab 13.</p>
@@ -67,7 +67,7 @@
 <h4>Poin bahasan</h4><ul><li>Periksa apakah angka sesuai dengan taksiran benda.</li><li>Pastikan posisi nol alat ukur tepat di ujung benda.</li><li>Ulangi pengukuran bila hasil meragukan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan hasil ukur adalah pengecekan ulang nilai $L$ terhadap taksiran batas wajar $L_{\min}\le L\le L_{\max}$ serta kesesuaian satuannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil ukur dengan taksiran acuan dan uji satuan melalui konversi balik sederhana.</p><ol><li>Cek posisi titik nol pada ujung benda.</li><li>Bandingkan nilai terukur dengan taksiran kasar.</li><li>Pastikan satuan tidak tertukar antara $\text{cm}$ dan $\text{m}$.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: siswa mencatat panjang buku tulis $210\text{ cm}$; taksiran buku tulis ialah sekitar $20\text{ cm}$, jadi angka benar $210\text{{ mm}}=21\text{ cm}$. Latihan: panjang pensil dicatat $1{,}6\text{ m}$, padahal pensil kurang dari setengah meter. Berapa ukuran wajarnya dalam $\text{cm}$? Jawaban: $16\text{ cm}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: siswa mencatat panjang buku tulis $210\text{ cm}$; taksiran buku tulis ialah sekitar $20\text{ cm}$, jadi angka benar $210\text{mm}=21\text{ cm}$. Latihan: panjang pensil dicatat $1{,}6\text{ m}$, padahal pensil kurang dari setengah meter. Berapa ukuran wajarnya dalam $\text{cm}$? Jawaban: $16\text{ cm}$.</p>
 <h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada kewajaran panjang dasar; audit kesalahan skala khusus dibahas pada Bab 14.</p>
 <h4>Keterkaitan</h4><p>Acuan benda dari subbab D dipakai untuk menguji kewajaran di sini sebelum diterapkan pada soal subbab F (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Menerima hasil baca $210\text{ cm}$ untuk buku tulis tanpa memeriksa kewajaran membuat kesalahan $10$ kali lipat lolos begitu saja.</p>
@@ -88,7 +88,7 @@
 </details>
 <details>
 <summary><h2>Bab 2: Satuan panjang</h2></summary>
-<p>Bab ini menguraikan tujuh tingkat satuan panjang metrik dari milimeter hingga kilometer beserta hubungan kelipatan sepuluhnya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan tujuh tingkat satuan panjang metrik dari milimeter hingga kilometer beserta hubungan kelipatan sepuluhnya.</p>
 <details>
 <summary><h3>A. Milimeter sampai kilometer</h3></summary>
 <p><strong>Catatan:</strong> Ketujuh satuan panjang metrik tersusun teratur dari yang terkecil hingga terbesar.</p>
@@ -107,7 +107,7 @@
 <p><strong>Catatan:</strong> Setiap perpindahan satu tingkat pada tangga satuan metrik berarti perkalian atau pembagian dengan $10$.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan faktor kelipatan sepuluh antara dua satuan panjang metrik.</p>
-<h4>Poin bahasan</h4><ul><li>Turun $1$ tingkat berarti dikali $10$; naik $1$ tingkat dibagi $10$.</li><li>$1\text{ km}=1.000\text{ m}$ karena turun $3$ tingkat.</li><li>$1\text{ m}=1.000\text{{ mm}}$ karena turun $3$ tingkat.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Turun $1$ tingkat berarti dikali $10$; naik $1$ tingkat dibagi $10$.</li><li>$1\text{ km}=1.000\text{ m}$ karena turun $3$ tingkat.</li><li>$1\text{ m}=1.000\text{mm}$ karena turun $3$ tingkat.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika jarak antar dua satuan pada tangga metrik adalah $k$ tingkat, faktor konversinya ialah $10^k$. Misalnya $1\text{ km}=10^3\text{ m}=1.000\text{ m}$ dan $1\text{ cm}=10^{-2}\text{ m}=0{,}01\text{ m}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk $k$ tingkat ke satuan lebih kecil, kalikan $10^k$; untuk $k$ tingkat ke satuan lebih besar, bagi $10^k$.</p><ol><li>Hitung jumlah tingkat $k$ antara dua satuan.</li><li>Tentukan arah konversi (turun atau naik).</li><li>Terapkan faktor $10^k$ sesuai arahnya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: antara $\text{hm}$ dan $\text{m}$ terdapat $2$ tingkat turun, sehingga $1\text{ hm}=10^2\text{ m}=100\text{ m}$. Latihan: berapa faktor pengali dari $\text{dm}$ ke $\text{mm}$? Jawaban: $100$ (turun $2$ tingkat).</p>
@@ -126,7 +126,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: jarak dua sekolah yang berjauhan $2{,}4\text{ km}$ lebih wajar dinyatakan dalam $\text{km}$ daripada $\text{mm}$. Latihan: satuan mana paling cocok untuk lebar layar ponsel, $\text{cm}$ atau $\text{km}$? Jawaban: $\text{cm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pemilihan satuan metrik panjang; satuan massa dan waktu dibahas di Buku 32 dan Buku 33.</p>
 <h4>Keterkaitan</h4><p>Pemahaman skala tiap satuan dari subbab B dipakai langsung dalam contoh konversi pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Menyatakan jarak antardesa $4.500.000\text{{ mm}}$ menyulitkan pembaca; ubah ke $4{,}5\text{ km}$.</p>
+<h4>Kesalahan umum</h4><p>Menyatakan jarak antardesa $4.500.000\text{mm}$ menyulitkan pembaca; ubah ke $4{,}5\text{ km}$.</p>
 </details>
 <details>
 <summary><h3>D. Contoh</h3></summary>
@@ -135,11 +135,11 @@
 <h4>Tujuan</h4><p>Mengubah satuan panjang sederhana menggunakan tabel hubungan $\text{mm}$, $\text{cm}$, $\text{m}$, dan $\text{km}$.</p>
 <h4>Poin bahasan</h4><ul><li>Turun tingkat menambah nol atau menggeser koma ke kanan.</li><li>Naik tingkat mengurangi nol atau menggeser koma ke kiri.</li><li>Selalu cek satuan tujuan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Nilai $x$ dalam satuan asal sama dengan $x\times10^k$ (jika turun $k$ tingkat) atau $x\div10^k$ (jika naik $k$ tingkat) dalam satuan tujuan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan $1\text{ km}=1.000\text{ m}$, $1\text{ m}=100\text{ cm}$, dan $1\text{ cm}=10\text{{ mm}}$.</p><ol><li>Identifikasi satuan asal dan tujuan.</li><li>Tentukan apakah perlu dikali atau dibagi.</li><li>Hitung dan tulis satuan baru.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $6\text{ m}=6\times100=600\text{ cm}$, dan $85\text{{ mm}}=85\div10=8{,}5\text{ cm}$. Latihan: ubah $3{,}2\text{ km}$ menjadi meter. Jawaban: $3.200\text{ m}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan $1\text{ km}=1.000\text{ m}$, $1\text{ m}=100\text{ cm}$, dan $1\text{ cm}=10\text{mm}$.</p><ol><li>Identifikasi satuan asal dan tujuan.</li><li>Tentukan apakah perlu dikali atau dibagi.</li><li>Hitung dan tulis satuan baru.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $6\text{ m}=6\times100=600\text{ cm}$, dan $85\text{mm}=85\div10=8{,}5\text{ cm}$. Latihan: ubah $3{,}2\text{ km}$ menjadi meter. Jawaban: $3.200\text{ m}$.</p>
 <h4>Batas Cakupan</h4><p>Contoh di sini membatasi pada konversi satu langkah atau dua tingkat umum; konversi sistematis semua tingkat dibahas di Bab 3 dan Bab 4.</p>
 <h4>Keterkaitan</h4><p>Hasil konversi pada contoh ini akan diuji dengan pengukuran alat berbeda pada subbab E (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
-<h4>Kesalahan umum</h4><p>Mengubah $85\text{{ mm}}$ menjadi $850\text{ cm}$ keliru arah; karena $\text{cm}$ lebih besar dari $\text{mm}$, angkanya harus mengecil menjadi $8{,}5\text{ cm}$.</p>
+<h4>Kesalahan umum</h4><p>Mengubah $85\text{mm}$ menjadi $850\text{ cm}$ keliru arah; karena $\text{cm}$ lebih besar dari $\text{mm}$, angkanya harus mengecil menjadi $8{,}5\text{ cm}$.</p>
 </details>
 <details>
 <summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
@@ -149,15 +149,15 @@
 <h4>Poin bahasan</h4><ul><li>Satu benda memiliki satu panjang nyata.</li><li>Alat berskala $\text{mm}$ dan $\text{cm}$ memberi angka berbeda yang nilainya setara.</li><li>Konversi memeriksa kesesuaian dua hasil ukur.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika sebuah benda diukur dengan penggaris $\text{cm}$ menghasilkan $L_{\text{cm}}$ dan dengan skala $\text{mm}$ menghasilkan $L_{\text{mm}}$, maka $L_{\text{mm}}=10\times L_{\text{cm}}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji kesamaan dua hasil ukur dengan mengubah keduanya ke satuan yang sama.</p><ol><li>Ukur benda dengan alat pertama (misalnya dalam $\text{cm}$).</li><li>Ukur ulang benda yang sama dengan alat kedua (misalnya dalam $\text{mm}$).</li><li>Konversikan salah satu hasil untuk memastikan keduanya sama.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: panjang kartu diukur $8{,}6\text{ cm}$ pada penggaris dan $86\text{{ mm}}$ pada jangka sorong; karena $8{,}6\times10=86\text{{ mm}}$, kedua hasil cocok. Latihan: meja diukur $1{,}25\text{ m}$ dengan meteran dan $125\text{ cm}$ dengan mistar; apakah keduanya setara? Jawaban: ya, karena $1{,}25\times100=125\text{ cm}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang kartu diukur $8{,}6\text{ cm}$ pada penggaris dan $86\text{mm}$ pada jangka sorong; karena $8{,}6\times10=86\text{mm}$, kedua hasil cocok. Latihan: meja diukur $1{,}25\text{ m}$ dengan meteran dan $125\text{ cm}$ dengan mistar; apakah keduanya setara? Jawaban: ya, karena $1{,}25\times100=125\text{ cm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada verifikasi kesetaraan dua hasil ukur; teknik membaca skala alat dibahas di Bab 5 dan Bab 6.</p>
 <h4>Keterkaitan</h4><p>Verifikasi kesetaraan ini menutup Bab 2 dan menyiapkan aturan perkalian sepuluh secara umum di Bab 3 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Mengira $86\text{{ mm}}$ lebih panjang daripada $8{,}6\text{ cm}$ karena angkanya lebih besar adalah salah paham tentang pengaruh ukuran satuan.</p>
+<h4>Kesalahan umum</h4><p>Mengira $86\text{mm}$ lebih panjang daripada $8{,}6\text{ cm}$ karena angkanya lebih besar adalah salah paham tentang pengaruh ukuran satuan.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 3: Mengubah satuan ke satuan lebih kecil</h2></summary>
-<p>Bab ini membahas konversi dari satuan panjang besar ke satuan lebih kecil melalui perkalian pangkat sepuluh beserta verifikasi skala.</p>
+<p><strong>Catatan:</strong> Bab ini membahas konversi dari satuan panjang besar ke satuan lebih kecil melalui perkalian pangkat sepuluh beserta verifikasi skala.</p>
 <details>
 <summary><h3>A. Aturan perkalian sepuluh</h3></summary>
 <p><strong>Catatan:</strong> Mengubah satuan besar ke satuan lebih kecil selalu memperbanyak jumlah satuannya karena setiap satuan kecil muat berkali-kali.</p>
@@ -166,7 +166,7 @@
 <h4>Poin bahasan</h4><ul><li>Setiap turun $1$ tingkat pada tangga metrik, kalikan dengan $10$.</li><li>Untuk bilangan desimal, geser tanda koma ke kanan sebanyak $k$ tempat.</li><li>Tambahkan angka nol jika digit di kanan koma habis.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika satuan tujuan berada $k$ tingkat di bawah satuan asal, maka nilai baru diperoleh dari $x\times10^k$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{baru}}=L_{\text{asal}}\times10^k$ dengan $k\ge1$ jumlah langkah turun.</p><ol><li>Tentukan jumlah tingkat turun $k$ dari satuan asal ke tujuan.</li><li>Kalikan nilai asal dengan $10^k$ (geser koma $k$ kali ke kanan).</li><li>Tulis hasil beserta satuan barunya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $4\text{ dam}$ ke $\text{dm}$ turun $2$ tingkat, sehingga $4\times100=400\text{ dm}$. Latihan: ubah $7\text{ m}$ menjadi $\text{mm}$. Jawaban: $7.000\text{{ mm}}$ (turun $3$ tingkat).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $4\text{ dam}$ ke $\text{dm}$ turun $2$ tingkat, sehingga $4\times100=400\text{ dm}$. Latihan: ubah $7\text{ m}$ menjadi $\text{mm}$. Jawaban: $7.000\text{mm}$ (turun $3$ tingkat).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada aturan perkalian sepuluh; kebalikannya dibahas pada Bab 4.</p>
 <h4>Keterkaitan</h4><p>Aturan perkalian sepuluh ini merupakan kelanjutan Bab 2B dan dipakai dalam soal contoh di subbab B (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Membagi alih-alih mengalikan saat turun tingkat menghasilkan angka lebih kecil, padahal satuan lebih kecil selalu membutuhkan bilangan lebih besar.</p>
@@ -179,7 +179,7 @@
 <h4>Poin bahasan</h4><ul><li>Bilangan bulat tinggal ditambah nol sesuai jumlah tingkat turun.</li><li>Bilangan desimal menggeser koma ke kanan sebelum menambah nol.</li><li>Periksa kembali letak koma.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada konversi $x\times10^k$, tiap pergeseran koma satu langkah ke kanan setara dengan perkalian $10$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan $x\times10$, $x\times100$, atau $x\times1.000$ sesuai selisih tingkat satuan.</p><ol><li>Catat angka desimal atau bulat awal.</li><li>Hitung banyak langkah turun $k$.</li><li>Geser koma ke kanan $k$ langkah dan tulis satuan tujuan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $2{,}45\text{ m}$ ke $\text{cm}$ turun $2$ tingkat, koma bergeser $2$ tempat ke kanan menjadi $245\text{ cm}$; sedangkan $0{,}8\text{ km}=0{,}8\times1.000=800\text{ m}$. Latihan: ubah $3{,}05\text{ m}$ menjadi $\text{mm}$. Jawaban: $3.050\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $2{,}45\text{ m}$ ke $\text{cm}$ turun $2$ tingkat, koma bergeser $2$ tempat ke kanan menjadi $245\text{ cm}$; sedangkan $0{,}8\text{ km}=0{,}8\times1.000=800\text{ m}$. Latihan: ubah $3{,}05\text{ m}$ menjadi $\text{mm}$. Jawaban: $3.050\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Contoh dibatasi pada satuan metrik panjang; konversi satuan imperial berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4><p>Keterampilan menggeser koma pada subbab B diuji silang dengan alat ukur lain pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Menulis $0{,}8\text{ km}=80\text{ m}$ terjadi karena hanya menggeser koma $2$ langkah alih-alih $3$ langkah ke kanan.</p>
@@ -202,10 +202,10 @@
 <p><strong>Catatan:</strong> Ketelitian membaca garis skala kecil mencegah selisih milimeter saat mengonversi ke satuan lebih kecil.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membaca garis skala milimeter dan sentimeter secara tepat saat mengonversi hasil ukur.</p>
-<h4>Poin bahasan</h4><ul><li>Satu sentimeter terbagi menjadi $10$ bagian milimeter.</li><li>Garis tengah menandai $0{,}5\text{ cm}$ atau $5\text{{ mm}}$.</li><li>Mata harus tegak lurus di atas garis skala.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Setiap strip terkecil pada penggaris standar bernilai $1\text{{ mm}}=0{,}1\text{ cm}$.</p>
+<h4>Poin bahasan</h4><ul><li>Satu sentimeter terbagi menjadi $10$ bagian milimeter.</li><li>Garis tengah menandai $0{,}5\text{ cm}$ atau $5\text{mm}$.</li><li>Mata harus tegak lurus di atas garis skala.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Setiap strip terkecil pada penggaris standar bernilai $1\text{mm}=0{,}1\text{ cm}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Nyatakan bacaan dalam $\text{cm}$ desimal lalu kalikan $10$ untuk memperoleh nilai $\text{mm}$: $L_{\text{mm}}=10\times L_{\text{cm}}$.</p><ol><li>Temukan angka $\text{cm}$ utuh terakhir sebelum ujung benda.</li><li>Hitung strip $\text{mm}$ sesudahnya.</li><li>Gabungkan menjadi desimal $\text{cm}$, lalu kalikan $10$ ke $\text{mm}$.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ujung pita berhenti di $3$ strip setelah angka $7\text{ cm}$, yaitu $7{,}3\text{ cm}=73\text{{ mm}}$. Latihan: sebuah pensil berakhir pada $6$ strip setelah angka $14\text{ cm}$; nyatakan panjangnya dalam $\text{mm}$. Jawaban: $146\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ujung pita berhenti di $3$ strip setelah angka $7\text{ cm}$, yaitu $7{,}3\text{ cm}=73\text{mm}$. Latihan: sebuah pensil berakhir pada $6$ strip setelah angka $14\text{ cm}$; nyatakan panjangnya dalam $\text{mm}$. Jawaban: $146\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Ketelitian skala di sini dibatasi pada penggaris $\text{cm}/\text{mm}$; teknik menghindari paralaks didalami di Bab 5.</p>
 <h4>Keterkaitan</h4><p>Pembacaan akurat dari subbab D dicatat secara tertib pada subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Membaca $7$ strip sebagai $7{,}07\text{ cm}$ keliru karena setiap strip bernilai sepersepuluh sentimeter ($0{,}1\text{ cm}$), bukan seperseratus.</p>
@@ -218,9 +218,9 @@
 <h4>Poin bahasan</h4><ul><li>Cantumkan nilai awal dan satuannya.</li><li>Tulis langkah perkalian $10^k$.</li><li>Simpulkan hasil akhir dengan satuan tujuan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Catatan ukur baku memuat kolom atau baris: besaran awal, operasi konversi, dan hasil akhir bersatuan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Format catatan: $L_{\text{asal}}\rightarrow L_{\text{asal}}\times10^k=L_{\text{tujuan}}$.</p><ol><li>Tulis nama benda yang diukur.</li><li>Catat hasil ukur awal lengkap dengan satuannya.</li><li>Tuliskan perhitungan dan hasil konversinya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Panjang papan tulis: $2{,}4\text{ m}\rightarrow2{,}4\times100=240\text{ cm}$. Latihan: susun catatan konversi untuk lebar jendela $1{,}35\text{ m}$ ke $\text{mm}$. Jawaban: Lebar jendela: $1{,}35\text{ m}\rightarrow1{,}35\times1.000=1.350\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Panjang papan tulis: $2{,}4\text{ m}\rightarrow2{,}4\times100=240\text{ cm}$. Latihan: susun catatan konversi untuk lebar jendela $1{,}35\text{ m}$ ke $\text{mm}$. Jawaban: Lebar jendela: $1{,}35\text{ m}\rightarrow1{,}35\times1.000=1.350\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada catatan konversi turun satu baris; penyusunan tabel laporan lengkap dibahas pada Bab 17.</p>
-<h4>Keterkaitan</h4><p>Catatan rapi ini memudahkan penyelesaian soal cerita pada subbab F (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Keterkaitan</h4><p>Catatan rapi ini memudahkan penyelesaian soal cerita pada subbab F (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Menulis hasil akhir tanpa mencatat angka awal menyulitkan pelacakan jika terjadi kesalahan hitung.</p>
 </details>
 <details>
@@ -230,7 +230,7 @@
 <h4>Tujuan</h4><p>Menyelesaikan soal sehari-hari menggunakan konversi satuan ke tingkat lebih kecil.</p>
 <h4>Poin bahasan</h4><ul><li>Ubah seluruh ukuran ke satuan terkecil yang diminta soal.</li><li>Lakukan pembagian atau perkalian sesuai kebutuhan soal.</li><li>Nyatakan jawaban lengkap dengan satuannya.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Mengubah satuan besar ke satuan kecil menyederhanakan pembagian panjang menjadi bilangan bulat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika panjang total $L$ dalam $\text{m}$ dibagi menjadi potongan $p$ dalam $\text{cm}$, hitung banyak potongan $n=(100L)/p$.</p><ol><li>Ubah panjang total ke satuan potongan.</li><li>Bagi atau kurangkan sesuai pertanyaan soal.</li><li>Periksa sisa panjang dan satuannya.</li></ol>
+<h4>Rumus &amp; prosedur</h4><p>Jika panjang total $L$ dalam $\text{m}$ dibagi menjadi potongan $p$ dalam $\text{cm}$, hitung banyak potongan $n=(100L)/p$ dengan $p>0$.</p><ol><li>Ubah panjang total ke satuan potongan.</li><li>Bagi atau kurangkan sesuai pertanyaan soal.</li><li>Periksa sisa panjang dan satuannya.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pita sepanjang $4{,}5\text{ m}$ dipotong menjadi bagian $30\text{ cm}$; $4{,}5\text{ m}=450\text{ cm}$, sehingga diperoleh $450\div30=15$ potong. Latihan: kabel sepanjang $6\text{ m}$ dipotong-potong masing-masing $25\text{ cm}$; berapa potongan yang dihasilkan? Jawaban: $600\div25=24$ potong.</p>
 <h4>Batas Cakupan</h4><p>Penerapan dibatasi pada konversi ke satuan lebih kecil; soal campuran konversi naik dan turun dibahas pada Bab 15.</p>
 <h4>Keterkaitan</h4><p>Hasil penerapan di sini akan diaudit kebenaran langkahnya pada subbab G (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
@@ -252,7 +252,7 @@
 </details>
 <details>
 <summary><h2>Bab 4: Mengubah satuan ke satuan lebih besar</h2></summary>
-<p>Bab ini membahas konversi dari satuan panjang kecil ke satuan lebih besar melalui pembagian pangkat sepuluh.</p>
+<p><strong>Catatan:</strong> Bab ini membahas konversi dari satuan panjang kecil ke satuan lebih besar melalui pembagian pangkat sepuluh.</p>
 <details>
 <summary><h3>A. Aturan pembagian sepuluh</h3></summary>
 <p><strong>Catatan:</strong> Mengubah satuan kecil ke satuan lebih besar selalu menghasilkan angka yang lebih kecil karena setiap satuan besar merangkum banyak satuan kecil.</p>
@@ -274,7 +274,7 @@
 <h4>Poin bahasan</h4><ul><li>Hapus nol di belakang atau geser koma ke kiri.</li><li>Gunakan nol di depan koma untuk bilangan di bawah $1$.</li><li>Pastikan satuan akhir sesuai pertanyaan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada pembagian $x\div10^k$, jika $x<10^k$, hasilnya berupa desimal kurang dari $1$, misalnya $7\text{ cm}=0{,}07\text{ m}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Geser koma ke kiri sebanyak $k$ langkah, sisipkan nol di kiri jika diperlukan.</p><ol><li>Tulis bilangan awal dengan koma desimal di kanannya bila bulat.</li><li>Hitung langkah naik $k$.</li><li>Geser koma ke kiri $k$ langkah dan rapikan nol.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $65\text{{ mm}}=6{,}5\text{ cm}$ (naik $1$ tingkat) dan $45\text{ cm}=0{,}45\text{ m}$ (naik $2$ tingkat). Latihan: ubah $9\text{{ mm}}$ menjadi sentimeter. Jawaban: $0{,}9\text{ cm}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $65\text{mm}=6{,}5\text{ cm}$ (naik $1$ tingkat) dan $45\text{ cm}=0{,}45\text{ m}$ (naik $2$ tingkat). Latihan: ubah $9\text{mm}$ menjadi sentimeter. Jawaban: $0{,}9\text{ cm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini fokus pada konversi naik; pengujian dengan alat berbeda dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4><p>Contoh konversi naik ini diuji konsistensinya dengan alat lain pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Menulis $45\text{ cm}=4{,}5\text{ m}$ karena hanya menggeser $1$ tempat ke kiri mengabaikan adanya satuan $\text{dm}$ di antara $\text{cm}$ dan $\text{m}$.</p>
@@ -287,10 +287,10 @@
 <h4>Poin bahasan</h4><ul><li>Hasil bagi $L\div10^k$ harus cocok dengan bacaan alat bersatuan besar.</li><li>Ubah satuan kecil ke satuan besar agar mudah dibandingkan.</li><li>Periksa bila ada selisih akibat pembulatan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika bacaan alat kecil $L_{\text{kecil}}$ dikonversi ke satuan alat besar menghasilkan $L_{\text{kecil}}\div10^k$, nilainya harus sesuai dengan bacaan alat besar.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji kecocokan dengan menghitung $L_{\text{kecil}}\div10^k\approx L_{\text{besar}}$.</p><ol><li>Catat hasil ukur pada alat bersatuan kecil (misalnya $\text{mm}$).</li><li>Bagi dengan $10^k$ sesuai satuan alat kedua (misalnya $\text{cm}$ atau $\text{m}$).</li><li>Bandingkan dengan bacaan alat kedua.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: lebar buku diukur $210\text{{ mm}}$ dengan jangka dan $21\text{ cm}$ dengan penggaris; karena $210\div10=21\text{ cm}$, kedua hasil sesuai. Latihan: panjang meja $150\text{ cm}$ diukur meteran sebagai $1{,}5\text{ m}$; apakah cocok? Jawaban: cocok, karena $150\div100=1{,}5\text{ m}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lebar buku diukur $210\text{mm}$ dengan jangka dan $21\text{ cm}$ dengan penggaris; karena $210\div10=21\text{ cm}$, kedua hasil sesuai. Latihan: panjang meja $150\text{ cm}$ diukur meteran sebagai $1{,}5\text{ m}$; apakah cocok? Jawaban: cocok, karena $150\div100=1{,}5\text{ m}$.</p>
 <h4>Batas Cakupan</h4><p>Verifikasi dibatasi pada kesetaraan alat bersatuan metrik; kalibrasi alat tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Uji silang alat ini melengkapi ketelitian baca skala pada subbab D (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Membandingkan $210\text{{ mm}}$ dan $21\text{ cm}$ tanpa menyamakan satuan bisa menimbulkan dugaan palsu bahwa keduanya berbeda.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan $210\text{mm}$ dan $21\text{ cm}$ tanpa menyamakan satuan bisa menimbulkan dugaan palsu bahwa keduanya berbeda.</p>
 </details>
 <details>
 <summary><h3>D. Membaca skala dengan teliti</h3></summary>
@@ -300,10 +300,10 @@
 <h4>Poin bahasan</h4><ul><li>Tiap strip $\text{cm}$ adalah $0{,}01\text{ m}$ pada meteran.</li><li>Tiap strip $\text{mm}$ adalah $0{,}1\text{ cm}$ pada penggaris.</li><li>Tulis angka desimal secara tepat sebelum dikonversi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada meteran berskala $\text{cm}$, tanda $100\text{ cm}$ berimpit dengan $1\text{ m}$, sehingga $1\text{ cm}=0{,}01\text{ m}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Baca nilai pada skala kecil lalu bagi $100$ (dari $\text{cm}$ ke $\text{m}$) atau $10$ (dari $\text{mm}$ ke $\text{cm}$).</p><ol><li>Baca tanda skala utama dan strip kecil secara tegak lurus.</li><li>Catat hasil dalam satuan skala alat.</li><li>Konversikan ke satuan lebih besar dengan pembagian $10^k$.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: meteran berhenti di $1\text{ m}$ lebih $38\text{ cm}$, yaitu $138\text{ cm}=1{,}38\text{ m}$. Latihan: jika penggaris menunjukkan $54\text{{ mm}}$, nyatakan dalam $\text{cm}$ dan $\text{m}$. Jawaban: $5{,}4\text{ cm}=0{,}054\text{ m}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: meteran berhenti di $1\text{ m}$ lebih $38\text{ cm}$, yaitu $138\text{ cm}=1{,}38\text{ m}$. Latihan: jika penggaris menunjukkan $54\text{mm}$, nyatakan dalam $\text{cm}$ dan $\text{m}$. Jawaban: $5{,}4\text{ cm}=0{,}054\text{ m}$.</p>
 <h4>Batas Cakupan</h4><p>Pembacaan skala di sini membatasi pada hubungan desimal $\text{mm}, \text{cm}, \text{m}$; teknik ukur penggaris rinci ada di Bab 5.</p>
 <h4>Keterkaitan</h4><p>Pembacaan skala teliti menjadi masukan pencatatan hasil di subbab E (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Membaca $1\text{ m}$ lebih $8\text{ cm}$ sebagai $1{,}8\text{ m}$ keliru; $8\text{ cm}=0{,}08\text{ m}$, sehingga panjangnya $1{,}08\text{ m}$.</p>
+<h4>Kesalahan umum</h4><p>Membaca $2\text{ m}$ lebih $4\text{ cm}$ sebagai $2{,}4\text{ m}$ keliru; $4\text{ cm}=0{,}04\text{ m}$, sehingga panjangnya $2{,}04\text{ m}$.</p>
 </details>
 <details>
 <summary><h3>E. Menulis catatan ukur</h3></summary>
@@ -321,7 +321,7 @@
 </details>
 <details>
 <summary><h2>Bab 5: Mengukur dengan penggaris</h2></summary>
-<p>Bab ini melatih teknik mengukur dengan penggaris, memahami ketelitian $1\text{{ mm}}$, menghindari kesalahan titik nol dan paralaks, serta menerapkannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih teknik mengukur dengan penggaris, memahami ketelitian $1\text{mm}$, menghindari kesalahan titik nol dan paralaks, serta menerapkannya.</p>
 <details>
 <summary><h3>A. Membaca skala</h3></summary>
 <p><strong>Catatan:</strong> Penggaris standar memuat garis panjang tiap sentimeter dan garis pendek tiap milimeter.</p>
@@ -330,7 +330,7 @@
 <h4>Poin bahasan</h4><ul><li>Angka besar pada penggaris menyatakan sentimeter ($\text{cm}$).</li><li>Sepuluh bagian kecil di antara dua angka adalah milimeter ($\text{mm}$).</li><li>Garis sedang di tengah menunjukkan setengah sentimeter ($0{,}5\text{ cm}$).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pembacaan penggaris dinyatakan sebagai $a + b\times0{,}1\text{ cm}$, dengan $a$ angka $\text{cm}$ utuh dan $b$ banyak strip $\text{mm}$ ($0\le b\le9$).</p>
 <h4>Rumus &amp; prosedur</h4><p>Baca angka $\text{cm}$ di kiri ujung benda, lalu tambahkan $0{,}1\text{ cm}$ per strip $\text{mm}$.</p><ol><li>Letakkan titik $0$ penggaris tepat di satu ujung benda.</li><li>Amati ujung lainnya pada skala penggaris.</li><li>Jumlahkan nilai $\text{cm}$ utuh dan strip $\text{mm}$.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ujung pensil sejajar $4$ strip di kanan angka $11\text{ cm}$, maka panjangnya $11{,}4\text{ cm}$. Latihan: penghapus sejajar $7$ strip di kanan angka $3\text{ cm}$; berapa panjangnya dalam $\text{cm}$ dan $\text{mm}$? Jawaban: $3{,}7\text{ cm}$ atau $37\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ujung pensil sejajar $4$ strip di kanan angka $11\text{ cm}$, maka panjangnya $11{,}4\text{ cm}$. Latihan: penghapus sejajar $7$ strip di kanan angka $3\text{ cm}$; berapa panjangnya dalam $\text{cm}$ dan $\text{mm}$? Jawaban: $3{,}7\text{ cm}$ atau $37\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada pembacaan langsung dari titik nol; pengukuran bila titik nol rusak dibahas pada subbab D.</p>
 <h4>Keterkaitan</h4><p>Keterampilan membaca skala pada subbab A dilanjutkan dengan memahami batas ketelitian alat pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Menghitung angka pada penggaris dari $1$ alih-alih $0$ menyebabkan hasil ukur selalu kelebihan $1\text{ cm}$.</p>
@@ -340,13 +340,13 @@
 <p><strong>Catatan:</strong> Setiap alat ukur memiliki batas ketelitian terkecil yang menentukan seberapa rinci angka dapat dilaporkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan tingkat ketelitian penggaris milimeter dan menuliskan hasil ukur sesuai ketelitiannya.</p>
-<h4>Poin bahasan</h4><ul><li>Skala terkecil penggaris sekolah umumnya $1\text{{ mm}}$ ($0{,}1\text{ cm}$).</li><li>Hasil baca dilaporkan hingga persepuluhan sentimeter terdekat.</li><li>Jangan menulis angka di luar kemampuan skala alat.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ketelitian (nilai skala terkecil) penggaris standar adalah $1\text{{ mm}}=0{,}1\text{ cm}$, artinya hasil ukur akurat hingga kelipatan $1\text{{ mm}}$ terdekat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Bulatkan bacaan penggaris ke garis $1\text{{ mm}}$ ($0{,}1\text{ cm}$) terdekat.</p><ol><li>Amati jarak antargaris terkecil pada penggaris.</li><li>Tentukan garis milimeter paling dekat dengan ujung benda.</li><li>Catat hasil dengan satu angka di belakang koma untuk satuan $\text{cm}$.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: ujung krayon berada tepat di antara $8{,}2\text{ cm}$ dan $8{,}3\text{ cm}$, lebih dekat ke $8{,}3\text{ cm}$, sehingga dicatat $8{,}3\text{ cm}$. Latihan: berapakah nilai skala terkecil penggaris yang membagi $1\text{ cm}$ menjadi $10$ bagian? Jawaban: $1\text{{ mm}}$ ($0{,}1\text{ cm}$).</p>
+<h4>Poin bahasan</h4><ul><li>Skala terkecil penggaris sekolah umumnya $1\text{mm}$ ($0{,}1\text{ cm}$).</li><li>Hasil baca dilaporkan hingga persepuluhan sentimeter terdekat.</li><li>Jangan menulis angka di luar kemampuan skala alat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ketelitian (nilai skala terkecil) penggaris standar adalah $1\text{mm}=0{,}1\text{ cm}$, artinya hasil ukur akurat hingga kelipatan $1\text{mm}$ terdekat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bulatkan bacaan penggaris ke garis $1\text{mm}$ ($0{,}1\text{ cm}$) terdekat.</p><ol><li>Amati jarak antargaris terkecil pada penggaris.</li><li>Tentukan garis milimeter paling dekat dengan ujung benda.</li><li>Catat hasil dengan satu angka di belakang koma untuk satuan $\text{cm}$.</li></ol>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ujung krayon berada tepat di antara $8{,}2\text{ cm}$ dan $8{,}3\text{ cm}$, lebih dekat ke $8{,}3\text{ cm}$, sehingga dicatat $8{,}3\text{ cm}$. Latihan: berapakah nilai skala terkecil penggaris yang membagi $1\text{ cm}$ menjadi $10$ bagian? Jawaban: $1\text{mm}$ ($0{,}1\text{ cm}$).</p>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas ketidakpastian baku lanjutan atau jangka sorong nonius.</p>
 <h4>Keterkaitan</h4><p>Pemahaman ketelitian $1\text{ mm}$ dipakai saat mengerjakan contoh ukur di subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Menulis panjang benda $8{,}247\text{ cm}$ dari penggaris berskala $1\text{{ mm}}$ tidak realistis karena alat tidak mampu membedakan seperseratus sentimeter.</p>
+<h4>Kesalahan umum</h4><p>Menulis panjang benda $8{,}247\text{ cm}$ dari penggaris berskala $1\text{mm}$ tidak realistis karena alat tidak mampu membedakan seperseratus sentimeter.</p>
 </details>
 <details>
 <summary><h3>C. Contoh</h3></summary>
@@ -379,13 +379,13 @@
 <p><strong>Catatan:</strong> Membandingkan bacaan penggaris dengan meteran atau penggaris kedua mendeteksi keausan skala atau salah baca.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memeriksa keakuratan hasil penggaris dengan mengukur ulang memakai alat pembanding.</p>
-<h4>Poin bahasan</h4><ul><li>Gunakan penggaris lain atau meteran pita sebagai pembanding.</li><li>Bandingkan selisih kedua hasil.</li><li>Ambil ukuran yang konsisten bila selisih nol atau $1\text{{ mm}}$.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dua pengukuran atas benda yang sama dinyatakan konsisten apabila selisihnya tidak melebihi batas ketelitian alat ($|L_1-L_2|\le1\text{{ mm}}$).</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan penggaris lain atau meteran pita sebagai pembanding.</li><li>Bandingkan selisih kedua hasil.</li><li>Ambil ukuran yang konsisten bila selisih nol atau $1\text{mm}$.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dua pengukuran atas benda yang sama dinyatakan konsisten apabila selisihnya tidak melebihi batas ketelitian alat ($|L_1-L_2|\le1\text{mm}$).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung selisih $|L_1-L_2|$ dalam satuan yang sama.</p><ol><li>Ukur benda dengan penggaris pertama.</li><li>Ukur kembali dengan alat kedua.</li><li>Hitung selisih dan nilai konsistensinya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: panjang kartu diukur $8{,}5\text{ cm}$ dengan penggaris dan $85\text{{ mm}}$ dengan jangka; selisihnya $0\text{{ mm}}$. Latihan: pengukuran pertama $14{,}2\text{ cm}$ dan kedua $14{,}3\text{ cm}$; apakah masih dalam batas ketelitian $1\text{{ mm}}$? Jawaban: ya, karena selisihnya $0{,}1\text{ cm}=1\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang kartu diukur $8{,}5\text{ cm}$ dengan penggaris dan $85\text{mm}$ dengan jangka; selisihnya $0\text{mm}$. Latihan: pengukuran pertama $14{,}2\text{ cm}$ dan kedua $14{,}3\text{ cm}$; apakah masih dalam batas ketelitian $1\text{mm}$? Jawaban: ya, karena selisihnya $0{,}1\text{ cm}=1\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada perbandingan dua alat sederhana; analisis statistik data tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Kebiasaan verifikasi ini mendukung ketepatan penyelesaian soal penerapan pada subbab F (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
-<h4>Kesalahan umum</h4><p>Membuang hasil yang berselisih $1\text{{ mm}}$ sebagai gagal total keliru karena $1\text{{ mm}}$ adalah batas ketelitian alami penggaris.</p>
+<h4>Kesalahan umum</h4><p>Membuang hasil yang berselisih $1\text{mm}$ sebagai gagal total keliru karena $1\text{mm}$ adalah batas ketelitian alami penggaris.</p>
 </details>
 <details>
 <summary><h3>F. Penerapan membaca skala pada soal sehari-hari</h3></summary>
@@ -403,7 +403,7 @@
 </details>
 <details>
 <summary><h2>Bab 6: Mengukur dengan meteran</h2></summary>
-<p>Bab ini membahas penggunaan meteran gulung dan meteran pita untuk benda panjang, cara membaca angka gabungan meter dan sentimeter, serta pencatatannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan meteran gulung dan meteran pita untuk benda panjang, cara membaca angka gabungan meter dan sentimeter, serta pencatatannya.</p>
 <details>
 <summary><h3>A. Benda panjang</h3></summary>
 <p><strong>Catatan:</strong> Benda yang melebihi $30\text{ cm}$ seperti meja, lemari, dan lebar ruangan diukur lebih tepat memakai meteran.</p>
@@ -412,7 +412,7 @@
 <h4>Poin bahasan</h4><ul><li>Meteran gulung praktis untuk ukuran $1\text{ m}$ hingga $10\text{ m}$.</li><li>Meteran harus ditarik lurus dan tegang.</li><li>Ujung pengait meteran diletakkan tepat pada tepi benda.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Meteran adalah alat ukur panjang fleksibel dengan jangkauan beberapa meter yang memadukan penanda meter ($\text{m}$) dan sentimeter ($\text{cm}$).</p>
 <h4>Rumus &amp; prosedur</h4><p>Pastikan lintasan meteran lurus sehingga panjang terukur sama dengan jarak terpendek antartitik ujung.</p><ol><li>Kaitkan ujung nol meteran pada satu sisi benda.</li><li>Tarik meteran lurus hingga sisi seberang tanpa kendur.</li><li>Tahan pita agar tidak bergeser sebelum dibaca.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: lebar papan tulis diukur dengan meteran gulung menghasilkan $240\text{ cm}=2{,}4\text{ m}$, jauh lebih cepat dan akurat daripada menyambung penggaris $8$ kali. Latihan: mengapa meteran pita harus ditarik lurus saat mengukur lebar kamar? Jawaban: karena meteran yang melengkung atau kendur menghasilkan angka lebih besar daripada jarak sebenarnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang meja kelas diukur dengan meteran gulung menghasilkan $180\text{ cm}=1{,}8\text{ m}$, jauh lebih cepat dan akurat daripada menyambung penggaris $6$ kali. Latihan: mengapa meteran pita harus ditarik lurus saat mengukur lebar kamar? Jawaban: karena meteran yang melengkung atau kendur menghasilkan angka lebih besar daripada jarak sebenarnya.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas teknik penarikan meteran; cara membaca penanda angka pada pita dibahas pada subbab B.</p>
 <h4>Keterkaitan</h4><p>Pengukuran benda panjang melanjutkan Bab 5 menuju pembacaan angka meteran pada subbab B (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Membiarkan meteran melengkung di tengah bentangan menyebabkan hasil ukur melebihi panjang sebenarnya.</p>
@@ -462,17 +462,17 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun catatan akhir pengukuran meteran yang terverifikasi dan siap digunakan untuk perhitungan.</p>
 <h4>Poin bahasan</h4><ul><li>Cantumkan hasil terukur dan hasil cek ulang.</li><li>Sertakan konversi satuan bila diperlukan.</li><li>Tulis kesimpulan ukuran akhir.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Catatan akhir memuat panjang terverifikasi $L$ dalam satuan utama dan ekuivalennya, misalnya $2{,}40\text{ m}\;(240\text{ cm})$.</p>
+<h4>Definisi &amp; notasi</h4><p>Catatan akhir memuat panjang terverifikasi $L$ dalam satuan utama dan ekuivalennya, misalnya $2{,}15\text{ m}\;(215\text{ cm})$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Nyatakan $L$ dalam bentuk desimal meter dan sentimeter bulat.</p><ol><li>Ambil hasil ukur yang telah diverifikasi.</li><li>Tulis nilai utama dan padanannya.</li><li>Simpan catatan untuk perhitungan lanjutan.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Panjang papan kelas: terukur $240\text{ cm}$ (cek ulang $2{,}40\text{ m}$); ukuran final $2{,}40\text{ m}$. Latihan: lengkapi catatan untuk lebar jendela $125\text{ cm}$ dalam satuan $\text{m}$ dan $\text{cm}$. Jawaban: $1{,}25\text{ m}\;(125\text{ cm})$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Tinggi lemari buku: terukur $215\text{ cm}$ (cek ulang $2{,}15\text{ m}$); ukuran final $2{,}15\text{ m}$. Latihan: lengkapi catatan untuk lebar jendela $125\text{ cm}$ dalam satuan $\text{m}$ dan $\text{cm}$. Jawaban: $1{,}25\text{ m}\;(125\text{ cm})$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 6; pengukuran lintasan lengkung dan keliling dibahas pada Bab 7 dan Bab 8.</p>
-<h4>Keterkaitan</h4><p>Pengukuran lurus dengan meteran pada Bab 6 menjadi dasar mengukur benda tidak lurus memakai tali pada Bab 7 (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
-<h4>Kesalahan umum</h4><p>Menulis $2{,}4\text{ m}$ tanpa mencantumkan satuan di tabel ringkas berisiko dibaca sebagai sentimeter oleh orang lain.</p>
+<h4>Keterkaitan</h4><p>Pengukuran lurus dengan meteran pada Bab 6 menjadi dasar mengukur benda tidak lurus memakai tali pada Bab 7 (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
+<h4>Kesalahan umum</h4><p>Menulis $2{,}15$ tanpa mencantumkan satuan di tabel ringkas berisiko dibaca sebagai sentimeter oleh orang lain.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 7: Mengukur benda tidak lurus</h2></summary>
-<p>Bab ini membahas teknik mengukur panjang benda melengkung atau berliku dengan bantuan tali dan penggaris atau meteran.</p>
+<p><strong>Catatan:</strong> Bab ini membahas teknik mengukur panjang benda melengkung atau berliku dengan bantuan tali dan penggaris atau meteran.</p>
 <details>
 <summary><h3>A. Memakai tali</h3></summary>
 <p><strong>Catatan:</strong> Penggaris kaku tidak dapat mengikuti lekukan benda lengkung, sehingga tali lentur dipakai sebagai perantara.</p>
@@ -494,7 +494,7 @@
 <h4>Poin bahasan</h4><ul><li>Tandai titik awal jika tidak memakai ujung tali.</li><li>Beri tanda spidol halus atau jepitan tepat di titik akhir.</li><li>Pada benda tertutup seperti lingkaran, tandai titik temu lilitan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika titik awal tali di $T_1$ dan titik akhir di $T_2$, panjang yang diukur ialah jarak sepanjang tali di antara $T_1$ dan $T_2$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Beri tanda tipis pada tali tepat sejajar batas akhir lengkungan.</p><ol><li>Tahan posisi tali agar tidak bergeser.</li><li>Tandai titik temu atau ujung akhir dengan spidol halus.</li><li>Angkat tali dengan hati-hati.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: saat melilitkan pita kertas di sekeliling botol, beri garis pensil tepat di tempat ujung awal bertemu bagian pita. Latihan: apa akibatnya jika tanda spidol terlalu tebal $4\text{{ mm}}$ pada benda kecil? Jawaban: pembacaan menjadi kurang teliti hingga $\pm2\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: saat melilitkan pita kertas di sekeliling botol, beri garis pensil tepat di tempat ujung awal bertemu bagian pita. Latihan: apa akibatnya jika tanda spidol terlalu tebal $4\text{mm}$ pada benda kecil? Jawaban: pembacaan menjadi kurang teliti hingga $\pm2\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membatasi pada penandaan titik pada tali; pengukuran panjang tali lurus dibahas pada subbab C.</p>
 <h4>Keterkaitan</h4><p>Tanda pada tali dari subbab B menjadi batas ukur saat tali diluruskan pada subbab C (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Memegang titik batas hanya dengan jari tanpa menandainya sering bergeser ketika tali dilepas dari benda.</p>
@@ -567,7 +567,7 @@
 </details>
 <details>
 <summary><h2>Bab 8: Keliling bangun datar</h2></summary>
-<p>Bab ini membahas perhitungan keliling persegi, persegi panjang, dan bangun gabungan dari sisi-sisi yang diukur.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perhitungan keliling persegi, persegi panjang, dan bangun gabungan dari sisi-sisi yang diukur.</p>
 <details>
 <summary><h3>A. Persegi</h3></summary>
 <p><strong>Catatan:</strong> Persegi memiliki empat sisi sama panjang sehingga kelilingnya empat kali panjang satu sisi.</p>
@@ -649,7 +649,7 @@
 </details>
 <details>
 <summary><h2>Bab 9: Panjang sambungan</h2></summary>
-<p>Bab ini membahas cara menghitung panjang total dari beberapa potongan yang disambung, baik ujung-ke-ujung maupun dengan bagian tumpang tindih.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menghitung panjang total dari beberapa potongan yang disambung, baik ujung-ke-ujung maupun dengan bagian tumpang tindih.</p>
 <details>
 <summary><h3>A. Menyambung potongan</h3></summary>
 <p><strong>Catatan:</strong> Menyambung dua atau lebih potongan tanpa tumpang tindih menjumlahkan panjangnya, sedangkan sambungan bertumpuk mengurangi panjang total.</p>
@@ -673,7 +673,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{total}}=nL - (n-1)t$ untuk $n$ batang sama panjang $L$.</p><ol><li>Tentukan jumlah potongan $n$ dan jumlah sambungan $n-1$.</li><li>Samakan satuan $L$ dan $t$.</li><li>Hitung $nL-(n-1)t$.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: tiga batang pipa sepanjang masing-masing $1{,}2\text{ m}$ ($120\text{ cm}$) disambung berderet dengan dua sambungan masing-masing masuk $4\text{ cm}$; panjang total $3(120)-2(4)=360-8=352\text{ cm}=3{,}52\text{ m}$. Latihan: empat potong kertas sepanjang $25\text{ cm}$ dilem berderet dengan tumpang tindih $2\text{ cm}$ di tiap sambungan; berapa panjang seluruhnya? Jawaban: $4(25)-3(2)=94\text{ cm}$.</p>
 <h4>Batas Cakupan</h4><p>Contoh dibatasi pada sambungan lurus sejajar.</p>
-<h4>Keterkaitan</h4><p>Hasil hitungan sambungan pada subbab B diuji silang dengan pengukuran fisik pada subbab C (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Keterkaitan</h4><p>Hasil hitungan sambungan pada subbab B diuji silang dengan pengukuran fisik pada subbab C (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Mengurangi $n\times t$ (menganggap ada $4$ sambungan untuk $4$ potong kertas) keliru karena $4$ potong hanya punya $3$ sambungan.</p>
 </details>
 <details>
@@ -708,9 +708,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyatakan panjang total sambungan dalam berbagai satuan metrik yang setara.</p>
 <h4>Poin bahasan</h4><ul><li>Hasil dalam $\text{cm}$ dapat diubah ke $\text{m}$ atau $\text{mm}$.</li><li>Gunakan pembagian atau perkalian $10^k$.</li><li>Pilih satuan paling ringkas untuk laporan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sebuah panjang sambungan bersih $L$ dalam $\text{cm}$ setara dengan $L\div100\text{ m}$ dan $10L\text{{ mm}}$.</p>
+<h4>Definisi &amp; notasi</h4><p>Sebuah panjang sambungan bersih $L$ dalam $\text{cm}$ setara dengan $L\div100\text{ m}$ dan $10L\text{mm}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Konversikan hasil bersih ke satuan yang diminta laporan.</p><ol><li>Ambil panjang bersih dalam satuan awal.</li><li>Tentukan satuan setara yang dibutuhkan.</li><li>Lakukan konversi pangkat sepuluh dan cek nilainya.</li></ol>
-<h4>Contoh &amp; latihan</h4><p>Contoh: panjang sambungan pagar $485\text{ cm}$ setara dengan $4{,}85\text{ m}$ atau $4.850\text{{ mm}}$. Latihan: panjang sambungan kabel $3{,}45\text{ m}$; nyatakan dalam $\text{cm}$ dan $\text{mm}$. Jawaban: $345\text{ cm}$ atau $3.450\text{{ mm}}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: panjang sambungan pagar $485\text{ cm}$ setara dengan $4{,}85\text{ m}$ atau $4.850\text{mm}$. Latihan: panjang sambungan kabel $3{,}45\text{ m}$; nyatakan dalam $\text{cm}$ dan $\text{mm}$. Jawaban: $345\text{ cm}$ atau $3.450\text{mm}$.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini menutup Bab 9; perbandingan selisih dua ukuran panjang dibahas pada Bab 10.</p>
 <h4>Keterkaitan</h4><p>Penguasaan penjumlahan panjang sambungan di Bab 9 berlanjut ke pengurangan selisih panjang pada Bab 10 (Marecek, Anthony-Smith, &amp; Mathis, <em>Prealgebra 2e</em>, OpenStax (2020), §7.5).</p>
 <h4>Kesalahan umum</h4><p>Mengubah $485\text{ cm}$ menjadi $48{,}5\text{ m}$ salah karena pembagian $100$ menggeser koma dua tempat ke kiri.</p>
@@ -718,7 +718,7 @@
 </details>
 <details>
 <summary><h2>Bab 10: Selisih panjang</h2></summary>
-<p>Bab ini membahas perbandingan dua ukuran panjang untuk mencari selisihnya setelah menyamakan satuan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perbandingan dua ukuran panjang untuk mencari selisihnya setelah menyamakan satuan.</p>
 <details>
 <summary><h3>A. Membandingkan dua ukuran</h3></summary>
 <p><strong>Catatan:</strong> Dua panjang hanya dapat dibandingkan dan dikurangkan secara langsung bila satuannya sama.</p>
@@ -794,7 +794,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung $L_{\text{ruang}}-L_{\text{benda}}$ dalam satuan yang sama.</p><ol><li>Samakan satuan ukuran ruang dan benda.</li><li>Hitung selisihnya.</li><li>Simpulkan apakah muat atau kurang berapa.</li></ol>
 <h4>Contoh &amp; latihan</h4><p>Contoh: celah dinding selebar $1{,}2\text{ m}$ ($120\text{ cm}$) hendak diisi rak selebar $95\text{ cm}$; rak muat dengan sisa ruang $25\text{ cm}$. Latihan: tinggi mobil boks $2{,}45\text{ m}$ melewati portal setinggi $230\text{ cm}$; apakah lolos dan berapa selisihnya? Jawaban: tidak lolos, mobil lebih tinggi $15\text{ cm}$.</p>
 <h4>Batas Cakupan</h4><p>Penerapan dibatasi pada perbandingan langsung tanpa skala peta.</p>
-<h4>Keterkaitan</h4><p>Pekerjaan pada subbab F akan diperiksa kesesuaian satuannya pada subbab G (Fitrianawati, Surtiani, &amp; Istiandaru, <em>Matematika untuk SD/MI Kelas V</em>, Kemendikbudristek (2022), Bab 4: Keliling Bangun Datar).</p>
+<h4>Keterkaitan</h4><p>Pekerjaan pada subbab F akan diperiksa kesesuaian satuannya pada subbab G (Van de Walle, Karp, &amp; Bay-Williams, <em>Elementary and Middle School Mathematics</em>, ed. 10, Pearson (2019), Bab 18: Developing Measurement Concepts).</p>
 <h4>Kesalahan umum</h4><p>Melupakan konversi satuan saat mengecek portal $230\text{ cm}$ dan mobil $2{,}45\text{ m}$ dapat berujung kesimpulan keliru.</p>
 </details>
 <details>
@@ -813,7 +813,7 @@
 </details>
 <details>
 <summary><h2>Bab 11: Jarak pada peta</h2></summary>
-<p>Bab ini membahas penggunaan skala peta untuk mengubah jarak pada peta menjadi jarak sebenarnya dan sebaliknya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan skala peta untuk mengubah jarak pada peta menjadi jarak sebenarnya dan sebaliknya.</p>
 <details>
 <summary><h3>A. Memakai skala</h3></summary>
 <p><strong>Catatan:</strong> Skala peta menyatakan perbandingan jarak pada gambar terhadap jarak sebenarnya dalam satuan yang sama.</p>
@@ -882,7 +882,7 @@
 </details>
 <details>
 <summary><h2>Bab 12: Jarak tempuh</h2></summary>
-<p>Bab ini membahas perhitungan total jarak perjalanan dari beberapa ruas rute, satuan $\text{km}$ dan $\text{m}$, serta verifikasinya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perhitungan total jarak perjalanan dari beberapa ruas rute, satuan $\text{km}$ dan $\text{m}$, serta verifikasinya.</p>
 <details>
 <summary><h3>A. Menjumlah rute</h3></summary>
 <p><strong>Catatan:</strong> Jarak tempuh adalah panjang seluruh lintasan yang dilalui dari titik berangkat hingga titik tiba melalui setiap persinggahan.</p>
@@ -964,7 +964,7 @@
 </details>
 <details>
 <summary><h2>Bab 13: Taksiran panjang</h2></summary>
-<p>Bab ini melatih keterampilan menaksir panjang benda tanpa alat menggunakan acuan tubuh atau benda dikenal serta mengujinya dengan alat ukur.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan menaksir panjang benda tanpa alat menggunakan acuan tubuh atau benda dikenal serta mengujinya dengan alat ukur.</p>
 <details>
 <summary><h3>A. Menaksir tanpa alat</h3></summary>
 <p><strong>Catatan:</strong> Menaksir panjang memakai acuan pribadi seperti lebar kuku ($1\text{ cm}$), jengkal ($20\text{ cm}$), atau langkah ($0{,}7\text{ m}$) membantu memperkirakan ukuran cepat.</p>
@@ -1033,7 +1033,7 @@
 </details>
 <details>
 <summary><h2>Bab 14: Kesalahan lazim panjang</h2></summary>
-<p>Bab ini membedah kesalahan yang paling sering terjadi dalam pengukuran dan konversi panjang beserta cara mendeteksi dan memperbaikinya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah kesalahan yang paling sering terjadi dalam pengukuran dan konversi panjang beserta cara mendeteksi dan memperbaikinya.</p>
 <details>
 <summary><h3>A. Salah satuan</h3></summary>
 <p><strong>Catatan:</strong> Kesalahan satuan muncul saat angka benar dipasangkan dengan satuan keliru atau dua satuan berbeda langsung dioperasikan.</p>
@@ -1128,7 +1128,7 @@
 </details>
 <details>
 <summary><h2>Bab 15: Soal cerita panjang</h2></summary>
-<p>Bab ini melatih penyelesaian soal cerita multi-langkah tentang panjang, konversi, keliling, sambungan, dan skala.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penyelesaian soal cerita multi-langkah tentang panjang, konversi, keliling, sambungan, dan skala.</p>
 <details>
 <summary><h3>A. Menyusun langkah</h3></summary>
 <p><strong>Catatan:</strong> Soal cerita panjang membutuhkan pemetaan besaran yang diketahui, penyamaan satuan, pemilihan operasi, dan pemeriksaan akhir.</p>
@@ -1210,7 +1210,7 @@
 </details>
 <details>
 <summary><h2>Bab 16: Proyek mengukur ruangan</h2></summary>
-<p>Bab ini memandu proyek pengukuran panjang, lebar, keliling, dan perabot di dalam ruangan secara sistematis.</p>
+<p><strong>Catatan:</strong> Bab ini memandu proyek pengukuran panjang, lebar, keliling, dan perabot di dalam ruangan secara sistematis.</p>
 <details>
 <summary><h3>A. Menyiapkan alat</h3></summary>
 <p><strong>Catatan:</strong> Persiapan alat ukur yang sesuai, alat tulis, dan pembagian peran membuat pengukuran ruangan berjalan cepat dan tertib.</p>
@@ -1279,7 +1279,7 @@
 </details>
 <details>
 <summary><h2>Bab 17: Laporan pengukuran panjang</h2></summary>
-<p>Bab ini membahas penyusunan tabel laporan pengukuran panjang, penulisan satuan baku, penghitungan rata-rata pengukuran berulang, serta audit laporan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penyusunan tabel laporan pengukuran panjang, penulisan satuan baku, penghitungan rata-rata pengukuran berulang, serta audit laporan.</p>
 <details>
 <summary><h3>A. Menyusun tabel</h3></summary>
 <p><strong>Catatan:</strong> Tabel merangkum banyak hasil pengukuran dalam baris dan kolom sehingga mudah dibandingkan dan dijumlahkan.</p>
@@ -1295,7 +1295,7 @@
 </details>
 <details>
 <summary><h3>B. Menulis satuan</h3></summary>
-<p><strong>Catatan:</strong> Penulisan satuan baku di tabel dan narasi harus taat asas memakai simbol resmi tanpa titik dan huruf kecil ($	ext{mm}, \text{cm}, \text{m}, \text{km}$).</p>
+<p><strong>Catatan:</strong> Penulisan satuan baku di tabel dan narasi harus taat asas memakai simbol resmi tanpa titik dan huruf kecil ($\text{mm}, \text{cm}, \text{m}, \text{km}$).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menulis simbol satuan panjang SI secara baku dan konsisten di seluruh laporan.</p>
 <h4>Poin bahasan</h4><ul><li>Simbol satuan metrik ditulis huruf kecil: $\text{mm}, \text{cm}, \text{m}, \text{km}$.</li><li>Jangan menambahkan tanda titik atau huruf 's' jamak (bukan `cms` atau `cm.`).</li><li>Beri spasi antara angka dan satuan ($25\text{ cm}$).</li></ul>
@@ -1361,7 +1361,7 @@
 </details>
 <details>
 <summary><h2>Bab 18: Menguji panjang dan jarak</h2></summary>
-<p>Bab penutup ini menguji penguasaan seluruh materi Buku 31 melalui soal cepat, campuran, cerita, pemeriksaan balik, strategi, dan penerapan.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menguji penguasaan seluruh materi Buku 31 melalui soal cepat, campuran, cerita, pemeriksaan balik, strategi, dan penerapan.</p>
 <details>
 <summary><h3>A. Soal cepat</h3></summary>
 <p><strong>Catatan:</strong> Soal cepat menguji kelancaran konversi langsung $\text{mm}, \text{cm}, \text{m}, \text{km}$ dan keliling bangun sederhana.</p>
