@@ -42,7 +42,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Redis = Remote Dictionary Server; RAM (Random Access Memory) sebagai media utama; RTT = Round-Trip Time; RDBMS = Relational Database Management System.</p>
 <h4>Rumus &amp; prosedur</h4><p>Waktu akses rata-rata: t_total = t_network + t_command_exec + t_serialization. Pada jaringan lokal, latensi Redis ~0,2 sampai 0,8 ms dibanding kueri disk RDBMS 5 sampai 30 ms.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Aplikasi e-commerce melayani 20.000 permintaan/detik untuk harga produk. Dengan cache hit ratio 95% di Redis (0,5 ms), beban baca ke RDBMS turun dari 20.000 menjadi 1.000 kueri/detik. Latihan: Hitung pengurangan latensi rata-rata jika latensi RDBMS 18 ms dan latensi Redis 0,6 ms pada hit ratio 90% (Jawab: 0,9*0,6 + 0,1*(0,6+18) = 2,4 ms).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Aplikasi e-commerce melayani 20.000 permintaan/detik untuk harga produk. Dengan cache hit ratio 95% di Redis (0,5 ms), beban baca ke RDBMS turun dari 20.000 menjadi 1.000 kueri/detik. Latihan: Hitung pengurangan latensi rata-rata jika latensi RDBMS 18 ms dan latensi Redis 0,6 ms pada hit ratio 90% (Jawab: Latensi baru = 0,9*0,6 + 0,1*(0,6+18) = 2,4 ms, turun 15,6 ms dari 18 ms).</p>
 <h4>Batas Cakupan</h4><p>Membahas posisi arsitektural Redis. Basis data relasional dibahas di Buku 01-06; MongoDB di Buku 07; Cassandra, Neo4j, Elasticsearch, dan Vector DB di Buku 09-12.</p>
 <h4>Keterkaitan</h4><p>Prasyarat pengantar seluruh buku; menjadi landasan pemilihan struktur data di Bab 2-6.</p>
 <h4>Kesalahan umum</h4><p>Menjadikan Redis sebagai satu-satunya penyimpan primer tanpa perencanaan kapasitas RAM dan strategi persistensi.</p>
@@ -99,7 +99,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>CRLF = \r\n (2 byte pemisah baris); format Bulk String: $&lt;panjang&gt;\r\n&lt;data&gt;\r\n; perintah HELLO 3 untuk negosiasi RESP3.</p>
 <h4>Rumus &amp; prosedur</h4><p>Overhead protokol RESP2 untuk perintah SET k v: *3\r\n$3\r\nSET\r\n$1\r\nk\r\n$1\r\nv\r\n = 27 byte untuk 5 byte muatan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Balasan HGETALL pada RESP2 dikirim sebagai Array datar (*4\r\n$2\r\nf1\r\n$2\r\nv1...), sedangkan pada RESP3 dikirim sebagai Map (%2\r\n...) sehingga klien langsung memetakannya ke dictionary. Latihan: Hitung ukuran frame RESP2 untuk perintah GET user:42 (Jawab: *2\r\n$3\r\nGET\r\n$7\r\nuser:42\r\n = 23 byte).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Balasan HGETALL pada RESP2 dikirim sebagai Array datar (*4\r\n$2\r\nf1\r\n$2\r\nv1...), sedangkan pada RESP3 dikirim sebagai Map (%2\r\n...) sehingga klien langsung memetakannya ke dictionary. Latihan: Hitung ukuran frame RESP2 untuk perintah GET user:42 (Jawab: *2\r\n$3\r\nGET\r\n$7\r\nuser:42\r\n = 26 byte).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada lapisan wire protocol Redis. Implementasi driver bahasa pemrograman tertentu tidak dibahas mendalam.</p>
 <h4>Keterkaitan</h4><p>Menjembatani Subbab C ke Bab 2 (operasi kunci) dan Bab 9 (Pipelining).</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan overhead byte CRLF dan header RESP saat menghitung kebutuhan bandwidth jaringan pada payload kecil berfrekuensi tinggi.</p>
@@ -1750,7 +1750,7 @@
 <h4>Tujuan</h4><p>Pembaca mampu menambah shard baru ke klaster yang sedang berjalan dan memindahkan sebagian hash slot secara daring tanpa menghentikan layanan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Alur migrasi 1 slot: tandai `IMPORTING` di tujuan, `MIGRATING` di sumber, pindahkan kunci bertahap dengan `MIGRATE`, lalu tetapkan kepemilikan baru `SETNODE`</li>
+<li>Alur migrasi 1 slot: tandai `IMPORTING` di tujuan, `MIGRATING` di sumber, pindahkan kunci bertahap dengan `MIGRATE`, lalu tetapkan kepemilikan baru `CLUSTER SETSLOT ... NODE`</li>
 <li>Penggunaan `redis-cli --cluster reshard` dan `--cluster rebalance`</li>
 <li>Dampak Big-Key saat migrasi slot: perintah `MIGRATE` memblokir selama kunci raksasa dipindahkan</li>
 </ul>
