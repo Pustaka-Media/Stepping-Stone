@@ -2239,7 +2239,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tolak metode 'bulat dengan bulat, pecahan dengan pecahan'. 2. Ubah setiap bilangan campuran menjadi pecahan tak sejati. 3. Jalankan perkalian atau pembagian secara utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh diagnosis: Siswa menulis '(3 1/2) × (2 1/2) = 6 1/4'. Perbaikan via tak sejati: (7/2) × (5/2) = 35/4 = 8 3/4 (selisih 2 1/2 berasal dari suku silang 3×1/2 + 2×1/2). Latihan: Koreksi klaim '(4 1/2) ÷ (2 1/4) = 2 2' dengan konversi tak sejati. Kunci: (9/2) ÷ (9/4) = (9/2) × (4/9) = 2.</p>
+  <p>Contoh diagnosis: Siswa menulis '(3 1/2) × (2 1/2) = 6 1/4'. Perbaikan via tak sejati: (7/2) × (5/2) = 35/4 = 8 3/4 (selisih 2 1/2 berasal dari suku silang 3×1/2 + 2×1/2). Latihan: Koreksi klaim '(4 1/2) ÷ (2 1/4) = 2 + 2 = 4' (karena membagi 4 ÷ 2 = 2 dan 1/2 ÷ 1/4 = 2 lalu menjumlahkannya) dengan konversi tak sejati. Kunci: (9/2) ÷ (9/4) = (9/2) × (4/9) = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengecualian distributif hanya berlaku saat satu faktor berupa bilangan bulat (Bab 5A).</p>
   <h4>Keterkaitan</h4>
@@ -2550,7 +2550,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Selesaikan soal menggunakan algoritma standar (tak sejati + balik-kali). 2. Selesaikan soal yang sama memakai model penyebut sama (untuk pembagian) atau 4 luas parsial (untuk perkalian campuran). 3. Bandingkan kedua hasil dalam bentuk paling sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji (1 2/3) ÷ (5/6). Jalur 1 (balik-kali): (5/3) × (6/5) = 2. Jalur 2 (penyebut sama): (10/6) ÷ (5/6) = 10 ÷ 5 = 2 (identik!). Latihan: Selesaikan (2 1/4) × (1 1/3) dengan metode tak sejati dan model 4 luas parsial. Kunci: Tak sejati: (9/4) × (4/3) = 3; 4 luas: 2 + 2/3 + 1/4 + 1/12 = 3.</p>
+  <p>Contoh: Uji (1 2/3) ÷ (5/6). Jalur 1 (balik-kali): (5/3) × (6/5) = 2. Jalur 2 (penyebut sama): (10/6) ÷ (5/6) = 10 ÷ 5 = 2 (identik!). Latihan: Selesaikan (2 2/3) × (1 1/8) dengan metode tak sejati dan model 4 luas parsial. Kunci: Tak sejati: (8/3) × (9/8) = 3; 4 luas: 2 + 2/8 + 2/3 + 2/24 = 2 + 1/4 + 2/3 + 1/12 = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Digunakan untuk pendalaman konsep pada asesmen akhir, bukan diwajibkan pada setiap latihan rutin.</p>
   <h4>Keterkaitan</h4>
@@ -2578,7 +2578,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Kerjakan butir taksiran sebelum menghitung eksak. 2. Selesaikan butir prosedur memakai konversi tak sejati dan penyederhanaan silang. 3. Verifikasi setiap jawaban dengan protokol Bab 18A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh paket 4 soal: (1) Gambarkan luas (2/3) × (3/4) pada kisi (kunci: 6/12 = 1/2); (2) Hitung (2 2/5) ÷ (1 1/5) × (5/6) (kunci: 2 × 5/6 = 5/3 = 1 2/3); (3) Tentukan tanpa menghitung apakah (5/7) ÷ (4/9) lebih besar atau lebih kecil dari 5/7 dan lebih dari 1 (kunci: lebih besar dari 5/7 karena 4/9 &lt; 1, dan &gt; 1 karena 5/7 &gt; 4/9); (4) Pita 4 1/2 m dipotong masing-masing 1 1/4 m; berapa potong penuh dan berapa m sisa fisiknya? (kunci: 3 potong penuh, sisa 3/4 m). Latihan: Kerjakan 4 butir berikut: (1) Konsep: gambarkan hasil 2/3 × 3/5 pada kisi luas; (2) Prosedur: hitung (2 1/4) ÷ (3/8); (3) Taksiran: tentukan apakah hasil 5/6 ÷ 3/4 lebih dari 1 atau kurang dari 1; (4) Cerita: pita 3 1/2 m dipotong menjadi potongan 2/3 m—berapa potongan penuh dan berapa m sisanya? Kunci: (1) kisi 3 × 5 dengan 6 kotak = 6/15 = 2/5; (2) (9/4) × (8/3) = 6; (3) lebih dari 1 karena pembagi 3/4 kurang dari 1; (4) 5 potongan penuh (10/3 m) dan sisa 1/6 m.</p>
+  <p>Contoh paket 4 soal: (1) Gambarkan luas (2/3) × (3/4) pada kisi (kunci: 6/12 = 1/2); (2) Hitung (2 2/5) ÷ (1 1/5) × (5/6) (kunci: 2 × 5/6 = 5/3 = 1 2/3); (3) Tentukan tanpa menghitung apakah (5/7) ÷ (4/9) lebih besar atau lebih kecil dari 5/7 dan lebih dari 1 (kunci: lebih besar dari 5/7 karena 4/9 &lt; 1, dan &gt; 1 karena 5/7 &gt; 4/9); (4) Pita 6 1/2 m dipotong masing-masing 1 3/4 m; berapa potong penuh dan berapa m sisa fisiknya? (kunci: (13/2) ÷ (7/4) = 26/7 = 3 5/7, yakni 3 potong penuh dan sisa fisik (5/7) × 1 3/4 = 5/4 = 1 1/4 m). Latihan: Kerjakan 4 butir berikut: (1) Konsep: gambarkan hasil 2/3 × 3/5 pada kisi luas; (2) Prosedur: hitung (2 1/4) ÷ (3/8); (3) Taksiran: tentukan apakah hasil (7/8) ÷ (5/6) lebih dari 1 atau kurang dari 1; (4) Cerita: pita 3 1/2 m dipotong menjadi potongan 2/3 m—berapa potongan penuh dan berapa m sisanya? Kunci: (1) kisi 3 × 5 dengan 6 kotak = 6/15 = 2/5; (2) (9/4) × (8/3) = 6; (3) lebih dari 1 karena bilangan yang dibagi 7/8 = 21/24 lebih besar daripada pembaginya 5/6 = 20/24; (4) 5 potongan penuh (10/3 m) dan sisa 1/6 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada ruang lingkup Buku 17 sebelum masuk Desimal dan Persen.</p>
   <h4>Keterkaitan</h4>
