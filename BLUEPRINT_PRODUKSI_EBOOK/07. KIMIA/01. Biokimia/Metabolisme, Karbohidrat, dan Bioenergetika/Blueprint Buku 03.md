@@ -23,7 +23,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan ΔE'° = E'°(akseptor) − E'°(donor). Reaksi berjalan spontan bila ΔE'° > 0. Untuk sel bukan standar, gunakan persamaan Nernst: E = E'° + (RT/nF) ln([teroksidasi]/[tereduksi]), dengan R = 8,314 J·mol⁻¹·K⁻¹, T = 298 K, dan F = 96.485 C·mol⁻¹.</p>
 <h4>Contoh &amp; latihan</h4><p>Hitung ΔE'° transfer elektron dari NADH menuju ubikuinon: (+0,060) − (−0,320) = +0,380 V. Latihan: bila rasio [NAD⁺]/[NADH] intramatriks adalah 10 dan [O₂] konstan pada pO₂ seluler, tentukan nilai E aktual pasangan NAD⁺/NADH menggunakan faktor 0,0296 V pada n = 2.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini hanya membahas termodinamika potensial setengah-reaksi tanpa merinci struktur atomik enzim kompleks I–IV maupun mekanisme pompa proton.</p>
-<h4>Keterkaitan</h4><p>Mendasari analisis penurunan energi bebas bertahap pada subbab 1B dan penentuan titik pemompaan proton di Bab 4, 8, dan 11. Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Mendasari analisis penurunan energi bebas bertahap pada subbab 1B dan penentuan titik pemompaan proton di Bab 4, 8, dan 11. Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013), Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Menukar tanda E'° donor atau menyamakan E° kimia (pH 0) dengan E'° biokimia (pH 7) sehingga pasangan ½O₂/H₂O keliru dihitung pada +1,229 V bukan +0,816 V.</p>
 </details>
 <details>
@@ -40,7 +40,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung ΔG'° = −nFΔE'° dalam kJ/mol dengan membagi hasil joule dengan 1.000. Evaluasi rasio efisiensi konservasi energi sebagai (jumlah ATP × ΔG_p) / |ΔG'°_redoks|.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk NADH → O₂: ΔG'° = −2 × 96,485 × 1,136 = −219,2 kJ/mol. Latihan: bila kondisi seluler menghasilkan ΔG sintesis ATP sebesar +50 kJ/mol dan rasio P/O NADH sebesar 2,5, hitung efisiensi termodinamika penangkapan energi (sekitar 57%).</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas kinetika laju reaksi (ΔG‡) maupun mekanisme katalitik rotasi ATP sintase (Bab 13).</p>
-<h4>Keterkaitan</h4><p>Menghubungkan subbab 1A ke analisis mengapa Kompleks II tidak memompa proton (Bab 5) dan neraca efisiensi Bab 14. Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan subbab 1A ke analisis mengapa Kompleks II tidak memompa proton (Bab 5) dan neraca efisiensi Bab 14. Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013), Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Memakai nilai ΔG'° ATP sebesar +30,5 kJ/mol untuk menghitung efisiensi fisiologis alih-alih ΔG aktual seluler (+48 hingga +55 kJ/mol) pada rasio [ATP]/([ADP][Pi]) tinggi.</p>
 </details>
 <details>
@@ -57,7 +57,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan pendekatan hukum Moser-Dutton untuk mengestimasi konstanta laju transfer elektron intraprotein berdasarkan jarak R (Å), perbedaan energi bebas ΔG°', dan energi reorganisasi λ (~0,7 eV).</p>
 <h4>Contoh &amp; latihan</h4><p>Jika jarak dua klaster Fe-S meningkat dari 10 Å ke 20 Å, laju penerowongan elektron merosot lebih dari enam orde besaran. Latihan: susun urutan empat pusat redoks hipotetis dari energi tertinggi ke terendah sehingga setiap loncatan melepaskan 25–45 kJ/mol.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada prinsip fisika jarak transfer elektron biologis; rincian posisi kristalografi tiap subunit dibahas pada Bab 3, 5, 7, dan 10.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar pemahaman struktur kabel besi-sulfur di Kompleks I (Bab 3) dan mekanisme superkompleks (Bab 11). Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar pemahaman struktur kabel besi-sulfur di Kompleks I (Bab 3) dan mekanisme superkompleks (Bab 11). Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013), Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Menganggap elektron 'mengalir seperti arus tembaga bebas' di dalam protein tanpa memperhitungkan batasan jarak kuantum ≤14 Å antar-gugus prostetik.</p>
 </details>
 <details>
@@ -74,7 +74,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Lakukan pemetaan stoikiometri muatan dengan mencocokkan pembawa 2e⁻ (NADH/QH₂) dengan simpul pengalihan (FMN/siklus Q) menuju pembawa 1e⁻ (Fe-S/sitokrom c).</p>
 <h4>Contoh &amp; latihan</h4><p>Identifikasi bahwa 1 molekul NADH menggerakkan 2 siklus reduksi sitokrom c. Latihan: buat matriks klasifikasi enam jenis pembawa elektron berdasarkan jumlah e⁻, pembawaan H⁺ (ya/tidak), dan kompartemen lokasi.</p>
 <h4>Batas Cakupan</h4><p>Tidak merinci biosintesis vitamin B2 (riboflavin) maupun jalur metabolik sintesis cincin porfirin heme.</p>
-<h4>Keterkaitan</h4><p>Mempersiapkan pemahaman alih elektron FMN (Bab 3), siklus Q (Bab 8), dan pusat binuklir Cu_B-heme a₃ (Bab 10). Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Mempersiapkan pemahaman alih elektron FMN (Bab 3), siklus Q (Bab 8), dan pusat binuklir Cu_B-heme a₃ (Bab 10). Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013), Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Menulis reaksi sitokrom c membawa dua elektron sekaligus atau menyatakan FAD bergerak bebas seperti NAD⁺ antar-enzim di matriks.</p>
 </details>
 <details>
@@ -91,7 +91,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Susun diagram kotak input-output rantai respirasi: Input (NADH, suksinat/FADH₂, O₂, ADP, Pi) → RTE + ATP Sintase → Output (NAD⁺, fumarat/FAD, H₂O, ATP, panas).</p>
 <h4>Contoh &amp; latihan</h4><p>Dari 1 mol glukosa teroksidasi penuh, 10 NADH (8 matriks + 2 sitosol) dan 2 FADH₂ diserahkan ke RTE. Latihan: bedakan berapa ATP yang lahir dari fosforilasi tingkat substrat (Buku 01 & 02) dibanding fosforilasi oksidatif (Buku 03).</p>
 <h4>Batas Cakupan</h4><p>Tidak menguraikan mekanisme delapan reaksi Siklus Krebs, glikolisis, maupun β-oksidasi lipid.</p>
-<h4>Keterkaitan</h4><p>Menjembatani Buku 01 dan Buku 02 dengan cakupan penuh Buku 03 mulai Bab 2 hingga Bab 21. Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Menjembatani Buku 01 dan Buku 02 dengan cakupan penuh Buku 03 mulai Bab 2 hingga Bab 21. Sumber: Nelson & Cox (2021), Bab 13 & 19; Nicholls & Ferguson (2013), Bab 3.</p>
 <h4>Kesalahan umum</h4><p>Menganggap ATP dari Siklus Krebs (GTP/ATP tingkat substrat) diproduksi oleh ATP sintase atau keliru menyebut NADH sitosolik menembus membran dalam secara langsung.</p>
 </details>
 </details>
@@ -162,7 +162,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Rasio stoikiometri tipikal membran dalam mamalia mendekati I : II : III : IV : V ≈ 1 : 1,3 : 3 : 6–7 : 3 (bervariasi antar-jaringan).</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan estimasi waktu difusi bebas ubikuinol melewati jarak antar-kompleks (persamaan Einstein-Smoluchowski 2D: ⟨r²⟩ = 4Dt) dengan konstanta laju katalitik kompleks enzim.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika koefisien difusi lateral Q dalam IMM adalah D ≈ 10⁻⁹ cm²/s, hitung perpindahan kuadrat rata-rata dalam 10 ms (~20 nm). Latihan: simpulkan mengapa rasio Kompleks III dan IV berlebih terhadap Kompleks I.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika koefisien difusi lateral Q dalam IMM adalah D ≈ 10⁻⁹ cm²/s, hitung akar perpindahan kuadrat rata-rata (√⟨r²⟩) dalam 10 ms (~63,2 nm). Latihan: simpulkan mengapa rasio Kompleks III dan IV berlebih terhadap Kompleks I.</p>
 <h4>Batas Cakupan</h4><p>Model matematika terbatas pada pendekatan difusi 2D isotropik sederhana tanpa simulasi dinamika molekuler atom penuh.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan analisis kolam ubikuinon (Bab 6) dan organisasi struktural superkompleks (Bab 11). Sumber: Nicholls & Ferguson (2013), Bab 2; Kühlbrandt (2019).</p>
 <h4>Kesalahan umum</h4><p>Menganggap seluruh lima kompleks respirasi selalu hadir dalam rasio stoikiometri tetap 1:1:1:1:1 pada setiap sel.</p>
@@ -462,7 +462,7 @@
 <ul>
 <li>Mutasi SDHB/SDHD/SDHC terkait sindrom paraganglioma dan feokromositoma herediter (serta GIST)</li>
 <li>Mekanisme onkometabolit: penumpukan suksinat menghambat kompetitif enzim prolil hidroksilase (PHD) yang bergantung α-ketoglutarat</li>
-<li>Stabilisasi HIF-1α akibat penghambatan PHD memicu angiogenesesis dan pergeseran metabolik glikolitik (efek pseudohypoxia)</li>
+<li>Stabilisasi HIF-1α akibat penghambatan PHD memicu angiogenesis dan pergeseran metabolik glikolitik (efek pseudohypoxia)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Onkometabolit adalah metabolit kecil endogen yang penumpukan abnormalnya akibat mutasi enzim memicu transformasi epigenetik atau sinyal pro-onkogenik.</p>
 <h4>Rumus &amp; prosedur</h4><p>Susun rantai sebab-akibat: mutasi SDHB → gagal perakitan Kompleks II → rasio [suksinat]/[α-KG] melonjak → inhibisi PHD dan TET → hipermetilasi DNA dan stabilisasi HIF-1α.</p>
@@ -490,7 +490,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tulis dua tahap reduksi berturut-turut: Q + e⁻ → Q•⁻; Q•⁻ + e⁻ + 2H⁺ → QH₂.</p>
 <h4>Contoh &amp; latihan</h4><p>Kelebihan jumlah molekul CoQ dibanding kompleks enzim (sekitar 3–10× lipat terhadap Kompleks III) menjamin kolam ini berfungsi sebagai kapasitor redoks penyeimbang. Latihan: prediksi dampak penurunan panjang ekor menjadi CoQ2 (analog pendek larut air) terhadap uji enzim di laboratorium.</p>
 <h4>Batas Cakupan</h4><p>Tidak merinci lintasan biosintesis mevalonat kolesterol/CoQ10 maupun interaksi obat statin secara klinis luas.</p>
-<h4>Keterkaitan</h4><p>Menjadi landasan konseptual siklus Q (Bab 8) dan penghindaran kebocoran radikal bebas (Bab 18). Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menjadi landasan konseptual siklus Q (Bab 8) dan penghindaran kebocoran radikal bebas (Bab 18). Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap ubikuinon terikat kovalen secara permanen di dalam Kompleks III seperti gugus prostetik heme.</p>
 </details>
 <details>
@@ -507,7 +507,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus Kröger-Klingenberg untuk menghitung laju total respirasi V saat V_red dan V_ox diketahui.</p>
 <h4>Contoh &amp; latihan</h4><p>Bila V_red(I) = 100 unit, V_red(II) = 100 unit, dan V_ox(III+IV) = 150 unit, maka V(I saja) = 60 unit, V(II saja) = 60 unit, dan V(I+II bersama) = (200×150)/350 = 85,7 unit (bukan 120 unit!). Latihan: evaluasi persentase penurunan fluks total apabila V_ox dipangkas separuh akibat inhibisi Kompleks IV.</p>
 <h4>Batas Cakupan</h4><p>Analisis deviasi kinetika non-homogen yang melibatkan respirasom dibahas terpisah pada Bab 11.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan Bab 3 dan 5 menuju pembahasan titik masuk non-klasik pada subbab 6C–6E. Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Bab 3 dan 5 menuju pembahasan titik masuk non-klasik pada subbab 6C–6E. Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menjumlahkan laju konsumsi O₂ dari suksinat dan NADH secara linier tanpa mempertimbangkan hambatan bersama di Kompleks III.</p>
 </details>
 <details>
@@ -524,7 +524,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung kontribusi H⁺ per siklus β-oksidasi satu unit asetil-KoA: 1 FADH₂ (via ETFDH = 6 H⁺) + 1 NADH (via Kompleks I = 10 H⁺).</p>
 <h4>Contoh &amp; latihan</h4><p>Defisiensi ETF atau ETFDH menyebabkan asidemia glutarat tipe II (MADD), penyakit metabolik bawaan dengan penumpukan asam lemak/organik. Latihan: bandingkan jumlah ATP dari 1 mol FADH₂ asal oksidasi palmitat terhadap 1 mol NADH asal langkah yang sama.</p>
 <h4>Batas Cakupan</h4><p>Rincian empat langkah spiral β-oksidasi maupun regulasi karnitin palmitoiltransferase (CPT1) berada di ranah buku metabolisme lipid.</p>
-<h4>Keterkaitan</h4><p>Memperluas cakupan kolam Q di luar sumber karbohidrat dan melengkapi neraca bioenergetika jaringan otot/hati. Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Memperluas cakupan kolam Q di luar sumber karbohidrat dan melengkapi neraca bioenergetika jaringan otot/hati. Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Mengira FADH₂ hasil β-oksidasi asam lemak masuk melalui Kompleks II (suksinat dehidrogenase).</p>
 </details>
 <details>
@@ -541,7 +541,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Susun neraca energi dua ulang-alik NADH sitosol dan hubungkan laju proliferasi sel dengan aliran elektron DHODH → Q → Kompleks III.</p>
 <h4>Contoh &amp; latihan</h4><p>Obat imunosupresif leflunomida (teriflunomida) menarget DHODH untuk memutus sintesis pirimidin sel limfosit T teraktivasi tanpa melumpuhkan Kompleks I atau II. Latihan: jelaskan mengapa pemberian uridin menyelamatkan pertumbuhan sel kanker yang mengalami blokade Kompleks III.</p>
 <h4>Batas Cakupan</h4><p>Detail mekanisme sintesis pirimidin sitosolik oleh enzim CAD dan UMPS tidak diuraikan.</p>
-<h4>Keterkaitan</h4><p>Mengaitkan kembali ulang-alik sitosolik dari Buku 01 dengan antarmuka fisik kolam Q pada Buku 03. Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Mengaitkan kembali ulang-alik sitosolik dari Buku 01 dengan antarmuka fisik kolam Q pada Buku 03. Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menempatkan situs pengikatan substrat GPD2 dan DHODH di dalam matriks mitokondria.</p>
 </details>
 <details>
@@ -558,7 +558,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva konsumsi O₂ terhadap peningkatan bertahap [H₂S]: fase aktivasi awal (SQR aktif) diikuti kejatuhan tajam (inhibisi Kompleks IV).</p>
 <h4>Contoh &amp; latihan</h4><p>Kolonosit usus besar memiliki ekspresi SQR sangat tinggi untuk menangani fluks H₂S dari mikrobiota usus. Latihan: prediksi akibat mutasi kehilangan fungsi gen SQOR terhadap kerentanan otak terhadap H₂S endogen.</p>
 <h4>Batas Cakupan</h4><p>Aspek toksikologi inhalasi gas H₂S industri dan penanganan gawat darurat dibahas komprehensif di Bab 20.</p>
-<h4>Keterkaitan</h4><p>Menjadi jembatan penting antara kolam ubikuinon (Bab 6) dan toksikologi racun Kompleks IV (Bab 20). Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menjadi jembatan penting antara kolam ubikuinon (Bab 6) dan toksikologi racun Kompleks IV (Bab 20). Sumber: Nicholls & Ferguson (2013), Bab 5; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap H₂S hanya berfungsi sebagai racun mematikan pada seluruh rentang konsentrasi tanpa mengenali oksidasi fisiologisnya melalui SQR.</p>
 </details>
 </details>
@@ -777,7 +777,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa mekanisme pergantian valensi besi: Fe³⁺ (ferrik, teroksidasi) + e⁻ ⇌ Fe²⁺ (ferro, tereduksi) tanpa perubahan ikatan kovalen ataupun serapan proton langsung.</p>
 <h4>Contoh &amp; latihan</h4><p>Penggantian ligan Met80 oleh residu lisin atau air akibat modifikasi stres oksidatif menjatuhkan potensial reduksi sitokrom c drastis dan mengubahnya menjadi peroksidase kardiolipin. Latihan: uraikan perbedaan mendasar antara heme c pada sitokrom c dengan heme b pada hemoglobin (tanpa ikatan kovalen dan berstatus spin rendah).</p>
 <h4>Batas Cakupan</h4><p>Tidak merinci studi filogenetika molekuler perbandingan urutan asam amino sitokrom c antar-spesies.</p>
-<h4>Keterkaitan</h4><p>Mendasari interaksi pengenalan molekuler dengan Kompleks III (Bab 7–8) dan Kompleks IV (Bab 10). Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Mendasari interaksi pengenalan molekuler dengan Kompleks III (Bab 7–8) dan Kompleks IV (Bab 10). Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan sitokrom c mengikat molekul O₂ secara reversibel seperti mioglobin atau hemoglobin.</p>
 </details>
 <details>
@@ -794,7 +794,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Uji kurva laju transfer elektron terhadap peningkatan konsentrasi KCl (0–250 mM) untuk menilai kontribusi interaksi elektrostatik terhadap konstanta bimolekuler k_on.</p>
 <h4>Contoh &amp; latihan</h4><p>Mitokondria terisolasi yang kehilangan membran luarnya mengalami pelepasan sitokrom c ke bufer encer sehingga menurunkan konsumsi O₂; penambahan sitokrom c eksogen (10–20 µM) langsung memulihkan respirasi (uji integritas OMM). Latihan: rancang uji diagnostik berbasis sitokrom c eksogen untuk menilai kerusakan membran luar pada sampel biopsi hati.</p>
 <h4>Batas Cakupan</h4><p>Model dinamika elektrostatik Brownian tidak dijabarkan secara komputasional.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan alasan biokimia mengapa uji kebocoran sitokrom c selalu dipakai pada respirometri Bab 15. Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menjelaskan alasan biokimia mengapa uji kebocoran sitokrom c selalu dipakai pada respirometri Bab 15. Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap interaksi sitokrom c dengan Kompleks III dan IV harus memiliki afinitas sangat kuat (pikomolar) agar transfer elektron maksimal.</p>
 </details>
 <details>
@@ -811,7 +811,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva V vs [Cyt c] pada varian wild-type terhadap mutan fosfomimetik (Y48E atau T28E) untuk melihat perubahan K_m dan k_cat.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada otak mamalia sehat, fosforilasi Thr28 menahan laju konsumsi O₂ agar Δψ tidak melonjak melampaui ambang produksi superoksida (~140–150 mV in vivo). Latihan: prediksi akibat hilangnya enzim fosfatase regulator terhadap kerentanan sel neuron terhadap kematian sel.</p>
 <h4>Batas Cakupan</h4><p>Identifikasi seluruh kinase sitosol/mitokondria spesifik jaringan masih merupakan riset aktif dan tidak diklaim tuntas.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan dinamika sitokrom c ke konsep kontrol respirasi fisiologis (Bab 15) dan patofisiologi reperfusi (Bab 18). Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan dinamika sitokrom c ke konsep kontrol respirasi fisiologis (Bab 15) dan patofisiologi reperfusi (Bab 18). Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap sitokrom c sebagai pembawa elektron pasif tanpa regulasi pascatranslasi sama sekali.</p>
 </details>
 <details>
@@ -828,7 +828,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Susun tahapan sekuensial stres oksidatif: H₂O₂ naik → kompleks Cyt c/CL mengoksidasi kardiolipin → fraksi sitokrom c bebas di IMS naik → pelepasan melalui pori Bax/Bak.</p>
 <h4>Contoh &amp; latihan</h4><p>Kardiolipin teroksidasi dapat diukur secara eksperimental menggunakan kromatografi cair-spektrometri massa (LC-MS/MS) sebagai penanda awal apoptosis intrinsik. Latihan: bandingkan struktur aktif besi heme pada sitokrom c respirasi (6-koordinat) dengan sitokrom c/CL peroksidase (5-koordinat).</p>
 <h4>Batas Cakupan</h4><p>Regulasi keluarga protein Bcl-2 (Bax, Bak, Bcl-xL) hanya dibahas pada tingkat antarmuka pelepasan mitokondria.</p>
-<h4>Keterkaitan</h4><p>Mengaitkan komposisi kardiolipin (Bab 2) dengan stres oksidatif (Bab 18) dan kelangsungan hidup sel. Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Mengaitkan komposisi kardiolipin (Bab 2) dengan stres oksidatif (Bab 18) dan kelangsungan hidup sel. Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap seluruh molekul sitokrom c melayang bebas di IMS dan dapat langsung keluar begitu membran luar pecah tanpa pelepasan dari kardiolipin.</p>
 </details>
 <details>
@@ -845,7 +845,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tinjau dualisme biokimia sitokrom c: penurunan kadar sitokrom c respirasi menurunkan pasokan ATP sel (krisis bioenergetik) sembari sitokrom c sitosolik memicu pembongkaran sel terprogram.</p>
 <h4>Contoh &amp; latihan</h4><p>Mutasi titik Lys72Ala pada sitokrom c tikus (knock-in) mempertahankan fungsi transpor elektron normal tetapi menggagalkan pengikatan Apaf-1, menyebabkan cacat perkembangan otak akibat kegagalan apoptosis. Latihan: uraikan mengapa sel masih membutuhkan sisa ATP/dATP sitosolik untuk menjalankan apoptosis alih-alih jatuh ke nekrosis.</p>
 <h4>Batas Cakupan</h4><p>Jalur apoptosis ekstrinsik (reseptor kematian Fas/TNF) berada di luar lingkup buku ini.</p>
-<h4>Keterkaitan</h4><p>Menutup profil pembawa larut air sebelum memasuki enzim oksidase terminal Kompleks IV pada Bab 10. Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menutup profil pembawa larut air sebelum memasuki enzim oksidase terminal Kompleks IV pada Bab 10. Sumber: Nelson & Cox (2021), Bab 19 §19.1; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan sitokrom c sendiri adalah enzim protease yang langsung memotong DNA inti sel.</p>
 </details>
 </details>
@@ -867,7 +867,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Petakan empat pusat redoks di dalam COX1–COX2 secara berurutan: sitokrom c → Cu_A → heme a → [heme a₃ + Cu_B] → O₂.</p>
 <h4>Contoh &amp; latihan</h4><p>Subunit aksesori nuklir seperti COX4I1 dan COX4I2 memiliki isoenzim spesifik jaringan yang dapat berganti ekspresi saat hipoksia kronis untuk mengatur afinitas O₂. Latihan: sebutkan perbedaan lokasi pengkodean genetik inti katalitik Kompleks IV dibandingkan Kompleks II.</p>
 <h4>Batas Cakupan</h4><p>Proses perakitan bertahap (biogenesis chaperones seperti SURF1 dan SCO1/SCO2) hanya disentuh ringkas di Bab 21.</p>
-<h4>Keterkaitan</h4><p>Menyiapkan analisis jalur elektron dan kimia reduksi O₂ pada subbab 10B–10E. Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Menyiapkan analisis jalur elektron dan kimia reduksi O₂ pada subbab 10B–10E. Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013), Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Menganggap COX1–COX3 disintesis di ribosom sitosol lalu diimpor masuk ke mitokondria.</p>
 </details>
 <details>
@@ -884,7 +884,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan nilai ΔE'° transfer elektron bertahap dari sitokrom c (+0,254 V) → Cu_A (+0,245 V) → heme a (+0,29 V) → pusat a₃–Cu_B (+0,35 hingga +0,55 V).</p>
 <h4>Contoh &amp; latihan</h4><p>Heme a memiliki posisi sejajar sumbu membran yang sama dengan heme a₃ tetapi terhalang ligan bis-histidin sehingga aman dari pengikatan CO maupun CN⁻. Latihan: uraikan mengapa evolusi memisahkan fungsi transpor (heme a) dan pengikatan O₂ (heme a₃) pada dua heme berbeda.</p>
 <h4>Batas Cakupan</h4><p>Spektroskopi resonansi Raman dan MCD (Magnetic Circular Dichroism) detail untuk Cu_A berada di luar fokus bab.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan antarmuka sitokrom c (Bab 9) menuju situs katalitik reduksi O₂ (subbab 10C–10D). Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan antarmuka sitokrom c (Bab 9) menuju situs katalitik reduksi O₂ (subbab 10C–10D). Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013), Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan heme a maupun heme a₃ keduanya dapat mengikat gas oksigen dan sianida.</p>
 </details>
 <details>
@@ -901,7 +901,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Telusuri kelima keadaan siklus katalitik: R (tereduksi) → A (ikatan O₂) → P_M (feril-tirosil) → F (feril, 1e⁻ masuk) → O_H (teroksidasi, 2e⁻ masuk) → R (3e⁻ & 4e⁻ masuk).</p>
 <h4>Contoh &amp; latihan</h4><p>Energi disosiasi ikatan O=O sangat tinggi (~498 kJ/mol), tetapi pemecahan terkoordinasi di pusat a₃–Cu_B mencegah pembentukan radikal bebas yang dapat merusak DNA dan lipid. Latihan: identifikasi asal empat elektron yang langsung memutus ikatan O=O pada transisi A → P_M.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan teori fungsional kerapatan (DFT) keadaan spin antara feril-okso tidak disajikan.</p>
-<h4>Keterkaitan</h4><p>Menjadi landasan kimia langsung bagi mekanisme pengikatan racun CN⁻, CO, dan H₂S pada Bab 19–20. Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Menjadi landasan kimia langsung bagi mekanisme pengikatan racun CN⁻, CO, dan H₂S pada Bab 19–20. Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013), Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Menyebut reduksi O₂ menjadi H₂O berjalan dengan melepaskan peroksida (H₂O₂) ke matriks untuk dinetralkan enzim katalase.</p>
 </details>
 <details>
@@ -918,7 +918,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung kebutuhan energi untuk memisahkan 4 muatan listrik per 2e⁻ melawan PMF = 200 mV (4 × 19,3 = 77,2 kJ/mol) dan bandingkan terhadap energi tersedia (−108,5 kJ/mol).</p>
 <h4>Contoh &amp; latihan</h4><p>Sisa energi bebas (~−31 kJ/mol) terdisipasi sebagai panas dan memastikan kecepatan maju kuat walaupun rasio [O₂] seluler sangat kecil. Latihan: prediksi konsekuensi penurunan pO₂ arteri dari 95 mmHg ke 30 mmHg terhadap persentase saturasi enzim Kompleks IV.</p>
 <h4>Batas Cakupan</h4><p>Pengaturan adaptasi hipoksia jangka panjang oleh faktor transkripsi HIF-1α berada di luar lingkup biokimia langsung enzim.</p>
-<h4>Keterkaitan</h4><p>Mendasari pembahasan stoikiometri 4 q⁺/2e⁻ pada Bab 11 dan pengukuran afinitas O₂ oksigrafi di Bab 15. Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Mendasari pembahasan stoikiometri 4 q⁺/2e⁻ pada Bab 11 dan pengukuran afinitas O₂ oksigrafi di Bab 15. Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013), Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Menyamakan K_m oksigen rendah Kompleks IV dengan kurva pengikatan kooperatif hemoglobin.</p>
 </details>
 <details>
@@ -935,7 +935,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva sensitivitas konsumsi O₂ terhadap sianida (1 mM KCN) pada mitokondria jantung mamalia vs mitokondria umbi kentang/bunga talas.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada jaringan spadix bunga *Symplocarpus foetidus* (skunk cabbage), aktivitas AOX mampu menaikkan suhu bunga hingga 15–20 °C di atas suhu udara salju sekitar. Latihan: hitung perbandingan ATP per glukosa apabila seluruh elektron melewati AOX alih-alih Kompleks III dan IV.</p>
 <h4>Batas Cakupan</h4><p>Aplikasi bioteknologi ekspresi transgenik AOX pada sel manusia untuk riset penyakit mitokondria hanya disentuh sepintas di Bab 21.</p>
-<h4>Keterkaitan</h4><p>Memperkaya pemahaman komparatif Kompleks IV dan menjadi pembanding mekanisme termogenesis non-menggigil UCP1 pada mamalia (Bab 17). Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013).</p>
+<h4>Keterkaitan</h4><p>Memperkaya pemahaman komparatif Kompleks IV dan menjadi pembanding mekanisme termogenesis non-menggigil UCP1 pada mamalia (Bab 17). Sumber: Berg et al. (2019), Bab 18; Nicholls & Ferguson (2013), Bab 5.</p>
 <h4>Kesalahan umum</h4><p>Menganggap seluruh organisme eukariotik tidak memiliki jalur oksidasi ubikuinol menuju O₂ selain melalui Kompleks III dan IV.</p>
 </details>
 </details>
@@ -1018,7 +1018,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Kardiolipin sebagai jangkar fisik antarmuka Kompleks I–III₂–IV di dalam membran dalam</li>
-<li>Penurunan stabilitas respirasom akibat mutasi TAFazzin (sindrom Barth) yang mengganggu rantai asil tetralinoleoil</li>
+<li>Penurunan stabilitas respirasom akibat mutasi tafazzin (TAZ/TAFAZZIN) yang mengganggu rantai asil tetralinoleoil</li>
 <li>Hilangnya interaksi COX7A2L/SCAF1 memisahkan Kompleks IV dari superkompleks III₂–IV pada galur mencit laboratorium tertentu (C57BL/6J)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Kapasitas respirasi cadangan (spare respiratory capacity) merujuk pada selisih antara laju O₂ maksimal tak-terkopel dan laju O₂ basal seluler.</p>
@@ -1079,7 +1079,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Kapasitansi listrik spesifik lapisan ganda fosfolipid (C_m) sangat rendah (~0,5–1,0 µF/cm²), membuat tegangan Δψ terbentuk secepat kilat dengan perubahan konsentrasi ion H⁺ bulk yang minimal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung jumlah muatan listrik Q = C_m × Δψ per satuan luas membran untuk membuktikan bahwa sedikit sekali proton yang perlu dipompa guna menciptakan Δψ = 180 mV.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk membangkitkan Δψ = 180 mV pada vesikel membran berkapasitansi 1 µF/cm², dibutuhkan perpindahan hanya ~1.100 ion H⁺ per µm² permukaan membran! Latihan: tafsirkan mengapa pH matriks mitokondria relatif stabil selama perubahan mendadak laju ATP sintesis.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk membangkitkan Δψ = 180 mV pada vesikel membran berkapasitansi 1 µF/cm², dibutuhkan perpindahan hanya ~11.200 ion H⁺ per µm² permukaan membran! Latihan: tafsirkan mengapa pH matriks mitokondria relatif stabil selama perubahan mendadak laju ATP sintesis.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas gradien proton pada vakuola tumbuhan atau membran luar bakteri asidofilik.</p>
 <h4>Keterkaitan</h4><p>Menjadi landasan untuk membedakan aksi ionofor valinomisin (penghilang Δψ) dari nigerisin (penghilang ΔpH) di Bab 16. Sumber: Mitchell (1961); Nicholls & Ferguson (2013), Bab 3–4.</p>
 <h4>Kesalahan umum</h4><p>Menganggap ΔpH adalah komponen terbesar penyimpan energi di mitokondria hewan sebagaimana pada kloroplas.</p>
@@ -1292,7 +1292,7 @@
 <li>Alokasi energi tersisa (~45–60%) dilepas sebagai panas metabolik yang menjaga suhu tubuh endoterm (37 °C)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Proton leak basal adalah arus kembali pasif proton melintasi bilayer lipid atau protein tak-spesifik (seperti ANT) yang tidak disertai kerja sintesis ATP.</p>
-<h4>Rumus &amp; prosedur</h4><p>Bandingkan persentase energi yang tersimpan sebagai ATP ketika ΔG_p dihitung memakai −30,5 kJ/mol (standar) vs −50 kJ/mol (kondisi seluler aktual).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan persentase energi yang tersimpan sebagai ATP ketika ΔG_p dihitung memakai +30,5 kJ/mol (standar) vs +50 kJ/mol (kondisi seluler aktual).</p>
 <h4>Contoh &amp; latihan</h4><p>Sekitar seperlima energi oksidasi istirahat pada hati tikus hilang melalui kebocoran proton basal; angka ini jauh lebih tinggi pada mamalia kecil dibanding reptil berdarah dingin berukuran setara. Latihan: tafsirkan mengapa jaringan dengan kebutuhan panas tinggi lebih memilih tingkat kebocoran proton yang agak besar.</p>
 <h4>Batas Cakupan</h4><p>Mekanisme termogenesis terinduksi khusus oleh protein UCP1 di jaringan lemak cokelat dibahas penuh di Bab 17.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan dasar bagi analisis Status 4 respirasi mitokondria di Bab 15 dan agen uncoupler di Bab 16. Sumber: Watt et al. (2010); Nelson & Cox (2021), Bab 19 §19.2.</p>
@@ -1424,7 +1424,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Uji kurva perubahan laju O₂, potensial Δψ, dan sintesis ATP pada penambahan bertahap FCCP: laju O₂ naik drastis hingga maksimum, sedangkan Δψ dan sintesis ATP merosot mendekati nol.</p>
 <h4>Contoh &amp; latihan</h4><p>Karena FCCP bekerja jauh lebih poten (~100× lipat dibanding DNP), titrasi di oksigraf umumnya menggunakan rentang 0,1–2 µM dibandingkan DNP yang memerlukan 20–100 µM. Latihan: uraikan mengapa asam lemak biasa rantai panjang sulit berdifusi balik sebagai anion bebas tanpa bantuan protein seperti UCP1 atau ANT.</p>
 <h4>Batas Cakupan</h4><p>Detail sintesis organik senyawa hidrazon FCCP/CCCP tidak dijabarkan.</p>
-<h4>Keterkaitan</h4><p>Menjadi landasan pembanding bagi mekanisme uncoupling fisiologis UCP1 pada Bab 17 dan racun klasik pada Bab 19–20. Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menjadi landasan pembanding bagi mekanisme uncoupling fisiologis UCP1 pada Bab 17 dan racun klasik pada Bab 19–20. Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan protonofor DNP membunuh sel dengan cara menghambat Kompleks IV sehingga menghentikan konsumsi oksigen.</p>
 </details>
 <details>
@@ -1441,7 +1441,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Susun matriks perbandingan 2×4 (O₂ konsumsi, Δp, produksi ATP, produksi panas) untuk membandingkan kontrol normal, uncoupler DNP, inhibitor sianida, dan inhibitor ATP sintase oligomisin.</p>
 <h4>Contoh &amp; latihan</h4><p>Oksidasi 1 mol NADH via DNP melepaskan 219 kJ kalor murni tanpa tersimpan di ATP. Pada kasus keracunan DNP, pendinginan eksternal es dan pemberian dantrolen sering tidak cukup karena panas diproduksi terus-menerus di dalam setiap sel tubuh. Latihan: prediksi perubahan rasio konsumsi O₂ dan kadar laktat darah setelah paparan dosis tinggi DNP.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas protokol manajemen kegawatdaruratan ICU secara terperinci.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan perbedaan diagnostik antara uncoupler dan penghambat Kompleks IV (Bab 19–20). Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menjelaskan perbedaan diagnostik antara uncoupler dan penghambat Kompleks IV (Bab 19–20). Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap seluruh racun mitokondria menurunkan suhu tubuh pasien dan menurunkan konsumsi oksigen paru.</p>
 </details>
 <details>
@@ -1458,7 +1458,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung rasio batas aman (margin of safety) apabila dosis penurunan berat badan berada pada kisaran ~3–5 mg/kg/hari sedangkan dosis fatal akut dilaporkan sekitar 10–30 mg/kg.</p>
 <h4>Contoh &amp; latihan</h4><p>Katarak dini bilateral muncul pada ~1% pengguna DNP tahun 1930-an akibat kerusakan energi epitel lensa mata yang sensitif terhadap kekurangan ATP. Latihan: jelaskan mengapa pemberian obat antipiretik biasa (parasetamol/aspirin) gagal menurunkan demam akibat keracunan DNP.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas upaya riset analog DNP terkendali (DNP-methyl ether / CRMP) yang belum disetujui untuk penggunaan klinis umum.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan bioenergetika dasar dengan etika dan keselamatan publik di bidang toksikologi kimia. Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan bioenergetika dasar dengan etika dan keselamatan publik di bidang toksikologi kimia. Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menyimpulkan obat pelangsing termogenik ilegal bekerja seperti antipiretik atau sekadar 'membakar lemak aman' tanpa merusak pasokan ATP otak dan jantung.</p>
 </details>
 <details>
@@ -1475,7 +1475,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan diagram gaya gerak proton (Δp = Δψ − 61,5 ΔpH) untuk memetakan pergeseran relatif kedua suku saat valinomisin ditambahkan sendiri, nigerisin sendiri, lalu keduanya bersamaan.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada mitokondria yang diinkubasi dalam medium 120 mM KCl, penambahan valinomisin menyebabkan pembengkakan cepat matriks akibat masuknya K⁺ disertai air mengikuti penurunan Δψ. Latihan: prediksi mengapa penambahan nigerisin saja ke dalam medium KCl sering tidak menghentikan sintesis ATP pada mitokondria.</p>
 <h4>Batas Cakupan</h4><p>Penggunaan ionofor polieters seperti monensin dalam pakan ternak berada di luar bahasan.</p>
-<h4>Keterkaitan</h4><p>Menjadi alat eksperimental pembedah komponen PMF (Bab 12) dan mekanisme ATP sintase (Bab 13). Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menjadi alat eksperimental pembedah komponen PMF (Bab 12) dan mekanisme ATP sintase (Bab 13). Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menganggap nigerisin meruntuhkan potensial listrik Δψ atau menyamakan sifat elektrogenik valinomisin dengan nigerisin.</p>
 </details>
 <details>
@@ -1492,7 +1492,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Evaluasi jendela terapeutik (*therapeutic window*) kurva laju O₂ dan Δψ untuk menunjukkan perbedaan dosis yang hanya memicu penurunan ROS dibanding dosis yang menurunkan ATP di bawah ambang aman.</p>
 <h4>Contoh &amp; latihan</h4><p>Senyawa uncoupler selektif mitokondria generasi baru seperti BAM15 tidak mendepolarisasi membran plasma sel pada konsentrasi mikromolar, mengurangi efek samping kardiotoksisitas dibanding FCCP. Latihan: uraikan mengapa pelemahan ringan Δψ (misal dari −170 mV menjadi −150 mV) menurunkan produksi ROS secara tajam namun hampir tidak menghentikan pasokan ATP.</p>
 <h4>Batas Cakupan</h4><p>Tidak memberikan rekomendasi konsumsi klinis bagi agen eksperimental yang belum lulus uji klinis fase akhir.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan Bab 16 ke mekanisme uncoupling alami yang sudah dirancang evolusi pada Bab 17. Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Bab 16 ke mekanisme uncoupling alami yang sudah dirancang evolusi pada Bab 17. Sumber: Nicholls & Ferguson (2013), Bab 2 & 4; Voet & Voet (2011), Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menilai bahwa seluruh mekanisme uncoupling bersifat merusak secara absolut dan tidak memiliki aplikasi fisiologis positif.</p>
 </details>
 </details>
