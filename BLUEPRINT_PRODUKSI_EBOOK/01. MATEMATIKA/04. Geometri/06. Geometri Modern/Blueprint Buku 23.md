@@ -729,7 +729,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap titik pada bidang projektif dapat dinyatakan sebagai kombinasi linear $\mathbf{p} = \alpha\mathbf{v}_1 + \beta\mathbf{v}_2 + \gamma\mathbf{v}_3$ dari tiga titik tak kolinear $\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3$; bobot $[lpha : eta : \gamma]$ adalah koordinat homogennya dalam basis segitiga tersebut.</p>
+  <p>Setiap titik pada bidang projektif dapat dinyatakan sebagai kombinasi linear $\mathbf{p} = \alpha\mathbf{v}_1 + \beta\mathbf{v}_2 + \gamma\mathbf{v}_3$ dari tiga titik tak kolinear $\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3$; bobot $[\alpha : \beta : \gamma]$ adalah koordinat homogennya dalam basis segitiga tersebut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah mencari koordinat titik berat, titik dalam, dan garis tak hingga dalam koordinat barisentrik:</p>
@@ -1488,7 +1488,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Konfigurasi Desargues membentuk struktur insidensi simetris $(10_3)$ yang dapat dilabeli menggunakan pasangan dua elemen $\{i, j\} \subset \{1, 2, 3, 4, 5\}$ ($inom{5}{2} = 10$ titik) dan tiga elemen $\{i, j, k\}$ ($inom{5}{3} = 10$ garis), di mana titik masuk ke garis jika himpunannya terkandung di dalamnya.</p>
+  <p>Konfigurasi Desargues membentuk struktur insidensi simetris $(10_3)$ yang dapat dilabeli menggunakan pasangan dua elemen $\{i, j\} \subset \{1, 2, 3, 4, 5\}$ ($\binom{5}{2} = 10$ titik) dan tiga elemen $\{i, j, k\}$ ($\binom{5}{3} = 10$ garis), di mana titik masuk ke garis jika himpunannya terkandung di dalamnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah membuktikan kesetaraan 10 titik Desargues dengan pelabelan himpunan:</p>
@@ -3533,7 +3533,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Diberikan matriks terkalibrasi $P = \begin{pmatrix} 1000 & 0 & 500 & -2000 \\ 0 & 1000 & 400 & -1000 \\ 0 & 0 & 1 & -5 \end{pmatrix}$. Submatriks kiri $M = \begin{pmatrix} 1000 & 0 & 500 \\ 0 & 1000 & 400 \\ 0 & 0 & 1 \end{pmatrix}$ sudah berbentuk segitiga atas, sehingga $K = M$ ($lpha_x = \alpha_y = 1000, c_x = 500, c_y = 400$) dan $R = I$! Vektor translasi $\mathbf{t} = K^{-1}\mathbf{p}_4 = (0{,}5,\; 1,\; -5)^T$, sehingga pusat kamera dunia ialah $\mathbf{C} = -\mathbf{t} = (-0{,}5,\; -1,\; 5)^T$.</p>
+  <p>Contoh: Diberikan matriks terkalibrasi $P = \begin{pmatrix} 1000 & 0 & 500 & -2000 \\ 0 & 1000 & 400 & -1000 \\ 0 & 0 & 1 & -5 \end{pmatrix}$. Submatriks kiri $M = \begin{pmatrix} 1000 & 0 & 500 \\ 0 & 1000 & 400 \\ 0 & 0 & 1 \end{pmatrix}$ sudah berbentuk segitiga atas, sehingga $K = M$ ($\alpha_x = \alpha_y = 1000, c_x = 500, c_y = 400$) dan $R = I$! Vektor translasi $\mathbf{t} = K^{-1}\mathbf{p}_4 = (0{,}5,\; 1,\; -5)^T$, sehingga pusat kamera dunia ialah $\mathbf{C} = -\mathbf{t} = (-0{,}5,\; -1,\; 5)^T$.</p>
   <ul>
     <li>Latihan 1: Verifikasi bahwa $K \mathbf{t} = (-2000, -1000, -5)^T$ pada contoh di atas dan uji bahwa $P \mathbf{C}_{\text{hom}} = \mathbf{0}$.</li>
     <li>Latihan 2: Mengapa titik-titik kalibrasi 3D tidak boleh terletak semuanya pada satu dinding datar saat mengestimasi $P_{3\times 4}$?</li>
@@ -3770,7 +3770,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Titik tujuan $(u,v) = (300, 400)$ dipetakan mundur oleh $H^{-1}$ ke $(x, y) = (124{,}3,\; 210{,}7)$ pada foto asli ($lpha = 0{,}3, \beta = 0{,}7$). Dengan nilai kecerahan 4 piksel sekitar $I(124,210)=100$, $I(125,210)=120$, $I(124,211)=140$, $I(125,211)=160$, interpolasi bilinear memberi $0{,}7(0{,}3)(100) + 0{,}3(0{,}3)(120) + 0{,}7(0{,}7)(140) + 0{,}3(0{,}7)(160) = 21 + 10{,}8 + 68{,}6 + 33{,}6 = 134{,}0$.</p>
+  <p>Contoh: Titik tujuan $(u,v) = (300, 400)$ dipetakan mundur oleh $H^{-1}$ ke $(x, y) = (124{,}3,\; 210{,}7)$ pada foto asli ($\alpha = 0{,}3, \beta = 0{,}7$). Dengan nilai kecerahan 4 piksel sekitar $I(124,210)=100$, $I(125,210)=120$, $I(124,211)=140$, $I(125,211)=160$, interpolasi bilinear memberi $0{,}7(0{,}3)(100) + 0{,}3(0{,}3)(120) + 0{,}7(0{,}7)(140) + 0{,}3(0{,}7)(160) = 21 + 10{,}8 + 68{,}6 + 33{,}6 = 134{,}0$.</p>
   <ul>
     <li>Latihan 1: Hitung nilai interpolasi bilinear untuk $(x, y) = (10{,}5, 20{,}5)$ bila keempat piksel sekitarnya bernilai $80, 100, 120, 160$.</li>
     <li>Latihan 2: Mengapa merentangkan bagian gambar yang jauh dari kamera saat rektifikasi selalu menghasilkan gambar yang lebih buram dibanding bagian yang dekat kamera?</li>
@@ -4152,7 +4152,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada foto Subbab 17.A ($f = 2530\text{ px}, \alpha = 32{,}3^\circ$), memutar sensor secara virtual kembali horizontal ($lpha \to 0^\circ$) lewat $H_V = K R_x(-32{,}3^\circ) K^{-1}$ langsung meluruskan semua kolom vertikal di kedua sisi sudut gedung sekaligus, sementara garis-garis horizontal di kedua dinding tetap berkonvergensi alami ke $\mathbf{v}_x$ dan $\mathbf{v}_y$ pada garis cakrawala!</p>
+  <p>Contoh: Pada foto Subbab 17.A ($f = 2530\text{ px}, \alpha = 32{,}3^\circ$), memutar sensor secara virtual kembali horizontal ($\alpha \to 0^\circ$) lewat $H_V = K R_x(-32{,}3^\circ) K^{-1}$ langsung meluruskan semua kolom vertikal di kedua sisi sudut gedung sekaligus, sementara garis-garis horizontal di kedua dinding tetap berkonvergensi alami ke $\mathbf{v}_x$ dan $\mathbf{v}_y$ pada garis cakrawala!</p>
   <ul>
     <li>Latihan 1: Buktikan secara aljabar bahwa $H_V$ memetakan titik hilang vertikal $\mathbf{v}_z = K(0, \cos\alpha, \sin\alpha)^T$ menjadi $[0 : 1 : 0]^T$ (atau $[0 : -1 : 0]^T$) dengan koordinat ketiga tepat nol.</li>
     <li>Latihan 2: Mengapa koreksi vertikal murni $H_V$ sangat disukai fotografer arsitektur dibanding rektifikasi fasad penuh saat memotret sudut gedung 3D?</li>
