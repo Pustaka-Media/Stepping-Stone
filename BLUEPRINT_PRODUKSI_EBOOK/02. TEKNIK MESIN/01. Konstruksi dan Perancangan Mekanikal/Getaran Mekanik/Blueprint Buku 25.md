@@ -812,7 +812,7 @@
 <h4>Tujuan</h4><p>Menentukan percepatan dari keluaran akselerometer dan sensitivitasnya.</p>
 <h4>Poin bahasan</h4><p>Efek piezoelektrik; sensitivitas mV/g; sumbu ukur; respons frekuensi</p>
 <h4>Definisi &amp; notasi</h4><p>Sensitivitas S adalah keluaran per satuan masukan. Percepatan a dinyatakan dalam m/s²; 1 g = 9,80665 m/s².</p>
-<h4>Rumus &amp; prosedur</h4><p>a = V/(S × 9,80665), bila S dalam V/g. Langkah: pasang sensor pada rumah bantalan; baca tegangan; hitung percepatan. Contoh: S = 100 mV/g dan V = 0,245 V, maka a = 2,45 g = 24,0 m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a = (V/S) × 9,80665, bila S dalam V/g. Langkah: pasang sensor pada rumah bantalan; baca tegangan; hitung percepatan. Contoh: S = 100 mV/g dan V = 0,245 V, maka a = 2,45 g = 24,0 m/s².</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh numerik: keluaran 0,245 V setara 24,0 m/s². Latihan: ukur keluaran bantalan lain dan konversikan dengan sensitivitas pada sertifikat sensor.</p>
 <h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
 <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan transduser sebelum pembahasan pemasangan pada subbab B.</p>
