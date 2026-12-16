@@ -132,7 +132,7 @@
   <h4>Poin bahasan</h4><p>Pilih modulus geser pada tabel yang sesuai dengan jenis material dan rentang suhu kerja.</p>
   <h4>Definisi &amp; notasi</h4><p>Pembacaan tabel atau grafik standar adalah pengambilan parameter teknik dari sumber terdokumentasi sambil mempertahankan satuan, kondisi, dan asumsi yang menyertainya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Iₚ = πd⁴/32; kₜ = G·Iₚ/L; ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂)); fₙ = ωₙ/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros penghubung baja, tabel material memberikan G = 79,3 GPa. Dengan d = 16 mm dan L = 0,30 m, Iₚ = 6,430 × 10⁻⁹ m⁴ dan kₜ ≈ 1.700 N·m/rad. Jika J₁ = 0,012 kg·m² dan J₂ = 0,020 kg·m², maka ωₙ = √(1.700 × 0,032/0,00024) ≈ 476,1 rad/s dan fₙ ≈ 75,8 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros penghubung baja, tabel material memberikan G = 79,3 GPa. Dengan d = 16 mm dan L = 0,30 m, Iₚ = 6,434 × 10⁻⁹ m⁴ dan kₜ ≈ 1.700 N·m/rad. Jika J₁ = 0,012 kg·m² dan J₂ = 0,020 kg·m², maka ωₙ = √(1.700 × 0,032/0,00024) ≈ 476,1 rad/s dan fₙ ≈ 75,8 Hz.</p>
   <h4>Batas Cakupan</h4><p>Nilai yang dibaca dari grafik memiliki ketidakpastian resolusi.</p>
   <h4>Keterkaitan</h4><p>Frekuensi alami hasil evaluasi menjadi masukan untuk pemeriksaan pemisahan frekuensi terhadap putaran dan harmonik mesin.</p>
   <h4>Kesalahan umum</h4><p>Mencampur modulus geser dalam GPa dengan dimensi dalam milimeter tanpa konversi dapat mengubah hasil beberapa orde besaran.</p>
@@ -249,7 +249,7 @@
   <h4>Poin bahasan</h4><p>Evaluasi frekuensi alami bersama spektrum harmonik torsi pada rentang putaran operasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemisahan frekuensi adalah jarak antara frekuensi alami dan frekuensi eksitasi yang dinilai terhadap rentang operasi serta ketidakpastian model.</p>
   <h4>Rumus &amp; prosedur</h4><p>Iₚ = πd⁴/32; kₜ = G·Iₚ/L; ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂)); fₙ = ωₙ/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada poros generator dengan G = 80 × 10⁹ Pa, d = 0,020 m, dan L = 0,50 m, kₜ ≈ 2513,3 N·m/rad. Untuk J₁ = 0,12 kg·m² dan J₂ = 0,08 kg·m², ωₙ = √(2513,3 × 0,20/(0,12 × 0,08)) ≈ 228,82 rad/s, sehingga fₙ ≈ 36,42 Hz. Jika desain alternatif menurunkan diameter menjadi 0,018 m dengan parameter lain tetap, kekakuan menjadi 2513,3 × (0,018/0,020)⁴ ≈ 1649,5 N·m/rad dan frekuensi menjadi sekitar 29,54 Hz. Perubahan tersebut hanya layak dipilih setelah pemeriksaan tegangan dan eksitasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros generator dengan G = 80 × 10⁹ Pa, d = 0,020 m, dan L = 0,50 m, kₜ ≈ 2513,3 N·m/rad. Untuk J₁ = 0,12 kg·m² dan J₂ = 0,08 kg·m², ωₙ = √(2513,3 × 0,20/(0,12 × 0,08)) ≈ 228,82 rad/s, sehingga fₙ ≈ 36,42 Hz. Jika desain alternatif menurunkan diameter menjadi 0,018 m dengan parameter lain tetap, kekakuan menjadi 2513,3 × (0,018/0,020)⁴ ≈ 1.649,0 N·m/rad dan frekuensi menjadi sekitar 29,50 Hz. Perubahan tersebut hanya layak dipilih setelah pemeriksaan tegangan dan eksitasi.</p>
   <h4>Batas Cakupan</h4><p>Pergeseran frekuensi alami saja tidak membuktikan desain aman.</p>
   <h4>Keterkaitan</h4><p>Keputusan desain menggabungkan hasil hitungan, data material, batas komponen, dan kebutuhan operasi generator.</p>
   <h4>Kesalahan umum</h4><p>Memilih diameter lebih kecil hanya untuk menggeser resonansi tanpa memeriksa tegangan geser dan kelelahan dapat menukar satu risiko dengan kegagalan poros.</p>
