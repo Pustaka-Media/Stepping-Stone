@@ -58,7 +58,7 @@
 <p>Gunakan uji tiga pertanyaan: (1) Apakah kalimat menyatakan klaim, bukan meminta atau memerintah? (2) Apakah istilah dan rujukannya jelas setelah konteks ditentukan? (3) Apakah klaim tersebut dapat dinilai benar atau salah? Jika jawaban untuk ketiganya ya, kalimat itu dapat diperlakukan sebagai proposisi dalam konteks tersebut. Jika makna belum cukup ditetapkan, jangan menetapkan nilai kebenaran sebelum memperjelasnya.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Ambil $p$: “Pada bilangan bulat, $8$ habis dibagi $2$.” Kalimat menyatakan klaim yang jelas, dan pembagian $8/2=4$ tidak bersisa. Maka $p$ adalah proposisi dan $v(p)=B$. Ambil $q$: “Bilangan bulat $9$ habis dibagi $2.” Klaimnya jelas, tetapi pembagian $9/2$ tidak menghasilkan bilangan bulat; jadi $v(q)=S$. Kedua kalimat merupakan proposisi meskipun nilai kebenarannya berbeda.</li>
+<li><strong>Contoh terhitung:</strong> Ambil $p$: “Pada bilangan bulat, $8$ habis dibagi $2$.” Kalimat menyatakan klaim yang jelas, dan pembagian $8/2=4$ tidak bersisa. Maka $p$ adalah proposisi dan $v(p)=B$. Ambil $q$: “Bilangan bulat $9$ habis dibagi $2$.” Klaimnya jelas, tetapi pembagian $9/2$ tidak menghasilkan bilangan bulat; jadi $v(q)=S$. Kedua kalimat merupakan proposisi meskipun nilai kebenarannya berbeda.</li>
 <li><strong>Latihan 1:</strong> Uji kalimat “Hari ini hujan” sebagai proposisi. Sebutkan informasi konteks yang diperlukan sebelum nilainya dapat ditentukan.</li>
 <li><strong>Latihan 2:</strong> Jelaskan apakah “Semua bilangan prima lebih besar dari $1$” menyatakan proposisi dan bagaimana definisi bilangan prima membantu menilainya.</li>
 </ul>
@@ -358,42 +358,42 @@
 
 <details>
 <summary><h2>Bab 3: Proposisi molekuler</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas proposisi molekuler sebagai ungkapan yang dibentuk dari satu atau lebih proposisi atomik dengan perangkai logis, serta cara menentukan dan menjelaskan nilai kebenarannya. Fokusnya adalah struktur sintaksis dan evaluasi berdasarkan valuasi, bukan pembuktian formal atau analisis seluruh nuansa bahasa sehari-hari.</p>
+<p><strong>Catatan:</strong> Bab ini membahas proposisi molekuler, yaitu ungkapan yang dibentuk dari satu atau lebih proposisi atomik dengan perangkai logis, serta cara menentukan nilai kebenarannya berdasarkan valuasi. Fokusnya pada struktur sintaksis dan evaluasi, bukan pembuktian formal atau seluruh nuansa bahasa sehari-hari.</p>
 
 <details>
 <summary><h3>A. Gabungan dua atom</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini memperkenalkan proposisi molekuler yang dibentuk dengan menggabungkan dua proposisi atomik menggunakan perangkai logis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan bagian atomik dan perangkai utama dalam rumus yang menggabungkan dua proposisi, lalu menghitung nilai kebenarannya dari nilai kedua atom tersebut.</p>
+<p>Menentukan bagian atomik dan perangkai utama dalam rumus gabungan dua proposisi, lalu menghitung nilai kebenarannya berdasarkan nilai kedua atom.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Proposisi atomik menyatakan satu hal dan tidak memuat perangkai logis sebagai pembentuknya.</li>
 <li>Proposisi molekuler dibentuk dari proposisi yang lebih sederhana dengan perangkai seperti negasi, konjungsi, disjungsi, implikasi, atau bikondisional.</li>
-<li>Gabungan dua atom dapat memiliki bentuk $p \land q$, $p \lor q$, $p \to q$, atau $p \leftrightarrow q$.</li>
-<li>Nilai kebenaran gabungan ditentukan oleh bentuk rumus dan nilai atom, bukan oleh panjang kalimatnya.</li>
+<li>Gabungan dua atom dapat berbentuk $p \land q$, $p \lor q$, $p \to q$, atau $p \leftrightarrow q$.</li>
+<li>Nilai kebenaran gabungan ditentukan oleh bentuk rumus dan nilai atom, bukan panjang kalimatnya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan $p$ dan $q$ adalah proposisi atomik. Rumus yang dibentuk dengan menghubungkan keduanya disebut proposisi molekuler. Nilai kebenaran dinyatakan oleh valuasi $v$, dengan $v(p),v(q)\in\{B,S\}$; $B$ berarti benar dan $S$ berarti salah. Contoh tafsiran: $p$ adalah “7 bilangan prima” dan $q$ adalah “7 bilangan genap”.</p>
+<p>Misalkan $p$ dan $q$ adalah proposisi atomik. Rumus yang menghubungkan keduanya disebut proposisi molekuler. Nilai kebenaran dinyatakan oleh valuasi $v$, dengan $v(p),v(q)\in\{B,S\}$; $B$ berarti benar dan $S$ berarti salah. Contoh tafsiran: $p$ adalah “7 bilangan prima” dan $q$ adalah “7 bilangan genap”.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menghitung gabungan, identifikasi dahulu nilai atom, lalu terapkan aturan perangkai. Konjungsi $p\land q$ bernilai $B$ hanya jika keduanya $B$. Disjungsi inklusif $p\lor q$ bernilai $S$ hanya jika keduanya $S$. Implikasi $p\to q$ bernilai $S$ hanya jika $p=B$ dan $q=S$. Bikondisional $p\leftrightarrow q$ bernilai $B$ jika kedua atom bernilai sama.</p>
+<p>Untuk menghitung gabungan, identifikasi nilai atom, lalu terapkan aturan perangkai. Konjungsi $p\land q$ bernilai $B$ hanya jika keduanya $B$. Disjungsi inklusif $p\lor q$ bernilai $S$ hanya jika keduanya $S$. Implikasi $p\to q$ bernilai $S$ hanya jika $p=B$ dan $q=S$. Bikondisional $p\leftrightarrow q$ bernilai $B$ jika nilai kedua atom sama.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Dengan $p$: “7 bilangan prima” dan $q$: “7 bilangan genap”, diperoleh $v(p)=B$ dan $v(q)=S$. Maka $v(p\land q)=S$, sebab tidak keduanya benar; $v(p\lor q)=B$, sebab sedikitnya satu benar; $v(p\to q)=S$, sebab anteseden benar dan konsekuen salah; serta $v(p\leftrightarrow q)=S$, sebab nilainya berbeda.</li>
+<li><strong>Contoh terhitung:</strong> Dengan $p$: “7 bilangan prima” dan $q$: “7 bilangan genap”, diperoleh $v(p)=B$ dan $v(q)=S$. Maka $v(p\land q)=S$ karena tidak keduanya benar; $v(p\lor q)=B$ karena sedikitnya satu benar; $v(p\to q)=S$ karena anteseden benar dan konsekuen salah; serta $v(p\leftrightarrow q)=S$ karena nilainya berbeda.</li>
 <li><strong>Latihan 1:</strong> Misalkan $v(p)=S$ dan $v(q)=B$. Tentukan nilai $p\land q$ dan $p\lor q$.</li>
-<li><strong>Latihan 2:</strong> Dengan valuasi yang sama, tentukan nilai $p\to q$ dan $p\leftrightarrow q$, serta jelaskan aturan yang dipakai.</li>
+<li><strong>Latihan 2:</strong> Dengan valuasi yang sama, tentukan nilai $p\to q$ dan $p\leftrightarrow q$, serta jelaskan aturannya.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini memperlakukan atom sebagai satuan yang nilai kebenarannya telah diberikan. Penilaian kebenaran empiris atas isi kalimat atomik tidak dibahas. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<p>Subbab ini memperlakukan atom sebagai satuan yang nilai kebenarannya telah diberikan. Penilaian kebenaran empiris isi kalimat atomik tidak dibahas. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
 <h4>Keterkaitan</h4>
-<p>Pengenalan ini menjadi dasar untuk membaca perangkai dalam Subbab B dan menyusun ungkapan majemuk yang lebih panjang pada Subbab C. Pembahasan sejalan dengan pengantar logika proposisional dalam Levin (2024) dan Magnus &amp; Zach (2023).</p>
+<p>Pengenalan ini menjadi dasar untuk membaca perangkai pada Subbab B dan menyusun ungkapan majemuk yang lebih panjang pada Subbab C. Pembahasan sejalan dengan pengantar logika proposisional dalam Levin (2024) dan Magnus &amp; Zach (2023).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap bahwa semua perangkai berarti “dan”, atau bahwa implikasi salah setiap kali salah satu atom salah. Periksa aturan khusus tiap perangkai sebelum menetapkan hasil.</p>
+<p>Menganggap semua perangkai berarti “dan”, atau implikasi salah setiap kali salah satu atom salah. Periksa aturan khusus tiap perangkai sebelum menetapkan hasil.</p>
 </details>
 
 <details>
 <summary><h3>B. Peran kata hubung</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menerangkan bahwa kata hubung logis menentukan aturan nilai kebenaran, sehingga kata dalam kalimat perlu dipetakan dengan cermat ke perangkai formal.</p>
+<p><strong>Catatan:</strong> Subbab ini menerangkan bahwa kata hubung logis menentukan aturan nilai kebenaran. Karena itu, kata dalam kalimat perlu dipetakan dengan cermat ke perangkai formal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan fungsi negasi, konjungsi, disjungsi, implikasi, dan bikondisional serta menerjemahkan pemakaian dasarnya ke notasi logika proposisional.</p>
@@ -402,18 +402,18 @@
 <li>$\neg p$ menyatakan bahwa $p$ tidak benar.</li>
 <li>$p\land q$ mensyaratkan kedua komponennya benar.</li>
 <li>$p\lor q$ adalah disjungsi inklusif: satu atau kedua komponennya dapat benar.</li>
-<li>$p\to q$ menghubungkan anteseden dengan konsekuen, dengan satu keadaan yang membuatnya salah.</li>
-<li>$p\leftrightarrow q$ menyatakan kesetaraan nilai kebenaran kedua komponennya.</li>
+<li>$p\to q$ menghubungkan anteseden dengan konsekuen; ada satu keadaan yang membuatnya salah.</li>
+<li>$p\leftrightarrow q$ menyatakan kesamaan nilai kebenaran kedua komponennya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Perangkai adalah simbol yang membentuk rumus kompleks dari rumus yang lebih sederhana. Dalam notasi ini, $\neg$ merupakan perangkai satu tempat, sedangkan $\land,\lor,\to,\leftrightarrow$ menghubungkan dua rumus. Kata “atau” dipahami secara inklusif kecuali konteks secara eksplisit menetapkan makna lain. Ungkapan bahasa sehari-hari tidak selalu memiliki satu terjemahan logis tanpa penetapan atom dan konteks.</p>
+<p>Perangkai membentuk rumus kompleks dari rumus yang lebih sederhana. Dalam notasi ini, $\neg$ merupakan perangkai satu tempat, sedangkan $\land,\lor,\to,\leftrightarrow$ menghubungkan dua rumus. Kata “atau” dipahami secara inklusif, kecuali konteks secara eksplisit menetapkan makna lain. Ungkapan sehari-hari tidak selalu memiliki satu terjemahan logis tanpa penetapan atom dan konteks.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan aturan berikut: $v(\neg p)=B$ tepat ketika $v(p)=S$; $p\land q$ benar tepat ketika keduanya benar; $p\lor q$ salah tepat ketika keduanya salah; $p\to q$ salah tepat ketika $p=B$ dan $q=S$; $p\leftrightarrow q$ benar tepat ketika $v(p)=v(q)$. Saat menerjemahkan kalimat, tetapkan dahulu arti atom, lalu pilih perangkai berdasarkan hubungan yang dimaksud.</p>
+<p>Gunakan aturan berikut: $v(\neg p)=B$ tepat ketika $v(p)=S$; $p\land q$ benar tepat ketika keduanya benar; $p\lor q$ salah tepat ketika keduanya salah; $p\to q$ salah tepat ketika $p=B$ dan $q=S$; $p\leftrightarrow q$ benar tepat ketika $v(p)=v(q)$. Saat menerjemahkan kalimat, tetapkan arti atom, lalu pilih perangkai sesuai hubungan yang dimaksud.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh terhitung:</strong> Tetapkan $p$: “hujan turun” dan $q$: “jalan basah”. Kalimat “Jika hujan turun, maka jalan basah” ditulis $p\to q$. Untuk $v(p)=B$ dan $v(q)=S$, tabel implikasi memberi $v(p\to q)=S$. Jika $v(p)=S$ dan $v(q)=S$, hasilnya $B$, sebab implikasi hanya salah pada pasangan $B,S$.</li>
-<li><strong>Latihan 1:</strong> Tetapkan $r$: “lampu menyala”. Tuliskan bentuk negasi dari “lampu menyala” menggunakan $\neg$.</li>
-<li><strong>Latihan 2:</strong> Dengan $p$: “hari ini Senin” dan $q$: “hari ini libur”, jelaskan mengapa $p\lor q$ tidak dengan sendirinya berarti “tepat salah satu benar”.</li>
+<li><strong>Latihan 1:</strong> Tetapkan $r$: “lampu menyala”. Tuliskan negasi dari “lampu menyala” menggunakan $\neg$.</li>
+<li><strong>Latihan 2:</strong> Dengan $p$: “hari ini Senin” dan $q$: “hari ini libur”, jelaskan mengapa $p\lor q$ tidak berarti “tepat salah satu benar”.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Bahasan ini menggunakan makna baku perangkai dalam logika klasik. Nuansa pragmatis, makna eksklusif “atau”, dan struktur tata bahasa yang lebih rumit berada di luar cakupan. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
@@ -425,86 +425,86 @@
 
 <details>
 <summary><h3>C. Contoh susunan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini melatih pembacaan struktur dan urutan operasi pada proposisi molekuler yang memuat lebih dari satu perangkai.</p>
+<p><strong>Catatan:</strong> Subbab ini melatih pembacaan struktur dan urutan operasi pada proposisi molekuler dengan lebih dari satu perangkai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengidentifikasi perangkai utama, menggunakan tanda kurung untuk menghilangkan ambiguitas, dan mengevaluasi rumus bertingkat langkah demi langkah.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Tanda kurung menetapkan bagian rumus yang menjadi satu kesatuan.</li>
-<li>Rumus seperti $(p\land q)\to r$ berbeda dari $p\land(q\to r)$.</li>
-<li>Negasi dapat berlaku pada atom atau pada rumus majemuk, seperti $\neg(p\lor q)$.</li>
+<li>Rumus $(p\land q)\to r$ berbeda dari $p\land(q\to r)$.</li>
+<li>Negasi dapat berlaku pada atom atau rumus majemuk, seperti $\neg(p\lor q)$.</li>
 <li>Evaluasi rumus bertingkat dilakukan dari bagian terdalam menuju perangkai utama.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Perangkai utama suatu rumus adalah perangkai yang menghubungkan bagian-bagian terbesar setelah struktur tanda kurung diperhitungkan. Dalam $(p\land q)\to r$, perangkai utama ialah $\to$. Dalam $p\land(q\to r)$, perangkai utama ialah $\land$. Tanda kurung bukan atom dan tidak mengubah nilai kebenaran secara tersendiri; fungsinya menunjukkan pengelompokan.</p>
+<p>Perangkai utama menghubungkan bagian-bagian terbesar setelah struktur tanda kurung diperhitungkan. Dalam $(p\land q)\to r$, perangkai utama ialah $\to$. Dalam $p\land(q\to r)$, perangkai utamanya ialah $\land$. Tanda kurung bukan atom dan tidak mengubah nilai kebenaran; fungsinya menunjukkan pengelompokan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk mengevaluasi rumus, (1) baca tanda kurung terdalam, (2) hitung nilai bagian tersebut dengan aturan perangkainya, kemudian (3) gunakan nilai antara itu untuk menghitung perangkai di tingkat berikutnya. Jangan memilih urutan berdasarkan kebiasaan membaca kalimat. Jika rumus belum bertanda kurung dan dapat dibaca lebih dari satu cara, nyatakan pengelompokannya sebelum menghitung.</p>
+<p>Untuk mengevaluasi rumus, (1) baca tanda kurung terdalam, (2) hitung nilainya dengan aturan perangkai, lalu (3) gunakan nilai antara untuk menghitung perangkai di tingkat berikutnya. Jangan menentukan urutan berdasarkan kebiasaan membaca kalimat. Jika rumus tanpa tanda kurung dapat dibaca lebih dari satu cara, nyatakan pengelompokannya sebelum menghitung.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Ambil $v(p)=B$, $v(q)=S$, dan $v(r)=B$. Untuk $(p\land q)\to r$, hitung $v(p\land q)=B\land S=S$, lalu $S\to B=B$. Untuk $p\land(q\to r)$, hitung $v(q\to r)=S\to B=B$, lalu $B\land B=B$. Pada valuasi ini hasil kedua susunan sama, tetapi struktur rumusnya berbeda. Pembeda terlihat jika $v(p)=B$, $v(q)=B$, dan $v(r)=S$: $(p\land q)\to r$ bernilai $B\to S=S$, sedangkan $p\land(q\to r)$ bernilai $B\land(B\to S)=B\land S=S$.</li>
+<li><strong>Contoh terhitung:</strong> Ambil $v(p)=B$, $v(q)=S$, dan $v(r)=B$. Untuk $(p\land q)\to r$, diperoleh $v(p\land q)=B\land S=S$, lalu $S\to B=B$. Untuk $p\land(q\to r)$, diperoleh $v(q\to r)=S\to B=B$, lalu $B\land B=B$. Hasil kedua susunan sama pada valuasi ini, meski strukturnya berbeda. Perbedaannya terlihat jika $v(p)=S$, $v(q)=B$, dan $v(r)=S$: $(p\land q)\to r=(S\land B)\to S=S\to S=B$, sedangkan $p\land(q\to r)=S\land(B\to S)=S\land S=S$. Nilai berbeda, yaitu $B$ dan $S$, sehingga valuasi ini membedakan kedua struktur.</li>
 <li><strong>Latihan 1:</strong> Untuk $v(p)=S$, $v(q)=B$, tentukan nilai $\neg(p\land q)$ dengan menghitung bagian dalam terlebih dahulu.</li>
 <li><strong>Latihan 2:</strong> Tuliskan tanda kurung untuk menyatakan bahwa disjungsi $p\lor q$ menjadi anteseden bagi implikasi dengan konsekuen $r$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini menggunakan rumus proposisional dengan perangkai yang telah diperkenalkan. Konvensi prioritas perangkai yang berbeda tidak digunakan sebagai pengganti tanda kurung eksplisit. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<p>Subbab ini menggunakan rumus proposisional dengan perangkai yang telah diperkenalkan. Konvensi prioritas perangkai berbeda tidak digunakan sebagai pengganti tanda kurung eksplisit. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
 <h4>Keterkaitan</h4>
-<p>Identifikasi struktur merupakan prasyarat menghitung baris tabel kebenaran dan menjelaskan alasan penilaian. Penyusunan serta interpretasi rumus formal merupakan bagian dari logika proposisional dalam Magnus &amp; Zach (2023).</p>
+<p>Identifikasi struktur merupakan prasyarat untuk menghitung baris tabel kebenaran dan menjelaskan penilaian. Penyusunan serta interpretasi rumus formal merupakan bagian dari logika proposisional dalam Magnus &amp; Zach (2023).</p>
 <h4>Kesalahan umum</h4>
-<p>Menghitung perangkai utama sebelum bagian yang dikelompokkan, atau mengira dua rumus dengan atom yang sama pasti memiliki struktur dan arti yang sama. Periksa letak tanda kurung dan perangkai utama.</p>
+<p>Menghitung perangkai utama sebelum bagian yang dikelompokkan, atau mengira dua rumus dengan atom sama pasti memiliki struktur dan arti sama. Periksa letak tanda kurung dan perangkai utama.</p>
 </details>
 
 <details>
 <summary><h3>D. Menghitung jumlah atom</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghubungkan banyaknya atom berbeda dalam rumus dengan banyaknya baris yang diperlukan untuk tabel kebenaran lengkap.</p>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan jumlah atom berbeda dalam rumus dengan banyaknya baris yang diperlukan untuk tabel kebenaran lengkap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung atom proposisional yang berbeda dan menentukan jumlah valuasi yang mungkin untuk menyusun tabel kebenaran.</p>
+<p>Menghitung atom proposisional berbeda dan menentukan jumlah valuasi yang mungkin untuk menyusun tabel kebenaran.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jumlah atom dihitung dari variabel proposisional berbeda yang muncul, bukan dari jumlah kemunculan simbolnya.</li>
+<li>Jumlah atom dihitung dari variabel proposisional berbeda, bukan jumlah kemunculan simbolnya.</li>
 <li>Jika terdapat $n$ atom berbeda, tiap atom memiliki dua kemungkinan nilai.</li>
 <li>Jumlah valuasi lengkap untuk $n$ atom adalah $2^n$.</li>
 <li>Kolom rumus majemuk dihitung menggunakan nilai atom pada setiap baris.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Himpunan atom suatu rumus adalah kumpulan variabel proposisional berbeda di dalamnya. Misalnya, pada $(p\land q)\to p$, atom berbeda adalah $p$ dan $q$, sehingga jumlahnya $n=2$, walaupun $p$ muncul dua kali. Karena setiap atom dapat bernilai $B$ atau $S$, satu valuasi lengkap menetapkan nilai bagi seluruh atom dalam himpunan tersebut.</p>
+<p>Himpunan atom suatu rumus adalah kumpulan variabel proposisional berbeda di dalamnya. Misalnya, pada $(p\land q)\to p$, atom berbeda adalah $p$ dan $q$, sehingga jumlahnya $n=2$, meskipun $p$ muncul dua kali. Karena setiap atom dapat bernilai $B$ atau $S$, satu valuasi lengkap menetapkan nilai seluruh atom dalam himpunan tersebut.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung atom berbeda untuk memperoleh $n$, lalu hitung $2^n$ untuk jumlah baris tabel lengkap. Buat setiap kombinasi nilai atom tepat satu kali. Untuk kolom rumus, evaluasi subrumus sesuai pengelompokan. Jika atom yang sama muncul kembali, nilainya harus tetap sama dalam baris yang sama.</p>
+<p>Hitung atom berbeda untuk memperoleh $n$, lalu gunakan $2^n$ untuk menentukan jumlah baris tabel lengkap. Buat setiap kombinasi nilai atom tepat satu kali. Evaluasi kolom rumus sesuai pengelompokan. Jika atom yang sama muncul kembali, nilainya harus tetap sama dalam baris itu.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Rumus $(p\land q)\to p$ memuat dua atom berbeda, yaitu $p$ dan $q$, sehingga tabel lengkap memiliki $2^2=4$ baris. Urutan valuasi $(p,q)$ dapat ditulis $(B,B),(B,S),(S,B),(S,S)$. Nilai $p\land q$ berturut-turut $B,S,S,S$, sehingga nilai implikasi $(p\land q)\to p$ berturut-turut $B,B,B,B$. Hasil ini terverifikasi: pada dua baris pertama konsekuen $p=B$, sedangkan pada dua baris terakhir anteseden salah.</li>
+<li><strong>Contoh terhitung:</strong> Rumus $(p\land q)\to p$ memuat dua atom berbeda, $p$ dan $q$, sehingga tabel lengkap memiliki $2^2=4$ baris. Urutan valuasi $(p,q)$ dapat ditulis $(B,B),(B,S),(S,B),(S,S)$. Nilai $p\land q$ berturut-turut $B,S,S,S$, sehingga nilai implikasi $(p\land q)\to p$ berturut-turut $B,B,B,B$. Hasil ini terverifikasi: pada dua baris pertama konsekuen $p=B$, sedangkan pada dua baris terakhir anteseden salah.</li>
 <li><strong>Latihan 1:</strong> Tentukan banyak atom berbeda dan jumlah baris tabel lengkap untuk $p\lor(q\to r)$.</li>
 <li><strong>Latihan 2:</strong> Berapa kombinasi valuasi lengkap yang harus diperiksa untuk rumus $\neg p\leftrightarrow(p\land q)$? Jelaskan berdasarkan atom berbeda.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Penghitungan ini berlaku untuk atom proposisional klasik dengan dua nilai, $B$ dan $S$. Tabel parsial atau logika dengan lebih dari dua nilai tidak dibahas. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
 <h4>Keterkaitan</h4>
-<p>Jumlah baris yang benar memastikan tabel mencakup seluruh kemungkinan valuasi, yang diperlukan untuk memeriksa tautologi, kontradiksi, atau kontingensi pada tingkat pengantar. Teknik tabel kebenaran terkait dengan Stanford Online High School (2025) dan Levin (2024).</p>
+<p>Jumlah baris yang tepat memastikan tabel mencakup seluruh kemungkinan valuasi, yang diperlukan untuk memeriksa tautologi, kontradiksi, atau kontingensi pada tingkat pengantar. Teknik tabel kebenaran terkait dengan Stanford Online High School (2025) dan Levin (2024).</p>
 <h4>Kesalahan umum</h4>
-<p>Menghitung kemunculan atom, bukan atom berbeda, sehingga memperoleh baris terlalu banyak; atau menghilangkan kombinasi valuasi. Gunakan daftar atom unik sebelum menerapkan $2^n$.</p>
+<p>Menghitung kemunculan atom, bukan atom berbeda, sehingga baris terlalu banyak, atau menghilangkan kombinasi valuasi. Daftarkan atom unik sebelum menerapkan $2^n$.</p>
 </details>
 
 <details>
 <summary><h3>E. Menuliskan alasan penilaian</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membimbing penulisan alasan yang menunjukkan hubungan antara valuasi, aturan perangkai, dan nilai akhir rumus.</p>
+<p><strong>Catatan:</strong> Subbab ini membimbing penulisan alasan yang menghubungkan valuasi, aturan perangkai, dan nilai akhir rumus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyajikan penilaian nilai kebenaran sebagai argumen singkat yang dapat diperiksa, bukan hanya menyebutkan hasil akhir.</p>
+<p>Menyajikan penilaian nilai kebenaran sebagai argumen singkat yang dapat diperiksa, bukan sekadar hasil akhir.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Nyatakan nilai atom yang diberikan atau nilai pada baris tabel.</li>
 <li>Hitung subrumus dari bagian terdalam dan tuliskan nilai antaranya.</li>
 <li>Sebutkan aturan perangkai yang menentukan kesimpulan.</li>
-<li>Bedakan alasan untuk satu valuasi dari alasan yang berlaku pada seluruh valuasi.</li>
+<li>Bedakan alasan untuk satu valuasi dari alasan yang berlaku pada semua valuasi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Alasan penilaian adalah rangkaian pernyataan yang menghubungkan valuasi atom dengan nilai rumus. Notasi $v(\varphi)=B$ menyatakan bahwa rumus $\varphi$ bernilai benar di bawah valuasi $v$. Kesimpulan untuk satu valuasi tidak otomatis membuktikan bahwa rumus selalu benar; klaim tentang semua valuasi memerlukan pemeriksaan seluruh baris tabel atau argumen umum.</p>
+<p>Alasan penilaian menghubungkan valuasi atom dengan nilai rumus. Notasi $v(\varphi)=B$ menyatakan bahwa rumus $\varphi$ bernilai benar di bawah valuasi $v$. Kesimpulan untuk satu valuasi tidak otomatis membuktikan rumus selalu benar; klaim tentang semua valuasi memerlukan pemeriksaan seluruh baris tabel atau argumen umum.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tulis (1) valuasi atom, (2) nilai setiap subrumus yang diperlukan, (3) aturan perangkai utama, dan (4) kesimpulan. Contoh pola: “Karena $v(p)=B$ dan $v(q)=S$, aturan implikasi memberi $v(p\to q)=S$.” Untuk rumus kompleks, tunjukkan nilai antara agar pembaca dapat memeriksa setiap langkah.</p>
+<p>Tulis (1) valuasi atom, (2) nilai setiap subrumus yang diperlukan, (3) aturan perangkai utama, dan (4) kesimpulan. Contoh pola: “Karena $v(p)=B$ dan $v(q)=S$, aturan implikasi memberi $v(p\to q)=S$.” Untuk rumus kompleks, tunjukkan nilai antara agar setiap langkah dapat diperiksa.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Misalkan $\varphi=(p\lor q)\land\neg r$ dengan $v(p)=S$, $v(q)=B$, dan $v(r)=S$. Pertama, $v(p\lor q)=B$ karena disjungsi memiliki satu komponen benar. Kedua, $v(\neg r)=B$ karena negasi membalik nilai $S$. Maka $v(\varphi)=B\land B=B$. Alasan ini menggunakan nilai antara dan aturan konjungsi, sehingga hasil akhir dapat diverifikasi.</li>
+<li><strong>Contoh terhitung:</strong> Misalkan $\varphi=(p\lor q)\land\neg r$ dengan $v(p)=S$, $v(q)=B$, dan $v(r)=S$. Pertama, $v(p\lor q)=B$ karena disjungsi memiliki satu komponen benar. Kedua, $v(\neg r)=B$ karena negasi membalik nilai $S$. Maka $v(\varphi)=B\land B=B$. Nilai antara dan aturan konjungsi membuat hasil ini dapat diverifikasi.</li>
 <li><strong>Latihan 1:</strong> Untuk $v(p)=B$ dan $v(q)=S$, tuliskan alasan lengkap bahwa $p\leftrightarrow q$ bernilai $S$.</li>
 <li><strong>Latihan 2:</strong> Buat penjelasan langkah demi langkah untuk $(p\land q)\to r$ ketika $v(p)=B$, $v(q)=S$, dan $v(r)=S$.</li>
 </ul>
@@ -513,7 +513,7 @@
 <h4>Keterkaitan</h4>
 <p>Penulisan alasan menyatukan aturan perangkai, struktur rumus, dan tabel kebenaran dari subbab sebelumnya. Penekanan pada simbolisasi dan penalaran proposisional sesuai dengan pembahasan Rohatgi (2019), “Symbolic Logic and Proofs”.</p>
 <h4>Kesalahan umum</h4>
-<p>Menuliskan nilai akhir tanpa menunjukkan dasar, mencampur nilai pada baris yang berbeda, atau menggeneralisasi satu valuasi menjadi klaim universal. Pastikan setiap langkah memakai satu valuasi yang sama dan aturan yang tepat.</p>
+<p>Menuliskan nilai akhir tanpa dasar, mencampur nilai pada baris berbeda, atau menggeneralisasi satu valuasi menjadi klaim universal. Pastikan setiap langkah memakai valuasi yang sama dan aturan yang tepat.</p>
 </details>
 </details>
 
@@ -664,77 +664,77 @@ Baris kedua bernilai salah karena anteseden benar dan konsekuen salah; tiga bari
 
 <details>
 <summary><h2>Bab 5: Penetapan nilai kebenaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penetapan nilai benar atau salah bagi proposisi tunggal dan proposisi majemuk berdasarkan valuasi atau fakta yang dinyatakan dengan jelas. Pembahasan dibatasi pada penilaian, bukan pembuktian formal atau analisis empiris mendalam.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penetapan nilai benar atau salah bagi proposisi tunggal dan majemuk berdasarkan valuasi atau fakta yang dinyatakan jelas. Pembahasan berfokus pada penilaian, bukan pembuktian formal atau analisis empiris mendalam.</p>
 
 <details>
 <summary><h3>A. Tabel dua baris</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini memperkenalkan tabel dua baris untuk mencatat kedua kemungkinan nilai satu proposisi.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami cara menyajikan kemungkinan nilai kebenaran satu variabel proposisional secara lengkap dan teratur.</p>
-<h4>Poin bahasan</h4><ul><li>Satu proposisi atomik hanya memiliki dua kemungkinan nilai dalam logika klasik.</li><li>Baris tabel menyatakan kemungkinan penetapan nilai, bukan dua fakta yang sekaligus terjadi.</li><li>Tabel untuk beberapa variabel memiliki lebih banyak baris, sesuai semua kombinasi nilainya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Variabel proposisional, misalnya $p$, mewakili suatu proposisi. Nilai kebenarannya ditulis $v(p) \in \{B, S\}$, dengan $B$ berarti benar dan $S$ berarti salah. Tabel dua baris untuk $p$ mencantumkan kedua kemungkinan itu: $v(p)=B$ dan $v(p)=S$.</p>
+<h4>Tujuan</h4><p>Memahami penyajian lengkap dan teratur bagi kemungkinan nilai kebenaran satu variabel proposisional.</p>
+<h4>Poin bahasan</h4><ul><li>Satu proposisi atomik memiliki dua kemungkinan nilai dalam logika klasik.</li><li>Baris tabel menyatakan kemungkinan penetapan nilai, bukan dua fakta yang terjadi sekaligus.</li><li>Tabel beberapa variabel memiliki lebih banyak baris sesuai semua kombinasi nilainya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel proposisional, misalnya $p$, mewakili suatu proposisi. Nilai kebenarannya ditulis $v(p) \in \{B, S\}$, dengan $B$ berarti benar dan $S$ berarti salah. Tabel dua baris untuk $p$ mencantumkan kedua kemungkinan: $v(p)=B$ dan $v(p)=S$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk $n$ variabel proposisional terdapat $2^n$ kemungkinan valuasi. Susun satu baris untuk tiap kombinasi nilai. Untuk satu variabel, tabelnya ialah:</p>
 <table><thead><tr><th>$p$</th></tr></thead><tbody><tr><td>$B$</td></tr><tr><td>$S$</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan $p$ adalah “$2+3=5$”. Penilaian proposisi ini menghasilkan $v(p)=B$. Tabel dua baris tetap mencatat ruang kemungkinan $B$ dan $S$; berdasarkan fakta aritmetika yang diberikan, baris yang sesuai ialah baris $B$.</li><li><strong>Latihan 1:</strong> Buat tabel dua baris untuk proposisi $q$ dan tuliskan arti setiap baris.</li><li><strong>Latihan 2:</strong> Berapa banyak kombinasi valuasi untuk $p$ dan $q$? Daftarkan semuanya.</li></ul>
-<h4>Batas Cakupan</h4><p>Subbab ini hanya membangun tabel kemungkinan untuk satu variabel dan menyatakan prinsip jumlah baris; tabel lengkap perangkai majemuk dibahas pada tingkat yang sesuai dengan bab tentang tabel kebenaran. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Tabel dua baris menjadi dasar untuk membedakan nilai aktual suatu proposisi dari kemungkinan nilai yang dipertimbangkan dalam tabel. Penyajian tabel kebenaran selaras dengan pengantar logika proposisional Levin (2024) dan pembahasan tabel kebenaran Stanford Online High School (2025).</p>
-<h4>Kesalahan umum</h4><p>Jangan menafsirkan dua baris sebagai klaim bahwa proposisi yang sama benar dan salah sekaligus. Baris-baris itu menyatakan kemungkinan penilaian yang berbeda.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan $p$ adalah “$2+3=5$”. Penilaian menghasilkan $v(p)=B$. Tabel dua baris tetap mencatat kemungkinan $B$ dan $S$; berdasarkan fakta aritmetika, baris yang sesuai ialah $B$.</li><li><strong>Latihan 1:</strong> Buat tabel dua baris untuk proposisi $q$ dan jelaskan arti setiap baris.</li><li><strong>Latihan 2:</strong> Berapa kombinasi valuasi untuk $p$ dan $q$? Daftarkan semuanya.</li></ul>
+<h4>Batas Cakupan</h4><p>Subbab ini membangun tabel kemungkinan untuk satu variabel dan menyatakan prinsip jumlah baris. Tabel lengkap perangkai majemuk dibahas pada bab tentang tabel kebenaran. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
+<h4>Keterkaitan</h4><p>Tabel dua baris membantu membedakan nilai aktual suatu proposisi dari kemungkinan nilai dalam tabel. Penyajian tabel kebenaran selaras dengan pengantar logika proposisional Levin (2024) dan pembahasan tabel kebenaran Stanford Online High School (2025).</p>
+<h4>Kesalahan umum</h4><p>Jangan menafsirkan dua baris sebagai klaim bahwa proposisi yang sama benar dan salah sekaligus. Baris-baris itu menyatakan kemungkinan penilaian berbeda.</p>
 </details>
 
 <details>
 <summary><h3>B. Nilai benar dan salah</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menetapkan arti nilai $B$ dan $S$ serta cara menentukan nilai proposisi majemuk dari valuasi.</p>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan nilai $B$ dan $S$ serta cara menentukan nilai proposisi majemuk dari valuasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan valuasi untuk menilai proposisi atomik dan menghitung nilai pernyataan yang dibentuk dengan perangkai logika.</p>
-<h4>Poin bahasan</h4><ul><li>Proposisi memiliki nilai kebenaran dalam penilaian tertentu.</li><li>Negasi membalik nilai proposisi.</li><li>Konjungsi, disjungsi, implikasi, dan biimplikasi dinilai menurut aturan kebenaran masing-masing.</li><li>Nilai proposisi majemuk ditentukan oleh nilai komponen dan struktur rumusnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Valuasi $v$ menetapkan nilai kepada variabel proposisional. Untuk proposisi majemuk, valuasi diperluas secara komposisional. Negasi $\neg p$ benar tepat ketika $p$ salah; $p \land q$ benar tepat ketika keduanya benar; $p \lor q$ benar ketika sekurang-kurangnya satu benar; $p \to q$ salah hanya ketika $p$ benar dan $q$ salah; $p \leftrightarrow q$ benar ketika keduanya bernilai sama.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan nilai dapat ditulis: $v(\neg p)=B$ tepat ketika $v(p)=S$; $v(p\land q)=B$ tepat ketika $v(p)=v(q)=B$; $v(p\lor q)=S$ tepat ketika $v(p)=v(q)=S$; $v(p\to q)=S$ tepat ketika $v(p)=B$ dan $v(q)=S$; serta $v(p\leftrightarrow q)=B$ tepat ketika $v(p)=v(q)$. Hitung dari bagian terdalam rumus, dengan memperhatikan tanda kurung.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=B$ dan $v(q)=S$. Maka $v(\neg p)=S$, $v(p\land q)=S$, $v(p\lor q)=B$, $v(p\to q)=S$, dan $v(p\leftrightarrow q)=S$. Hasil implikasi salah karena anteseden benar dan konsekuen salah.</li><li><strong>Latihan 1:</strong> Jika $v(p)=S$ dan $v(q)=B$, tentukan nilai $\neg p$, $p\land q$, dan $p\to q$.</li><li><strong>Latihan 2:</strong> Jika $v(p)=B$ dan $v(q)=B$, tentukan nilai $(p\land q)\leftrightarrow p$.</li></ul>
-<h4>Batas Cakupan</h4><p>Aturan diberikan untuk logika proposisional klasik dua nilai. Logika dengan nilai kebenaran lebih dari dua tidak termasuk dalam bab ini. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Aturan ini merupakan dasar pengisian kolom pada tabel kebenaran dan penerapan simbolisasi yang dibahas dalam sumber pengantar logika, termasuk Magnus dan Zach (2023) serta Rohatgi (2019).</p>
-<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menganggap $p\to q$ sama dengan hubungan sebab-akibat dalam bahasa sehari-hari, atau menganggap $\lor$ selalu berarti “tepat satu”. Dalam logika klasik, $p\lor q$ mencakup kemungkinan keduanya benar.</p>
+<h4>Poin bahasan</h4><ul><li>Proposisi memiliki nilai kebenaran dalam penilaian tertentu.</li><li>Negasi membalik nilai proposisi.</li><li>Konjungsi, disjungsi, implikasi, dan biimplikasi mengikuti aturan kebenaran masing-masing.</li><li>Nilai proposisi majemuk ditentukan oleh nilai komponen dan struktur rumusnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Valuasi $v$ menetapkan nilai kepada variabel proposisional dan diperluas secara komposisional untuk proposisi majemuk. Negasi $\neg p$ benar tepat ketika $p$ salah; $p \land q$ benar tepat ketika keduanya benar; $p \lor q$ benar ketika sekurang-kurangnya satu benar; $p \to q$ salah hanya ketika $p$ benar dan $q$ salah; $p \leftrightarrow q$ benar ketika keduanya bernilai sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan nilai: $v(\neg p)=B$ tepat ketika $v(p)=S$; $v(p\land q)=B$ tepat ketika $v(p)=v(q)=B$; $v(p\lor q)=S$ tepat ketika $v(p)=v(q)=S$; $v(p\to q)=S$ tepat ketika $v(p)=B$ dan $v(q)=S$; serta $v(p\leftrightarrow q)=B$ tepat ketika $v(p)=v(q)$. Hitung dari bagian terdalam rumus dengan memperhatikan tanda kurung.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=S$ dan $v(q)=B$. Untuk rumus $\neg p \land (p \lor q)$, hitung bertahap: $\neg p=B$; $p \lor q=B$ karena $q=B$; maka $\neg p \land (p \lor q)=B\land B=B$. Jadi, hasil akhirnya $B$.</li><li><strong>Latihan 1:</strong> Jika $v(p)=S$ dan $v(q)=B$, tentukan nilai $\neg p$, $p\land q$, dan $p\to q$.</li><li><strong>Latihan 2:</strong> Jika $v(p)=B$ dan $v(q)=B$, tentukan nilai $(p\land q)\leftrightarrow p$.</li></ul>
+<h4>Batas Cakupan</h4><p>Aturan berlaku untuk logika proposisional klasik dua nilai. Logika dengan lebih dari dua nilai kebenaran tidak termasuk dalam bab ini. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
+<h4>Keterkaitan</h4><p>Aturan ini menjadi dasar pengisian kolom tabel kebenaran dan penerapan simbolisasi dalam sumber pengantar logika, termasuk Magnus dan Zach (2023) serta Rohatgi (2019).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan $p\to q$ dengan sebab-akibat dalam bahasa sehari-hari atau menganggap $\lor$ selalu berarti “tepat satu”. Dalam logika klasik, $p\lor q$ mencakup kemungkinan keduanya benar.</p>
 </details>
 
 <details>
 <summary><h3>C. Contoh penilaian fakta</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini melatih penetapan nilai kebenaran proposisi atomik dengan memperjelas isi, waktu, dan konteks klaim faktual.</p>
+<p><strong>Catatan:</strong> Subbab ini melatih penetapan nilai proposisi atomik dengan memperjelas isi, waktu, dan konteks klaim faktual.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menilai proposisi berdasarkan fakta yang tersedia tanpa mencampuradukkan kebenaran kalimat dengan keyakinan atau ketidaktahuan penilai.</p>
-<h4>Poin bahasan</h4><ul><li>Kalimat deklaratif yang dapat dinilai benar atau salah merupakan calon proposisi.</li><li>Rujukan waktu, objek, satuan, dan kondisi harus cukup jelas.</li><li>Kesimpulan penilaian harus mengikuti fakta atau asumsi yang dinyatakan.</li><li>Ketidaktersediaan bukti bagi penilai tidak dengan sendirinya menjadi nilai ketiga dalam logika dua nilai.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Proposisi faktual menyatakan sesuatu tentang objek atau keadaan. Dalam model dua nilai, proposisi yang telah ditetapkan maknanya dan dinilai pada konteks tertentu memperoleh tepat satu nilai, $B$ atau $S$. Kalimat tanya, perintah, dan ungkapan yang belum memiliki rujukan jelas tidak langsung diberi nilai sebagai proposisi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan (1) kalimat deklaratif yang dinilai, (2) makna istilah dan konteksnya, (3) fakta atau asumsi yang relevan, lalu (4) nilai $B$ atau $S$. Jika fakta tidak diberikan atau tidak diketahui, nyatakan bahwa penilaian belum dapat ditetapkan dari informasi yang tersedia; jangan menyimpulkan nilai dari ketiadaan informasi.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Tetapkan $p$ sebagai “Bilangan 12 habis dibagi 3” dan gunakan fakta aritmetika bahwa $12=3\times4$. Karena terdapat bilangan bulat 4 sebagai hasil bagi, proposisi $p$ benar, sehingga $v(p)=B$.</li><li><strong>Latihan 1:</strong> Tetapkan $q$ sebagai “Bilangan 15 adalah bilangan genap”. Berikan nilai $v(q)$ dan alasan berdasarkan definisi bilangan genap.</li><li><strong>Latihan 2:</strong> Nilai kalimat “Besok hujan” tanpa tanggal dan lokasi yang ditetapkan. Jelaskan informasi apa yang perlu diperjelas sebelum penilaian faktual dilakukan.</li></ul>
-<h4>Batas Cakupan</h4><p>Contoh menggunakan fakta sederhana yang dapat diperiksa langsung. Penilaian klaim ilmiah, hukum, atau berita yang memerlukan sumber dan metode verifikasi khusus tidak dikembangkan di sini. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Penetapan nilai proposisi atomik menyediakan masukan bagi valuasi pada subbab B. Pembedaan antara kalimat dan proposisi sejalan dengan pengantar logika simbolik dalam Magnus dan Zach (2023) serta Rohatgi (2019).</p>
-<h4>Kesalahan umum</h4><p>Jangan menyebut suatu klaim salah hanya karena belum diketahui benar. Periksa pula apakah kalimatnya cukup jelas dan apakah fakta pendukung benar-benar relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Kalimat deklaratif yang dapat dinilai benar atau salah merupakan calon proposisi.</li><li>Rujukan waktu, objek, satuan, dan kondisi harus cukup jelas.</li><li>Penilaian harus mengikuti fakta atau asumsi yang dinyatakan.</li><li>Ketiadaan bukti bagi penilai tidak otomatis menjadi nilai ketiga dalam logika dua nilai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Proposisi faktual menyatakan sesuatu tentang objek atau keadaan. Dalam model dua nilai, proposisi yang maknanya telah ditetapkan dan dinilai pada konteks tertentu memperoleh tepat satu nilai, $B$ atau $S$. Kalimat tanya, perintah, dan ungkapan tanpa rujukan jelas tidak langsung diberi nilai sebagai proposisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan (1) kalimat deklaratif yang dinilai, (2) makna istilah dan konteks, (3) fakta atau asumsi relevan, lalu (4) nilai $B$ atau $S$. Jika fakta tidak diberikan atau tidak diketahui, nyatakan bahwa penilaian belum dapat ditetapkan dari informasi yang tersedia; jangan menyimpulkan nilai dari ketiadaan informasi.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Tetapkan $p$ sebagai “Bilangan 12 habis dibagi 3” dan gunakan fakta $12=3\times4$. Karena hasil baginya adalah bilangan bulat 4, proposisi $p$ benar, sehingga $v(p)=B$.</li><li><strong>Latihan 1:</strong> Tetapkan $q$ sebagai “Bilangan 15 adalah bilangan genap”. Berikan nilai $v(q)$ dan alasan berdasarkan definisi bilangan genap.</li><li><strong>Latihan 2:</strong> Nilai kalimat “Besok hujan” tanpa tanggal dan lokasi. Jelaskan informasi yang perlu diperjelas sebelum penilaian faktual.</li></ul>
+<h4>Batas Cakupan</h4><p>Contoh menggunakan fakta sederhana yang dapat diperiksa langsung. Penilaian klaim ilmiah, hukum, atau berita yang memerlukan sumber dan metode verifikasi khusus tidak dibahas. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
+<h4>Keterkaitan</h4><p>Penetapan nilai proposisi atomik menyediakan masukan bagi valuasi pada subbab B. Pembedaan antara kalimat dan proposisi sejalan dengan pengantar logika simbolik Magnus dan Zach (2023) serta Rohatgi (2019).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut klaim salah hanya karena belum diketahui benar. Periksa pula kejelasan kalimat dan relevansi fakta pendukung.</p>
 </details>
 
 <details>
 <summary><h3>D. Soal penetapan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menyediakan latihan menetapkan nilai proposisi tunggal dan majemuk dengan valuasi yang dinyatakan eksplisit.</p>
+<p><strong>Catatan:</strong> Subbab ini menyediakan latihan penetapan nilai proposisi tunggal dan majemuk dengan valuasi eksplisit.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melakukan penilaian secara konsisten, menunjukkan dasar penetapan, dan membedakan soal berbasis valuasi dari soal berbasis fakta.</p>
-<h4>Poin bahasan</h4><ul><li>Identifikasi variabel dan nilai yang diberikan.</li><li>Gunakan aturan perangkai tanpa mengubah struktur rumus.</li><li>Untuk klaim faktual, pisahkan fakta yang diberikan dari kesimpulan.</li><li>Periksa hasil dengan aturan khusus perangkai yang digunakan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Soal valuasi menetapkan nilai variabel, misalnya $v(p)=B$ dan $v(q)=S$, lalu meminta nilai rumus. Soal faktual memberikan isi variabel dan informasi pendukung untuk menentukan valuasinya. Kedua jenis soal memerlukan dasar penilaian yang eksplisit.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk rumus majemuk, tulis nilai variabel terlebih dahulu, hitung nilai subrumus, kemudian hitung rumus keseluruhan. Jika rumus memiliki tanda kurung, evaluasi sesuai pengelompokan tersebut. Untuk tabel dengan dua variabel, periksa keempat pasangan $(B,B)$, $(B,S)$, $(S,B)$, dan $(S,S)$.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=S$ dan $v(q)=B$. Nilai $p\lor q=B$ karena $q=B$. Nilai $\neg q=S$. Maka $v((p\lor q)\land\neg q)=B\land S=S$. Jadi hasil akhir rumus adalah $S$.</li><li><strong>Latihan 1:</strong> Diberikan $v(p)=B$, $v(q)=S$, dan $v(r)=B$. Tentukan nilai $(p\to q)\lor r$ dengan menunjukkan nilai subrumus.</li><li><strong>Latihan 2:</strong> Diberikan $v(p)=S$ dan $v(q)=S$. Tentukan nilai $p\leftrightarrow q$ serta jelaskan aturan yang digunakan.</li></ul>
+<h4>Tujuan</h4><p>Melakukan penilaian secara konsisten, menunjukkan dasarnya, dan membedakan soal berbasis valuasi dari soal berbasis fakta.</p>
+<h4>Poin bahasan</h4><ul><li>Identifikasi variabel dan nilai yang diberikan.</li><li>Gunakan aturan perangkai tanpa mengubah struktur rumus.</li><li>Untuk klaim faktual, pisahkan fakta dari kesimpulan.</li><li>Periksa hasil dengan aturan perangkai yang digunakan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Soal valuasi menetapkan nilai variabel, misalnya $v(p)=B$ dan $v(q)=S$, lalu meminta nilai rumus. Soal faktual memberikan isi variabel dan informasi pendukung untuk menentukan valuasi. Keduanya memerlukan dasar penilaian yang eksplisit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk rumus majemuk, tulis nilai variabel, hitung subrumus, lalu hitung rumus keseluruhan. Ikuti pengelompokan tanda kurung. Untuk tabel dua variabel, periksa keempat pasangan $(B,B)$, $(B,S)$, $(S,B)$, dan $(S,S)$.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=S$ dan $v(q)=B$. Nilai $p\lor q=B$ karena $q=B$. Nilai $\neg q=S$. Maka $v((p\lor q)\land\neg q)=B\land S=S$. Jadi, hasil akhir rumus adalah $S$.</li><li><strong>Latihan 1:</strong> Diberikan $v(p)=B$, $v(q)=S$, dan $v(r)=B$. Tentukan nilai $(p\to q)\lor r$ dengan menunjukkan nilai subrumus.</li><li><strong>Latihan 2:</strong> Diberikan $v(p)=S$ dan $v(q)=S$. Tentukan nilai $p\leftrightarrow q$ serta aturan yang digunakan.</li></ul>
 <h4>Batas Cakupan</h4><p>Latihan tidak menuntut pembuktian kesetaraan rumus, penyederhanaan aljabar Boolean, atau penarikan kesimpulan dari premis majemuk. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Latihan menerapkan aturan pada subbab B dan memperluas pembacaan tabel yang diperkenalkan pada subbab A. Penyusunan baris dan kolom mengikuti pendekatan tabel kebenaran dalam Levin (2024) dan Stanford Online High School (2025).</p>
-<h4>Kesalahan umum</h4><p>Jangan menghitung rumus berdasarkan urutan baca kiri ke kanan tanpa memperhatikan tanda kurung. Jangan pula menyalin nilai variabel secara keliru saat rumus menggunakan negasi.</p>
+<h4>Keterkaitan</h4><p>Latihan menerapkan aturan subbab B dan memperluas pembacaan tabel dari subbab A. Penyusunan baris dan kolom mengikuti pendekatan tabel kebenaran Levin (2024) dan Stanford Online High School (2025).</p>
+<h4>Kesalahan umum</h4><p>Jangan menghitung rumus dari kiri ke kanan tanpa memperhatikan tanda kurung. Jangan menyalin nilai variabel secara keliru saat rumus menggunakan negasi.</p>
 </details>
 
 <details>
 <summary><h3>E. Memeriksa contoh dengan fakta</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memeriksa kecocokan antara klaim faktual, simbolisasi, valuasi, dan kesimpulan nilai kebenarannya.</p>
+<p><strong>Catatan:</strong> Subbab ini memeriksa kecocokan klaim faktual, simbolisasi, valuasi, dan kesimpulan nilai kebenarannya.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memvalidasi penilaian dengan melacak alasan dari fakta awal sampai nilai akhir, serta menemukan kesalahan pada contoh yang diberikan.</p>
-<h4>Poin bahasan</h4><ul><li>Pastikan proposisi yang disimbolkan mempertahankan makna kalimat asal.</li><li>Periksa setiap nilai atomik terhadap fakta atau asumsi yang dinyatakan.</li><li>Hitung nilai rumus sesuai aturan perangkai.</li><li>Bedakan kesalahan fakta, kesalahan simbolisasi, dan kesalahan penerapan aturan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Pemeriksaan contoh adalah audit berurutan atas representasi dan penilaian: kalimat ditetapkan sebagai proposisi, proposisi diberi simbol, fakta menetapkan valuasi, lalu aturan logika menentukan nilai rumus majemuk. Kesimpulan sah hanya jika setiap tahap konsisten.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa: (1) tulis makna $p,q,\ldots$; (2) catat fakta dan nilai masing-masing; (3) tulis rumus dengan tanda kurung yang tepat; (4) hitung subrumus; (5) cocokkan hasil dengan definisi perangkai. Jika suatu fakta belum tersedia, tandai valuasi itu sebagai belum ditetapkan, bukan sebagai $S$.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan $p$ berarti “4 adalah bilangan genap” dan $q$ berarti “4 lebih besar dari 2”. Dari definisi bilangan genap, $4=2\times2$, sehingga $v(p)=B$. Dari urutan bilangan bulat, $4>2$, sehingga $v(q)=B$. Maka $v(p\land q)=B$ karena kedua komponennya benar. Pemeriksaan terhadap fakta dan aturan konjungsi memberi hasil yang sama.</li><li><strong>Latihan 1:</strong> Periksa contoh berikut: $p$ berarti “9 habis dibagi 3”, $q$ berarti “9 bilangan genap”, dan kesimpulan yang diajukan ialah $p\land q=B$. Tentukan apakah kesimpulan itu benar dengan menilai kedua komponen.</li><li><strong>Latihan 2:</strong> Untuk $p$ benar dan $q$ salah, seorang siswa menyatakan $p\to q=B$. Temukan letak kesalahan dan berikan nilai yang benar.</li></ul>
-<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada konsistensi fakta sederhana dan aturan nilai proposisional. Penilaian kualitas sumber empiris atau penyelesaian sengketa fakta berada di luar cakupan. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Subbab ini menyatukan penilaian fakta pada subbab C dengan perhitungan valuasi pada subbab B dan latihan pada subbab D. Pemisahan antara bahasa, simbol, dan aturan penilaian mendukung pembacaan logika proposisional sebagaimana dipaparkan dalam sumber rujukan bab ini.</p>
-<h4>Kesalahan umum</h4><p>Jangan menganggap hasil yang benar secara kebetulan sebagai penalaran yang benar. Setiap klaim atomik harus memiliki dasar, simbolisasi harus tepat, dan nilai rumus harus mengikuti aturan perangkai.</p>
+<h4>Tujuan</h4><p>Memvalidasi penilaian dengan melacak alasan dari fakta awal hingga nilai akhir, serta menemukan kesalahan pada contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan proposisi yang disimbolkan mempertahankan makna kalimat asal.</li><li>Periksa nilai atomik terhadap fakta atau asumsi yang dinyatakan.</li><li>Hitung nilai rumus sesuai aturan perangkai.</li><li>Bedakan kesalahan fakta, simbolisasi, dan penerapan aturan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemeriksaan contoh mengaudit representasi dan penilaian secara berurutan: kalimat ditetapkan sebagai proposisi, diberi simbol, fakta menetapkan valuasi, lalu aturan logika menentukan nilai rumus majemuk. Kesimpulan sah jika setiap tahap konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa: (1) tulis makna $p,q,\ldots$; (2) catat fakta dan nilainya; (3) tulis rumus dengan tanda kurung tepat; (4) hitung subrumus; (5) cocokkan hasil dengan definisi perangkai. Jika fakta belum tersedia, tandai valuasi sebagai belum ditetapkan, bukan $S$.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Misalkan $p$ berarti “4 adalah bilangan genap” dan $q$ berarti “4 lebih besar dari 2”. Karena $4=2\times2$, maka $v(p)=B$. Karena $4>2$, maka $v(q)=B$. Jadi, $v(p\land q)=B$ karena kedua komponennya benar. Pemeriksaan fakta dan aturan konjungsi memberi hasil yang sama.</li><li><strong>Latihan 1:</strong> Periksa contoh berikut: $p$ berarti “9 habis dibagi 3”, $q$ berarti “9 bilangan genap”, dan kesimpulannya $p\land q=B$. Tentukan kebenaran kesimpulan dengan menilai kedua komponen.</li><li><strong>Latihan 2:</strong> Untuk $p$ benar dan $q$ salah, seorang siswa menyatakan $p\to q=B$. Temukan kesalahan dan berikan nilai yang benar.</li></ul>
+<h4>Batas Cakupan</h4><p>Pemeriksaan dibatasi pada konsistensi fakta sederhana dan aturan nilai proposisional. Penilaian kualitas sumber empiris atau penyelesaian sengketa fakta tidak dibahas. (Rujukan utama: Stanford Online High School (2025); Levin (2024)).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyatukan penilaian fakta pada subbab C, perhitungan valuasi pada subbab B, dan latihan pada subbab D. Pemisahan bahasa, simbol, dan aturan penilaian mendukung pembacaan logika proposisional sebagaimana dipaparkan dalam sumber rujukan bab ini.</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap hasil yang kebetulan benar sebagai penalaran yang benar. Setiap klaim atomik memerlukan dasar, simbolisasi harus tepat, dan nilai rumus harus mengikuti aturan perangkai.</p>
 </details>
 </details>
 
@@ -792,7 +792,7 @@ Baris kedua bernilai salah karena anteseden benar dan konsekuen salah; tiga bari
 <h4>Poin bahasan</h4><ul><li>Tautologi tidak bergantung pada fakta khusus tentang nilai atomiknya.</li><li>Rumus tautologis dapat digunakan untuk mengenali pola penalaran yang valid.</li><li>Suatu argumen dapat diuji melalui rumus kondisional yang menghubungkan premis dan kesimpulannya.</li><li>Tautologi menyediakan cara memeriksa bentuk logis, bukan kebenaran faktual premis dalam keadaan tertentu.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk premis $\alpha_1,\ldots,\alpha_n$ dan kesimpulan $\beta$, rumus $(\alpha_1\land\cdots\land\alpha_n)\to\beta$ disebut tautologi jika tidak ada valuasi yang membuat semua premis benar dan kesimpulan salah. Dalam hal itu, kesimpulan merupakan konsekuensi logis premis, ditulis $\alpha_1,\ldots,\alpha_n\models\beta$. Jika ada valuasi yang membuat semua premis benar tetapi kesimpulan salah, rumus kondisional tersebut bukan tautologi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa pola argumen, bentuk konjungsi semua premis sebagai anteseden dan letakkan kesimpulan sebagai konsekuen. Buat tabel kebenaran rumus itu. Apabila setiap baris bernilai $B$, bentuk argumen valid. Apabila ditemukan baris dengan semua premis $B$ dan kesimpulan $S$, baris tersebut menunjukkan bahwa bentuk argumen tidak valid.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Periksa pola dari premis $p\to q$ dan $p$ menuju kesimpulan $q$. Rumus pengujinya ialah $((p\to q)\land p)\to q$. Pada empat valuasi $(p,q)=(B,B),(B,S),(S,B),(S,S)$, nilai rumus berturut-turut $B,S?$. Pemeriksaan baris kedua: $p\to q=S$, sehingga anteseden keseluruhan $S$ dan rumus bernilai $B$, bukan $S$. Pada baris pertama, premis gabungan $B$ dan $q=B$, sehingga hasil $B$; pada dua baris dengan $p=S$, premis gabungan $S$ dan hasil $B$. Jadi keempat hasilnya $B$ dan bentuk argumen valid.</li><li><strong>Latihan 1:</strong> Uji pola dari premis $p\to q$ dan $q$ menuju kesimpulan $p$. Cari atau tolak valuasi tandingan.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa $p\lor\neg p$ benar untuk semua valuasi tanpa menyimpulkan bahwa $p$ sendiri selalu benar.</li></ul>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Periksa pola dari premis $p\to q$ dan $p$ menuju kesimpulan $q$. Rumus pengujinya ialah $((p\to q)\land p)\to q$. Pada keempat valuasi (p,q)=(B,B),(B,S),(S,B),(S,S), nilai rumus berturut-turut adalah B, B, B, B. Khusus pada baris kedua (B,S), p->q=S membuat anteseden (p->q) and p bernilai S, sehingga implikasi bernilai B.</li><li><strong>Latihan 1:</strong> Uji pola dari premis $p\to q$ dan $q$ menuju kesimpulan $p$. Cari atau tolak valuasi tandingan.</li><li><strong>Latihan 2:</strong> Jelaskan mengapa $p\lor\neg p$ benar untuk semua valuasi tanpa menyimpulkan bahwa $p$ sendiri selalu benar.</li></ul>
 <h4>Batas Cakupan</h4><p>Manfaat yang dibahas terbatas pada pengujian bentuk argumen proposisional. Tautologi tidak menetapkan apakah premis suatu argumen benar secara empiris, dan validitas bentuk tidak dengan sendirinya menjamin kebenaran faktual kesimpulan tanpa premis yang benar. (Rujukan utama: Stanford Online High School (2025); Magnus & Zach (2023)).</p>
 <h4>Keterkaitan</h4><p>Pengujian argumen menerapkan tabel kebenaran pada rumus majemuk. Cara menyatakan hasil pengujian secara jelas dibahas pada subbab E.</p>
 <h4>Kesalahan umum</h4><p>Pada contoh, baris dengan $p=B$ dan $q=S$ tidak membuat rumus penguji salah karena premis $p\to q$ sudah salah. Kekeliruan ialah mengabaikan nilai premis dan hanya melihat nilai kesimpulan.</p>
@@ -1222,27 +1222,27 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 
 <details>
 <summary><h2>Bab 10: Kebenaran dan konteks</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas bagaimana waktu, tempat, dan penutur dapat memengaruhi penilaian kalimat, serta cara menetapkan konteks dan memeriksa nilai kebenaran. Pembahasan berfokus pada kalimat deklaratif dan logika proposisional; kalimat yang konteksnya belum ditentukan belum diberi nilai kebenaran tunggal.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengaruh waktu, tempat, dan penutur terhadap penilaian kalimat, serta cara menetapkan konteks dan memeriksa nilai kebenaran. Pembahasan berfokus pada kalimat deklaratif dan logika proposisional. Kalimat yang konteksnya belum ditentukan belum memiliki nilai kebenaran tunggal.</p>
 
 <details>
 <summary><h3>A. Kalimat bergantung waktu</h3></summary>
 <p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan isi kalimat dari waktu yang diperlukan untuk menilai kebenarannya.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan kapan kalimat yang memuat penanda waktu memiliki nilai kebenaran yang tegas, dan menjelaskan mengapa nilai itu dapat berubah ketika waktu penilaiannya berubah.</p>
+<h4>Tujuan</h4><p>Menentukan kapan kalimat yang memuat penanda waktu memiliki nilai kebenaran tegas dan menjelaskan mengapa nilainya dapat berubah seiring waktu penilaian.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Ungkapan seperti “sekarang”, “hari ini”, dan “kemarin” memerlukan waktu acuan.</li>
-<li>Perubahan nilai kebenaran suatu kalimat tidak dengan sendirinya mengubah aturan perangkai logika.</li>
+<li>Perubahan nilai kebenaran kalimat tidak dengan sendirinya mengubah aturan perangkai logika.</li>
 <li>Kalimat harus ditafsirkan pada waktu yang ditentukan sebelum diperlakukan sebagai proposisi bernilai tunggal.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $s$ adalah kalimat, $t$ waktu penilaian, dan $C$ konteks yang memuat waktu tersebut. Nilai kebenaran kalimat dalam konteks ditulis $v_C(s)\in\{B,S\}$, dengan $B$ berarti benar dan $S$ berarti salah. Jika $s$ berbunyi “hari ini tanggal 1 Januari”, kalimat itu belum memiliki nilai tunggal sampai waktu penilaian ditetapkan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tetapkan waktu penilaian $t$, tafsirkan penanda waktu relatif terhadap $t$, lalu periksa fakta yang dinyatakan. Catat hasilnya sebagai $v_t(s)$. Jika dua waktu menghasilkan nilai berbeda, tuliskan keduanya, misalnya $v_{t_1}(s)=B$ dan $v_{t_2}(s)=S$. Jangan menyimpulkan bahwa pernyataan tanpa penanda waktu memiliki nilai yang sama dengan pernyataan bertanda waktu.</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $s$ adalah kalimat, $t$ waktu penilaian, dan $C$ konteks yang memuat waktu tersebut. Nilai kebenaran kalimat dalam konteks ditulis $v_C(s)\in\{B,S\}$, dengan $B$ berarti benar dan $S$ berarti salah. Kalimat “Hari ini tanggal 1 Januari” belum memiliki nilai tunggal sampai waktu penilaian ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan waktu penilaian $t$, tafsirkan penanda waktu relatif terhadap $t$, lalu periksa fakta yang dinyatakan. Catat hasilnya sebagai $v_t(s)$. Jika dua waktu menghasilkan nilai berbeda, tuliskan keduanya, misalnya $v_{t_1}(s)=B$ dan $v_{t_2}(s)=S$. Jangan menyamakan pernyataan tanpa penanda waktu dengan pernyataan bertanda waktu.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Tetapkan $t_1=$ 1 Januari 2025 dan $t_2=$ 2 Januari 2025. Misalkan $s$: “Hari ini tanggal 1 Januari 2025.” Pada $t_1$, tanggal pada kalimat sama dengan tanggal penilaian, sehingga $v_{t_1}(s)=B$. Pada $t_2$, keduanya berbeda, sehingga $v_{t_2}(s)=S$. Hasil tersebut mengikuti tanggal yang ditetapkan dalam contoh, bukan klaim tentang waktu penutur sekarang.</li>
-<li><strong>Latihan 1:</strong> Dengan waktu penilaian 10 Maret 2025, tentukan nilai kebenaran kalimat “Kemarin tanggal 9 Maret 2025.” Nyatakan aturan penafsiran “kemarin” yang digunakan.</li>
-<li><strong>Latihan 2:</strong> Buat dua waktu penilaian yang menghasilkan nilai berbeda bagi kalimat “Sekarang hari Senin”. Jelaskan informasi kalender yang dibutuhkan untuk menjawabnya.</li>
+<li><strong>Contoh terhitung:</strong> Tetapkan $t_1=$ 1 Januari 2025 dan $t_2=$ 2 Januari 2025. Misalkan $s$: “Hari ini tanggal 1 Januari 2025.” Pada $t_1$, tanggal dalam kalimat sama dengan tanggal penilaian, sehingga $v_{t_1}(s)=B$. Pada $t_2$, keduanya berbeda, sehingga $v_{t_2}(s)=S$. Hasil ini mengikuti tanggal yang ditetapkan dalam contoh, bukan klaim tentang waktu penutur sekarang.</li>
+<li><strong>Latihan 1:</strong> Dengan waktu penilaian 10 Maret 2025, tentukan nilai kebenaran “Kemarin tanggal 9 Maret 2025”. Nyatakan aturan penafsiran “kemarin” yang digunakan.</li>
+<li><strong>Latihan 2:</strong> Buat dua waktu penilaian yang menghasilkan nilai berbeda bagi “Sekarang hari Senin”. Jelaskan informasi kalender yang diperlukan.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas logika temporal formal, perubahan keadaan secara matematis, atau teori fisika tentang waktu. (Rujukan utama: Magnus & Zach (2023); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Setelah waktu ditetapkan, kalimat dapat dievaluasi seperti proposisi biasa. Prinsip yang sama berlaku bagi konteks tempat dan penutur pada subbab berikutnya.</p>
+<h4>Keterkaitan</h4><p>Setelah waktu ditetapkan, kalimat dapat dievaluasi seperti proposisi biasa. Prinsip yang sama berlaku untuk konteks tempat dan penutur pada subbab berikutnya.</p>
 <h4>Kesalahan umum</h4><p>Menganggap “hari ini” merujuk pada tanggal yang sama bagi semua pembaca, atau menyebut kalimat itu selalu benar karena pernah benar pada suatu waktu.</p>
 </details>
 
@@ -1254,18 +1254,18 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <h4>Poin bahasan</h4><ul>
 <li>Kata “di sini”, “dekat”, dan “sebelah kiri” memerlukan lokasi atau sudut pandang acuan.</li>
 <li>Kalimat yang sama dapat memiliki nilai berbeda di lokasi berbeda.</li>
-<li>Lokasi saja belum cukup apabila objek rujukan atau arah pandang tidak ditentukan.</li>
+<li>Lokasi saja belum cukup jika objek rujukan atau arah pandang tidak ditentukan.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $l$ adalah lokasi penilaian. Notasi $v_l(s)$ menyatakan nilai kebenaran kalimat $s$ pada lokasi itu, dengan asumsi objek dan arti kata-katanya telah ditentukan. Kalimat “Perpustakaan berada di sini” memerlukan penetapan arti “di sini” serta letak perpustakaan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan lokasi yang dirujuk oleh ungkapan tempat; identifikasi objek, batas wilayah, atau sudut pandang yang diperlukan; lalu bandingkan klaim kalimat dengan fakta yang tersedia. Jika salah satu unsur tersebut belum diketahui, tandai bahwa nilai kebenaran belum dapat ditentukan dari informasi yang diberikan.</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $l$ adalah lokasi penilaian. Notasi $v_l(s)$ menyatakan nilai kebenaran kalimat $s$ di lokasi itu, dengan asumsi objek dan arti kata-katanya telah ditentukan. Kalimat “Perpustakaan berada di sini” memerlukan penetapan arti “di sini” serta letak perpustakaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan lokasi yang dirujuk ungkapan tempat; identifikasi objek, batas wilayah, atau sudut pandang yang diperlukan; lalu bandingkan klaim dengan fakta yang tersedia. Jika salah satu unsur belum diketahui, tandai bahwa nilai kebenaran tidak dapat ditentukan dari informasi yang diberikan.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Tetapkan dua lokasi penilaian, $l_A$ dan $l_B$. Diketahui sebagai fakta dalam contoh bahwa gedung perpustakaan berada di $l_A$, bukan di $l_B$. Untuk $s$: “Perpustakaan berada di sini”, dengan “di sini” berarti lokasi penilaian, diperoleh $v_{l_A}(s)=B$ dan $v_{l_B}(s)=S$. Kesimpulan berlaku berdasarkan fakta dan penafsiran yang dinyatakan.</li>
-<li><strong>Latihan 1:</strong> Nilai kalimat “Pintu berada di sebelah kiri meja” jika denah menetapkan meja dan pintu, tetapi arah pandang pengamat belum ditentukan. Jelaskan apakah nilai kebenarannya sudah dapat dipastikan.</li>
+<li><strong>Contoh terhitung:</strong> Tetapkan dua lokasi penilaian, $l_A$ dan $l_B$. Dalam contoh, gedung perpustakaan berada di $l_A$, bukan di $l_B$. Untuk $s$: “Perpustakaan berada di sini”, dengan “di sini” berarti lokasi penilaian, diperoleh $v_{l_A}(s)=B$ dan $v_{l_B}(s)=S$. Kesimpulan ini mengikuti fakta dan penafsiran yang dinyatakan.</li>
+<li><strong>Latihan 1:</strong> Nilai “Pintu berada di sebelah kiri meja” jika denah menetapkan meja dan pintu, tetapi arah pandang pengamat belum ditentukan. Jelaskan apakah nilai kebenarannya dapat dipastikan.</li>
 <li><strong>Latihan 2:</strong> Rumuskan ulang “Kantor berada di dekat sini” agar dapat diperiksa tanpa bergantung pada lokasi pembaca. Sebutkan fakta lokasi yang masih diperlukan.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ukuran universal untuk kata “dekat” dan tidak membahas geometri atau sistem koordinat secara mendalam. (Rujukan utama: Magnus & Zach (2023); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Penetapan lokasi melengkapi penetapan waktu. Kedua jenis konteks dapat dicatat bersama ketika satu kalimat memuat penanda waktu dan tempat.</p>
-<h4>Kesalahan umum</h4><p>Menganggap kata “di sini” menunjuk satu lokasi tetap, atau menyimpulkan klaim salah hanya karena lokasi acuan belum diketahui.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ukuran universal untuk kata “dekat” atau membahas geometri dan sistem koordinat secara mendalam. (Rujukan utama: Magnus & Zach (2023); Levin (2024)).</p>
+<h4>Keterkaitan</h4><p>Penetapan lokasi melengkapi penetapan waktu. Kedua jenis konteks dapat dicatat bersama jika kalimat memuat penanda waktu dan tempat.</p>
+<h4>Kesalahan umum</h4><p>Menganggap “di sini” menunjuk satu lokasi tetap, atau menyimpulkan klaim salah hanya karena lokasi acuan belum diketahui.</p>
 </details>
 
 <details>
@@ -1275,40 +1275,40 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <h4>Tujuan</h4><p>Menentukan rujukan kata ganti atau ungkapan yang bergantung pada penutur sebelum menilai kalimat.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Kata “saya”, “kami”, dan “milik saya” memperoleh rujukan dari penutur.</li>
-<li>Penutur dan waktu ujaran merupakan bagian konteks yang dapat diperlukan untuk menafsirkan kalimat.</li>
+<li>Penutur dan waktu ujaran dapat menjadi bagian konteks yang diperlukan untuk menafsirkan kalimat.</li>
 <li>Setelah rujukan ditetapkan, isi kalimat dapat diuji terhadap fakta.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $a$ adalah penutur. Notasi $v_a(s)$ menyatakan nilai kebenaran kalimat $s$ ketika kata yang bergantung pada penutur ditafsirkan dengan $a$ sebagai penuturnya. Contohnya, “Saya lahir di Bandung” menyatakan klaim tentang orang yang sedang berbicara, bukan tentang pembaca secara otomatis.</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $a$ adalah penutur. Notasi $v_a(s)$ menyatakan nilai kebenaran kalimat $s$ ketika kata yang bergantung pada penutur ditafsirkan dengan $a$ sebagai penutur. Contohnya, “Saya lahir di Bandung” menyatakan klaim tentang orang yang berbicara, bukan otomatis tentang pembaca.</p>
 <h4>Rumus &amp; prosedur</h4><p>Identifikasi penutur; ganti kata ganti dengan rujukan yang jelas; tetapkan fakta yang relevan; lalu nilai klaim. Jika penutur tidak diketahui, nilai kebenaran kalimat tentang identitas atau pengalaman penutur belum dapat ditetapkan dari kalimat itu saja.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Diketahui bahwa penutur $a$ adalah Rani dan Rani lahir di Bandung. Untuk $s$: “Saya lahir di Bandung”, rujukan “saya” adalah Rani; berdasarkan fakta yang diberikan, $v_a(s)=B$. Jika penutur $b$ adalah Dimas dan Dimas lahir di Surabaya, maka $v_b(s)=S$. Kedua hasil mengikuti fakta yang dinyatakan dalam contoh.</li>
-<li><strong>Latihan 1:</strong> Tafsirkan “Saya adalah ketua kelas” ketika penuturnya ditetapkan sebagai Sinta. Informasi apa yang diperlukan untuk menentukan nilai kebenarannya?</li>
-<li><strong>Latihan 2:</strong> Ubah “Kami sudah membaca bab ini” menjadi kalimat dengan rujukan kelompok yang jelas. Jelaskan fakta apa yang perlu diperiksa.</li>
+<li><strong>Contoh terhitung:</strong> Diketahui penutur $a$ adalah Rani dan Rani lahir di Bandung. Dalam $s$: “Saya lahir di Bandung”, rujukan “saya” adalah Rani. Berdasarkan fakta tersebut, $v_a(s)=B$. Jika penutur $b$ adalah Dimas dan Dimas lahir di Surabaya, maka $v_b(s)=S$. Kedua hasil mengikuti fakta dalam contoh.</li>
+<li><strong>Latihan 1:</strong> Tafsirkan “Saya adalah ketua kelas” ketika penuturnya Sinta. Informasi apa yang diperlukan untuk menentukan nilai kebenarannya?</li>
+<li><strong>Latihan 2:</strong> Ubah “Kami sudah membaca bab ini” menjadi kalimat dengan rujukan kelompok yang jelas. Jelaskan fakta yang perlu diperiksa.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas teori formal tentang indeksikalitas, maksud penutur, atau syarat kebenaran ujaran dalam linguistik. (Rujukan utama: Magnus & Zach (2023); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Penentuan penutur merupakan salah satu cara menetapkan konteks sebelum memakai valuasi proposisional. Sesudah rujukan jelas, kalimat dapat dirumuskan ulang agar mudah diperiksa.</p>
-<h4>Kesalahan umum</h4><p>Menganggap “saya” selalu merujuk pada penulis, atau memperlakukan kalimat yang sama seolah-olah mempunyai rujukan penutur tetap di semua percakapan.</p>
+<h4>Keterkaitan</h4><p>Penentuan penutur merupakan salah satu cara menetapkan konteks sebelum memakai valuasi proposisional. Setelah rujukan jelas, kalimat dapat dirumuskan ulang agar mudah diperiksa.</p>
+<h4>Kesalahan umum</h4><p>Menganggap “saya” selalu merujuk pada penulis, atau menganggap rujukan penutur dalam kalimat yang sama tetap di semua percakapan.</p>
 </details>
 
 <details>
 <summary><h3>D. Merumuskan ulang</h3></summary>
 <p><strong>Catatan:</strong> Fokus subbab ini adalah menghilangkan ambiguitas konteks tanpa mengubah klaim yang dimaksud.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menulis ulang kalimat kontekstual menjadi pernyataan yang memiliki rujukan dan kondisi penilaian yang eksplisit.</p>
+<h4>Tujuan</h4><p>Menulis ulang kalimat kontekstual menjadi pernyataan dengan rujukan dan kondisi penilaian yang eksplisit.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Ganti penanda relatif dengan waktu, lokasi, atau nama penutur yang jelas.</li>
 <li>Pertahankan isi klaim; jangan menambahkan fakta yang tidak diberikan.</li>
-<li>Bedakan rumusan ulang yang setara dari pernyataan baru yang lebih kuat atau lebih lemah.</li>
+<li>Bedakan rumusan ulang yang setara dari pernyataan baru yang lebih kuat atau lemah.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Perumusan ulang adalah penggantian bentuk kalimat dengan bentuk yang lebih eksplisit, dengan maksud mempertahankan kondisi kebenaran pada konteks yang telah ditetapkan. Sebagai contoh, “Besok saya hadir” dapat dirumuskan “Rani akan hadir pada 12 Mei 2025” apabila penuturnya Rani dan “besok” pada konteks itu berarti 12 Mei 2025.</p>
+<h4>Definisi &amp; notasi</h4><p>Perumusan ulang mengganti bentuk kalimat dengan bentuk yang lebih eksplisit, dengan maksud mempertahankan kondisi kebenaran pada konteks yang ditetapkan. Contohnya, “Besok saya hadir” dapat dirumuskan “Rani akan hadir pada 12 Mei 2025” jika penuturnya Rani dan “besok” dalam konteks itu berarti 12 Mei 2025.</p>
 <h4>Rumus &amp; prosedur</h4><p>Catat unsur yang belum tetap: waktu, tempat, penutur, dan rujukan kata ganti. Tentukan masing-masing berdasarkan informasi yang tersedia. Ganti ungkapan relatif dengan rujukan eksplisit, lalu periksa apakah rumusan baru menyatakan klaim yang sama. Jika informasi tidak tersedia, nyatakan asumsi yang diperlukan atau biarkan nilai kebenaran belum ditentukan.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Konteks menetapkan penutur sebagai Rani, waktu ujaran 11 Mei 2025, dan arti “besok” sebagai 12 Mei 2025. Kalimat “Besok saya hadir” dirumuskan menjadi “Rani hadir pada 12 Mei 2025”. Jika fakta yang diberikan menyatakan Rani hadir pada tanggal itu, kedua rumusan bernilai $B$; jika fakta menyatakan ia tidak hadir, keduanya bernilai $S$. Perumusan ulang mempertahankan penutur dan tanggal, bukan menetapkan fakta kehadiran tanpa bukti.</li>
-<li><strong>Latihan 1:</strong> Rumuskan ulang “Hari ini toko itu buka” dengan konteks tanggal 3 Juni 2025. Tandai informasi yang masih diperlukan untuk menilai klaim buka.</li>
+<li><strong>Contoh terhitung:</strong> Konteks menetapkan penutur sebagai Rani, waktu ujaran 11 Mei 2025, dan arti “besok” sebagai 12 Mei 2025. Kalimat “Besok saya hadir” dirumuskan menjadi “Rani hadir pada 12 Mei 2025”. Jika fakta menyatakan Rani hadir pada tanggal itu, kedua rumusan bernilai $B$; jika fakta menyatakan ia tidak hadir, keduanya bernilai $S$. Perumusan ulang mempertahankan penutur dan tanggal, bukan menetapkan kehadiran tanpa bukti.</li>
+<li><strong>Latihan 1:</strong> Rumuskan ulang “Hari ini toko itu buka” dengan konteks tanggal 3 Juni 2025. Tandai informasi yang masih diperlukan untuk menilai klaim tersebut.</li>
 <li><strong>Latihan 2:</strong> Rumuskan “Rumah saya dekat sekolah” agar rujukan penutur dan sekolah jelas. Jelaskan mengapa kata “dekat” mungkin masih memerlukan kriteria.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan parafrasa sastra, analisis wacana, atau penentuan fakta yang tidak tersedia dalam konteks. (Rujukan utama: Magnus & Zach (2023); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Rumusan eksplisit memudahkan penerapan definisi proposisi dan valuasi, serta menjadi prasyarat untuk memeriksa contoh dengan fakta.</p>
+<h4>Keterkaitan</h4><p>Rumusan eksplisit memudahkan penerapan definisi proposisi dan valuasi serta menjadi prasyarat pemeriksaan contoh berdasarkan fakta.</p>
 <h4>Kesalahan umum</h4><p>Mengganti kalimat dengan klaim yang tampak lebih jelas tetapi menambahkan tanggal, tempat, penutur, atau fakta yang tidak diberikan.</p>
 </details>
 
@@ -1316,16 +1316,16 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
 <p><strong>Catatan:</strong> Fokus subbab ini adalah menerapkan valuasi dan perangkai logika setelah proposisi serta konteks ditetapkan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai proposisi tunggal dan gabungan menggunakan nilai $B$ dan $S$, tanpa mencampur ketidakjelasan konteks dengan aturan logika.</p>
+<h4>Tujuan</h4><p>Menilai proposisi tunggal dan gabungan dengan nilai $B$ dan $S$, tanpa mencampur ketidakjelasan konteks dengan aturan logika.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Valuasi menetapkan nilai bagi setiap proposisi atomik.</li>
 <li>Nilai negasi, konjungsi, disjungsi, implikasi, dan bikondisional ditentukan oleh tabel kebenaran.</li>
 <li>Tabel kebenaran memeriksa semua kemungkinan valuasi bagi variabel yang terlibat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Valuasi $v$ memetakan setiap proposisi atomik ke $\{B,S\}$, misalnya $v(p)=B$. Negasi $\neg p$ benar tepat ketika $p$ salah. Konjungsi $p\land q$ benar jika keduanya benar; disjungsi $p\lor q$ benar jika sekurang-kurangnya satu benar; $p\to q$ salah hanya ketika $p$ benar dan $q$ salah; $p\leftrightarrow q$ benar ketika nilai kedua sisi sama.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tetapkan valuasi atomik. Evaluasi subrumus menurut tanda kurung dan aturan perangkai, atau susun tabel untuk seluruh kombinasi nilai. Untuk $n$ variabel atomik, tabel memuat $2^n$ baris. Hasil hanya berlaku bagi valuasi yang ditetapkan atau bagi semua baris jika yang diperiksa adalah tautologi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan valuasi atomik. Evaluasi subrumus menurut tanda kurung dan aturan perangkai, atau susun tabel untuk semua kombinasi nilai. Untuk $n$ variabel atomik, tabel memuat $2^n$ baris. Hasil hanya berlaku bagi valuasi yang ditetapkan, atau bagi semua baris jika yang diperiksa adalah tautologi.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Misalkan $v(p)=B$ dan $v(q)=S$. Maka $v(\neg p)=S$, $v(p\land q)=S$, $v(p\lor q)=B$, $v(p\to q)=S$, dan $v(p\leftrightarrow q)=S$. Untuk memeriksa implikasi, anteseden $p$ benar sedangkan konsekuen $q$ salah, yaitu satu-satunya keadaan yang membuat implikasi salah.</li>
+<li><strong>Contoh terhitung:</strong> Tetapkan konteks $c$: Jakarta, 18 Agustus 2025, dengan penutur Rani berada di Jakarta. Misalkan $p$: “Hari ini tanggal 17 Agustus 2025” dan $q$: “Saya berada di Jakarta.” Pada konteks itu, $v_c(p)=S$ dan $v_c(q)=B$. Maka $v_c(\neg p)=B$, $v_c(p\land q)=S$, dan $v_c(p\to q)=B$. Implikasi bernilai benar karena antesedennya salah.</li>
 <li><strong>Latihan 1:</strong> Jika $v(p)=S$ dan $v(q)=B$, tentukan nilai $v((\neg p)\land q)$ dan tunjukkan evaluasi setiap subrumus.</li>
 <li><strong>Latihan 2:</strong> Buat tabel kebenaran untuk $p\to q$ dan $q\to p$. Tentukan apakah kedua kolom akhir selalu sama.</li>
 </ul>
@@ -1336,24 +1336,24 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 
 <details>
 <summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ini adalah memisahkan aturan logika dari pemeriksaan apakah proposisi atomik sesuai dengan fakta yang tersedia.</p>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah memisahkan aturan logika dari pemeriksaan kesesuaian proposisi atomik dengan fakta yang tersedia.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menguji nilai kebenaran klaim atomik berdasarkan fakta yang relevan, lalu menghitung nilai kalimat gabungan secara transparan.</p>
+<h4>Tujuan</h4><p>Menguji nilai kebenaran klaim atomik berdasarkan fakta relevan, lalu menghitung nilai kalimat gabungan secara transparan.</p>
 <h4>Poin bahasan</h4><ul>
-<li>Logika menentukan cara menggabungkan nilai proposisi, bukan kebenaran faktual proposisi itu sendiri.</li>
+<li>Logika menentukan cara menggabungkan nilai proposisi, bukan kebenaran faktualnya.</li>
 <li>Setiap klaim perlu dicocokkan dengan fakta, definisi, atau asumsi yang dinyatakan.</li>
-<li>Kesimpulan harus dibatasi oleh informasi yang benar-benar tersedia.</li>
+<li>Kesimpulan harus dibatasi oleh informasi yang tersedia.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Fakta yang diterima dalam suatu soal menetapkan valuasi bagi proposisi atomik. Jika $p$ menyatakan “bilangan 8 genap” dan $q$ menyatakan “bilangan 8 lebih besar dari 5”, definisi bilangan genap dan perbandingan bilangan menetapkan nilai keduanya. Perangkai logika kemudian menentukan nilai kalimat gabungan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Uraikan kalimat menjadi proposisi atomik; tuliskan fakta atau definisi yang dipakai; tetapkan valuasi; evaluasi perangkai; dan periksa apakah kesimpulan sesuai dengan langkah tersebut. Jika fakta penting tidak diberikan atau tidak dapat diverifikasi, jangan menggantinya dengan dugaan; nyatakan bahwa nilai belum dapat dipastikan.</p>
+<h4>Definisi &amp; notasi</h4><p>Fakta yang diterima dalam suatu soal menetapkan valuasi proposisi atomik. Jika $p$ menyatakan “bilangan 8 genap” dan $q$ menyatakan “bilangan 8 lebih besar dari 5”, definisi bilangan genap dan perbandingan bilangan menetapkan nilainya. Perangkai logika kemudian menentukan nilai kalimat gabungan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uraikan kalimat menjadi proposisi atomik; tuliskan fakta atau definisi yang dipakai; tetapkan valuasi; evaluasi perangkai; lalu periksa kesimpulannya. Jika fakta penting tidak diberikan atau tidak dapat diverifikasi, jangan menggantinya dengan dugaan. Nyatakan bahwa nilainya belum dapat dipastikan.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Ambil $p$: “8 adalah bilangan genap” dan $q$: “8 lebih besar dari 5”. Berdasarkan definisi bilangan genap, $8=2\cdot4$, sehingga $v(p)=B$. Berdasarkan urutan bilangan bulat, $8>5$, sehingga $v(q)=B$. Maka $v(p\land q)=B$, $v(p\to q)=B$, dan $v(p\leftrightarrow q)=B$. Setiap hasil mengikuti nilai atomik dan aturan perangkai yang telah dinyatakan.</li>
-<li><strong>Latihan 1:</strong> Tetapkan $p$: “15 habis dibagi 3” dan $q$: “15 habis dibagi 2”. Uji kedua klaim dengan pembagian bilangan bulat, tetapkan valuasi, lalu nilai $p\land\neg q$.</li>
-<li><strong>Latihan 2:</strong> Periksa klaim “Semua bilangan prima adalah ganjil” dengan contoh tandingan yang sesuai definisi bilangan prima. Nyatakan nilai kebenaran klaim universal dan jelaskan mengapa satu contoh cukup untuk menolaknya.</li>
+<li><strong>Contoh terhitung:</strong> Ambil $p$: “8 adalah bilangan genap” dan $q$: “8 lebih besar dari 5”. Berdasarkan definisi bilangan genap, $8=2\cdot4$, sehingga $v(p)=B$. Berdasarkan urutan bilangan bulat, $8>5$, sehingga $v(q)=B$. Maka $v(p\land q)=B$, $v(p\to q)=B$, dan $v(p\leftrightarrow q)=B$. Setiap hasil mengikuti nilai atomik dan aturan perangkai yang dinyatakan.</li>
+<li><strong>Latihan 1:</strong> Tetapkan $p$: “15 habis dibagi 3” dan $q$: “15 habis dibagi 2”. Uji keduanya dengan pembagian bilangan bulat, tetapkan valuasi, lalu nilai $p\land\neg q$.</li>
+<li><strong>Latihan 2:</strong> Periksa klaim “Semua bilangan prima adalah ganjil” dengan contoh tandingan sesuai definisi bilangan prima. Nyatakan nilai kebenaran klaim universal dan jelaskan mengapa satu contoh cukup untuk menolaknya.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan metode pencarian fakta empiris atau evaluasi mutu sumber secara luas. Contoh matematika diperiksa melalui definisi dan operasi yang dinyatakan. (Rujukan utama: Magnus & Zach (2023); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Pemeriksaan fakta memasok nilai bagi proposisi atomik; tabel kebenaran lalu menentukan nilai kalimat gabungan. Pemisahan ini menjaga agar penalaran logis tidak disamakan dengan pembuktian fakta.</p>
-<h4>Kesalahan umum</h4><p>Menganggap bentuk logis yang sah menjamin premis faktualnya benar, atau menyimpulkan fakta dari contoh yang tidak mencukupi.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan fakta memasok nilai bagi proposisi atomik; tabel kebenaran menentukan nilai kalimat gabungan. Pemisahan ini mencegah penalaran logis disamakan dengan pembuktian fakta.</p>
+<h4>Kesalahan umum</h4><p>Menganggap bentuk logis yang sah menjamin premis faktualnya benar, atau menyimpulkan fakta dari contoh yang tidak memadai.</p>
 </details>
 </details>
 
@@ -1479,52 +1479,52 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 
 <details>
 <summary><h2>Bab 12: Proposisi dalam matematika</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kalimat matematika yang mempunyai nilai kebenaran, cara menilai nilai tersebut berdasarkan makna dan asumsi yang dinyatakan, serta cara menuliskan alasan penilaiannya. Fokusnya ialah proposisi dan bentuk logis dasar, bukan teknik pembuktian formal atau pengembangan teori himpunan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kalimat matematika yang mempunyai nilai kebenaran, cara menilainya berdasarkan makna dan asumsi, serta cara menuliskan alasannya. Fokusnya ialah proposisi dan bentuk logis dasar, bukan teknik pembuktian formal atau pengembangan teori himpunan.</p>
 
 <details>
 <summary><h3>A. Pernyataan tentang bilangan</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini mengenali proposisi aritmetika dan membedakan kebenaran pernyataan dari bentuk kalimatnya.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta didik dapat menentukan apakah kalimat tentang bilangan merupakan proposisi, menyatakan nilai kebenarannya dalam domain yang ditentukan, dan memberi alasan aritmetis yang memadai.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan apakah kalimat tentang bilangan merupakan proposisi, menyatakan nilai kebenarannya pada domain tertentu, dan memberi alasan aritmetis yang memadai.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Proposisi ialah kalimat deklaratif yang tepat mempunyai satu nilai kebenaran, benar atau salah.</li>
-<li>Kalimat tanya, perintah, dan kalimat yang memuat variabel bebas yang belum ditentukan umumnya belum merupakan proposisi.</li>
-<li>Nilai kebenaran suatu kalimat bilangan bergantung pada makna simbol, domain, dan asumsi yang digunakan.</li>
+<li>Kalimat tanya, perintah, dan kalimat dengan variabel bebas yang belum ditentukan umumnya belum merupakan proposisi.</li>
+<li>Nilai kebenaran kalimat bilangan bergantung pada makna simbol, domain, dan asumsi yang digunakan.</li>
 <li>Pernyataan salah tetap merupakan proposisi; kesalahan isi tidak menghilangkan statusnya sebagai proposisi.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Gunakan $B$ untuk benar dan $S$ untuk salah. Contohnya, “$7$ adalah bilangan prima” merupakan proposisi bernilai $B$, sedangkan “$9$ adalah bilangan prima” merupakan proposisi bernilai $S$. Kalimat “$n$ adalah bilangan prima” belum memiliki nilai kebenaran tertentu sebelum nilai $n$ ditetapkan atau variabelnya dikuantifikasi. Jika proposisi dilambangkan dengan $p$, valuasi $v$ menetapkan $v(p) \in \{B,S\}$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu objek dan domain yang dimaksud, lalu tafsirkan istilah matematika, lakukan perhitungan atau gunakan definisi, dan simpulkan nilai kebenaran. Untuk bilangan bulat, misalnya, “$a$ membagi $b$” berarti terdapat bilangan bulat $k$ sehingga $b=ak$. Jangan menyimpulkan nilai hanya dari kemiripan bentuk atau dari beberapa contoh yang terbatas.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan $B$ untuk benar dan $S$ untuk salah. “$7$ adalah bilangan prima” merupakan proposisi bernilai $B$, sedangkan “$9$ adalah bilangan prima” bernilai $S$. Kalimat “$n$ adalah bilangan prima” belum memiliki nilai kebenaran tertentu sebelum nilai $n$ ditetapkan atau variabelnya dikuantifikasi. Jika proposisi dilambangkan dengan $p$, valuasi $v$ menetapkan $v(p) \in \{B,S\}$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan objek dan domain, tafsirkan istilah matematika, lakukan perhitungan atau gunakan definisi, lalu simpulkan nilai kebenaran. Untuk bilangan bulat, “$a$ membagi $b$” berarti terdapat bilangan bulat $k$ sehingga $b=ak$. Jangan menyimpulkan nilai hanya dari kemiripan bentuk atau beberapa contoh terbatas.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Nilai kalimat “$15$ habis dibagi $3$” pada bilangan bulat. Karena $15=3\cdot5$ dan $5$ bilangan bulat, definisi keterbagian terpenuhi. Jadi kalimat itu proposisi dan bernilai $B$.</li>
+<li><strong>Contoh terhitung:</strong> Nilai kalimat “$15$ habis dibagi $3$” pada bilangan bulat. Karena $15=3\cdot5$ dan $5$ bilangan bulat, definisi keterbagian terpenuhi. Jadi, kalimat itu proposisi bernilai $B$.</li>
 <li><strong>Latihan 1:</strong> Tentukan apakah “$2+5=8$” merupakan proposisi dan tentukan nilainya. Berikan alasan melalui perhitungan.</li>
-<li><strong>Latihan 2:</strong> Untuk domain bilangan bulat, tentukan apakah “$n$ genap” sudah merupakan proposisi. Jelaskan informasi apa yang masih diperlukan.</li>
+<li><strong>Latihan 2:</strong> Pada domain bilangan bulat, tentukan apakah “$n$ genap” sudah merupakan proposisi. Jelaskan informasi yang masih diperlukan.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Subbab ini menggunakan aritmetika elementer untuk memeriksa proposisi; pembuktian teorema tentang keterbagian dan sifat bilangan dibahas di luar cakupan. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Pembedaan antara proposisi dan kalimat terbuka menjadi dasar untuk memahami pernyataan tentang bangun serta pernyataan berkuantor. Pembahasan proposisi dan nilai kebenaran sejalan dengan pengantar logika proposisional Levin (2024), bagian 3.1.</p>
-<h4>Kesalahan umum</h4><p>Menganggap setiap kalimat matematika sebagai proposisi, menganggap kalimat salah bukan proposisi, atau memberi nilai pada kalimat ber-variabel bebas tanpa menetapkan nilai variabel maupun kuantornya.</p>
+<h4>Keterkaitan</h4><p>Pembedaan proposisi dan kalimat terbuka menjadi dasar untuk memahami pernyataan tentang bangun dan pernyataan berkuantor. Pembahasan proposisi dan nilai kebenaran sejalan dengan pengantar logika proposisional Levin (2024), bagian 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap kalimat matematika sebagai proposisi, menganggap kalimat salah bukan proposisi, atau memberi nilai pada kalimat bervariabel bebas tanpa menetapkan nilai variabel atau kuantornya.</p>
 </details>
 
 <details>
 <summary><h3>B. Pernyataan tentang bangun</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menilai proposisi geometri dengan mengacu pada definisi, sifat bangun, dan syarat yang dinyatakan.</p>
+<p><strong>Catatan:</strong> Subbab ini menilai proposisi geometri berdasarkan definisi, sifat bangun, dan syarat yang dinyatakan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta didik dapat mengenali pernyataan geometri sebagai proposisi serta memeriksa kebenarannya menggunakan definisi atau sifat yang relevan, bukan berdasarkan gambar semata.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengenali pernyataan geometri sebagai proposisi serta memeriksa kebenarannya dengan definisi atau sifat yang relevan, bukan berdasarkan gambar semata.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Nama bangun dan sifatnya harus ditafsirkan menurut definisi yang digunakan.</li>
 <li>Diagram membantu membayangkan objek, tetapi tidak selalu menyatakan ukuran atau hubungan secara tepat.</li>
 <li>Pernyataan universal tentang semua bangun dapat dibantah oleh satu contoh tandingan.</li>
-<li>Pernyataan tentang satu objek tertentu perlu informasi yang cukup untuk mengidentifikasi objek tersebut.</li>
+<li>Pernyataan tentang objek tertentu memerlukan informasi yang cukup untuk mengidentifikasinya.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Kalimat “Segitiga sama sisi mempunyai tiga sisi yang sama panjang” merupakan proposisi berdasarkan definisi segitiga sama sisi. Sebaliknya, “Segitiga $ABC$ adalah segitiga sama sisi” hanya dapat dinilai jika panjang sisi atau informasi setara tentang $ABC$ diketahui. Jika panjang sisi dinyatakan dengan $AB$, $BC$, dan $CA$, syaratnya dapat ditulis $AB=BC=CA$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Identifikasi objek, tuliskan sifat yang diklaim, lalu cocokkan klaim dengan definisi atau teorema yang berlaku. Untuk membantah klaim berbentuk “semua bangun memiliki sifat $P$”, berikan satu bangun dalam domain yang tidak memiliki $P$. Untuk menetapkan klaim tentang bangun tertentu, pastikan semua data yang diperlukan tersedia.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi objek, tuliskan sifat yang diklaim, lalu cocokkan dengan definisi atau teorema yang berlaku. Untuk membantah klaim “semua bangun memiliki sifat $P$”, berikan satu bangun dalam domain yang tidak memiliki $P$. Untuk menilai klaim tentang bangun tertentu, pastikan semua data yang diperlukan tersedia.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Periksa klaim “Setiap persegi panjang adalah persegi.” Ambil persegi panjang dengan panjang sisi berurutan $4$ cm dan $2$ cm. Sisi-sisinya tidak semuanya sama panjang, sehingga bangun tersebut bukan persegi. Klaim universal itu salah; contoh ini menjadi contoh tandingan.</li>
+<li><strong>Contoh terhitung:</strong> Periksa klaim “Setiap persegi panjang adalah persegi.” Ambil persegi panjang dengan sisi berurutan $4$ cm dan $2$ cm. Sisinya tidak semuanya sama panjang, sehingga bangun itu bukan persegi. Klaim universal tersebut salah; bangun ini menjadi contoh tandingan.</li>
 <li><strong>Latihan 1:</strong> Nilai pernyataan “Jumlah sudut dalam setiap segitiga pada geometri Euclid adalah $180^\circ$.” Sebutkan asumsi geometri yang dipakai.</li>
 <li><strong>Latihan 2:</strong> Apakah informasi bahwa sebuah segiempat mempunyai empat sisi cukup untuk menyimpulkan bahwa segiempat itu persegi? Jelaskan.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Subbab ini menggunakan definisi dan fakta geometri dasar untuk menilai kalimat; pembuktian teorema geometri dan geometri non-Euclid tidak dikembangkan. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4><p>Contoh tandingan memberi cara konkret memeriksa pernyataan universal, sedangkan kebutuhan akan definisi menunjukkan pentingnya menetapkan makna sebelum memberi nilai kebenaran. Pendekatan ini mendukung pembacaan logis pernyataan matematika sebagaimana pengantar dalam Magnus dan Zach (2023).</p>
-<h4>Kesalahan umum</h4><p>Mengandalkan gambar yang tidak berskala sebagai bukti, mencampuradukkan syarat perlu dan cukup, atau menyimpulkan bahwa satu contoh yang memenuhi klaim membuktikan klaim untuk semua bangun.</p>
+<h4>Kesalahan umum</h4><p>Mengandalkan gambar yang tidak berskala sebagai bukti, mencampuradukkan syarat perlu dan cukup, atau menyimpulkan bahwa satu contoh yang memenuhi klaim membuktikannya untuk semua bangun.</p>
 </details>
 
 <details>
@@ -1535,17 +1535,17 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <h4>Poin bahasan</h4><ul>
 <li>Kalimat terbuka memuat variabel yang nilai kebenarannya dapat berubah menurut nilai variabel tersebut.</li>
 <li>Kuantor universal menyatakan bahwa suatu predikat berlaku bagi setiap anggota domain.</li>
-<li>Kuantor eksistensial menyatakan bahwa ada sekurang-kurangnya satu anggota domain yang memenuhi predikat.</li>
+<li>Kuantor eksistensial menyatakan bahwa sekurang-kurangnya satu anggota domain memenuhi predikat.</li>
 <li>Domain merupakan bagian dari makna pernyataan berkuantor dan harus disebutkan atau dipahami dari konteks.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk predikat $P(x)$ pada domain $D$, $\forall x \in D\,P(x)$ berarti setiap $x$ dalam $D$ memenuhi $P$, sedangkan $\exists x \in D\,P(x)$ berarti ada paling sedikit satu $x$ dalam $D$ yang memenuhi $P$. Tanpa kuantor atau nilai variabel yang ditetapkan, $P(x)$ umumnya masih berupa kalimat terbuka, bukan proposisi yang sudah bernilai tetap.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan domain, identifikasi predikat, lalu baca kuantor beserta cakupannya. Untuk menguji $\forall x \in D\,P(x)$, cari alasan yang mencakup semua anggota atau temukan satu contoh tandingan. Untuk menguji $\exists x \in D\,P(x)$, cukup berikan satu saksi yang memenuhi predikat; untuk membantahnya, tunjukkan bahwa tidak ada anggota domain yang memenuhi predikat.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk predikat $P(x)$ pada domain $D$, $\forall x \in D\,P(x)$ berarti setiap $x$ dalam $D$ memenuhi $P$, sedangkan $\exists x \in D\,P(x)$ berarti ada paling sedikit satu $x$ dalam $D$ yang memenuhi $P$. Tanpa kuantor atau nilai variabel yang ditetapkan, $P(x)$ umumnya masih berupa kalimat terbuka, bukan proposisi bernilai tetap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain, identifikasi predikat, lalu baca kuantor beserta cakupannya. Untuk menguji $\forall x \in D\,P(x)$, cari alasan yang mencakup semua anggota atau satu contoh tandingan. Untuk menguji $\exists x \in D\,P(x)$, berikan satu saksi yang memenuhi predikat; untuk membantahnya, tunjukkan bahwa tidak ada anggota domain yang memenuhinya.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Pada domain bilangan bulat, nilai $\exists n\,(n+2=5)$. Persamaan memberi $n=3$, dan $3$ termasuk bilangan bulat. Maka ada saksi, sehingga pernyataan bernilai $B$.</li>
+<li><strong>Contoh terhitung:</strong> Pada domain bilangan bulat, nilai $\exists n\,(n+2=5)$. Persamaan memberi $n=3$, dan $3$ termasuk bilangan bulat. Jadi, ada saksi dan pernyataan bernilai $B$.</li>
 <li><strong>Latihan 1:</strong> Pada domain bilangan bulat, tentukan nilai $\forall n\,(n^2 \geq 0)$ dan jelaskan dasar penilaiannya.</li>
 <li><strong>Latihan 2:</strong> Pada domain bilangan bulat, tentukan nilai $\exists n\,(n^2=2)$. Jika salah, jelaskan mengapa tidak ada saksi bilangan bulat.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas kuantor tunggal dan predikat sederhana. Negasi kuantor, kuantor bersarang, dan pembuktian formal tidak menjadi fokus utama bab ini. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kuantor tunggal dan predikat sederhana. Negasi kuantor, kuantor bersarang, dan pembuktian formal bukan fokus utama bab ini. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4><p>Kuantor melengkapi proposisi elementer dengan menyatakan cakupan variabel. Pembahasan ini berhubungan dengan pengantar simbolisasi dan logika dalam Magnus dan Zach (2023) serta Rohatgi (2019), bagian 3.E.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan domain, membaca $\exists$ sebagai “tepat satu”, mengira satu contoh cukup untuk membuktikan pernyataan universal, atau menganggap variabel bebas sudah mempunyai nilai kebenaran tetap.</p>
 </details>
@@ -1554,24 +1554,24 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <summary><h3>D. Menilai kebenaran</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini menggunakan valuasi dan tabel kebenaran untuk menilai proposisi majemuk secara sistematis.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai proposisi majemuk berdasarkan nilai komponen dan perangkai logis yang digunakan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai proposisi majemuk berdasarkan nilai komponen dan perangkai logisnya.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Negasi membalik nilai kebenaran proposisi.</li>
-<li>Konjungsi bernilai benar hanya jika kedua komponennya benar, sedangkan disjungsi inklusif bernilai salah hanya jika kedua komponennya salah.</li>
+<li>Konjungsi benar hanya jika kedua komponennya benar, sedangkan disjungsi inklusif salah hanya jika keduanya salah.</li>
 <li>Implikasi hanya salah ketika antesedennya benar dan konsekuennya salah.</li>
-<li>Bikondisional benar jika kedua komponennya memiliki nilai kebenaran yang sama.</li>
-<li>Tabel kebenaran memeriksa semua kemungkinan valuasi bagi proposisi sederhana yang terlibat.</li>
+<li>Bikondisional benar jika kedua komponennya memiliki nilai kebenaran sama.</li>
+<li>Tabel kebenaran memeriksa semua kemungkinan valuasi proposisi sederhana yang terlibat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk proposisi $p$ dan $q$, perangkai $\neg p$, $p \land q$, $p \lor q$, $p \to q$, dan $p \leftrightarrow q$ masing-masing dibaca negasi, konjungsi, disjungsi inklusif, implikasi, dan bikondisional. Valuasi $v$ menetapkan $v(p) \in \{B,S\}$ dan $v(q) \in \{B,S\}$; aturan perangkai menentukan nilai kalimat majemuk.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan valuasi tiap proposisi sederhana, lalu evaluasi bagian dalam kurung dan perangkai sesuai definisi. Tabel ringkas berikut mencatat hasil untuk dua proposisi: baris $BB$, $BS$, $SB$, dan $SS$ menunjukkan pasangan $(v(p),v(q))$. Nilai $p \to q$ berturut-turut ialah $B,S,B,B$, dan nilai $p \leftrightarrow q$ ialah $B,S,S,B$. Urutan evaluasi perlu mengikuti tanda kurung agar tidak mengubah struktur kalimat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan valuasi tiap proposisi sederhana, lalu evaluasi bagian dalam kurung dan perangkai sesuai definisi. Tabel ringkas berikut mencatat hasil untuk dua proposisi: baris $BB$, $BS$, $SB$, dan $SS$ menunjukkan pasangan $(v(p),v(q))$. Nilai $p \to q$ berturut-turut ialah $B,S,B,B$, sedangkan nilai $p \leftrightarrow q$ ialah $B,S,S,B$. Ikuti tanda kurung agar struktur kalimat tidak berubah.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Diketahui $v(p)=B$ dan $v(q)=S$. Maka $v(\neg p)=S$, $v(p \land q)=S$, $v(p \lor q)=B$, $v(p \to q)=S$, dan $v(p \leftrightarrow q)=S$. Setiap hasil mengikuti aturan perangkai; khusus implikasi, kasus $B \to S$ adalah satu-satunya baris yang bernilai salah.</li>
+<li><strong>Contoh terhitung:</strong> Misalkan $p$: “$12$ habis dibagi $4$” dan $q$: “$15$ adalah bilangan prima”. Karena $12=4\cdot3$, $v(p)=B$; karena $15=3\cdot5$, $v(q)=S$. Maka $v(p \to q)=S$ dan $v(p \leftrightarrow q)=S$. Khusus implikasi, $B \to S$ adalah satu-satunya baris yang bernilai salah.</li>
 <li><strong>Latihan 1:</strong> Jika $v(p)=S$ dan $v(q)=B$, hitung nilai $p \to q$ dan $p \leftrightarrow q$.</li>
 <li><strong>Latihan 2:</strong> Buat tabel kebenaran untuk $(p \land q) \to p$ dan tentukan apakah kalimat itu selalu benar.</li>
 </ul>
 <h4>Batas Cakupan</h4><p>Penilaian dibatasi pada perangkai dasar dan tabel kebenaran berhingga; kesetaraan logis, bentuk normal, dan metode pembuktian tidak dikembangkan secara mendalam. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Tabel kebenaran menjadikan aturan nilai kebenaran dapat diperiksa pada setiap valuasi. Rujukan untuk logika proposisional dan tabel kebenaran meliputi Levin (2024), bagian 3.1, serta Stanford Online High School (2025), bagian 9.</p>
-<h4>Kesalahan umum</h4><p>Menganggap $p \to q$ sama dengan pernyataan sebab-akibat dalam bahasa sehari-hari, menafsirkan $\lor$ selalu sebagai “salah satu tetapi bukan keduanya”, atau lupa bahwa nilai implikasi hanya salah pada anteseden benar dan konsekuen salah.</p>
+<h4>Keterkaitan</h4><p>Tabel kebenaran memungkinkan aturan nilai kebenaran diperiksa pada setiap valuasi. Rujukan logika proposisional dan tabel kebenaran meliputi Levin (2024), bagian 3.1, serta Stanford Online High School (2025), bagian 9.</p>
+<h4>Kesalahan umum</h4><p>Menganggap $p \to q$ sama dengan pernyataan sebab-akibat dalam bahasa sehari-hari, menafsirkan $\lor$ selalu sebagai “salah satu tetapi bukan keduanya”, atau lupa bahwa implikasi hanya salah saat anteseden benar dan konsekuen salah.</p>
 </details>
 
 <details>
@@ -1583,19 +1583,19 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <li>Jawaban menyebutkan proposisi yang dinilai dan nilai kebenarannya.</li>
 <li>Alasan untuk pernyataan aritmetika merujuk pada perhitungan atau definisi yang relevan.</li>
 <li>Alasan untuk proposisi majemuk menyebutkan nilai komponen dan aturan perangkai.</li>
-<li>Pernyataan universal yang salah dapat ditolak dengan contoh tandingan yang memenuhi domain.</li>
+<li>Pernyataan universal yang salah dapat ditolak dengan contoh tandingan dalam domain.</li>
 <li>Contoh yang mendukung klaim eksistensial harus dinyatakan sebagai saksi dan diperiksa.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Alasan penilaian ialah uraian yang menunjukkan mengapa proposisi bernilai $B$ atau $S$ menurut definisi, data, atau aturan logika yang berlaku. Untuk proposisi majemuk, tuliskan valuasi seperti $v(p)=B$ dan $v(q)=S$, lalu nyatakan aturan yang menghasilkan nilai akhirnya. Notasi $B$ dan $S$ menyatakan nilai kebenaran, bukan ukuran tingkat keyakinan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: nyatakan kalimat atau simbol yang dinilai; sebutkan domain dan asumsi jika relevan; tampilkan perhitungan, saksi, contoh tandingan, atau valuasi; terapkan definisi atau aturan logis; lalu tuliskan kesimpulan. Setiap langkah harus cukup jelas sehingga pembaca dapat memeriksa hubungan antara bukti dan kesimpulan.</p>
+<h4>Definisi &amp; notasi</h4><p>Alasan penilaian ialah uraian yang menunjukkan mengapa proposisi bernilai $B$ atau $S$ menurut definisi, data, atau aturan logika. Untuk proposisi majemuk, tuliskan valuasi seperti $v(p)=B$ dan $v(q)=S$, lalu nyatakan aturan yang menghasilkan nilai akhir. Notasi $B$ dan $S$ menyatakan nilai kebenaran, bukan tingkat keyakinan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: nyatakan kalimat atau simbol yang dinilai; sebutkan domain dan asumsi jika relevan; tampilkan perhitungan, saksi, contoh tandingan, atau valuasi; terapkan definisi atau aturan logis; lalu tuliskan kesimpulan. Setiap langkah harus cukup jelas agar pembaca dapat memeriksa hubungan bukti dan kesimpulan.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Nilai $(p \land q) \to p$ saat $v(p)=B$ dan $v(q)=S$. Karena $v(p \land q)=S$, implikasi dengan anteseden salah bernilai $B$. Jadi $v((p \land q)\to p)=B$. Kesimpulan ini juga dapat diperiksa untuk semua valuasi: jika $p \land q$ benar, maka $p$ benar; jika $p \land q$ salah, implikasi benar.</li>
-<li><strong>Latihan 1:</strong> Tuliskan penilaian lengkap untuk “$21$ habis dibagi $7$”, dengan menggunakan definisi keterbagian dan kesimpulan $B$ atau $S$.</li>
-<li><strong>Latihan 2:</strong> Nilai klaim “Setiap bilangan bulat adalah bilangan positif” dengan sebuah contoh tandingan dan alasan yang menyebutkan domainnya.</li>
+<li><strong>Contoh terhitung:</strong> Nilai $(p \land q) \to p$ saat $v(p)=B$ dan $v(q)=S$. Karena $v(p \land q)=S$, implikasi dengan anteseden salah bernilai $B$. Jadi, $v((p \land q)\to p)=B$. Kesimpulan ini juga dapat diperiksa untuk semua valuasi: jika $p \land q$ benar, maka $p$ benar; jika salah, implikasi benar.</li>
+<li><strong>Latihan 1:</strong> Tuliskan penilaian lengkap untuk “$21$ habis dibagi $7$” dengan definisi keterbagian dan kesimpulan $B$ atau $S$.</li>
+<li><strong>Latihan 2:</strong> Nilai klaim “Setiap bilangan bulat adalah bilangan positif” dengan contoh tandingan dan alasan yang menyebutkan domainnya.</li>
 </ul>
-<h4>Batas Cakupan</h4><p>Latihan berfokus pada alasan langsung untuk proposisi dan proposisi majemuk sederhana. Penulisan bukti formal, induksi matematika, dan pembuktian tidak langsung dibahas sebagai teknik tersendiri. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
-<h4>Keterkaitan</h4><p>Penilaian yang disertai alasan menyiapkan pembaca untuk membedakan klaim, asumsi, dan dukungan logis dalam pembuktian. Hubungan logika simbolis dengan pembuktian dibahas lebih lanjut dalam Rohatgi (2019), bagian 3.E.</p>
-<h4>Kesalahan umum</h4><p>Menulis hanya “benar” atau “salah” tanpa dasar, memakai contoh tunggal untuk membuktikan klaim universal, memberi contoh yang tidak termasuk domain, atau menyebut aturan logika tanpa menunjukkan nilai komponen yang digunakan.</p>
+<h4>Batas Cakupan</h4><p>Latihan berfokus pada alasan langsung untuk proposisi dan proposisi majemuk sederhana. Penulisan bukti formal, induksi matematika, dan pembuktian tidak langsung tidak dibahas sebagai teknik tersendiri. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<h4>Keterkaitan</h4><p>Penilaian yang disertai alasan menyiapkan pembaca membedakan klaim, asumsi, dan dukungan logis dalam pembuktian. Hubungan logika simbolis dengan pembuktian dibahas lebih lanjut dalam Rohatgi (2019), bagian 3.E.</p>
+<h4>Kesalahan umum</h4><p>Menulis hanya “benar” atau “salah” tanpa dasar, memakai satu contoh untuk membuktikan klaim universal, memberi contoh di luar domain, atau menyebut aturan logika tanpa menunjukkan nilai komponen yang digunakan.</p>
 </details>
 </details>
 
@@ -1815,216 +1815,216 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 
 <details>
 <summary><h2>Bab 15: Penyederhanaan pernyataan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara menyederhanakan pernyataan majemuk tanpa mengubah makna logisnya. Penyederhanaan dilakukan dengan mengenali pernyataan sederhana, menuliskan hubungan antarpernyataan secara konsisten, lalu memeriksa kesetaraan bentuk menggunakan hukum logika atau tabel kebenaran. Kata dalam bahasa sehari-hari hanya boleh dihapus atau diubah jika hubungan maknanya tetap terpelihara.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penyederhanaan pernyataan majemuk tanpa mengubah makna logisnya. Caranya ialah mengenali pernyataan sederhana, menuliskan hubungan antarpernyataan secara konsisten, lalu memeriksa kesetaraan bentuk dengan hukum logika atau tabel kebenaran. Kata dalam bahasa sehari-hari hanya boleh dihapus atau diubah jika hubungan maknanya tetap terpelihara.</p>
 
 <details>
 <summary><h3>A. Menghapus kata berlebih</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan kata yang dapat dihilangkan dari kata yang menyatakan hubungan logis dan harus dipertahankan.</p>
+<p><strong>Catatan:</strong> Subbab ini membedakan kata yang dapat dihilangkan dari kata yang menyatakan hubungan logis dan harus dipertahankan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Peserta dapat mengenali inti pernyataan, menetapkan proposisi yang relevan, dan menghilangkan ungkapan berulang hanya jika penghilangan itu tidak mengubah nilai kebenaran atau hubungan logis.</p>
+<p>Peserta dapat mengenali inti pernyataan, menetapkan proposisi yang relevan, dan menghapus ungkapan berulang hanya jika nilai kebenaran atau hubungan logisnya tidak berubah.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Proposisi adalah kalimat deklaratif yang mempunyai tepat satu nilai kebenaran dalam penafsiran yang ditetapkan.</li>
-<li>Ungkapan penekanan atau pengulangan dapat tidak menambah isi logis, tetapi kata seperti “tidak”, “dan”, “atau”, dan “jika” dapat mengubah struktur pernyataan.</li>
-<li>Penyederhanaan bahasa bukan alasan untuk mengabaikan konteks, cakupan negasi, atau arti “atau” yang dipakai.</li>
+<li>Proposisi adalah kalimat deklaratif yang mempunyai tepat satu nilai kebenaran dalam penafsiran tertentu.</li>
+<li>Ungkapan penekanan atau pengulangan mungkin tidak menambah isi logis. Namun, kata seperti “tidak”, “dan”, “atau”, dan “jika” dapat mengubah struktur pernyataan.</li>
+<li>Penyederhanaan bahasa tidak membenarkan pengabaian konteks, cakupan negasi, atau arti “atau” yang digunakan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Gunakan $p,q,r$ untuk proposisi sederhana. Nilai $B$ berarti benar dan $S$ berarti salah. Valuasi $v$ menetapkan nilai kebenaran, misalnya $v(p)=B$. Dua rumus $\varphi$ dan $\psi$ setara secara logis, ditulis $\varphi \equiv \psi$, jika keduanya memiliki nilai yang sama pada setiap valuasi. Penghilangan kata hanya dibenarkan jika menghasilkan rumus yang setara dalam penafsiran yang dimaksud.</p>
+<p>Gunakan $p,q,r$ untuk proposisi sederhana. Nilai $B$ berarti benar dan $S$ berarti salah. Valuasi $v$ menetapkan nilai kebenaran, misalnya $v(p)=B$. Rumus $\varphi$ dan $\psi$ setara secara logis, ditulis $\varphi \equiv \psi$, jika nilainya sama pada setiap valuasi. Penghapusan kata dibenarkan hanya jika menghasilkan rumus yang setara dalam penafsiran yang dimaksud.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) tentukan kalimat deklaratif inti; (2) tandai negasi dan kata penghubung; (3) tulis rumus tanpa menghilangkan hubungan tersebut; (4) usulkan bentuk yang lebih ringkas; (5) periksa kesetaraannya. Contoh identitas yang sah ialah $p \land p \equiv p$. Identitas ini tidak membenarkan penghapusan kata “tidak” dari $\neg p$, sebab umumnya $\neg p \not\equiv p$.</p>
+<p>Prosedur: (1) tentukan kalimat deklaratif inti; (2) tandai negasi dan kata penghubung; (3) tulis rumus tanpa menghilangkan hubungan tersebut; (4) usulkan bentuk lebih ringkas; (5) periksa kesetaraannya. Identitas yang sah, misalnya, ialah $p \land p \equiv p$. Identitas ini tidak membenarkan penghapusan kata “tidak” dari $\neg p$, sebab umumnya $\neg p \not\equiv p$.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Misalkan $p$: “7 adalah bilangan prima”. Kalimat “7 adalah bilangan prima dan 7 adalah bilangan prima” berbentuk $p \land p$. Untuk $v(p)=B$, $v(p \land p)=B \land B=B$; untuk $v(p)=S$, $v(p \land p)=S \land S=S$. Jadi $p \land p$ setara dengan $p$, dan satu pengulangan dapat dihapus.</li>
+<li><strong>Contoh terhitung:</strong> Misalkan $p$: “7 adalah bilangan prima”. Kalimat “7 adalah bilangan prima dan 7 adalah bilangan prima” berbentuk $p \land p$. Jika $v(p)=B$, maka $v(p \land p)=B \land B=B$; jika $v(p)=S$, maka $v(p \land p)=S \land S=S$. Jadi, $p \land p$ setara dengan $p$ dan satu pengulangan dapat dihapus.</li>
 <li><strong>Latihan 1:</strong> Nyatakan “Hari ini tidak hujan dan tidak hujan” dengan satu proposisi dasar beserta negasinya. Periksa apakah pengulangan dapat dihapus.</li>
 <li><strong>Latihan 2:</strong> Jelaskan apakah “Rina belajar dan Rina lulus” dapat disederhanakan menjadi “Rina belajar” tanpa informasi tambahan. Berikan alasan logis.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini tidak menetapkan aturan tata bahasa untuk semua ragam bahasa atau menentukan kebenaran faktual suatu kalimat. Kesetaraan hanya dinilai setelah arti proposisi dan konteksnya ditetapkan. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<p>Subbab ini tidak menetapkan aturan tata bahasa untuk semua ragam bahasa atau menentukan kebenaran faktual kalimat. Kesetaraan dinilai setelah arti proposisi dan konteks ditetapkan. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4>
-<p>Penggunaan proposisi dan perangkai mengikuti pengantar logika proposisional pada Levin (2024), bagian 3.1. Gagasan kesetaraan akan digunakan pada pemeriksaan bentuk di subbab D.</p>
+<p>Penggunaan proposisi dan perangkai mengikuti pengantar logika proposisional Levin (2024), bagian 3.1. Gagasan kesetaraan digunakan untuk memeriksa bentuk pada subbab D.</p>
 <h4>Kesalahan umum</h4>
-<p>Menghapus “tidak” atau kata penghubung karena dianggap sekadar hiasan; menganggap dua kalimat yang terdengar mirip pasti setara; serta menyamakan kesetaraan logis dengan kesamaan susunan kata.</p>
+<p>Menghapus “tidak” atau kata penghubung karena dianggap hiasan; menganggap kalimat yang terdengar mirip pasti setara; serta menyamakan kesetaraan logis dengan kesamaan susunan kata.</p>
 </details>
 
 <details>
 <summary><h3>B. Menyeragamkan bentuk</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ini adalah menerjemahkan pernyataan ke bentuk simbolis yang konsisten sebelum menyederhanakannya.</p>
+<p><strong>Catatan:</strong> Subbab ini membahas penerjemahan pernyataan ke bentuk simbolis yang konsisten sebelum penyederhanaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Peserta dapat menetapkan proposisi dasar, membedakan perangkai, dan menyusun rumus dengan tanda kurung yang menyatakan cakupan secara jelas.</p>
+<p>Peserta dapat menetapkan proposisi dasar, membedakan perangkai, dan menyusun rumus dengan tanda kurung yang memperjelas cakupan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kalimat yang membicarakan hal sama dapat ditulis dengan kosakata berbeda, tetapi simbolisasi harus konsisten.</li>
-<li>“Tidak” menyatakan negasi; “dan” menyatakan konjungsi; “atau” menyatakan disjungsi; “jika ... maka ...” menyatakan implikasi.</li>
+<li>Kalimat dengan makna sama dapat memakai kosakata berbeda, tetapi simbolisasinya harus konsisten.</li>
+<li>“Tidak” menyatakan negasi; “dan” konjungsi; “atau” disjungsi; “jika ... maka ...” implikasi.</li>
 <li>Urutan simbol dan tanda kurung penting karena dapat mengubah rumus.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika $p$ berarti “lampu menyala” dan $q$ berarti “ruangan terang”, maka $\neg p$ berarti “lampu tidak menyala”, $p \land q$ berarti keduanya terjadi, $p \lor q$ berarti sekurang-kurangnya satu terjadi, $p \to q$ berarti jika $p$ maka $q$, dan $p \leftrightarrow q$ berarti keduanya mempunyai nilai kebenaran yang sama. Dalam bab ini, $\lor$ digunakan sebagai “atau” inklusif.</p>
+<p>Jika $p$ berarti “lampu menyala” dan $q$ berarti “ruangan terang”, maka $\neg p$ berarti “lampu tidak menyala”, $p \land q$ berarti keduanya terjadi, $p \lor q$ berarti sekurang-kurangnya satu terjadi, $p \to q$ berarti jika $p$ maka $q$, dan $p \leftrightarrow q$ berarti keduanya memiliki nilai kebenaran sama. Dalam bab ini, $\lor$ digunakan sebagai “atau” inklusif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tentukan dahulu arti setiap huruf, kemudian tandai perangkai utama kalimat dan tambahkan tanda kurung bila diperlukan. Misalnya, “Jika lampu menyala, ruangan terang” menjadi $p \to q$. Kalimat “lampu menyala dan ruangan tidak terang” menjadi $p \land \neg q$. Jangan mengubah $p \to q$ menjadi $q \to p$: arah implikasi merupakan bagian dari makna.</p>
+<p>Tentukan arti setiap huruf, tandai perangkai utama kalimat, lalu tambahkan tanda kurung bila perlu. Misalnya, “Jika lampu menyala, ruangan terang” menjadi $p \to q$. “Lampu menyala dan ruangan tidak terang” menjadi $p \land \neg q$. Jangan mengubah $p \to q$ menjadi $q \to p$ karena arah implikasi merupakan bagian dari makna.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Tetapkan $p$: “6 genap” dan $q$: “6 habis dibagi 3”. Kalimat “6 genap dan 6 habis dibagi 3” menjadi $p \land q$. Karena $v(p)=B$ dan $v(q)=B$, diperoleh $v(p \land q)=B$. Kalimat “jika 6 genap maka 6 habis dibagi 3” menjadi $p \to q$, juga bernilai $B$ pada valuasi ini. Kesamaan nilai pada satu valuasi tidak menjadikan kedua rumus setara.</li>
+<li><strong>Contoh terhitung:</strong> Tetapkan $p$: “6 genap” dan $q$: “6 habis dibagi 3”. Kalimat “6 genap dan 6 habis dibagi 3” menjadi $p \land q$. Karena $v(p)=B$ dan $v(q)=B$, diperoleh $v(p \land q)=B$. Kalimat “jika 6 genap maka 6 habis dibagi 3” menjadi $p \to q$, yang juga bernilai $B$ pada valuasi ini. Nilai yang sama pada satu valuasi tidak menjadikan kedua rumus setara.</li>
 <li><strong>Latihan 1:</strong> Dengan $p$: “bilangan itu positif” dan $q$: “bilangan itu lebih besar dari 10”, simbolkan “bilangan itu positif, tetapi tidak lebih besar dari 10”.</li>
 <li><strong>Latihan 2:</strong> Dengan $p$: “saya mengirim tugas” dan $q$: “saya menerima konfirmasi”, simbolkan “saya menerima konfirmasi hanya jika saya mengirim tugas”. Perhatikan arah implikasinya.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Simbolisasi proposisional memperlakukan kalimat sederhana sebagai satu kesatuan. Analisis struktur subjek, predikat, kuantor, atau ambiguitas bahasa alami secara mendalam berada di luar cakupan subbab ini. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<p>Simbolisasi proposisional memperlakukan kalimat sederhana sebagai satu kesatuan. Analisis mendalam tentang subjek, predikat, kuantor, atau ambiguitas bahasa alami berada di luar cakupan subbab ini. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4>
 <p>Notasi perangkai dan pembacaan rumus selaras dengan pembahasan logika proposisional dalam Levin (2024) dan Magnus &amp; Zach (2023), <em>forall x: Calgary</em>.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengartikan $\lor$ sebagai “salah satu, tetapi bukan keduanya” tanpa menyatakan konvensi itu; membalik anteseden dan konsekuen pada implikasi; serta mengabaikan tanda kurung atau arti huruf yang telah ditetapkan.</p>
+<p>Mengartikan $\lor$ sebagai “salah satu, tetapi bukan keduanya” tanpa menyatakan konvensi; membalik anteseden dan konsekuen implikasi; serta mengabaikan tanda kurung atau arti huruf yang telah ditetapkan.</p>
 </details>
 
 <details>
 <summary><h3>C. Contoh kalimat panjang</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ini adalah mengurai kalimat majemuk panjang menjadi bagian-bagian yang dapat diuji secara terpisah.</p>
+<p><strong>Catatan:</strong> Subbab ini membahas penguraian kalimat majemuk panjang menjadi bagian-bagian yang dapat diuji secara terpisah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Peserta dapat menetapkan proposisi dasar, mengidentifikasi perangkai utama, dan membangun rumus bertanda kurung untuk kalimat panjang.</p>
+<p>Peserta dapat menetapkan proposisi dasar, mengenali perangkai utama, dan menyusun rumus bertanda kurung untuk kalimat panjang.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Kalimat panjang dapat memuat beberapa proposisi dan lebih dari satu jenis perangkai.</li>
-<li>Pemenggalan harus mengikuti arti kalimat, bukan sekadar posisi koma.</li>
-<li>Tabel kebenaran dapat menguji hasil simbolisasi pada seluruh valuasi yang mungkin.</li>
+<li>Pemenggalan harus mengikuti makna kalimat, bukan sekadar posisi koma.</li>
+<li>Tabel kebenaran dapat menguji hasil simbolisasi pada semua valuasi yang mungkin.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Perangkai utama adalah perangkai yang menghubungkan bagian-bagian terbesar dalam rumus. Contohnya, dalam $(p \land q) \to r$, perangkai utama ialah $\to$, sedangkan $\land$ menghubungkan bagian di dalam anteseden.</p>
+<p>Perangkai utama menghubungkan bagian-bagian terbesar dalam rumus. Dalam $(p \land q) \to r$, misalnya, perangkai utama ialah $\to$, sedangkan $\land$ menghubungkan bagian dalam anteseden.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk mengurai kalimat: tuliskan arti $p,q,r$; kelompokkan klausa; tentukan perangkai utama; lalu simbolkan setiap klausa. Verifikasi dengan tabel jika ada kemungkinan salah cakupan. Untuk tiga proposisi terdapat $2^3=8$ valuasi. Pada $A \to B$, nilai salah hanya terjadi ketika $A=B$ dan $B=S$; selain itu implikasi bernilai benar.</p>
+<p>Untuk mengurai kalimat, tuliskan arti $p,q,r$; kelompokkan klausa; tentukan perangkai utama; lalu simbolkan setiap klausa. Gunakan tabel untuk memeriksa kemungkinan salah cakupan. Tiga proposisi memiliki $2^3=8$ valuasi. Pada $\alpha \to \beta$, nilai salah hanya terjadi ketika $\alpha=B$ dan $\beta=S$; selain itu implikasi bernilai benar.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Kalimat “Jika berkas lengkap dan formulir ditandatangani, maka permohonan diproses” diberi arti $p$: “berkas lengkap”, $q$: “formulir ditandatangani”, dan $r$: “permohonan diproses”. Rumusnya $(p \land q) \to r$. Untuk $v(p)=B$, $v(q)=B$, $v(r)=S$, anteseden bernilai $B \land B=B$, sehingga $v((p \land q)\to r)=B\to S=S$. Untuk $v(p)=B$, $v(q)=S$, $v(r)=S$, anteseden bernilai $B\land S=S$, sehingga hasilnya $S\to S=B$. Perbedaan ini menunjukkan pentingnya mempertahankan pengelompokan.</li>
+<li><strong>Contoh terhitung:</strong> Kalimat “Jika berkas lengkap dan formulir ditandatangani, maka permohonan diproses” diberi arti $p$: “berkas lengkap”, $q$: “formulir ditandatangani”, dan $r$: “permohonan diproses”. Rumusnya $(p \land q) \to r$. Jika $v(p)=B$, $v(q)=B$, dan $v(r)=S$, anteseden bernilai $B \land B=B$, sehingga $v((p \land q)\to r)=B\to S=S$. Jika $v(p)=B$, $v(q)=S$, dan $v(r)=S$, anteseden bernilai $B\land S=S$, sehingga hasilnya $S\to S=B$. Perbedaan ini menunjukkan pentingnya mempertahankan pengelompokan.</li>
 <li><strong>Latihan 1:</strong> Simbolkan “Jika server aktif, maka data tersimpan dan laporan tersedia” dengan $p$, $q$, dan $r$ yang Anda definisikan. Tentukan valuasi yang membuat rumus salah.</li>
-<li><strong>Latihan 2:</strong> Buat tabel kebenaran untuk $(p \lor q)\land \neg r$. Cantumkan seluruh valuasi dan hasil akhir.</li>
+<li><strong>Latihan 2:</strong> Buat tabel kebenaran untuk $(p \lor q)\land \neg r$. Cantumkan semua valuasi dan hasil akhir.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Contoh menggunakan kalimat deklaratif dengan arti yang ditetapkan. Kalimat yang memuat kata bermakna samar atau rujukan konteks harus diperjelas sebelum dapat diuji secara formal. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<p>Contoh menggunakan kalimat deklaratif dengan arti yang telah ditetapkan. Kalimat dengan kata samar atau rujukan kontekstual harus diperjelas sebelum diuji secara formal. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4>
-<p>Penguraian rumus menjadi perangkai dan proposisi dasar mendukung latihan simbolisasi pada Magnus &amp; Zach (2023). Pemeriksaan dengan tabel berkaitan dengan Stanford Online High School (2025), bagian 9, <em>More on Truth Tables</em>.</p>
+<p>Penguraian rumus menjadi perangkai dan proposisi dasar mendukung latihan simbolisasi dalam Magnus &amp; Zach (2023). Pemeriksaan dengan tabel berkaitan dengan Stanford Online High School (2025), bagian 9, <em>More on Truth Tables</em>.</p>
 <h4>Kesalahan umum</h4>
-<p>Menaruh tanda kurung berdasarkan jeda bicara saja; menganggap kalimat panjang selalu memiliki satu tafsir; dan menghitung nilai implikasi tanpa lebih dahulu menghitung nilai antesedennya.</p>
+<p>Menentukan tanda kurung hanya berdasarkan jeda bicara; menganggap kalimat panjang selalu memiliki satu tafsir; dan menghitung nilai implikasi sebelum menghitung nilai antesedennya.</p>
 </details>
 
 <details>
 <summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ini adalah menguji apakah bentuk yang disederhanakan tetap setara dengan bentuk asal.</p>
+<p><strong>Catatan:</strong> Subbab ini membahas pengujian kesetaraan bentuk sederhana dengan bentuk asal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Peserta dapat memeriksa kesetaraan dua rumus menggunakan hukum ekuivalensi atau tabel kebenaran serta menyajikan pemeriksaan yang dapat diulang.</p>
+<p>Peserta dapat memeriksa kesetaraan dua rumus dengan hukum ekuivalensi atau tabel kebenaran serta menyajikan pemeriksaan yang dapat diulang.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dua rumus setara jika kolom nilai kebenarannya sama untuk setiap valuasi.</li>
-<li>Satu valuasi dengan hasil berbeda cukup untuk membuktikan bahwa dua rumus tidak setara.</li>
-<li>Hukum ekuivalensi dapat mempersingkat pemeriksaan, tetapi penerapannya harus sesuai dengan struktur rumus.</li>
+<li>Dua rumus setara jika kolom nilai kebenarannya sama pada setiap valuasi.</li>
+<li>Satu valuasi dengan hasil berbeda cukup membuktikan bahwa dua rumus tidak setara.</li>
+<li>Hukum ekuivalensi dapat mempersingkat pemeriksaan, tetapi harus diterapkan sesuai struktur rumus.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk rumus $\varphi$ dan $\psi$, $\varphi \equiv \psi$ berarti $v(\varphi)=v(\psi)$ untuk semua valuasi $v$. Tanda $\leftrightarrow$ membentuk rumus bikondisional; $\varphi \leftrightarrow \psi$ tautologis tepat ketika kedua rumus setara.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk rumus dengan $n$ proposisi dasar, buat $2^n$ baris valuasi, hitung subrumus dari bagian terdalam, lalu bandingkan kolom hasil. Sebagai pemeriksaan ringkas, uji apakah $\varphi \leftrightarrow \psi$ bernilai benar pada semua baris. Hukum De Morgan yang dapat digunakan ialah $\neg(p\land q)\equiv(\neg p\lor\neg q)$ dan $\neg(p\lor q)\equiv(\neg p\land\neg q)$.</p>
+<p>Untuk rumus dengan $n$ proposisi dasar, buat $2^n$ baris valuasi, hitung subrumus dari bagian terdalam, lalu bandingkan kolom hasil. Sebagai pemeriksaan ringkas, uji apakah $\varphi \leftrightarrow \psi$ benar pada semua baris. Hukum De Morgan yang dapat digunakan ialah $\neg(p\land q)\equiv(\neg p\lor\neg q)$ dan $\neg(p\lor q)\equiv(\neg p\land\neg q)$.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Periksa $p\land q$ dan $q\land p$. Untuk $(v(p),v(q))=(B,B)$, hasil keduanya $B$; untuk $(B,S)$, keduanya $S$; untuk $(S,B)$, keduanya $S$; untuk $(S,S)$, keduanya $S$. Semua baris sama, jadi $p\land q\equiv q\land p$. Sebaliknya, $p\to q$ tidak setara dengan $q\to p$: pada $v(p)=B$, $v(q)=S$, nilai pertama $S$ dan nilai kedua $B$.</li>
+<li><strong>Contoh terhitung:</strong> Periksa $p\land q$ dan $q\land p$. Untuk $(v(p),v(q))=(B,B)$, hasil keduanya $B$; untuk $(B,S)$, $(S,B)$, dan $(S,S)$, hasil keduanya $S$. Semua baris sama, jadi $p\land q\equiv q\land p$. Sebaliknya, $p\to q$ tidak setara dengan $q\to p$: jika $v(p)=B$ dan $v(q)=S$, nilai pertama $S$ dan nilai kedua $B$.</li>
 <li><strong>Latihan 1:</strong> Periksa dengan tabel apakah $\neg(p\land q)\equiv(\neg p\lor\neg q)$.</li>
-<li><strong>Latihan 2:</strong> Tentukan apakah $p\to q$ setara dengan $\neg p\lor q$. Tunjukkan hasil pada seluruh valuasi.</li>
+<li><strong>Latihan 2:</strong> Tentukan apakah $p\to q$ setara dengan $\neg p\lor q$. Tunjukkan hasil pada semua valuasi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Pemeriksaan ini membandingkan bentuk logis berdasarkan nilai kebenaran, bukan membuktikan kebenaran faktual proposisi dalam dunia nyata. Untuk banyak variabel, tabel dapat menjadi panjang sehingga hukum ekuivalensi lebih praktis. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<p>Pemeriksaan ini membandingkan bentuk logis berdasarkan nilai kebenaran, bukan membuktikan kebenaran faktual proposisi di dunia nyata. Untuk banyak variabel, tabel dapat panjang sehingga hukum ekuivalensi lebih praktis. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4>
-<p>Pemakaian tabel kebenaran untuk membandingkan rumus berkaitan dengan Stanford Online High School (2025), bagian 9. Penggunaan simbolisasi dalam penalaran dan pembuktian juga terkait dengan Rohatgi (2019), bagian 3.E.</p>
+<p>Penggunaan tabel kebenaran untuk membandingkan rumus berkaitan dengan Stanford Online High School (2025), bagian 9. Simbolisasi dalam penalaran dan pembuktian juga terkait dengan Rohatgi (2019), bagian 3.E.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyimpulkan kesetaraan dari satu atau beberapa valuasi saja; melewatkan salah satu baris; serta menggunakan contoh kalimat yang kebetulan bernilai sama sebagai pengganti pemeriksaan semua valuasi.</p>
+<p>Menyimpulkan kesetaraan dari hanya satu atau beberapa valuasi; melewatkan baris; serta menggunakan contoh kalimat yang kebetulan bernilai sama sebagai pengganti pemeriksaan semua valuasi.</p>
 </details>
 
 <details>
 <summary><h3>E. Menuliskan alasan penilaian</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ini adalah menyajikan hasil penyederhanaan beserta alasan yang membuat penilaiannya sah dan dapat diperiksa.</p>
+<p><strong>Catatan:</strong> Subbab ini membahas penyajian hasil penyederhanaan beserta alasan yang membuat penilaiannya sah dan dapat diperiksa.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Peserta dapat menjelaskan keputusan menerima atau menolak suatu penyederhanaan dengan menyebutkan rumus, aturan yang dipakai, dan pemeriksaan yang relevan.</p>
+<p>Peserta dapat menjelaskan keputusan menerima atau menolak penyederhanaan dengan menyebutkan rumus, aturan, dan pemeriksaan yang relevan.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Jawaban formal perlu memuat definisi proposisi dasar dan rumus asal.</li>
 <li>Setiap perubahan rumus harus disertai hukum yang sesuai atau hasil pemeriksaan tabel.</li>
-<li>Jika bentuk tidak setara, satu valuasi pembeda merupakan alasan penolakan yang cukup.</li>
+<li>Jika bentuk tidak setara, satu valuasi pembeda cukup menjadi alasan penolakan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Valuasi pembeda untuk $\varphi$ dan $\psi$ adalah valuasi $v$ yang menghasilkan $v(\varphi)\ne v(\psi)$. Jika tidak ada valuasi pembeda, kedua rumus setara secara logis. Penilaian sebaiknya membedakan klaim kesetaraan dari klaim bahwa satu rumus kebetulan benar pada suatu valuasi.</p>
+<p>Valuasi pembeda untuk $\varphi$ dan $\psi$ adalah valuasi $v$ dengan $v(\varphi)\ne v(\psi)$. Jika tidak ada valuasi pembeda, kedua rumus setara secara logis. Penilaian perlu membedakan klaim kesetaraan dari klaim bahwa satu rumus kebetulan benar pada suatu valuasi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Susun alasan dalam urutan: (1) definisikan simbol; (2) tulis rumus asal dan usulan; (3) nyatakan aturan atau tabel yang digunakan; (4) simpulkan setara atau tidak setara. Contoh format alasan: “Dengan hukum komutatif konjungsi, $p\land q\equiv q\land p$; karena itu pertukaran urutan tidak mengubah nilai kebenaran.” Jika menolak, berikan valuasi pembeda beserta perhitungan kedua rumus.</p>
+<p>Susun alasan dengan urutan: (1) definisikan simbol; (2) tulis rumus asal dan usulan; (3) nyatakan aturan atau tabel yang digunakan; (4) simpulkan apakah keduanya setara. Contoh: “Dengan hukum komutatif konjungsi, $p\land q\equiv q\land p$; karena itu, pertukaran urutan tidak mengubah nilai kebenaran.” Untuk menolak, berikan valuasi pembeda dan hitung nilai kedua rumus.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Usulan $p\to q\equiv q\to p$ ditolak. Ambil $v(p)=B$ dan $v(q)=S$. Maka $v(p\to q)=B\to S=S$, sedangkan $v(q\to p)=S\to B=B$. Karena terdapat valuasi pembeda, rumus tersebut tidak setara.</li>
+<li><strong>Contoh terhitung:</strong> Usulan $p\to q\equiv q\to p$ ditolak. Ambil $v(p)=B$ dan $v(q)=S$. Maka $v(p\to q)=B\to S=S$, sedangkan $v(q\to p)=S\to B=B$. Karena ada valuasi pembeda, kedua rumus tidak setara.</li>
 <li><strong>Latihan 1:</strong> Tulis alasan formal bahwa $p\land q\equiv q\land p$ menggunakan hukum yang sesuai.</li>
-<li><strong>Latihan 2:</strong> Nilai klaim $\neg\neg p\equiv p$. Sebutkan aturan atau periksa kedua nilai $v(p)=B$ dan $v(p)=S$.</li>
+<li><strong>Latihan 2:</strong> Nilai klaim $\neg\neg p\equiv p$. Sebutkan aturannya atau periksa nilai untuk $v(p)=B$ dan $v(p)=S$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini melatih justifikasi untuk kesetaraan dan evaluasi rumus proposisional. Pembuktian teorema matematika yang memerlukan aturan inferensi atau asumsi substantif tidak dibahas secara menyeluruh di sini. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
+<p>Subbab ini melatih justifikasi kesetaraan dan evaluasi rumus proposisional. Pembuktian teorema matematika yang memerlukan aturan inferensi atau asumsi substantif tidak dibahas menyeluruh. (Rujukan utama: Rohatgi (2019); Levin (2024)).</p>
 <h4>Keterkaitan</h4>
-<p>Penulisan alasan menghubungkan tabel kebenaran dengan penggunaan simbol logika dalam bukti. Untuk konteks simbolisasi dan pembuktian, lihat Rohatgi (2019), bagian 3.E, serta Magnus &amp; Zach (2023).</p>
+<p>Penulisan alasan menghubungkan tabel kebenaran dengan penggunaan simbol logika dalam bukti. Untuk simbolisasi dan pembuktian, lihat Rohatgi (2019), bagian 3.E, serta Magnus &amp; Zach (2023).</p>
 <h4>Kesalahan umum</h4>
-<p>Memberikan jawaban “disederhanakan” tanpa menyebut aturan; memakai hukum yang tidak cocok dengan perangkai; atau menyimpulkan tidak setara tanpa menunjukkan valuasi pembeda maupun hasil tabel.</p>
+<p>Menjawab “disederhanakan” tanpa menyebut aturan; memakai hukum yang tidak sesuai dengan perangkai; atau menyimpulkan tidak setara tanpa menunjukkan valuasi pembeda maupun hasil tabel.</p>
 </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Latihan menilai kebenaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih penentuan nilai kebenaran pernyataan tunggal dan majemuk, penanganan kalimat terbuka, serta pemeriksaan pernyataan terhadap fakta dan valuasi yang diberikan.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penilaian kebenaran pernyataan tunggal dan majemuk, penanganan kalimat terbuka, serta pemeriksaan pernyataan berdasarkan fakta dan valuasi.</p>
 
 <details>
 <summary><h3>A. Soal pernyataan tunggal</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini membedakan kalimat deklaratif yang memiliki nilai kebenaran dari kalimat yang bukan pernyataan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan apakah sebuah kalimat merupakan pernyataan, lalu menilai kebenarannya berdasarkan makna, fakta, atau informasi yang tersedia.</p>
-<h4>Poin bahasan</h4><ul><li>Pernyataan ialah kalimat deklaratif yang bernilai benar atau salah.</li><li>Pertanyaan, perintah, dan kalimat yang nilai kebenarannya belum ditentukan bukan pernyataan dalam pengertian logika proposisional.</li><li>Nilai kebenaran suatu pernyataan dinyatakan dengan $B$ untuk benar dan $S$ untuk salah.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jika $p$ adalah pernyataan, maka $v(p)\in\{B,S\}$. Simbol $v$ menyatakan valuasi, yaitu penetapan nilai kebenaran kepada pernyataan. Penilaian tidak didasarkan pada apakah kalimat terdengar masuk akal, tetapi pada makna kalimat dan informasi yang menetapkan kebenarannya.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa apakah kalimat menyatakan sesuatu yang dapat dinilai benar atau salah. Jika ya, identifikasi fakta atau asumsi yang relevan, lalu tetapkan $v(p)=B$ atau $v(p)=S$. Jika informasi tidak cukup, jangan menebak: nyatakan bahwa nilai kebenarannya belum dapat dipastikan dari data yang diberikan.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Ambil $p$: “Bilangan 12 habis dibagi 3.” Karena $12=3\cdot4$, pernyataan itu benar, sehingga $v(p)=B$. Kalimat “Apakah 12 habis dibagi 3?” adalah pertanyaan, bukan pernyataan, sehingga tidak diberi nilai oleh valuasi proposisional.</li><li><strong>Latihan 1:</strong> Tentukan kalimat mana yang merupakan pernyataan: “7 adalah bilangan genap”, “Tutup pintu itu”, dan “Berapakah nilai $x$?”.</li><li><strong>Latihan 2:</strong> Tetapkan nilai kebenaran pernyataan “15 adalah bilangan prima” dan berikan alasan berdasarkan pembagi bilangan tersebut.</li></ul>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas penilaian kalimat tunggal; pembentukan nilai kebenaran kalimat yang mengandung perangkai dibahas pada Subbab B. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
-<h4>Keterkaitan</h4><p>Penetapan $v(p)$ menjadi dasar untuk menghitung nilai kebenaran negasi dan pernyataan majemuk.</p>
-<h4>Kesalahan umum</h4><p>Menganggap setiap kalimat sebagai pernyataan, atau memberi nilai benar hanya karena suatu kalimat terdengar wajar tanpa memeriksa fakta dan maknanya.</p>
+<h4>Tujuan</h4><p>Menentukan apakah kalimat merupakan pernyataan, lalu menilai kebenarannya berdasarkan makna, fakta, atau informasi yang tersedia.</p>
+<h4>Poin bahasan</h4><ul><li>Pernyataan ialah kalimat deklaratif yang bernilai benar atau salah.</li><li>Pertanyaan, perintah, dan kalimat yang nilai kebenarannya belum ditentukan bukan pernyataan dalam logika proposisional.</li><li>Nilai kebenaran dinyatakan dengan $B$ untuk benar dan $S$ untuk salah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika $p$ adalah pernyataan, maka $v(p)\in\{B,S\}$. Simbol $v$ menyatakan valuasi, yaitu penetapan nilai kebenaran. Penilaian didasarkan pada makna kalimat dan informasi yang menetapkan kebenarannya, bukan pada apakah kalimat terdengar masuk akal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah kalimat menyatakan sesuatu yang dapat dinilai benar atau salah. Jika ya, identifikasi fakta atau asumsi yang relevan, lalu tetapkan $v(p)=B$ atau $v(p)=S$. Jika informasi tidak cukup, nyatakan bahwa nilai kebenarannya belum dapat dipastikan.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Ambil $p$: “Bilangan 12 habis dibagi 3.” Karena $12=3\cdot4$, pernyataan itu benar, sehingga $v(p)=B$. Kalimat “Apakah 12 habis dibagi 3?” adalah pertanyaan, bukan pernyataan, sehingga tidak diberi nilai oleh valuasi proposisional.</li><li><strong>Latihan 1:</strong> Tentukan kalimat yang merupakan pernyataan: “7 adalah bilangan genap”, “Tutup pintu itu”, dan “Berapakah nilai $x$?”.</li><li><strong>Latihan 2:</strong> Tetapkan nilai kebenaran “15 adalah bilangan prima” dan berikan alasan berdasarkan pembagi bilangan tersebut.</li></ul>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas penilaian kalimat tunggal; pembentukan nilai kebenaran kalimat berperangkai dibahas pada Subbab B. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<h4>Keterkaitan</h4><p>Penetapan $v(p)$ menjadi dasar untuk menghitung nilai negasi dan pernyataan majemuk.</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap kalimat sebagai pernyataan atau memberi nilai benar karena kalimat terdengar wajar tanpa memeriksa fakta dan maknanya.</p>
 </details>
 
 <details>
 <summary><h3>B. Soal pernyataan majemuk</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menentukan nilai pernyataan majemuk dari nilai pernyataan penyusunnya dengan tabel kebenaran.</p>
+<p><strong>Catatan:</strong> Subbab ini menentukan nilai pernyataan majemuk dari nilai pernyataan penyusunnya menggunakan tabel kebenaran.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung nilai kebenaran rumus yang dibentuk dengan negasi, konjungsi, disjungsi, implikasi, dan biimplikasi.</p>
+<h4>Tujuan</h4><p>Menghitung nilai kebenaran rumus dengan negasi, konjungsi, disjungsi, implikasi, dan biimplikasi.</p>
 <h4>Poin bahasan</h4><ul><li>Negasi $\neg p$ membalik nilai $p$.</li><li>Konjungsi $p\land q$ benar tepat ketika kedua komponennya benar.</li><li>Disjungsi inklusif $p\lor q$ salah tepat ketika kedua komponennya salah.</li><li>Implikasi $p\to q$ salah hanya ketika $p$ benar dan $q$ salah.</li><li>Biimplikasi $p\leftrightarrow q$ benar ketika kedua komponennya bernilai sama.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Rumus majemuk dibangun dari proposisi seperti $p$ dan $q$ menggunakan perangkai logis. Nilai rumus ditentukan secara komposisional: nilai setiap bagian dihitung menurut perangkainya, dengan memperhatikan tanda kurung dan prioritas operasi yang dinyatakan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk menilai rumus, tulis nilai proposisi dasar, kemudian hitung bagian dalam tanda kurung dan lanjutkan ke perangkai utama. Untuk tabel dengan $n$ proposisi dasar, periksa seluruh $2^n$ kombinasi nilai. Misalnya, urutan baris untuk $p,q$ dapat ditulis $(B,B),(B,S),(S,B),(S,S)$.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=B$ dan $v(q)=S$. Maka $v(\neg p)=S$, $v(p\land q)=S$, $v(p\lor q)=B$, dan $v(p\to q)=S$. Selain itu, $v(p\leftrightarrow q)=S$ karena nilai $p$ dan $q$ berbeda. Khusus implikasi, baris $B\to S$ adalah satu-satunya baris bernilai salah.</li><li><strong>Latihan 1:</strong> Jika $v(p)=S$ dan $v(q)=S$, tentukan nilai $\neg q$, $p\lor q$, dan $p\to q$.</li><li><strong>Latihan 2:</strong> Buat tabel kebenaran lengkap untuk $(p\land q)\to p$ menggunakan urutan baris yang dinyatakan pada prosedur.</li></ul>
-<h4>Batas Cakupan</h4><p>Penilaian dilakukan pada logika proposisional klasik dengan dua nilai kebenaran, bukan pada sistem bernilai banyak. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
-<h4>Keterkaitan</h4><p>Subbab ini menerapkan nilai pernyataan tunggal dari Subbab A dan menyediakan metode untuk pembahasan soal pada Subbab D dan E.</p>
-<h4>Kesalahan umum</h4><p>Menyamakan implikasi dengan hubungan sebab-akibat, menganggap $p\lor q$ selalu berarti tepat satu yang benar, atau melupakan bahwa $p\to q$ bernilai salah pada kasus $B\to S$.</p>
+<h4>Definisi &amp; notasi</h4><p>Rumus majemuk dibentuk dari proposisi seperti $p$ dan $q$ menggunakan perangkai logis. Nilainya ditentukan secara komposisional: hitung setiap bagian menurut perangkainya dengan memperhatikan tanda kurung dan prioritas operasi yang dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menilai rumus, tulis nilai proposisi dasar, hitung bagian dalam tanda kurung, lalu lanjutkan ke perangkai utama. Untuk $n$ proposisi dasar, periksa seluruh $2^n$ kombinasi nilai. Urutan baris untuk $p,q$, misalnya, ialah $(B,B),(B,S),(S,B),(S,S)$.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=S$, $v(q)=B$, dan $v(r)=S$. Untuk rumus $\neg(p\to q)\lor r$, diperoleh $p\to q=B$ karena implikasi dengan anteseden salah bernilai benar. Maka $\neg(p\to q)=S$, sehingga hasil akhirnya $S\lor S=S$.</li><li><strong>Latihan 1:</strong> Jika $v(p)=S$ dan $v(q)=S$, tentukan nilai $\neg q$, $p\lor q$, dan $p\to q$.</li><li><strong>Latihan 2:</strong> Buat tabel kebenaran lengkap untuk $(p\land q)\to p$ dengan urutan baris pada prosedur.</li></ul>
+<h4>Batas Cakupan</h4><p>Penilaian menggunakan logika proposisional klasik dengan dua nilai kebenaran, bukan sistem bernilai banyak. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan nilai pernyataan tunggal dari Subbab A dan menyediakan metode untuk soal pada Subbab D dan E.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan implikasi dengan hubungan sebab-akibat, menganggap $p\lor q$ selalu berarti tepat satu yang benar, atau melupakan bahwa $p\to q$ salah pada kasus $B\to S$.</p>
 </details>
 
 <details>
 <summary><h3>C. Soal kalimat terbuka</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini membedakan kalimat terbuka dari pernyataan dengan menetapkan domain dan nilai variabel.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan kapan kalimat yang memuat variabel menjadi pernyataan setelah variabel diberi nilai atau dikuantifikasi.</p>
+<h4>Tujuan</h4><p>Menentukan kapan kalimat bervariabel menjadi pernyataan setelah variabel diberi nilai atau dikuantifikasi.</p>
 <h4>Poin bahasan</h4><ul><li>Kalimat terbuka mengandung variabel bebas sehingga nilai kebenarannya bergantung pada nilai variabel.</li><li>Domain menentukan nilai yang boleh diberikan kepada variabel.</li><li>Substitusi nilai tertentu menghasilkan pernyataan yang dapat dinilai.</li><li>Kuantor universal dan eksistensial mengikat variabel dan membentuk pernyataan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $P(x)$ adalah kalimat terbuka pada domain $D$. Untuk $a\in D$, kalimat $P(a)$ merupakan pernyataan. Bentuk $\forall x\in D\,P(x)$ menyatakan bahwa $P$ berlaku bagi semua anggota domain, sedangkan $\exists x\in D\,P(x)$ menyatakan bahwa ada setidaknya satu anggota yang memenuhi $P$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan domain terlebih dahulu. Untuk menilai $P(a)$, substitusikan $a$ ke setiap kemunculan variabel lalu periksa hasilnya. Untuk kuantor universal, cari apakah semua anggota memenuhi predikat; satu contoh tandingan cukup untuk menunjukkan salah. Untuk kuantor eksistensial, satu contoh yang memenuhi cukup untuk menunjukkan benar.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Pada domain bilangan bulat, ambil $P(x): x^2=9$. Kalimat terbuka $P(x)$ belum memiliki satu nilai kebenaran tanpa penetapan $x$. Setelah $x=3$, diperoleh $3^2=9$, sehingga $P(3)$ benar. Pernyataan $\forall x\in\mathbb{Z}\,P(x)$ salah, sebab $x=0$ memberi $0^2\ne9$. Pernyataan $\exists x\in\mathbb{Z}\,P(x)$ benar, dengan saksi $x=3$.</li><li><strong>Latihan 1:</strong> Pada domain bilangan asli, tentukan nilai $Q(4)$ untuk $Q(n): n$ habis dibagi 2.</li><li><strong>Latihan 2:</strong> Pada domain bilangan bulat, periksa benar atau salahnya $\exists x\,(x+2=5)$ dan berikan saksi atau alasan penolakan.</li></ul>
-<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan penggunaan domain dan kuantor untuk menilai kalimat terbuka, tetapi tidak membahas pembuktian formal dengan kuantor. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $P(x)$ adalah kalimat terbuka pada domain $D$. Untuk $a\in D$, $P(a)$ merupakan pernyataan. Bentuk $\forall x\in D\,P(x)$ menyatakan bahwa $P$ berlaku bagi semua anggota domain, sedangkan $\exists x\in D\,P(x)$ menyatakan bahwa setidaknya satu anggota memenuhi $P$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan domain terlebih dahulu. Untuk menilai $P(a)$, substitusikan $a$ ke setiap kemunculan variabel dan periksa hasilnya. Untuk kuantor universal, periksa apakah semua anggota memenuhi predikat; satu contoh tandingan cukup untuk menunjukkan salah. Untuk kuantor eksistensial, satu contoh yang memenuhi cukup untuk menunjukkan benar.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Pada domain bilangan bulat, ambil $P(x): x^2=9$. Kalimat terbuka $P(x)$ belum memiliki nilai kebenaran tanpa penetapan $x$. Setelah $x=3$, diperoleh $3^2=9$, sehingga $P(3)$ benar. Pernyataan $\forall x\in\mathbb{Z}\,P(x)$ salah, sebab $x=0$ memberi $0^2\ne9$. Pernyataan $\exists x\in\mathbb{Z}\,P(x)$ benar, dengan saksi $x=3$.</li><li><strong>Latihan 1:</strong> Pada domain bilangan asli, tentukan nilai $Q(4)$ untuk $Q(n): n$ habis dibagi 2.</li><li><strong>Latihan 2:</strong> Pada domain bilangan bulat, periksa benar atau salahnya $\exists x\,(x+2=5)$ dan berikan saksi atau alasan penolakan.</li></ul>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan domain dan kuantor untuk menilai kalimat terbuka, tetapi tidak membahas pembuktian formal dengan kuantor. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
 <h4>Keterkaitan</h4><p>Penetapan nilai variabel mengubah kalimat terbuka menjadi pernyataan tunggal yang dapat dinilai seperti pada Subbab A.</p>
-<h4>Kesalahan umum</h4><p>Mengabaikan domain, menganggap kalimat terbuka memiliki nilai kebenaran tetap, atau menyimpulkan pernyataan universal dari beberapa contoh saja.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan domain, menganggap kalimat terbuka memiliki nilai kebenaran tetap, atau menyimpulkan pernyataan universal hanya dari beberapa contoh.</p>
 </details>
 
 <details>
 <summary><h3>D. Pembahasan</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini memperagakan cara menulis alasan dan langkah perhitungan agar hasil penilaian dapat diperiksa.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menguraikan penyelesaian soal penilaian kebenaran dengan menyebutkan nilai awal, aturan yang dipakai, dan kesimpulan.</p>
-<h4>Poin bahasan</h4><ul><li>Pisahkan data soal dari tujuan yang diminta.</li><li>Gunakan tabel kebenaran atau aturan perangkai, bukan intuisi semata.</li><li>Nyatakan alasan pada setiap langkah yang menentukan hasil.</li><li>Periksa kembali nilai akhir terhadap definisi perangkai.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Valuasi $v$ memberi nilai pada proposisi dasar dan diperluas ke rumus majemuk menurut aturan tabel kebenaran. Suatu rumus tautologis jika benar pada setiap valuasi, kontradiktoris jika salah pada setiap valuasi, dan kontingen jika benar pada sebagian valuasi serta salah pada yang lain.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa rumus, identifikasi proposisi dasar, enumerasi valuasi yang mungkin, lalu hitung kolom subrumus sampai kolom akhir. Untuk soal dengan valuasi tertentu, hitung hanya nilai yang diperlukan. Jangan menyimpulkan tautologi dari satu baris saja.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Periksa $(p\land q)\to p$. Untuk baris $(B,B)$, anteseden benar dan konsekuen benar, sehingga hasil $B$. Untuk $(B,S)$, anteseden $S$, sehingga implikasi $B$. Untuk $(S,B)$ dan $(S,S)$, anteseden juga $S$, sehingga kedua implikasi bernilai $B$. Jadi rumus benar pada keempat valuasi dan merupakan tautologi.</li><li><strong>Latihan 1:</strong> Tentukan apakah $p\lor\neg p$ tautologi dengan membuat tabel untuk $p=B$ dan $p=S$.</li><li><strong>Latihan 2:</strong> Untuk $v(p)=B$, $v(q)=S$, hitung nilai $(p\to q)\lor q$ dan jelaskan nilai setiap bagian.</li></ul>
-<h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada evaluasi rumus proposisional dan klasifikasi berdasarkan seluruh valuasi; metode pembuktian ekuivalensi tidak menjadi fokus. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
-<h4>Keterkaitan</h4><p>Langkah terurai pada subbab ini menjadi pola penyelesaian untuk latihan mandiri pada Subbab E.</p>
+<h4>Tujuan</h4><p>Menguraikan penyelesaian soal dengan menyebutkan nilai awal, aturan yang digunakan, dan kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Pisahkan data soal dari tujuan yang diminta.</li><li>Gunakan tabel kebenaran atau aturan perangkai, bukan intuisi semata.</li><li>Jelaskan setiap langkah yang menentukan hasil.</li><li>Periksa nilai akhir berdasarkan definisi perangkai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Valuasi $v$ memberi nilai pada proposisi dasar dan diperluas ke rumus majemuk menurut aturan tabel kebenaran. Rumus tautologis jika benar pada setiap valuasi, kontradiktoris jika salah pada setiap valuasi, dan kontingen jika benar pada sebagian valuasi serta salah pada yang lain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa rumus, identifikasi proposisi dasar, enumerasi valuasi yang mungkin, lalu hitung kolom subrumus hingga kolom akhir. Untuk valuasi tertentu, hitung hanya nilai yang diperlukan. Jangan menyimpulkan tautologi dari satu baris.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Periksa $(p\land q)\to p$. Pada baris $(B,B)$, anteseden dan konsekuen benar, sehingga hasilnya $B$. Pada $(B,S)$, anteseden $S$, sehingga implikasi $B$. Pada $(S,B)$ dan $(S,S)$, anteseden juga $S$, sehingga kedua implikasi bernilai $B$. Jadi, rumus benar pada keempat valuasi dan merupakan tautologi.</li><li><strong>Latihan 1:</strong> Tentukan apakah $p\lor\neg p$ tautologi dengan tabel untuk $p=B$ dan $p=S$.</li><li><strong>Latihan 2:</strong> Untuk $v(p)=B$, $v(q)=S$, hitung $(p\to q)\lor q$ dan jelaskan nilai setiap bagiannya.</li></ul>
+<h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada evaluasi rumus proposisional dan klasifikasi berdasarkan seluruh valuasi; pembuktian ekuivalensi tidak menjadi fokus. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<h4>Keterkaitan</h4><p>Langkah pada subbab ini menjadi pola penyelesaian latihan mandiri pada Subbab E.</p>
 <h4>Kesalahan umum</h4><p>Menghentikan perhitungan sebelum mengevaluasi perangkai utama, menukar urutan kolom, atau menyatakan tautologi setelah menguji satu valuasi.</p>
 </details>
 
@@ -2033,27 +2033,27 @@ Pada baris kedua, $p\to q=S$; pada baris lain, faktor $p$ atau $\neg q$ membuat 
 <p><strong>Catatan:</strong> Subbab ini menyediakan latihan berjenjang untuk menguji konsistensi penggunaan valuasi dan tabel kebenaran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melatih penilaian pernyataan tunggal dan majemuk secara mandiri serta menyampaikan hasil dengan alasan yang dapat diverifikasi.</p>
-<h4>Poin bahasan</h4><ul><li>Gunakan notasi nilai secara konsisten: $B$ dan $S$.</li><li>Untuk rumus dengan beberapa perangkai, evaluasi subrumus sesuai tanda kurung.</li><li>Bedakan hasil pada satu valuasi dari hasil untuk semua valuasi.</li><li>Periksa jawaban dengan tabel kebenaran bila rumus memuat lebih dari satu proposisi dasar.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dalam latihan, $p,q,r$ menyatakan proposisi, sedangkan $v$ menetapkan nilai kebenarannya. Pernyataan “bernilai benar di bawah $v$” berarti hasil evaluasi rumus pada valuasi khusus tersebut adalah $B$, bukan bahwa rumus itu benar pada semua valuasi.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan notasi nilai secara konsisten: $B$ dan $S$.</li><li>Untuk rumus dengan beberapa perangkai, evaluasi subrumus sesuai tanda kurung.</li><li>Bedakan hasil pada satu valuasi dari hasil pada semua valuasi.</li><li>Periksa dengan tabel kebenaran jika rumus memuat lebih dari satu proposisi dasar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam latihan, $p,q,r$ menyatakan proposisi, sedangkan $v$ menetapkan nilai kebenarannya. “Bernilai benar di bawah $v$” berarti hasil evaluasi rumus pada valuasi tersebut adalah $B$, bukan bahwa rumus benar pada semua valuasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tulis valuasi yang diketahui, pecah rumus menjadi bagian-bagian, lalu terapkan aturan perangkai. Jika diminta menentukan tautologi, kontradiksi, atau kontingensi, susun tabel yang mencakup semua valuasi proposisi dasar.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=S$, $v(q)=B$, dan $v(r)=S$. Nilai $\neg p=B$; maka $(\neg p\land q)=B\land B=B$. Karena itu, $v((\neg p\land q)\lor r)=B\lor S=B$.</li><li><strong>Latihan 1:</strong> Jika $v(p)=B$ dan $v(q)=S$, tentukan nilai $\neg(p\land q)$ dan $(\neg p)\lor(\neg q)$.</li><li><strong>Latihan 2:</strong> Buat tabel kebenaran untuk $p\leftrightarrow\neg p$, lalu klasifikasikan rumus tersebut sebagai tautologi, kontradiksi, atau kontingensi.</li></ul>
-<h4>Batas Cakupan</h4><p>Latihan menggunakan perangkai proposisional klasik dan tidak mengasumsikan fakta empiris di luar informasi yang tertulis dalam soal. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
-<h4>Keterkaitan</h4><p>Latihan ini menggabungkan keterampilan dari Subbab A sampai D sebelum diterapkan pada pemeriksaan fakta di Subbab F.</p>
-<h4>Kesalahan umum</h4><p>Mengubah nilai proposisi tanpa dasar, tidak menuliskan valuasi yang dipakai, dan mencampuradukkan “benar pada valuasi ini” dengan “tautologi”.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Diberikan $v(p)=S$, $v(q)=B$, dan $v(r)=S$. Nilai $\neg p=B$, maka $(\neg p\land q)=B\land B=B$. Jadi, $v((\neg p\land q)\lor r)=B\lor S=B$.</li><li><strong>Latihan 1:</strong> Jika $v(p)=B$ dan $v(q)=S$, tentukan nilai $\neg(p\land q)$ dan $(\neg p)\lor(\neg q)$.</li><li><strong>Latihan 2:</strong> Buat tabel kebenaran untuk $p\leftrightarrow\neg p$, lalu klasifikasikan rumus itu sebagai tautologi, kontradiksi, atau kontingensi.</li></ul>
+<h4>Batas Cakupan</h4><p>Latihan menggunakan perangkai proposisional klasik dan tidak mengasumsikan fakta empiris di luar informasi soal. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<h4>Keterkaitan</h4><p>Latihan ini menggabungkan keterampilan Subbab A sampai D sebelum diterapkan pada pemeriksaan fakta di Subbab F.</p>
+<h4>Kesalahan umum</h4><p>Mengubah nilai proposisi tanpa dasar, tidak menuliskan valuasi yang digunakan, dan mencampuradukkan “benar pada valuasi ini” dengan “tautologi”.</p>
 </details>
 
 <details>
 <summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 <p><strong>Catatan:</strong> Subbab ini menghubungkan bentuk logis dengan pemeriksaan kebenaran faktual tanpa mencampuradukkan validitas penalaran dan kebenaran premis.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan nilai pernyataan berdasarkan fakta yang dinyatakan, lalu menilai pernyataan majemuk tanpa menambahkan asumsi yang tidak tersedia.</p>
-<h4>Poin bahasan</h4><ul><li>Fakta atau definisi menetapkan nilai pernyataan dasar.</li><li>Nilai rumus majemuk dihitung setelah nilai komponennya diketahui.</li><li>Jika fakta tidak cukup atau konteks tidak jelas, hasil harus dinyatakan belum dapat dipastikan.</li><li>Kebenaran premis berbeda dari bentuk logis argumen yang menghubungkan premis dan kesimpulan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $p$ dan $q$ menyatakan klaim yang dapat diperiksa terhadap fakta yang tersedia. Fakta menetapkan valuasi $v(p)$ dan $v(q)$; setelah itu, aturan logika menetapkan nilai rumus seperti $p\land q$ atau $p\to q$. Logika proposisional sendiri tidak memverifikasi kebenaran faktual klaim dasar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Terjemahkan setiap klaim menjadi proposisi, catat sumber fakta atau kondisi yang diberikan, tetapkan nilai dasar, kemudian hitung rumus majemuk dengan tabel kebenaran. Bila fakta tidak menetapkan nilai suatu proposisi, tandai nilainya tidak diketahui dan jangan memaksakan $B$ atau $S$.</p>
-<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Dengan fakta aritmetika, tetapkan $p$: “8 adalah bilangan genap” dan $q$: “8 habis dibagi 3”. Karena $8=2\cdot4$, $v(p)=B$; karena tidak ada bilangan bulat $k$ dengan $8=3k$, $v(q)=S$. Maka $v(p\land q)=B\land S=S$, sedangkan $v(p\lor q)=B\lor S=B$.</li><li><strong>Latihan 1:</strong> Dengan fakta bahwa 10 habis dibagi 2 dan tidak habis dibagi 3, tetapkan nilai $p\land q$ untuk $p$: “10 habis dibagi 2” dan $q$: “10 habis dibagi 3”.</li><li><strong>Latihan 2:</strong> Untuk klaim “besok hujan”, tentukan apakah nilainya dapat dipastikan hanya dari kalimat tersebut; jelaskan informasi apa yang belum tersedia.</li></ul>
-<h4>Batas Cakupan</h4><p>Subbab ini menggunakan fakta sederhana yang dinyatakan secara eksplisit; penilaian bukti ilmiah, sumber berita, dan ketidakpastian probabilistik berada di luar cakupan. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
-<h4>Keterkaitan</h4><p>Subbab ini menerapkan valuasi dari Subbab B dan prosedur pembahasan dari Subbab D pada klaim yang nilai dasarnya ditentukan oleh fakta.</p>
-<h4>Kesalahan umum</h4><p>Menganggap kebenaran bentuk logis menjamin fakta premis, menyimpulkan nilai dari informasi yang tidak diberikan, atau mencampuradukkan kemungkinan suatu klaim dengan kebenarannya.</p>
+<h4>Tujuan</h4><p>Menentukan nilai pernyataan berdasarkan fakta, lalu menilai pernyataan majemuk tanpa menambahkan asumsi yang tidak tersedia.</p>
+<h4>Poin bahasan</h4><ul><li>Fakta atau definisi menetapkan nilai pernyataan dasar.</li><li>Nilai rumus majemuk dihitung setelah nilai komponennya diketahui.</li><li>Jika fakta tidak cukup atau konteks tidak jelas, nyatakan bahwa hasil belum dapat dipastikan.</li><li>Kebenaran premis berbeda dari bentuk logis argumen yang menghubungkan premis dan kesimpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $p$ dan $q$ menyatakan klaim yang dapat diperiksa berdasarkan fakta tersedia. Fakta menetapkan valuasi $v(p)$ dan $v(q)$; setelah itu, aturan logika menetapkan nilai rumus seperti $p\land q$ atau $p\to q$. Logika proposisional sendiri tidak memverifikasi kebenaran faktual klaim dasar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terjemahkan klaim menjadi proposisi, catat sumber fakta atau kondisi yang diberikan, tetapkan nilai dasar, lalu hitung rumus majemuk dengan tabel kebenaran. Jika fakta tidak menetapkan nilai suatu proposisi, tandai nilainya tidak diketahui dan jangan memaksakan $B$ atau $S$.</p>
+<h4>Contoh &amp; latihan</h4><ul><li><strong>Contoh terhitung:</strong> Berdasarkan fakta aritmetika, tetapkan $p$: “8 adalah bilangan genap” dan $q$: “8 habis dibagi 3”. Karena $8=2\cdot4$, $v(p)=B$; karena tidak ada bilangan bulat $k$ dengan $8=3k$, $v(q)=S$. Maka $v(p\land q)=B\land S=S$, sedangkan $v(p\lor q)=B\lor S=B$.</li><li><strong>Latihan 1:</strong> Jika 10 habis dibagi 2 dan tidak habis dibagi 3, tetapkan nilai $p\land q$ untuk $p$: “10 habis dibagi 2” dan $q$: “10 habis dibagi 3”.</li><li><strong>Latihan 2:</strong> Untuk klaim “besok hujan”, tentukan apakah nilainya dapat dipastikan hanya dari kalimat tersebut dan jelaskan informasi yang belum tersedia.</li></ul>
+<h4>Batas Cakupan</h4><p>Subbab ini menggunakan fakta sederhana yang dinyatakan eksplisit; penilaian bukti ilmiah, sumber berita, dan ketidakpastian probabilistik di luar cakupan. (Rujukan utama: Levin (2024); Stanford Online High School (2025)).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan valuasi dari Subbab B dan prosedur Subbab D pada klaim yang nilai dasarnya ditentukan oleh fakta.</p>
+<h4>Kesalahan umum</h4><p>Menganggap bentuk logis yang benar menjamin kebenaran fakta premis, menyimpulkan nilai dari informasi yang tidak diberikan, atau mencampuradukkan kemungkinan klaim dengan kebenarannya.</p>
 </details>
 </details>
 
