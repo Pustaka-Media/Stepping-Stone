@@ -228,29 +228,29 @@
 <summary><h2>Bab 3: Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas besaran getaran harmonik, konversinya, dan hubungan fasanya dalam konteks pengukuran mesin.</p>
 <details><summary><h3>A. Perpindahan Poros dan Amplitudo Getaran</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada perpindahan sebagai simpangan mesin dari posisi keseimbangan.</p>
+<p><strong>Catatan:</strong> Perpindahan menyatakan simpangan mesin dari posisi keseimbangan, bukan jarak tempuh total selama bergetar.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan simpangan sesaat, amplitudo puncak, dan perpindahan puncak-ke-puncak.</p>
-<h4>Poin bahasan</h4><p>Simpangan terhadap keseimbangan; amplitudo puncak; puncak-ke-puncak; sensor perpindahan</p>
-<h4>Definisi &amp; notasi</h4><p>Perpindahan harmonik x(t) menyatakan simpangan sesaat; x̂ adalah amplitudo puncak, dengan satuan SI meter (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>x(t)=x̂ sin(2πft); 1) tentukan posisi keseimbangan; 2) ukur simpangan maksimum; 3) catat apakah nilai dilaporkan sebagai puncak atau puncak-ke-puncak.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros pompa bergetar 18 µm puncak, sehingga nilai puncak-ke-puncaknya 2×18=36 µm. Latihan: ukur dan laporkan kedua nilai pada satu titik bantalan.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar konversi kecepatan pada subbab B dan penilaian pengukuran menurut ISO 20816-1.</p>
-<h4>Kesalahan umum</h4><p>Menyamakan amplitudo puncak dengan nilai puncak-ke-puncak dapat menggandakan hasil secara keliru.</p>
+<h4>Tujuan</h4><p>Membedakan simpangan sesaat, amplitudo puncak, dan perpindahan puncak-ke-puncak agar pembacaan sensor tidak tertukar.</p>
+<h4>Poin bahasan</h4><p>Simpangan terhadap keseimbangan; amplitudo puncak; jarak puncak-ke-puncak; sensor perpindahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan harmonik x(t) adalah simpangan sesaat. xp menyatakan amplitudo puncak dari posisi keseimbangan, sedangkan xpp adalah selisih antara simpangan maksimum positif dan negatif. Satuan SI ialah meter (m).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk getaran sinusoidal, x(t) = xp sin(2πft), dan xpp = 2xp. Tentukan posisi keseimbangan, ukur simpangan maksimum, lalu nyatakan secara jelas apakah hasilnya puncak atau puncak-ke-puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada poros pompa 1.450 rpm, jika xp = 24 µm, maka xpp = 2 × 24 = 48 µm. Kecepatan putar setara dengan 1.450/60 ≈ 24,17 putaran per detik. Latihan: ukur perpindahan pada satu titik bantalan dan laporkan kedua nilai beserta satuannya.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D dari Buku 33, tidak membahas analisis SDOF/MDOF dari Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep ini menjadi dasar konversi perpindahan ke kecepatan pada subbab B serta membantu memahami pengukuran menurut ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan xp dengan xpp menyebabkan nilai puncak-ke-puncak terlapor setengah dari nilai yang benar; sebaliknya, mengalikan xp lebih dari dua kali juga keliru.</p>
 <p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
 </details>
 <details><summary><h3>B. Kecepatan Getaran Mesin dan Nilai RMS</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kecepatan sebagai laju perubahan perpindahan dan besaran evaluasi getaran mesin.</p>
+<p><strong>Catatan:</strong> Kecepatan getaran menyatakan laju perubahan perpindahan terhadap waktu. Besaran ini digunakan untuk menilai getaran mesin, dengan satuan yang harus konsisten selama perhitungan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung kecepatan getaran sinus dari amplitudo perpindahan dan frekuensi.</p>
-<h4>Poin bahasan</h4><p>Turunan perpindahan; kecepatan puncak; nilai RMS; pengukuran bantalan</p>
-<h4>Definisi &amp; notasi</h4><p>Kecepatan v(t)=dx/dt; v̂ adalah nilai puncak dalam m/s, sedangkan RMS dinyatakan dalam m/s atau mm/s.</p>
-<h4>Rumus &amp; prosedur</h4><p>v̂=2πf x̂; 1) samakan satuan x̂ ke meter; 2) kalikan dengan 2πf; 3) untuk sinus, bagi nilai puncak dengan √2 untuk memperoleh RMS.</p>
-<h4>Contoh &amp; latihan</h4><p>Kipas 25 Hz dengan perpindahan 40 µm puncak memiliki v̂=2π×25×40×10⁻⁶=0,00628 m/s=6,28 mm/s. Latihan: hitung RMS dan periksa satuan hasil.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Konsep ini menghubungkan perpindahan subbab A dengan percepatan subbab C serta pengukuran mesin dalam ISO 20816-3.</p>
-<h4>Kesalahan umum</h4><p>Mencampur mm dengan m sebelum menghitung menyebabkan hasil berbeda faktor seribu.</p>
+<h4>Tujuan</h4><p>Menghitung kecepatan getaran sinus dari amplitudo perpindahan dan frekuensi, lalu membedakan nilai puncak dari nilai RMS.</p>
+<h4>Poin bahasan</h4><p>Turunan perpindahan terhadap waktu, kecepatan puncak, nilai RMS untuk sinyal sinus, dan relevansi pengukuran pada bantalan mesin.</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan sesaat ditulis v(t)=dx/dt. Simbol v̂ menyatakan kecepatan puncak, sedangkan nilai RMS untuk sinyal sinus adalah kecepatan puncak dibagi akar dua. Satuan dapat berupa m/s atau mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk perpindahan sinus, v̂=2πf x̂. Samakan satuan terlebih dahulu, lalu kalikan frekuensi dengan amplitudo dan 2π. Jika diperlukan, hitung RMS dengan membagi nilai puncak dengan √2.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika f=30 Hz dan perpindahan puncak x̂=35 mikrometer=0,035 mm, maka v̂=2π×30×0,035=6,60 mm/s. Nilai RMS kira-kira 6,60/√2=4,67 mm/s. Latihan: nyatakan hasil dalam m/s dan verifikasi konversi satuannya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep ini menghubungkan perpindahan pada subbab A dengan percepatan pada subbab C serta konteks pengukuran mesin dalam ISO 20816-3.</p>
+<h4>Kesalahan umum</h4><p>Mencampur milimeter dengan meter sebelum menghitung dapat menghasilkan kesalahan faktor seribu. Pastikan pula apakah amplitudo yang diberikan adalah nilai puncak atau RMS.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); Rao (2018).</p>
 </details>
 <details><summary><h3>C. Percepatan Getaran pada Kompresor Resiprokal</h3></summary>
@@ -381,16 +381,16 @@
 <summary><h2>Bab 5: Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedakan nilai RMS, puncak, dan puncak ke puncak serta penggunaannya dalam pengukuran getaran mesin.</p>
 <details><summary><h3>A. RMS Kecepatan Getaran pada Mesin Berputar</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menjelaskan RMS sebagai ukuran efektif kecepatan getaran.</p>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan RMS sebagai ukuran efektif kecepatan getaran berdasarkan kumpulan sampel dalam interval pengukuran. Hasilnya merangkum tingkat sinyal, bukan nilai puncaknya.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menentukan dan menafsirkan RMS kecepatan getaran dari sinyal terukur.</p>
-<h4>Poin bahasan</h4><p>RMS sebagai nilai efektif; jendela pengukuran; satuan mm/s; konteks pengukuran ISO 20816</p>
-<h4>Definisi &amp; notasi</h4><p>RMS adalah akar rata-rata kuadrat sinyal dalam suatu interval. Kecepatan getaran dinyatakan sebagai v_RMS dalam mm/s.</p>
-<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(1/N)Σvᵢ²]. Ambil rekaman stabil; kuadratkan setiap sampel; hitung rata-rata lalu akar kuadratnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Sampel kecepatan 2, 4, dan 4 mm/s menghasilkan v_RMS = √12 = 3,46 mm/s. Latihan: hitung RMS dari lima sampel kecepatan kipas pada satu interval stabil.</p>
-<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar perbandingan dengan nilai puncak pada subbab B.</p>
-<h4>Kesalahan umum</h4><p>Mencampur satuan kecepatan dengan perpindahan saat membandingkan hasil.</p>
+<h4>Tujuan</h4><p>Menentukan RMS kecepatan getaran dari sinyal terukur dan menafsirkan hasilnya dengan memperhatikan satuan, interval, serta kestabilan kondisi mesin.</p>
+<h4>Poin bahasan</h4><p>RMS sebagai nilai efektif; pemilihan jendela pengukuran; satuan mm/s; mutu data; dan konteks pengukuran ISO 20816. Perbandingan harus memakai kondisi ukur yang sepadan.</p>
+<h4>Definisi &amp; notasi</h4><p>RMS adalah akar dari rata-rata kuadrat sampel pada suatu interval. Kecepatan getaran dinyatakan sebagai v_RMS dalam mm/s, dengan N sebagai jumlah sampel dan vᵢ sebagai sampel ke-i.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(1/N)Σvᵢ²]. Pilih rekaman stabil dengan satuan konsisten, kuadratkan setiap sampel, hitung rata-rata kuadratnya, lalu ambil akar kuadrat. Jangan membulatkan nilai antara terlalu awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk sampel diskret 1,5; 2,5; 3,5 mm/s, v_RMS = √[(2,25 + 6,25 + 12,25)/3] = √6,9167 ≈ 2,63 mm/s. Latihan: hitung RMS lima sampel kecepatan kipas dari satu interval stabil dan tuliskan satuannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyalin tabel zona A/B/C/D dari Buku 33, tidak membahas analisis SDOF/MDOF dari Buku 26+, dan tidak menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Nilai RMS menjadi dasar perbandingan dengan nilai puncak yang dibahas pada subbab B, tetapi keduanya menggambarkan aspek sinyal yang berbeda.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum meliputi merata-ratakan sampel tanpa menguadratkannya, memakai interval yang tidak stabil, serta mencampur satuan kecepatan dengan perpindahan.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
 </details>
 <details><summary><h3>B. Puncak Perpindahan pada Getaran Sinusoidal</h3></summary>
@@ -604,16 +604,16 @@
 <p><strong>Sumber:</strong> Rao (2018); ISO 20816-1 (2016).</p>
 </details>
 <details><summary><h3>E. Desibel Percepatan Getaran dan Frekuensi</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memperkenalkan tingkat desibel percepatan dengan acuan eksplisit.</p>
+<p><strong>Catatan:</strong> Tingkat desibel percepatan bergantung pada nilai percepatan RMS dan acuan yang dinyatakan. Pastikan satuan simpangan dikonversi ke meter sebelum perhitungan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung tingkat percepatan relatif untuk sinyal sinusoidal.</p>
-<h4>Poin bahasan</h4><p>Percepatan RMS; acuan; frekuensi; besaran mekanik</p>
-<h4>Definisi &amp; notasi</h4><p>La = 20 log10(aRMS/aref), dengan a dalam m/s². Acuan 1 m/s² dipakai sebagai konvensi contoh, bukan nilai batas ISO.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk simpangan puncak X, aRMS = (2πf)²X/√2. Langkah: konversi X ke m; hitung aRMS; nyatakan acuan dan tingkat.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros pada 12 Hz dengan X = 0,20 mm: aRMS = 1,28 m/s²; terhadap 1 m/s², La = 2,15 dB. Latihan: hitung La untuk X = 0,10 mm pada 20 Hz.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Subbab ini melengkapi konversi simpangan-kecepatan pada subbab D.</p>
-<h4>Kesalahan umum</h4><p>Percepatan sangat bergantung pada frekuensi, sehingga tingkatnya tak dapat dibandingkan tanpa konteks frekuensi.</p>
+<h4>Tujuan</h4><p>Menghitung tingkat percepatan relatif untuk gerak sinusoidal dan memahami pengaruh frekuensi terhadap percepatan.</p>
+<h4>Poin bahasan</h4><p>Percepatan puncak dan RMS; acuan; frekuensi; simpangan mekanik; interpretasi tingkat desibel.</p>
+<h4>Definisi &amp; notasi</h4><p>La = 20 log10(aRMS/aref), dengan percepatan dalam m/s². Untuk contoh ini, acuan aref = 1 m/s² merupakan konvensi perhitungan, bukan nilai batas atau kriteria ISO. Rasio dalam logaritma harus tidak berdimensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk simpangan puncak X dan sinyal sinusoidal, a_puncak = (2*pi*f)²X dan a_RMS = a_puncak/sqrt(2). Konversi X ke meter, hitung percepatan RMS, lalu tentukan acuan sebelum menghitung La.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 12 Hz dengan X = 0,20 mm = 0,0002 m, a_puncak = (2*pi*12)²*0,0002 = 1,137 m/s². Maka a_RMS = 1,137/sqrt(2) = 0,804 m/s². Terhadap acuan 1 m/s², La = 20*log10(0,804) = -1,90 dB. Latihan: hitung La untuk X = 0,10 mm pada 20 Hz dengan acuan yang sama.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, membahas analisis SDOF/MDOF milik Buku 26+, atau menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi konversi simpangan ke kecepatan pada subbab D. Ketiganya merupakan besaran berbeda dan perlu dibandingkan dengan satuan serta acuan yang sesuai.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai simpangan dalam milimeter tanpa konversi, atau mencampur percepatan puncak dengan RMS. Percepatan sangat bergantung pada frekuensi, sehingga tingkatnya tidak dapat dibandingkan tanpa konteks frekuensi dan acuan.</p>
 <p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
 </details>
 <details><summary><h3>F. Penggunaan Desibel sebagai Pelengkap Evaluasi ISO 20816</h3></summary>
@@ -896,16 +896,16 @@
 <p><strong>Catatan:</strong> Bab ini merangkum cara memilih, membaca, dan mengonversi besaran getaran mesin tanpa mencampur satuan atau dasar evaluasi.</p>
 
 <details><summary><h3>A. Membedakan Amplitudo Perpindahan Puncak dan Puncak-ke-Puncak</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada penulisan amplitudo perpindahan poros yang konsisten.</p>
+<p><strong>Catatan:</strong> Gunakan notasi dan jenis amplitudo secara konsisten saat mencatat perpindahan poros.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencegah kekeliruan antara nilai puncak dan puncak-ke-puncak.</p>
-<h4>Poin bahasan</h4><p>Perpindahan getaran; nilai puncak; nilai puncak-ke-puncak; satuan µm</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinus simetris, x_p adalah amplitudo puncak dan x_pp adalah rentang puncak-ke-puncak. Keduanya berdimensi panjang dan dapat dinyatakan dalam µm.</p>
-<h4>Rumus &amp; prosedur</h4><p>x_pp = 2x_p. Langkah: 1) catat jenis amplitudo; 2) samakan satuan; 3) konversikan hanya bila diperlukan.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros pompa menunjukkan x_p = 18 µm, sehingga x_pp = 36 µm. Latihan: periksa catatan pengukuran kipas dan tandai apakah nilainya puncak atau puncak-ke-puncak.</p>
-<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menjadi dasar pemilihan besaran pada subbab B dan pembacaan hasil ukur dalam Bab 10.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan nilai puncak dari satu alat dengan nilai puncak-ke-puncak dari alat lain tanpa konversi.</p>
+<h4>Tujuan</h4><p>Mencegah kekeliruan antara amplitudo puncak dan rentang puncak-ke-puncak dalam pelaporan getaran.</p>
+<h4>Poin bahasan</h4><p>Perpindahan getaran; nilai puncak; nilai puncak-ke-puncak; satuan mikrometer (µm).</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinus simetris terhadap posisi tengah, x_p adalah jarak dari posisi tengah ke satu puncak. x_pp adalah jarak antara puncak positif dan negatif. Keduanya menyatakan perpindahan dalam satuan panjang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinyal tersebut, x_pp = 2x_p. Catat jenis amplitudo, samakan satuan, lalu kalikan nilai puncak dengan dua jika diperlukan konversi ke puncak-ke-puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada motor listrik 980 rpm, jika x_p = 14 µm, maka x_pp = 2 × 14 = 28 µm. Latihan: periksa catatan pengukuran kipas dan tandai apakah nilai yang tercantum merupakan nilai puncak atau puncak-ke-puncak.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak memuat tabel zona A/B/C/D, analisis SDOF/MDOF, atau pembahasan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pemahaman notasi ini menjadi dasar pemilihan besaran pada subbab B dan pembacaan hasil ukur dalam Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah membandingkan nilai puncak dari satu alat dengan nilai puncak-ke-puncak dari alat lain tanpa konversi yang sesuai.</p>
 <p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
 </details>
 
@@ -980,16 +980,16 @@
 </details>
 
 <details><summary><h3>G. Mencatat Besaran dan Sumbu Ukur agar Hasil Dapat Dibandingkan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada pencatatan besaran, satuan, dan arah pengukuran pada mesin.</p>
+<p><strong>Catatan:</strong> Catat besaran, satuan, lokasi sensor, dan arah pengukuran pada mesin agar hasil dapat dibandingkan dengan benar.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membuat hasil ukur aksial, horizontal, dan vertikal tidak tertukar saat dibandingkan.</p>
-<h4>Poin bahasan</h4><p>Arah pengukuran; titik sensor; besaran terukur; rekaman kondisi mesin</p>
-<h4>Definisi &amp; notasi</h4><p>v_H, v_V, dan v_A menandai kecepatan getaran horizontal, vertikal, dan aksial. Nilai harus menyertakan satuan, misalnya mm/s RMS, serta lokasi ukur.</p>
-<h4>Rumus &amp; prosedur</h4><p>v_rms = √[Σ(v_i²)/n]. Langkah: 1) tetapkan titik dan arah; 2) rekam besaran serta satuan; 3) ulangi kondisi ukur yang sama saat pembandingan.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor 980 rpm, bacaan aksial 1,2 mm/s RMS dan horizontal 2,0 mm/s RMS harus dicatat terpisah. Latihan: buat format catatan tiga arah untuk satu bantalan pompa.</p>
-<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menyatukan pemilihan satuan dari subbab A sampai F untuk pelaporan yang konsisten.</p>
-<h4>Kesalahan umum</h4><p>Mencatat angka tanpa arah, lokasi sensor, besaran, atau satuan sehingga hasil tidak dapat dibandingkan.</p>
+<h4>Tujuan</h4><p>Membedakan hasil ukur horizontal, vertikal, dan aksial serta menjaga konsistensi pencatatan saat pengukuran diulang.</p>
+<h4>Poin bahasan</h4><p>Arah pengukuran; titik sensor; besaran dan satuan; kondisi operasi mesin; serta waktu pengambilan data.</p>
+<h4>Definisi &amp; notasi</h4><p>v_H, v_V, dan v_A menyatakan kecepatan getaran pada arah horizontal, vertikal, dan aksial. Cantumkan satuan, misalnya mm/s RMS, bersama lokasi ukur dan arah sensor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk n bacaan, v_rms = sqrt(Σ(v_i^2)/n). Tetapkan titik dan arah sensor, rekam setiap bacaan beserta satuannya, lalu ulangi pengukuran pada kondisi mesin yang sebanding.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor, tiga bacaan horizontal adalah 1,2; 1,8; dan 2,1 mm/s. v_rms = sqrt((1,2^2 + 1,8^2 + 2,1^2)/3) = sqrt(3,03) = 1,74 mm/s. Hasil aksial 0,95 mm/s lebih rendah. Catat bahwa 1,74 mm/s diukur horizontal dan 0,95 mm/s aksial pada bantalan yang sama. Latihan: buat catatan tiga arah untuk bantalan pompa.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D dari Buku 33, membahas analisis SDOF/MDOF dari Buku 26+, atau menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyatukan pemilihan satuan dari subbab A sampai F agar pelaporan pengukuran konsisten.</p>
+<h4>Kesalahan umum</h4><p>Mencatat angka tanpa arah, lokasi sensor, besaran, atau satuan; akibatnya, nilai yang berbeda arah dapat dianggap setara dan sulit dibandingkan.</p>
 <p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-1 (2016).</p>
 </details>
 </details>
@@ -999,16 +999,16 @@
 <p><strong>Catatan:</strong> Bab ini menghubungkan besaran getaran terukur dengan pembacaan zona evaluasi tanpa menyalin batas zona.</p>
 
 <details><summary><h3>A. Amplitudo Perpindahan Poros pada Putaran Rendah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada perpindahan getaran dan kaitannya dengan interpretasi zona mesin.</p>
+<p><strong>Catatan:</strong> Fokus pada perpindahan getaran poros dan cara membedakan amplitudo puncak dari nilai puncak-ke-puncak. Putaran saja tidak menentukan besar perpindahan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan perpindahan puncak dan puncak-ke-puncak saat menilai getaran.</p>
-<h4>Poin bahasan</h4><p>perpindahan poros; amplitudo puncak; nilai puncak-ke-puncak; pengaruh putaran</p>
-<h4>Definisi &amp; notasi</h4><p>Perpindahan sinusoidal dinyatakan dengan x dalam m atau µm; x<sub>p-p</sub> adalah selisih posisi ekstrem dan sama dengan 2x<sub>p</sub> untuk sinyal sinus murni.</p>
-<h4>Rumus &amp; prosedur</h4><p>x<sub>p-p</sub> = 2x<sub>p</sub>. Langkah: 1) ukur sinyal; 2) pastikan bentuknya sinusoidal; 3) gandakan amplitudo puncak untuk memperoleh puncak-ke-puncak.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros pompa 900 r/min dengan x<sub>p</sub> = 18 µm memiliki x<sub>p-p</sub> = 36 µm. Latihan: catat dua ekstrem perpindahan dan hitung x<sub>p-p</sub>.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menjadi dasar untuk membandingkan besaran terukur dengan evaluasi umum pada ISO 20816-1.</p>
-<h4>Kesalahan umum</h4><p>Menganggap amplitudo puncak sama dengan nilai puncak-ke-puncak dapat menggandakan hasil secara keliru.</p>
+<h4>Tujuan</h4><p>Membedakan perpindahan puncak dan puncak-ke-puncak agar pembacaan serta pelaporan hasil ukur tidak tertukar.</p>
+<h4>Poin bahasan</h4><p>perpindahan poros; amplitudo puncak; nilai puncak-ke-puncak; pengaruh kondisi sinyal dan putaran</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan dinyatakan sebagai x, biasanya dalam µm. x<sub>p</sub> adalah simpangan maksimum dari posisi acuan, sedangkan x<sub>p-p</sub> adalah jarak antara posisi maksimum dan minimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinyal sinusoidal simetris terhadap posisi acuan, x<sub>p-p</sub> = 2x<sub>p</sub>. Catat posisi ekstrem; periksa acuan dan bentuk sinyal sebelum menerapkan rumus. Untuk sinyal tidak simetris, gunakan selisih maksimum dan minimum yang terukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan kipas yang berputar 1.200 rpm, jika x<sub>p</sub> = 32 µm dan sinyalnya sinusoidal simetris, maka x<sub>p-p</sub> = 2 × 32 = 64 µm. Latihan: ukur kedua ekstrem, lalu hitung selisihnya.</p>
+<h4>Batas Cakupan</h4><p>Tidak memuat tabel zona A/B/C/D dari Buku 33, analisis SDOF/MDOF dari Buku 26+, atau program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep ini membantu menyiapkan besaran perpindahan untuk dibandingkan dengan panduan evaluasi getaran mesin, termasuk ISO 20816-1. Kriteria penilaian bergantung pada konteks pengukuran.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan x<sub>p</sub> dengan x<sub>p-p</sub> menghasilkan nilai yang keliru. Penggandaan hanya tepat untuk sinyal simetris sesuai asumsi di atas.</p>
 <p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
 </details>
 
@@ -1086,16 +1086,16 @@
 <p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
 </details>
 <details><summary><h3>B. Titik Ukur dan Arah Getaran pada Rumah Bantalan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada konsistensi lokasi dan orientasi sensor ketika membaca lembar pengukuran.</p>
+<p><strong>Catatan:</strong> Fokus pada konsistensi lokasi dan orientasi sensor ketika membaca lembar pengukuran. Bandingkan nilai hanya jika titik, arah, kondisi operasi, dan cara pemasangan sensor dicatat dengan jelas.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan hasil pada kipas dapat ditelusuri ke lokasi fisik yang tepat.</p>
-<h4>Poin bahasan</h4><p>bantalan sisi penggerak; bantalan sisi kipas; arah horizontal dan vertikal; kondisi pemasangan sensor</p>
-<h4>Definisi &amp; notasi</h4><p>Perpindahan getaran x diukur dalam µm; arah aksial sejajar poros. Sebutkan lokasi dan arah untuk setiap nilai.</p>
-<h4>Rumus &amp; prosedur</h4><p>x<sub>p-p</sub> = 2x<sub>p</sub> untuk getaran sinusoidal. Langkah: 1) pilih titik rumah bantalan; 2) catat arah; 3) ulangi dengan dudukan sensor yang mantap.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada bantalan sisi kipas, amplitudo puncak 18 µm memberi x<sub>p-p</sub> = 36 µm. Latihan: buat sketsa empat arah ukur pada dua bantalan.</p>
+<h4>Tujuan</h4><p>Memastikan hasil pengukuran kipas dapat ditelusuri ke lokasi fisik yang tepat dan dibandingkan secara konsisten.</p>
+<h4>Poin bahasan</h4><p>Bantalan sisi penggerak; bantalan sisi kipas; arah horizontal, vertikal, dan aksial; kondisi pemasangan sensor. Tandai setiap titik pada sketsa rumah bantalan.</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan getaran x diukur dalam µm. Arah aksial sejajar poros, sedangkan arah radial mencakup horizontal dan vertikal. Catat lokasi serta arah untuk setiap nilai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk getaran sinusoidal, x<sub>p-p</sub> = 2x<sub>p</sub>, dengan x<sub>p</sub> sebagai amplitudo puncak dan x<sub>p-p</sub> sebagai perpindahan puncak-ke-puncak. Pilih titik rumah bantalan, tetapkan arah, pasang sensor dengan mantap, lalu catat kondisi operasi dan satuannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada rumah bantalan kipas industri, amplitudo puncak x<sub>p</sub> = 22 µm menghasilkan x<sub>p-p</sub> = 2 × 22 = 44 µm. Latihan: buat sketsa empat arah ukur pada dua bantalan dan beri label tiap titik.</p>
 <h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Hasil titik ukur menjadi masukan evaluasi besaran pada subbab C.</p>
-<h4>Kesalahan umum</h4><p>Mencatat nilai tanpa membedakan sisi bantalan atau arah sensor.</p>
+<h4>Keterkaitan</h4><p>Hasil titik ukur menjadi masukan evaluasi besaran pada subbab C; nilai tanpa lokasi dan arah tidak cukup untuk perbandingan yang andal.</p>
+<h4>Kesalahan umum</h4><p>Mencatat nilai tanpa membedakan sisi bantalan atau arah sensor, serta menyamakan amplitudo puncak dengan nilai puncak-ke-puncak.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
 </details>
 <details><summary><h3>C. Membaca Kecepatan Getaran RMS</h3></summary>
@@ -1157,30 +1157,30 @@
 <p><strong>Catatan:</strong> Bab ini membedakan pengukuran getaran sebagai tanda kondisi dari diagnosis penyebab kerusakan.</p>
 
 <details><summary><h3>A. Kecepatan Getaran RMS pada Rumah Bantalan</h3></summary>
-<p><strong>Catatan:</strong> Fokus subbab ialah membaca kecepatan getaran sebagai besaran kondisi, bukan vonis kerusakan.</p>
+<p><strong>Catatan:</strong> Kecepatan getaran membantu menggambarkan kondisi mesin pada titik dan saat pengukuran. Nilainya merupakan bahan evaluasi, bukan vonis kerusakan atau penentu penyebab tunggal.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung nilai RMS untuk pelaporan yang konsisten.</p>
-<h4>Poin bahasan</h4><p>Kecepatan getaran; nilai RMS; titik ukur; keterbatasan interpretasi</p>
-<h4>Definisi &amp; notasi</h4><p>RMS adalah akar rerata kuadrat sinyal pada durasi ukur tertentu. Kecepatan getaran dinyatakan v dalam mm/s RMS.</p>
-<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(Σvᵢ²)/N]. Langkah: 1) pilih titik dan durasi; 2) rekam N sampel; 3) hitung RMS dan catat kondisi operasi.</p>
-<h4>Contoh &amp; latihan</h4><p>Rumah bantalan pompa menghasilkan sampel 2, 4, 4 mm/s; RMS = √12 = 3,46 mm/s. Latihan: ukur titik yang sama pada beban stabil dan catat putaran.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar subbab B tentang hubungan besaran dan batas interpretasi.</p>
-<h4>Kesalahan umum</h4><p>Menganggap satu nilai RMS sebagai bukti tunggal penyebab kerusakan.</p>
+<h4>Tujuan</h4><p>Menghitung nilai RMS dari sampel kecepatan agar hasil pengukuran dapat dicatat dan dibandingkan secara konsisten.</p>
+<h4>Poin bahasan</h4><p>Besaran kecepatan getaran, nilai RMS, pemilihan titik ukur, kondisi operasi, serta batas penafsiran hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>RMS adalah akar dari rerata kuadrat nilai sinyal selama durasi ukur. Kecepatan getaran ditulis v dan dilaporkan dalam mm/s RMS; N menyatakan jumlah sampel.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(Σvᵢ²)/N]. Pilih titik dan durasi ukur, rekam N sampel dengan alat yang sesuai, kuadratkan tiap nilai, hitung reratanya, lalu ambil akar kuadrat. Catat putaran, beban, dan kondisi mesin.</p>
+<h4>Contoh &amp; latihan</h4><p>Sampel pada rumah bantalan pompa ialah 1,1; 1,4; 1,7 mm/s. v_RMS = √[(1,21 + 1,96 + 2,89)/3] = √2,02 = 1,42 mm/s. Latihan: ulangi pengukuran pada titik yang sama saat beban stabil, lalu catat putaran dan kondisi operasi.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar subbab B untuk memahami hubungan antarbesaran dan batas interpretasi hasil ukur.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan hasil tanpa menyamakan titik atau kondisi operasi, serta menganggap satu nilai RMS sebagai bukti tunggal adanya kerusakan.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
 </details>
 
 <details><summary><h3>B. Hubungan Perpindahan, Kecepatan, dan Percepatan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas konversi besaran untuk getaran harmonik sederhana.</p>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan perpindahan dan kecepatan untuk getaran harmonik sederhana. Pastikan jenis nilai perpindahan, RMS atau puncak, diketahui sebelum menghitung.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghubungkan amplitudo perpindahan dengan kecepatan pada frekuensi tertentu.</p>
-<h4>Poin bahasan</h4><p>Getaran harmonik; amplitudo RMS; frekuensi; satuan SI</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk satu komponen harmonik, X_RMS ialah perpindahan RMS dalam µm dan f ialah frekuensi dalam Hz. Konversi berlaku untuk komponen sinusoidal, bukan seluruh sinyal kompleks.</p>
-<h4>Rumus &amp; prosedur</h4><p>v_RMS = 2πfX_RMS. Langkah: 1) identifikasi komponen; 2) samakan satuan panjang; 3) hitung kecepatan lalu bandingkan hanya pada kondisi setara.</p>
-<h4>Contoh &amp; latihan</h4><p>Kipas pada 25 Hz dengan X_RMS = 18 µm memberi v_RMS = 2π × 25 × 18 × 10⁻⁶ = 0,00283 m/s, atau 2,83 mm/s. Latihan: hitung v_RMS untuk komponen 40 Hz dan X_RMS 12 µm.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Melengkapi subbab A dan mendukung pembacaan spektrum di subbab D.</p>
-<h4>Kesalahan umum</h4><p>Menerapkan konversi harmonik langsung pada sinyal yang tidak sinusoidal.</p>
+<h4>Tujuan</h4><p>Menghubungkan amplitudo perpindahan dengan kecepatan pada frekuensi tertentu dan menggunakan satuan yang konsisten.</p>
+<h4>Poin bahasan</h4><p>Getaran harmonik; amplitudo; nilai RMS; frekuensi; konversi satuan SI.</p>
+<h4>Definisi &amp; notasi</h4><p>f adalah frekuensi dalam Hz, X adalah amplitudo perpindahan, dan v_RMS adalah kecepatan efektif dalam mm/s atau m/s. Untuk gelombang sinus, nilai RMS kecepatan berasal dari amplitudo puncak kecepatan dibagi akar dua.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika X merupakan amplitudo puncak, v_RMS = 2πfX/√2. Ubah X ke meter untuk memperoleh hasil dalam m/s, atau ke milimeter untuk memperoleh mm/s. Identifikasi komponen harmonik dan pastikan data yang dibandingkan memakai definisi amplitudo yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk f = 40 Hz dan X = 15 µm = 0,015 mm, v_RMS = 2π × 40 × 0,015/√2 = 2,67 mm/s. Nilai ini berlaku untuk komponen sinusoidal tersebut. Latihan: periksa hasil dalam m/s dengan mengubah 15 µm menjadi meter.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, membahas analisis SDOF/MDOF milik Buku 26+, atau menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi subbab A dan mendukung pembacaan spektrum di subbab D. Perbandingan tingkat getaran tetap memerlukan kondisi pengukuran yang setara.</p>
+<h4>Kesalahan umum</h4><p>Jangan menghilangkan faktor √2 saat X adalah amplitudo puncak, atau menerapkan rumus sinusoidal langsung pada sinyal kompleks tanpa analisis komponen.</p>
 <p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units; ISO 2041 (2018).</p>
 </details>
 
@@ -1274,16 +1274,16 @@
 </details>
 
 <details><summary><h3>B. Menetapkan Titik dan Arah Ukur pada Bantalan</h3></summary>
-<p><strong>Catatan:</strong> Titik ukur yang konsisten memudahkan perbandingan baseline berikutnya.</p>
+<p><strong>Catatan:</strong> Titik, arah, dan cara pemasangan sensor yang konsisten membantu menghasilkan data yang dapat dibandingkan dengan baseline.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menetapkan lokasi dan arah sensor yang dapat diulang.</p>
-<h4>Poin bahasan</h4><p>Rumah bantalan; arah horizontal dan vertikal; arah aksial; permukaan pemasangan sensor</p>
-<h4>Definisi &amp; notasi</h4><p>Perpindahan x dinyatakan dalam µm, kecepatan v dalam mm/s, dan percepatan a dalam m/s². Arah radial melintang terhadap sumbu poros.</p>
-<h4>Rumus &amp; prosedur</h4><p>v_rms = 2πf x_rms. Langkah: tandai titik ukur; pasang sensor rapat; catat arah dan jenis pemasangannya.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor, x_rms = 40 µm dan f = 25 Hz menghasilkan v_rms = 2π × 25 × 40 × 10⁻⁶ = 0,00628 m/s atau 6,28 mm/s. Latihan: tandai titik radial dan aksial pada rumah bantalan.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Titik ukur yang ditetapkan digunakan saat pengambilan data pada Subbab D.</p>
-<h4>Kesalahan umum</h4><p>Perubahan posisi sensor membuat hasil kurang layak dibandingkan langsung.</p>
+<h4>Tujuan</h4><p>Menetapkan lokasi serta arah sensor pada bantalan agar pengukuran dapat diulang dan dicatat dengan jelas.</p>
+<h4>Poin bahasan</h4><p>Rumah bantalan; arah radial horizontal dan vertikal; arah aksial; serta kondisi permukaan dan pemasangan sensor.</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan X dinyatakan dalam µm, frekuensi f dalam Hz, dan kecepatan v dalam mm/s. Arah radial melintang terhadap sumbu poros, sedangkan arah aksial sejajar dengan sumbu poros.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gerak sinusoidal, v_puncak = 2πfX, dengan X sebagai amplitudo perpindahan puncak dalam meter. Tandai titik ukur, pasang sensor dengan mantap, lalu catat arah dan jenis pemasangannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor, f = 24,5 Hz atau 1.470 rpm dan X = 28 µm = 0,000028 m. v_puncak = 2π × 24,5 × 0,000028 = 0,00431 m/s = 4,31 mm/s. Latihan: tandai titik radial dan aksial pada rumah bantalan.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, membahas analisis SDOF/MDOF milik Buku 26+, atau menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Titik dan arah ukur yang telah ditetapkan menjadi acuan saat pengambilan data pada Subbab D.</p>
+<h4>Kesalahan umum</h4><p>Mengubah posisi atau arah sensor tanpa mencatatnya dapat membuat hasil pengukuran tidak sebanding secara langsung.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
 </details>
 
@@ -1334,16 +1334,16 @@
 <summary><h2>Bab 16: Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini melatih konversi perpindahan sinusoidal menjadi kecepatan getaran pada frekuensi tertentu.</p>
 <details><summary><h3>A. Konversi Amplitudo Puncak pada Pompa Putar</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada hubungan amplitudo perpindahan puncak dan kecepatan puncak.</p>
+<p><strong>Catatan:</strong> Fokus pada hubungan amplitudo perpindahan puncak dan kecepatan puncak untuk gerak sinusoidal.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung kecepatan puncak dari perpindahan puncak.</p>
-<h4>Poin bahasan</h4><p>Gerak sinusoidal; frekuensi 1X; amplitudo puncak; satuan SI</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk perpindahan x = X sin(2πft), X adalah amplitudo puncak dalam m dan f dalam Hz. Kecepatan puncak V dinyatakan dalam m/s.</p>
-<h4>Rumus &amp; prosedur</h4><p>V = 2πfX. Langkah: ubah X ke meter; kalikan dengan 2πf; ubah m/s ke mm/s bila diperlukan. Contoh: pompa 25 Hz dengan X = 40 µm menghasilkan V = 2π × 25 × 40 × 10⁻⁶ = 0,00628 m/s = 6,28 mm/s.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: hasil pompa adalah 6,28 mm/s puncak. Latihan: hitung V untuk kipas 30 Hz dengan X = 22 µm.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar latihan nilai RMS pada subbab B dan pengukuran mesin dalam ISO 20816-1.</p>
-<h4>Kesalahan umum</h4><p>Jangan memasukkan frekuensi dalam rpm tanpa mengubahnya menjadi Hz.</p>
+<h4>Tujuan</h4><p>Menghitung kecepatan puncak berdasarkan amplitudo perpindahan puncak dan frekuensi getaran.</p>
+<h4>Poin bahasan</h4><p>Gerak sinusoidal, frekuensi 1X, amplitudo puncak, konversi satuan, dan hasil dalam mm/s.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk perpindahan x = X sin(2πft), X adalah amplitudo puncak dalam meter dan f adalah frekuensi dalam hertz (Hz). Kecepatan puncak dinyatakan sebagai V.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rumusnya V = 2πfX. Ubah X dari mikrometer ke meter, kalikan dengan 2πf, lalu konversikan m/s ke mm/s jika diperlukan. Contoh pompa pada 35 Hz dengan X = 22 µm: V = 2π × 35 × 22 × 10⁻⁶ = 0,00484 m/s = 4,84 mm/s puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Hasil contoh adalah 4,84 mm/s puncak. Latihan: hitung kecepatan puncak kipas yang beroperasi pada 30 Hz dengan amplitudo perpindahan 22 µm.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyalin tabel zona A/B/C/D dari Buku 33, tidak membahas analisis SDOF/MDOF dari Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi ini menjadi dasar latihan nilai RMS pada subbab B serta pengukuran getaran mesin berdasarkan ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Jangan memasukkan frekuensi dalam rpm tanpa mengubahnya menjadi Hz. Pastikan amplitudo yang digunakan adalah nilai puncak, bukan nilai puncak-ke-puncak.</p>
 <p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units; ISO 2041 (2018).</p>
 </details>
 <details><summary><h3>B. Nilai RMS dari Perpindahan pada Motor Induksi</h3></summary>
@@ -1449,7 +1449,7 @@
 <h4>Poin bahasan</h4><p>percepatan; turunan kecepatan; m/s²; nilai RMS</p>
 <h4>Definisi &amp; notasi</h4><p>Percepatan (acceleration), a, adalah laju perubahan kecepatan; satuan SI-nya m/s².</p>
 <h4>Rumus &amp; prosedur</h4><p>a<sub>RMS</sub> = (2πf)²X<sub>p</sub>/√2. Langkah: 1) tentukan f; 2) masukkan X<sub>p</sub> dalam meter; 3) hitung a<sub>RMS</sub>.</p>
-<h4>Contoh &amp; latihan</h4><p>Motor listrik bergetar pada 30 Hz dengan X<sub>p</sub> = 12 µm; a<sub>RMS</sub> = 0,302 m/s². Latihan: hitung percepatan RMS dari rekaman akselerometer.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor listrik bergetar pada 30 Hz dengan X<sub>p</sub> = 12 µm; a<sub>RMS</sub> = 0,301 m/s². Latihan: hitung percepatan RMS dari rekaman akselerometer.</p>
 <h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
 <h4>Keterkaitan</h4><p>Percepatan menghubungkan istilah besaran pada subbab A dan B.</p>
 <h4>Kesalahan umum</h4><p>Jangan menyatakan percepatan dalam mm/s, yang merupakan satuan kecepatan.</p>
@@ -1514,16 +1514,16 @@
 <p><strong>Catatan:</strong> Bab ini menelusuri perkembangan alat ukur getaran dan kaitannya dengan pengukuran mesin.</p>
 
 <details><summary><h3>A. Pengukuran Amplitudo dengan Penunjuk Mekanis</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini membahas pembacaan perpindahan getaran secara mekanis.</p>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pengamatan perpindahan getaran menggunakan pengukur mekanis klasik.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami prinsip dasar alat mekanis untuk mengamati gerak periodik.</p>
-<h4>Poin bahasan</h4><p>Penunjuk dan skala; perpindahan puncak-ke-puncak; keterbatasan respons; pencatatan putaran mesin</p>
-<h4>Definisi &amp; notasi</h4><p>Perpindahan getaran x menyatakan posisi relatif terhadap titik keseimbangan, dalam meter (m). Nilai puncak-ke-puncak adalah jarak antara simpangan maksimum dan minimum.</p>
-<h4>Rumus &amp; prosedur</h4><p>x<sub>pp</sub> = 2x<sub>p</sub>. Langkah: pasang alat tegak lurus permukaan; amati beberapa siklus; catat simpangan puncak dan hitung x<sub>pp</sub>.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros pompa menunjukkan x<sub>p</sub> = 18 µm, maka x<sub>pp</sub> = 2 × 18 = 36 µm. Latihan: ukur dan catat x<sub>p</sub> pada bantalan mesin berputar.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Konsep perpindahan ini menjadi dasar pembahasan besaran getaran pada bab terkait.</p>
-<h4>Kesalahan umum</h4><p>Menganggap pembacaan puncak-ke-puncak sama dengan amplitudo puncak.</p>
+<h4>Tujuan</h4><p>Memahami cara mengamati gerak periodik dan membedakan amplitudo dari perpindahan puncak-ke-puncak.</p>
+<h4>Poin bahasan</h4><p>Penunjuk dan skala, perpindahan puncak-ke-puncak, keterbatasan respons alat, serta pencatatan kondisi mesin.</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan x adalah posisi relatif terhadap titik keseimbangan dan dinyatakan dalam meter (m) atau mikrometer (µm). Amplitudo puncak x<sub>p</sub> diukur dari titik keseimbangan ke salah satu simpangan maksimum. Perpindahan puncak-ke-puncak x<sub>pp</sub> adalah jarak antara simpangan maksimum dan minimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk getaran simetris, x<sub>pp</sub> = 2x<sub>p</sub>. Pasang alat dengan arah ukur sesuai perpindahan yang diamati, pastikan dudukan stabil, amati beberapa siklus, lalu catat simpangan puncak. Hubungan tersebut mengasumsikan gerak berpusat pada titik keseimbangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pengukur mekanis klasik, x<sub>p</sub> = 45 µm. Maka x<sub>pp</sub> = 2 × 45 = 90 µm. Latihan: amati getaran bantalan, catat x<sub>p</sub>, lalu hitung x<sub>pp</sub> jika geraknya simetris.</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas tabel zona A/B/C/D, analisis SDOF/MDOF, atau program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep ini menjadi dasar untuk membedakan besaran perpindahan getaran pada pembahasan berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan amplitudo puncak dengan perpindahan puncak-ke-puncak, atau menerapkan hubungan dua kali amplitudo pada gerak yang tidak simetris.</p>
 <p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
 </details>
 
@@ -1542,44 +1542,44 @@
 </details>
 
 <details><summary><h3>C. Transduser Elektrodinamik untuk Kecepatan Getaran</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini mengulas peralihan dari jejak mekanis ke sinyal listrik.</p>
+<p><strong>Catatan:</strong> Transduser mengubah gerak mekanis menjadi sinyal listrik untuk pengukuran.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memahami transduksi gerak mesin menjadi sinyal yang dapat dibaca instrumen.</p>
-<h4>Poin bahasan</h4><p>Induksi elektromagnetik; sinyal tegangan; keluaran sebanding kecepatan; pemasangan pada rumah bantalan</p>
-<h4>Definisi &amp; notasi</h4><p>Transduser elektrodinamik menghasilkan tegangan akibat gerak relatif kumparan dan magnet. Kecepatan getaran v diukur dalam meter per sekon (m/s), sering dinyatakan sebagai mm/s.</p>
-<h4>Rumus &amp; prosedur</h4><p>v<sub>p</sub> = 2πf x<sub>p</sub>. Langkah: ukur frekuensi; nyatakan perpindahan puncak dalam meter; hitung kecepatan puncak.</p>
-<h4>Contoh &amp; latihan</h4><p>Kipas bergetar pada 25 Hz dengan x<sub>p</sub> = 40 µm, maka v<sub>p</sub> = 2π × 25 × 40 × 10<sup>-6</sup> = 0,00628 m/s atau 6,28 mm/s. Latihan: hitung v<sub>p</sub> untuk x<sub>p</sub> = 30 µm pada 16 Hz.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Kecepatan getaran merupakan besaran yang dibahas dalam panduan pengukuran ISO 20816.</p>
-<h4>Kesalahan umum</h4><p>Mencampur nilai puncak dengan nilai efektif saat membandingkan hasil ukur.</p>
+<h4>Tujuan</h4><p>Memahami cara gerak mesin diubah menjadi sinyal yang dapat dibaca instrumen.</p>
+<h4>Poin bahasan</h4><p>Induksi elektromagnetik, tegangan keluaran, hubungan dengan kecepatan, dan pemasangan pada rumah bantalan.</p>
+<h4>Definisi &amp; notasi</h4><p>Transduser elektrodinamik menghasilkan tegangan dari gerak relatif antara kumparan dan magnet. Kecepatan getaran v dinyatakan dalam m/s atau mm/s. Simbol x<sub>p</sub> menyatakan perpindahan puncak, sedangkan f adalah frekuensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gerak sinusoidal, v<sub>puncak</sub> = 2π f x<sub>p</sub>. Nyatakan f dalam Hz dan x<sub>p</sub> dalam meter, lalu kalikan. Konversi hasil dari m/s ke mm/s dengan mengalikannya dengan 1.000.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 60 Hz dan x<sub>p</sub> = 16 µm, v<sub>puncak</sub> = 2π × 60 × 0,000016 = 0,00603 m/s = 6,03 mm/s. Latihan: hitung kecepatan puncak jika x<sub>p</sub> = 30 µm pada 16 Hz.</p>
+<h4>Batas Cakupan</h4><p>Tidak memuat tabel zona A/B/C/D, analisis SDOF atau MDOF, maupun program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pengukuran kecepatan getaran berkaitan dengan panduan ISO 20816. Pastikan jenis nilai dan kondisi pengukuran sesuai saat membandingkan data.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memakai perpindahan dalam mikrometer tanpa mengubahnya ke meter, atau menyamakan nilai puncak dengan nilai efektif.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 2041 (2018).</p>
 </details>
 
 <details><summary><h3>D. Sensor Piezoelektrik dan Pengukuran Percepatan</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini memperkenalkan sensor piezoelektrik untuk menangkap percepatan mesin.</p>
+<p><strong>Catatan:</strong> Sensor piezoelektrik digunakan untuk mengukur getaran dinamis mesin. Hasilnya dipengaruhi pemasangan dan rentang frekuensi sensor.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menjelaskan perubahan gaya dinamis menjadi muatan listrik pada sensor.</p>
-<h4>Poin bahasan</h4><p>Efek piezoelektrik; elemen kristal; pemasangan sensor; respons frekuensi</p>
-<h4>Definisi &amp; notasi</h4><p>Sensor piezoelektrik menghasilkan muatan saat elemen aktif mengalami gaya. Percepatan a dinyatakan dalam meter per sekon kuadrat (m/s²).</p>
-<h4>Rumus &amp; prosedur</h4><p>a<sub>p</sub> = (2πf)²x<sub>p</sub>. Langkah: tetapkan frekuensi; ubah perpindahan ke meter; hitung percepatan puncak.</p>
-<h4>Contoh &amp; latihan</h4><p>Motor pada 50 Hz memiliki x<sub>p</sub> = 8 µm, sehingga a<sub>p</sub> = (2π × 50)² × 8 × 10<sup>-6</sup> = 0,79 m/s². Latihan: hitung a<sub>p</sub> untuk 5 µm pada 40 Hz.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Penggunaan sensor pada mesin berkaitan dengan prinsip pengukuran dalam ISO 20816-1.</p>
-<h4>Kesalahan umum</h4><p>Pemasangan yang longgar dapat menurunkan mutu sinyal sensor.</p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana gaya dinamis menghasilkan muatan listrik dan bagaimana sinyal itu digunakan untuk menentukan percepatan.</p>
+<h4>Poin bahasan</h4><p>Efek piezoelektrik, elemen kristal, pemasangan sensor, pengondisian sinyal, dan respons frekuensi.</p>
+<h4>Definisi &amp; notasi</h4><p>Elemen piezoelektrik menghasilkan muatan saat menerima gaya. Percepatan a dinyatakan dalam meter per sekon kuadrat (m/s²); f adalah frekuensi dalam hertz dan x<sub>p</sub> adalah perpindahan puncak dalam meter.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gerak sinusoidal, a<sub>p</sub> = (2πf)²x<sub>p</sub>. Tetapkan f, ubah perpindahan ke meter, lalu hitung percepatan puncak. Rumus ini menghubungkan amplitudo perpindahan dengan percepatan, bukan nilai RMS.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 80 Hz dengan x<sub>p</sub> = 6 µm = 6 × 10<sup>-6</sup> m, a<sub>p</sub> = (2π × 80)² × 6 × 10<sup>-6</sup> = 1,52 m/s². Latihan: hitung a<sub>p</sub> untuk 5 µm pada 40 Hz.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyajikan tabel zona A/B/C/D dari Buku 33, tidak membahas analisis SDOF/MDOF dari Buku 26+, dan tidak mengulas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pemilihan dan pemasangan sensor untuk pengukuran getaran mesin berkaitan dengan prinsip pengukuran dalam ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Pemasangan longgar dapat mengurangi mutu sinyal. Pastikan sensor terpasang kuat dan satuan perpindahan sudah dikonversi sebelum perhitungan.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002); Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson.</p>
 </details>
 
 <details><summary><h3>E. Akuisisi Digital dan Konsistensi Pengukuran Mesin</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini meninjau pembacaan sensor modern serta pentingnya kondisi ukur yang konsisten.</p>
+<p><strong>Catatan:</strong> Pembacaan sensor perlu direkam dengan kondisi ukur yang konsisten agar hasilnya dapat dibandingkan secara wajar.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghubungkan keluaran sensor dengan pencatatan digital yang dapat dibandingkan.</p>
-<h4>Poin bahasan</h4><p>Pengondisi sinyal; konversi analog-digital; lokasi ukur; evaluasi sesuai lingkup standar</p>
-<h4>Definisi &amp; notasi</h4><p>Nilai efektif (RMS) menggambarkan tingkat sinyal selama interval pengukuran. Kecepatan putar n dinyatakan dalam putaran per menit (r/min).</p>
-<h4>Rumus &amp; prosedur</h4><p>x<sub>RMS</sub> = √[Σx<sub>i</sub>²/N]. Langkah: rekam N sampel; kuadratkan dan jumlahkan; bagi dengan N lalu ambil akar.</p>
-<h4>Contoh &amp; latihan</h4><p>Tiga sampel percepatan bantalan bernilai 2, 4, dan 4 m/s², maka RMS = √[(4 + 16 + 16)/3] = √12 = 3,46 m/s². Latihan: hitung RMS dari sampel 1, 3, dan 5 m/s².</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>ISO 20816-1 memberi panduan umum, sedangkan ISO 20816-3 menetapkan lingkup mesin industri tertentu.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan data dari lokasi, arah, atau kondisi operasi yang berbeda tanpa mencatat perbedaannya.</p>
+<h4>Tujuan</h4><p>Menjelaskan hubungan keluaran sensor, akuisisi digital, dan evaluasi data getaran mesin.</p>
+<h4>Poin bahasan</h4><p>Pengondisian sinyal, konversi analog ke digital, pemilihan lokasi dan arah ukur, serta pencatatan kondisi operasi dan evaluasi sesuai lingkup standar.</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai efektif atau RMS merangkum besar sinyal selama interval pengukuran. Percepatan dinyatakan dalam m/s², sedangkan kecepatan putar n dinyatakan dalam putaran per menit (r/min).</p>
+<h4>Rumus &amp; prosedur</h4><p>x<sub>RMS</sub> = √[(Σx<sub>i</sub>²)/N]. Rekam N sampel pada interval dan kondisi yang sesuai, kuadratkan setiap nilai, jumlahkan, bagi dengan N, lalu ambil akar kuadratnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk sampel percepatan 0,8; 1,2; dan 1,6 m/s², a<sub>RMS</sub> = √[(0,64 + 1,44 + 2,56)/3] = √1,5467 ≈ 1,24 m/s². Latihan: hitung RMS sampel 0,5; 1,0; dan 1,5 m/s².</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak memuat tabel zona A/B/C/D dari Buku 33, analisis SDOF/MDOF dari Buku 26+, atau rancangan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>ISO 20816-1 menyediakan panduan umum evaluasi getaran, sementara ISO 20816-3 berlaku untuk jenis mesin industri dalam lingkup yang ditetapkan.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan hasil dari lokasi, arah, rentang waktu, atau kondisi operasi berbeda tanpa mencatat perbedaannya dapat menghasilkan kesimpulan yang keliru.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 13373-1 (2002).</p>
 </details>
 </details>
@@ -1734,16 +1734,16 @@
 </details>
 
 <details><summary><h3>E. Konversi Satuan dan Batas Interpretasi</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada konversi percepatan yang benar tanpa menyamakan kriteria manusia dan mesin.</p>
+<p><strong>Catatan:</strong> Fokus pada konversi percepatan yang benar tanpa menyamakan kriteria paparan manusia dan evaluasi mesin.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memastikan satuan konsisten saat membandingkan catatan pengukuran dengan konteksnya.</p>
-<h4>Poin bahasan</h4><p>m/s² dan mm/s; frekuensi; amplitudo; konteks sensor</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinusoidal, a_peak dinyatakan dalam m/s², f dalam Hz, dan A dalam m. Konversi matematis tidak mengubah kriteria evaluasi yang berlaku.</p>
-<h4>Rumus &amp; prosedur</h4><p>a_peak = (2πf)²A. Langkah: 1) ubah A ke meter; 2) pastikan f dalam Hz; 3) hitung dan beri label besaran serta lokasi ukur.</p>
-<h4>Contoh &amp; latihan</h4><p>Pompa bergetar dengan A = 8 µm pada 50 Hz: a_peak = (2π × 50)² × 8 × 10⁻⁶ = 0,790 m/s². Latihan: konversikan amplitudo 5 µm pada 30 Hz menjadi percepatan puncak.</p>
+<h4>Tujuan</h4><p>Memastikan satuan konsisten saat membandingkan catatan pengukuran dengan konteks, metode, dan lokasi pengukurannya.</p>
+<h4>Poin bahasan</h4><p>m/s² dan mm/s; frekuensi; amplitudo; konteks sensor dan jenis evaluasi</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinusoidal, a_puncak dinyatakan dalam m/s², f dalam Hz, dan A dalam m. Konversi matematis tidak mengubah kriteria evaluasi yang berlaku. Nilai puncak tidak otomatis setara dengan nilai RMS berbobot untuk paparan seluruh tubuh.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_puncak = (2*pi*f)^2 A. Langkah: 1) ubah A ke meter; 2) pastikan f dalam Hz; 3) hitung dan beri label besaran serta lokasi ukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk paparan seluruh tubuh menurut konteks ISO 2631-1, f = 16 Hz dan X = 25 mikrometer = 25e-6 m: a_puncak = (2*pi*16)^2 * 25e-6 = 0,253 m/s². Ini nilai puncak sinusoidal, bukan dengan sendirinya hasil evaluasi paparan berbobot. Latihan: konversikan amplitudo 5 mikrometer pada 30 Hz menjadi percepatan puncak.</p>
 <h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Menggunakan perbedaan besaran yang diperkenalkan pada subbab A.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan angka m/s² paparan dengan mm/s mesin seolah-olah batasnya identik.</p>
+<h4>Keterkaitan</h4><p>Menggunakan perbedaan besaran yang diperkenalkan pada subbab A dan menekankan pentingnya konteks pengukuran.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan angka m/s² paparan dengan mm/s mesin seolah-olah batasnya identik, atau menyamakan percepatan puncak dengan nilai evaluasi berbobot.</p>
 <p><strong>Sumber:</strong> Rao (2018); ISO 20816-1 (2016); ISO 2631-1 (1997).</p>
 </details>
 
@@ -1793,16 +1793,16 @@
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
 </details>
 <details><summary><h3>B. Kecepatan Getaran sebagai Besaran Praktis Mesin Industri</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kecepatan RMS untuk menilai getaran mesin dalam rentang operasi yang relevan.</p>
+<p><strong>Catatan:</strong> Kecepatan RMS berguna untuk menilai getaran mesin pada rentang operasi yang relevan. Hasilnya perlu dibandingkan dengan kriteria yang sesuai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami kegunaan kecepatan sebagai besaran evaluasi getaran mesin.</p>
-<h4>Poin bahasan</h4><p>Kecepatan RMS; rentang frekuensi; pengukuran rumah bantalan; kesesuaian kelas mesin</p>
-<h4>Definisi &amp; notasi</h4><p>Kecepatan v adalah laju perubahan perpindahan dan dinyatakan dalam m/s atau mm/s. RMS merangkum tingkat efektif sinyal selama interval ukur.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk sinus, v_RMS = 2πf x_RMS. Langkah: tetapkan titik ukur; rekam sinyal pada kondisi operasi stabil; bandingkan besaran dengan kriteria yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Pompa 1.500 rpm bergetar pada 25 Hz dengan x_RMS = 18 µm; v_RMS = 2π × 25 × 18 × 10⁻⁶ = 0,00283 m/s = 2,83 mm/s. Latihan: ukur v_RMS pada rumah bantalan dan catat putaran mesin.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Poin bahasan</h4><p>Kecepatan RMS; rentang frekuensi; pengukuran rumah bantalan; kesesuaian kelas mesin.</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan v adalah laju perubahan perpindahan, dinyatakan dalam m/s atau mm/s. RMS merangkum tingkat efektif sinyal selama interval ukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinyal sinus, v_RMS = 2*pi*f*x_RMS, dengan x_RMS sebagai perpindahan RMS. Tetapkan titik ukur, rekam sinyal saat operasi stabil, lalu bandingkan hasil dengan kriteria yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada f = 20 Hz dan amplitudo perpindahan X = 50 µm = 0,050 mm, v_RMS = 2*pi*20*0,050/sqrt(2) = 4,44 mm/s. Faktor sqrt(2) mengubah amplitudo puncak menjadi RMS. Latihan: ukur kecepatan RMS di rumah bantalan dan catat putaran mesin.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D dari Buku 33, membahas analisis SDOF/MDOF dari Buku 26+, atau menguraikan program pemeliharaan prediktif.</p>
 <h4>Keterkaitan</h4><p>Bab 21A memberi konteks perpindahan, sedangkan subbab C membahas respons frekuensi tinggi.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan nilai RMS dengan batas yang didefinisikan sebagai nilai puncak menghasilkan penilaian keliru.</p>
+<h4>Kesalahan umum</h4><p>Jangan membandingkan nilai RMS dengan batas yang didefinisikan sebagai nilai puncak. Pastikan pula satuan dan jenis amplitudo konsisten.</p>
 <p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
 </details>
 <details><summary><h3>C. Percepatan pada Getaran Cepat Komponen dan Rumah Mesin</h3></summary>
@@ -1851,16 +1851,16 @@
 <p><strong>Catatan:</strong> Bab ini memetakan besaran, pengukuran, standar, dan penalaran diagnosis getaran mesin.</p>
 
 <details><summary><h3>A. Besaran Harmonik untuk Membaca Getaran Mesin</h3></summary>
-<p><strong>Catatan:</strong> Subbab ini menghubungkan simpangan, kecepatan, dan percepatan getaran harmonik.</p>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan simpangan, kecepatan, dan percepatan pada getaran harmonik. Nilai yang dihitung adalah nilai puncak, bukan RMS.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengenali hubungan besaran getaran tanpa menganalisis model dinamik.</p>
-<h4>Poin bahasan</h4><p>Simpangan puncak; kecepatan dan percepatan; frekuensi; satuan SI</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk gerak sinusoidal, X ialah simpangan puncak dalam m dan f frekuensi dalam Hz. Kecepatan puncak v = 2πfX, dalam m/s.</p>
-<h4>Rumus &amp; prosedur</h4><p>v = 2πfX. Langkah: ukur X; catat f; hitung v dan ubah ke mm/s.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada kipas 25 Hz dengan X = 40 µm, v = 2π(25)(40 × 10⁻⁶) = 0,00628 m/s = 6,28 mm/s. Latihan: hitung v untuk X = 30 µm pada 20 Hz.</p>
-<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
-<h4>Keterkaitan</h4><p>Menjadi landasan bagi subbab B tentang nilai RMS.</p>
-<h4>Kesalahan umum</h4><p>Mencampur simpangan puncak dengan nilai RMS tanpa menyatakan konvensinya.</p>
+<h4>Tujuan</h4><p>Mengenali hubungan besaran getaran dan mengubah satuan hasil hitung tanpa menganalisis model dinamik mesin.</p>
+<h4>Poin bahasan</h4><p>Simpangan puncak, frekuensi, kecepatan puncak, percepatan, dan satuan SI yang digunakan dalam pengukuran.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk gerak sinusoidal, X ialah simpangan puncak dalam meter dan f ialah frekuensi dalam hertz. Kecepatan sudut adalah 2πf, sehingga kecepatan puncak v = 2πfX dalam m/s. Percepatan puncak terkait dengan kuadrat frekuensi dan simpangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan v = 2πfX. Catat X dan f, ubah X ke meter, masukkan ke rumus, lalu kalikan hasil dalam m/s dengan 1.000 untuk memperoleh mm/s. Pastikan simpangan yang dipakai adalah nilai puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika f = 48 Hz dan X = 19 µm = 0,000019 m, maka v = 2π × 48 × 0,000019 = 0,00573 m/s, atau 5,73 mm/s. Latihan: hitung kecepatan puncak untuk X = 30 µm pada 20 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, membahas analisis SDOF/MDOF milik Buku 26+, atau menguraikan program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep simpangan puncak menjadi dasar untuk membandingkan besaran puncak dengan nilai RMS pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mencampur simpangan puncak dengan nilai RMS, atau lupa mengubah mikrometer ke meter sebelum menghitung.</p>
 <p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
 </details>
 
