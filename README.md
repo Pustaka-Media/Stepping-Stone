@@ -1,7 +1,5 @@
-<p align="center"><img src="assets/banner.svg" width="960" alt="AGENT CONTEXT — Stepping Stone"></p>
-
-<hr>
-
+<h1>CONTEKS<h1>
+    
 <h2>1. IDENTITAS</h2>
 
 <ul>
