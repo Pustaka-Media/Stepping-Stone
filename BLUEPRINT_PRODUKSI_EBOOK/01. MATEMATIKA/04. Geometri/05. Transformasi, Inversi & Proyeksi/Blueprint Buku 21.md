@@ -2,1354 +2,2452 @@
 
 <h2>Daftar Bab Buku 21</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku &ldquo;Inversi dan Proyeksi&rdquo; (Bidang Matematika, Cabang Geometri, Rumpun 05. Transformasi, Inversi &amp; Proyeksi) membahas transformasi non-linear inversi terhadap lingkaran beserta sifat pengawetan sudut dan aplikasinya dalam pembuktian geometri, serta teori proyeksi sejajar, proyeksi ortogonal, tampak tiga arah, proyeksi isometri, skala proyeksi, dan proyeksi peta dalam 18 bab: (1) pengertian inversi terhadap lingkaran; (2) sifat dasar inversi titik; (3) inversi garis menjadi lingkaran; (4) inversi lingkaran menjadi lingkaran; (5) kuasa titik dalam inversi; (6) konstruksi bayangan hasil inversi; (7) inversi dan sudut yang diawetkan; (8) pengertian proyeksi sejajar; (9) proyeksi tegak lurus; (10) proyeksi titik pada garis; (11) proyeksi pada bidang datar; (12) menggambar tampak atas dan samping; (13) proyeksi isometri sederhana; (14) skala gambar proyeksi; (15) inversi sebagai alat bukti; (16) penerapan proyeksi pada peta; (17) kajian kasus gambar teknik; dan (18) proyek mini tampak tiga arah. Pokok translasi dan rotasi (Buku 18), refleksi dan simetri (Buku 19), serta dilatasi dan kesebangunan (Buku 20) hanya dirujuk sebagai prasyarat tanpa diulang pembahasannya.</p>
-
-<p><strong>Sumber Rujukan Utama:</strong> Alexander Bogomolny (<em>Cut-the-Knot: Inversion &mdash; Reflection in a Circle</em>); SchoolNova / Stony Brook Math (<em>Circle Inversion Geometry</em>, 2023); Bill Casselman / UBC Mathematics (<em>Stereographic Projection</em>); Kemendikdasmen RI (<em>Gambar Teknik: Proyeksi Ortogonal dan Isometri</em>); serta Alloprof (<em>Types of Projections Used in Technical Drawings</em>).</p>
+<p><strong>Batas Cakupan:</strong> Buku "Inversi dan Proyeksi" membahas dua pilar transformasi non-isometrik dan pemetaan ruang ke bidang: pertama, geometri inversi terhadap lingkaran (lingkaran acuan, pusat inversi, sifat titik tetap dan involusi, inversi garis dan lingkaran, kuasa titik, konstruksi jangka-penggaris, pengawetan sudut, serta aplikasi pembuktian teorema klasik seperti lingkaran singgung); kedua, proyeksi geometri (proyeksi sejajar, proyeksi tegak lurus pada garis dan bidang, tampak atas-depan-samping, proyeksi isometri, skala gambar, proyeksi peta, kajian kasus gambar teknik komponen mekanik, dan proyek mini tampak tiga arah). Dalam rumpun 05. Transformasi, Inversi &amp; Proyeksi, translasi dan rotasi dibahas pada Buku 18, refleksi dan simetri pada Buku 19, serta dilatasi dan kesebangunan pada Buku 20; ketiganya tidak diulang di buku ini.</p>
 
 <details>
-<summary><h2>Bab 1: Pengertian Inversi terhadap Lingkaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan inversi terhadap lingkaran sebagai analogi pencerminan terhadap lingkaran acuan, lengkap dengan pusat inversi, titik tak hingga, dan relasi jarak resiprokal.</p>
+<summary><h2>Bab 1: Pengertian inversi terhadap lingkaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan transformasi inversi terhadap lingkaran acuan beserta hukum hasil kali jarak tetap, koordinat Kartesius, dan pertukaran wilayah dalam-luar.</p>
   <details>
-  <summary><h3>A. Lingkaran Acuan dan Perannya sebagai Cermin Lengkung</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan lingkaran acuan (pusat $O$, jari-jari $R$) sebagai batas pemisah titik dalam dan luar pada transformasi inversi.</p>
+  <summary><h3>A. Lingkaran acuan dan unsur-unsurnya dalam inversi</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan lingkaran inversi sebagai cermin melingkar yang menjadi acuan pemetaan seluruh titik di bidang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi unsur lingkaran acuan dan menjelaskan analoginya dengan sumbu cermin pada refleksi garis.</p>
-  <h4>Poin bahasan</h4><p>Lingkaran acuan $\omega(O, R)$; perbandingan refleksi garis (isometri) vs inversi lingkaran (non-isometri); invarian titik pada keliling lingkaran acuan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lingkaran acuan inversi adalah lingkaran tetap $\omega$ berpusat di $O$ dengan jari-jari $R \gt 0$ yang menjadi acuan pemetaan setiap titik $P \neq O$ pada bidang Euklides (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan komponen: (1) tetapkan titik pusat $O$ dan jari-jari $R$; (2) hitung nilai konstanta inversi $k = R^2$; (3) periksa posisi titik asal $P$ relatif terhadap lingkaran $\omega$ ($OP \lt R$, $OP = R$, atau $OP \gt R$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan berpusat di $O(0,0)$ dan berjari-jari $R = 6\text{ cm}$ memiliki konstanta inversi $R^2 = 36\text{ cm}^2$. Titik $A$ pada keliling lingkaran berjarak $OA = 6\text{ cm}$ akan tetap berada di tempatnya ($OA' = 36/6 = 6\text{ cm}$). Latihan: Jika lingkaran acuan memiliki diameter $10\text{ cm}$, berapakah nilai konstanta inversi $R^2$? Kunci: $R = 5\text{ cm}$, sehingga $R^2 = 25\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pengenalan lingkaran acuan berjari-jari positif nyata; inversi dengan kuasa negatif dibahas secara singkat sebagai komposisi inversi dan refleksi pusat. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan refleksi garis (Buku 19) dengan transformasi lingkaran pada Bab 1B–1F.</p>
-  <h4>Kesalahan umum</h4><p>Mengira inversi terhadap lingkaran mempertahankan panjang ruas garis seperti halnya refleksi terhadap garis lurus.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi pusat $O$ dan jari-jari $k$ lingkaran acuan serta memaknai perannya sebagai batas pembalikan ruang dalam-luar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi lingkaran inversi $\omega(O, k)$ sebagai lingkaran berpusat $O$ dan berjari-jari $k > 0$.</li>
+    <li>Analogi cermin datar pada refleksi garis (Buku 19) dengan cermin melingkar pada inversi bidang.</li>
+    <li>Penetapan konstanta daya inversi $k^2$ yang bergantung penuh pada ukuran jari-jari lingkaran acuan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lingkaran acuan $\omega(O, k)$ dengan pusat inversi $O$ dan jari-jari inversi $k > 0$; $k^2$ disebut daya (power) inversi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Persamaan lingkaran acuan berpusat $O(0,0)$ adalah $x^2 + y^2 = k^2$; setiap titik $Q$ pada $\omega$ memenuhi $OQ = k$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Diberikan lingkaran acuan $\omega$ berpusat $O(0,0)$ dengan jari-jari $k = 6\text{ cm}$. Daya inversinya adalah $k^2 = 36\text{ cm}^2$, dan titik $Q(3\sqrt{2}, 3\sqrt{2})$ berjarak $\sqrt{18+18} = 6\text{ cm}$ sehingga terletak tepat pada lingkaran acuan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada inversi positif ($k^2 > 0$) di bidang Euclidean dua dimensi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi bagi seluruh kajian inversi pada Bab 1–7 dan Bab 15. (Sumber: Coxeter & Greitzer, Geometry Revisited, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jari-jari $k$ boleh bernilai nol atau negatif pada definisi lingkaran acuan standar.</p>
   </details>
   <details>
-  <summary><h3>B. Titik Pusat Inversi dan Penambahan Titik Tak Hingga</h3></summary>
-  <p><strong>Catatan:</strong> Mengatasi ketakterdefinisan bayangan titik pusat $O$ dengan memperluas bidang Euklides menjadi bidang inversif melalui satu titik tak hingga $\infty$.</p>
+  <summary><h3>B. Titik pusat inversi dan arah sinar bayangan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kedudukan titik pusat $O$ sebagai acuan arah sinar radial yang menghubungkan titik asal $P$ dengan bayangannya $P'$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan titik pusat $O$ tidak memiliki bayangan di bidang Euklides biasa dan fungsi titik $\infty$ sebagai pasangannya.</p>
-  <h4>Poin bahasan</h4><p>Perilaku $OP' = R^2 / OP$ saat $OP \to 0$; titik tak hingga tunggal $\infty$; perluasan bidang $\widehat{\mathbb{R}}^2 = \mathbb{R}^2 \cup \{\infty\}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena jarak bayangan $OP' = \frac{R^2}{OP}$ membesar tanpa batas ketika $P \to O$, bidang Euklides diperluas dengan satu titik tak hingga $\infty$ sehingga pusat $O$ dipetakan ke $\infty$ dan $\infty$ dipetakan kembali ke $O$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengecekan domain: (1) pastikan $P \neq O$ sebelum memakai rumus $OP' = R^2/OP$; (2) jika suatu kurva melewati $O$, tandai bahwa bayangannya akan memanjang menuju $\infty$ (membentuk garis tak terbatas).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $R = 4\text{ cm}$, titik $P_1$ berjarak $0{,}1\text{ cm}$ dari $O$ terpetakan sejauh $OP_1' = 16/0{,}1 = 160\text{ cm}$, dan titik $P_2$ berjarak $0{,}01\text{ cm}$ terpetakan sejauh $1.600\text{ cm}$. Latihan: Ke mana arah bayangan titik yang bergerak sangat jauh ($OP = 10.000\text{ cm}$) terhadap $R = 4\text{ cm}$? Kunci: Mendekati pusat $O$ dengan jarak $OP' = 16/10.000 = 0{,}0016\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Menjelaskan konsep titik tak hingga tunggal bidang inversif (berbeda dari garis tak hingga pada geometri proyektif). (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan mengapa lingkaran melalui $O$ berubah menjadi garis lurus pada Bab 3 dan Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menulis bahwa bayangan titik pusat $O$ adalah $O$ sendiri.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan syarat kesegarisan (kolinearitas) antara pusat inversi $O$, titik asal $P$, dan titik bayangan $P'$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat sinar tunggal: $P'$ selalu terletak pada sinar $\overrightarrow{OP}$ yang berpangkal di $O$ dan melewati $P$.</li>
+    <li>Orientasi radial: $P$ dan $P'$ selalu berada pada sisi yang sama dari titik pusat $O$ (untuk inversi positif).</li>
+    <li>Perbedaan mendasar dengan refleksi terhadap titik $O$ (rotasi $180^\circ$) di mana $P$ dan $P'$ berada pada sisi berlawanan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sinar $\overrightarrow{OP}$ adalah setengah garis dari $O$ menuju $P$; $P'$ berada pada sinar tersebut sehingga $\angle POP' = 0^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dalam bentuk vektor: $\overrightarrow{OP'} = \lambda \overrightarrow{OP}$ dengan skalar positif $\lambda = \frac{k^2}{|\overrightarrow{OP}|^2} > 0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika pusat inversi $O(1, 2)$ dan titik asal $P(4, 6)$, vektor arah $\overrightarrow{OP} = (3, 4)$ berpanjang $5$. Bayangan $P'$ pasti berada pada garis sinar berarah $(3, 4)$ dari $O$, bukan di kuadran berlawanan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas inversi negatif ($OP \cdot OP' = -k^2$) yang merupakan komposisi inversi positif dengan rotasi $180^\circ$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan penentuan jarak eksak $OP'$ pada Subbab 1.C. (Sumber: Wolfram MathWorld, Inversion).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan bayangan $P'$ di seberang pusat $O$ seolah-olah $O$ adalah titik cermin pusat simetri.</p>
   </details>
   <details>
-  <summary><h3>C. Hasil Kali Jarak Tetap $OP \cdot OP' = R^2$</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan syarat kolinearitas dan kesamaan arah sinar pada definisi jarak transformasi inversi.</p>
+  <summary><h3>C. Hasil kali jarak tetap terhadap pusat inversi</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan hukum jarak dasar $OP \cdot OP' = k^2$ yang mendefinisikan pemetaan inversi secara kuantitatif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung posisi dan jarak bayangan suatu titik dengan memanfaatkan relasi $OP \cdot OP' = R^2$.</p>
-  <h4>Poin bahasan</h4><p>Syarat sinar searah ($\overrightarrow{OP}$ dan $\overrightarrow{OP'}$); hubungan resiprokal $OP' = R^2 / OP$; perhitungan jarak $PP'$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bayangan inversi dari $P \neq O$ terhadap $\omega(O, R)$ adalah titik unik $P'$ yang terletak pada sinar $\overrightarrow{OP}$ (di sisi yang sama dari $O$) sedemikian hingga $OP \cdot OP' = R^2$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung cepat: (1) pastikan $P'$ berada pada sinar yang sama dengan $P$ dari $O$; (2) hitung $OP' = \frac{R^2}{OP}$; (3) bila diminta jarak antar-titik asal dan bayangan, gunakan $PP' = |OP - OP'|$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $R = 12\text{ cm}$ dan $OP = 9\text{ cm}$. Maka $OP' = \frac{12^2}{9} = \frac{144}{9} = 16\text{ cm}$, sehingga jarak $PP' = 16 - 9 = 7\text{ cm}$. Latihan: Jika $OP = 20\text{ cm}$ dengan lingkaran acuan berjari-jari $10\text{ cm}$, hitunglah $OP'$ dan jarak $PP'$! Kunci: $OP' = 100/20 = 5\text{ cm}$, sehingga $PP' = 20 - 5 = 15\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada penentuan jarak radial titik tunggal terhadap pusat $O$. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Merupakan rumus inti yang dipakai di seluruh Bab 1–7 dan Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Meletakkan $P'$ pada arah berlawanan dari $O$ atau mengira $OP + OP' = 2R$.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jarak bayangan $OP'$ atau menentukan koordinat Kartesius $P'(x', y')$ dari titik asal $P(x, y)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hukum dasar inversi: hasil kali jarak dari pusat ke titik asal dan ke bayangannya selalu konstan sama dengan kuadrat jari-jari acuan ($OP \cdot OP' = k^2$).</li>
+    <li>Rumus koordinat Kartesius untuk pusat $O(0,0)$: $x' = \frac{k^2 x}{x^2 + y^2}$ dan $y' = \frac{k^2 y}{x^2 + y^2}$.</li>
+    <li>Rumus umum untuk pusat $O(a, b)$ melalui pergeseran koordinat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$OP = r$ jarak asal ke pusat, $OP' = r'$ jarak bayangan ke pusat, dengan $r \cdot r' = k^2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$OP' = \frac{k^2}{OP}$; untuk $O(a,b)$ dan $P(x,y)$: $P' = \left(a + \frac{k^2(x-a)}{(x-a)^2+(y-b)^2},\; b + \frac{k^2(y-b)}{(x-a)^2+(y-b)^2}\right)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran inversi berpusat $O(0,0)$ dengan $k = 6$. Titik $P(3, 4)$ berjarak $OP = 5$, sehingga jarak bayangannya $OP' = \frac{36}{5} = 7{,}2$, dan koordinatnya $P' = \left(\frac{36 \cdot 3}{25}, \frac{36 \cdot 4}{25}\right) = (4{,}32;\, 5{,}76)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk seluruh titik $P \neq O$ pada bidang Euclidean.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi rumus kerja utama untuk pembuktian garis dan lingkaran pada Bab 3 dan Bab 4. (Sumber: Coxeter, Introduction to Geometry, 1969).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jarak $OP'$ berbanding lurus dengan $OP$ ($r' = \lambda r$ seperti dilatasi), padahal berbanding terbalik ($r' = k^2/r$).</p>
   </details>
   <details>
-  <summary><h3>D. Pertukaran Titik Dalam-Luar dan Titik Tetap pada Keliling</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis pemetaan dua arah antara interior cakram ($OP \lt R$) dan eksterior ($OP \gt R$) serta himpunan titik tetap.</p>
+  <summary><h3>D. Pertukaran daerah di dalam dan di luar lingkaran acuan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana inversi menukar bagian dalam lingkaran acuan (kecuali $O$) dengan seluruh daerah di luar lingkaran acuan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memprediksi letak daerah hasil suatu himpunan titik (di dalam, di luar, atau tepat pada lingkaran acuan).</p>
-  <h4>Poin bahasan</h4><p>Pemetaan interior ke eksterior dan sebaliknya; pembalikan urutan kedekatan dari $O$; seluruh titik pada $\omega$ bersifat tetap titik demi titik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $0 \lt OP \lt R$, maka $OP' = R^2/OP \gt R$ (berada di luar $\omega$); jika $OP \gt R$, maka $0 \lt OP' \lt R$ (berada di dalam $\omega$); dan jika $OP = R$, maka $P' = P$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur klasifikasi daerah: (1) bandingkan $OP$ dengan $R$; (2) untuk daerah cincin $r_1 \le OP \le r_2$, bayangannya berupa cincin $\frac{R^2}{r_2} \le OP' \le \frac{R^2}{r_1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Terhadap lingkaran acuan $R = 10\text{ cm}$, daerah cincin $2\text{ cm} \le OP \le 5\text{ cm}$ (di dalam lingkaran) terpetakan ke cincin luar $20\text{ cm} \le OP' \le 50\text{ cm}$. Latihan: Jika sebuah titik bergerak menjauhi $O$ dari jarak $3\text{ cm}$ ke $6\text{ cm}$ ($R = 6\text{ cm}$), bagaimana pergerakan bayangannya? Kunci: Bayangannya bergerak mendekati lingkaran acuan dari luar ($OP' = 12\text{ cm}$) menuju tepi lingkaran ($OP' = 6\text{ cm}$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pemetaan daerah konsentris dan klasifikasi titik dalam-luar. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab 1C dan mendasari pemetaan kurva tertutup pada Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Mengira daerah cakram penuh di dalam lingkaran acuan tetap berukuran terbatas setelah diinversi (padahal meluas ke seluruh bagian luar hingga $\infty$).</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan letak relatif bayangan $P'$ (di dalam, tepat pada, atau di luar $\omega$) berdasarkan nilai $OP$ terhadap $k$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika $0 < OP < k$ (di dalam $\omega$), maka $OP' = \frac{k^2}{OP} > k$ (terlempar ke luar $\omega$).</li>
+    <li>Jika $OP > k$ (di luar $\omega$), maka $0 < OP' < k$ (ditarik ke dalam $\omega$).</li>
+    <li>Makin dekat $P$ ke pusat $O$, makin jauh $P'$ terlempar ke luar; titik-titik sangat jauh dari $O$ mengumpul dekat $O$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Interior lingkaran $\text{int}(\omega) = \{P : OP < k\}$ dan eksterior lingkaran $\text{ext}(\omega) = \{P : OP > k\}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketaksamaan pemetaan: $0 < OP < k \iff OP' > k$; sedangkan $OP > k \iff 0 < OP' < k$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $k = 10\text{ cm}$, titik $A$ berjarak $2\text{ cm}$ (di dalam) dipetakan ke $A'$ berjarak $50\text{ cm}$ (di luar); titik $B$ berjarak $0{,}5\text{ cm}$ dipetakan ke $B'$ berjarak $200\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada perilaku kualitatif pertukaran wilayah dalam-luar sebelum membahas kasus batas $P = O$ di Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa kurva terbatas di dalam lingkaran bisa berubah menjadi garis tak terbatas pada Bab 3–4. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira titik di dalam lingkaran selalu memiliki bayangan yang juga berada di dalam lingkaran seperti pada dilatasi berfaktor $0 < s < 1$.</p>
   </details>
   <details>
-  <summary><h3>E. Sifat Involusi Inversi $(P')' = P$</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa menerapkan inversi dua kali berturut-turut terhadap lingkaran acuan yang sama mengembalikan setiap titik ke posisi semula.</p>
+  <summary><h3>E. Latihan dasar menghitung dan memplot titik inversi</h3></summary>
+  <p><strong>Catatan:</strong> Melatih keterampilan berhitung koordinat dan memplot titik-titik hasil inversi pada kertas berpetak atau bidang koordinat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat involusi inversi dan memanfaatkannya untuk membalik arah soal pemetaan garis-lingkaran.</p>
-  <h4>Poin bahasan</h4><p>Inversi sebagai transformasi berorde dua ($I \circ I = \text{Id}$); simetri dua arah antara objek dan bayangan; penggunaan involusi untuk mereduksi pembuktian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Transformasi $I_{\omega}$ bersifat involutif apabila $I_{\omega}(I_{\omega}(P)) = P$ untuk setiap $P \in \widehat{\mathbb{R}}^2$, karena $(P')'$ tetap berada pada sinar $\overrightarrow{OP}$ dan memenuhi $OP'' = \frac{R^2}{OP'} = \frac{R^2}{R^2/OP} = OP$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemanfaatan involusi: (1) jika objek $A$ memetakan ke $B$, maka inversi terhadap $\omega$ yang sama otomatis memetakan $B$ kembali ke $A$; (2) cukup buktikan satu arah pemetaan untuk memperoleh arah kebalikannya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Karena inversi memetakan garis lurus yang tidak melalui $O$ menjadi lingkaran yang melalui $O$, maka menurut sifat involusi, lingkaran yang melalui $O$ pasti terpetakan kembali menjadi garis lurus tersebut. Latihan: Buktikan secara aljabar bahwa jika $P$ berjarak $OP = \frac{3}{4}R$, penerapan inversi dua kali berturut-turut menghasilkan jarak $\frac{3}{4}R$! Kunci: $OP' = \frac{R^2}{(3/4)R} = \frac{4}{3}R$, lalu $OP'' = \frac{R^2}{(4/3)R} = \frac{3}{4}R$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada komposisi dua inversi terhadap lingkaran acuan yang identik; komposisi dua inversi berbeda dibahas pada Bab 2D. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Mempermudah transisi antara Bab 3 (garis ke lingkaran) dan Bab 4A (lingkaran melalui $O$ ke garis).</p>
-  <h4>Kesalahan umum</h4><p>Mengira komposisi dua inversi terhadap dua lingkaran yang berbeda juga selalu menghasilkan transformasi identitas.</p>
-  </details>
-  <details>
-  <summary><h3>F. Inversi dalam Koordinat Kartesius</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus aljabar koordinat bayangan $(x', y')$ untuk inversi terhadap lingkaran berpusat di titik asal $(0,0)$ maupun di $(x_0, y_0)$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung koordinat titik hasil inversi secara analitik pada bidang Kartesius.</p>
-  <h4>Poin bahasan</h4><p>Representasi vektor $\overrightarrow{OP'} = \frac{R^2}{\|\overrightarrow{OP}\|^2}\overrightarrow{OP}$; rumus pusat $(0,0)$; pergeseran untuk pusat $(x_0, y_0)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Terhadap lingkaran berpusat di $(0,0)$ dan berjari-jari $R$, bayangan titik $P(x, y) \neq (0,0)$ adalah $P'(x', y') = \left(\frac{R^2 x}{x^2 + y^2},\; \frac{R^2 y}{x^2 + y^2}\right)$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koordinat: (1) jika pusat di $(x_0, y_0)$, hitung $\Delta x = x - x_0$ dan $\Delta y = y - y_0$; (2) hitung kuadrat jarak $d^2 = \Delta x^2 + \Delta y^2$; (3) tentukan $x' = x_0 + \frac{R^2 \Delta x}{d^2}$ dan $y' = y_0 + \frac{R^2 \Delta y}{d^2}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Inversikan titik $P(3, 4)$ terhadap lingkaran $x^2 + y^2 = 100$ ($R = 10$). Diperoleh $x^2 + y^2 = 25$, sehingga $x' = \frac{100 \times 3}{25} = 12$ dan $y' = \frac{100 \times 4}{25} = 16$, yakni $P'(12, 16)$. Latihan: Tentukan bayangan titik $Q(4, 2)$ terhadap lingkaran berpusat di $(1, -2)$ dan berjari-jari $R = 5$! Kunci: $\Delta x = 3, \Delta y = 4 \Rightarrow d^2 = 25$, sehingga $Q' = \left(1 + \frac{25(3)}{25},\; -2 + \frac{25(4)}{25}\right) = (4, 2)$ (tetap karena $Q$ berada pada lingkaran!).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada koordinat real $\mathbb{R}^2$; notasi bilangan kompleks $w = R^2/\bar{z}$ hanya disebut sekilas tanpa analisis kompleks lanjut. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri sintetik Bab 1C dengan perhitungan analitik.</p>
-  <h4>Kesalahan umum</h4><p>Membagi dengan $d = \sqrt{x^2 + y^2}$ alih-alih $d^2 = x^2 + y^2$ saat mencari vektor satuan dikalikan $R^2/d$.</p>
+  <h4>Tujuan</h4>
+  <p>Mengerjakan pemetaan inversi beberapa titik sekaligus dan memverifikasi kesegarisan serta hasil kali jaraknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prosedur 3 langkah: hitung $OP^2$, bagi $k^2$ dengan $OP^2$ untuk mendapat faktor skala radial, lalu kalikan vektor $\overrightarrow{OP}$.</li>
+    <li>Pemetaan himpunan titik pada garis radial atau lingkaran sepusat.</li>
+    <li>Pemeriksaan numerik silang: cek bahwa $OP \cdot OP' = k^2$ dan $\frac{y'}{x'} = \frac{y}{x}$ (untuk $O(0,0)$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor skala radial lokal untuk titik $P$ adalah $\lambda_P = \frac{k^2}{OP^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk segmen titik $P_1, P_2, \dots, P_n$, hitung $P_i' = O + \frac{k^2}{|P_i - O|^2}(P_i - O)$ secara terpisah untuk tiap titik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $O(0,0)$ dan $k = 4$ ($k^2 = 16$): titik $A(2, 0) \mapsto A'(8, 0)$, titik $B(4, 0) \mapsto B'(4, 0)$, dan titik $C(2, 2)$ ($OC^2 = 8$) $\mapsto C'(4, 4)$. Perhatikan bahwa $A, B, C$ segaris vertikal $x = 2$ tidak lagi segaris menjadi $A', B', C'$ karena inversi tidak mengawetkan garis lurus sembarang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Latihan dibatasi pada titik-titik diskret dengan angka bulat atau rasional sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi intuisi awal bahwa garis lurus tidak melalui $O$ akan melengkung menjadi lingkaran di Bab 3. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satu faktor pengali $\lambda$ yang sama untuk semua titik pada suatu bangun (kesalahan menyamakan inversi dengan dilatasi).</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 2: Sifat Dasar Inversi Titik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji perilaku pasangan titik di bawah inversi—kesebangunan segitiga kunci $\triangle OAB \sim \triangle OB'A'$, rumus jarak antar-bayangan, dan kaitan komposisi inversi dengan dilatasi.</p>
+<summary><h2>Bab 2: Sifat dasar inversi titik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas sifat-sifat inti pemetaan titik pada inversi: titik tetap di lingkaran acuan, peran titik tak hingga di pusat, sifat involusi, rumus jarak antartitik bayangan, dan konstruksi segitiga siku-siku.</p>
   <details>
-  <summary><h3>A. Pengawetan Sinar dari Pusat Inversi</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan bahwa setiap berkas sinar yang berpangkal di pusat $O$ bersifat invarian sebagai satu garis utuh (meski tidak titik demi titik).</p>
+  <summary><h3>A. Titik-titik pada lingkaran acuan bersifat tetap (invarian)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa seluruh titik tepat di keliling lingkaran acuan menjadi titik tetap (fixed points) di bawah transformasi inversi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan invarian himpunan (garis melalui $O$ tetap menjadi garis itu sendiri) dari invarian titik demi titik.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan sinar $\overrightarrow{OP}$ ke dirinya sendiri; pengurutan terbalik jarak titik-titik kolinear dengan $O$; sudut antar-sinar dari $O$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika garis $\ell$ melewati pusat inversi $O$, maka untuk setiap $P \in \ell \setminus \{O\}$, bayangan $P'$ juga terletak pada sinar yang sama di $\ell$, sehingga $\ell' = \ell$ secara keseluruhan (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penelusuran urutan: (1) untuk tiga titik berurutan $O, A, B$ pada satu sinar dengan $0 \lt OA \lt OB$, urutannya berbalik menjadi $0 \lt OB' \lt OA'$; (2) sudut pusat $\angle AOB$ sama persis dengan $\angle B'OA'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik $A$ ($OA = 2\text{ cm}$) dan $B$ ($OB = 8\text{ cm}$) berada pada sinar yang sama dengan $R = 4\text{ cm}$. Bayangannya adalah $OA' = 16/2 = 8\text{ cm}$ dan $OB' = 16/8 = 2\text{ cm}$, sehingga $B'$ kini lebih dekat ke $O$ daripada $A'$. Latihan: Jika titik $M$ adalah titik tengah ruas $AB$ pada sinar dari $O$ ($OA = 3, OB = 9, R = 6$), apakah $M'$ merupakan titik tengah ruas $A'B'$? Kunci: Bukan! $OM = 6 \Rightarrow OM' = 6$, sedangkan $OA' = 12, OB' = 4$, yang titik tengahnya berjarak $8 \neq 6$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada titik-titik yang terletak pada garis melalui pusat $O$. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat pembuktian kesebangunan pada Subbab 2B dan perilaku garis pada Bab 3A.</p>
-  <h4>Kesalahan umum</h4><p>Mengira inversi mempertahankan titik tengah (<em>midpoint</em>) segmen garis.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa $P' = P$ jika dan hanya jika $P$ terletak tepat pada lingkaran acuan $\omega(O, k)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi $OP = k$ ke rumus $OP \cdot OP' = k^2$ langsung menghasilkan $OP' = k = OP$.</li>
+    <li>Karena $P'$ berada pada sinar $\overrightarrow{OP}$ dan berjarak sama dari $O$, maka $P' = P$.</li>
+    <li>Perbandingan titik tetap: refleksi garis memiliki sumbu cermin sebagai garis titik tetap, sedangkan inversi memiliki lingkaran acuan sebagai lingkaran titik tetap.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik tetap (invariant point) adalah titik yang dipetakan ke dirinya sendiri: $I(P) = P$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$P \in \omega(O, k) \iff OP = k \iff OP' = \frac{k^2}{k} = k \iff P' = P$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada lingkaran acuan $x^2 + y^2 = 25$ ($k = 5$), titik $P(-3, 4)$ memenuhi $(-3)^2 + 4^2 = 25$, sehingga bayangannya $P' = \left(\frac{25(-3)}{25}, \frac{25(4)}{25}\right) = (-3, 4) = P$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada inversi positif; pada inversi negatif tidak ada titik tetap real.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung untuk mengenali titik potong dua kurva yang tidak berubah posisi saat inversi dilakukan. (Sumber: Coxeter, 1969).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hanya empat titik sumbu koordinat pada lingkaran acuan yang tetap, bukan seluruh keliling lingkaran.</p>
   </details>
   <details>
-  <summary><h3>B. Kesebangunan Segitiga $\triangle OAB \sim \triangle OB'A'$</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan teorema fundamental inversi mengenai kesebangunan segitiga yang dibentuk oleh pusat $O$ dan dua titik tak kolinear beserta bayangannya.</p>
+  <summary><h3>B. Pusat inversi tidak memiliki pasangan di bidang Euclidean dan konsep titik tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan singularitas di titik pusat $O$ serta bagaimana penambahan satu titik tak hingga $\infty$ menyempurnakan bidang inversi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan $\triangle OAB \sim \triangle OB'A'$ berdasarkan kriteria Sisi-Sudut-Sisi (S-Sd-S) dan menuliskan pasangan sudut yang sama.</p>
-  <h4>Poin bahasan</h4><p>Kesamaan rasio $\frac{OA}{OB'} = \frac{OB}{OA'}$; sudut apit bersama $\angle AOB = \angle B'OA'$; pertukaran urutan titik sudut.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $A'$ dan $B'$ adalah bayangan inversi dari $A$ dan $B$ terhadap $\omega(O, R)$ (dengan $O, A, B$ tidak segaris), maka dari $OA \cdot OA' = OB \cdot OB' = R^2$ diperoleh $\frac{OA}{OB'} = \frac{OB}{OA'}$ dan $\angle AOB = \angle B'OA'$, sehingga $\triangle OAB \sim \triangle OB'A'$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi sudut sama: (1) pastikan urutan titik sudut dibalik ($A \leftrightarrow B'$, $B \leftrightarrow A'$); (2) simpulkan $\angle OAB = \angle OB'A'$ dan $\angle OBA = \angle OA'B'$; (3) amati bahwa keempat titik $A, B, B', A'$ bersifat konsiklik (sebuah segi empat tali busur).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\triangle OAB$ dengan $\angle OAB = 50^\circ$ dan $\angle OBA = 70^\circ$, bayangan inversinya memenuhi $\angle OB'A' = 50^\circ$ dan $\angle OA'B' = 70^\circ$. Latihan: Jelaskan mengapa empat titik $A, B, B', A'$ (yang tidak kolinear) selalu terletak pada satu lingkaran! Kunci: Karena $\angle OAB = \angle OB'A'$, sudut luar segi empat $ABB'A'$ di $B'$ sama dengan sudut dalam berseberangan di $A$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pembuktian kesebangunan S-Sd-S dan konsekuensi sudutnya; aplikasi ke pengawetan sudut kurva dibahas di Bab 7. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Teorema sentral yang menurunkan rumus jarak (Bab 2C), bayangan garis (Bab 3B), dan sifat konformal (Bab 7B).</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan kesebangunan sebagai $\triangle OAB \sim \triangle OA'B'$ tanpa membalik urutan $A'$ dan $B'$.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami alasan $O$ tidak memiliki bayangan di bidang Euclidean biasa dan bagaimana $\infty$ membuat inversi menjadi bijeksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian oleh nol: saat $P \to O$, jarak $OP \to 0$ sehingga $OP' = \frac{k^2}{OP} \to \infty$.</li>
+    <li>Di bidang Euclidean biasa, titik $O$ dikecualikan dari daerah asal maupun daerah hasil inversi.</li>
+    <li>Dengan menambahkan satu titik ideal $\infty$ (bidang inversi / bidang Möbius $\mathbb{R}^2 \cup \{\infty\}$), didefinisikan $I(O) = \infty$ dan $I(\infty) = O$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik ideal tak hingga $\infty$ melengkapi bidang Euclidean menjadi bidang inversi tertutup (topologis setara permukaan bola).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\lim_{OP \to 0^+} OP' = +\infty$ dan $\lim_{OP \to +\infty} OP' = 0$; pemetaan $I: \widehat{\mathbb{R}^2} \to \widehat{\mathbb{R}^2}$ bersifat bijektif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $k = 1$, barisan titik $P_n = (10^{-n}, 0)$ yang mendekati pusat $O(0,0)$ dipetakan ke $P_n' = (10^n, 0)$ yang menjauh tak terbatas ke kanan, tidak menuju satu titik Euclidean mana pun.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memperkenalkan konsep $\infty$ secara intuitif untuk kelengkapan bijeksi tanpa masuk ke topologi manifold kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa garis lurus dapat dipandang sebagai lingkaran yang melalui $\infty$ pada Bab 3 dan Bab 4. (Sumber: Coxeter, Inversive Geometry, 1971).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan bahwa bayangan pusat inversi $O$ adalah titik pusat $O$ itu sendiri.</p>
   </details>
   <details>
-  <summary><h3>C. Rumus Jarak Bayangan $A'B'$</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus panjang segmen penghubung dua titik bayangan langsung dari kesebangunan $\triangle OAB \sim \triangle OB'A'$.</p>
+  <summary><h3>C. Sifat involusi: dua kali inversi mengembalikan ke titik asal</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa inversi terhadap lingkaran yang sama merupakan transformasi berorde dua (involusi).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung jarak antara dua titik bayangan $A'B'$ tanpa harus mencari koordinat keduanya secara terpisah.</p>
-  <h4>Poin bahasan</h4><p>Proporsi sisi $\frac{A'B'}{AB} = \frac{OA'}{OB} = \frac{R^2}{OA \cdot OB}$; sifat simetri bentuk rumus terhadap $A$ dan $B$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Berdasarkan kesebangunan $\triangle OAB \sim \triangle OB'A'$, jarak antara dua titik bayangan $A'$ dan $B'$ memenuhi $A'B' = \frac{R^2}{OA \cdot OB} \cdot AB$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan jarak: (1) ukur atau tentukan jarak $OA$, $OB$, dan $AB$; (2) kalikan $AB$ dengan faktor $\frac{R^2}{OA \cdot OB}$; (3) verifikasi bahwa rumus juga tetap berlaku secara aljabar ketika $O, A, B$ segaris.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $R = 6\text{ cm}$, $OA = 4\text{ cm}$, $OB = 9\text{ cm}$, dan $AB = 7\text{ cm}$. Maka jarak bayangannya adalah $A'B' = \frac{36}{4 \times 9} \times 7 = 7\text{ cm}$ (kebetulan sama karena $OA \cdot OB = R^2$!). Latihan: Jika $R = 10\text{ cm}$, $OA = 5\text{ cm}$, $OB = 8\text{ cm}$, dan $AB = 6\text{ cm}$, berapakah panjang $A'B'$? Kunci: $A'B' = \frac{100}{5 \times 8} \times 6 = 2{,}5 \times 6 = 15\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada perhitungan jarak antara pasangan titik terhingga ($A, B \neq O$). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung dalam pembuktian Teorema Ptolemeus melalui inversi pada Bab 15B.</p>
-  <h4>Kesalahan umum</h4><p>Mengira rasio $A'B'/AB$ hanya bergantung pada $R$ dan $AB$, padahal sangat bergantung pada jarak kedua titik ke pusat $O$.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan secara aljabar dan geometris bahwa $I(I(P)) = P$ untuk setiap $P \neq O$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika $P'$ bayangan $P$, maka $P'$ pada sinar $\overrightarrow{OP}$ dan $OP \cdot OP' = k^2$.</li>
+    <li>Menginversi ulang $P'$ memberi $P''$ pada sinar yang sama dengan $OP' \cdot OP'' = k^2$, sehingga $OP'' = OP$ dan $P'' = P$.</li>
+    <li>Konsekuensi praktis: relasi antara $P$ dan $P'$ bersifat simetris (saling berinversi satu sama lain).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Transformasi $T$ disebut involusi jika $T(T(P)) = P$ atau $T^{-1} = T$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$OP'' = \frac{k^2}{OP'} = \frac{k^2}{k^2 / OP} = OP \implies P'' = P$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $k = 6$, titik $P(2, 0)$ dipetakan ke $P'(18, 0)$. Jika $P'(18, 0)$ diinversi lagi terhadap lingkaran yang sama, jarak barunya $\frac{36}{18} = 2$, tepat kembali ke $P(2, 0)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku apabila kedua inversi memakai pusat $O$ dan jari-jari $k$ yang sama persis; komposisi dua inversi terhadap lingkaran berbeda bukan involusi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan pembuktian dua arah antara garis dan lingkaran pada Bab 3 dan Bab 4. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menginversi terhadap lingkaran berpusat sama dengan jari-jari berbeda ($k_1 \neq k_2$) tetap mengembalikan titik ke posisi semula (padahal menghasilkan dilatasi berskala $(k_2/k_1)^2$).</p>
   </details>
   <details>
-  <summary><h3>D. Komposisi Dua Inversi Konsentris sebagai Dilatasi</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan inversi dengan dilatasi (Buku 20) dengan membuktikan bahwa dua inversi berpusat sama dengan jari-jari berbeda menghasilkan dilatasi.</p>
+  <summary><h3>D. Hubungan jarak antara dua pasangan titik hasil inversi</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus jarak $P'Q'$ antara dua titik bayangan dalam suku jarak asal $PQ$, $OP$, $OQ$, dan $k^2$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor skala dilatasi hasil komposisi dua inversi terhadap lingkaran-lingkaran sepusat.</p>
-  <h4>Poin bahasan</h4><p>Komposisi $I_2 \circ I_1$ pada lingkaran $\omega_1(O, R_1)$ diikuti $\omega_2(O, R_2)$; faktor skala $k = (R_2 / R_1)^2$; ketidakkomutatifan komposisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $P'$ adalah inversi $P$ terhadap $\omega_1(O, R_1)$ dan $P''$ adalah inversi $P'$ terhadap $\omega_2(O, R_2)$ dengan pusat sama $O$, maka $OP'' = \frac{R_2^2}{R_1^2/OP} = \left(\frac{R_2}{R_1}\right)^2 OP$, yakni dilatasi berpusat di $O$ dengan faktor skala $k = \left(\frac{R_2}{R_1}\right)^2 \gt 0$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan hasil komposisi: (1) pastikan kedua lingkaran memiliki pusat $O$ yang identik; (2) perhatikan urutan penerapan ($I_1$ lalu $I_2$); (3) hitung faktor dilatasi $k = (R_{\text{kedua}} / R_{\text{pertama}})^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik $P$ berjarak $5\text{ cm}$ dari $O$ diinversikan terhadap lingkaran $R_1 = 4\text{ cm}$ lalu terhadap lingkaran sepusat $R_2 = 8\text{ cm}$. Diperoleh $k = (8/4)^2 = 4$, sehingga $OP'' = 4 \times 5 = 20\text{ cm}$. Latihan: Bagaimana hasil jika urutannya dibalik ($R_2 = 8\text{ cm}$ terlebih dahulu, lalu $R_1 = 4\text{ cm}$)? Kunci: Menjadi dilatasi dengan faktor skala $k = (4/8)^2 = 1/4$, sehingga $OP'' = 1{,}25\text{ cm}$ (tidak komutatif!).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada komposisi dua inversi konsentris; teori dilatasi umum merujuk pada Buku 20. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Buku 20 (Dilatasi) dengan Bab 2 Buku 21.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka hasil komposisi dua inversi konsentris bersifat komutatif atau memiliki faktor skala $R_2/R_1$ (tanpa kuadrat).</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan dan menggunakan rumus $P'Q' = \frac{k^2 \cdot PQ}{OP \cdot OQ}$ melalui kesebangunan segitiga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesebangunan $\triangle OPQ \sim \triangle OQ'P'$ karena $\angle POQ = \angle Q'OP'$ dan $\frac{OP}{OQ'} = \frac{OQ}{OP'}$ (dari $OP \cdot OP' = OQ \cdot OQ' = k^2$).</li>
+    <li>Perbandingan sisi bersesuaian menghasilkan $\frac{P'Q'}{PQ} = \frac{OP'}{OQ} = \frac{k^2}{OP \cdot OQ}$.</li>
+    <li>Kesimpulan: inversi bukan isometri karena tidak mengawetkan jarak ($P'Q' \neq PQ$ secara umum).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan segitiga $\triangle OPQ$ dan $\triangle OQ'P'$ sebangun dengan urutan simpul terbalik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$P'Q' = \frac{k^2 \cdot PQ}{OP \cdot OQ}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $O(0,0)$ dan $k = 6$, titik $P(3, 0)$ dan $Q(0, 4)$ berjarak $PQ = 5$. Bayangannya adalah $P'(12, 0)$ dan $Q'(0, 9)$, yang berjarak $P'Q' = \sqrt{12^2 + 9^2} = 15$; sesuai rumus $\frac{36 \cdot 5}{3 \cdot 4} = 15$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk sembarang dua titik $P, Q \neq O$, baik segaris dengan $O$ maupun tidak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat utama untuk membuktikan Teorema Ptolemy dengan inversi pada Bab 15. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang perbandingan kesebangunan tanpa membalik urutan simpul ($\triangle OPQ \sim \triangle OP'Q'$ adalah salah kecuali $OP = OQ$).</p>
   </details>
   <details>
-  <summary><h3>E. Pemetaan Segmen, Sudut, dan Bangun Sederhana Titik demi Titik</h3></summary>
-  <p><strong>Catatan:</strong> Melatih intuisi visual dengan memetakan simpul-simpul segitiga atau persegi dan mengamati perubahan ruas lurus menjadi busur lingkaran.</p>
+  <summary><h3>E. Memeriksa hasil bayangan dengan jangka dan pembuktian sifat segitiga siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi konstruksi titik inversi secara grafis memakai sifat proyeksi segitiga siku-siku pada lingkaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan bentuk bayangan poligon sederhana di bawah inversi sebelum melakukan konstruksi penuh.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan titik-titik sampel pada sisi persegi/segitiga; sifat kelengkungan sisi yang tidak mengarah ke pusat $O$; pelestarian sudut di titik simpul.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena ruas garis $AB$ yang tidak segaris dengan $O$ menjadi bagian dari busur lingkaran melalui $O$ (Bab 3B), bayangan sebuah poligon yang tidak memiliki sisi mengarah ke $O$ berbentuk kurva tertutup yang dibatasi oleh busur-busur lingkaran (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur sketsa titik demi titik: (1) inversikan setiap titik sudut poligon; (2) inversikan minimal satu titik tengah pada setiap sisi (ingat titik tengah tidak menjadi titik tengah busur); (3) hubungkan ketiga titik bayangan tiap sisi dengan busur lingkaran yang melengkung melalui $O$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada lingkaran acuan $R = 6$, segmen horizontal $y = 3$ dari $A(-3, 3)$ ke $B(3, 3)$ melalui $M(0, 3)$ memiliki bayangan $A'(-6, 6)$, $M'(0, 12)$, dan $B'(6, 6)$, yang ternyata membentuk busur lingkaran berpusat di $(0, 6)$ berjari-jari $6$ (bukan segmen lurus $y = 6$). Latihan: Titik-titik $A(2, 0)$ dan $B(0, 2)$ diinversikan terhadap $x^2 + y^2 = 4$ ($R = 2$), demikian pula titik tengahnya $M(1, 1)$. Tentukan $A', B', M'$ dan cek apakah mereka segaris! Kunci: $A'(2,0)$, $B'(0,2)$, dan $M'(2, 2)$—tidak segaris, melainkan membentuk busur lingkaran melalui $(0,0)$.</p>
-  <h4>Batas Cakupan</h4><p>Pengantar intuitif pemetaan segmen sebelum teori lengkap garis (Bab 3) dan lingkaran (Bab 4). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menjembatani inversi titik tunggal (Bab 1–2) ke inversi garis utuh (Bab 3).</p>
-  <h4>Kesalahan umum</h4><p>Menghubungkan titik-titik sudut bayangan poligon dengan ruas garis lurus.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi titik inversi $P'$ dari $P$ dengan jangka dan penggaris lalu memverifikasi panjang $OP'$ secara aljabar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk $P$ di luar lingkaran $\omega(O, k)$: buat dua garis singgung dari $P$ ke $\omega$ di titik $T_1, T_2$; titik potong $T_1T_2$ dengan $OP$ adalah $P'$.</li>
+    <li>Bukti lewat segitiga siku-siku $\triangle OTP$ ($\angle T = 90^\circ$): tinggi $TP'$ membagi sisi miring sehingga $OP' \cdot OP = OT^2 = k^2$.</li>
+    <li>Untuk $P$ di dalam $\omega$: tarik garis tegak lurus $OP$ di $P$ memotong $\omega$ di $T$, lalu buat garis singgung di $T$ memotong sinar $\overrightarrow{OP}$ di $P'$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis $T_1T_2$ disebut garis kutub (polar) dari titik kutub (pole) $P$ terhadap lingkaran $\omega$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada $\triangle OTP$ siku-siku di $T$ dengan $TP' \perp OP$, berlaku teorema proyeksi Euclid: $OT^2 = OP' \cdot OP$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $k = 6\text{ cm}$ dan $OP = 10\text{ cm}$, garis singgung $PT = \sqrt{10^2 - 6^2} = 8\text{ cm}$. Tinggi dari $T$ ke $OP$ memotong di $P'$ sejauh $OP' = \frac{6^2}{10} = 3{,}6\text{ cm}$ dari $O$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berfokus pada konstruksi dasar satu titik; konstruksi kurva dibahas di Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri inversi dengan proyeksi tegak lurus segitiga siku-siku yang akan diperdalam di Bab 9–10. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan titik tengah segmen $OP$ sebagai pusat lingkaran bantu untuk kasus $P$ di dalam lingkaran acuan.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 3: Inversi Garis Menjadi Lingkaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas secara tuntas transformasi garis lurus di bawah inversi—baik garis yang melewati pusat $O$ maupun garis umum yang berubah menjadi lingkaran melalui $O$.</p>
+<summary><h2>Bab 3: Inversi garis menjadi lingkaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membuktikan bagaimana garis lurus yang melalui pusat inversi tetap menjadi dirinya sendiri sedangkan garis di luar pusat berubah menjadi lingkaran yang melewati pusat inversi.</p>
   <details>
-  <summary><h3>A. Garis Melalui Pusat Inversi Tetap Menjadi Dirinya Sendiri</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kasus khusus garis yang melewati pusat inversi $O$ sebagai satu-satunya kelas garis yang tetap lurus.</p>
+  <summary><h3>A. Garis yang melalui pusat inversi dipetakan ke dirinya sendiri</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perilaku invarian himpunan pada setiap garis lurus yang melewati titik pusat inversi $O$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memastikan bahwa garis $\ell$ yang melalui $O$ tidak melengkung setelah diinversikan, sekaligus memahami pertukaran titik-titiknya.</p>
-  <h4>Poin bahasan</h4><p>Invarian himpunan $\ell \setminus \{O\} \cup \{\infty\}$; perilaku dua sinar berlawanan dari $O$; kasus garis menyinggung vs memotong $\omega$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suatu garis lurus $\ell$ terpetakan menjadi garis lurus lagi di bawah inversi terhadap $\omega(O, R)$ jika dan hanya jika $O \in \ell$, dengan $O$ bertukar tempat dengan titik $\infty$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: (1) uji apakah koordinat atau garis melewati $O$; (2) jika ya, nyatakan $\ell' = \ell$; (3) catat bahwa dua titik tetap pada $\ell$ adalah dua titik potongnya dengan lingkaran acuan $\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Garis $y = 2x$ melewati pusat inversi $O(0,0)$ sehingga bayangannya terhadap lingkaran $x^2 + y^2 = 25$ tetap garis $y = 2x$. Latihan: Untuk garis $3x - 4y = 0$ dan lingkaran acuan $x^2 + y^2 = 100$, titik mana sajakah pada garis yang tidak berpindah tempat? Kunci: Dua titik potong garis dengan lingkaran, yaitu $(8, 6)$ dan $(-8, -6)$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus garis yang melalui pusat $O$. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Memperdalam sifat sinar pada Bab 2A.</p>
-  <h4>Kesalahan umum</h4><p>Mengira garis yang melalui $O$ tetap invarian secara titik demi titik (padahal semua titik selain yang berjarak $R$ berpindah).</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa garis $\ell$ yang melalui pusat $O$ dipetakan ke garis $\ell$ itu sendiri (tanpa $O$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk setiap titik $P \in \ell$ ($P \neq O$), sinar $\overrightarrow{OP}$ berimpit dengan garis $\ell$, sehingga $P' \in \ell$.</li>
+    <li>Karena inversi bersifat involusi, seluruh titik pada $\ell \setminus \{O\}$ saling bertukar posisi di sepanjang garis yang sama.</li>
+    <li>Garis $\ell$ bersifat invarian secara keseluruhan (setwise invariant), meski hanya dua titik potongnya dengan $\omega$ yang tetap secara titik demi titik (pointwise invariant).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invarian himpunan (setwise invariant) berarti $I(\ell \setminus \{O\}) = \ell \setminus \{O\}$, berbeda dari invarian titik demi titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Garis melalui $O(0,0)$ berbentuk $ax + by = 0$; substitusi $x' = \frac{k^2 x}{r^2}, y' = \frac{k^2 y}{r^2}$ menghasilkan $ax' + by' = 0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis $y = 2x$ diinversi terhadap $x^2 + y^2 = 20$. Titik $(1, 2)$ dipetakan ke $(4, 8)$ dan titik $(2, 4)$ ke $(2, 4)$, keduanya tetap berada pada garis $y = 2x$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memisahkan kasus khusus garis melalui $O$ dari garis umum yang tidak melalui $O$ pada Subbab 3.B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pembuktian cepat saat memilih pusat inversi di titik potong garis. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa setiap titik pada garis yang melalui $O$ tidak berpindah posisi sama sekali.</p>
   </details>
   <details>
-  <summary><h3>B. Garis Tidak Melalui Pusat Menjadi Lingkaran Melalui Pusat $O$</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa setiap garis lurus yang tidak melewati pusat $O$ berubah menjadi lingkaran yang tepat melewati $O$.</p>
+  <summary><h3>B. Garis tidak melalui pusat inversi berubah menjadi lingkaran melalui pusat</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan salah satu teorema paling mencolok dalam inversi: garis lurus biasa berubah menjadi lingkaran yang melewati pusat $O$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara geometris bahwa bayangan garis $\ell$ ($O \notin \ell$) adalah lingkaran berdiameter $OA'$.</p>
-  <h4>Poin bahasan</h4><p>Kaki tegak lurus $A$ dari $O$ ke $\ell$; kesebangunan $\triangle OAB \sim \triangle OB'A'$; sudut keliling $\angle OB'A' = 90^\circ$ (Teorema Thales).</p>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $\ell$ garis tidak melalui $O$ dan $A \in \ell$ adalah kaki garis tegak lurus dari $O$ ke $\ell$ ($\angle OAB = 90^\circ$ untuk sembarang $B \in \ell \setminus \{A\}$). Dari $\triangle OAB \sim \triangle OB'A'$, diperoleh $\angle OB'A' = \angle OAB = 90^\circ$, sehingga seluruh $B'$ terletak pada lingkaran berdiameter $OA'$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembuktian dan sketsa: (1) tarik garis tegak lurus dari $O$ ke $\ell$, tandai kaki $A$; (2) cari bayangan $A'$ dengan $OA' = R^2/OA$; (3) gambar lingkaran dengan diameter ruas $OA'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan berjari-jari $R = 6\text{ cm}$ berpusat di $O(0,0)$. Garis $x = 3$ memiliki kaki tegak lurus $A(3, 0)$, sehingga $A'$ berada di $(12, 0)$. Lingkaran bayangannya berdiameter ruas $(0,0)$–$(12,0)$, yakni berpusat di $(6,0)$ dengan jari-jari $6\text{ cm}$. Latihan: Tentukan persamaan lingkaran bayangan garis $y = 4$ terhadap $x^2 + y^2 = 16$! Kunci: $A(0,4) \to A'(0,4)$, diameter dari $(0,0)$ ke $(0,4)$, pusat $(0,2)$ dan jari-jari $2$: $x^2 + (y-2)^2 = 4$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada bukti Thales dan penentuan persamaan/pusat lingkaran bayangan garis. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan langsung kesebangunan Bab 2B ke himpunan tak hingga titik pada garis.</p>
-  <h4>Kesalahan umum</h4><p>Menyangka pusat lingkaran bayangan adalah titik $A'$ itu sendiri (padahal $A'$ adalah ujung diameter, sehingga pusatnya di titik tengah $OA'$).</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa bayangan garis $\ell$ yang tidak melalui pusat $O$ adalah lingkaran melalui $O$ (dikurangi titik $O$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tarik garis tegak lurus dari pusat $O$ ke garis $\ell$ dengan titik kaki $A$ ($OA = d > 0$), dan tentukan bayangannya $A'$ ($OA' = \frac{k^2}{d}$).</li>
+    <li>Untuk sembarang titik $P \in \ell$, segitiga $\triangle OAP$ siku-siku di $A$; dari kesebangunan $\triangle OAP \sim \triangle OP'A'$ diperoleh $\angle OP'A' = \angle OAP = 90^\circ$.</li>
+    <li>Menurut teorema Thales, himpunan titik $P'$ yang memenuhi $\angle OP'A' = 90^\circ$ adalah lingkaran berdiameter $OA'$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$A$ proyeksi tegak lurus $O$ ke $\ell$, $d = OA > 0$ jarak pusat ke garis, dan $OA'$ adalah diameter lingkaran bayangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $P \in \ell$, maka $P'$ terletak pada lingkaran berdiameter $OA'$ dengan pusat $C' = \frac{1}{2}(O + A')$ dan jari-jari $r' = \frac{k^2}{2d}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis $x = 3$ ($d = 3$) diinversi terhadap $x^2 + y^2 = 36$ ($k = 6$). Kaki tegak lurus $A(3, 0)$ dipetakan ke $A'(12, 0)$, sehingga bayangan garis adalah lingkaran berdiameter $OA' = 12$ (pusat $(6, 0)$, jari-jari $6$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Titik $O$ sendiri pada lingkaran bayangan berkorespondensi dengan titik $\infty$ pada garis $\ell$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan kebalikan langsung dari teorema lingkaran melalui $O$ pada Subbab 4.A. (Sumber: Wolfram MathWorld, Inversion).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira lingkaran bayangan berdiameter sama dengan jarak $OA$ atau berpusat di titik $A$.</p>
   </details>
   <details>
-  <summary><h3>C. Diameter dan Pusat Lingkaran Bayangan ($d = R^2 / h$)</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan posisi pusat dan ukuran jari-jari lingkaran bayangan berdasarkan jarak tegak lurus $h$ garis asal ke pusat inversi.</p>
+  <summary><h3>C. Menentukan pusat dan jari-jari lingkaran bayangan dari persamaan garis</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus aljabar langsung untuk pusat dan jari-jari lingkaran hasil inversi suatu garis lurus $ax + by = c$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung jari-jari dan letak pusat lingkaran bayangan garis $ax + by + c = 0$ secara cepat.</p>
-  <h4>Poin bahasan</h4><p>Jarak garis ke pusat $h = OA$; diameter lingkaran hasil $d = R^2 / h$; jari-jari $r' = \frac{R^2}{2h}$; arah vektor pusat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk garis $\ell$ berjarak tegak lurus $h \gt 0$ dari pusat inversi $O$, lingkaran bayangannya $\ell'$ melewati $O$, menyinggung garis sejajar $\ell$ yang melalui $O$, serta memiliki jari-jari $r' = \frac{R^2}{2h}$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur analitik garis $ax + by + c = 0$ (pusat di asal, $c \neq 0$): (1) substitusikan $(x, y) = \frac{R^2(x', y')}{x'^2 + y'^2}$ ke persamaan garis; (2) kalikan seluruhnya dengan $x'^2 + y'^2$; (3) susun menjadi $c(x'^2 + y'^2) + a R^2 x' + b R^2 y' = 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Garis $3x + 4y = 25$ berjarak $h = \frac{25}{\sqrt{3^2+4^2}} = 5$ dari pusat $O(0,0)$. Terhadap lingkaran $x^2 + y^2 = 100$ ($R = 10$), lingkaran bayangannya berjari-jari $r' = \frac{100}{2(5)} = 10$, dan persamaannya $-25(x^2+y^2) + 300x + 400y = 0 \iff (x - 6)^2 + (y - 8)^2 = 100$. Latihan: Hitung jari-jari lingkaran bayangan garis $x + y = 4$ terhadap $x^2 + y^2 = 8$! Kunci: $h = 4/\sqrt{2} = 2\sqrt{2}$, sehingga $r' = \frac{8}{2(2\sqrt{2})} = \sqrt{2}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada rumus jarak $h$ dan penurunan aljabar persamaan lingkaran bayangan. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Memperkuat Subbab 3B dengan metode analitik langsung.</p>
-  <h4>Kesalahan umum</h4><p>Lupa membagi $R^2/h$ dengan $2$ sehingga mengira $R^2/h$ adalah jari-jari (padahal itu diameter).</p>
+  <h4>Tujuan</h4>
+  <p>Mengubah persamaan garis linear $ax + by = c$ ($c \neq 0$) menjadi persamaan lingkaran hasil inversi beserta pusat dan jari-jarinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi inversi balik $x = \frac{k^2 x'}{x'^2 + y'^2}$ dan $y = \frac{k^2 y'}{x'^2 + y'^2}$ ke $ax + by = c$.</li>
+    <li>Perkalian kedua ruas dengan $\frac{x'^2 + y'^2}{c}$ menghasilkan persamaan lingkaran $x'^2 + y'^2 - \frac{ak^2}{c}x' - \frac{bk^2}{c}y' = 0$.</li>
+    <li>Identifikasi pusat lingkaran bayangan $\left(\frac{ak^2}{2c}, \frac{bk^2}{2c}\right)$ dan jari-jari $r' = \frac{k^2 \sqrt{a^2+b^2}}{2|c|} = \frac{k^2}{2d}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan garis umum $ax + by = c$ dengan $c \neq 0$ berjarak $d = \frac{|c|}{\sqrt{a^2+b^2}}$ dari pusat $O(0,0)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$x'^2 + y'^2 - \frac{ak^2}{c}x' - \frac{bk^2}{c}y' = 0$; pusat $C'\left(\frac{ak^2}{2c}, \frac{bk^2}{2c}\right)$, jari-jari $r' = \frac{k^2}{2d}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis $3x + 4y = 10$ diinversi terhadap $x^2 + y^2 = 25$ ($k^2 = 25$): $d = \frac{10}{5} = 2$, pusat bayangan $C'\left(\frac{75}{20}, \frac{100}{20}\right) = (3{,}75;\, 5)$, dan jari-jari $r' = \frac{25}{4} = 6{,}25$. Cek: $\sqrt{3{,}75^2 + 5^2} = 6{,}25$, tepat melalui $O(0,0)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan sistem koordinat dengan pusat inversi di titik asal $O(0,0)$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan metode aljabar cepat untuk memverifikasi hasil konstruksi geometris di Bab 6. (Sumber: Wolfram MathWorld, Inversion).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa tanda koefisien pusat lingkaran berlawanan dengan tanda pada bentuk $x'^2 + y'^2 + Dx' + Ey' = 0$.</p>
   </details>
   <details>
-  <summary><h3>D. Kasus Garis Menyinggung Lingkaran Acuan ($h = R$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengkaji konfigurasi khusus ketika garis asal tepat menyinggung lingkaran acuan $\omega$ di satu titik.</p>
+  <summary><h3>D. Kasus khusus: garis sejajar, garis bersinggungan lingkaran, dan garis memotong lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana kedudukan garis terhadap lingkaran acuan menentukan bentuk dan posisi lingkaran bayangannya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan sifat persinggungan antara lingkaran acuan dan lingkaran bayangan dari garis singgung.</p>
-  <h4>Poin bahasan</h4><p>Jarak $h = R \Rightarrow r' = R/2$; persinggungan dalam di titik singgung $A = A'$; pembagian ruang oleh garis singgung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Apabila garis $\ell$ menyinggung $\omega(O, R)$ di titik $A$ ($h = R$), maka $A' = A$, dan lingkaran bayangannya $\ell'$ berdiameter $OA$ (jari-jari $R/2$) serta menyinggung di dalam lingkaran $\omega$ di titik $A$ dan melalui pusat $O$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi: (1) periksa apakah $h = R$; (2) tandai titik singgung $A$ sebagai titik tetap; (3) gambar lingkaran berdiameter $OA$ seluruhnya di dalam cakram $\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan $x^2 + y^2 = 64$ ($R = 8$) disinggung oleh garis $x = 8$ di $(8, 0)$. Bayangan garis $x = 8$ adalah lingkaran $(x - 4)^2 + y^2 = 16$ berjari-jari $4$ yang menyinggung di dalam di $(8, 0)$ dan menyentuh $(0, 0)$. Latihan: Di manakah posisi semua titik garis singgung $y = -6$ terhadap $x^2 + y^2 = 36$ setelah diinversi? Kunci: Seluruhnya masuk ke keliling lingkaran $x^2 + (y+3)^2 = 9$ (di dalam cakram $\omega$, kecuali titik tetap $(0, -6)$).</p>
-  <h4>Batas Cakupan</h4><p>Khusus kasus $h = R$; kasus memotong ($h \lt R$) dibahas pada Subbab 3E. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan contoh paling sederhana dari pengawetan persinggungan (Bab 7D).</p>
-  <h4>Kesalahan umum</h4><p>Mengira garis singgung memotong lingkaran bayangannya, padahal keduanya bersinggungan dalam di titik singgung asal.</p>
+  <h4>Tujuan</h4>
+  <p>Memprediksi posisi lingkaran bayangan dari garis yang memotong, menyinggung, atau tidak memotong lingkaran acuan $\omega$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garis memotong $\omega$ di dua titik $M, N$: lingkaran bayangan juga melewati $M, N$, dan $O$ (karena $M, N$ titik tetap).</li>
+    <li>Garis menyinggung $\omega$ di titik $T$: lingkaran bayangan berdiameter $OT$ dan menyinggung $\omega$ dari dalam tepat di $T$.</li>
+    <li>Dua garis sejajar yang tidak melalui $O$: bayangannya adalah dua lingkaran yang saling bersinggungan di $O$ dengan garis singgung bersama sejajar kedua garis asal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik potong garis dengan lingkaran acuan $\omega$ adalah titik tetap yang wajib dilalui lingkaran bayangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Garis singgung $\omega$ ($d = k$) $\implies$ lingkaran bayangan berjari-jari $r' = \frac{k^2}{2k} = \frac{k}{2}$ (berdiameter $k$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis $x = 6$ menyinggung $x^2 + y^2 = 36$ di $T(6, 0)$. Bayangannya adalah lingkaran berdiameter $OT = 6$ dengan pusat $(3, 0)$ dan jari-jari $3\text{ cm}$, menyinggung $\omega$ di $(6, 0)$. Garis sejajar $x = 12$ menjadi lingkaran berpusat $(1{,}5;\, 0)$ berjari-jari $1{,}5$, sehingga kedua lingkaran bayangan bersinggungan di $O(0,0)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada garis-garis yang tidak melalui $O$ (garis melalui $O$ sudah dibahas di Subbab 3.A).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan bagaimana kesejajaran berubah menjadi persinggungan di pusat $O$, kunci pembuktian Bab 15. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua garis sejajar tetap menghasilkan dua lingkaran yang saling lepas setelah diinversi.</p>
   </details>
   <details>
-  <summary><h3>E. Garis Memotong Lingkaran Acuan pada Dua Titik Tetap ($h \lt R$)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis inversi garis tali busur yang memotong lingkaran acuan di dua titik $P_1, P_2$.</p>
+  <summary><h3>E. Menyusun bukti dan memeriksa hasil inversi garis</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan bukti geometris dua arah bahwa setiap lingkaran melalui $O$ berasal dari tepat satu garis lurus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melacak titik-titik potong tetap dan perubahan busur tali busur di dalam cakram vs sinar luar di luar cakram.</p>
-  <h4>Poin bahasan</h4><p>Titik potong $P_1, P_2$ tetap invarian; bagian tali busur di dalam $\omega$ terpetakan ke busur besar di luar $\omega$; dua sinar di luar $\omega$ terpetakan ke busur kecil melalui $O$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika garis $\ell$ berjarak $h \lt R$ dari $O$, ia memotong $\omega$ di dua titik tetap $P_1, P_2$. Lingkaran bayangannya $\ell'$ berjari-jari $r' = \frac{R^2}{2h} \gt \frac{R}{2}$ dan melewati tiga titik sekaligus: $O$, $P_1$, dan $P_2$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelacakan segmen: (1) tentukan dua titik potong $P_1, P_2$ dengan $\omega$; (2) bagian ruas $P_1 P_2$ (di dalam $\omega$) terpetakan ke busur $\ell'$ di luar $\omega$; (3) kedua ekor sinar luar terpetakan ke busur $P_1 O P_2$ di dalam $\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan $x^2 + y^2 = 25$ ($R = 5$) dipotong garis $x = 3$ ($h = 3$) di $P_1(3, 4)$ dan $P_2(3, -4)$. Lingkaran bayangannya melewati $(0,0), (3,4), (3,-4)$ dengan pusat $(25/6, 0)$ dan jari-jari $25/6 \approx 4{,}17$. Latihan: Ke mana bayangan titik $(3, 0)$ pada ruas tali busur $P_1 P_2$? Kunci: Ke titik $(25/3, 0) \approx (8{,}33;\; 0)$, tepat di bagian busur terluar di luar lingkaran acuan.</p>
-  <h4>Batas Cakupan</h4><p>Khusus kasus tali busur ($0 \lt h \lt R$). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pemahaman bagaimana tali busur berpotongan menjadi lingkaran pada konstruksi Bab 6A.</p>
-  <h4>Kesalahan umum</h4><p>Mengira bagian tali busur di dalam lingkaran acuan tetap berada di dalam lingkaran acuan setelah diinversi.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pemetaan Berkas Garis Sejajar Menjadi Lingkaran Bersinggungan</h3></summary>
-  <p><strong>Catatan:</strong> Mengamati fenomena geometris saat sekelompok garis sejajar diinversi menjadi keluarga lingkaran yang semuanya bersinggungan di pusat $O$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa garis-garis sejajar tidak tetap sejajar setelah diinversi, melainkan bersinggungan di satu titik $O$.</p>
-  <h4>Poin bahasan</h4><p>Titik $\infty$ sebagai titik temu bersama garis sejajar; garis singgung bersama di $O$; penyusutan jari-jari lingkaran saat garis asal makin jauh.</p>
-  <h4>Definisi &amp; notasi</h4><p>Keluarga garis sejajar $\ell_k$ (dengan arah vektor normal sama dan jarak berbeda $h_k \gt 0$) terpetakan menjadi keluarga lingkaran koaksial yang semuanya melewati $O$ dan memiliki garis singgung bersama di $O$ sejajar dengan $\ell_k$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur visualisasi berkas: (1) gambar garis acuan $\ell_0$ melalui $O$ sejajar keluarga garis; (2) semua lingkaran bayangan menyinggung $\ell_0$ tepat di $O$; (3) makin besar jarak $h_k$, makin kecil jari-jari $r'_k = \frac{R^2}{2h_k}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiga garis horizontal $y = 2$, $y = 4$, dan $y = 8$ diinversikan terhadap $x^2 + y^2 = 16$ ($R=4$). Ketiganya berubah menjadi tiga lingkaran yang menyinggung sumbu-$x$ di $(0,0)$, masing-masing berpusat di $(0,4)$, $(0,2)$, dan $(0,1)$ dengan jari-jari $4$, $2$, dan $1$. Latihan: Jika ada garis keempat $y = -4$, di mana letak lingkaran bayangannya? Kunci: Di bawah sumbu-$x$, berpusat di $(0, -2)$ dan berjari-jari $2$, tetap menyinggung sumbu-$x$ di $(0,0)$.</p>
-  <h4>Batas Cakupan</h4><p>Pengantar konseptual berkas lingkaran koaksial bersinggungan tanpa membahas berkas eliptik/hiperbolik umum. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan peran titik $\infty$ (Bab 1B) secara visual pada keluarga garis sejajar.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua garis sejajar akan menghasilkan dua lingkaran yang saling lepas setelah diinversi.</p>
+  <h4>Tujuan</h4>
+  <p>Menuliskan langkah pembuktian lengkap konversi garis ke lingkaran dan menguji titik sampel pada hasil bayangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur bukti formal: (1) tetapkan kaki tegak lurus $A$, (2) buktikan kesebangunan $\triangle OAP \sim \triangle OP'A'$, (3) terapkan sudut keliling $90^\circ$ (Thales).</li>
+    <li>Pengecekan tiga titik sampel pada garis untuk memastikan ketiganya memenuhi persamaan lingkaran bayangan.</li>
+    <li>Verifikasi titik-titik tetap jika garis memotong lingkaran acuan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bukti dua arah (jika dan hanya jika) memanfaatkan sifat involusi $I(I(\ell)) = \ell$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji titik sampel $P_i \in \ell$: pastikan $P_i'$ memenuhi $(x' - h)^2 + (y' - m)^2 = r'^2$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk garis $y = 4$ dan $k = 4$: lingkaran bayangan berpusat $(0, 2)$ berjari-jari $2$. Uji titik $P(4, 4)$ ($OP^2 = 32$) menghasilkan $P' = \left(\frac{16 \cdot 4}{32}, \frac{16 \cdot 4}{32}\right) = (2, 2)$, yang memenuhi $2^2 + (2-2)^2 = 4$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada ketertiban penulisan bukti geometris tingkat menengah-atas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengunci pemahaman inversi garis sebelum berlanjut ke inversi lingkaran umum pada Bab 4. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bukti cukup dengan menguji dua titik lalu menyimpulkan kurva bayangan pasti lingkaran tanpa argumen sudut siku-siku.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 4: Inversi Lingkaran Menjadi Lingkaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melengkapi teori pemetaan lingkaran secara menyeluruh—mulai dari lingkaran yang melalui pusat inversi hingga lingkaran umum yang tidak melalui pusat inversi serta lingkaran ortogonal.</p>
+<summary><h2>Bab 4: Inversi lingkaran menjadi lingkaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas transformasi lingkaran di bawah inversi: lingkaran melalui pusat menjadi garis lurus, sedangkan lingkaran lainnya tetap menjadi lingkaran dengan pusat dan jari-jari baru.</p>
   <details>
-  <summary><h3>A. Lingkaran Melalui Pusat Inversi Menjadi Garis Lurus</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan arah kebalikan dari Bab 3B bahwa lingkaran yang melewati $O$ berubah menjadi garis lurus.</p>
+  <summary><h3>A. Lingkaran yang melalui pusat inversi berubah menjadi garis lurus</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kebalikan dari Subbab 3.B: lingkaran yang melewati pusat inversi $O$ terbentang menjadi garis lurus yang tidak melewati $O$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan persamaan dan letak garis lurus hasil inversi lingkaran yang melewati pusat $O$.</p>
-  <h4>Poin bahasan</h4><p>Titik antipodal diameter $A$ dari $O$; bayangan $A'$ sebagai kaki tegak lurus garis hasil; arah garis tegak lurus diameter $OA$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika sebuah lingkaran $C$ melewati pusat inversi $O$ dengan diameter $OA$ (panjang $d = 2r$), maka bayangan inversinya terhadap $\omega(O, R)$ adalah garis lurus $\ell'$ yang tegak lurus terhadap $OA$ dan melalui titik $A'$ di sinar $\overrightarrow{OA}$ dengan $OA' = \frac{R^2}{d}$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur cepat: (1) pastikan lingkaran $C$ benar-benar melewati $O$ (jarak pusat ke $O$ tepat sama dengan jari-jari $r$); (2) temukan ujung diameter $A$ yang berseberangan dengan $O$ ($OA = 2r$); (3) tentukan $A'$ dengan $OA' = R^2/(2r)$ dan tarik garis tegak lurus $OA$ di $A'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran $(x - 3)^2 + y^2 = 9$ melewati $O(0,0)$ dengan ujung diameter di $A(6, 0)$. Terhadap $x^2 + y^2 = 36$ ($R = 6$), $OA' = 36/6 = 6$, sehingga bayangannya adalah garis vertikal $x = 6$. Latihan: Tentukan bayangan lingkaran $x^2 + (y - 5)^2 = 25$ terhadap $x^2 + y^2 = 50$ ($R^2 = 50$)! Kunci: Ujung diameter di $A(0, 10)$, maka $OA' = 50/10 = 5$, menghasilkan garis horizontal $y = 5$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus lingkaran yang melalui pusat $O$. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Merupakan kebalikan involutif langsung dari Bab 3B.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan jarak pusat lingkaran ke $O$ ($r$) alih-alih panjang diameter ($2r$) saat menentukan posisi garis hasil.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan persamaan garis lurus hasil inversi dari lingkaran yang melalui pusat $O$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan langsung sifat involusi pada Subbab 3.B: jika garis $\ell$ ($O \notin \ell$) dipetakan ke lingkaran $C$ ($O \in C$), maka $C \setminus \{O\}$ dipetakan kembali ke $\ell$.</li>
+    <li>Arah garis bayangan $\ell'$ selalu tegak lurus terhadap garis yang menghubungkan pusat $O$ dan pusat lingkaran asal $C$.</li>
+    <li>Penentuan posisi garis bayangan lewat bayangan diameter $OA$ yang melalui pusat $O$: garis $\ell'$ melalui $A'$ dan tegak lurus $OA$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lingkaran $C$ melalui $O$ berdiameter $OA = 2R$ dipetakan ke garis $\ell'$ melalui $A'$ tegak lurus $OA$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lingkaran $x^2 + y^2 + Dx + Ey = 0$ ($O(0,0)$ pada lingkaran) diinversi terhadap $x^2 + y^2 = k^2$ menjadi garis lurus $Dx' + Ey' + k^2 = 0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran $(x - 5)^2 + y^2 = 25$ (berpusat $(5,0)$, jari-jari $5$, melalui $O(0,0)$) ditulis $x^2 + y^2 - 10x = 0$. Diinversi terhadap $x^2 + y^2 = 36$, bayangannya adalah garis $-10x' + 36 = 0 \implies x' = 3{,}6$ (tegak lurus sumbu-$x$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkaran harus tepat melewati pusat inversi $O$; jika meleset sedikit saja dari $O$, bayangannya tetap lingkaran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan teknik paling sering dipakai dalam pembuktian olimpiade untuk meluruskan lingkaran yang berpotongan di $O$. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira lingkaran yang melalui $O$ menghasilkan garis yang juga melewati $O$.</p>
   </details>
   <details>
-  <summary><h3>B. Lingkaran Tidak Melalui Pusat Tetap Menjadi Lingkaran</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa lingkaran yang tidak melewati $O$ dipetakan menjadi lingkaran lagi dengan memanfaatkan kesebangunan dan homothety (dilatasi).</p>
+  <summary><h3>B. Lingkaran yang tidak melalui pusat inversi tetap menjadi lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika pusat $O$ tidak berada pada keliling lingkaran asal $C$, bayangannya tetap berupa lingkaran tertutup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan mengapa lingkaran yang tidak melalui $O$ tetap menjadi lingkaran, bukan elips atau kurva lain.</p>
-  <h4>Poin bahasan</h4><p>Garis potong dari $O$ menembus lingkaran di $P$ dan $Q$; kuasa tetap $OP \cdot OQ = \Pi(O)$; faktor dilatasi $R^2 / \Pi(O)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Misalkan $C$ lingkaran yang tidak melalui $O$, dan sinar dari $O$ memotong $C$ di $P$ dan $Q$. Karena hasil kali $OP \cdot OQ = \Pi(O)$ konstan dan $OP \cdot OP' = R^2$, maka $\frac{OP'}{OQ} = \frac{R^2}{\Pi(O)}$ bernilai konstan! Artinya $C'$ merupakan hasil dilatasi $C$ berpusat di $O$ dengan faktor $\frac{R^2}{\Pi(O)}$, sehingga $C'$ pasti berupa lingkaran (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembuktian dilatasi: (1) pastikan $O \notin C$ agar $\Pi(O) = d^2 - r^2 \neq 0$; (2) identifikasi pasangan titik antihomolog $P'$ dan $Q$ pada satu sinar; (3) simpulkan $C'$ sebangun dan homotetik dengan $C$ terhadap pusat $O$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran berpusat di $M(5,0)$ berjari-jari $r = 3$ memiliki $\Pi(O) = 5^2 - 3^2 = 16$. Terhadap $\omega(O, 8)$ ($R^2 = 64$), lingkaran bayangan $C'$ identik dengan hasil dilatasi $C$ terhadap $O$ sebesar $k = 64/16 = 4$, yakni lingkaran berjari-jari $4 \times 3 = 12$ dan berpusat di $4 \times (5, 0) = (20, 0)$. Latihan: Apakah garis singgung dari $O$ ke $C$ juga menyinggung $C'$? Kunci: Ya, karena $C'$ merupakan dilatasi $C$ dari pusat $O$, garis singgung dari $O$ bersifat bersama.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada bukti lewat kuasa titik dan dilatasi (Buku 20); rumus eksplisit pusat dan jari-jari diperdalam di Subbab 4C–4D. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan dilatasi (Buku 20) dengan inversi lingkaran umum dan kuasa titik (Bab 5).</p>
-  <h4>Kesalahan umum</h4><p>Mengira lingkaran yang tidak melalui $O$ dapat berubah menjadi elips akibat distorsi jarak inversi.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan sifat ketertutupan lingkaran oleh inversi dan membedakan posisi pusat bayangan terhadap pusat lingkaran asal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti aljabar: substitusi $x = \frac{k^2 x'}{r'^2}, y = \frac{k^2 y'}{r'^2}$ ke $x^2 + y^2 + Dx + Ey + F = 0$ ($F \neq 0$) menghasilkan $F(x'^2 + y'^2) + Dk^2 x' + Ek^2 y' + k^4 = 0$.</li>
+    <li>Karena $F \neq 0$, koefisien $x'^2$ dan $y'^2$ sama dan tak nol, membuktikan kurva bayangan adalah lingkaran.</li>
+    <li>Peringatan penting: pusat lingkaran bayangan $C'$ BUKAN bayangan inversi dari pusat lingkaran asal $C$ ($C' \neq I(C)$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konstanta $F$ pada persamaan umum lingkaran $x^2 + y^2 + Dx + Ey + F = 0$ sama dengan kuasa titik $O$ terhadap lingkaran tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $F \neq 0$, hasil inversi adalah lingkaran $x'^2 + y'^2 + \frac{Dk^2}{F}x' + \frac{Ek^2}{F}y' + \frac{k^4}{F} = 0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran $(x - 5)^2 + y^2 = 9$ ($C(5,0)$, $r = 3$, tidak melalui $O$) memiliki $x^2 + y^2 - 10x + 16 = 0$ ($F = 16$). Diinversi terhadap $x^2 + y^2 = 16$ ($k^2 = 16$) menghasilkan $x'^2 + y'^2 - 10x' + 16 = 0$ (lingkaran itu sendiri!), padahal $I(5,0) = (3{,}2;\, 0) \neq (5,0)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk semua lingkaran yang tidak melewati $O$, baik $O$ di dalam maupun di luar lingkaran asal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan suku konstanta $F$ secara langsung dengan konsep kuasa titik yang akan dibahas mendalam di Bab 5. (Sumber: Wolfram MathWorld, Inversion).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pusat lingkaran bayangan $C'$ dapat dicari dengan menginversi titik pusat $C$ secara langsung.</p>
   </details>
   <details>
-  <summary><h3>C. Mengapa Pusat Lingkaran Tidak Terpetakan ke Pusat Bayangan</h3></summary>
-  <p><strong>Catatan:</strong> Meluruskan kekeliruan paling umum dalam inversi: $M' \neq \text{pusat}(C')$, dan menjelaskan di mana pusat $C'$ sebenarnya berada.</p>
+  <summary><h3>C. Rumus pusat dan jari-jari lingkaran bayangan</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus eksplisit untuk menghitung jari-jari $r'$ dan jarak pusat $OC'$ lingkaran bayangan dari parameter lingkaran asal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan bayangan titik pusat $M'$ dari pusat lingkaran bayangan $M_{\text{baru}}$ secara aljabar maupun geometris.</p>
-  <h4>Poin bahasan</h4><p>Asimetri jarak sisi terdekat ($d - r$) vs sisi terjauh ($d + r$) dari $O$; titik tengah diameter baru $\frac{1}{2}\left(\frac{R^2}{d-r} + \frac{R^2}{d+r}\right)$; jarak $OM_{\text{baru}} = \frac{R^2}{d^2 - r^2} d$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $C$ berpusat di $M$ (jarak $OM = d \neq r$) dan berjari-jari $r$, bayangan dari titik pusat $M$ berjarak $OM' = \frac{R^2}{d}$, sedangkan pusat lingkaran bayangan $C'$ terletak pada garis $OM$ di posisi $OM_{\text{baru}} = \frac{R^2}{d^2 - r^2} d \neq OM'$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur mencari pusat $C'$: (1) cari ujung diameter garis $OM$, yakni $P_1$ (jarak $d - r$) dan $P_2$ (jarak $d + r$); (2) inversikan $P_1$ dan $P_2$ menjadi $P_1'$ dan $P_2'$; (3) pusat $C'$ adalah titik tengah ruas $P_1' P_2'$ (bukan inversi titik $M$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran $C$ berpusat di $M(5, 0)$ berjari-jari $3$ terhadap $R = 4$ ($R^2 = 16$). Bayangan titik $M$ ada di $M'(16/5, 0) = (3{,}2;\; 0)$. Namun, ujung diameternya di $(2, 0)$ dan $(8, 0)$ terpetakan ke $(8, 0)$ dan $(2, 0)$, sehingga pusat $C'$ justru di $(5, 0) \neq (3{,}2;\; 0)$! Latihan: Jika $M(10, 0)$, $r = 6$, dan $R = 8$, hitunglah $OM'$ vs $OM_{\text{baru}}$! Kunci: $OM' = 64/10 = 6{,}4$, sedangkan $OM_{\text{baru}} = \frac{64}{100 - 36} \times 10 = 10$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penentuan posisi pusat $C'$ untuk $d \gt r$ dan $d \lt r$ (jika $d \lt r$, arah $M_{\text{baru}}$ berbalik melewati $O$). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan konstruksi pusat dan jari-jari pada Subbab 4D dan Bab 6E.</p>
-  <h4>Kesalahan umum</h4><p>Menginversikan titik pusat $M$ terlebih dahulu lalu menggambar lingkaran berpusat di $M'$.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung pusat $C'$ dan jari-jari $r'$ lingkaran bayangan menggunakan $k^2$, jarak pusat $d = OC$, dan jari-jari asal $r$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dari persamaan $F = d^2 - r^2$ (kuasa titik $O$ terhadap lingkaran $C$), faktor skala dilatasi homotetik dari $C$ ke $C'$ adalah $s = \frac{k^2}{d^2 - r^2}$.</li>
+    <li>Jari-jari bayangan: $r' = \left|\frac{k^2}{d^2 - r^2}\right| r = \frac{k^2 r}{|d^2 - r^2|}$.</li>
+    <li>Posisi vektor pusat bayangan: $\overrightarrow{OC'} = \frac{k^2}{d^2 - r^2} \overrightarrow{OC}$ (searah jika $O$ di luar $C$, berlawanan arah jika $O$ di dalam $C$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$d = OC$ jarak pusat inversi ke pusat lingkaran asal $C$, $r$ jari-jari asal, dan $p = d^2 - r^2$ kuasa titik $O$ terhadap $C$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$r' = \frac{k^2 r}{|d^2 - r^2|}$; $\overrightarrow{OC'} = \frac{k^2}{d^2 - r^2}\overrightarrow{OC}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran berpusat $C(6, 0)$ ($d = 6$) dan berjari-jari $r = 4$ diinversi terhadap $O(0,0)$ dengan $k = 5$ ($k^2 = 25$). Kuasa $d^2 - r^2 = 36 - 16 = 20$. Maka $r' = \frac{25 \cdot 4}{20} = 5$ dan pusat $C' = \left(\frac{25}{20} \cdot 6,\; 0\right) = (7{,}5;\, 0)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus tidak berlaku saat $d = r$ (karena penyebut nol, lingkaran melalui $O$ menjadi garis lurus).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan inversi dengan konsep homothety (dilatasi berpusat $O$) pada Subbab 4.D. (Sumber: Wolfram MathWorld, Inversion).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memberi tanda nilai mutlak pada $|d^2 - r^2|$ ketika $O$ berada di dalam lingkaran asal ($d < r$).</p>
   </details>
   <details>
-  <summary><h3>D. Rumus Jari-Jari Lingkaran Bayangan $r'$</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus eksak jari-jari lingkaran bayangan $r' = \frac{R^2}{|d^2 - r^2|} r$ dan menganalisis kapan ukurannya membesar atau mengecil.</p>
+  <summary><h3>D. Contoh memetakan dua lingkaran sepusat dan tidak sepusat</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana inversi mengubah dua lingkaran sepusat atau dua lingkaran yang tidak sepusat tergantung posisi $O$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung jari-jari lingkaran bayangan $r'$ untuk lingkaran yang berada di luar, memotong, maupun melingkupi pusat $O$.</p>
-  <h4>Poin bahasan</h4><p>Selisih ujung diameter bayangan $\frac{1}{2}\left|\frac{R^2}{d-r} - \frac{R^2}{d+r}\right|$; kasus $d \gt r$ ($O$ di luar $C$) vs $d \lt r$ ($O$ di dalam $C$); syarat ukuran tetap ($r' = r$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lingkaran $C(M, r)$ dengan jarak $OM = d \neq r$ terpetakan di bawah inversi $\omega(O, R)$ menjadi lingkaran $C'$ berjari-jari $r' = \frac{R^2}{|d^2 - r^2|} \cdot r$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung cepat: (1) pastikan $d \neq r$; (2) hitung nilai mutlak kuasa $|d^2 - r^2|$; (3) kalikan $r$ dengan $\frac{R^2}{|d^2 - r^2|}$ (perhatikan apabila $d \lt r$, $O$ berada di dalam $C$ dan tetap berada di dalam $C'$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran berjari-jari $r = 3\text{ cm}$ berpusat sejauh $d = 5\text{ cm}$ dari $O$ diinversikan terhadap $R = 6\text{ cm}$. Diperoleh $|d^2 - r^2| = |25 - 9| = 16$, sehingga $r' = \frac{36}{16} \times 3 = 6{,}75\text{ cm}$. Latihan: Untuk lingkaran berjari-jari $r = 5\text{ cm}$ dengan pusat berjarak $d = 3\text{ cm}$ dari $O$ (jadi $O$ di dalam $C$) terhadap $R = 4\text{ cm}$, hitunglah $r'$! Kunci: $|9 - 25| = 16$, maka $r' = \frac{16}{16} \times 5 = 5\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk seluruh lingkaran tidak melalui $O$ ($d \neq r$). (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi hasil dilatasi Subbab 4B ke bentuk rumus langsung siap pakai.</p>
-  <h4>Kesalahan umum</h4><p>Lupa tanda mutlak $|d^2 - r^2|$ saat $d \lt r$ sehingga menghasilkan nilai jari-jari negatif.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung dan membandingkan bayangan dua lingkaran sepusat maupun dua lingkaran terpisah setelah inversi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua lingkaran sepusat berpusat di $O$ (konsentris terhadap pusat inversi): tetap sepusat di $O$ dengan jari-jari $\frac{k^2}{r_1}$ dan $\frac{k^2}{r_2}$ (urutannya tertukar).</li>
+    <li>Dua lingkaran sepusat dengan pusat $C \neq O$: setelah diinversi TIDAK lagi sepusat karena faktor $\frac{k^2}{d^2 - r_i^2}$ bergantung pada $r_i$.</li>
+    <li>Kebalikannya (sifat penting): sembarang dua lingkaran yang tidak berpotongan selalu dapat diinversi menjadi sepusat dengan memilih pusat $O$ yang tepat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lingkaran konsentris terhadap $O$ memiliki $d = 0$, sehingga $\overrightarrow{OC'} = \vec{0}$ dan $r_i' = \frac{k^2}{r_i}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk $C(d, 0) \neq O$, lingkaran berjari-jari $r_1 < r_2$ menghasilkan $OC_1' = \frac{k^2 d}{d^2 - r_1^2} \neq OC_2' = \frac{k^2 d}{d^2 - r_2^2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua lingkaran berpusat $C(5, 0)$ berjari-jari $r_1 = 2$ dan $r_2 = 3$ diinversi terhadap $O(0,0)$ ($k = 4$, $k^2 = 16$). Lingkaran pertama menjadi berpusat $\left(\frac{80}{21}, 0\right)$ ($r_1' = \frac{32}{21}$), sedangkan yang kedua berpusat $(5, 0)$ ($r_2' = 3$); keduanya tidak lagi sepusat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas perhitungan langsung bayangan; cara mencari titik $O$ pembuat sepusat (titik batas/limiting points) dibahas di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan perbedaan perilaku pusat $C = O$ vs $C \neq O$ dan menjadi motivasi teknik penyederhanaan soal di Bab 15. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua lingkaran sepusat di mana pun pusatnya akan selalu tetap sepusat setelah diinversi.</p>
   </details>
   <details>
-  <summary><h3>E. Lingkaran Ortogonal yang Invarian secara Keseluruhan</h3></summary>
-  <p><strong>Catatan:</strong> Mempelajari kelas khusus lingkaran yang memotong lingkaran acuan secara tegak lurus ($90^\circ$) dan sifatnya yang invarian di bawah inversi.</p>
+  <summary><h3>E. Latihan menggambar dan memverifikasi bayangan lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penentuan bayangan lingkaran baik secara aljabar maupun grafis menggunakan ujung-ujung diameter pada garis pusat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa lingkaran yang memotong $\omega$ secara ortogonal terpetakan menjadi dirinya sendiri.</p>
-  <h4>Poin bahasan</h4><p>Syarat ortogonalitas $d^2 = R^2 + r^2$; kuasa titik $O$ bernilai $R^2$; pertukaran busur dalam dan busur luar pada lingkaran ortogonal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua lingkaran $\omega(O, R)$ dan $C(M, r)$ dikatakan ortogonal (saling tegak lurus) jika garis singgung keduanya di titik potong $T$ saling tegak lurus, yang ekuivalen dengan $OM^2 = R^2 + r^2$. Karena $\Pi(O) = d^2 - r^2 = R^2$, maka $r' = \frac{R^2}{R^2}r = r$ dan $OM_{\text{baru}} = OM$, sehingga $C' = C$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji keortogonalan: (1) hitung $d^2 = OM^2$; (2) hitung $R^2 + r^2$; (3) jika $d^2 = R^2 + r^2$, lingkaran $C$ memotong $\omega$ tegak lurus dan pasti invarian di bawah inversi terhadap $\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan berjari-jari $R = 6\text{ cm}$ berpusat di $O(0,0)$. Lingkaran $C$ berpusat di $M(10, 0)$ dan berjari-jari $r = 8\text{ cm}$ memenuhi $10^2 = 6^2 + 8^2$ ($100 = 36 + 64$), sehingga $C$ ortogonal terhadap $\omega$ dan bayangannya tepat $C$ itu sendiri. Latihan: Tentukan jari-jari $r$ agar lingkaran berpusat di $(5, 12)$ ortogonal terhadap $x^2 + y^2 = 25$ ($R = 5$)! Kunci: $d = \sqrt{5^2 + 12^2} = 13$, maka $r = \sqrt{13^2 - 5^2} = 12$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada syarat Pythagoras keortogonalan dan sifat invarian himpunan (kurva analagmatik). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4D dengan kuasa titik Bab 5 dan pengawetan sudut Bab 7D.</p>
-  <h4>Kesalahan umum</h4><p>Mengira titik-titik pada lingkaran ortogonal bersifat tetap satu per satu (padahal busur di dalam $\omega$ bertukar tempat dengan busur di luar $\omega$).</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi lingkaran bayangan $C'$ dengan hanya menginversi kedua ujung diameter lingkaran $C$ yang segaris dengan $O$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tarik garis melalui $O$ dan pusat $C$ yang memotong lingkaran $C$ di dua titik diameter ekstrem $P_1$ dan $P_2$.</li>
+    <li>Inversi titik $P_1$ ke $P_1'$ dan $P_2$ ke $P_2'$ pada garis $OC$.</li>
+    <li>Karena $OC$ tegak lurus terhadap $C$ di $P_1$ dan $P_2$, bayangannya juga tegak lurus terhadap $OC$ di $P_1'$ dan $P_2'$, sehingga segmen $P_1'P_2'$ tepat merupakan diameter lingkaran bayangan $C'$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$P_1, P_2$ adalah titik potong garis sentral $OC$ dengan lingkaran asal $C$ ($OP_1 = d - r$ atau $|d - r|$, $OP_2 = d + r$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pusat bayangan $C'$ adalah titik tengah segmen $P_1'P_2'$, dan jari-jari $r' = \frac{1}{2}|OP_1' - OP_2'|$ (atau $\frac{1}{2}(OP_1' + OP_2')$ jika $O$ di dalam $C$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $O(0,0)$, $k = 6$, dan lingkaran berpusat $C(5, 0)$ dengan $r = 3$: ujung diameter adalah $P_1(2, 0)$ dan $P_2(8, 0)$. Inversinya $P_1'(18, 0)$ dan $P_2'(4{,}5;\, 0)$. Titik tengahnya $C'(11{,}25;\, 0)$ dan jari-jarinya $\frac{18 - 4{,}5}{2} = 6{,}75$ (cocok dengan rumus $\frac{36 \cdot 3}{25 - 9} = 6{,}75$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk semua lingkaran yang tidak melalui $O$ dengan memperhatikan arah vektor saat $O$ berada di dalam $C$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan metode aljabar Subbab 4.C dengan metode konstruksi praktis di Bab 6. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil titik tengah dari hasil inversi dua titik sembarang pada lingkaran yang tidak terletak pada garis sentral $OC$.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 5: Kuasa Titik dalam Inversi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji konsep kuasa titik (<em>power of a point</em>) terhadap lingkaran sebagai alat aljabar sekaligus geometris untuk mengendalikan faktor skala inversi dan menyederhanakan dua lingkaran.</p>
+<summary><h2>Bab 5: Kuasa titik dalam inversi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan kuasa titik terhadap lingkaran dengan jari-jari inversi, lingkaran ortogonal yang bersifat invarian, serta sumbu kuasa dua lingkaran.</p>
   <details>
-  <summary><h3>A. Definisi Kuasa Titik terhadap Lingkaran</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan kuasa titik $P$ terhadap lingkaran $C(M, r)$ serta membedakan tanda positif, nol, dan negatifnya.</p>
+  <summary><h3>A. Hubungan langsung kuasa titik terhadap lingkaran dengan inversi</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan konsep klasik kuasa titik (power of a point) terhadap lingkaran dengan pemetaan inversi melalui sekant dan garis singgung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung kuasa suatu titik terhadap lingkaran dan menafsirkan arti geometris dari tandanya.</p>
-  <h4>Poin bahasan</h4><p>Rumus $\Pi_C(P) = PM^2 - r^2$; interpretasi $\Pi \gt 0$ (di luar), $\Pi = 0$ (pada keliling), dan $\Pi \lt 0$ (di dalam).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kuasa titik $P$ terhadap lingkaran $C$ berpusat di $M$ dan berjari-jari $r$ didefinisikan sebagai bilangan real $\Pi_C(P) = d^2 - r^2$, di mana $d = PM$ adalah jarak $P$ ke pusat $M$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan kuasa: (1) hitung kuadrat jarak $d^2 = (x_P - x_M)^2 + (y_P - y_M)^2$; (2) kurangi dengan $r^2$; (3) gunakan tandanya untuk menentukan posisi titik terhadap lingkaran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Terhadap lingkaran $(x - 2)^2 + (y - 3)^2 = 16$ ($r = 4$), titik $P(7, 3)$ berjarak $d = 5$ dari pusat, sehingga $\Pi(P) = 5^2 - 4^2 = +9$ (di luar). Titik $Q(4, 3)$ berjarak $d = 2$, sehingga $\Pi(Q) = 2^2 - 4^2 = -12$ (di dalam). Latihan: Hitung kuasa titik asal $(0,0)$ terhadap lingkaran $(x - 6)^2 + (y + 8)^2 = 36$! Kunci: $d^2 = 36 + 64 = 100$, sehingga $\Pi(O) = 100 - 36 = 64$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada definisi dasar kuasa titik pada bidang datar. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan langsung rumus pembesaran lingkaran pada Bab 4B–4D dan Subbab 5B–5E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira kuasa titik selalu bernilai positif atau menggunakan $d - r$ alih-alih $d^2 - r^2$.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami definisi kuasa titik $p(O, C) = d^2 - r^2$ dan menafsirkan artinya bagi inversi lingkaran $C$ terhadap pusat $O$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi kuasa titik $O$ terhadap lingkaran $C(M, r)$: $\Pi_C(O) = OM^2 - r^2 = d^2 - r^2$.</li>
+    <li>Jika garis melalui $O$ memotong $C$ di $A$ dan $B$, maka $OA \cdot OB = |d^2 - r^2|$ (bertanda positif jika $O$ di luar, negatif jika $O$ di dalam, nol jika $O \in C$).</li>
+    <li>Jika $k^2 = \Pi_C(O)$ (ketika $O$ di luar $C$), maka titik $A$ dan $B$ saling berinversi satu sama lain, sehingga lingkaran $C$ bersifat invarian himpunan!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Pi_C(O) = d^2 - r^2$ adalah kuasa titik $O$ terhadap lingkaran $C(M, r)$ dengan $d = OM$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $O$ di luar $C$ dan ditarik garis singgung $OT$ ($T \in C$), maka $OT^2 = d^2 - r^2 = OA \cdot OB$; memilih $k = OT$ membuat $I(C) = C$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran $C$ berpusat $M(5, 0)$ berjari-jari $r = 3$ memiliki kuasa terhadap $O(0,0)$ sebesar $\Pi_C(O) = 5^2 - 3^2 = 16$. Panjang garis singgung dari $O$ adalah $OT = \sqrt{16} = 4$. Jika dipilih lingkaran acuan berjari-jari $k = 4$, setiap garis melalui $O$ yang memotong $C$ di $A, B$ memenuhi $OA \cdot OB = 16 = k^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada kuasa titik di bidang datar 2D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan makna geometris di balik penyebut $d^2 - r^2$ yang muncul pada Subbab 4.C. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tanda kuasa titik selalu positif, padahal bernilai negatif saat $O$ berada di dalam lingkaran $C$.</p>
   </details>
   <details>
-  <summary><h3>B. Hubungan Kuasa Titik dengan Garis Singgung dan Tali Busur</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan definisi aljabar $d^2 - r^2$ dengan Teorema Sekan-Tangen ($PA \cdot PB = PT^2$).</p>
+  <summary><h3>B. Lingkaran ortogonal terhadap lingkaran acuan dan sifat invarian</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa lingkaran yang memotong lingkaran acuan secara tegak lurus ($90^\circ$) selalu dipetakan ke dirinya sendiri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggunakan hasil kali ruas garis potong atau kuadrat garis singgung untuk mencari kuasa titik tanpa mengetahui koordinat pusat.</p>
-  <h4>Poin bahasan</h4><p>Teorema garis singgung $PT^2 = d^2 - r^2$; Teorema dua garis potong $PA \cdot PB = PC \cdot PD$; arah bertanda di dalam lingkaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika garis melalui $P$ memotong lingkaran $C$ di titik $A$ dan $B$, maka $\Pi_C(P) = \overrightarrow{PA} \cdot \overrightarrow{PB}$ (bernilai positif bila $P$ di luar dan negatif bila $P$ di dalam antara $A$ dan $B$). Khusus bila $P$ di luar dan $PT$ garis singgung ke $C$, berlaku $\Pi_C(P) = PT^2$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi langsung: (1) jika garis singgung diketahui panjangnya, kuasa $= PT^2$; (2) jika dua titik potong $A, B$ segaris dengan $P$ diketahui, kalikan jaraknya dengan memperhatikan tanda negatif bila $P$ berada di antara $A$ dan $B$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari titik $P$ di luar lingkaran, ditarik garis potong yang memotong lingkaran di $A$ ($PA = 4\text{ cm}$) dan $B$ ($PB = 9\text{ cm}$). Maka $\Pi(P) = 4 \times 9 = 36\text{ cm}^2$, sehingga panjang garis singgung dari $P$ ke lingkaran adalah $PT = \sqrt{36} = 6\text{ cm}$. Latihan: Jika dua tali busur $AB$ dan $CD$ berpotongan di $P$ di dalam lingkaran dengan $PA = 3\text{ cm}$ dan $PB = 8\text{ cm}$, berapakah $\Pi(P)$? Kunci: $\Pi(P) = -3 \times 8 = -24\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada kaitan geometris tali busur dan garis singgung terhadap kuasa titik. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan mengapa $C'$ merupakan dilatasi $C$ pada Bab 4B dan mendasari konstruksi ortogonal Subbab 5C.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memberi tanda negatif pada hasil kali $PA \cdot PB$ saat titik $P$ berada di dalam lingkaran.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi syarat ortogonalitas dua lingkaran ($d^2 = k^2 + r^2$) dan membuktikan sifat invarian lingkaran ortogonal di bawah inversi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua lingkaran berpusat $O, M$ dan berjari-jari $k, r$ saling tegak lurus (ortogonal) jika dan hanya jika $OM^2 = k^2 + r^2$ (teorema Pythagoras pada titik potong $T$).</li>
+    <li>Syarat tersebut ekuivalen dengan $\Pi_C(O) = OM^2 - r^2 = k^2$.</li>
+    <li>Akibat langsung: lingkaran $C$ yang ortogonal terhadap lingkaran acuan $\omega$ bersifat invarian himpunan ($I(C) = C$), menukar busur di dalam $\omega$ dengan busur di luar $\omega$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua lingkaran berpotongan di $T$ disebut ortogonal jika garis singgung keduanya di $T$ membentuk sudut $90^\circ$ (atau $\angle OTM = 90^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat ortogonalitas: $d^2 - r^2 = k^2 \iff r' = \frac{k^2 r}{d^2 - r^2} = r$ dan $C' = \frac{k^2}{d^2 - r^2} C = C$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran acuan $\omega$: $x^2 + y^2 = 9$ ($k = 3$). Lingkaran $C$ berpusat $M(5, 0)$ dan berjari-jari $r = 4$ memenuhi $OM^2 = 25 = 3^2 + 4^2$, sehingga $C$ tegak lurus $\omega$ di titik potongnya. Garis dari $O$ memotong $C$ di $(1,0)$ dan $(9,0)$ yang memenuhi $1 \cdot 9 = 9 = k^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ortogonalitas dua lingkaran; ortogonalitas garis-lingkaran (garis melalui pusat) sudah menjadi kasus khusus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi definisi alternatif inversi: $P'$ adalah titik potong kedua dari semua lingkaran melalui $P$ yang ortogonal terhadap $\omega$. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua lingkaran yang berpotongan tegak lurus mempunyai jarak pusat $d = k + r$, padahal $d = \sqrt{k^2 + r^2}$.</p>
   </details>
   <details>
-  <summary><h3>C. Lingkaran Inversi yang Memetakan Lingkaran ke Dirinya Sendiri</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan akar kuasa titik $\sqrt{\Pi_C(O)}$ sebagai jari-jari lingkaran inversi $R$ agar lingkaran $C$ bersifat invarian.</p>
+  <summary><h3>C. Menentukan jari-jari lingkaran acuan agar dua lingkaran atau titik saling berinversi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kuasa titik untuk memilih posisi pusat $O$ dan jari-jari $k$ agar sepasang titik atau dua lingkaran tertentu memenuhi relasi inversi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih jari-jari lingkaran acuan $R$ dari titik luar $O$ agar lingkaran target $C$ terpetakan tepat kembali ke $C$.</p>
-  <h4>Poin bahasan</h4><p>Syarat invarian $R^2 = \Pi_C(O) = d^2 - r^2$; kesamaan jari-jari acuan dengan panjang garis singgung $OT$; sifat ortogonal otomatis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika pusat inversi $O$ terletak di luar lingkaran $C$ ($\Pi_C(O) \gt 0$) dan jari-jari lingkaran acuan dipilih $R = \sqrt{\Pi_C(O)} = OT$ (panjang garis singgung dari $O$ ke $C$), maka faktor dilatasi pada Bab 4B menjadi $\frac{R^2}{\Pi_C(O)} = 1$, sehingga $C' = C$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konstruksi lingkaran pemetaan-diri: (1) pastikan $O$ di luar $C$; (2) tentukan panjang garis singgung $OT = \sqrt{OM^2 - r^2}$; (3) tetapkan $R = OT$ sebagai jari-jari lingkaran acuan $\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran $C$ berpusat di $(13, 0)$ berjari-jari $r = 5$, dan pusat inversi berada di $O(0, 0)$. Kuasanya $\Pi_C(O) = 13^2 - 5^2 = 144$. Dengan memilih $R = \sqrt{144} = 12$, lingkaran $C$ terpetakan tepat menjadi dirinya sendiri. Latihan: Jika $O$ berada di dalam lingkaran $C$ ($\Pi_C(O) \lt 0$), bisakah kita memilih $R$ real agar $C' = C$? Kunci: Tidak bisa dengan inversi standar berkuasa positif, karena setiap titik pada $C$ mengelilingi $O$ dan tidak ada garis singgung real dari $O$ ke $C$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus untuk pusat $O$ di luar lingkaran $C$ dengan inversi berkuasa positif $R^2 \gt 0$. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kuasa titik Subbab 5A dengan sifat lingkaran ortogonal Bab 4E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira memilih $R = OM$ (jarak ke pusat) akan membuat $C$ invarian.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan nilai $k$ yang membuat lingkaran tetap menjadi dirinya sendiri atau menukar dua lingkaran satu sama lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Agar lingkaran $C(M, r)$ invarian dari titik luar $O$: pilih $k = \sqrt{OM^2 - r^2}$ (panjang garis singgung dari $O$ ke $C$).</li>
+    <li>Agar dua titik $A, B$ saling berinversi terhadap $O$ pada sinar $\overrightarrow{OAB}$: pilih $k = \sqrt{OA \cdot OB}$.</li>
+    <li>Agar dua lingkaran $C_1, C_2$ saling berinversi: pilih $O$ pada pusat homoteti (pusat kesebangunan) luar atau dalam keduanya dan $k^2$ sama dengan hasil kali jarak dua titik antihomolog.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik antihomolog adalah sepasang titik pada $C_1$ dan $C_2$ yang terletak pada satu garis melalui pusat homoteti tetapi tidak sejajar jari-jarinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk titik $A, B$ sepihak dari $O$: $k = \sqrt{OA \cdot OB}$; untuk lingkaran $C_1(r_1), C_2(r_2)$ dengan pusat homoteti luar $H$: $\frac{HC_2}{HC_1} = \frac{r_2}{r_1}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Titik $A(2, 0)$ dan $B(8, 0)$ berada pada sinar positif sumbu-$x$ dari $O(0,0)$. Agar $A$ dan $B$ saling berinversi, jari-jari lingkaran acuan harus $k = \sqrt{2 \cdot 8} = 4$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan pusat homoteti difokuskan pada dua lingkaran berjari-jari berbeda yang tidak sepusat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuka strategi memilih lingkaran inversi yang tepat pada pembuktian Bab 15. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih $k = \frac{OA + OB}{2}$ (rata-rata aritmetika) alih-alih $\sqrt{OA \cdot OB}$ (rata-rata geometrik).</p>
   </details>
   <details>
-  <summary><h3>D. Sumbu Radikal Dua Lingkaran dan Titik Berkuasa Sama</h3></summary>
-  <p><strong>Catatan:</strong> Mempelajari tempat kedudukan titik-titik yang memiliki kuasa sama terhadap dua lingkaran sekaligus (sumbu radikal) dan perannya dalam inversi.</p>
+  <summary><h3>D. Sumbu kuasa (radical axis) dan pusat kuasa tiga lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan garis sumbu kuasa tempat dua lingkaran memiliki kuasa sama serta kaitannya dengan keluarga lingkaran ortogonal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan persamaan sumbu radikal dua lingkaran dan menggunakannya untuk menemukan pusat inversi serentak.</p>
-  <h4>Poin bahasan</h4><p>Definisi sumbu radikal $\Pi_1(P) = \Pi_2(P)$; tegak lurus terhadap garis hubung kedua pusat; pusat radikal tiga lingkaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sumbu radikal dari dua lingkaran tak konsentris $C_1$ dan $C_2$ adalah garis lurus tempat semua titik $P$ yang memenuhi $\Pi_{C_1}(P) = \Pi_{C_2}(P)$, yang diperoleh secara aljabar dengan mengurangkan persamaan kedua lingkaran dalam bentuk baku $x^2 + y^2 + D_i x + E_i y + F_i = 0$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur menentukan sumbu radikal: (1) samakan koefisien $x^2$ dan $y^2$ kedua lingkaran menjadi $1$; (2) kurangkan kedua persamaan sehingga suku kuadrat hilang dan tersisa persamaan garis $(D_1 - D_2)x + (E_1 - E_2)y + (F_1 - F_2) = 0$; (3) titik pada sumbu ini yang berada di luar kedua lingkaran memiliki garis singgung sama panjang ke $C_1$ dan $C_2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diberikan $C_1: x^2 + y^2 = 9$ dan $C_2: (x - 8)^2 + y^2 = 25 \iff x^2 + y^2 - 16x + 39 = 0$. Mengurangkan keduanya menghasilkan $16x - 48 = 0 \Rightarrow x = 3$ sebagai sumbu radikal. Pada titik $P(3, 4)$ di sumbu ini, $\Pi_1(P) = 9+16-9 = 16$ dan $\Pi_2(P) = 25+16-25 = 16$ (sama!). Latihan: Jika $C_1$ dan $C_2$ berpotongan di $A$ dan $B$, garis apakah sumbu radikalnya? Kunci: Garis $AB$ yang menghubungkan kedua titik potong karena $\Pi_1(A)=\Pi_2(A)=0$ dan $\Pi_1(B)=\Pi_2(B)=0$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada sumbu radikal dua lingkaran dan titik kuasa sama untuk aplikasi inversi pada Subbab 5E. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk menyederhanakan dua lingkaran tak berpotongan menjadi konsentris pada Subbab 5E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira sumbu radikal selalu terletak tepat di tengah-tengah antara dua pusat lingkaran meskipun jari-jarinya berbeda.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan persamaan sumbu kuasa dua lingkaran serta mengidentifikasi hubungan sumbu kuasa dengan lingkaran inversi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu kuasa dua lingkaran $C_1 = 0$ dan $C_2 = 0$ adalah tempat kedudukan titik $P$ dengan $\Pi_{C_1}(P) = \Pi_{C_2}(P)$, diperoleh dengan mengurangkan kedua persamaan lingkaran.</li>
+    <li>Sifat kunci: sumbu kuasa selalu tegak lurus terhadap garis yang menghubungkan kedua pusat lingkaran.</li>
+    <li>Setiap titik pada sumbu kuasa menjadi pusat lingkaran yang dapat dibuat ortogonal terhadap kedua lingkaran sekaligus (jika titik berada di luar keduanya).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $C_1: x^2 + y^2 + D_1x + E_1y + F_1 = 0$ dan $C_2: x^2 + y^2 + D_2x + E_2y + F_2 = 0$, sumbu kuasanya adalah $(D_1 - D_2)x + (E_1 - E_2)y + (F_1 - F_2) = 0$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $P$ pada sumbu kuasa berada di luar $C_1$ dan $C_2$, memilih $k = \sqrt{\Pi_{C_1}(P)}$ membuat kedua lingkaran invarian sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lingkaran $C_1: x^2 + y^2 - 4x = 0$ dan $C_2: x^2 + y^2 - 10x + 16 = 0$ memiliki sumbu kuasa $6x - 16 = 0 \implies x = \frac{8}{3}$. Titik $P\left(\frac{8}{3}, 0\right)$ memiliki kuasa sama terhadap $C_1$ dan $C_2$, yakni $\frac{64}{9} - \frac{32}{3} = -\frac{32}{9}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada lingkaran-lingkaran yang tidak sepusat (lingkaran sepusat tidak memiliki sumbu kuasa berhingga).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi alat kuasa titik untuk menyederhanakan sistem beberapa lingkaran sekaligus di Bab 15. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua lingkaran yang tidak berpotongan tidak memiliki sumbu kuasa, padahal sumbu kuasanya tetap ada di antara keduanya.</p>
   </details>
   <details>
-  <summary><h3>E. Mengubah Dua Lingkaran Tak Berpotongan Menjadi Konsentris</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan salah satu trik terkuat dalam geometri inversi: memilih pusat inversi yang memetakan sepasang lingkaran terpisah menjadi dua lingkaran sepusat.</p>
+  <summary><h3>E. Latihan hitungan terpadu kuasa titik dan inversi</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan perhitungan panjang garis singgung, sekant, sumbu kuasa, dan inversi dalam satu rangkaian soal analitis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan lokasi pusat inversi $O$ untuk mengubah dua lingkaran yang tidak berpotongan menjadi konsentris.</p>
-  <h4>Poin bahasan</h4><p>Konstruksi dua lingkaran ortogonal terhadap $C_1$ dan $C_2$ yang berpusat di sumbu radikal; titik potong (<em>limiting points</em>) sebagai pusat inversi $O$; perubahan garis pusat menjadi garis lurus melalui $O$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk dua lingkaran tak berpotongan $C_1$ dan $C_2$, ambil dua titik berbeda di sumbu radikal yang berada di luar keduanya untuk menggambar dua lingkaran ortogonal $\alpha_1$ dan $\alpha_2$ terhadap $C_1, C_2$. Kedua lingkaran ortogonal itu berpotongan di dua titik $L_1, L_2$ (titik batas). Menginversikan bidang terhadap pusat $O = L_1$ mengubah $\alpha_1, \alpha_2$ menjadi dua garis berpotongan di $L_2'$, dan karena inversi bersifat konformal, $C_1'$ dan $C_2'$ tegak lurus kedua garis tersebut sehingga keduanya berpusat sama di $L_2'$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pencarian $L_1, L_2$ secara aljabar (sumbu-$x$ melalui pusat): (1) gunakan sumbu radikal sebagai garis acuan $x = x_r$; (2) cari titik $L$ pada garis hubung pusat sehingga kuasa ke $C_1$ dan $C_2$ berbanding lurus dengan jari-jari atau cukup cari dua lingkaran berpusat di sumbu radikal dengan jari-jari $\sqrt{\Pi(P)}$ lalu cari titik potongnya pada garis hubung pusat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran $C_1: (x-3)^2 + y^2 = 4$ dan $C_2: (x+3)^2 + y^2 = 4$ memiliki sumbu radikal di sumbu-$y$ ($x = 0$). Titik $P_1(0, 0)$ memiliki jari-jari ortogonal $\sqrt{9-4} = \sqrt{5}$, sehingga $\alpha_1: x^2 + y^2 = 5$ memotong sumbu-$x$ di $L_1(\sqrt{5}, 0)$ dan $L_2(-\sqrt{5}, 0)$. Setiap lingkaran berpusat di sumbu-$y$ yang ortogonal ke $C_1, C_2$ juga pasti melewati $L_1$ dan $L_2$. Menginversi dengan pusat $L_1(\sqrt{5}, 0)$ membuat $C_1'$ dan $C_2'$ tepat sepusat! Latihan: Mengapa kita tidak bisa mengubah dua lingkaran yang berpotongan menjadi konsentris dengan inversi? Kunci: Karena dua lingkaran konsentris tidak berpotongan, sedangkan inversi mempertahankan jumlah titik potong.</p>
-  <h4>Batas Cakupan</h4><p>Membahas prinsip teoretis dan langkah penentuan pusat inversi; penerapan pada rantai Steiner dibahas di Bab 15C. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menyintesiskan sumbu radikal (Bab 5D), lingkaran ortogonal (Bab 4E), dan pengawetan sudut (Bab 7) untuk aplikasi Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menerapkan teknik konsentris pada dua lingkaran yang saling berpotongan atau bersinggungan.</p>
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan soal-soal perhitungan kuasa titik untuk menentukan jari-jari inversi, jarak bayangan, dan titik potong ortogonal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung panjang tali busur hasil sekant dari pusat inversi menggunakan $OA \cdot OB = k^2$.</li>
+    <li>Menentukan jari-jari lingkaran baru yang ortogonal terhadap dua atau tiga lingkaran yang diberikan.</li>
+    <li>Memverifikasi hasil aljabar menggunakan konstruksi atau cek jarak Euclidean.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang segmen dalam lingkaran pada sekant $OAB$ adalah $AB = |OB - OA| = \left|\frac{k^2}{OA} - OA\right|$ (jika $k^2 = \Pi_C(O)$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk $O$ berkuasa $p = d^2 - r^2 > 0$ terhadap $C$, lingkaran berpusat $O$ berjari-jari $k = \sqrt{p}$ memotong $C$ secara ortogonal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari pusat $O(0,0)$, suatu sekant memotong lingkaran $C$ di $A$ ($OA = 4\text{ cm}$) dan $B$ ($OB = 9\text{ cm}$). Maka panjang garis singgung dari $O$ ke $C$ adalah $OT = \sqrt{4 \cdot 9} = 6\text{ cm}$. Jika $C$ diinversi terhadap lingkaran berpusat $O$ dan jari-jari $k = 6\text{ cm}$, titik $A$ berpindah ke $B$ dan $C$ tetap menjadi dirinya sendiri.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terfokus pada soal-soal terhitung tanpa bukti teorema lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dan menyiapkan keahlian teknis untuk konstruksi grafis di Bab 6. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan $OA + AB$ secara keliru atau lupa bahwa dalam rumus kuasa titik kedua segmen diukur dari titik luar $O$ ($OA$ dan $OB$), bukan $OA$ dan $AB$.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 6: Konstruksi Bayangan Hasil Inversi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan langkah-langkah konstruksi Euklides klasik (hanya menggunakan jangka dan penggaris tak berskala) untuk menggambar bayangan inversi titik, garis, dan lingkaran.</p>
+<summary><h2>Bab 6: Konstruksi bayangan hasil inversi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan metode konstruksi jangka dan penggaris untuk melukis bayangan titik, garis, lingkaran, serta busur hasil inversi beserta cara verifikasinya.</p>
   <details>
-  <summary><h3>A. Konstruksi Titik di Luar Lingkaran Acuan</h3></summary>
-  <p><strong>Catatan:</strong> Mengkonstruksi bayangan titik $P$ ($OP \gt R$) menggunakan lingkaran berdiameter $OP$ dan tali busur penghubung dua titik singgung.</p>
+  <summary><h3>A. Konstruksi titik bayangan memakai garis singgung dan garis tegak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan metode konstruksi klasik Euclidean (hanya jangka dan penggaris tak berskala) untuk menemukan bayangan titik di dalam maupun di luar lingkaran acuan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melukis bayangan inversi titik di luar lingkaran acuan dengan jangka dan penggaris serta membuktikan kebenarannya.</p>
-  <h4>Poin bahasan</h4><p>Titik tengah $M$ dari $OP$; lingkaran Thales berdiameter $OP$; titik singgung $T, T'$; perpotongan $TT'$ dengan $OP$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk titik $P$ di luar $\omega(O, R)$, lingkaran berdiameter $OP$ memotong $\omega$ di dua titik $T$ dan $T'$ (sehingga $\angle OTP = 90^\circ$). Perpotongan garis $TT'$ dan ruas $OP$ adalah titik $P'$ yang memenuhi $\triangle OPT \sim \triangle OTP'$, yakni $OP \cdot OP' = OT^2 = R^2$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lukis: (1) hubungkan $O$ dan $P$, lalu cari titik tengah $M$ dari $OP$; (2) buat lingkaran berpusat di $M$ berjari-jari $MO$ sehingga memotong $\omega$ di $T$ dan $T'$; (3) tarik garis $TT'$ dan tandai titik potongnya dengan $OP$ sebagai $P'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diketahui $R = 6\text{ cm}$ dan $OP = 10\text{ cm}$. Lingkaran berpusat di $M$ ($OM = 5\text{ cm}$) memotong $\omega$ di $T$ dengan $OT = 6\text{ cm}$, sehingga pada segitiga siku-siku $OTP$, panjang $PT = \sqrt{10^2 - 6^2} = 8\text{ cm}$ dan $OP' = \frac{OT^2}{OP} = \frac{36}{10} = 3{,}6\text{ cm}$. Latihan: Pada konstruksi yang sama, berapakah panjang ruas $TP'$ (tinggi segitiga siku-siku $OTP$)? Kunci: $TP' = \frac{OT \cdot PT}{OP} = \frac{6 \times 8}{10} = 4{,}8\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk titik asal di luar lingkaran acuan ($OP \gt R$). (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Kebalikan langsung dari konstruksi titik dalam (Subbab 6B).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan jangka berjari-jari $R$ dari titik $P$ alih-alih membuat lingkaran berdiameter $OP$.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi bayangan titik $P$ dengan dua metode standar jangka-penggaris tergantung apakah $OP > k$ atau $OP < k$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus 1 ($OP > k$): buat lingkaran berdiameter $OP$ (pusat titik tengah $M$) memotong $\omega$ di $T$; tarik garis dari $T$ tegak lurus $OP$ untuk mendapatkan $P'$ di $OP$.</li>
+    <li>Kasus 2 ($0 < OP < k$): tarik garis melalui $P$ tegak lurus $OP$ memotong $\omega$ di $T$; buat garis singgung $\omega$ di $T$ (tegak lurus $OT$) hingga memotong sinar $\overrightarrow{OP}$ di $P'$.</li>
+    <li>Kasus khusus ($OP = k$): tidak perlu konstruksi karena $P' = P$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konstruksi polar (garis kutub) memanfaatkan sifat bahwa segitiga $\triangle OTP$ atau $\triangle OTP'$ selalu siku-siku di $T$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti konstruksi: $\triangle OTP' \sim \triangle OPT$ (keduanya siku-siku dengan sudut persekutuan $\angle O$) $\implies OP \cdot OP' = OT^2 = k^2$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Diberikan $\omega$ berpusat $O$ dan $k = 5\text{ cm}$, serta $P$ berjarak $OP = 2{,}5\text{ cm}$ (di dalam). Tarik tegak lurus di $P$ memotong $\omega$ di $T$. Segitiga $\triangle OPT$ mempunyai sisi miring $5$ dan kaki $2{,}5$ ($\angle POT = 60^\circ$). Garis tegak lurus $OT$ di $T$ memotong sinar $\overrightarrow{OP}$ di $P'$ sejauh $OP' = \frac{5}{\cos 60^\circ} = 10\text{ cm}$ (tepat $2{,}5 \times 10 = 25$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memakai jangka dan penggaris lurus tanpa mengukur panjang dengan milimeter.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan kelanjutan operasional dari pembuktian segitiga siku-siku Subbab 2.E. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar garis singgung di $T$ tanpa memastikan sudut $\angle OTP' = 90^\circ$ menggunakan konstruksi tegak lurus.</p>
   </details>
   <details>
-  <summary><h3>B. Konstruksi Titik di Dalam Lingkaran Acuan</h3></summary>
-  <p><strong>Catatan:</strong> Membalik langkah Subbab 6A untuk melukis bayangan titik $P$ yang berada di dalam lingkaran acuan ($0 \lt OP \lt R$).</p>
+  <summary><h3>B. Konstruksi bayangan lingkaran menggunakan titik potong dan lingkaran ortogonal</h3></summary>
+  <p><strong>Catatan:</strong> Memaparkan cara mengonstruksi bayangan garis atau lingkaran tanpa harus menghitung rumus jari-jari secara aljabar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melukis bayangan inversi titik di dalam lingkaran acuan memakai garis tegak lurus di $P$ dan garis singgung di $T$.</p>
-  <h4>Poin bahasan</h4><p>Sinar $\overrightarrow{OP}$; garis tegak lurus $\overrightarrow{OP}$ di titik $P$ memotong $\omega$ di $T$; garis singgung $\omega$ di $T$ memotong $\overrightarrow{OP}$ di $P'$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk titik $P$ di dalam $\omega(O, R)$, garis melalui $P$ yang tegak lurus $OP$ memotong $\omega$ di $T$. Garis singgung lingkaran $\omega$ di $T$ (tegak lurus $OT$) memotong perpanjangan sinar $\overrightarrow{OP}$ di $P'$, menghasilkan $\triangle OTP \sim \triangle OP'T$ dan $OP \cdot OP' = R^2$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lukis: (1) tarik sinar $\overrightarrow{OP}$ memanjang keluar lingkaran; (2) buat garis tegak lurus $OP$ melalui $P$ hingga memotong $\omega$ di $T$; (3) buat garis tegak lurus $OT$ di $T$ hingga memotong sinar $\overrightarrow{OP}$ di $P'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran berjari-jari $R = 5\text{ cm}$ dan $OP = 3\text{ cm}$. Garis tegak lurus $OP$ di $P$ memotong $\omega$ di $T$ dengan jarak $PT = \sqrt{5^2 - 3^2} = 4\text{ cm}$. Garis singgung di $T$ memotong $\overrightarrow{OP}$ di $P'$ pada jarak $OP' = 25/3 \approx 8{,}33\text{ cm}$. Latihan: Berapakah panjang ruas garis singgung $P'T$ pada contoh tersebut? Kunci: $P'T = \sqrt{(25/3)^2 - 5^2} = \frac{20}{3} \approx 6{,}67\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus untuk titik asal di dalam lingkaran acuan ($0 \lt OP \lt R$). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab 6A untuk melukis kedua arah inversi.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar garis singgung sejajar $OP$ alih-alih tegak lurus jari-jari $OT$.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi lingkaran bayangan dari sebuah garis atau lingkaran asal menggunakan tiga titik kunci atau ujung diameter.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstruksi bayangan garis $\ell$ ($O \notin \ell$): tentukan kaki tegak lurus $A$ pada $\ell$, konstruksi $A'$, lalu buat lingkaran berdiameter $OA'$.</li>
+    <li>Konstruksi bayangan lingkaran $C$ ($O \in C$): tarik diameter $OA$ dari $O$, konstruksi $A'$, lalu buat garis melalui $A'$ tegak lurus $OA$.</li>
+    <li>Konstruksi bayangan lingkaran $C$ ($O \notin C$): tarik garis sentral $OC$ memotong $C$ di $P_1, P_2$, konstruksi $P_1', P_2'$, lalu gambar lingkaran berdiameter $P_1'P_2'$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis sentral adalah garis lurus yang menghubungkan pusat lingkaran inversi $O$ dan pusat lingkaran asal $C$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketiga metode cukup mengonstruksi $1$ atau $2$ titik bayangan saja sebelum menggambar lingkaran/garis akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mengonstruksi bayangan lingkaran $C$ berpusat $(4, 0)$ berjari-jari $2$ terhadap $\omega(O, 4)$: garis sentral adalah sumbu-$x$ yang memotong $C$ di $P_1(2, 0)$ dan $P_2(6, 0)$. Konstruksi memberi $P_1'(8, 0)$ dan $P_2'(2{,}67;\, 0)$, lalu bagi dua $P_1'P_2'$ untuk mendapat pusat lingkaran bayangan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi standar memakai jangka dan penggaris; metode alternatif berbasis 3 titik tidak segaris dibahas di Subbab 6.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan algoritma titik tunggal Subbab 6.A ke seluruh objek kurva dari Bab 3 dan Bab 4. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengonstruksi bayangan pusat $C$ lalu menggambar lingkaran berpusat di $I(C)$ (kesalahan konseptual dari Bab 4.B).</p>
   </details>
   <details>
-  <summary><h3>C. Konstruksi Dutta yang Berlaku di Dalam maupun di Luar</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan metode konstruksi terpadu (Konstruksi Dutta) yang tidak perlu membedakan apakah titik berada di dalam atau di luar lingkaran acuan.</p>
+  <summary><h3>C. Menggambar busur lingkaran melalui tiga titik hasil inversi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara melukis bayangan suatu segmen garis atau busur lingkaran dengan memetakan tiga titik kunci (dua ujung dan satu titik tengah).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mempraktikkan konstruksi Dutta menggunakan dua titik bantu pada keliling $\omega$ dan pencerminan sinar.</p>
-  <h4>Poin bahasan</h4><p>Titik potong $C$ antara sinar $\overrightarrow{OA}$ dan $\omega$; titik sembarang $B \in \omega$; pencerminan sinar $BA$ terhadap garis $BC$; kesebangunan sudut keliling.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan titik $A \neq O$ (di dalam maupun di luar $\omega$), misalkan $C$ titik potong sinar $\overrightarrow{OA}$ dengan $\omega$, dan $B$ sembarang titik pada $\omega$ selain $C$ dan antipodanya. Jika sinar $h$ adalah hasil pencerminan garis $BA$ terhadap garis $BC$, maka perpotongan $h$ dan sinar $\overrightarrow{OC}$ adalah bayangan inversi $A'$ (Wikipedia / Inversive Geometry).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lukis Dutta: (1) tarik sinar $\overrightarrow{OA}$ dan tandai perpotongannya dengan $\omega$ di $C$; (2) pilih titik $B$ pada $\omega$ sehingga $\angle ABC$ tidak terlalu sempit; (3) salin sudut $\angle ABC$ ke sisi seberang garis $BC$ pada titik $B$ untuk membentuk garis $h$; (4) potongkan $h$ dengan sinar $\overrightarrow{OC}$ untuk memperoleh $A'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Misalkan lingkaran acuan $\omega$ berpusat di $O(0,0)$ dengan $R = 5$, titik $A(2,0)$ di dalam, $C(5,0)$, dan $B(0,5)$. Gradien $BA$ adalah $-5/2$ dan $BC$ adalah $-1$. Pencerminan $BA$ terhadap $BC$ memetakan sudut apit sehingga garis $h$ bergradien $-2/5$ melalui $B(0,5)$: $y = -\frac{2}{5}x + 5$. Memotong sumbu-$x$ ($y=0$) di $x = 12{,}5$, tepat sama dengan $R^2/OA = 25/2 = 12{,}5$! Latihan: Jika $A$ berada di $(12{,}5;\; 0)$ di luar, apakah pencerminan garis yang sama menghasilkan $(2, 0)$? Kunci: Ya, karena pencerminan garis bersifat involutif!</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada langkah lukis dan verifikasi koordinat sederhana konstruksi Dutta. (Sumber: Wikipedia / Inversive Geometry).</p>
-  <h4>Keterkaitan</h4><p>Menyederhanakan algoritma lukis dari Subbab 6A–6B menjadi satu prosedur tunggal.</p>
-  <h4>Kesalahan umum</h4><p>Memilih titik $B$ tepat di titik antipoda $C$ sehingga $BC$ menjadi diameter dan titik potong $h$ tidak terdefinisi baik.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi lingkaran atau busur bayangan melalui metode tiga titik bayangan serta menentukan batas busur yang bersesuaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ambil dua titik ujung $A, B$ dan satu titik tengah $M$ pada ruas garis atau busur asal.</li>
+    <li>Konstruksi masing-masing bayangannya $A', B', M'$ menggunakan metode Subbab 6.A.</li>
+    <li>Tentukan pusat lingkaran luar $\triangle A'M'B'$ dengan perpotongan dua sumbu ruas garis ($A'M'$ dan $M'B'$), lalu lukis busur dari $A'$ ke $B'$ melewati $M'$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sumbu ruas garis (perpendicular bisector) dua tali busur selalu berpotongan tepat di pusat lingkaran luar segitiga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Busur terbuka $AB$ dipetakan menjadi busur terbuka $A'B'$ yang melewati $M'$; titik $M'$ menentukan sisi busur mana (minor atau mayor) yang menjadi bayangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ruas garis vertikal dari $A(3, -3)$ ke $B(3, 3)$ dengan titik tengah $M(3, 0)$ diinversi terhadap $O(0,0), k = 6$: didapat $A'(6, -6)$, $M'(12, 0)$, $B'(6, 6)$. Sumbu tali busur berpotongan di $(6, 0)$ berjari-jari $6$, sehingga busur bayangan adalah setengah lingkaran kanan dari $(6,-6)$ lewat $(12,0)$ ke $(6,6)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku apabila $A', M', B'$ tidak segaris (bila segaris, bayangannya adalah ruas garis lurus melalui $O$).</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat berguna untuk melukis citra segitiga atau poligon di bawah pemetaan inversi. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menginversi dua titik ujung $A$ dan $B$ lalu menghubungkannya dengan garis lurus atau memilih busur lingkaran sisi yang salah.</p>
   </details>
   <details>
-  <summary><h3>D. Konstruksi Bayangan Garis Menjadi Lingkaran</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan konstruksi titik untuk melukis lingkaran bayangan dari garis lurus yang tidak melewati pusat $O$.</p>
+  <summary><h3>D. Memeriksa ketepatan gambar konstruksi dengan sifat titik tetap dan kesebangunan</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan teknik uji cepat di atas kertas gambar untuk memverifikasi apakah konstruksi inversi yang dilukis sudah akurat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melukis lingkaran bayangan garis $\ell$ dengan hanya menginversikan satu titik kaki tegak lurus $A$.</p>
-  <h4>Poin bahasan</h4><p>Konstruksi garis tegak lurus dari $O$ ke $\ell$; penentuan $A'$ via Subbab 6A atau 6B; penentuan titik tengah $OA'$ sebagai pusat lingkaran hasil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk melukis bayangan garis $\ell$ ($O \notin \ell$), cukup konstruksikan kaki tegak lurus $A \in \ell$ dari $O$, temukan bayangannya $A'$, lalu lukis lingkaran berdiameter $OA'$ dengan pusat di titik tengah $M$ dari $OA'$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lukis: (1) lukis garis melalui $O$ tegak lurus $\ell$ untuk mendapat $A$; (2) konstruksi $A'$ memakai metode 6A (jika $OA \gt R$) atau 6B (jika $OA \lt R$); (3) bagi dua segmen $OA'$ menjadi titik tengah $M$; (4) lukis lingkaran berpusat di $M$ berjari-jari $MO$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Garis $\ell$ berjarak $OA = 12\text{ cm}$ di luar $\omega$ ($R = 6\text{ cm}$). Setelah melukis $A'$ di $OA' = 3\text{ cm}$ memakai tali busur singgung (Bab 6A), pusat lingkaran bayangan berada di $OM = 1{,}5\text{ cm}$ dan menyentuh $O$. Latihan: Jika garis $\ell$ memotong $\omega$ di dua titik $P_1$ dan $P_2$, sebutkan cara alternatif melukis lingkaran bayangannya tanpa mencari kaki tegak lurus! Kunci: Langsung lukis lingkaran luar segitiga $OP_1P_2$ memakai perpotongan dua garis sumbu sisi.</p>
-  <h4>Batas Cakupan</h4><p>Konstruksi murni jangka dan penggaris untuk bayangan garis lurus. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Implementasi grafis langsung dari teori Bab 3B–3E.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $A'$ sebagai pusat lingkaran hasil alih-alih sebagai ujung diameter.</p>
+  <h4>Tujuan</h4>
+  <p>Melakukan tiga uji pemeriksaan grafis pada gambar hasil konstruksi inversi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji titik tetap: bila kurva asal memotong $\omega$, kurva bayangan harus melewati titik potong yang sama persis.</li>
+    <li>Uji titik singgung: bila dua kurva asal bersinggungan di titik $T \neq O$, kedua bayangannya harus tetap bersinggungan di $T'$.</li>
+    <li>Uji kesegarisan radial: letakkan penggaris di $O$ dan pastikan $P$ serta $P'$ selalu sejajar pada satu sinar dari $O$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik temu kurva pada $\omega$ menjadi jangkar visual gratis untuk mengkalibrasi ketebalan pensil dan bukaan jangka.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat lolos uji grafis: deviasi jarak titik potong pada $\omega$ dan kesegarisan $\overrightarrow{OPP'}$ tidak melebihi toleransi ujung pensil ($\le 0{,}5\text{ mm}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat melukis bayangan garis $x = 3$ terhadap lingkaran $x^2 + y^2 = 25$ ($k = 5$), lingkaran bayangan harus tepat memotong $\omega$ di dua titik $(3, 4)$ dan $(3, -4)$ serta menembus $O(0,0)$. Jika meleset dari $(3, \pm 4)$, posisi pusat lingkaran bayangan bergeser.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk pemeriksaan gambar konstruksi manual di kertas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kebiasaan verifikasi mandiri sebelum menggunakan konstruksi pada pembuktian sudut Bab 7 dan Bab 15. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan ketidakcocokan di titik potong lingkaran acuan saat mengevaluasi hasil lukisan jangka.</p>
   </details>
   <details>
-  <summary><h3>E. Konstruksi Bayangan Lingkaran Tidak Melalui Pusat</h3></summary>
-  <p><strong>Catatan:</strong> Melukis bayangan lingkaran $C$ ($O \notin C$) dengan memetakan kedua ujung diameternya yang segaris dengan pusat inversi $O$.</p>
+  <summary><h3>E. Menyusun urutan langkah konstruksi dan menuliskan bukti kebenarannya</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan algoritma konstruksi (langkah lukis) disertai bukti formal mengapa hasil lukisan memenuhi $OP \cdot OP' = k^2$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melukis lingkaran bayangan $C'$ tanpa tertipu oleh inversi titik pusat $M$.</p>
-  <h4>Poin bahasan</h4><p>Penarikan garis hubung pusat $OM$ memotong $C$ di $P_1, P_2$; inversi $P_1 \to P_1'$ dan $P_2 \to P_2'$; titik tengah $P_1'P_2'$ sebagai pusat $C'$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena garis yang melewati $O$ dan pusat $M$ memotong $C$ secara tegak lurus di $P_1$ dan $P_2$, dan inversi mengawetkan keortogonalan serta memetakan garis $OM$ ke dirinya sendiri, maka $P_1'P_2'$ pasti menjadi diameter lingkaran bayangan $C'$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lukis: (1) tarik garis lurus melewati $O$ dan pusat $M$ lingkaran $C$, tandai perpotongannya dengan $C$ sebagai $P_1$ dan $P_2$; (2) konstruksi bayangan $P_1'$ dan $P_2'$ memakai metode 6A/6B/6C; (3) cari titik tengah $M_{\text{baru}}$ dari segmen $P_1'P_2'$, lalu gambar lingkaran berjari-jari $M_{\text{baru}}P_1'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran $C$ berpusat di $M(6, 0)$ berjari-jari $2$ memotong garis $OM$ di $P_1(4, 0)$ dan $P_2(8, 0)$. Terhadap $R = 4$, $P_1'(4, 0)$ tetap dan $P_2'(2, 0)$, sehingga $C'$ berpusat di titik tengah $(3, 0)$ berjari-jari $1$. Latihan: Jika $C$ berpusat di $M(0, 5)$ dan memotong $\omega(O, 4)$ di $A$ dan $B$, titik mana sajakah yang pasti dilalui $C'$ selain $P_1', P_2'$? Kunci: Titik potong $A$ dan $B$ karena keduanya terletak pada $\omega$ sehingga tetap invarian.</p>
-  <h4>Batas Cakupan</h4><p>Khusus untuk konstruksi lingkaran yang tidak melalui $O$ ($O \notin C$). (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Mewujudkan secara grafis teori pusat baru pada Bab 4C–4D.</p>
-  <h4>Kesalahan umum</h4><p>Menginversikan titik pusat $M$ dan dua titik sembarang pada keliling $C$ lalu mengira jaraknya sama.</p>
-  </details>
-  <details>
-  <summary><h3>F. Verifikasi Ketelitian Konstruksi terhadap Syarat $OP \cdot OP' = R^2$</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan protokol uji silang ukuran dan sifat geometris guna memastikan hasil lukisan manual maupun perangkat lunak bebas galat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengaudit hasil konstruksi inversi melalui pengukuran rasio, uji keortogonalan, dan cek titik potong.</p>
-  <h4>Poin bahasan</h4><p>Uji perkalian panjang $OP \cdot OP'$; uji titik tetap pada $\omega$; uji pembalikan ukuran dalam-luar; toleransi galat gambar manual.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suatu lukisan inversi dinyatakan valid apabila seluruh titik potong dengan $\omega$ berimpit tepat, produk pengukuran $OP \cdot OP'$ seragam bernilai $R^2$ dalam batas toleransi ukur, dan kurva yang melewati $O$ berpasangan dengan garis lurus (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit lukisan: (1) ukur jarak $OP$ dan $OP'$ memakai penggaris milimeter pada minimal 2 titik sampel dan cek $|\frac{OP \cdot OP' - R^2}{R^2}| \le 3\%$; (2) periksa apakah busur dalam $\omega$ benar berpindah ke luar $\omega$; (3) cek sudut potong antara kurva asli dan bayangan di titik temu pada $\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan berjari-jari $R = 5{,}0\text{ cm}$ ($R^2 = 25$). Pada gambar, titik berjarak $OP = 8{,}0\text{ cm}$ terlukis memiliki bayangan $OP' = 3{,}1\text{ cm}$. Hasil kali $8{,}0 \times 3{,}1 = 24{,}8$ (galat $0{,}8\% \lt 3\%$), dinyatakan akurat. Latihan: Jika hasil kali pengukuran dua titik pada gambar adalah $18{,}0$ padahal $R = 5\text{ cm}$, kesimpulan apa yang dapat diambil? Kunci: Konstruksi keliru (galat $28\%$)—kemungkinan salah menentukan titik tengah $M$ atau menarik garis singgung yang tidak tegak lurus jari-jari.</p>
-  <h4>Batas Cakupan</h4><p>Protokol kontrol mutu untuk seluruh konstruksi pada Bab 6A–6E. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 6 sebelum masuk ke analisis pengawetan sudut pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan pemeriksaan titik potong pada lingkaran acuan sehingga pergeseran pusat jangka tidak terdeteksi.</p>
+  <h4>Tujuan</h4>
+  <p>Menuliskan prosedur konstruksi langkah-demi-langkah yang dapat direplikasi pembaca lain beserta pembenaran geometrisnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format standar 4 bagian: (1) Diketahui, (2) Akan dilukis, (3) Langkah-langkah konstruksi bernomor, (4) Bukti kebenaran konstruksi.</li>
+    <li>Penggunaan istilah konstruksi baku: buat busur, tarik sumbu segmen, tentukan titik potong, lukis garis tegak lurus.</li>
+    <li>Studi kasus penulisan konstruksi bayangan sebuah segitiga yang satu sudutnya di pusat $O$ dan dua lainnya di luar $\omega$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Algoritma konstruksi hanya sah jika setiap langkahnya dapat direduksi menjadi operasi dasar jangka dan penggaris lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap langkah konstruksi wajib menjamin eksistensi titik potong (misalnya syarat dua lingkaran berpotongan: $|r_1 - r_2| < d < r_1 + r_2$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk melukis bayangan garis singgung persekutuan luar dua lingkaran, langkah dimulai dengan menginversi keduanya terhadap lingkaran berpusat di titik singgung atau titik potong agar menjadi dua garis sejajar, lalu dilukis kembali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada konstruksi 2D Euclidean tanpa alat bantu busur derajat atau penggaris bertanda.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dan mempersiapkan pemahaman kekonformalan (pengawetan sudut) pada Bab 7. (Sumber: Euclid, Elements; Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis langkah konstruksi yang bergantung pada 'ukur dengan penggaris lalu bagi dua' tanpa menjelaskan cara membagi dua segmen dengan jangka.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 7: Inversi dan Sudut yang Diawetkan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas sifat terpenting kedua dari inversi (setelah pemetaan garis-lingkaran): bahwa inversi mempertahankan besar sudut antara dua kurva yang berpotongan (bersifat konformal), sekaligus membalik orientasinya.</p>
+<summary><h2>Bab 7: Inversi dan sudut yang diawetkan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membuktikan sifat konformal inversi yang mempertahankan besar sudut antar-kurva, persinggungan, dan ketegaklurusan meski membalik orientasi.</p>
   <details>
-  <summary><h3>A. Transformasi Konformal dan Pembalikan Orientasi Sudut</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan konsep konformalitas (<em>angle-preserving</em>) dan membedakan besar sudut yang tetap dari arah putar sudut yang berbalik.</p>
+  <summary><h3>A. Pengertian sudut antara dua kurva dan sifat konformal inversi</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan bagaimana besar sudut antara dua kurva lengkung diukur melalui garis singgungnya serta membuktikan bahwa inversi mengawetkan besar sudut tersebut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan arti konformalitas dan menunjukkan bahwa inversi adalah transformasi konformal pembalik orientasi (<em>anti-conformal</em>).</p>
-  <h4>Poin bahasan</h4><p>Definisi sudut antara dua kurva melalui garis singgungnya; konformalitas ($|\theta'| = |\theta|$); pembalikan orientasi searah vs berlawanan jarum jam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut antara dua kurva mulus di titik potong $P$ adalah sudut antara kedua garis singgungnya di $P$. Inversi mempertahankan besar sudut tersebut ($\alpha' = \alpha$) namun membalik orientasinya (sebagaimana refleksi garis), sehingga sering disebut anti-konformal (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi orientasi: (1) beri tanda panah arah pada kurva $1$ dan kurva $2$ di titik potong $P$; (2) amati apakah sudut dari kurva $1$ ke kurva $2$ berputar berlawanan jarum jam; (3) pada bayangan di $P'$, besar sudutnya tetap sama namun berputar searah jarum jam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran acuan $\omega$ memisahkan segitiga lengkung di luar dan di dalam. Jika simpul $A, B, C$ berurutan berlawanan jarum jam di luar $\omega$, bayangan $A', B', C'$ di dalam $\omega$ akan berurutan searah jarum jam dengan besar sudut simpul tetap. Latihan: Mengapa bentuk bayangan persegi kecil tidak tetap berbentuk persegi tepat, namun keempat sudutnya tetap $90^\circ$? Kunci: Karena inversi bukan isometri maupun dilatasi seragam (sisi lurus melengkung menjadi busur), namun ia mengawetkan besar setiap sudut $90^\circ$ di titik temu busur.</p>
-  <h4>Batas Cakupan</h4><p>Pengantar konseptual konformalitas; bukti geometrisnya dibahas di Subbab 7B–7C. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan refleksi (Buku 19) dengan sifat konformal proyeksi stereografis (Bab 16).</p>
-  <h4>Kesalahan umum</h4><p>Mengira besar sudut dipertahankan hanya untuk garis lurus, padahal berlaku juga bagi lengkungan lingkaran.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa inversi adalah pemetaan konformal yang mempertahankan besar sudut antarkurva namun membalik orientasinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sudut antara dua kurva yang berpotongan di titik $P$ didefinisikan sebagai sudut antara dua garis singgung masing-masing kurva di titik $P$.</li>
+    <li>Bukti konformalitas: untuk garis atau kurva melalui $P$ dan garis radial $OP$, refleksi pada sumbu simetri membuat bayangan kurva di $P'$ membentuk sudut sama besar namun berlawanan arah dengan sinar $\overrightarrow{OP}$.</li>
+    <li>Penjumlahan dua sudut terhadap sinar $OP$ menyimpulkan bahwa sudut antara dua kurva di $P$ sama persis dengan sudut antara kedua bayangannya di $P'$, dengan orientasi terbalik (antikonformal).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan konformal mempertahankan besar sudut ($|\angle(\gamma_1', \gamma_2')| = |\angle(\gamma_1, \gamma_2)|$); inversi membalik orientasi (searah jarum jam $\leftrightarrow$ berlawanan jarum jam).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika kurva $\gamma$ membentuk sudut $\alpha$ terhadap sinar $OP$ di $P$, maka bayangannya $\gamma'$ membentuk sudut $\alpha$ di sisi berlawanan terhadap sinar $OP$ di $P'$ (segitiga sama kaki ber-alas segmen infinitesimal).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua garis melalui $(3, 4)$ membentuk sudut $45^\circ$ di titik potongnya. Setelah diinversi terhadap $x^2 + y^2 = 25$, kedua garis berubah menjadi dua lingkaran melalui $O(0,0)$ yang berpotongan di $(3, 4)$ (titik tetap) dengan sudut antara garis singgungnya tetap tepat $45^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan pendekatan garis singgung dan simetri lokal tanpa kalkulus variabel kompleks (holomorfik/antiholomorfik).</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan sifat paling kuat dari geometri inversi yang membuka jalan bagi pembuktian persinggungan di Bab 15. (Sumber: Wolfram MathWorld, Inversion; Coxeter, 1969).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira inversi mengawetkan panjang atau perbandingan sisi segitiga, padahal yang diawetkan adalah besar sudut antar-kurva, bukan panjang maupun kelurusan sisi.</p>
   </details>
   <details>
-  <summary><h3>B. Bukti Pengawetan Sudut antara Garis dan Sinar Pusat</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan pengawetan sudut pada kurva dengan terlebih dahulu meninjau sudut yang dibentuk kurva terhadap sinar dari pusat inversi $O$.</p>
+  <summary><h3>B. Pengawetan persinggungan dan ketegaklurusan antarlingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan konsekuensi langsung sifat konformal pada sudut $0^\circ$ (bersinggungan) dan sudut $90^\circ$ (tegak lurus).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa sudut antara garis singgung kurva di $P$ dan sinar $\overrightarrow{OP}$ sama dengan sudut antara garis singgung bayangannya di $P'$ dan sinar $\overrightarrow{OP'}$ (pada sisi berlawanan).</p>
-  <h4>Poin bahasan</h4><p>Limit tali busur $PQ$ saat $Q \to P$; penggunaan $\angle OPQ = \angle OQ'P'$ dari kesebangunan $\triangle OPQ \sim \triangle OQ'P'$; pembalikan sisi sudut terhadap garis $OP$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ambil titik $Q$ pada kurva $\gamma$ dekat dengan $P$. Berdasarkan Bab 2B, $\triangle OPQ \sim \triangle OQ'P'$ sehingga $\angle OPQ = \angle OQ'P'$. Ketika $Q \to P$, garis potong $PQ$ menjadi garis singgung $\gamma$ di $P$, sedangkan $P'Q'$ menjadi garis singgung $\gamma'$ di $P'$, membentuk sudut sama besar terhadap sinar $\overrightarrow{OP}$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelacakan sudut garis singgung: (1) tarik sinar dari $O$ melalui titik potong $P$ dan $P'$; (2) ukur sudut inklinasi garis singgung kurva terhadap sinar di $P$; (3) cerminkan sudut tersebut terhadap garis tegak lurus sinar untuk mendapat arah garis singgung bayangan di $P'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah garis $\ell$ memotong sinar $\overrightarrow{OP}$ di $P$ membentuk sudut $35^\circ$. Lingkaran bayangannya $\ell'$ akan memotong sinar yang sama di $P'$ dengan garis singgung yang juga membentuk sudut $35^\circ$ (mengarah simetris seperti pencerminan terhadap sumbu tegak lurus $OP$). Latihan: Jika garis $\ell$ tegak lurus sinar $\overrightarrow{OP}$ di $P$ ($90^\circ$), bagaimana kedudukan lingkaran bayangan $\ell'$ terhadap sinar $\overrightarrow{OP}$ di $P'$? Kunci: Juga tegak lurus ($90^\circ$), sehingga $OP'$ merupakan diameter lingkaran $\ell'$.</p>
-  <h4>Batas Cakupan</h4><p>Bukti menggunakan limit tali busur secara geometris tanpa turunan kompleks. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung kesebangunan Bab 2B untuk membuktikan teorema umum Subbab 7C.</p>
-  <h4>Kesalahan umum</h4><p>Mengira sudut garis singgung terhadap sinar $OP$ tetap menghadap ke arah yang sama alih-alih bercermin.</p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan sifat konformal untuk memetakan dua lingkaran bersinggungan atau ortogonal menjadi pasangan garis atau lingkaran yang tetap bersinggungan atau ortogonal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus sudut $0^\circ$: dua kurva bersinggungan di $P \neq O$ dipetakan menjadi dua kurva yang tetap bersinggungan di $P'$.</li>
+    <li>Kasus khusus persinggungan di pusat inversi $O$: dua lingkaran yang bersinggungan di $O$ dipetakan menjadi dua garis lurus sejajar!</li>
+    <li>Kasus sudut $90^\circ$: dua kurva saling tegak lurus di $P \neq O$ tetap saling tegak lurus di $P'$ (lingkaran ortogonal tetap ortogonal).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persinggungan di $O$ berarti kedua kurva memiliki garis singgung yang sama di $O$ (sudut $0^\circ$ di $\infty$); bayangannya tidak berpotongan di bidang berhingga sehingga sejajar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $C_1 \perp C_2$ di $P \neq O$, maka $I(C_1) \perp I(C_2)$ di $P'$; jika $C_1$ dan $C_2$ bersinggungan di $O$, maka $I(C_1) \parallel I(C_2)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua lingkaran $x^2 + y^2 - 4x = 0$ (berpusat $(2,0), r=2$) dan $x^2 + y^2 - 8x = 0$ (berpusat $(4,0), r=4$) bersinggungan di $O(0,0)$. Diinversi terhadap $x^2 + y^2 = 16$, keduanya berubah menjadi dua garis sejajar vertikal $x' = 4$ dan $x' = 2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memisahkan kasus titik potong di $P \neq O$ dan titik potong tepat di pusat inversi $O$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi strategi utama dalam memecahkan masalah rantai lingkaran singgung (Pappus/Steiner chain) pada Bab 15. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua lingkaran yang bersinggungan di $O$ akan berubah menjadi dua garis yang berpotongan.</p>
   </details>
   <details>
-  <summary><h3>C. Sudut Antara Dua Kurva atau Dua Lingkaran yang Berpotongan</h3></summary>
-  <p><strong>Catatan:</strong> Memperluas hasil Subbab 7B untuk menunjukkan bahwa sudut apit antara dua kurva sembarang tetap sama setelah diinversi.</p>
+  <summary><h3>C. Contoh melacak sudut dan persinggungan kurva hasil inversi</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri secara numerik dan analitis sudut perpotongan dua lingkaran sebelum dan sesudah inversi untuk memverifikasi teorema secara konkret.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan sudut potong antara dua bayangan kurva maupun antara dua lingkaran hasil inversi.</p>
-  <h4>Poin bahasan</h4><p>Pengurangan sudut inklinasi $\theta = |\alpha_2 - \alpha_1|$; kasus berpotongan di dua titik pada dua lingkaran; keistimewaan sudut perpotongan di pusat $O$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika kurva $\gamma_1$ dan $\gamma_2$ memotong sinar $\overrightarrow{OP}$ masing-masing dengan sudut $\alpha_1$ dan $\alpha_2$ di $P$, maka bayangannya memotong sinar dengan sudut $-\alpha_1$ dan $-\alpha_2$ di $P'$, sehingga sudut antara kedua bayangan tetap $|(-\alpha_2) - (-\alpha_1)| = |\alpha_2 - \alpha_1|$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur analisis dua lingkaran: (1) jika dua lingkaran berpotongan di $P$ dengan sudut $60^\circ$, bayangannya juga berpotongan di $P'$ dengan sudut $60^\circ$; (2) jika salah satu titik potong kedua lingkaran berada tepat di pusat inversi $O$, maka kedua lingkaran berubah menjadi dua garis lurus yang sudut potongnya sama persis dengan sudut kedua lingkaran tersebut di $O$!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua lingkaran $C_1$ dan $C_2$ berpotongan di pusat inversi $O$ dan di titik $P$ dengan sudut potong $45^\circ$. Setelah diinversi terhadap $\omega(O, R)$, $C_1$ dan $C_2$ berubah menjadi dua garis lurus $\ell_1'$ dan $\ell_2'$ yang berpotongan di $P'$ membentuk sudut tepat $45^\circ$. Latihan: Dua lingkaran berpusat di $(0,0)$ dan berjari-jari $5\text{ cm}$, sedangkan lingkaran kedua melewati pusat $(0,0)$ dan memotong lingkaran pertama di sudut $90^\circ$. Menjadi apakah keduanya setelah diinversi? Kunci: Lingkaran pertama tetap lingkaran (atau bila $R=5$, tetap dirinya), lingkaran kedua menjadi garis lurus yang memotongnya tegak lurus (melewati pusat lingkaran pertama).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada perpotongan dua kurva mulus pada bidang inversif. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menyelesaikan bukti sifat konformal dan menjadi senjata utama teknik pembuktian di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mengira jika dua lingkaran berpotongan di $O$, bayangannya akan menjadi dua garis sejajar (padahal berpotongan di $P'$ kecuali jika keduanya bersinggungan di $O$).</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung sudut perpotongan dua kurva sebelum dan sesudah inversi untuk membuktikan kesamaan besar sudutnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penghitungan sudut antara dua lingkaran $C_1(r_1), C_2(r_2)$ dengan jarak pusat $D$ memakai aturan kosinus: $\cos\theta = \frac{r_1^2 + r_2^2 - D^2}{2 r_1 r_2}$ (atau komplemennya).</li>
+    <li>Pemetaan kedua lingkaran ke garis atau lingkaran baru dan penghitungan ulang sudut potongnya.</li>
+    <li>Pemeriksaan kasus tiga lingkaran yang saling bersinggungan di luar (ketiganya membentuk kurva segitiga lengkung bersudut $0^\circ$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut antarlingkaran pada titik potong dihitung dari sudut antara kedua jari-jari yang menuju titik potong tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk lingkaran $C_1, C_2$ berpotongan dengan jarak pusat $D$, besar sudut antar-kurva $\phi$ memenuhi $|\cos\phi| = \frac{|D^2 - r_1^2 - r_2^2|}{2r_1 r_2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis $y = x$ dan sumbu-$x$ ($y = 0$) berpotongan di $O(0,0)$ dengan sudut $45^\circ$, dan keduanya memotong garis vertikal $x = 4$ di $(4,4)$ dan $(4,0)$ dengan sudut $45^\circ$ dan $90^\circ$. Diinversi terhadap $x^2+y^2=16$: $x=4$ menjadi lingkaran $(x'-2)^2 + y'^2 = 4$, yang tetap memotong garis $y'=x'$ di $(2,2)$ dengan sudut $45^\circ$ dan sumbu-$x$ di $(4,0)$ dengan sudut $90^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terfokus pada perhitungan sudut perpotongan lingkaran dan garis di bidang datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat keyakinan pembaca pada sifat konformal sebelum menggunakannya sebagai alat bukti di Bab 15. (Sumber: Coxeter, 1969).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur sudut antardua lingkaran memakai sudut tali busur, bukan sudut garis singgung di titik potong.</p>
   </details>
   <details>
-  <summary><h3>D. Pengawetan Persinggungan ($0^\circ$) dan Keortogonalan ($90^\circ$)</h3></summary>
-  <p><strong>Catatan:</strong> Mengkhususkan teorema sudut untuk dua kondisi paling krusial dalam soal geometri: kurva bersinggungan dan kurva saling tegak lurus.</p>
+  <summary><h3>D. Mengubah masalah sudut sulit menjadi garis lurus lewat pemilihan pusat inversi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan trik geometris memilih pusat inversi di titik persekutuan dua lingkaran agar keduanya berubah menjadi dua garis lurus bersudut sama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi perubahan dua lingkaran yang bersinggungan di $O$ menjadi dua garis sejajar, serta pemanfaatan keortogonalan.</p>
-  <h4>Poin bahasan</h4><p>Persinggungan ($0^\circ$): dua lingkaran bersinggungan di luar $O$ tetap bersinggungan; dua lingkaran bersinggungan di $O$ menjadi dua garis sejajar; keortogonalan ($90^\circ$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua kurva bersinggungan di $P$ memiliki sudut potong $0^\circ$, sehingga bayangannya tetap bersinggungan di $P'$ (bila $P = O$, keduanya menjadi dua garis sejajar karena bertemu hanya di $\infty$). Dua kurva ortogonal ($90^\circ$) selalu tetap saling tegak lurus setelah diinversi (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan kondisi khusus: (1) cek apakah dua lingkaran bersinggungan di $O$ $\to$ hasil pasti dua garis sejajar; (2) cek apakah dua lingkaran bersinggungan di $T \neq O$ $\to$ hasil tetap bersinggungan di $T'$ (atau lingkaran dan garis bersinggungan bila salah satu melalui $O$); (3) cek sudut $90^\circ$ $\to$ garis lurus menjadi berdiameter melewati pusat lingkaran pasangannya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran $C_1: (x - 2)^2 + y^2 = 4$ dan $C_2: (x + 3)^2 + y^2 = 9$ sama-sama melewati $O(0,0)$ dan bersinggungan di $O$ dengan garis singgung sumbu-$y$. Diinversikan terhadap $x^2 + y^2 = 36$, $C_1$ menjadi garis $x = 9$ dan $C_2$ menjadi garis $x = -6$: keduanya sejajar! Latihan: Jika $C_1$ dan $C_2$ bersinggungan di $T \neq O$, dan hanya $C_1$ melewati $O$, bagaimana hubungan bayangan keduanya? Kunci: $C_1'$ berupa garis lurus dan $C_2'$ berupa lingkaran yang saling bersinggungan di titik $T'$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pengawetan persinggungan dan keortogonalan lingkaran serta garis. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Dasar langsung untuk menyelesaikan rantai lingkaran Pappus dan Steiner pada Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mengira dua lingkaran yang bersinggungan di pusat $O$ akan berubah menjadi dua garis yang berpotongan tegak lurus.</p>
+  <h4>Tujuan</h4>
+  <p>Memilih pusat inversi strategis di titik potong kurva untuk menyederhanakan masalah sudut atau persinggungan lingkaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip pemilihan pusat: pilih $O$ di titik tempat paling banyak lingkaran melewati atau bersinggungan.</li>
+    <li>Dua lingkaran berpotongan di $O$ dan $P$ berubah menjadi dua garis lurus berpotongan di $P'$ dengan sudut perpotongan sama persis.</li>
+    <li>Lingkaran ketiga yang melalui $P$ berubah menjadi lingkaran yang melalui $P'$, atau jika melalui $O$ juga menjadi garis ketiga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meluruskan kurva di sekitar $O$ mengubah sistem lingkaran yang rumit menjadi segitiga atau garis sejajar Euclidean biasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $C_1, C_2, C_3$ semuanya melalui $O$, ketiganya berubah menjadi tiga garis lurus yang membentuk segitiga (atau tiga garis sejajar jika bersinggungan di $O$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tiga lingkaran saling berpotongan di satu titik $O$ dan saling memotong berpasangan di $A, B, C$. Dengan menginversi terhadap pusat $O$, ketiga lingkaran berubah menjadi tiga garis pembentuk segitiga $A'B'C'$ sehingga jumlah sudut dalam lengkung di $A, B, C$ langsung terbukti $180^\circ$ (atau sesuai orientasi lengkungnya).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada pemilihan pusat inversi di titik potong atau titik singgung kurva.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani teori konformal Bab 7 langsung dengan teknik pembuktian Bab 15. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih pusat inversi di pusat salah satu lingkaran alih-alih di titik keliling perpotongannya, sehingga lingkaran justru tidak berubah menjadi garis.</p>
   </details>
   <details>
-  <summary><h3>E. Meluruskan Konfigurasi Lingkaran Bersinggungan Melalui Inversi</h3></summary>
-  <p><strong>Catatan:</strong> Mendemonstrasikan cara strategis memilih pusat inversi pada titik singgung dua lingkaran untuk mengubah konfigurasi lengkung menjadi strip paralel yang mudah dihitung.</p>
+  <summary><h3>E. Latihan mengidentifikasi sudut yang tetap dan orientasi yang berbalik</h3></summary>
+  <p><strong>Catatan:</strong> Melatih ketelitian membedakan arah orientasi sudut (positif/negatif) pada bangun yang diinversi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang transformasi inversi yang mengubah dua lingkaran bersinggungan dan lingkaran-lingkaran pengisinya menjadi deretan lingkaran identik di antara dua garis sejajar.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan titik singgung bersama sebagai pusat $O$; perubahan dua lingkaran induk menjadi dua garis sejajar berjarak $h$; perubahan lingkaran-lingkaran penyisip menjadi berjari-jari sama $h/2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Apabila dua lingkaran $C_1, C_2$ bersinggungan di $O$, dan sederetan lingkaran $K_1, K_2, \dots$ terselip di antara keduanya tanpa melewati $O$, maka inversi berpusat di $O$ mengubah $C_1, C_2$ menjadi dua garis sejajar berjarak $h$, dan mengubah seluruh $K_i$ menjadi lingkaran-lingkaran berdiameter sama $h$ yang diapit kedua garis tersebut (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pelurusan konfigurasi: (1) identifikasi titik singgung paling banyak dilalui lingkaran sebagai pusat inversi $O$; (2) tentukan posisi garis sejajar hasil $C_1', C_2'$ menggunakan Bab 4A; (3) manfaatkan simetri garis sejajar untuk menganalisis posisi lingkaran sisipan $K_i'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran besar berdiameter $AB = 12$ dan lingkaran sedang berdiameter $AC = 8$ bersinggungan dalam di $A$. Dengan memilih $A$ sebagai pusat inversi dan $R = 12$, lingkaran besar menjadi garis $x = 12$ dan lingkaran sedang menjadi garis $x = 18$ (jarak kedua garis $h = 6$). Setiap lingkaran yang bersinggungan dengan keduanya setelah diinversi pasti berdiameter $6$ (jari-jari $3$). Latihan: Jika ada lingkaran ketiga yang juga melewati $A$ dan memotong kedua lingkaran induk di sudut $90^\circ$, menjadi apakah lingkaran ketiga itu setelah inversi? Kunci: Menjadi garis lurus yang tegak lurus kedua garis sejajar tersebut!</p>
-  <h4>Batas Cakupan</h4><p>Pengenalan strategi pelurusan sebelum aplikasi hitung penuh pada rantai Pappus di Bab 15E. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menutup bagian Inversi (Bab 1–7) dengan pratinjau pembuktian Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Memilih pusat inversi di pusat salah satu lingkaran alih-alih di titik singgung kelilingnya sehingga lingkaran tetap melengkung.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan besar sudut dan arah urutan titik pada bayangan segitiga lengkung atau dua kurva berpotongan hasil inversi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pelacakan arah putaran tiga titik $A \to B \to C$ sebelum dan sesudah inversi (searah vs berlawanan jarum jam).</li>
+    <li>Latihan menentukan sudut potong lingkaran bayangan tanpa menghitung koordinat penuh.</li>
+    <li>Memeriksa bahwa dua kali inversi mengembalikan orientasi ke arah semula (sehingga komposisi dua inversi adalah pemetaan konformal yang mengawetkan orientasi / transformasi Möbius).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Transformasi konformal murni (direct conformal) mengawetkan besar dan arah sudut; antikonformal mengawetkan besar tetapi membalik arah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Komposisi $I_2 \circ I_1$ (dua inversi berturut-turut) mengawetkan orientasi karena dua kali pembalikan arah kembali ke arah asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kurva tertutup $O \to A \to B$ yang berputar berlawanan jarum jam (positif), jika $O$ tidak berada di dalam lingkaran luar $\triangle OAB$, urutan bayangan $O \to A' \to B'$ pada garis $A'B'$ akan berbalik orientasi relatif terhadap $O$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup kajian teori dasar inversi (Bab 1–7) sebelum memasuki bagian kedua buku tentang proyeksi (Bab 8–14).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan jembatan konseptual ke pemetaan proyeksi peta konformal (seperti stereografik) di Bab 16. (Sumber: Coxeter, Inversive Geometry, 1971).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pembalikan orientasi hanya terjadi pada refleksi garis dan tidak terjadi pada inversi lingkaran.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 8: Pengertian Proyeksi Sejajar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memulai bagian kedua buku mengenai proyeksi, dengan mengkaji proyeksi sejajar (<em>parallel projection</em>)—unsur pembentuk, sifat pengawetan kesejajaran dan rasio segmen, serta varian miringnya.</p>
+<summary><h2>Bab 8: Pengertian proyeksi sejajar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membuka bagian proyeksi geometri dengan membahas unsur proyeksi sejajar, sifat invarian kesejajaran dan rasio, perbedaan proyeksi miring dan sentral, serta aplikasi sinar matahari.</p>
   <details>
-  <summary><h3>A. Unsur Proyeksi: Objek, Sinar Sejajar, dan Bidang Proyeksi</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan tiga komponen wajib setiap sistem proyeksi sejajar serta cara pembentukan bayangan pada bidang gambar.</p>
+  <summary><h3>A. Arah sinar proyeksi sejajar dan perbedaannya dengan proyeksi sentral</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan konsep proyeksi sejajar sebagai pemetaan ruang tiga dimensi ke bidang datar menggunakan berkas sinar yang sejajar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi objek, arah vektor sinar pemroyeksi, dan bidang proyeksi serta membedakan proyeksi ortogonal dari proyeksi miring.</p>
-  <h4>Poin bahasan</h4><p>Objek ruang ($\mathbb{R}^3$); berkas sinar pemroyeksi sejajar dengan vektor arah $\vec{d}$; bidang proyeksi $\Pi$; sudut datang sinar terhadap $\Pi$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi sejajar memetakan setiap titik $P$ dalam ruang ke titik $P'$ pada bidang proyeksi $\Pi$ dengan menarik garis melalui $P$ yang sejajar vektor arah tetap $\vec{d}$ ($\vec{d}$ tidak sejajar $\Pi$) hingga menembus $\Pi$. Jika $\vec{d} \perp \Pi$, proyeksi disebut ortogonal; jika tidak tegak lurus, disebut proyeksi miring (<em>oblique</em>) (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemetaan titik: (1) tuliskan persamaan garis sinar $\vec{r}(t) = P + t\vec{d}$; (2) substitusikan ke persamaan bidang $\Pi$ untuk mencari parameter $t$; (3) hitung titik tembus $P' = P + t\vec{d}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik $P(2, 5, 6)$ diproyeksikan sejajar vektor $\vec{d} = (1, 2, -3)$ ke bidang lantai $z = 0$. Garis sinarnya $(2+t,\; 5+2t,\; 6-3t)$ menembus $z = 0$ saat $6 - 3t = 0 \Rightarrow t = 2$, sehingga bayangannya $P'(4, 9, 0)$. Latihan: Jika vektor arah sinar diubah menjadi $\vec{d} = (0, 0, -1)$, di manakah bayangan $P(2, 5, 6)$ pada bidang $z = 0$? Kunci: $t = 6 \Rightarrow P'(2, 5, 0)$ (ini merupakan proyeksi ortogonal!).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada mekanisme proyeksi sejajar 3D ke 2D; proyeksi ortogonal khusus dibahas mendalam di Bab 9. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan umum bagi seluruh bab proyeksi (Bab 8–14, 17–18).</p>
-  <h4>Kesalahan umum</h4><p>Memilih vektor arah sinar $\vec{d}$ yang sejajar dengan bidang proyeksi sehingga sinar tidak pernah menembus bidang $\Pi$.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami tiga komponen proyeksi sejajar (objek, arah proyektor sejajar, dan bidang proyeksi) serta membedakannya dari proyeksi sentral/perspektif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga unsur utama proyeksi: objek ruang, bidang proyeksi $\Pi$, dan arah sinar pemroyeksi (proyektor) $\vec{v}$ yang sejajar satu sama lain.</li>
+    <li>Perbedaan mendasar dengan proyeksi sentral (perspektif): pada proyeksi sejajar, titik pusat proyeksi berada di tak hingga sehingga garis-garis proyektor tidak pernah bertemu.</li>
+    <li>Klasifikasi proyeksi sejajar menjadi proyeksi ortogonal (tegak lurus bidang $\Pi$) dan proyeksi miring/oblik (membentuk sudut $\neq 90^\circ$ terhadap $\Pi$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyektor adalah garis sinar lurus berarah vektor $\vec{v} \neq \vec{0}$ yang melalui titik objek $P(x,y,z)$ dan menembus bidang proyeksi $\Pi$ di bayangan $P'$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemetaan proyeksi sejajar pada bidang $z = 0$ sepanjang vektor arah $\vec{v} = (a, b, c)$ ($c \neq 0$): $P'(x', y') = \left(x - \frac{a}{c}z,\; y - \frac{b}{c}z\right)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tiang vertikal dari $(2, 3, 0)$ ke $(2, 3, 4)$ terkena sinar matahari sejajar berarah $\vec{v} = (1, 0, -2)$. Bayangan ujung atasnya di tanah ($z=0$) jatuh di $x' = 2 - \frac{1}{-2}(4) = 4$, $y' = 3$, yakni $(4, 3, 0)$, menghasilkan panjang bayangan datar $2$ satuan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi kajian proyeksi sejajar pada ruang 3D ke bidang datar 2D; proyeksi sentral/perspektif hanya dipakai sebagai pembanding konseptual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pembuka bagian kedua buku tentang proyeksi geometri (Bab 8–14). (Sumber: Huang, A Comparative Study on Central Projection and Parallel Projection, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pada proyeksi sejajar benda yang lebih jauh dari bidang gambar tampak lebih kecil daripada benda yang dekat (itu adalah sifat proyeksi perspektif/sentral).</p>
   </details>
   <details>
-  <summary><h3>B. Pengawetan Kesejajaran dan Perbandingan Segmen</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan sifat invarian afinitas yang bertahan di bawah proyeksi sejajar meskipun ukuran panjang dan sudut dapat berubah.</p>
+  <summary><h3>B. Bidang proyeksi dan sifat invarian pada proyeksi sejajar</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi sifat-sifat geometris objek ruang yang tetap bertahan setelah diproyeksikan secara sejajar ke bidang datar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dan memanfaatkan fakta bahwa proyeksi sejajar mempertahankan garis sejajar dan rasio pembagian ruas garis.</p>
-  <h4>Poin bahasan</h4><p>Garis sejajar tetap sejajar (atau berimpit); titik tengah tetap menjadi titik tengah; rasio segmen kolinear $AC : CB = A'C' : C'B'$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena proyeksi sejajar merupakan pemetaan linear/afinitas, dua garis sejajar dalam ruang akan terpetakan menjadi dua garis sejajar di bidang gambar, dan untuk titik $C$ pada garis $AB$ berlaku $\frac{AC}{CB} = \frac{A'C'}{C'B'}$ (selama $AB$ tidak sejajar arah sinar $\vec{d}$) (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pengecekan sifat: (1) pastikan garis objek tidak sejajar arah sinar (bila sejajar sinar, seluruh garis menyusut menjadi satu titik); (2) gunakan titik tengah dan pembagian rasio langsung pada gambar proyeksi tanpa mengembalikan ke 3D; (3) gambar sisi sejajar kubus/balok tetap saling sejajar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah balok memiliki titik pusat sisi $M$ yang membagi diagonal ruang $AG$ menjadi $1:1$. Pada gambar proyeksi sejajar, $M'$ pasti tepat berada di titik tengah $A'G'$. Latihan: Jika suatu trapesium memiliki dua sisi sejajar dengan perbandingan panjang $2 : 5$, bagaimana bentuk bayangannya pada proyeksi sejajar? Kunci: Tetap berbentuk trapesium dengan dua sisi sejajar yang perbandingan panjangnya tepat $2 : 5$ (meski sudut-sudutnya bisa berubah).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada sifat afinitas proyeksi sejajar; proyeksi sentral tidak mengawetkan kesejajaran. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan mengapa gambar isometri dan proyeksi miring mudah dikonstruksi di atas kertas berpetak.</p>
-  <h4>Kesalahan umum</h4><p>Mengira proyeksi sejajar mengawetkan sudut siku-siku atau perbandingan panjang dua garis yang tidak sejajar.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa proyeksi sejajar selalu mengawetkan kelurusan, kesejajaran, dan perbandingan ruas garis segaris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengawetan garis lurus: proyeksi garis lurus adalah garis lurus (atau satu titik jika garis tersebut sejajar dengan arah proyektor $\vec{v}$).</li>
+    <li>Pengawetan kesejajaran: dua garis sejajar di ruang selalu dipetakan menjadi dua garis yang tetap sejajar di bidang proyeksi (kecuali berimpit).</li>
+    <li>Pengawetan rasio segmen: titik tengah ruas garis di ruang tetap menjadi titik tengah bayangannya; perbandingan $AP : PB$ tetap sama dengan $A'P' : P'B'$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyeksi sejajar merupakan transformasi afin linear sehingga mempertahankan kombinasi afin dan rasio pembagian segmen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $P = (1 - t)A + tB$ di ruang 3D, maka bayangannya memenuhi $P' = (1 - t)A' + tB'$ di bidang 2D.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah balok memiliki rusuk $AB$ dan $CD$ yang sejajar serta sama panjang ($10\text{ cm}$) di ruang. Dalam gambar proyeksi sejajar apa pun (baik miring maupun isometri), bayangan $A'B'$ dan $C'D'$ pasti tetap sejajar dan sama panjang satu sama lain, meskipun panjangnya bisa memendek.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menekankan sifat invarian proyeksi sejajar; jarak dan sudut secara umum tidak diawetkan kecuali pada bidang sejajar bidang proyeksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa proyeksi sejajar dipilih untuk gambar teknik dan pengukuran daripada gambar perspektif. (Sumber: Huang, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap proyeksi sejajar mengawetkan besar sudut siku-siku pada semua orientasi (sudut $90^\circ$ di ruang sering tampak lancip atau tumpul di gambar proyeksi).</p>
   </details>
   <details>
-  <summary><h3>C. Proyeksi Miring (Oblique): Cavalier dan Cabinet</h3></summary>
-  <p><strong>Catatan:</strong> Membahas teknik gambar proyeksi miring di mana satu muka benda sejajar bidang gambar (ukuran sejati) dan sumbu kedalaman dimiringkan $45^\circ$.</p>
+  <summary><h3>C. Bayangan benda yang sejajar bidang proyeksi memiliki skala tetap (ukuran sebenarnya)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kondisi khusus kapan ukuran dan bentuk bidang 2D pada benda ruang muncul persis sama (kongruen) pada bidang gambar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan proyeksi Cavalier dan Cabinet serta menggambar objek kotak sederhana dengan keduanya.</p>
-  <h4>Poin bahasan</h4><p>Bidang depan sejajar bidang gambar (skala $1:1$); sumbu kedalaman miring $45^\circ$ (atau $30^\circ$); faktor kedalaman Cavalier ($1$) vs Cabinet ($0{,}5$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada proyeksi miring, bidang muka $(x, z)$ digambar dalam ukuran dan sudut sejati ($1:1$), sedangkan sumbu kedalaman $y$ dimiringkan sebesar sudut $\beta$ (umumnya $45^\circ$) dengan faktor skala kedalaman $s_y = 1$ pada <strong>proyeksi Cavalier</strong> dan $s_y = \frac{1}{2}$ pada <strong>proyeksi Cabinet</strong> agar proporsi tampak alami (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur gambar Cavalier/Cabinet: (1) gambar tampak depan objek dalam ukuran dan sudut sebenarnya; (2) dari setiap sudut, tarik garis miring $45^\circ$ ke kanan atas sepanjang $s_y \cdot \text{kedalaman}$; (3) hubungkan titik-titik ujung belakang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kubus bersisi $6\text{ cm}$ digambar dengan proyeksi Cabinet ($45^\circ$, faktor $0{,}5$). Muka depan tetap persegi $6\text{ cm} \times 6\text{ cm}$, sedangkan rusuk kedalaman digambar sepanjang $0{,}5 \times 6 = 3\text{ cm}$ pada kemiringan $45^\circ$. Latihan: Berapakah panjang garis kedalaman jika kubus yang sama digambar menggunakan proyeksi Cavalier? Kunci: $1 \times 6 = 6\text{ cm}$ pada kemiringan $45^\circ$ (tampak lebih memanjang secara visual).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada proyeksi Cavalier dan Cabinet standar; aksonometri isometri dibahas terpisah di Bab 13. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Membandingkan varian proyeksi sejajar miring dengan proyeksi ortogonal pada Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan faktor $0{,}5$ pada lebar dan tinggi muka depan (faktor $0{,}5$ pada Cabinet hanya dikenakan pada sumbu kedalaman).</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan syarat agar panjang ruas garis atau bentuk bidang datar tampil dalam ukuran penuh ($1:1$) pada proyeksi sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika suatu ruas garis atau bidang datar pada objek sejajar dengan bidang proyeksi $\Pi$, maka proyeksi sejajarnya membentuk bangun yang kongruen (sama bentuk dan ukuran).</li>
+    <li>Akibatnya, besar sudut dan luas bidang yang sejajar $\Pi$ tidak mengalami distorsi sama sekali.</li>
+    <li>Penerapan pada proyeksi miring (oblique): muka depan benda diletakkan sejajar bidang gambar sehingga tampil utuh, sementara rusuk kedalaman digambar miring ($45^\circ$) dengan skala penuh (Cavalier) atau setengah (Cabinet).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyeksi Cavalier memakai faktor kedalaman $1{,}0$ (penuh); proyeksi Cabinet memakai faktor kedalaman $0{,}5$ agar tampak lebih proporsional.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk titik $(x, y, z)$ dengan muka depan sejajar $z=0$ dan sudut miring $\alpha = 45^\circ$ ke kanan atas: $x' = x + f z \cos 45^\circ$, $y' = y + f z \sin 45^\circ$ ($f = 1$ untuk Cavalier, $f = 0{,}5$ untuk Cabinet).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kubus bersisi $6\text{ cm}$ digambar dengan proyeksi Cabinet ($45^\circ$, faktor $0{,}5$). Sisi depan tetap digambar bujur sangkar $6\text{ cm} \times 6\text{ cm}$ bersudut $90^\circ$, sedangkan rusuk kedalaman digambar miring $45^\circ$ sepanjang $0{,}5 \times 6 = 3\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan proyeksi miring pada pengenalan Cavalier dan Cabinet sebagai pembanding sebelum fokus ke proyeksi ortogonal dan isometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan dasar pemahaman mengapa sisi depan tampak utuh pada gambar teknik miring maupun tampak ortogonal di Bab 9 dan 12. (Sumber: Theory of Projection in Engineering Drawing; Huang, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar kedalaman $6\text{ cm}$ penuh pada sudut $45^\circ$ lalu menyebutnya proyeksi Cabinet (seharusnya $3\text{ cm}$, sedangkan $6\text{ cm}$ adalah Cavalier).</p>
   </details>
   <details>
-  <summary><h3>D. Perbedaan Proyeksi Sejajar dan Proyeksi Sentral (Perspektif)</h3></summary>
-  <p><strong>Catatan:</strong> Mengontraskan proyeksi sejajar (sinar paralel, titik pandang di tak hingga) dengan proyeksi sentral/perspektif (sinar memusat di mata pengamat).</p>
+  <summary><h3>D. Contoh terapan: bayangan matahari dan proyeksi sinar sejajar</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan model sinar sejajar sinar matahari pada siang hari untuk menghitung panjang dan arah bayangan benda tegak maupun miring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan ciri visual dan sifat matematis antara proyeksi sejajar dan proyeksi sentral/perspektif.</p>
-  <h4>Poin bahasan</h4><p>Posisi pusat proyeksi (tak hingga vs titik pandang terhingga); perilaku garis sejajar (tetap sejajar vs bertemu di titik hilang); kegunaan teknis vs ilustrasi visual.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi sentral (perspektif) menarik sinar pemroyeksi dari satu pusat pandang terhingga $O$ (mata pengamat), sehingga garis-garis sejajar di ruang yang tidak sejajar bidang gambar tampak menyatu menuju <em>vanishing point</em> (titik hilang) dan benda yang lebih jauh tampak mengecil, berbeda dari proyeksi sejajar yang mempertahankan kesejajaran dan ukuran konstan terhadap jarak (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembedaan cepat pada gambar: (1) periksa rusuk-rusuk sejajar pada objek nyata; (2) jika pada gambar tetap sejajar dan tidak mengecil ke belakang, itu proyeksi sejajar; (3) jika garis-garis sejajar memusat ke satu atau dua titik hilang, itu proyeksi sentral/perspektif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam gambar kerja mesin, baut di bagian depan dan belakang digambar berdiameter sama memakai proyeksi sejajar agar ukuran dapat diukur langsung, sedangkan lukisan rel kereta api yang menyempit ke cakrawala memakai proyeksi sentral satu titik hilang. Latihan: Mengapa proyeksi perspektif tidak dipakai sebagai gambar acuan pengukuran komponen pabrik? Kunci: Karena panjang ruas yang sama akan menyusut tergantung jaraknya dari titik pandang sehingga rasio ukuran tidak seragam.</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan konseptual; teori proyeksi sentral pada bidang pandang dibahas lebih lanjut di Bab 11F dan 16A. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan alasan gambar teknik (Bab 12, 13, 17) memilih proyeksi sejajar.</p>
-  <h4>Kesalahan umum</h4><p>Menyebut gambar isometri sebagai gambar perspektif (padahal isometri adalah proyeksi sejajar ortogonal tanpa titik hilang).</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang bayangan tiang, tinggi benda dari panjang bayangan, serta luas bayangan bidang datar di bawah sinar matahari sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asumsi fisik: karena jarak Matahari sangat jauh ($\approx 150\text{ juta km}$), sinar matahari yang tiba di suatu lokasi kecil di Bumi dapat dimodelkan sebagai sinar sejajar dengan sudut elevasi $\alpha$.</li>
+    <li>Kesebangunan segitiga bayangan untuk benda tegak: $\tan\alpha = \frac{\text{tinggi benda}}{\text{panjang bayangan datar}}$.</li>
+    <li>Perbandingan serempak dua benda pada waktu yang sama: $\frac{h_1}{b_1} = \frac{h_2}{b_2}$ (metode Thales mengukur tinggi piramida).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut elevasi matahari $\alpha$ adalah sudut antara sinar datang dan bidang tanah horizontal ($0^\circ < \alpha \le 90^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang bayangan tiang tegak setinggi $h$: $b = \frac{h}{\tan\alpha} = h \cot\alpha$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pukul 10.00 pagi, tongkat setinggi $1{,}5\text{ m}$ membentuk bayangan datar sepanjang $1{,}2\text{ m}$ ($	an\alpha = 1{,}25$). Pada saat bersamaan, sebuah menara menghasilkan bayangan sepanjang $18\text{ m}$, sehingga tinggi menara adalah $h = 18 \times 1{,}25 = 22{,}5\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan permukaan tanah datar dan sinar datang seragam di seluruh area pengamatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan proyeksi sejajar dengan kesebangunan segitiga (Buku 20) dalam aplikasi pengukuran lapangan. (Sumber: Huang, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan perbandingan tinggi dan bayangan pada waktu yang berbeda dalam satu hari (saat sudut elevasi $\alpha$ sudah berubah).</p>
   </details>
   <details>
-  <summary><h3>E. Proyeksi Titik, Ruas Garis, dan Bangun Datar pada Proyeksi Sejajar</h3></summary>
-  <p><strong>Catatan:</strong> Mempelajari hubungan antara orientasi bangun terhadap bidang gambar dan arah sinar dengan ukuran hasil proyeksinya.</p>
+  <summary><h3>E. Memeriksa kelurusan, kesejajaran, dan perbandingan gambar proyeksi sejajar</h3></summary>
+  <p><strong>Catatan:</strong> Melatih keterampilan menguji apakah suatu gambar dua dimensi merupakan hasil proyeksi sejajar yang sah atau sudah mengalami kesalahan gambar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memprediksi kapan proyeksi sejajar garis atau bidang menyusut menjadi titik/garis, atau mempertahankan bentuk aslinya.</p>
-  <h4>Poin bahasan</h4><p>Kondisi objek sejajar $\Pi$ (kongruen); garis sejajar sinar $\vec{d}$ (menjadi titik); bidang sejajar sinar $\vec{d}$ (menjadi ruas garis).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada proyeksi sejajar terhadap bidang $\Pi$ sepanjang arah $\vec{d}$: setiap bangun datar yang terletak pada bidang sejajar $\Pi$ diproyeksikan menjadi bangun yang kongruen dengannya, sedangkan bidang yang memuat arah $\vec{d}$ (sejajar sinar) diproyeksikan rata menjadi sebuah garis lurus pada $\Pi$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur prediksi bentuk: (1) cek apakah bangun sejajar $\Pi$ $\to$ ukuran dan sudut tepat sama; (2) cek apakah garis atau bidang sejajar arah sinar $\vec{d}$ $\to$ terdegenerasi menjadi titik (untuk garis) atau segmen garis (untuk bidang); (3) selain itu, bentuk terdistorsi afinitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran berjari-jari $5\text{ cm}$ pada bidang miring yang tidak sejajar $\Pi$ dan tidak memuat sinar $\vec{d}$ akan terproyeksi menjadi elips pada $\Pi$; bila bidang lingkaran berdiri sejajar sinar $\vec{d}$, proyeksinya berupa ruas garis sepanjang $10\text{ cm}$. Latihan: Kapankah bayangan sebuah segitiga sama sisi di bawah proyeksi sejajar berbentuk ruas garis lurus? Kunci: Ketika bidang segitiga tersebut sejajar dengan arah vektor sinar pemroyeksi $\vec{d}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada klasifikasi bentuk hasil proyeksi sejajar umum. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan analisis garis sejajar/miring khusus pada proyeksi ortogonal (Bab 9D).</p>
-  <h4>Kesalahan umum</h4><p>Mengira bayangan lingkaran di bawah proyeksi sejajar selalu berbentuk lingkaran.</p>
-  </details>
-  <details>
-  <summary><h3>F. Representasi Matriks Proyeksi Sejajar ke Bidang Koordinat</h3></summary>
-  <p><strong>Catatan:</strong> Memformulasikan proyeksi sejajar dari ruang 3D ke bidang gambar 2D dalam bentuk perkalian matriks $2 \times 3$ atau $3 \times 3$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan koordinat bayangan 2D titik ruang $(x, y, z)$ menggunakan matriks proyeksi Cavalier, Cabinet, maupun ortogonal.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan linear $(x, y, z) \mapsto (x', z')$; komponen horizontal $x' = x + s_y y \cos\beta$; komponen vertikal $z' = z + s_y y \sin\beta$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk proyeksi sejajar dengan sumbu muka $(x, z)$ dan sumbu kedalaman $y$ bersudut $\beta$ serta skala $s_y$, koordinat gambar $(x', z')$ diberikan oleh matriks $2 \times 3$: $\begin{pmatrix} x' \\ z' \end{pmatrix} = \begin{pmatrix} 1 &amp; s_y \cos\beta &amp; 0 \\ 0 &amp; s_y \sin\beta &amp; 1 \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix}$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penyusunan matriks: (1) masukkan $s_y = 0$ untuk proyeksi ortogonal langsung ke bidang $xz$; (2) masukkan $s_y = 1, \beta = 45^\circ$ untuk Cavalier; (3) masukkan $s_y = 0{,}5, \beta = 45^\circ$ untuk Cabinet.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik $P(4, 6, 2)$ diproyeksikan dengan proyeksi Cabinet ($\beta = 45^\circ, s_y = 0{,}5$, $\cos 45^\circ = \sin 45^\circ \approx 0{,}707$). Maka $x' = 4 + 0{,}5(6)(0{,}707) \approx 6{,}12$ dan $z' = 2 + 0{,}5(6)(0{,}707) \approx 4{,}12$. Latihan: Tuliskan matriks proyeksi ortogonal dari $(x, y, z)$ ke bidang lantai $(x, y)$ (menghilangkan komponen $z$)! Kunci: $\begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \end{pmatrix}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada matriks proyeksi sejajar ke bidang koordinat utama; matriks isometri dibahas di Bab 13. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri proyeksi Bab 8C dengan aljabar koordinat.</p>
-  <h4>Kesalahan umum</h4><p>Menukar posisi fungsi $\cos\beta$ dan $\sin\beta$ pada baris $x'$ dan $z'$.</p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan uji kesejajaran dan uji rasio segmen untuk mendeteksi kesalahan pada sketsa proyeksi sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji 1 (Kesejajaran): rusuk-rusuk yang sejajar di benda nyata (misalnya 4 rusuk tinggi atau 4 rusuk lebar balok) harus ditarik sejajar di kertas.</li>
+    <li>Uji 2 (Rasio segmen): titik tengah rusuk harus tetap jatuh di titik tengah bayangan; jendela di tengah dinding harus membagi sisa dinding sama panjang di kiri dan kanan.</li>
+    <li>Uji 3 (Arah vektor proyektor): mengecek apakah pergeseran antarbidang sejajar mengikuti vektor konstan yang sama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan konvergensi terjadi bila garis sejajar digambar menyempit ke satu titik (mencampur perspektif ke dalam proyeksi sejajar).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada dua garis sejajar berarah $(dx, dy)$, gradien gambar keduanya harus sama ($\frac{dy_1}{dx_1} = \frac{dy_2}{dx_2}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah sketsa balok menggambar rusuk kedalaman bawah ke kanan dengan kemiringan $30^\circ$, sementara rusuk kedalaman atas di sisi yang sama miring $35^\circ$ agar tampak 'menyatu ke belakang'. Gambar ini melanggar aturan proyeksi sejajar karena mencampur elemen perspektif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk evaluasi sketsa proyeksi sejajar sebelum memasuki proyeksi ortogonal di Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membiasakan ketelitian visual dan matematis yang akan dipakai saat menggambar tampak teknik di Bab 12, 13, dan 17. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap gambar yang tampak 'mirip perspektif' lebih benar secara teknik daripada gambar yang menjaga rusuk sejajar.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 9: Proyeksi Tegak Lurus (Ortogonal)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mendalami proyeksi ortogonal—kasus khusus proyeksi sejajar di mana seluruh sinar pemroyeksi jatuh tepat tegak lurus ($90^\circ$) terhadap bidang proyeksi.</p>
+<summary><h2>Bab 9: Proyeksi tegak lurus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas proyeksi ortogonal dengan berkas sinar tegak lurus bidang gambar, pembuktian sifat jarak terpendek, pemendekan panjang, dan luas bayangan bidang miring.</p>
   <details>
-  <summary><h3>A. Sinar Pemroyeksi Tegak Lurus Bidang Proyeksi ($90^\circ$)</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan proyeksi ortogonal titik dan sifat keunikan jarak terpendek dari titik ruang ke bidang proyeksi.</p>
+  <summary><h3>A. Sinar proyeksi tegak lurus bidang gambar (proyeksi ortogonal)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan proyeksi ortogonal sebagai proyeksi sejajar khusus dengan garis proyektor berdiri tegak lurus ($90^\circ$) terhadap bidang proyeksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendefinisikan proyeksi ortogonal titik pada bidang serta memahami bahwa sinar proyeksi merupakan jarak terpendek ke bidang.</p>
-  <h4>Poin bahasan</h4><p>Sinar sejajar vektor normal bidang $\vec{n}$; sudut $90^\circ$ di setiap kaki proyeksi; jarak titik ke bidang $= PP'$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi ortogonal suatu titik $P$ pada bidang $\Pi$ adalah titik $P' \in \Pi$ sedemikian hingga ruas $PP'$ tegak lurus terhadap bidang $\Pi$ (sejajar vektor normal $\vec{n}$ bidang $\Pi$). Oleh karena itu, panjang $PP'$ merupakan jarak terpendek dari $P$ ke $\Pi$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi ortogonal: (1) pastikan garis pemroyeksi membentuk sudut $90^\circ$ dengan dua garis tak sejajar pada $\Pi$; (2) proyeksikan setiap titik secara mandiri lurus ke arah normal $\vec{n}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kubus $ABCD.EFGH$ bersisi $8\text{ cm}$ diletakkan dengan alas $ABCD$ pada bidang $\Pi$. Karena rusuk tegak $AE, BF, CG, DH$ tegak lurus alas, proyeksi ortogonal titik $E, F, G, H$ berturut-turut tepat jatuh di titik $A, B, C, D$. Latihan: Pada kubus yang sama, apakah proyeksi ortogonal titik tengah $EH$ pada bidang alas $ABCD$? Kunci: Titik tengah rusuk $AD$.</p>
-  <h4>Batas Cakupan</h4><p>Pengenalan konsep dasar proyeksi ortogonal $90^\circ$; rumus vektor pada bidang umum dibahas di Bab 11A. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengkhususkan proyeksi sejajar Bab 8A pada arah normal bidang.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap titik $P$ harus selalu di atas bidang $\Pi$ (padahal proyeksi ortogonal berlaku pula bila $P$ di bawah atau menempel di $\Pi$).</p>
+  <h4>Tujuan</h4>
+  <p>Memahami definisi, matriks proyeksi koordinat, dan keunggulan utama proyeksi ortogonal dibanding proyeksi miring.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi proyeksi ortogonal: vektor arah proyektor $\vec{v}$ berimpit dengan vektor normal $\vec{n}$ bidang proyeksi $\Pi$.</li>
+    <li>Penghapusan komponen tegak lurus bidang: titik ruang $P(x, y, z)$ diproyeksikan tegak lurus ke bidang $z = 0$ menjadi $P'(x, y, 0)$ (atau ke bidang $x = 0$ menjadi $(0, y, z)$).</li>
+    <li>Keunggulan utama: tidak ada distorsi geser (shear), sehingga ukuran bidang sejajar $\Pi$ tampil $100\%$ akurat dan mudah diukur langsung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyektor ortogonal adalah garis melalui $P$ yang tegak lurus bidang $\Pi$ ($PP' \perp \Pi$); $P'$ disebut proyeksi ortogonal $P$ pada $\Pi$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Matriks proyeksi ortogonal ke bidang $xy$ ($z = 0$): $\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} x \\ y \end{pmatrix}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Titik $P(4, -3, 7)$ diproyeksikan tegak lurus ke lantai ($z = 0$) menghasilkan $P_{\text{lantai}}(4, -3, 0)$, dan diproyeksikan ke dinding depan ($y = 0$) menghasilkan $P_{\text{depan}}(4, 0, 7)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada proyeksi tegak lurus terhadap bidang koordinat dan bidang datar Euclidean.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar seluruh gambar teknik multiview pada Bab 12 dan Bab 17. (Sumber: Huang, 2025; SlideShare Proyeksi Orthogonal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira proyeksi ortogonal hanya menghasilkan satu gambar yang cukup untuk menjelaskan kedalaman benda tiga dimensi.</p>
   </details>
   <details>
-  <summary><h3>B. Sifat Pemendekan Panjang ($L' = L \cos\alpha$)</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus pemendekan (<em>foreshortening</em>) panjang ruas garis miring di bawah proyeksi ortogonal.</p>
+  <summary><h3>B. Sifat jarak terpendek antara titik dan bidang proyeksi</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa ruas garis proyektor tegak lurus $PP'$ merupakan jarak terpendek dari titik $P$ ke seluruh titik pada bidang $\Pi$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang bayangan proyeksi ortogonal ruas garis miring dan membuktikan bahwa $L' \le L$.</p>
-  <h4>Poin bahasan</h4><p>Sudut inklinasi $\alpha$ garis terhadap bidang $\Pi$; segitiga siku-siku proyeksi; batas $0 \le L' \le L$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika sebuah ruas garis $AB$ sepanjang $L$ membentuk sudut $\alpha$ ($0^\circ \le \alpha \le 90^\circ$) terhadap bidang proyeksi $\Pi$, panjang proyeksi ortogonalnya adalah $A'B' = L \cos\alpha \le L$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung pemendekan: (1) ukur panjang asli $L$ dan sudut $\alpha$ antara garis dengan bidang $\Pi$; (2) hitung $L' = L \cos\alpha$; (3) sebaliknya, untuk mencari sudut $\alpha$ dari panjang proyeksi, gunakan $\cos\alpha = L'/L$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tangga sepanjang $L = 10\text{ m}$ bersandar di dinding membentuk sudut $\alpha = 60^\circ$ terhadap lantai horizontal. Panjang proyeksi ortogonal tangga pada lantai adalah $L' = 10 \cos 60^\circ = 5\text{ m}$. Latihan: Sebuah batang sepanjang $12\text{ cm}$ diproyeksikan tegak lurus ke meja dan bayangannya terukur $6\sqrt{3}\text{ cm}$. Berapakah sudut kemiringan batang terhadap meja? Kunci: $\cos\alpha = \frac{6\sqrt{3}}{12} = \frac{\sqrt{3}}{2} \Rightarrow \alpha = 30^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pemendekan panjang satu dimensi; pemendekan luas bidang dibahas di Bab 11C. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar aturan skala pemendekan pada Bab 13B dan penentuan panjang sejati pada Bab 11E.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $\sin\alpha$ alih-alih $\cos\alpha$ saat $\alpha$ adalah sudut terhadap bidang proyeksi.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan teorema jarak terpendek proyeksi ortogonal menggunakan ketaksamaan segitiga siku-siku dan menghitung jarak titik ke bidang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk sembarang titik lain $Q \in \Pi$ ($Q \neq P'$), segitiga $\triangle PP'Q$ siku-siku di $P'$ karena $PP' \perp \Pi$.</li>
+    <li>Oleh karena itu $PQ = \sqrt{PP'^2 + P'Q^2} > PP'$, membuktikan jarak terpendek dicapai tepat di kaki proyeksi $P'$.</li>
+    <li>Rumus jarak titik $P(x_0, y_0, z_0)$ ke bidang $Ax + By + Cz + D = 0$: $d = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kaki proyeksi $P'$ adalah titik unik pada $\Pi$ yang meminimalkan jarak $PQ$ untuk semua $Q \in \Pi$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$PP' = \min_{Q \in \Pi} PQ$; dalam bentuk aljabar bidang: $PP' = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jarak titik $P(2, 3, 5)$ ke bidang miring $2x + y - 2z + 5 = 0$ adalah $PP' = \frac{|2(2) + 3 - 2(5) + 5|}{\sqrt{2^2 + 1^2 + (-2)^2}} = \frac{|2|}{3} = \frac{2}{3}$ satuan, sedangkan jarak ke sembarang titik lain di bidang tersebut selalu $> \frac{2}{3}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada jarak titik ke bidang datar di ruang 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan konsep garis tinggi dan jarak minimal yang dipakai juga pada Bab 10 dan Bab 11. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak titik ke bidang miring menggunakan selisih koordinat $z$ vertikal saja, bukan jarak tegak lurus bidang.</p>
   </details>
   <details>
-  <summary><h3>C. Proyeksi Ortogonal ke Tiga Bidang Koordinat Utama</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan titik dan objek dalam koordinat ruang $(x, y, z)$ ke bidang $xy$, $xz$, dan $yz$.</p>
+  <summary><h3>C. Perbandingan proyeksi tegak lurus dan proyeksi miring pada tiang dan bayangan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan bayangan tegak lurus (matahari tepat di zenit) dengan bayangan miring (matahari condong) untuk memperjelas sifat pemendekan panjang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan koordinat proyeksi ortogonal titik ruang pada ketiga bidang koordinat secara instan.</p>
-  <h4>Poin bahasan</h4><p>Penghapusan satu komponen koordinat ($z=0$, $y=0$, atau $x=0$); jarak antar-titik pada tiap bidang proyeksi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi ortogonal titik $P(x, y, z)$ pada bidang $xy$ ($z=0$) adalah $(x, y, 0)$, pada bidang $xz$ ($y=0$) adalah $(x, 0, z)$, dan pada bidang $yz$ ($x=0$) adalah $(0, y, z)$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koordinat 3 arah: (1) nol-kan koordinat yang tegak lurus terhadap bidang target; (2) hitung panjang bayangan di bidang tersebut menggunakan Teorema Pythagoras 2D dari dua koordinat yang tersisa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruas garis menghubungkan $A(1, 2, 3)$ dan $B(5, 5, 15)$ (panjang sejati $\sqrt{4^2 + 3^2 + 12^2} = 13$). Proyeksinya pada bidang $xy$ menghubungkan $(1,2,0)$ dan $(5,5,0)$ dengan panjang $\sqrt{4^2 + 3^2} = 5$. Latihan: Berapakah panjang proyeksi ruas $AB$ tersebut pada bidang $xz$ dan bidang $yz$? Kunci: Pada bidang $xz$: $\sqrt{4^2 + 12^2} = \sqrt{160} \approx 12{,}65$; pada bidang $yz$: $\sqrt{3^2 + 12^2} = \sqrt{153} \approx 12{,}37$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada tiga bidang koordinat standar yang saling tegak lurus. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan matematis menuju gambar tampak atas, depan, dan samping pada Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menghapus koordinat yang salah saat memproyeksikan ke bidang $xz$ atau $yz$.</p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan panjang bayangan proyeksi ortogonal dan miring pada segmen vertikal maupun miring.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada proyeksi ortogonal ke lantai ($z = 0$), seluruh tiang vertikal ($x, y$ konstan) terproyeksi menjadi satu titik tunggal berpanjang $0$.</li>
+    <li>Sebaliknya, pada proyeksi miring sudut elevasi $\alpha < 90^\circ$, tiang vertikal setinggi $h$ menghasilkan bayangan berpanjang $h \cot\alpha > 0$.</li>
+    <li>Untuk ruas garis miring bersudut $\theta$ terhadap lantai: panjang proyeksi ortogonal adalah $L \cos\theta \le L$, selalu lebih pendek atau sama dengan panjang aslinya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor pemendekan (foreshortening factor) proyeksi ortogonal untuk segmen bersudut $\theta$ terhadap bidang $\Pi$ adalah $\cos\theta$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Proyeksi ortogonal segmen sepanjang $L$ bersudut $\theta$ terhadap $\Pi$: $L' = L \cos\theta$; tidak pernah melampaui $L$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tangga sepanjang $5\text{ m}$ bersandar miring membentuk sudut $53^\circ$ ($\cos 53^\circ \approx 0{,}6$) terhadap lantai. Bayangan ortogonalnya di lantai saat matahari tepat di atas kepala adalah $5 \times 0{,}6 = 3\text{ m}$, sedangkan saat matahari condong $45^\circ$ ke arah berlawanan bayangannya memanjang menjadi $3 + 4 = 7\text{ m}$ ($> 5\text{ m}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menekankan perbandingan panjang bayangan pada satu arah bidang proyeksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan batas unik proyeksi ortogonal ($L' \le L$) yang tidak dimiliki proyeksi miring. (Sumber: Huang, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira panjang bayangan proyeksi ortogonal bisa lebih panjang daripada panjang benda aslinya.</p>
   </details>
   <details>
-  <summary><h3>D. Proyeksi Garis Sejajar, Miring, dan Tegak Lurus Bidang</h3></summary>
-  <p><strong>Catatan:</strong> Mengklasifikasikan tiga posisi relatif garis ruang terhadap bidang proyeksi ortogonal beserta ciri khas bayangannya.</p>
+  <summary><h3>D. Proyeksi bangun datar miring dan luas bayangan ortogonal</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus luas proyeksi ortogonal suatu bangun datar yang membentuk sudut dihedral $\theta$ terhadap bidang proyeksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengenali posisi asli sebuah garis ruang hanya dengan mengamati panjang dan posisi proyeksi ortogonalnya pada dua bidang.</p>
-  <h4>Poin bahasan</h4><p>Garis sejajar bidang ($\alpha = 0^\circ \Rightarrow L' = L$); garis miring ($0 \lt L' \lt L$); garis tegak lurus bidang ($\alpha = 90^\circ \Rightarrow$ titik tunggal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam proyeksi ortogonal ke bidang $\Pi$: garis yang sejajar $\Pi$ mempertahankan panjang sejatinya ($L' = L$); garis yang tegak lurus $\Pi$ menyusut menjadi satu titik; dan garis miring memendek menjadi segmen lebih pendek dari panjang sejatinya (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi posisi garis: (1) jika proyeksi garis di bidang tampak atas berupa satu titik, maka garis itu vertikal (tegak lurus bidang atas) sehingga panjang sejatinya pasti tampak di bidang depan dan samping; (2) jika proyeksinya miring di semua bidang tampak, maka garis itu miring rangkap (<em>oblique line</em>).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiang bendera vertikal berujung $A(3, 4, 0)$ dan $B(3, 4, 10)$ terlihat sebagai satu titik $(3, 4)$ pada tampak atas ($xy$), namun tampak penuh sepanjang $10\text{ m}$ pada tampak depan ($xz$) dan tampak samping ($yz$). Latihan: Jika suatu ruas garis memiliki panjang proyeksi sama dengan panjang sejatinya di bidang depan ($xz$) sekaligus berbentuk garis mendatar pada tampak atas ($xy$), bagaimana posisi garis tersebut? Kunci: Garis horizontal yang sejajar bidang depan ($y$ konstan, $z$ berubah atau konstan).</p>
-  <h4>Batas Cakupan</h4><p>Klasifikasi posisi garis terhadap bidang proyeksi utama; metode putar panjang sejati dibahas di Bab 11E. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Dasar pembacaan garis pada gambar teknik Bab 12 dan 17.</p>
-  <h4>Kesalahan umum</h4><p>Mengira garis yang tampak horizontal pada satu pandangan pasti merupakan panjang sejati garis tersebut.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung luas bayangan proyeksi ortogonal bangun datar (segitiga, persegi panjang, atau lingkaran) menggunakan faktor $\cos\theta$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk persegi panjang berukuran $a \times b$ yang sisi $a$-nya sejajar bidang $\Pi$ dan bidangnya miring $\theta$ terhadap $\Pi$: sisi $a$ tetap $a$, sedangkan sisi $b$ memendek menjadi $b \cos\theta$.</li>
+    <li>Perluasan ke sembarang bangun datar seluas $A$ yang bidangnya bersudut $\theta$ terhadap $\Pi$: luas proyeksinya selalu $A' = A \cos\theta$.</li>
+    <li>Kasus lingkaran bersudut $\theta$: lingkaran berjari-jari $R$ terproyeksi secara ortogonal menjadi elips dengan sumbu semi-mayor $R$, semi-minor $R \cos\theta$, dan luas $\pi R^2 \cos\theta$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut $\theta \in [0^\circ, 90^\circ]$ adalah sudut dihedral antara bidang objek dan bidang proyeksi $\Pi$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$L_{\text{proyeksi}} = L_{\text{asal}} \cos\theta$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Panel surya persegi panjang $2\text{ m} \times 1\text{ m}$ ($L = 2\text{ m}^2$) dipasang miring $30^\circ$ terhadap atap datar. Luas bayangan ortogonalnya di atap adalah $2 \cos 30^\circ = \sqrt{3} \approx 1{,}732\text{ m}^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk bidang datar kaku dengan sudut kemiringan $\theta$ konstan terhadap $\Pi$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan kebalikan dari rumus luas irisan elips pada silinder miring; dipakai langsung di Bab 11. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan luas asal dengan $\cos^2\theta$ karena menyangka panjang dan lebar sama-sama memendek saat papan hanya diputar pada satu sumbu.</p>
   </details>
   <details>
-  <summary><h3>E. Perbandingan Proyeksi Ortogonal vs Proyeksi Miring</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan kelebihan, kekurangan, dan fungsi praktis proyeksi ortogonal terhadap proyeksi miring (Cavalier/Cabinet).</p>
+  <summary><h3>E. Menuliskan bukti sifat dasar dan pemeriksaan hasil proyeksi ortogonal</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penyusunan bukti geometris sifat proyeksi ortogonal serta pemeriksaan akurasi koordinat bayangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih jenis proyeksi yang tepat antara ortogonal dan miring sesuai kebutuhan (fabrikasi presisi vs visualisasi cepat).</p>
-  <h4>Poin bahasan</h4><p>Akurasi ukuran dan ketegaklurusan (ortogonal); kemudahan persepsi 3D dalam satu gambar (miring); distorsi kedalaman pada gambar miring.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi ortogonal menyajikan satu muka penuh tanpa distorsi per pandangan sehingga memerlukan beberapa pandangan (<em>multiview</em>) untuk mendefinisikan bentuk 3D secara lengkap, sedangkan proyeksi miring menyajikan kedalaman dalam satu gambar piktorial namun mendistorsi sudut dan lingkaran pada bidang samping/atas (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: (1) gunakan proyeksi ortogonal apabila gambar dipakai sebagai acuan manufaktur/pengukuran langsung di bengkel; (2) gunakan proyeksi miring apabila objek memiliki satu muka kompleks berlubang lingkaran (diletakkan di depan) dan kedalaman sederhana.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat roda gigi berlubang banyak pada muka depannya sangat mudah digambar dengan proyeksi Cabinet (muka depan lingkaran tetap digambar pakai jangka $1:1$, ketebalan ditarik $45^\circ$ ke belakang). Namun untuk poros bertingkat penuh detail di setiap sisi, dipakai proyeksi ortogonal tampak majemuk. Latihan: Mengapa proyeksi ortogonal tidak dapat menunjukkan ketebalan benda hanya dari satu gambar tampak depan? Kunci: Karena seluruh rusuk yang searah dengan sinar pemroyeksi tegak lurus menyusut menjadi titik.</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan fungsional antara Bab 8C dan Bab 9A–9D. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menutup pembahasan dasar proyeksi sebelum masuk ke perhitungan vektor pada garis dan bidang (Bab 10–11).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan gambar proyeksi miring untuk mengukur panjang sejati rusuk miring pada sumbu kedalaman.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan sifat ortogonalitas garis proyektor dan memverifikasi hasil proyeksi dengan produk skalar (dot product).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat vektor kaki proyeksi $P'$ pada bidang: vektor $\overrightarrow{P'P}$ harus tegak lurus terhadap dua vektor arah bebas pada bidang $\Pi$ (produk skalar nol).</li>
+    <li>Pengecekan kesesuaian teorema Pythagoras: $OP^2 = OP'^2 + PP'^2$ bila titik asal $O$ terletak pada $\Pi$.</li>
+    <li>Latihan penulisan bukti singkat mengapa proyeksi dua garis tegak lurus di ruang tidak selalu tetap tegak lurus (kecuali minimal satu garis sejajar $\Pi$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Tiga Garis Tegak Lurus: dua garis di ruang berproyeksi tegak lurus pada $\Pi$ jika dan hanya jika salah satunya sejajar $\Pi$ dan keduanya saling tegak lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji ortogonalitas vektor: $\overrightarrow{P'P} \cdot \vec{u} = 0$ untuk setiap vektor $\vec{u}$ pada bidang $\Pi$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk titik $P(3, 4, 5)$ dan bidang $z = 0$ dengan $P'(3, 4, 0)$, vektor proyektor $\overrightarrow{P'P} = (0, 0, 5)$ memenuhi dot product $(0,0,5) \cdot (x,y,0) = 0$ dan $OP^2 = 50 = OP'^2 + PP'^2 = 25 + 25$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada bukti geometris dan verifikasi vektor dasar 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan menyiapkan analisis proyeksi titik pada garis di Bab 10. (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut siku-siku antara dua garis miring di ruang selalu tampak siku-siku pada gambar tampak atas.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 10: Proyeksi Titik pada Garis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas proyeksi ortogonal titik dan vektor pada sebuah garis lurus, baik secara geometris (kaki garis tegak lurus) maupun analitik memakai hasil kali titik (<em>dot product</em>) dan persamaan garis.</p>
+<summary><h2>Bab 10: Proyeksi titik pada garis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara menentukan kaki proyeksi titik pada garis lurus, menghitung panjang proyeksi skalar dan vektor, memeriksa ketegaklurusan, serta menerapkannya pada teorema proyeksi segitiga.</p>
   <details>
-  <summary><h3>A. Kaki Garis Tegak Lurus sebagai Titik Terdekat</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan keunikan kaki tegak lurus dari sebuah titik ke garis sebagai titik pada garis yang berjarak paling dekat.</p>
+  <summary><h3>A. Menentukan titik kaki proyeksi pada garis lurus</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus dan konstruksi untuk mencari titik kaki proyeksi ortogonal $P'$ dari suatu titik $P$ ke garis lurus $\ell$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendefinisikan proyeksi titik pada garis dan membuktikan sifat jarak minimumnya memakai Teorema Pythagoras.</p>
-  <h4>Poin bahasan</h4><p>Kaki garis tegak lurus $P' \in \ell$; pertidaksamaan hipotenusa $PQ \gt PP'$ untuk $Q \neq P'$; konstruksi jangka-penggaris.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi ortogonal titik $P$ pada garis $\ell$ adalah titik $P' \in \ell$ sedemikian hingga $PP' \perp \ell$. Untuk sembarang titik $Q \in \ell \setminus \{P'\}$, berlaku $PQ^2 = PP'^2 + P'Q^2 \gt PP'^2$, sehingga $P'$ adalah titik terdekat pada $\ell$ dari $P$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konstruksi klasik: (1) jangka berpusat di $P$ memotong garis $\ell$ di dua titik $A$ dan $B$; (2) buat sumbu ruas $AB$ yang pasti melewati $P$; (3) perpotongan sumbu dengan $\ell$ adalah titik tengah $P'$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik $P(4, 5)$ diproyeksikan pada garis sumbu-$x$ ($y = 0$). Kaki tegak lurusnya adalah $P'(4, 0)$ dengan jarak terdekat $5$, lebih kecil daripada jarak ke titik lain di sumbu-$x$, misal $Q(1, 0)$ yang berjarak $\sqrt{3^2 + 5^2} = \sqrt{34} \approx 5{,}83$. Latihan: Jika $P$ terletak tepat pada garis $\ell$, di manakah proyeksi ortogonal $P'$? Kunci: Tepat di $P$ itu sendiri ($P' = P$, jarak $= 0$).</p>
-  <h4>Batas Cakupan</h4><p>Pengenalan konsep geometris jarak minimum pada garis; rumus vektor dan koordinat dibahas di Subbab 10B–10D. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Memperdalam proyeksi ortogonal Bab 9A ke kasus garis satu dimensi.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak miring dari titik ke ujung ruas garis alih-alih menarik garis tegak lurus ke garis pembawa.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan koordinat kaki proyeksi $P'$ pada garis $\ell$ melalui pendekatan geometri maupun proyeksi vektor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstruksi Euclidean: buat busur berpusat $P$ memotong garis $\ell$ di $A$ dan $B$, lalu buat sumbu segmen $AB$ untuk menemukan $P'$ sebagai titik tengah $AB$.</li>
+    <li>Rumus vektor proyeksi: jika garis $\ell$ melalui titik $A$ berarah $\vec{u}$, maka $\overrightarrow{AP'} = \frac{\overrightarrow{AP} \cdot \vec{u}}{|\vec{u}|^2}\vec{u}$.</li>
+    <li>Kasus garis $ax + by + c = 0$ di bidang 2D: $x' = x_0 - \frac{a(ax_0+by_0+c)}{a^2+b^2}$, $y' = y_0 - \frac{b(ax_0+by_0+c)}{a^2+b^2}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik kaki proyeksi $P'$ adalah titik tunggal pada garis $\ell$ sehingga $\overrightarrow{P'P} \perp \ell$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$P' = A + \frac{\overrightarrow{AP} \cdot \vec{u}}{\vec{u} \cdot \vec{u}} \vec{u}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis $\ell$ melalui $A(1, 1)$ dengan vektor arah $\vec{u} = (3, 4)$ ($|\vec{u}|^2 = 25$), dan titik $P(6, 1)$. Vektor $\overrightarrow{AP} = (5, 0)$, sehingga $\overrightarrow{AP} \cdot \vec{u} = 15$. Maka $P' = (1,1) + \frac{15}{25}(3,4) = (2{,}8;\, 3{,}4)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku baik untuk garis di bidang 2D maupun garis di ruang 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar proyeksi segmen garis pada garis dan bidang di Subbab 10.B dan Bab 11. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira proyeksi titik $P$ ke garis miring cukup dengan menjatuhkan garis vertikal sejajar sumbu-$y$.</p>
   </details>
   <details>
-  <summary><h3>B. Rumus Proyeksi Skalar dan Proyeksi Vektor</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus proyeksi skalar bertanda dan vektor proyeksi $\vec{v}$ pada arah vektor $\vec{u}$ memakai hasil kali titik.</p>
+  <summary><h3>B. Menghitung panjang proyeksi skalar dan vektor proyeksi</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan antara panjang proyeksi skalar (bertanda maupun mutlak) dengan vektor proyeksi beserta rumus trigonometrinya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang proyeksi skalar dan komponen vektor proyeksi suatu vektor terhadap vektor acuan.</p>
-  <h4>Poin bahasan</h4><p>Proyeksi skalar bertanda $\frac{\vec{v} \cdot \vec{u}}{\|\vec{u}\|}$; vektor proyeksi $\text{proj}_{\vec{u}}\vec{v} = \frac{\vec{v}\cdot\vec{u}}{\|\vec{u}\|^2}\vec{u}$; arti tanda negatif (berlawanan arah $\vec{u}$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk dua vektor tak nol $\vec{v}$ dan $\vec{u}$ (di $\mathbb{R}^2$ maupun $\mathbb{R}^3$), proyeksi vektor $\vec{v}$ pada $\vec{u}$ adalah $\vec{v}_{\parallel} = \text{proj}_{\vec{u}}\vec{v} = \left(\frac{\vec{v} \cdot \vec{u}}{\vec{u} \cdot \vec{u}}\right)\vec{u}$, dengan panjang skalar bertanda $s = \frac{\vec{v} \cdot \vec{u}}{\|\vec{u}\|}$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung vektor proyeksi: (1) hitung hasil kali titik $\vec{v} \cdot \vec{u}$; (2) hitung kuadrat panjang $\|\vec{u}\|^2 = \vec{u} \cdot \vec{u}$; (3) kalikan skalar $\frac{\vec{v} \cdot \vec{u}}{\|\vec{u}\|^2}$ dengan vektor $\vec{u}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan proyeksi vektor $\vec{v} = (5, 2)$ pada $\vec{u} = (3, 4)$. Diperoleh $\vec{v}\cdot\vec{u} = 15 + 8 = 23$ dan $\|\vec{u}\|^2 = 9 + 16 = 25$. Maka $\text{proj}_{\vec{u}}\vec{v} = \frac{23}{25}(3, 4) = (2{,}76;\; 3{,}68)$, dengan panjang skalar $\frac{23}{5} = 4{,}6$. Latihan: Hitung proyeksi skalar dan vektor dari $\vec{a} = (2, -1, 2)$ pada $\vec{b} = (1, 2, 2)$! Kunci: $\vec{a}\cdot\vec{b} = 2 - 2 + 4 = 4$, $\|\vec{b}\|^2 = 9$; skalar $= 4/3$, vektor $= \frac{4}{9}(1, 2, 2) = (4/9,\; 8/9,\; 8/9)$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada vektor di $\mathbb{R}^2$ dan $\mathbb{R}^3$; vektor acuan wajib tak nol ($\|\vec{u}\| \neq 0$). (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menjadi alat hitung utama untuk jarak titik ke garis (Subbab 10C) dan proyeksi ke bidang (Bab 11A).</p>
-  <h4>Kesalahan umum</h4><p>Membagi dengan $\|\vec{u}\|$ (bukan $\|\vec{u}\|^2$) saat mengalikan vektor $\vec{u}$, sehingga vektor tidak ternormalisasi.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang proyeksi ortogonal suatu vektor atau ruas garis pada garis acuan menggunakan produk skalar dan sudut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyeksi skalar bertanda $\vec{a}$ pada arah $\vec{u}$: $p = \frac{\vec{a} \cdot \vec{u}}{|\vec{u}|} = |\vec{a}|\cos\theta$.</li>
+    <li>Panjang proyeksi ortogonal (tak negatif): $|p| = \frac{|\vec{a} \cdot \vec{u}|}{|\vec{u}|}$.</li>
+    <li>Vektor proyeksi: $\vec{p} = \left(\frac{\vec{a} \cdot \vec{u}}{|\vec{u}|^2}\right)\vec{u}$, dengan panjang vektor $|\vec{p}| = |p|$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyeksi skalar adalah bilangan real (bertanda positif jika searah $\vec{u}$, negatif jika berlawanan); vektor proyeksi adalah besaran vektor sejajar $\vec{u}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang proyeksi $|\vec{p}| = \frac{|\vec{a} \cdot \vec{u}|}{|\vec{u}|}$; jarak tegak lurus $P$ ke garis adalah $\sqrt{|\vec{a}|^2 - |\vec{p}|^2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Vektor $\vec{a} = (5, 0)$ diproyeksikan ke $\vec{u} = (3, 4)$ ($|\vec{u}| = 5$): proyeksi skalarnya $\frac{5(3) + 0(4)}{5} = 3$, vektor proyeksinya $\frac{15}{25}(3, 4) = (1{,}8;\, 2{,}4)$, dan jarak tegak lurus ujungnya ke garis $\sqrt{5^2 - 3^2} = 4$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada vektor posisi 2D dan 3D Euclidean.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri vektor dengan perhitungan panjang bayangan pada Subbab 9.C dan Bab 11. (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi $\vec{a} \cdot \vec{u}$ dengan $|\vec{u}|^2$ untuk mencari panjang proyeksi skalar (seharusnya dibagi $|\vec{u}|$, sedangkan $|\vec{u}|^2$ dipakai untuk vektor proyeksi).</p>
   </details>
   <details>
-  <summary><h3>C. Komponen Tegak Lurus dan Jarak Titik ke Garis</h3></summary>
-  <p><strong>Catatan:</strong> Mendekomposisi vektor menjadi komponen sejajar dan tegak lurus garis untuk mencari koordinat kaki proyeksi $P'$ sekaligus jarak $PP'$.</p>
+  <summary><h3>C. Contoh titik di luar garis serta kasus khusus titik pada garis</h3></summary>
+  <p><strong>Catatan:</strong> Membahas variasi kedudukan titik terhadap garis (di luar garis, tepat pada garis, serta proyeksi ujung-ujung ruas garis) lengkap dengan hitungan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan koordinat titik proyeksi $P'$ pada garis yang melewati $A$ berarah $\vec{u}$ serta jarak $PP'$.</p>
-  <h4>Poin bahasan</h4><p>Dekomposisi ortogonal $\overrightarrow{AP} = \vec{v}_{\parallel} + \vec{v}_{\perp}$; koordinat kaki proyeksi $P' = A + \vec{v}_{\parallel}$; jarak $d = \|\vec{v}_{\perp}\|$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan titik $P$ dan garis $\ell$ yang melewati titik $A$ dengan vektor arah $\vec{u}$. Dengan menulis $\vec{v} = \overrightarrow{AP}$, proyeksi titik $P$ pada $\ell$ adalah $P' = A + \text{proj}_{\vec{u}}\vec{v}$, dan komponen tegak lurusnya $\vec{v}_{\perp} = \vec{v} - \text{proj}_{\vec{u}}\vec{v} = \overrightarrow{P'P}$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koordinat kaki proyeksi: (1) pilih satu titik pangkal $A \in \ell$ dan vektor arah $\vec{u}$; (2) bentuk $\vec{v} = P - A$; (3) hitung $P' = A + \frac{\vec{v}\cdot\vec{u}}{\vec{u}\cdot\vec{u}}\vec{u}$; (4) verifikasi $\overrightarrow{P'P} \cdot \vec{u} = 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan proyeksi $P(5, 7)$ pada garis yang melewati $A(1, 1)$ dengan arah $\vec{u} = (3, 4)$. Diperoleh $\vec{v} = (4, 6)$, $\vec{v}\cdot\vec{u} = 12 + 24 = 36$, dan $\|\vec{u}\|^2 = 25$. Maka $P' = (1, 1) + \frac{36}{25}(3, 4) = (5{,}32;\; 6{,}76)$. Cek: $\overrightarrow{P'P} = (-0{,}32;\; 0{,}24)$ dan $(-0{,}32)(3) + (0{,}24)(4) = 0$! Latihan: Berapakah jarak titik $P(5,7)$ ke garis tersebut? Kunci: $\|\overrightarrow{P'P}\| = \sqrt{(-0{,}32)^2 + (0{,}24)^2} = 0{,}4$.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk garis di bidang $\mathbb{R}^2$ maupun ruang $\mathbb{R}^3$. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Memperluas Subbab 10B ke garis yang tidak melewati titik asal $(0,0)$.</p>
-  <h4>Kesalahan umum</h4><p>Lupa menambahkan kembali titik pangkal $A$ setelah menghitung $\text{proj}_{\vec{u}}\overrightarrow{AP}$.</p>
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan kasus proyeksi titik di luar garis, titik yang sudah terletak di garis, dan proyeksi dua titik pada garis miring.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika $P \in \ell$, proyeksi ortogonalnya adalah $P$ itu sendiri ($P' = P$) dan jarak ke garis adalah $0$.</li>
+    <li>Proyeksi ruas garis $AB$ pada garis $\ell$: cukup proyeksikan titik ujung $A \mapsto A'$ dan $B \mapsto B'$ sehingga proyeksi segmen adalah $A'B'$.</li>
+    <li>Hubungan panjang: $A'B' = AB \cos\alpha$ dengan $\alpha$ sudut antara garis $AB$ dan garis $\ell$ (jika sebidang).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segmen $A'B'$ adalah himpunan proyeksi seluruh titik pada ruas garis $AB$ ke garis $\ell$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $A(x_1, y_1)$ dan $B(x_2, y_2)$, panjang proyeksi $AB$ pada sumbu-$x$ adalah $|x_2 - x_1|$ dan pada sumbu-$y$ adalah $|y_2 - y_1|$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ruas garis dari $A(2, 5)$ ke $B(8, 1)$ berpanjang $\sqrt{6^2 + (-4)^2} = 2\sqrt{13}$. Proyeksinya pada sumbu-$x$ adalah segmen dari $(2,0)$ ke $(8,0)$ sepanjang $6$, dan proyeksinya pada garis $y = x$ berujung $A'(3{,}5;\, 3{,}5)$ dan $B'(4{,}5;\, 4{,}5)$ sepanjang $\sqrt{2}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada garis di bidang 2D agar visualisasi grafik mudah diperiksa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan pemahaman proyeksi ruas garis pada bidang miring di Bab 11. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira panjang proyeksi ruas garis pada sumbu-$x$ ditambah panjang proyeksi pada sumbu-$y$ sama dengan panjang ruas garis aslinya.</p>
   </details>
   <details>
-  <summary><h3>D. Proyeksi pada Garis $ax + by + c = 0$ di Bidang Kartesius</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus aljabar langsung untuk mencari titik proyeksi $P'(x', y')$ dari $P(x_0, y_0)$ pada garis umum $ax + by + c = 0$.</p>
+  <summary><h3>D. Memeriksa hasil proyeksi titik dengan gambar koordinat dan uji tegak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan prosedur pengecekan mandiri baik secara grafis maupun aljabar untuk memastikan titik kaki proyeksi benar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung koordinat proyeksi ortogonal titik pada garis $ax + by + c = 0$ tanpa mengubah garis ke bentuk parametrik.</p>
-  <h4>Poin bahasan</h4><p>Vektor normal garis $\vec{n} = (a, b)$; pergeseran sepanjang normal $P' = P - t\vec{n}$; rumus tertutup $x', y'$ dan jarak $d$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena vektor $\vec{n} = (a, b)$ tegak lurus terhadap garis $\ell: ax + by + c = 0$, proyeksi $P'(x', y')$ dari $P(x_0, y_0)$ memenuhi $(x', y') = (x_0, y_0) - \frac{ax_0 + by_0 + c}{a^2 + b^2}(a, b)$, dan jaraknya $d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur langsung: (1) evaluasi $k = ax_0 + by_0 + c$; (2) bagi dengan $a^2 + b^2$ menjadi parameter $t = \frac{k}{a^2+b^2}$; (3) hitung $x' = x_0 - a t$ dan $y' = y_0 - b t$ (catatan: bila digandakan $-2t$, diperoleh pencerminan titik!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tentukan proyeksi titik $P(6, 5)$ pada garis $3x + 4y - 13 = 0$. Hitung $k = 3(6) + 4(5) - 13 = 25$ dan $a^2 + b^2 = 9 + 16 = 25$, sehingga $t = 25/25 = 1$. Maka $x' = 6 - 3(1) = 3$ dan $y' = 5 - 4(1) = 1$, yaitu $P'(3, 1)$ (cek: $3(3)+4(1)-13 = 0$!). Latihan: Tentukan proyeksi titik $Q(-1, 4)$ pada garis $x - 2y + 4 = 0$! Kunci: $k = -1 - 8 + 4 = -5$, $a^2+b^2 = 5$, $t = -1$, sehingga $Q' = (-1 - 1(-1),\; 4 - (-2)(-1)) = (0, 2)$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus garis di bidang $\mathbb{R}^2$ ($a^2 + b^2 \gt 0$). (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menyederhanakan kasus 2D dari Subbab 10C dan menjadi pola bagi rumus proyeksi pada bidang datar 3D (Bab 11A).</p>
-  <h4>Kesalahan umum</h4><p>Salah tanda ketika menghitung $x_0 - at$ (menambahkannya alih-alih menguranginya) atau lupa bahwa pencerminan memakai faktor $2t$.</p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi letak $P'$ di garis $\ell$ dan ketegaklurusan segmen $PP'$ terhadap garis $\ell$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji 1 (Keanggotaan garis): substitusikan koordinat $P'(x', y')$ ke persamaan garis $\ell$ untuk memastikan hasilnya nol.</li>
+    <li>Uji 2 (Ketegaklurusan): cek apakah perkalian gradien $m_{\ell} \cdot m_{PP'} = -1$ (atau dot product $\overrightarrow{P'P} \cdot \vec{u} = 0$).</li>
+    <li>Uji 3 (Pengecekan grafis): gunakan penggaris siku-siku atau busur jangka pada koordinat berpetak berskala sama pada sumbu-$x$ dan $y$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji ganda menjamin titik $P'$ tidak hanya terletak di garis $\ell$, tetapi juga benar-benar membentuk sudut $90^\circ$ dengan $P$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat validasi lengkap: $P' \in \ell$ DAN $\overrightarrow{P'P} \cdot \vec{u} = 0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk garis $3x + 4y = 25$ dan titik $P(0, 0)$, kaki proyeksi yang benar adalah $P'(3, 4)$. Uji 1: $3(3) + 4(4) = 25$ (benar). Uji 2: $\overrightarrow{P'P} = (-3, -4)$ tegak lurus vektor arah garis $(4, -3)$ karena $(-3)(4) + (-4)(-3) = 0$ (benar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengharuskan skala sumbu-$x$ dan sumbu-$y$ sama ($1:1$) saat memeriksa sudut $90^\circ$ secara visual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kesalahan gambar akibat skala sumbu yang berbeda sebelum masuk ke proyeksi bidang Bab 11. (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji sudut $90^\circ$ pada grafik yang sumbu-$x$ dan sumbu-$y$-nya memakai skala tidak sama.</p>
   </details>
   <details>
-  <summary><h3>E. Contoh Terhitung Proyeksi Titik pada Segitiga dan Ruas Garis</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan proyeksi titik pada garis untuk mencari titik tinggi segitiga, panjang segmen proyeksi, dan titik pada segmen terbatas.</p>
+  <summary><h3>E. Latihan konstruksi jangka-penggaris dan aplikasi teorema proyeksi segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan proyeksi titik pada garis dengan teorema proyeksi pada segitiga lancip, siku-siku, dan tumpul.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah kaki tegak lurus jatuh di dalam ruas garis terbatas atau di perpanjangannya, serta menghitung garis tinggi segitiga.</p>
-  <h4>Poin bahasan</h4><p>Parameter posisi $u = \frac{\overrightarrow{AP}\cdot\overrightarrow{AB}}{\|\overrightarrow{AB}\|^2}$ pada segmen $AB$; uji $0 \le u \le 1$; aplikasi garis tinggi $\triangle ABC$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika segmen dibatasi oleh titik ujung $A$ dan $B$, parameter proyeksi $u = \frac{\overrightarrow{AP} \cdot \overrightarrow{AB}}{\|\overrightarrow{AB}\|^2}$ menentukan posisi kaki $P'$: berada di dalam segmen $AB$ apabila $0 \le u \le 1$, sebelum $A$ apabila $u \lt 0$, dan melewati $B$ apabila $u \gt 1$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur proyeksi pada segmen terbatas: (1) hitung $u$; (2) jika $0 \le u \le 1$, titik terdekat pada segmen adalah $P' = A + u\overrightarrow{AB}$; (3) jika $u \lt 0$, titik terdekat pada segmen terbatas adalah $A$; jika $u \gt 1$, titik terdekat adalah $B$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada segitiga dengan titik sudut $A(0,0)$, $B(6,0)$, dan $C(8,4)$, tentukan kaki garis tinggi dari $C$ ke garis $AB$ serta panjang garis tingginya. Diperoleh $\overrightarrow{AB} = (6,0)$, $\overrightarrow{AC} = (8,4)$, sehingga $u = \frac{48}{36} = \frac{4}{3} \gt 1$. Artinya kaki garis tinggi jatuh di luar segmen $AB$ pada perpanjangannya di $C'(8, 0)$ (segitiga tumpul di $B$!) dengan tinggi $4$. Latihan: Tentukan kaki garis tinggi dari $C(2, 5)$ pada segmen $AB$ dengan $A(0, 1)$ dan $B(4, 1)$! Kunci: $u = \frac{(2,4)\cdot(4,0)}{16} = 0{,}5 \in [0, 1]$, sehingga kaki tinggi berada tepat di tengah $AB$ yaitu $C'(2, 1)$.</p>
-  <h4>Batas Cakupan</h4><p>Aplikasi geometri analitik elementer untuk ruas garis dan segitiga. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan aplikasi praktis sebelum naik ke proyeksi pada bidang datar di Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan proyeksi titik sudut segitiga selalu jatuh di dalam sisi alas segitiga.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi proyeksi sisi segitiga dengan jangka-penggaris dan menghitung panjang sisi memakai rumus proyeksi Euclid.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstruksi kaki garis tinggi $\triangle ABC$ dari titik $C$ ke garis alas $AB$ menggunakan jangka.</li>
+    <li>Teorema proyeksi pada segitiga lancip/tumpul: $a^2 = b^2 + c^2 - 2 c p$ (dengan $p$ proyeksi bertanda sisi $b$ pada sisi $c$).</li>
+    <li>Penurunan langsung hukum kosinus dari rumus proyeksi karena $p = b \cos A$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $\triangle ABC$, garis tinggi $CD$ membagi atau memperpanjang alas $AB$ sehingga $AD$ adalah proyeksi sisi $AC$ pada garis $AB$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$BC^2 = AC^2 + AB^2 - 2 \cdot AB \cdot AD'$ (dengan $AD' = +AD$ jika $\angle A < 90^\circ$ dan $-AD$ jika $\angle A > 90^\circ$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Segitiga $\triangle ABC$ memiliki $AB = 10\text{ cm}$, $AC = 7\text{ cm}$, dan proyeksi $AC$ pada $AB$ adalah $AD = 2\text{ cm}$ (lancip). Maka panjang $BC = \sqrt{7^2 + 10^2 - 2(10)(2)} = \sqrt{109} \approx 10{,}44\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada aplikasi proyeksi garis pada geometri segitiga datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 dan memperlihatkan peran sentral proyeksi garis dalam trigonometri segitiga. (Sumber: Euclid, Elements Book II Prop. 12–13).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tanda minus pada $a^2 = b^2 + c^2 - 2cp$ ketika sudut $\angle A$ tumpul (seharusnya tanda tambah $+2cp$ jika $p$ diambil positif di luar segmen $AB$).</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 11: Proyeksi pada Bidang Datar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas proyeksi ortogonal ke ruang tiga dimensi—memproyeksikan titik, garis, dan luas bangun datar pada bidang sembarang, serta memperkenalkan metode Monge dan teknik mencari panjang sejati.</p>
+<summary><h2>Bab 11: Proyeksi pada bidang datar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas proyeksi ortogonal ke ruas garis dan bangun datar miring terhadap bidang datar serta cara memulihkan panjang sebenarnya.</p>
   <details>
-  <summary><h3>A. Proyeksi Ortogonal Titik pada Bidang Melalui Vektor Normal</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus koordinat proyeksi titik ruang $P(x_0, y_0, z_0)$ pada bidang $ax + by + cz + d = 0$.</p>
+  <summary><h3>A. Proyeksi ruas garis pada bidang datar</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas proyeksi titik pada garis (Bab 10) ke proyeksi sebuah ruas garis $AB$ terhadap bidang datar $\Pi$ di ruang tiga dimensi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan koordinat titik proyeksi ortogonal di ruang $\mathbb{R}^3$ pada bidang datar sembarang.</p>
-  <h4>Poin bahasan</h4><p>Vektor normal bidang $\vec{n} = (a, b, c)$; garis normal $P - t\vec{n}$; jarak titik ke bidang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi ortogonal titik $P(x_0, y_0, z_0)$ pada bidang $\Pi: ax + by + cz + d = 0$ memiliki koordinat $P' = (x_0, y_0, z_0) - \frac{ax_0 + by_0 + cz_0 + d}{a^2 + b^2 + c^2}(a, b, c)$, dengan jarak terdekat $\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koordinat 3D: (1) pastikan persamaan bidang berbentuk $ax + by + cz + d = 0$; (2) hitung $t = \frac{ax_0 + by_0 + cz_0 + d}{a^2 + b^2 + c^2}$; (3) tentukan $P' = (x_0 - at,\; y_0 - bt,\; z_0 - ct)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proyeksi titik $P(4, 3, 5)$ pada bidang $x + 2y + 2z - 11 = 0$. Diperoleh pembilang $4 + 6 + 10 - 11 = 9$ dan penyebut $1^2 + 2^2 + 2^2 = 9$, sehingga $t = 1$. Jadi $P' = (4 - 1,\; 3 - 2,\; 5 - 2) = (3, 1, 3)$ (cek: $3 + 2(1) + 2(3) - 11 = 0$). Latihan: Berapakah jarak titik $P(4, 3, 5)$ ke bidang tersebut? Kunci: $\|t\vec{n}\| = 1 \times \sqrt{1+4+4} = 3$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus proyeksi ortogonal titik ke bidang di $\mathbb{R}^3$. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Generalisasi 3D langsung dari Bab 10D.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memindahkan konstanta $d$ ke ruas kiri (atau keliru tanda $+d$ vs $= d$).</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan segmen proyeksi $A'B'$ dari ruas garis $AB$ pada bidang datar $\Pi$ dan mengidentifikasi sudut antara garis dan bidang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyeksi ruas garis $AB$ pada bidang $\Pi$ adalah ruas garis $A'B'$ yang menghubungkan kaki proyeksi ujung $A'$ dan $B'$.</li>
+    <li>Sudut antara garis $AB$ dan bidang $\Pi$ didefinisikan sebagai sudut lancip $\theta$ antara garis $AB$ dan garis proyeksinya $A'B'$.</li>
+    <li>Kasus khusus: jika $AB \perp \Pi$, proyeksinya berupa satu titik tunggal ($A' = B'$); jika $AB \parallel \Pi$, $A'B' = AB$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis proyeksi $A'B'$ adalah bayangan ortogonal ruas garis $AB$ pada bidang $\Pi$; $\theta \in [0^\circ, 90^\circ]$ adalah sudut elevasi garis terhadap bidang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang proyeksi $A'B' = AB \cos\theta$; jarak beda tinggi antara $A$ dan $B$ terhadap $\Pi$ adalah $|AA' - BB'| = AB \sin\theta$ (jika $A, B$ sepihak dari $\Pi$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ruas garis dari $A(1, 2, 3)$ ke $B(5, 5, 15)$ diproyeksikan ortogonal ke bidang $z = 0$ menjadi $A'(1, 2, 0)$ ke $B'(5, 5, 0)$. Panjang bayangannya $A'B' = \sqrt{4^2 + 3^2} = 5$, beda tingginya $15 - 3 = 12$, sehingga panjang asli $AB = \sqrt{5^2 + 12^2} = 13$ dan $\cos\theta = \frac{5}{13}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada proyeksi ortogonal ruas garis lurus terhadap satu bidang datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi langkah antara dari proyeksi titik (Bab 10) menuju proyeksi benda padat multiview (Bab 12). (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur sudut antara garis dan bidang menggunakan garis sembarang di bidang $\Pi$, bukan garis proyeksinya $A'B'$.</p>
   </details>
   <details>
-  <summary><h3>B. Proyeksi Garis pada Bidang dan Sudut Kemiringan Garis-Bidang</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan sudut antara garis dan bidang melalui sudut antara garis asal dengan proyeksi ortogonalnya pada bidang tersebut.</p>
+  <summary><h3>B. Panjang bayangan miring dan faktor pemendekan proyeksi</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana sudut kemiringan menentukan penyusutan panjang proyeksi ortogonal serta cara memulihkan panjang sebenarnya (true length).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan garis proyeksi pada bidang serta menghitung sudut kemiringan garis terhadap bidang.</p>
-  <h4>Poin bahasan</h4><p>Garis proyeksi $g'$ sebagai penghubung proyeksi dua titik pada $g$; sudut garis-bidang $\alpha = 90^\circ - \phi$ (dengan $\phi$ sudut ke vektor normal); hubungan $\sin\alpha = \frac{|\vec{u}\cdot\vec{n}|}{\|\vec{u}\|\|\vec{n}\|}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut antara garis $g$ (berarah $\vec{u}$) dan bidang $\Pi$ (bernormal $\vec{n}$) adalah sudut lancip $\alpha$ antara $g$ dan proyeksi ortogonalnya $g'$ pada $\Pi$, yang memenuhi $\sin\alpha = \frac{|\vec{u} \cdot \vec{n}|}{\|\vec{u}\|\|\vec{n}\|}$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan: (1) untuk menggambar $g'$, proyeksikan dua titik pada $g$ (atau satu titik $P \in g$ dan titik tembus $T = g \cap \Pi$); (2) hitung sudut $\alpha$ lewat $\sin\alpha = \frac{|\vec{u}\cdot\vec{n}|}{\|\vec{u}\|\|\vec{n}\|}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Garis berarah $\vec{u} = (1, 1, \sqrt{2})$ terhadap bidang lantai $z = 0$ ($\vec{n} = (0, 0, 1)$) memenuhi $\sin\alpha = \frac{\sqrt{2}}{\sqrt{1+1+2}\cdot 1} = \frac{\sqrt{2}}{2} \Rightarrow \alpha = 45^\circ$. Latihan: Pada kubus $ABCD.EFGH$ bersisi $a$, berapakah sudut antara diagonal ruang $AG$ dan bidang alas $ABCD$? Kunci: Proyeksi $AG$ di alas adalah $AC = a\sqrt{2}$, dan tinggi $CG = a$, sehingga $\tan\alpha = \frac{a}{a\sqrt{2}} = \frac{1}{\sqrt{2}} \approx 0{,}707 \Rightarrow \alpha \approx 35{,}26^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada garis dan bidang datar di $\mathbb{R}^3$. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan proyeksi titik (11A) dengan rumus pemendekan panjang (Bab 9B).</p>
-  <h4>Kesalahan umum</h4><p>Memakai $\cos\alpha$ pada rumus $\frac{|\vec{u}\cdot\vec{n}|}{\|\vec{u}\|\|\vec{n}\|}$ (padahal nilai itu adalah $\sin\alpha$ karena $\vec{n}$ tegak lurus bidang).</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang sebenarnya ruas garis dari panjang proyeksi dan beda elevasi, atau sebaliknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada gambar tampak atas (proyeksi ke bidang horizontal), setiap garis miring tampak lebih pendek dari panjang sebenarnya ($L_{\text{tampak}} = L_{\text{asli}} \cos\theta$).</li>
+    <li>Metode segitiga bantu (true-length triangle): panjang sebenarnya selalu sisi miring segitiga siku-siku dengan alas $A'B'$ dan tinggi $\Delta z = |BB' - AA'|$.</li>
+    <li>Analisis dua tampak ortogonal (tampak atas dan tampak depan) untuk membaca seluruh tiga koordinat $(x, y, z)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang sebenarnya (true length) adalah jarak Euclidean 3D di ruang: $AB = \sqrt{(x_B-x_A)^2 + (y_B-y_A)^2 + (z_B-z_A)^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$L_{\text{asli}} = \sqrt{L_{\text{proyeksi}}^2 + \Delta h^2}$, dengan $\Delta h$ selisih jarak kedua ujung ke bidang proyeksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada denah atap (tampak atas), sebuah kaso atap tampak sepanjang $4{,}0\text{ m}$, sedangkan pada tampak depan terlihat ujung atasnya lebih tinggi $3{,}0\text{ m}$ dari ujung bawah. Panjang kayu kaso sebenarnya yang harus dibeli adalah $\sqrt{4^2 + 3^2} = 5{,}0\text{ m}$, bukan $4{,}0\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan metode segitiga siku-siku tanpa memerlukan metode putaran grafis (auxiliary view) yang rumit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan konsep pemendekan rusuk yang akan langsung dipakai pada proyeksi isometri Bab 13 dan gambar teknik Bab 17. (Sumber: Theory of Projection in Engineering Drawing).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengukur panjang rusuk miring dari gambar denah tampak atas tanpa memperhitungkan beda ketinggiannya.</p>
   </details>
   <details>
-  <summary><h3>C. Proyeksi Luas Bangun Datar pada Bidang Miring ($L' = L \cos\theta$)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa luas bayangan ortogonal suatu bangun datar pada bidang lain sebanding dengan kosinus sudut antara kedua bidang ($L' = L \cos\theta$).</p>
+  <summary><h3>C. Contoh proyeksi bidang miring: papan miring, atap, dan tangga</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan persoalan nyata tentang proyeksi bidang datar miring seperti papan reklame, atap rumah, dan bidang luncur.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung luas proyeksi ortogonal poligon atau lingkaran pada bidang miring serta sudut antara dua bidang.</p>
-  <h4>Poin bahasan</h4><p>Sudut dihedral $\theta$ antara bidang asal dan bidang proyeksi; dimensi sejajar garis potong tetap ($1$), dimensi tegak lurus menyusut ($\cos\theta$); rumus $L_{\text{proyeksi}} = L_{\text{asal}} \cos\theta$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Apabila bangun datar seluas $L$ terletak pada bidang $\Pi_1$ yang membentuk sudut $\theta$ ($0^\circ \le \theta \le 90^\circ$) dengan bidang $\Pi_2$, maka luas proyeksi ortogonalnya pada $\Pi_2$ adalah $L' = L \cos\theta$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung luas proyeksi: (1) tentukan luas sejati $L$ pada bidang miring; (2) cari sudut dihedral $\theta$ antara kedua bidang (melalui normal $\cos\theta = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{\|\vec{n}_1\|\|\vec{n}_2\|}$); (3) kalikan $L$ dengan $\cos\theta$ (berlaku untuk persegi, segitiga, maupun lingkaran yang menjadi elips!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Atap miring berbentuk persegi panjang seluas $L = 40\text{ m}^2$ memiliki kemiringan $\theta = 30^\circ$ terhadap lantai horizontal. Luas denah lantai di bawah atap tersebut adalah $L' = 40 \cos 30^\circ = 20\sqrt{3} \approx 34{,}64\text{ m}^2$. Latihan: Jika luas denah segitiga pada tampak atas adalah $18\text{ cm}^2$ dan bidang segitiga miring $60^\circ$ terhadap bidang alas, berapakah luas sejati segitiga tersebut? Kunci: $L = \frac{18}{\cos 60^\circ} = 36\text{ cm}^2$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus untuk bangun datar utuh yang terletak pada satu bidang datar; benda lengkung tidak termasuk. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Perluasan dua dimensi dari rumus pemendekan 1D pada Bab 9B.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan luas dengan $\cos^2\theta$ (hanya sisi yang tegak lurus garis engsel yang memendek sebesar $\cos\theta$, sedangkan sisi sejajar engsel tetap).</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang sisi, sudut kemiringan, dan luas bayangan ortogonal pada bidang datar yang miring terhadap lantai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi garis kemiringan terbesar (line of greatest slope) yang tegak lurus terhadap garis engsel perpotongan papan dengan lantai.</li>
+    <li>Sudut $\theta$ antara papan miring dan lantai diukur tepat pada garis kemiringan terbesar tersebut.</li>
+    <li>Penghitungan luas bayangan proyeksi papan di lantai ($L' = L \cos\theta$) dan kebutuhan material penutup atap dari denah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis potong papan dengan bidang datar disebut garis jejak (trace); sudut $\theta$ diukur tegak lurus garis jejak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika denah horizontal atap seluas $A_{\text{denah}}$ dan atap miring bersudut $\theta$ seragam, luas genteng sebenarnya adalah $A_{\text{atap}} = \frac{A_{\text{denah}}}{\cos\theta}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah rumah memiliki luas denah horizontal $80\text{ m}^2$ dengan atap pelana miring seragam $\theta = 30^\circ$ ($\cos 30^\circ \approx 0{,}866$). Luas permukaan atap sebenarnya untuk memesan genteng adalah $\frac{80}{0{,}866} \approx 92{,}38\text{ m}^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan kemiringan bidang seragam pada satu bidang datar tanpa lekukan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan aplikasi langsung rumus $L' = L \cos\theta$ dari Subbab 9.D dalam konstruksi bangunan. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memesan luas genteng sama dengan luas denah lantai rumah ($80\text{ m}^2$) tanpa membagi dengan $\cos\theta$.</p>
   </details>
   <details>
-  <summary><h3>D. Metode Monge: Dua Bidang Saling Tegak Lurus</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan metode geometri deskriptif Gaspard Monge yang memproyeksikan objek ke bidang horizontal ($H$) dan frontal ($V$) lalu merebahkan keduanya ke satu lembar kertas.</p>
+  <summary><h3>D. Memeriksa hasil proyeksi bidang datar pada koordinat dan bangun ruang</h3></summary>
+  <p><strong>Catatan:</strong> Melatih verifikasi proyeksi bangun ruang sederhana (kubus, limas, prisma) pada salah satu bidang alas atau sisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membaca dan menggambar proyeksi Monge dua pandangan untuk titik dan ruas garis ruang.</p>
-  <h4>Poin bahasan</h4><p>Bidang horizontal $H$ dan bidang frontal $V$; sumbu lipat (<em>ground line</em> $x$); pelurusan proyektor vertikal antara tampak atas $A'$ dan tampak depan $A''$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam metode Monge, titik $A(x, y, z)$ diproyeksikan ortogonal ke bidang horizontal $H$ menjadi $A'(x, y)$ dan ke bidang frontal $V$ menjadi $A''(x, z)$. Ketika bidang $H$ diputar $90^\circ$ ke bawah di sepanjang sumbu $x$, titik $A'$ dan $A''$ selalu segaris vertikal pada absis $x$ yang sama (DOKUMEN.PUB / Descriptive Geometry).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur baca-gambar Monge: (1) buat garis sumbu lipat horizontal $x$; (2) tempatkan proyeksi frontal $A''$ di atas sumbu $x$ sejauh ketinggian $z$; (3) tempatkan proyeksi horizontal $A'$ tepat vertikal di bawah $A''$ sejauh kedalaman $y$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik $A(3, 4, 5)$ pada diagram Monge memiliki $A''$ berjarak $5\text{ cm}$ di atas sumbu $x$, dan $A'$ berjarak $4\text{ cm}$ tepat di bawah sumbu $x$ pada garis vertikal $x = 3\text{ cm}$. Latihan: Jika $B'$ dan $B''$ berimpit tepat pada sumbu $x$, di manakah letak titik $B$ dalam ruang 3D? Kunci: Tepat berada di garis perpotongan bidang $H$ dan $V$ ($y = 0, z = 0$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada sistem dua bidang Monge ($H$ dan $V$); sistem tiga bidang kubus kaca dibahas di Bab 12. (Sumber: DOKUMEN.PUB / Descriptive Geometry).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan koordinat 3D (Bab 9C) dengan sistem gambar tampak majemuk Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Tidak menempatkan $A'$ dan $A''$ pada satu garis proyektor vertikal yang sama.</p>
+  <h4>Tujuan</h4>
+  <p>Memetakan titik-titik sudut bangun ruang ke bidang proyeksi serta mengecek kelengkapan sisi yang tampak dan tersembunyi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyeksi titik-titik sudut poliedra ke bidang $z = 0$ (menghilangkan koordinat $z$) lalu menghubungkan rusuk-rusuk yang terhubung di ruang.</li>
+    <li>Identifikasi rusuk yang berimpit menjadi satu titik atau satu garis pada gambar proyeksi.</li>
+    <li>Pemeriksaan batas luar (siluet) bayangan proyeksi poligon.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Siluet proyeksi adalah poligon terluar yang melingkupi seluruh bayangan titik-titik sudut bangun ruang pada bidang gambar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika limas segiempat beraturan $T.ABCD$ berpusat $(0,0,0)$ diproyeksikan ke bidang alas $ABCD$, puncak $T$ jatuh tepat di pusat diagonal alas $(0,0,0)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kubus satuan $[0,1]^3$ jika salah satu diagonal ruangnya berdiri tegak lurus terhadap bidang gambar akan terproyeksi ortogonal sebagai segi enam beraturan dengan sisi $\frac{\sqrt{6}}{3}$, dan bukan persegi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada pengenalan proyeksi bangun polihedra sederhana; tampak multi-arah lengkap dibahas di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri ruang sisi datar (Buku 14) dengan teknik gambar tampak pada Bab 12. (Sumber: Hilbert & Cohn-Vossen, 1952).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira proyeksi ortogonal kubus dari segala arah selalu berbentuk persegi atau persegi panjang.</p>
   </details>
   <details>
-  <summary><h3>E. Menentukan Panjang Sejati Ruas Garis Miring</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan konstruksi segitiga siku-siku Monge untuk menemukan panjang asli ruas garis miring rangkap dari dua gambar proyeksinya.</p>
+  <summary><h3>E. Memeriksa konsistensi gambar proyeksi dengan metode garis tegak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan langkah verifikasi geometris memakai garis-garis proyektor paralel agar hubungan antar-titik pada gambar proyeksi tidak melenceng.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan panjang sejati (<em>true length</em>) dan sudut kemiringan garis miring hanya dari tampak atas dan tampak depan.</p>
-  <h4>Poin bahasan</h4><p>Panjang proyeksi horizontal $L_H$; selisih ketinggian $\Delta z = |z_B - z_A|$; konstruksi segitiga siku-siku pembantu $L_{\text{sejati}} = \sqrt{L_H^2 + \Delta z^2}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika proyeksi horizontal suatu ruas garis $AB$ memiliki panjang $L_H = \sqrt{\Delta x^2 + \Delta y^2}$ dan proyeksi frontalnya menunjukkan selisih ketinggian $\Delta z$, maka panjang sejati ruas garis $AB$ adalah sisi miring segitiga siku-siku dengan kaki $L_H$ dan $\Delta z$: $L = \sqrt{L_H^2 + \Delta z^2}$ (DOKUMEN.PUB / Descriptive Geometry).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur grafis dan hitung: (1) ukur panjang proyeksi atas $A'B' = L_H$; (2) ukur selisih tinggi $\Delta z$ antara $A''$ dan $B''$ pada tampak depan; (3) dirikan segmen tegak lurus sepanjang $\Delta z$ di ujung $A'B'$ untuk membentuk hipotenusa sepanjang $L$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tampak atas sebuah pipa miring memiliki panjang proyeksi $L_H = 12\text{ cm}$, sedangkan pada tampak depan ujung-ujungnya memiliki beda ketinggian $\Delta z = 5\text{ cm}$. Panjang pipa sesungguhnya adalah $\sqrt{12^2 + 5^2} = 13\text{ cm}$, dengan kemiringan terhadap lantai $\tan\alpha = 5/12$ ($\alpha \approx 22{,}6^\circ$). Latihan: Jika panjang tampak depan suatu kabel adalah $L_V = 8\text{ cm}$ dan beda kedalaman pada tampak atas adalah $\Delta y = 6\text{ cm}$, berapakah panjang sejati kabel tersebut? Kunci: $\sqrt{8^2 + 6^2} = 10\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus penentuan panjang sejati ruas garis lurus dari dua pandangan ortogonal. (Sumber: DOKUMEN.PUB / Descriptive Geometry).</p>
-  <h4>Keterkaitan</h4><p>Aplikasi langsung metode Monge (Subbab 11D) dan berguna bagi gambar teknik Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan kuadrat panjang tampak atas dan tampak depan langsung ($\sqrt{L_H^2 + L_V^2}$), padahal komponen $\Delta x$ terhitung dua kali!</p>
-  </details>
-  <details>
-  <summary><h3>F. Proyeksi Sentral Sederhana pada Bidang Pandang</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan formulasi koordinat dasar untuk proyeksi sentral (kamera lubang jarum) dari ruang 3D ke bidang gambar $z = f$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung koordinat titik bayangan pada proyeksi sentral sederhana dan menjelaskan sifat pembagian oleh kedalaman $z$.</p>
-  <h4>Poin bahasan</h4><p>Pusat proyeksi di $(0,0,0)$; bidang layar $z = f$; rasio kesebangunan $(x', y') = \left(\frac{f x}{z},\; \frac{f y}{z}\right)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk kamera lubang jarum berpusat di $O(0,0,0)$ dan bidang gambar di $z = f \gt 0$, setiap titik $P(x, y, z)$ ($z \gt 0$) terpetakan ke titik layar $P'\left(\frac{fx}{z},\; \frac{fy}{z},\; f\right)$ melalui kesebangunan segitiga siku-siku (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung proyeksi sentral: (1) pastikan $z \gt 0$ (objek di depan pusat pandang); (2) bagi koordinat $x$ dan $y$ dengan kedalaman $z$; (3) kalikan dengan jarak layar $f$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bidang layar berada pada $f = 10\text{ cm}$. Dua tiang setinggi $y = 40\text{ cm}$ diletakkan masing-masing pada jarak $z_1 = 50\text{ cm}$ dan $z_2 = 100\text{ cm}$. Tinggi tiang pada gambar layar adalah $y_1' = \frac{10 \times 40}{50} = 8\text{ cm}$ dan $y_2' = \frac{10 \times 40}{100} = 4\text{ cm}$ (makin jauh makin kecil!). Latihan: Ke mana titik-titik yang makin jauh ($z \to \infty$) pada dua rel sejajar $x = \pm 50, y = -20$ memusat di layar? Kunci: Keduanya memusat ke titik hilang bersama $(0, 0, f)$!</p>
-  <h4>Batas Cakupan</h4><p>Pengenalan rumus dasar proyeksi perspektif satu titik hilang; teori geometri proyektif penuh berada di luar buku ini. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Mengkuantifikasi perbedaan proyeksi sentral vs sejajar yang diperkenalkan pada Bab 8D.</p>
-  <h4>Kesalahan umum</h4><p>Mengira tinggi bayangan berkurang secara linear terhadap jarak $z$ (padahal berbanding terbalik $1/z$).</p>
+  <h4>Tujuan</h4>
+  <p>Menguji kesesuaian posisi titik sudut benda ruang terhadap hasil proyeksinya memakai garis proyektor sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menarik garis proyektor tegak lurus bidang acuan dari setiap titik sudut pada tampak samping menuju tampak atas.</li>
+    <li>Memastikan tidak ada titik yang bergeser ke kiri atau kanan di luar jalur proyektornya.</li>
+    <li>Memeriksa pelabelan titik berimpit (misalnya titik atas $E$ dan titik bawah $A$ yang berproyeksi di posisi sama ditulis sebagai $E/A$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis proyektor (projection lines) adalah garis tipis bantu yang menghubungkan fitur yang sama antardua bidang proyeksi tegak lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap titik ruang $P(x, y, z)$ harus berbagi koordinat $x$ yang identik pada tampak depan $(x, z)$ dan tampak atas $(x, y)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada balok $ABCD.EFGH$, titik $E$ di atas $A$ pada tampak atas harus tepat berimpit di posisi $A$, dan pada tampak depan harus berada tepat di atas garis proyektor vertikal yang sama dengan $A$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada keselarasan koordinat dasar sebelum menyusun tata letak tampak tiga arah di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi aturan emas keselarasan gambar yang digunakan penuh di Bab 12, 17, dan 18. (Sumber: SlideShare Proyeksi Orthogonal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar tampak atas dan tampak depan secara terpisah tanpa menyelaraskan lebar $x$ keduanya di garis vertikal yang sama.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 12: Menggambar Tampak Atas dan Samping</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan standar gambar teknik multiview—memproyeksikan benda 3D ke dalam tiga pandangan utama (tampak depan, tampak atas, dan tampak samping) beserta konvensi garis dan proyeksinya.</p>
+<summary><h2>Bab 12: Menggambar tampak atas dan samping</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas standar gambar multiview (tampak depan, atas, dan samping) menurut proyeksi Amerika dan Eropa, teknik garis miter 45 derajat, serta rekonstruksi bentuk 3D.</p>
   <details>
-  <summary><h3>A. Sistem Kubus Kaca dan Tiga Tampak Utama</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan analogi kotak kaca transparan (<em>glass box</em>) untuk membungkus objek dan membentangkan enam sisinya menjadi tampak atas, depan, dan samping.</p>
+  <summary><h3>A. Memilih arah pandang utama (tampak depan, atas, dan samping)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kaidah pemilihan tampak depan utama pada benda tiga dimensi agar dua tampak pendamping lainnya memberikan informasi maksimal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan arah pandang tampak depan, atas, dan samping serta membentangkan kotak proyeksi menjadi bidang datar.</p>
-  <h4>Poin bahasan</h4><p>Enam sisi kubus kaca; tiga pandangan utama (depan, atas, samping kanan/kiri); pengawetan lebar, tinggi, dan kedalaman antar-tampak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam metode kubus kaca, objek dibayangkan berada di dalam kotak transparan dengan enam dinding yang saling tegak lurus. Proyeksi ortogonal pada dinding depan, atas, dan samping membentuk tiga tampak utama yang berbagi ukuran dimensi berpasangan: lebar ($x$) pada tampak depan &amp; atas, tinggi ($z$) pada depan &amp; samping, serta kedalaman ($y$) pada atas &amp; samping (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan tampak utama: (1) pilih arah tampak depan yang paling banyak memperlihatkan ciri bentuk dan sisi terpanjang objek; (2) putar $90^\circ$ ke atas untuk tampak atas, dan $90^\circ$ ke samping untuk tampak samping.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah balok berukuran panjang $10\text{ cm}$, kedalaman $6\text{ cm}$, dan tinggi $4\text{ cm}$ menghasilkan tampak depan $10 \times 4\text{ cm}$, tampak atas $10 \times 6\text{ cm}$, dan tampak samping $6 \times 4\text{ cm}$. Latihan: Dimensi apa saja yang harus selalu sama persis antara tampak depan dan tampak samping? Kunci: Dimensi ketinggian ($z$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan dan pembentangan tiga tampak utama. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengembangkan metode dua bidang Monge (Bab 11D) menjadi sistem tiga tampak gambar teknik.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar tampak atas dengan lebar yang tidak sejajar dan tidak sama panjang dengan tampak depan.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan orientasi terbaik untuk tampak depan suatu objek 3D serta memahami hubungan enam arah pandang kotak kaca.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konsep kotak kaca (glass box): benda diletakkan di dalam kubus transparan sehingga proyeksi ortogonal jatuh ke 6 sisi kotak yang kemudian dibuka rata.</li>
+    <li>Kriteria memilih tampak depan: pilih sisi yang paling informatif memperlihatkan bentuk khas benda, memiliki bagian terpanjang, dan paling sedikit garis tersembunyi.</li>
+    <li>Penentuan tiga tampak baku yang cukup untuk kebanyakan komponen: tampak depan, tampak atas, dan tampak samping (kanan atau kiri).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tampak ortogonal multiview adalah sistem proyeksi ortogonal pada tiga bidang yang saling tegak lurus ($xy$, $xz$, $yz$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tiga dimensi benda dipetakan oleh tiga tampak: Depan memuat (lebar $x$, tinggi $z$); Atas memuat (lebar $x$, kedalaman $y$); Samping memuat (kedalaman $y$, tinggi $z$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk sebuah anak tangga berbentuk huruf L, sisi samping profil L dipilih sebagai tampak depan karena langsung memperlihatkan undakan tingginya, sedangkan tampak atas dan samping kanan cukup berupa persegi panjang berbatas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada sistem tiga tampak standar; objek kompleks yang memerlukan tampak potong dibahas singkat di Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan proyeksi bidang Bab 11 dengan standar gambar teknik internasional. (Sumber: ISO 128; SlideShare Proyeksi Orthogonal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih sisi polos yang tidak memperlihatkan lubang atau lekukan khas sebagai tampak depan utama.</p>
   </details>
   <details>
-  <summary><h3>B. Proyeksi Amerika (Kuadran III) vs Proyeksi Eropa (Kuadran I)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan tata letak penempatan tampak atas dan tampak samping antara standar Amerika (ISO-A) dan standar Eropa (ISO-E).</p>
+  <summary><h3>B. Perbedaan standar proyeksi Amerika (kuadran III) dan Eropa (kuadran I)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan dua standar tata letak gambar multiview yang berlaku di dunia teknik agar pembaca tidak tertukar membaca gambar kerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan simbol serta aturan penempatan tampak pada proyeksi Kuadran I (Eropa) dan Kuadran III (Amerika).</p>
-  <h4>Poin bahasan</h4><p>Urutan pengamat–bidang–objek (Kuadran III) vs pengamat–objek–bidang (Kuadran I); letak tampak atas dan samping kiri/kanan; simbol kerucut terpancung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada <strong>Proyeksi Eropa (Kuadran I)</strong>, bidang proyeksi berada di belakang objek sehingga tampak atas diletakkan di <em>bawah</em> tampak depan dan tampak samping kiri diletakkan di <em>kanan</em> tampak depan. Pada <strong>Proyeksi Amerika (Kuadran III)</strong>, bidang proyeksi berada di antara pengamat dan objek sehingga tampak atas diletakkan di <em>atas</em> tampak depan dan tampak samping kanan di <em>kanan</em> tampak depan (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi standar: (1) periksa simbol proyeksi di etiket (lingkaran konsentris di sebelah kiri trapesium = Eropa/Kuadran I; di sebelah kanan = Amerika/Kuadran III); (2) tempatkan setiap pandangan sesuai aturan kuadran yang dipilih tanpa mencampur keduanya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah tangga bertingkat menghadap ke kiri memiliki sisi tinggi di kanan. Pada proyeksi Amerika (Kuadran III), tampak samping kanan diletakkan di sebelah kanan tampak depan. Namun pada proyeksi Eropa (Kuadran I), tampak dari sisi kiri diletakkan di sebelah kanan tampak depan. Latihan: Mengapa pencampuran letak tampak Eropa dan Amerika dalam satu gambar kerja sangat berbahaya? Kunci: Karena operator bengkel akan membaca sisi kiri benda sebagai sisi kanan, menghasilkan komponen terbalik (cermin).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aturan tata letak Kuadran I dan III sesuai standar gambar teknik. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung dalam kajian kasus gambar teknik pada Bab 17C dan proyek mini Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan tampak atas di atas tampak depan sambil meletakkan tampak samping kiri di kanan tampak depan (mencampur Kuadran I dan III).</p>
+  <h4>Tujuan</h4>
+  <p>Membedakan tata letak tampak atas dan samping pada proyeksi Amerika (sudut ketiga) dan proyeksi Eropa (sudut pertama) beserta simbolnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyeksi Amerika (Third-Angle Projection, Kuadran III): bidang gambar berada di antara pengamat dan benda; tampak atas diletakkan DI ATAS tampak depan, tampak kanan diletakkan DI KANAN tampak depan.</li>
+    <li>Proyeksi Eropa (First-Angle Projection, Kuadran I): benda berada di antara pengamat dan bidang proyeksi; tampak atas diletakkan DI BAWAH tampak depan, tampak kiri diletakkan DI KANAN tampak depan.</li>
+    <li>Pengenalan simbol standar ISO (kerucut terpancung tampak samping dan tampak lingkaran) pada etiket gambar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol Proyeksi Amerika menampilkan lingkaran konsentris di sebelah kiri trapesium kerucut terpancung; Proyeksi Eropa menampilkannya di sebelah kanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan tata letak Amerika: Atas di atas Depan, Kanan di kanan Depan. Aturan Eropa: Atas di bawah Depan, Kiri di kanan Depan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah L-bracket menghadap ke kanan pada tampak depan, dalam proyeksi Amerika tampak dari sisi kanannya diletakkan di sebelah kanan tampak depan; namun dalam proyeksi Eropa gambar tampak dari sisi kiri-lah yang diletakkan di sebelah kanan tampak depan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengenalkan kedua standar untuk literasi gambar; proyeksi mini Bab 18 akan memilih satu standar secara konsisten (disarankan Amerika).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kesalahan fatal membaca arah lubang atau coakan terbalik saat bekerja dengan gambar teknik di Bab 17. (Sumber: ISO 128; SlideShare Proyeksi Orthogonal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur tata letak tampak atas ala Amerika dengan tampak samping ala Eropa dalam satu lembar gambar yang sama.</p>
   </details>
   <details>
-  <summary><h3>C. Konvensi Garis Tampak, Garis Tersembunyi, dan Garis Sumbu</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan hirarki jenis garis ISO pada gambar tampak majemuk agar fitur internal seperti lubang dan alur belakang terbaca jelas.</p>
+  <summary><h3>C. Menggambar tampak atas dan tampak depan dengan garis proyektor</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan langkah demi langkah menggambar tampak depan dan tampak atas secara selaras menggunakan garis proyektor dan garis putus-putus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggunakan dan membedakan garis tepi nyata, garis gores tersembunyi, serta garis sumbu simetri sesuai prioritas garis.</p>
-  <h4>Poin bahasan</h4><p>Garis tebal kontinu (tepi terlihat); garis gores putus-putus sedang (tepi tersembunyi/<em>hidden line</em>); garis gores-titik tipis (sumbu pusat); urutan prioritas garis tumpang tindih.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam standar gambar proyeksi ortogonal, tepi yang terlihat langsung digambar dengan <strong>garis kontinu tebal</strong>, tepi terhalang di balik permukaan digambar dengan <strong>garis putus-putus</strong> (<em>dashed</em>), dan sumbu simetri atau pusat lubang digambar dengan <strong>garis sumbu</strong> (gores panjang-pendek bergantian tipis), dengan urutan prioritas: garis nyata &gt; garis tersembunyi &gt; garis sumbu (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penggambaran fitur tersembunyi: (1) lacak batas lubang atau ceruk dari tampak lain memakai garis bantu tipis; (2) gambar garis putus-putus mulai tepat menyentuh garis batas luar (jangan menyisakan celah mengambang); (3) jika garis nyata menumpuk di posisi yang sama dengan garis tersembunyi, tampilkan hanya garis nyata.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah balok berlubang silinder tembus dari atas ke bawah tampak sebagai lingkaran utuh pada tampak atas, tetapi pada tampak depan dan samping dinding lubangnya digambar sebagai dua garis vertikal putus-putus yang diapit satu garis sumbu di tengahnya. Latihan: Jika sebuah alur persegi terlihat di tampak depan, tetapi berimpit dengan lubang di bagian belakang pada koordinat yang sama, garis mana yang digambar? Kunci: Garis kontinu tebal (garis nyata mengalahkan garis tersembunyi).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada tiga jenis garis utama gambar tampak tiga arah. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Esensial untuk membaca dan menyusun gambar tampak pada Subbab 12D–12E dan Bab 17–18.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan garis putus-putus untuk lubang tembus atau tidak menggambar garis sumbu pada benda silindris.</p>
+  <h4>Tujuan</h4>
+  <p>Menggambar pasangan tampak depan dan tampak atas suatu objek bertingkat lengkap dengan garis tepi tampak dan garis tersembunyi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menentukan lebar total $x$, tinggi $z$, dan kedalaman $y$ sebelum membagi area kertas.</li>
+    <li>Menggambar tampak depan terlebih dahulu, lalu menarik garis proyektor vertikal tipis ke area tampak atas untuk mengunci seluruh batas lebar $x$.</li>
+    <li>Membedakan garis tebal kontinu (tepi terlihat) dengan garis putus-putus (hidden line) untuk tepi atau lubang yang tertutup di balik permukaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis tersembunyi (hidden line) digambar putus-putus tipis untuk menunjukkan fitur internal atau tepi belakang yang terhalang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lebar pada tampak depan $\equiv$ lebar pada tampak atas (garis proyektor vertikal menghubungkan setiap titik sudut yang bersesuaian).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Balok berukuran $8\text{ cm} \times 4\text{ cm} \times 5\text{ cm}$ berlubang silinder tembus berdiameter $2\text{ cm}$ di tengahnya: pada tampak atas terlihat lingkaran $\varnothing 2\text{ cm}$ bergaris utuh, sedangkan pada tampak depan lubang silinder itu terlihat sebagai dua garis vertikal putus-putus berjarak $2\text{ cm}$ di tengah balok.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan objek balok berlubang atau bertangga sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dua dari tiga tampak wajib yang akan dilengkapi tampak samping pada Subbab 12.D. (Sumber: ISO 128).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menggambar garis putus-putus untuk lubang atau alur yang berada di belakang bidang depan.</p>
   </details>
   <details>
-  <summary><h3>D. Penyelarasan Antar-Tampak dengan Garis Bantu $45^\circ$ (Mitre Line)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan teknik penyelarasan mekanis antara tampak atas dan tampak samping menggunakan garis pantul bersudut $45^\circ$.</p>
+  <summary><h3>D. Menggambar tampak samping dengan bantuan garis sudut 45 derajat (miter line)</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan teknik garis miter $45^\circ$ untuk mentransfer ukuran kedalaman $y$ dari tampak atas ke tampak samping tanpa mengukur ulang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memindahkan dimensi kedalaman dari tampak atas ke tampak samping secara akurat memakai garis $45^\circ$ tanpa mengukur ulang dengan penggaris.</p>
-  <h4>Poin bahasan</h4><p>Garis proyektor vertikal (depan–atas) dan horizontal (depan–samping); garis pantul $45^\circ$ (<em>mitre line</em>) di kuadran kosong; jaminan kesamaan kedalaman.</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis bantu $45^\circ$ adalah garis diagonal bergradien $\pm 1$ yang ditarik dari titik pertemuan batas tampak atas dan tampak samping (pada sudut $45^\circ$ terhadap sumbu horizontal dan vertikal), berfungsi memantulkan garis proyektor horizontal dari tampak atas menjadi garis proyektor vertikal tepat ke tampak samping sehingga setiap koordinat kedalaman $y$ otomatis sama (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur gambar dengan <em>mitre line</em>: (1) tarik garis tipis dari sudut kanan atas batas tampak depan (pada Kuadran III) membentuk sudut $45^\circ$ ke kanan atas; (2) tarik garis horizontal dari setiap fitur kedalaman di tampak atas sampai menyentuh garis $45^\circ$; (3) belokkan tegak lurus ke bawah menuju tampak samping.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tampak atas sebuah blok menunjukkan takikan sedalam $2{,}5\text{ cm}$ dari muka depan. Dengan menarik garis horizontal dari takikan hingga memantul di garis $45^\circ$ lalu turun ke tampak samping kanan, lebar takikan pada tampak samping otomatis tergambar tepat $2{,}5\text{ cm}$ tanpa perlu diukur lagi. Latihan: Di kuadran manakah garis $45^\circ$ ditempatkan jika kita memakai proyeksi Eropa (Kuadran I) dengan tampak atas di bawah dan tampak samping kiri di kanan? Kunci: Di kuadran kanan bawah (miring ke kanan bawah dari sudut kanan bawah kotak tampak depan).</p>
-  <h4>Batas Cakupan</h4><p>Teknik konstruksi penyelarasan 2D untuk memastikan konsistensi tiga pandangan. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan ukuran ruang dari Bab 12A dengan teknik menggambar cepat Bab 18B.</p>
-  <h4>Kesalahan umum</h4><p>Menarik garis $45^\circ$ dari pojok benda yang menonjol, bukan dari garis tepi pembatas terluar tampak depan.</p>
+  <h4>Tujuan</h4>
+  <p>Menggambar tampak samping secara presisi dari tampak depan dan tampak atas menggunakan garis proyektor horizontal serta garis bantu $45^\circ$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menarik garis bantu bersudut $45^\circ$ (miter line) di kuadran kosong sebelah kanan tampak atas (atau di sudut penyambung sesuai standar proyeksi).</li>
+    <li>Mentransfer setiap garis kedalaman $y$ secara horizontal dari tampak atas ke garis $45^\circ$, lalu memantulkannya secara vertikal ke tampak samping.</li>
+    <li>Mentransfer seluruh ketinggian $z$ secara horizontal dari tampak depan ke tampak samping; perpotongan keduanya langsung membentuk tampak samping.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis miter $45^\circ$ bertindak sebagai cermin pemantul yang mengubah koordinat kedalaman vertikal $y$ pada tampak atas menjadi koordinat horizontal $y$ pada tampak samping.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Karena $\tan 45^\circ = 1$, jarak horizontal dari garis lipat ke tampak samping selalu tepat sama dengan jarak vertikal dari garis lipat ke tampak atas ($\Delta x_{\text{samping}} = \Delta y_{\text{atas}}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah coakan sedalam $2\text{ cm}$ dari depan pada tampak atas diproyeksikan ke kanan menyentuh garis $45^\circ$, lalu turun vertikal ke tampak samping untuk langsung menandai lebar coakan $2\text{ cm}$ tanpa perlu memakai penggaris ukur lagi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada konstruksi grafis tiga tampak standar pada satu bidang kertas datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan konsistensi ukuran di antara tiga tampak sebelum masuk ke proyeksi isometri di Bab 13 dan proyek mini di Bab 18. (Sumber: Theory of Projection in Engineering Drawing).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar garis miter dengan sudut selain $45^\circ$ (sehingga kedalaman di tampak samping memanjang atau menyusut dibanding tampak atas).</p>
   </details>
   <details>
-  <summary><h3>E. Membaca Kembali Bentuk 3D dari Tiga Tampak 2D</h3></summary>
-  <p><strong>Catatan:</strong> Melatih kemampuan rekonstruksi spasial untuk membayangkan dan memvalidasi objek 3D unik dari tiga gambar proyeksi ortogonal.</p>
+  <summary><h3>E. Merekonstruksi bentuk 3D dari dua atau tiga gambar tampak</h3></summary>
+  <p><strong>Catatan:</strong> Melatih keterampilan membaca terbalik (reverse visualization): membayangkan atau mensketsa objek 3D hanya dari gambar tampak 2D.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merekonstruksi bentuk 3D dari tiga tampak 2D dan mengidentifikasi kapan dua tampak saja belum cukup (ambigu).</p>
-  <h4>Poin bahasan</h4><p>Pemetaan setiap titik/garis di tiga pandangan secara serentak; eliminasi kandidat bentuk yang kontradiktif; perlunya tampak ketiga untuk menghilangkan ambiguitas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rekonstruksi 3D dilakukan dengan berpotongan ruang (<em>visual hull</em>): setiap tampak membatasi siluet ekstrusi objek sepanjang sumbu pandangnya, dan irisan ketiga ekstrusi tersebut beserta garis tersembunyinya menentukan geometri benda secara unik (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca 3 tampak: (1) baca siluet terluar balok pembungkus dari ketiga tampak; (2) cocokkan setiap bidang tertutup pada tampak depan dengan letak kedalamannya di tampak atas/samping (apakah rata depan, mundur ke belakang, atau miring); (3) periksa garis putus-putus untuk lubang atau ceruk tersembunyi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Suatu benda memiliki tampak depan berupa persegi $4 \times 4\text{ cm}$ dan tampak samping berupa persegi $4 \times 4\text{ cm}$. Dua tampak itu saja masih ambigu: benda bisa berupa kubus $4 \times 4 \times 4$ atau silinder tegak berdiameter $4$ dan tinggi $4$! Tampak ataslah yang memutuskannya (persegi vs lingkaran). Latihan: Jika tampak depan, tampak atas, dan tampak samping semuanya berupa segitiga sama kaki berukuran alas $6\text{ cm}$ dan tinggi $6\text{ cm}$ (tanpa garis bagi tambahan di alasnya), bangun apakah itu? Kunci: Limas atau tetrahedron/kerucut tidak mungkin karena tampak atas kerucut adalah lingkaran; tiga segitiga identik dengan sumbu berpotongan dapat berupa bidang miring atau piramida bersisi tertentu—periksa letak puncak di ketiga pandangan!</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada teknik rekonstruksi logis untuk benda bertingkat dan bersudut sederhana menuju Bab 18D. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi keterampilan inti uji baca silang pada Bab 18D.</p>
-  <h4>Kesalahan umum</h4><p>Hanya melihat satu tampak saja dan langsung menebak benda 3D-nya tanpa memeriksa kesesuaian dua tampak lainnya.</p>
+  <h4>Tujuan</h4>
+  <p>Merekonstruksi objek ruang yang konsisten dengan dua tampak yang diketahui dan membuktikan mengapa dua tampak saja terkadang ambigu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teknik membaca: cocokkan setiap garis dan batas wilayah di tampak depan dengan fitur koresponden di tampak atas melalui garis proyektor.</li>
+    <li>Kasus ambiguitas dua tampak: tampak depan persegi dan tampak atas persegi dengan satu lingkaran di tengah bisa berupa kubus berlubang silinder atau kubus bertiang silinder di atasnya.</li>
+    <li>Peran penentu tampak ketiga (tampak samping) untuk menghilangkan seluruh ambiguitas bentuk 3D.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ambiguitas multiview terjadi apabila dua benda 3D berbeda memiliki dua tampak proyeksi yang identik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap fitur pada tampak depan harus memiliki pasangannya pada tampak atas (koordinat $x$) dan tampak samping (koordinat $z$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Diberikan tampak depan berupa persegi $4 \times 4$ dengan garis horizontal di $z = 2$, dan tampak atas berupa persegi $4 \times 4$ dengan garis vertikal di $x = 2$. Kedua tampak itu bisa cocok untuk dua benda berbeda: balok bertangga siku-siku maupun balok berbidang miring! Menambahkan tampak samping langsung membedakan profil tangga siku-siku dari profil segitiga miring.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada benda-benda poliedra dan silinder dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kemampuan berpikir spasial dua arah (3D $\to$ 2D dan 2D $\to$ 3D) untuk Bab 13 dan Bab 17. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyimpulkan bentuk 3D hanya dari satu atau dua tampak tanpa mengecek kemungkinan bentuk alternatif.</p>
+  </details>
+  <details>
+  <summary><h3>F. Memeriksa kesesuaian antar-tampak dan daftar periksa kelengkapan</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan daftar periksa sistematis untuk mengaudit gambar tampak tiga arah agar bebas dari garis hilang atau ketidaksesuaian ukuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melakukan audit silang terhadap dimensi, kelurusan proyektor, garis tersembunyi, dan garis sumbu simetri pada gambar tiga tampak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek 1 (Keselarasan): semua batas fitur tampak depan sejajar vertikal dengan tampak atas dan sejajar horizontal dengan tampak samping.</li>
+    <li>Cek 2 (Kelengkapan garis): setiap perubahan kedalaman atau lekukan muncul di ketiga tampak (sebagai garis utuh atau garis putus-putus).</li>
+    <li>Cek 3 (Garis sumbu/centerline): setiap fitur silinder atau lubang lingkaran memiliki garis sumbu putus-titik (chain line) yang memotong pusat lingkaran.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis sumbu (centerline) adalah garis tipis berpola titik-strip yang menandai pusat simetri lubang atau silinder.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan prioritas garis tumpang-tindih: Garis utuh (visible) mengalahkan garis putus-putus (hidden), dan garis putus-putus mengalahkan garis sumbu (centerline).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pemeriksaan gambar tampak sebuah pelat berlubang: ditemukan 2 garis proyektor di tampak depan belum memiliki pasangan garis putus-putus di tampak samping; penambahan 2 garis putus-putus dan 1 garis sumbu melengkapi gambar agar siap diproduksi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 12 dan menjadi standar evaluasi wajib pada proyek mini Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan gambar tiga tampak yang rapi sebelum belajar menyajikan gambar 3D isometri di Bab 13. (Sumber: ISO 128).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan garis putus-putus yang berada di balik fitur utuh sehingga lubang internal tidak terlihat pada tampak samping.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 13: Proyeksi Isometri Sederhana</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji proyeksi isometri sebagai bentuk aksonometri paling populer yang menampilkan tiga muka benda dalam satu pandangan tunggal bersumbu simetris $120^\circ$.</p>
+<summary><h2>Bab 13: Proyeksi isometri sederhana</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas gambar 3D proyeksi isometri bersumbu 30 derajat, metode kotak pembungkus, konstruksi garis non-isometris dan elips 4-pusat, serta konversi dari tiga tampak ortogonal.</p>
   <details>
-  <summary><h3>A. Sudut Sumbu Isometri $30^\circ$-$30^\circ$-$90^\circ$ dan Rasio Aksonometrik</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan orientasi tiga sumbu utama proyeksi isometri terhadap garis horizontal dan sudut antar-sumbunya sebesar $120^\circ$.</p>
+  <summary><h3>A. Sudut tiga puluh derajat dan ketiga sumbu utama isometri</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan orientasi sumbu aksonometrik pada proyeksi isometri di mana ketiga sumbu koordinat membentuk sudut sama besar satu sama lain.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyiapkan kerangka sumbu isometri bersudut $30^\circ$-$30^\circ$-$90^\circ$ dan menjelaskan simetri ketiga sumbu utamanya.</p>
-  <h4>Poin bahasan</h4><p>Sumbu vertikal $z$ ($90^\circ$); sumbu $x$ dan $y$ membentuk $30^\circ$ ke kiri dan kanan garis horizontal; sudut $120^\circ$ antar-sumbu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi isometri adalah proyeksi ortogonal khusus di mana ketiga sumbu koordinat ruang $(x, y, z)$ membentuk sudut yang sama besar terhadap bidang proyeksi ($\arcsin(1/\sqrt{3}) \approx 35{,}26^\circ$), sehingga bayangan ketiga sumbu terpisah tepat $120^\circ$ satu sama lain: sumbu $z$ vertikal dan sumbu $x, y$ miring $30^\circ$ terhadap horizontal (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembuatan sumbu: (1) tarik garis bantu horizontal tipis; (2) dari titik asal $O$, tarik sumbu $z$ tegak lurus ke atas ($90^\circ$); (3) gunakan penggaris segitiga $30^\circ\text{–}60^\circ$ untuk menarik sumbu $x$ ke kiri atas $30^\circ$ dan sumbu $y$ ke kanan atas $30^\circ$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah kubus diputar $45^\circ$ mengelilingi sumbu vertikal lalu dimiringkan ke depan sebesar $35{,}26^\circ$ hingga diagonal ruangnya tepat mengarah ke pengamat. Pada posisi ini ketiga muka kubus tampak simetris membentuk huruf Y dengan sudut antar-rusuk $120^\circ$. Latihan: Jika sudut kedua sumbu mendatar adalah $30^\circ$ di atas garis horizontal, berapakah sudut antara sumbu $x$ dan sumbu $z$? Kunci: $180^\circ - 60^\circ = 120^\circ$ (atau $90^\circ + 30^\circ = 120^\circ$).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada geometri sumbu isometri normal; varian terbalik/horizontal hanya disebut singkat. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengkhususkan proyeksi ortogonal Bab 9 menjadi gambar piktorial 3D tunggal.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar kedua sumbu alas dengan sudut $45^\circ$ seperti proyeksi miring alih-alih $30^\circ$.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami alasan geometris sudut $30^\circ$ dari garis horizontal dan sudut $120^\circ$ antarsumbu pada gambar isometri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga sumbu isometri ($x, y, z$) muncul dari satu titik pangkal dengan sudut saling berjarak tepat $120^\circ$.</li>
+    <li>Orientasi baku: sumbu vertikal $z$ tegak lurus ($90^\circ$), sedangkan sumbu $x$ dan $y$ miring $30^\circ$ ke kiri dan ke kanan terhadap garis horizontal.</li>
+    <li>Makna 'isometri' (ukuran sama): ketiga sumbu memiliki faktor pemendekan yang identik terhadap bidang gambar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyeksi isometri adalah proyeksi ortogonal di mana benda diputar sehingga ketiga sumbu utama membentuk sudut sama ($\approx 35{,}26^\circ$) terhadap bidang proyeksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktor pemendekan isometri teoretis: $\cos(35{,}26^\circ) = \sqrt{\frac{2}{3}} \approx 0{,}8165$; dalam gambar teknik praktis (isometric drawing), panjang sepanjang sumbu digambar $1:1$ ($100\%$) agar langsung terbaca mistar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menggambar kubus bersisi $5\text{ cm}$ secara gambar isometri praktis, tarik garis sumbu vertikal $5\text{ cm}$, lalu dua garis miring $30^\circ$ ke kanan dan ke kiri masing-masing sepanjang $5\text{ cm}$ (pada proyeksi isometri sejati panjangnya $5 \times 0{,}8165 \approx 4{,}08\text{ cm}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membedakan istilah proyeksi isometri teoretis ($0{,}8165$) dan gambar isometri praktis ($1:1$), lalu menggunakan skala $1:1$ untuk latihan menggambar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alternatif tampilan 3D tunggal yang melengkapi tiga tampak ortogonal Bab 12. (Sumber: ISO 5456-3; Theory of Projection in Engineering Drawing).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar sumbu miring dengan sudut $45^\circ$ seperti proyeksi miring, yang merusak kesamaan sudut $120^\circ$ antarsumbu.</p>
   </details>
   <details>
-  <summary><h3>B. Skala Pemendekan Teoretis ($\approx 0{,}816$) vs Gambar Isometri Standar ($1:1$)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan <em>proyeksi isometri</em> murni (yang memendek sebesar $\sqrt{2/3} \approx 0{,}816$) dari <em>gambar isometri</em> praktis berskala penuh $1:1$.</p>
+  <summary><h3>B. Metode kotak pembungkus (boxing) untuk menggambar balok dan benda bertangga</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan teknik kotak pembungkus agar benda berlekuk atau bertangga tetap proporsional dan sejajar sumbu saat digambar dalam isometri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang terproyeksi teoretis $0{,}816L$ dan memahami alasan standar industri menggambar skala $1:1$ langsung di sumbu.</p>
-  <h4>Poin bahasan</h4><p>Faktor pemendekan isometri $\cos(35{,}26^\circ) = \sqrt{2/3} \approx 0{,}8165$; perbedaan istilah <em>isometric projection</em> vs <em>isometric drawing</em>; penyederhanaan $1:1$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Secara matematis, karena ketiga sumbu membentuk sudut $\alpha \approx 35{,}26^\circ$ dengan bidang gambar, setiap panjang $L$ sepanjang sumbu isometri memendek menjadi $L' = L \cos(35{,}26^\circ) = \sqrt{\frac{2}{3}} L \approx 0{,}816 L$ (<strong>proyeksi isometri sejati</strong>). Dalam praktik gambar teknik, faktor $0{,}816$ sering diabaikan dan panjang digambar $1:1$ (<strong>gambar isometri</strong>) karena bentuknya tetap sebangun dan diperbesar $\approx 22{,}5\%$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur konversi: (1) jika diminta hasil proyeksi ortogonal eksak, kalikan panjang rusuk sumbu dengan $\sqrt{2/3} \approx 0{,}816$; (2) jika diminta membuat gambar isometri kerja di kertas milimeter/kotak isometri, ukur panjang rusuk langsung $1:1$ pada garis $30^\circ$ dan $90^\circ$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kubus bersisi $10\text{ cm}$ dalam proyeksi isometri eksak memiliki panjang garis rusuk pada gambar sebesar $10 \times \sqrt{2/3} \approx 8{,}16\text{ cm}$, sedangkan pada gambar isometri standar digambar $10\text{ cm}$ penuh. Latihan: Berapa persen gambar isometri $1:1$ lebih besar secara linear daripada proyeksi isometri sejati? Kunci: $\frac{1}{\sqrt{2/3}} = \sqrt{1{,}5} \approx 1{,}2247$, yakni $22{,}5\%$ lebih besar.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pemendekan sepanjang sumbu isometri; garis non-isometri dibahas di Subbab 13C. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung rumus pemendekan $\cos\alpha$ dari Bab 9B pada sumbu isometri.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan panjang $0{,}816 L$ pada satu sumbu dengan $1{,}0 L$ pada sumbu lainnya dalam gambar yang sama.</p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan metode kotak pembungkus isometri untuk menggambar balok, anak tangga, dan coakan bersudut siku-siku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: Gambar kotak balok pembungkus berukuran total $P \times L \times T$ sepanjang tiga sumbu isometri $30^\circ$-$30^\circ$-$90^\circ$.</li>
+    <li>Langkah 2: Ukur jarak fitur bertangga atau coakan hanya di sepanjang garis yang sejajar ketiga sumbu isometri (isometric lines).</li>
+    <li>Langkah 3: Hubungkan titik-titik hasil pengukuran lalu tebalkan tepi akhir dan hapus garis kotak bantu.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis isometris adalah garis pada benda yang sejajar dengan salah satu dari ketiga sumbu utama $x, y, z$; hanya garis isometris yang boleh diukur langsung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap titik sudut $(x, y, z)$ diplot di kertas gambar pada posisi: $X_{\text{kertas}} = (x - y)\cos 30^\circ$, $Y_{\text{kertas}} = z + (x + y)\sin 30^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah balok $6 \times 4 \times 4\text{ cm}$ dipotong coakan atas kanan berukuran $3 \times 4 \times 2\text{ cm}$. Setelah kotak $6 \times 4 \times 4\text{ cm}$ digambar, ukur $3\text{ cm}$ dari kanan sepanjang sumbu panjang dan $2\text{ cm}$ ke bawah sepanjang sumbu tinggi, lalu hubungkan rusuk pemotongnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada benda bertepi sejajar sumbu utama; garis miring non-isometris dibahas pada Subbab 13.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan sifat pengawetan kesejajaran proyeksi sejajar dari Bab 8 ke gambar 3D. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menggambar fitur coakan dari tengah tanpa membuat kotak pembungkus luar terlebih dahulu sehingga sudut rusuk melenceng.</p>
   </details>
   <details>
-  <summary><h3>C. Konstruksi Balok, Prisma, dan Garis Non-Isometri</h3></summary>
-  <p><strong>Catatan:</strong> Mengajarkan metode kotak pembungkus (<em>boxing method</em>) untuk menggambar bidang miring atau rusuk yang tidak sejajar sumbu isometri.</p>
+  <summary><h3>C. Menggambar garis miring (non-isometris) dan lingkaran isometri (elips)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa garis miring dan lingkaran tidak bisa diukur langsung dengan penggaris atau jangka biasa pada gambar isometri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggambar objek dengan bidang miring (seperti baji atau prisma) pada tampilan isometri menggunakan metode kotak koordinat.</p>
-  <h4>Poin bahasan</h4><p>Definisi garis isometri vs garis non-isometri; kegagalan pengukuran panjang/sudut langsung pada garis non-isometri; metode kotak pembungkus (<em>boxing</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Garis non-isometri</strong> adalah ruas garis pada objek yang tidak sejajar dengan salah satu dari ketiga sumbu utama $x, y, z$. Garis ini TIDAK mengalami skala yang sama dan sudut kemiringannya tidak dapat diukur dengan busur derajat pada gambar isometri; garis tersebut harus dilukis dengan menghubungkan dua titik ujung yang koordinatnya diukur di sepanjang sumbu isometri (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur metode kotak: (1) bangun balok pembungkus isometri berukuran $P \times L \times T$ tipis-tipis; (2) ukur koordinat titik-titik ujung bidang miring hanya sepanjang rusuk sejajar sumbu $x, y, z$; (3) hubungkan titik-titik tersebut untuk membentuk garis miring non-isometri.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah baji (prisma segitiga siku-siku) berukuran panjang $8\text{ cm}$, lebar $4\text{ cm}$, tinggi belakang $6\text{ cm}$. Kita menggambar kotak $8 \times 4 \times 6\text{ cm}$, menandai titik dasar depan $(8,0,0)$ dan puncak belakang $(0,0,6)$, lalu menghubungkannya (panjang garis miring pada gambar isometri tidak akan sama dengan $\sqrt{8^2+6^2}=10\text{ cm}$!). Latihan: Jika suatu rusuk miring menghubungkan $(0,0,0)$ dan $(6,6,0)$ pada bidang dasar isometri, apakah panjang gambarnya di skala $1:1$ sama dengan $6\sqrt{2}$? Kunci: Tidak! Karena sudut antara sumbu $x$ dan $y$ di gambar adalah $120^\circ$ (bukan $90^\circ$), panjangnya di gambar menjadi $\sqrt{6^2+6^2-2(36)\cos 120^\circ} = 6\sqrt{3} \approx 10{,}39\text{ cm} \neq 8{,}49\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada objek berbidang datar dan rusuk lurus miring; kurva lingkaran dibahas di Subbab 13D. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan sifat pengawetan kesejajaran proyeksi sejajar dari Bab 8B.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur panjang rusuk miring atau besar sudut $45^\circ$ langsung pada gambar isometri.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi garis miring (non-isometris) dengan memindahkan koordinat ujungnya dan menggambar elips isometri dengan metode 4 titik pusat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garis non-isometris (tidak sejajar $x, y, z$) mengalami distorsi panjang yang berbeda-beda; cara menggambarnya adalah mencari kedua titik ujungnya di sepanjang sumbu isometri lalu menghubungkannya.</li>
+    <li>Lingkaran di bidang isometri tampak sebagai elips isometris dengan rasio sumbu $1 : \sqrt{3}$ ($\approx 0{,}577$).</li>
+    <li>Metode pendekatan empat pusat (four-center method) menggunakan kotak belah ketupat isometri bersisi diameter $D$ untuk melukis elips dengan jangka.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis non-isometris adalah ruas garis yang tidak sejajar ketiga sumbu utama isometri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada bujur sangkar $D \times D$ isometri (sudut $60^\circ$ dan $120^\circ$), tarik garis dari dua sudut tumpul $120^\circ$ ke titik tengah dua sisi seberangnya; perpotongannya memberi dua pusat busur kecil dan sudut $120^\circ$ menjadi dua pusat busur besar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menggambar lubang silinder berdiameter $D = 4\text{ cm}$ di permukaan atas kubus isometri: buat belah ketupat $4 \times 4\text{ cm}$ bersudut $60^\circ/120^\circ$, tandai 4 titik tengah sisi, tarik garis dari kedua sudut $120^\circ$ ke titik tengah seberang, lalu lukis 2 busur besar dan 2 busur kecil yang menyambung mulus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan metode 4-pusat standar yang cukup presisi untuk gambar teknik manual tanpa plot koordinat elips analitik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keterampilan gambar isometri benda dengan bidang miring (segitiga/atap) dan fitur silinder. (Sumber: ISO 5456-3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar lubang silinder pada tampak isometri sebagai lingkaran utuh memakai jangka di satu titik pusat, atau mengukur panjang sisi miring atap langsung di gambar isometri.</p>
   </details>
   <details>
-  <summary><h3>D. Lingkaran Isometri Menjadi Elips (Metode Empat Pusat)</h3></summary>
-  <p><strong>Catatan:</strong> Mengkonstruksi bayangan lingkaran pada permukaan kotak isometri menggunakan metode pendekatan empat pusat jangka.</p>
+  <summary><h3>D. Memeriksa panjang rusuk, kesejajaran, dan distorsi pada gambar isometri</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengecekan kualitas gambar isometri agar tidak terjadi garis miring yang menyimpang atau ukuran yang tidak konsisten.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melukis elips isometri untuk menggambarkan lubang atau silinder pada bidang atas, depan, maupun samping.</p>
-  <h4>Poin bahasan</h4><p>Belah ketupat pembungkus berdiameter $d$ ($60^\circ\text{–}120^\circ$); empat titik tengah sisi; dua busur besar dari sudut tumpul $120^\circ$ dan dua busur kecil dari perpotongan garis tengah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lingkaran berdiameter $d$ yang terletak pada salah satu bidang isometri terproyeksi menjadi <strong>elips</strong> yang menyinggung titik-titik tengah belah ketupat isometri bersisi $d$ (bersudut dalam $60^\circ$ dan $120^\circ$). Melalui <strong>metode empat pusat</strong>, elips didekati dengan empat busur lingkaran yang berpusat di dua titik sudut tumpul $120^\circ$ dan dua titik potong garis hubung ke titik tengah sisi berseberangan (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah lukis empat pusat: (1) gambar belah ketupat isometri bersisi $d$; (2) tandai empat titik tengah sisi $M_1, M_2, M_3, M_4$; (3) dari dua sudut tumpul $120^\circ$ ($B$ dan $D$), tarik garis ke titik tengah dua sisi di seberangnya hingga berpotongan di $P_1$ dan $P_2$; (4) gambar busur besar berpusat di $B, D$ dan busur kecil berpusat di $P_1, P_2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk melukis silinder tegak berdiameter $6\text{ cm}$ pada tutup atas, gambar belah ketupat isometri $6 \times 6\text{ cm}$ bersudut $120^\circ$. Jari-jari busur besar dari sudut tumpul (jarak sudut $120^\circ$ ke titik tengah sisi seberang pada belah ketupat $6\text{ cm}$) adalah $\sqrt{6^2 + 3^2 - 2(6)(3)\cos 60^\circ} = \sqrt{36+9-18} = \sqrt{27} \approx 5{,}20\text{ cm}$! Jari-jari busur kecilnya adalah $\frac{1}{3}\sqrt{27} = \sqrt{3} \approx 1{,}73\text{ cm}$. Latihan: Ke arah manakah sumbu panjang (mayor) elips mengarah untuk lingkaran pada bidang atas horizontal? Kunci: Mendatar (horizontal), menghubungkan kedua sudut lancip $60^\circ$ belah ketupat.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada metode empat pusat standar gambar teknik untuk lingkaran pada bidang isometri utama. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan proyeksi miring lingkaran (Bab 8E) dengan gambar teknik benda silindris pada Bab 17D.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar busur besar dari sudut lancip $60^\circ$ alih-alih dari sudut tumpul $120^\circ$.</p>
+  <h4>Tujuan</h4>
+  <p>Melakukan pemeriksaan visual dan metrik terhadap sudut sumbu $30^\circ$, kesejajaran rusuk, dan panjang rusuk isometris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji sudut sumbu: semua garis kedalaman dan lebar isometris harus membentuk sudut tepat $30^\circ$ terhadap garis horizontal bawah kertas (cek dengan penggaris segitiga $30^\circ$-$60^\circ$).</li>
+    <li>Uji panjang rusuk isometris: bandingkan panjang rusuk paralel yang berseberangan (harus identik).</li>
+    <li>Uji garis tersembunyi: pada gambar isometri penyajian umum, garis putus-putus biasanya dihilangkan agar gambar tidak penuh sesak kecuali sangat diperlukan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggaris segitiga $30^\circ$-$60^\circ$-$90^\circ$ adalah instrumen baku untuk menggambar dan mengecek sudut isometri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada balok isometri $P \times L \times T$, keempat rusuk panjang, keempat rusuk lebar, dan keempat rusuk tinggi masing-masing harus tepat sama panjang dan sejajar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pemeriksaan cepat gambar isometri anak tangga menunjukkan rusuk belakang kiri miring $27^\circ$ (bukan $30^\circ$) sehingga rusuk atas tidak bertemu rapi di sudut belakang; koreksi dengan penggaris $30^\circ$ langsung menutup sudut dengan presisi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada audit gambar isometri 3D dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga konsistensi gambar isometri sebagai pelengkap gambar tampak tiga arah pada Bab 17 dan Bab 18. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan terlalu banyak garis putus-putus belakang pada gambar isometri sehingga tampilan 3D menjadi membingungkan.</p>
   </details>
   <details>
-  <summary><h3>E. Perbandingan Tampilan Isometri, Dimetri, dan Trimetri</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan tiga sub-jenis proyeksi aksonometri berdasarkan kesamaan sudut dan faktor pemendekan sumbunya.</p>
+  <summary><h3>E. Latihan konstruksi gambar isometri dari tiga tampak ortogonal</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan Bab 12 dan Bab 13 dengan menerjemahkan gambar tampak depan-atas-samping menjadi satu gambar isometri utuh.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan proyeksi isometri, dimetri, dan trimetri berdasarkan sudut sumbu serta skala pemendekannya.</p>
-  <h4>Poin bahasan</h4><p>Isometri ($3$ skala sama, $30^\circ\text{–}30^\circ$); dimetri ($2$ skala sama, misal $7^\circ\text{–}42^\circ$ dengan skala $1:0{,}5:1$); trimetri ($3$ skala berbeda).</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi aksonometri dibagi menjadi <strong>isometri</strong> (ketiga sumbu memiliki faktor pemendekan sama, sudut $30^\circ$ dan $30^\circ$), <strong>dimetri</strong> (tepat dua sumbu memiliki faktor sama, misalnya sumbu utama $7^\circ$ berskala $1$ dan sumbu kedalaman $42^\circ$ berskala $0{,}5$), dan <strong>trimetri</strong> (ketiga sumbu memiliki sudut dan faktor pemendekan berbeda) (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi: (1) ukur sudut kedua sumbu alas terhadap garis mendatar; (2) jika keduanya $30^\circ$, itu isometri; (3) jika tidak sama dan ada dua skala sama (misal $7^\circ/42^\circ$), itu dimetri; jika ketiganya tak simetris, itu trimetri.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proyeksi dimetri $7^\circ\text{–}42^\circ$ sering dipakai ketika bagian depan objek ingin lebih menonjol dibandingkan tampak samping, dengan panjang sumbu $x$ dan $z$ digambar $1:1$ sedangkan sumbu kedalaman $y$ ($42^\circ$) digambar setengahnya ($0{,}5$). Latihan: Mengapa isometri jauh lebih banyak dipakai dalam gambar teknik dasar daripada trimetri? Kunci: Karena isometri hanya menggunakan satu sudut ($30^\circ$) dan satu skala ($1:1$ pada gambar isometri) sehingga cepat digambar memakai satu penggaris segitiga standar.</p>
-  <h4>Batas Cakupan</h4><p>Klasifikasi dan perbandingan aksonometri tanpa penurunan matriks rotasi trimetri umum. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menempatkan proyeksi isometri Bab 13A–13D dalam taksonomi aksonometri penuh.</p>
-  <h4>Kesalahan umum</h4><p>Mengira seluruh gambar 3D sejajar tanpa titik hilang disebut proyeksi isometri.</p>
+  <h4>Tujuan</h4>
+  <p>Mengubah gambar tiga tampak ortogonal benda bertangga dan berlubang menjadi gambar isometri lengkap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca lebar $x$, kedalaman $y$, dan tinggi $z$ dari tiga tampak ortogonal.</li>
+    <li>Memilih orientasi sudut pandang isometri yang memperlihatkan paling banyak detail (menghindari fitur utama tersembunyi di sisi belakang).</li>
+    <li>Melukis kotak pembungkus, memahat fitur bertingkat atau lubang elips, dan melakukan pemeriksaan ulang dimensi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi multiview-ke-isometri adalah keterampilan sintesis utama dalam membaca gambar teknik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan setiap simpul pada kotak isometri dengan koordinat $(x, y, z)$ dari pasangan tampak depan $(x,z)$ dan tampak atas $(x,y)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari tiga tampak sebuah blok penahan berbentuk U (lebar $6\text{ cm}$, tinggi $4\text{ cm}$, kedalaman $3\text{ cm}$, celah tengah $2 \times 2\text{ cm}$), digambar kotak isometri $6 \times 3 \times 4\text{ cm}$ lalu dipotong celah tengah sepanjang kedalaman $3\text{ cm}$ hingga tampak bentuk U dalam 3D.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada komponen mekanik sederhana tanpa ulir atau lekukan bebas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan mempersiapkan penentuan skala pada Bab 14 sebelum kajian kasus Bab 17. (Sumber: ISO 5456-3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik arah kanan dan kiri saat memindahkan tampak samping ke sisi kanan gambar isometri.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 14: Skala Gambar Proyeksi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penerapan skala gambar teknik ($1:k$ atau $k:1$) pada proyeksi ortogonal dan isometri—membedakan skala gambar dari faktor pemendekan geometris proyeksi.</p>
+<summary><h2>Bab 14: Skala gambar proyeksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan pemilihan skala standar pengecilan dan pembesaran (ISO 5455), konversi dimensi kertas ke ukuran asli, aturan pencantuman angka dimensi, serta konsistensi skala luas.</p>
   <details>
-  <summary><h3>A. Skala Pengecilan, Skala Penuh $1:1$, dan Skala Pembesaran</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan standar rasio skala gambar ISO dan memilih skala yang sesuai ukuran objek dan kertas gambar.</p>
+  <summary><h3>A. Memilih skala pengecilan dan pembesaran yang tepat</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan standar angka skala gambar teknik (ISO 5455) serta kriteria memilih skala sesuai ukuran objek dan ukuran kertas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membaca notasi skala pengecilan, skala penuh, dan pembesaran serta memilih skala baku untuk benda berukuran ekstrem.</p>
-  <h4>Poin bahasan</h4><p>Definisi $\text{Skala} = \frac{\text{Ukuran Gambar}}{\text{Ukuran Sebenarnya}}$; skala standar pengecilan ($1:2, 1:5, 1:10, 1:20, 1:50, 1:100$); skala pembesaran ($2:1, 5:1, 10:1$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Skala gambar adalah perbandingan panjang linear pada gambar proyeksi terhadap panjang sebenarnya pada objek ($S = L_{\text{gambar}} : L_{\text{nyata}}$). Skala $1:n$ ($n \gt 1$) adalah <strong>skala pengecilan</strong>, $1:1$ adalah <strong>skala penuh</strong>, dan $n:1$ ($n \gt 1$) adalah <strong>skala pembesaran</strong> untuk komponen mikro seperti roda gigi arloji (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan skala: (1) tentukan dimensi terluar tiga tampak dan ukuran kertas (misal A4 atau A3); (2) pilih skala standar terbesar yang masih menyisakan ruang untuk garis ukuran dan etiket; (3) selalu catat skala utama di kolom etiket.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Meja kerja sepanjang $180\text{ cm}$ digambar dengan skala $1:10$ menjadi $18\text{ cm}$ di kertas A4. Sebaliknya, sekrup kecil berdiameter $4\text{ mm}$ digambar dengan skala pembesaran $5:1$ menjadi $20\text{ mm}$ ($2\text{ cm}$) di gambar. Latihan: Jika panjang poros pada gambar berskala $1:5$ terukur $14\text{ cm}$, berapakah panjang sebenarnya? Kunci: $14 \times 5 = 70\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada skala linear gambar proyeksi; sifat kesebangunan luas/volume merujuk pada Buku 20. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar aturan dimensi dan konversi pada Subbab 14B–14E serta Bab 17–18.</p>
-  <h4>Kesalahan umum</h4><p>Menukar arti skala $1:5$ dengan $5:1$, atau ikut mengalikan besar sudut dengan faktor skala (padahal sudut tidak berubah oleh skala).</p>
+  <h4>Tujuan</h4>
+  <p>Memilih rasio skala pengecilan ($1:k$) atau pembesaran ($k:1$) agar gambar tampak maupun isometri proporsional pada lembar kerja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi skala gambar: perbandingan antara ukuran linear pada gambar dengan ukuran linear benda sebenarnya ($\text{Skala} = \text{Ukuran Gambar} : \text{Ukuran Asli}$).</li>
+    <li>Daftar skala standar ISO 5455: skala penuh ($1:1$), skala pengecilan ($1:2, 1:5, 1:10, 1:20, 1:50, 1:100$), dan skala pembesaran ($2:1, 5:1, 10:1$).</li>
+    <li>Cara memilih skala: hitung ruang kertas tersedia untuk tiga tampak beserta jarak antar-tampak ($2$–$3\text{ cm}$) dan margin etiket, lalu pilih skala standar terbesar yang masih muat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skala pengecilan ditulis $1 : n$ ($n > 1$); skala pembesaran ditulis $m : 1$ ($m > 1$); skala penuh ditulis $1 : 1$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat muat horizontal untuk tampak depan + tampak samping pada lebar kertas $W_{\text{bersih}}$: $s \cdot (P + L) + d_{\text{jarak}} \le W_{\text{bersih}}$, dengan $s$ faktor skala.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah meja kerja berukuran $120\text{ cm} \times 60\text{ cm} \times 75\text{ cm}$ akan digambar tampak depan dan sampingnya pada kertas A4 mendatar (area bersih $25\text{ cm} \times 17\text{ cm}$, jarak antartampak $2\text{ cm}$). Lebar total yang dibutuhkan: $120 + 60 = 180\text{ cm}$; dengan $s = 1:10$ didapat $18 + 2 = 20\text{ cm} \le 25\text{ cm}$ dan tinggi $(75+60)/10 + 2 = 15{,}5\text{ cm} \le 17\text{ cm}$, sehingga skala $1:10$ paling optimal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan standar skala ISO 5455 yang umum di gambar teknik dan arsitektur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan konsep kesebangunan/dilatasi (Buku 20) dengan tata letak gambar proyeksi Bab 12 dan Bab 13. (Sumber: ISO 5455; Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih skala tidak standar seperti $1:7$ atau $1:13$ yang menyulitkan pembacaan cepat dengan penggaris berskala.</p>
   </details>
   <details>
-  <summary><h3>B. Interaksi Faktor Pemendekan Proyeksi dengan Skala Gambar</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan penyusutan panjang akibat sudut proyeksi ($\cos\alpha$) dari pengecilan akibat skala gambar ($S$).</p>
+  <summary><h3>B. Menghitung ukuran gambar di kertas dan mengembalikan ke ukuran asli</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi dua arah antara ukuran benda nyata dan ukuran gambar di kertas pada berbagai satuan panjang ($\text{mm}, \text{cm}, \text{m}$).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang garis sebenarnya pada kertas ketika suatu benda miring digambar dengan skala tertentu.</p>
-  <h4>Poin bahasan</h4><p>Perkalian berantai $L_{\text{kertas}} = S \cdot L_{\text{nyata}} \cdot \cos\alpha$; kasus Cabinet ($s_y = 0{,}5$) pada skala $1:2$; kasus proyeksi isometri eksak pada skala $1:5$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ketika objek diproyeksikan dengan faktor pemendekan proyeksi $f_p$ (misal $\cos\alpha$ pada bidang miring ortogonal, $0{,}5$ pada kedalaman Cabinet, atau $\sqrt{2/3}$ pada proyeksi isometri sejati) dan digambar pada skala $S$, panjang garis pada kertas menjadi $L_{\text{kertas}} = S \cdot f_p \cdot L_{\text{nyata}}$ (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan gabungan: (1) kalikan $L_{\text{nyata}}$ dengan skala gambar $S$ terlebih dahulu; (2) terapkan faktor pemendekan proyeksi $f_p$ sesuai orientasi rusuk; (3) jangan pernah menerapkan $f_p$ pada tampak ortogonal di mana rusuk sejajar bidang gambar ($f_p = 1$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Balok berkedalaman nyata $200\text{ cm}$ digambar dengan proyeksi Cabinet ($f_p = 0{,}5$) pada skala $1:20$ ($S = 0{,}05$). Panjang rusuk kedalaman pada kertas adalah $0{,}05 \times 0{,}5 \times 200 = 5\text{ cm}$. Latihan: Pada skala $1:10$, batang miring sepanjang $100\text{ cm}$ yang membentuk sudut $60^\circ$ terhadap bidang tampak depan memiliki panjang proyeksi berapa sentimeter di kertas? Kunci: $0{,}1 \times \cos 60^\circ \times 100 = 0{,}1 \times 0{,}5 \times 100 = 5\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Analisis kombinasi skala gambar dan pemendekan proyeksi. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menjembatani teori pemendekan (Bab 9B, 13B) dengan praktik penskalaan gambar kerja.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan faktor pemendekan saat membaca panjang rusuk miring dari gambar berskala lalu menganggap hasil kali skala sebagai panjang sejati.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang garis di kertas dari dimensi asli maupun mengembalikan ukuran asli dari pengukuran gambar berskala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ukuran gambar = $\text{Ukuran asli} \times \text{Faktor skala}$ (disamakan satuannya ke $\text{mm}$ atau $\text{cm}$).</li>
+    <li>Ukuran asli = $\frac{\text{Ukuran gambar}}{\text{Faktor skala}}$.</li>
+    <li>Aturan pencantuman angka dimensi (dimensioning): angka dimensi yang ditulis di atas garis ukur pada gambar teknik SELALU menyatakan ukuran asli benda, bukan panjang garis di kertas!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor skala $s = \frac{1}{n}$ (pengecilan $1:n$) atau $s = m$ (pembesaran $m:1$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$L_{\text{gambar}} = s \cdot L_{\text{asli}}$; untuk luas bangun pada gambar berskala $s$: $A_{\text{gambar}} = s^2 \cdot A_{\text{asli}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah poros mesin panjang aslinya $450\text{ mm}$ digambar pada skala $1:5$. Panjang garis di kertas adalah $\frac{450}{5} = 90\text{ mm} = 9\text{ cm}$, tetapi teks angka ukuran yang dicantumkan di gambar tetap tertulis $450$ (dalam mm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menekankan konvensi satuan milimeter pada gambar teknik mekanik vs sentimeter/meter pada gambar bangunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca untuk membaca angka dimensi pada kajian kasus baut/mur di Bab 17. (Sumber: ISO 5455).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan ukuran hasil skala ($90$) pada garis dimensi gambar kerja alih-alih ukuran asli ($450$), yang membuat bengkel salah memproduksi ukuran.</p>
   </details>
   <details>
-  <summary><h3>C. Aturan Pencantuman Dimensi Sejati pada Gambar Berskala</h3></summary>
-  <p><strong>Catatan:</strong> Menegaskan prinsip emas gambar teknik bahwa angka dimensi yang tertulis di gambar HARUS selalu merupakan ukuran sebenarnya, terlepas dari skala gambarnya.</p>
+  <summary><h3>C. Contoh skala pembesaran pada benda kecil (komponen elektronik dan jam)</h3></summary>
+  <p><strong>Catatan:</strong> Membahas penerapan skala pembesaran ($5:1, 10:1$) untuk menggambar komponen mikro yang terlalu kecil jika digambar $1:1$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mencantumkan angka ukuran yang benar pada gambar pengecilan, pembesaran, maupun gambar proyeksi miring.</p>
-  <h4>Poin bahasan</h4><p>Angka dimensi = ukuran asli objek (dalam $\text{mm}$); garis batas dimensi dan anak panah; penulisan detail berskala berbeda di satu lembar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Menurut standar gambar teknik, seluruh angka dimensi yang dituliskan pada garis ukur proyeksi wajib menyatakan <strong>ukuran sebenarnya objek</strong> (biasanya dalam milimeter tanpa menulis satuan), tidak pernah ukuran panjang garis yang diukur di atas kertas (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pencantuman ukuran: (1) gambar garis objek sesuai panjang skalanya; (2) tulis angka dimensi asli pada garis ukur; (3) bila terdapat satu gambar detail yang diperbesar (misal `Detail A, Skala 5:1`), tetap tulis angka dimensi aslinya dan beri label skala khusus di bawah detail tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat sepanjang $500\text{ mm}$ digambar pada skala $1:5$ sehingga panjang garis di kertas $100\text{ mm}$. Angka yang ditulis di atas garis ukur tetap `500` (bukan `100`). Latihan: Sebuah lubang berdiameter $6\text{ mm}$ digambar pada skala $2:1$ (lingkaran berdiameter $12\text{ mm}$ di kertas). Angka diameter berapakah yang harus ditulis pada gambar? Kunci: `Ø6` (ukuran lubang sesungguhnya, bukan `Ø12`).</p>
-  <h4>Batas Cakupan</h4><p>Aturan pencantuman angka dimensi pada gambar kerja proyeksi. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Wajib diterapkan pada kajian kasus Bab 17E dan proyek mini Bab 18B.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan panjang garis hasil kali skala pada label dimensi sehingga tukang membuat benda $5$ kali terlalu kecil atau terlalu besar.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung dimensi gambar skala pembesaran serta memahami mengapa gambar kecil tetap memerlukan gambar sisipan $1:1$ sebagai pembanding.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kebutuhan skala pembesaran ketika fitur seperti ulir halus, kaki IC, atau roda gigi jam berdiameter $\le 5\text{ mm}$.</li>
+    <li>Penghitungan ukuran gambar di kertas menggunakan pengali $m : 1$.</li>
+    <li>Konvensi menambahkan siluet kecil berskala $1:1$ di sudut gambar pembesaran agar pembaca langsung merasakan ukuran nyatanya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skala pembesaran $m:1$ memetakan $1\text{ mm}$ benda asli menjadi $m\text{ mm}$ di kertas gambar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$L_{\text{gambar}} = m \cdot L_{\text{asli}}$; nilai sudut tidak ikut dikalikan $m$ karena dilatasi mengawetkan besar sudut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pin konektor berdiameter $0{,}8\text{ mm}$ dan panjang $6\text{ mm}$ dengan alur pengunci selebar $0{,}4\text{ mm}$ digambar pada skala $10:1$. Di kertas, diameternya digambar $8\text{ mm}$, panjangnya $60\text{ mm}$, dan alurnya $4\text{ mm}$, sementara sudut talang ujung $45^\circ$ tetap digambar $45^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada komponen kecil mekanik/elektronik berdimensi milimeter.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan simetri antara skala pengecilan dan skala pembesaran sebelum studi kasus komponen kecil di Bab 17. (Sumber: ISO 5455).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Ikut mengalikan besar sudut talang atau kemiringan dengan faktor skala $m$, padahal sudut bersifat invarian.</p>
   </details>
   <details>
-  <summary><h3>D. Toleransi Pembacaan dan Resolusi Garis Terkecil</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis batas keterbacaan detail kecil ketika skala pengecilan terlalu besar (misal $1:100$ atau $1:500$) dan dampak ketebalan pena gambar.</p>
+  <summary><h3>D. Memeriksa ketepatan proporsi, rasio luas, dan pembulatan ukuran gambar</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara mendeteksi kesalahan skala pada suatu gambar proyeksi melalui uji perbandingan dua ukuran dan skala luas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran fisik minimum yang masih dapat digambar jelas pada suatu skala serta menentukan kapan gambar detail diperlukan.</p>
-  <h4>Poin bahasan</h4><p>Ketebalan garis standar ($0{,}25\text{–}0{,}5\text{ mm}$); batas resolusi visual ($\approx 0{,}5\text{ mm}$ di kertas); penggunaan gambar detail berskala besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika resolusi jarak garis minimum agar tetap terpisah jelas di kertas adalah $\delta_{\text{kertas}}$ (umumnya $\approx 0{,}5\text{ mm}$), maka pada skala pengecilan $1:n$, detail fisik terkecil yang dapat tergambar adalah $\delta_{\text{nyata}} = n \cdot \delta_{\text{kertas}}$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji keterbacaan: (1) bagi ukuran fitur terkecil objek dengan faktor pengecilan $n$; (2) jika hasilnya $\lt 1\text{ mm}$ di kertas, fitur tersebut terlalu sempit untuk digambar pada skala utama; (3) pisahkan fitur tersebut ke dalam kotak gambar detail ber-skala lebih besar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Denah bangunan digambar dengan skala $1:200$. Tebal dinding $15\text{ cm}$ ($150\text{ mm}$) hanya berukuran $150/200 = 0{,}75\text{ mm}$ di kertas—masih bisa digambar, tetapi alur nat keramik selebar $5\text{ mm}$ hanya berukuran $0{,}025\text{ mm}$ (mustahil digambar di denah utama!). Latihan: Jika ketelitian pembacaan penggaris manual di kertas adalah $\pm 0{,}5\text{ mm}$, berapakah ketidakpastian ukuran lapangan pada peta berskala $1:1.000$? Kunci: $\pm 0{,}5\text{ mm} \times 1.000 = \pm 500\text{ mm} = \pm 0{,}5\text{ m}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada batas resolusi grafis skala pengecilan gambar teknik dan peta dasar. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan alasan perlunya proyeksi peta khusus (Bab 16) dan gambar detail teknik (Bab 17).</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan skala $1:100$ untuk seluruh bagian bangunan termasuk detail sambungan baut $10\text{ mm}$.</p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi konsistensi skala di seluruh tampak serta menghitung rasio luas dan volume dari skala linear.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji konsistensi skala: ambil dua fitur berukuran diketahui pada gambar dan cek apakah rasio gambar-ke-asli keduanya identik.</li>
+    <li>Skala luas adalah kuadrat skala linear ($s^2$), dan skala volume model fisik adalah pangkat tiga skala linear ($s^3$).</li>
+    <li>Penanganan angka desimal milimeter saat menggambar manual (pembulatan ke $0{,}5\text{ mm}$ terdekat).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsistensi skala berarti faktor $s = \frac{L_{\text{gambar}}}{L_{\text{asli}}}$ bernilai sama untuk arah panjang, lebar, maupun tinggi pada tampak ortogonal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika skala panjang $1 : n$, maka $1\text{ cm}^2$ pada denah mewakili $n^2\text{ cm}^2$ luas sebenarnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada denah berskala $1:50$, ruang tamu terukur $8\text{ cm} \times 10\text{ cm}$. Panjang aslinya $4\text{ m} \times 5\text{ m} = 20\text{ m}^2$. Luas gambar $80\text{ cm}^2$ dikalikan $50^2 = 2.500$ menghasilkan $200.000\text{ cm}^2 = 20\text{ m}^2$ (konsisten).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada gambar ortogonal; pada gambar isometri sejati berlaku faktor tambahan $0{,}8165$, sedangkan pada gambar isometri praktis memakai $1:1$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat hubungan aljabar skala sebelum menghitung luas daerah di peta pada Bab 16. (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan luas pada denah dengan faktor skala linear $n$ saja, bukan $n^2$, saat mencari luas sebenarnya.</p>
   </details>
   <details>
-  <summary><h3>E. Konversi Cepat Ukuran Gambar ke Ukuran Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan metode praktis konversi dua arah antara satuan gambar (mm/cm) dan satuan nyata (mm/cm/m) di lapangan.</p>
+  <summary><h3>E. Memeriksa hasil gambar dengan mistar skala dan penulisan etiket skala</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penggunaan mistar skala segitiga (scale ruler) serta penulisan informasi skala yang benar pada blok judul (title block).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengonversi ukuran di gambar ke ukuran nyata maupun sebaliknya dengan cepat tanpa kesalahan satuan.</p>
-  <h4>Poin bahasan</h4><p>Konversi satuan sejenis terlebih dahulu; penggunaan mistar skala segitiga; pengecekan kewajaran orde besaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada skala $1:n$, $1\text{ cm}$ pada gambar mewakili $n\text{ cm} = \frac{n}{100}\text{ m}$ ukuran nyata. Misalnya pada skala $1:50$, $1\text{ cm}$ di gambar sama dengan $0{,}5\text{ m}$ di lapangan, dan pada skala $1:20$, $1\text{ cm}$ sama dengan $0{,}2\text{ m}$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur dua langkah anti-keliru: (1) kalikan atau bagi pada satuan yang SAMA terlebih dahulu ($\text{cm} \to \text{cm}$ atau $\text{mm} \to \text{mm}$); (2) baru konversikan ke satuan akhir yang diminta ($\text{cm} \to \text{m}$ atau $\text{mm} \to \text{cm}$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Panjang ruangan pada denah berskala $1:50$ adalah $12\text{ cm}$. Langkah 1: $12\text{ cm} \times 50 = 600\text{ cm}$. Langkah 2: $600\text{ cm} = 6\text{ m}$. Latihan: Sebaliknya, sebuah jembatan sepanjang $45\text{ m}$ akan digambar pada kertas dengan skala $1:250$. Berapa sentimeter panjangnya di kertas? Kunci: $45\text{ m} = 4.500\text{ cm}$; di kertas $= 4.500 / 250 = 18\text{ cm}$.</p>
-  <h4>Batas Cakupan</h4><p>Konversi praktis skala gambar proyeksi linear. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 14 dengan keterampilan operasional yang langsung dipakai di Bab 17–18.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan angka dalam meter dengan faktor skala dalam sentimeter tanpa menyamakan satuan terlebih dahulu.</p>
+  <h4>Tujuan</h4>
+  <p>Membaca dan memverifikasi gambar proyeksi dengan mistar skala serta menuliskan notasi skala ganda jika ada detail berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cara membaca mistar skala tanpa melakukan perkalian/pembagian berulang.</li>
+    <li>Penulisan skala utama pada blok etiket (misal `Skala 1:2`) dan pencantuman label khusus di bawah gambar detail bila memakai skala berbeda (misal `Detail A (Skala 5:1)`).</li>
+    <li>Verifikasi akhir bahwa seluruh tampak dalam satu proyeksi utama memakai skala yang seragam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Blok etiket (title block) adalah kotak informasi standar di sudut kanan bawah lembar gambar yang memuat judul, proyeksi, satuan, dan skala utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan konsistensi: tampak depan, atas, dan samping yang terhubung proyektor wajib menggunakan skala identik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah gambar kerja braket memakai skala utama $1:2$ untuk ketiga tampak ortogonalnya, tetapi lubang ulir kecil M4 digambar terpisah di sudut kanan atas dalam lingkaran detail bertuliskan `Detail B — Skala 5:1` agar ulirnya terbaca jelas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup bagian teori dasar proyeksi (Bab 8–14) sebelum memasuki bab-bab aplikasi tingkat lanjut (Bab 15–18).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pedoman langsung untuk menyusun etiket dan skala pada proyek mini Bab 18. (Sumber: ISO 5455).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar tampak depan dengan skala $1:2$ dan tampak samping dengan skala $1:5$ dalam satu susunan proyeksi sejajar.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 15: Inversi sebagai Alat Bukti</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mendemonstrasikan kekuatan inversi lingkaran dalam membuktikan teorema-teorema geometri olimpiade dan klasik—Teorema Ptolemeus, Rantai Steiner, Teorema Feuerbach, dan Rantai Pappus—yang sangat rumit bila dikerjakan dengan cara Euklides biasa.</p>
+<summary><h2>Bab 15: Inversi sebagai alat bukti</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan kekuatan geometri inversi dalam memecahkan masalah sulit: rantai lingkaran Pappus, Teorema Ptolemy, kesiklisitas titik, hingga mekanisme gerak lurus Peaucellier-Lipkin.</p>
   <details>
-  <summary><h3>A. Prinsip Memilih Pusat Inversi Strategis</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan kaidah heuristik untuk memilih titik pusat inversi $O$ agar soal lingkaran yang rumit berubah menjadi konfigurasi garis lurus sederhana.</p>
+  <summary><h3>A. Strategi memilih pusat dan jari-jari inversi untuk menyederhanakan soal</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan seni memilih titik pusat inversi $O$ dan jari-jari $k$ agar soal geometri lingkaran yang rumit berubah menjadi soal garis lurus sederhana.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menganalisis diagram soal lingkaran dan menentukan titik paling efektif sebagai pusat inversi.</p>
-  <h4>Poin bahasan</h4><p>Memilih titik yang dilalui paling banyak lingkaran/garis; memilih titik singgung dua lingkaran; memilih titik sudut segi empat tali busur; pemilihan jari-jari $R$ bebas (misal $R = 1$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Aturan utama strategi inversi adalah menempatkan pusat inversi $O$ pada titik yang dilewati oleh sebanyak mungkin lingkaran dan garis dalam soal (atau pada titik singgung bersama dua lingkaran), karena setiap lingkaran melalui $O$ berubah menjadi garis lurus sedangkan garis melalui $O$ tetap lurus (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan pusat: (1) hitung berapa lingkaran melewati tiap titik kunci di gambar; (2) jika ada dua lingkaran bersinggungan yang mengapit lingkaran lain, jadikan titik singgungnya sebagai $O$; (3) tetapkan $R$ sembarang (biasanya $R = 1$) kecuali bila soal menuntut suatu lingkaran tetap invarian (pakai Bab 5C).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diberikan tiga lingkaran yang semuanya berpotongan di satu titik $P$, dan lingkaran keempat memotong ketiganya. Dengan memilih $P$ sebagai pusat inversi $O$, ketiga lingkaran pertama serentak berubah menjadi tiga garis lurus pembentuk sebuah segitiga biasa! Latihan: Jika suatu soal melibatkan empat titik $A, B, C, D$ pada satu lingkaran dan kita ingin membuktikan suatu relasi panjang atau kesegisan, titik mana yang sebaiknya dipilih sebagai $O$? Kunci: Salah satu dari empat titik itu (misal $A$), sehingga lingkaran luar menjadi garis lurus yang memuat $B', C', D'$ secara kolinear.</p>
-  <h4>Batas Cakupan</h4><p>Strategi umum pemilihan pusat inversi untuk pembuktian Subbab 15B–15E. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh teori inversi Bab 1–7 menjadi metodologi pemecahan masalah.</p>
-  <h4>Kesalahan umum</h4><p>Memilih pusat lingkaran utama sebagai pusat inversi pada soal pembuktian sehingga tidak ada satu pun lingkaran yang berubah menjadi garis lurus.</p>
+  <h4>Tujuan</h4>
+  <p>Memilih titik pusat $O$ dan jari-jari $k$ secara strategis berdasarkan pola titik potong, persinggungan, dan keortogonalan pada soal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan 1 (Titik temu terbanyak): pilih pusat $O$ di titik tempat banyak lingkaran atau garis bertemu agar semuanya berubah menjadi garis lurus.</li>
+    <li>Aturan 2 (Titik singgung): pilih $O$ di titik singgung dua lingkaran agar keduanya berubah menjadi dua garis sejajar.</li>
+    <li>Aturan 3 (Invarian): pilih $k$ sehingga satu lingkaran penting menjadi tetap (atau ortogonal) terhadap lingkaran acuan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilihan pasangan $(O, k)$ yang tepat mereduksi jumlah lingkaran dalam konfigurasi soal tanpa mengubah sifat sudut dan persinggungannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lingkaran melalui $O$ $\to$ garis lurus; dua lingkaran bersinggungan di $O$ $\to$ dua garis sejajar; dua lingkaran berpotongan di $O$ dan $P$ $\to$ dua garis berpotongan di $P'$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk membuktikan bahwa garis singgung dua lingkaran $C_1, C_2$ yang bersinggungan di $O$ saling berkaitan dengan lingkaran ketiga $C_3$ melalui $O$, memilih pusat inversi di $O$ mengubah $C_1, C_2$ menjadi dua garis sejajar dan $C_3$ menjadi garis transversal yang langsung memotong keduanya dengan sudut sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pemilihan strategi inversi pada masalah bidang datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh teorema Bab 1–7 menjadi metode pemecahan masalah olimpiade. (Sumber: Coxeter & Greitzer, Geometry Revisited, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih pusat inversi $O$ di titik sembarang di luar konfigurasi soal sehingga lingkaran tetap menjadi lingkaran dan soal tidak menjadi lebih sederhana.</p>
   </details>
   <details>
-  <summary><h3>B. Pembuktian Teorema Ptolemeus Melalui Inversi</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan Teorema Ptolemeus ($AB \cdot CD + BC \cdot AD = AC \cdot BD$ pada segi empat tali busur) hanya dalam tiga baris menggunakan inversi dan pertidaksamaan segitiga.</p>
+  <summary><h3>B. Pembuktian rantai lingkaran bersinggungan (Pappus chain dan lingkaran singgung)</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan inversi pada masalah klasik rantai lingkaran yang terselip di antara dua lingkaran yang saling bersinggungan di dalam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan Teorema Ptolemeus dan Pertidaksamaan Ptolemeus secara lengkap menggunakan rumus jarak inversi Bab 2C.</p>
-  <h4>Poin bahasan</h4><p>Inversi berpusat di simpul $D$; kolinearitas $A', B', C'$ saat $A, B, C, D$ konsiklik; substitusi rumus jarak $X'Y' = \frac{R^2}{DX \cdot DY} XY$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diberikan segi empat tali busur $ABCD$ berurutan pada lingkaran. Pilih $D$ sebagai pusat inversi dengan jari-jari $R$. Karena lingkaran melalui $D$ berubah menjadi garis lurus, bayangan $A', B', C'$ segaris berurutan sehingga berlaku $A'B' + B'C' = A'C'$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pembuktian: (1) tulis $A'B' + B'C' = A'C'$ (atau $\ge$ bila tidak konsiklik); (2) substitusikan Bab 2C: $\frac{R^2}{DA \cdot DB}AB + \frac{R^2}{DB \cdot DC}BC = \frac{R^2}{DA \cdot DC}AC$; (3) bagi kedua ruas dengan $R^2$ lalu kalikan dengan $DA \cdot DB \cdot DC$ untuk memperoleh $AB \cdot DC + BC \cdot DA = AC \cdot DB$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Uji numerik pada persegi panjang $3 \times 4$ berdiagonal $5$ (merupakan segi empat tali busur): $AB \cdot CD + BC \cdot AD = 3(3) + 4(4) = 25$, tepat sama dengan $AC \cdot BD = 5 \times 5 = 25$. Latihan: Apa yang terjadi pada bukti di atas jika titik $D$ tidak berada pada lingkaran luar $ABC$ (sehingga $A', B', C'$ membentuk segitiga)? Kunci: Pertidaksamaan segitiga $A'B' + B'C' \gt A'C'$ langsung membuktikan Pertidaksamaan Ptolemeus: $AB \cdot CD + BC \cdot AD \gt AC \cdot BD$.</p>
-  <h4>Batas Cakupan</h4><p>Bukti khusus Teorema dan Pertidaksamaan Ptolemeus dengan inversi. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 2C dan Bab 4A.</p>
-  <h4>Kesalahan umum</h4><p>Lupa bahwa urutan $A, B, C, D$ di lingkaran menjamin $B'$ terletak di antara $A'$ dan $C'$ pada garis bayangan.</p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan sifat rantai lingkaran Pappus ($h_n = 2 n r_n$) dengan mengubah dua lingkaran bersinggungan menjadi dua garis sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konfigurasi rantai Pappus: lingkaran besar $C_1$ dan lingkaran lebih kecil $C_2$ bersinggungan dalam di titik $O$; lingkaran-lingkaran $D_1, D_2, \dots, D_n$ diselipkan berurutan di antara keduanya saling bersinggungan.</li>
+    <li>Pilih pusat inversi di titik singgung $O$ dengan lingkaran acuan memotong lingkaran $D_n$ secara ortogonal (atau sembarang $k$): $C_1$ dan $C_2$ berubah menjadi dua garis sejajar vertikal!</li>
+    <li>Bayangan $D_1', D_2', \dots, D_n'$ menjadi deretan lingkaran identik berjari-jari sama yang tersusun rapi di antara dua garis sejajar, sehingga jarak pusat ke garis sumbu adalah kelipatan diameternya ($h_n = 2 n r_n$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai Pappus adalah barisan lingkaran saling bersinggungan yang terjepit di dalam arbelos (dua setengah lingkaran bersinggungan dalam satu setengah lingkaran besar).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setelah diinversi di $O$, lingkaran $D_n'$ berjari-jari sama $R'$ terletak pada ketinggian pusat $2n R'$ di atas sumbu simetri; kesebangunan dengan jarak inversi menghasilkan $h_n = 2n r_n$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika lingkaran besar berdiameter $6$ dan lingkaran dalam berdiameter $4$ bersinggungan di $O$, lingkaran pertama pada arbelos berjari-jari $r_1$ memenuhi jarak pusat ke garis sentral $h_1 = 2 r_1$, lingkaran kedua $h_2 = 4 r_2$, dan lingkaran ketiga $h_3 = 6 r_3$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyajikan alur bukti geometris utama rantai Pappus; perhitungan aljabar panjang tiap jari-jari tidak diperpanjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan salah satu bukti paling indah dari sifat konformal dan garis sejajar pada Subbab 7.B. (Sumber: Cut-the-Knot, Inversion: Introduction).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyelesaikan rantai Pappus dengan koordinat aljabar langsung tanpa inversi, yang memicu persamaan kuadrat bertumpuk.</p>
   </details>
   <details>
-  <summary><h3>C. Rantai Lingkaran Steiner (Steiner's Porism)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan Teorema Porisme Steiner bahwa bila sebuah rantai lingkaran yang mengapit dua lingkaran tak berpotongan menutup rapat, rantai itu akan tetap menutup dari posisi awal mana pun.</p>
+  <summary><h3>C. Membuktikan Teorema Ptolemy dengan inversi terhadap satu titik sudut</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan hubungan $AB \cdot CD + BC \cdot AD = AC \cdot BD$ pada segiempat tali busur menggunakan inversi dan rumus jarak Subbab 2.D.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dan membuktikan Porisme Steiner dengan mengubah kedua lingkaran pembatas menjadi konsentris.</p>
-  <h4>Poin bahasan</h4><p>Dua lingkaran tak berpotongan $C_{\text{dalam}}, C_{\text{luar}}$; inversi menjadi dua lingkaran konsentris (Bab 5E); simetri rotasi di daerah cincin konsentris.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rantai Steiner adalah barisan lingkaran $K_1, K_2, \dots, K_n$ yang masing-masing bersinggungan dengan dua lingkaran tetap tak berpotongan $C_1, C_2$ serta dengan tetangganya. Dengan menginversikan $C_1, C_2$ menjadi dua lingkaran konsentris berjari-jari $r \lt R$ (Bab 5E), setiap $K_i'$ menjadi identik dan berpusat pada lingkaran berjari-jari $\frac{R+r}{2}$, sehingga penutupan rantai hanya bergantung pada sudut pusat $\arcsin\left(\frac{R-r}{R+r}\right)$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pembuktian Steiner: (1) inversikan $C_1, C_2$ menjadi konsentris (Bab 5E); (2) amati bahwa pada cincin konsentris, ukuran semua lingkaran rantai $K_i'$ sama dan dapat diputar bebas sepanjang cincin; (3) karena inversi mengawetkan persinggungan (Bab 7D), bila menutup untuk satu posisi awal maka selalu menutup untuk posisi awal mana pun!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika di antara dua lingkaran konsentris terdapat rantai tepat $n = 6$ lingkaran identik yang menutup sempurna, maka sudut tiap lingkaran di pusat adalah $360^\circ / 6 = 60^\circ$, sehingga $\sin 30^\circ = \frac{R-r}{R+r} = \frac{1}{2} \Rightarrow R = 3r$. Latihan: Jika $R = 3r$ untuk dua lingkaran pembatas tak konsentris setelah dikonversi, berapa banyak lingkaran rantai Steiner yang dapat dimuat tanpa menyisakan celah? Kunci: Tepat $6$ lingkaran untuk posisi awal mana pun.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada bukti geometris Porisme Steiner menggunakan transformasi ke cincin konsentris. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Puncak penerapan teknik konsentris Bab 5E dan pengawetan persinggungan Bab 7D.</p>
-  <h4>Kesalahan umum</h4><p>Mengira lingkaran-lingkaran pada rantai Steiner asli harus berukuran sama besar sebelum diinversikan.</p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan Teorema Ptolemy pada segiempat siklik hanya dalam tiga baris aljabar berkat inversi lingkaran luar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Misalkan segiempat tali busur $ABCD$ terletak pada satu lingkaran; pilih salah satu titik sudut, misalnya $D$, sebagai pusat inversi dengan sembarang $k$.</li>
+    <li>Karena lingkaran luar melalui $D$, ketiga titik lainnya $A, B, C$ dipetakan ke $A', B', C'$ yang terletak pada SATU garis lurus (dengan $B'$ di antara $A'$ dan $C'$).</li>
+    <li>Pada garis lurus berlaku $A'B' + B'C' = A'C'$; substitusi rumus jarak Subbab 2.D ($P'Q' = \frac{k^2 PQ}{DP \cdot DQ}$) dan penyederhanaan langsung menghasilkan $AB \cdot DC + BC \cdot DA = AC \cdot DB$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segiempat tali busur (siklik) adalah segiempat yang keempat titik sudutnya terletak pada satu lingkaran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{k^2 AB}{DA \cdot DB} + \frac{k^2 BC}{DB \cdot DC} = \frac{k^2 AC}{DA \cdot DC} \xrightarrow{\times \frac{DA \cdot DB \cdot DC}{k^2}} AB \cdot DC + BC \cdot DA = AC \cdot DB$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk segiempat siklik dengan sisi $AB=3, BC=4, CD=5, DA=6$ dan diagonal $AC$ serta $BD$: setelah inversi dari $D$ ($k=1$), ketiga bayangan $A', B', C'$ segaris sehingga jaraknya pasti memenuhi penjumlahan segmen lurus, menjamin $3\cdot 5 + 4\cdot 6 = 39 = AC \cdot BD$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menunjukkan juga ketaksamaan Ptolemy ($AB\cdot CD + BC\cdot AD > AC\cdot BD$) saat $A,B,C,D$ tidak segilingkaran (karena $A'B'C'$ membentuk segitiga, bukan garis lurus).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan kekuatan rumus jarak inversi Subbab 2.D dan teorema lingkaran-ke-garis Subbab 4.A. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa urutan titik $A, B, C, D$ pada keliling harus berurutan agar $B'$ berada tepat di antara $A'$ dan $C'$.</p>
   </details>
   <details>
-  <summary><h3>D. Teorema Feuerbach Melalui Inversi (Gambaran Konseptual)</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan peran strategis inversi dalam membuktikan bahwa lingkaran sembilan titik suatu segitiga selalu menyinggung lingkaran dalam dan tiga lingkaran singgung luarnya.</p>
+  <summary><h3>D. Membuktikan sifat lingkaran sembilan titik (Feuerbach) dan kesejajaran melalui inversi</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan aplikasi inversi dalam membuktikan persinggungan dan kesejajaran pada konfigurasi segitiga dan lingkaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memahami strategi inversi pada pembuktian Teorema Feuerbach tanpa terjebak dalam aljabar koordinat panjang.</p>
-  <h4>Poin bahasan</h4><p>Lingkaran dalam ($I, r$) dan lingkaran singgung luar sisi $a$ ($I_a, r_a$); pemilihan titik tengah sisi $M_a$ sebagai pusat inversi; lingkaran inversi berkuasa $s_{\text{lingkaran}}^2 = \left(\frac{b-c}{2}\right)^2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam pembuktian Teorema Feuerbach secara inversi, pusat inversi diletakkan di titik tengah $M$ salah satu sisi $\triangle ABC$ dengan jari-jari lingkaran acuan sama dengan panjang garis singgung persekutuan dalam dari $M$ ke lingkaran dalam dan lingkaran singgung luar ($\frac{|b-c|}{2}$). Inversi ini memetakan kedua lingkaran singgung ke dirinya sendiri (Bab 5C), mengubah garis sisi menjadi dirinya sendiri, dan memetakan lingkaran sembilan titik menjadi sebuah garis lurus (garis singgung kedua lingkaran!) (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur bukti konseptual: (1) lingkaran sembilan titik melewati $M$, sehingga inversinya berpusat di $M$ menjadi garis lurus; (2) garis singgung persekutuan dalam kedua lingkaran (selain sisi $BC$) menyinggung keduanya dan ternyata berimpit dengan bayangan lingkaran sembilan titik; (3) karena inversi mengawetkan persinggungan, lingkaran sembilan titik pasti menyinggung keduanya!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada segitiga dengan panjang sisi $a = 7, b = 8, c = 5$, titik tengah sisi $a$ berjarak $\frac{|8-5|}{2} = 1{,}5$ dari titik singgung lingkaran dalam dan lingkaran singgung luar pada sisi $a$. Lingkaran acuan berjari-jari $1{,}5$ berpusat di $M$ langsung membuat kedua lingkaran tersebut invarian! Latihan: Mengapa lingkaran sembilan titik berubah menjadi garis lurus pada inversi berpusat di titik tengah sisi $M$? Kunci: Karena menurut definisinya, lingkaran sembilan titik selalu melewati ketiga titik tengah sisi segitiga, termasuk $M$.</p>
-  <h4>Batas Cakupan</h4><p>Gambaran alur bukti strategis dan verifikasi syarat invarian tanpa menurunkan persamaan sudut lengkap. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Bab 4A, 5C, dan 7D pada salah satu teorema paling terkenal dalam geometri segitiga.</p>
-  <h4>Kesalahan umum</h4><p>Mengira lingkaran dalam segitiga juga ikut berubah menjadi garis lurus (padahal tidak melewati titik tengah sisi $M$, kecuali segitiga sama sisi di mana $b=c$ dan jari-jari acuan nol).</p>
+  <h4>Tujuan</h4>
+  <p>Memahami bagaimana inversi mengubah dua lingkaran terpisah menjadi sepusat dan membuktikan Teorema Feuerbach secara garis besar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Inversi dua lingkaran tak berpotongan menjadi sepusat: memilih pusat inversi di titik batas (limiting point) mengubah dua lingkaran saling lepas menjadi dua lingkaran konsentris.</li>
+    <li>Sketsa ide bukti Teorema Feuerbach: memilih pusat inversi di titik tengah sisi $BC$ dan menginversi lingkaran dalam serta lingkaran singgung luar menghasilkan lingkaran sembilan titik yang menjadi garis lurus menyinggung keduanya.</li>
+    <li>Membuktikan kesejajaran atau kesiklisitas empat titik dengan memeriksa apakah bayangannya segaris.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik batas (limiting points) adalah dua titik yang memiliki kuasa nol dalam pensil lingkaran koaksial tak berpotongan; inversi dari titik ini membuat semua lingkaran pensil menjadi sepusat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Empat titik $A, B, C, D$ ($D$ pusat inversi) adalah segilingkaran (konsiklik) $\iff$ ketiga bayangan $A', B', C'$ segaris (kolinear).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menguji apakah empat titik $D(0,0), A(2,0), B(1,1), C(0,2)$ terletak pada satu lingkaran: inversi terhadap $D(0,0), k=2$ ($k^2=4$) memberi $A'(2,0), B'(2,2), C'(0,2)$ yang tidak segaris (segitiga siku-siku di $(2,2)$), membuktikan $D,A,B,C$ tidak segilingkaran! (Sebaliknya $D(0,0), A(2,0), B(1,1), C(0,0)$? Tidak, titik $(2,0), (1,1), (0,2)$ sudah segaris, jika $D(0,0)$ dan $A(2,0), B(2,2), C(0,2)$ justru berinversi ke garis/lingkaran; cek: $A(2,0) \to (2,0)$, $B(2,2) \to (1,1)$, $C(0,2) \to (0,2)$ yang terletak pada garis $x+y=2$, membuktikan $(0,0), (2,0), (2,2), (0,2)$ segilingkaran!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada uji kesiklisitas dan ide konseptual Feuerbach tanpa menurunkan seluruh aljabar segitiga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggenapkan penguasaan teknik inversi pada masalah klasik geometri Euclidean. (Sumber: Coxeter & Greitzer, 1967; Cut-the-Knot).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap tiga titik yang bayangannya segaris selalu berasal dari lingkaran yang tidak melalui pusat inversi.</p>
   </details>
   <details>
-  <summary><h3>E. Menghitung Jari-Jari Rantai Pappus Melalui Inversi</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan cara menghitung posisi dan jari-jari lingkaran ke-$n$ dalam konfigurasi arbelos (rantai Pappus) menggunakan pelurusan inversi.</p>
+  <summary><h3>E. Menggunakan perangkat inversi mekanik (Peaucellier-Lipkin linkage)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan geometri inversi murni dengan rekayasa mekanik abad ke-19 yang memecahkan masalah mengubah gerak melingkar menjadi gerak lurus sempurna.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggunakan inversi berpusat di sudut arbelos untuk menentukan jarak pusat lingkaran ke-$n$ terhadap garis alas.</p>
-  <h4>Poin bahasan</h4><p>Konfigurasi arbelos (tiga setengah lingkaran berujung $A, C, B$); inversi di titik sudut $A$ mengubah dua setengah lingkaran bersinggungan menjadi dua garis sejajar; barisan lingkaran berjari-jari sama di ruang sejajar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada arbelos dengan dua lingkaran bersinggungan dalam di $A$ (berdiameter $AC$ dan $AB$), inversi berpusat di $A$ mengubah kedua lingkaran tersebut menjadi dua garis sejajar berjarak $h$, dan mengubah rantai lingkaran Pappus $K_1, K_2, \dots, K_n$ yang menyinggung keduanya menjadi tumpukan lingkaran berjari-jari sama $r' = h/2$ di atas lingkaran alas $K_0'$, sehingga jarak pusat $K_n'$ ke garis alas $AB$ adalah $y_n' = n \cdot h$ (Bogomolny, Cut-the-Knot).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung cepat Pappus: (1) lakukan inversi di $A$ dengan $R = AB$; (2) cari jarak $h$ antara dua garis sejajar hasil inversi kedua lingkaran induk; (3) tentukan posisi vertikal pusat lingkaran ke-$n$ ($y_n' = n h$) dan inversikan kembali ke koordinat asli untuk mendapat $h_n = 2 n r_n$!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran besar berdiameter $AB = 12$ dan lingkaran sedang berdiameter $AC = 8$ bersinggungan di $A(0,0)$. Dengan inversi $R = 12$, lingkaran $AB$ menjadi garis $x = 12$ dan lingkaran $AC$ menjadi garis $x = 144/8 = 18$, sehingga lebar celah sejajarnya $h = 6$ dan tiap lingkaran rantai berjari-jari $r' = 3$ dengan pusat di $(15, 6n)$ untuk lingkaran ke-$n$ di atas $K_0'$ ($y_0'=0$)! Latihan: Jika sebuah lingkaran bayangan di antara dua garis sejajar memiliki jari-jari $r' = 3$ dan pusatnya berjarak $d' = \sqrt{15^2 + 6^2}$ dari $A(0,0)$ untuk $n=1$, apakah rumus jarak pusat Bab 4D langsung memberi jari-jari aslinya? Kunci: Ya! $r_1 = \frac{144}{(225 + 36) - 9} \times 3 = \frac{432}{252} = \frac{12}{7}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada metode inversi rantai Pappus untuk kasus dasar setengah lingkaran. (Sumber: Bogomolny, Cut-the-Knot).</p>
-  <h4>Keterkaitan</h4><p>Realisasi penuh dari strategi pelurusan yang diperkenalkan pada Bab 7E.</p>
-  <h4>Kesalahan umum</h4><p>Lupa bahwa lingkaran $K_0$ (setengah lingkaran kecil di sebelah kanan $CB$) juga masuk dalam rantai dasar di $n = 0$.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami cara kerja mekanisme batang Peaucellier-Lipkin sebagai perwujudan fisik transformasi inversi lingkaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Masalah klasik teknik mesin (James Watt): bagaimana menghasilkan gerakan garis lurus eksak tanpa rel geser, hanya memakai engsel dan batang kaku?</li>
+    <li>Struktur linkage Peaucellier (1864): terdiri atas 4 batang sama panjang $a$ membentuk belah ketupat $PAQB$, dan 2 batang sama panjang $b$ ($b > a$) dari pusat tetap $O$ ke $A$ dan $B$.</li>
+    <li>Bukti inversi: karena simetri belah ketupat, $O, P, Q$ selalu segaris dan $OP \cdot OQ = b^2 - a^2 = k^2$ (konstan); bila $P$ diikat mengayun pada lingkaran yang melewati $O$, titik $Q$ otomatis bergerak pada GARIS LURUS sempurna!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Linkage Peaucellier-Lipkin adalah mekanisme 7-batang (termasuk batang penambat ke titik tetap) yang mewujudkan inversi mekanis $OP \cdot OQ = b^2 - a^2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daya inversi mekanik: $k^2 = b^2 - a^2$ dengan $b > a$ (bila $P$ berputar pada lingkaran berdiameter $OC$ melalui $O$, maka $Q$ menelusuri garis tegak lurus $OC$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika panjang dua batang jangkar $b = 10\text{ cm}$ dan empat batang belah ketupat $a = 6\text{ cm}$, daya inversinya $k^2 = 10^2 - 6^2 = 64\text{ cm}^2$ ($k = 8\text{ cm}$). Saat engsel $P$ digerakkan pada busur berdiameter $8\text{ cm}$ melalui $O$, ujung pena di $Q$ menggores garis lurus eksak sepanjang daerah geraknya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip kinematika geometrisnya tanpa analisis gaya dan torsi mekanika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan dampak nyata teorema Subbab 4.A (lingkaran melalui $O$ $\to$ garis lurus) di dunia rekayasa mesin. (Sumber: Coxeter & Greitzer, 1967).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat panjang batang jangkar $b \le a$, yang membuat belah ketupat terlipat atau $Q$ berada di sisi berlawanan dari $O$ tanpa memenuhi syarat gerak lurus yang diinginkan.</p>
   </details>
   <details>
-  <summary><h3>F. Batas Metode Inversi dan Kapan Kembali ke Metode Biasa</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas keterbatasan transformasi inversi agar pembaca tidak memaksakannya pada soal yang justru menjadi lebih rumit setelah diinversi.</p>
+  <summary><h3>F. Memeriksa kelengkapan langkah dan kehati-hatian pada kasus batas</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpulkan daftar periksa validasi agar pembuktian berbasis inversi tidak gugur pada titik singular $O$ atau arah urutan titik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengenali ciri soal geometri yang cocok dipecahkan dengan inversi dan ciri soal yang lebih efektif memakai kesebangunan atau aljabar.</p>
-  <h4>Poin bahasan</h4><p>Hilangnya kesejajaran dan rasio panjang garis; melengkungnya garis-garis segitiga yang tidak melewati $O$; soal berpusat pada titik tengah atau garis berat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Inversi sangat kuat untuk soal yang didominasi oleh <strong>lingkaran, garis singgung, sudut, dan titik konsiklik</strong>, namun kurang efektif untuk soal yang bergantung pada <strong>titik tengah ruas garis, garis berat, perbandingan luas, atau kesejajaran umum</strong> yang tidak bertemu di satu pusat $O$ (SchoolNova, 2023).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur seleksi metode: (1) cek apakah soal memuat banyak garis sejajar dan rasio segmen $\to$ tetap pakai kesebangunan/dilatasi; (2) cek apakah titik tengah atau titik berat adalah objek utama $\to$ hindari inversi; (3) jika banyak lingkaran bertemu atau bersinggungan di satu titik $\to$ gunakan inversi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Membuktikan bahwa ketiga garis berat suatu segitiga berpotongan di satu titik berat dengan rasio $2:1$ jauh lebih mudah dengan kesebangunan atau vektor, karena inversi merusak titik tengah sisi dan mengubah garis berat menjadi lingkaran. Latihan: Mengapa membuktikan dua tali busur sama panjang sejajar di dalam satu lingkaran tidak memerlukan inversi? Kunci: Karena simetri lipat/refleksi dan kesebangunan sudah cukup tanpa harus melengkungkan garis.</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi metodologis untuk menutup bagian pembuktian inversi Bab 15. (Sumber: SchoolNova, 2023).</p>
-  <h4>Keterkaitan</h4><p>Menutup rangkaian materi inversi dalam buku ini secara utuh.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menginversikan soal yang penuh dengan syarat titik tengah dan kesejajaran hanya karena terlihat ada satu lingkaran.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi kasus pengecualian pada bukti inversi (seperti bayangan jatuh di $\infty$ atau titik asal sama dengan pusat inversi) dan menanganinya dengan tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengecekan kasus batas 1: pastikan tidak ada pembagian oleh jarak $0$ (jika suatu titik berpeluang berimpit dengan $O$, pisahkan kasusnya).</li>
+    <li>Pengecekan kasus batas 2: periksa apakah urutan titik $A, B, C$ pada lingkaran tetap menjamin titik tengah berada di antara kedua ujung setelah dipetakan ke garis.</li>
+    <li>Pengecekan kembali pengembalian pernyataan dari ruang bayangan ke ruang asal (menggunakan sifat involusi dan konformal).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Celah bukti (proof gap) sering terjadi saat penulis lupa menangani kondisi khusus ketika salah satu titik berimpit dengan pusat $O$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Validasi bukti inversi: (1) definisi $(O, k)$ jelas, (2) pemetaan tiap objek lengkap, (3) sifat invarian/sudut sah, (4) kasus khusus $P = O$ aman.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pembuktian teorema Miquel atau Ptolemy, jika garis $A'B'$ tidak diperiksa urutannya, pertidaksamaan segitiga bisa terbalik tanda; pengecekan bahwa $D$ dan $B$ terpisah oleh $AC$ memastikan $B'$ selalu berada di segmen $A'C'$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup kajian lanjutan geometri inversi (Bab 15) sebelum beralih ke aplikasi proyeksi peta (Bab 16).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih ketelitian pembuktian matematis sesuai standar Bidang 01 Matematika. (Sumber: Polya, How to Solve It).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan hasil di gambar bayangan otomatis berlaku untuk kasus degenerasi ketika dua lingkaran menjadi garis lurus.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 16: Penerapan Proyeksi pada Peta</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menghubungkan kedua tema besar buku—inversi dan proyeksi—melalui proyeksi stereografis dari permukaan bola ke bidang datar, lalu membahas jenis-jenis proyeksi peta dan distorsinya.</p>
+<summary><h2>Bab 16: Penerapan proyeksi pada peta</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemetaan permukaan bola bumi ke bidang datar, silinder, dan kerucut, proyeksi stereografik sebagai jembatan antara inversi dan proyeksi konformal, distorsi peta, serta latihan menggambar gratikul.</p>
   <details>
-  <summary><h3>A. Proyeksi Stereografis sebagai Proyeksi Sentral dari Kutub Bola</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan proyeksi stereografis dari Kutub Utara bola satuan ke bidang ekuator (atau bidang singgung kutub selatan) dan menurunkan rumus koordinatnya.</p>
+  <summary><h3>A. Memproyeksikan permukaan bola ke bidang datar, silinder, dan kerucut</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan tiga keluarga proyeksi peta klasik berdasarkan bidang proyeksi bantu yang digunakan: azimutal (bidang datar), silinder, dan kerucut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memetakan titik koordinat bola $(x, y, z)$ ke bidang datar $(X, Y)$ menggunakan proyeksi stereografis dan menjelaskan kaitannya dengan inversi 3D.</p>
-  <h4>Poin bahasan</h4><p>Kutub proyeksi $N(0,0,1)$; bidang ekuator $z = 0$; rumus $(X, Y) = \left(\frac{x}{1-z},\; \frac{y}{1-z}\right)$; pemetaan kutub utara ke $\infty$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi stereografis memetakan setiap titik $P(x, y, z)$ pada bola satuan $x^2+y^2+z^2=1$ (kecuali kutub utara $N(0,0,1)$) ke titik $P'(X, Y)$ di bidang ekuator $z = 0$ sebagai perpotongan garis $NP$ dengan bidang $z = 0$, diberikan oleh $X = \frac{x}{1-z}$ dan $Y = \frac{y}{1-z}$ (Casselman / UBC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur koordinat: (1) pastikan titik berada di bola satuan ($x^2+y^2+z^2=1$); (2) hitung $1 - z$; (3) bagi $x$ dan $y$ dengan $1 - z$; (4) untuk pemetaan balik, gunakan $R^2 = X^2+Y^2$ dan $(x,y,z) = \left(\frac{2X}{1+R^2},\; \frac{2Y}{1+R^2},\; \frac{R^2-1}{R^2+1}\right)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Titik kutub selatan $S(0, 0, -1)$ memetakan ke $X = 0, Y = 0$ (pusat bidang). Titik di belahan utara $P\left(\frac{3}{5}, 0, \frac{4}{5}\right)$ memiliki $1 - z = \frac{1}{5}$, sehingga terpetakan jauh ke luar lingkaran ekuator di $(X, Y) = (3, 0)$. Latihan: Ke manakah titik-titik tepat di lingkaran ekuator ($z = 0$) terpetakan? Kunci: Karena $1 - z = 1$, $(X, Y) = (x, y)$, yakni tetap berada di tempatnya pada lingkaran satuan!</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada proyeksi stereografis bola satuan ke bidang ekuator. (Sumber: Casselman / UBC).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan proyeksi sentral (Bab 11F) dengan inversi pada ruang 3D (antipoda bola memetakan ke inversi pada bidang!).</p>
-  <h4>Kesalahan umum</h4><p>Mengira seluruh permukaan bola termasuk Kutub Utara dapat dipetakan ke titik terhingga pada bidang ekuator.</p>
+  <h4>Tujuan</h4>
+  <p>Memahami mekanisme pemetaan titik di bola bumi (lintang $\phi$, bujur $\lambda$) ke permukaan proyeksi datar, silinder, dan kerucut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga permukaan proyeksi utama: bidang datar singgung (azimutal/planar), selimut silinder pembungkus (silindris), dan selimut kerucut pembungkus (konikal).</li>
+    <li>Klasifikasi posisi titik/garis singgung: normal (kutub atau ekuator), transversal (meridian), dan miring (oblique).</li>
+    <li>Hubungan garis singgung (standard parallel / tangent line) sebagai lokasi di mana skala peta paling akurat ($100\%$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jaringan garis lintang (paralel) dan bujur (meridian) pada peta disebut gratikul (graticule); garis atau titik tempat permukaan proyeksi menyinggung bola memiliki faktor skala $k = 1$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada proyeksi silinder normal (seperti Mercator atau silinder sama luas), ekuator ($\phi = 0^\circ$) menjadi garis singgung berskala benar $x = R\lambda$; pada proyeksi azimutal kutub, kutub ($\phi = 90^\circ$) menjadi titik pusat simetris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk memetakan negara kepulauan memanjang di sekitar ekuator seperti Indonesia ($6^\circ\text{ LU}$–$11^\circ\text{ LS}$), proyeksi silinder normal bersinggungan di ekuator memberikan distorsi sangat kecil ($\sec 11^\circ \approx 1{,}019$, kurang dari $2\%$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada klasifikasi geometris proyeksi peta tanpa membahas datum geodetik elipsoid WGS84 secara teknis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan proyeksi geometri ruang-ke-bidang dengan kartografi modern serta memperluas catatan pembentangan bola dari Buku 15. (Sumber: Snyder, Map Projections—A Working Manual).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira proyeksi peta hanya berarti memotret bola dunia dari satu arah tanpa memperhitungkan silinder dan kerucut pembungkus.</p>
   </details>
   <details>
-  <summary><h3>B. Sifat Konformal dan Pemetaan Lingkaran pada Proyeksi Stereografis</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas dua sifat ajaib proyeksi stereografis: mengawetkan sudut (konformal) dan memetakan lingkaran di bola menjadi lingkaran atau garis di peta.</p>
+  <summary><h3>B. Proyeksi stereografik: jembatan langsung antara inversi bola dan peta konformal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kaitan erat antara dua topik utama buku ini (inversi dan proyeksi) melalui proyeksi stereografik dari kutub bola ke bidang ekuator.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa proyeksi stereografis menjaga bentuk lokal serta memetakan lingkaran besar/kecil di bola menjadi lingkaran atau garis.</p>
-  <h4>Poin bahasan</h4><p>Pengawetan sudut lokal (konformalitas); lingkaran melalui kutub proyeksi $N$ menjadi garis lurus; lingkaran tidak melalui $N$ menjadi lingkaran di peta.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proyeksi stereografis bersifat <strong>konformal</strong> (mengawetkan sudut perpotongan dua kurva pada bola di bayangan petanya) dan memetakan setiap lingkaran pada permukaan bola menjadi lingkaran pada bidang datar, kecuali lingkaran yang melewati kutub proyeksi $N$ yang berubah menjadi garis lurus (Casselman / UBC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur identifikasi peta stereografis: (1) seluruh garis meridian (yang melewati $N$) menjadi berkas garis lurus memancar dari pusat $(0,0)$; (2) seluruh garis lintang sejajar menjadi lingkaran konsentris berpusat di $(0,0)$; (3) pencerminan dua titik terhadap bidang ekuator pada bola menjadi inversi titik terhadap lingkaran ekuator di peta!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran lintang $30^\circ$ LU ($z = \sin 30^\circ = 0{,}5$, jari-jari lingkaran bola $r = \cos 30^\circ = \frac{\sqrt{3}}{2}$) memetakan menjadi lingkaran di peta berjari-jari $R_{\text{peta}} = \frac{\sqrt{3}/2}{1 - 0{,}5} = \sqrt{3} \approx 1{,}732$. Latihan: Berapakah jari-jari peta untuk lintang $30^\circ$ LS ($z = -0{,}5$)? Kunci: $R_{\text{peta}} = \frac{\sqrt{3}/2}{1 - (-0{,}5)} = \frac{\sqrt{3}}{3} \approx 0{,}577$ (tepat merupakan inversi $1/\sqrt{3}$ terhadap lingkaran satuan!).</p>
-  <h4>Batas Cakupan</h4><p>Sifat utama proyeksi stereografis tanpa bukti geometri diferensial metrik penuh. (Sumber: Casselman / UBC).</p>
-  <h4>Keterkaitan</h4><p>Menyatukan konsep inversi (Bab 3, 4, 7) dengan pemetaan permukaan bola (Subbab 16A).</p>
-  <h4>Kesalahan umum</h4><p>Mengira proyeksi stereografis juga mengawetkan luas wilayah (padahal wilayah di dekat kutub proyeksi $N$ membesar tak terbatas).</p>
+  <h4>Tujuan</h4>
+  <p>Memahami definisi proyeksi stereografik dan membuktikan sifat konformal serta pengawetan lingkarannya sebagai inversi ruang 3D.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi proyeksi stereografik dari Kutub Utara $N$ bola berjari-jari $R$ ke bidang ekuator (atau bidang singgung Kutub Selatan): bayangan $P'$ adalah titik tembus sinar $NP$ pada bidang gambar.</li>
+    <li>Sifat inversi 3D: proyeksi stereografik ekuivalen dengan inversi bola terhadap bola berpusat di $N$ berjari-jari $\sqrt{2}R$ (atau $2R$ ke bidang singgung selatan).</li>
+    <li>Akibat langsung dari Bab 4 dan Bab 7: proyeksi stereografik bersifat KONFORMAL (mengawetkan sudut arah kompas) dan memetakan lingkaran di bola menjadi lingkaran atau garis lurus di peta!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyeksi stereografik adalah proyeksi sentral dari satu titik kutub bola $N$ ke bidang yang tegak lurus sumbu kutub.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada jarak lintang selatan ke kutub selatan bersudut $\psi = 90^\circ - \phi$ (kolintang dari kutub proyeksi $N$ adalah $\chi$), jarak radial peta ke bidang ekuator adalah $r = R \tan\left(\frac{90^\circ - \phi}{2}\right)$ (atau $2R\tan(\dots)$ ke bidang singgung).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Titik di ekuator ($\phi = 0^\circ$) dipetakan ke lingkaran berjari-jari $r = R \tan 45^\circ = R$ pada bidang ekuator; titik di lintang $60^\circ\text{ LU}$ dipetakan pada $r = R \tan 15^\circ \approx 0{,}268 R$, sedangkan Kutub Utara ($\phi = 90^\circ$) dipetakan ke titik tak hingga $\infty$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyajikan proyeksi stereografik sebagai titik temu konseptual antara Bab 1–7 (Inversi) dan Bab 8–16 (Proyeksi).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan kedua belahan buku (*Inversi* dan *Proyeksi*) dalam satu pemetaan klasik yang elegan. (Sumber: Coxeter, 1969; Snyder, Map Projections).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira proyeksi stereografik adalah proyeksi ortogonal dari atas, padahal sinar proyeksinya memancar dari satu titik kutub (proyeksi sentral khusus).</p>
   </details>
   <details>
-  <summary><h3>C. Klasifikasi Proyeksi Peta: Silinder, Kerucut, dan Azimutal</h3></summary>
-  <p><strong>Catatan:</strong> Mengelompokkan sistem proyeksi kartografi berdasarkan bidang proyeksi terbentangkan yang menyinggung atau memotong bola bumi.</p>
+  <summary><h3>C. Distorsi luas, bentuk, jarak, dan arah pada peta datar</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis empat jenis distorsi peta serta alasan tidak ada satu pun peta datar yang bebas dari seluruh distorsi sekaligus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan tiga keluarga utama proyeksi peta beserta pola garis meridian dan paralelnya.</p>
-  <h4>Poin bahasan</h4><p>Proyeksi silinder (meridian-paralel tegak lurus kotak); proyeksi kerucut (meridian memancar, paralel busur konsentris); proyeksi azimutal/planar (garis singgung bidang datar).</p>
-  <h4>Definisi &amp; notasi</h4><p>Berdasarkan bentuk bidang proyeksinya, proyeksi peta dikelompokkan menjadi: (1) <strong>silinder</strong> (bola diproyeksikan ke selimut tabung yang dibuka datar—paralel dan meridian saling tegak lurus); (2) <strong>kerucut</strong> (ke selimut kerucut—meridian berupa garis lurus konvergen dan paralel berupa busur konsentris); serta (3) <strong>azimutal/planar</strong> (langsung ke bidang datar yang menyinggung satu titik, misalnya stereografis) (Casselman / UBC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur klasifikasi peta: (1) amati grid garis lintang dan bujur pada peta; (2) jika grid berbentuk kisi persegi panjang lurus $\to$ silinder; (3) jika berbentuk kipas juring $\to$ kerucut; (4) jika melingkar memancar dari satu titik pusat $\to$ azimutal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Peta dunia Mercator (proyeksi silinder konformal) membuat jalur pelayaran berarah kompas tetap (<em>loxodrome</em>) tampak sebagai garis lurus sehingga populer untuk navigasi laut. Latihan: Mengapa proyeksi kerucut memetakan garis lintang menjadi busur lingkaran konsentris? Kunci: Karena ketika selimut kerucut dibentangkan menjadi juring datar, lingkaran-lingkaran sejajar alas kerucut berubah menjadi busur-busur konsentris berpusat di puncak juring.</p>
-  <h4>Batas Cakupan</h4><p>Klasifikasi geometris proyeksi peta tanpa membahas proyeksi kompromi non-geometris (seperti Robinson). (Sumber: Casselman / UBC).</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan sifat selimut tabung/kerucut (Buku 15) dengan konsep proyeksi buku ini.</p>
-  <h4>Kesalahan umum</h4><p>Mengira semua proyeksi silinder adalah proyeksi Mercator (ada silinder sama-luas seperti Gall-Peters dan silinder jarak sama).</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi jenis distorsi (luas, sudut/bentuk, jarak, arah) yang terjadi di luar titik/garis singgung peta.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat besaran metrik peta: Luas (area), Bentuk/Sudut lokal (shape/conformal), Jarak (distance/equidistant), dan Arah (direction/azimuthal).</li>
+    <li>Konsekuensi Teorema Egregium: permukaan bola tidak dapat dipetakan ke bidang tanpa meregangkan jarak; paling banyak kita hanya bisa memilih mengawetkan luas (ekuivalen) ATAU sudut lokal (konformal), tidak keduanya.</li>
+    <li>Contoh efek distorsi Mercator di lintang tinggi ($\text{faktor luas} = \sec^2\phi$): pada $\phi = 60^\circ$ luas tampak $4\times$ lipat, pada $\phi = 75^\circ$ tampak $15\times$ lipat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Indikatriks Tissot adalah elips kecil pada peta yang memvisualisasikan seberapa besar lingkaran kecil di bola terdistorsi bentuk dan luasnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada proyeksi Mercator: faktor skala meridian $h = \sec\phi$ dan paralel $k = \sec\phi$ (sama besar $\implies$ konformal), sehingga faktor luas $= h \cdot k = \sec^2\phi$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada peta Mercator, Pulau Kalimantan di ekuator ($\phi \approx 0^\circ$, luas $\approx 743.000\text{ km}^2$) tampak jauh lebih kecil daripada Greenland di $\phi \approx 72^\circ\text{ LU}$ ($\sec^2 72^\circ \approx 10{,}5$, luas sebenarnya $\approx 2{,}16\text{ juta km}^2$, hanya $2{,}9\times$ Kalimantan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada interpretasi matematis faktor skala di berbagai lintang tanpa menurunkan persamaan diferensial Tissot.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan penjelasan kuantitatif mengapa peta dunia sering menipu intuisi luas pembaca. (Sumber: Snyder, Map Projections).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan luas wilayah dua negara di lintang berbeda langsung dari ukuran gambar pada peta Mercator.</p>
   </details>
   <details>
-  <summary><h3>D. Distorsi Luas vs Distorsi Sudut pada Peta</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan pertukaran (<em>trade-off</em>) mendasar dalam kartografi bahwa tidak ada peta datar yang mampu mempertahankan sudut (konformal) sekaligus luas (ekuivalen) secara bersamaan.</p>
+  <summary><h3>D. Memilih jenis proyeksi peta sesuai keperluan wilayah dan fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan panduan praktis memilih proyeksi yang tepat untuk navigasi laut/udara, pemetaan tematik luas wilayah, maupun peta regional.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan peta konformal dari peta sama-luas dan memahami cara membaca elips distorsi (Indikatriks Tissot).</p>
-  <h4>Poin bahasan</h4><p>Ketidakmungkinan peta isometrik eksak bola; konformal (elips Tissot tetap lingkaran, ukuran berubah); sama-luas/ekuivalen (luas elips tetap, bentuk memanjang).</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena bola memiliki kelengkungan positif, setiap proyeksi ke bidang datar pasti mendistorsi jarak. Peta <strong>konformal</strong> mempertahankan bentuk lokal (lingkaran kecil di bumi tetap lingkaran di peta, tetapi luasnya membesar jauh dari garis singgung—misal Mercator memperbesar luas Greenland hingga tampak setara Afrika), sedangkan peta <strong>ekuivalen (sama-luas)</strong> menjaga luas tetap proporsional namun meregangkan sudut dan bentuk (Casselman / UBC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur membaca distorsi pada peta: (1) cek perbandingan ukuran pulau lintang tinggi (Greenland) vs wilayah khatulistiwa (Afrika/Indonesia); (2) jika Greenland tampak raksasa tetapi bentuk garis pantainya akurat, itu peta konformal; (3) jika luasnya proporsional tetapi bentuk di lintang tinggi gepeng/tertarik, itu peta sama-luas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada proyeksi Mercator, faktor skala linear pada lintang $\phi$ membesar sebesar $\sec\phi = \frac{1}{\cos\phi}$, sehingga faktor skala luas membesar sebesar $\sec^2\phi$. Pada lintang $60^\circ$ ($\cos 60^\circ = 0{,}5$), luas wilayah tampak $\sec^2 60^\circ = 4$ kali lebih besar daripada luas aslinya dibanding di khatulistiwa! Latihan: Berapa kali lipat pembesaran luas pada peta Mercator di lintang $45^\circ$? Kunci: $\sec^2 45^\circ = (\sqrt{2})^2 = 2$ kali lipat.</p>
-  <h4>Batas Cakupan</h4><p>Penjelasan konseptual dan perhitungan faktor skala Mercator sederhana. (Sumber: Casselman / UBC).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab 16B–16C dan menjadi dasar keputusan di Subbab 16E.</p>
-  <h4>Kesalahan umum</h4><p>Membandingkan luas dua negara di lintang berbeda langsung dari peta Mercator.</p>
+  <h4>Tujuan</h4>
+  <p>Menentukan proyeksi peta yang paling sesuai untuk kebutuhan spesifik (navigasi, analisis luas hutan/penduduk, atau rute kutub).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keperluan navigasi laut & arah kompas (loxodrome menjadi garis lurus): pilih proyeksi konformal seperti Mercator.</li>
+    <li>Keperluan perbandingan luas wilayah (peta kepadatan penduduk, tutupan hutan, distribusi iklim): pilih proyeksi sama-luas (ekuivalen) seperti Mollweide, Albers Equal-Area, atau Cylindrical Equal-Area.</li>
+    <li>Keperluan wilayah lintang menengah memanjang timur-barat (seperti Amerika Serikat atau Eropa): pilih proyeksi kerucut (Lambert Conformal Conic atau Albers) dengan dua paralel standar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Paralel standar (standard parallel) adalah garis lintang tempat kerucut proyeksi memotong atau menyinggung bola bumi (skala tepat $1:1$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria pemilihan: Navigasi $\to$ Konformal; Statistik luas $\to$ Ekuivalen; Wilayah kutub $\to$ Azimutal; Rute terpendek (lingkaran besar) $\to$ Gnomonik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk memetakan sebaran luas lahan gambut di seluruh provinsi Indonesia guna pelaporan iklim nasional, analis GIS memilih proyeksi ekuivalen (seperti Cylindrical Equal-Area) daripada Web Mercator agar luas provinsi di lintang berbeda tidak menyimpang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan kategori proyeksi utama tanpa membahas kode koordinat EPSG perangkat lunak GIS.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan konsep matematika proyeksi dengan literasi pemetaan modern. (Sumber: Snyder, Map Projections).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan proyeksi Web Mercator untuk menghitung atau membandingkan luas daratan antardua garis lintang berbeda.</p>
   </details>
   <details>
-  <summary><h3>E. Pemilihan Jenis Proyeksi Peta Sesuai Wilayah Geografis</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum pedoman praktis memilih proyeksi peta terbaik berdasarkan letak lintang, bentang wilayah (timur-barat vs utara-selatan), dan tujuan peta.</p>
+  <summary><h3>E. Menghitung jarak di peta berskala dan mengoreksi faktor skala lokal</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan jarak sebenarnya dari pengukuran peta serta memahami batas akurasi skala tunggal pada peta cakupan luas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merekomendasikan proyeksi peta (silinder, kerucut, atau azimutal; konformal atau sama-luas) yang paling tepat untuk kasus wilayah tertentu.</p>
-  <h4>Poin bahasan</h4><p>Wilayah khatulistiwa seperti Indonesia (silinder normal / UTM); wilayah lintang sedang memanjang timur-barat (kerucut); wilayah kutub (azimutal polar); peta tematik kepadatan (sama-luas).</p>
-  <h4>Definisi &amp; notasi</h4><p>Distorsi peta selalu minimum di sekitar garis atau titik singgung bidang proyeksi terhadap bola bumi; oleh karena itu proyeksi silinder optimal untuk sabuk ekuator, proyeksi kerucut untuk wilayah lintang sedang ($30^\circ\text{–}60^\circ$), dan proyeksi azimutal untuk kawasan kutub atau peta jarak dari satu kota pusat (Casselman / UBC).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: (1) tentukan lokasi lintang wilayah (khatulistiwa, sedang, kutub); (2) pilih kelas bidang singgung (silinder, kerucut, azimutal); (3) pilih sifat yang diutamakan menurut tujuan (konformal untuk navigasi/topografi; sama-luas untuk sensus/kehutanan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kepulauan Indonesia yang membentang di sekitar khatulistiwa ($6^\circ\text{ LU–}11^\circ\text{ LS}$) memiliki distorsi sangat kecil bila dipetakan menggunakan proyeksi silinder transversal (UTM) per zona $6^\circ$, sedangkan pemetaan benua Antartika paling akurat memakai proyeksi azimutal kutub. Latihan: Jika suatu lembaga ingin membuat peta sebaran luas hutan tropis dan hutan boreal dunia agar perbandingannya adil secara visual, sifat peta apa yang wajib dipilih? Kunci: Proyeksi sama-luas (ekuivalen), bukan Mercator konformal.</p>
-  <h4>Batas Cakupan</h4><p>Panduan pemilihan proyeksi berbasis geometri bidang singgung. (Sumber: Casselman / UBC).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 sebelum masuk ke aplikasi gambar teknik pada Bab 17–18.</p>
-  <h4>Kesalahan umum</h4><p>Memakai proyeksi silinder normal untuk memetakan wilayah kutub utara atau kutub selatan.</p>
+  <h4>Tujuan</h4>
+  <p>Mengonversi jarak terukur di peta berskala nominal menjadi jarak di permukaan bumi dengan memperhitungkan faktor skala lintang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada peta lokal/kota (cakupan $< 50\text{ km}$): kelengkungan bumi sangat kecil sehingga rumus skala datar $J_{\text{asli}} = J_{\text{peta}} \times \text{Penyebut Skala}$ akurat.</li>
+    <li>Pada peta dunia Mercator berskala ekuator $1 : S_0$: di lintang $\phi$, penyebut skala efektif menjadi $\frac{S_0}{\sec\phi} = S_0 \cos\phi$ (1 cm di peta mewakili jarak bumi lebih pendek!).</li>
+    <li>Perhitungan selisih jarak dan konversi sentimeter peta ke kilometer lapangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skala nominal ($1:S_0$) hanya berlaku tepat pada garis/titik standar; skala lokal di titik lain adalah $k \cdot \frac{1}{S_0}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$d_{\text{bumi}} = \frac{d_{\text{peta}} \cdot S_0}{k(\phi)}$; pada Mercator $k(\phi) = \frac{1}{\cos\phi}$, sehingga $d_{\text{bumi}} = d_{\text{peta}} \cdot S_0 \cos\phi$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah peta Mercator memiliki skala ekuator $1 : 40.000.000$ ($1\text{ cm} = 400\text{ km}$ di ekuator). Di kota pada lintang $60^\circ\text{ LU}$, jarak peta $3\text{ cm}$ ke arah timur tidak mewakili $1.200\text{ km}$, melainkan $3 \times 400 \times \cos 60^\circ = 600\text{ km}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada pengukuran jarak pendek sepanjang paralel atau di sekitar titik yang berdekatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan konsep skala Bab 14 dengan faktor distorsi peta Subbab 16.C. (Sumber: Snyder, Map Projections).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batang skala (scale bar) ekuator untuk mengukur jarak di dekat daerah kutub pada peta Mercator.</p>
+  </details>
+  <details>
+  <summary><h3>F. Latihan menggambar jaringan gratikul sederhana proyeksi silinder dan azimutal</h3></summary>
+  <p><strong>Catatan:</strong> Membimbing pembaca membuat sketsa jaring lintang-bujur sederhana dengan penggaris dan jangka untuk memvisualisasikan perbedaan proyeksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melukis jaringan gratikul (selang $30^\circ$) untuk proyeksi silinder sama-luas dan proyeksi azimutal kutub.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyeksi silinder sama-luas (Lambert): garis bujur tegak berjarak sama ($\frac{2\pi R}{12}$ tiap $30^\circ$), garis lintang mendatar berjarak $R \sin\phi$ dari ekuator (makin rapat mendekati kutub).</li>
+    <li>Proyeksi azimutal ekuivalen kutub: garis bujur berupa jari-jari bersudut $30^\circ$, lingkaran lintang berupa lingkaran sepusat berjari-jari $2R \sin\left(\frac{90^\circ - \phi}{2}\right)$.</li>
+    <li>Perbandingan visual kerapatan kotak lintang-bujur di sekitar kutub pada kedua gambar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selang gratikul $30^\circ$ membagi keliling bumi $360^\circ$ menjadi $12$ kolom bujur dan $6$ pita lintang dari kutub ke kutub.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinggi garis lintang $\phi$ dari ekuator pada proyeksi silinder sama-luas Lambert ($R$ skala peta): $y(\phi) = R \sin\phi$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk bola peta berjari-jari $R = 5\text{ cm}$ pada proyeksi silinder sama-luas: lebar peta $2\pi(5) \approx 31{,}4\text{ cm}$ dibagi $12$ kolom selebar $2{,}62\text{ cm}$, tinggi total $2R = 10\text{ cm}$, dengan garis lintang $30^\circ$ berada di $y = 5 \sin 30^\circ = 2{,}5\text{ cm}$ dan $60^\circ$ di $y = 5 \sin 60^\circ \approx 4{,}33\text{ cm}$ dari tengah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada latihan gambar manual sederhana agar pembaca merasakan langsung cara kerja proyeksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dan beralih ke kajian kasus gambar teknik komponen mekanik di Bab 17. (Sumber: Snyder, Map Projections).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar jarak garis lintang selalu sama rata pada proyeksi silinder sama-luas, yang justru menghasilkan proyeksi Plate Carrée (bukan sama-luas).</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 17: Kajian Kasus Gambar Teknik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan kajian kasus terpadu penyusunan gambar kerja teknik sebuah komponen mekanik sederhana menggunakan standar proyeksi ortogonal tiga arah, etiket kuadran, dan gambar bantu isometri.</p>
+<summary><h2>Bab 17: Kajian kasus gambar teknik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan studi kasus gambar kerja komponen mekanik nyata, meliputi pembacaan etiket dan potongan, toleransi manufaktur, proyeksi mur dan baut segi enam, serta pemeriksaan rakitan.</p>
   <details>
-  <summary><h3>A. Analisis Geometri Komponen Mekanik Bertingkat</h3></summary>
-  <p><strong>Catatan:</strong> Membongkar fitur geometris sebuah blok dudukan mekanik (alas persegi panjang, dinding tegak, rusuk miring penguat, dan lubang baut tembus).</p>
+  <summary><h3>A. Membaca gambar tampak dan simbol etiket pada gambar kerja mekanik</h3></summary>
+  <p><strong>Catatan:</strong> Membuka studi kasus gambar teknik dengan membedah elemen-elemen gambar kerja industri (etiket, proyeksi, satuan, garis potong, dan dimensi).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendekomposisi komponen mekanik sederhana menjadi fitur-fitur primitif dan mengidentifikasi ukuran kunci yang harus tergambar.</p>
-  <h4>Poin bahasan</h4><p>Dimensi terluar ($P \times L \times T$); fitur bertingkat (<em>step</em>); alur/ceruk (<em>slot</em>); lubang silinder berpusat jelas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Analisis gambar kerja dimulai dengan menetapkan kotak pembungkus maksimum ($P_{\text{maks}} \times L_{\text{maks}} \times T_{\text{maks}}$) serta mencatat koordinat posisi setiap fitur negatif (lubang $\varnothing$, alur) dan fitur positif (dinding, rusuk) terhadap titik datum pojok (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur inventarisasi komponen: (1) ukur atau catat dimensi kotak terluar; (2) daftar seluruh fitur potong/lubang beserta posisi pusatnya; (3) tentukan bidang-bidang mana yang sejajar sumbu utama dan mana yang miring.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Blok dudukan berbahan baja berukuran terluar $80 \times 50 \times 40\text{ mm}$ memiliki alas setebal $15\text{ mm}$, dinding vertikal di sisi kiri setebal $20\text{ mm}$ hingga tinggi $40\text{ mm}$, serta satu lubang bor $\varnothing 16\text{ mm}$ di tengah pelat alas ($x = 50\text{ mm}, y = 25\text{ mm}$). Latihan: Fitur manakah pada blok dudukan tersebut yang akan tampak sebagai garis putus-putus pada tampak depan? Kunci: Dinding silinder lubang $\varnothing 16\text{ mm}$ yang menembus ketebalan pelat alas $15\text{ mm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada komponen mekanik sederhana tanpa ulir, toleransi suaian ISO, atau potongan belah kompleks. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengawali kajian kasus Bab 17 dengan menyiapkan spesifikasi objek untuk Subbab 17B–17E.</p>
-  <h4>Kesalahan umum</h4><p>Langsung menggambar tampak tanpa menentukan titik acuan (datum) posisi lubang sehingga jarak antar-fitur tidak konsisten.</p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi proyeksi yang digunakan (Amerika/Eropa), satuan baku, skala, serta makna jenis-jenis garis pada gambar kerja komponen mekanik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membaca blok etiket (title block): nama komponen, material (misal baja ST37 / kuningan), satuan baku (mm), skala utama, dan simbol proyeksi ISO.</li>
+    <li>Mengenali jenis garis ISO 128: garis tebal utuh (tepi tampak), garis putus-putus (tepi tersembunyi), garis sumbu tipis titik-strip (centerline), garis ukur (dimension line).</li>
+    <li>Membaca tanda irisan/potongan (section view A-A) dengan arsiran $45^\circ$ untuk memperlihatkan rongga dalam tanpa menumpuk garis putus-putus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gambar potongan (section view) adalah tampilan imajiner komponen setelah dibelah oleh bidang potong untuk memperjelas struktur internal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan arsiran (hatching): permukaan padat yang terpotong diarsir garis sejajar miring $45^\circ$, sedangkan ruang kosong atau lubang tetap putih bersih.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada gambar kerja sebuah flensa pipa bertuliskan `Skala 1:2 | Satuan: mm | Simbol Proyeksi Amerika`, lingkaran luar terukur diameter gambar $100\text{ mm}$ dengan teks dimensi $\varnothing 200$, dan arsiran $45^\circ$ pada tampak samping A-A langsung menunjukkan profil lubang bertingkat (counterbore) di bagian dalam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan konvensi standar gambar teknik mekanik dasar (ISO 128).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan teori tampak Bab 12 dan skala Bab 14 ke dalam dokumen kerja industri nyata. (Sumber: ISO 128; SlideShare Proyeksi Orthogonal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bagian yang diarsir $45^\circ$ pada gambar potongan adalah lubang udara, padahal justru bagian material padat yang terkena pisau potong.</p>
   </details>
   <details>
-  <summary><h3>B. Pemilihan Tampak Depan Paling Informatif dan Penentuan Tampak Samping</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan prinsip minimisasi garis tersembunyi untuk menentukan arah pandang terbaik sebagai tampak depan, atas, dan samping.</p>
+  <summary><h3>B. Menentukan ukuran sebenarnya dan membaca toleransi geometris dasar</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara membaca angka ukuran pada gambar teknik berskala serta memahami batas toleransi manufaktur (batas atas dan batas bawah).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih tampak depan paling informatif sehingga jumlah garis tersembunyi dan ruang kosong pada gambar teknik menjadi minimal.</p>
-  <h4>Poin bahasan</h4><p>Kriteria tampak depan terbaik (profil terbanyak, garis tersembunyi tersedikit, dimensi terpanjang mendatar); penentuan apakah 2 atau 3 tampak dibutuhkan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tampak depan yang ideal adalah pandangan ortogonal yang menampilkan siluet kontur paling khas dari komponen dalam posisi kerja alaminya dengan sesedikit mungkin garis tersembunyi (<em>hidden lines</em>) (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur seleksi pandangan: (1) uji dua atau tiga calon tampak depan terhadap komponen kasus 17A; (2) pilih pandangan yang paling memperlihatkan bentuk huruf-L bertingkat secara nyata; (3) tambahkan tampak atas untuk memperlihatkan bentuk bulat lubang $\varnothing 16\text{ mm}$ dan tampak samping untuk mengonfirmasi simetri lebar $50\text{ mm}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk blok dudukan huruf-L pada Subbab 17A, sisi memanjang $80 \times 40\text{ mm}$ dipilih sebagai tampak depan karena profil huruf-L langsung terlihat utuh tanpa garis tersembunyi pada tingkatannya. Tampak atas kemudian menampilkan posisi lubang $\varnothing 16\text{ mm}$ sebagai lingkaran penuh. Latihan: Mengapa sisi belakang huruf-L (dinding tegak polos $50 \times 40\text{ mm}$) buruk jika dipilih sebagai tampak depan? Kunci: Karena seluruh bentuk tangga pelat alas akan tersembunyi di belakang dan berubah menjadi garis putus-putus yang membingungkan.</p>
-  <h4>Batas Cakupan</h4><p>Khusus kriteria pemilihan orientasi tampak utama pada kajian kasus. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan aturan dasar Bab 12A pada kasus benda nyata.</p>
-  <h4>Kesalahan umum</h4><p>Memilih tampak depan secara acak sehingga fitur penting terhalang oleh dinding tebal.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung ukuran sebenarnya dari gambar berdimensi serta menentukan rentang ukuran sah komponen dari catatan toleransinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan ukuran nominal (angka dasar) dengan penyimpangan atas dan penyimpangan bawah (toleransi bilateral/unilateral).</li>
+    <li>Menghitung batas ukuran maksimum ($D_{\max}$) dan batas ukuran minimum ($D_{\min}$) yang masih lolos kendali mutu.</li>
+    <li>Konsep suaian (fit): suaian longgar (clearance fit) antara poros dan lubang agar komponen dapat dirakit mulus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Toleransi adalah selisih antara batas ukuran maksimum yang diizinkan dan batas ukuran minimum yang diizinkan ($T = D_{\max} - D_{\min}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk dimensi bertulis $d^{+a}_{-b}$: $d_{\max} = d + a$, $d_{\min} = d - b$, dan lebar toleransi $T = a + b$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Poros silinder pada gambar kerja tercantum berdiameter $25{,}00^{+0{,}00}_{-0{,}05}\text{ mm}$ dan lubang pasangannya tercantum $25{,}02^{+0{,}05}_{-0{,}00}\text{ mm}$. Maka ukuran poros yang lolos inspeksi adalah $24{,}95$–$25{,}00\text{ mm}$, ukuran lubang $25{,}02$–$25{,}07\text{ mm}$, sehingga kelonggaran (clearance) minimumnya $25{,}02 - 25{,}00 = 0{,}02\text{ mm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada toleransi linear sederhana ($\pm$) tanpa masuk ke sistem kode huruf ISO H7/g6 secara penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa gambar teknik membutuhkan presisi angka dan batas kesalahan manufaktur. (Sumber: ISO 286; ISO 128).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira angka dimensi pada gambar berskala $1:2$ harus dikali $2$ lagi oleh pembaca (padahal angka dimensi sudah selalu ukuran asli).</p>
   </details>
   <details>
-  <summary><h3>C. Penerapan Proyeksi Kuadran I dan Etiket Gambar Teknik</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun tata letak tiga pandangan kasus 17A memakai standar Eropa (Kuadran I) beserta pengisian blok etiket resmi.</p>
+  <summary><h3>C. Kajian komponen 1: mur segi enam (hex nut) dalam tiga tampak</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis geometri mur segi enam beraturan pada gambar teknik, khususnya proyeksi lebar antarsisi sejajar vs lebar antarsudut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menata posisi tampak depan, atas, dan samping kiri sesuai Kuadran I serta melengkapi etiket gambar (simbol, skala, satuan).</p>
-  <h4>Poin bahasan</h4><p>Tata letak Kuadran I (tampak atas di bawah depan; tampak kiri di kanan depan); komponen etiket (judul, skala, satuan $\text{mm}$, simbol proyeksi).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada gambar kerja standar ISO-E (Kuadran I) di Indonesia, tampak depan ditempatkan di kiri atas area gambar, tampak atas di bawahnya, dan tampak samping kiri di sebelah kanannya, disertai blok etiket di sudut kanan bawah yang memuat simbol kerucut terpancung proyeksi Eropa, skala $1:1$, dan satuan $\text{mm}$ (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur tata letak lembar A4: (1) gambar garis tepi dan kotak etiket di kanan bawah; (2) beri jarak bebas $15\text{–}20\text{ mm}$ antar-tampak untuk tempat garis dimensi; (3) proyeksikan antar-tampak memakai garis bantu tipis dan garis $45^\circ$ di kanan bawah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Blok dudukan $80 \times 50 \times 40\text{ mm}$ muat digambar penuh pada skala $1:1$ di kertas A4 mendatar (total lebar area tiga tampak $\approx 80 + 20 + 50 = 150\text{ mm}$, tinggi $\approx 40 + 20 + 50 = 110\text{ mm}$). Latihan: Di manakah posisi dinding vertikal setebal $20\text{ mm}$ terlihat pada tampak samping kiri (yang diletakkan di kanan tampak depan pada Kuadran I)? Kunci: Terlihat di bagian penuh latar belakang; bila dilihat dari kiri, dinding $20\text{ mm}$ menutupi pelat alas $15\text{ mm}$ di belakangnya sehingga tepi atas pelat alas digambar sebagai garis putus-putus horizontal pada ketinggian $15\text{ mm}$.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penyusunan tata letak Kuadran I dan etiket untuk kajian kasus komponen 17A. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan standar kuadran Bab 12B dan skala Bab 14A.</p>
-  <h4>Kesalahan umum</h4><p>Lupa menyisakan ruang antar-tampak sehingga angka dimensi berbenturan dengan garis benda.</p>
+  <h4>Tujuan</h4>
+  <p>Menggambar dan menghitung dimensi tampak depan, tampak atas, dan tampak samping sebuah mur segi enam standar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Parameter mur standar M12: diameter lubang ulir nominal $d = 12\text{ mm}$, tinggi mur $m \approx 0{,}8 d = 10\text{ mm}$, dan lebar kunci pas antarsisi sejajar (across flats) $s = 19\text{ mm}$.</li>
+    <li>Hubungan geometri segi enam beraturan: lebar antarsudut (across corners) $e = \frac{2}{\sqrt{3}} s \approx 1{,}155\, s$.</li>
+    <li>Perbedaan jumlah bidang tampak: pada orientasi menghadap sudut, tampak depan menampilkan 3 bidang sisi (lebar total $e$), sedangkan tampak samping menampilkan 2 bidang sisi (lebar total $s$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol ulir metrik $\text{M}d$ menyatakan ulir ISO berdiameter luar nominal $d\text{ mm}$; pada tampak atas, lingkaran ulir dalam digambar lingkaran penuh dan lingkaran luar ulir sebagai $\frac{3}{4}$ lingkaran tipis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$e = \frac{2s}{\sqrt{3}} \approx 1{,}1547\, s$; lebar bidang tengah tampak 3-sisi $= \frac{e}{2}$ dan masing-masing bidang miring samping tampak selebar $\frac{e}{4}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mur M12 memiliki $s = 19\text{ mm}$, sehingga lebar antarsudutnya $e = \frac{2 \times 19}{\sqrt{3}} \approx 21{,}94\text{ mm}$. Pada tampak depan (3 sisi terlihat), lebar totalnya $21{,}94\text{ mm}$ dengan garis vertikal pemisah di $\pm 5{,}48\text{ mm}$ dari sumbu; pada tampak samping (2 sisi terlihat), lebarnya tepat $19\text{ mm}$ dengan garis pemisah di tengah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan representasi ulir konvensional (garis tipis $3/4$ lingkaran) sesuai standar ISO 6410, bukan menggambar heliks ulir nyata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan proyeksi ortogonal segi enam beraturan dari Bab 12 ke komponen mekanik paling umum. (Sumber: ISO 4032; ISO 6410).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar lebar mur tampak depan dan tampak samping sama-sama selebar kunci $s = 19\text{ mm}$, padahal salah satu arah menampilkan sudut diagonal selebar $21{,}94\text{ mm}$.</p>
   </details>
   <details>
-  <summary><h3>D. Penambahan Proyeksi Isometri sebagai Gambar Bantu</h3></summary>
-  <p><strong>Catatan:</strong> Melengkapi gambar kerja multiview dengan sketsa proyeksi isometri $1:1$ di sudut kanan atas lembar guna mempercepat pemahaman visual teknisi.</p>
+  <summary><h3>D. Kajian komponen 2: baut kepala segi enam (hex bolt) dan batang berulir</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis proyeksi baut kepala segi enam beserta panjang batang tak berulir, panjang ulir, dan talang (chamfer) ujung baut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuat gambar isometri blok dudukan lengkap dengan elips lubang $\varnothing 16\text{ mm}$ sebagai pelengkap tampak ortogonal.</p>
-  <h4>Poin bahasan</h4><p>Penempatan gambar bantu isometri tanpa garis dimensi penuh; konstruksi kotak bertingkat isometri $80 \times 50 \times 40\text{ mm}$; elips lubang empat pusat di pelat alas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gambar isometri pendamping ditempatkan pada sudut kosong (umumnya kanan atas di atas tampak samping) untuk memberi gambaran 3D instan bagi pembaca tanpa menggantikan fungsi pengukuran presisi gambar ortogonal (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur tambahan gambar bantu: (1) bangun kotak isometri $80 \times 50 \times 40\text{ mm}$ (atau diperkecil $1:2$ bila ruang sempit, cantumkan label skala di bawahnya); (2) potong bagian depan atas untuk membentuk pelat alas $15\text{ mm}$; (3) konstruksi elips lubang $\varnothing 16\text{ mm}$ memakai belah ketupat $16 \times 16\text{ mm}$ pada ketinggian $15\text{ mm}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika lubang $\varnothing 16\text{ mm}$ berada pada pelat alas setebal $15\text{ mm}$, pada gambar isometri tampak elips atas penuh; bagian busur bawah lubang di ketinggian $0\text{ mm}$ tidak perlu digambar bila tersembunyi, karena konvensi gambar isometri umumnya menyembunyikan garis putus-putus demi kebersihan visual. Latihan: Mengapa gambar isometri bantu sebaiknya tidak dibebani garis-garis dimensi yang sama dengan tampak ortogonal? Kunci: Karena pencantuman ukuran ganda berisiko memicu kekeliruan saat revisi serta mengotori kejelasan visual 3D.</p>
-  <h4>Batas Cakupan</h4><p>Penggunaan isometri Bab 13 sebagai gambar bantu perakitan pada lembar kerja. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan keterampilan Bab 13A–13D ke dalam dokumen gambar teknik Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar lubang bor pada pelat isometri sebagai lingkaran bulat biasa menggunakan jangka alih-alih elips.</p>
+  <h4>Tujuan</h4>
+  <p>Menggambar dan memverifikasi kelengkapan fitur tampak depan, atas, dan samping baut kepala segi enam standar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Unsur baut M12 $\times$ 60: kepala segi enam ($s = 19\text{ mm}$, tinggi kepala $k \approx 0{,}7 d = 7{,}5\text{ mm}$), batang polos, batang berulir sepanjang $b$ (misal $30\text{ mm}$), dan talang ujung $45^\circ$.</li>
+    <li>Representasi ulir luar pada tampak depan: garis luar ulir digambar garis tebal (diameter mayor $12\text{ mm}$), sedangkan akar ulir digambar garis tipis sejajar berjarak $\approx 0{,}85 d = 10{,}2\text{ mm}$ hingga batas akhir ulir.</li>
+    <li>Lengkung talang (chamfer curves) pada kepala baut segi enam yang muncul sebagai busur hiperbola/lingkaran pada bidang muka kepala baut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diameter mayor ($d$) adalah diameter puncak ulir luar; diameter minor ($d_1 \approx 0{,}85 d$) adalah diameter dasar lembah ulir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang total nominal baut $L$ diukur dari bawah kepala baut hingga ujung batang (TIDAK termasuk tinggi kepala $k$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Baut M12 $\times$ 60 bertinggi kepala $7{,}5\text{ mm}$ dan panjang ulir $30\text{ mm}$ memiliki panjang total dari ujung kepala ke ujung ulir $67{,}5\text{ mm}$, panjang batang polos $60 - 30 = 30\text{ mm}$, dan tampak depan menampilkan garis tebal selebar $12\text{ mm}$ serta garis tipis dalam selebar $10{,}2\text{ mm}$ di bagian berulir.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi kajian pada baut kepala segi enam metrik standar tanpa membahas profil ulir trapesium atau persegi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan langsung dengan kajian mur pada Subbab 17.C dan pemeriksaan rakitan pada Subbab 17.E. (Sumber: ISO 4014; ISO 6410).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur panjang baut $L$ termasuk tinggi kepala bautnya, atau menggambar garis akar ulir lebih lebar dari diameter batang polos.</p>
   </details>
   <details>
-  <summary><h3>E. Audit Konsistensi Proyeksi dan Kelengkapan Dimensi</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan daftar periksa kendali mutu gambar teknik guna memastikan tidak ada ukuran hilang, berlebih (<em>over-dimensioning</em>), atau garis sumbu yang terlewat.</p>
+  <summary><h3>E. Memeriksa kecocokan rakitan dan toleransi pasangan mur-baut</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kesesuaian geometris saat mur dan baut dirakit dalam gambar susunan (assembly drawing) serta mengecek ruang gerak kunci pas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengaudit gambar kerja tiga tampak terhadap kesesuaian proyektor, kelengkapan ukuran, dan ketiadaan dimensi ganda.</p>
-  <h4>Poin bahasan</h4><p>Uji keselarasan tiga tampak; uji jumlah dimensi minimum-cukup (tanpa duplikasi); keberadaan garis sumbu dan simbol $\varnothing$ pada lubang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gambar kerja dinyatakan lengkap dan valid secara geometris apabila setiap fitur memiliki koordinat ukuran panjang, lebar, tinggi, serta posisi sumbu yang unik tanpa pencantuman dimensi ganda yang dapat saling bertentangan (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit gambar kerja: (1) pastikan total panjang, lebar, dan tinggi utama tercantum tepat satu kali; (2) cek bahwa setiap lubang memiliki diameter ($\varnothing$) serta jarak pusat ke dua tepi datum; (3) periksa keselarasan seluruh garis putus-putus antar-tampak dengan mistar lurus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada blok dudukan $80\text{ mm}$ dengan dinding kiri $20\text{ mm}$, cukup cantumkan panjang total `80` dan tebal dinding `20` (sisa panjang alas `60` tidak perlu ditulis lagi agar tidak terjadi dimensi berlebih!). Latihan: Apa akibatnya jika kita mencantumkan `20`, `60`, dan `80` sekaligus pada satu deret ukuran dengan toleransi bengkel $\pm 0{,}5\text{ mm}$? Kunci: Terjadi konflik toleransi (*over-dimensioning*) karena $20{,}4 + 60{,}4 = 80{,}8 \gt 80{,}5$.</p>
-  <h4>Batas Cakupan</h4><p>Daftar periksa kendali mutu gambar teknik untuk kajian kasus Bab 17 dan proyek Bab 18. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan menjadi daftar periksa wajib untuk Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mencantumkan dimensi yang sama di tampak depan dan tampak atas sekaligus.</p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi kesesuaian ukuran nominal ulir, batas toleransi, panjang ulir tersisa, dan ruang putar kunci pas pada rakitan mur-baut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat rakitan ulir: diameter nominal dan kisar ulir (pitch) baut dan mur harus identik (misal sama-sama M12 $\times$ 1,75).</li>
+    <li>Syarat panjang jepit (grip length): panjang batang tak berulir harus lebih pendek daripada tebal pelat yang dijepit agar mur masih memiliki sisa ulir penuh saat dikencangkan.</li>
+    <li>Pengecekan ruang bebas kunci pas: jarak minimum pusat baut ke dinding penghalang harus melebihi setengah lebar antarsudut $e/2$ ditambah tebal kepala kunci.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gambar susunan (assembly drawing) menampilkan beberapa komponen yang sudah terpasang bersama; dalam gambar susunan, komponen pengikat pejal (seperti batang baut) biasanya tidak dipotong/diarsir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang ulir minimum yang menembus mur untuk keamanan mekanis umumnya minimal $2$–$3$ ulir penuh ($\approx 3$–$5\text{ mm}$ di luar mur).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua pelat baja masing-masing setebal $18\text{ mm}$ (total $36\text{ mm}$) ditambah ring setebal $2{,}5\text{ mm}$ (total tebal jepit $38{,}5\text{ mm}$) akan diikat dengan baut M12 $\times$ 60 (panjang polos $30\text{ mm} < 38{,}5\text{ mm}$, aman!) dan mur setinggi $10\text{ mm}$. Total pemakaian panjang baut $38{,}5 + 10 = 48{,}5\text{ mm}$, menyisakan $60 - 48{,}5 = 11{,}5\text{ mm}$ ulir bebas di ujung (lolos uji!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan aturan geometris sederhana tanpa menghitung kekuatan tarik baut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan gambar komponen tunggal Subbab 17.C–D ke analisis sistem rakitan nyata. (Sumber: ISO 4014; ISO 4032).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih baut yang panjang batang polosnya ($40\text{ mm}$) lebih panjang daripada tebal pelat ($36\text{ mm}$), sehingga mur mentok sebelum pelat terjepit rapat.</p>
+  </details>
+  <details>
+  <summary><h3>F. Memeriksa kelengkapan gambar kerja akhir sebelum produksi</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum protokol inspeksi gambar teknik komponen mekanik agar siap diserahkan ke bengkel pemesinan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melakukan audit akhir gambar kerja mekanik mencakup tampak proyeksi, ukuran, toleransi, ulir, dan etiket.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Verifikasi proyeksi: pastikan ketiga tampak mengikuti satu standar (Amerika atau Eropa) dan sesuai simbol di etiket.</li>
+    <li>Verifikasi ukuran & toleransi: tidak ada dimensi ganda (over-dimensioning) yang saling bertentangan dan semua fitur kritis memiliki toleransi.</li>
+    <li>Verifikasi kelengkapan garis sumbu, simbol kekasaran permukaan dasar, dan catatan material.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Over-dimensioning terjadi bila suatu panjang total maupun seluruh bagian potongannya dicantumkan dengan toleransi terpisah yang bisa saling bertabrakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daftar periksa gambar kerja: (1) etiket & skala lengkap, (2) tiga tampak selaras, (3) ulir & lubang ber-centerline, (4) semua ukuran asli lengkap tanpa duplikasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit gambar baut M12 $\times$ 60 menemukan bahwa ukuran panjang total $60\text{ mm}$ dan panjang ulir $30\text{ mm}$ sudah tercantum, tetapi pencantuman panjang polos $30\text{ mm}$ secara penuh tanpa kurung referensi memicu over-dimensioning; panjang polos diubah menjadi dimensi referensi `(30)` atau dihapus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup kajian kasus gambar teknik Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan standar mutu akhir yang akan ditiru pada proyek mini Bab 18. (Sumber: ISO 128).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencantumkan dimensi berulang pada beberapa tampak sekaligus sehingga saat ada revisi ukuran, satu tampak berubah dan tampak lain tertinggal.</p>
   </details>
 </details>
-
 <details>
-<summary><h2>Bab 18: Proyek Mini Tampak Tiga Arah</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menantang pembaca menyelesaikan sebuah proyek mini mandiri: merancang objek 3D bersudut miring dan berlubang, menggambar proyeksi tiga arah dan isometrinya, lalu mengujinya lewat rekonstruksi buta.</p>
+<summary><h2>Bab 18: Proyek mini tampak tiga arah</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memandu proyek mandiri dari pemilihan benda berfitur di sekitar, pengukuran berbasis datum, penggambaran tiga tampak ortogonal berskala dan tampilan isometri, hingga audit silang dan pelaporan.</p>
   <details>
-  <summary><h3>A. Perancangan Objek 3D Komposit untuk Proyek</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan spesifikasi objek proyek yang cukup menantang—memuat minimal satu bidang miring, satu ceruk/tangga, dan satu fitur silindris/lubang.</p>
+  <summary><h3>A. Memilih benda nyata di sekitar yang memiliki lekukan dan lubang</h3></summary>
+  <p><strong>Catatan:</strong> Memulai proyek mini penutup buku dengan memilih satu objek nyata sehari-hari yang cukup menantang untuk digambar dalam tiga tampak dan isometri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merancang sketsa awal objek 3D proyek yang menggabungkan bidang ortogonal, bidang miring non-isometri, dan lubang.</p>
-  <h4>Poin bahasan</h4><p>Kriteria kompleksitas objek (kotak induk $80\text{–}120\text{ mm}$, $1$ bidang miring, $1$ alur tembus, $1$ lubang); tabel koordinat simpul objek.</p>
-  <h4>Definisi &amp; notasi</h4><p>Objek proyek didefinisikan sebagai gabungan aditif dan subtraktif dari balok dasar berukuran terluar bulat (kelipatan $10\text{ mm}$) dengan minimal satu bidang miring dan satu lubang silinder agar seluruh aturan garis nyata, garis tersembunyi, dan garis sumbu teruji (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perancangan objek: (1) tentukan ukuran balok dasar (misal $100 \times 60 \times 50\text{ mm}$); (2) potong satu sudut menjadi bidang miring berujung bulat pada koordinat pasti; (3) tambahkan satu alur bawah dan satu lubang $\varnothing 20\text{ mm}$; (4) buat model fisik sederhana dari sabun/styrofoam atau sketsa kasar sebagai kunci rahasia.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Spesifikasi objek proyek "Braket Sudut Miring": balok dasar $100 \times 60 \times 50\text{ mm}$, potongan miring dari $(40, 0, 50)$ ke $(100, 0, 20)$ selebar penuh $60\text{ mm}$, alur dasar berukuran $40 \times 60 \times 10\text{ mm}$ di bagian tengah bawah, serta lubang vertikal $\varnothing 20\text{ mm}$ berpusat di $(20, 30)$ pada bagian atas datar. Latihan: Pada spesifikasi Braket Sudut Miring tersebut, berapakah panjang sejati bidang miring yang turun dari tinggi $50\text{ mm}$ ke $20\text{ mm}$ sepanjang $60\text{ mm}$? Kunci: $\sqrt{60^2 + 30^2} = \sqrt{4.500} \approx 67{,}08\text{ mm}$.</p>
-  <h4>Batas Cakupan</h4><p>Tahap perencanaan spesifikasi objek sebelum penggambaran proyeksi penuh. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengawali proyek akhir dengan mengintegrasikan konsep dimensi Bab 14 dan 17A.</p>
-  <h4>Kesalahan umum</h4><p>Merancang objek yang terlalu sederhana (hanya balok polos) atau memiliki dimensi pecahan acak yang sulit digambar teliti.</p>
+  <h4>Tujuan</h4>
+  <p>Memilih benda konkret berfitur bertingkat, coakan, atau lubang serta menetapkan orientasi tampak depan utamanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria pemilihan objek: memiliki minimal 3 fitur berbeda (misal undakan, lubang tembus/silinder, dan bidang miring atau coakan), berukuran sedang ($5$–$25\text{ cm}$) agar mudah diukur langsung.</li>
+    <li>Contoh objek ideal: dudukan ponsel kayu, penjepit kertas besar, blok penyangga kamera, atau steker listrik sederhana.</li>
+    <li>Penentuan tampak depan utama sesuai kaidah Subbab 12.A dan pemilihan standar proyeksi (Amerika atau Eropa).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Objek uji proyek mini harus memiliki bentuk tetap (kaku) agar hasil pengukuran konsisten sepanjang pengerjaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria kelayakan objek: $N_{\text{fitur}} \ge 3$ (minimal 1 undakan/coakan + 1 lubang atau bidang miring).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dipilih sebuah dudukan ponsel dari kayu berdimensi luar $10\text{ cm} \times 8\text{ cm} \times 6\text{ cm}$ yang memiliki alur miring tempat ponsel, lubang kabel pengisi daya berdiameter $1{,}6\text{ cm}$ di bagian belakang, dan coakan dasar di bagian depan; sisi samping yang memperlihatkan profil alur miring dipilih sebagai tampak depan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menghindari benda dengan permukaan organik melengkung bebas (seperti botol parfum ergonomis atau mouse komputer) yang sulit digambar manual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan prinsip pemilihan tampak Bab 12.A ke proyek nyata mandiri. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih benda terlalu sederhana seperti penghapus balok polos tanpa lubang atau lekukan sehingga proyek tidak menguji garis tersembunyi.</p>
   </details>
   <details>
-  <summary><h3>B. Pembuatan Gambar Tampak Atas, Depan, dan Samping Berskala</h3></summary>
-  <p><strong>Catatan:</strong> Menuangkan objek proyek ke dalam gambar kerja tiga pandangan yang selaras dengan garis bantu $45^\circ$, garis tersembunyi, dan dimensi lengkap.</p>
+  <summary><h3>B. Mengukur seluruh dimensi objek secara presisi dan membuat sketsa kasar</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan data ukuran lengkap objek nyata menggunakan penggaris milimeter atau jangka sorong serta mencatatnya pada sketsa tangan bebas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghasilkan gambar ortogonal tiga tampak yang bersih, berskala, dan bebas kesalahan konvensi garis.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan skala pas kertas A4 ($1:1$ atau $1:2$); penyelarasan proyektor lewat garis $45^\circ$; penempatan garis tersembunyi alur dan lubang; pencantuman ukuran asli.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gambar kerja tiga arah proyek menyajikan tampak depan, tampak atas, dan tampak samping yang terhubung oleh proyektor ortogonal, menggunakan satu standar kuadran konsisten (Kuadran I atau Kuadran III) dan mencantumkan seluruh ukuran nyata dalam milimeter (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur eksekusi gambar kerja: (1) gambar garis tipis konstruksi ketiga kotak batas tampak memakai garis $45^\circ$; (2) lukis fitur nyata dengan pensil $2B$/tebal (bidang miring tampak sebagai garis miring di depan, persegi panjang di atas dan samping); (3) tambahkan garis putus-putus dan garis sumbu; (4) lengkapi garis ukuran dan etiket.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk Braket Sudut Miring ($100 \times 60 \times 50\text{ mm}$), bidang miring dari $x=40$ ke $x=100$ tampak pada tampak atas sebagai persegi panjang berukuran $60 \times 60\text{ mm}$ di sisi kanan, dan pada tampak samping kanan sebagai persegi panjang selebar $60\text{ mm}$ dan setinggi $30\text{ mm}$ (dari $z=20$ hingga $z=50$). Latihan: Di manakah garis batas alur bawah setinggi $10\text{ mm}$ terlihat sebagai garis nyata dan di mana sebagai garis tersembunyi? Kunci: Nyata di tampak depan (terpotong di dasar), dan garis putus-putus horizontal di tampak atas dan tampak samping.</p>
-  <h4>Batas Cakupan</h4><p>Eksekusi gambar kerja ortogonal tiga arah untuk objek Subbab 18A. (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan secara penuh Bab 12, 14, dan 17B–C.</p>
-  <h4>Kesalahan umum</h4><p>Lupa menggambar garis batas vertikal antara bidang datar atas dan awal bidang miring pada tampak atas.</p>
+  <h4>Tujuan</h4>
+  <p>Mengukur panjang, lebar, tinggi, kedalaman coakan, posisi pusat lubang, dan sudut kemiringan objek, lalu memindahkannya ke sketsa berdimensi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menggunakan penggaris baja/milimeter atau jangka sorong untuk mengukur dimensi luar total ($P, L, T$) dan tiap fitur.</li>
+    <li>Menentukan koordinat pusat lubang dari dua tepi referensi (datum edges), bukan mengira-ngira posisi tengahnya.</li>
+    <li>Mencatat seluruh angka hasil ukur dalam milimeter pada sketsa kasar (freehand sketch) sebelum menentukan skala gambar di kertas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tepi referensi (datum) adalah dua tepi lurus yang saling tegak lurus pada benda yang dijadikan titik nol ($0\text{ mm}$) pengukuran fitur lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap lubang berdiameter $D$ wajib dicatat oleh tiga angka: diameter $D$, jarak pusat dari tepi $x$, dan jarak pusat dari tepi $y$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sketsa kasar dudukan ponsel mencatat panjang $100\text{ mm}$, lebar $80\text{ mm}$, tinggi $60\text{ mm}$, alur miring berawal $25\text{ mm}$ dari tepi depan dengan kedalaman vertikal $20\text{ mm}$ dan lebar $15\text{ mm}$, serta lubang kabel $\varnothing 16\text{ mm}$ berpusat di $x = 40\text{ mm}$ dari tepi kiri dan $z = 22\text{ mm}$ dari dasar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi ketelitian pengukuran pada $0{,}5\text{ mm}$–$1\text{ mm}$ untuk alat ukur sekolah standar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan disiplin pengukuran dan pencatatan dimensi Bab 14 dan Bab 17. (Sumber: ISO 128).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur posisi fitur dari tepi fitur tetangga secara berantai tanpa datum sehingga galat pengukuran menumpuk.</p>
   </details>
   <details>
-  <summary><h3>C. Penyusunan Gambar Proyeksi Isometri Pembanding</h3></summary>
-  <p><strong>Catatan:</strong> Membuat gambar isometri $30^\circ\text{–}30^\circ\text{–}90^\circ$ dari objek proyek pada lembar terpisah sebagai kunci visualisasi 3D.</p>
+  <summary><h3>C. Menentukan skala, tata letak kertas A4, dan menggambar tiga tampak ortogonal</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah sketsa kasar menjadi gambar proyeksi tiga tampak yang presisi, berskala seragam, dan selaras garis proyektor pada kertas A4.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengonstruksi gambar isometri lengkap dari objek proyek termasuk rusuk bidang miring non-isometri dan elips lubang.</p>
-  <h4>Poin bahasan</h4><p>Metode kotak pembungkus $100 \times 60 \times 50\text{ mm}$; pemindahan titik koordinat bidang miring di sumbu $x$ dan $z$; metode empat pusat untuk lubang $\varnothing 20\text{ mm}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gambar isometri pembanding memvalidasi objek proyek dalam pandangan tunggal 3D; garis miring non-isometri digambar dengan menghubungkan titik-titik ujung di rusuk kotak pembungkus, sedangkan lubang $\varnothing 20\text{ mm}$ pada bidang datar atas digambar sebagai elips empat pusat (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur isometri proyek: (1) bangun kotak isometri tipis $100 \times 60 \times 50\text{ mm}$; (2) tandai garis miring pada sisi depan dan sisi belakang kotak lalu hubungkan kedua garis miring tersebut untuk membentuk bidang miring 3D; (3) gambar alur bawah dan elips lubang atas; (4) tebalkan hanya garis tampak luar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Braket Sudut Miring, dua titik potong bidang miring di muka depan adalah $(40,0,50)$ dan $(100,0,20)$, serta di muka belakang $(40,60,50)$ dan $(100,60,20)$. Menghubungkan keempat titik membentuk jajar genjang bidang miring yang paralel di gambar isometri. Latihan: Apakah kedua rusuk miring depan dan belakang pada gambar isometri tersebut tetap digambar sejajar satu sama lain? Kunci: Ya! Karena proyeksi isometri adalah proyeksi sejajar sehingga garis sejajar di 3D tetap sejajar di gambar.</p>
-  <h4>Batas Cakupan</h4><p>Pembuatan gambar isometri kunci untuk objek proyek Bab 18A. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung seluruh teknik Bab 13C–13D.</p>
-  <h4>Kesalahan umum</h4><p>Menggambar rusuk miring depan dan belakang dengan kemiringan berbeda di gambar isometri sehingga bidang miring tampak melintir.</p>
+  <h4>Tujuan</h4>
+  <p>Menghitung tata letak ruang kertas A4 dan menggambar tampak depan, atas, serta samping lengkap dengan garis miter $45^\circ$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung skala agar ketiga tampak dan margin etiket ($15\text{ mm}$) muat nyaman di kertas A4 ($297 \times 210\text{ mm}$).</li>
+    <li>Menggambar garis sumbu lipat, tampak depan terlebih dahulu, lalu menarik proyektor ke tampak atas dan garis miter $45^\circ$ ke tampak samping.</li>
+    <li>Menebalkan garis tepi tampak, menggambar garis putus-putus untuk fitur tersembunyi, menambahkan garis sumbu lubang, serta menuliskan angka dimensi asli.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tata letak seimbang menempatkan jarak antar-tampak ($20$–$30\text{ mm}$) yang seragam antara depan-atas dan depan-samping.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemeriksaan muat kertas A4 mendatar (area gambar efektif $260 \times 170\text{ mm}$): pastikan $s(P + L) + g \le 260$ dan $s(T + L) + g \le 170$ dengan $g = 25\text{ mm}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk dudukan ponsel $100 \times 80 \times 60\text{ mm}$ pada kertas A4 mendatar dengan skala $1:1$ ($s=1$): lebar perlu $100 + 80 + 25 = 205\text{ mm} \le 260\text{ mm}$ dan tinggi perlu $60 + 80 + 25 = 165\text{ mm} \le 170\text{ mm}$. Karena sangat mepet, dipilih skala $1:1$ dengan jarak antartampak $20\text{ mm}$ (atau $1:2$ jika ingin ruang etiket dan isometri di lembar yang sama).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan alat gambar manual (penggaris, segitiga siku, jangka) pada kertas A4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempraktikkan seluruh prosedur Bab 12 dan Bab 14 dalam satu lembar gambar teknik terpadu. (Sumber: ISO 128; ISO 5455).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar tanpa menghitung tata letak di awal sehingga tampak samping menabrak blok etiket di sudut kanan bawah.</p>
   </details>
   <details>
-  <summary><h3>D. Uji Baca Silang (Rekonstruksi Tanpa Melihat Model Asli)</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan eksperimen uji validasi komunikasi teknik: menukar gambar tiga tampak (tanpa gambar isometri) kepada rekan agar direkonstruksi ulang menjadi sketsa 3D.</p>
+  <summary><h3>D. Melengkapi gambar proyek dengan tampilan 3D isometri</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan satu gambar isometri 3D sebagai pendamping tiga tampak ortogonal agar pembaca non-teknis langsung memahami wujud utuh objek.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menguji apakah gambar tampak tiga arah buatannya bebas ambiguitas dan dapat dipahami orang lain secara tunggal.</p>
-  <h4>Poin bahasan</h4><p>Protokol tukar gambar tiga arah tanpa gambar 3D; rekonstruksi langkah demi langkah oleh rekan; pencatatan bagian yang menimbulkan keraguan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Uji baca silang adalah verifikasi empiris ketunggalan representasi proyeksi: gambar tampak tiga arah dinyatakan memenuhi syarat komunikasi teknik apabila pembaca independen mampu merekonstruksi model 3D (sketsa isometri atau model fisik) yang identik dengan desain awal Bab 18A (Alloprof).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji baca silang: (1) serahkan hanya lembar gambar tiga tampak (Subbab 18B) kepada penguji; (2) minta penguji membuat sketsa isometri hasil tafsirannya memakai teknik Bab 12E; (3) bandingkan sketsa hasil tafsiran dengan gambar kunci (Subbab 18C).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat diuji, rekan pembaca sempat bingung apakah alur $40 \times 60 \times 10\text{ mm}$ menembus dari depan ke belakang atau berhenti di tengah karena satu garis putus-putus pada tampak samping lupa digambar sampai tepi kiri-kanan. Uji baca silang langsung menangkap cacat proyeksi tersebut! Latihan: Jika hasil sketsa rekan menunjukkan lubang yang posisinya tertukar kiri-kanan terhadap gambar asli, kesalahan apa yang kemungkinan terjadi pada gambar kerja? Kunci: Penempatan tampak samping kiri dan kanan tidak konsisten dengan simbol Kuadran I / Kuadran III di etiket.</p>
-  <h4>Batas Cakupan</h4><p>Protokol validasi komunikasi gambar proyeksi di tingkat kelas/studio. (Sumber: Alloprof).</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan keterampilan membaca tampak Bab 12E dalam pengujian proyek nyata.</p>
-  <h4>Kesalahan umum</h4><p>Memberikan petunjuk lisan atau memperlihatkan gambar isometri saat rekan sedang melakukan uji baca silang.</p>
+  <h4>Tujuan</h4>
+  <p>Menggambar tampilan isometri objek proyek mini dari ukuran yang telah dicatat pada Subbab 18.B.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memilih sudut pandang isometri yang memperlihatkan alur miring maupun lubang (atau sisi terpenting objek).</li>
+    <li>Menerapkan metode kotak pembungkus $30^\circ$-$30^\circ$-$90^\circ$ dari Bab 13.B, memahat fitur alur miring dengan koordinat ujung (non-isometris), dan melukis lubang lingkaran memakai elips 4-pusat.</li>
+    <li>Menempatkan gambar isometri di kuadran kanan atas lembar gambar atau pada lembar pendamping berlabel `Tampilan Isometri`.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tampilan isometri pada gambar proyek berfungsi sebagai alat bantu visualisasi cepat, bukan pengganti ukuran kerja pada tampak ortogonal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan skala yang sama atau dicatat eksplisit di bawah gambar isometri (misal `Isometri Skala 1:2`).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kotak isometri $100 \times 80 \times 60\text{ mm}$ (skala $1:2$ menjadi $50 \times 40 \times 30\text{ mm}$ di kertas), alur miring diplot dari koordinat $(25, 0, 60)$ dan $(10, 0, 40)$ pada kedua sisi lalu dihubungkan garis miring sejajar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencantumkan dimensi di gambar isometri agar gambar tidak penuh sesak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan keterampilan gambar 3D Bab 13 dengan tiga tampak Bab 12 dalam satu portofolio utuh. (Sumber: ISO 5456-3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memutar arah sumbu isometri secara tidak konsisten terhadap tampak depan sehingga orientasi gambar 3D dan 2D terasa berlawanan.</p>
   </details>
   <details>
-  <summary><h3>E. Evaluasi Akurasi Proyeksi dan Refleksi Hasil Proyek</h3></summary>
-  <p><strong>Catatan:</strong> Menutup proyek mini dan keseluruhan buku dengan audit akhir akurasi proyektor, kelengkapan garis, serta refleksi hubungan antara transformasi geometris (inversi) dan proyeksi.</p>
+  <summary><h3>E. Audit silang kesesuaian antara benda nyata, tiga tampak, dan isometri</h3></summary>
+  <p><strong>Catatan:</strong> Melakukan verifikasi menyeluruh dengan membandingkan kembali benda fisik di tangan terhadap ketiga tampak ortogonal dan gambar isometri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kualitas gambar proyeksi buatannya secara objektif serta menyimpulkan peran terpadu inversi dan proyeksi dalam geometri.</p>
-  <h4>Poin bahasan</h4><p>Rubrik evaluasi proyek (akurasi proyektor, garis tersembunyi, skala, etiket, hasil uji baca); koreksi akhir; refleksi integratif Buku 21.</p>
-  <h4>Definisi &amp; notasi</h4><p>Evaluasi proyek menilai lima aspek terukur: keselarasan tiga tampak ($\pm 0{,}5\text{ mm}$), kebenaran standar kuadran, kelengkapan garis nyata/tersembunyi/sumbu, ketepatan dimensi sejati, dan keberhasilan uji baca silang tanpa ambiguitas (Kemendikdasmen RI).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur penutupan proyek: (1) periksa seluruh daftar cek Subbab 17E pada gambar revisi akhir; (2) dokumentasikan temuan dari uji baca silang 18D dan perbaikannya; (3) buat ringkasan perbedaan sifat invarian antara inversi (mengawetkan sudut dan keluarga lingkaran-garis) dan proyeksi sejajar (mengawetkan kesejajaran dan rasio segmen).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Laporan refleksi proyek mencatat bahwa gambar awal memiliki $2$ kesalahan (kurang garis sumbu lubang di tampak samping dan lupa simbol kuadran di etiket), keduanya telah diperbaiki sehingga uji baca silang kedua menghasilkan rekonstruksi 3D tepat $100\%$. Latihan: Sebutkan satu sifat yang diawetkan oleh inversi namun dirusak oleh proyeksi miring, dan satu sifat yang diawetkan oleh proyeksi sejajar namun dirusak oleh inversi! Kunci: Inversi mengawetkan besar sudut antar-kurva (konformal) tetapi merusak kesejajaran garis; proyeksi sejajar mengawetkan kesejajaran garis tetapi merusak besar sudut.</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi akhir dan sintesis penutup seluruh Buku 21 (Inversi dan Proyeksi). (Sumber: Kemendikdasmen RI).</p>
-  <h4>Keterkaitan</h4><p>Menutup Buku 21 dan menandai peralihan dari Rumpun 05 (Transformasi, Inversi &amp; Proyeksi) ke Rumpun 06 (Geometri Modern).</p>
-  <h4>Kesalahan umum</h4><p>Menyerahkan gambar proyek akhir tanpa melakukan perbaikan atas ambiguitas yang ditemukan saat uji baca silang.</p>
+  <h4>Tujuan</h4>
+  <p>Menguji kesesuaian ukuran, jumlah garis, garis tersembunyi, dan kelurusan proyektor di seluruh lembar gambar proyek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji proyektor: tempelkan penggaris di setiap sudut tampak depan dan pastikan lurus tepat ke fitur pasangannya di tampak atas dan samping.</li>
+    <li>Uji fitur tersembunyi: periksa benda fisik dari arah depan, atas, dan samping—setiap tepi yang tak terlihat dari arah itu harus muncul sebagai garis putus-putus.</li>
+    <li>Uji rekonstruksi rekan: minta orang lain menebak bentuk benda hanya dari tiga tampak tanpa melihat bendanya atau gambar isometri.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji buta (blind reconstruction check) adalah tes terkuat untuk membuktikan gambar tiga tampak sudah tidak ambigu dan lengkap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daftar periksa akhir proyek: 0 garis proyektor meleset, 0 garis tersembunyi tertinggal, skala & simbol proyeksi sesuai etiket.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat menguji tampak samping dudukan ponsel, rekan penguji menyadari garis bawah alur miring yang tertutup dinding depan belum digambar putus-putus; penambahan garis putus-putus pada ketinggian $40\text{ mm}$ memperbaiki gambar sepenuhnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada penjaminan mutu gambar akhir sebelum penyusunan laporan proyek.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan protokol inspeksi Bab 12.F dan Bab 17.F pada karya sendiri. (Sumber: ISO 128).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pengecekan garis tersembunyi karena menganggap pembaca sudah bisa melihatnya dari gambar isometri.</p>
+  </details>
+  <details>
+  <summary><h3>F. Menyusun laporan ringkas dan refleksi proyek tampak tiga arah</h3></summary>
+  <p><strong>Catatan:</strong> Menutup buku dengan panduan menyusun dokumentasi proyek mini yang merangkum proses pengukuran, pemilihan skala, gambar kerja, dan refleksi konsep.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun laporan akhir proyek mini 1–2 halaman yang memadukan foto/sketsa objek, tabel pengukuran, gambar tiga tampak & isometri, serta catatan evaluasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur laporan: (1) deskripsi objek dan alasan pemilihan tampak depan, (2) tabel data ukuran datum, (3) perhitungan tata letak & skala, (4) lembar gambar 3 tampak + isometri beretiket lengkap, (5) hasil uji rekonstruksi dan perbaikan.</li>
+    <li>Menghubungkan kembali praktik menggambar dengan konsep teoritis buku: bagaimana proyeksi sejajar mengawetkan kesejajaran di isometri dan rasio ukuran di tampak ortogonal.</li>
+    <li>Refleksi penutup rumpun: merangkum peran Inversi (transformasi konformal pelurus lingkaran) dan Proyeksi (pemetaan ruang 3D ke 2D) sebagai dua sisi pelengkap geometri.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Portofolio proyek mini adalah bukti penguasaan utuh atas konsep teoretis dan keterampilan teknis buku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria ketuntasan proyek: data ukur lengkap, skala ISO konsisten, 3 tampak + isometri bebas cacat proyektor, dan laporan reflektif terstruktur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laporan akhir dudukan ponsel $100 \times 80 \times 60\text{ mm}$ melampirkan tabel 8 ukuran datum, perhitungan ruang A4 ($1:2$), lembar gambar Proyeksi Amerika beretiket lengkap dengan tampak depan-atas-samping dan isometri, serta catatan revisi garis putus-putus alur miring.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup keseluruhan perjalanan pembelajaran Buku 21 dari Bab 1 hingga Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengakhiri Buku 21 (*Inversi dan Proyeksi*) sekaligus menutup rangkaian rumpun 05 (*Transformasi, Inversi & Proyeksi*) menuju rumpun 06 (*Geometri Modern*). (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumpulkan lembar gambar tanpa blok etiket, tanpa simbol standar proyeksi, dan tanpa catatan skala yang jelas.</p>
   </details>
 </details>
-
-<h2>Daftar Pustaka Utama</h2>
-<ul>
-  <li>Bogomolny, Alexander. <em>Inversion: Reflection in a Circle &amp; Inversion Introduction</em>. Cut-the-Knot. <a href="https://www.cut-the-knot.org/Curriculum/Geometry/SymmetryInCircle.shtml">https://www.cut-the-knot.org/Curriculum/Geometry/SymmetryInCircle.shtml</a></li>
-  <li>SchoolNova / Stony Brook University (2023). <em>Circle Inversion Geometry (Math 9A)</em>. <a href="https://schoolnova.org/sites/default/files/classes/6fb5jj90sb/ay2022/math9a/math9a-2023-05-14-file1.pdf">https://schoolnova.org/sites/default/files/classes/6fb5jj90sb/ay2022/math9a/math9a-2023-05-14-file1.pdf</a></li>
-  <li>Casselman, Bill. <em>Essays on Automorphic Forms: Stereographic Projection</em>. University of British Columbia. <a href="https://personal.math.ubc.ca/~cass/research/pdf/Stereographic.pdf">https://personal.math.ubc.ca/~cass/research/pdf/Stereographic.pdf</a></li>
-  <li>Kemendikdasmen RI. <em>Gambar Teknik 1: Proyeksi Ortogonal dan Proyeksi Isometri</em>. Repositori Kemendikdasmen. <a href="https://repositori.kemendikdasmen.go.id/9901/1/gambar-teknik-1.pdf">https://repositori.kemendikdasmen.go.id/9901/1/gambar-teknik-1.pdf</a></li>
-  <li>Alloprof. <em>Types of Projections Used in Technical Drawings</em>. <a href="https://www.alloprof.qc.ca/en/students/vl/sciences/types-of-projections-used-in-technical-drawings-s1414">https://www.alloprof.qc.ca/en/students/vl/sciences/types-of-projections-used-in-technical-drawings-s1414</a></li>
-  <li>Descriptive Geometry Reference. <em>Parallel Projection &amp; Monge's Method</em>. <a href="https://dokumen.pub/descriptive-geometry-9789855836118.html">https://dokumen.pub/descriptive-geometry-9789855836118.html</a></li>
-</ul>
