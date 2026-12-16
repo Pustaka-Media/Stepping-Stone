@@ -573,7 +573,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Hitung pergeseran [ADP] dan [AMP] saat 10% dari 5 mM ATP terpakai menjadi ADP/AMP. 2. Bandingkan rasio perubahan relatif [ATP] vs [AMP]. 3. Tunjukkan bagaimana AMP memulihkan kurva hiperbolik PFK-1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika [ATP] = 5,0 mM dan [ADP] = 0,5 mM dengan Keq adenilat kinase = [ATP][AMP]/[ADP]^2 = 1,0, maka [AMP] = (0,5)^2 / 5,0 = 0,05 mM. Jika ATP turun 10% menjadi 4,5 mM dan ADP naik menjadi 0,9 mM, maka [AMP] ~ (0,9)^2 / 4,5 = 0,18 mM (melonjak 360%!). Latihan: Dengan Keq = 1,0, hitung [AMP] jika [ATP] = 4,0 mM dan [ADP] = 1,0 mM. Kunci: [AMP] = (1,0)^2 / 4,0 = 0,25 mM (naik 5 kali lipat dari kondisi basal 0,05 mM).</p>
+<p>Contoh: Jika [ATP] = 5,0 mM dan [ADP] = 0,5 mM dengan Keq adenilat kinase = [ATP][AMP]/[ADP]^2 = 1,0, maka [AMP] = (0,5)^2 / 5,0 = 0,05 mM. Jika ATP turun 10% menjadi 4,5 mM dan ADP naik menjadi 0,9 mM, maka [AMP] ~ (0,9)^2 / 4,5 = 0,18 mM (menjadi 360% dari nilai awal, atau naik 260%). Latihan: Dengan Keq = 1,0, hitung [AMP] jika [ATP] = 4,0 mM dan [ADP] = 1,0 mM. Kunci: [AMP] = (1,0)^2 / 4,0 = 0,25 mM (naik 5 kali lipat dari kondisi basal 0,05 mM).</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada pengindraan rasio AMP/ATP; sinyal fosforilasi hormonal tidak dibahas di sini melainkan di Subbab E.</p>
 <h4>Keterkaitan</h4>
@@ -737,7 +737,7 @@
 <p>Menganalisis mengapa TPI disebut enzim yang sempurna secara kinetik karena laju reaksinya hanya dibatasi oleh kecepatan difusi substrat menuju situs aktif.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Nilai kcat ~ 4.300 s^-1 dan Km ~ 0,43 mM menghasilkan kcat/Km ~ 2,4 x 10^8 M^-1 s^-1 (mendekati batas difusi 10^8–10^9 M^-1 s^-1)</li>
+<li>Nilai kcat ~ 4.300 s^-1 dan Km ~ 0,018 mM (1,8 x 10^-5 M) untuk GAP menghasilkan kcat/Km ~ 2,4 x 10^8 M^-1 s^-1 (mendekati batas difusi 10^8–10^9 M^-1 s^-1)</li>
 <li>Setiap tumbukan produktif antara GAP/DHAP dan situs aktif langsung menghasilkan reaksi</li>
 <li>Struktur lipatan barel TIM (TIM barrel, 8 heliks alfa mengelilingi 8 untai beta) memberikan kekakuan optimal</li>
 </ul>
@@ -1270,7 +1270,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Verifikasi kesetimbangan atom C, H, O, P, dan muatan listrik pada persamaan bersih. 2. Pastikan jumlah ATP bersih (2) dan NADH (2). 3. Petakan nasib lanjutan piruvat berdasarkan ketersediaan O2 dan mitokondria.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Verifikasi muatan bersih persamaan glikolisis: sisi kiri 2(-1 untuk NAD+? Tidak: 2(+1) untuk NAD+, 2(-3) untuk ADP3-, 2(-2) untuk HPO4^2- -&gt; total +2 - 6 - 4 = -8); sisi kanan 2(-1 untuk piruvat-), 2(0 untuk NADH), 2(+1 untuk H+), 2(-4 untuk ATP4-) -&gt; total -2 + 0 + 2 - 8 = -8 (setimbang!). Latihan: Jika 4 mol glukosa melewati langkah 1–10 secara sempurna, berapa mol H2O, ATP bersih, dan NADH yang terbentuk? Kunci: 8 mol H2O (dari langkah 9 enolase: 2 per glukosa), 8 mol ATP bersih, dan 8 mol NADH.</p>
+<p>Contoh: Verifikasi muatan bersih persamaan glikolisis: sisi kiri: 2(+1) untuk NAD+, 2(-3) untuk ADP3-, 2(-2) untuk HPO4^2- -&gt; total +2 - 6 - 4 = -8; sisi kanan 2(-1 untuk piruvat-), 2(0 untuk NADH), 2(+1 untuk H+), 2(-4 untuk ATP4-) -&gt; total -2 + 0 + 2 - 8 = -8 (setimbang!). Latihan: Jika 4 mol glukosa melewati langkah 1–10 secara sempurna, berapa mol H2O, ATP bersih, dan NADH yang terbentuk? Kunci: 8 mol H2O (dari langkah 9 enolase: 2 per glukosa), 8 mol ATP bersih, dan 8 mol NADH.</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup pembahasan 10 langkah reaksi; perhitungan terperinci neraca karbon dan energi dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
@@ -1314,7 +1314,7 @@
 <p>Menyusun neraca energi bebas dari langkah 1 hingga langkah 10 serta membandingkan nilai standar dengan kondisi fisiologis eritrosit.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penjumlahan DeltaG0' langkah 1–5 (~ +2,1 kJ/mol) dan 2x langkah 6–10 (~ -87 kJ/mol) memberi total DeltaG0' ~ -85 kJ/mol</li>
+<li>Penjumlahan DeltaG0' langkah 1–5 (+2,1 kJ/mol) dan 2x langkah 6–10 (-63,4 kJ/mol) memberi total DeltaG0' jalur terkopel -61,3 kJ/mol (atau -85 kJ/mol pada konvensi tabel tanpa kopling sebagian)</li>
 <li>Di eritrosit manusia pada suhu 37 C, DeltaG aktual total mencapai sekitar -96 kJ/mol</li>
 <li>Tujuh langkah berada di rentang -3 hingga +1 kJ/mol, sedangkan langkah 1, 3, dan 10 menyumbang lebih dari tiga perempat penurunan energi</li>
 </ul>
@@ -1323,7 +1323,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Daftar nilai DeltaG0' tiap langkah 1–10 (perhatikan tanda + pada langkah 2, 4, 5, 6, 8, 9). 2. Kalikan langkah 6–10 dengan dua untuk basis 1 mol glukosa. 3. Bandingkan dengan data DeltaG aktual di eritrosit.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada basis 1 mol triosa (langkah 6–10): +6,3 - 18,5 + 4,4 + 7,5 - 31,4 = -31,7 kJ/mol; dikali 2 menjadi -63,4 kJ/mol. Ditambah fase investasi (-16,7 + 1,7 - 14,2 + 23,8 + 7,5 = +2,1 kJ/mol? Catatan: tanpa dikali 2, langkah 5 baru terjadi 1x, jadi +2,1 - 63,4 = -61,3 kJ/mol untuk jalur ke 2 piruvat dari ADP+Pi, atau -85 kJ/mol untuk glukosa -&gt; 2 laktat / 2 piruvat + ATP). Latihan: Mengapa total DeltaG0' pada glukosa -&gt; 2 piruvat + 2 ATP (sekitar -85 kJ/mol jika dihitung pada basis konversi laktat atau -73 s.d. -85 kJ/mol tergantung konvensi kopling) tetap jauh lebih kecil dibanding oksidasi sempurna glukosa (-2.840 kJ/mol)? Kunci: Karena sebagian besar energi kimia glukosa masih tersimpan di dalam dua molekul piruvat dan dua molekul NADH.</p>
+<p>Contoh: Pada basis 1 mol triosa (langkah 6–10): +6,3 - 18,5 + 4,4 + 7,5 - 31,4 = -31,7 kJ/mol; dikali 2 menjadi -63,4 kJ/mol. Ditambah fase investasi langkah 1–5 yang hanya berjalan 1x (-16,7 + 1,7 - 14,2 + 23,8 + 7,5 = +2,1 kJ/mol), penjumlahan sepuluh langkah terkopel menghasilkan +2,1 - 63,4 = -61,3 kJ/mol untuk reaksi Glukosa + 2 NAD+ + 2 ADP + 2 Pi -&gt; 2 Piruvat + 2 NADH + 2 ATP (sejalan dengan selisih konversi Glukosa -&gt; 2 Piruvat tanpa kopling -146 kJ/mol ditambah biaya sintesis 2 ATP +61 kJ/mol atau -85 kJ/mol pada konvensi tabel tertentu). Latihan: Mengapa total DeltaG0' pada glukosa -&gt; 2 piruvat + 2 ATP (sekitar -85 kJ/mol jika dihitung pada basis konversi laktat atau -73 s.d. -85 kJ/mol tergantung konvensi kopling) tetap jauh lebih kecil dibanding oksidasi sempurna glukosa (-2.840 kJ/mol)? Kunci: Karena sebagian besar energi kimia glukosa masih tersimpan di dalam dua molekul piruvat dan dua molekul NADH.</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada termodinamika 10 langkah glikolisis; oksidasi piruvat hingga CO2 dibahas pada Buku 02.</p>
 <h4>Keterkaitan</h4>
