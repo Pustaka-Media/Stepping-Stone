@@ -57,7 +57,7 @@
   <h4>Poin bahasan</h4><p>Pada rangka motor dan panel, m₁ = 1 kg, m₂ = 2 kg, k₁ = 3 N/m, k₂ = 5 N/m, dan k₁₂ = 1 N/m.</p>
   <h4>Definisi &amp; notasi</h4><p>Bentuk modus φ menunjukkan rasio amplitudo antarkoordinat pada satu frekuensi alami, bukan amplitudo absolut respons paksa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk respons harmonik, amplitudo kompleks memenuhi (K−ω²M+iωC)X = F; puncak grafik dapat bergeser akibat redaman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk M = diag(1,1) kg dan K = [[3,−1],[−1,3]] N/m, ω₁ = √2 dan φ₁ = [1,1], sedangkan ω₂ = 2 dan φ₂ = [1,−1]; Latihan: tafsirkan arah gerak panel pada modus kedua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk M = diag(1,1) kg dan K = [[6,−2],[−2,6]] N/m, ω₁ = 2 rad/s dan φ₁ = [1,1], sedangkan ω₂ = √8 ≈ 2,83 rad/s dan φ₂ = [1,−1]; Latihan: tafsirkan arah gerak panel pada modus kedua.</p>
   <h4>Batas Cakupan</h4><p>Puncak grafik terukur tidak selalu sama dengan frekuensi alami tak teredam, terutama saat redaman atau gaya eksitasi berubah.</p>
   <h4>Keterkaitan</h4><p>Pembacaan frekuensi dan modus menjadi masukan untuk menetapkan batas operasi serta faktor keamanan komponen.</p>
   <h4>Kesalahan umum</h4><p>Jangan membaca ordinat grafik modus sebagai perpindahan dalam meter jika bentuk modus telah dinormalisasi.</p>
@@ -656,7 +656,7 @@
   <h4>Batas Cakupan</h4><p>Perkiraan kurva standar tidak menggantikan pengukuran bila struktur memiliki beberapa mode berdekatan.</p>
   <h4>Keterkaitan</h4><p>Lebar pita dari grafik membantu menilai apakah perubahan kecepatan operasi masih tercakup.</p>
   <h4>Kesalahan umum</h4><p>Jangan membaca kurva tanpa mencocokkan definisi rasio frekuensi dan rasio redaman pada sumbu.</p>
-  <p><strong>Sumber:</strong> Den rujukan: Thomson & Dahleh (1998) Bab 5.3</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 5.3</p>
   </details>
   <details>
   <summary><h3>D. Penalaan Peredam Dinamis dan Pengaruh Massa Peredam terhadap Pita Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -1005,10 +1005,10 @@
   <p><strong>Catatan:</strong> Pada rangka kipas industri, kopling lentur dapat memicu resonansi lokal meski tiap komponen lolos pemeriksaan statik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Kenali mode gagal yang timbul ketika mode lentur rangka dan gerak mesin dipisahkan secara keliru.</p>
-  <h4>Poin bahasan</h4><p>Model dua koordinat dengan kekakuan diagonal 10 MN/m dan silang 3 MN/m memiliki eigenvalue 7 dan 13 MN/m.</p>
+  <h4>Poin bahasan</h4><p>Model dua koordinat dengan kekakuan diagonal 10 MN/m, kopling 3 MN/m, dan massa 1 ton memiliki eigenvalue 7.000 dan 13.000 s⁻².</p>
   <h4>Definisi &amp; notasi</h4><p>Mode gagal dinamis ialah respons berlebih akibat resonansi, amplifikasi, atau gerak relatif yang tidak tertangani.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk massa satuan, ω² є {k − k₁₂, k + k₁₂} pada matriks simetris dengan diagonal k.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kipas, K = [[10, −3], [−3, 10]] MN/m dan M = I ton memberi det(K − λI) = (10 − λ)² − 9 = 0, sehingga λ = 7 dan 13. Latihan: hitung frekuensi alami dari kedua eigenvalue.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kipas, K = [[10, −3], [−3, 10]] MN/m dan M = I ton (1.000 kg) memberi det(K − λM) = (10.000 − λ)² − 9.000.000 = 0, sehingga λ = 7.000 dan 13.000 s⁻². Latihan: hitung frekuensi alami dari kedua eigenvalue.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan mode wajib mencakup rentang putaran, beban, dan kondisi tumpuan yang mungkin terjadi.</p>
   <h4>Keterkaitan</h4><p>Bentuk mode membantu menentukan apakah sambungan, bantalan, atau rangka mengalami gerak relatif berbahaya.</p>
   <h4>Kesalahan umum</h4><p>Menganggap lolos uji kekuatan statik berarti aman dari resonansi merupakan kekeliruan desain.</p>
@@ -1033,7 +1033,7 @@
   <p><strong>Catatan:</strong> Pada meja uji motor 800 kg, hitungan Rayleigh dapat mengungkap hasil model yang tidak konsisten secara fisik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Bandingkan frekuensi model numerik dengan estimasi tangan berbasis energi untuk menemukan kesalahan kopling.</p>
-  <h4>Poin bahasan</h4><p>Untuk kekakuan 2 dan 3 MN/m serta perpindahan uji 1 dan 0,5 m, Rayleigh memberi ω² = 2.714,286 s⁻².</p>
+  <h4>Poin bahasan</h4><p>Untuk kekakuan 2 dan 3 MN/m serta perpindahan uji 1 dan 0,5 m, Rayleigh memberi ω² = 2.750 s⁻².</p>
   <h4>Definisi &amp; notasi</h4><p>Pendekatan Rayleigh memperkirakan frekuensi menggunakan energi potensial dan kinetik untuk bentuk uji tertentu.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_R² = (Σ kᵢxᵢ²)/(Σ mᵢxᵢ²), dengan massa dan koordinat yang konsisten satuannya.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada meja motor, ω_R² = (2.000.000 × 1² + 3.000.000 × 0,5²)/(800 × 1² + 800 × 0,5²) = 2.750.000/1.000 = 2.750 s⁻². Latihan: hitung ω_R dari hasil tersebut.</p>
@@ -1125,7 +1125,7 @@
   <h4>Poin bahasan</h4><p>Bandingkan prediksi model dengan frekuensi eksitasi 8 Hz sebelum menyetujui kekakuan isolator 75 kN/m.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio frekuensi r adalah frekuensi eksitasi dibagi frekuensi alami dan membantu menilai kecenderungan penguatan respons.</p>
   <h4>Rumus &amp; prosedur</h4><p>ωₙ = √(k/m); untuk isolator teredam, T = √(1 + (2ζr)²)/√((1 − r²)² + (2ζr)²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit ventilasi 120 kg dengan isolator 75 kN/m memiliki ωₙ = √(75.000/120) = 25 rad/s dan fₙ ≈ 3,98 Hz; pada 8 Hz, r ≈ 2,01 dan ζ = 0,08 memberi T ≈ 0,33. Latihan: evaluasi pilihan ini terhadap batas getaran proyek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Unit ventilasi 120 kg dengan isolator 75 kN/m memiliki ωₙ = √(75.000/120) = 25 rad/s dan fₙ ≈ 3,98 Hz; pada 8 Hz, r ≈ 2,01 dan ζ = 0,08 memberi T ≈ 0,34. Latihan: evaluasi pilihan ini terhadap batas getaran proyek.</p>
   <h4>Batas Cakupan</h4><p>Transmisibilitas tersebut mengasumsikan model satu derajat kebebasan dan redaman viskos linier pada kondisi operasi.</p>
   <h4>Keterkaitan</h4><p>Analisis modal dan FEA memeriksa mode struktur, sedangkan keputusan akhir juga memerlukan kriteria operasi dan keselamatan.</p>
   <h4>Kesalahan umum</h4><p>Memutuskan desain hanya dari frekuensi alami tanpa menilai redaman dan frekuensi eksitasi dapat memperbesar respons.</p>
@@ -1247,9 +1247,9 @@
   <h4>Poin bahasan</h4><p>Untuk rotor 20 kg dan rumah bantalan 30 kg, pegas penumpu 12 kN/m dan 18 kN/m mengapit pegas kopling 6 kN/m.</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks M memuat massa tiap koordinat, sedangkan K memuat kekakuan penumpu pada diagonal dan kekakuan kopling di luar diagonal.</p>
   <h4>Rumus &amp; prosedur</h4><p>M = diag(m₁,m₂), K = [[k₁+k_c, −k_c], [−k_c, k₂+k_c]], dan det(K − ω²M) = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan M = diag(20,30) kg dan K = [[18.000,−6.000],[−6.000,24.000]] N/m, det(K−λM)=600λ²−1.020.000λ+360.000.000=0 memberi λ=500 atau 1.200 s⁻². Latihan: hitung ω₁ dan ω₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan M = diag(20,30) kg dan K = [[18.000,−6.000],[−6.000,24.000]] N/m, det(K−λM)=600λ²−1.020.000λ+396.000.000=0 memberi λ=600 atau 1.100 s⁻². Latihan: hitung ω₁ dan ω₂.</p>
   <h4>Batas Cakupan</h4><p>Model mengasumsikan gerak translasi kecil, pegas linear, massa terpusat, dan tidak ada redaman atau kelonggaran sambungan.</p>
-  <h4>Keterkaitan</h4><p>Akar λ menghasilkan ω₁ ≈ 22,36 rad/s dan ω₂ ≈ 34,64 rad/s untuk pemeriksaan terhadap rentang putaran mesin.</p>
+  <h4>Keterkaitan</h4><p>Akar λ menghasilkan ω₁ ≈ 24,49 rad/s dan ω₂ ≈ 33,17 rad/s untuk pemeriksaan terhadap rentang putaran mesin.</p>
   <h4>Kesalahan umum</h4><p>Jangan memasukkan kekakuan kopling sebagai elemen diagonal saja karena kontribusinya juga memberi suku luar diagonal bernilai negatif.</p>
   <p><strong>Sumber:</strong> Rao (2018) Bab 5.2</p>
   </details>
@@ -1692,7 +1692,7 @@
   <h4>Poin bahasan</h4><p>Untuk dua massa terkopel, bandingkan akar determinan dengan frekuensi hasil substitusi ke persamaan gerak.</p>
   <h4>Definisi &amp; notasi</h4><p>Derajat kebebasan adalah koordinat independen minimum yang diperlukan untuk menyatakan konfigurasi dinamis mesin.</p>
   <h4>Rumus &amp; prosedur</h4><p>det(K − ω²M) = 0; untuk M = 2I dan K = [[300, −100], [−100, 300]], ω₁² = 100 dan ω₂² = 200.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin dua massa, M = 2I kg dan K berd diagonal 300 N/m serta kopling −100 N/m menghasilkan ω₁ = 10 rad/s dan ω₂ = 14,14 rad/s; substitusi memberi determinan nol. Latihan: ulangi untuk K berd diagonal 500 N/m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin dua massa, M = 2I kg dan K berdiagonal 300 N/m serta kopling −100 N/m menghasilkan ω₁ = 10 rad/s dan ω₂ = 14,14 rad/s; substitusi memberi determinan nol. Latihan: ulangi untuk K berd diagonal 500 N/m.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan manual praktis untuk dua atau tiga koordinat, tetapi cepat rawan salah saat ekspansi determinan makin panjang.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan silang ini menjadi dasar memilih jumlah koordinat yang tetap dapat diverifikasi tanpa perangkat lunak.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan akar ω² dengan frekuensi ω atau mengabaikan satuan rad/s.</p>
@@ -1761,8 +1761,8 @@
   <h4>Tujuan</h4><p>Susun hitungan dari pemilihan koordinat hingga verifikasi akar agar kesalahan aljabar mudah ditemukan.</p>
   <h4>Poin bahasan</h4><p>Tentukan koordinat, susun M dan K, bentuk determinan, cari akar ω², lalu cek satuan dan substitusi.</p>
   <h4>Definisi &amp; notasi</h4><p>Prosedur hitung ialah urutan operasi yang menjaga hubungan antara model fisik, persamaan, dan hasil numerik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk M = 2I kg dan K = [[300, −100], [−100, 300]] N/m, det(K − ω²M) = (300 − 2ω²)² − 10.000 = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rel dua massa 2 kg, determinan memberi 2ω² = 200 atau 400, maka ω₁ = 10 rad/s dan ω₂ = 14,14 rad/s; substitusi kedua akar memenuhi persamaan. Latihan: hitung periode T₁ = 2π/ω₁.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk M = diag(3, 3) kg dan K = [[600, −150], [−150, 600]] N/m, det(K − ω²M) = (600 − 3ω²)² − 22.500 = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rel dua massa 3 kg, determinan memberi 3ω² = 450 atau 750, maka ω₁ = √150 ≈ 12,25 rad/s dan ω₂ = √250 ≈ 15,81 rad/s; substitusi kedua akar memenuhi persamaan. Latihan: hitung periode T₁ = 2π/ω₁.</p>
   <h4>Batas Cakupan</h4><p>Prosedur ini praktis untuk matriks kecil; gunakan komputasi saat banyak koordinat membuat ekspansi dan verifikasi tidak efisien.</p>
   <h4>Keterkaitan</h4><p>Urutan langkah menyediakan jejak audit untuk keputusan batas jumlah derajat kebebasan yang dihitung tangan.</p>
   <h4>Kesalahan umum</h4><p>Pastikan determinan dikembangkan lengkap dan setiap akar ω² bernilai positif untuk sistem stabil.</p>
