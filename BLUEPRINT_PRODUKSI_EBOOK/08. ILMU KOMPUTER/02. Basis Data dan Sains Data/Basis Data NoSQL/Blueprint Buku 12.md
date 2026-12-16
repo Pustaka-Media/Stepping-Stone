@@ -35,7 +35,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>ANN Library = pustaka algoritma pencarian tetangga terdekat di RAM tanpa manajemen transaksi, persistensi terdistribusi, atau filter metadata; Vector Database = basis data lengkap dengan CRUD, persistensi disk, sharding, dan filtering.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pilih pustaka seperti FAISS hanya untuk prototipe statis atau pemrosesan batch offline; gunakan Vector Database penuh di produksi saat data terus bertambah, diperbarui, atau butuh filter multi-tenant.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus: Tim AI awalnya menaruh indeks FAISS 2 juta vektor di dalam container FastAPI; setiap kali ada 100 dokumen baru atau server restart, seluruh indeks harus dibangun ulang selama 15 menit. Bermigrasi ke Qdrant memungkinkan upsert real-time tanpa downtime. Uji pemahaman: Apa risiko memakai Hnswlib polos untuk aplikasi SaaS multi-pelanggan? -&gt; Hnswlib tidak mendukung penghapusan fisik yang efisien maupun filter metadata terintegrasi sehingga kebocoran atau kekosongan hasil per tenant sulit dikelola.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Indeks 2.000.000 vektor berdimensi 768 (float32) memakan 2.000.000 x 768 x 4 byte = 6,144 GB. Membangun ulang indeks FAISS flat/HNSW single-thread pada throughput 2.200 vektor/detik membutuhkan 2.000.000 / 2.200 ≈ 909 detik (15,15 menit), sedangkan upsert inkremental ke Vector DB berbasis WAL + HNSW membutuhkan O(log N) ≈ 8 ms per titik. Latihan: Hitung waktu rebuild jika korpus tumbuh menjadi 5.000.000 vektor pada throughput yang sama. Jawaban: 5.000.000 / 2.200 = 2.272,7 detik (37,9 menit).</p>
 <h4>Batas Cakupan</h4><p>Cakupan: Arsitektur sistem Vector Database produksi.</p>
 <h4>Keterkaitan</h4><p>Memetakan posisi Vector DB dibanding pustaka indeks murni.</p>
 <h4>Kesalahan umum</h4><p>Menganggap FAISS sudah merupakan database produksi lengkap lalu bingung saat menangani update konkuren dan crash recovery.</p>
@@ -373,7 +373,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>RAM_HNSW ≈ N * (4*d + 8*M) byte (untuk float32 tanpa kuantisasi); Overhead adjacency list = 2 * M * 4 byte per node pada layer 0; Page fault = interupsi OS saat halaman memori virtual belum berada di page cache fisik.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Hitung total byte vektor float32 = N * d * 4. 2) Hitung overhead edge HNSW ≈ N * (M * 2 * 4 + M * 4 / (M - 1)) byte. 3) Jika total &gt; 80% RAM node, aktifkan on-disk mmap untuk vektor asli sambil mempertahankan vektor terkuantisasi (SQ8/BQ) di RAM. 4) Jalankan warmup query pasca-deploy sebelum membuka traffic produksi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk N = 10 juta vektor d = 1536 (float32) dengan M = 16, memori vektor = 61,44 GB dan overhead graf ≈ 1,3 GB (total ≈ 62,8 GB). Latihan: Hitung penghematan RAM jika vektor asli dipindah ke NVMe mmap dan hanya SQ8 (1536 byte/vektor) yang disimpan di RAM.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk N = 10 juta vektor d = 1536 (float32) dengan M = 16, memori vektor = 61,44 GB dan overhead graf ≈ 1,3 GB (total 62,74 GB). Latihan: Hitung penghematan RAM jika vektor asli dipindah ke NVMe mmap dan hanya SQ8 (1 byte/dimensi) yang disimpan di RAM. Jawaban: SQ8 RAM = 10.000.000 x 1536 x 1 B = 15,36 GB + 1,3 GB graf = 16,66 GB; penghematan bersih = 62,74 - 16,66 = 46,08 GB (turun 73,4%).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada manajemen memori HNSW pada satu node/shard. Kuantisasi vektor dibahas detail di Bab 6, sedangkan sharding klaster di Bab 11.</p>
 <h4>Keterkaitan</h4><p>Menggunakan dasar perhitungan indeks graf Bab 4A-4C dan menjadi jembatan ke strategi kuantisasi Bab 6 serta tiering biaya di Bab 18.</p>
 <h4>Kesalahan umum</h4><p>Memasang indeks HNSW di disk HDD biasa atau NFS jaringan untuk mmap, yang mengakibatkan latensi p99 melonjak dari 15 ms menjadi &gt; 500 ms akibat random read I/O.</p>
@@ -608,7 +608,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Partition Key = kunci partisi logis pada koleksi bersama yang mengelompokkan vektor tenant yang sama agar pencarian tetap terisolasi tanpa membuat ribuan koleksi fisik; Collection Sprawl = ledakan ribuan koleksi kecil yang menghabiskan memori metadata klaster.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan Shared Collection dengan `tenant_id` (dan Partition Key / `is_tenant: true`) sebagai arsitektur default SaaS jika jumlah pelanggan lebih dari puluhan.</p>
-<h4>Contoh &amp; latihan</h4><p>Kasus: Aplikasi B2B SaaS awalnya membuat satu koleksi baru setiap kali ada perusahaan mendaftar. Di pelanggan ke-1.200, klaster kehabisan memori hanya karena 1.200 graf HNSW terpisah dan file descriptor terbuka. Konsolidasi ke satu koleksi dengan `tenant_id` Partition Key memangkas penggunaan RAM sebesar 78%. Uji pemahaman: Apa keuntungan `is_tenant: true` pada payload index di Qdrant? -&gt; Optimizer memprioritaskan penyimpanan blok segmen berdasarkan `tenant_id` sehingga data satu pelanggan bertetangga secara fisik di disk/RAM.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 1.200 tenant masing-masing dengan koleksi terpisah menanggung overhead segmen &amp; metadata OS 24 MB/koleksi (1.200 x 24 MB = 28,8 GB RAM), sedangkan 1 shared collection terpartisi payload tenant_id dengan graf HNSW terpadu hanya memakan 6,2 GB. Latihan: Hitung persentase penghematan RAM dan estimasi rata-rata vektor per tenant jika total korpus 3,6 juta vektor. Jawaban: Penghematan RAM = ((28,8 - 6,2) / 28,8) x 100% = 78,47%; rata-rata 3.600.000 / 1.200 = 3.000 vektor/tenant.</p>
 <h4>Batas Cakupan</h4><p>Cakupan: Desain multi-tenancy dan isolasi pelanggan di Vector DB.</p>
 <h4>Keterkaitan</h4><p>Menerapkan filtered search Subbab B untuk arsitektur SaaS.</p>
 <h4>Kesalahan umum</h4><p>Membuat satu koleksi fisik terpisah untuk setiap pengguna atau setiap dokumen PDF yang diunggah.</p>
@@ -739,21 +739,22 @@
   <p><strong>Sumber:</strong> Carbonell &amp; Goldstein (1998), The Use of MMR, Diversity-Based Reranking for Reordering Documents (SIGIR).</p>
 </details>
 <details>
-<summary><h3>F. Query Decomposition, HyDE (Hypothetical Document Embeddings), dan Multi-Query Retrieval</h3></summary>
+<summary><h3>F. Context Compression, LongContextReorder, dan Prompt Pruning Pasca-Retrieval</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah pemadatan dan penataan ulang konteks hasil retrieval sebelum dikirim ke tahap generasi agar bebas dari efek lost-in-the-middle dan pemborosan token.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu menerapkan teknik transformasi kueri sebelum pencarian vektor untuk menjembatani kesenjangan semantik antara pertanyaan singkat pengguna dan dokumen panjang.</p>
+<h4>Tujuan</h4><p>Mampu menerapkan teknik kompresi konteks dan penataan posisi dokumen pasca-retrieval untuk mempertahankan fakta kunci sekaligus memangkas biaya token hingga 50%.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Masalah vocabulary &amp; length mismatch pada kueri singkat (3-5 kata) terhadap chunk dokumen teknis (300-500 token).</li>
-<li>Mekanisme HyDE (Gao et al., 2022): membangkitkan dokumen jawaban hipotetis ringkas untuk diubah menjadi vektor pencarian yang lebih selaras dengan ruang dokumen.</li>
+<li>Fenomena Lost-in-the-Middle (Liu et al., 2023): penurunan akurasi pemanfaatan informasi ketika fakta kunci berada di tengah-tengah blok konteks panjang.</li>
+<li>Strategi LongContextReorder: menempatkan dokumen berperingkat tertinggi (skor 1 &amp; 2) di awal dan akhir daftar konteks, sedangkan dokumen berperingkat menengah di tengah.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>HyDE = Hypothetical Document Embeddings; Multi-Query Retrieval = teknik ekspansi kueri menjadi k variasi atau sub-pertanyaan paralel; Query-Document Asymmetry = perbedaan distribusi bahasa antara pertanyaan dan teks deklaratif.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Deteksi kueri kompleks (multi-entitas atau ambigu) melalui classifier ringan. 2) Untuk HyDE, hasilkan teks hipotetis singkat lalu encode menjadi vektor q_hyde dan cari top-k terdekat. 3) Untuk Multi-Query, pecah menjadi {q_1, ..., q_m}, eksekusi pencarian paralel, dan gabungkan daftar peringkat dengan Reciprocal Rank Fusion (RRF).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Kueri 'Bandingkan biaya Qdrant vs Pinecone untuk 50 juta vektor' dipecah menjadi q1='harga Qdrant 50 juta vektor' dan q2='harga Pinecone serverless 50 juta vektor' sebelum digabung RRF. Latihan: Rancang skema fallback jika langkah HyDE gagal atau melebihi batas latensi 400 ms.</p>
-<h4>Batas Cakupan</h4><p>Membahas transformasi kueri pada sisi retrieval sebelum reranking; tidak membahas rekayasa prompt generasi jawaban LLM secara mendalam (Buku 01-05 rumpun AI).</p>
-<h4>Keterkaitan</h4><p>Melengkapi pipeline Hybrid Search &amp; Reranking pada Bab 8A-8E dan dipakai dalam pola RAG lanjutan Bab 14.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan HyDE untuk kueri pencarian kode error eksak atau nomor faktur, yang justru mengaburkan token unik dan menurunkan akurasi pencocokan.</p>
-  <p><strong>Sumber:</strong> Gao et al. (2022), Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE), arXiv:2212.10496</p>
+<h4>Definisi &amp; notasi</h4><p>Compression Ratio r = Token_awal / Token_akhir; Lost-in-the-Middle = kurva akurasi berbentuk U terhadap posisi dokumen relevan dalam konteks; LongContextReorder = permutasi indeks peringkat [1, 2, 3, 4, 5] menjadi [1, 3, 5, 4, 2].</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Ambil top-k dokumen hasil reranking Bab 8B. 2) Pecah tiap dokumen menjadi kalimat, hitung kemiripan terhadap kueri, dan buang kalimat di bawah ambang relevansi tau_c. 3) Terapkan LongContextReorder pada potongan tersisa agar dokumen terbaik berada di tepi awal dan akhir konteks. 4) Validasi batas total token terhadap kuota konteks target.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dari 10 chunk hasil retrieval (masing-masing 400 token, total 4.000 token), kompresi kontekstual menyaring hanya 35% kalimat paling relevan sehingga tersisa 1.400 token (rasio kompresi r = 4.000 / 1.400 = 2,86x, hemat 65% biaya input token). Latihan: Urutkan 6 dokumen berskor [0.95, 0.89, 0.84, 0.78, 0.72, 0.65] dengan LongContextReorder. Jawaban: Penempatan di posisi tepi menghasilkan urutan [0.95, 0.84, 0.72, 0.65, 0.78, 0.89] sehingga dua dokumen terkuat berada di posisi paling awal dan paling akhir.</p>
+<h4>Batas Cakupan</h4><p>Membahas pemadatan dan penataan ulang potongan teks pasca-reranking; tidak membahas transformasi kueri (Bab 8D) maupun arsitektur model LLM generatif.</p>
+<h4>Keterkaitan</h4><p>Menjadi tahap akhir rangkaian Bab 8 setelah reranking (Bab 8B) dan MMR (Bab 8E) sebelum masuk ke perakitan konteks runtime di Bab 14C.</p>
+<h4>Kesalahan umum</h4><p>Mengirim 20 chunk mentah tanpa kompresi maupun penataan ulang posisi, yang menyebabkan fakta utama di urutan ke-8 terabaikan serta menggandakan latensi time-to-first-token.</p>
+<p><strong>Sumber:</strong> Liu et al. (2023), Lost in the Middle: How Language Models Use Long Contexts, TACL; LlamaIndex LongContextReorder Documentation</p>
 </details>
 </details>
 
@@ -999,7 +1000,6 @@
 <ul>
 <li>Formula kapasitas RAM in-memory HNSW: $\text{RAM} \approx N \times (d \times b_{\text{vec}} + M \times 2 \times 4\text{ B}) \times \text{Replica} \times 1,35\text{ (margin segment &amp; OS)}$</li>
 <li>Contoh terhitung: $N = 10\text{ juta}, d = 1536, M = 16$, SQ8 ($b_{\text{vec}} = 1\text{ B}$), 2 replica: $(1536 + 128) \times 10^7 \times 2 \times 1,35 \approx 44,9\text{ GB RAM}$ (dibanding ~170 GB jika float32 penuh)</li>
-<li>Kebutuhan IOPS disk NVMe ketika memakai `mmap` atau rescoring kuantisasi serta lebar pita jaringan antar-node</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Capacity Margin (Headroom) = cadangan memori 30–35% di atas ukuran teoretis vektor+graf untuk menampung proses segment optimization/compaction tanpa OOM; IOPS = jumlah operasi input/output per detik pada penyimpanan disk.</p>
 <h4>Rumus &amp; prosedur</h4><p>Selalu sisakan minimal 30% headroom RAM di atas hitungan teoretis vektor + graf HNSW agar proses compaction segmen di latar belakang tidak memicu OutOfMemoryError (OOMKill di Kubernetes).</p>
@@ -1017,7 +1017,6 @@
 <ul>
 <li>Membuat Snapshot koleksi dan seluruh klaster lalu menyimpannya ke bucket S3/GCS untuk pemulihan bencana tanpa harus membayar ulang biaya API embedding jutaan dokumen</li>
 <li>Keamanan akses: mengaktifkan TLS pada port HTTP/gRPC dan autentikasi API Key / JWT RBAC (seperti Qdrant JWT RBAC atau Milvus RBAC)</li>
-<li>Mengisolasi Vector DB di dalam subnet privat VPC (hanya dapat diakses oleh backend aplikasi/orkestrator RAG)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Collection Snapshot = cadangan konsisten segmen indeks, vektor, dan payload yang dapat dipulihkan langsung tanpa proses re-embedding; Re-Embedding Cost = biaya GPU/API dan waktu berjam-jam untuk menghitung ulang vektor dari nol jika database hilang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jadwalkan snapshot harian otomatis ke S3/GCS meskipun data teks aslinya sudah tersimpan di RDBMS, karena menghitung ulang embedding 50 juta chunk saat darurat bisa memakan waktu berhari-hari dan biaya ribuan dolar.</p>
@@ -1040,7 +1039,6 @@
 <ul>
 <li>Perbedaan Exact Cache (Redis key-value: gagal jika ada perbedaan satu kata atau tanda baca) vs Semantic Cache (Vector DB dengan threshold sangat ketat, misal cosine `&gt;= 0,95`)</li>
 <li>Alur Semantic Cache: kueri masuk -&gt; embed -&gt; cari di koleksi cache dengan `score_threshold` tinggi dan filter versi/konteks -&gt; jika hit, kembalikan jawaban tersimpan dalam &lt; 20 ms tanpa memanggil LLM</li>
-<li>Bahaya False Cache Hit pada kueri berlawanan tipis (misal `'cara aktifkan kartu'` vs `'cara nonaktifkan kartu'`)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Semantic Cache = mekanisme caching respons LLM berdasarkan kemiripan vektor makna pertanyaan, bukan kesamaan string persis; False Cache Hit = kesalahan mengembalikan jawaban tersimpan untuk pertanyaan yang sekilas mirip secara vektor namun berbeda maksud kritisnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Terapkan Semantic Cache dengan ambang batas kemiripan sangat konservatif (dan validasi ekstra pada entitas/kata negasi) hanya untuk FAQ umum yang tidak bergantung pada data pribadi per pengguna.</p>
@@ -1058,7 +1056,6 @@
 <ul>
 <li>Semantic Router: mengarahkan pertanyaan pengguna ke koleksi Vector DB spesifik (Produk vs Hukum vs HR) atau ke SQL/API langsung menggunakan klasifikasi berbasis vektor berkecepatan milidetik</li>
 <li>Corrective RAG (CRAG): mengevaluasi kualitas hasil retrieval Vector DB; jika skor rendah atau tidak relevan, sistem otomatis menulis ulang kueri atau beralih ke pencarian web</li>
-<li>Agentic RAG (fokus pada peran Vector DB sebagai retrieval tool dengan filter dinamis yang dipilih oleh agen)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Semantic Router = pengarah rute kueri ultra-cepat berbasis kemiripan embedding ke indeks atau alat yang tepat tanpa menunggu panggilan LLM penuh; Corrective RAG (CRAG) = pola validasi dan pemulihan mandiri ketika hasil retrieval Vector DB dinilai kurang relevan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan Semantic Router untuk menyaring pertanyaan sapaan ('halo, terima kasih') atau pertanyaan di luar cakupan agar tidak membuang biaya pencarian Vector DB dan pemanggilan LLM penuh.</p>
@@ -1076,7 +1073,6 @@
 <ul>
 <li>Arsitektur Two-Tower: User Tower menghasilkan vektor preferensi pengguna secara real-time, Item Tower menghasilkan vektor item yang disimpan di Vector DB</li>
 <li>Mengambil ratusan kandidat item (`top_k = 200`) dalam &lt; 15 ms memakai `Dot Product` (MIPS) + filter stok aktif &amp; wilayah pengiriman</li>
-<li>Mengatasi Cold-Start item baru dengan menggabungkan vektor konten (teks + gambar CLIP) sebelum interaksi klik terkumpul</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Candidate Generation = tahap pertama sistem rekomendasi yang menyaring jutaan item menjadi ratusan kandidat relevan dalam hitungan milidetik; Two-Tower Model = arsitektur neural dengan dua encoder terpisah untuk pengguna dan item.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kombinasikan filter keras bisnis (seperti `stok &gt; 0`, `tersedia_di_kota_user`, `tidak_pernah_dibeli_ulang_baru_saja`) langsung di kueri Vector DB agar kandidat rekomendasi selalu siap beli.</p>
@@ -1094,7 +1090,6 @@
 <ul>
 <li>Pencarian visual e-commerce ('Foto produk -&gt; cari barang serupa') menggunakan embedding SigLIP/CLIP di Qdrant/Milvus</li>
 <li>Deduplikasi semantik dataset pelatihan atau pencegahan pengajuan klaim/foto duplikat pada layanan asuransi &amp; KYC (verifikasi wajah/dokumen)</li>
-<li>Deteksi anomali: mengukur jarak vektor transaksi/log baru terhadap centroid perilaku normal</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Visual Similarity Search = pencarian barang atau gambar berdasarkan kesamaan fitur visual di ruang embedding tanpa bergantung pada judul teks penjual; Semantic Deduplication = pembersihan item hampir identik berbasis ambang kemiripan vektor.</p>
 <h4>Rumus &amp; prosedur</h4><p>Saat membangun fitur pencarian gambar produk, gabungkan filter metadata kategori/harga bersama vektor gambar agar foto sepatu hitam tidak mengembalikan tas hitam.</p>
@@ -1112,7 +1107,6 @@
 <ul>
 <li>Peta peran jelas dalam tumpukan modern: RDBMS (Buku 01-06) untuk transaksi ACID &amp; source of truth; Elasticsearch (Buku 11) untuk log, observabilitas ELK, agregasi analitik, &amp; full-text search kompleks; Vector DB (Buku 12) untuk skala masif embedding, RAG berpresisi tinggi, dan rekomendasi multimodal</li>
 <li>Checklist produksi Vector DB &amp; RAG: model embedding multibahasa/MRL tepat, metrik jarak terkalibrasi, HNSW + SQ8/BQ terukur, payload index &amp; ACL wajib, hybrid + reranker, evaluasi RAGAS, dan snapshot S3</li>
-<li>Pola evolusi bertahap: mulai sederhana (`pgvector` / Hybrid di DB existing jika skala kecil), lalu bermigrasi ke Vector DB terdedikasi (Qdrant/Milvus/Pinecone/Weaviate) saat skala dan QPS menuntutnya</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Polyglot Data Architecture = pemilihan dan pengintegrasian berbagai mesin basis data sesuai spesialisasi strukturnya dalam satu sistem; RAG Production Checklist = daftar verifikasi kelayakan sistem Vector DB &amp; RAG sebelum rilis ke pengguna.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jangan membangun sistem yang memelihara 3 basis data berbeda sejak hari pertama bila beban kerja masih kecil; ukur batas skala, kebutuhan hybrid/agregasi, dan latensi sebelum memisahkan klaster Vector DB terdedikasi.</p>
@@ -1134,11 +1128,10 @@
 <ul>
 <li>Evolusi Pinecone dari arsitektur Pod (s1/p1/p2) ke arsitektur Serverless yang memisahkan object storage (S3/GCS) dan worker komputasi stateless.</li>
 <li>Penggunaan namespace untuk multi-tenancy ringan tanpa biaya pembuatan indeks baru serta batas kuota per indeks.</li>
-<li>Strategi metadata filtering pada Pinecone: selective metadata indexing untuk menghindari ledakan kardinalitas dan biaya tulis.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Namespace = partisi logis terisolasi di dalam satu indeks Pinecone; Read Unit (RU) &amp; Write Unit (WU) = satuan penagihan operasi baca/tulis pada mode Serverless; Selective Metadata Indexing = membatasi atribut metadata yang diindeks.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Pilih metrik (cosine, dotproduct, euclidean) sesuai normalisasi model embedding. 2) Pisahkan tenant/domain menggunakan namespace daripada indeks terpisah. 3) Kecualikan field teks panjang dari metadata index (simpan hanya field filter seperti tenant_id, year, category). 4) Lakukan batch upsert 100-500 vektor per request untuk mengoptimalkan WU.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Upsert batch ke namespace 'doc_id_v2' dengan metadata {'dept': 'finance', 'year': 2025} dan filter {'year': {'$gte': 2024}}. Latihan: Hitung estimasi biaya WU dan RU bulanan untuk 5 juta vektor 1536-dimensi dengan 2 juta kueri/bulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Upsert batch ke namespace 'doc_id_v2' dengan metadata {'dept': 'finance', 'year': 2025} dan filter {'year': {'$gte': 2024}}. Latihan: Hitung estimasi WU dan RU bulanan untuk 5 juta vektor 1536-dimensi (asumsi 6 KB/vektor = 6 WU/vektor) dan 2 juta kueri/bulan (rata-rata 1 RU/kueri) dengan tarif $2 per 1M WU dan $8,25 per 1M RU. Jawaban: Ingesti awal = 5M x 6 = 30 juta WU ($60 satu kali); baca bulanan = 2M x 1 = 2 juta RU ($16,50/bulan).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada arsitektur dan konfigurasi indeks Pinecone; tidak membahas detail SDK bahasa tertentu secara mendalam.</p>
 <h4>Keterkaitan</h4><p>Menjadi implementasi konkret pertama setelah konsep klaster Bab 11 dan dibandingkan dengan alternatif open-source pada Bab 13B-13E.</p>
 <h4>Kesalahan umum</h4><p>Menyimpan seluruh isi teks chunk (2-4 KB) ke dalam metadata yang diindeks di Pinecone, yang memicu batas ukuran metadata 40 KB dan membengkakkan biaya tulis.</p>
@@ -1152,7 +1145,6 @@
 <ul>
 <li>Arsitektur empat lapis Milvus 2.x: Access Layer (Proxy), Coordinator Service (Root/Data/Query/Index Coord), Worker Nodes, dan Storage (MinIO/S3, etcd, Pulsar/Kafka).</li>
 <li>Siklus hidup data pada Milvus: Growing Segment (di memori saat insert) -&gt; Sealed Segment (saat penuh/flush) -&gt; Indexed Segment di Object Storage.</li>
-<li>Konfigurasi jenis indeks per koleksi (HNSW, IVF_PQ, DiskANN) serta parameter nlist/M/efConstruction.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Growing Segment = segmen baru yang menerima stream data tulis melalui WAL (Write-Ahead Log); Sealed Segment = segmen tidak berubah yang siap diindeks; Collection = tabel vektor di Milvus.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan skema koleksi (primary key, vector field, scalar fields, partition_key). 2) Atur consistency_level (Strong, Bounded, Session, Eventually) sesuai kebutuhan latensi vs kesegaran data. 3) Bangun indeks HNSW/DiskANN setelah bulk load selesai agar tidak membebani IndexNode saat ingesti awal. 4) Panggil load_collection sebelum melayani kueri.</p>
@@ -1170,7 +1162,6 @@
 <ul>
 <li>Model data Weaviate berbasis Class/Collection dan Property dengan dukungan cross-reference antar-objek.</li>
 <li>Integrasi modul vektorisasi bawaan (text2vec-openai, text2vec-huggingface, multi2vec-clip) vs bring-your-own-vectors (BYOV).</li>
-<li>Pencarian hibrida bawaan Weaviate (BM25F + HNSW) dengan parameter alpha dan mekanisme fusion (relativeScoreFusion vs rankedFusion).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Alpha (Weaviate hybrid) = bobot interpolasi antara skor BM25 (alpha=0) dan skor vektor (alpha=1); Cross-reference = tautan antar-objek beda kelas; BYOV = skema di mana aplikasi menghitung embedding sendiri sebelum mengirim ke Weaviate.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Definisikan Collection dengan konfigurasi invertedIndexConfig (untuk BM25 dan filter) serta vectorIndexConfig (HNSW + PQ/SQ/BQ). 2) Gunakan gRPC client v4 untuk batching berkecepatan tinggi. 3) Set alpha=0.5-0.75 dan fusion_type='relativeScoreFusion' untuk kueri hibrida umum. 4) Aktifkan dynamic ef pada HNSW untuk menyeimbangkan recall dan QPS.</p>
@@ -1188,7 +1179,6 @@
 <ul>
 <li>Keunggulan engine Rust Qdrant tanpa garbage collection pause (menjaga latensi tail p99 tetap stabil).</li>
 <li>Payload Indexing bertipe (keyword, integer, float, geo, text) dan integrasi filter langsung ke dalam traversal HNSW (Filterable HNSW).</li>
-<li>Konfigurasi memmap dan quantization_config (Scalar INT8 atau Binary) agar indeks puluhan juta vektor muat di node ber-RAM kecil.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Payload = objek JSON metadata yang melekat pada setiap Point di Qdrant; Filterable HNSW = modifikasi graf HNSW dengan edge tambahan untuk filter kardinalitas menengah agar traversal tidak putus; Collection Alias = penunjuk nama logis ke koleksi fisik.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Buat Collection dengan ukuran vektor dan metrik jarak. 2) Buat Payload Index eksplisit pada semua field yang sering difilter (mis. tenant_id bertipe keyword, timestamp bertipe integer). 3) Aktifkan on_disk=True pada vectors_config dan scalar/binary quantization dengan always_ram=True. 4) Gunakan alias saat melakukan re-indexing ke model embedding baru.</p>
@@ -1206,7 +1196,6 @@
 <ul>
 <li>Kemampuan pgvector modern (0.7+): dukungan indeks HNSW, tipe halfvec (float16), bit quantization, serta ekstensi pgvectorscale (DiskANN).</li>
 <li>Keunggulan konsistensi ACID transaksional pada pgvector: join langsung tabel relasional dan penghapusan dokumen tanpa sinkronisasi ganda.</li>
-<li>Batas skalabilitas pgvector: persaingan buffer pool PostgreSQL antara halaman B-Tree transaksional dan graf HNSW, serta batas QPS/latensi di atas 10-50 juta vektor.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>ACID Join = kemampuan menggabungkan hasil kemiripan vektor dengan tabel relasional dalam satu transaksi SQL; Shared Buffers = area memori RAM PostgreSQL yang diperebutkan oleh data tabel dan indeks vektor; Halfvec = tipe vektor 16-bit di pgvector.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi ukuran korpus: jika &lt; 5 juta vektor dan sudah memakai PostgreSQL, mulai dengan pgvector (HNSW + halfvec). 2) Pisahkan instance read-replica khusus pencarian vektor jika beban CPU mulai mengganggu transaksi OLTP. 3) Migrasikan ke Vector DB khusus (Qdrant/Milvus/Pinecone) saat skala &gt; 20-50 juta vektor, butuh sharding horizontal otomatis, atau QPS &gt; 500.</p>
@@ -1229,11 +1218,10 @@
 <ul>
 <li>Perbandingan filosofi desain: LangChain (chain/LCEL &amp; LangGraph), LlamaIndex (data-centric Index &amp; QueryEngine), dan Haystack (pipeline berbasis komponen DAG).</li>
 <li>Kapan menggunakan abstraksi framework vs memanggil SDK asli Vector DB (Qdrant/Milvus/Pinecone) secara langsung untuk kontrol filter dan batching penuh.</li>
-<li>Pola EnsembleRetriever / FusionRetriever yang menggabungkan BM25 lokal atau Elasticsearch dengan Vector DB.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>DAG Pipeline = graf berarah asiklik yang memodelkan aliran data dari kueri -&gt; embedder -&gt; retriever -&gt; reranker; Async Retriever = pemanggilan non-blocking untuk menjaga throughput server ASGI.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Definisikan antarmuka retriever tipis (thin wrapper) di aplikasi agar tidak terkunci oleh perubahan API framework. 2) Gunakan SDK asli Vector DB di dalam custom retriever jika butuh fitur spesifik (seperti Qdrant prefetch/fusion atau Milvus partition key). 3) Pastikan seluruh pemanggilan embedding dan pencarian berjalan secara asynchronous.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Implementasi pipeline Haystack dengan dua cabang paralel (DenseEmbedder -&gt; QdrantRetriever dan BM25Retriever) yang bertemu di DocumentJoiner (RRF). Latihan: Identifikasi overhead tersembunyi jika memanggil wrapper LangChain yang melakukan 3 kali serialisasi objek per kueri.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pipeline Haystack dengan 2 cabang paralel (Dense Qdrant 18 ms dan BM25 14 ms) bertemu di DocumentJoiner RRF (2 ms); total latensi paralel = max(18, 14) + 2 = 20 ms, dibanding eksekusi sekuensial 18 + 14 + 2 = 34 ms (hemat 41,2%). Latihan: Jika wrapper serialisasi menambah 6 ms per langkah pada 3 langkah berantai, berapa total overhead pada 500 QPS? Jawaban: 18 ms latensi ekstra per request dan 500 x 18 ms = 9 detik waktu CPU terbuang setiap detik.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada lapisan orkestrasi retrieval dan integrasi Vector DB; tidak membahas desain prompt atau fine-tuning agentic LLM secara mendalam (Buku 01-05).</p>
 <h4>Keterkaitan</h4><p>Menghubungkan strategi retrieval Bab 8 dan chunking Bab 9 ke dalam implementasi kode aplikasi produksi.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan wrapper default framework yang menyembunyikan parameter ef/nprobe dan filter metadata, sehingga performa retrieval tidak pernah dioptimalkan.</p>
@@ -1247,33 +1235,32 @@
 <ul>
 <li>Kegagalan pendekatan full re-index harian pada korpus dinamis: biaya embedding ulang dan jendela data basi (stale data).</li>
 <li>Pola Change Data Capture (CDC) via Debezium/Kafka serta webhook CMS/Google Drive untuk mendeteksi dokumen baru, diubah, atau dihapus.</li>
-<li>Penentuan deterministic chunk ID (mis. hash SHA-256 dari doc_id + chunk_index + content_hash) untuk menjamin idempotensi upsert.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Idempotensi Upsert = sifat operasi tulis di mana mengulang request yang sama menghasilkan state indeks identik tanpa duplikasi; Orphan Chunk = potongan vektor dari versi dokumen lama yang tertinggal setelah pembaruan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Hitung content_hash pada tingkat dokumen; lewati pemrosesan jika hash tidak berubah. 2) Sebelum upsert versi baru suatu doc_id, hapus seluruh vektor lama dengan filter doc_id (delete-by-filter) atau bandingkan daftar chunk_id aktif vs lama. 3) Gunakan antrean pesan (dead-letter queue) untuk menangani kegagalan API embedder sementara.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dokumen SOP-04 semula memiliki 12 chunk (id: SOP-04#0..11). Setelah direvisi menjadi 8 chunk, pipeline menjalankan delete filter {doc_id: 'SOP-04', chunk_idx: {'$gte': 8}} setelah upsert 8 chunk baru. Latihan: Rancang alur CDC dari PostgreSQL ke Qdrant dengan jaminan at-least-once delivery.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dokumen SOP-04 semula memiliki 12 chunk (SOP-04#0..11). Setelah direvisi menjadi 8 chunk, pipeline melakukan upsert 8 chunk baru dan menjalankan delete filter {doc_id: 'SOP-04', chunk_idx: {'$gte': 8}} untuk menghapus 4 orphan chunk. Latihan: Dari 100.000 dokumen (rata-rata 10 chunk/dokumen = 1 juta chunk), hanya 2% berubah per hari. Hitung penghematan operasi embedding harian dibanding full re-index. Jawaban: Inkremental hanya memproses 2.000 x 10 = 20.000 chunk/hari vs 1.000.000 chunk (hemat 98% biaya embedding).</p>
 <h4>Batas Cakupan</h4><p>Fokus pada konsistensi data antara sumber dokumen dan Vector DB; tidak membahas administrasi broker Kafka secara mendalam.</p>
 <h4>Keterkaitan</h4><p>Melengkapi pipeline ingesti Bab 9 dan menjaga integritas metadata Bab 7 pada sistem yang terus berubah.</p>
 <h4>Kesalahan umum</h4><p>Menghasilkan UUID acak untuk setiap chunk saat re-ingesti, sehingga setiap kali pipeline berjalan ulang, jumlah vektor berlipat ganda dan hasil top-k dipenuhi duplikat.</p>
   <p><strong>Sumber:</strong> Confluent / Debezium CDC Patterns for Vector Databases; LlamaIndex Ingestion Pipeline: Docstore &amp; Upsert Strategies</p>
 </details>
 <details>
-<summary><h3>C. Pengelolaan Konteks Terstruktur: Window Expansion, Parent-Child Retrieval, dan Deduplikasi</h3></summary>
+<summary><h3>C. Runtime Context Assembler: Penggabungan Segmen Tumpang Tindih dan Token Budget Packing</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini fokus pada logika perakitan konteks saat runtime di aplikasi (deduplikasi segmen beririsan, pengisian anggaran token, dan pemformatan blok konteks), bukan skema pengindeksan parent-child saat ingesti (Bab 9C).</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu memisahkan unit teks untuk pencarian (small chunk) dari unit teks untuk konteks jawaban (parent/window) agar presisi vektor dan kelengkapan konteks sama-sama tinggi.</p>
+<h4>Tujuan</h4><p>Mampu membangun komponen Runtime Context Assembler yang menggabungkan potongan teks beririsan secara deterministik dan memaksimalkan informasi di dalam batas anggaran token.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Paradoks ukuran chunk: chunk kecil (128-256 token) tajam secara semantik untuk vektor, tetapi sering kehilangan konteks kalimat sekitar.</li>
-<li>Sentence-Window Retrieval: mengindeks kalimat tunggal atau potongan kecil, lalu mengambil ±k kalimat tetangga saat dirangkai menjadi konteks.</li>
-<li>Parent-Child (Small-to-Big) Retrieval: mencari pada child chunk di Vector DB, lalu mengambil parent document/section utuh dari Document Store (Redis/PostgreSQL/S3).</li>
+<li>Algoritma interval merging saat runtime: menyatukan dua atau lebih chunk berurutan dari dokumen yang sama agar teks tumpang tindih tidak dikirim berulang.</li>
+<li>Token Budget Packing (Knapsack/Greedy Packing): mengisi kuota token (mis. 4.096 token) berdasarkan prioritas skor reranker sambil menyisakan ruang untuk sitasi.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Small-to-Big Retrieval = pola memisahkan granularity embedding (kecil) dan granularity konteks (besar); Context Deduplication = penyatuan segmen tumpang tindih sebelum dikirim ke tahap generasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Simpan child chunk (200 token) di Vector DB dengan metadata parent_id dan urutan posisi. 2) Simpan parent section (1000-1500 token) di KV/Document store. 3) Saat kueri, ambil top-20 child chunk, petakan ke parent_id unik, urutkan berdasarkan skor maksimal atau RRF, dan ambil top-5 parent unik.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Tiga child chunk teratas berasal dari Bab 3 bagian yang sama di dokumen kontrak; setelah deduplikasi parent_id, sistem hanya mengirim satu salinan utuh bagian Bab 3 dan memberi ruang bagi dokumen relevan lainnya. Latihan: Bandingkan konsumsi token jika tanpa vs dengan deduplikasi parent.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pola strukturasi retrieval; teknik pemecahan teks (chunking) dasar dibahas di Bab 9.</p>
-<h4>Keterkaitan</h4><p>Menyempurnakan strategi chunking Bab 9 dan berinteraksi langsung dengan batas panjang konteks pada Bab 10.</p>
-<h4>Kesalahan umum</h4><p>Mengirim 10 child chunk mentah yang saling terpotong di tengah paragraf ke LLM, menyebabkan jawaban kehilangan prasyarat atau pengecualian yang ada dua kalimat sebelumnya.</p>
-  <p><strong>Sumber:</strong> LlamaIndex Documentation: Sentence Window &amp; Auto-Merging Retriever</p>
+<h4>Definisi &amp; notasi</h4><p>Interval Merging = penggabungan rentang offset [start_i, end_i] dan [start_j, end_j] jika start_j &lt;= end_i + gap_max; Token Budget B_ctx = kuota maksimal token konteks dikurangi prompt sistem dan riwayat percakapan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Kelompokkan kandidat chunk berdasarkan doc_id dan urutkan berdasarkan offset karakter. 2) Gabungkan dua potongan jika beririsan atau berjarak &lt;= 100 karakter. 3) Hitung panjang token tiap blok gabungan dengan tokenizer target. 4) Masukkan blok secara berurutan dari skor tertinggi selama jumlah token &lt;= B_ctx.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Diberikan 3 chunk dari dokumen yang sama dengan offset [0..1200], [1000..2200], dan [4500..5500]. Setelah interval merging, dua chunk pertama menyatu menjadi [0..2200] (menghemat 200 karakter overlap) sehingga total payload turun dari 3.400 karakter menjadi 3.200 karakter. Latihan: Jika B_ctx = 1.500 token dan 4 blok hasil merging berukuran [520, 480, 610, 350] token berurutan berdasarkan skor, blok mana yang masuk? Jawaban: Blok 1 + 2 = 1.000 token; Blok 3 (610) melampaui 1.500 sehingga dilewati/dipotong, dan Blok 4 (350) masuk -> total 1.350 token (90% utilisasi).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada perakitan dan deduplikasi teks saat kueri di aplikasi; pembuatan struktur chunk dan parent-child saat ingesti dibahas di Bab 9C.</p>
+<h4>Keterkaitan</h4><p>Menerima keluaran struktur indeks dari Bab 9C dan kompresi Bab 8F untuk diserahkan ke guardrail provenance Bab 14D.</p>
+<h4>Kesalahan umum</h4><p>Melakukan konkatenasi mentah daftar string hasil Vector DB sehingga kalimat yang sama muncul dua kali akibat overlap chunking.</p>
+<p><strong>Sumber:</strong> LlamaIndex Postprocessor &amp; Context Assembly Patterns; Anthropic Contextual Retrieval Engineering Guide</p>
 </details>
 <details>
 <summary><h3>D. Guardrails Pencarian, Sitasi Sumber Otomatis, dan Pelacakan Provenance Dokumen</h3></summary>
@@ -1283,7 +1270,6 @@
 <ul>
 <li>Penetapan ambang batas skor (score thresholding) pada kesamaan kosinus maupun skor cross-encoder untuk memicu respons 'informasi tidak ditemukan' daripada memaksa konteks tidak relevan.</li>
 <li>Skema metadata provenance wajib: source_url, doc_title, section_path, page_number, effective_date, dan checksum versi.</li>
-<li>Mekanisme sitasi berbasis chunk ID terverifikasi dan deteksi konflik antar-dokumen (misalnya dokumen kebijakan 2023 vs revisi 2026).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Provenance = jejak asal-usul dokumen hingga ke versi, halaman, dan tautan sumber; Indirect Prompt Injection = instruksi berbahaya tersembunyi di dalam dokumen yang diambil oleh RAG; Score Cutoff = batas minimum relevansi.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Kalibrasi ambang cutoff menggunakan validation set berisi pertanyaan di luar domain (out-of-domain queries). 2) Sertakan effective_date di metadata untuk memprioritaskan dokumen terbaru saat skor mirip. 3) Kembalikan objek sitasi terstruktur (judul, halaman, URL) bersama potongan teks. 4) Terapkan pembersihan karakter tersembunyi (hidden white text) saat parsing PDF.</p>
@@ -1294,22 +1280,22 @@
   <p><strong>Sumber:</strong> OWASP Top 10 for LLM Applications: Indirect Prompt Injection &amp; Data Poisoning</p>
 </details>
 <details>
-<summary><h3>E. Observabilitas Pipeline Retrieval: Tracing Latensi, Recall Drift, dan Telemetry</h3></summary>
+<summary><h3>E. Instrumentasi APM dan Distributed Tracing Infrastruktur Retrieval (OpenTelemetry)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini fokus murni pada instrumentasi telemetri infrastruktur (OpenTelemetry spans, profil latensi p50/p95/p99, dan identifikasi bottleneck jaringan/CPU), berbeda dari evaluasi kualitas data dan drift semantik di Bab 10D.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu meminstrumentasi pipeline RAG dengan tracing terdistribusi dan mendeteksi penurunan kualitas retrieval sebelum dikeluhkan pengguna.</p>
+<h4>Tujuan</h4><p>Mampu memasang distributed tracing OpenTelemetry pada setiap mikroservis retrieval untuk mengisolasi sumber latensi tail p99 secara kuantitatif.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pecahan anggaran latensi end-to-end (latency budget breakdown): embedder (15-40 ms), pencarian Vector DB (5-25 ms), reranking (40-120 ms), dan pengambilan parent.</li>
-<li>Instrumentasi OpenTelemetry / Phoenix / Langfuse untuk merekam kueri, filter, top-k ID, skor vektor, dan skor reranker secara terstruktur.</li>
-<li>Deteksi Distribution Drift / Recall Drift: memantau pergeseran distribusi skor cosine rata-rata, rasio zero-hit akibat filter terlalu ketat, dan umpan balik jempol pengguna.</li>
+<li>Anatomi trace retrieval end-to-end dengan OpenTelemetry: root span API -> child span embedder_rpc -> child span vectordb_search -> child span reranker_gpu.</li>
+<li>Propagasi traceparent header lintas layanan Python/Go dan pencatatan atribut aman (db.system, vector.top_k, vector.filter_count, tanpa teks PII).</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>Recall Drift = penurunan bertahap kemampuan sistem menemukan dokumen relevan akibat pergeseran topik pengguna atau perubahan struktur dokumen baru; Zero-Hit Rate = persentase kueri yang menghasilkan 0 dokumen setelah filter.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Pasang span OpenTelemetry terpisah untuk tahap embed, vector_search, dan rerank. 2) Catat metrik p50/p95/p99 per tahap serta distribusi skor top-1. 3) Buat alert otomatis jika zero-hit rate melampaui 5% atau rata-rata skor top-1 turun &gt; 10% dalam 7 hari. 4) Jalankan golden dataset 200 kueri pada CI sebelum deploy indeks baru.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dashboard menunjukkan zero-hit rate naik dari 1% menjadi 14% setelah perubahan format field 'department' dari huruf kecil ke huruf kapital pada sistem HR. Latihan: Susun spesifikasi log telemetry minimal yang mematuhi privasi pengguna (tanpa PII).</p>
-<h4>Batas Cakupan</h4><p>Fokus pada observabilitas komponen retrieval dan Vector DB; tidak membahas monitoring GPU inference LLM secara umum.</p>
-<h4>Keterkaitan</h4><p>Mengoperasionalkan metrik evaluasi offline Bab 10 menjadi pemantauan online berkelanjutan di produksi.</p>
-<h4>Kesalahan umum</h4><p>Hanya memantau HTTP 200 OK dan total latensi aplikasi, sehingga degradasi kualitas pencarian atau bug filter metadata tidak terdeteksi selama berminggu-minggu.</p>
-  <p><strong>Sumber:</strong> Arize Phoenix &amp; OpenTelemetry Semantic Conventions for GenAI / Retrieval</p>
+<h4>Definisi &amp; notasi</h4><p>Span = unit kerja berstempel waktu (start, duration, attributes) dalam satu trace; Tail Latency Amplification = pembengkakan p99 total akibat pemanggilan paralel ke banyak shard atau layanan.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Inisialisasi OpenTelemetry TracerProvider dan ekspor OTLP ke backend (Jaeger/Tempo/Datadog). 2) Bungkus pemanggilan embedder, Vector DB, dan reranker dalam span terpisah. 3) Hitung kontribusi tiap tahap: Share_i = p95_span_i / p95_total. 4) Tetapkan SLO alert jika p95_vectordb &gt; 30 ms atau error_rate &gt; 0,5%.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Trace menunjukkan p95 total = 240 ms dengan rincian: embedder = 35 ms (14,6%), vectordb_search = 18 ms (7,5%), dan reranker = 187 ms (77,9%). Tim langsung memfokuskan optimasi batching GPU pada reranker alih-alih menyetel parameter HNSW. Latihan: Hitung persentase penurunan p95 total jika timeout koneksi gRPC yang menyumbang 45 ms pada vectordb dihilangkan dengan connection pooling dari total 195 ms. Jawaban: Penurunan = (45 / 195) x 100% = 23,1% sehingga p95 turun menjadi 150 ms.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada tracing infrastruktur, latensi, dan reliabilitas layanan; evaluasi relevansi data, feedback pengguna, dan recall drift dibahas di Bab 10D.</p>
+<h4>Keterkaitan</h4><p>Melengkapi metrik kualitas Bab 10D dengan visibilitas performa sistem nyata untuk checklist SLA produksi pada Bab 18B.</p>
+<h4>Kesalahan umum</h4><p>Mencatat seluruh teks dokumen dan kueri pengguna ke dalam atribut span tanpa redaksi, yang membebani penyimpanan telemetry dan melanggar privasi data.</p>
+<p><strong>Sumber:</strong> OpenTelemetry Semantic Conventions for Databases &amp; GenAI (opentelemetry.io)</p>
 </details>
 </details>
 
@@ -1324,7 +1310,6 @@
 <ul>
 <li>Morfologi aglutinatif Bahasa Indonesia (prefiks meN-/di-/ter-, sufiks -kan/-i/-nya, dan reduplikasi) yang sering terpecah menjadi subword berlebihan pada tokenizer berbasis bahasa Inggris.</li>
 <li>Fenomena campur kode (code-switching) di industri teknologi &amp; bisnis Indonesia (mis. 'cara refund saldo yang kepotong') serta variasi ejaan tidak baku.</li>
-<li>Dampak subword fragmentation terhadap batas panjang token maksimum (512 token) dan pergeseran makna vektor.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Subword Fragmentation = pemecahan satu kata Bahasa Indonesia menjadi banyak token kecil oleh BPE/WordPiece; Code-Switching = pencampuran dua bahasa dalam satu kueri; Token Fertility = rata-rata jumlah token per kata.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur token fertility pada sampel korpus Bahasa Indonesia untuk kandidat model embedding. 2) Hindari model embedding monolingual Inggris meskipun memakai kata pinjaman, karena token fertility-nya buruk. 3) Untuk kueri campur kode dan singkatan lokal (mis. 'KTP', 'NPWP', 'BI-FAST'), padukan dense embedding multibahasa dengan sparse/BM25.</p>
@@ -1342,7 +1327,6 @@
 <ul>
 <li>Mengapa skor publik MTEB (Massive Text Embedding Benchmark) tidak cukup mewakili performa pada domain spesifik Bahasa Indonesia.</li>
 <li>Karakteristik arsitektural kandidat utama: BGE-M3 (multi-granularity hingga 8192 token + dense/sparse/ColBERT), Multilingual-E5-Large (prefix 'query:' &amp; 'passage:'), dan API komersial (Cohere Embed v3, OpenAI text-embedding-3).</li>
-<li>Membangun himpunan evaluasi lokal minimal (150-300 pasang kueri-dokumen relevan dari log nyata atau kurasi ahli domain).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>MTEB = standar benchmark evaluasi embedding lintas tugas; Instruction/Prefix Asymmetry = keharusan menambahkan awalan seperti 'query: ' dan 'passage: ' pada keluarga model E5; nDCG@10 = metrik kualitas peringkat berbasis posisi.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Kumpulkan 200 kueri representatif beserta label dokumen relevan (qrels). 2) Pastikan prefix instruksi model diikuti persis sesuai dokumentasi (mis. E5 wajib prefix, BGE-M3 tidak). 3) Hitung nDCG@10 dan Recall@20 untuk setiap kandidat. 4) Bandingkan biaya per 1 juta token vs kebutuhan infrastruktur self-hosted GPU.</p>
@@ -1441,7 +1425,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Self-Querying = teknik menerjemahkan kalimat pengguna menjadi kombinasi kueri semantik dan predikat filter metadata; Filter Relaxation = pelonggaran syarat filter secara berurutan saat hasil kosong.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Definisikan daftar field metadata yang boleh difilter beserta tipe data dan contoh nilainya. 2) Ekstrak predikat terstruktur dari kueri pengguna dan validasi terhadap skema ketat. 3) Jalankan filtered vector search (Bab 7). 4) Jika hasil &lt; k_min, jatuhkan filter prioritas terendah dan ulangi pencarian.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Kueri 'aturan pajak UMKM tahun 2024 yang bukan sektor ekspor' diparsing menjadi semantic_query='aturan pajak UMKM' dan filter={year: 2024, sector: {'$ne': 'ekspor'}}. Latihan: Tangani kasus di mana pengguna menyebut nama kategori sedikit berbeda ('keuangan' vs 'finance') dengan fuzzy enum mapping.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kueri 'aturan pajak UMKM tahun 2024 yang bukan sektor ekspor' diparsing menjadi semantic_query='aturan pajak UMKM' dan filter={year: 2024, sector: {'$ne': 'ekspor'}}, yang memangkas ruang pencarian dari 120.000 dokumen menjadi 1.800 dokumen (reduksi 98,5%). Latihan: Jika kombinasi 3 filter menghasilkan 0 dokumen dan melonggarkan filter ke-3 (prioritas terendah) menghasilkan 14 dokumen, berapa rasio cakupan setelah relaxation? Jawaban: 14 / 120.000 = 0,0117% kandidat relevan berhasil diselamatkan dari zero-hit.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada penerjemahan kueri ke filter metadata Vector DB; tidak membahas Text-to-SQL relasional (Buku 01-06).</p>
 <h4>Keterkaitan</h4><p>Mengotomatiskan pembentukan filter untuk mekanisme pre-filtering/HNSW filterable di Bab 7.</p>
 <h4>Kesalahan umum</h4><p>Mengizinkan output parser mengirim nama field atau operator filter yang tidak ada di indeks Vector DB, memicu error runtime 400 Bad Request.</p>
@@ -1459,7 +1443,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Late Interaction = komputasi kemiripan antar-token kueri dan token dokumen yang ditunda hingga waktu pencarian; MaxSim(Q, D) = sum_{i in Q} max_{j in D} (q_i . d_j); Multi-Vector = satu dokumen direpresentasikan oleh matriks m x d.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Evaluasi apakah korpus Anda membutuhkan akurasi tinggi pada istilah teknis spesifik di tengah dokumen panjang. 2) Jika memori terbatas, simpan vektor tunggal untuk retrieval tahap 1 dan aktifkan multi-vektor ColBERT hanya untuk rescoring top-100 kandidat. 3) Gunakan dimensi kecil (128-dim) dan kuantisasi skalar/biner untuk menekan pembengkakan memori.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dokumen 200 token menghasilkan 200 vektor 128-dimensi pada ColBERT (sekitar 100 KB float32 per dokumen, atau ~25 KB jika INT8), dibandingkan hanya 4 KB untuk satu vektor 1024-dim. Latihan: Hitung kebutuhan RAM 1 juta dokumen dengan rata-rata 150 token menggunakan ColBERT 128-dim terkuantisasi 2-bit.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dokumen 200 token menghasilkan 200 vektor 128-dimensi pada ColBERT (200 x 128 x 4 B = 102,4 KB float32 per dokumen, atau 25,6 KB jika INT8), dibanding 4,1 KB untuk satu vektor 1024-dim. Latihan: Hitung kebutuhan RAM 1.000.000 dokumen dengan rata-rata 150 token menggunakan ColBERT 128-dimensi terkuantisasi 2-bit. Jawaban: 1.000.000 x 150 = 150.000.000 vektor token; per token memakan 128 x 2 bit / 8 = 32 byte; total RAM = 1,5 x 10^8 x 32 B = 4,8 GB.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada arsitektur retrieval multi-vektor dan MaxSim; cross-encoder penuh dibahas pada Bab 8B.</p>
 <h4>Keterkaitan</h4><p>Melengkapi spektrum akurasi vs biaya dari Bab 2 (dense/sparse) dan Bab 8 (reranking).</p>
 <h4>Kesalahan umum</h4><p>Mengaktifkan ColBERT full-corpus di RAM untuk puluhan juta dokumen tanpa kompresi, yang mengakibatkan kebutuhan memori melonjak 20x-50x lipat.</p>
