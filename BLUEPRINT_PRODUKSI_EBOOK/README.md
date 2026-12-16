@@ -598,7 +598,6 @@ ___
 - Dilarang membuat daftar isi tanpa tautan yang berfungsi ke setiap bab.
 - Jangan meminta, mengarang atau  ber urusan dengan ISBN/ASIN di Copyright.
 - DILARANG: konten yang dipasarkan sebagai langganan atau mengarahkan ke sumber eksternal untuk konten lengkap.
-- DILARANG: konten yang tersedia gratis di web (kecuali Anda pemilik hak cipta atau public domain).
 - DILARANG: konten yang tujuan utamanya mengiklan/mempromosikan, terlalu pendek, terjemahan buruk, bonus content sebelum konten utama.
 - Dilarang memuat penyebutan atau pengungkapan penggunaan kecerdasan buatan (AI) atau sebutan sejenisnya di mana pun dalam naskah, termasuk pada elemen Copyright dan Feedback and Corrections. Pengungkapan AI kepada platform penerbit adalah tanggung jawab Operator pada saat unggah, bukan bagian dari naskah.
 
