@@ -839,7 +839,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh:</strong> Kalimat 'Tidak benar bahwa proyek tersebut tidak lulus uji' memiliki inti $p$: 'proyek tersebut lulus uji'. Bentuk logisnya $\neg(\neg p) \equiv p$, sehingga kalimat ringkas yang ekuivalen adalah 'Proyek tersebut lulus uji'.</p>
   <ul>
-    <li>Sederhanakan kalimat logis berikut ke bentuk positif: 'Bukan tidak benar bahwa ia tidak hadir'? (Hati-hati dengan jumlah ingkar!) <strong>Kunci:</strong> 3 ingkar ('bukan', 'tidak', 'tidak') = $\neg\neg\neg p \equiv \neg p$, yaitu 'Mungkin ia tidak hadir' (atau 'Tidak mungkin ia hadir' bergantung cakupan 'mungkin').</li>
+    <li>Sederhanakan kalimat logis berikut ke bentuk positif: 'Bukan tidak benar bahwa ia tidak hadir'? (Hati-hati dengan jumlah ingkar!) <strong>Kunci:</strong> 3 ingkar ('bukan', 'tidak', 'tidak') = $\neg\neg\neg p \equiv \neg p$, yaitu 'Ia tidak hadir' ($p$ = "ia hadir").</li>
     <li>Sederhanakan: 'Tidak benar bahwa tidak ada siswa yang terlambat' (dalam logika kalimat 'bukan tidak ada'). <strong>Kunci:</strong> Ada siswa yang terlambat.</li>
   </ul>
 
@@ -4760,7 +4760,7 @@
     <li>Pengelompokan 11 keluarga hukum Buku 06: identitas/dominasi, idempoten/negasi, komutatif/asosiatif, distributif/absorpsi, negasi ganda, De Morgan, serta eliminasi implikasi dan biimplikasi</li>
     <li>Peta strategi standar: hilangkan $\leftrightarrow$ dan $\to$ lebih dulu, dorong $\neg$ dengan De Morgan, lalu terapkan distributif, absorpsi, dan perapian konstanta</li>
     <li>Daftar periksa audit empat langkah: setiap baris menyebut satu hukum sah, kurung seimbang, tanda perangkai berubah benar saat dualitas/De Morgan, dan hasil akhir bebas langkah melompat</li>
-    <li>Evaluasi mandiri dengan substitusi nilai kebenaran batas (semua $T$ dan semua $F$) sebelum menyatakan dua rumus ekuivalen</li>
+    <li>Evaluasi mandiri dengan substitusi nilai kebenaran batas (semua $B$ dan semua $S$) sebelum menyatakan dua rumus ekuivalen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
