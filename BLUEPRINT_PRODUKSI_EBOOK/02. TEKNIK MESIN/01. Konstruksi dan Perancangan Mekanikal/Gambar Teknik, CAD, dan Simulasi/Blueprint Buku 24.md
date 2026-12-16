@@ -2,5796 +2,1872 @@
 
 <h2>Daftar Bab Buku 24</h2>
 
-<p><strong>Batas Cakupan:</strong> Format pertukaran data (STEP, IGES, DXF, STL, PDF/3D PDF) dan interoperabilitasnya; format dan administrasi perubahan: engineering change notice/request (ECN/ECR), versioning, arsip, dan release dokumen — gerbang keputusan dan persetujuan perubahan produk dibahas di Buku 69 (Konstruksi dan Perancangan Mekanikal); manajemen data produk (PDM) tingkat pengantar: versioning, release, dan pengendalian akses; arsip dan ketertelusuran gambar. TIDAK membahas keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini).</p>
+<p><strong>Batas Cakupan:</strong> Format pertukaran data (STEP, IGES, DXF, STL, PDF/3D PDF) dan interoperabilitasnya; format dan administrasi perubahan (ECR/ECN, versioning, arsip, dan rilis dokumen), sedangkan gerbang keputusan dan persetujuan bisnis perubahan produk dibahas di Buku 69 (Konstruksi dan Perancangan Mekanikal); manajemen data produk (PDM) tingkat pengantar (vault, check-in/check-out, pengendalian akses, dan ketertelusuran gambar). TIDAK membahas keputusan bisnis perubahan produk (Buku 69), migrasi PDM/PLM tingkat enterprise, keamanan siber tingkat lanjut, maupun migrasi sistem warisan.</p>
+
+<details>
+<summary>Ringkasan Daftar Bab (Bab 1 sampai Bab 21)</summary>
+<ul>
+<li>Bab 1: Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya</li>
+<li>Bab 2: PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
+<li>Bab 3: Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi</li>
+<li>Bab 4: Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital</li>
+<li>Bab 5: Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang</li>
+<li>Bab 6: Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out</li>
+<li>Bab 7: Pengendalian Akses Berkas Teknik menurut Peran Pengguna</li>
+<li>Bab 8: Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir</li>
+<li>Bab 9: Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital</li>
+<li>Bab 10: Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</li>
+<li>Bab 11: Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar</li>
+<li>Bab 12: Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya</li>
+<li>Bab 13: Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi</li>
+<li>Bab 14: Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
+<li>Bab 15: Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
+<li>Bab 16: Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya</li>
+<li>Bab 17: Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
+<li>Bab 18: Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas</li>
+<li>Bab 19: Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</li>
+<li>Bab 20: Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
+<li>Bab 21: Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
+</ul>
+</details>
 
 <details>
 <summary><h2>Bab 1: Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya; Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya; Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya; Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil format Pertukaran Data STEP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk format Pertukaran Data STEP</li>
-    <li>Pokok IGES pada subbab ini</li>
-    <li>Pokok dan STL serta Interoperabilitasnya pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (format Pertukaran Data STEP; IGES; dan STL serta Interoperabilitasnya: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya diambil kasus yang memuat format Pertukaran Data STEP, lalu format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data format Pertukaran Data STEP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Ke depan, hasilnya diteruskan ke "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Pada akhir subbab, pembaca sanggup membedakan format Pertukaran Data STEP dari IGES dan memilih pendekatan yang tepat untuk masing-masing di dalam format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk format Pertukaran Data STEP</li>
-    <li>Pokok IGES pada subbab ini</li>
-    <li>Pokok dan STL serta Interoperabilitasnya pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: pola kegagalan tipikal, pola kegagalan tipikal, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — format Pertukaran Data STEP; IGES; dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus format Pertukaran Data STEP dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data format Pertukaran Data STEP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai format Pertukaran Data STEP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk format Pertukaran Data STEP</li>
-    <li>Pokok IGES pada subbab ini</li>
-    <li>Pokok dan STL serta Interoperabilitasnya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kelas toleransi komponen, alasan kandidat gugur, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — format Pertukaran Data STEP; IGES; dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus format Pertukaran Data STEP dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data format Pertukaran Data STEP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Pada akhir subbab, pembaca sanggup membedakan format Pertukaran Data STEP dari IGES dan memilih pendekatan yang tepat untuk masing-masing di dalam format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk format Pertukaran Data STEP</li>
-    <li>Pokok IGES pada subbab ini</li>
-    <li>Pokok dan STL serta Interoperabilitasnya pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, rumus perkiraan kasar, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — format Pertukaran Data STEP; IGES; dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya yang memuat format Pertukaran Data STEP: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada format Pertukaran Data STEP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok format Pertukaran Data STEP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk format Pertukaran Data STEP</li>
-    <li>Pokok IGES pada subbab ini</li>
-    <li>Pokok dan STL serta Interoperabilitasnya pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, tanda tegangan terbalik, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (format Pertukaran Data STEP; IGES; dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus format Pertukaran Data STEP dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data format Pertukaran Data STEP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya untuk dipakai pada bab berikutnya, "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam format Pertukaran Data STEP, IGES, DXF, dan STL serta Interoperabilitasnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan format, pemeriksaan berkas, dan pencatatan pertukaran data teknik.</p>
+<details><summary><h3>A. STEP AP242 dan Identitas Berkas Model</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pertukaran model 3D dan metadata yang dapat dikelola.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan pemeriksaan dasar berkas STEP sebelum diserahkan.</p>
+<h4>Poin bahasan</h4><p>AP242; geometri dan PMI; satuan; identitas model</p>
+<h4>Definisi &amp; notasi</h4><p>STEP ialah format pertukaran data produk; AP242 mendukung representasi teknik 3D terkelola. Identitas dicatat sebagai nomor dokumen dan revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat nomor-revisi; ekspor AP242; buka ulang pada aplikasi penerima; verifikasi satuan, geometri, dan PMI terhadap sumber.</p>
+<h4>Contoh &amp; latihan</h4><p>Model BRK-410, revisi C, diekspor dalam mm; latihan: cocokkan jumlah komponen dan anotasi PMI pada berkas hasil.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas pemodelan CAD rinci dalam Buku 22/23 atau keputusan bisnis dan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil ekspor menjadi masukan untuk kendali revisi pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap berkas berhasil dibuat berarti seluruh atribut dan PMI ikut terbawa.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022).</p>
+</details>
+<details><summary><h3>B. IGES untuk Kurva dan Permukaan dalam Arsip Pertukaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencatatan risiko kehilangan struktur saat memakai IGES.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan pemeriksaan minimum untuk berkas IGES yang diterima.</p>
+<h4>Poin bahasan</h4><p>kurva dan permukaan; entitas geometri; satuan; hubungan ke dokumen sumber</p>
+<h4>Definisi &amp; notasi</h4><p>IGES ialah format pertukaran data grafis teknik yang dapat membawa entitas geometri. Berkas sumber harus ditautkan ke nomor dokumen dan revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa ekstensi dan ukuran berkas; impor ke aplikasi penerima; bandingkan profil dan dimensi kunci; catat selisih terhadap toleransi gambar.</p>
+<h4>Contoh &amp; latihan</h4><p>Profil pelat P-208, revisi B, memiliki lebar nominal 36 mm; latihan: impor berkas dan laporkan deviasi lebar maksimum terhadap gambar.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menguraikan desain CAD Buku 22/23 maupun kebijakan bisnis dan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Catatan hasil impor melengkapi rekaman penerimaan pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap permukaan yang tampak utuh pasti memiliki topologi dan atribut sesuai sumber.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); Stark (2020).</p>
+</details>
+<details><summary><h3>C. DXF untuk Geometri Gambar dan Lapisan Terkendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pertukaran gambar 2D dan konsistensi lapisan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga keterlacakan DXF terhadap gambar teknik yang disetujui.</p>
+<h4>Poin bahasan</h4><p>geometri 2D; nama lapisan; skala; satuan dan versi berkas</p>
+<h4>Definisi &amp; notasi</h4><p>DXF ialah format pertukaran gambar CAD. Lapisan adalah pengelompokan entitas; nama dan tujuan lapisan dicatat dalam aturan pertukaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan unit dan skala; ekspor geometri yang disepakati; buka pada aplikasi penerima; ukur dimensi acuan dan cocokkan lapisan dengan daftar kendali.</p>
+<h4>Contoh &amp; latihan</h4><p>Pelat dudukan DWG-731, revisi 04, memiliki jarak lubang 82 mm; latihan: periksa jarak pada DXF dan pastikan lapisan DIM tidak hilang.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas kaidah penyusunan gambar Buku 22/23 atau pengambilan keputusan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Nama dokumen, status, dan revisi hasil pemeriksaan dicatat mengikuti subbab E.</p>
+<h4>Kesalahan umum</h4><p>Melupakan unit saat ekspor sehingga ukuran hasil impor berubah.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004); ISO 11442 (2006).</p>
+</details>
+<details><summary><h3>D. STL untuk Prototipe dan Verifikasi Mesh</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan mesh STL sebelum pembuatan prototipe.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan mesh sesuai kebutuhan proses dan model acuan.</p>
+<h4>Poin bahasan</h4><p>faset segitiga; skala; normal permukaan; toleransi kordal</p>
+<h4>Definisi &amp; notasi</h4><p>STL merepresentasikan permukaan sebagai faset segitiga dan tidak menjadi pengganti model parametrik. Toleransi kordal ialah jarak maksimum mesh terhadap permukaan acuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan satuan dan toleransi kordal; ekspor mesh; periksa lubang, orientasi normal, dan skala; bandingkan ukuran utama dengan model acuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Rumah sensor HS-56 diekspor dengan toleransi kordal 0,08 mm; latihan: ukur panjang hasil impor dan catat selisihnya dari nominal 124 mm.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas perancangan produk Buku 22/23 atau keputusan bisnis dan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Rekaman hasil verifikasi mesh mengikuti aturan serah-terima pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengira mesh STL menyimpan fitur parametrik dan riwayat desain.</p>
+<p><strong>Sumber:</strong> Stark (2020); ISO 11442 (2006).</p>
+</details>
+<details><summary><h3>E. Paket Pertukaran, Validasi, dan Riwayat Revisi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada prosedur serah-terima lintas format yang dapat diaudit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuat paket pertukaran yang jelas sumber, status, dan hasil validasinya.</p>
+<h4>Poin bahasan</h4><p>manifest berkas; revisi; pemeriksaan penerima; arsip keluaran</p>
+<h4>Definisi &amp; notasi</h4><p>Paket pertukaran terdiri atas berkas netral, manifest, dan bukti pemeriksaan. Revisi menunjukkan status dokumen menurut aturan pengendalian yang berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan nomor-revisi-format; hitung berkas dan cocokkan manifest; validasi ukuran atau atribut kunci; simpan hasil, tanggal, dan pihak pemeriksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket VAL-900 revisi F berisi 2 STEP, 1 DXF, dan 1 PDF; latihan: cocokkan daftar isi dengan manifest dan tandai berkas yang tidak tercatat.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membatasi diri pada dokumentasi pertukaran, bukan keputusan bisnis Buku 69 atau konfigurasi PDM enterprise.</p>
+<h4>Keterkaitan</h4><p>Prosedur ini menyatukan pemeriksaan STEP, IGES, DXF, dan STL pada subbab A sampai D.</p>
+<h4>Kesalahan umum</h4><p>Mengirim berkas tanpa revisi, satuan, atau bukti validasi yang dapat ditelusuri.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ASME Y14.35 (2014).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit; PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit; PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit; PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Ke depan, hasilnya diteruskan ke "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, pembacaan alat ukur, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit yang memuat 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem MMC, LMC, RFS memodifikasi zona toleransi fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frame kontrol fitur: simbol, nilai toleransi, datum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: penentu akhir suku cadang, rekaman alasan teknis, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit yang memuat 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem analisis toleransi memakai DoE dan studi sensitivitas FEA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), sudut tekan (derajat), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Pada akhir subbab, pembaca sanggup membedakan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, distribusi beban tidak merata, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, data beban dan putaran, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit yang memuat 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit untuk dipakai pada bab berikutnya, "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PDF dan 3D PDF sebagai Media Rilis Gambar yang Tidak Dapat Diedit: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frame kontrol fitur: simbol, nilai toleransi, datum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penyiapan, pemeriksaan, dan pengendalian PDF serta 3D PDF sebagai salinan rilis yang menjaga konsistensi dokumentasi teknik.</p>
+
+<details><summary><h3>A. Penetapan PDF sebagai Salinan Rilis Terkendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan salinan rilis dari berkas kerja yang dapat diedit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan PDF sebagai representasi rilis yang tertelusur, bukan pengganti berkas sumber.</p>
+<h4>Poin bahasan</h4><p>hubungan PDF dengan CAD sumber; identitas dokumen; status rilis; akses salinan terkendali</p>
+<h4>Definisi &amp; notasi</h4><p>Salinan rilis ialah representasi untuk distribusi, sedangkan berkas sumber tetap menjadi dasar perubahan. Status R berarti dirilis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat kode dokumen, revisi, status, dan sumber; ekspor PDF; cocokkan isi dengan sumber; setujui dan arsipkan hanya setelah pemeriksaan lulus.</p>
+<h4>Contoh &amp; latihan</h4><p>Dokumen BRK-041, revisi C, status R, diterbitkan sebagai PDF dari CAD; latihan: telusuri PDF ke berkas sumber dan catat hasil pemeriksaan.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas pemodelan CAD dalam Buku 22 atau kebijakan pengelolaan perusahaan dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Subbab D membahas hubungan antara revisi dan berkas rilis.</p>
+<h4>Kesalahan umum</h4><p>Menganggap PDF sebagai berkas sumber yang aman dari segala bentuk penyuntingan.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ISO 7200:2004.</p>
+</details>
+
+<details><summary><h3>B. Pemeriksaan Halaman, Skala, dan Blok Judul PDF</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada pemeriksaan keterbacaan dan konsistensi identitas pada lembar gambar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap halaman PDF menyajikan informasi teknis dan identitas dokumen secara terbaca.</p>
+<h4>Poin bahasan</h4><p>ukuran media; orientasi lembar; skala cetak; kolom blok judul</p>
+<h4>Definisi &amp; notasi</h4><p>Skala 1:n menyatakan satu satuan pada gambar mewakili n satuan pada benda. Kolom blok judul mencakup identitas dokumen yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa jumlah dan urutan halaman; cocokkan ukuran lembar; ukur garis uji; bandingkan kode dan revisi dengan daftar rilis. Terima jika seluruh pemeriksaan sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada lembar A3 skala 1:5, garis nominal 50 mm harus tercetak 10 mm; latihan: periksa skala dan blok judul pada ekspor uji.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kaidah pembuatan gambar yang menjadi bahasan Buku 22.</p>
+<h4>Keterkaitan</h4><p>Subbab A menetapkan status PDF, sedangkan subbab E membahas pemeriksaan arsip.</p>
+<h4>Kesalahan umum</h4><p>Menganggap tampilan layar cukup untuk membuktikan skala cetak dan keterbacaan.</p>
+<p><strong>Sumber:</strong> ISO 7200:2004; ISO 11442:2006.</p>
+</details>
+
+<details><summary><h3>C. Profil PDF/A untuk Arsip Teknik Jangka Panjang</h3></summary>
+<p><strong>Catatan:</strong> Fokusnya ialah memilih profil arsip dan memverifikasi berkas PDF hasil ekspor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyiapkan PDF yang memenuhi profil arsip sesuai kebutuhan dokumentasi teknik.</p>
+<h4>Poin bahasan</h4><p>PDF/A-1; PDF/A-4e; font tertanam; validasi berkas</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A ialah keluarga format PDF untuk pelestarian dokumen. PDF/A-4e mendukung kebutuhan berkas teknik, termasuk kandungan rekayasa sesuai spesifikasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan profil; ekspor dengan font dan sumber daya yang diperlukan; jalankan validator; simpan laporan validasi bersama berkas. Lulus bila profil dan berkas dinyatakan valid.</p>
+<h4>Contoh &amp; latihan</h4><p>Arsip spesifikasi SP-208 memakai PDF/A-1 untuk dokumen 2D; latihan: validasi satu berkas dan catat profil serta hasil pemeriksaan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan masa retensi atau kebijakan arsip enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Subbab F menguraikan pemeriksaan tambahan untuk konten 3D.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan ekstensi .pdf dengan bukti bahwa berkas telah memenuhi profil PDF/A.</p>
+<p><strong>Sumber:</strong> ISO 19005-1:2005; ISO 19005-4:2020.</p>
+</details>
+
+<details><summary><h3>D. Pengikatan PDF pada Revisi dan Riwayat Rilis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas keterkaitan revisi gambar, catatan perubahan, dan salinan PDF yang diterbitkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin PDF dapat ditelusuri ke revisi dan keputusan perubahan yang benar.</p>
+<h4>Poin bahasan</h4><p>kode revisi; catatan perubahan; tanggal berlaku; penarikan salinan lama</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah identitas keadaan dokumen setelah perubahan terkendali. Urutan revisi mengikuti aturan organisasi, bukan asumsi pembaca.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ajukan perubahan; tinjau dan setujui; naikkan revisi sesuai aturan; terbitkan PDF baru; tandai salinan sebelumnya usang. Verifikasi kecocokan revisi pada daftar rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>Katup K-77 berpindah dari revisi 02 ke 03 setelah perubahan diameter 18 mm menjadi 20 mm; latihan: periksa apakah catatan perubahan dan PDF sama-sama menunjukkan revisi 03.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas identifikasi revisi dokumen, bukan alur rekayasa perubahan dalam Buku 23.</p>
+<h4>Keterkaitan</h4><p>Subbab A menjelaskan status salinan rilis yang diikat pada revisi.</p>
+<h4>Kesalahan umum</h4><p>Menerbitkan PDF baru tanpa memperbarui revisi atau menarik salinan yang telah usang.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014; ISO 11442:2006.</p>
+</details>
+
+<details><summary><h3>E. Pemeriksaan Integritas dan Jejak Distribusi PDF</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membuktikan kesamaan berkas dan mencatat distribusi salinan rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi perubahan berkas setelah persetujuan dan menjaga jejak distribusinya.</p>
+<h4>Poin bahasan</h4><p>nilai hash; tanda tangan digital; daftar penerima; rekaman penggantian</p>
+<h4>Definisi &amp; notasi</h4><p>Hash adalah nilai ringkas yang dihitung dari isi berkas untuk membandingkan integritasnya. SHA-256 merupakan salah satu algoritme hash.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bekukan PDF yang disetujui; hitung SHA-256; catat nilai, revisi, dan waktu; distribusikan salinan; hitung ulang saat verifikasi. Cocok bila nilai hash identik.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF MAN-562 revisi B memiliki hash SHA-256 yang dicatat saat rilis; latihan: bandingkan hash arsip dengan salinan penerima dan catat hasilnya.</p>
+<h4>Batas Cakupan</h4><p>Pengelolaan hak akses organisasi dan pilihan bisnis PDM enterprise berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Subbab D menetapkan revisi yang harus dicatat dalam jejak distribusi.</p>
+<h4>Kesalahan umum</h4><p>Menganggap hash saja membuktikan identitas penyetuju atau kewenangan penerbit.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; Stark, 2020.</p>
+</details>
+
+<details><summary><h3>F. 3D PDF Berbasis PRC untuk Rilis Model Terpilih</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penyertaan representasi 3D dalam PDF dan verifikasi kecocokannya dengan model rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendistribusikan tampilan 3D yang dapat ditinjau tanpa menggantikan data model terkendali.</p>
+<h4>Poin bahasan</h4><p>format PRC; tampilan dan struktur; atribut model; keterbatasan geometri ringkas</p>
+<h4>Definisi &amp; notasi</h4><p>PRC adalah format representasi produk yang dapat digunakan untuk konten 3D dalam PDF. Model tertanam tidak otomatis menjadi sumber rekayasa yang sah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih model dan revisinya; ekspor PRC ke PDF; buka pada pembaca yang mendukung 3D; periksa orientasi, komponen, dan atribut; cocokkan kode serta revisi dengan rekaman rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>Rakitan R-310 revisi D diekspor dengan 46 komponen; latihan: cocokkan jumlah komponen dan orientasi tampilan terhadap rekaman model yang disetujui.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pertukaran model STEP AP242 secara rinci yang menjadi bahasan Buku 22.</p>
+<h4>Keterkaitan</h4><p>Subbab C membahas profil PDF/A, sedangkan subbab E membahas integritas berkas rilis.</p>
+<h4>Kesalahan umum</h4><p>Menganggap tampilan 3D PDF menjamin seluruh atribut dan ketepatan model sumber tetap terpelihara.</p>
+<p><strong>Sumber:</strong> ISO 14739-1:2014; ISO 10303-242:2022.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi; Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi; Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi; Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok engineering Change Request (ECR) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: modul atau diametral pitch, torsi terpasang (N·m), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus engineering Change Request (ECR) dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data engineering Change Request (ECR) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Ke depan, hasilnya diteruskan ke "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil engineering Change Request (ECR) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: distribusi beban tidak merata, pengaruh beban kejut, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus engineering Change Request (ECR) dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data engineering Change Request (ECR) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil engineering Change Request (ECR) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, data beban dan putaran, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi diambil kasus yang memuat engineering Change Request (ECR), lalu engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data engineering Change Request (ECR) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara engineering Change Request (ECR) dan engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai engineering Change Request (ECR) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, kolom putaran atau ukuran, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi diambil kasus yang memuat engineering Change Request (ECR), lalu engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data engineering Change Request (ECR) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok engineering Change Request (ECR) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, margin terhadap beban puncak, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus engineering Change Request (ECR) dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data engineering Change Request (ECR) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil engineering Change Request (ECR) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, pola kegagalan tipikal, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi diambil kasus yang memuat engineering Change Request (ECR), lalu engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data engineering Change Request (ECR) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil engineering Change Request (ECR) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk engineering Change Request (ECR)</li>
-    <li>Pokok engineering Change Notice (ECN) Tingkat Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, alternatif merek setara, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — engineering Change Request (ECR); engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus engineering Change Request (ECR) dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data engineering Change Request (ECR) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi untuk dipakai pada bab berikutnya, "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil engineering Change Request (ECR) dan Engineering Change Notice (ECN) Tingkat Administrasi: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pencatatan, pengendalian, penerbitan, dan penelusuran ECR serta ECN dalam dokumentasi teknik dan PDM.</p>
+
+<details><summary><h3>A. Identitas ECR dan Kelengkapan Rekaman Permintaan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada identitas unik dan kelengkapan administrasi ECR.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap permintaan perubahan dapat dikenali dan ditelusuri sejak diterima.</p>
+<h4>Poin bahasan</h4><p>nomor ECR unik; pemohon dan tanggal; dokumen terdampak; alasan serta bukti pendukung</p>
+<h4>Definisi &amp; notasi</h4><p>ECR adalah rekaman usulan perubahan, bukan izin pelaksanaan. Format nomor dapat ditetapkan organisasi, misalnya ECR-26-0041.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat pemohon dan tanggal; tautkan nomor dokumen serta revisi; lampirkan alasan dan bukti; periksa semua bidang wajib sebelum status menjadi “terdaftar”.</p>
+<h4>Contoh &amp; latihan</h4><p>ECR-26-0041 meminta koreksi catatan material pada D-440, revisi C. Latihan: periksa apakah pemohon, alasan, dan lampiran foto telah tercatat.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur rekaman administrasi, bukan metode perancangan teknis dalam Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Rekaman ini menjadi masukan penilaian dampak pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mengubah ECR menjadi instruksi kerja sebelum ada persetujuan yang berwenang.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
+
+<details><summary><h3>B. Tautan Dampak ECR ke Dokumen dan Berkas Pertukaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada daftar dampak dokumen yang terhubung dengan satu ECR.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan dokumen dan berkas pertukaran yang perlu ditinjau sebelum keputusan perubahan.</p>
+<h4>Poin bahasan</h4><p>gambar teknik; model STEP; daftar komponen; salinan PDF terkendali</p>
+<h4>Definisi &amp; notasi</h4><p>Matriks dampak memetakan ECR ke objek informasi terkait. Status tinjauan dapat dicatat sebagai belum diperiksa, terdampak, atau tidak terdampak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil daftar objek tertaut; catat revisi yang sedang berlaku; minta pemeriksaan tiap pemilik dokumen; verifikasi tidak ada objek wajib yang terlewat sebelum ECR diteruskan.</p>
+<h4>Contoh &amp; latihan</h4><p>ECR-26-0058 menautkan model AP242 M-208 revisi 6 dan gambar G-208 revisi F. Latihan: tandai objek yang perlu tinjauan bila dimensi antarmuka berubah 2 mm.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur daftar dan status dokumen, bukan analisis desain dalam Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Hasil pemetaan menjadi bahan administrasi keputusan ECN pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menautkan berkas tanpa mencatat revisi atau status keberlakuannya.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022), STEP AP242 Edition 3: Managed model-based 3D engineering; ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+
+<details><summary><h3>C. Rekaman Peninjauan dan Otorisasi Penerbitan ECN</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada bukti administratif bahwa perubahan telah ditinjau dan diotorisasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan ECN hanya diterbitkan dengan keputusan dan otorisasi yang tercatat.</p>
+<h4>Poin bahasan</h4><p>peran peninjau; hasil keputusan; tanggal persetujuan; rekaman alasan penundaan atau penolakan</p>
+<h4>Definisi &amp; notasi</h4><p>ECN adalah pemberitahuan terkendali tentang perubahan yang disetujui. Kolom keputusan mencatat hasil, pihak berwenang, dan tanggalnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kelengkapan tinjauan; catat keputusan dan otoritas; tetapkan nomor ECN; verifikasi seluruh persetujuan wajib sebelum status “diterbitkan”.</p>
+<h4>Contoh &amp; latihan</h4><p>ECR-26-0063 disetujui pada 14 Mei 2026 oleh dua fungsi yang diwajibkan prosedur; ECN-26-0017 diterbitkan setelah rekaman lengkap. Latihan: temukan bukti yang kurang bila tanggal persetujuan kosong.</p>
+<h4>Batas Cakupan</h4><p>Bab ini menjelaskan bukti administrasi, bukan keputusan bisnis PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>ECN yang disahkan mengarahkan pencatatan revisi pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menerbitkan ECN dengan nama peninjau tetapi tanpa keputusan atau tanggal.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management (Volume 1), 4th ed., Springer.</p>
+</details>
+
+<details><summary><h3>D. Konsistensi Revisi pada ECN dan Dokumen Teknik</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencatatan revisi dokumen yang diubah melalui ECN.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga kesesuaian antara ECN, identitas revisi, dan dokumen yang diterbitkan.</p>
+<h4>Poin bahasan</h4><p>revisi lama dan baru; catatan perubahan; tanggal berlaku; keterkaitan antarberkas</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi mengidentifikasi keadaan dokumen yang dikendalikan. Notasi revisi mengikuti aturan organisasi dan harus konsisten pada rekaman serta berkas terkait.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat revisi saat ini; tetapkan revisi tujuan sesuai prosedur; perbarui catatan perubahan; cocokkan metadata dan isi sebelum pelepasan.</p>
+<h4>Contoh &amp; latihan</h4><p>ECN-26-0024 mengubah gambar P-731 dari revisi 02 ke 03 dan mencatat pembaruan lubang berdiameter 8 mm. Latihan: cocokkan nomor ECN dengan blok revisi pada PDF.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur rekaman revisi, bukan penentuan teknis toleransi dalam Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Revisi yang cocok menjadi syarat pengendalian berkas pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengubah berkas terbit tanpa memperbarui identitas revisi dan catatan perubahan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents; ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+
+<details><summary><h3>E. Paket ECN dan Pengendalian Salinan PDF Teknik</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pengemasan dan pemeriksaan salinan digital yang diterbitkan bersama ECN.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan paket ECN memuat berkas yang benar, terbaca, dan sesuai status penerbitannya.</p>
+<h4>Poin bahasan</h4><p>manifest berkas; format PDF; tautan ke sumber terkendali; pemeriksaan kelengkapan paket</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest adalah daftar berkas dalam paket penerbitan beserta identitas dan revisinya. PDF/A mendukung pelestarian dokumen, tetapi tidak menggantikan pengendalian revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun manifest; cocokkan nama dan revisi; periksa berkas dapat dibuka serta terbaca; verifikasi jumlah berkas aktual sama dengan jumlah pada manifest.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket ECN-26-0032 berisi 5 berkas, termasuk PDF/A-4e untuk gambar K-912 revisi B. Latihan: bandingkan manifest dengan 4 berkas yang diterima dan catat kekurangannya.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur paket dokumentasi, bukan kebijakan retensi enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Manifest paket mendukung distribusi terkendali pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Menganggap format arsip PDF membuktikan bahwa berkas merupakan revisi yang berlaku.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), PDF/A-4e for Engineering; ISO 19005-1 (2005), PDF/A-1.</p>
+</details>
+
+<details><summary><h3>F. Distribusi ECN dan Bukti Penerimaan Penerima</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencatatan penerima dan status distribusi ECN.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan siapa menerima pemberitahuan dan berkas perubahan, serta kapan penerimaan dicatat.</p>
+<h4>Poin bahasan</h4><p>daftar distribusi; kanal pengiriman; waktu pengiriman; bukti penerimaan atau kegagalan</p>
+<h4>Definisi &amp; notasi</h4><p>Daftar distribusi mencatat penerima yang ditetapkan untuk suatu ECN. Status terkirim tidak dengan sendirinya berarti penerima telah mengakui penerimaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan penerima; kirim tautan atau paket terkendali; catat waktu dan status; tindak lanjuti kegagalan serta verifikasi semua penerima wajib tercatat.</p>
+<h4>Contoh &amp; latihan</h4><p>ECN-26-0049 dikirim kepada 12 penerima; 11 tercatat menerima dalam 24 jam. Latihan: buat daftar tindak lanjut untuk satu penerima yang gagal menerima.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas bukti distribusi, bukan alur persetujuan bisnis PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Catatan distribusi menjadi bukti penutupan administrasi pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Mencatat pengiriman massal tanpa mengidentifikasi penerima dan status masing-masing.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management (Volume 1), 4th ed., Springer.</p>
+</details>
+
+<details><summary><h3>G. Penutupan ECR dan Jejak Audit Perubahan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penutupan rekaman dan kemudahan penelusuran riwayat perubahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menutup ECR setelah status dokumen, distribusi, dan bukti pendukung diperiksa.</p>
+<h4>Poin bahasan</h4><p>status akhir; tautan ECR-ECN; bukti pelepasan; riwayat perubahan yang dapat ditelusuri</p>
+<h4>Definisi &amp; notasi</h4><p>Jejak audit menghubungkan permintaan, keputusan, dokumen revisi, dan distribusi. Status akhir dapat berupa selesai, ditolak, atau dibatalkan sesuai prosedur.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa keputusan; cocokkan ECN dan revisi terbit; pastikan bukti distribusi tersimpan; ubah status akhir hanya jika kriteria penutupan terpenuhi.</p>
+<h4>Contoh &amp; latihan</h4><p>ECR-26-0086 ditutup setelah ECN-26-0051, gambar revisi H, dan bukti penerimaan 7 penerima tertaut. Latihan: identifikasi tautan yang hilang bila rekaman hanya memuat ECN.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mencakup jejak dokumentasi, bukan tata kelola PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Penutupan mengakhiri alur administrasi yang dimulai pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menutup ECR hanya karena ECN telah dibuat, tanpa memeriksa bukti penerbitan dan distribusi.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; ISO 14739-1 (2014), 3D use of Product Representation Compact (PRC) format (3D PDF).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas identitas, perubahan, dan pertukaran revisi gambar teknik serta model digital.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penomoran Versi dan Revisi Dokumen Gambar serta Model Digital; Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital; Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital; Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Skema Identitas Dokumen dan Revisi pada PDM</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemisahan nomor dokumen, revisi, dan status dalam rekaman PDM.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan identitas konsisten agar berkas dan rekaman PDM merujuk objek yang sama.</p>
+<h4>Poin bahasan</h4><p>Nomor dokumen unik; kode revisi; status penerbitan; metadata blok judul</p>
+<h4>Definisi &amp; notasi</h4><p>Nomor dokumen mengidentifikasi objek terkendali, sedangkan revisi menandai perubahan yang disahkan. Notasi contoh: nomor DRW-4102, revisi B, status Released.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun nomor objek; tetapkan revisi awal; isi metadata wajib; periksa keunikan nomor dan kecocokan blok judul dengan rekaman PDM.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar DRW-4102 berstatus Released pada revisi B. Latihan: periksa apakah nama berkas, blok judul, dan rekaman PDM menunjukkan identitas yang sama.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas metadata dokumen, bukan keputusan bisnis atau arsitektur PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Skema ini menjadi dasar pengendalian perubahan pada subbab B dan C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap nomor revisi sebagai pengganti nomor dokumen menyebabkan berkas berbeda tertukar.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ISO 7200 (2004).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar</h3></summary>
+<details><summary><h3>B. Urutan Revisi dan Penerbitan Gambar Terkendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada urutan revisi dan bukti perubahan gambar teknik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga riwayat perubahan gambar dapat ditelusuri dan diverifikasi.</p>
+<h4>Poin bahasan</h4><p>Revisi berurutan; uraian perubahan; persetujuan penerbitan; penarikan salinan lama</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah tingkat perubahan terkendali pada dokumen; riwayat revisi mencatat identitas, alasan, tanggal, dan otorisasi. Contoh urutan: 0, 1, 2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat usulan perubahan; evaluasi dampak; setujui revisi berikutnya; terbitkan dan arsipkan salinan terdahulu. Verifikasi tanda tangan atau rekaman otorisasi dan kecocokan indeks revisi.</p>
+<h4>Contoh &amp; latihan</h4><p>DRW-8820 berubah dari revisi 2 ke 3 setelah toleransi lubang diubah dari ±0,2 mm menjadi ±0,1 mm. Latihan: susun entri riwayat dan daftar pihak yang perlu diberi tahu.</p>
+<h4>Batas Cakupan</h4><p>Uraian ini mengatur revisi dokumen, bukan analisis desain lintas-disiplin Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Prosedur ini memakai identitas pada subbab A dan mendukung pengemasan berkas pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menerbitkan revisi tanpa memperbarui uraian perubahan melemahkan keterlacakan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014); ISO 11442 (2006).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Versi Model 3D dan Kesetaraan Data STEP AP242</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada versi model asli dan pertukaran geometri serta informasi produk melalui STEP AP242.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan versi model yang diterima sesuai dengan data yang disetujui untuk pertukaran.</p>
+<h4>Poin bahasan</h4><p>Identitas model; ekspor AP242; atribut produk; pemeriksaan hasil impor</p>
+<h4>Definisi &amp; notasi</h4><p>Versi model mencatat keadaan berkas kerja, sedangkan revisi menunjukkan perubahan formal yang disahkan. Paket pertukaran dapat memuat model 3D dan atribut terkait.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kunci model sumber; ekspor AP242; impor pada sistem tujuan; bandingkan jumlah komponen, satuan, dan atribut wajib. Terima bila pemeriksaan geometri dan metadata memenuhi kriteria proyek.</p>
+<h4>Contoh &amp; latihan</h4><p>Model ASM-730 versi 12 diekspor dalam milimeter; pemeriksaan penerima menemukan 46 komponen, sama dengan sumber. Latihan: catat hasil pemeriksaan satuan dan atribut nomor bagian.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membatasi diri pada kendali pertukaran, bukan pemodelan atau perhitungan rekayasa Buku 22 dan Buku 23.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan menjadi masukan penetapan status penerbitan di subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan nomor versi berkas dengan revisi formal dapat membuat model kerja dianggap telah disahkan.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penomoran Versi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details><summary><h3>D. Paket PDF Teknik dan Pengendalian Berkas Turunan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penerbitan PDF teknik dan hubungannya dengan dokumen sumber.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga PDF terbitan tetap dapat dibaca dan tertaut ke revisi sumber yang benar.</p>
+<h4>Poin bahasan</h4><p>PDF/A-4e; representasi 3D; metadata berkas; pemeriksaan berkas turunan</p>
+<h4>Definisi &amp; notasi</h4><p>Berkas turunan adalah keluaran yang dibuat dari dokumen sumber, bukan rekaman revisi pengganti. PDF/A-4e mendukung dokumen teknik yang memuat konten rekayasa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor dari sumber terkendali; tetapkan nama dan revisi; validasi profil dan tampilan; cocokkan metadata serta halaman dengan sumber. Simpan hasil validasi bersama paket terbitan.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF-A-219 revisi C berukuran 18 MB memuat gambar dan tampilan model; validasi memastikan 7 halaman dan nomor revisi C. Latihan: cocokkan halaman pertama dengan rekaman sumber.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur berkas terbitan, bukan keputusan bisnis Buku 69 tentang platform enterprise.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan identitas subbab A pada salinan yang dibagikan kepada penerima.</p>
+<h4>Kesalahan umum</h4><p>Mengganti PDF tanpa memeriksa revisi sumber dapat menyebarkan salinan yang kedaluwarsa.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020); ISO 14739-1 (2014).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penomoran Versi</li>
-    <li>Pokok revisi Dokumen Gambar serta Model Digital pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, pembulatan ke arah aman, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — penomoran Versi; revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penomoran Versi dan Revisi Dokumen Gambar serta Model Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penomoran Versi dan Revisi Dokumen Gambar serta Model Digital diambil kasus yang memuat penomoran Versi, lalu penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penomoran Versi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Ke depan, hasilnya diteruskan ke "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital dengan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Pada akhir subbab, pembaca sanggup membedakan penomoran Versi dari revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam penomoran Versi dan Revisi Dokumen Gambar serta Model Digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk penomoran Versi</li>
-    <li>Pokok revisi Dokumen Gambar serta Model Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, batas defleksi fungsional, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — penomoran Versi; revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penomoran Versi dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penomoran Versi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Pada akhir subbab, pembaca sanggup membedakan penomoran Versi dari revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam penomoran Versi dan Revisi Dokumen Gambar serta Model Digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penomoran Versi</li>
-    <li>Pokok revisi Dokumen Gambar serta Model Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: retak permukaan, umur pakai tersisa, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — penomoran Versi; revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penomoran Versi dan Revisi Dokumen Gambar serta Model Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penomoran Versi dan Revisi Dokumen Gambar serta Model Digital diambil kasus yang memuat penomoran Versi, lalu penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penomoran Versi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penomoran Versi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penomoran Versi</li>
-    <li>Pokok revisi Dokumen Gambar serta Model Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, syarat pelumasan awal, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — penomoran Versi; revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penomoran Versi dan Revisi Dokumen Gambar serta Model Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penomoran Versi dan Revisi Dokumen Gambar serta Model Digital yang memuat penomoran Versi: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penomoran Versi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penomoran Versi dan Revisi Dokumen Gambar serta Model Digital hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penomoran Versi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penomoran Versi</li>
-    <li>Pokok revisi Dokumen Gambar serta Model Digital pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: kondisi batas idealisasi, toleransi selisih persen, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — penomoran Versi; revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penomoran Versi dan Revisi Dokumen Gambar serta Model Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penomoran Versi dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penomoran Versi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penomoran Versi dan Revisi Dokumen Gambar serta Model Digital untuk dipakai pada bab berikutnya, "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penomoran Versi dan Revisi Dokumen Gambar serta Model Digital: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penomoran Versi dan Revisi Dokumen Gambar serta Model Digital. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details><summary><h3>E. Rekonsiliasi Revisi dan Serah Terima Paket Pertukaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencocokan manifest, berkas, dan status sebelum paket diserahkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurangi risiko paket pertukaran tidak lengkap atau memuat revisi yang tidak seragam.</p>
+<h4>Poin bahasan</h4><p>Manifest paket; pasangan gambar-model; nilai hash; bukti penerimaan</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest mencatat berkas, revisi, format, dan status yang diserahkan. Nilai hash SHA-256 membantu mendeteksi perubahan isi berkas setelah paket dibuat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor daftar berkas; bandingkan revisi dengan rekaman PDM; hitung dan catat hash; serahkan paket dan minta konfirmasi penerima. Verifikasi bahwa berkas wajib lengkap dan hash cocok.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket P-056 memuat 3 berkas: DRW-56 revisi D, model STEP revisi D, dan PDF revisi D; hash PDF cocok pada kedua pihak. Latihan: buat manifest dan tandai satu berkas yang revisinya tidak sesuai.</p>
+<h4>Batas Cakupan</h4><p>Rekonsiliasi ini mencakup serah terima teknis, bukan tata kelola keputusan bisnis atau PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan rekaman revisi B, pemeriksaan model C, dan berkas turunan D.</p>
+<h4>Kesalahan umum</h4><p>Memeriksa nama berkas saja tanpa membandingkan revisi dan isi tidak cukup untuk membuktikan kesesuaian.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang; Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang; Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang; Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai status Rilis Dokumen: Draf — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk status Rilis Dokumen: Draf</li>
-    <li>Pokok ditinjau pada subbab ini</li>
-    <li>Pokok dirilis pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kelas toleransi komponen, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — status Rilis Dokumen: Draf; ditinjau; dirilis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang diambil kasus yang memuat status Rilis Dokumen: Draf, lalu status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data status Rilis Dokumen: Draf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Ke depan, hasilnya diteruskan ke "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Pada akhir subbab, pembaca sanggup membedakan status Rilis Dokumen: Draf dari ditinjau dan memilih pendekatan yang tepat untuk masing-masing di dalam status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk status Rilis Dokumen: Draf</li>
-    <li>Pokok ditinjau pada subbab ini</li>
-    <li>Pokok dirilis pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, catatan pada lembar hitung, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — status Rilis Dokumen: Draf; ditinjau; dirilis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang yang memuat status Rilis Dokumen: Draf: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada status Rilis Dokumen: Draf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok status Rilis Dokumen: Draf tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk status Rilis Dokumen: Draf</li>
-    <li>Pokok ditinjau pada subbab ini</li>
-    <li>Pokok dirilis pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, tanda tegangan terbalik, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — status Rilis Dokumen: Draf; ditinjau; dirilis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus status Rilis Dokumen: Draf dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data status Rilis Dokumen: Draf yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil status Rilis Dokumen: Draf dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk status Rilis Dokumen: Draf</li>
-    <li>Pokok ditinjau pada subbab ini</li>
-    <li>Pokok dirilis pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, angka terpilih untuk gambar kerja, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — status Rilis Dokumen: Draf; ditinjau; dirilis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang yang memuat status Rilis Dokumen: Draf: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada status Rilis Dokumen: Draf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil status Rilis Dokumen: Draf dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk status Rilis Dokumen: Draf</li>
-    <li>Pokok ditinjau pada subbab ini</li>
-    <li>Pokok dirilis pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: modul atau diametral pitch, putaran poros (rpm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (status Rilis Dokumen: Draf; ditinjau; dirilis) diurai lebih dulu, sebab kekeliruan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus status Rilis Dokumen: Draf dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data status Rilis Dokumen: Draf yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok status Rilis Dokumen: Draf tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk status Rilis Dokumen: Draf</li>
-    <li>Pokok ditinjau pada subbab ini</li>
-    <li>Pokok dirilis pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — status Rilis Dokumen: Draf; ditinjau; dirilis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus status Rilis Dokumen: Draf dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data status Rilis Dokumen: Draf yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang untuk dipakai pada bab berikutnya, "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil status Rilis Dokumen: Draf, Ditinjau, Dirilis, dan Usang: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan status, alur persetujuan, dan kendali pertukaran dokumen teknik sepanjang siklus revisi.</p>
+<details><summary><h3>A. Status Draf pada Berkas CAD dan Paket Pertukaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penandaan draf agar tidak disalahartikan sebagai dokumen resmi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah penggunaan berkas yang belum disetujui untuk fabrikasi atau instalasi.</p>
+<h4>Poin bahasan</h4><p>Penanda status pada metadata; ruang kerja penulis; paket CAD dan PDF; larangan distribusi produksi</p>
+<h4>Definisi &amp; notasi</h4><p>Draf adalah status sebelum pemeriksaan formal. Notasi status: DRF; revisi awal dapat ditulis P01.</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutan: buat berkas di ruang kerja; isi ID dan revisi; tandai setiap lembar “DRAF”; validasi bahwa status belum dirilis sebelum ekspor paket.</p>
+<h4>Contoh &amp; latihan</h4><p>Model KX-410, revisi P01, diekspor ke PDF dengan tanda DRAF. Latihan: periksa metadata model dan PDF, lalu catat dua lokasi penanda status.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas pembuatan geometri sebagaimana Buku 22 atau keputusan bisnis dan arsitektur PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menjadi masukan bagi pemeriksaan formal pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mengirim PDF draf tanpa penanda yang terlihat membuat penerima berisiko menggunakannya sebagai instruksi kerja.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006, Technical product documentation - Document management; ISO 7200:2004, Data fields in title blocks and document headers.</p>
+</details>
+<details><summary><h3>B. Pemeriksaan Teknis dan Status Ditinjau</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada bukti pemeriksaan sebelum dokumen berpindah ke tahap persetujuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan isi, keterkaitan berkas, dan kelengkapan metadata telah diperiksa.</p>
+<h4>Poin bahasan</h4><p>Daftar periksa; pemeriksa independen; catatan temuan; status tinjauan</p>
+<h4>Definisi &amp; notasi</h4><p>Ditinjau berarti pemeriksaan tercatat, bukan izin penggunaan. Notasi: REVW, dengan hasil lulus atau perlu perbaikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa ID, revisi, satuan, dan referensi; cocokkan lembar dengan model; catat temuan dan penanggung jawab; verifikasi penutupan seluruh temuan kritis sebelum meneruskan.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar PL-208, skala 1:5, memiliki satu temuan toleransi 0,2 mm yang belum ditutup. Latihan: tandai paket tetap REVW dan tulis bukti yang diperlukan untuk menutup temuan.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur dokumentasi teknis, bukan metode analisis desain Buku 22 atau tata kelola PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan menjadi prasyarat persetujuan rilis pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Status ditinjau kerap dianggap sebagai persetujuan rilis meskipun temuan belum ditutup.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006, Technical product documentation - Document management; ASME Y14.35:2014, Revision of Engineering Drawings and Associated Documents.</p>
+</details>
+<details><summary><h3>C. Persetujuan dan Rilis Dokumen Terkendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada otorisasi rilis dan identifikasi salinan yang berlaku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan bukti persetujuan dan versi dokumen yang boleh digunakan.</p>
+<h4>Poin bahasan</h4><p>Otorisasi; tanggal berlaku; tanda tangan; distribusi salinan terkendali</p>
+<h4>Definisi &amp; notasi</h4><p>Dirilis adalah status yang memberi izin penggunaan sesuai tujuan yang ditetapkan. Notasi: REL; catat revisi dan tanggal berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan pemeriksaan selesai; otorisasi oleh peran berwenang; tetapkan revisi dan tanggal; terbitkan paket terkunci serta rekam penerima. Verifikasi bahwa ID, revisi, dan isi paket cocok.</p>
+<h4>Contoh &amp; latihan</h4><p>Spesifikasi VN-77 revisi 03 dirilis 12-06-2024 untuk pengadaan, bukan produksi. Latihan: susun tiga metadata wajib pada notifikasi rilis.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas kendali dokumen, bukan keputusan pengadaan dalam Buku 69 atau pemodelan produk Buku 22.</p>
+<h4>Keterkaitan</h4><p>Aturan revisi pada subbab D menjaga konsistensi rilis berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Menetapkan tanggal rilis tanpa membatasi tujuan penggunaan dapat memicu pemakaian di luar otorisasi.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006, Technical product documentation - Document management; ISO 7200:2004, Data fields in title blocks and document headers.</p>
+</details>
+<details><summary><h3>D. Revisi, Penggantian, dan Jejak Perubahan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada identitas revisi dan keterlacakan perubahan antar-rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan pengguna dapat membedakan revisi baru dari revisi yang telah digantikan.</p>
+<h4>Poin bahasan</h4><p>Skema revisi; ringkasan perubahan; hubungan pengganti; riwayat persetujuan</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi mengidentifikasi keadaan dokumen yang terkendali. Gunakan nomor berurutan, misalnya 01, 02, 03, tanpa menimpa rekaman lama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat revisi baru; jelaskan perubahan dan alasannya; periksa dampak pada dokumen terkait; setujui dan tautkan revisi pengganti. Verifikasi urutan revisi tanpa duplikasi ID.</p>
+<h4>Contoh &amp; latihan</h4><p>DW-552 berubah dari 02 ke 03 karena diameter lubang naik dari 8 mm menjadi 10 mm. Latihan: tulis ringkasan perubahan dan dokumen terkait yang perlu diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur riwayat dokumen, bukan keputusan desain Buku 22 maupun konfigurasi PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Riwayat revisi menjadi dasar penandaan usang dalam subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas tanpa menaikkan revisi memutus hubungan antara perubahan dan bukti persetujuannya.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014, Revision of Engineering Drawings and Associated Documents; ISO 11442:2006, Technical product documentation - Document management.</p>
+</details>
+<details><summary><h3>E. Penarikan Status dan Penandaan Dokumen Usang</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencegahan pemakaian dokumen yang sudah tidak berlaku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi dokumen yang ditarik, digantikan, atau tidak lagi berlaku.</p>
+<h4>Poin bahasan</h4><p>Status usang; tautan ke pengganti; pembatasan akses; retensi rekaman</p>
+<h4>Definisi &amp; notasi</h4><p>Usang berarti tidak boleh dipakai untuk pekerjaan baru, tetapi rekamannya dapat dipertahankan. Notasi: OBS; cantumkan tanggal dan alasan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan alasan penarikan; tandai rekaman OBS; tautkan revisi pengganti bila ada; tarik salinan aktif dari titik distribusi. Verifikasi pencarian ID hanya menampilkan status dan pengganti yang benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Instruksi MT-19 revisi 4 ditarik setelah revisi 5 berlaku pada 01-09-2023. Latihan: buat pemberitahuan penarikan dengan ID, revisi, alasan, dan pengganti.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kebijakan retensi korporat Buku 69 atau membahas isi teknis produk Buku 22.</p>
+<h4>Keterkaitan</h4><p>Penandaan usang diterapkan pula pada paket pertukaran dalam subbab F.</p>
+<h4>Kesalahan umum</h4><p>Menghapus berkas usang tanpa mempertahankan jejaknya menghilangkan bukti konfigurasi terdahulu.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006, Technical product documentation - Document management; ASME Y14.35:2014, Revision of Engineering Drawings and Associated Documents.</p>
+</details>
+<details><summary><h3>F. Status Rilis pada Paket STEP dan PDF Teknik</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konsistensi status dokumen ketika data dipertukarkan lintas sistem.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga keterkaitan status, revisi, dan identitas pada berkas netral serta dokumen visual.</p>
+<h4>Poin bahasan</h4><p>STEP AP242; PDF teknik; metadata paket; pemeriksaan manifest</p>
+<h4>Definisi &amp; notasi</h4><p>Paket pertukaran adalah kumpulan berkas dan metadata untuk penerima tertentu. Manifest mencatat nama, ID, revisi, status, dan format.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor model dan dokumen; susun manifest; cocokkan ID, revisi, dan status tiap berkas; buka sampel hasil impor. Kriteria lulus: tidak ada berkas tanpa pasangan metadata.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket unit hidraulik H-31 berisi AP242 revisi 07 dan PDF/A-4e revisi 07, status REL. Latihan: temukan ketidaksesuaian jika manifest mencatat PDF revisi 06.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pertukaran dan status berkas, bukan pemodelan 3D Buku 22 atau rancangan integrasi PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Gunakan aturan rilis subbab C dan aturan usang subbab E saat menyusun paket.</p>
+<h4>Kesalahan umum</h4><p>Mengirim model terbaru bersama PDF dari revisi lama tanpa mendeteksi selisihnya menimbulkan konflik konfigurasi.</p>
+<p><strong>Sumber:</strong> ISO 10303-242:2022, STEP AP242 Edition 3: Managed model-based 3D engineering; ISO 19005-4:2020, PDF/A-4e for Engineering.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out; Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out; Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out; Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen Data Produk (PDM) Tingkat Pengantar: Vault — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, rekaman alasan teknis, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen Data Produk (PDM) Tingkat Pengantar: Vault dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen Data Produk (PDM) Tingkat Pengantar: Vault yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Ke depan, hasilnya diteruskan ke "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), tegangan izin (MPa), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen Data Produk (PDM) Tingkat Pengantar: Vault dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen Data Produk (PDM) Tingkat Pengantar: Vault yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen Data Produk (PDM) Tingkat Pengantar: Vault — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, sifat material pada suhu kerja, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen Data Produk (PDM) Tingkat Pengantar: Vault dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen Data Produk (PDM) Tingkat Pengantar: Vault yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: data beban dan putaran, pengulangan hitung bila margin tipis, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out yang memuat manajemen Data Produk (PDM) Tingkat Pengantar: Vault: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: baris beban terdekat, catatan kaki tabel, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen Data Produk (PDM) Tingkat Pengantar: Vault dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen Data Produk (PDM) Tingkat Pengantar: Vault yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok manajemen Data Produk (PDM) Tingkat Pengantar: Vault tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: batas defleksi fungsional, tegangan luluh material, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen Data Produk (PDM) Tingkat Pengantar: Vault dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen Data Produk (PDM) Tingkat Pengantar: Vault yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk manajemen Data Produk (PDM) Tingkat Pengantar: Vault</li>
-    <li>Pokok check-In Check-Out pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, pitting atau skor, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — manajemen Data Produk (PDM) Tingkat Pengantar: Vault; check-In Check-Out: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out diambil kasus yang memuat manajemen Data Produk (PDM) Tingkat Pengantar: Vault, lalu manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data manajemen Data Produk (PDM) Tingkat Pengantar: Vault dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out untuk dipakai pada bab berikutnya, "Pengendalian Akses Berkas Teknik menurut Peran Pengguna". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan manajemen Data Produk (PDM) Tingkat Pengantar: Vault dan Check-In Check-Out dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengenalkan vault PDM, pengendalian revisi, dan alur check-in check-out dokumen teknik.</p>
+
+<details><summary><h3>A. Struktur Vault dan Identitas Dokumen Teknik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penyimpanan terpusat dan identitas berkas dalam vault.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun dokumen teknik agar dapat dikenali dan ditemukan secara konsisten.</p>
+<h4>Poin bahasan</h4><p>vault terpusat; kode dokumen; metadata wajib; relasi berkas turunan</p>
+<h4>Definisi &amp; notasi</h4><p>Vault adalah repositori terkendali untuk data produk. ID dokumen mengacu pada identitas unik, sedangkan metadata menjelaskan berkas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan pola ID; isi metadata minimum; unggah berkas ke lokasi proyek; verifikasi keunikan ID dan keterbacaan berkas.</p>
+<h4>Contoh &amp; latihan</h4><p>Dokumen P-2041 diberi jenis “gambar” dan proyek “Pompa”; latihan: daftarkan dua berkas terkait dengan ID berbeda.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas pengelolaan dokumen, bukan format pertukaran yang menjadi fokus Buku 22 dan 23.</p>
+<h4>Keterkaitan</h4><p>Struktur vault menjadi dasar check-in pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mengunggah berkas tanpa ID unik membuat pencarian dan penelusuran relasi tidak andal.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ISO 7200:2004.</p>
+</details>
+
+<details><summary><h3>B. Metadata, Status, dan Hak Akses pada Vault</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan metadata, status dokumen, dan pembatasan akses dasar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan dokumen memiliki informasi minimum dan hanya diubah oleh pihak berwenang.</p>
+<h4>Poin bahasan</h4><p>pemilik dokumen; status siklus kerja; kelompok pengguna; catatan perubahan</p>
+<h4>Definisi &amp; notasi</h4><p>Status menunjukkan tahap dokumen, misalnya kerja atau dirilis. Hak akses menentukan tindakan baca, ubah, atau setujui.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan peran; petakan hak minimum; isi pemilik dan status; uji akses dengan akun tiap peran dan catat hasilnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada berkas S-880, perancang boleh mengubah draf, sedangkan pemeriksa hanya membaca; latihan: buat matriks akses untuk tiga peran.</p>
+<h4>Batas Cakupan</h4><p>Pengaturan di sini bersifat operasional, bukan keputusan bisnis atau rancangan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Status dan hak akses mendukung alur persetujuan pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Memberikan hak ubah kepada semua pengguna meningkatkan risiko perubahan tanpa kendali.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; Stark, Product Lifecycle Management, Volume 1, edisi ke-4, 2020.</p>
+</details>
+
+<details><summary><h3>C. Check-In: Penguncian, Unggah, dan Validasi Berkas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan check-in untuk menyimpan perubahan ke vault secara terkendali.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merekam perubahan dokumen beserta metadata dan relasi berkasnya.</p>
+<h4>Poin bahasan</h4><p>penguncian sementara; unggah versi kerja; pemeriksaan kelengkapan; catatan check-in</p>
+<h4>Definisi &amp; notasi</h4><p>Check-in adalah penyerahan perubahan lokal ke repositori PDM. Kunci edit mencegah perubahan serentak pada objek yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil kunci; ubah berkas; isi ringkasan perubahan; unggah lalu verifikasi status, ukuran, dan relasi sebelum melepas kunci.</p>
+<h4>Contoh &amp; latihan</h4><p>Model V-316 diunggah ulang dengan ukuran 18,6 MB setelah revisi lubang Ø12 mm; latihan: lakukan check-in dan cocokkan berkas lokal dengan vault.</p>
+<h4>Batas Cakupan</h4><p>Prosedur ini tidak menetapkan aturan pertukaran model STEP yang dibahas pada Buku 22.</p>
+<h4>Keterkaitan</h4><p>Check-in menghasilkan versi yang dapat ditinjau pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Menutup sesi tanpa memastikan unggahan selesai dapat meninggalkan versi lokal yang berbeda dari vault.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; Stark, Product Lifecycle Management, Volume 1, edisi ke-4, 2020.</p>
+</details>
+
+<details><summary><h3>D. Check-Out: Pengambilan Versi dan Kendali Perubahan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pengambilan dokumen dan pencegahan konflik edit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengambil versi yang tepat sebelum pekerjaan lokal dimulai.</p>
+<h4>Poin bahasan</h4><p>pemilihan revisi; status kunci; salinan kerja; sinkronisasi sebelum edit</p>
+<h4>Definisi &amp; notasi</h4><p>Check-out adalah pengambilan salinan terkendali dari vault untuk digunakan. Revisi menunjukkan tingkat perubahan yang ditetapkan organisasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cari ID; pilih revisi berstatus berlaku; lakukan check-out; pastikan nomor revisi dan pemegang kunci sesuai sebelum mengedit.</p>
+<h4>Contoh &amp; latihan</h4><p>Katup K-57 memiliki revisi C yang berlaku, sementara B telah digantikan; latihan: ambil C dan catat nama pemegang kunci.</p>
+<h4>Batas Cakupan</h4><p>Aturan check-out ini tidak menggantikan ketentuan revisi gambar pada Buku 23.</p>
+<h4>Keterkaitan</h4><p>Hasil check-out menjadi masukan proses check-in pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mengedit salinan lama tanpa memeriksa status revisi dapat menghasilkan perubahan pada dasar yang tidak berlaku.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ASME Y14.35:2014.</p>
+</details>
+
+<details><summary><h3>E. Revisi, Versi, dan Jejak Riwayat Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan versi kerja dari revisi yang dikendalikan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga identitas perubahan dan riwayat dokumen tetap dapat ditelusuri.</p>
+<h4>Poin bahasan</h4><p>versi internal; revisi resmi; alasan perubahan; tautan ke versi sebelumnya</p>
+<h4>Definisi &amp; notasi</h4><p>Versi dapat bertambah selama pekerjaan berlangsung, sedangkan revisi menandai perubahan resmi menurut aturan organisasi. Riwayat merekam siapa, kapan, dan apa yang berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat revisi asal; tulis alasan perubahan; simpan versi baru; verifikasi urutan riwayat dan tautan ke dokumen pengganti.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar DR-772 berubah dari revisi 02 ke 03 setelah toleransi alur diubah menjadi ±0,15 mm; latihan: tulis alasan dan tautan revisi sebelumnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menjelaskan pencatatan PDM, bukan penetapan kebijakan revisi organisasi pada Buku 23.</p>
+<h4>Keterkaitan</h4><p>Riwayat revisi mendukung pemeriksaan status pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas tanpa mencatat alasan perubahan memutus jejak audit.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014; ISO 7200:2004.</p>
+</details>
+
+<details><summary><h3>F. Alur Persetujuan dan Pelepasan Dokumen PDM</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum perpindahan dokumen dari draf ke status rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan dokumen diperiksa dan disetujui sebelum digunakan sebagai acuan.</p>
+<h4>Poin bahasan</h4><p>status draf; pemeriksaan teknis; persetujuan berwenang; penandaan rilis</p>
+<h4>Definisi &amp; notasi</h4><p>Rilis adalah penetapan dokumen sebagai acuan yang boleh digunakan. Alur kerja merekam urutan tugas dan hasil pemeriksaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ajukan dokumen; periksa isi dan metadata; catat persetujuan atau koreksi; rilis setelah semua pemeriksaan wajib lulus.</p>
+<h4>Contoh &amp; latihan</h4><p>Spesifikasi SP-091 untuk tekanan 2,4 MPa menunggu persetujuan mutu; latihan: tentukan status dan tindakan jika pemeriksa meminta koreksi.</p>
+<h4>Batas Cakupan</h4><p>Alur ini mencakup kendali dokumen, bukan persetujuan investasi atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Rilis memakai metadata subbab B dan riwayat subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap unggahan sebagai persetujuan dapat menyebabkan penggunaan dokumen yang belum dirilis.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ISO 7200:2004.</p>
+</details>
+
+<details><summary><h3>G. Pertukaran Berkas Turunan dan Pemeriksaan Konsistensi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan pengelolaan berkas turunan bersama model sumber dalam PDM.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga hubungan model sumber dengan berkas visual atau arsip yang dibagikan.</p>
+<h4>Poin bahasan</h4><p>model sumber; PDF teknik; format netral; keterkaitan dan pemeriksaan hasil</p>
+<h4>Definisi &amp; notasi</h4><p>Berkas turunan dibuat dari data sumber untuk penggunaan tertentu. Relasi sumber-turunan mencatat asal dan revisi yang digunakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan revisi sumber; hasilkan berkas turunan; catat format dan asal; buka berkas lalu cocokkan identitas serta revisinya.</p>
+<h4>Contoh &amp; latihan</h4><p>Model M-408 revisi D menghasilkan PDF/A-4e berukuran 6,2 MB; latihan: verifikasi label revisi pada PDF terhadap model sumber.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas kendali berkas, sedangkan spesifikasi pertukaran STEP dan PRC dibahas pada Buku 22.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan turunan melengkapi validasi check-in pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan PDF tanpa relasi ke model sumber menyulitkan pembuktian kesesuaian revisi.</p>
+<p><strong>Sumber:</strong> ISO 19005-4:2020; ISO 10303-242:2022; ISO 14739-1:2014.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Pengendalian Akses Berkas Teknik menurut Peran Pengguna</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemberian, pembatasan, dan pemeriksaan akses berkas teknik berdasarkan peran serta status dokumen.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui pengendalian Akses Berkas Teknik menurut Peran Pengguna; Pengendalian Akses Berkas Teknik menurut Peran Pengguna; Pengendalian Akses Berkas Teknik menurut Peran Pengguna; Pengendalian Akses Berkas Teknik menurut Peran Pengguna. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Matriks Peran dan Hak Akses pada PDM</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah pemetaan peran pengguna ke tindakan yang diizinkan pada berkas teknik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan hak akses konsisten dengan tanggung jawab kerja dan prinsip hak minimum.</p>
+<h4>Poin bahasan</h4><p>peran pemilik dokumen dan pemeriksa; izin baca, ubah, setujui, ekspor; pewarisan hak pada folder; pemisahan tugas</p>
+<h4>Definisi &amp; notasi</h4><p>RBAC adalah kendali akses berbasis peran; R menyatakan peran, O objek, dan P izin. Akses diberikan bila pasangan (R,O) memiliki P yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan peran; petakan tugas ke izin; tetapkan izin pada kelas dokumen; uji akses positif dan negatif. Verifikasi bahwa setiap izin memiliki pemilik dan alasan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada berkas P-4102, perancang boleh mengubah, pemeriksa hanya membaca, dan administrator mengelola akun. Latihan: susun matriks izin untuk model CAD dan lembar inspeksi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur izin berkas, bukan rancangan arsitektur PDM enterprise atau keputusan bisnis dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Matriks peran menjadi dasar pengendalian revisi pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Memberi hak administrator kepada semua pengguna demi kemudahan kerja mengabaikan prinsip hak minimum.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006, Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah</h3></summary>
+<details><summary><h3>B. Hak Ubah dan Persetujuan Revisi Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membatasi perubahan dan persetujuan menurut status revisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah perubahan tanpa wewenang dan menjaga keterlacakan revisi dokumen.</p>
+<h4>Poin bahasan</h4><p>status draf dan rilis; penguncian berkas; pemeriksaan independen; catatan alasan perubahan</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah identitas perubahan yang dikendalikan; status D berarti draf dan R berarti rilis. Hak ubah tidak otomatis memberi hak menyetujui.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat salinan kerja; catat perubahan; minta pemeriksaan pihak berwenang; rilis revisi baru dan kunci revisi lama. Verifikasi nomor revisi, persetujuan, serta riwayat sebelum publikasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar BR-208, revisi C, diubah untuk toleransi lubang dari ±0,20 mm menjadi ±0,10 mm; penyetuju berbeda dari pengubah. Latihan: tentukan izin untuk revisi D.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kendali revisi berkas, bukan aturan penyajian revisi pada Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Proses ini menggunakan matriks peran pada subbab A dan mendukung paket pertukaran pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas rilis tanpa menaikkan identitas revisi memutus jejak perubahan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014, Revision of Engineering Drawings and Associated Documents; ISO 11442:2006, Technical product documentation - Document management.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Akses Terkendali pada Paket Pertukaran STEP dan PDF</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah pengaturan akses saat berkas teknik disiapkan untuk pertukaran data.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan penerima memperoleh berkas yang tepat tanpa membuka akses berlebihan ke sumber internal.</p>
+<h4>Poin bahasan</h4><p>daftar berkas dan tujuan; izin ekspor; pemeriksaan metadata; pembatasan akses penerima</p>
+<h4>Definisi &amp; notasi</h4><p>Paket pertukaran adalah kumpulan berkas yang disetujui untuk dikirim; manifest mencatat nama, revisi, format, dan nilai hash tiap berkas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih berkas rilis; susun manifest; ekspor STEP AP242 atau PDF yang disetujui; kirim melalui kanal berizin. Verifikasi jumlah berkas, hash, penerima, dan revisi terhadap manifest.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket EX-731 memuat 6 berkas AP242, masing-masing revisi B, untuk pemasok; model sumber tetap hanya-baca. Latihan: cocokkan manifest dengan paket yang diterima.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengendalikan akses dan verifikasi paket, bukan pemodelan pertukaran data yang dibahas dalam Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Aturan hak ekspor mengikuti subbab A, sedangkan status berkas mengikuti subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mengirim berkas kerja alih-alih berkas rilis dapat membocorkan data yang belum disetujui.</p>
+<p><strong>Sumber:</strong> ISO 10303-242:2022, STEP AP242 Edition 3; ISO 19005-4:2020, PDF/A-4e for Engineering.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengendalian Akses Berkas Teknik menurut Peran Pengguna. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details><summary><h3>D. Perlindungan Berkas Visualisasi dan Dokumen Rilis</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membatasi penggunaan dokumen visualisasi dan keluaran rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur akses baca, cetak, dan distribusi dokumen sesuai kebutuhan penerima.</p>
+<h4>Poin bahasan</h4><p>PDF teknik dan 3D PDF; metadata identitas dokumen; izin unduh dan cetak; pemeriksaan kelengkapan tampilan</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A-4e mendukung dokumen teknik terarsip; PRC adalah format representasi 3D untuk PDF. Izin tampilan tidak menggantikan kendali atas berkas sumber.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hasilkan keluaran dari revisi rilis; periksa identitas pada blok judul; tetapkan penerima dan izin; uji buka serta tampilan. Verifikasi nomor dokumen, revisi, dan keterbacaan halaman.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF 3D V-955 memuat model katup 2,4 kg dan dibagikan kepada 3 pemeriksa dengan izin baca saja. Latihan: periksa metadata dan daftar penerima sebelum distribusi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kontrol dokumen keluaran, bukan keputusan bisnis distribusi atau pengelolaan PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Validasi revisi pada subbab B perlu dilakukan sebelum keluaran dibuat dan dibagikan.</p>
+<h4>Kesalahan umum</h4><p>Menganggap pembatasan cetak pada PDF sebagai pengganti pembatasan akses berkas sumber adalah keliru.</p>
+<p><strong>Sumber:</strong> ISO 19005-4:2020, PDF/A-4e for Engineering; ISO 14739-1:2014, 3D use of Product Representation Compact (PRC) format; ISO 7200:2004, Data fields in title blocks and document headers.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengendalian Akses Berkas Teknik menurut Peran Pengguna</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengendalian Akses Berkas Teknik menurut Peran Pengguna diambil kasus yang memuat pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah, lalu pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengendalian Akses Berkas Teknik menurut Peran Pengguna hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian pengendalian Akses Berkas Teknik menurut Peran Pengguna. Ke depan, hasilnya diteruskan ke "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengendalian Akses Berkas Teknik menurut Peran Pengguna dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengendalian Akses Berkas Teknik menurut Peran Pengguna. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengendalian Akses Berkas Teknik menurut Peran Pengguna</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: catatan kaki tabel, kolom putaran atau ukuran, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengendalian Akses Berkas Teknik menurut Peran Pengguna. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengendalian Akses Berkas Teknik menurut Peran Pengguna hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengendalian Akses Berkas Teknik menurut Peran Pengguna. Pada akhir subbab, pembaca sanggup membedakan pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pengendalian Akses Berkas Teknik menurut Peran Pengguna.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengendalian Akses Berkas Teknik menurut Peran Pengguna</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas suhu operasi, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengendalian Akses Berkas Teknik menurut Peran Pengguna. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengendalian Akses Berkas Teknik menurut Peran Pengguna yang memuat pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengendalian Akses Berkas Teknik menurut Peran Pengguna hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengendalian Akses Berkas Teknik menurut Peran Pengguna. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengendalian Akses Berkas Teknik menurut Peran Pengguna</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: pitting atau skor, panas berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengendalian Akses Berkas Teknik menurut Peran Pengguna. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengendalian Akses Berkas Teknik menurut Peran Pengguna diambil kasus yang memuat pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah, lalu pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengendalian Akses Berkas Teknik menurut Peran Pengguna. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengendalian Akses Berkas Teknik menurut Peran Pengguna dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengendalian Akses Berkas Teknik menurut Peran Pengguna. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengendalian Akses Berkas Teknik menurut Peran Pengguna</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ukuran pasang dan suaian, kode seri katalog, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengendalian Akses Berkas Teknik menurut Peran Pengguna yang memuat pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengendalian Akses Berkas Teknik menurut Peran Pengguna hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengendalian Akses Berkas Teknik menurut Peran Pengguna: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengendalian Akses Berkas Teknik menurut Peran Pengguna: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengendalian Akses Berkas Teknik menurut Peran Pengguna untuk dipakai pada bab berikutnya, "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>E. Pencatatan Akses dan Pemeriksaan Kepatuhan Berkas</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah pencatatan aktivitas pengguna dan peninjauan hak akses berkala.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi akses tidak sesuai dan menyediakan bukti pemeriksaan yang dapat ditelusuri.</p>
+<h4>Poin bahasan</h4><p>log baca dan ubah; identitas pengguna dan waktu; peninjauan akun tidak aktif; tindak lanjut anomali</p>
+<h4>Definisi &amp; notasi</h4><p>Log akses adalah rekaman aktivitas terhadap objek; setiap entri memuat pengguna, tindakan, objek, waktu, dan hasil. Anomali adalah aktivitas yang menyimpang dari izin atau pola kerja yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aktifkan pencatatan; tinjau log per periode; cocokkan tindakan dengan matriks izin; dokumentasikan dan tindak lanjuti penyimpangan. Verifikasi kelengkapan entri dan penutupan setiap temuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Log 14-06 mencatat 27 unduhan berkas M-662 oleh akun sementara dalam 8 menit; bekukan akun dan periksa otorisasi. Latihan: klasifikasikan tindakan baca, ubah, dan ekspor dalam log sampel.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menetapkan pemeriksaan operasional, bukan kebijakan keamanan enterprise atau keputusan bisnis dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Log digunakan untuk menguji hak pada subbab A dan kepatuhan proses revisi pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mencatat nama berkas tanpa identitas pengguna, waktu, dan tindakan membuat bukti audit tidak memadai.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006, Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir; Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir; Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir; Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arsip dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk arsip</li>
-    <li>Pokok ketertelusuran Gambar dari Revisi Pertama sampai Terakhir pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: perubahan warna permukaan, retak permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — arsip; ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir yang memuat arsip: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Ke depan, hasilnya diteruskan ke "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arsip dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk arsip</li>
-    <li>Pokok ketertelusuran Gambar dari Revisi Pertama sampai Terakhir pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: alasan kandidat gugur, batas putaran katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (arsip; ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir diambil kasus yang memuat arsip, lalu arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arsip dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk arsip</li>
-    <li>Pokok ketertelusuran Gambar dari Revisi Pertama sampai Terakhir pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, kondisi batas idealisasi, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Pembaca dikenalkan pada kosakata pokoknya — arsip; ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir diambil kasus yang memuat arsip, lalu arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir dengan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara arsip dan ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Pada akhir subbab, pembaca sanggup membedakan arsip dari ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk arsip</li>
-    <li>Pokok ketertelusuran Gambar dari Revisi Pertama sampai Terakhir pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, diameter dalam dan luar tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (arsip; ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir diambil kasus yang memuat arsip, lalu arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara arsip dan ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk arsip</li>
-    <li>Pokok ketertelusuran Gambar dari Revisi Pertama sampai Terakhir pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, margin keamanan terpilih, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — arsip; ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arsip dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data arsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok arsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk arsip</li>
-    <li>Pokok ketertelusuran Gambar dari Revisi Pertama sampai Terakhir pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), lebar muka (mm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — arsip; ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir diambil kasus yang memuat arsip, lalu arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir untuk dipakai pada bab berikutnya, "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan arsip dan Ketertelusuran Gambar dari Revisi Pertama sampai Terakhir dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pengarsipan, identitas revisi, dan bukti ketertelusuran gambar teknik.</p>
+
+<details><summary><h3>A. Identitas Revisi pada Header Gambar dan PDM</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan data minimum untuk membedakan setiap terbitan gambar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap berkas terhubung ke nomor dokumen, revisi, dan status yang tepat.</p>
+<h4>Poin bahasan</h4><p>Nomor dokumen unik; kode revisi; tanggal terbit; penanggung jawab</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah identitas perubahan terbitan terkendali. Notasi contoh: DWG-4102, Rev C, status Released.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa nomor dokumen, naikkan kode revisi sesuai aturan, catat tanggal dan penyetuju, lalu verifikasi kecocokan header dengan metadata PDM.</p>
+<h4>Contoh &amp; latihan</h4><p>DWG-4102 Rev C terbit 2025-03-12 menggantikan Rev B; latihan: temukan metadata yang tidak cocok pada header Rev C yang masih bertanggal 2025-02-20.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas identitas dokumentasi, bukan pengelolaan data enterprise atau keputusan bisnis dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Aturan identitas ini menjadi dasar urutan perubahan pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mengganti nama berkas tanpa memperbarui kode revisi dan rekaman PDM memutus keterkaitan terbitan.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004); ASME Y14.35 (2014).</p>
+</details>
+
+<details><summary><h3>B. Riwayat Revisi dan Hubungan Berkas Turunan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum cara menjaga urutan perubahan gambar beserta berkas turunannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merekonstruksi perubahan dari revisi awal hingga revisi yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Revisi pendahulu dan penerus; alasan perubahan; relasi gambar-model; status usang</p>
+<h4>Definisi &amp; notasi</h4><p>Relasi turunan menghubungkan dokumen induk dengan berkas yang dibuat darinya. Gunakan ID stabil, misalnya MOD-8821 → DWG-8821.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat revisi asal, revisi tujuan, alasan, dan berkas terdampak; validasi tiap tautan; tandai salinan lama sebagai superseded, bukan menghapusnya.</p>
+<h4>Contoh &amp; latihan</h4><p>MOD-8821 Rev 04 menghasilkan DWG-8821 Rev D setelah lubang Ø8 mm dipindah 12 mm; latihan: susun rantai dari Rev A hingga D.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur jejak dokumen, bukan format pertukaran model yang dibahas dalam Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Riwayat yang tersusun memudahkan pembuktian pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menghapus revisi lama membuat alasan dan dampak perubahan tidak dapat ditelusuri.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014); ISO 11442 (2006).</p>
+</details>
+
+<details><summary><h3>C. Paket Arsip Netral STEP AP242 dan PDF</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan isi paket arsip untuk mempertahankan model dan representasi gambar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyiapkan paket yang dapat dibuka dan diperiksa tanpa bergantung pada aplikasi asal.</p>
+<h4>Poin bahasan</h4><p>STEP AP242; PDF/A; berkas sumber; manifest dan hash</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest mencatat nama, revisi, format, ukuran, dan hash berkas. AP242 mendukung pertukaran data rekayasa 3D terkelola.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor model ke AP242, buat PDF/A yang sesuai kebutuhan, catat berkas dalam manifest, hitung SHA-256, lalu uji buka dan cocokkan hash.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket VAL-77 Rev 2 memuat STEP 18,6 MB dan PDF 2,1 MB; latihan: hitung ulang hash setelah menyalin arsip ke media kedua.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pertukaran dan arsip berkas, bukan pemodelan rinci Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Manifest paket menjadi masukan pemeriksaan integritas pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Ekstensi yang benar tidak menjamin isi berkas valid atau dapat dibuka.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022); ISO 19005-4 (2020); ISO 19005-1 (2005).</p>
+</details>
+
+<details><summary><h3>D. Pemeriksaan Integritas dan Retensi Arsip Gambar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pemeriksaan berkala agar arsip tetap utuh dan terbaca.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi kerusakan, kehilangan, atau perubahan berkas yang tidak tercatat.</p>
+<h4>Poin bahasan</h4><p>Hash kriptografis; salinan terpisah; uji pemulihan; jadwal retensi</p>
+<h4>Definisi &amp; notasi</h4><p>Hash adalah sidik digital berkas; H₀ dan H₁ menyatakan hash saat arsip dibuat dan diperiksa. Kecocokan hash menunjukkan berkas tidak berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat H₀, simpan salinan terpisah, hitung H₁ berkala, bandingkan H₀=H₁, lalu pulihkan salinan jika gagal dan dokumentasikan insiden.</p>
+<h4>Contoh &amp; latihan</h4><p>ARS-205 Rev F berukuran 640 MB memiliki hash berbeda setelah pemindahan; latihan: bandingkan salinan cadangan dan catat hasil uji pemulihan.</p>
+<h4>Batas Cakupan</h4><p>Retensi dibahas sebagai kendali arsip teknis, bukan kebijakan bisnis PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan mendukung bukti audit yang dijelaskan pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan hash pada media yang sama saja tidak melindungi bukti dari kehilangan serentak.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); Stark (2020).</p>
+</details>
+
+<details><summary><h3>E. Bukti Persetujuan dan Ketertelusuran Terbitan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan perubahan teknis dengan pemeriksaan dan persetujuan terbitan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan bukti siapa yang mengubah, memeriksa, dan menyetujui gambar.</p>
+<h4>Poin bahasan</h4><p>Log perubahan; identitas pemeriksa; cap waktu; status penerbitan</p>
+<h4>Definisi &amp; notasi</h4><p>Jejak audit adalah rekaman berurutan atas tindakan dokumen. Setiap entri memuat ID pengguna, waktu, tindakan, dan objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hubungkan permintaan perubahan ke revisi, catat pengubah, rekam hasil pemeriksaan, minta persetujuan berwenang, lalu pastikan status Released terkunci.</p>
+<h4>Contoh &amp; latihan</h4><p>ECN-318 mengubah toleransi slot menjadi 0,2 mm pada DR-318 Rev 5; latihan: cocokkan waktu persetujuan dengan log penerbitan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menjelaskan bukti dokumentasi, bukan persetujuan investasi atau keputusan bisnis pada Buku 69.</p>
+<h4>Keterkaitan</h4><p>Rekaman persetujuan melengkapi rantai revisi pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Kolom nama tanpa waktu, tindakan, dan objek perubahan tidak cukup sebagai jejak audit.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014); ISO 11442 (2006).</p>
+</details>
+
+<details><summary><h3>F. Peninjauan Arsip 3D PDF dan Serah Terima Paket</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas validasi paket serah terima yang menyertakan representasi 3D.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan penerima memperoleh berkas, metadata, dan tampilan teknis yang konsisten.</p>
+<h4>Poin bahasan</h4><p>3D PDF berbasis PRC; anotasi; manifest serah terima; pemeriksaan penerima</p>
+<h4>Definisi &amp; notasi</h4><p>PRC adalah format representasi ringkas untuk penggunaan 3D dalam PDF. Paket serah terima mengikat model, gambar, dan daftar berkas pada satu revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor 3D PDF, cek orientasi dan anotasi, cocokkan revisi dengan manifest, kirim paket, lalu minta penerima mengonfirmasi buka dan kelengkapan.</p>
+<h4>Contoh &amp; latihan</h4><p>PKT-604 Rev 7 berisi PDF 3D PRC 9,4 MB dan STEP 31 MB; latihan: periksa bahwa keduanya menunjukkan konfigurasi poros 45 mm yang sama.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada pemeriksaan serah terima, bukan desain model dalam Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Konfirmasi penerima menutup siklus arsip yang dimulai dari identitas revisi pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menganggap tampilan PDF 3D sebagai pengganti berkas model netral dapat menghilangkan data yang diperlukan penerima.</p>
+<p><strong>Sumber:</strong> ISO 14739-1 (2014); ISO 10303-242 (2022).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui register Revisi dan Riwayat Perubahan pada Kop Gambar Digital; Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital; Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital; Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Pada akhir subbab, pembaca sanggup membedakan register Revisi dari riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam register Revisi dan Riwayat Perubahan pada Kop Gambar Digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: baris tabel bergeser, baris tabel bergeser, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (register Revisi; riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang register Revisi dan Riwayat Perubahan pada Kop Gambar Digital yang memuat register Revisi: diketahui dan ditanyakan ditulis lebih dulu, pakem frame kontrol fitur: simbol, nilai toleransi, datum diterapkan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada register Revisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini register Revisi dan Riwayat Perubahan pada Kop Gambar Digital hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Ke depan, hasilnya diteruskan ke "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok register Revisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: rekaman alasan teknis, tanggal serta pemberi persetujuan, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — register Revisi; riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di register Revisi dan Riwayat Perubahan pada Kop Gambar Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi register Revisi dan Riwayat Perubahan pada Kop Gambar Digital diambil kasus yang memuat register Revisi, lalu register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data register Revisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok register Revisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (register Revisi; riwayat Perubahan pada Kop Gambar Digital: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus register Revisi dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data register Revisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil register Revisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, kondisi tumpuan ujung, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — register Revisi; riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di register Revisi dan Riwayat Perubahan pada Kop Gambar Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus register Revisi dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data register Revisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok register Revisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pembulatan ukuran ke standar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — register Revisi; riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di register Revisi dan Riwayat Perubahan pada Kop Gambar Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus register Revisi dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data register Revisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini register Revisi dan Riwayat Perubahan pada Kop Gambar Digital hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil register Revisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kolom putaran atau ukuran, catatan kaki tabel, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — register Revisi; riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di register Revisi dan Riwayat Perubahan pada Kop Gambar Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus register Revisi dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data register Revisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Pada akhir subbab, pembaca sanggup membedakan register Revisi dari riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam register Revisi dan Riwayat Perubahan pada Kop Gambar Digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk register Revisi</li>
-    <li>Pokok riwayat Perubahan pada Kop Gambar Digital pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan luluh material, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — register Revisi; riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di register Revisi dan Riwayat Perubahan pada Kop Gambar Digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang register Revisi dan Riwayat Perubahan pada Kop Gambar Digital yang memuat register Revisi: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada register Revisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada register Revisi dan Riwayat Perubahan pada Kop Gambar Digital. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, register Revisi dan Riwayat Perubahan pada Kop Gambar Digital: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal register Revisi dan Riwayat Perubahan pada Kop Gambar Digital untuk dipakai pada bab berikutnya, "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas identitas revisi, pencatatan perubahan, dan keterlacakan kop gambar digital dalam alur dokumentasi dan PDM.</p>
+
+<details><summary><h3>A. Identitas Revisi dalam Kop Gambar Digital</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah konsistensi kode revisi pada kop, berkas, dan register dokumen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan identitas revisi yang unik dan mudah ditelusuri.</p>
+<h4>Poin bahasan</h4><p>kode revisi; nomor dokumen; status penerbitan; kesesuaian metadata</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah identitas keadaan dokumen yang diterbitkan. Notasi R menunjukkan kode revisi, misalnya R03.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa nomor dokumen; tetapkan kode R baru; samakan kode pada kop dan nama berkas; verifikasi kecocokan sebelum penerbitan.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar BRK-204, revisi R03, menggantikan R02 pada berkas PDF dan STEP. Latihan: cocokkan kode revisi pada tiga salinan dokumen.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur pencatatan revisi, bukan pemodelan geometri Buku 22 atau aturan gambar Buku 23.</p>
+<h4>Keterkaitan</h4><p>Identitas ini menjadi masukan bagi subbab B tentang isi register revisi.</p>
+<h4>Kesalahan umum</h4><p>Mengubah kode pada kop tanpa memperbarui metadata berkas menyebabkan identitas dokumen tidak konsisten.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+
+<details><summary><h3>B. Struktur Register Revisi dan Kolom Wajib</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum kolom register yang mendukung pelacakan riwayat revisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan catatan terstruktur untuk setiap penerbitan revisi.</p>
+<h4>Poin bahasan</h4><p>nomor dokumen; kode revisi; tanggal; uraian perubahan</p>
+<h4>Definisi &amp; notasi</h4><p>Register revisi ialah daftar terkendali yang menghubungkan dokumen dengan seluruh penerbitannya. Kolom minimum: ID, R, tanggal, pengubah, uraian, dan status.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat satu baris per revisi; isi seluruh kolom wajib; tautkan berkas terkendali; periksa kelengkapan dan keunikan pasangan ID-R.</p>
+<h4>Contoh &amp; latihan</h4><p>Dokumen PIP-771, R2, tanggal 2025-02-14, mencatat perubahan diameter 18 mm menjadi 20 mm. Latihan: susun baris register untuk revisi R3 dari catatan perubahan yang diberikan.</p>
+<h4>Batas Cakupan</h4><p>Register teknis ini bukan keputusan biaya atau portofolio bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Kolom register menjadi dasar pemeriksaan dampak pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Uraian seperti “diperbarui” tidak menjelaskan perubahan yang dapat diverifikasi.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
+
+<details><summary><h3>C. Klasifikasi Perubahan dan Dampak Teknis</h3></summary>
+<p><strong>Catatan:</strong> Fokusnya ialah membedakan perubahan desain, koreksi dokumentasi, dan dampak terkait.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan uraian revisi menyebutkan objek dan dampak perubahan.</p>
+<h4>Poin bahasan</h4><p>geometri; spesifikasi; anotasi; dokumen turunan</p>
+<h4>Definisi &amp; notasi</h4><p>Perubahan teknis mengubah persyaratan atau representasi produk, sedangkan koreksi administratif tidak mengubah maksud teknis. Δ menandai selisih antara keadaan lama dan baru.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi elemen terdampak; bandingkan nilai lama dan baru; telusuri dokumen turunan; catat hasil verifikasi serta status dampaknya.</p>
+<h4>Contoh &amp; latihan</h4><p>Katup K-88 berubah tekanan uji dari 1,6 MPa menjadi 1,8 MPa; lembar uji terkait perlu ditinjau. Latihan: klasifikasikan perubahan nomor catatan tanpa perubahan spesifikasi.</p>
+<h4>Batas Cakupan</h4><p>Penilaian ini mencatat dampak teknis, bukan otorisasi desain Buku 23 atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil klasifikasi dicatat pada revisi dan alasan penerbitan di subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap koreksi dimensi sebagai perubahan editorial dapat melewatkan pemeriksaan dokumen turunan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents.</p>
+</details>
+
+<details><summary><h3>D. Uraian Perubahan yang Dapat Diaudit</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan cara menulis alasan perubahan secara spesifik dan ringkas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuat catatan perubahan yang dapat dipahami tanpa menafsirkan ulang maksud penulis.</p>
+<h4>Poin bahasan</h4><p>lokasi perubahan; kondisi lama; kondisi baru; alasan dan bukti</p>
+<h4>Definisi &amp; notasi</h4><p>Uraian audit menyatakan objek, perubahan, dan alasan yang dapat ditelusuri. Format ringkas: lokasi | lama → baru | dasar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan lokasi; tulis nilai lama dan baru beserta satuan; sebutkan dasar perubahan; tautkan bukti atau permintaan perubahan; tinjau keterbacaan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada DWG-530, slot B-B: lebar 6,0 mm menjadi 6,5 mm, untuk menyelaraskan dengan ECO-118. Latihan: ubah catatan “lubang diperbaiki” menjadi uraian terukur.</p>
+<h4>Batas Cakupan</h4><p>Bab ini menetapkan mutu catatan, bukan prosedur persetujuan perubahan Buku 23.</p>
+<h4>Keterkaitan</h4><p>Uraian yang disetujui ditampilkan dalam register pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Alasan tanpa lokasi atau nilai pembanding menyulitkan audit perubahan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents.</p>
+</details>
+
+<details><summary><h3>E. Sinkronisasi Revisi antara PDF, STEP, dan PDM</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menjaga keselarasan identitas revisi pada berkas pertukaran dan catatan PDM.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah berkas berbeda mengaku sebagai penerbitan revisi yang sama tanpa pemeriksaan.</p>
+<h4>Poin bahasan</h4><p>metadata berkas; identitas revisi; relasi gambar-model; validasi paket</p>
+<h4>Definisi &amp; notasi</h4><p>Paket pertukaran adalah kumpulan berkas yang diterbitkan bersama. ID dan R harus cocok pada metadata, register, dan manifest paket.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor berkas terkendali; catat nama, format, dan revisi; bandingkan metadata dengan manifest; verifikasi berkas dapat dibuka dan relasinya benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket AX-92 R5 memuat PDF dan STEP; metadata STEP menunjukkan R4, sehingga paket ditahan. Latihan: periksa manifest tiga berkas dengan kode revisi berbeda.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas pertukaran dokumen, bukan konfigurasi PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Validasi paket mendukung pembekuan penerbitan pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Nama berkas yang benar tidak membuktikan metadata internalnya telah diperbarui.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022), STEP AP242 Edition 3: Managed model-based 3D engineering.</p>
+</details>
+
+<details><summary><h3>F. Pembekuan, Penerbitan, dan Arsip Revisi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pengendalian salinan terbit dan pemeliharaan bukti penerbitan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan revisi yang telah diterbitkan tetap dapat dibuktikan dan dibedakan dari draf.</p>
+<h4>Poin bahasan</h4><p>status dokumen; salinan terbit; arsip; pemeriksaan integritas</p>
+<h4>Definisi &amp; notasi</h4><p>Pembekuan menandai berkas final yang tidak boleh ditimpa. Hash berkas dapat dipakai sebagai sidik integritas, bukan sebagai pengganti persetujuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan status final; simpan salinan terbit; catat hash dan waktu; uji pemulihan arsip serta cocokkan hasilnya dengan register.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF PR-046 R7 berukuran 2,4 MB diarsipkan dengan SHA-256 dan tanggal 2025-06-03. Latihan: cocokkan hash berkas hasil pemulihan dengan catatan arsip.</p>
+<h4>Batas Cakupan</h4><p>Pengarsipan ini berfokus pada bukti dokumen, bukan kebijakan retensi perusahaan Buku 69.</p>
+<h4>Keterkaitan</h4><p>Status arsip menjadi bukti bagi pemeriksaan dan audit pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Menimpa salinan terbit menghilangkan bukti keadaan revisi sebelumnya.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), PDF/A-4e for Engineering.</p>
+</details>
+
+<details><summary><h3>G. Audit Konsistensi dan Penelusuran Riwayat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyatukan pemeriksaan register, kop, dan berkas arsip.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji apakah riwayat revisi dapat ditelusuri dari permintaan perubahan hingga berkas terbit.</p>
+<h4>Poin bahasan</h4><p>kelengkapan jejak; urutan revisi; konsistensi metadata; bukti penerbitan</p>
+<h4>Definisi &amp; notasi</h4><p>Jejak audit ialah rangkaian bukti yang menghubungkan perubahan, persetujuan, register, dan salinan terbit. N menunjukkan jumlah ketidakcocokan yang ditemukan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih sampel; telusuri ID dan revisi ke sumber perubahan; cocokkan kop dengan register dan metadata; laporkan N serta tindak lanjut. Kriteria lulus: N = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Audit gambar FAN-318 R6 menemukan satu PDF berkode R5, sehingga N = 1 dan penerbitan perlu dikoreksi. Latihan: telusuri dua revisi dari permintaan hingga arsip.</p>
+<h4>Batas Cakupan</h4><p>Audit ini memeriksa rekaman dokumentasi, bukan audit sistem mutu Buku 22 atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil audit menutup siklus yang dimulai dari identitas revisi pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Memeriksa kop saja tanpa membandingkan register dan berkas tidak membuktikan keterlacakan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas aturan nama berkas agar dokumen teknik mudah dikenali, ditukar, dan dikendalikan revisinya.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil; Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil; Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil; Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Skema Nama Berkas untuk Identitas Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan susunan unsur nama berkas yang konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan pola nama yang menghubungkan berkas dengan proyek, jenis dokumen, dan nomor unik.</p>
+<h4>Poin bahasan</h4><p>kode proyek; jenis dokumen; nomor urut; pemisah unsur</p>
+<h4>Definisi &amp; notasi</h4><p>Nama berkas ialah identitas berkas digital, bukan pengganti metadata. Pola: PROY-JENIS-NNNN.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan kamus kode; susun unsur menurut pola; batasi karakter ke huruf kapital, angka, dan tanda hubung; verifikasi setiap unsur terhadap daftar proyek dan jenis dokumen.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: gambar proyek pompa memakai P17-GAM-0042.pdf. Latihan: bentuk nama berkas untuk laporan uji proyek P18 dengan nomor 0031.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas konvensi lokal, bukan format pertukaran pada Buku 22 atau 23 maupun keputusan bisnis dan PDM enterprise pada Buku 69.</p>
+<h4>Keterkaitan</h4><p>Pola ini menjadi dasar pengaturan ekstensi pada subbab B dan revisi pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mencampur nama pelanggan, lokasi, dan singkatan bebas membuat identitas berkas sulit ditafsirkan.</p>
+<p><strong>Sumber:</strong> ISO 7200:2004, Data fields in title blocks and document headers.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+<details><summary><h3>B. Kode Jenis Dokumen dan Ekstensi Berkas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengatur kode jenis dokumen serta ekstensi yang sesuai dengan isi berkas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah salah tafsir fungsi dokumen dan ketidaksesuaian antara nama dengan format berkas.</p>
+<h4>Poin bahasan</h4><p>kamus kode; format asli; format distribusi; validasi ekstensi</p>
+<h4>Definisi &amp; notasi</h4><p>Kode jenis menyatakan fungsi dokumen, sedangkan ekstensi menyatakan format berkas. Contoh kode: LAP untuk laporan dan MOD untuk model.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar kode; tetapkan format yang diizinkan per jenis; ekspor untuk distribusi bila perlu; periksa ekstensi dan kemampuan membuka berkas sebelum penerbitan.</p>
+<h4>Contoh &amp; latihan</h4><p>Model katup proyek V06 diberi nama V06-MOD-0107.step, sedangkan lembar tinjau PDF/A-4e diberi V06-LAP-0108.pdf. Latihan: tentukan kode dan ekstensi bagi gambar CAD asli.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memilih ekstensi secara operasional, bukan menetapkan skema pertukaran Buku 22 atau 23 dan bukan merancang PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Aturan format ini melengkapi pola identitas subbab A dan mendukung distribusi pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengubah ekstensi secara manual tanpa mengonversi isi tidak mengubah format berkas.</p>
+<p><strong>Sumber:</strong> ISO 19005-4:2020, PDF/A-4e for Engineering; ISO 10303-242:2022, STEP AP242 Edition 3.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Penanda Revisi dan Status Penerbitan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan revisi terkendali dari salinan kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan pengguna dapat mengenali versi yang berlaku tanpa mengira status berkas.</p>
+<h4>Poin bahasan</h4><p>kode revisi; status dokumen; riwayat perubahan; berkas superseded</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi menandai perubahan terkendali, sedangkan status menunjukkan tahap pemakaian. Gunakan pola nama ...-Rnn untuk revisi angka dua digit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dari R00; naikkan satu angka setiap revisi yang disetujui; catat ringkasan perubahan; tandai revisi lama sebagai digantikan; cocokkan nama dengan register revisi sebelum distribusi.</p>
+<h4>Contoh &amp; latihan</h4><p>Sketsa J31-DET-0026-R02.dwg menjadi R03 setelah diameter poros berubah dari 18 mm menjadi 20 mm. Latihan: tentukan tindakan bila berkas R02 masih tercetak di bengkel.</p>
+<h4>Batas Cakupan</h4><p>Pengendalian revisi ini berlaku untuk praktik organisasi kecil, bukan kebijakan enterprise Buku 69 atau pembahasan pertukaran Buku 22 dan 23.</p>
+<h4>Keterkaitan</h4><p>Penanda revisi melengkapi metadata pada subbab D dan mencegah salah distribusi pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengganti revisi pada nama tanpa memperbarui register dan isi dokumen menimbulkan ketidakcocokan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014, Revision of Engineering Drawings and Associated Documents; ISO 11442:2006, Technical product documentation - Document management.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details><summary><h3>D. Nama Berkas dan Metadata pada Header Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyelaraskan nama berkas dengan identitas yang tercantum di dalam dokumen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurangi risiko berkas terlepas dari nomor dokumen, judul, atau revisinya.</p>
+<h4>Poin bahasan</h4><p>nomor dokumen; judul; tanggal; pemeriksaan silang</p>
+<h4>Definisi &amp; notasi</h4><p>Metadata ialah atribut yang menjelaskan dokumen, baik pada header maupun register. Nomor dokumen harus tetap unik meskipun nama berkas berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi nomor dan judul; tetapkan revisi dan tanggal; cocokkan header dengan nama berkas; verifikasi nomor unik di register sebelum persetujuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Formulir kalibrasi K09-FRM-0014-R01.pdf harus memuat nomor K09-FRM-0014, revisi R01, dan tanggal 2025-02-14. Latihan: periksa berkas yang header-nya menyatakan R00.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas identifikasi dokumen, bukan format pertukaran Buku 22 atau 23 maupun arsitektur PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan silang ini menggunakan skema subbab A dan menguatkan kendali revisi subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menyalin berkas lalu hanya mengganti nama dapat menyisakan nomor atau revisi lama di header.</p>
+<p><strong>Sumber:</strong> ISO 7200:2004, Data fields in title blocks and document headers; ISO 11442:2006, Technical product documentation - Document management.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil diambil kasus yang memuat penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja, lalu penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Ke depan, hasilnya diteruskan ke "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Pada akhir subbab, pembaca sanggup membedakan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: faktor keamanan akibat gagal, pencatatan angka penentu, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil diambil kasus yang memuat penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman, lalu penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: perubahan warna permukaan, pola kegagalan tipikal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil diambil kasus yang memuat penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah, lalu penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil untuk dipakai pada bab berikutnya, "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penamaan Berkas Teknik yang Konsisten dalam Satu Organisasi Kecil dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>E. Aturan Penyimpanan dan Pertukaran Berkas Tim</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan penamaan bersama alur penyimpanan dan serah terima sederhana.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga satu sumber berkas terkendali dan mengurangi duplikasi yang membingungkan.</p>
+<h4>Poin bahasan</h4><p>folder bersama; izin akses; paket serah terima; pemeriksaan berkas</p>
+<h4>Definisi &amp; notasi</h4><p>Folder terkendali ialah lokasi bersama dengan aturan akses dan pencadangan. Berkas kerja diberi penanda WORK hanya di area kerja, bukan pada terbitan resmi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan berkas kerja di folder proyek; tinjau nama dan isi; pindahkan berkas disetujui ke folder terbit; catat penerima dan tanggal; verifikasi jumlah serta keterbacaan berkas.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket serah terima proyek S52 berisi 6 berkas resmi, termasuk S52-LST-0009-R04.xlsx; daftar paket mencatat 6 dari 6 berkas terbuka. Latihan: cocokkan isi paket dengan daftar sebelum mengirim.</p>
+<h4>Batas Cakupan</h4><p>Prosedur ini untuk tim kecil, bukan implementasi PDM enterprise Buku 69 atau spesifikasi pertukaran model Buku 22 dan 23.</p>
+<h4>Keterkaitan</h4><p>Alur ini menerapkan kode subbab B, revisi subbab C, dan metadata subbab D.</p>
+<h4>Kesalahan umum</h4><p>Mengirim tautan ke folder kerja tanpa daftar isi dapat membuat penerima memakai berkas belum disetujui.</p>
+<p><strong>Sumber:</strong> Stark (2020), Product Lifecycle Management, Volume 1, 4th ed., Springer; ISO 11442:2006, Technical product documentation - Document management.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar; Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar; Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar; Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cadangan Berkas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk cadangan Berkas</li>
-    <li>Pokok bencana Kehilangan Data Gambar Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, kriteria kekakuan, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (cadangan Berkas; bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar diambil kasus yang memuat cadangan Berkas, lalu cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Ke depan, hasilnya diteruskan ke "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cadangan Berkas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk cadangan Berkas</li>
-    <li>Pokok bencana Kehilangan Data Gambar Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, pola kegagalan tipikal, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — cadangan Berkas; bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar diambil kasus yang memuat cadangan Berkas, lalu cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Pada akhir subbab, pembaca sanggup membedakan cadangan Berkas dari bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk cadangan Berkas</li>
-    <li>Pokok bencana Kehilangan Data Gambar Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, alternatif merek setara, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — cadangan Berkas; bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar diambil kasus yang memuat cadangan Berkas, lalu cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Pada akhir subbab, pembaca sanggup membedakan cadangan Berkas dari bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk cadangan Berkas</li>
-    <li>Pokok bencana Kehilangan Data Gambar Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, data ukur lapangan, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (cadangan Berkas; bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar diambil kasus yang memuat cadangan Berkas, lalu cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara cadangan Berkas dan bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cadangan Berkas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk cadangan Berkas</li>
-    <li>Pokok bencana Kehilangan Data Gambar Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: daftar periksa satu halaman, diameter dalam dan luar tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Unsur istilah yang menyusunnya (cadangan Berkas; bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar diambil kasus yang memuat cadangan Berkas, lalu cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara cadangan Berkas dan bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Pada akhir subbab, pembaca sanggup membedakan cadangan Berkas dari bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk cadangan Berkas</li>
-    <li>Pokok bencana Kehilangan Data Gambar Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, penentu akhir suku cadang, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — cadangan Berkas; bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar diambil kasus yang memuat cadangan Berkas, lalu cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar untuk dipakai pada bab berikutnya, "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Berkas dan Bencana Kehilangan Data Gambar Tingkat Pengantar dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pencadangan, pemulihan, dan verifikasi berkas gambar serta rekaman PDM pada tingkat pengantar.</p>
+
+<details><summary><h3>A. Kebijakan Cadangan Revisi Gambar di PDM</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan cakupan berkas dan frekuensi cadangan untuk dokumen teknik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin revisi gambar yang disetujui dapat dipulihkan dari salinan terkelola.</p>
+<h4>Poin bahasan</h4><p>cakupan CAD, PDF dan metadata; jadwal cadangan; pemisahan salinan; penanggung jawab</p>
+<h4>Definisi &amp; notasi</h4><p>Cadangan adalah salinan terpisah untuk pemulihan. RPO menyatakan kehilangan data maksimum yang dapat diterima dalam waktu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan cakupan dan RPO; jadwalkan salinan; simpan salinan di lokasi terpisah; uji pemulihan dan cocokkan revisi serta checksum.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk gambar P-204 revisi C, RPO 24 jam berarti cadangan harian; latih pemulihan satu berkas dan catat waktu serta hasil verifikasi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas strategi bisnis enterprise atau keputusan investasi PDM.</p>
+<h4>Keterkaitan</h4><p>Kebijakan ini menjadi dasar prosedur pemulihan pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan semua salinan pada perangkat atau lokasi yang sama membuatnya rentan terhadap satu kejadian kehilangan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
+
+<details><summary><h3>B. Paket Pertukaran CAD dan Metadata untuk Cadangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyoroti kelengkapan berkas pertukaran dan identitas dokumen dalam cadangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan paket pertukaran dapat ditelusuri dan dibuka kembali setelah pemulihan.</p>
+<h4>Poin bahasan</h4><p>berkas sumber dan netral; nomor dokumen; revisi dan status; daftar isi paket</p>
+<h4>Definisi &amp; notasi</h4><p>Paket pertukaran memuat berkas model, gambar, dan data identifikasi terkait. AP242 adalah skema pertukaran data produk berbasis STEP.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar berkas; catat nomor, revisi, dan format; ekspor paket; verifikasi jumlah, ukuran, serta keterbukaan berkas dan kecocokan metadata.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket AX-731 revisi B berisi STEP AP242 dan PDF; latih pemeriksaan daftar isi terhadap dua berkas sebelum paket diserahkan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan pemodelan CAD lanjutan sebagaimana materi teknis Buku 22 atau Buku 23.</p>
+<h4>Keterkaitan</h4><p>Identitas paket yang konsisten mendukung pemeriksaan integritas pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu berkas netral sebagai pengganti metadata revisi dapat memutus keterlacakan.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022), STEP AP242 Edition 3: Managed model-based 3D engineering; ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+
+<details><summary><h3>C. Integritas Cadangan PDF Teknik dan Berkas 3D</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pemeriksaan integritas berkas setelah disalin atau dipindahkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi berkas rusak atau berubah tanpa sengaja selama proses pencadangan.</p>
+<h4>Poin bahasan</h4><p>checksum; ukuran dan jumlah berkas; validasi format; pemeriksaan tampilan</p>
+<h4>Definisi &amp; notasi</h4><p>Checksum adalah nilai ringkas untuk membandingkan isi berkas. Kecocokan checksum membantu mendeteksi perubahan, tetapi bukan bukti kebenaran desain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat checksum sumber; salin berkas; hitung checksum salinan; bandingkan nilai, lalu buka berkas untuk memastikan format dan tampilan terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF 18,6 MB untuk D-518 menghasilkan checksum SHA-256 yang sama sebelum dan sesudah salin; latih membandingkan nilai pada dua lokasi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan toleransi desain atau prosedur validasi produk dalam Buku 22 dan Buku 23.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan ini menjadi bukti penerimaan cadangan pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Memeriksa nama dan ukuran saja tidak menjamin isi berkas identik.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), PDF/A-4e for Engineering; ISO 14739-1 (2014), 3D use of Product Representation Compact (PRC) format (3D PDF).</p>
+</details>
+
+<details><summary><h3>D. Riwayat Revisi dan Pemulihan Versi Gambar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan cadangan berkas dengan catatan revisi terkendali.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memulihkan versi yang benar tanpa menimpa riwayat perubahan gambar.</p>
+<h4>Poin bahasan</h4><p>identitas revisi; status penerbitan; catatan perubahan; salinan versi lama</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi menunjukkan keadaan dokumen yang dikendalikan. Riwayat perubahan mencatat alasan, tanggal, dan otorisasi setiap penerbitan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi nomor dan revisi; tahan berkas yang rusak; pulihkan salinan; bandingkan riwayat dan status; dokumentasikan hasil tanpa menghapus versi sebelumnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar V-092 revisi 07 terhapus dari ruang kerja; latih memulihkan revisi 06 dari cadangan dan menandainya sebagai versi terdahulu, bukan terbitan aktif.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kendali dokumen, bukan keputusan bisnis PDM enterprise sebagaimana Buku 69.</p>
+<h4>Keterkaitan</h4><p>Catatan revisi yang utuh membantu menentukan versi pada prosedur pemulihan subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas aktif dengan cadangan lama tanpa pemeriksaan status dapat menerbitkan revisi keliru.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents; ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
+
+<details><summary><h3>E. Prosedur Pemulihan Berkas Gambar setelah Kehilangan Data</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu respons dasar saat berkas teknik hilang atau tidak dapat dibuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memulihkan berkas dengan aman dan mencatat hasilnya untuk pemeriksaan berikutnya.</p>
+<h4>Poin bahasan</h4><p>isolasi lokasi terdampak; penentuan versi; pemulihan terbatas; verifikasi dan pencatatan</p>
+<h4>Definisi &amp; notasi</h4><p>Pemulihan adalah pengembalian data dari salinan yang tersedia. Titik pemulihan mengacu pada waktu cadangan yang dipilih.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hentikan perubahan pada lokasi terdampak; pilih cadangan yang sesuai; pulihkan ke lokasi sementara; verifikasi nomor, revisi, dan keterbukaan sebelum mengganti berkas kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Model BR-440 hilang setelah sinkronisasi pukul 16.20; pulihkan cadangan 15.00 ke folder uji, lalu catat selisih waktu dan status berkas.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mencakup respons forensik atau keputusan pemulihan bisnis lintas perusahaan.</p>
+<h4>Keterkaitan</h4><p>Langkah ini menggunakan kebijakan subbab A dan catatan revisi subbab D.</p>
+<h4>Kesalahan umum</h4><p>Memulihkan langsung di atas lokasi terdampak dapat menghilangkan bukti atau salinan yang masih berguna.</p>
+<p><strong>Sumber:</strong> Stark (2020), Product Lifecycle Management (Volume 1), 4th ed., Springer.</p>
+</details>
+
+<details><summary><h3>F. Uji Pemulihan dan Bukti Cadangan dalam Rekaman PDM</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menekankan uji pemulihan berkala dan pencatatan bukti dalam pengelolaan dokumen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan cadangan dapat dipakai dan hasil uji dapat ditelusuri.</p>
+<h4>Poin bahasan</h4><p>sampel uji; log pemulihan; pemeriksaan revisi; tindakan koreksi</p>
+<h4>Definisi &amp; notasi</h4><p>Uji pemulihan adalah simulasi pengembalian sampel dari cadangan. Log mencatat waktu, berkas, hasil, dan pemeriksa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih sampel; pulihkan ke lokasi uji; verifikasi checksum dan metadata; simpan log serta tindak lanjut. Kriteria lulus: berkas terbuka dan identitasnya cocok dengan catatan PDM.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji berkas LT-860 revisi D berukuran 42 MB; latih mencatat tanggal, checksum, hasil buka, dan nama pemeriksa dalam rekaman uji.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi bukti pada kendali dokumen, bukan rancangan PDM enterprise atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Log uji melengkapi prosedur pemulihan subbab E dan kebijakan cadangan subbab A.</p>
+<h4>Kesalahan umum</h4><p>Mencatat bahwa cadangan berhasil dibuat tanpa menguji pemulihan tidak membuktikan berkas dapat digunakan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management (Volume 1), 4th ed., Springer.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya; Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya; Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya; Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Mengirim Revisi Lama ke Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: kondisi batas idealisasi, catatan pada lembar hitung, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya yang memuat kesalahan Mengirim Revisi Lama ke Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Mengirim Revisi Lama ke Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis toleransi memakai DoE dan studi sensitivitas FEA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Pada akhir subbab, pembaca sanggup membedakan kesalahan Mengirim Revisi Lama ke Bengkel dari pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, tanda tegangan terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya diambil kasus yang memuat kesalahan Mengirim Revisi Lama ke Bengkel, lalu kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mengirim Revisi Lama ke Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Mengirim Revisi Lama ke Bengkel dan pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Pada akhir subbab, pembaca sanggup membedakan kesalahan Mengirim Revisi Lama ke Bengkel dari pencegahannya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, margin keamanan terpilih, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya yang memuat kesalahan Mengirim Revisi Lama ke Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Mengirim Revisi Lama ke Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Mengirim Revisi Lama ke Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), tegangan izin (MPa), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Mengirim Revisi Lama ke Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Mengirim Revisi Lama ke Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Mengirim Revisi Lama ke Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: pengaruh beban kejut, asumsi beban statis ekivalen, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya diambil kasus yang memuat kesalahan Mengirim Revisi Lama ke Bengkel, lalu kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mengirim Revisi Lama ke Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Mengirim Revisi Lama ke Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pembulatan ukuran ke standar, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Mengirim Revisi Lama ke Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Mengirim Revisi Lama ke Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Mengirim Revisi Lama ke Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Mengirim Revisi Lama ke Bengkel</li>
-    <li>Pokok pencegahannya pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, nomor tabel dan edisi standar, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (kesalahan Mengirim Revisi Lama ke Bengkel; pencegahannya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya diambil kasus yang memuat kesalahan Mengirim Revisi Lama ke Bengkel, lalu kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mengirim Revisi Lama ke Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya untuk dipakai pada bab berikutnya, "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mengirim Revisi Lama ke Bengkel dan Pencegahannya dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pengendalian revisi dan paket data agar bengkel hanya menerima dokumen yang berlaku.</p>
+
+<details><summary><h3>A. Status Efektif Revisi pada Daftar Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah memastikan daftar dokumen menunjukkan revisi yang sah untuk pekerjaan tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan satu sumber kebenaran untuk status revisi sebelum dokumen diterbitkan.</p>
+<h4>Poin bahasan</h4><p>kode dan revisi; status draf atau rilis; tanggal berlaku; daftar dokumen terotorisasi</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi efektif ialah revisi berstatus rilis yang berlaku pada tanggal dan lingkup kerja tertentu. Notasi: Rn = tingkat revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kode dokumen; cocokkan Rn dengan daftar induk; pastikan status rilis dan tanggal berlaku; verifikasi tanda persetujuan sebelum kirim.</p>
+<h4>Contoh &amp; latihan</h4><p>Daftar induk menetapkan DW-4107 R03 berlaku 14 Mei, sedangkan R02 ditarik. Latihan: tandai revisi yang boleh dipakai untuk pekerjaan 16 Mei.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pemeriksaan status dokumen, bukan aturan desain Buku 22/23 atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Status efektif menjadi masukan bagi pemeriksaan paket pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap nomor revisi tertinggi otomatis sah tanpa memeriksa status dan tanggal berlaku.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ASME Y14.35:2014.</p>
+</details>
+
+<details><summary><h3>B. Paket Terbit dan Daftar Isi Pengiriman</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah mengunci isi paket sebelum file diserahkan ke bengkel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah file tertinggal, tertukar, atau tercampur antara revisi saat penerbitan.</p>
+<h4>Poin bahasan</h4><p>manifest paket; nama file konsisten; jumlah berkas; identitas penerima</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest ialah daftar terkendali berisi kode, revisi, nama file, dan status tiap berkas. N adalah jumlah berkas yang direncanakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat manifest; ekspor berkas dari sumber rilis; cocokkan jumlah aktual dengan N; verifikasi revisi dan buka berkas sampel sebelum kirim.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket JOB-628 berisi 6 berkas, tetapi manifest mencatat 7; pengiriman ditahan. Latihan: susun pemeriksaan untuk paket 4 lembar PDF dan 2 model STEP.</p>
+<h4>Batas Cakupan</h4><p>Manifest paket bukan rancangan struktur PDM enterprise Buku 69 maupun spesifikasi desain Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Manifest yang benar memudahkan verifikasi format pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mengirim folder tanpa manifest sehingga bengkel tidak dapat memastikan kelengkapan paket.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ISO 7200:2004.</p>
+</details>
+
+<details><summary><h3>C. Konsistensi Revisi antara PDF dan Model STEP</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menyamakan identitas revisi pada gambar dan model pertukaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah bengkel membuat komponen dari model yang berbeda revisi dengan gambar rilis.</p>
+<h4>Poin bahasan</h4><p>atribut model; blok judul; nomor komponen; format netral; pemeriksaan silang</p>
+<h4>Definisi &amp; notasi</h4><p>Pasangan konsisten memiliki kode komponen dan revisi sama pada PDF serta STEP. ΔR menyatakan selisih tingkat revisi pasangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kode; bandingkan revisi pada metadata dan blok judul; pastikan ΔR = 0; buka model dan PDF untuk memastikan keduanya terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF BR-225 R05 dipasangkan dengan STEP BR-225 R04, maka ΔR ≠ 0 dan paket ditolak. Latihan: periksa pasangan C-19 R02 dalam dua format.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memeriksa pertukaran data, bukan validasi toleransi desain Buku 22/23 atau arsitektur PDM Buku 69.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan pasangan melengkapi kontrol manifest pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap nama file yang sama membuktikan isi model dan gambar memiliki revisi serupa.</p>
+<p><strong>Sumber:</strong> ISO 10303-242:2022; ISO 14739-1:2014; ISO 7200:2004.</p>
+</details>
+
+<details><summary><h3>D. Penarikan Revisi Usang dari Titik Kerja</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menarik salinan lama yang sudah telanjur tersedia di bengkel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghentikan penggunaan revisi usang pada mesin, papan kerja, dan folder lokal.</p>
+<h4>Poin bahasan</h4><p>pemberitahuan perubahan; daftar penerima; karantina salinan; bukti pemusnahan atau penarikan</p>
+<h4>Definisi &amp; notasi</h4><p>Salinan terkendali ialah salinan yang penerima dan statusnya dapat ditelusuri. Ttarik ialah batas waktu penarikan yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi penerima R01; kirim pemberitahuan R02; minta konfirmasi penarikan sebelum Ttarik; catat salinan yang dikarantina dan verifikasi di titik kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rakitan AX-72, R01 ditarik dalam 2 jam setelah R02 rilis; operator mengarantina 3 cetakan. Latihan: buat daftar bukti penarikan untuk dua stasiun kerja.</p>
+<h4>Batas Cakupan</h4><p>Prosedur ini mengatur salinan operasional, bukan keputusan produksi Buku 69 atau isi teknis Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Bukti penarikan menjadi dasar penutupan insiden pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Mengirim revisi baru tanpa memberi instruksi jelas untuk menghentikan penggunaan revisi lama.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014; ISO 11442:2006.</p>
+</details>
+
+<details><summary><h3>E. Kendali Nama Berkas dan Metadata Revisi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah mencegah identitas revisi hilang ketika file disalin atau diubah nama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga keterlacakan dokumen melalui nama berkas dan metadata yang selaras.</p>
+<h4>Poin bahasan</h4><p>pola nama; atribut revisi; larangan nama ambigu; pemeriksaan metadata</p>
+<h4>Definisi &amp; notasi</h4><p>Pola nama adalah susunan tetap kode, revisi, dan ekstensi. Contoh notasi: KODE_Rnn.ext.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan pola; cocokkan nama dengan metadata; tolak nama seperti final-terbaru; uji berkas hasil ekspor terhadap daftar rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>Nama yang diterima: HX301_R07.pdf; “HX301_final2.pdf” ditolak karena revisi tak terbaca. Latihan: ubah nama berkas model P-88 revisi 11 ke pola terkendali.</p>
+<h4>Batas Cakupan</h4><p>Aturan ini mengendalikan identifikasi berkas, bukan pengembangan skema PDM enterprise Buku 69 atau desain Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Metadata yang konsisten mendukung pengarsipan paket pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Mengandalkan nama file saja tanpa mencocokkan atribut revisi di dalam dokumen.</p>
+<p><strong>Sumber:</strong> ISO 7200:2004; ISO 11442:2006.</p>
+</details>
+
+<details><summary><h3>F. Arsip Paket Rilis dan Bukti Penerimaan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menyimpan paket yang benar-benar diterima bengkel beserta bukti serah terima.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memungkinkan rekonstruksi paket yang dikirim saat terjadi sengketa atau kesalahan produksi.</p>
+<h4>Poin bahasan</h4><p>salinan rilis; tanggal dan penerima; bukti penerimaan; format arsip</p>
+<h4>Definisi &amp; notasi</h4><p>Arsip rilis ialah rekaman paket beserta manifest dan konfirmasi penerima. tKirim adalah waktu paket diserahkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan paket final; sertakan manifest; rekam tKirim dan penerima; pastikan arsip dapat dibuka serta isinya cocok dengan bukti penerimaan.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket PR-903 dikirim 08.40 kepada bengkel B-4 dan diterima 08.47; arsip memuat 5 PDF dan konfirmasi. Latihan: tentukan rekaman minimum untuk paket 9 berkas.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas arsip transaksi dokumen, bukan kebijakan retensi bisnis Buku 69 atau isi desain Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Arsip menjadi bukti untuk analisis dan tindakan koreksi pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan berkas sumber terbaru, bukan salinan persis yang dikirim kepada bengkel.</p>
+<p><strong>Sumber:</strong> ISO 19005-4:2020; ISO 11442:2006.</p>
+</details>
+
+<details><summary><h3>G. Tanggap Insiden dan Pencegahan Pengiriman Ulang</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menangani pengiriman revisi lama dan mencegah kejadian serupa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membatasi dampak kesalahan, mengidentifikasi penyebab, dan memverifikasi tindakan koreksi.</p>
+<h4>Poin bahasan</h4><p>hentikan pekerjaan; identifikasi lot terdampak; analisis jalur file; uji tindakan koreksi</p>
+<h4>Definisi &amp; notasi</h4><p>Insiden revisi ialah penggunaan atau pengiriman dokumen yang tidak efektif. Tanggap awal adalah waktu dari deteksi sampai instruksi penghentian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hentikan pekerjaan; cocokkan dokumen dan produk terdampak; telusuri jalur pengiriman; terapkan koreksi dan uji bahwa paket berikutnya hanya memuat revisi rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>Kesalahan mengirim VN-08 R06, bukan R07, terdeteksi setelah 12 menit; bengkel menahan 4 unit. Latihan: susun urutan tindakan untuk insiden serupa pada dokumen las.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menangani koreksi pengiriman, bukan keputusan penerimaan bisnis Buku 69 atau evaluasi desain Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Analisis insiden menggunakan bukti penarikan pada subbab D dan arsip pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Memperbaiki file tanpa menghentikan pekerjaan dan menelusuri salinan yang telah diterima.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014; Stark, 2020, <em>Product Lifecycle Management</em>, edisi ke-4.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi; Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi; Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi; Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai paket Rilis Produksi: Isi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk paket Rilis Produksi: Isi</li>
-    <li>Pokok daftar Periksa pada subbab ini</li>
-    <li>Pokok dan Tanda Tangan Persetujuan Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: modul atau diametral pitch, torsi terpasang (N·m), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (paket Rilis Produksi: Isi; daftar Periksa; dan Tanda Tangan Persetujuan Administrasi: Notasi) diurai lebih dulu, sebab kekeliruan pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi diambil kasus yang memuat paket Rilis Produksi: Isi, lalu paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paket Rilis Produksi: Isi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Ke depan, hasilnya diteruskan ke "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Pada akhir subbab, pembaca sanggup membedakan paket Rilis Produksi: Isi dari daftar Periksa dan memilih pendekatan yang tepat untuk masing-masing di dalam paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk paket Rilis Produksi: Isi</li>
-    <li>Pokok daftar Periksa pada subbab ini</li>
-    <li>Pokok dan Tanda Tangan Persetujuan Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: rentang putaran operasi, sifat material pada suhu kerja, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — paket Rilis Produksi: Isi; daftar Periksa; dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus paket Rilis Produksi: Isi dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data paket Rilis Produksi: Isi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok paket Rilis Produksi: Isi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk paket Rilis Produksi: Isi</li>
-    <li>Pokok daftar Periksa pada subbab ini</li>
-    <li>Pokok dan Tanda Tangan Persetujuan Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, margin terhadap batas izin, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (paket Rilis Produksi: Isi; daftar Periksa; dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi yang memuat paket Rilis Produksi: Isi: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada paket Rilis Produksi: Isi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ASME Y14.5 menjadi rujukan dimensi dan toleransi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Pada akhir subbab, pembaca sanggup membedakan paket Rilis Produksi: Isi dari daftar Periksa dan memilih pendekatan yang tepat untuk masing-masing di dalam paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk paket Rilis Produksi: Isi</li>
-    <li>Pokok daftar Periksa pada subbab ini</li>
-    <li>Pokok dan Tanda Tangan Persetujuan Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: skala sumbu grafik, interpolasi antarbaris, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — paket Rilis Produksi: Isi; daftar Periksa; dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus paket Rilis Produksi: Isi dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data paket Rilis Produksi: Isi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok paket Rilis Produksi: Isi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk paket Rilis Produksi: Isi</li>
-    <li>Pokok daftar Periksa pada subbab ini</li>
-    <li>Pokok dan Tanda Tangan Persetujuan Administrasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, kriteria kekakuan, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (paket Rilis Produksi: Isi; daftar Periksa; dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: kernel ACIS dan Parasolid menopang model CAD padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi diambil kasus yang memuat paket Rilis Produksi: Isi, lalu paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paket Rilis Produksi: Isi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi untuk dipakai pada bab berikutnya, "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paket Rilis Produksi: Isi, Daftar Periksa, dan Tanda Tangan Persetujuan Administrasi dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menetapkan isi, pemeriksaan, dan persetujuan administratif paket rilis produksi.</p>
+<details><summary><h3>A. Manifest Paket Rilis dan Identitas Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pencatatan berkas rilis agar identitas dan revisinya dapat ditelusuri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin setiap berkas dalam paket memiliki identitas, revisi, format, dan status yang jelas.</p>
+<h4>Poin bahasan</h4><p>Nomor dokumen; revisi berlaku; format netral dan asli; manifest serta checksum</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest adalah daftar terkendali isi paket. Notasi <code>R</code> menyatakan revisi dan <code>H</code> menyatakan nilai hash berkas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat nomor, revisi, nama berkas, format, ukuran, dan hash; cocokkan dengan rekaman PDM; verifikasi hash setelah ekspor; terima bila seluruh berkas cocok dengan manifest.</p>
+<h4>Contoh &amp; latihan</h4><p>Manifest <code>PR-410</code> mencatat <code>DR-410-02</code>, revisi C, STEP AP242, 18,4 MB; latihan: validasi hash berkas setelah pemindahan ke repositori rilis.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur manifest, bukan skema pertukaran rinci pada Buku 22/23 atau tata kelola PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Manifest menjadi dasar pemeriksaan teknis pada subbab B dan pengarsipan pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mencantumkan nama berkas tanpa revisi membuat berkas lama mudah tertukar dengan keluaran resmi.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ISO 10303-242 (2022).</p>
+</details>
+<details><summary><h3>B. Verifikasi Berkas Netral dan PDF Rilis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum pemeriksaan kesesuaian berkas pertukaran sebelum paket disetujui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan berkas netral dan visualisasi rilis dapat dibuka serta sesuai dengan data terkendali.</p>
+<h4>Poin bahasan</h4><p>Validasi STEP; pemeriksaan geometri; keterbacaan PDF; kecocokan metadata</p>
+<h4>Definisi &amp; notasi</h4><p>Berkas netral memindahkan representasi produk lintas sistem. AP242 adalah skema STEP untuk pertukaran data produk, termasuk model 3D terkelola.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa versi skema; buka berkas pada penampil independen; bandingkan jumlah komponen dan dimensi acuan; cocokkan nomor serta revisi pada PDF; lulus bila tidak ada selisih kritis.</p>
+<h4>Contoh &amp; latihan</h4><p>Model <code>ASM-725</code> memiliki 42 komponen dan jarak sumbu 126,0 mm; hasil impor menunjukkan 41 komponen, sehingga rilis ditahan. Latihan: buat catatan selisih impor.</p>
+<h4>Batas Cakupan</h4><p>Validasi format dibatasi pada keluaran paket, bukan pemodelan CAD Buku 22/23 atau keputusan arsitektur PDM Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil verifikasi berkas menjadi bukti untuk daftar periksa pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap berkas berhasil diekspor sebagai bukti bahwa geometri dan metadata telah benar.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022); ISO 19005-4 (2020); ISO 14739-1 (2014).</p>
+</details>
+<details><summary><h3>C. Daftar Periksa Kelengkapan dan Kriteria Tahan Rilis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan pemeriksaan berbasis bukti sebelum paket bergerak ke persetujuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah paket yang tidak lengkap atau memiliki ketidaksesuaian terbuka diteruskan untuk rilis.</p>
+<h4>Poin bahasan</h4><p>Gambar dan model; daftar komponen; spesifikasi terkait; status ketidaksesuaian</p>
+<h4>Definisi &amp; notasi</h4><p>Butir wajib adalah keluaran yang disyaratkan untuk jenis rilis tertentu. Rasio kelengkapan <code>K = n_lulus / n_wajib × 100%</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan butir wajib; tautkan setiap butir ke bukti; hitung K; tahan rilis jika K kurang dari 100% atau ada ketidaksesuaian kritis terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket <code>RL-208</code> memiliki 11 dari 12 butir lulus, sehingga K = 91,7%; sertifikat material belum ada. Latihan: identifikasi pemilik dan bukti penutup butir tersebut.</p>
+<h4>Batas Cakupan</h4><p>Daftar ini mengendalikan kelengkapan dokumentasi, bukan persetujuan desain Buku 22/23 maupun keputusan bisnis PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Butir yang lulus menjadi dasar pencatatan persetujuan administratif pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menandai butir selesai tanpa menunjuk bukti yang dapat diperiksa ulang.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); Stark (2020).</p>
+</details>
+<details><summary><h3>D. Alur Tanda Tangan dan Rekaman Persetujuan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan rekaman persetujuan administratif yang mengikat paket pada revisi tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merekam pihak, waktu, cakupan, dan status persetujuan secara dapat telusur.</p>
+<h4>Poin bahasan</h4><p>Pembuat paket; pemeriksa dokumen; pejabat berwenang; identitas revisi yang disetujui</p>
+<h4>Definisi &amp; notasi</h4><p>Tanda tangan persetujuan adalah rekaman otorisasi, bukan pengganti verifikasi teknis. Status dapat berupa <code>Menunggu</code>, <code>Disetujui</code>, atau <code>Ditolak</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kunci manifest; catat peran dan identitas penanda tangan; rekam waktu serta keputusan; terbitkan hanya jika semua peran wajib menyetujui manifest yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Rilis <code>ECN-583</code> revisi F disetujui pemeriksa pada 14.20 UTC, tetapi kolom pengendali dokumen kosong; latihan: tentukan status paket dan rekaman yang harus dilengkapi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas otorisasi administrasi, bukan keputusan kelayakan desain Buku 22/23 atau matriks kewenangan enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Persetujuan yang lengkap mengizinkan pengarsipan paket sesuai subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menerima tanda tangan tanpa mengikatnya pada revisi dan manifest tertentu.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ISO 7200 (2004).</p>
+</details>
+<details><summary><h3>E. Pengarsipan Paket dan Bukti Ketertelusuran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan pengemasan arsip rilis agar dapat ditemukan dan diverifikasi kemudian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga paket terbit tetap utuh, terbaca, dan tertaut ke rekaman persetujuannya.</p>
+<h4>Poin bahasan</h4><p>Repositori terkendali; indeks paket; format arsip; uji pengambilan kembali</p>
+<h4>Definisi &amp; notasi</h4><p>Arsip rilis adalah salinan terkunci dari berkas dan bukti persetujuan. Retensi <code>T</code> mengikuti kebijakan organisasi dan persyaratan kontrak yang berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan paket dan manifest; tetapkan akses baca serta pemilik; uji buka berkas dan cocokkan hash; catat lokasi serta hasil uji; arsip diterima bila seluruh berkas dapat diverifikasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket <code>LOT-091</code> berukuran 640 MB disimpan dengan PDF/A-4e; uji tiga berkas sampel berhasil. Latihan: susun indeks yang memetakan nomor dokumen ke lokasi arsip.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur arsip paket rilis, bukan rancangan kebijakan retensi Buku 69 atau isi teknis gambar Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Arsip menutup alur dari manifest subbab A hingga persetujuan subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan hanya tautan ke ruang kerja yang masih dapat berubah, bukan salinan rilis terkunci.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020); ISO 19005-1 (2005); ISO 11442 (2006).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69; Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69; Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69; Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, interpolasi antarbaris, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Ke depan, hasilnya diteruskan ke "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: faktor keamanan akibat gagal, margin terhadap beban puncak, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69 hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, panas berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69 hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, ketersediaan suku cadang, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69 yang memuat hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, kondisi batas idealisasi, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69 hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69 untuk dipakai pada bab berikutnya, "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Administrasi Perubahan dengan Gerbang Keputusan Buku 69. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis toleransi memakai DoE dan studi sensitivitas FEA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menghubungkan kendali revisi dan pertukaran data teknik dengan bukti yang diperlukan pada gerbang keputusan Buku 69.</p>
+
+<details><summary><h3>A. Paket Perubahan AP242 untuk Gerbang Keputusan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah kelengkapan paket model AP242 sebelum perubahan diajukan ke gerbang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan model dan metadata perubahan dapat ditelusuri serta diperiksa sebelum keputusan.</p>
+<h4>Poin bahasan</h4><p>identitas model; revisi sumber dan tujuan; relasi berkas; bukti validasi</p>
+<h4>Definisi &amp; notasi</h4><p>Paket perubahan memuat model, metadata, dan catatan perubahan; ΔR menandai perpindahan revisi. AP242 mendukung pertukaran data produk terkelola.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat nomor dokumen dan revisi; ekspor AP242; periksa identitas serta kelengkapan entitas; cocokkan hasil impor dengan sumber. Lulus bila identitas, revisi, dan pemeriksaan skema sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Model BRK-410 berubah dari C ke D; lubang Ø12 mm dipindah 3 mm. Latihan: periksa apakah paket memuat model D, ringkasan perubahan, dan hasil validasi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pertukaran model, bukan evaluasi desain Buku 22/23 atau persetujuan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Paket ini menjadi masukan pemeriksaan revisi pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mengirim geometri tanpa identitas revisi membuat keputusan tidak dapat ditautkan ke konfigurasi yang tepat.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022).</p>
+</details>
+
+<details><summary><h3>B. Jejak Revisi Dokumen pada Catatan Perubahan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah konsistensi nomor revisi, status, dan riwayat dokumen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga agar alasan dan dampak perubahan dapat ditelusuri dari dokumen terkendali.</p>
+<h4>Poin bahasan</h4><p>kode revisi; uraian perubahan; tanggal berlaku; relasi dokumen terdampak</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah identitas keadaan dokumen yang dikendalikan; CR adalah permintaan perubahan. Riwayat harus membedakan dokumen usulan dan dokumen berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan CR; identifikasi dokumen terdampak; tetapkan revisi tujuan; catat alasan dan tanggal; verifikasi silang daftar perubahan dengan berkas terbit. Kriteria lulus: tidak ada revisi yatim atau konflik status.</p>
+<h4>Contoh &amp; latihan</h4><p>DWG-208 revisi 07 menjadi 08 karena toleransi alur berubah dari ±0,20 mm menjadi ±0,15 mm. Latihan: susun satu baris riwayat yang mencantumkan CR dan dokumen terkait.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur administrasi dokumen, bukan penentuan kelayakan teknis Buku 22/23 atau pilihan investasi Buku 69.</p>
+<h4>Keterkaitan</h4><p>Jejak revisi menyediakan bukti yang diringkas dalam paket keputusan subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengubah berkas tanpa memperbarui riwayat menyebabkan salinan terkendali dan catatan keputusan berbeda.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014); ISO 11442 (2006).</p>
+</details>
+
+<details><summary><h3>C. Distribusi PDF Teknik sebagai Bukti Terkendali</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah penerbitan PDF teknik yang konsisten dengan sumber dan status revisinya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin berkas visual yang ditinjau pada gerbang dapat diidentifikasi dan diperiksa.</p>
+<h4>Poin bahasan</h4><p>format arsip; sumber penerbitan; metadata revisi; pemeriksaan tampilan</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A-4e adalah format untuk pelestarian dokumen teknik; checksum mengidentifikasi isi berkas. Status terbit harus selaras dengan rekaman PDM.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terbitkan PDF dari sumber terkendali; sematkan identitas dokumen dan revisi; periksa font, lapisan, serta tampilan; rekam checksum dan tautkan ke CR. Lulus bila berkas terbuka dan metadata cocok.</p>
+<h4>Contoh &amp; latihan</h4><p>Spesifikasi SP-77 revisi 2 diterbitkan sebagai PDF/A-4e, 18 halaman, checksum SHA-256 direkam. Latihan: bandingkan revisi pada halaman judul dengan rekaman PDM.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas representasi dokumen, bukan analisis teknis Buku 22/23 atau keputusan komersial Buku 69.</p>
+<h4>Keterkaitan</h4><p>Berkas terkendali melengkapi model pertukaran pada subbab A dan bukti gerbang pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap PDF hasil ekspor sebagai sumber utama tanpa mengaitkannya ke dokumen PDM menimbulkan ambiguitas.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020); ISO 11442 (2006).</p>
+</details>
+
+<details><summary><h3>D. Data Blok Judul sebagai Kunci Identitas Gerbang</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah penggunaan medan blok judul untuk mencocokkan berkas dengan rekaman perubahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurangi risiko keputusan merujuk pada dokumen atau revisi yang keliru.</p>
+<h4>Poin bahasan</h4><p>nomor dokumen; judul; revisi; tanggal dan pihak penerbit</p>
+<h4>Definisi &amp; notasi</h4><p>Medan blok judul mengidentifikasi dokumen pada lembar gambar; kunci identitas K dapat dinyatakan sebagai nomor dokumen + revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil K dari PDM; baca K pada berkas; cocokkan judul dan tanggal; tahan berkas bila ada selisih. Verifikasi lulus jika seluruh medan wajib sesuai rekaman terkendali.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar VAL-19 revisi F bertanggal 2025-02-14 tercatat dalam CR-615. Latihan: temukan perbedaan bila blok judul pada lembar 2 masih menunjukkan revisi E.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas identifikasi dokumen, bukan perhitungan desain Buku 22/23 atau kriteria keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Kunci identitas ini mendukung pemeriksaan konsistensi pada subbab B dan C.</p>
+<h4>Kesalahan umum</h4><p>Mengandalkan nama berkas saja tidak cukup karena nama dapat berubah tanpa mengubah identitas terkendali.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004); ISO 11442 (2006).</p>
+</details>
+
+<details><summary><h3>E. Matriks Bukti Perubahan untuk Gerbang Buku 69</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah pemetaan bukti administrasi perubahan ke pemeriksaan gerbang keputusan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan dasar telusur agar pengambil keputusan menilai paket yang lengkap dan berstatus jelas.</p>
+<h4>Poin bahasan</h4><p>CR dan alasan; dokumen terdampak; status verifikasi; keputusan serta tindak lanjut</p>
+<h4>Definisi &amp; notasi</h4><p>Matriks bukti menghubungkan klaim perubahan dengan dokumen pendukung dan statusnya; Gk menyatakan gerbang ke-k, bukan hasil teknis desain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan klaim perubahan; tautkan setiap klaim ke bukti; tandai status verifikasi; kirim matriks ke Gk. Kriteria siap: seluruh klaim wajib memiliki bukti, pemilik, dan status.</p>
+<h4>Contoh &amp; latihan</h4><p>CR-902 mengganti seal pompa; matriks memuat model revisi H, lembar inspeksi 6 baris, dan status uji bocor pada 4 bar. Latihan: tandai bukti yang belum cukup untuk diajukan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menata bukti administratif, bukan menggantikan penilaian teknis Buku 22/23 atau kewenangan keputusan Buku 69.</p>
+<h4>Keterkaitan</h4><p>Matriks menggabungkan jejak revisi subbab B dan paket pertukaran subbab A.</p>
+<h4>Kesalahan umum</h4><p>Mencatat status “disetujui” tanpa menunjuk pemeriksa dan bukti membuat keputusan sulit diaudit.</p>
+<p><strong>Sumber:</strong> Stark (2020); ISO 11442 (2006).</p>
+</details>
+
+<details><summary><h3>F. Model 3D PDF dan Arsip Keputusan yang Dapat Ditelusuri</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah mempertahankan keterkaitan antara representasi 3D, dokumen, dan catatan keputusan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan berkas visual 3D yang disimpan tetap terkait dengan revisi dan keputusan yang melandasinya.</p>
+<h4>Poin bahasan</h4><p>PRC dan 3D PDF; identitas revisi; lampiran keputusan; akses arsip</p>
+<h4>Definisi &amp; notasi</h4><p>PRC ialah format representasi kompak untuk data 3D; 3D PDF dapat memuat representasi tersebut. ID keputusan menghubungkan arsip ke gerbang terkait.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor representasi dari model terkendali; sematkan ID dokumen dan revisi; tautkan ke catatan gerbang; uji pembukaan dan identitas model. Lulus bila tautan, revisi, dan isi visual terkonfirmasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Perumahan sensor SNS-31 revisi B disimpan sebagai 3D PDF 7,8 MB, tertaut ke keputusan G3-118. Latihan: telusuri ID tersebut ke rekaman PDM dan pastikan revisi cocok.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur keterlacakan arsip, bukan fungsi PDM enterprise Buku 69 atau keputusan desain Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Arsip menutup siklus bukti yang dibentuk pada subbab A dan dirangkum pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Memisahkan 3D PDF dari ID keputusan dan revisi membuat arsip sulit diverifikasi di kemudian hari.</p>
+<p><strong>Sumber:</strong> ISO 14739-1 (2014); Stark (2020).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang; Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang; Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang; Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, alasan kandidat gugur, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Ke depan, hasilnya diteruskan ke "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, kondisi batas idealisasi, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kernel ACIS dan Parasolid menopang model CAD padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: satuan tertukar, diameter dalam dan luar tertukar, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang yang memuat studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi diterapkan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kernel ACIS dan Parasolid menopang model CAD padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, margin keamanan terpilih, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, rentang putaran operasi, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang yang memuat studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem kernel ACIS dan Parasolid menopang model CAD padat diterapkan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, pengulangan hitung bila margin tipis, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang diambil kasus yang memuat studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah, lalu studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang untuk dipakai pada bab berikutnya, "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Alur Satu Perubahan Ukuran Flensa dari ECR sampai Rilis Ulang: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menelusuri satu perubahan dimensi flensa melalui rekaman, pertukaran, pemeriksaan, dan rilis ulang data teknik.</p>
+<details><summary><h3>A. ECR dan Identitas Perubahan pada PDM</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pembentukan permintaan perubahan yang tertaut ke objek data terkendali.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merekam alasan dan lingkup perubahan flensa sebelum pekerjaan desain dimulai.</p>
+<h4>Poin bahasan</h4><p>nomor ECR unik; objek terdampak; alasan teknis; keterlacakan pemohon</p>
+<h4>Definisi &amp; notasi</h4><p>ECR adalah permintaan perubahan rekayasa; ID menunjuk rekaman PDM yang tidak boleh ambigu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat ECR, tautkan nomor komponen dan revisi aktif, uraikan kondisi awal serta usulan, lalu periksa kelengkapan sebelum diteruskan.</p>
+<h4>Contoh &amp; latihan</h4><p>ECR-26-041 mengusulkan diameter luar flensa 120 mm menjadi 126 mm pada komponen FL-204 Rev B. Latihan: catat alasan, pemohon, dan dokumen terdampak.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas rekaman teknis, bukan persetujuan bisnis Buku 69 atau konfigurasi PDM enterprise.</p>
+<h4>Keterkaitan</h4><p>ECR menjadi masukan bagi pemeriksaan dampak pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mengubah berkas desain tanpa menautkannya ke ECR membuat asal-usul perubahan tidak terlacak.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), <em>Technical product documentation - Document management</em>; Stark (2020), <em>Product Lifecycle Management</em>, edisi ke-4.</p>
+</details>
+<details><summary><h3>B. Analisis Dampak Revisi dan Baseline Dokumen</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penetapan berkas, daftar komponen, dan revisi yang terkena perubahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan baseline terkendali yang menjadi titik awal perubahan.</p>
+<h4>Poin bahasan</h4><p>daftar dokumen terdampak; relasi komponen; revisi aktif; salinan referensi</p>
+<h4>Definisi &amp; notasi</h4><p>Baseline adalah kumpulan identitas dan revisi yang dipakai sebagai acuan. Relasi induk-anak menunjukkan keterkaitan rakitan dan komponennya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil struktur produk aktif, telusuri komponen FL-204, catat gambar dan model terkait, lalu cocokkan setiap revisi dengan rekaman PDM.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rakitan AX-80 Rev D, baseline mencatat FL-204 Rev B dan gambar DWG-204 Rev C. Latihan: susun daftar dua dokumen terdampak dan revisinya.</p>
+<h4>Batas Cakupan</h4><p>Uraian tidak menetapkan struktur PDM enterprise Buku 69 maupun kebijakan pertukaran Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Baseline ini menjadi masukan pemodelan dan ekspor pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap revisi komponen dan revisi gambar selalu sama dapat menyebabkan acuan keliru.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ISO 7200 (2004), <em>Data fields in title blocks and document headers</em>.</p>
+</details>
+<details><summary><h3>C. Pembaruan Model dan Pertukaran STEP AP242</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perubahan geometri dan paket pertukaran model yang dapat ditelusuri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan model hasil perubahan mewakili dimensi yang disetujui untuk ditinjau.</p>
+<h4>Poin bahasan</h4><p>parameter model; satuan; ekspor AP242; identitas berkas</p>
+<h4>Definisi &amp; notasi</h4><p>AP242 adalah skema STEP untuk pertukaran data rekayasa berbasis model. OD menyatakan diameter luar dalam milimeter.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah parameter OD, regenerasi model, validasi geometri dan satuan, ekspor AP242, lalu bandingkan properti ekspor dengan sumber model.</p>
+<h4>Contoh &amp; latihan</h4><p>Model FL-204 mengubah OD 126 mm menjadi 132 mm; ekspor diberi nama FL-204_R1_AP242.stp. Latihan: verifikasi OD dan satuan pada berkas ekspor.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menguraikan rancangan ulang skema pertukaran Buku 22/23 atau pemodelan enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Model pertukaran ini diperiksa bersama gambar pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Ekspor dengan satuan berbeda dari model sumber dapat menghasilkan dimensi yang tampak benar tetapi bernilai salah.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022), <em>STEP AP242 Edition 3: Managed model-based 3D engineering</em>.</p>
+</details>
+<details><summary><h3>D. Pembaruan Gambar, Toleransi, dan Identitas Lembar</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konsistensi dimensi gambar, toleransi, dan kolom identifikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyajikan perubahan ukuran secara jelas pada dokumen gambar terkendali.</p>
+<h4>Poin bahasan</h4><p>dimensi nominal; toleransi; blok judul; penandaan revisi</p>
+<h4>Definisi &amp; notasi</h4><p>Dimensi 148 ±0,2 mm menetapkan batas 147,8 sampai 148,2 mm. Blok judul memuat identitas dokumen dan revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perbarui dimensi, periksa toleransi dan satuan, cocokkan nomor serta revisi dengan PDM, lalu tinjau keterbacaan dan konsistensi terhadap model.</p>
+<h4>Contoh &amp; latihan</h4><p>DWG-517 Rev F mengubah jarak lingkar baut menjadi 148 ±0,2 mm. Latihan: hitung batas bawah dan atas, lalu periksa blok judul.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas standar desain flensa atau tata kelola pertukaran data pada Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Gambar dan model yang konsisten menjadi paket untuk verifikasi pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Memperbarui geometri tanpa memperbarui dimensi dan riwayat revisi membuat gambar tidak dapat diandalkan.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004); ASME Y14.35 (2014), <em>Revision of Engineering Drawings and Associated Documents</em>.</p>
+</details>
+<details><summary><h3>E. Verifikasi Paket PDF/A dan Model 3D</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan keterbacaan dan kesesuaian paket untuk peninjauan teknis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan berkas rilis dapat dibuka dan isinya sesuai dengan dokumen terkendali.</p>
+<h4>Poin bahasan</h4><p>PDF/A; visualisasi 3D; metadata; pemeriksaan silang</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A-4e mendukung konten teknik dalam format arsip. PRC adalah format representasi 3D yang dapat digunakan dalam PDF 3D.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hasilkan PDF, periksa validitas format dan metadata, cocokkan tampilan dengan gambar terkendali, lalu verifikasi model tertanam bila digunakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket RV-08 memuat PDF/A-4e untuk DWG-517 Rev F dan tampilan PRC; OD tertera 132 mm. Latihan: periksa revisi pada PDF dan nilai OD pada tampilan.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan kebijakan arsip enterprise Buku 69 atau spesifikasi pertukaran umum Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Hasil verifikasi mendukung persetujuan formal pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>PDF yang terlihat benar belum membuktikan bahwa metadata dan model tertanam sesuai revisi.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), <em>PDF/A-4e for Engineering</em>; ISO 14739-1 (2014), <em>3D use of Product Representation Compact (PRC) format</em>.</p>
+</details>
+<details><summary><h3>F. Persetujuan ECR dan Pembentukan Rilis</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada bukti pemeriksaan dan pengendalian status sebelum distribusi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah paket yang telah diverifikasi menjadi rilis terkendali.</p>
+<h4>Poin bahasan</h4><p>rekaman persetujuan; status dokumen; daftar rilis; penguncian berkas</p>
+<h4>Definisi &amp; notasi</h4><p>Rilis adalah status dokumen yang disahkan untuk penggunaan terkendali. Revisi baru harus dapat dibedakan dari revisi terdahulu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lengkapi bukti pemeriksaan, catat persetujuan sesuai prosedur, tetapkan revisi dan status, lalu bekukan paket serta daftar berkas rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>ECR-26-052 disetujui untuk FL-611 Rev C; paket berisi gambar DOC-611 Rev D dan model STEP. Latihan: buat daftar berkas beserta status rilisnya.</p>
+<h4>Batas Cakupan</h4><p>Alur ini tidak menggantikan keputusan bisnis Buku 69 atau pengaturan hak akses PDM enterprise.</p>
+<h4>Keterkaitan</h4><p>Rilis terkendali menjadi sumber pembaruan distribusi pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Mendistribusikan berkas sebelum status dan revisinya ditetapkan berisiko memakai data yang belum disahkan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ASME Y14.35 (2014); Stark (2020).</p>
+</details>
+<details><summary><h3>G. Rilis Ulang, Penarikan Salinan, dan Jejak Audit</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penggantian paket lama dan keterlacakan rilis baru.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin pengguna menerima revisi terbaru dan riwayat perubahan tetap dapat ditelusuri.</p>
+<h4>Poin bahasan</h4><p>pemberitahuan distribusi; penarikan salinan; tautan revisi; jejak audit</p>
+<h4>Definisi &amp; notasi</h4><p>Rilis ulang menggantikan paket terdahulu dengan revisi yang lebih baru. Jejak audit merekam tindakan dan waktu pada rekaman perubahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terbitkan paket baru, beri tahu penerima, tandai salinan lama tidak berlaku, catat bukti penggantian, lalu pastikan tautan ECR dan revisi tetap utuh.</p>
+<h4>Contoh &amp; latihan</h4><p>FL-730 Rev A digantikan Rev B setelah diameter bore berubah dari 42 mm menjadi 45 mm; pemberitahuan RN-730-02 dikirim kepada 6 penerima. Latihan: catat penerimaan dan status salinan lama.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan kebijakan distribusi enterprise Buku 69 atau format pertukaran khusus Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Alur ECR sampai rilis ulang merangkum keterkaitan subbab A sampai F.</p>
+<h4>Kesalahan umum</h4><p>Mengirim revisi baru tanpa menandai salinan lama dapat membuat dua versi dipakai bersamaan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ASME Y14.35 (2014); Stark (2020).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya; Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya; Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya; Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Pada akhir subbab, pembaca sanggup membedakan format Netral untuk Pemasok Luar dari pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk format Netral untuk Pemasok Luar</li>
-    <li>Pokok pemeriksaan Hasil Konversinya pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, margin keamanan terpilih, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — format Netral untuk Pemasok Luar; pemeriksaan Hasil Konversinya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya yang memuat format Netral untuk Pemasok Luar: diketahui dan ditanyakan ditulis lebih dulu, pakem frame kontrol fitur: simbol, nilai toleransi, datum diterapkan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada format Netral untuk Pemasok Luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Ke depan, hasilnya diteruskan ke "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai format Netral untuk Pemasok Luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk format Netral untuk Pemasok Luar</li>
-    <li>Pokok pemeriksaan Hasil Konversinya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (format Netral untuk Pemasok Luar; pemeriksaan Hasil Konversinya: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya diambil kasus yang memuat format Netral untuk Pemasok Luar, lalu format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data format Netral untuk Pemasok Luar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara format Netral untuk Pemasok Luar dan pemeriksaan Hasil Konversinya: Notasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil format Netral untuk Pemasok Luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk format Netral untuk Pemasok Luar</li>
-    <li>Pokok pemeriksaan Hasil Konversinya pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, koefisien gesek permukaan kontak, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — format Netral untuk Pemasok Luar; pemeriksaan Hasil Konversinya: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya diambil kasus yang memuat format Netral untuk Pemasok Luar, lalu format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data format Netral untuk Pemasok Luar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara format Netral untuk Pemasok Luar dan pemeriksaan Hasil Konversinya: Persamaan Kerja, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai format Netral untuk Pemasok Luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk format Netral untuk Pemasok Luar</li>
-    <li>Pokok pemeriksaan Hasil Konversinya pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, data beban dan putaran, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (format Netral untuk Pemasok Luar; pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya yang memuat format Netral untuk Pemasok Luar: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada format Netral untuk Pemasok Luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MMC, LMC, RFS memodifikasi zona toleransi fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok format Netral untuk Pemasok Luar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk format Netral untuk Pemasok Luar</li>
-    <li>Pokok pemeriksaan Hasil Konversinya pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, catatan kaki tabel, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (format Netral untuk Pemasok Luar; pemeriksaan Hasil Konversinya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus format Netral untuk Pemasok Luar dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data format Netral untuk Pemasok Luar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya untuk dipakai pada bab berikutnya, "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam format Netral untuk Pemasok Luar dan Pemeriksaan Hasil Konversinya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frame kontrol fitur: simbol, nilai toleransi, datum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan format netral, pemetaan data, dan pemeriksaan berkas teknik dari pemasok luar.</p>
+<details><summary><h3>A. Menetapkan Profil Pertukaran STEP AP242</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada penetapan isi dan persyaratan berkas STEP sebelum pertukaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan profil AP242 yang sesuai dengan kebutuhan geometri, struktur produk, dan informasi teknik.</p>
+<h4>Poin bahasan</h4><p>geometri 3D; struktur rakitan; PMI; unit dan sistem koordinat</p>
+<h4>Definisi &amp; notasi</h4><p>STEP AP242 adalah skema pertukaran data produk berbasis ISO 10303-242. PMI berarti informasi manufaktur produk yang ditanamkan pada model.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat versi skema, unit, dan ruang lingkup data; sepakati fitur yang wajib dipertahankan; ekspor berkas; verifikasi kelengkapan struktur dan PMI. Lulus bila semua persyaratan profil terpenuhi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pemasok mengirim rakitan BRK-410 dalam milimeter dengan 18 komponen dan 6 anotasi PMI. Latihan: susun daftar periksa penerimaan untuk satu rakitan serupa.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membatasi pembahasan pada pertukaran berkas, bukan pemilihan pemasok atau keputusan bisnis dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Profil ini menjadi dasar pemetaan atribut pada Subbab B dan pemeriksaan model pada Subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ekstensi STEP saja menjamin kesesuaian versi skema dan kelengkapan data.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022), STEP AP242 Edition 3.</p>
+</details>
+<details><summary><h3>B. Memetakan Atribut Dokumen dan Data Produk</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pemetaan identitas dokumen serta atribut produk antara sistem pemasok dan penerima.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga keterlacakan identitas, status, dan atribut dokumen selama konversi atau pemindahan data.</p>
+<h4>Poin bahasan</h4><p>nomor dokumen; judul dan bahasa; status penerbitan; satuan atribut</p>
+<h4>Definisi &amp; notasi</h4><p>Pemetaan atribut menghubungkan kolom sumber dengan kolom tujuan. Kunci dokumen adalah pengenal unik yang membedakan satu rekaman dari rekaman lain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat tabel sumber-ke-tujuan; tetapkan aturan format dan nilai kosong; konversikan rekaman; bandingkan jumlah rekaman dan nilai kunci. Verifikasi lulus jika jumlah cocok dan tidak ada kunci duplikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Dokumen VAL-208 memuat 12 atribut; kolom pemasok “DocNo” dipetakan ke “NomorDokumen”. Latihan: petakan tiga kolom identitas dari berkas pemasok dan tandai aturan nilai kosong.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menangani pertukaran metadata dokumen, bukan rancangan skema PDM enterprise yang dibahas dalam Buku 23.</p>
+<h4>Keterkaitan</h4><p>Pemetaan metadata melengkapi persyaratan format pada Subbab A dan mendukung pemeriksaan berkas pada Subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mengubah format nomor atau status tanpa mempertahankan nilai asal untuk audit.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004); ISO 11442 (2006).</p>
+</details>
+<details><summary><h3>C. Menyiapkan PDF Teknik yang Dapat Diarsipkan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada pemeriksaan berkas PDF teknik untuk penggunaan dan penyimpanan jangka panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan berkas PDF hasil pemasok dapat dibuka, dibaca, dan memenuhi profil arsip yang disepakati.</p>
+<h4>Poin bahasan</h4><p>profil PDF/A; font tertanam; lampiran teknik; keterbacaan gambar</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A adalah profil PDF untuk pelestarian dokumen elektronik. PDF/A-4e mendukung konten teknik, termasuk model 3D tertanam sesuai ketentuan profil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi profil yang diminta; validasi berkas dengan pemeriksa PDF/A; buka pada pembaca yang disetujui; cocokkan halaman, lampiran, dan font. Terima bila validasi profil berhasil dan konten terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p>PDF gambar P-771 berisi 9 halaman dan satu lampiran model PRC. Latihan: catat hasil validasi, jumlah halaman, dan keberhasilan membuka lampiran.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kepatuhan berkas, bukan kebijakan retensi arsip organisasi dalam Buku 22.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan PDF menjadi bukti penerimaan yang dicatat bersama status revisi pada Subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan berkas yang dapat dibuka dengan berkas yang sudah tervalidasi terhadap profil arsip.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020); ISO 19005-1 (2005); ISO 14739-1 (2014).</p>
+</details>
+<details><summary><h3>D. Memeriksa Geometri dan Isi Model Hasil Konversi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pemeriksaan teknis atas model netral dibandingkan model sumber yang disetujui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menemukan kehilangan geometri, perubahan ukuran, atau kerusakan struktur akibat konversi.</p>
+<h4>Poin bahasan</h4><p>jumlah komponen; dimensi acuan; orientasi; permukaan dan celah</p>
+<h4>Definisi &amp; notasi</h4><p>Deviasi dimensi adalah selisih absolut antara ukuran hasil konversi dan ukuran acuan. Simbol ΔL menyatakan selisih panjang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa satuan dan sumbu; bandingkan jumlah komponen; ukur dimensi acuan; hitung ΔL = |Lhasil - Lacuan|. Terima bila ΔL ≤ toleransi yang ditetapkan dan seluruh komponen wajib hadir.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk dimensi acuan 250,00 mm dan hasil 250,03 mm, ΔL = 0,03 mm; batas proyek 0,05 mm, sehingga ukuran lulus. Latihan: ukur dua dimensi lain pada model hasil konversi.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan ini tidak menggantikan verifikasi desain atau keputusan pelepasan produk dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Gunakan profil pertukaran Subbab A dan catat ketidaksesuaian bersama bukti penerimaan pada Subbab E.</p>
+<h4>Kesalahan umum</h4><p>Memeriksa satu ukuran saja lalu menyimpulkan seluruh geometri telah terjaga.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022).</p>
+</details>
+<details><summary><h3>E. Mengendalikan Revisi dan Bukti Penerimaan Berkas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pencatatan revisi sumber, hasil konversi, dan keputusan pemeriksaan berkas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap hasil konversi tertaut pada revisi sumber dan rekaman pemeriksaannya.</p>
+<h4>Poin bahasan</h4><p>identitas revisi; status pemeriksaan; hubungan sumber-turunan; bukti persetujuan</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi menunjukkan identitas perubahan dokumen menurut aturan pengendaliannya. Rekaman konversi mencatat berkas sumber, berkas keluaran, alat, tanggal, dan hasil pemeriksaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat nomor dan revisi sumber; buat keluaran dengan tautan ke sumber; jalankan pemeriksaan; rekam hasil dan pemeriksa. Terima hanya jika identitas revisi cocok dan seluruh pemeriksaan wajib berstatus lulus.</p>
+<h4>Contoh &amp; latihan</h4><p>DWG-560 revisi C dikonversi menjadi STEP-560-C; pemeriksaan mencatat 14 komponen dan status lulus. Latihan: buat rekaman konversi untuk revisi D dan tandai berkas revisi C sebagai superseded.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mencakup kendali revisi pada pertukaran, bukan konfigurasi atau tata kelola PDM enterprise dalam Buku 23.</p>
+<h4>Keterkaitan</h4><p>Rekaman penerimaan merangkum hasil metadata Subbab B, validasi Subbab C, dan pemeriksaan model Subbab D.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas lama tanpa mencatat revisi sumber, hubungan berkas, dan hasil pemeriksaan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014); ISO 11442 (2006).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi; Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi; Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi; Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Istilah penyusunnya — masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi diambil kasus yang memuat masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah, lalu masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Ke depan, hasilnya diteruskan ke "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi dengan pakem kernel ACIS dan Parasolid menopang model CAD padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, skala sumbu grafik, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi diambil kasus yang memuat masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel, lalu masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi dengan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, tegangan kerja terbesar, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi yang memuat masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori diterapkan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Pada akhir subbab, pembaca sanggup membedakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, bunyi tidak normal, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Istilah penyusunnya — masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: alasan kandidat gugur, kapasitas beban dinamis, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Pembaca dikenalkan pada kosakata pokoknya — masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi yang memuat masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pembanding dua kriteria, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: MMC, LMC, RFS memodifikasi zona toleransi fitur. Istilah penyusunnya — masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi untuk dipakai pada bab berikutnya, "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam masa Simpan Arsip Gambar Produk yang Sudah Tidak Diproduksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penetapan, pengendalian, dan verifikasi masa simpan arsip gambar setelah produk dihentikan.</p>
+
+<details><summary><h3>A. Penetapan Pemicu Masa Simpan dalam PDM</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah merekam awal periode simpan secara konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan tanggal pemicu yang dapat diaudit pada rekaman PDM.</p>
+<h4>Poin bahasan</h4><p>Tanggal penghentian produksi; status siklus hidup; keterkaitan nomor produk dan gambar; jejak persetujuan</p>
+<h4>Definisi &amp; notasi</h4><p>Pemicu simpan, t₀, ialah tanggal resmi status produk berubah menjadi dihentikan; status tersebut harus berasal dari alur persetujuan terkendali.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat keputusan penghentian; tautkan produk ke seluruh nomor dokumen dan revisi; tetapkan t₀ dari rekaman persetujuan; verifikasi identitas serta cap waktu.</p>
+<h4>Contoh &amp; latihan</h4><p>Produk RX-41 dihentikan pada 12-03-2024, sehingga t₀ tercatat pada tanggal itu. Latihan: telusuri satu produk dan cocokkan t₀ dengan notulen persetujuannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menetapkan metadata arsip, bukan keputusan bisnis penghentian yang dibahas dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Pemicu ini menjadi dasar penghitungan periode pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan tanggal unggah berkas sebagai pengganti tanggal keputusan penghentian.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
+
+<details><summary><h3>B. Penghitungan Tenggat dan Pemicu Perpanjangan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menghitung tenggat dengan aturan masa simpan yang terdokumentasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghasilkan tanggal tinjau atau pemusnahan yang konsisten dari t₀.</p>
+<h4>Poin bahasan</h4><p>Periode simpan; kalender hari atau tahun; penangguhan pemusnahan; tanggal tinjau ulang</p>
+<h4>Definisi &amp; notasi</h4><p>R ialah periode simpan yang disahkan organisasi; T ialah tenggat hitung, dengan T = t₀ + R. Ketentuan hukum dan kontrak dapat mengharuskan periode lebih panjang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan R menurut kebijakan berlaku; hitung T dari t₀ dengan konvensi kalender yang tercatat; periksa penahanan hukum atau kontrak; verifikasi hasil oleh pemilik arsip sebelum tindakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk gambar DV-208, t₀ = 05-06-2021 dan R = 10 tahun, maka T = 05-06-2031, kecuali ada penahanan. Latihan: hitung T untuk berkas yang R-nya 7 tahun.</p>
+<h4>Batas Cakupan</h4><p>Aturan ini mengelola tanggal arsip, bukan tafsir kewajiban hukum khusus yang dibahas dalam Buku 22 dan 23.</p>
+<h4>Keterkaitan</h4><p>Tanggal hasil hitung digunakan untuk klasifikasi dan penyimpanan pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap tenggat otomatis memberi izin pemusnahan tanpa pemeriksaan penahanan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
+
+<details><summary><h3>C. Paket Arsip dan Keterbacaan Format Pertukaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menjaga berkas gambar, model, dan konteksnya tetap dapat dibaca.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyimpan paket teknis yang utuh dan dapat diverifikasi sepanjang masa simpan.</p>
+<h4>Poin bahasan</h4><p>PDF/A untuk representasi dokumen; STEP AP242 untuk data model; relasi gambar-model; checksum dan manifest</p>
+<h4>Definisi &amp; notasi</h4><p>Paket arsip ialah berkas serta metadata yang diperlukan untuk menafsirkan dan memeriksa dokumen. Hash berfungsi mendeteksi perubahan bit, bukan membuktikan kebenaran desain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor representasi tetap; sertakan berkas pertukaran dan manifest; hitung hash SHA-256 tiap berkas; uji buka dan cocokkan hash saat ingest serta pemeriksaan berkala.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket KX-731 memuat PDF/A-4e dan STEP AP242 berukuran 84 MB; hash manifest cocok saat ingest. Latihan: validasi satu paket dan catat berkas yang gagal dibuka.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas pengemasan serta format, bukan pertukaran data operasional yang diuraikan dalam Buku 23.</p>
+<h4>Keterkaitan</h4><p>Paket yang lolos pemeriksaan menjadi dasar pengelolaan revisi pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap berkas PDF saja selalu memuat seluruh informasi model dan keterkaitannya.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), PDF/A-4e for Engineering; ISO 10303-242 (2022), STEP AP242 Edition 3.</p>
+</details>
+
+<details><summary><h3>D. Riwayat Revisi dan Identitas Gambar Beku</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah mempertahankan identitas revisi terakhir dan riwayat perubahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan pengguna arsip dapat mengenali revisi yang berlaku saat produk dihentikan.</p>
+<h4>Poin bahasan</h4><p>Kode revisi; tanggal rilis; status persetujuan; hubungan revisi pengganti</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi beku ialah revisi rilis terakhir pada tanggal penghentian, bukan berkas yang kebetulan paling baru diunggah. Riwayat perubahan menghubungkan identitas dokumen dengan keputusan rilis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil revisi berstatus rilis pada t₀; cocokkan nomor, revisi, dan tanggal pada blok judul; simpan riwayat persetujuan; verifikasi bahwa revisi draf tidak menggantikan revisi beku.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar BR-095 revisi C dirilis 18-09-2022; revisi D masih draf saat penghentian. Latihan: periksa rekaman PDM dan tentukan revisi yang harus masuk paket arsip.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur rekaman revisi, bukan kebijakan revisi lintas perusahaan dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Identitas revisi beku digunakan dalam indeks dan temu balik pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengarsipkan revisi draf terbaru tanpa memeriksa status rilis.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents; ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+
+<details><summary><h3>E. Indeks Temu Balik dan Bukti Integritas Arsip</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menemukan arsip berdasarkan identitas yang stabil dan membuktikan integritasnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendukung temu balik cepat tanpa mengubah berkas sumber.</p>
+<h4>Poin bahasan</h4><p>Nomor dokumen dan produk; revisi; format serta lokasi; log akses dan pemeriksaan integritas</p>
+<h4>Definisi &amp; notasi</h4><p>Indeks arsip ialah metadata pencarian yang menunjuk ke paket terkendali. ID dokumen, revisi, dan checksum menjadi kunci pemeriksaan, bukan nama berkas saja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bangun indeks dari metadata PDM; uji pencarian dengan ID dan revisi; hitung ulang hash berkas yang diminta; catat hasil, pengguna, dan waktu akses.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk gambar MF-662 revisi B, pencarian indeks menemukan paket 3 berkas; SHA-256 berkas PDF cocok dengan manifest. Latihan: temukan revisi yang diminta dan rekam hasil pemeriksaan hash.</p>
+<h4>Batas Cakupan</h4><p>Indeks ini terbatas pada arsip teknis, bukan tata kelola data enterprise PDM yang dibahas dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Hasil temu balik dan pemeriksaan menjadi masukan persetujuan tindakan pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Mengandalkan nama berkas yang dapat berubah tanpa menguji ID, revisi, dan hash.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
+
+<details><summary><h3>F. Otorisasi Pemusnahan dan Penahanan Arsip</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah memastikan pemusnahan hanya berlangsung setelah pemeriksaan dan persetujuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah penghapusan arsip yang masih diperlukan atau sedang ditahan.</p>
+<h4>Poin bahasan</h4><p>Daftar kandidat; pemeriksaan penahanan; persetujuan berwenang; bukti pemusnahan</p>
+<h4>Definisi &amp; notasi</h4><p>Penahanan ialah instruksi untuk menunda pemusnahan, misalnya karena sengketa atau kewajiban kontrak. Arsip hanya menjadi kandidat tindakan setelah tenggat tercapai dan pemeriksaan penahanan selesai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekstrak kandidat dengan T yang tercapai; periksa penahanan hukum, kontrak, dan kebutuhan layanan; minta persetujuan pejabat berwenang; laksanakan tindakan dan catat ID, tanggal, serta bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>Arsip QZ-514 mencapai tenggat 30-11-2025, tetapi ditahan untuk klaim garansi hingga 30-04-2026; pemusnahan ditunda. Latihan: tandai kandidat lain yang memerlukan pemeriksaan penahanan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur kontrol arsip, bukan keputusan bisnis atau tata kelola PDM enterprise dalam Buku 69.</p>
+<h4>Keterkaitan</h4><p>Keputusan akhir menggunakan tenggat subbab B serta bukti indeks subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menghapus berkas segera setelah tanggal tenggat tanpa persetujuan dan pemeriksaan penahanan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas; Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas; Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas; Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Pada akhir subbab, pembaca sanggup membedakan jejak Audit Digital dari persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: bunyi tidak normal, umur pakai tersisa, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jejak Audit Digital dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jejak Audit Digital yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Ke depan, hasilnya diteruskan ke "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jejak Audit Digital tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: alternatif merek setara, alternatif merek setara, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas diambil kasus yang memuat jejak Audit Digital, lalu jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jejak Audit Digital dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas dengan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jejak Audit Digital — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: rumus perkiraan kasar, kondisi batas idealisasi, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jejak Audit Digital dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jejak Audit Digital yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Pada akhir subbab, pembaca sanggup membedakan jejak Audit Digital dari persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, daftar periksa satu halaman, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jejak Audit Digital dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jejak Audit Digital yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jejak Audit Digital — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: syarat pembatal keputusan, angka terpilih untuk gambar kerja, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Unsur istilah yang menyusunnya (jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas yang memuat jejak Audit Digital: diketahui dan ditanyakan ditulis lebih dulu, pakem kernel ACIS dan Parasolid menopang model CAD padat diterapkan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jejak Audit Digital diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frame kontrol fitur: simbol, nilai toleransi, datum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Pada akhir subbab, pembaca sanggup membedakan jejak Audit Digital dari persetujuan Elektronik Dokumen Teknik Sekilas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jejak Audit Digital dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jejak Audit Digital yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Pada akhir subbab, pembaca sanggup membedakan jejak Audit Digital dari persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk jejak Audit Digital</li>
-    <li>Pokok persetujuan Elektronik Dokumen Teknik Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, beban kerja terukur, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — jejak Audit Digital; persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas diambil kasus yang memuat jejak Audit Digital, lalu jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jejak Audit Digital dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas untuk dipakai pada bab berikutnya, "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan jejak Audit Digital dan Persetujuan Elektronik Dokumen Teknik Sekilas dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pencatatan perubahan, persetujuan elektronik, dan keterlacakan dokumen dalam pengelolaan data teknik.</p>
+
+<details><summary><h3>A. Identitas Peristiwa pada Jejak Audit PDM</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencatatan peristiwa dokumen yang dapat ditelusuri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan unsur minimum rekaman audit untuk setiap perubahan dokumen.</p>
+<h4>Poin bahasan</h4><p>identitas pengguna; waktu tercatat; objek dan revisi; tindakan serta hasil</p>
+<h4>Definisi &amp; notasi</h4><p>Peristiwa audit adalah rekaman tindakan atas objek PDM. Kunci peristiwa: ID, pengguna, waktu UTC, objek, tindakan, hasil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat ID unik, identitas terautentikasi, waktu UTC, objek/revisi, tindakan, dan hasil; buat rekaman hanya-tambah; verifikasi kelengkapan dan urutan waktu.</p>
+<h4>Contoh &amp; latihan</h4><p>PDM mencatat EVT-00481, pengguna U17, dokumen BRK-210 rev C, dan perubahan metadata pukul 09.14 UTC. Latihan: telusuri rekaman untuk perubahan rev C.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur rekaman dokumen, bukan strategi enterprise PDM Buku 69 atau keputusan bisnis Buku 22/23.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar korelasi persetujuan pada subbab C dan pemeriksaan integritas pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Mencatat nama pengguna tanpa objek, revisi, atau hasil tindakan membuat peristiwa sulit ditelusuri.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
+
+<details><summary><h3>B. Pencatatan Revisi dan Riwayat Dokumen Teknik</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan revisi, alasan perubahan, dan dokumen yang diterbitkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga riwayat revisi tetap konsisten antara rekaman PDM dan dokumen teknik.</p>
+<h4>Poin bahasan</h4><p>kode revisi; alasan perubahan; status penerbitan; hubungan revisi lama-baru</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah penanda keadaan dokumen yang dikendalikan. Relasi A→B menunjukkan perubahan dari revisi A ke revisi B.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi dokumen; catat revisi asal dan tujuan; rekam alasan serta otorisasi; terbitkan revisi baru setelah pemeriksaan kecocokan identitas dan status.</p>
+<h4>Contoh &amp; latihan</h4><p>VAL-083 rev 04 menjadi rev 05 setelah perubahan toleransi poros dari ±0,20 mm ke ±0,15 mm. Latihan: susun entri riwayat yang menyebut alasan dan status penerbitan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kebijakan komersial Buku 22/23 maupun arsitektur enterprise PDM Buku 69.</p>
+<h4>Keterkaitan</h4><p>Riwayat revisi menyediakan konteks bagi persetujuan elektronik pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas tanpa mempertahankan relasi revisi memutus keterlacakan perubahan.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents; ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+
+<details><summary><h3>C. Alur Persetujuan Elektronik pada Siklus Rilis</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada urutan tinjau, persetujuan, dan rilis dokumen teknik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan rilis hanya dilakukan setelah peran wajib memberi keputusan yang terekam.</p>
+<h4>Poin bahasan</h4><p>penetapan peran; urutan tinjau; keputusan setuju atau tolak; gerbang rilis</p>
+<h4>Definisi &amp; notasi</h4><p>Persetujuan elektronik adalah keputusan yang terkait dengan identitas, objek, revisi, dan waktu. Status alur: draf → ditinjau → disetujui → dirilis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan pemeriksa dan pemberi persetujuan; kirim revisi terkunci; catat keputusan tiap peran; izinkan rilis bila seluruh persetujuan wajib berstatus setuju dan objek tetap sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Rilis P-440 rev D memerlukan 2 pemeriksa dan 1 pemberi persetujuan; ketiganya menyetujui sebelum pukul 16.00. Latihan: tentukan tindakan bila satu pemeriksa menolak.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kendali alur dokumen, bukan keputusan bisnis Buku 22/23 atau rancangan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Keputusan alur merujuk identitas revisi subbab B dan dicatat sebagai peristiwa subbab A.</p>
+<h4>Kesalahan umum</h4><p>Persetujuan yang tidak terikat pada revisi tertentu dapat keliru diterapkan pada berkas lain.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
+
+<details><summary><h3>D. Pengikatan Persetujuan ke Berkas Pertukaran Teknik</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pengaitan keputusan dengan representasi dokumen yang dipertukarkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah persetujuan terpisah dari berkas teknik yang benar-benar diterima atau diterbitkan.</p>
+<h4>Poin bahasan</h4><p>identitas paket; nama dan format berkas; nilai hash; manifest pertukaran</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest adalah daftar objek dalam paket pertukaran. Hash berkas, misalnya SHA-256, dipakai untuk membandingkan integritas salinan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun manifest berisi ID, revisi, format, dan hash; hitung hash berkas; ikat persetujuan pada manifest; hitung ulang saat penerimaan dan verifikasi kecocokan.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket X-19 memuat CAD-312 rev B sebagai STEP AP242; hash penerimaan cocok dengan manifest. Latihan: periksa paket bila satu karakter hash berbeda.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menangani integritas pertukaran, bukan keputusan bisnis Buku 22/23 atau pengadaan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Manifest memperluas keterlacakan subbab A dan memastikan persetujuan subbab C terkait berkas yang tepat.</p>
+<h4>Kesalahan umum</h4><p>Nama berkas yang sama tidak membuktikan isi berkas identik.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022), STEP AP242 Edition 3: Managed model-based 3D engineering; ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
+
+<details><summary><h3>E. Arsip Bukti Persetujuan dalam PDF Teknik</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pengarsipan representasi PDF dan bukti persetujuannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga dokumen visual dan rekaman persetujuan dapat diperiksa kembali.</p>
+<h4>Poin bahasan</h4><p>profil PDF arsip; metadata dokumen; lampiran bukti; pemeriksaan keterbacaan</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A adalah profil PDF untuk pengarsipan. Metadata perlu mengidentifikasi nomor dokumen, revisi, tanggal, dan status.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor PDF dengan profil yang ditetapkan; isi metadata identitas; simpan rekaman persetujuan terkait; validasi berkas dan keterbacaan teks/gambar sebelum arsip diterima.</p>
+<h4>Contoh &amp; latihan</h4><p>Skema-72 rev F diarsipkan sebagai PDF/A-4e, ukuran 8,6 MB, dengan rekaman persetujuan AP-662. Latihan: periksa kecocokan nomor dokumen dan revisi pada metadata.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada arsip dokumen, bukan strategi bisnis Buku 22/23 atau layanan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Arsip PDF menyimpan representasi yang dirujuk manifest pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Mengarsipkan PDF tanpa metadata revisi menyulitkan pencarian dan pembuktian konteks.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), PDF/A-4e for Engineering; ISO 19005-1 (2005), PDF/A-1.</p>
+</details>
+
+<details><summary><h3>F. Persetujuan pada Model 3D dan Representasi PRC</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pengaitan persetujuan dengan model 3D dan representasi turunannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan model yang disetujui dapat dibedakan dari tampilan atau ekspor yang berubah.</p>
+<h4>Poin bahasan</h4><p>ID model; revisi dan konfigurasi; ekspor 3D; hubungan model-representasi</p>
+<h4>Definisi &amp; notasi</h4><p>Representasi PRC adalah format untuk penggunaan 3D dalam PDF. ID model dan revisi menandai sumber yang ditinjau.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kunci ID model, revisi, dan konfigurasi; buat ekspor PRC/PDF; catat relasi sumber-turunan; bandingkan metadata dan tampilan penting sebelum menerima persetujuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Impeller IM-605 rev 2, konfigurasi C7, diekspor ke PDF 3D PRC; pemeriksa menandai celah 1,2 mm. Latihan: verifikasi bahwa revisi model pada rekaman sama dengan sumber ekspor.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan keputusan bisnis Buku 22/23 atau tata kelola PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Relasi model-ekspor melengkapi manifest pertukaran pada subbab D dan arsip pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menyetujui tampilan 3D tanpa mencatat revisi dan konfigurasi sumber mengaburkan konteks tinjauan.</p>
+<p><strong>Sumber:</strong> ISO 14739-1 (2014), 3D use of Product Representation Compact (PRC) format (3D PDF); ISO 10303-242 (2022), STEP AP242 Edition 3: Managed model-based 3D engineering.</p>
+</details>
+
+<details><summary><h3>G. Verifikasi Integritas dan Pemulihan Jejak Audit</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan kelengkapan log dan pemulihan rekaman audit dokumen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi celah, perubahan tak sah, atau kehilangan rekaman dalam jejak audit.</p>
+<h4>Poin bahasan</h4><p>urutan peristiwa; kontrol akses; pencadangan log; rekonsiliasi objek</p>
+<h4>Definisi &amp; notasi</h4><p>Integritas audit berarti rekaman tetap lengkap dan konsisten. Selisih waktu antarkejadian dinyatakan Δt.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor log per periode; cocokkan jumlah peristiwa dengan indeks; periksa urutan waktu dan hak akses; pulihkan dari salinan cadangan; verifikasi jumlah serta rentang waktu hasil pemulihan.</p>
+<h4>Contoh &amp; latihan</h4><p>Log mesin uji UT-31 menunjukkan jeda 27 menit pada 12 Mei; cadangan terakhir mencakup pukul 10.00. Latihan: rekonsiliasi rentang 10.00–10.27 dengan catatan objek.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi audit dokumen teknik, bukan keputusan bisnis Buku 22/23 atau rancangan PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini menguji rekaman peristiwa subbab A serta hubungan persetujuan dan revisi pada subbab B-C.</p>
+<h4>Kesalahan umum</h4><p>Cadangan yang tidak pernah diuji pemulihannya belum membuktikan bahwa jejak audit dapat dipulihkan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management, Volume 1, edisi ke-4.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 19: Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya; Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya; Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya; Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Pada akhir subbab, pembaca sanggup membedakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Ke depan, hasilnya diteruskan ke "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, kemudahan pasang dan ganti, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Unsur istilah yang menyusunnya (penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), tegangan izin (MPa), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Istilah penyusunnya — penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: kernel ACIS dan Parasolid menopang model CAD padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem MMC, LMC, RFS memodifikasi zona toleransi fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: batas tegangan izin, batas tegangan izin, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — MMC, LMC, RFS memodifikasi zona toleransi fitur. Pembaca dikenalkan pada kosakata pokoknya — penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: analisis toleransi memakai DoE dan studi sensitivitas FEA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya diambil kasus yang memuat penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja, lalu penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem frame kontrol fitur: simbol, nilai toleransi, datum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Pada akhir subbab, pembaca sanggup membedakan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: data beban dan putaran, pembulatan ukuran ke standar, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Unsur istilah yang menyusunnya (penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: ASME Y14.5 menjadi rujukan dimensi dan toleransi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya diambil kasus yang memuat penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah, lalu penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem kernel ACIS dan Parasolid menopang model CAD padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya untuk dipakai pada bab berikutnya, "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara penyerahan Paket Data Teknik ke Pemasok Beserta Daftar Berkasnya: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penyusunan, pemeriksaan, dan penerimaan paket data teknik oleh pemasok.</p>
+<details><summary><h3>A. Manifest Paket dan Identitas Berkas</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah pencatatan berkas agar isi paket dapat dilacak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin setiap berkas teridentifikasi dan sesuai ruang lingkup penyerahan.</p>
+<h4>Poin bahasan</h4><p>Nomor dokumen dan judul; revisi dan status; format serta ukuran berkas; pemilik dan tanggal penerbitan</p>
+<h4>Definisi &amp; notasi</h4><p>Manifest adalah daftar terkendali seluruh berkas dalam satu paket. ID, REV, dan STATUS menyatakan identitas, revisi, dan status dokumen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan berkas, cocokkan ID dan revisinya dengan sumber PDM, catat format dan ukuran, lalu verifikasi jumlah entri sama dengan jumlah berkas aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket PKT-031 memuat 12 berkas, termasuk DRW-4107 REV C; latihan: susun manifest untuk 6 berkas dan tandai satu entri yang tidak cocok.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur daftar penyerahan, bukan kebijakan dokumentasi umum Buku 22 atau keputusan bisnis PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Manifest menjadi dasar pemeriksaan format pada subbab B dan penerimaan pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mencatat nama berkas tanpa nomor dokumen dan revisi membuat identitasnya ambigu.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; ISO 7200:2004.</p>
+</details>
+<details><summary><h3>B. Pemilihan Format Pertukaran Model dan Gambar</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah kecocokan format dengan kebutuhan teknis pemasok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan data dapat dibuka dan digunakan tanpa kehilangan informasi yang disyaratkan.</p>
+<h4>Poin bahasan</h4><p>Model netral STEP AP242; gambar PDF/A; PDF 3D berbasis PRC; perangkat dan versi aplikasi penerima</p>
+<h4>Definisi &amp; notasi</h4><p>Format pertukaran menetapkan cara data dikodekan untuk dibaca lintas sistem. AP242 mendukung pertukaran model teknik terkelola, sedangkan PDF/A ditujukan untuk preservasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan kebutuhan penerima, pilih format, ekspor dari sumber terkendali, lalu buka dan periksa geometri, anotasi, serta satuan. Lulus bila isi wajib terbaca dan tidak ada kesalahan ekspor.</p>
+<h4>Contoh &amp; latihan</h4><p>Model katup V-220 diserahkan sebagai STEP AP242 2022 dan gambar sebagai PDF/A-4e; latihan: pilih format untuk pemasok yang hanya membutuhkan gambar 2D arsip.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas format pertukaran, bukan interoperabilitas umum Buku 23 atau keputusan investasi PDM Buku 69.</p>
+<h4>Keterkaitan</h4><p>Pemilihan format diterapkan pada berkas yang tercatat di manifest subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ekstensi berkas saja membuktikan bahwa konten dan anotasinya utuh.</p>
+<p><strong>Sumber:</strong> ISO 10303-242:2022; ISO 19005-4:2020; ISO 14739-1:2014.</p>
+</details>
+<details><summary><h3>C. Konsistensi Revisi dan Status Penerbitan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah mencegah pemasok memakai dokumen usang atau belum disetujui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyerahkan revisi yang disahkan dan konsisten di seluruh berkas terkait.</p>
+<h4>Poin bahasan</h4><p>Urutan revisi; status rilis; hubungan gambar dan model; penarikan revisi terdahulu</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi menandai perubahan terkendali pada dokumen; status RELEASED menunjukkan izin penggunaan untuk tujuan yang ditetapkan. Notasi REV B berarti revisi B.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tarik daftar rilis dari PDM, cocokkan revisi setiap berkas, periksa keterkaitan model-gambar, lalu keluarkan revisi lama dari paket. Verifikasi semua dokumen berstatus rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>Rakitan ASM-582 REV D mengacu pada gambar DRW-582 REV D; latihan: temukan konflik bila model tercatat REV D tetapi gambar REV C.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur konsistensi revisi paket, bukan tata kelola perubahan Buku 22 atau keputusan bisnis PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Status dan revisi yang benar dicantumkan pada manifest subbab A dan diperiksa saat penerimaan di subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengirim revisi terbaru tanpa memastikan seluruh referensi terkait juga telah diperbarui.</p>
+<p><strong>Sumber:</strong> ASME Y14.35:2014; ISO 11442:2006.</p>
+</details>
+<details><summary><h3>D. Integritas Berkas dan Paket Transmisi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menjaga berkas tetap utuh selama pemindahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi perubahan atau kerusakan berkas antara sumber dan penerima.</p>
+<h4>Poin bahasan</h4><p>Arsip paket; nilai hash; kanal transfer; pencatatan waktu dan pengirim</p>
+<h4>Definisi &amp; notasi</h4><p>Hash adalah nilai ringkas untuk membandingkan integritas berkas. SHA-256 menghasilkan nilai 256 bit yang berubah bila konten berkas berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat arsip hanya dari berkas rilis, hitung SHA-256, kirim melalui kanal yang disetujui, lalu minta penerima menghitung ulang hash. Terima bila nilai sebelum dan sesudah identik.</p>
+<h4>Contoh &amp; latihan</h4><p>Arsip PKT-084.zip berukuran 48 MB memiliki hash SHA-256 yang sama pada kedua sisi; latihan: bandingkan hash setelah satu byte berkas uji diubah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mencakup integritas paket, bukan keamanan siber menyeluruh Buku 23 atau keputusan bisnis PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Paket yang integritasnya terverifikasi diteruskan ke proses penerimaan subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengirim nilai hash tanpa memastikan penerima membandingkannya dengan berkas yang diterima.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; Stark, Product Lifecycle Management, edisi ke-4, 2020.</p>
+</details>
+<details><summary><h3>E. Konfirmasi Penerimaan dan Penutupan Penyerahan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah membuktikan paket diterima dan dapat digunakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menutup penyerahan dengan bukti penerimaan, hasil pemeriksaan, dan tindak lanjut yang jelas.</p>
+<h4>Poin bahasan</h4><p>Kelengkapan berkas; keterbacaan; hasil validasi; catatan pengecualian</p>
+<h4>Definisi &amp; notasi</h4><p>Penerimaan teknis adalah konfirmasi bahwa paket lengkap dan dapat dibuka sesuai kebutuhan. NCR adalah catatan ketidaksesuaian yang memerlukan tindakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Penerima cocokkan manifest, buka berkas, periksa revisi dan isi wajib, lalu kirim tanda terima atau NCR. Tutup penyerahan bila seluruh butir lulus atau pengecualian memiliki pemilik dan tenggat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pemasok menerima 27 dari 27 berkas paket LOT-906, tetapi satu PDF tidak dapat dibuka; latihan: catat NCR dan tetapkan bukti penutupan yang diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur penerimaan paket, bukan proses pengadaan Buku 22 atau keputusan bisnis PDM enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Konfirmasi penerimaan menutup alur dari manifest subbab A hingga verifikasi integritas subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap konfirmasi unduh sebagai bukti bahwa berkas telah diperiksa dan dapat digunakan.</p>
+<p><strong>Sumber:</strong> ISO 11442:2006; Stark, Product Lifecycle Management, edisi ke-4, 2020.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 20: Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pembuatan, pemeriksaan, dan pemeliharaan pasangan model netral serta gambar PDF dalam arsip rilis.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi; Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi; Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi; Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Identitas Pasangan Rilis STEP dan PDF</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada identitas bersama dan keterlacakan dua berkas rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin model netral dan gambar PDF merujuk pada produk serta revisi yang sama.</p>
+<h4>Poin bahasan</h4><p>ID produk dan revisi; nomor dokumen; hubungan model-gambar; manifest rilis</p>
+<h4>Definisi &amp; notasi</h4><p>Pasangan rilis adalah model dan gambar yang disetujui dalam satu konteks revisi. Kunci pasangan K = ID produk + revisi + ID rilis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat K; tetapkan nama berkas unik; catat kedua berkas dalam manifest; verifikasi ID, revisi, dan status persetujuan sebelum penguncian.</p>
+<h4>Contoh &amp; latihan</h4><p>Produk BRK-410 revisi C memiliki model BRK-410_C.stp dan gambar BRK-410_C.pdf pada rilis RLS-026. Latihan: susun manifest untuk produk lain dan tandai kolom wajibnya.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mengatur identitas arsip, bukan kebijakan enterprise PDM atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Manifest pada subbab ini menjadi dasar pemeriksaan integritas di subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menggabungkan berkas dengan revisi berbeda dalam satu rilis tanpa penanda ketidaksesuaian.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); ISO 7200 (2004).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+<details><summary><h3>B. Validasi Pertukaran Geometri STEP AP242</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada kelengkapan dan keterbacaan model netral sebelum pengarsipan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan berkas STEP AP242 dapat dibuka dan mempertahankan informasi geometri yang disyaratkan.</p>
+<h4>Poin bahasan</h4><p>Skema pertukaran; satuan dan orientasi; geometri solid; laporan validasi</p>
+<h4>Definisi &amp; notasi</h4><p>STEP AP242 adalah format pertukaran data produk berbasis ISO 10303-242. n adalah jumlah komponen yang diharapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor AP242; impor ke penampil independen; bandingkan jumlah komponen dan satuan; catat hasil serta versi alat. Terima bila jumlah aktual = n dan tidak ada galat geometri kritis.</p>
+<h4>Contoh &amp; latihan</h4><p>Model katup VLV-208 berisi 17 komponen dalam mm; impor menunjukkan 17 komponen dan tidak ada badan terbuka. Latihan: periksa berkas uji dengan satuan inci dan dokumentasikan selisihnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas validasi pertukaran, bukan pemodelan CAD Buku 22 atau aturan gambar Buku 23.</p>
+<h4>Keterkaitan</h4><p>Hasil validasi dicatat pada manifest pasangan di subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ekspor berhasil sebagai bukti bahwa geometri dan satuan sudah benar.</p>
+<p><strong>Sumber:</strong> ISO 10303-242 (2022).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. PDF/A Teknik dan Keterbacaan Gambar</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada preservasi tampilan serta informasi penting dalam gambar teknik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan gambar yang tetap dapat dibaca dan diperiksa dalam jangka panjang.</p>
+<h4>Poin bahasan</h4><p>Profil PDF/A; font tertanam; lapisan dan anotasi; pemeriksaan visual</p>
+<h4>Definisi &amp; notasi</h4><p>PDF/A adalah profil PDF untuk preservasi dokumen. PDF/A-4e mendukung konten teknik, sedangkan pemilihan profil mengikuti kebutuhan arsip.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor PDF; validasi profil; periksa font, teks, simbol, dan lembar; cocokkan nomor serta revisi dengan manifest. Terima hanya jika validasi lulus dan seluruh lembar terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p>Gambar P-771 revisi D berisi 6 lembar; validasi PDF/A-4e lulus, tetapi simbol diameter pada lembar 4 hilang. Latihan: tentukan tindakan koreksi dan bukti pemeriksaan yang disimpan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kaidah perancangan gambar Buku 23 atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>PDF yang lolos pemeriksaan dipasangkan dengan model pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Mengandalkan status PDF/A tanpa memeriksa isi visual dan teks gambar.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020); ISO 19005-1 (2005).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details><summary><h3>D. Manifest, Hash, dan Bukti Integritas</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pembuktian bahwa berkas arsip tidak berubah sejak rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi perubahan berkas dan mengikatnya pada identitas rilis.</p>
+<h4>Poin bahasan</h4><p>Daftar berkas; ukuran dan format; hash kriptografis; rekam waktu rilis</p>
+<h4>Definisi &amp; notasi</h4><p>Hash adalah ringkasan digital berkas untuk pemeriksaan integritas. H(f) menyatakan hash berkas f, misalnya SHA-256.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung H untuk setiap berkas; simpan nama, ukuran, revisi, dan nilai hash dalam manifest; lindungi manifest; hitung ulang saat pengambilan. Terima bila H awal = H saat diperiksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Rilis AX-900 revisi B menyimpan STEP 8,4 MB dan PDF 1,2 MB; hash PDF berubah setelah penyalinan. Latihan: susun langkah karantina dan pencatatan insiden.</p>
+<h4>Batas Cakupan</h4><p>Ini prosedur integritas arsip, bukan rancangan infrastruktur PDM enterprise atau keputusan bisnis Buku 69.</p>
+<h4>Keterkaitan</h4><p>Manifest menggabungkan hasil identifikasi subbab A dan validasi subbab B-C.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan hash tanpa mengikatnya pada ID rilis dan nama berkas yang jelas.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); Stark (2020).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, faktor beban aplikasi, sifat material pada suhu kerja</li>
-  </ul>
+<details><summary><h3>E. Revisi, Persetujuan, dan Penggantian Rilis</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemisahan rilis historis dari revisi pengganti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mempertahankan riwayat revisi tanpa menimpa pasangan rilis yang telah disahkan.</p>
+<h4>Poin bahasan</h4><p>Identitas revisi; status persetujuan; rujukan pengganti; catatan perubahan</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi menunjukkan status perubahan dokumen, bukan nama berkas sementara. Rilis superseded tetap disimpan sebagai rekaman historis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ajukan perubahan; tinjau model dan PDF bersama; setujui revisi baru; terbitkan pasangan dan manifest baru; tautkan rilis lama sebagai digantikan. Verifikasi tidak ada berkas lama yang tertimpa.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros SHA-62 berpindah dari revisi 02 ke 03 setelah diameter berubah dari 24 mm menjadi 26 mm. Latihan: buat catatan perubahan dan hubungan rilis lama-baru.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kendali dokumen, bukan keputusan bisnis Buku 69 atau konfigurasi PDM enterprise.</p>
+<h4>Keterkaitan</h4><p>Setiap revisi baru harus mengulang validasi STEP dan PDF pada subbab B-C.</p>
+<h4>Kesalahan umum</h4><p>Mengganti berkas lama dengan revisi baru sambil mempertahankan manifest lama.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014); ISO 11442 (2006).</p>
+</details>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi diambil kasus yang memuat pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja, lalu pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Ke depan, hasilnya diteruskan ke "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem frame kontrol fitur: simbol, nilai toleransi, datum pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, pembulatan ke arah aman, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Istilah penyusunnya — pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi diambil kasus yang memuat pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel, lalu pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem analisis toleransi memakai DoE dan studi sensitivitas FEA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, pencatatan angka penentu, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: analisis toleransi memakai DoE dan studi sensitivitas FEA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, keausan berlebih, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Unsur istilah yang menyusunnya (pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi diambil kasus yang memuat pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah, lalu pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: syarat pelumasan awal, ukuran pasang dan suaian, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi yang memuat pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengarsipan Model Netral bersama Gambar PDF sebagai Pasangan Rilis Abadi untuk dipakai pada bab berikutnya, "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>F. Paket Arsip, Pengambilan, dan Pemeriksaan Berkala</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada struktur paket dan uji pemulihan pasangan rilis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan pasangan rilis dapat ditemukan, dibuka, dan diverifikasi kembali.</p>
+<h4>Poin bahasan</h4><p>Struktur direktori; metadata minimum; salinan terkelola; uji pengambilan</p>
+<h4>Definisi &amp; notasi</h4><p>Paket arsip mencakup berkas model, PDF, manifest, dan bukti persetujuan. T adalah jadwal pemeriksaan berkala yang ditetapkan organisasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun paket per ID rilis; simpan pada lokasi terkelola; uji pengambilan sesuai T; buka berkas dan hitung ulang hash; catat hasil. Lulus bila semua berkas tersedia, hash cocok, dan dokumen terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket casing CS-145 revisi F dipulihkan dari arsip setelah 36 bulan; berkas lengkap dan hash cocok. Latihan: rancang daftar periksa uji pengambilan untuk paket lain.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menentukan arsitektur PDM enterprise atau kebijakan retensi korporat Buku 69.</p>
+<h4>Keterkaitan</h4><p>Uji pengambilan memverifikasi manifest subbab D dan status revisi subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengarsipkan berkas tanpa menguji pemulihan dan keterbacaan setelah penyimpanan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006); Stark (2020).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 21: Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dokumentasi dan Manajemen Data Teknik: Format Pertukaran, Revisi, dan PDM" (rumpun Gambar Teknik, CAD, dan Simulasi). Isi bab bergerak melalui latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil; Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil; Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil; Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dokumentasi dan manajemen data teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Pembaca dikenalkan pada kosakata pokoknya — latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Ke depan, hasilnya diteruskan ke "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frame kontrol fitur: simbol, nilai toleransi, datum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, retak permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — kernel ACIS dan Parasolid menopang model CAD padat. Pembaca dikenalkan pada kosakata pokoknya — latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: MMC, LMC, RFS memodifikasi zona toleransi fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil diambil kasus yang memuat latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah, lalu latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil dengan pakem frame kontrol fitur: simbol, nilai toleransi, datum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Pada akhir subbab, pembaca sanggup membedakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: kapasitas beban dinamis, ketersediaan suku cadang, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem kernel ACIS dan Parasolid menopang model CAD padat pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem analisis toleransi memakai DoE dan studi sensitivitas FEA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GD&amp;T: 14 karakteristik geometrik dalam 5 kategori, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, sumber selisih utama, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Unsur istilah yang menyusunnya (latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GD&amp;T: 14 karakteristik geometrik dalam 5 kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil yang memuat latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis toleransi memakai DoE dan studi sensitivitas FEA diterapkan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem MMC, LMC, RFS memodifikasi zona toleransi fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GD&amp;T: 14 karakteristik geometrik dalam 5 kategori); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Pada akhir subbab, pembaca sanggup membedakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: satuan tertukar, jejak kesalahan pada angka lain, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Gambar Teknik, CAD, dan Simulasi: analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frame kontrol fitur: simbol, nilai toleransi, datum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil yang memuat latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem MMC, LMC, RFS memodifikasi zona toleransi fitur diterapkan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kernel ACIS dan Parasolid menopang model CAD padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frame kontrol fitur: simbol, nilai toleransi, datum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, perbandingan antar-kandidat, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Gambar Teknik, CAD, dan Simulasi — analisis toleransi memakai DoE dan studi sensitivitas FEA. Istilah penyusunnya — latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: frame kontrol fitur: simbol, nilai toleransi, datum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil diambil kasus yang memuat latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir, lalu latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem MMC, LMC, RFS memodifikasi zona toleransi fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil dengan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan alasan Teknisnya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Pada akhir subbab, pembaca sanggup membedakan latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), modul atau diametral pitch, diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Gambar Teknik, CAD, dan Simulasi: frame kontrol fitur: simbol, nilai toleransi, datum. Pembaca dikenalkan pada kosakata pokoknya — latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: MMC, LMC, RFS memodifikasi zona toleransi fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem ASME Y14.5 menjadi rujukan dimensi dan toleransi pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke keputusan bisnis perubahan produk (milik Buku 69 (Konstruksi dan Perancangan Mekanikal)), migrasi PDM/PLM tingkat enterprise, keamanan data tingkat lanjut, dan migrasi sistem lama (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Gambar Teknik, CAD, dan Simulasi. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kernel ACIS dan Parasolid menopang model CAD padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menyusun Register Revisi untuk Paket Gambar Pompa Kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MMC, LMC, RFS memodifikasi zona toleransi fitur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini melatih penyusunan register revisi yang konsisten untuk paket gambar pompa kecil.</p>
+<details><summary><h3>A. Menetapkan Identitas Dokumen dan Kolom Register</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada identitas unik dan metadata minimum setiap gambar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun kolom register yang memungkinkan dokumen dikenali dan ditelusuri.</p>
+<h4>Poin bahasan</h4><p>nomor dokumen; judul dan jenis dokumen; revisi dan status; tanggal serta penanggung jawab</p>
+<h4>Definisi &amp; notasi</h4><p>Register adalah daftar terkendali dokumen dalam satu paket. ID menunjukkan identitas dokumen, sedangkan Rev menunjukkan revisinya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat ID, judul, Rev, status, tanggal, dan penyetuju; periksa ID unik; cocokkan kolom dengan blok judul; pastikan tidak ada nilai wajib kosong.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: P-120-DWG-001, “Rumah pompa”, Rev A. Latihan: buat kolom register untuk enam gambar dengan ID berbeda.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membatasi metadata pada register, bukan aturan pemodelan Buku 22 atau klasifikasi produk Buku 23.</p>
+<h4>Keterkaitan</h4><p>Kolom ini menjadi dasar pengendalian revisi pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan judul sebagai pengganti ID unik membuat dokumen sulit ditelusuri.</p>
+<p><strong>Sumber:</strong> ISO 7200 (2004), Data fields in title blocks and document headers; ISO 11442 (2006), Technical product documentation - Document management.</p>
 </details>
+<details><summary><h3>B. Menentukan Urutan dan Status Revisi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada urutan revisi dan makna status penerbitan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan revisi berikutnya tanpa menimpa riwayat yang telah diterbitkan.</p>
+<h4>Poin bahasan</h4><p>skema huruf atau angka; status draf dan terbit; revisi aktif; larangan penggunaan salinan usang</p>
+<h4>Definisi &amp; notasi</h4><p>Revisi adalah penanda perubahan dokumen terkendali. Status “Terbit” menunjukkan dokumen disahkan untuk penggunaan sesuai tujuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan skema yang disepakati; pertahankan revisi terbit terakhir; naikkan penanda saat perubahan disetujui; verifikasi urutan dan status sebelum distribusi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: P-120-DWG-004 berubah dari Rev 02 ke Rev 03 setelah lubang baut digeser 4 mm. Latihan: tentukan revisi dan status untuk satu draf yang belum disetujui.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan keputusan bisnis Buku 69 tentang otorisasi organisasi.</p>
+<h4>Keterkaitan</h4><p>Skema revisi yang ditetapkan dipakai untuk pencatatan alasan pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menerbitkan perubahan dengan penanda lama mengaburkan versi yang berlaku.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents; ISO 11442 (2006), Technical product documentation - Document management.</p>
+</details>
+<details><summary><h3>C. Mencatat Alasan dan Ringkasan Perubahan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada catatan perubahan yang ringkas, spesifik, dan dapat diperiksa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan setiap revisi dengan perubahan teknis yang dapat ditelusuri.</p>
+<h4>Poin bahasan</h4><p>lokasi perubahan; alasan teknis; dampak pada dokumen terkait; identitas pengusul dan pemeriksa</p>
+<h4>Definisi &amp; notasi</h4><p>Catatan perubahan merangkum apa yang berubah dan mengapa. Nomor zona atau penunjuk fitur membantu menemukan perubahan pada gambar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi fitur; tulis kondisi lama dan baru; sebutkan alasan serta dampak; cocokkan catatan dengan tanda revisi pada gambar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: P-120-DWG-007 Rev B, zona C3, diameter port buang berubah dari 18 mm menjadi 20 mm untuk menyamai sambungan. Latihan: tulis catatan perubahan untuk pemindahan penyangga 6 mm.</p>
+<h4>Batas Cakupan</h4><p>Bab ini mencatat alasan teknis, bukan analisis desain mendalam Buku 22.</p>
+<h4>Keterkaitan</h4><p>Catatan ini menjadi masukan pemeriksaan konsistensi lintas dokumen pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Catatan “diperbarui” tanpa lokasi dan alasan tidak mendukung audit.</p>
+<p><strong>Sumber:</strong> ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents; ISO 7200 (2004), Data fields in title blocks and document headers.</p>
+</details>
+<details><summary><h3>D. Memeriksa Konsistensi Antarlembar dan Daftar Komponen</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada dampak revisi terhadap lembar dan daftar komponen terkait.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menemukan ketidaksesuaian sebelum paket gambar diterbitkan.</p>
+<h4>Poin bahasan</h4><p>rujukan antarlembar; nomor komponen; dimensi antarmuka; daftar gambar terdampak</p>
+<h4>Definisi &amp; notasi</h4><p>Dokumen terkait adalah dokumen yang merujuk atau bergantung pada informasi yang berubah. Matriks dampak mencatat hubungan tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai objek yang berubah; telusuri rujukan; bandingkan nomor dan nilai teknis; catat hasil lulus atau temuan dan tutup temuan sebelum rilis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: revisi impeler P-120-DWG-012 mengubah nomor komponen dari 31-08 menjadi 31-09; periksa lembar rakitan dan daftar komponen. Latihan: buat daftar dua dokumen terdampak perubahan poros 12 mm.</p>
+<h4>Batas Cakupan</h4><p>Bab ini memeriksa keterkaitan dokumen, bukan klasifikasi atau struktur produk Buku 23.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan dipakai untuk memilih berkas pertukaran pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Memperbarui gambar utama tanpa menyelaraskan daftar komponen menyebabkan paket saling bertentangan.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management (Volume 1), 4th ed., Springer.</p>
+</details>
+<details><summary><h3>E. Menyiapkan Berkas Pertukaran dan Bukti Terbit</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada berkas yang dibagikan dan kecocokannya dengan register.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan penerima memperoleh berkas yang benar, terbaca, dan terlacak.</p>
+<h4>Poin bahasan</h4><p>format netral; nama berkas; paket terbit; bukti pemeriksaan</p>
+<h4>Definisi &amp; notasi</h4><p>Berkas pertukaran membawa representasi dokumen ke sistem atau pihak lain. Paket terbit mengikat berkas pada ID dan revisi register.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekspor format yang disepakati; cocokkan nama dan revisi; buka berkas untuk pemeriksaan visual; arsipkan hasil pemeriksaan bersama catatan distribusi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: P-120-DWG-015 Rev C diekspor sebagai PDF/A-4e dan STEP AP242 untuk geometri impeler berdiameter 86 mm. Latihan: susun daftar berkas bagi satu gambar rakitan dan satu model.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membatasi pertukaran pada berkas, bukan implementasi PDM enterprise.</p>
+<h4>Keterkaitan</h4><p>Daftar berkas terbit digunakan saat mengarsipkan riwayat pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Nama berkas yang tidak memuat revisi meningkatkan risiko penggunaan salinan keliru.</p>
+<p><strong>Sumber:</strong> ISO 19005-4 (2020), PDF/A-4e for Engineering; ISO 10303-242 (2022), STEP AP242 Edition 3: Managed model-based 3D engineering.</p>
+</details>
+<details><summary><h3>F. Mengarsipkan Riwayat Revisi dan Salinan Usang</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeliharaan jejak perubahan dan pemisahan versi lama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga bukti revisi sebelumnya tanpa mencampurkannya dengan dokumen aktif.</p>
+<h4>Poin bahasan</h4><p>riwayat revisi; lokasi arsip; status digantikan; hak akses dan temu balik</p>
+<h4>Definisi &amp; notasi</h4><p>Salinan usang adalah berkas yang telah digantikan oleh revisi lebih baru. Arsip mempertahankan rekaman terdahulu untuk penelusuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan berkas terbit dan catatannya; ubah status versi lama menjadi digantikan; batasi akses sesuai prosedur; uji temu balik berdasarkan ID dan revisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: P-120-DWG-019 Rev 1 digantikan Rev 2 setelah ketebalan pelat berubah dari 3,0 mm menjadi 3,5 mm. Latihan: tentukan data minimum untuk menemukan kembali Rev 1.</p>
+<h4>Batas Cakupan</h4><p>Bab ini membahas arsip paket, bukan kebijakan retensi enterprise Buku 69.</p>
+<h4>Keterkaitan</h4><p>Arsip yang tertib mendukung audit register pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Menghapus versi terdahulu menghilangkan bukti dasar keputusan revisi.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; Stark (2020), Product Lifecycle Management (Volume 1), 4th ed., Springer.</p>
+</details>
+<details><summary><h3>G. Mengaudit Register dan Menutup Latihan Paket Pompa</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan akhir register sebagai dasar rilis paket.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap dokumen paket memiliki identitas, revisi, status, dan bukti yang sesuai.</p>
+<h4>Poin bahasan</h4><p>kelengkapan kolom; konsistensi revisi; temuan terbuka; persetujuan dan tanggal rilis</p>
+<h4>Definisi &amp; notasi</h4><p>Audit register adalah pemeriksaan sistematis atas daftar dan berkas pendukung. Temuan adalah ketidaksesuaian yang harus ditutup sebelum rilis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung dokumen terdaftar dan berkas tersedia; cocokkan ID serta revisi; catat temuan dan penanggung jawab; rilis hanya jika temuan kritis = 0 dan penyetuju tercatat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: paket P-120 berisi 8 dokumen, tetapi satu PDF bertanda Rev D sementara register menyatakan Rev C. Latihan: tandai paket lulus atau gagal dan tulis tindakan koreksi.</p>
+<h4>Batas Cakupan</h4><p>Bab ini menetapkan pemeriksaan paket latihan, bukan keputusan bisnis Buku 69 atau konfigurasi PDM enterprise.</p>
+<h4>Keterkaitan</h4><p>Audit menggabungkan identitas, perubahan, pertukaran, dan arsip dari subbab A sampai F.</p>
+<h4>Kesalahan umum</h4><p>Menganggap jumlah berkas cocok sebagai bukti bahwa revisinya juga benar.</p>
+<p><strong>Sumber:</strong> ISO 11442 (2006), Technical product documentation - Document management; ASME Y14.35 (2014), Revision of Engineering Drawings and Associated Documents.</p>
+</details>
+</details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+<li>ASME Y14.35. (2014). <em>Revision of Engineering Drawings and Associated Documents</em>. American Society of Mechanical Engineers.</li>
+<li>ISO 7200. (2004). <em>Technical product documentation - Data fields in title blocks and document headers</em>. International Organization for Standardization.</li>
+<li>ISO 10303-242. (2022). <em>Industrial automation systems and integration - Product data representation and exchange - Part 242: Application protocol: Managed model-based 3D engineering</em> (Edition 3). International Organization for Standardization.</li>
+<li>ISO 11442. (2006). <em>Technical product documentation - Document management</em>. International Organization for Standardization.</li>
+<li>ISO 14739-1. (2014). <em>Document management - 3D use of Product Representation Compact (PRC) format - Part 1: PRC 10001</em>. International Organization for Standardization.</li>
+<li>ISO 19005-1. (2005). <em>Document management - Electronic document file format for long-term preservation - Part 1: Use of PDF 1.4 (PDF/A-1)</em>. International Organization for Standardization.</li>
+<li>ISO 19005-4. (2020). <em>Document management - Electronic document file format for long-term preservation - Part 4: Use of PDF 2.0 (PDF/A-4)</em>. International Organization for Standardization.</li>
+<li>Stark, J. (2020). <em>Product Lifecycle Management (Volume 1): 21st Century Paradigm for Product Realisation</em> (4th ed.). Springer.</li>
+</ul>
