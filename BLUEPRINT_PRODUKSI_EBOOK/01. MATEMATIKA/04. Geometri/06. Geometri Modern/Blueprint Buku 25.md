@@ -248,9 +248,9 @@ Sebagai pemeriksaan, entri baris $R^3$, kolom $R$ adalah $R^4=I$. Maka invers $R
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Dalam $f\circ g$, transformasi $g$ diterapkan lebih dahulu, kemudian hasilnya dikenai $f$.</li>
-  <li>Dua transformasi $f$ dan $g$ komutatif jika $f\circ g=g\circ f$ untuk setiap titik dalam bidang.</li>
-  <li>Kesamaan hasil pada satu titik saja belum membuktikan bahwa dua komposisi sama sebagai transformasi.</li>
+<li>Dalam $f\circ g$, transformasi $g$ diterapkan lebih dahulu, kemudian hasilnya dikenai $f$.</li>
+<li>Dua transformasi $f$ dan $g$ komutatif jika $f\circ g=g\circ f$ untuk setiap titik dalam bidang.</li>
+<li>Kesamaan hasil pada satu titik saja belum membuktikan bahwa dua komposisi sama sebagai transformasi.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -261,9 +261,9 @@ Sebagai pemeriksaan, entri baris $R^3$, kolom $R$ adalah $R^4=I$. Maka invers $R
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Misalkan $f(x,y)=(x,-y)$ adalah pencerminan terhadap sumbu $x$ dan $g(x,y)=(x,y+1)$ adalah translasi satu satuan ke atas. Pada $P=(0,0)$, diperoleh $(f\circ g)(P)=f(0,1)=(0,-1)$, sedangkan $(g\circ f)(P)=g(0,0)=(0,1)$. Karena hasilnya berbeda, $f$ dan $g$ tidak komutatif.</li>
-  <li><strong>Latihan 1:</strong> Bandingkan $f\circ g$ dan $g\circ f$ jika $f(x,y)=(-x,y)$ dan $g(x,y)=(x+2,y)$. Tentukan apakah kedua transformasi komutatif.</li>
-  <li><strong>Latihan 2:</strong> Ambil rotasi $90^\circ$ berpusat di titik asal dan rotasi $180^\circ$ dengan pusat yang sama. Periksa apakah kedua rotasi komutatif dengan menuliskan matriksnya.</li>
+<li><strong>Contoh terhitung:</strong> Misalkan $f(x,y)=(x,-y)$ adalah pencerminan terhadap sumbu $x$ dan $g(x,y)=(x,y+1)$ adalah translasi satu satuan ke atas. Pada $P=(0,0)$, diperoleh $(f\circ g)(P)=f(0,1)=(0,-1)$, sedangkan $(g\circ f)(P)=g(0,0)=(0,1)$. Karena hasilnya berbeda, $f$ dan $g$ tidak komutatif.</li>
+<li><strong>Latihan 1:</strong> Bandingkan $f\circ g$ dan $g\circ f$ jika $f(x,y)=(-x,y)$ dan $g(x,y)=(x+2,y)$. Tentukan apakah kedua transformasi komutatif.</li>
+<li><strong>Latihan 2:</strong> Ambil rotasi $90^\circ$ berpusat di titik asal dan rotasi $180^\circ$ dengan pusat yang sama. Periksa apakah kedua rotasi komutatif dengan menuliskan matriksnya.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -289,9 +289,9 @@ Sebagai pemeriksaan, entri baris $R^3$, kolom $R$ adalah $R^4=I$. Maka invers $R
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Rotasi berpusat di titik asal dapat ditulis sebagai perkalian matriks.</li>
-  <li>Translasi menambahkan vektor pada koordinat titik.</li>
-  <li>Komposisi transformasi affine dapat dihitung dengan menerapkan aturan terdalam lebih dahulu.</li>
+<li>Rotasi berpusat di titik asal dapat ditulis sebagai perkalian matriks.</li>
+<li>Translasi menambahkan vektor pada koordinat titik.</li>
+<li>Komposisi transformasi affine dapat dihitung dengan menerapkan aturan terdalam lebih dahulu.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -302,9 +302,9 @@ Sebagai pemeriksaan, entri baris $R^3$, kolom $R$ adalah $R^4=I$. Maka invers $R
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Ambil $P=(1,0)$. Untuk $T\circ R$, diperoleh $R(P)=(0,1)$ dan kemudian $T(0,1)=(1,1)$. Untuk $R\circ T$, diperoleh $T(P)=(2,0)$ dan kemudian $R(2,0)=(0,2)$. Jadi, $(T\circ R)(1,0)=(1,1)$, sedangkan $(R\circ T)(1,0)=(0,2)$.</li>
-  <li><strong>Latihan 1:</strong> Dengan $R(x,y)=(-y,x)$ dan $T(x,y)=(x,y+2)$, hitung $(T\circ R)(2,1)$ dan $(R\circ T)(2,1)$.</li>
-  <li><strong>Latihan 2:</strong> Tentukan rumus umum untuk $T\circ R$ dan $R\circ T$ pada contoh utama, lalu cari semua titik $P=(x,y)$ yang kebetulan memiliki hasil sama pada kedua urutan.</li>
+<li><strong>Contoh terhitung:</strong> Ambil $P=(1,0)$. Untuk $T\circ R$, diperoleh $R(P)=(0,1)$ dan kemudian $T(0,1)=(1,1)$. Untuk $R\circ T$, diperoleh $T(P)=(2,0)$ dan kemudian $R(2,0)=(0,2)$. Jadi, $(T\circ R)(1,0)=(1,1)$, sedangkan $(R\circ T)(1,0)=(0,2)$.</li>
+<li><strong>Latihan 1:</strong> Dengan $R(x,y)=(-y,x)$ dan $T(x,y)=(x,y+2)$, hitung $(T\circ R)(2,1)$ dan $(R\circ T)(2,1)$.</li>
+<li><strong>Latihan 2:</strong> Tentukan rumus umum untuk $T\circ R$ dan $R\circ T$ pada contoh utama, lalu cari semua titik $P=(x,y)$ yang kebetulan memiliki hasil sama pada kedua urutan.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -330,9 +330,9 @@ Sebagai pemeriksaan, entri baris $R^3$, kolom $R$ adalah $R^4=I$. Maka invers $R
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Rumus umum mengungkapkan bagaimana setiap koordinat berubah pada seluruh bidang.</li>
-  <li>Satu titik dengan hasil berbeda cukup untuk membuktikan dua pemetaan tidak sama.</li>
-  <li>Dua pemetaan yang tidak sama masih dapat berimpit pada sejumlah titik tertentu.</li>
+<li>Rumus umum mengungkapkan bagaimana setiap koordinat berubah pada seluruh bidang.</li>
+<li>Satu titik dengan hasil berbeda cukup untuk membuktikan dua pemetaan tidak sama.</li>
+<li>Dua pemetaan yang tidak sama masih dapat berimpit pada sejumlah titik tertentu.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -350,9 +350,9 @@ Kedua hasil selalu berbeda pada koordinat kedua sebesar $2$, sehingga tidak ada 
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Untuk $P=(3,2)$, diperoleh $(f\circ g)(P)=(3,-3)$ dan $(g\circ f)(P)=(3,-1)$. Selisih koordinat kedua adalah $-2$, sesuai dengan perbandingan rumus umum. Karena koordinat kedua berbeda untuk setiap $y$, kedua komposisi tidak berimpit pada titik mana pun.</li>
-  <li><strong>Latihan 1:</strong> Misalkan $a(x,y)=(x+1,y)$ dan $b(x,y)=(-x,y)$. Turunkan rumus $a\circ b$ dan $b\circ a$, kemudian tentukan titik-titik tempat kedua hasil sama.</li>
-  <li><strong>Latihan 2:</strong> Untuk $u(x,y)=(x+2,y)$ dan $v(x,y)=(x,y+3)$, hitung kedua urutan dan jelaskan mengapa hasilnya sama untuk semua titik.</li>
+<li><strong>Contoh terhitung:</strong> Untuk $P=(3,2)$, diperoleh $(f\circ g)(P)=(3,-3)$ dan $(g\circ f)(P)=(3,-1)$. Selisih koordinat kedua adalah $-2$, sesuai dengan perbandingan rumus umum. Karena koordinat kedua berbeda untuk setiap $y$, kedua komposisi tidak berimpit pada titik mana pun.</li>
+<li><strong>Latihan 1:</strong> Misalkan $a(x,y)=(x+1,y)$ dan $b(x,y)=(-x,y)$. Turunkan rumus $a\circ b$ dan $b\circ a$, kemudian tentukan titik-titik tempat kedua hasil sama.</li>
+<li><strong>Latihan 2:</strong> Untuk $u(x,y)=(x+2,y)$ dan $v(x,y)=(x,y+3)$, hitung kedua urutan dan jelaskan mengapa hasilnya sama untuk semua titik.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -378,9 +378,9 @@ Kedua hasil selalu berbeda pada koordinat kedua sebesar $2$, sehingga tidak ada 
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Urutan transformasi perlu ditandai pada setiap tahap, misalnya $P\to g(P)\to f(g(P))$.</li>
-  <li>Segitiga atau bangun berlabel membantu melacak titik bersesuaian setelah transformasi.</li>
-  <li>Untuk isometri, panjang sisi dan besar sudut bangun dipertahankan, tetapi posisi dan orientasi dapat berubah.</li>
+<li>Urutan transformasi perlu ditandai pada setiap tahap, misalnya $P\to g(P)\to f(g(P))$.</li>
+<li>Segitiga atau bangun berlabel membantu melacak titik bersesuaian setelah transformasi.</li>
+<li>Untuk isometri, panjang sisi dan besar sudut bangun dipertahankan, tetapi posisi dan orientasi dapat berubah.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -391,9 +391,9 @@ Kedua hasil selalu berbeda pada koordinat kedua sebesar $2$, sehingga tidak ada 
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Ambil segitiga dengan $A=(0,0)$, $B=(1,0)$, dan $C=(0,1)$; gunakan $f(x,y)=(x,-y)$ dan $g(x,y)=(x,y+1)$. Untuk $f\circ g$, titik-titik bayangannya ialah $A'=(0,-1)$, $B'=(1,-1)$, dan $C'=(0,-2)$. Untuk $g\circ f$, hasilnya ialah $A''=(0,1)$, $B''=(1,1)$, dan $C''=(0,2)$. Kedua segitiga kongruen, tetapi terletak pada posisi berbeda. Panjang setiap sisi tetap, misalnya $|A'B'|=|A''B''|=1$.</li>
-  <li><strong>Latihan 1:</strong> Gambarkan persegi dengan titik sudut $(0,0)$, $(1,0)$, $(1,1)$, dan $(0,1)$. Terapkan pencerminan terhadap sumbu $x$ dan translasi $(2,0)$ dalam kedua urutan, lalu bandingkan posisi hasilnya.</li>
-  <li><strong>Latihan 2:</strong> Buat sketsa rotasi $90^\circ$ berpusat di titik asal dan translasi $(1,0)$ pada titik $(1,0)$ dalam kedua urutan. Cocokkan sketsa dengan koordinat hasil pada subbab B.</li>
+<li><strong>Contoh terhitung:</strong> Ambil segitiga dengan $A=(0,0)$, $B=(1,0)$, dan $C=(0,1)$; gunakan $f(x,y)=(x,-y)$ dan $g(x,y)=(x,y+1)$. Untuk $f\circ g$, titik-titik bayangannya ialah $A'=(0,-1)$, $B'=(1,-1)$, dan $C'=(0,-2)$. Untuk $g\circ f$, hasilnya ialah $A''=(0,1)$, $B''=(1,1)$, dan $C''=(0,2)$. Kedua segitiga kongruen, tetapi terletak pada posisi berbeda. Panjang setiap sisi tetap, misalnya $|A'B'|=|A''B''|=1$.</li>
+<li><strong>Latihan 1:</strong> Gambarkan persegi dengan titik sudut $(0,0)$, $(1,0)$, $(1,1)$, dan $(0,1)$. Terapkan pencerminan terhadap sumbu $x$ dan translasi $(2,0)$ dalam kedua urutan, lalu bandingkan posisi hasilnya.</li>
+<li><strong>Latihan 2:</strong> Buat sketsa rotasi $90^\circ$ berpusat di titik asal dan translasi $(1,0)$ pada titik $(1,0)$ dalam kedua urutan. Cocokkan sketsa dengan koordinat hasil pada subbab B.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -419,10 +419,10 @@ Kedua hasil selalu berbeda pada koordinat kedua sebesar $2$, sehingga tidak ada 
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Isometri mempertahankan jarak, dan komposisi dua isometri tetap merupakan isometri.</li>
-  <li>Pemetaan identitas dan invers dari isometri bidang juga merupakan isometri.</li>
-  <li>Komposisi fungsi bersifat asosiatif, tetapi umumnya tidak komutatif.</li>
-  <li>Simetri suatu bangun membentuk grup jika komposisi yang dimaksud tetap berada dalam himpunan simetri bangun tersebut.</li>
+<li>Isometri mempertahankan jarak, dan komposisi dua isometri tetap merupakan isometri.</li>
+<li>Pemetaan identitas dan invers dari isometri bidang juga merupakan isometri.</li>
+<li>Komposisi fungsi bersifat asosiatif, tetapi umumnya tidak komutatif.</li>
+<li>Simetri suatu bangun membentuk grup jika komposisi yang dimaksud tetap berada dalam himpunan simetri bangun tersebut.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -444,9 +444,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Pertimbangkan simetri persegi yang berpusat di titik asal dengan titik sudut $(1,1)$, $(-1,1)$, $(-1,-1)$, dan $(1,-1)$. Rotasi $r(x,y)=(-y,x)$ serta pencerminan $s(x,y)=(x,-y)$ mempertahankan persegi. Keduanya memiliki invers di dalam himpunan simetri: $r^{-1}(x,y)=(y,-x)$ dan $s^{-1}=s$. Komposisinya juga simetri persegi. Sebagai pemeriksaan urutan, $(r\circ s)(1,1)=r(1,-1)=(1,1)$, sedangkan $(s\circ r)(1,1)=s(-1,1)=(-1,-1)$. Jadi, grup simetri persegi memenuhi sifat grup meskipun kedua unsur ini tidak komutatif.</li>
-  <li><strong>Latihan 1:</strong> Tunjukkan bahwa komposisi dua isometri bidang mempertahankan jarak dengan memakai definisi isometri.</li>
-  <li><strong>Latihan 2:</strong> Untuk rotasi $r(x,y)=(-y,x)$, tuliskan $r^2$, $r^3$, dan $r^4$. Tentukan identitas dan invers $r$ di antara rotasi-rotasi tersebut.</li>
+<li><strong>Contoh terhitung:</strong> Pertimbangkan simetri persegi yang berpusat di titik asal dengan titik sudut $(1,1)$, $(-1,1)$, $(-1,-1)$, dan $(1,-1)$. Rotasi $r(x,y)=(-y,x)$ serta pencerminan $s(x,y)=(x,-y)$ mempertahankan persegi. Keduanya memiliki invers di dalam himpunan simetri: $r^{-1}(x,y)=(y,-x)$ dan $s^{-1}=s$. Komposisinya juga simetri persegi. Sebagai pemeriksaan urutan, $(r\circ s)(1,1)=r(1,-1)=(1,1)$, sedangkan $(s\circ r)(1,1)=s(-1,1)=(-1,-1)$. Jadi, grup simetri persegi memenuhi sifat grup meskipun kedua unsur ini tidak komutatif.</li>
+<li><strong>Latihan 1:</strong> Tunjukkan bahwa komposisi dua isometri bidang mempertahankan jarak dengan memakai definisi isometri.</li>
+<li><strong>Latihan 2:</strong> Untuk rotasi $r(x,y)=(-y,x)$, tuliskan $r^2$, $r^3$, dan $r^4$. Tentukan identitas dan invers $r$ di antara rotasi-rotasi tersebut.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -479,9 +479,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Identitas mempertahankan setiap titik pada bidang.</li>
-  <li>Komposisi dengan identitas tidak mengubah hasil transformasi lain.</li>
-  <li>Identitas pada bidang dapat ditulis sebagai fungsi koordinat atau matriks homogen.</li>
+<li>Identitas mempertahankan setiap titik pada bidang.</li>
+<li>Komposisi dengan identitas tidak mengubah hasil transformasi lain.</li>
+<li>Identitas pada bidang dapat ditulis sebagai fungsi koordinat atau matriks homogen.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -492,9 +492,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Misalkan $T(x,y)=(x+4,y-2)$ dan $P=(-1,3)$. Diperoleh $T(P)=(3,1)$. Selanjutnya, $(I\circ T)(P)=I(3,1)=(3,1)$ dan $(T\circ I)(P)=T(-1,3)=(3,1)$. Hasil akhirnya pada kedua komposisi adalah $(3,1)$.</li>
-  <li><strong>Latihan 1:</strong> Tuliskan hasil $I(7,-5)$ dan jelaskan mengapa titik tersebut tidak berpindah.</li>
-  <li><strong>Latihan 2:</strong> Jika $S(x,y)=(2x,y+1)$, hitung $(I\circ S)(3,2)$ dan $(S\circ I)(3,2)$.</li>
+<li><strong>Contoh terhitung:</strong> Misalkan $T(x,y)=(x+4,y-2)$ dan $P=(-1,3)$. Diperoleh $T(P)=(3,1)$. Selanjutnya, $(I\circ T)(P)=I(3,1)=(3,1)$ dan $(T\circ I)(P)=T(-1,3)=(3,1)$. Hasil akhirnya pada kedua komposisi adalah $(3,1)$.</li>
+<li><strong>Latihan 1:</strong> Tuliskan hasil $I(7,-5)$ dan jelaskan mengapa titik tersebut tidak berpindah.</li>
+<li><strong>Latihan 2:</strong> Jika $S(x,y)=(2x,y+1)$, hitung $(I\circ S)(3,2)$ dan $(S\circ I)(3,2)$.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -520,9 +520,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Invers mengembalikan citra suatu titik ke titik asalnya.</li>
-  <li>Transformasi harus bijektif agar memiliki invers sebagai fungsi pada bidang yang sama.</li>
-  <li>Komposisi transformasi dengan invers menghasilkan identitas pada kedua urutan.</li>
+<li>Invers mengembalikan citra suatu titik ke titik asalnya.</li>
+<li>Transformasi harus bijektif agar memiliki invers sebagai fungsi pada bidang yang sama.</li>
+<li>Komposisi transformasi dengan invers menghasilkan identitas pada kedua urutan.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -533,9 +533,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Ambil $T(x,y)=(2x+1,y-3)$. Misalkan $(u,v)=T(x,y)$, sehingga $u=2x+1$ dan $v=y-3$. Maka $x=(u-1)/2$ dan $y=v+3$, jadi $T^{-1}(u,v)=((u-1)/2,v+3)$. Pemeriksaan memberi $T^{-1}(T(x,y))=((2x+1-1)/2,y-3+3)=(x,y)$ dan $T(T^{-1}(u,v))=(u,v)$. Jadi inversnya benar.</li>
-  <li><strong>Latihan 1:</strong> Tentukan invers transformasi $R(x,y)=(x-5,3y)$ dan periksa satu komposisi.</li>
-  <li><strong>Latihan 2:</strong> Apakah $Q(x,y)=(x^2,y)$ memiliki invers sebagai fungsi dari seluruh bidang ke seluruh bidang? Jelaskan dengan mempertimbangkan titik-titik yang berbeda.</li>
+<li><strong>Contoh terhitung:</strong> Ambil $T(x,y)=(2x+1,y-3)$. Misalkan $(u,v)=T(x,y)$, sehingga $u=2x+1$ dan $v=y-3$. Maka $x=(u-1)/2$ dan $y=v+3$, jadi $T^{-1}(u,v)=((u-1)/2,v+3)$. Pemeriksaan memberi $T^{-1}(T(x,y))=((2x+1-1)/2,y-3+3)=(x,y)$ dan $T(T^{-1}(u,v))=(u,v)$. Jadi inversnya benar.</li>
+<li><strong>Latihan 1:</strong> Tentukan invers transformasi $R(x,y)=(x-5,3y)$ dan periksa satu komposisi.</li>
+<li><strong>Latihan 2:</strong> Apakah $Q(x,y)=(x^2,y)$ memiliki invers sebagai fungsi dari seluruh bidang ke seluruh bidang? Jelaskan dengan mempertimbangkan titik-titik yang berbeda.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -561,9 +561,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Translasi oleh vektor tetap memindahkan semua titik dengan perpindahan yang sama.</li>
-  <li>Invers translasi menggunakan vektor yang berlawanan arah.</li>
-  <li>Dua translasi berkomposisi menjadi translasi oleh jumlah vektornya.</li>
+<li>Translasi oleh vektor tetap memindahkan semua titik dengan perpindahan yang sama.</li>
+<li>Invers translasi menggunakan vektor yang berlawanan arah.</li>
+<li>Dua translasi berkomposisi menjadi translasi oleh jumlah vektornya.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -574,9 +574,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Translasi $T(x,y)=(x+6,y-4)$ memiliki vektor $(6,-4)$. Vektor lawannya adalah $(-6,4)$, sehingga $T^{-1}(x,y)=(x-6,y+4)$. Untuk $P=(2,5)$, diperoleh $T(P)=(8,1)$ lalu $T^{-1}(8,1)=(2,5)$. Jadi titik kembali ke posisi awal.</li>
-  <li><strong>Latihan 1:</strong> Tentukan invers translasi $U(x,y)=(x-3,y+8)$ dan hitung $U^{-1}(-1,10)$.</li>
-  <li><strong>Latihan 2:</strong> Translasi pertama memiliki vektor $(4,-2)$ dan translasi kedua memiliki vektor $(-7,5)$. Tentukan vektor translasi komposisinya dan invers komposisi tersebut.</li>
+<li><strong>Contoh terhitung:</strong> Translasi $T(x,y)=(x+6,y-4)$ memiliki vektor $(6,-4)$. Vektor lawannya adalah $(-6,4)$, sehingga $T^{-1}(x,y)=(x-6,y+4)$. Untuk $P=(2,5)$, diperoleh $T(P)=(8,1)$ lalu $T^{-1}(8,1)=(2,5)$. Jadi titik kembali ke posisi awal.</li>
+<li><strong>Latihan 1:</strong> Tentukan invers translasi $U(x,y)=(x-3,y+8)$ dan hitung $U^{-1}(-1,10)$.</li>
+<li><strong>Latihan 2:</strong> Translasi pertama memiliki vektor $(4,-2)$ dan translasi kedua memiliki vektor $(-7,5)$. Tentukan vektor translasi komposisinya dan invers komposisi tersebut.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -602,9 +602,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Pemeriksaan utama dilakukan dengan menyederhanakan $T^{-1}\circ T$ dan $T\circ T^{-1}$.</li>
-  <li>Contoh koordinat dapat membantu menemukan kesalahan hitung atau tanda.</li>
-  <li>Kesamaan hasil pada satu titik saja belum membuktikan bahwa dua transformasi saling invers.</li>
+<li>Pemeriksaan utama dilakukan dengan menyederhanakan $T^{-1}\circ T$ dan $T\circ T^{-1}$.</li>
+<li>Contoh koordinat dapat membantu menemukan kesalahan hitung atau tanda.</li>
+<li>Kesamaan hasil pada satu titik saja belum membuktikan bahwa dua transformasi saling invers.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -615,9 +615,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Diberikan $T(x,y)=(x+2y,3y)$ dan kandidat $S(u,v)=(u-2v/3,v/3)$. Komposisi pertama adalah $S(T(x,y))=S(x+2y,3y)=(x+2y-2(3y)/3,3y/3)=(x,y)$. Komposisi kedua adalah $T(S(u,v))=T(u-2v/3,v/3)=((u-2v/3)+2v/3,3v/3)=(u,v)$. Kedua komposisi merupakan identitas, sehingga $S=T^{-1}$.</li>
-  <li><strong>Latihan 1:</strong> Uji apakah $S(x,y)=(x+1,y-2)$ merupakan invers dari $T(x,y)=(x-1,y+2)$ dengan menghitung kedua komposisi.</li>
-  <li><strong>Latihan 2:</strong> Seseorang menyatakan bahwa invers $T(x,y)=(x+3,2y)$ adalah $S(x,y)=(x-3,y/2)$. Periksa pernyataan itu melalui kedua komposisi.</li>
+<li><strong>Contoh terhitung:</strong> Diberikan $T(x,y)=(x+2y,3y)$ dan kandidat $S(u,v)=(u-2v/3,v/3)$. Komposisi pertama adalah $S(T(x,y))=S(x+2y,3y)=(x+2y-2(3y)/3,3y/3)=(x,y)$. Komposisi kedua adalah $T(S(u,v))=T(u-2v/3,v/3)=((u-2v/3)+2v/3,3v/3)=(u,v)$. Kedua komposisi merupakan identitas, sehingga $S=T^{-1}$.</li>
+<li><strong>Latihan 1:</strong> Uji apakah $S(x,y)=(x+1,y-2)$ merupakan invers dari $T(x,y)=(x-1,y+2)$ dengan menghitung kedua komposisi.</li>
+<li><strong>Latihan 2:</strong> Seseorang menyatakan bahwa invers $T(x,y)=(x+3,2y)$ adalah $S(x,y)=(x-3,y/2)$. Periksa pernyataan itu melalui kedua komposisi.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -643,9 +643,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Nyatakan transformasi dan invers sebagai aturan koordinat atau notasi vektor yang jelas.</li>
-  <li>Bedakan komposisi fungsi dari operasi pada koordinat.</li>
-  <li>Sertakan pemeriksaan komposisi agar klaim invers dapat diverifikasi.</li>
+<li>Nyatakan transformasi dan invers sebagai aturan koordinat atau notasi vektor yang jelas.</li>
+<li>Bedakan komposisi fungsi dari operasi pada koordinat.</li>
+<li>Sertakan pemeriksaan komposisi agar klaim invers dapat diverifikasi.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -656,9 +656,9 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-  <li><strong>Contoh terhitung:</strong> Misalkan $T_{\mathbf{v}}(x,y)=(x-5,y+2)$ dengan $\mathbf{v}=(-5,2)$. Maka $T_{\mathbf{v}}^{-1}=T_{-\mathbf{v}}$, sehingga $T_{\mathbf{v}}^{-1}(x,y)=(x+5,y-2)$. Untuk $P=(1,4)$, lintasannya ialah $(1,4)\mapsto(-4,6)\mapsto(1,4)$. Secara umum, $T_{\mathbf{v}}^{-1}(T_{\mathbf{v}}(x,y))=(x-5+5,y+2-2)=(x,y)$ dan $T_{\mathbf{v}}(T_{\mathbf{v}}^{-1}(x,y))=(x+5-5,y-2+2)=(x,y)$.</li>
-  <li><strong>Latihan 1:</strong> Tuliskan jawaban lengkap untuk invers $T(x,y)=(x+9,y-1)$, termasuk satu pemeriksaan komposisi.</li>
-  <li><strong>Latihan 2:</strong> Buat format jawaban singkat untuk menunjukkan bahwa sebuah kandidat $S$ merupakan invers dari $T$, lalu terapkan format itu pada $T(x,y)=(x-2,y+7)$.</li>
+<li><strong>Contoh terhitung:</strong> Misalkan $T_{\mathbf{v}}(x,y)=(x-5,y+2)$ dengan $\mathbf{v}=(-5,2)$. Maka $T_{\mathbf{v}}^{-1}=T_{-\mathbf{v}}$, sehingga $T_{\mathbf{v}}^{-1}(x,y)=(x+5,y-2)$. Untuk $P=(1,4)$, lintasannya ialah $(1,4)\mapsto(-4,6)\mapsto(1,4)$. Secara umum, $T_{\mathbf{v}}^{-1}(T_{\mathbf{v}}(x,y))=(x-5+5,y+2-2)=(x,y)$ dan $T_{\mathbf{v}}(T_{\mathbf{v}}^{-1}(x,y))=(x+5-5,y-2+2)=(x,y)$.</li>
+<li><strong>Latihan 1:</strong> Tuliskan jawaban lengkap untuk invers $T(x,y)=(x+9,y-1)$, termasuk satu pemeriksaan komposisi.</li>
+<li><strong>Latihan 2:</strong> Buat format jawaban singkat untuk menunjukkan bahwa sebuah kandidat $S$ merupakan invers dari $T$, lalu terapkan format itu pada $T(x,y)=(x-2,y+7)$.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -938,21 +938,21 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 <h4>Definisi &amp; notasi</h4>
 <p>Gunakan urutan unsur $e,r,r^2,s_1,s_2,s_3$, dengan $r=(123)$, $s_1=(23)$, $s_2=(13)$, dan $s_3=(12)$. Tabel berikut memakai komposisi dari kanan ke kiri: entri baris $g$, kolom $h$ berarti terapkan $h$ dahulu, lalu $g$.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menghitung entri, ikuti citra tiap titik sudut secara berurutan dan cocokkan permutasi hasil dengan salah satu dari enam unsur. Sebagai contoh, $r\circ s_1=(123)\circ(23)=(13)=s_2$, sedangkan $s_1\circ r=(23)\circ(123)=(12)=s_3$. Perbedaan kedua hasil menunjukkan bahwa urutan komposisi penting.</p>
+<p>Untuk menghitung entri, ikuti citra tiap titik sudut secara berurutan dan cocokkan permutasi hasil dengan salah satu dari enam unsur. Sebagai contoh, $r\circ s_1=(123)\circ(23)=(12)=s_3$, sedangkan $s_1\circ r=(23)\circ(123)=(13)=s_2$. Perbedaan kedua hasil menunjukkan bahwa urutan komposisi penting.</p>
 <table>
 <thead><tr><th>$\circ$</th><th>$e$</th><th>$r$</th><th>$r^2$</th><th>$s_1$</th><th>$s_2$</th><th>$s_3$</th></tr></thead>
 <tbody>
 <tr><th>$e$</th><td>$e$</td><td>$r$</td><td>$r^2$</td><td>$s_1$</td><td>$s_2$</td><td>$s_3$</td></tr>
-<tr><th>$r$</th><td>$r$</td><td>$r^2$</td><td>$e$</td><td>$s_2$</td><td>$s_3$</td><td>$s_1$</td></tr>
-<tr><th>$r^2$</th><td>$r^2$</td><td>$e$</td><td>$r$</td><td>$s_3$</td><td>$s_1$</td><td>$s_2$</td></tr>
-<tr><th>$s_1$</th><td>$s_1$</td><td>$s_3$</td><td>$s_2$</td><td>$e$</td><td>$r^2$</td><td>$r$</td></tr>
-<tr><th>$s_2$</th><td>$s_2$</td><td>$s_1$</td><td>$s_3$</td><td>$r$</td><td>$e$</td><td>$r^2$</td></tr>
-<tr><th>$s_3$</th><td>$s_3$</td><td>$s_2$</td><td>$s_1$</td><td>$r^2$</td><td>$r$</td><td>$e$</td></tr>
+<tr><th>$r$</th><td>$r$</td><td>$r^2$</td><td>$e$</td><td>$s_3$</td><td>$s_1$</td><td>$s_2$</td></tr>
+<tr><th>$r^2$</th><td>$r^2$</td><td>$e$</td><td>$r$</td><td>$s_2$</td><td>$s_3$</td><td>$s_1$</td></tr>
+<tr><th>$s_1$</th><td>$s_1$</td><td>$s_2$</td><td>$s_3$</td><td>$e$</td><td>$r$</td><td>$r^2$</td></tr>
+<tr><th>$s_2$</th><td>$s_2$</td><td>$s_3$</td><td>$s_1$</td><td>$r^2$</td><td>$e$</td><td>$r$</td></tr>
+<tr><th>$s_3$</th><td>$s_3$</td><td>$s_1$</td><td>$s_2$</td><td>$r$</td><td>$r^2$</td><td>$e$</td></tr>
 </tbody>
 </table>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Pada baris $s_1$ dan kolom $r$, tabel memberi $s_1\circ r=s_3$. Dalam notasi permutasi, $(23)\circ(123)=(12)$.</li>
+<li><strong>Contoh terhitung:</strong> Pada baris $s_1$ dan kolom $r$, tabel memberi $s_1\circ r=s_2$. Dalam notasi permutasi, $(23)\circ(123)=(13)$.</li>
 <li><strong>Latihan 1:</strong> Baca tabel untuk menentukan $r^2\circ s_2$, lalu verifikasi hasilnya dengan permutasi titik sudut.</li>
 <li><strong>Latihan 2:</strong> Bandingkan $r\circ s_1$ dengan $s_1\circ r$. Jelaskan ketidaksamaannya dengan menghitung citra titik $1$.</li>
 </ul>
@@ -983,7 +983,7 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 <p>Ketertutupan berlaku karena komposisi dua isometri yang masing-masing mempertahankan segitiga juga mempertahankannya; tabel subbab D memperlihatkan hasilnya selalu salah satu dari enam unsur. Asosiativitas diwarisi dari komposisi fungsi: untuk setiap titik $x$, kedua ruas $(g\circ h)\circ k$ dan $g\circ(h\circ k)$ memberi $g(h(k(x)))$. Identitas $e$ memenuhi $e\circ g=g\circ e=g$. Invers rotasi adalah $r^{-1}=r^2$ dan $(r^2)^{-1}=r$; setiap pencerminan memenuhi $s_i^{-1}=s_i$ karena $s_i^2=e$. Invers identitas adalah dirinya sendiri. Jadi semua aksioma grup terpenuhi.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Dari tabel, $r\circ s_1=s_2$, tetapi $s_1\circ r=s_3$. Karena $s_2\ne s_3$, grup ini tidak komutatif.</li>
+<li><strong>Contoh terhitung:</strong> Dari tabel, $r\circ s_1=s_3$, sedangkan $s_1\circ r=s_2$. Karena $s_2\ne s_3$, grup ini tidak komutatif.</li>
 <li><strong>Latihan 1:</strong> Tentukan invers setiap unsur $D_3$ dan verifikasi hasilnya menggunakan tabel.</li>
 <li><strong>Latihan 2:</strong> Periksa asosiativitas untuk satu pilihan konkret, misalnya $g=s_1$, $h=r$, dan $k=s_2$, dengan tabel. Jelaskan mengapa pemeriksaan satu kasus saja bukan bukti umum asosiativitas.</li>
 </ul>
@@ -1062,52 +1062,53 @@ Urutan tanda kurung tidak mengubah hasil, tetapi menukar urutan fungsi belum ten
 
 <details>
 <summary><h3>C. Delapan anggota grup</h3></summary>
-<p><strong>Catatan:</strong> Simetri persegi terdiri atas empat rotasi dan empat refleksi, dengan operasi berupa komposisi fungsi.</p>
+<p><strong>Catatan:</strong> Aljabar $D_4$ dapat dinyatakan ringkas melalui bentuk baku $r^i s^a$ dan satu rumus perkalian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mendaftar seluruh simetri persegi serta menggunakan relasi pembangkit untuk menyederhanakan komposisi.</p>
+<p>Menggunakan bentuk baku dan rumus perkalian untuk menyatakan serta menghitung anggota grup simetri persegi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Himpunan anggota $D_4=\{e,r,r^2,r^3,s,rs,r^2s,r^3s\}$.</li>
-<li>Relasi $r^4=e$, $s^2=e$, dan $sr=r^{-1}s$.</li>
-<li>Komposisi tertutup, asosiatif, memiliki identitas, dan setiap anggota memiliki invers.</li>
+<li>Setiap anggota ditulis secara tunggal sebagai $r^i s^a$, dengan $i\in\{0,1,2,3\}$ dan $a\in\{0,1\}$.</li>
+<li>Perkalian ditentukan oleh rumus semi-langsung dengan reduksi modulo $4$ dan modulo $2$.</li>
+<li>Grup memiliki delapan anggota, yaitu empat rotasi dan empat refleksi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ambil $s=h$, yaitu refleksi pada sumbu horizontal. Grup simetri persegi, ditulis $D_4$, dihasilkan oleh $r$ dan $s$. Notasi $r^i s$ berarti komposisi $r^i\circ s$, sehingga refleksi dilakukan lebih dahulu. Beberapa buku memakai notasi $D_8$ untuk grup yang sama, dengan menamai ordonya, yaitu banyak anggotanya.</p>
+<p>Ambil $s=h$, yaitu refleksi pada sumbu horizontal, dan $r$ sebagai rotasi berlawanan arah jarum jam sebesar $90^\circ$. Bentuk baku setiap anggota adalah $r^i s^a$, dengan $i\in\{0,1,2,3\}$ dan $a\in\{0,1\}$. Dengan demikian, $a=0$ menyatakan rotasi $r^i$, sedangkan $a=1$ menyatakan refleksi $r^i s$. Notasi produk mengikuti komposisi fungsi, sehingga faktor paling kanan diterapkan lebih dahulu. Beberapa buku memakai notasi $D_8$ untuk grup yang sama, dengan menamai ordonya, yaitu banyak anggotanya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Setiap anggota dapat ditulis sebagai $r^i s^a$, dengan $i\in\{0,1,2,3\}$ dan $a\in\{0,1\}$. Untuk mengalikan dua bentuk tersebut gunakan
-$(r^i s^a)(r^j s^b)=r^{\,i+(-1)^a j}s^{\,a+b\pmod 2}$,
-lalu reduksi pangkat $r$ modulo $4$. Relasi $sr=r^{-1}s$ memungkinkan faktor $s$ dipindahkan ke kanan.</p>
+<p>Untuk mengalikan dua anggota dalam bentuk baku, gunakan rumus
+$(r^i s^a)(r^j s^b)=r^{(i+(-1)^a j)\bmod 4}s^{(a+b)\bmod 2}$.
+Jika $a=0$, indeks rotasi dijumlahkan; jika $a=1$, indeks rotasi faktor kedua dikurangkan. Setelah itu, reduksi indeks rotasi modulo $4$ dan indeks refleksi modulo $2$.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> $sr= r^{-1}s=r^3s$. Jadi refleksi horizontal diikuti rotasi $90^\circ$ berlawanan arah jarum jam, dengan komposisi dibaca dari kanan ke kiri, setara dengan anggota $r^3s$.</li>
-<li><strong>Latihan 1:</strong> Sederhanakan $s r^2 s$ menjadi salah satu dari empat rotasi.</li>
-<li><strong>Latihan 2:</strong> Tentukan invers dari $r^2s$ dengan menggunakan relasi grup.</li>
+<li><strong>Contoh terhitung:</strong> Untuk $sr$, ambil $i=0,a=1,j=1,b=0$. Rumus menghasilkan $r^{(0-1)\bmod 4}s^{(1+0)\bmod 2}=r^3s$.</li>
+<li><strong>Latihan 1:</strong> Hitung $(r^2s)(rs)$ menggunakan rumus perkalian dan tulis hasilnya dalam bentuk baku.</li>
+<li><strong>Latihan 2:</strong> Gunakan rumus untuk menghitung $(r^2s)^2$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Bab ini tidak mengembangkan teori grup abstrak secara umum atau mengklasifikasikan grup dihedral untuk poligon dengan banyak sisi lain. (Rujukan utama: Ernst (2022, LibreTexts 4.2); Mount Royal University (2026, LibreTexts 3.3)).</p>
+<p>Bab ini membahas aljabar grup simetri persegi, bukan teori grup abstrak secara umum atau grup dihedral untuk poligon lain. (Rujukan utama: Ernst (2022, LibreTexts 4.2); Mount Royal University (2026, LibreTexts 3.3)).</p>
 <h4>Keterkaitan</h4>
-<p>Daftar anggota dan relasi pembangkit menjadi dasar tabel komposisi pada subbab D dan notasi hasil pada subbab E.</p>
+<p>Bentuk baku dan rumus perkalian menjadi dasar tabel 8x8 pada subbab D serta penyederhanaan produk pada subbab E.</p>
 <h4>Kesalahan umum</h4>
-<p>Komposisi fungsi tidak komutatif secara umum. Mengganti urutan faktor atau membaca komposisi dari kiri ke kanan tanpa menyatakan konvensi dapat menghasilkan simetri yang berbeda.</p>
+<p>Jangan mengabaikan pengaruh $s^a$ terhadap indeks rotasi faktor kedua. Ketika $a=1$, indeks tersebut dikurangkan, bukan dijumlahkan.</p>
 </details>
 
 <details>
 <summary><h3>D. Contoh tabel</h3></summary>
-<p><strong>Catatan:</strong> Tabel Cayley merekam hasil kali setiap pasangan anggota dengan konvensi bahwa baris dikomposisikan dengan kolom.</p>
+<p><strong>Catatan:</strong> Tabel Cayley 8x8 merangkum hasil perkalian setiap pasangan anggota $D_4$ berdasarkan bentuk baku dan rumus semi-langsung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membaca dan membangun tabel komposisi $D_4$ dari relasi pembangkit.</p>
+<p>Membaca tabel perkalian $D_4$ dan mengenali sifat-sifatnya tanpa menghitung setiap sel secara terpisah.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Baris menunjukkan faktor kiri dan kolom menunjukkan faktor kanan.</li>
-<li>Setiap sel berisi hasil kali baris dengan kolom.</li>
-<li>Tabel bersifat tertutup: setiap hasil merupakan salah satu dari delapan anggota.</li>
+<li>Setiap sel memuat satu dari delapan anggota grup.</li>
+<li>Baris dan kolom masing-masing memuat semua anggota tepat satu kali.</li>
+<li>Tabel menunjukkan bahwa perkalian tidak komutatif secara umum.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Gunakan urutan anggota $e,r,r^2,r^3,s,rs,r^2s,r^3s$. Entri pada baris $x$ dan kolom $y$ adalah $xy=x\circ y$. Untuk menghitungnya, gunakan $r^4=e$, $s^2=e$, dan $sr=r^{-1}s$.</p>
+<p>Gunakan urutan anggota $e,r,r^2,r^3,s,rs,r^2s,r^3s$. Entri pada baris $x$ dan kolom $y$ adalah $xy=x\circ y$, dengan faktor paling kanan diterapkan lebih dahulu. Rumus untuk menghitung sel adalah $(r^i s^a)(r^j s^b)=r^{(i+(-1)^a j)\bmod 4}s^{(a+b)\bmod 2}$.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tabel berikut memakai rumus $(r^i s^a)(r^j s^b)=r^{\,i+(-1)^a j}s^{\,a+b\pmod 2}$. Pangkat rotasi direduksi modulo $4$; pangkat refleksi direduksi modulo $2$.</p>
+<p>Untuk memperoleh entri tabel, nyatakan kedua faktor sebagai $r^i s^a$ dan $r^j s^b$, lalu terapkan rumus perkalian. Ringkasan sifat tabel 8x8: baris dan kolom $e$ menyalin urutan anggota; setiap baris dan kolom merupakan permutasi kedelapan anggota, sesuai sifat pembatalan dalam grup; blok perkalian sesama rotasi mengikuti penjumlahan indeks modulo $4$; hasil kali rotasi dengan refleksi atau refleksi dengan rotasi berada di antara empat refleksi; dan hasil kali dua refleksi berada di antara empat rotasi. Tabel tidak simetris terhadap diagonal utama, misalnya $sr=r^3s$ sedangkan $rs=rs$, sehingga perkalian tidak komutatif.</p>
 <table>
 <thead><tr><th>$\cdot$</th><th>$e$</th><th>$r$</th><th>$r^2$</th><th>$r^3$</th><th>$s$</th><th>$rs$</th><th>$r^2s$</th><th>$r^3s$</th></tr></thead>
 <tbody>
@@ -1123,16 +1124,16 @@ lalu reduksi pangkat $r$ modulo $4$. Relasi $sr=r^{-1}s$ memungkinkan faktor $s$
 </table>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Pada baris $s$ dan kolom $r$, entri tabel ialah $r^3s$. Perhitungan langsung memberi $sr=r^{-1}s=r^3s$.</li>
+<li><strong>Contoh terhitung:</strong> Pada baris $s$ dan kolom $r$, rumus menghasilkan $r^{(0-1)\bmod 4}s=r^3s$, sesuai entri tabel.</li>
 <li><strong>Latihan 1:</strong> Gunakan tabel untuk menghitung $(r^2s)(rs)$, lalu verifikasi hasilnya dengan rumus perkalian.</li>
 <li><strong>Latihan 2:</strong> Temukan semua anggota yang kuadratnya sama dengan $e$ menggunakan tabel.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Tabel ditulis untuk satu pilihan $r$ dan $s$ serta urutan anggota yang dinyatakan. Mengganti urutan baris atau konvensi komposisi mengubah tampilan tabel, bukan grupnya. (Rujukan utama: Ernst (2022, LibreTexts 4.2); Mount Royal University (2026, LibreTexts 3.3)).</p>
+<p>Tabel ditulis untuk urutan anggota dan konvensi komposisi yang dinyatakan. Mengganti urutan baris atau kolom mengubah tampilannya, bukan grupnya. (Rujukan utama: Ernst (2022, LibreTexts 4.2); Mount Royal University (2026, LibreTexts 3.3)).</p>
 <h4>Keterkaitan</h4>
-<p>Tabel memberi cara mekanis untuk memeriksa hasil komposisi dan mendukung penulisan produk berulang pada subbab E.</p>
+<p>Tabel menyediakan ringkasan hasil perkalian dan dapat digunakan untuk memeriksa produk berulang pada subbab E.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan mengambil entri dari baris dan kolom yang tertukar. Sebelum memakai tabel, pastikan konvensi $xy=x\circ y$ dan urutan anggota telah dibaca dengan benar.</p>
+<p>Jangan mengambil entri dari baris dan kolom yang tertukar. Periksa konvensi $xy=x\circ y$ dan ingat bahwa produk pada umumnya tidak komutatif.</p>
 </details>
 
 <details>
@@ -1315,7 +1316,7 @@ Setiap eksponen pada hasil dipahami modulo $n$.</p>
 <p>Untuk setiap pasangan baris-kolom, kalikan simbolnya dan sederhanakan menggunakan $r^n=e$, $s^2=e$, serta $sr^j=r^{-j}s$. Reduksi eksponen modulo $n$. Periksa bahwa setiap hasil muncul dalam daftar elemen, baris dan kolom identitas tidak mengubah elemen, dan setiap elemen memiliki invers di tabel. Tabel komposisi grup umumnya tidak simetris terhadap diagonal, sebab komposisi tidak selalu komutatif.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Pada $D_3$, urutan elemen $e,r,r^2,s,rs,r^2s$ memberi entri baris $rs$, kolom $r$ sebagai $(rs)r=rsr=r^{-1}ss=r^2$. Entri baris $r$, kolom $rs$ adalah $r(rs)=r^2s$; keduanya berbeda, sesuai urutan faktor yang berbeda.</li>
+<li><strong>Contoh terhitung:</strong> Pada $D_3$, urutan elemen $e,r,r^2,s,rs,r^2s$ memberi entri baris $rs$, kolom $r$ sebagai $(rs)r=r(sr)=r(r^{-1}s)=(rr^{-1})s=es=s$. Entri baris $r$, kolom $rs$ adalah $r(rs)=r^2s$. Karena $s\neq r^2s$, kedua entri berbeda, sehingga komposisi pada contoh ini tidak komutatif.</li>
 <li><strong>Latihan 1:</strong> Susun seluruh tabel komposisi $D_3$ dengan urutan elemen $e,r,r^2,s,rs,r^2s$. Tandai baris dan kolom identitas.</li>
 <li><strong>Latihan 2:</strong> Susun tabel $D_4$ menggunakan urutan $e,r,r^2,r^3,s,rs,r^2s,r^3s$. Periksa setiap baris dan kolom memuat semua elemen tepat satu kali.</li>
 </ul>
@@ -1443,7 +1444,7 @@ Setiap eksponen pada hasil dipahami modulo $n$.</p>
 <h4>Definisi &amp; notasi</h4><p>Misalkan hasil hitung yang diusulkan adalah $y=f(x)$ untuk $f(x)=Ax+b$. Vektor basis standar adalah $e_1=(1,0)^T$ dan $e_2=(0,1)^T$. Untuk titik $p,q$, titik tengahnya adalah $m=(p+q)/2$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa berurutan: (1) hitung $Ax+b$ langsung dari koordinat; (2) cek $f(0)=b$ dan $f(e_i)=Ae_i+b$; (3) jika $\det A\ne0$, uji $f^{-1}(f(x))=x$ menggunakan $f^{-1}(y)=A^{-1}(y-b)$; (4) cek $f(m)=(f(p)+f(q))/2$; (5) bandingkan luas dengan faktor $|\det A|$. Jika klaim menyangkut panjang atau sudut, uji dengan dua vektor tak sejajar; determinan saja tidak cukup untuk memastikan sifat tersebut.</p>
 <h4>Contoh &amp; latihan</h4><ul>
-<li><strong>Contoh terhitung:</strong> Ambil $f(x,y)=(2x+y+1,x-y)$. Untuk $p=(0,0)$ dan $q=(2,0)$, titik tengahnya $(1,0)$ dipetakan ke $(3,1)$. Citra kedua ujungnya adalah $(1,0)$ dan $(5,2)$; titik tengah citra juga $(3,1)$. Determinan bagian linear adalah $-3$, sehingga faktor luas $3$.</li>
+<li><strong>Contoh terhitung:</strong> Ambil $g(x,y)=(x+2y-3,\;-y+4)$. Matriks bagian linearnya adalah $A=\begin{pmatrix}1&2\\0&-1\end{pmatrix}$, sehingga $\det A=-1$. Dari $g(x,y)=(u,v)$ diperoleh $g^{-1}(u,v)=(u+2v-5,\;-v+4)$. Maka $g^{-1}(g(x,y))=(x+2y-3+2(-y+4)-5,\;-(-y+4)+4)=(x,y)$. Jadi komposisi menghasilkan identitas dan faktor perubahan luasnya $|\det A|=1$.</li>
 <li><strong>Latihan 1:</strong> Periksa apakah $f(x,y)=(x+2y,3x+y)$ mengirim titik tengah ruas antara $(1,0)$ dan $(0,1)$ ke titik tengah citra ujung-ujungnya.</li>
 <li><strong>Latihan 2:</strong> Untuk $f(x,y)=(2x-y+1,x+3y-2)$, hitung citra $(1,2)$, determinan bagian linear, dan citra balik dari hasil tersebut.</li>
 </ul>
@@ -1699,7 +1700,7 @@ Setiap eksponen pada hasil dipahami modulo $n$.</p>
 <p>Untuk menyusun tabel, tetapkan dahulu himpunan transformasi dan aturan komposisinya. Pilih rumus eksplisit untuk setiap anggota, hitung $F(G(x))$, lalu sederhanakan hingga cocok dengan salah satu anggota himpunan. Jika tidak cocok, himpunan itu tidak tertutup terhadap komposisi. Untuk matriks, gunakan $[F\circ G]=[F][G]$; urutan perkalian tidak boleh dibalik. Setelah tabel lengkap, periksa identitas dan cari pasangan yang hasilnya identitas.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh terhitung:</strong> Ambil $e(x)=x$, $r(x)=R_{90^\circ}x$, $r^2(x)=R_{180^\circ}x$, dan $r^3(x)=R_{270^\circ}x$. Karena $r^i\circ r^j=r^{i+j\pmod 4}$, tabel dengan urutan kolom dan baris $e,r,r^2,r^3$ memiliki baris $e$: $e,r,r^2,r^3$; baris $r$: $r,r^2,r^3,e$; baris $r^2$: $r^2,r^3,e,r$; dan baris $r^3$: $r^3,e,r,r^2$. Identitasnya $e$, dan invers $r$ ialah $r^3$.</li>
+<li><strong>Contoh terhitung:</strong> Ambil himpunan transformasi pada bidang kompleks $\{f_1,f_2,f_3,f_4\}$, dengan $f_1(z)=z$, $f_2(z)=2z$, $f_3(z)=iz$, dan $f_4(z)=2iz$. Masing-masing merupakan transformasi konformal karena turunannya tidak nol: $f_1'(z)=1$, $f_2'(z)=2$, $f_3'(z)=i$, dan $f_4'(z)=2i$. Sebagai contoh, $f_3\circ f_2(z)=2iz=f_4(z)$, tetapi $f_2\circ f_2(z)=4z$, yang tidak termasuk dalam himpunan tersebut. Jadi, himpunan ini tidak tertutup terhadap komposisi dan tidak membentuk grup. Saat menyusun tabel, tandai hasil komposisi yang tidak berada dalam himpunan, alih-alih menganggapnya sebagai salah satu anggotanya.</li>
 <li><strong>Latihan 1:</strong> Tambahkan refleksi $s(x,y)=(x,-y)$ pada himpunan $\{e,r,r^2,r^3\}$. Hitung $s\circ r$ dan $r\circ s$, lalu tentukan apakah keduanya sama.</li>
 <li><strong>Latihan 2:</strong> Susun tabel komposisi untuk $\{e,s\}$ dengan $s(x,y)=(x,-y)$. Periksa penutupan, identitas, dan invers setiap anggota.</li>
 </ul>
