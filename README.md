@@ -12,7 +12,7 @@
 <li><strong>Peran:</strong></li>
 </ul>
 
-<p>Memberi perintah, meneruskan laporan, dan mengambil keputusan, mengarahkan, mengaudit keputusan, membangun alur otomasi. Yang nulis naskah nya - AI Total.</p>
+<p>Memberi perintah, mengambil keputusan, mengarahkan, mengaudit keputusan, membangun alur otomasi. Yang nulis naskah nya - AI Total.</p>
 
 <hr>
 
@@ -168,13 +168,18 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    OP(["👤 OPERATOR<br/>Juragan<br/>perintah, keputusan, otorisasi<br/>penerus instruksi dan laporan"])
-    EK["🤖 EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>menghasilkan produk"]
-    AU["🔍 AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>tidak boleh mengubah produk"]
+    OP(["👤 OPERATOR<br/>Juragan<br/>perintah, keputusan, otorisasi"])
+    EK["🤖 EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>membuat 1 issue per berkas<br/>menghasilkan produk"]
+    AU["🔍 AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>menulis Laporan Audit di issue<br/>tidak boleh mengubah produk"]
+    IS[("🐛 GitHub Issue<br/>1 berkas = 1 issue<br/>Instruksi Audit & Laporan Audit")]
 
     OP -->|"mengarahkan"| EK
-    EK -->|"produk diperiksa"| AU
-    AU -->|"laporan"| OP
+    EK -->|"Instruksi Audit"| IS
+    IS -->|"bahan audit"| AU
+    AU -->|"Laporan Audit"| IS
+    IS -->|"temuan & instruksi perbaikan"| EK
+    AU -.->|"ringkasan chat"| OP
+    EK -.->|"ringkasan chat"| OP
     classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
     classDef ungu   fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
     classDef hijau  fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
@@ -185,6 +190,7 @@ flowchart LR
     class OP emas
     class EK hijau
     class AU merah
+    class IS teal
 ```
 
 <p><strong>Tiga lensa audit</strong> — semuanya <strong>wajib</strong> dijalankan pada setiap audit. Rincian lengkapnya ada di <code>BLUEPRINT_PRODUKSI_EBOOK/README.md</code>.</p>

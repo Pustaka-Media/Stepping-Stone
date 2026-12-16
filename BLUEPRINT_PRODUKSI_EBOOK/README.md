@@ -6,9 +6,9 @@
 <details>
 <summary><strong>A. Tiga peran utama</strong></summary>
 
-- EKSEKUTOR : Arena Agent — menulis, memperbaiki, memvalidasi, dan menghasilkan naskah di Google Docs dengan membaca Blueprint di GitHub serta Google Drive.
-- AUDITOR   : Arena Agent — memeriksa, mengaudit naskah di Google Docs terhadap Blueprint di GitHub serta verifikasi web, dan melaporkan tanpa mengubah produk.
-- OPERATOR  : Juragan (User) — memberikan perintah, meneruskan instruksi dan laporan, keputusan, dan otorisasi.
+- EKSEKUTOR : Arena Agent — menulis, memperbaiki, memvalidasi, dan menghasilkan naskah di Google Docs dengan membaca Blueprint di GitHub serta Google Drive. Eksekutor membuat 1 issue untuk setiap 1 berkas (Blueprint/Naskah) yang dikerjakan, dan berkomunikasi dengan Auditor lewat issue tersebut.
+- AUDITOR   : Arena Agent — memeriksa, mengaudit naskah di Google Docs terhadap Blueprint di GitHub serta verifikasi web, dan melaporkan tanpa mengubah produk. Auditor berkomunikasi dengan Eksekutor lewat issue yang sama.
+- OPERATOR  : Juragan (User) — memberikan perintah, keputusan, dan otorisasi. Operator tidak meneruskan isi instruksi dan laporan antar-agent; komunikasi antar-agent dilakukan langsung lewat issue.
 
 </details>
 
@@ -21,12 +21,12 @@
 1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
 2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab berurutan selesai penuh (satu ronde), dengan mengikuti Blueprint dan semua ketentuan panduan.
 3. Setelah 2 bab selesai penuh, periksa kedua bab tersebut menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
-4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat instruksi audit untuk Auditor dalam SATU blok kode Markdown. Instruksi itu wajib memuat dokumen Google Docs, nomor ronde, kedua bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Audit ini hanya dilakukan satu kali untuk kedua bab dalam ronde tersebut. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
+4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat Instruksi Audit untuk Auditor di issue (1 berkas = 1 issue yang dibuat Eksekutor). Instruksi itu wajib memuat dokumen Google Docs, nomor ronde, kedua bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Audit ini hanya dilakukan satu kali untuk kedua bab dalam ronde tersebut. Di chat, sajikan Ringkasan + 1 Blok kode Markdown Singkat yang menunjuk ke issue tersebut sebagai tindak lanjut untuk Auditor di sesi lain. Setelah itu, hentikan penulisan dan tunggu Laporan Audit di issue yang sama.
 
 **Siklus 2: Tindak lanjut audit**
-1. Jika Operator membawa laporan audit berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
-2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait secara mandiri agar tidak menimbulkan masalah baru. Sampaikan status perbaikan kepada Operator. Dilarang melakukan Re-Audit: hasil perbaikan tidak diaudit ulang, dan Eksekutor tidak boleh meminta audit ulang.
-3. Setelah perbaikan selesai dan status disampaikan, atau jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 2 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk kedua bab tersebut sebagai ronde berikutnya.
+1. Jika Laporan Audit di issue berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
+2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait secara mandiri agar tidak menimbulkan masalah baru. Sampaikan status perbaikan di issue yang sama, dan sajikan Ringkasan + 1 Blok kode Markdown Singkat di chat sebagai tindak lanjut. Dilarang melakukan Re-Audit: hasil perbaikan tidak diaudit ulang, dan Eksekutor tidak boleh meminta audit ulang.
+3. Setelah perbaikan selesai dan status disampaikan, atau jika Laporan Audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 2 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk kedua bab tersebut sebagai ronde berikutnya.
 
 **Pengulangan sampai selesai**
 Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), dengan satu kali audit per ronde. Bila jumlah bab dalam Blueprint ganjil, ronde terakhir berisi 1 bab. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, telah diaudit satu kali pada rondenya, dan seluruh temuan audit telah diperbaiki.
@@ -39,13 +39,13 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 4. Nomor ronde dihitung per naskah. Setiap buku baru dimulai dari Ronde 1.
 5. Di dalam satu naskah yang sama, nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
 6. Satu ronde dihitung untuk 2 bab, bukan per bab tunggal dan bukan per temuan yang diperbaiki.
-7. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
-8. Executor Dilarang membuat instruksi Re-Audit/melanjutkan penulisan naskah tanpa keputusan operator. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang/di lanjutkan tanpa keputusan operator.
+7. Eksekutor wajib mencantumkan nomor ronde pada Instruksi Audit di issue, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
+8. Eksekutor Dilarang membuat Instruksi Re-Audit atau melanjutkan penulisan naskah di issue tanpa keputusan Operator. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang atau dilanjutkan tanpa keputusan Operator.
 
 **Auditor:**
 
 **Mandat dan kedalaman audit**
-1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator. Audit dilakukan satu kali per ronde untuk kedua bab; Auditor tidak melakukan Re-Audit atas hasil perbaikan.
+1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator dan termuat dalam Instruksi Audit di issue. Audit dilakukan satu kali per ronde untuk kedua bab; Auditor tidak melakukan Re-Audit atas hasil perbaikan.
 2. Jalankan ketiga lensa audit berikut secara wajib:
    - **Lensa 1: Kebenaran materi dan pembahasan.** Verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta dengan sumber internet yang relevan dan tepercaya. Utamakan sumber primer atau otoritatif. Cantumkan sumber yang mendukung temuan agar Executor dapat memverifikasinya.
    - **Lensa 2: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
@@ -64,24 +64,36 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 | RENDAH           | 0 |
 | **TOTAL**        | **0** |
 
-   Ringkasan ini tidak boleh dibungkus dengan penanda blok kode apa pun, sehingga tidak dihitung sebagai blok kode.
+   Ringkasan ini tidak boleh dibungkus dengan penanda blok kode apa pun, sehingga tidak dihitung sebagai blok kode. Laporan audit lengkap ditulis di issue, bukan di chat.
 
-2. Tepat di bawah ringkasan, Sajikan Blok kode Singkat untuk menindaklanjuti tindakan.
-   
-3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
+2. Tepat di bawah ringkasan, sajikan 1 Blok kode Markdown Singkat untuk menindaklanjuti tindakan. Blok kode singkat ini wajib bertanda `markdown` dan hanya memuat penunjuk ke issue (nomor/tautan issue, nomor ronde, bab yang diaudit, status, dan tindakan berikutnya untuk Eksekutor). Isi penuh laporan tidak ditulis di chat.
 
-4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
+3. Laporan audit lengkap wajib ditulis sebagai komentar Laporan Audit di issue yang sama. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, Instruksi Perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di komentar yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
 
-5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Saran opsional Auditor merupakan pengecualian: saran tersebut wajib berada di dalam blok kode pada bagian khusus saran opsional.
+4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan di ringkasan chat. Komentar Laporan Audit di issue tetap ditulis dan menyatakan tidak ada temuan yang membutuhkan perbaikan; komentar tersebut tetap memuat saran opsional jika ada. Jangan menciptakan temuan demi mengisi laporan.
+
+5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di komentar Laporan Audit di issue. Saran opsional Auditor wajib berada di komentar yang sama pada bagian khusus saran opsional.
 
 **Aturan instruksi dan laporan (berlaku untuk Eksekutor dan Auditor)**
 
-1. Instruksi audit dan laporan audit wajib disajikan dalam SATU blok kode Markdown.
-2. Tidak boleh ada dua blok kode atau lebih di dalam satu instruksi atau satu laporan.
-3. Blok kode itu wajib bertanda `markdown`. Blok kode `txt`, blok kode polos tanpa penanda bahasa, dan bentuk lain tidak diterima.
-4. Ringkasan jumlah temuan merupakan pengecualian yang hanya berlaku bagi Auditor: ringkasan itu ditulis sebagai teks biasa di luar blok kode, pada bagian atas laporan, dan tidak dihitung sebagai blok kode. Eksekutor tidak membuat ringkasan ini.
-5. Segala yang menyertainya selain ringkasan, yaitu temuan, saran opsional, batasan audit, dan kesimpulan, wajib berada di dalam blok kode yang sama atau ditulis sebagai teks biasa di luar blok kode.
-6. Operator hanya menerima instruksi dan laporan dalam bentuk ini. Yang tidak mengikuti aturan ini ditolak dan wajib disajikan ulang.
+1. Instruksi Audit, Laporan Audit, Instruksi Perbaikan, dan status perbaikan wajib dikomunikasikan lewat issue di repositori GitHub `Pustaka-Media/Stepping-Stone`. 1 Berkas (Blueprint/Naskah) yang dikerjakan = 1 issue yang dibuat oleh Eksekutor. Eksekutor membuat issue tersebut saat memulai buku baru, sebelum Instruksi Audit pertama. Judul issue memakai bentuk `[KODE_DOKUMEN] Judul Buku`. Issue wajib memuat kode dokumen, judul buku, tautan dokumen Google Docs, dan rujukan Blueprint. Satu issue dipakai untuk seluruh ronde buku yang sama; dilarang membuat issue baru untuk setiap ronde dan dilarang membuat issue duplikat untuk berkas yang sama. Setiap ronde dicatat di issue yang sama dengan penanda Ronde N: komentar Instruksi Audit dari Eksekutor, komentar Laporan Audit dari Auditor, dan komentar status perbaikan dari Eksekutor. Issue tetap terbuka sampai produksi buku selesai.
+2. Di chat, sajikan Ringkasan + 1 Blok kode Markdown Singkat sebagai penunjuk ke issue dan tindak lanjut untuk agent di sesi lain. Isi penuh instruksi dan laporan tidak ditulis di chat; agent wajib membuka issue untuk membaca isi lengkapnya sebelum bertindak.
+3. Di chat hanya boleh ada 1 Blok kode Markdown Singkat. Tidak boleh ada dua blok kode atau lebih di dalam satu penyajian chat. Blok kode singkat itu wajib bertanda `markdown`. Blok kode `txt`, blok kode polos tanpa penanda bahasa, dan bentuk lain tidak diterima. Blok kode singkat hanya memuat penunjuk ke issue (nomor/tautan issue, nomor ronde, bab terkait, status, dan tindakan berikutnya).
+4. Ringkasan di chat ditulis sebagai teks biasa di luar blok kode, pada bagian atas penyajian, dan tidak dihitung sebagai blok kode. Auditor menulis ringkasan jumlah temuan sesuai Format laporan audit wajib. Eksekutor menulis ringkasan status (ronde, bab yang selesai, status checklist, dan tindakan berikutnya).
+5. Segala isi penuh selain ringkasan, yaitu Instruksi Audit, temuan, Instruksi Perbaikan, saran opsional, batasan audit, dan kesimpulan, wajib berada di issue. Dilarang menulis isi penuh hanya di chat atau hanya di blok kode singkat.
+6. Operator tidak meneruskan isi instruksi dan laporan antar-agent. Agent berkomunikasi langsung lewat issue; Operator hanya memberikan perintah, keputusan, dan otorisasi.
+7. Yang tidak mengikuti aturan issue ini ditolak dan wajib disajikan ulang dengan benar: isi penuh di issue, Ringkasan + 1 Blok kode Markdown Singkat di chat.
+
+**Bentuk Blok kode Markdown Singkat di chat**
+
+Blok kode singkat adalah penunjuk ke issue, bukan tempat isi penuh. Bentuk baku yang wajib dipakai (satu blok per penyajian chat; baris `Status` dan `Tindakan` disesuaikan dengan keadaan ronde):
+
+```markdown
+# Ronde 1 — Bab 1 dan 2
+Issue: #12 — https://github.com/Pustaka-Media/Stepping-Stone/issues/12
+Status: Instruksi Audit siap
+Tindakan: Auditor membuka issue, menulis Laporan Audit sebagai komentar.
+```
 
 Operator: 
 
@@ -606,7 +618,8 @@ ___
 <details>
 <summary><strong>B. Larangan proses</strong></summary>
 
-- Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode Markdown di chat. Dua blok kode atau lebih, serta blok kode txt, tidak diterima. Di chat dan laporan, tabel diperbolehkan.
+- Dilarang menyampaikan Instruksi Audit, Laporan Audit, Instruksi Perbaikan, atau status perbaikan dalam bentuk lengkap di chat. Isi penuh instruksi dan laporan wajib berada di issue; di chat hanya boleh ada Ringkasan + 1 Blok kode Markdown Singkat sebagai penunjuk ke issue. Dua blok kode atau lebih di chat, serta blok kode txt, tidak diterima. Di chat dan issue, tabel diperbolehkan.
+- Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib berada di issue GitHub.
 - Dilarang mengubah bahasa target tanpa perintah Operator.
 - Dilarang membaca berkas blueprint di luar yang ditunjuk kode dokumen.
 - Dilarang menulis naskah dengan Python, karena naskah yang ditulis dengan Python menghasilkan banyak sekali kesalahan dan pembahasan berulang.
