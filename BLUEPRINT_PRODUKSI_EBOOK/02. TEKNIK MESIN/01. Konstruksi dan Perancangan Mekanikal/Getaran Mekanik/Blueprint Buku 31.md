@@ -160,7 +160,7 @@
   <h4>Poin bahasan</h4><p>Pada uji palu impak rangka mesin, pastikan arah sensor dan titik pukul konsisten agar tanda serta amplitudo FRF dapat ditafsirkan.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ tidak berdimensi, frekuensi alami f dinyatakan dalam hertz, dan fungsi respons frekuensi FRF menghubungkan gaya dengan respons.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan titik dan arah ukur, rekam gaya serta percepatan, hitung FRF, lalu cocokkan puncak resonansi dan redaman dengan model modal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada massa efektif 10,6 kg, redaman kritis c_c = 2√(km) dengan k = 14.400 N/m ialah 781,02 N·s/m; jika c = 31,24 N·s/m, ζ = c/c_c = 0,04. Latihan: jelaskan dampak mengabaikan redaman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada massa efektif 10,6 kg, redaman kritis c_c = 2√(km) dengan k = 14.400 N/m ialah 781,38 N·s/m; jika c = 31,24 N·s/m, ζ = c/c_c = 0,04. Latihan: jelaskan dampak mengabaikan redaman.</p>
   <h4>Batas Cakupan</h4><p>Uji yang dibahas memakai eksitasi palu terkontrol pada mesin, bukan OMA, pengujian struktur sipil besar, atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>FRF hasil uji membantu mengestimasi frekuensi dan redaman yang menentukan besarnya respons modal.</p>
   <h4>Kesalahan umum</h4><p>Jangan memasang akselerometer longgar karena resonansi sensor dapat disangka sebagai mode struktur.</p>
@@ -413,7 +413,7 @@
   <h4>Poin bahasan</h4><p>Isolator katalog untuk unit bermassa 23 kg perlu diperiksa terhadap rentang operasi 8,40 Hz sebelum dipasang.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekakuan dinamis k dalam N/m menyatakan perubahan gaya per perubahan perpindahan pada kondisi frekuensi yang dicantumkan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan f_n = √(k/m)/(2π) untuk tiap kandidat, lalu tolak komponen yang frekuensi alaminya terlalu dekat dengan frekuensi operasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kandidat isolator memiliki k = 33.000 N/m untuk m = 23 kg; f_n = √(33.000/23)/(2π) = √1.434,78/6,283 = 6,04 Hz, lebih rendah dari operasi 8,40 Hz. Latihan: bandingkan kandidat kedua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kandidat isolator memiliki k = 33.000 N/m untuk m = 23 kg; f_n = √(33.000/23)/(2π) = √1.434,78/6,283 = 6,03 Hz, lebih rendah dari operasi 8,40 Hz. Latihan: bandingkan kandidat kedua.</p>
   <h4>Batas Cakupan</h4><p>Pemilihan memakai data katalog dan beban mesin terpasang; tidak menggantikan prosedur validasi FEA yang dibahas di Buku 23.</p>
   <h4>Keterkaitan</h4><p>Pemilihan komponen mengikuti estimasi massa, kekakuan, dan rentang frekuensi dari model modal terukur.</p>
   <h4>Kesalahan umum</h4><p>Jangan memakai nilai kekakuan statis katalog sebagai kekakuan dinamis tanpa memeriksa syarat pengujiannya.</p>
@@ -427,7 +427,7 @@
   <h4>Poin bahasan</h4><p>Sistem dudukan bermassa 18 kg, kekakuan 29.000 N/m, dan redaman 120 Ns/m dapat diperiksa pada 5,30 Hz.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk gaya harmonik, ω = 2πf dalam rad/s dan magnitudo receptance |H| dinyatakan dalam m/N.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung |H| = 1/√[(k−mω²)²+(cω)²], dengan k dalam N/m, m dalam kg, dan c dalam Ns/m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan m = 18 kg, k = 29.000 N/m, c = 120 Ns/m, dan f = 5,30 Hz, ω = 33,30 rad/s; |H| = 1/√[(29.000−18×33,30²)²+(120×33,30)²] = 0,000107 m/N. Latihan: bandingkan dengan tabel FRF.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan m = 18 kg, k = 29.000 N/m, c = 120 Ns/m, dan f = 5,30 Hz, ω = 33,30 rad/s; |H| = 1/√[(29.000−18×33,30²)²+(120×33,30)²] = 0,000101 m/N. Latihan: bandingkan dengan tabel FRF.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan memakai model satu derajat kebebasan linear; selisih dengan pengukuran tidak menjadi prosedur validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Hitungan silang membantu menilai kewajaran parameter massa, kekakuan, dan redaman sebelum estimasi modal lanjutan.</p>
   <h4>Kesalahan umum</h4><p>Hindari mencampur frekuensi dalam Hz dengan kecepatan sudut dalam rad/s pada persamaan FRF.</p>
@@ -445,7 +445,7 @@
   <h4>Batas Cakupan</h4><p>Prosedur ini khusus pengujian eksperimental dengan palu impak dan akselerometer; tidak membahas OMA atau struktur sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Mutu pengukuran FRF menentukan ketepatan estimasi frekuensi, redaman, dan bentuk modus pada bab modal.</p>
   <h4>Kesalahan umum</h4><p>Jangan menerima data dengan pukulan ganda, sensor longgar, atau kanal gaya dan respons yang tidak tersinkron.</p>
-  <p><strong>Sumber:</strong> ISO 7626-5</p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 6</p>
   </details>
   <details>
   <summary><h3>G. Fungsi Respon Frekuensi (FRF) dan Pembacaannya pada Grafik Magnitudo Fasa: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -506,7 +506,7 @@
   <h4>Batas Cakupan</h4><p>Panduan ini berlaku untuk pengujian impak terkontrol pada mesin; tidak mencakup OMA atau struktur sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Kesalahan pengambilan FRF merambat ke estimasi parameter modal dan mengurangi keandalan validasi terhadap pengukuran.</p>
   <h4>Kesalahan umum</h4><p>Hindari memakai akselerometer longgar atau pukulan ganda karena keduanya dapat merusak bentuk puncak FRF.</p>
-  <p><strong>Sumber:</strong> ISO 7626-5</p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 7</p>
   </details>
   <details>
   <summary><h3>D. Estimasi Frekuensi Alami, Redaman, dan Bentuk Modus dari Data FRF: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -577,7 +577,7 @@
   <h4>Poin bahasan</h4><p>Untuk dudukan kompresor bermassa 19 kg dengan kekakuan efektif 34.200 N/m, model satu derajat kebebasan memberi perkiraan frekuensi alami.</p>
   <h4>Definisi &amp; notasi</h4><p>m adalah massa modal dalam kg, k kekakuan modal dalam N/m, ω_n frekuensi sudut alami dalam rad/s, dan f_n frekuensi alami dalam Hz.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan ω_n = √(k/m) dan f_n = ω_n/(2π); persamaan berlaku sebagai pendekatan bila sistem linear, redaman kecil, dan modus terpisah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan k = 34.200 N/m dan m = 19 kg, ω_n = √(34.200/19) = 42,44 rad/s, sehingga f_n = 42,44/(2π) = 6,75 Hz. Latihan: hitung f_n untuk m = 21 kg dan k = 37.800 N/m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan k = 34.200 N/m dan m = 19 kg, ω_n = √(34.200/19) = 42,43 rad/s, sehingga f_n = 42,44/(2π) = 6,75 Hz. Latihan: hitung f_n untuk m = 21 kg dan k = 37.800 N/m.</p>
   <h4>Batas Cakupan</h4><p>Model ini untuk struktur mesin linear dengan modus terpisah; bukan OMA, bukan validasi prosedur FEA Buku 23, dan bukan struktur sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Frekuensi alami memperkirakan rentang pencarian puncak FRF sebelum parameter modal diestimasi dari data ukur.</p>
   <h4>Kesalahan umum</h4><p>Jangan menerapkan model satu derajat kebebasan pada respons dengan modus berdekatan tanpa memeriksa kontribusi modus lain.</p>
@@ -816,7 +816,7 @@
   <h4>Poin bahasan</h4><p>Pada rangka mesin 28 kg, bandingkan dua modus pada lima titik ukur; sensor terbalik dapat membalik tanda respons dan mengacaukan interpretasi.</p>
   <h4>Definisi &amp; notasi</h4><p>MAC adalah kuadrat hasil kali dalam dua vektor modus dibagi hasil kali kuadrat normanya; nilainya tak berdimensi antara nol dan satu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung MAC=(xᵀy)²/[(xᵀx)(yᵀy)], setelah menyamakan urutan titik ukur, arah sumbu, satuan respons, dan konvensi tanda.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk x=(1,2) dan y=(1,2,1), xᵀy=5,2; xᵀx=5; yᵀy=5,41; MAC=27,04/27,05=1,00. Latihan: periksa dampak pembalikan tanda satu komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk x=(1,2) dan y=(1; 2,1), xᵀy=5,2; xᵀx=5; yᵀy=5,41; MAC=27,04/27,05=1,00. Latihan: periksa dampak pembalikan tanda satu komponen.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan berlaku bagi vektor modus dengan koordinat ukur sepadan, bukan untuk OMA atau validasi prosedur FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi estimasi bentuk modus dari FRF dan perlu dibaca bersama frekuensi serta redaman modal.</p>
   <h4>Kesalahan umum</h4><p>Jangan membandingkan vektor dengan titik ukur atau arah sumbu berbeda, sebab nilai MAC yang dihasilkan tidak mewakili kesesuaian fisik.</p>
@@ -919,7 +919,7 @@
   <h4>Poin bahasan</h4><p>Untuk rumah bantalan bermassa modal 0,36 kg, sensor 0,009 kg mengubah frekuensi awal 64 Hz yang diperkirakan.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio μ = ms/m tidak berdimensi; m dan ms dinyatakan dalam kg, sedangkan frekuensi dinyatakan dalam Hz.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan μ = ms/m, hitung fL = f0/√(1+μ), lalu cari selisih absolut Δf = f0 − fL dalam Hz.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan m = 0,36 kg, ms = 0,009 kg, dan f0 = 64 Hz, μ = 0,025, fL = 64/√1,025 = 63,22 Hz. Latihan: tentukan Δf dalam Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan m = 0,36 kg, ms = 0,009 kg, dan f0 = 64 Hz, μ = 0,025, fL = 64/√1,025 = 63,21 Hz. Latihan: tentukan Δf dalam Hz.</p>
   <h4>Batas Cakupan</h4><p>Langkah ini mengandaikan satu modus dominan dan sensor terpasang kaku; tidak mencakup OMA atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Rasio massa yang dihitung menjadi dasar penilaian batas aman dan evaluasi mutu estimasi frekuensi modal.</p>
   <h4>Kesalahan umum</h4><p>Mencampur gram dan kilogram saat menghitung rasio massa sehingga hasil pergeseran frekuensi menjadi keliru.</p>
@@ -965,7 +965,7 @@
   <h4>Batas Cakupan</h4><p>Pemeriksaan berlaku pada pengujian modal eksperimental benda mesin ringan; tidak mencakup OMA atau struktur sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Dudukan dan kabel yang stabil membantu menjaga bentuk modus serta estimasi redaman dari FRF tetap dapat dipercaya.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan kabel sensor menggantung dan menarik benda uji sehingga batas kondisi bebas getar berubah.</p>
-  <p><strong>Sumber:</strong> ISO 7626-5</p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 5</p>
   </details>
   <details>
   <summary><h3>F. Kesalahan Pemasangan Sensor dan Massa Sensor pada Benda Ringan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -979,7 +979,7 @@
   <h4>Batas Cakupan</h4><p>Pemilihan komponen dibatasi pada sensor uji modal eksperimental; katalog bukan prosedur OMA atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Massa dan sensitivitas sensor memengaruhi mutu FRF, sedangkan pemasangan berpengaruh pada bentuk modus yang teridentifikasi.</p>
   <h4>Kesalahan umum</h4><p>Memilih sensor hanya dari sensitivitas tanpa menilai massa, dudukan, kabel, dan rentang frekuensinya.</p>
-  <p><strong>Sumber:</strong> ISO 7626-5</p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 5</p>
   </details>
   <details>
   <summary><h3>G. Kesalahan Pemasangan Sensor dan Massa Sensor pada Benda Ringan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -1129,7 +1129,7 @@
   <h4>Batas Cakupan</h4><p>Notasi mengikuti pengukuran getaran linear dengan sensor terkalibrasi; tidak membahas prosedur FEA Buku 23 maupun OMA.</p>
   <h4>Keterkaitan</h4><p>Notasi yang seragam diperlukan untuk menafsirkan frekuensi, redaman, bentuk modus, dan FRF antar kanal.</p>
   <h4>Kesalahan umum</h4><p>Jangan mencampur Hz dengan rad/s atau melaporkan FRF percepatan terhadap gaya tanpa satuan yang sesuai.</p>
-  <p><strong>Sumber:</strong> ISO 7626-5</p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 6</p>
   </details>
   <details>
   <summary><h3>E. Studi Penutup: Pengujian Modal Rangka Dudukan Motor dengan Palu Impak: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -1153,7 +1153,7 @@
   <h4>Poin bahasan</h4><p>Gunakan rangka bermassa efektif 44 kg sebagai pemeriksaan akal, lalu bandingkan estimasi dengan frekuensi puncak FRF.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekakuan k dinyatakan dalam N/m, frekuensi alami f dalam Hz, frekuensi sudut ω dalam rad/s, dan massa efektif m dalam kg.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat gaya palu dan percepatan, bentuk FRF, identifikasi puncak, estimasi redaman, lalu hitung m = k/(2πf)² bila k diketahui.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk k = 72000 N/m dan f = 6,43 Hz, m = 72000/(2π × 6,43)² = 44,06 kg. Latihan: bandingkan dengan massa efektif acuan 44 kg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk k = 72000 N/m dan f = 6,43 Hz, m = 72000/(2π × 6,43)² = 44,11 kg. Latihan: bandingkan dengan massa efektif acuan 44 kg.</p>
   <h4>Batas Cakupan</h4><p>Langkah berlaku untuk uji palu impak pada rangka linear yang diuji; bukan OMA, validasi FEA Buku 23, atau struktur sipil besar.</p>
   <h4>Keterkaitan</h4><p>Prosedur ini menyatukan pemeriksaan hitungan, FRF, estimasi frekuensi, redaman, dan bentuk modus.</p>
   <h4>Kesalahan umum</h4><p>Jangan memilih puncak dari satu kanal saja tanpa memeriksa arah sensor, pengulangan pukulan, dan konsistensi bentuk modus.</p>
@@ -1176,7 +1176,7 @@
   <h4>Batas Cakupan</h4><p>Contoh berlaku pada model linear dengan matriks massa simetris; pembandingan hasil dengan FEA Buku 23 bukan prosedur validasi FEA.</p>
   <h4>Keterkaitan</h4><p>Ortogonalitas membantu memahami decoupling persamaan modal yang digunakan saat menafsirkan puncak FRF.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut vektor modus ortogonal tanpa menyatakan matriks pembobot, sebab uji yang relevan memakai massa sistem.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> Ewins (2000) Bab 3.2 (notasi dan representasi FRF)</p>
   </details>
   <details>
   <summary><h3>B. Latihan Membaca Puncak FRF dan Mengaitkannya dengan Bentuk Modus: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -1186,11 +1186,11 @@
   <h4>Poin bahasan</h4><p>Pada dudukan motor, puncak 73,20 Hz diasumsikan berasal dari satu modus dominan dengan redaman kecil dan respons linear.</p>
   <h4>Definisi &amp; notasi</h4><p>Mᵣ adalah massa modal dalam kg, Kᵣ kekakuan modal dalam N/m, ωᵣ frekuensi sudut dalam rad/s, dan ζᵣ rasio redaman.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk modus tak teredam, ωᵣ=2πfᵣ dan Kᵣ=Mᵣωᵣ²; hitung frekuensi sudut dahulu, lalu kuadratkan sebelum dikalikan massa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan Mᵣ=5,00 kg dan fᵣ=73,20 Hz, ωᵣ=2πfᵣ=460,02 rad/s dan Kᵣ=5,00×460,02²=1.058.092,00 N/m. Latihan: tentukan dampak redaman pada puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan Mᵣ=5,00 kg dan fᵣ=73,20 Hz, ωᵣ=2πfᵣ=459,93 rad/s dan Kᵣ=5,00×459,93²=1.057.678,02 N/m. Latihan: tentukan dampak redaman pada puncak.</p>
   <h4>Batas Cakupan</h4><p>Persamaan berlaku untuk sistem linear dengan modus terpisah; bukan OMA dan bukan prosedur atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Persamaan modal menghubungkan frekuensi puncak dengan parameter massa dan kekakuan yang dipakai dalam estimasi modal.</p>
   <h4>Kesalahan umum</h4><p>Jangan memasukkan frekuensi dalam Hz langsung ke persamaan kekakuan tanpa mengubahnya menjadi frekuensi sudut rad/s.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> Ewins (2000) Bab 4.3 (estimasi parameter modal, massa dan kekakuan modal)</p>
   </details>
   <details>
   <summary><h3>C. Latihan Membaca Puncak FRF dan Mengaitkannya dengan Bentuk Modus: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -1204,7 +1204,7 @@
   <h4>Batas Cakupan</h4><p>Metode ini sesuai untuk FRF linear dengan modus terpisah dan redaman kecil; tidak digunakan sebagai metode OMA.</p>
   <h4>Keterkaitan</h4><p>Estimasi redaman melengkapi frekuensi alami dan bentuk modus dalam identifikasi parameter modal.</p>
   <h4>Kesalahan umum</h4><p>Jangan mengambil titik setengah daya dari setengah amplitudo puncak, karena kriteria amplitudonya adalah puncak dibagi √2.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 10.5 (pengukuran respons frekuensi dan interpretasi puncak resonansi)</p>
   </details>
   <details>
   <summary><h3>D. Latihan Membaca Puncak FRF dan Mengaitkannya dengan Bentuk Modus: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -1218,7 +1218,7 @@
   <h4>Batas Cakupan</h4><p>Pembacaan mengasumsikan kalibrasi kanal dan respons linear; grafik pembanding dari FEA Buku 23 tidak menggantikan validasi pengukuran.</p>
   <h4>Keterkaitan</h4><p>Rasio respons antartitik menjadi petunjuk awal bentuk modus sebelum dibandingkan dengan estimasi parameter modal.</p>
   <h4>Kesalahan umum</h4><p>Jangan membandingkan amplitudo tanpa memastikan satuan, skala sumbu, dan kanal pengukuran telah konsisten.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 7.2 (identifikasi frekuensi alami dan bentuk modus dari FRF)</p>
   </details>
   <details>
   <summary><h3>E. Latihan Membaca Puncak FRF dan Mengaitkannya dengan Bentuk Modus: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -1232,7 +1232,7 @@
   <h4>Batas Cakupan</h4><p>Batas wajib mengikuti persetujuan keselamatan mesin dan tidak menggantikan penilaian risiko; bab ini tidak membahas struktur sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Pengendalian gaya menjaga mutu FRF sehingga puncak dan parameter modal dapat ditafsirkan dengan aman.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap faktor keamanan hasil hitung sebagai izin universal tanpa memeriksa batas komponen dan kondisi pemasangan.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 6 (pengolahan sinyal uji impak dan kalibrasi FRF)</p>
   </details>
   <details>
   <summary><h3>F. Latihan Membaca Puncak FRF dan Mengaitkannya dengan Bentuk Modus: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1246,7 +1246,7 @@
   <h4>Batas Cakupan</h4><p>Pemeriksaan ini berlaku pada akuisisi FRF eksperimental; tidak mencakup OMA, prosedur FEA Buku 23, atau pengujian sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Resolusi dan mutu sinyal menentukan ketelitian frekuensi puncak yang dipakai untuk estimasi redaman.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan puncak tidak ada hanya karena resolusi frekuensi terlalu kasar atau sinyal terpotong.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> Ewins (2000) Bab 3.4 (hubungan puncak FRF, fasa 90 derajat, dan bentuk modus)</p>
   </details>
   <details>
   <summary><h3>G. Latihan Membaca Puncak FRF dan Mengaitkannya dengan Bentuk Modus: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -1260,7 +1260,7 @@
   <h4>Batas Cakupan</h4><p>Pemilihan komponen mengacu pada spesifikasi katalog dan sasaran uji; pembandingan dengan FEA Buku 23 hanya sebagai pembanding.</p>
   <h4>Keterkaitan</h4><p>Massa sensor dapat mengubah respons terukur, sehingga pemilihannya terkait dengan validasi parameter modal terhadap pengukuran.</p>
   <h4>Kesalahan umum</h4><p>Jangan memilih akselerometer hanya dari sensitivitas tanpa memeriksa massa, rentang frekuensi, dan kapasitas ukur.</p>
-  <p><strong>Sumber:</strong> </p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 7 (evaluasi kualitas pengukuran dan koherensi)</p>
   </details>
 </details>
 
@@ -1542,7 +1542,7 @@
   <h4>Poin bahasan</h4><p>Pada dudukan mesin 52 kg dengan kekakuan ekuivalen 82.000 N/m, jelaskan pemilihan titik eksitasi dan respons akselerometer.</p>
   <h4>Definisi &amp; notasi</h4><p>Massa m bersatuan kg, kekakuan k bersatuan N/m, frekuensi alami fn bersatuan Hz, dan simpangan x bersatuan m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan arah ukur, pasang shaker dan sensor, sapukan frekuensi secara terkendali, lalu hitung fn = √(k/m)/(2π) dan periksa FRF.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk m = 52 kg dan k = 82.000 N/m, fn = √(82.000/52)/(2π) = 39,89 Hz setelah pembulatan 2 desimal. Latihan: tentukan respons yang perlu diperiksa di sekitar resonansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk m = 49 kg dan k = 78.000 N/m, fn = √(78.000/49)/(2π) = 6,35 Hz setelah pembulatan 2 desimal. Latihan: tentukan respons yang perlu diperiksa di sekitar resonansi.</p>
   <h4>Batas Cakupan</h4><p>Contoh berlaku untuk respons linier mesin uji dan tidak mencakup OMA atau prosedur maupun validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Frekuensi hasil sapuan menjadi petunjuk awal untuk membandingkan frekuensi modal dan bentuk modus dari analisis lain.</p>
   <h4>Kesalahan umum</h4><p>Hindari memasang shaker tanpa memeriksa arah gaya, kekakuan batang penghubung, dan pengaruh massa tambahan pada struktur.</p>
@@ -1616,7 +1616,7 @@
   <h4>Tujuan</h4><p>Pembaca dapat mengenali kebocoran akibat pemotongan sinyal dan menghitung resolusi frekuensi dari durasi rekaman dengan benar.</p>
   <h4>Poin bahasan</h4><p>Pada rotor uji 1.450 rpm, rekaman respons selama 2,5 s berakhir sebelum peluruhan selesai sehingga spektrum dapat menyebar.</p>
   <h4>Definisi &amp; notasi</h4><p>Resolusi frekuensi Δf adalah jarak antarbins spektrum, dengan Δf = 1/T dalam Hz dan T sebagai durasi rekaman dalam s.</p>
-  <h4>Rumus &amp; prosedur</h4><p></p>
+  <h4>Rumus &amp; prosedur</h4><p>Resolusi frekuensi spektrum dihitung dari Δf = 1/T, dengan T durasi jendela rekaman (s); pilih T cukup panjang agar sinyal bebas meluruh mendekati nol.</p>
   <h4>Contoh &amp; latihan</h4><p>Rekaman 2,5 s memberi Δf = 1/2,5 = 0,40 Hz; pemotongan pada amplitudo yang belum nol berisiko menambah kebocoran. Latihan: hitung Δf untuk rekaman 3,2 s.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan berlaku untuk respons bebas terukur pada mesin; bukan OMA dan bukan prosedur atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Kebocoran spektrum memengaruhi estimasi frekuensi dan redaman yang dibahas pada bab pengujian modal eksperimental.</p>
@@ -1644,7 +1644,7 @@
   <h4>Tujuan</h4><p>Pembaca dapat menghitung rasio peluruhan dua puncak dan membandingkan redaman hasil logaritma dengan estimasi perangkat lunak.</p>
   <h4>Poin bahasan</h4><p>Pada rangka uji bermassa 52 kg dan berkekakuan 82.000 N/m, pemeriksaan respons bebas membantu menilai konsistensi parameter modal.</p>
   <h4>Definisi &amp; notasi</h4><p>Logaritma decrement δ = ln(x₁/x₂) tidak bersatuan; x₁ dan x₂ adalah amplitudo puncak berturutan pada respons bebas.</p>
-  <h4>Rumus &amp; prosedur</h4><p></p>
+  <h4>Rumus &amp; prosedur</h4><p>Dekremen logaritmik dihitung dengan δ = ln(x₁/x₂), lalu rasio redaman viskos diperoleh dari ζ = δ / √(4π² + δ²).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk puncak 4,8 mm dan 3,0 mm, δ = ln(4,8/3,0) = 0,47 dan ζ = 0,47/√(39,48 + 0,22) = 0,07. Latihan: hitung ζ untuk δ = 0,35.</p>
   <h4>Batas Cakupan</h4><p>Hitungan berlaku pada respons bebas linear dengan redaman ringan; tidak menggantikan OMA atau prosedur FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Hasil redaman dari peluruhan dapat diperiksa silang dengan estimasi modal berbasis fungsi respons frekuensi.</p>
@@ -1658,7 +1658,7 @@
   <h4>Tujuan</h4><p>Pembaca dapat membedakan penanganan jendela gaya impak dan jendela respons berdasarkan durasi rekaman serta bentuk sinyal.</p>
   <h4>Poin bahasan</h4><p>Pada rumah bantalan kipas 1.960 rpm, gaya palu berimpak singkat dan respons akselerometer yang panjang memerlukan pemeriksaan jendela terpisah.</p>
   <h4>Definisi &amp; notasi</h4><p>Frekuensi pencuplikan fs dinyatakan dalam Hz, jumlah sampel N tanpa satuan, dan durasi rekaman T = N/fs dalam s.</p>
-  <h4>Rumus &amp; prosedur</h4><p></p>
+  <h4>Rumus &amp; prosedur</h4><p>Durasi akuisisi ditentukan oleh T = N / f_s dengan N jumlah sampel dan f_s frekuensi cuplik (Hz), sehingga resolusi spektrum Δf = 1/T = f_s / N.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan fs = 2.000 Hz dan N = 3.200 sampel, T = 3.200/2.000 = 1,60 s sehingga Δf = 1/1,60 = 0,63 Hz. Latihan: hitung T untuk N = 2.400 sampel.</p>
   <h4>Batas Cakupan</h4><p>Langkah ini untuk uji impak laboratorium mesin; tidak mencakup pengujian struktur sipil besar, OMA, atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Penerapan jendela yang konsisten menjaga mutu fungsi respons frekuensi untuk estimasi parameter modal.</p>
@@ -1672,7 +1672,7 @@
   <h4>Tujuan</h4><p>Pembaca dapat menetapkan jendela eksponensial dari tingkat peluruhan sasaran dan durasi rekaman untuk satu pengujian respons bebas.</p>
   <h4>Poin bahasan</h4><p>Untuk respons bebas motor uji pada 2.150 rpm, pilih konstanta peluruhan yang cukup agar amplitudo di ujung rekaman mendekati tingkat rendah.</p>
   <h4>Definisi &amp; notasi</h4><p>Konstanta peluruhan α menyatakan laju penurunan amplitudo, dengan satuan s⁻¹; jendela eksponensial ditulis w(t) = e⁻ᵅᵗ.</p>
-  <h4>Rumus &amp; prosedur</h4><p></p>
+  <h4>Rumus &amp; prosedur</h4><p>Jendela eksponensial w(t) = e^(−αt) memakai konstanta peluruhan α = −ln(r)/T, dengan r rasio redaman ujung yang dipilih (misalnya 0,01).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk T = 0,90 s dan rasio ujung r = 0,01, α = −ln(0,01)/0,90 = 5,12 s⁻¹. Latihan: tentukan α untuk r = 0,02 dan T = 0,75 s.</p>
   <h4>Batas Cakupan</h4><p>Keputusan ini berlaku pada pemrosesan respons bebas terpotong dan tidak menetapkan kriteria OMA maupun validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Pemilihan jendela memengaruhi taksiran redaman, sehingga harus ditinjau bersama frekuensi dan bentuk modus.</p>
@@ -1686,7 +1686,7 @@
   <h4>Tujuan</h4><p>Pembaca dapat mendefinisikan massa, kekakuan, frekuensi alami, dan satuannya serta menghitung frekuensi dari model satu derajat kebebasan.</p>
   <h4>Poin bahasan</h4><p>Pada model dudukan kompresor dengan massa efektif 64 kg dan kekakuan 105.000 N/m, catat satuan sebelum membandingkan frekuensi terukur.</p>
   <h4>Definisi &amp; notasi</h4><p>Massa efektif m dinyatakan dalam kg, kekakuan k dalam N/m, dan frekuensi alami fn dalam Hz; fn = √(k/m)/(2π).</p>
-  <h4>Rumus &amp; prosedur</h4><p></p>
+  <h4>Rumus &amp; prosedur</h4><p>Frekuensi sudut dan frekuensi alami sistem satu derajat kebebasan dihitung dengan ω_n = √(k/m) (rad/s) dan f_n = ω_n / (2π) (Hz).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk k = 105.000 N/m dan m = 64 kg, ωn = √(105.000/64) = 40,50 rad/s dan fn = 40,50/(2π) = 6,45 Hz. Latihan: hitung fn untuk k = 72.000 N/m dan m = 45 kg.</p>
   <h4>Batas Cakupan</h4><p>Model satu derajat kebebasan digunakan sebagai pemeriksaan dasar; bukan prosedur FEA Buku 23, OMA, atau pengujian sipil skala besar.</p>
   <h4>Keterkaitan</h4><p>Notasi ini menghubungkan parameter model dengan frekuensi hasil analisis modal dan pengukuran respons.</p>
@@ -1734,7 +1734,7 @@
   <h4>Poin bahasan</h4><p>Untuk model satu derajat kebebasan dudukan mesin, gunakan massa 58 kg dan kekakuan 92 000 N/m sebagai pemeriksaan satuan.</p>
   <h4>Definisi &amp; notasi</h4><p>Massa m bersatuan kg, kekakuan k bersatuan N/m, frekuensi f bersatuan Hz, dan rasio redaman ζ tidak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung frekuensi alami tak teredam dengan fₙ = (1/(2π))√(k/m), lalu nyatakan hasil dalam Hz setelah memeriksa satuan k/m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan m = 58 kg dan k = 92 000 N/m, fₙ = √(92 000/58)/(2π) = √1 586,21/6,2832 = 6,35 Hz. Latihan: tentukan pengaruh kenaikan k terhadap fₙ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan m = 58 kg dan k = 92 000 N/m, fₙ = √(92 000/58)/(2π) = √1 586,21/6,2832 = 6,34 Hz. Latihan: tentukan pengaruh kenaikan k terhadap fₙ.</p>
   <h4>Batas Cakupan</h4><p>Model satu derajat kebebasan ini menjelaskan notasi dan tidak menggantikan pengujian modal eksperimental atau validasi FEA Buku 23.</p>
   <h4>Keterkaitan</h4><p>Notasi fₙ, f₁, f₂, dan ζ menjadi dasar persamaan lebar pita serta pembandingan parameter modal.</p>
   <h4>Kesalahan umum</h4><p>Mencampur frekuensi sudut dalam rad/s dengan frekuensi dalam Hz tanpa membagi hasilnya dengan 2π.</p>
@@ -1827,7 +1827,7 @@
   <h4>Batas Cakupan</h4><p>Prosedur ini untuk uji eksperimental terencana pada mesin yang aman; tidak mencakup OMA atau mesin yang tetap beroperasi.</p>
   <h4>Keterkaitan</h4><p>FRF hasil ukur menjadi masukan estimasi frekuensi, redaman, dan bentuk modus pada pembahasan parameter modal.</p>
   <h4>Kesalahan umum</h4><p>Memukul struktur saat rotor masih berputar atau memasang sensor tanpa menilai risiko suhu dan bagian bergerak.</p>
-  <p><strong>Sumber:</strong> ISO 7626-5</p>
+  <p><strong>Sumber:</strong> ISO 7626-5:2019 Klausul 7</p>
   </details>
   <details>
   <summary><h3>C. Batas Pengujian Modal untuk Mesin yang Beroperasi Panas dan Berputar: Pembacaan Tabel dan Grafik Standar</h3></summary>
