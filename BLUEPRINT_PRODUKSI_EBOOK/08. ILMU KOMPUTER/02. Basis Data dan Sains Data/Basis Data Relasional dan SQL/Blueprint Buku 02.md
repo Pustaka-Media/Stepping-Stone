@@ -423,7 +423,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan nama tabel dan skema. 2) Daftarkan kolom kunci utama, atribut wajib, atribut opsional, dan kolom audit. 3) Tambahkan batasan komposit dan kunci asing bernama eksplisit di bagian bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada PostgreSQL, baris dengan tata letak <code>(SMALLINT, BIGINT, SMALLINT)</code> membutuhkan 2 + 6 padding + 8 + 2 + 6 padding = 24 bita data kolom (selain header tuple), sedangkan tata letak <code>(BIGINT, SMALLINT, SMALLINT)</code> hanya memakai 8 + 2 + 2 = 12 bita (hemat 12 bita atau 50% pada bagian tersebut). Latihan: Susun urutan optimal untuk kolom <code>(BOOLEAN, INTEGER, BIGINT)</code> agar minim padding 8-bita. Jawaban: <code>(BIGINT, INTEGER, BOOLEAN)</code> = 8 + 4 + 1 = 13 bita (dibulatkan ke kelipatan 8 menjadi 16 bita, bukan 24 bita).</p>
+  <p>Contoh: Pada PostgreSQL, baris dengan tata letak <code>(SMALLINT, BIGINT, SMALLINT)</code> membutuhkan 2 + 6 padding + 8 + 2 + 6 padding = 24 bita data kolom (selain header tuple), sedangkan tata letak <code>(BIGINT, SMALLINT, SMALLINT)</code> hanya memakai 8 + 2 + 2 = 12 bita (hemat 12 bita atau 50% pada bagian tersebut). Latihan: Susun urutan optimal untuk kolom <code>(BOOLEAN, BIGINT, INTEGER)</code> agar minim padding 8-bita. Jawaban: <code>(BIGINT, INTEGER, BOOLEAN)</code> = 8 + 4 + 1 = 13 bita (dibulatkan ke kelipatan 8 menjadi 16 bita, bukan 24 bita).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemilihan indeks pada kolom yang baru dibuat (Buku 03).</p>
   <h4>Keterkaitan</h4>
@@ -1963,8 +1963,7 @@
   <p>Pembaca mampu menulis pernyataan <code>LOAD DATA</code> beserta pemetaan delimiter, enclosure, dan penanganan baris header.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Opsi <code>FIELDS TERMINATED BY ','</code>, <code>ENCLOSED BY '"'</code>, <code>LINES TERMINATED BY '
-'</code>, dan <code>IGNORE 1 LINES</code>.</li>
+    <li>Opsi <code>FIELDS TERMINATED BY ','</code>, <code>ENCLOSED BY '"'</code>, <code>LINES TERMINATED BY '\n'</code>, dan <code>IGNORE 1 LINES</code>.</li>
     <li>Risiko keamanan dan konfigurasi <code>local_infile</code> yang dimatikan secara default di MySQL 8.4.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
