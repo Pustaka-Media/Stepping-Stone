@@ -105,17 +105,17 @@
 </details>
 
 <details><summary><h3>F. Konvergensi Mesh</h3></summary>
-<p><strong>Catatan:</strong> Studi konvergensi menguji apakah hasil terpilih stabil saat mesh diperhalus.</p>
+<p><strong>Catatan:</strong> Studi konvergensi menilai apakah besaran hasil yang dipilih berubah semakin kecil ketika mesh diperhalus. Stabilitas satu hasil tidak otomatis menjamin semua hasil atau model sudah benar.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Membedakan hasil yang stabil dari hasil yang masih sensitif terhadap ukuran mesh.</p>
-<h4>Poin bahasan</h4><p>hasil terukur; pemurnian mesh; perubahan relatif; pemilihan toleransi</p>
-<h4>Definisi &amp; notasi</h4><p>R adalah besaran hasil, misalnya perpindahan dalam m; ε adalah perubahan relatif tak berdimensi antar-mesh.</p>
-<h4>Rumus &amp; prosedur</h4><p>ε = |R₂ − R₁|/|R₂| × 100%. Langkah: 1) pilih R; 2) perhalus mesh bertahap; 3) bandingkan ε dengan toleransi proyek.</p>
-<h4>Contoh &amp; latihan</h4><p>Perpindahan berubah dari 1,00 mm menjadi 1,02 mm, sehingga ε ≈ 1,96%; latihan: nilai perubahan 2,00 mm menjadi 2,04 mm.</p>
-<h4>Batas Cakupan</h4><p>Konvergensi mesh tidak menggantikan verifikasi persamaan, validasi eksperimen, atau pembahasan nonlinier.</p>
-<h4>Keterkaitan</h4><p>Hasil studi ini menentukan apakah mesh perlu diperhalus lagi pada subbab G.</p>
-<h4>Kesalahan umum</h4><p>Memeriksa satu hasil pada satu mesh saja tidak membuktikan konvergensi.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024); ASME V&amp;V 10 (2019).</p>
+<h4>Tujuan</h4><p>Menilai sensitivitas hasil terhadap ukuran elemen dan mendukung pemilihan mesh yang memadai untuk tujuan analisis.</p>
+<h4>Poin bahasan</h4><p>Besaran yang dipantau, pemurnian mesh bertahap, perubahan relatif, toleransi, serta konsistensi kondisi batas dan metode ekstraksi hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>R adalah besaran hasil, misalnya perpindahan dalam mm. ε adalah perubahan relatif tanpa satuan. Dalam metode elemen hingga, perpindahan dihitung pada derajat kebebasan dan diinterpolasi di dalam elemen. Karena itu, solusi perpindahan bersifat diskrit dan dapat berubah saat mesh mengubah representasi geometri serta medan perpindahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk dua mesh berurutan, ε = |R₂ − R₁|/|R₂| × 100%, dengan R₂ hasil mesh yang lebih halus. Pantau besaran yang sama, pada lokasi dan arah yang sama, lalu bandingkan perubahan dengan toleransi proyek. Ulangi pemurnian bila perubahan masih berarti.</p>
+<h4>Contoh &amp; latihan</h4><p>Perpindahan ujung kantilever baja berubah dari 0,42 mm pada mesh kasar menjadi 0,43 mm pada mesh halus. ε = |0,43 − 0,42|/0,43 × 100% ≈ 2,33%. Nilai ini menunjukkan perubahan antarkedua mesh, bukan bukti tunggal bahwa solusi sudah konvergen. Latihan: tentukan perubahan relatif bila hasil mesh berikutnya 0,435 mm.</p>
+<h4>Batas Cakupan</h4><p>Konvergensi perpindahan tidak otomatis membuktikan konvergensi tegangan, ketepatan kondisi batas, atau validitas model. Singularitas dan perilaku nonlinier memerlukan penilaian tersendiri.</p>
+<h4>Keterkaitan</h4><p>Gunakan hasil studi untuk memutuskan apakah mesh perlu diperhalus lagi sebelum hasil dilaporkan pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan lokasi atau komponen berbeda, hanya memakai satu mesh, atau menyebut hasil konvergen tanpa memeriksa tren beberapa tingkat pemurnian.</p>
+<p><strong>Sumber:</strong> ASME V&amp;V 10 (2019), bagian verifikasi solusi; NAFEMS (2024), panduan verifikasi dan konvergensi.</p>
 </details>
 
 <details><summary><h3>G. Alur Praktis Pembuatan Mesh</h3></summary>
@@ -169,7 +169,7 @@
 <h4>Poin bahasan</h4><p>Diskretisasi volume; simpul dan interpolasi; kualitas elemen; pemadatan jaring</p>
 <h4>Definisi &amp; notasi</h4><p>Tetra adalah elemen volume dengan empat atau lebih simpul, bergantung pada orde interpolasi. Koordinat dan panjang dinyatakan dalam m, sedangkan perpindahan dalam m.</p>
 <h4>Rumus &amp; prosedur</h4><p>K = ∫<sub>V</sub> BᵀDB dV. Langkah: 1) bersihkan geometri; 2) buat jaring tetra dan periksa kualitas; 3) uji konvergensi hasil.</p>
-<h4>Contoh &amp; latihan</h4><p>Tetra linear dengan rusuk 0,01 m memiliki volume 1,67×10⁻⁷ m³. Latihan: tentukan apakah ukuran itu memadai untuk fitur setebal 0,02 m.</p>
+<h4>Contoh &amp; latihan</h4><p>Tetra linear dengan rusuk 0,01 m memiliki volume 1,18×10⁻⁷ m³. Latihan: tentukan apakah ukuran itu memadai untuk fitur setebal 0,02 m.</p>
 <h4>Batas Cakupan</h4><p>Pemodelan dibatasi pada elastisitas linear; persiapan geometri rinci dirujuk ke Buku 22 dan nonlinier tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Bandingkan kerapatan jaring tetra dengan heksa pada subbab D.</p>
 <h4>Kesalahan umum</h4><p>Jaring tetra linear yang terlalu kasar dapat membuat respons lentur kurang akurat.</p>
@@ -189,17 +189,17 @@
 <p><strong>Sumber:</strong> Kurowski (2022), <em>Finite Element Analysis for Design Engineers</em>, 3rd ed.</p>
 </details>
 <details><summary><h3>E. Pemilihan Elemen dan Konvergensi</h3></summary>
-<p><strong>Catatan:</strong> Pemilihan elemen perlu mempertimbangkan bentuk, ketebalan, beban, dan kestabilan hasil.</p>
+<p><strong>Catatan:</strong> Pilihan elemen harus sesuai geometri, ketebalan, jenis beban, dan besaran yang dievaluasi. Periksa konvergensi sebelum memakai hasil tegangan untuk keputusan desain.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyusun pemeriksaan ringkas untuk memilih elemen dan menilai kecukupan jaring.</p>
-<h4>Poin bahasan</h4><p>Idealiasi geometri; ketebalan relatif; kualitas jaring; konvergensi keluaran</p>
-<h4>Definisi &amp; notasi</h4><p>Konvergensi jaring berarti keluaran penting berubah makin kecil saat ukuran elemen h diperkecil. Perubahan relatif dinyatakan sebagai persentase.</p>
-<h4>Rumus &amp; prosedur</h4><p>ΔQ% = |Q₂ − Q₁|/|Q₂| × 100%. Langkah: 1) pilih keluaran Q; 2) jalankan dua jaring berturutan; 3) terima jaring bila perubahan memenuhi kriteria proyek.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika tegangan berubah dari 98 MPa menjadi 100 MPa, ΔQ = 2%. Latihan: hitung perubahan jika hasil berikutnya 99 MPa.</p>
-<h4>Batas Cakupan</h4><p>Bab ini tidak menggantikan verifikasi formal Buku 30-31 dan tidak membahas CFD maupun nonlinier.</p>
-<h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi contoh balok, cangkang, tetra, dan heksa pada subbab A sampai D.</p>
-<h4>Kesalahan umum</h4><p>Menganggap satu hasil jaring sebagai bukti konvergensi tanpa perbandingan dapat menyesatkan.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024), <em>The Importance of Mesh Convergence / FEA Knowledge Base</em>; ASME V&amp;V 10 (2019), <em>Standard for Verification and Validation in Computational Solid Mechanics</em>.</p>
+<h4>Tujuan</h4><p>Menetapkan pemeriksaan praktis untuk memilih elemen dan menilai kecukupan jaring melalui perubahan keluaran saat jaring diperhalus.</p>
+<h4>Poin bahasan</h4><p>Idealisasi geometri, rasio ketebalan terhadap bentang, bentuk elemen, kualitas jaring, kondisi batas, dan konvergensi tegangan.</p>
+<h4>Definisi &amp; notasi</h4><p>Konvergensi jaring terjadi bila perubahan besaran Q mengecil ketika ukuran elemen h dikurangi. Untuk lentur pelat tipis, tegangan permukaan dapat lebih peka terhadap formulasi elemen daripada perpindahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>ΔQ% = |Q₂ − Q₁|/|Q₂| × 100%. Pilih lokasi atau keluaran yang sama, bandingkan setidaknya dua jaring berturutan, lalu nilai perubahan terhadap toleransi proyek. Pastikan mutu elemen dan kondisi tumpuan tetap sebanding.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pelat tipis yang mengalami lentur, elemen cangkang 4-simpul memberi σ = 84,5 MPa, sedangkan jaring tetra padat kasar memberi 72,1 MPa. Selisih relatif terhadap hasil cangkang sekitar 14,7%. Ini menunjukkan perbedaan hasil, bukan bukti bahwa salah satu sudah konvergen. Latihan: ulangi analisis tetra dengan jaring lebih rapat dan bandingkan tegangan pada lokasi yang sama.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan ini bukan verifikasi formal dan tidak menetapkan toleransi universal. Hasil dipengaruhi formulasi, integrasi, kontak, serta pemodelan ketebalan dan beban.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi contoh balok, cangkang, tetra, dan heksa pada subbab A sampai D, terutama saat hasil tegangan menjadi dasar evaluasi.</p>
+<h4>Kesalahan umum</h4><p>Menerima satu jaring tanpa uji kehalusan, membandingkan tegangan pada lokasi berbeda, atau menyamakan kecocokan perpindahan dengan kecocokan tegangan dapat menghasilkan kesimpulan keliru.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), bagian <em>Mesh Convergence</em>; ASME V&amp;V 10 (2019), bagian verifikasi dan validasi dalam mekanika padat komputasi.</p>
 </details>
 </details>
 
@@ -278,17 +278,17 @@
 </details>
 
 <details><summary><h3>F. Pemeriksaan Mesh dan Konvergensi</h3></summary>
-<p><strong>Catatan:</strong> Penghalusan bertahap membantu menilai apakah hasil sensitif terhadap ukuran mesh.</p>
+<p><strong>Catatan:</strong> Penghalusan bertahap membantu menilai sensitivitas hasil terhadap ukuran mesh. Periksa pula kualitas elemen lokal, terutama di sekitar fillet.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menguji kestabilan besaran keluaran terhadap perubahan ukuran elemen.</p>
-<h4>Poin bahasan</h4><p>pemilihan besaran pantau; mesh bertingkat; perubahan hasil; dokumentasi keputusan</p>
-<h4>Definisi &amp; notasi</h4><p>δ adalah perubahan relatif keluaran antara dua mesh, dalam persen (%); Q adalah besaran hasil yang dipantau.</p>
-<h4>Rumus &amp; prosedur</h4><p>δ = |Q halus − Q kasar|/|Q halus| × 100%. Langkah: 1) pilih Q; 2) jalankan mesh bertingkat; 3) bandingkan δ dan catat ukuran mesh.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika Q kasar = 98 MPa dan Q halus = 100 MPa, δ = 2%. Latihan: hitung δ untuk Q kasar = 48 mm dan Q halus = 50 mm.</p>
-<h4>Batas Cakupan</h4><p>Konvergensi mesh tidak menggantikan verifikasi, validasi, atau pemilihan model fisik yang dibahas dalam Buku 30–32.</p>
-<h4>Keterkaitan</h4><p>Hasil pemeriksaan ini digunakan untuk meninjau kembali ukuran awal pada Subbab A.</p>
-<h4>Kesalahan umum</h4><p>Memantau satu nilai tegangan puncak di sudut tajam dapat menyesatkan bila terdapat singularitas.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024); ASME V&amp;V 10 (2019).</p>
+<h4>Tujuan</h4><p>Menguji kestabilan besaran keluaran saat ukuran elemen diubah, sekaligus memastikan elemen di zona kritis tidak mengalami distorsi berlebihan.</p>
+<h4>Poin bahasan</h4><p>Pilih besaran pantau yang relevan; susun mesh bertingkat; bandingkan hasil; periksa metrik kualitas pada fillet; dokumentasikan keputusan dan ukuran mesh.</p>
+<h4>Definisi &amp; notasi</h4><p>δ adalah perubahan relatif keluaran antara dua mesh, dalam persen (%); Q adalah besaran hasil yang dipantau. Aspect ratio mengukur perbandingan dimensi elemen, sedangkan Jacobian terhubung menilai pemetaan elemen.</p>
+<h4>Rumus &amp; prosedur</h4><p>δ = |Q halus − Q kasar|/|Q halus| × 100%. Jalankan mesh bertingkat dan bandingkan δ. Pada zona fillet R = 4 mm, tetapkan aspect ratio ≤ 3,0 dan Jacobian terhubung &gt; 0,6; periksa elemen yang tidak memenuhi kriteria, lalu perbaiki mesh.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika Q kasar = 98 MPa dan Q halus = 100 MPa, δ = 2%. Latihan: hitung δ untuk Q kasar = 48 mm dan Q halus = 50 mm, kemudian catat metrik kualitas di fillet.</p>
+<h4>Batas Cakupan</h4><p>Konvergensi mesh dan pemeriksaan kualitas tidak menggantikan verifikasi, validasi, atau pemilihan model fisik yang dibahas dalam Buku 30–32. Ambang kualitas perlu ditinjau sesuai jenis elemen dan perangkat lunak.</p>
+<h4>Keterkaitan</h4><p>Gunakan hasil pemeriksaan untuk meninjau ukuran awal pada Subbab A serta mencatat alasan perubahan mesh.</p>
+<h4>Kesalahan umum</h4><p>Memantau satu nilai tegangan puncak di sudut tajam dapat menyesatkan bila ada singularitas. Jangan menyimpulkan konvergensi hanya dari perubahan δ tanpa menilai kualitas elemen di lokasi kritis.</p>
+<p><strong>Sumber:</strong> Logan (2017), bagian konvergensi solusi elemen hingga; Cook et al. (2001), bagian pemilihan dan penghalusan mesh; NAFEMS (2024), panduan kualitas mesh dan konvergensi; ASME V&amp;V 10 (2019), bagian verifikasi komputasi.</p>
 </details>
 </details>
 
@@ -564,17 +564,17 @@
 <p><strong>Catatan:</strong> Bab ini membahas penyiapan, pembacaan, dan pemeriksaan hasil analisis statik linier.</p>
 
 <details><summary><h3>A. Penyiapan Model dan Kondisi Batas</h3></summary>
-<p><strong>Catatan:</strong> Hasil statik bergantung pada geometri, material, beban, dan tumpuan yang mewakili kondisi kerja.</p>
+<p><strong>Catatan:</strong> Hasil analisis statik bergantung pada geometri, sifat material, beban, dan tumpuan yang mewakili kondisi kerja. Periksa juga satuan masukan sebelum menyelesaikan model.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menetapkan model dan kondisi batas sebelum penyelesaian FEA.</p>
-<h4>Poin bahasan</h4><p>Geometri ideal; sifat elastis material; beban dan tumpuan; satuan konsisten</p>
-<h4>Definisi &amp; notasi</h4><p>Modulus elastisitas E bersatuan Pa dan rasio Poisson ν tanpa satuan menentukan respons elastis isotropik.</p>
-<h4>Rumus &amp; prosedur</h4><p>σ = F/A; (1) sederhanakan geometri yang tidak memengaruhi respons; (2) tetapkan material dan satuan; (3) terapkan beban serta tumpuan yang mewakili kondisi fisik.</p>
-<h4>Contoh &amp; latihan</h4><p>Gaya 1.000 N pada luas 0,001 m² menghasilkan tegangan rata-rata 1 MPa; latihan: tentukan tegangan untuk luas 0,002 m² dengan gaya sama.</p>
-<h4>Batas Cakupan</h4><p>Pembahasan terbatas pada elastisitas linier, bukan kontak nonlinier atau CFD.</p>
-<h4>Keterkaitan</h4><p>Penyiapan ini menjadi dasar pemilihan jaring pada subbab B.</p>
-<h4>Kesalahan umum</h4><p>Tumpuan berlebihan dapat mengunci deformasi dan mengubah distribusi tegangan.</p>
-<p><strong>Sumber:</strong> Kurowski (2022); Dassault Systemes (2025).</p>
+<h4>Tujuan</h4><p>Menetapkan model dan kondisi batas yang masuk akal sebagai dasar analisis elemen hingga (FEA), serta memastikan respons yang dihitung dapat ditafsirkan secara fisik.</p>
+<h4>Poin bahasan</h4><p>Geometri ideal yang tetap mewakili perilaku struktur; sifat elastis material; arah dan lokasi beban; tumpuan; serta konsistensi satuan panjang, gaya, dan tegangan.</p>
+<h4>Definisi &amp; notasi</h4><p>Modulus elastisitas E bersatuan Pa dan rasio Poisson ν tanpa satuan digunakan untuk menggambarkan respons elastis isotropik. Tegangan normal rata-rata σ dinyatakan dalam Pa atau MPa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan σ = F/A untuk pemeriksaan tegangan rata-rata batang tarik. (1) Sederhanakan fitur geometri yang tidak memengaruhi respons; (2) tetapkan material dan satuan; (3) terapkan beban serta tumpuan sesuai kondisi fisik; (4) tinjau kembali arah gaya dan derajat kebebasan yang dikekang.</p>
+<h4>Contoh &amp; latihan</h4><p>Batang tarik baja menerima F = 12.000 N dengan luas penampang A = 400 mm². Tegangan rata-ratanya σ = 12.000/400 = 30 N/mm² = 30 MPa. Latihan: hitung tegangan jika luas penampang menjadi 600 mm² dan gaya tetap.</p>
+<h4>Batas Cakupan</h4><p>Uraian ini membatasi model pada elastisitas linier dan kondisi statik. Kontak nonlinier, plastisitas, kelelahan, serta dinamika memerlukan pemodelan dan pemeriksaan tersendiri.</p>
+<h4>Keterkaitan</h4><p>Penyiapan geometri, material, beban, dan tumpuan menjadi dasar pemilihan serta evaluasi jaring pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Tumpuan berlebihan dapat mengunci deformasi dan mengubah distribusi tegangan. Kesalahan konversi mm² ke m² juga dapat menghasilkan nilai yang keliru; cocokkan satuan dan periksa keseimbangan reaksi.</p>
+<p><strong>Sumber:</strong> Kurowski (2022), bagian pemodelan FEA; Dassault Systemes (2025), bagian kondisi batas dan beban.</p>
 </details>
 
 <details><summary><h3>B. Jaring dan Penyelesaian Analisis Statik</h3></summary>
@@ -583,7 +583,7 @@
 <h4>Tujuan</h4><p>Memilih jaring yang memadai dan menjalankan penyelesaian dengan pemeriksaan dasar.</p>
 <h4>Poin bahasan</h4><p>Jenis elemen; ukuran elemen; kualitas jaring; pemeriksaan pesan solver</p>
 <h4>Definisi &amp; notasi</h4><p>Ukuran elemen h menyatakan skala diskretisasi dalam m; elemen lebih kecil dapat menangkap variasi medan lebih rinci.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kᵤ = f; (1) buat jaring awal; (2) periksa kualitas elemen dan kondisi batas; (3) jalankan solver serta tinjau peringatan dan keseimbangan reaksi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ku = f; (1) buat jaring awal; (2) periksa kualitas elemen dan kondisi batas; (3) jalankan solver serta tinjau peringatan dan keseimbangan reaksi.</p>
 <h4>Contoh &amp; latihan</h4><p>Balok sepanjang 0,1 m dibagi menjadi 10 elemen memiliki ukuran nominal 0,01 m; latihan: perkirakan jumlah elemen bila ukuran diturunkan menjadi 0,005 m.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada analisis statik struktur, bukan pemodelan aliran atau respons dinamik.</p>
 <h4>Keterkaitan</h4><p>Jaring yang layak diperlukan untuk menilai perpindahan pada subbab C.</p>
@@ -634,17 +634,17 @@
 </details>
 
 <details><summary><h3>F. Konvergensi Jaring dan Verifikasi Hasil</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan konvergensi menilai pengaruh ukuran jaring terhadap besaran hasil.</p>
+<p><strong>Catatan:</strong> Pemeriksaan konvergensi menilai pengaruh ukuran jaring terhadap besaran hasil. Perubahan kecil dapat mendukung kestabilan numerik, tetapi bukan bukti tunggal bahwa model sudah benar.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai apakah hasil utama cukup stabil saat jaring diperhalus.</p>
-<h4>Poin bahasan</h4><p>Studi jaring; besaran pemantauan; perubahan relatif; singularitas tegangan</p>
-<h4>Definisi &amp; notasi</h4><p>Perubahan relatif δ = |Q₂ − Q₁|/|Q₂| × 100%, dengan Q sebagai besaran yang dipantau.</p>
-<h4>Rumus &amp; prosedur</h4><p>δ = |Q₂ − Q₁|/|Q₂| × 100%; (1) pilih perpindahan atau tegangan pada lokasi bermakna; (2) ulangi analisis dengan jaring lebih halus; (3) bandingkan perubahan dan dokumentasikan tren.</p>
-<h4>Contoh &amp; latihan</h4><p>Perpindahan berubah dari 1,00 mm menjadi 1,02 mm, sehingga δ ≈ 1,96%; latihan: hitung δ jika hasil berikutnya 1,01 mm.</p>
-<h4>Batas Cakupan</h4><p>Konvergensi numerik tidak menggantikan validasi eksperimen atau mencakup nonlinieritas.</p>
-<h4>Keterkaitan</h4><p>Hasil yang stabil mendukung interpretasi dan pelaporan pada subbab G.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan nilai maksimum di lokasi yang berpindah atau singular dapat memberi kesimpulan keliru.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024); ASME V&amp;V 10 (2019).</p>
+<h4>Tujuan</h4><p>Menilai apakah hasil utama cukup stabil saat jaring diperhalus, dengan kondisi batas, material, dan prosedur analisis yang tetap.</p>
+<h4>Poin bahasan</h4><p>Studi jaring; besaran pemantauan; perubahan relatif; tren hasil; singularitas tegangan; faktor keamanan.</p>
+<h4>Definisi &amp; notasi</h4><p>Perubahan relatif δ = |Q₂ − Q₁|/|Q₂| × 100%, dengan Q sebagai besaran yang dipantau. Tegangan von Mises ditulis σvM, sedangkan tegangan luluh material ditulis σy.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung δ = |Q₂ − Q₁|/|Q₂| × 100%. Pilih besaran dan lokasi yang bermakna, perhalus jaring secara terencana, lalu ulangi analisis dengan pengaturan lain tetap. Bandingkan nilai, perubahan, dan tren pada tiap tingkat jaring; catat metode serta asumsi yang digunakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk baja dengan σy = 250 MPa dan hasil σvM = 116 MPa, faktor keamanan SF = σy/σvM = 250/116 ≈ 2,16. Nilai ini bukan perubahan ukuran dalam mm. Latihan: jelaskan mengapa SF saja tidak membuktikan konvergensi jaring.</p>
+<h4>Batas Cakupan</h4><p>Konvergensi numerik tidak menggantikan validasi eksperimen. Tegangan di sudut tajam, titik beban, atau kendala ideal dapat bersifat singular dan tidak konvergen; evaluasi lokasi fisik yang relevan.</p>
+<h4>Keterkaitan</h4><p>Hasil stabil dan terdokumentasi mendukung interpretasi serta pelaporan pada subbab G, tetapi kesimpulan tetap bergantung pada mutu model dan asumsi.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan tegangan maksimum pada lokasi yang berpindah, mengubah beberapa parameter sekaligus, atau menyatakan model tervalidasi hanya dari satu ukuran jaring dapat menghasilkan kesimpulan keliru.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), bagian mesh convergence; ASME V&amp;V 10 (2019), bagian verifikasi solusi.</p>
 </details>
 
 <details><summary><h3>G. Interpretasi dan Pelaporan Hasil</h3></summary>
@@ -667,17 +667,17 @@
 <p><strong>Catatan:</strong> Bab ini membahas interpretasi kontur tegangan, nilai ekstrem, dan konsentrasi tegangan pada hasil FEA.</p>
 
 <details><summary><h3>A. Membaca Skala dan Kontur Tegangan</h3></summary>
-<p><strong>Catatan:</strong> Warna perlu dibaca bersama legenda, satuan, dan besaran yang ditampilkan.</p>
+<p><strong>Catatan:</strong> Warna harus dibaca bersama legenda, satuan, jenis tegangan, dan lokasi pada model. Nilai puncak perlu diperiksa, bukan disimpulkan dari warna saja.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menafsirkan peta kontur tegangan secara konsisten.</p>
-<h4>Poin bahasan</h4><p>Legenda dan rentang nilai; satuan tegangan; kontur nodal atau elemen; perbandingan antarplot</p>
-<h4>Definisi &amp; notasi</h4><p>Tegangan normal dilambangkan σ dan tegangan geser τ, umumnya dalam Pa atau MPa. Warna adalah pemetaan nilai, bukan ukuran fisik tersendiri.</p>
-<h4>Rumus &amp; prosedur</h4><p>σ = F/A. 1) Pilih komponen tegangan; 2) baca legenda dan satuan; 3) cocokkan warna pada lokasi model.</p>
-<h4>Contoh &amp; latihan</h4><p>Gaya 1.000 N pada luas 0,001 m² memberi σ = 1 MPa. Latihan: tafsirkan nilai pada kontur yang berlegenda 0–5 MPa.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pembacaan hasil, bukan teori material Buku 22 atau analisis nonlinier dan CFD.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar untuk pemeriksaan nilai puncak pada subbab B.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan warna tanpa memastikan skala dan satuan yang sama.</p>
-<p><strong>Sumber:</strong> Logan (2017); Kurowski (2022).</p>
+<h4>Tujuan</h4><p>Menafsirkan peta kontur tegangan secara konsisten dan membedakan nilai nominal dari nilai lokal yang meningkat akibat geometri.</p>
+<h4>Poin bahasan</h4><p>Legenda dan rentang nilai; satuan; kontur nodal atau elemen; komponen yang ditampilkan; serta kesetaraan skala saat membandingkan plot.</p>
+<h4>Definisi &amp; notasi</h4><p>Tegangan normal dilambangkan σ dan tegangan geser τ, umumnya dalam Pa atau MPa. Warna memetakan nilai pada legenda, bukan ukuran fisik tersendiri. σ_nom adalah tegangan nominal, sedangkan K_t menyatakan faktor konsentrasi tegangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk contoh pelat berlubang, σ_maks = K_t σ_nom. Dengan σ_nom = 45 MPa dan K_t = 2,4, diperoleh σ_maks = 108 MPa. Pilih komponen tegangan, periksa satuan dan rentang legenda, lalu cocokkan lokasi nilai maksimum dengan geometri lubang.</p>
+<h4>Contoh &amp; latihan</h4><p>Pelat berlubang memiliki tegangan nominal 45 MPa dan K_t = 2,4, sehingga tegangan maksimum teoritisnya 108 MPa. Latihan: tentukan apakah kontur hasil simulasi menunjukkan peningkatan lokal di tepi lubang dan catat nilai serta satuannya.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada pembacaan dan pemeriksaan hasil kontur, bukan penurunan faktor konsentrasi, teori kegagalan material, analisis nonlinier, atau CFD.</p>
+<h4>Keterkaitan</h4><p>Pembacaan skala ini menjadi dasar pemeriksaan nilai puncak dan lokasi konsentrasi tegangan pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan warna tanpa memastikan skala dan satuan sama; menyamakan tegangan nominal dengan maksimum; atau mengabaikan lokasi lubang dan jenis kontur.</p>
+<p><strong>Sumber:</strong> Logan (2017), pembahasan analisis tegangan dengan metode elemen hingga; Kurowski (2022), pembahasan interpretasi hasil analisis tegangan.</p>
 </details>
 
 <details><summary><h3>B. Tegangan von Mises dan Nilai Ekstrem</h3></summary>
@@ -879,7 +879,7 @@
 <h4>Poin bahasan</h4><p>lendutan tengah; modulus elastisitas; kondisi tumpuan; satuan konsisten</p>
 <h4>Definisi &amp; notasi</h4><p>δ ialah lendutan (m), E modulus elastisitas (Pa), dan penampang persegi panjang memiliki I = bh<sup>3</sup>/12 (m<sup>4</sup>).</p>
 <h4>Rumus &amp; prosedur</h4><p>δ<sub>maks</sub> = PL<sup>3</sup>/(48EI) untuk gaya tengah. 1) Masukkan P, L, E, I; 2) hitung lendutan; 3) bandingkan komponen vertikal di tengah bentang.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan data subbab C dan E = 200 GPa, δ maks ≈ 0,976 mm. Latihan: hitung lendutan untuk P = 800 N pada geometri yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan data subbab C dan E = 200 GPa, δ maks ≈ 0,977 mm. Latihan: hitung lendutan untuk P = 800 N pada geometri yang sama.</p>
 <h4>Batas Cakupan</h4><p>Rumus mengasumsikan balok elastis dan lendutan kecil; teori balok lanjut tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4><p>Perbedaan perpindahan dapat menunjukkan kekakuan atau kondisi batas yang keliru.</p>
 <h4>Kesalahan umum</h4><p>Membandingkan perpindahan total dengan hanya satu komponen arah dapat menyesatkan.</p>
@@ -893,7 +893,7 @@
 <h4>Poin bahasan</h4><p>torsi; momen kutub; jari-jari poros; distribusi tegangan</p>
 <h4>Definisi &amp; notasi</h4><p>T ialah torsi (N·m), r jari-jari (m), J momen inersia kutub (m<sup>4</sup>), dan τ tegangan geser (Pa).</p>
 <h4>Rumus &amp; prosedur</h4><p>τ = Tr/J, dengan J = πd<sup>4</sup>/32 untuk poros pejal. 1) Tentukan T dan d; 2) hitung J; 3) bandingkan tegangan di permukaan poros.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros d = 20 mm dengan T = 100 N·m memiliki τ maks ≈ 6,37 MPa. Latihan: hitung τ untuk T = 80 N·m.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros d = 20 mm dengan T = 100 N·m memiliki τ_maks ≈ 63,7 MPa. Latihan: hitung τ untuk T = 80 N·m.</p>
 <h4>Batas Cakupan</h4><p>Kasus dibatasi pada poros bulat pejal elastis; poros beralur dan perilaku nonlinier tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Perbandingan ini memperluas validasi dari lentur balok ke pembebanan poros.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan diameter sebagai jari-jari menggandakan tegangan hasil hitungan.</p>
@@ -941,7 +941,7 @@
 <h4>Definisi &amp; notasi</h4><p>Tumpuan berlebih membatasi gerak yang semestinya mungkin. Reaksi tumpuan ditulis R dalam N.</p>
 <h4>Rumus &amp; prosedur</h4><p>Keseimbangan: ΣF = 0. Langkah: (1) tentukan tumpuan fisik; (2) batasi hanya gerak yang sesuai; (3) tinjau reaksi dan bentuk deformasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Balok dengan beban 100 N memiliki reaksi total 100 N. Latihan: periksa apakah dua ujung balok sederhana perlu dikekang vertikal saja.</p>
-<h4>Batas Cakupan</h4><p>Tidak membahas kontak atau kendala phi tuyến; teori dasar struktur dirujuk ke Buku 22.</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas kontak atau kendala nonlinier; teori dasar struktur dirujuk ke Buku 22.</p>
 <h4>Keterkaitan</h4><p>Gunakan bersama subbab B untuk memeriksa kestabilan model.</p>
 <h4>Kesalahan umum</h4><p>Mengunci semua arah pada banyak lokasi dapat menekan deformasi dan menaikkan tegangan lokal.</p>
 <p><strong>Sumber:</strong> Cook et al. (2001), Concepts and Applications of Finite Element Analysis, 4th ed.</p>
@@ -968,7 +968,7 @@
 <h4>Poin bahasan</h4><p>Beban titik dan terdistribusi; perpindahan terapan; reaksi; keseimbangan gaya</p>
 <h4>Definisi &amp; notasi</h4><p>Beban garis q bersatuan N/m, sedangkan perpindahan u bersatuan m. Beban ekuivalen harus seimbang dengan beban terapan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk q seragam, F = qL. Langkah: (1) tetapkan besar dan arah beban; (2) konversi beban terdistribusi; (3) bandingkan jumlah reaksi dengan beban total.</p>
-<h4>Contoh &amp; latihan</h4><p q>Atau</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Beban merata q = 300 N/m sepanjang L = 2 m setara dengan gaya total F = 600 N; jika jumlah reaksi vertikal hanya 450 N, berarti terdapat ketidakkonsistenan kondisi batas. Latihan: Hitung gaya ekuivalen untuk q = 250 N/m sepanjang 1,6 m dan periksa kesetimbangannya.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada beban statik linear; tidak mencakup dinamika atau CFD.</p>
 <h4>Keterkaitan</h4><p>Gunakan pemeriksaan ini bersama subbab A dan E.</p>
 <h4>Kesalahan umum</h4><p>Menerapkan perpindahan nol di seluruh permukaan yang seharusnya dapat berdeformasi menghasilkan respons terlalu kaku.</p>
@@ -1065,17 +1065,17 @@
 </details>
 
 <details><summary><h3>E. Jala, Pengaturan, dan Konvergensi</h3></summary>
-<p><strong>Catatan:</strong> Kualitas jala dan pengaturan kontak memengaruhi ketelitian hasil.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memeriksa apakah solusi kontak cukup stabil terhadap perubahan jala.</p>
-<h4>Poin bahasan</h4><p>ukuran elemen; pemadatan lokal; pengaturan solver; konvergensi besaran hasil</p>
-<h4>Definisi &amp; notasi</h4><p>Ukuran elemen h dinyatakan dalam m; konvergensi dinilai dari perubahan keluaran saat h diperkecil.</p>
-<h4>Rumus &amp; prosedur</h4><p>ΔQ = |Q<sub>halus</sub> − Q<sub>kasar</sub>| / |Q<sub>halus</sub>| × 100%. Langkah: 1) buat jala dasar; 2) haluskan area kontak; 3) bandingkan keluaran.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: gaya 200 N dan 204 N memberi perubahan 2% relatif terhadap 200 N. Latihan: bandingkan hasil dua ukuran jala.</p>
-<h4>Batas Cakupan</h4><p>Uji jala ini bukan validasi menyeluruh atau pembahasan CFD dan nonlinier tingkat lanjut.</p>
-<h4>Keterkaitan</h4><p>Hasil pemeriksaan jala mendukung verifikasi pada subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menganggap satu hasil solver cukup tanpa membandingkan jala atau memeriksa kualitas elemen.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024), <em>The Importance of Mesh Convergence / FEA Knowledge Base</em>.</p>
+<p><strong>Catatan:</strong> Kualitas jala, pengaturan solver, dan definisi keluaran kontak memengaruhi kestabilan hasil. Bandingkan kondisi yang sama agar perubahan dapat dikaitkan dengan pemadatan jala.</p>
+<p><strong>Brief:</strong> Gunakan tekanan kontak sebagai metrik pemeriksaan dan catat ukuran elemen serta pengaturan analisis pada setiap tingkat jala.</p>
+<h4>Tujuan</h4><p>Memeriksa apakah tekanan kontak cukup stabil saat jala dihaluskan, khususnya pada area kontak yang memiliki gradien tinggi.</p>
+<h4>Poin bahasan</h4><p>Ukuran elemen; pemadatan lokal; kualitas elemen; pengaturan solver; definisi nilai tekanan kontak; dan konvergensi keluaran.</p>
+<h4>Definisi &amp; notasi</h4><p>Ukuran elemen h dinyatakan dalam m. p_kontak adalah tekanan kontak yang dibandingkan pada lokasi atau area representatif yang sama. p_kasar dan p_halus masing-masing menunjukkan hasil dari jala lebih kasar dan lebih halus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung perubahan relatif: |p_halus − p_kasar| / |p_halus| × 100%. Buat jala dasar, haluskan area kontak, pertahankan kondisi batas dan pengaturan solver, lalu bandingkan metrik p_kontak. Catat juga h dan kualitas elemen.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika p_kasar = 12,4 MPa dan p_halus = 12,6 MPa, perubahan relatifnya |12,6 − 12,4| / 12,6 × 100% = 1,59%. Latihan: ulangi perbandingan pada tingkat jala berikutnya dan catat perubahan hasil.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan ini menilai sensitivitas terhadap jala, bukan validasi menyeluruh. Hasil juga dipengaruhi model kontak, kondisi batas, dan pemilihan lokasi evaluasi.</p>
+<h4>Keterkaitan</h4><p>Catatan konvergensi dan kualitas jala menjadi bukti pendukung untuk verifikasi pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan lokasi atau keluaran berbeda, mengubah pengaturan solver bersamaan dengan jala, atau menyimpulkan konvergensi dari satu perbandingan saja.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), bagian <em>Mesh Convergence</em>, FEA Knowledge Base.</p>
 </details>
 
 <details><summary><h3>F. Interpretasi dan Verifikasi Hasil</h3></summary>
@@ -1126,45 +1126,45 @@
 </details>
 
 <details><summary><h3>C. Mesh dan Kualitas Elemen</h3></summary>
-<p><strong>Catatan:</strong> Mesh mengaproksimasi geometri dan medan respons dengan elemen hingga.</p>
+<p><strong>Catatan:</strong> Mesh membagi geometri menjadi elemen hingga untuk mengaproksimasi medan respons. Kecukupan mesh dinilai terhadap kuantitas sasaran, bukan hanya jumlah elemen.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Melaporkan pilihan mesh dan menilai kecukupannya untuk kuantitas yang diamati.</p>
-<h4>Poin bahasan</h4><p>Jenis elemen; ukuran elemen; kualitas elemen; pemadatan lokal</p>
-<h4>Definisi &amp; notasi</h4><p>Ukuran karakteristik elemen h dinyatakan dalam m. Catat jenis elemen, jumlah elemen dan simpul, serta lokasi pemadatan.</p>
-<h4>Rumus &amp; prosedur</h4><p>R = (Q₂ − Q₁)/Q₂ × 100%. Langkah: 1) buat mesh awal; 2) haluskan mesh; 3) bandingkan kuantitas Q pada wilayah yang sama.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: tegangan 98 MPa dan 100 MPa memberi selisih 2%. Latihan: hitung selisih relatif untuk 90 MPa dan 100 MPa.</p>
-<h4>Batas Cakupan</h4><p>Pembahasan mencakup mesh FEA struktur, bukan strategi mesh CFD atau verifikasi khusus analisis nonlinier.</p>
-<h4>Keterkaitan</h4><p>Hasil pemeriksaan mesh mendukung penilaian konvergensi pada subbab E.</p>
-<h4>Kesalahan umum</h4><p>Menganggap mesh halus selalu akurat tanpa memeriksa kualitas elemen dan kuantitas sasaran.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024); Logan (2017); FreeCAD Documentation (2026).</p>
+<h4>Tujuan</h4><p>Mendokumentasikan pilihan mesh dan mengevaluasi apakah penyempurnaan mesh mengubah hasil secara berarti.</p>
+<h4>Poin bahasan</h4><p>Jenis dan orde elemen, ukuran elemen, jumlah elemen serta simpul, kualitas bentuk, dan pemadatan lokal.</p>
+<h4>Definisi &amp; notasi</h4><p>Ukuran karakteristik h dinyatakan dalam m. Catat juga lokasi pemadatan, jenis elemen, serta kuantitas yang dibandingkan pada setiap mesh.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan R = |Q₂ − Q₁|/|Q₂| × 100%. Buat mesh awal, lakukan pemadatan bertahap, lalu bandingkan kuantitas yang sama pada geometri dan kondisi batas yang sama. Untuk energi regangan total U, misalnya 18,40 mJ menjadi 18,52 mJ, R = 0,65% terhadap nilai mesh lebih halus.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: U meningkat dari 18,40 mJ menjadi 18,52 mJ; perubahan relatifnya sekitar 0,65%. Latihan: hitung R jika U berubah dari 21,0 mJ menjadi 21,3 mJ, lalu jelaskan apakah tren itu mendukung konvergensi.</p>
+<h4>Batas Cakupan</h4><p>Uraian berfokus pada mesh FEA struktur linear. Ini bukan panduan mesh CFD, kontak, atau verifikasi analisis nonlinier.</p>
+<h4>Keterkaitan</h4><p>Catatan mesh dan perubahan U menjadi bukti pendukung evaluasi konvergensi serta verifikasi pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan hasil akurat hanya karena mesh rapat, memakai kuantitas berbeda, atau mengabaikan distorsi elemen dan lokasi gradien tinggi.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), bagian mesh convergence; Logan (2017), pembahasan diskretisasi elemen; FreeCAD Documentation (2026), bagian FEM mesh workflow.</p>
 </details>
 
 <details><summary><h3>D. Beban, Tumpuan, dan Kondisi Batas</h3></summary>
-<p><strong>Catatan:</strong> Kondisi batas menentukan bagaimana model menerima beban dan berinteraksi dengan lingkungannya.</p>
+<p><strong>Catatan:</strong> Kondisi batas menerjemahkan interaksi model dengan lingkungan menjadi beban dan kendala yang dapat dianalisis. Pilihannya harus mewakili keadaan fisik, bukan sekadar membuat model stabil.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencatat besar, arah, lokasi, dan penerapan beban serta tumpuan.</p>
-<h4>Poin bahasan</h4><p>Gaya dan tekanan; tumpuan; simetri; keseimbangan reaksi</p>
-<h4>Definisi &amp; notasi</h4><p>Gaya F bersatuan N dan tekanan p bersatuan Pa. Kondisi batas menetapkan perpindahan atau gaya pada batas model.</p>
-<h4>Rumus &amp; prosedur</h4><p>σ = F/A. Langkah: 1) tentukan arah beban; 2) terapkan tumpuan yang mewakili; 3) periksa keseimbangan gaya dan reaksi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: F = 1.000 N pada A = 0,001 m² memberi σ = 1 MPa. Latihan: hitung tegangan nominal untuk F = 500 N pada area sama.</p>
-<h4>Batas Cakupan</h4><p>Contoh membahas beban struktur dasar, bukan kondisi operasi rinci Buku 30-31 atau aliran CFD Buku 32.</p>
-<h4>Keterkaitan</h4><p>Beban dan tumpuan harus konsisten dengan asumsi model pada subbab A.</p>
-<h4>Kesalahan umum</h4><p>Tumpuan berlebih dapat membuat model terlalu kaku dan menghasilkan medan tegangan yang tidak representatif.</p>
-<p><strong>Sumber:</strong> Cook et al. (2001); Dassault Systemes (2025).</p>
+<h4>Tujuan</h4><p>Mendokumentasikan besar, arah, lokasi, distribusi, dan penerapan beban serta tumpuan agar hasil dapat ditafsirkan dan ditinjau ulang.</p>
+<h4>Poin bahasan</h4><p>Gaya dan tekanan; tumpuan; simetri; keseimbangan reaksi; serta kemungkinan konsentrasi tegangan di sekitar lokasi pembebanan.</p>
+<h4>Definisi &amp; notasi</h4><p>Gaya F bersatuan N, tekanan p bersatuan Pa, dan tegangan bersatuan MPa. Kondisi batas menetapkan perpindahan atau gaya pada batas model. Tegangan von Mises dipakai untuk menilai respons material ulet.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tegangan nominal sederhana: σ = F/A. Tentukan arah dan bidang kerja beban, tetapkan tumpuan yang sesuai, lalu periksa keseimbangan gaya dan reaksi. Evaluasi tegangan puncak terhadap batas luluh sebelum menerima asumsi elastik linear.</p>
+<h4>Contoh &amp; latihan</h4><p>Gaya 1.000 N pada area 0,001 m² menghasilkan tegangan nominal 1 MPa. Pada hasil simulasi, σ_vM puncak 145 MPa dibandingkan dengan S235, σ_y = 235 MPa, memberi 145/235 = 61,7%. Nilai ini masih di zona elastik menurut perbandingan sederhana, sehingga asumsi elastik linear masih layak pada tingkat tegangan tersebut. Latihan: hitung tegangan nominal untuk 500 N pada area yang sama.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan luluh tidak menggantikan pemeriksaan konsentrasi tegangan, mutu sambungan, tekuk, kelelahan, atau validasi model. Contoh ini tidak membahas kondisi operasi rinci Buku 30-31 maupun aliran CFD Buku 32.</p>
+<h4>Keterkaitan</h4><p>Beban dan tumpuan harus konsisten dengan geometri, material, serta asumsi model pada subbab A. Perubahan kondisi batas dapat mengubah reaksi dan distribusi tegangan.</p>
+<h4>Kesalahan umum</h4><p>Tumpuan berlebih dapat membuat model terlalu kaku; beban pada area yang keliru dapat menimbulkan hasil tidak representatif. Periksa satuan, arah, dan lokasi penerapan.</p>
+<p><strong>Sumber:</strong> Cook et al. (2001), bab pemodelan dan kondisi batas; FreeCAD Documentation (2026), bagian FEM Loads and Constraints.</p>
 </details>
 
 <details><summary><h3>E. Verifikasi dan Konvergensi</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan numerik membantu menilai kestabilan hasil terhadap perubahan diskretisasi.</p>
+<p><strong>Catatan:</strong> Verifikasi numerik memeriksa konsistensi model, keseimbangan gaya, dan kestabilan hasil saat mesh diperhalus. Kriteria serta asumsi perlu dicatat agar pemeriksaan dapat diulang.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menguji apakah kuantitas sasaran berubah secara terkendali saat mesh diperhalus.</p>
-<h4>Poin bahasan</h4><p>Studi pemadatan mesh; kuantitas sasaran; keseimbangan; pemeriksaan satuan</p>
-<h4>Definisi &amp; notasi</h4><p>Konvergensi mesh adalah kecenderungan kuantitas Q menuju nilai stabil ketika h mengecil. Q dapat berupa perpindahan dalam m atau tegangan dalam Pa.</p>
-<h4>Rumus &amp; prosedur</h4><p>δ = |Q₂ − Q₁|/|Q₂| × 100%. Langkah: 1) pilih Q; 2) jalankan beberapa mesh; 3) laporkan perubahan dan kriteria penerimaan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: perpindahan 1,00 mm dan 1,02 mm memberi δ ≈ 1,96%. Latihan: hitung δ untuk 2,0 mm dan 2,1 mm.</p>
-<h4>Batas Cakupan</h4><p>Konvergensi numerik tidak membuktikan kesesuaian fisik dan tidak menggantikan validasi eksperimen.</p>
-<h4>Keterkaitan</h4><p>Hasil verifikasi menjadi dasar pelaporan ketidakpastian dan batas pada subbab F.</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan konvergensi dari satu mesh atau hanya dari tampilan kontur.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024); ASME V&amp;V 10 (2019).</p>
+<h4>Tujuan</h4><p>Menilai apakah kuantitas sasaran stabil terhadap perubahan ukuran mesh dan apakah reaksi tumpuan konsisten dengan beban eksternal.</p>
+<h4>Poin bahasan</h4><p>Pemadatan mesh; pemilihan kuantitas sasaran; keseimbangan gaya; konsistensi satuan; kriteria penerimaan.</p>
+<h4>Definisi &amp; notasi</h4><p>Konvergensi mesh adalah kecenderungan kuantitas Q menuju nilai stabil ketika ukuran elemen h mengecil. Q dapat berupa perpindahan dalam mm atau tegangan dalam MPa. Perubahan relatif membandingkan hasil dari dua mesh berurutan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan δ = |Q₂ − Q₁|/|Q₂| × 100%. Jalankan beberapa tingkat mesh dengan kondisi batas tetap, catat Q, lalu bandingkan perubahan. Periksa pula keseimbangan: galat = |R_y − F_total|/|F_total| × 100%.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk total beban eksternal 4.500 N dan reaksi tumpuan R_y = 4.500 N, galat keseimbangan adalah 0%, sehingga memenuhi batas 0,1%. Latihan: hitung galat jika R_y = 4.496 N untuk beban yang sama.</p>
+<h4>Batas Cakupan</h4><p>Konvergensi dan keseimbangan numerik tidak membuktikan bahwa model mewakili perilaku fisik. Kesesuaian perlu dinilai terhadap asumsi, data, dan bukti eksperimen yang tersedia.</p>
+<h4>Keterkaitan</h4><p>Catatan mesh, kriteria penerimaan, dan pemeriksaan gaya mendukung pelaporan ketidakpastian serta batas hasil pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan konvergensi dari satu mesh, mengabaikan satuan, membandingkan kondisi batas berbeda, atau hanya mengandalkan tampilan kontur tanpa memeriksa angka dan keseimbangan.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), panduan verifikasi dan konvergensi; ASME V&amp;V 10 (2019), kerangka verifikasi dan validasi model komputasi.</p>
 </details>
 
 <details><summary><h3>F. Interpretasi dan Batas Keberlakuan</h3></summary>
@@ -1243,17 +1243,17 @@
 </details>
 
 <details><summary><h3>D. Konvergensi Mesh untuk Hasil Modal</h3></summary>
-<p><strong>Catatan:</strong> Uji konvergensi membantu membedakan perubahan numerik dari perubahan fisik.</p>
+<p><strong>Catatan:</strong> Uji konvergensi membantu membedakan perubahan numerik akibat pemodelan dari perubahan fisik. Perbandingan bermakna jika material, geometri, kondisi batas, dan metode ekstraksi mode dipertahankan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai kestabilan frekuensi saat ukuran elemen diperkecil.</p>
-<h4>Poin bahasan</h4><p>Ukuran elemen; kualitas mesh; frekuensi terpilih; konvergensi bertahap</p>
-<h4>Definisi &amp; notasi</h4><p>Konvergensi ditunjukkan saat keluaran berubah kecil pada pemurnian mesh berurutan. h adalah ukuran elemen (m), f frekuensi (Hz).</p>
-<h4>Rumus &amp; prosedur</h4><p>Perubahan relatif = |f₂ − f₁|/f₁ × 100%. Langkah: 1) buat mesh dasar; 2) haluskan mesh; 3) bandingkan frekuensi dan bentuk mode.</p>
-<h4>Contoh &amp; latihan</h4><p>Frekuensi 20,0 Hz dan 20,4 Hz memberi perubahan 2%. Latihan: hitung perubahan jika hasil berikutnya 20,2 Hz.</p>
-<h4>Batas Cakupan</h4><p>Uji ini bukan validasi eksperimen dan tidak mencakup nonlinier, CFD, atau isi khusus Buku 22, 30, dan 31.</p>
-<h4>Keterkaitan</h4><p>Gunakan hasil subbab C dengan kondisi batas tetap agar perbandingan mesh adil.</p>
-<h4>Kesalahan umum</h4><p>Mengubah mesh dan kondisi batas sekaligus sehingga sumber selisih tidak jelas.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024), <em>The Importance of Mesh Convergence / FEA Knowledge Base</em>.</p>
+<h4>Tujuan</h4><p>Menilai kestabilan frekuensi alami ketika ukuran elemen diperkecil, sebagai pemeriksaan kecukupan diskretisasi sebelum hasil ditafsirkan.</p>
+<h4>Poin bahasan</h4><p>Ukuran dan kualitas elemen; pasangan mode yang dibandingkan; frekuensi alami; perubahan relatif; dan pola konvergensi bertahap.</p>
+<h4>Definisi &amp; notasi</h4><p>Konvergensi ditunjukkan oleh perubahan keluaran yang makin kecil pada pemurnian mesh berurutan. h menyatakan ukuran elemen dalam m, sedangkan f menyatakan frekuensi dalam Hz. Bandingkan mode yang sama, bukan hanya urutan nomor mode.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perubahan relatif = |f₂ − f₁|/f₁ × 100%. Buat mesh dasar, haluskan mesh secara bertahap, lalu bandingkan frekuensi dan bentuk mode dengan kondisi lain tetap.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada mesh dasar, f_1 = 142,5 Hz; pada mesh halus, f_1 = 141,8 Hz. Perubahan relatifnya sekitar 0,49%. Latihan: ulangi perhitungan dengan hasil mesh berikutnya 141,5 Hz.</p>
+<h4>Batas Cakupan</h4><p>Uji ini menilai sensitivitas numerik, bukan validasi eksperimen. Hasilnya juga tidak dengan sendirinya membuktikan akurasi model atau mencakup analisis nonlinier dan CFD.</p>
+<h4>Keterkaitan</h4><p>Gunakan hasil subbab C dengan kondisi batas tetap agar perbandingan adil. Nilai f_1 dan selisih 0,49% menjadi penghubung ke Buku 30-31 untuk pembahasan lanjutan tentang pemeriksaan dan interpretasi hasil modal.</p>
+<h4>Kesalahan umum</h4><p>Mengubah mesh dan kondisi batas sekaligus, membandingkan mode berbeda, atau menyimpulkan konvergensi dari satu kali pemurnian saja. Catat ukuran elemen dan frekuensi setiap tahap.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), bagian “Mesh Convergence”; ASME V&amp;V 10 (2019), bagian verifikasi komputasi.</p>
 </details>
 
 <details><summary><h3>E. Verifikasi dan Pembandingan Hasil Modal</h3></summary>
@@ -1276,17 +1276,17 @@
 <p><strong>Catatan:</strong> Bab ini merangkum pemodelan, analisis, dan pemeriksaan hasil FEA statik untuk braket berlubang serta poros bertumpu dua.</p>
 
 <details><summary><h3>A. Menetapkan Tujuan dan Asumsi Model</h3></summary>
-<p><strong>Catatan:</strong> Studi dimulai dengan tujuan analisis yang terukur.</p>
+<p><strong>Catatan:</strong> Studi menetapkan tujuan analisis dan asumsi sebelum model FEA dibuat. Hasil numerik perlu ditafsirkan sesuai batas model.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Merumuskan pertanyaan teknik dan asumsi sebelum membangun model FEA.</p>
-<h4>Poin bahasan</h4><p>Respons statik; elastisitas linier; geometri dan dimensi; kriteria evaluasi</p>
-<h4>Definisi &amp; notasi</h4><p>FEA adalah pendekatan numerik untuk memperkirakan respons struktur; gaya F dalam N, panjang L dalam m, dan tegangan σ dalam Pa.</p>
-<h4>Rumus &amp; prosedur</h4><p>σ_nom = F/A. Langkah: 1) tetapkan besaran yang dicari; 2) nyatakan asumsi material dan pembebanan; 3) pilih ukuran keberhasilan, misalnya tegangan di bawah batas izin.</p>
-<h4>Contoh &amp; latihan</h4><p>Gaya 1.000 N pada luas 0,001 m² memberi σ_nom = 1 MPa; latihan: tentukan asumsi untuk braket yang dibebani perlahan.</p>
-<h4>Batas Cakupan</h4><p>Bab ini membatasi pembahasan pada statik linier, bukan nonlinier atau CFD; landasan FEA umum dirujuk ke Buku 22.</p>
-<h4>Keterkaitan</h4><p>Asumsi ini menjadi dasar pemodelan geometri pada subbab B dan E.</p>
-<h4>Kesalahan umum</h4><p>Jangan menetapkan kriteria lulus tanpa menyatakan material, satuan, dan asumsi model.</p>
-<p><strong>Sumber:</strong> Logan (2017), A First Course in the Finite Element Method, 6th ed.; ASME V&amp;V 10 (2019).</p>
+<h4>Tujuan</h4><p>Menilai respons statik braket baja S235 terhadap beban tarik dan merumuskan kriteria evaluasi yang jelas.</p>
+<h4>Poin bahasan</h4><p>Respons statik; elastisitas linier; dimensi geometri; kondisi tumpuan; pembebanan; serta pemeriksaan tegangan dan perpindahan.</p>
+<h4>Definisi &amp; notasi</h4><p>FEA memperkirakan respons struktur secara numerik. Gaya F dinyatakan dalam N, dimensi dalam mm, dan tegangan dalam MPa. Untuk braket, t = 8 mm adalah tebal, sedangkan d = 12 mm adalah diameter lubang baut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tegangan tumpu nominal dihitung dengan σ_t = F/(td). Tetapkan besaran yang dicari, material dan sifatnya, kondisi beban, tumpuan, serta kriteria evaluasi sebelum menyusun model.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk F = 3.200 N, t = 8 mm, dan d = 12 mm, σ_t = 3.200/(8 × 12) = 33,3 MPa. Nilai ini merupakan estimasi nominal, bukan tegangan lokal di tepi lubang. Latihan: jelaskan asumsi untuk beban yang diterapkan perlahan.</p>
+<h4>Batas Cakupan</h4><p>Analisis dibatasi pada statik linier dan material homogen; efek plastis, kelelahan, kontak kompleks, serta dinamika tidak dibahas. Tegangan nominal bukan pengganti pemeriksaan konsentrasi tegangan.</p>
+<h4>Keterkaitan</h4><p>Asumsi beban, dimensi, dan tumpuan menjadi dasar pemodelan geometri serta kondisi batas pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Jangan membandingkan hasil dengan batas izin tanpa memeriksa satuan, sifat material, kondisi tumpuan, dan kesesuaian asumsi. Hindari pula menganggap tegangan nominal mewakili seluruh medan tegangan.</p>
+<p><strong>Sumber:</strong> Logan (2017), A First Course in the Finite Element Method, Bab 1, pengantar metode elemen hingga.</p>
 </details>
 
 <details><summary><h3>B. Memodelkan Braket Berlubang</h3></summary>
@@ -1557,17 +1557,17 @@
 </details>
 
 <details><summary><h3>B. Kondisi Kontak Antarkomponen</h3></summary>
-<p><strong>Catatan:</strong> Kontak menentukan bagaimana gaya diteruskan melintasi antarmuka komponen.</p>
+<p><strong>Catatan:</strong> Kontak menentukan cara gaya diteruskan pada antarmuka dan dapat memengaruhi kekakuan serta tegangan hasil simulasi.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Memilih idealisasi antarmuka yang sesuai dengan perilaku sambungan.</p>
-<h4>Poin bahasan</h4><p>Terikat; kontak tanpa penetrasi; gesekan; pasangan permukaan</p>
-<h4>Definisi &amp; notasi</h4><p>Tekanan kontak p memiliki satuan pascal (Pa); kondisi tanpa penetrasi mencegah permukaan saling menembus secara fisik.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tekanan rata-rata: p = F/A. Langkah: 1) identifikasi permukaan pasangan; 2) pilih perilaku kontak; 3) periksa arah normal dan celah awal.</p>
-<h4>Contoh &amp; latihan</h4><p>Gaya 1.000 N pada area 0,002 m² memberi p = 500.000 Pa; latihan: bandingkan asumsi terikat dan tanpa penetrasi untuk sambungan lepas.</p>
-<h4>Batas Cakupan</h4><p>Kontak nonlinier dibahas hanya sebagai pengenalan, bukan analisis lanjut pada Buku 30-31.</p>
-<h4>Keterkaitan</h4><p>Definisi kontak ini menjadi masukan pemodelan baut pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Memilih kontak terikat untuk semua antarmuka dapat membuat rakitan terlalu kaku.</p>
-<p><strong>Sumber:</strong> Kurowski (2022), Finite Element Analysis for Design Engineers, 3rd ed.</p>
+<h4>Tujuan</h4><p>Memilih idealisasi antarmuka yang mewakili perilaku sambungan, lalu memeriksa asumsi tersebut terhadap kondisi fisik.</p>
+<h4>Poin bahasan</h4><p>Terikat; tanpa penetrasi; gesekan; permukaan pasangan; pengaruh celah awal dan arah normal.</p>
+<h4>Definisi &amp; notasi</h4><p>Tekanan kontak p dinyatakan dalam pascal (Pa) dan secara rata-rata dihitung dari gaya normal dibagi luas kontak. Kondisi tanpa penetrasi membatasi permukaan agar tidak saling menembus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan p = F/A untuk tekanan rata-rata. Identifikasi permukaan pasangan, tetapkan perilaku kontak, lalu periksa normal, celah awal, dan kondisi batas. Tinjau sensitivitas hasil terhadap pilihan kontak.</p>
+<h4>Contoh &amp; latihan</h4><p>Sambungan dua pelat memakai baut M12 kelas 8.8 dan menerima gaya geser V = 8.500 N. Dengan luas geser A_s = 84,3 mm², tegangan geser rata-rata baut ialah τ = V/A_s = 100,8 MPa. Nilai ini bukan tekanan kontak antarpelat; tekanan kontak memerlukan luas tumpu yang sesuai. Latihan: bandingkan model terikat dengan tanpa penetrasi dan jelaskan perbedaan jalur gaya.</p>
+<h4>Batas Cakupan</h4><p>Kontak nonlinier diperkenalkan pada tingkat pemilihan model. Pembahasan tidak mencakup kalibrasi gesekan atau analisis rinci kegagalan sambungan.</p>
+<h4>Keterkaitan</h4><p>Pilihan kontak menjadi masukan pemodelan baut dan antarmuka pada Subbab C. Tegangan geser rata-rata merupakan pemeriksaan awal, bukan pengganti verifikasi desain baut.</p>
+<h4>Kesalahan umum</h4><p>Memakai kontak terikat pada semua antarmuka dapat membuat rakitan terlalu kaku. Jangan menyamakan tekanan kontak dengan tegangan geser baut atau menafsirkan hasil lokal tanpa memeriksa mesh dan asumsi model.</p>
+<p><strong>Sumber:</strong> FreeCAD Documentation (2026), FEM Workbench, Contact; ASME V&amp;V 10 (2019), verifikasi dan validasi model komputasi.</p>
 </details>
 
 <details><summary><h3>C. Idealisasi Baut dan Prategang</h3></summary>
@@ -1585,17 +1585,17 @@
 </details>
 
 <details><summary><h3>D. Mesh pada Area Sambungan</h3></summary>
-<p><strong>Catatan:</strong> Mesh perlu cukup rapat di sekitar lubang, kontak, dan perubahan geometri.</p>
+<p><strong>Catatan:</strong> Rapatkan mesh di sekitar lubang baut, bidang kontak, dan perubahan geometri. Nilai hasil tetap perlu dinilai bersama kondisi batas dan mutu model.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menetapkan mesh yang menangkap gradien tegangan tanpa biaya komputasi berlebihan.</p>
-<h4>Poin bahasan</h4><p>Ukuran elemen; kualitas elemen; pemadatan lokal; konvergensi mesh</p>
-<h4>Definisi &amp; notasi</h4><p>h adalah ukuran elemen dalam meter (m); konvergensi ditinjau dari kestabilan besaran hasil saat h diperkecil.</p>
-<h4>Rumus &amp; prosedur</h4><p>Perubahan relatif: δ = |Q<sub>2</sub> − Q<sub>1</sub>|/|Q<sub>2</sub>| × 100%. Langkah: 1) buat mesh awal; 2) rapatkan area kritis; 3) bandingkan hasil antar-tingkat mesh.</p>
-<h4>Contoh &amp; latihan</h4><p>Perubahan tegangan 98 MPa ke 100 MPa memberi δ = 2%; latihan: hitung δ jika hasil berikutnya 104 MPa.</p>
-<h4>Batas Cakupan</h4><p>Mesh dibahas untuk elemen hingga struktural, bukan strategi mesh CFD pada Buku 32.</p>
-<h4>Keterkaitan</h4><p>Mesh yang layak mendukung pemeriksaan hasil pada Subbab E dan F.</p>
-<h4>Kesalahan umum</h4><p>Mesh halus saja tidak menjamin hasil benar jika kondisi batas atau kontak keliru.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024), The Importance of Mesh Convergence / FEA Knowledge Base.</p>
+<h4>Tujuan</h4><p>Memilih ukuran elemen yang menangkap perubahan respons lokal sambil menjaga biaya komputasi tetap wajar.</p>
+<h4>Poin bahasan</h4><p>Ukuran dan kualitas elemen; pemadatan lokal; konsistensi kontak; perbandingan hasil pada beberapa tingkat mesh.</p>
+<h4>Definisi &amp; notasi</h4><p>h menyatakan ukuran karakteristik elemen. Konvergensi dinilai dari kestabilan besaran yang relevan ketika h diperkecil, dengan pengaturan model lain tetap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perubahan relatif δ = |Q<sub>2</sub> − Q<sub>1</sub>|/|Q<sub>2</sub>| × 100%. Buat mesh awal, perhalus area sambungan, lalu bandingkan hasil dengan jenis elemen, beban, kontak, dan keluaran yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada model rakitan kecil, gaya prategang baut M10 berubah dari F<sub>prategang</sub> = 24,2 kN menjadi 24,5 kN setelah pemadatan mesh. δ = |24,5 − 24,2|/24,5 × 100% ≈ 1,22%. Latihan: periksa apakah tren serupa muncul pada satu tingkat mesh lebih halus.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan berfokus pada mesh elemen hingga struktural di sekitar sambungan, bukan strategi mesh aliran fluida atau validasi seluruh rakitan.</p>
+<h4>Keterkaitan</h4><p>Hasil uji mesh menjadi masukan bagi pemeriksaan hasil pada Subbab E dan F; catat pula asumsi kontak serta cara penerapan prategang.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan konvergensi dari satu keluaran saja, mengubah beban antar-mesh, atau menganggap mesh paling halus otomatis benar. Nilai lokal dekat singularitas juga dapat terus berubah.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), “The Importance of Mesh Convergence”, FEA Knowledge Base, panduan evaluasi konvergensi mesh.</p>
 </details>
 
 <details><summary><h3>E. Kondisi Batas dan Penyelesaian Model</h3></summary>
@@ -1621,7 +1621,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Regangan normal: ε = ΔL/L. Langkah: 1) periksa bentuk deformasi; 2) tinjau lokasi puncak tegangan; 3) bandingkan reaksi dan estimasi analitis.</p>
 <h4>Contoh &amp; latihan</h4><p>Pemanjangan 0,1 mm pada panjang 100 mm memberi ε = 0,001; latihan: hitung regangan untuk pemanjangan 0,2 mm pada panjang sama.</p>
 <h4>Batas Cakupan</h4><p>Validasi dibatasi pada pemeriksaan pengantar, bukan sertifikasi desain atau validasi eksperimen penuh.</p>
-<h4>Keterkaitan</h4><p>Subbab ini merangkum hasil dari Subbab A-E dan menerapkan prinsip verifikasi Buku 18.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum hasil dari Subbab A-E dan menerapkan prinsip verifikasi Bab 9 dan Bab 10 dalam buku ini.</p>
 <h4>Kesalahan umum</h4><p>Menafsirkan singularitas tegangan di tepi tajam sebagai tegangan desain tanpa pemeriksaan mesh dapat menyesatkan.</p>
 <p><strong>Sumber:</strong> ASME V&amp;V 10 (2019), Standard for Verification and Validation in Computational Solid Mechanics.</p>
 </details>
@@ -1702,17 +1702,17 @@
 </details>
 
 <details><summary><h3>F. Pemeriksaan Mesh dan Kewajaran Hasil</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan sederhana membantu menilai apakah hasil stabil dan masuk akal.</p>
+<p><strong>Catatan:</strong> Pemeriksaan mesh pada studi termal statik pengantar membantu menilai kestabilan distribusi suhu dan fluks kalor, bukan membuktikan bahwa model sepenuhnya akurat.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menilai sensitivitas hasil terhadap mesh dan memeriksa konsistensi fisik.</p>
-<h4>Poin bahasan</h4><p>Perhalusan bertahap; perubahan suhu sasaran; keseimbangan energi; pemeriksaan satuan</p>
-<h4>Definisi &amp; notasi</h4><p>Konvergensi mesh ditunjukkan oleh perubahan hasil yang mengecil saat mesh diperhalus. Perubahan relatif dapat dinyatakan dalam persen.</p>
-<h4>Rumus &amp; prosedur</h4><p>Perubahan relatif = |T₂ − T₁|/|T₂| × 100%. Langkah: catat hasil mesh awal; perhalus mesh; bandingkan nilai sasaran dan alasan perbedaannya.</p>
-<h4>Contoh &amp; latihan</h4><p>Suhu berubah dari 80 K menjadi 82 K; perubahan relatif terhadap 82 K sekitar 2,4%. Latihan: hitung persentase untuk perubahan dari 50 K ke 51 K.</p>
-<h4>Batas Cakupan</h4><p>Pemeriksaan ini bukan pengganti verifikasi formal, validasi eksperimen, atau kajian ketidakpastian lengkap.</p>
-<h4>Keterkaitan</h4><p>Prinsip verifikasi ini terkait dengan praktik V&amp;V pada subbab G.</p>
-<h4>Kesalahan umum</h4><p>Menyatakan hasil akurat hanya karena solver selesai tanpa pesan galat.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024), <em>The Importance of Mesh Convergence / FEA Knowledge Base</em>; ASME V&amp;V 10 (2019), <em>Standard for Verification and Validation in Computational Solid Mechanics</em>.</p>
+<h4>Tujuan</h4><p>Menilai pengaruh perhalusan mesh pada suhu T dalam °C dan fluks kalor q'' dalam W/m^2, serta memeriksa apakah pola hasil sesuai kondisi batas.</p>
+<h4>Poin bahasan</h4><p>Bandingkan mesh bertahap; tinjau T_maks, T_min, dan lokasi gradien tajam; periksa q'' pada permukaan; cek satuan dan keseimbangan energi.</p>
+<h4>Definisi &amp; notasi</h4><p>Konvergensi mesh ditunjukkan ketika perubahan besaran sasaran mengecil saat elemen diperhalus. Distribusi suhu menunjukkan variasi T dalam benda, sedangkan q'' menggambarkan kalor yang melintasi luasan per satuan waktu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perubahan relatif T = |T₂ − T₁|/|T₂| × 100%. Gunakan perbandingan serupa untuk q''. Catat ukuran mesh dan nilai sasaran, perhalus mesh, lalu bandingkan hasil pada lokasi atau permukaan yang sama. Pastikan kondisi batas dan satuan tidak berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika T_maks berubah dari 86,4 °C menjadi 86,8 °C, perubahan relatifnya sekitar 0,46%. Periksa juga apakah lokasi suhu maksimum tetap masuk akal. Latihan: bandingkan q'' sebesar 120 dan 123 W/m^2.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan ini merupakan pemeriksaan awal, bukan pengganti verifikasi formal, validasi terhadap pengukuran, atau analisis ketidakpastian. Puncak lokal dapat sensitif terhadap geometri dan kondisi batas.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini mendukung verifikasi model sebelum hasil studi termal statik digunakan untuk interpretasi lebih lanjut.</p>
+<h4>Kesalahan umum</h4><p>Menganggap solver yang selesai sebagai bukti konvergensi; membandingkan nilai dari lokasi berbeda; atau mengabaikan q'' saat distribusi suhu tampak halus.</p>
+<p><strong>Sumber:</strong> NAFEMS (2024), bagian mesh convergence; ASME V&amp;V 10 (2019), bagian verification and validation.</p>
 </details>
 
 <details><summary><h3>G. Alur Kerja dan Pelaporan Analisis Termal</h3></summary>
@@ -1790,18 +1790,18 @@
 <p><strong>Sumber:</strong> Dassault Systemes (2025), <em>SOLIDWORKS Simulation Modeling Practices</em>.</p>
 </details>
 
-<details><summary><h3>E. Membandingkan Tegangan dengan Konsistensi</h3></summary>
-<p><strong>Catatan:</strong> Perbandingan terkontrol membantu membedakan efek kondisi batas dari artefak numerik.</p>
+<details><summary><h3>E. Membandingkan Respons dengan Konsistensi</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan terkontrol membantu memisahkan pengaruh kondisi batas dari artefak numerik. Perubahan tumpuan dapat mengubah respons secara besar meski geometri dan beban tetap.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mencatat dan menafsirkan perubahan tegangan setelah satu kondisi batas diubah.</p>
-<h4>Poin bahasan</h4><p>tegangan maksimum; lokasi evaluasi; mesh; pemeriksaan konvergensi</p>
-<h4>Definisi &amp; notasi</h4><p>Perubahan relatif tegangan adalah Δσ/σ₀, dengan σ₀ tegangan acuan dan Δσ = σ₁ − σ₀. Semua tegangan dinyatakan dalam Pa.</p>
-<h4>Rumus &amp; prosedur</h4><p>Perubahan (%) = 100(σ₁ − σ₀)/σ₀. Langkah: samakan mesh dan keluaran; hitung perubahan; periksa lokasi puncak serta keseimbangan reaksi.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika σ₀ = 8 MPa dan σ₁ = 10 MPa, perubahan = 25%. Latihan: ulangi perbandingan pada mesh lebih rapat dan jelaskan selisihnya.</p>
-<h4>Batas Cakupan</h4><p>Validasi formal dan studi konvergensi mendalam tidak dibahas; analisis nonlinier dan CFD dikecualikan.</p>
-<h4>Keterkaitan</h4><p>Gunakan keluaran Subbab B, C, atau D untuk perbandingan terukur.</p>
-<h4>Kesalahan umum</h4><p>Membandingkan puncak pada lokasi berbeda tanpa memeriksa mesh dapat menghasilkan kesimpulan keliru.</p>
-<p><strong>Sumber:</strong> NAFEMS (2024), <em>The Importance of Mesh Convergence / FEA Knowledge Base</em>; ASME V&amp;V 10 (2019), <em>Standard for Verification and Validation in Computational Solid Mechanics</em>.</p>
+<h4>Tujuan</h4><p>Mencatat dan menafsirkan perubahan lendutan serta tegangan setelah satu kondisi batas diubah.</p>
+<h4>Poin bahasan</h4><p>lendutan maksimum; tegangan; lokasi evaluasi; mesh; pemeriksaan konvergensi</p>
+<h4>Definisi &amp; notasi</h4><p>Perubahan relatif adalah Δu/u₀ atau Δσ/σ₀. u₀ dan σ₀ ialah nilai acuan, sedangkan Δu dan Δσ ialah selisih terhadap acuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perubahan (%) = 100(x₁ − x₀)/x₀. Samakan geometri, beban, mesh, dan keluaran; ubah hanya tumpuan; lalu bandingkan nilai, lokasi puncak, dan keseimbangan reaksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada balok L = 600 mm, perubahan tumpuan jepit menjadi sendi menaikkan lendutan dari 0,35 mm menjadi 1,40 mm. Rasio 1,40/0,35 = 4, sehingga lendutan menjadi empat kali lipat, atau naik 300%. Jelaskan perubahan kekangan rotasi dan ulangi pada mesh lebih rapat.</p>
+<h4>Batas Cakupan</h4><p>Contoh menunjukkan sensitivitas terhadap kondisi batas, bukan hasil universal. Validasi formal dan analisis nonlinier tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Gunakan keluaran Subbab B, C, atau D dan pastikan satuan serta lokasi evaluasi konsisten.</p>
+<h4>Kesalahan umum</h4><p>Menganggap perubahan puncak selalu akibat tumpuan tanpa memeriksa mesh, lokasi tegangan, beban, dan reaksi dapat menyesatkan.</p>
+<p><strong>Sumber:</strong> Logan (2017), pembahasan elemen balok dan kondisi batas; NAFEMS (2024), <em>Mesh Convergence</em>; ASME V&amp;V 10 (2019), bagian verifikasi dan validasi model komputasi.</p>
 </details>
 </details>
 
