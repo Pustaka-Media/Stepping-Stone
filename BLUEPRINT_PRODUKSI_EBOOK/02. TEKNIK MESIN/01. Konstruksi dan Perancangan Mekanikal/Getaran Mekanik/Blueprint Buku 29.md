@@ -815,7 +815,7 @@
   <h4>Tujuan</h4><p>Menilai data katalog komponen sebagai masukan untuk pemeriksaan awal, bukan sebagai pengganti analisis torsional sistem lengkap.</p>
   <h4>Poin bahasan</h4><p>Catat kekakuan torsional kopling, momen inersia tiap komponen, rentang putaran, dan konfigurasi pemasangan sebagaimana dinyatakan pabrikan.</p>
   <h4>Definisi &amp; notasi</h4><p>Kecepatan kritis torsional adalah putaran ketika salah satu orde eksitasi torsi berdekatan dengan frekuensi alami torsional sistem.</p>
-  <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Poros jepit-bebas satu inersia: ω_n = √(k_t / J); dua inersia: ω_n = √(k_t(J_1+J_2)/(J_1 J_2)), dengan k_t = G·I_p/L.</p>
   <h4>Contoh &amp; latihan</h4><p>Poros baja berdiameter d = 0,020 m (I_p = π(0,020)⁴/32 = 1,571 × 10⁻⁸ m⁴), panjang L = 0,50 m, dan G = 80 GPa memiliki kekakuan torsi k_t = 80×10⁹ × 1,571×10⁻⁸ / 0,50 = 2.513,3 N·m/rad. Dengan inersia rotor J = 0,05 kg·m², frekuensi alami torsional ω_n = √(2.513,3 / 0,05) = 224,20 rad/s (f_n = 35,68 Hz). Latihan: hitung f_n jika diameter poros diperbesar menjadi 0,025 m.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan menyederhanakan kopling dan poros menjadi satu kekakuan tanpa redaman serta menganggap kedua inersia terkonsentrasi. Data katalog yang tidak menyatakan kekakuan dinamis perlu dikonfirmasi kepada pabrikan.</p>
   <h4>Keterkaitan</h4><p>Gunakan hasil sebagai penyaringan sebelum analisis model berderajat kebebasan lebih banyak dan sebelum menetapkan margin terhadap orde eksitasi pompa.</p>
@@ -1097,7 +1097,7 @@
   <h4>Poin bahasan</h4><p>Cocokkan kapasitas torsi nominal dan torsi puncak komponen dengan kondisi kerja mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional katalog menyatakan hubungan antara perubahan torsi dan perubahan sudut puntir untuk kondisi pengujian atau operasi yang dijelaskan pabrikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>k_t = ΔT/Δθ; ω_n = √(k_t(J_1 + J_2)/(J_1 J_2)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kipas sentrifugal memakai kopling elastomer katalog berketegaran k_t = 4.200 N·m/rad yang menghubungkan motor J_1 = 0,45 kg·m² ke impeller J_2 = 0,90 kg·m². Frekuensi alami torsional ω_n = √(4.200 × (0,45 + 0,90)/(0,45 × 0,90)) = 112,25 rad/s (f_n = 17,87 Hz). Latihan: hitung f_n jika J_2 diganti impeller 1,20 kg·m².</p>
+  <h4>Contoh &amp; latihan</h4><p>Kipas sentrifugal memakai kopling elastomer katalog berketegaran k_t = 4.200 N·m/rad yang menghubungkan motor J_1 = 0,45 kg·m² ke impeller J_2 = 0,90 kg·m². Frekuensi alami torsional ω_n = √(4.200 × (0,45 + 0,90)/(0,45 × 0,90)) = √14.000 = 118,32 rad/s (f_n = 18,83 Hz). Latihan: hitung f_n jika J_2 diganti impeller 1,20 kg·m².</p>
   <h4>Batas Cakupan</h4><p>Data katalog hanya berlaku pada definisi kondisi uji, konfigurasi, dan rentang operasi yang dinyatakan oleh pabrikan.</p>
   <h4>Keterkaitan</h4><p>Parameter katalog menjadi data masukan untuk pemeriksaan frekuensi alami serta evaluasi respons torsi sistem.</p>
   <h4>Kesalahan umum</h4><p>Memilih kopling hanya berdasarkan diameter poros atau torsi nominal, sementara kekakuan torsional dan torsi puncak diabaikan.</p>
@@ -1139,7 +1139,7 @@
   <h4>Poin bahasan</h4><p>Bandingkan rentang operasi kontinu dan transien dengan hasil analisis frekuensi alami serta respons torsi.</p>
   <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah penetapan konfigurasi komponen dan rentang operasi berdasarkan pemenuhan persyaratan kekuatan, dinamika, dan keandalan.</p>
   <h4>Rumus &amp; prosedur</h4><p>J_eq = n² J; f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Batang baja seragam panjang L = 3,0 m dengan c = √(G/ρ) = 3.192,4 m/s dimodelkan dengan pendekatan 1-segmen (J_eq = 0,5 J_poros) menghasilkan galat frekuensi mode pertama sebesar +10,3% dibanding solusi kontinu eksak f_1 = c/(2L) = 532,1 Hz. Latihan: hitung frekuensi mode kedua kontinu f_2 = c/L.</p>
+  <h4>Contoh &amp; latihan</h4><p>Batang baja jepit-bebas seragam panjang L = 3,0 m dengan c = √(G/ρ) = 3.192,4 m/s dimodelkan dengan koreksi Rayleigh 1-segmen (J_eq = (1/3) J_poros) menghasilkan f = √3·c/(2πL) = 293,3 Hz (galat +10,3%) dibanding solusi kontinu eksak jepit-bebas f_1 = c/(4L) = 266,0 Hz. Latihan: hitung frekuensi mode kedua jepit-bebas f_2 = 3c/(4L).</p>
   <h4>Batas Cakupan</h4><p>Keputusan tidak dapat didasarkan pada frekuensi alami saja.</p>
   <h4>Keterkaitan</h4><p>Dokumentasi keputusan menjadi penghubung antara hasil analisis, spesifikasi komponen, dan prosedur operasi kapal.</p>
   <h4>Kesalahan umum</h4><p>Menerima rancangan hanya karena satu frekuensi alami berada di luar kecepatan jelajah, tanpa mengevaluasi harmonik dan kondisi transien.</p>
@@ -1454,7 +1454,7 @@
   <h4>Definisi &amp; notasi</h4><p>Jarak relatif terhadap kecepatan kritis dihitung sebagai |N_op − N_cr| ÷ N_cr × 100%, dengan N_op sebagai putaran kerja dan N_cr sebagai putaran kritis torsional.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π); N_cr = 60ω_n/(2π).</p>
   <h4>Contoh &amp; latihan</h4><p>Poros turbin-generator d = 0,055 m (I_p = 8,982 × 10⁻⁷ m⁴), L = 1,40 m, G = 79 GPa memiliki k_t = 50.684 N·m/rad. Dengan J_1 = 1,60 kg·m² dan J_2 = 2,40 kg·m², ω_n = √(50.684 × 4,00 / 3,84) = 229,8 rad/s (f_n = 36,6 Hz). Latihan: cek jarak aman terhadap putaran kerja 1.500 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Hasil ini berlaku sebagai estimasi model dua inersia dengan poros seragam dan tumpuan yang tidak menambahkan kekakuan torsional signifikan; jarak 15,9% bukan bukti tunggal bahwa operasi aman.</p>
+  <h4>Batas Cakupan</h4><p>Hasil ini berlaku sebagai estimasi model dua inersia dengan poros seragam dan tumpuan yang tidak menambahkan kekakuan torsional signifikan; jarak 31,6% bukan bukti tunggal bahwa operasi aman.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan hitungan tangan menjadi pembanding awal bagi model transfer-matrix atau model elemen hingga yang memasukkan beberapa massa dan beberapa segmen poros.</p>
   <h4>Kesalahan umum</h4><p>Jangan mencampur satuan diameter milimeter dengan panjang meter saat menghitung I_p dan k_t, sebab kekeliruan skala pada diameter berpangkat empat dapat sangat mengubah hasil.</p>
   <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
